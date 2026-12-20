@@ -41,6 +41,8 @@ jobs:
 
       - name: Build ULUG production bundle
         working-directory: site
+        env:
+          VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID }}
         run: |
           npm run build
           python3 -c "import json, pathlib; c = json.loads(pathlib.Path('dist/data/catalog.json').read_text(encoding='utf-8')); assert pathlib.Path('dist/index.html').is_file() and c['stats']['disciplines'] == 374 and c['stats']['total_pages'] >= 600, f'Unexpected stats: {c[\"stats\"]}'; print(f'Verified ULUG build: {c[\"stats\"][\"total_pages\"]} pages, {c[\"stats\"][\"disciplines\"]} disciplines')"

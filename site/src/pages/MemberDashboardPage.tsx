@@ -99,15 +99,29 @@ export function MemberDashboardPage() {
       {/* Profile Header */}
       <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-zinc-200 bg-white p-6 dark:border-zinc-800/80 dark:bg-zinc-900/40">
         <div className="flex items-center gap-4">
-          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-600 text-lg font-bold text-white">
-            {currentUser.name.slice(0, 2).toUpperCase()}
-          </div>
+          {currentUser.avatar ? (
+            <img
+              src={currentUser.avatar}
+              alt={currentUser.name}
+              referrerPolicy="no-referrer"
+              className="h-14 w-14 rounded-2xl object-cover ring-2 ring-indigo-500/30"
+            />
+          ) : (
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-600 text-lg font-bold text-white">
+              {currentUser.name.slice(0, 2).toUpperCase()}
+            </div>
+          )}
           <div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <h1 className="text-xl font-bold text-zinc-950 dark:text-white">{currentUser.name}</h1>
               <span className="rounded-md bg-indigo-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold uppercase text-indigo-600 dark:text-indigo-300">
                 {currentUser.role === "admin" ? "Admin" : "Üye"} · Seviye {level}
               </span>
+              {currentUser.provider === "google" && (
+                <span className="rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-600 dark:text-emerald-400">
+                  Google Doğrulandı
+                </span>
+              )}
             </div>
             <p className="mt-0.5 text-xs text-zinc-500">
               {currentUser.email} · Hedef: <strong>{currentUser.targetDept}</strong>

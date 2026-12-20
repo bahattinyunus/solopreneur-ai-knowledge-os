@@ -12,6 +12,8 @@ export interface UserAccount {
   streakDays: number
   pomodorosDone: number
   joinedAt: string
+  avatar?: string
+  provider?: "google" | "local"
 }
 
 export interface SiteAnnouncement {
@@ -61,9 +63,29 @@ interface PlatformState {
   dismissedAnnouncementIds: string[]
   customDrafts: CustomDraftItem[]
   aiSettings: AiSettings
+  googleClientId: string
 }
 
 const STORAGE_KEY = "ulug_platform_v7"
+const ENV_GOOGLE_CLIENT_ID =
+  (typeof import.meta !== "undefined" &&
+    (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_GOOGLE_CLIENT_ID) ||
+  ""
+
+function decodeJwtPayload(token: string): Record<string, unknown> | null {
+  try {
+    const parts = token.split(".")
+    if (parts.length < 2) return null
+    const base64 = parts[1].replace(/-/g, "+").replace(/_/g, "/")
+    const padded = base64.padEnd(base64.length + ((4 - (base64.length % 4)) % 4), "=")
+    const binary = atob(padded)
+    const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0))
+    const json = new TextDecoder().decode(bytes)
+    return JSON.parse(json) as Record<string, unknown>
+  } catch {
+    return null
+  }
+}
 
 const DEFAULT_STATE: PlatformState = {
   users: [
@@ -115,8 +137,8 @@ const DEFAULT_STATE: PlatformState = {
   announcements: [
     {
       id: "ann-1",
-      text: "ULUĞ v7 yayında: 13 Fakülte, 5 MYO, ULUĞ AI Stüdyo ve Üye/Admin Panelleri aktif.",
-      linkTo: "/ai",
+      text: "ULUĞ v8 yayında: 3.393 okunabilir sayfa, 60 araştırma monografı, Müfredat Haritası ve Google ile Giriş aktif.",
+      linkTo: "/map",
       active: true,
       tone: "indigo",
     },
@@ -128,6 +150,7 @@ const DEFAULT_STATE: PlatformState = {
     apiKey: "",
     model: "gemini-2.5-flash",
   },
+  googleClientId: ENV_GOOGLE_CLIENT_ID,
 }
 
 function loadState(): PlatformState {
@@ -147,6 +170,10 @@ function loadState(): PlatformState {
       customDrafts: Array.isArray(parsed.customDrafts) ? parsed.customDrafts : [],
       notesBySlug: parsed.notesBySlug && typeof parsed.notesBySlug === "object" ? parsed.notesBySlug : {},
       aiSettings: { ...DEFAULT_STATE.aiSettings, ...(parsed.aiSettings || {}) },
+      googleClientId:
+        typeof parsed.googleClientId === "string" && parsed.googleClientId.trim()
+          ? parsed.googleClientId.trim()
+          : ENV_GOOGLE_CLIENT_ID,
     }
   } catch {
     return DEFAULT_STATE
@@ -167,6 +194,9 @@ interface PlatformContextValue {
   clearAiContextPrompt: () => void
   loginAs: (userId: string) => void
   loginWithEmail: (email: string) => boolean
+  loginWithGoogleCredential: (credential: string) => boolean
+  effectiveGoogleClientId: string
+  updateGoogleClientId: (clientId: string) => void
   registerUser: (name: string, email: string, targetDept: string, role?: UserRole) => void
   updateCurrentProfile: (name: string, targetDept: string) => void
   logout: () => void
@@ -235,6 +265,72 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
     setState((s) => ({ ...s, currentUserId: userId }))
     setAuthModalOpen(false)
     if (hit) pushToast(`${hit.name} olarak oturum açıldı.`, "info")
+  }
+
+  const effectiveGoogleClientId = (state.googleClientId || ENV_GOOGLE_CLIENT_ID || "").trim()
+
+  const updateGoogleClientId = (clientId: string) => {
+    const clean = clientId.trim()
+    setState((s) => ({ ...s, googleClientId: clean }))
+    pushToast(
+      clean
+        ? "Google OAuth Client ID kaydedildi."
+        : "Google OAuth Client ID temizlendi.",
+      "info",
+    )
+  }
+
+  const loginWithGoogleCredential = (credential: string): boolean => {
+    const payload = decodeJwtPayload(credential)
+    if (!payload || typeof payload.email !== "string") {
+      pushToast("Google kimlik doğrulaması çözümlenemedi.", "info")
+      return false
+    }
+    const email = payload.email.trim().toLowerCase()
+    const name =
+      (typeof payload.name === "string" && payload.name.trim()) ||
+      email.split("@")[0] ||
+      "Google Kullanıcısı"
+    const avatar = typeof payload.picture === "string" ? payload.picture : undefined
+    const sub = typeof payload.sub === "string" ? payload.sub : String(Date.now())
+
+    const existing = state.users.find((u) => u.email.toLowerCase() === email)
+    if (existing) {
+      setState((s) => ({
+        ...s,
+        currentUserId: existing.id,
+        users: s.users.map((u) =>
+          u.id === existing.id
+            ? { ...u, name, avatar: avatar || u.avatar, provider: "google" }
+            : u,
+        ),
+      }))
+      setAuthModalOpen(false)
+      pushToast(`Google ile hoş geldin, ${name}!`, "success")
+      return true
+    }
+
+    const newUser: UserAccount = {
+      id: `g-${sub}`,
+      name,
+      email,
+      role: "member",
+      targetDept: "Bilgisayar Mühendisliği",
+      xp: 100,
+      streakDays: 1,
+      pomodorosDone: 0,
+      joinedAt: new Date().toISOString().slice(0, 10),
+      avatar,
+      provider: "google",
+    }
+    setState((s) => ({
+      ...s,
+      users: [newUser, ...s.users],
+      currentUserId: newUser.id,
+    }))
+    setAuthModalOpen(false)
+    pushToast(`Google hesabın bağlandı, hoş geldin ${name} (+100 XP)!`, "success")
+    return true
   }
 
   const loginWithEmail = (email: string): boolean => {
@@ -429,6 +525,9 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
         clearAiContextPrompt: () => setAiContextPrompt(null),
         loginAs,
         loginWithEmail,
+        loginWithGoogleCredential,
+        effectiveGoogleClientId,
+        updateGoogleClientId,
         registerUser,
         updateCurrentProfile,
         logout,

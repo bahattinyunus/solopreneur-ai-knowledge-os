@@ -3,6 +3,7 @@ import {
   BarChart3,
   Download,
   FilePlus2,
+  KeyRound,
   Megaphone,
   RotateCcw,
   ShieldCheck,
@@ -28,10 +29,13 @@ export function AdminDashboardPage() {
     deleteAnnouncement,
     addCustomDraft,
     deleteCustomDraft,
+    effectiveGoogleClientId,
+    updateGoogleClientId,
     resetPlatformDemo,
   } = usePlatform()
 
   const [tab, setTab] = useState<AdminTab>("overview")
+  const [googleIdDraft, setGoogleIdDraft] = useState(effectiveGoogleClientId)
 
   // Announcement form
   const [annText, setAnnText] = useState("")
@@ -164,6 +168,49 @@ export function AdminDashboardPage() {
               <div className="mt-1 font-mono text-2xl font-bold text-emerald-500">
                 {state.users.length}
               </div>
+            </div>
+          </div>
+
+          {/* Google OAuth 2.0 Configuration Card */}
+          <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900/40">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-sm font-semibold">
+                <KeyRound className="h-4 w-4 text-indigo-500" />
+                <span>Google OAuth 2.0 (Google ile Giriş) Yapılandırması</span>
+              </div>
+              <span
+                className={`rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold ${
+                  effectiveGoogleClientId
+                    ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"
+                    : "bg-zinc-200 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400"
+                }`}
+              >
+                {effectiveGoogleClientId ? "AKTİF" : "YAPILANDIRILMADI"}
+              </span>
+            </div>
+            <p className="mt-1.5 text-xs text-zinc-500 dark:text-zinc-400">
+              Tüm ziyaretçiler için kalıcı aktif etmek üzere GitHub Repo Settings &rarr; Variables
+              kısmına <code className="font-mono text-[11px]">VITE_GOOGLE_CLIENT_ID</code> ekleyin
+              veya bu tarayıcıda anında test etmek için aşağıya girin. Authorized JS Origin:{" "}
+              <code className="font-mono text-[11px]">
+                {typeof window !== "undefined" ? window.location.origin : "https://bahattinyunus.github.io"}
+              </code>
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <input
+                type="text"
+                value={googleIdDraft}
+                onChange={(e) => setGoogleIdDraft(e.target.value)}
+                placeholder="123456789-xxxx.apps.googleusercontent.com"
+                className="min-w-[260px] flex-1 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2 font-mono text-xs outline-none focus:border-indigo-500 dark:border-zinc-800 dark:bg-zinc-950"
+              />
+              <button
+                type="button"
+                onClick={() => updateGoogleClientId(googleIdDraft)}
+                className="rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-indigo-500"
+              >
+                Client ID Kaydet
+              </button>
             </div>
           </div>
 
