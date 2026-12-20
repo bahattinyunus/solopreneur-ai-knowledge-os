@@ -8,17 +8,19 @@
 
 | 🏛️ Fakülte Konteyneri | 📚 Disiplin Sayısı | ⚙️ Standart Kademe | 📘 Ders Modülü | 🔬 Master Araştırma Monografı |
 | :--- | :---: | :---: | :---: | :---: |
-| `sosyal_ve_beseri_bilimler` | **39** | **273** | **12** | **3** |
+| `sosyal_ve_beseri_bilimler` | **39** | **273** | **12** | **5** |
 
 ---
 
-## 🔬 Öne Çıkan Araştırma Monografları (3 Eser)
+## 🔬 Öne Çıkan Araştırma Monografları (5 Eser)
 
 | No | Araştırma Monografı | Disiplin | Odak Alanı |
 | :---: | :--- | :--- | :--- |
 | **01** | [Bilinç Felsefesi, Entegre Bilgi Teorisi (IIT) ve Yapay Genel Zeka (AGI) Ontolojisi](./felsefe/04_Arastirma_ve_Bitirme/arastirma_bilinc_felsefesi_ve_agi_ontolojisi.md) | [Felsefe](./felsefe/) | Entegre Bilgi Kuramı ($\Phi$), İkili Varlık Kuramı, Semantik vs Sentaks |
 | **02** | [Makroekonomik Kaldıraç, Likidite Tuzakları ve Dijital Merkez Bankası Paraları (CBDC)](./iktisat/04_Arastirma_ve_Bitirme/arastirma_makroekonomik_kaldirac_ve_merkez_bankaciligi.md) | [İktisat](./iktisat/) | IS-LM-PC Dengesi, Taylor Kuralı, İki Kademeli CBDC |
 | **03** | [Bilişsel Mimari (ACT-R & SOAR), Bayesyen Beyin Hipotezi ve Beklenti Teorisi (Prospect Theory)](./psikoloji/04_Arastirma_ve_Bitirme/arastirma_bilissel_mimari_ve_davranissal_karar_kurami.md) | [Psikoloji](./psikoloji/) | Prospect Theory Değer Fonksiyonu, Aktif Çıkarım, ACT-R |
+| **04** | [Algoritmik Toplum, Sosyal Ağ Kutuplaşması ve Hesaplamalı Sosyal Bilimler](./sosyoloji/04_Arastirma_ve_Bitirme/arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md) | [Sosyoloji](./sosyoloji/) | Hesaplamalı Sosyal Bilimler (CSS), Homofili ve Yankı Odaları, DeGroot / Friedkin–Johnsen Görüş Dinamikleri, Gözetim Kapitalizmi ve Algoritmik Tabakalaşma |
+| **05** | [Jeopolitik Oyun Teorisi, Yarı İletken Tedarik Savaşları ve Çok Kutuplu Düzende Teknolojik Egemenlik](./uluslararasi_iliskiler/04_Arastirma_ve_Bitirme/arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md) | [Uluslararası İlişkiler](./uluslararasi_iliskiler/) | Güvenlik İkilemi ve Caydırıcılık Oyun Teorisi, Silahlaştırılmış Karşılıklı Bağımlılık (Weaponized Interdependence), Yarı İletken Darboğazları (EUV / Foundry), Teknolojik Egemenlik ve Çok Kutuplu Sistem İstikrarı |
 
 ---
 

@@ -8,15 +8,16 @@ Mekânsal tasarım, şehircilik, endüstriyel tasarım, görsel iletişim ve hes
 
 | 🏛️ Fakülte Konteyneri | 📚 Disiplin Sayısı | ⚙️ Standart Kademe | 📘 Ders Modülü | 🔬 Master Araştırma Monografı |
 | :--- | :---: | :---: | :---: | :---: |
-| `mimarlik_ve_tasarim` | **15** | **105** | **6** | **1** |
+| `mimarlik_ve_tasarim` | **15** | **105** | **6** | **2** |
 
 ---
 
-## 🔬 Öne Çıkan Araştırma Monografları (1 Eser)
+## 🔬 Öne Çıkan Araştırma Monografları (2 Eser)
 
 | No | Araştırma Monografı | Disiplin | Odak Alanı |
 | :---: | :--- | :--- | :--- |
 | **01** | [Hesaplamalı Tasarım (Computational Design), Topolojik Optimizasyon ve Biyomimetik Mimarlık](./mimarlik/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_tasarim_ve_biyomimetik_mimari.md) | [Mimarlık](./mimarlik/) | Topolojik Optimizasyon (SIMP), Parametrik Voronoi Ağları |
+| **02** | [İklim Dirençli Akıllı Kentler, Kentsel Isı Adası Dinamikleri ve 15 Dakikalık Şehir Morfolojisi](./sehir_ve_bolge_planlama/04_Arastirma_ve_Bitirme/arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md) | [Şehir ve Bölge Planlama](./sehir_ve_bolge_planlama/) | Kentsel Isı Adası (UHI) Enerji Dengesi, Sünger Şehir (Sponge City) Hidrolojisi, 15 Dakikalık Şehir Erişilebilirlik Metrikleri, Mekan Dizimi (Space Syntax) ve Kentsel Ölçekleme Yasaları |
 
 ---
 

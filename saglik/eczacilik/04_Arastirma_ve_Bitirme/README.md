@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**Yapay Zeka Destekli Moleküler İlaç Keşfi, Protein Katlanması ve PBPK Farmakokinetik Modelleme**](./arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md) — *AlphaFold3 / Difüzyon Tabanlı De Novo Molekül Tasarımı, Serbest Bağlanma Enerjisi (FEP), ADMET Tahmini ve Fizyoloji Tabanlı Farmakokinetik (PBPK) Modelleme*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

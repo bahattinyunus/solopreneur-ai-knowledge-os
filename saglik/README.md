@@ -8,15 +8,17 @@ Klinik tıp, eczacılık, moleküler genetik, biyomedikal güvenlik, rehabilitas
 
 | 🏛️ Fakülte Konteyneri | 📚 Disiplin Sayısı | ⚙️ Standart Kademe | 📘 Ders Modülü | 🔬 Master Araştırma Monografı |
 | :--- | :---: | :---: | :---: | :---: |
-| `saglik` | **30** | **210** | **6** | **1** |
+| `saglik` | **30** | **210** | **6** | **3** |
 
 ---
 
-## 🔬 Öne Çıkan Araştırma Monografları (1 Eser)
+## 🔬 Öne Çıkan Araştırma Monografları (3 Eser)
 
 | No | Araştırma Monografı | Disiplin | Odak Alanı |
 | :---: | :--- | :--- | :--- |
-| **01** | [Hassas Tıp (Precision Medicine), CRISPR-Cas9 Gen Düzenleme ve mRNA Terapötikleri](./tip/04_Arastirma_ve_Bitirme/arastirma_hassas_tip_ve_mrna_gen_tedavileri.md) | [Tıp](./tip/) | CRISPR-Cas9 DSB Mekanizması, LNP Taşınımı, Hedefe Yönelik Tedavi |
+| **01** | [Yapay Zeka Destekli Moleküler İlaç Keşfi, Protein Katlanması ve PBPK Farmakokinetik Modelleme](./eczacilik/04_Arastirma_ve_Bitirme/arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md) | [Eczacılık](./eczacilik/) | AlphaFold3 / Difüzyon Tabanlı De Novo Molekül Tasarımı, Serbest Bağlanma Enerjisi (FEP), ADMET Tahmini ve Fizyoloji Tabanlı Farmakokinetik (PBPK) Modelleme |
+| **02** | [CRISPR Baz ve Prime Düzenleme Mimarileri, Epigenetik Yeniden Programlama ve Tek Hücre Multi-Omik Analizi](./molekuler_biyoloji_ve_genetik/04_Arastirma_ve_Bitirme/arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md) | [Moleküler Biyoloji ve Genetik](./molekuler_biyoloji_ve_genetik/) | CRISPR-Cas9 Çift Zincir Kırıkları, Sitozin/Adenin Baz Düzenleyiciler (CBE/ABE), Prime Editing (pegRNA), Epigenetik Düzenleme (dCas9) ve Tek Hücre Multi-Omik (scRNA-seq / scATAC-seq) |
+| **03** | [Hassas Tıp (Precision Medicine), CRISPR-Cas9 Gen Düzenleme ve mRNA Terapötikleri](./tip/04_Arastirma_ve_Bitirme/arastirma_hassas_tip_ve_mrna_gen_tedavileri.md) | [Tıp](./tip/) | CRISPR-Cas9 DSB Mekanizması, LNP Taşınımı, Hedefe Yönelik Tedavi |
 
 ---
 

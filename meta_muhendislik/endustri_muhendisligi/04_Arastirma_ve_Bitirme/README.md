@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**Stokastik Programlama, Sağlam Optimizasyon ve Küresel Tedarik Zinciri Dayanıklılığı**](./arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md) — *İki Aşamalı Stokastik Programlama, Benders Ayrıştırması, Sağlam (Robust) ve Dağılımsal Sağlam Optimizasyon (DRO), Koşullu Riske Maruz Değer (CVaR) ve Tedarik Zinciri Dalgalanma Etkisi (Ripple Effect)*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

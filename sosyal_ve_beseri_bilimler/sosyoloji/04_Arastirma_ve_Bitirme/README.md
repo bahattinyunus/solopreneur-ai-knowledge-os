@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**Algoritmik Toplum, Sosyal Ağ Kutuplaşması ve Hesaplamalı Sosyal Bilimler**](./arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md) — *Hesaplamalı Sosyal Bilimler (CSS), Homofili ve Yankı Odaları, DeGroot / Friedkin–Johnsen Görüş Dinamikleri, Gözetim Kapitalizmi ve Algoritmik Tabakalaşma*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

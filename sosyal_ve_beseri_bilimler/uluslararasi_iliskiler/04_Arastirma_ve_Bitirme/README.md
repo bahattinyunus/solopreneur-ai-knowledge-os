@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**Jeopolitik Oyun Teorisi, Yarı İletken Tedarik Savaşları ve Çok Kutuplu Düzende Teknolojik Egemenlik**](./arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md) — *Güvenlik İkilemi ve Caydırıcılık Oyun Teorisi, Silahlaştırılmış Karşılıklı Bağımlılık (Weaponized Interdependence), Yarı İletken Darboğazları (EUV / Foundry), Teknolojik Egemenlik ve Çok Kutuplu Sistem İstikrarı*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

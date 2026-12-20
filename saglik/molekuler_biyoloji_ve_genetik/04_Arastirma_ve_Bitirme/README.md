@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**CRISPR Baz ve Prime Düzenleme Mimarileri, Epigenetik Yeniden Programlama ve Tek Hücre Multi-Omik Analizi**](./arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md) — *CRISPR-Cas9 Çift Zincir Kırıkları, Sitozin/Adenin Baz Düzenleyiciler (CBE/ABE), Prime Editing (pegRNA), Epigenetik Düzenleme (dCas9) ve Tek Hücre Multi-Omik (scRNA-seq / scATAC-seq)*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

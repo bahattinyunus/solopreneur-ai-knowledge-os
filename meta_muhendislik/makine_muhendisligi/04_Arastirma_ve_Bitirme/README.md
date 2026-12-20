@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**Hesaplamalı Akışkanlar Dinamiği (CFD), Türbülans Modelleri ve Eklemeli İmalatta Topoloji Optimizasyonu**](./arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md) — *Navier–Stokes Denklemleri, RANS / LES / DNS Türbülans Modellemesi, Sonlu Hacimler Yöntemi (FVM), SIMP Topoloji Optimizasyonu ve Metal Eklemeli İmalat (LPBF)*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

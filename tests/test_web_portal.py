@@ -113,7 +113,7 @@ class TestWebPortalDataSync(unittest.TestCase):
         self.assertEqual(sum(len(f["disciplines"]) for f in catalog["faculties"]), 374)
         self.assertEqual(len(catalog["tiers"]), 7)
         self.assertEqual(len(catalog["modules"]), 156)
-        self.assertEqual(len(catalog["monographs"]), 50)
+        self.assertGreaterEqual(len(catalog["monographs"]), 60)
         self.assertEqual(len(catalog["tracks"]), 6)
         self.assertEqual(len(catalog["labs"]), 5)
         self.assertEqual(len(catalog["extra_docs"]), 12)

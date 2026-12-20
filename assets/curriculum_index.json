@@ -6584,10 +6584,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Elektrik-Elektronik Mühendisliği",
     "path": "meta_muhendislik/elektrik_elektronik_muhendisligi",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 15202,
+        "filename": "arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md",
+        "focus": "Silikon Fotonik (SiPh), Mach–Zehnder Modülatörleri, Kuantum Anahtar Dağıtımı (BB84 / CV-QKD), 6G Terahertz (THz) Kanal Modellemesi ve Yeniden Yapılandırılabilir Akıllı Yüzeyler (RIS)",
+        "path": "meta_muhendislik/elektrik_elektronik_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md",
+        "tier": "04",
+        "title": "Silikon Fotonik Entegre Devreler, Kuantum Anahtar Dağıtımı (QKD) ve 6G Terahertz Haberleşme Mimarisi"
+      }
+    ],
     "slug": "elektrik_elektronik_muhendisligi",
     "tier_count": 7,
     "tiers": [
@@ -6622,7 +6631,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md",
+            "path": "meta_muhendislik/elektrik_elektronik_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md",
+            "title": "Silikon Fotonik Entegre Devreler, Kuantum Anahtar Dağıtımı (QKD) ve 6G Terahertz Haberleşme Mimarisi"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "meta_muhendislik/elektrik_elektronik_muhendisligi/04_Arastirma_ve_Bitirme"
       },
@@ -6642,11 +6657,40 @@
       }
     ],
     "tokens": [
+      "(bb84",
+      "(qkd)",
+      "(ris)",
+      "(siph),",
+      "(thz)",
+      "/",
+      "6g",
+      "akilli",
+      "anahtar",
+      "arastirma",
+      "cv-qkd),",
+      "dagitimi",
+      "devreler,",
       "elektrik",
       "elektrik-elektronik",
       "elektronik",
+      "entegre",
+      "fotonik",
+      "haberlesme",
+      "kanal",
+      "kuantum",
+      "mach–zehnder",
       "meta_muhendislik",
+      "mimari",
+      "mimarisi",
+      "modellemesi",
+      "modulatorleri,",
       "muhendisligi",
+      "silikon",
+      "terahertz",
+      "ve",
+      "yapilandirilabilir",
+      "yeniden",
+      "yuzeyler",
       "🛠️ muhendislik & ileri teknoloji bilimleri"
     ]
   },
@@ -6728,10 +6772,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Endüstri Mühendisliği",
     "path": "meta_muhendislik/endustri_muhendisligi",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 9581,
+        "filename": "arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md",
+        "focus": "İki Aşamalı Stokastik Programlama, Benders Ayrıştırması, Sağlam (Robust) ve Dağılımsal Sağlam Optimizasyon (DRO), Koşullu Riske Maruz Değer (CVaR) ve Tedarik Zinciri Dalgalanma Etkisi (Ripple Effect)",
+        "path": "meta_muhendislik/endustri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md",
+        "tier": "04",
+        "title": "Stokastik Programlama, Sağlam Optimizasyon ve Küresel Tedarik Zinciri Dayanıklılığı"
+      }
+    ],
     "slug": "endustri_muhendisligi",
     "tier_count": 7,
     "tiers": [
@@ -6766,7 +6819,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md",
+            "path": "meta_muhendislik/endustri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_stokastik_optimizasyon_ve_tedarik_zinciri_dayanikliligi.md",
+            "title": "Stokastik Programlama, Sağlam Optimizasyon ve Küresel Tedarik Zinciri Dayanıklılığı"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "meta_muhendislik/endustri_muhendisligi/04_Arastirma_ve_Bitirme"
       },
@@ -6786,9 +6845,35 @@
       }
     ],
     "tokens": [
+      "(cvar)",
+      "(dro),",
+      "(ripple",
+      "(robust)",
+      "arastirma",
+      "asamali",
+      "ayristirmasi,",
+      "benders",
+      "dagilimsal",
+      "dalgalanma",
+      "dayanikliligi",
+      "deger",
+      "effect)",
       "endustri",
+      "etkisi",
+      "iki",
+      "kosullu",
+      "kuresel",
+      "maruz",
       "meta_muhendislik",
       "muhendisligi",
+      "optimizasyon",
+      "programlama,",
+      "riske",
+      "saglam",
+      "stokastik",
+      "tedarik",
+      "ve",
+      "zinciri",
       "🛠️ muhendislik & ileri teknoloji bilimleri"
     ]
   },
@@ -6869,10 +6954,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Enerji Sistemleri Mühendisliği",
     "path": "meta_muhendislik/enerji_sistemleri_muhendisligi",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 8918,
+        "filename": "arastirma_yeni_nesil_nukleer_smr_ve_sebeke_olcekli_enerji_depolama.md",
+        "focus": "IV. Nesil Küçük Modüler Reaktörler (SMR), Pasif Güvenlik ve Doğal Sirkülasyon, Katı Hal Lityum-Metal Bataryalar, Uzun Süreli Enerji Depolama (LDES) ve Yüksek Yenilenebilir Paylı Şebeke Ataleti",
+        "path": "meta_muhendislik/enerji_sistemleri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_yeni_nesil_nukleer_smr_ve_sebeke_olcekli_enerji_depolama.md",
+        "tier": "04",
+        "title": "Küçük Modüler Reaktörler (SMR), Katı Hal Bataryaları ve Şebeke Ölçekli Enerji Depolama Mimarisi"
+      }
+    ],
     "slug": "enerji_sistemleri_muhendisligi",
     "tier_count": 7,
     "tiers": [
@@ -6907,7 +7001,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_yeni_nesil_nukleer_smr_ve_sebeke_olcekli_enerji_depolama.md",
+            "path": "meta_muhendislik/enerji_sistemleri_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_yeni_nesil_nukleer_smr_ve_sebeke_olcekli_enerji_depolama.md",
+            "title": "Küçük Modüler Reaktörler (SMR), Katı Hal Bataryaları ve Şebeke Ölçekli Enerji Depolama Mimarisi"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "meta_muhendislik/enerji_sistemleri_muhendisligi/04_Arastirma_ve_Bitirme"
       },
@@ -6927,10 +7027,41 @@
       }
     ],
     "tokens": [
+      "(ldes)",
+      "(smr),",
+      "arastirma",
+      "ataleti",
+      "bataryalar,",
+      "bataryalari",
+      "depolama",
+      "dogal",
       "enerji",
+      "guvenlik",
+      "hal",
+      "iv.",
+      "kati",
+      "kucuk",
+      "lityum-metal",
       "meta_muhendislik",
+      "mimarisi",
+      "moduler",
       "muhendisligi",
+      "nesil",
+      "nukleer",
+      "olcekli",
+      "pasif",
+      "payli",
+      "reaktorler",
+      "sebeke",
+      "sirkulasyon,",
       "sistemleri",
+      "smr",
+      "sureli",
+      "uzun",
+      "ve",
+      "yeni",
+      "yenilenebilir",
+      "yuksek",
       "🛠️ muhendislik & ileri teknoloji bilimleri"
     ]
   },
@@ -6940,10 +7071,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Finans Mühendisliği",
     "path": "meta_muhendislik/finans_muhendisligi",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 8880,
+        "filename": "arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md",
+        "focus": "Itô Kalkülüsü, Black–Scholes–Merton Kısmi Diferansiyel Denklemi, Heston Stokastik Volatilite Modeli, Almgren–Chriss Optimal İcra ve Limit Emir Defteri (LOB) Mikroyapısı",
+        "path": "meta_muhendislik/finans_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md",
+        "tier": "04",
+        "title": "Stokastik Kalkülüs, Heston Volatilite Modelleri ve Yüksek Frekanslı Piyasa Mikroyapısı"
+      }
+    ],
     "slug": "finans_muhendisligi",
     "tier_count": 7,
     "tiers": [
@@ -6978,7 +7118,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md",
+            "path": "meta_muhendislik/finans_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md",
+            "title": "Stokastik Kalkülüs, Heston Volatilite Modelleri ve Yüksek Frekanslı Piyasa Mikroyapısı"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "meta_muhendislik/finans_muhendisligi/04_Arastirma_ve_Bitirme"
       },
@@ -6998,9 +7144,36 @@
       }
     ],
     "tokens": [
+      "(lob)",
+      "algoritmik",
+      "almgren–chriss",
+      "arastirma",
+      "black–scholes–merton",
+      "defteri",
+      "denklemi,",
+      "diferansiyel",
+      "emir",
       "finans",
+      "frekansli",
+      "heston",
+      "icra",
+      "itô",
+      "kalkulus",
+      "kalkulus,",
+      "kalkulusu,",
+      "kismi",
+      "limit",
       "meta_muhendislik",
+      "mikroyapisi",
+      "modeli,",
+      "modelleri",
       "muhendisligi",
+      "optimal",
+      "piyasa",
+      "stokastik",
+      "ve",
+      "volatilite",
+      "yuksek",
       "🛠️ muhendislik & ileri teknoloji bilimleri"
     ]
   },
@@ -8349,10 +8522,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Makine Mühendisliği",
     "path": "meta_muhendislik/makine_muhendisligi",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 11711,
+        "filename": "arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md",
+        "focus": "Navier–Stokes Denklemleri, RANS / LES / DNS Türbülans Modellemesi, Sonlu Hacimler Yöntemi (FVM), SIMP Topoloji Optimizasyonu ve Metal Eklemeli İmalat (LPBF)",
+        "path": "meta_muhendislik/makine_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md",
+        "tier": "04",
+        "title": "Hesaplamalı Akışkanlar Dinamiği (CFD), Türbülans Modelleri ve Eklemeli İmalatta Topoloji Optimizasyonu"
+      }
+    ],
     "slug": "makine_muhendisligi",
     "tier_count": 7,
     "tiers": [
@@ -8387,7 +8569,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md",
+            "path": "meta_muhendislik/makine_muhendisligi/04_Arastirma_ve_Bitirme/arastirma_hesaplamali_akiskanlar_dinamigi_ve_topoloji_optimizasyonu.md",
+            "title": "Hesaplamalı Akışkanlar Dinamiği (CFD), Türbülans Modelleri ve Eklemeli İmalatta Topoloji Optimizasyonu"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "meta_muhendislik/makine_muhendisligi/04_Arastirma_ve_Bitirme"
       },
@@ -8407,9 +8595,36 @@
       }
     ],
     "tokens": [
+      "(cfd),",
+      "(fvm),",
+      "(lpbf)",
+      "/",
+      "akiskanlar",
+      "arastirma",
+      "denklemleri,",
+      "dinamigi",
+      "dns",
+      "eklemeli",
+      "hacimler",
+      "hesaplamali",
+      "imalat",
+      "imalatta",
+      "les",
       "makine",
       "meta_muhendislik",
+      "metal",
+      "modellemesi,",
+      "modelleri",
       "muhendisligi",
+      "navier–stokes",
+      "optimizasyonu",
+      "rans",
+      "simp",
+      "sonlu",
+      "topoloji",
+      "turbulans",
+      "ve",
+      "yontemi",
       "🛠️ muhendislik & ileri teknoloji bilimleri"
     ]
   },
@@ -12052,10 +12267,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Şehir ve Bölge Planlama",
     "path": "mimarlik_ve_tasarim/sehir_ve_bolge_planlama",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 7396,
+        "filename": "arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md",
+        "focus": "Kentsel Isı Adası (UHI) Enerji Dengesi, Sünger Şehir (Sponge City) Hidrolojisi, 15 Dakikalık Şehir Erişilebilirlik Metrikleri, Mekan Dizimi (Space Syntax) ve Kentsel Ölçekleme Yasaları",
+        "path": "mimarlik_ve_tasarim/sehir_ve_bolge_planlama/04_Arastirma_ve_Bitirme/arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md",
+        "tier": "04",
+        "title": "İklim Dirençli Akıllı Kentler, Kentsel Isı Adası Dinamikleri ve 15 Dakikalık Şehir Morfolojisi"
+      }
+    ],
     "slug": "sehir_ve_bolge_planlama",
     "tier_count": 7,
     "tiers": [
@@ -12090,7 +12314,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md",
+            "path": "mimarlik_ve_tasarim/sehir_ve_bolge_planlama/04_Arastirma_ve_Bitirme/arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md",
+            "title": "İklim Dirençli Akıllı Kentler, Kentsel Isı Adası Dinamikleri ve 15 Dakikalık Şehir Morfolojisi"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "mimarlik_ve_tasarim/sehir_ve_bolge_planlama/04_Arastirma_ve_Bitirme"
       },
@@ -12110,11 +12340,40 @@
       }
     ],
     "tokens": [
+      "(space",
+      "(sponge",
+      "(uhi)",
+      "15",
+      "adasi",
+      "akilli",
+      "arastirma",
       "bolge",
+      "city)",
+      "dakikalik",
+      "dengesi,",
+      "dinamikleri",
+      "direncli",
+      "dizimi",
+      "enerji",
+      "erisilebilirlik",
+      "hidrolojisi,",
+      "iklim",
+      "isi",
+      "kentler",
+      "kentler,",
+      "kentsel",
+      "mekan",
+      "metrikleri,",
       "mimarlik_ve_tasarim",
+      "morfoloji",
+      "morfolojisi",
+      "olcekleme",
       "planlama",
       "sehir",
+      "sunger",
+      "syntax)",
       "ve",
+      "yasalari",
       "🏛️ mimarlik, tasarim & mekansal sehircilik"
     ]
   },
@@ -22728,10 +22987,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Eczacılık",
     "path": "saglik/eczacilik",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 7880,
+        "filename": "arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md",
+        "focus": "AlphaFold3 / Difüzyon Tabanlı De Novo Molekül Tasarımı, Serbest Bağlanma Enerjisi (FEP), ADMET Tahmini ve Fizyoloji Tabanlı Farmakokinetik (PBPK) Modelleme",
+        "path": "saglik/eczacilik/04_Arastirma_ve_Bitirme/arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md",
+        "tier": "04",
+        "title": "Yapay Zeka Destekli Moleküler İlaç Keşfi, Protein Katlanması ve PBPK Farmakokinetik Modelleme"
+      }
+    ],
     "slug": "eczacilik",
     "tier_count": 7,
     "tiers": [
@@ -22766,7 +23034,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md",
+            "path": "saglik/eczacilik/04_Arastirma_ve_Bitirme/arastirma_yapay_zeka_destekli_ilac_kesfi_ve_farmakokinetik.md",
+            "title": "Yapay Zeka Destekli Moleküler İlaç Keşfi, Protein Katlanması ve PBPK Farmakokinetik Modelleme"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "saglik/eczacilik/04_Arastirma_ve_Bitirme"
       },
@@ -22786,8 +23060,38 @@
       }
     ],
     "tokens": [
+      "(fep),",
+      "(pbpk)",
+      "/",
+      "admet",
+      "alphafold3",
+      "arastirma",
+      "baglanma",
+      "de",
+      "destekli",
+      "difuzyon",
       "eczacilik",
+      "enerjisi",
+      "farmakokinetik",
+      "fizyoloji",
+      "ilac",
+      "katlanmasi",
+      "kesfi",
+      "kesfi,",
+      "modelleme",
+      "molekul",
+      "molekuler",
+      "novo",
+      "pbpk",
+      "protein",
       "saglik",
+      "serbest",
+      "tabanli",
+      "tahmini",
+      "tasarimi,",
+      "ve",
+      "yapay",
+      "zeka",
       "🩺 saglik bilimleri, klinik tip & yasam"
     ]
   },
@@ -23363,10 +23667,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Moleküler Biyoloji ve Genetik",
     "path": "saglik/molekuler_biyoloji_ve_genetik",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 8378,
+        "filename": "arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md",
+        "focus": "CRISPR-Cas9 Çift Zincir Kırıkları, Sitozin/Adenin Baz Düzenleyiciler (CBE/ABE), Prime Editing (pegRNA), Epigenetik Düzenleme (dCas9) ve Tek Hücre Multi-Omik (scRNA-seq / scATAC-seq)",
+        "path": "saglik/molekuler_biyoloji_ve_genetik/04_Arastirma_ve_Bitirme/arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md",
+        "tier": "04",
+        "title": "CRISPR Baz ve Prime Düzenleme Mimarileri, Epigenetik Yeniden Programlama ve Tek Hücre Multi-Omik Analizi"
+      }
+    ],
     "slug": "molekuler_biyoloji_ve_genetik",
     "tier_count": 7,
     "tiers": [
@@ -23401,7 +23714,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md",
+            "path": "saglik/molekuler_biyoloji_ve_genetik/04_Arastirma_ve_Bitirme/arastirma_crispr_baz_duzenleme_ve_tek_hucre_multiomik.md",
+            "title": "CRISPR Baz ve Prime Düzenleme Mimarileri, Epigenetik Yeniden Programlama ve Tek Hücre Multi-Omik Analizi"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "saglik/molekuler_biyoloji_ve_genetik/04_Arastirma_ve_Bitirme"
       },
@@ -23421,11 +23740,38 @@
       }
     ],
     "tokens": [
+      "(cbe/abe),",
+      "(dcas9)",
+      "(pegrna),",
+      "(scrna-seq",
+      "/",
+      "analizi",
+      "arastirma",
+      "baz",
       "biyoloji",
+      "cift",
+      "crispr",
+      "crispr-cas9",
+      "duzenleme",
+      "duzenleyiciler",
+      "editing",
+      "epigenetik",
       "genetik",
+      "hucre",
+      "kiriklari,",
+      "mimarileri,",
       "molekuler",
+      "multi-omik",
+      "multiomik",
+      "prime",
+      "programlama",
       "saglik",
+      "scatac-seq)",
+      "sitozin/adenin",
+      "tek",
       "ve",
+      "yeniden",
+      "zincir",
       "🩺 saglik bilimleri, klinik tip & yasam"
     ]
   },
@@ -26797,10 +27143,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Sosyoloji",
     "path": "sosyal_ve_beseri_bilimler/sosyoloji",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 7965,
+        "filename": "arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md",
+        "focus": "Hesaplamalı Sosyal Bilimler (CSS), Homofili ve Yankı Odaları, DeGroot / Friedkin–Johnsen Görüş Dinamikleri, Gözetim Kapitalizmi ve Algoritmik Tabakalaşma",
+        "path": "sosyal_ve_beseri_bilimler/sosyoloji/04_Arastirma_ve_Bitirme/arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md",
+        "tier": "04",
+        "title": "Algoritmik Toplum, Sosyal Ağ Kutuplaşması ve Hesaplamalı Sosyal Bilimler"
+      }
+    ],
     "slug": "sosyoloji",
     "tier_count": 7,
     "tiers": [
@@ -26835,7 +27190,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md",
+            "path": "sosyal_ve_beseri_bilimler/sosyoloji/04_Arastirma_ve_Bitirme/arastirma_algoritmik_toplum_ve_hesaplamali_sosyal_bilimler.md",
+            "title": "Algoritmik Toplum, Sosyal Ağ Kutuplaşması ve Hesaplamalı Sosyal Bilimler"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "sosyal_ve_beseri_bilimler/sosyoloji/04_Arastirma_ve_Bitirme"
       },
@@ -26855,8 +27216,30 @@
       }
     ],
     "tokens": [
+      "(css),",
+      "/",
+      "ag",
+      "algoritmik",
+      "arastirma",
+      "bilimler",
+      "degroot",
+      "dinamikleri,",
+      "friedkin–johnsen",
+      "gorus",
+      "gozetim",
+      "hesaplamali",
+      "homofili",
+      "kapitalizmi",
+      "kutuplasmasi",
+      "odalari,",
+      "sosyal",
       "sosyal_ve_beseri_bilimler",
       "sosyoloji",
+      "tabakalasma",
+      "toplum",
+      "toplum,",
+      "ve",
+      "yanki",
       "⚖️ sosyal, beseri, idari & davranissal bilimler"
     ]
   },
@@ -27079,10 +27462,19 @@
     "course_module_count": 0,
     "has_custom_readme": false,
     "is_full_tier": false,
-    "monograph_count": 0,
+    "monograph_count": 1,
     "name": "Uluslararası İlişkiler",
     "path": "sosyal_ve_beseri_bilimler/uluslararasi_iliskiler",
-    "research_papers": [],
+    "research_papers": [
+      {
+        "bytes": 8000,
+        "filename": "arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md",
+        "focus": "Güvenlik İkilemi ve Caydırıcılık Oyun Teorisi, Silahlaştırılmış Karşılıklı Bağımlılık (Weaponized Interdependence), Yarı İletken Darboğazları (EUV / Foundry), Teknolojik Egemenlik ve Çok Kutuplu Sistem İstikrarı",
+        "path": "sosyal_ve_beseri_bilimler/uluslararasi_iliskiler/04_Arastirma_ve_Bitirme/arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md",
+        "tier": "04",
+        "title": "Jeopolitik Oyun Teorisi, Yarı İletken Tedarik Savaşları ve Çok Kutuplu Düzende Teknolojik Egemenlik"
+      }
+    ],
     "slug": "uluslararasi_iliskiler",
     "tier_count": 7,
     "tiers": [
@@ -27117,7 +27509,13 @@
       {
         "code": "04",
         "dir": "04_Arastirma_ve_Bitirme",
-        "files": [],
+        "files": [
+          {
+            "filename": "arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md",
+            "path": "sosyal_ve_beseri_bilimler/uluslararasi_iliskiler/04_Arastirma_ve_Bitirme/arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md",
+            "title": "Jeopolitik Oyun Teorisi, Yarı İletken Tedarik Savaşları ve Çok Kutuplu Düzende Teknolojik Egemenlik"
+          }
+        ],
         "label": "Araştırma ve Bitirme",
         "path": "sosyal_ve_beseri_bilimler/uluslararasi_iliskiler/04_Arastirma_ve_Bitirme"
       },
@@ -27137,9 +27535,38 @@
       }
     ],
     "tokens": [
+      "(euv",
+      "(weaponized",
+      "/",
+      "arastirma",
+      "bagimlilik",
+      "caydiricilik",
+      "cok",
+      "darbogazlari",
+      "duzende",
+      "egemenlik",
+      "foundry),",
+      "guvenlik",
+      "ikilemi",
+      "iletken",
       "iliskiler",
+      "interdependence),",
+      "istikrari",
+      "jeopolitik",
+      "karsilikli",
+      "kutuplu",
+      "oyun",
+      "savaslari",
+      "silahlastirilmis",
+      "sistem",
       "sosyal_ve_beseri_bilimler",
+      "tedarik",
+      "teknolojik",
+      "teorisi",
+      "teorisi,",
       "uluslararasi",
+      "ve",
+      "yari",
       "⚖️ sosyal, beseri, idari & davranissal bilimler"
     ]
   },

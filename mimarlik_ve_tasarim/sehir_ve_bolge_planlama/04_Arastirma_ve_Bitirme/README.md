@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 🔬 Bu Kademedeki Araştırma Monografları
+
+- [**İklim Dirençli Akıllı Kentler, Kentsel Isı Adası Dinamikleri ve 15 Dakikalık Şehir Morfolojisi**](./arastirma_iklim_direncli_akilli_kentler_ve_kentsel_morfoloji.md) — *Kentsel Isı Adası (UHI) Enerji Dengesi, Sünger Şehir (Sponge City) Hidrolojisi, 15 Dakikalık Şehir Erişilebilirlik Metrikleri, Mekan Dizimi (Space Syntax) ve Kentsel Ölçekleme Yasaları*
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

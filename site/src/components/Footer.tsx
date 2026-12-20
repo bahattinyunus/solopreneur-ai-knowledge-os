@@ -46,7 +46,7 @@ export function Footer() {
             </li>
             <li>
               <Link to="/monographs" className="hover:text-zinc-900 dark:hover:text-zinc-100">
-                Araştırma Monografları (50)
+                Araştırma Monografları (60)
               </Link>
             </li>
           </ul>
