@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react"
+import React, { useEffect, useMemo, useState } from "react"
 import { Link, useParams } from "react-router-dom"
 import ReactMarkdown from "react-markdown"
 import remarkGfm from "remark-gfm"
@@ -8,13 +8,16 @@ import {
   AlertTriangle,
   ArrowLeft,
   ArrowRight,
+  ArrowUp,
   Bookmark,
   BookOpen,
   Check,
   CheckCircle2,
+  ChevronDown,
   ChevronRight,
   Clock,
   Copy,
+  Download,
   FileCode2,
   FileText,
   FolderTree,
@@ -23,7 +26,11 @@ import {
   Layers,
   Lightbulb,
   Link2,
+  List,
+  Maximize2,
+  Minimize2,
   NotebookPen,
+  Printer,
   ShieldAlert,
   Sparkles,
 } from "lucide-react"
@@ -126,7 +133,7 @@ function CodeBlock({
 
 export function PageView() {
   const { slug } = useParams<{ slug: string }>()
-  const { isBookmarked, isCompleted, toggleBookmark, toggleCompleted, recordVisit } = useApp()
+  const { allDisciplines, isBookmarked, isCompleted, toggleBookmark, toggleCompleted, recordVisit } = useApp()
   const { state, saveNote, openAiWithPrompt, addXp, pushToast } = usePlatform()
   const [page, setPage] = useState<PageData | null>(null)
   const [loading, setLoading] = useState(true)
@@ -134,6 +141,9 @@ export function PageView() {
   const [copied, setCopied] = useState(false)
   const [showNotes, setShowNotes] = useState(false)
   const [largeText, setLargeText] = useState(false)
+  const [zenMode, setZenMode] = useState(false)
+  const [mobileTocOpen, setMobileTocOpen] = useState(false)
+  const [showTopBtn, setShowTopBtn] = useState(false)
   const [readPct, setReadPct] = useState(0)
   const [activeHeading, setActiveHeading] = useState("")
 
@@ -172,12 +182,13 @@ export function PageView() {
     }
   }, [slug])
 
-  // Reading progress bar + active TOC scrollspy
+  // Reading progress bar + active TOC scrollspy + back-to-top button
   useEffect(() => {
     const onScroll = () => {
       const top = window.scrollY || 0
       const total = document.documentElement.scrollHeight - document.documentElement.clientHeight
       setReadPct(total > 0 ? Math.min(100, Math.max(0, (top / total) * 100)) : 0)
+      setShowTopBtn(top > 450)
 
       if (page?.toc.length) {
         let current = page.toc[0].id
@@ -194,6 +205,31 @@ export function PageView() {
     onScroll()
     return () => window.removeEventListener("scroll", onScroll)
   }, [page])
+
+  const relatedDepts = useMemo(() => {
+    if (!page || allDisciplines.length === 0) return []
+    const sameGroup = allDisciplines.filter(
+      (d) =>
+        d.page_slug !== page.page_slug &&
+        d.page_slug !== page.dept_page_slug &&
+        ((page.uni_group && d.uni_group === page.uni_group) ||
+          (page.faculty_key && d.faculty_key === page.faculty_key)),
+    )
+    return sameGroup.slice(0, 4)
+  }, [page, allDisciplines])
+
+  const downloadMarkdown = () => {
+    if (!page) return
+    const mdContent = `# ${page.title}\n\n${page.subtitle ? `> ${page.subtitle}\n\n` : ""}${page.markdown}\n`
+    const blob = new Blob([mdContent], { type: "text/markdown;charset=utf-8" })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement("a")
+    a.href = url
+    a.download = `${page.page_slug}.md`
+    a.click()
+    URL.revokeObjectURL(url)
+    pushToast("Markdown dosyası indirildi.", "success")
+  }
 
   const copyLink = async () => {
     try {
@@ -265,7 +301,11 @@ export function PageView() {
         />
       </div>
 
-      <div className="grid gap-10 pb-12 xl:grid-cols-[minmax(0,1fr)_220px]">
+      <div
+        className={`grid gap-10 pb-12 ${
+          zenMode ? "mx-auto max-w-3xl grid-cols-1" : "xl:grid-cols-[minmax(0,1fr)_220px]"
+        }`}
+      >
         <article className="min-w-0">
           {/* Breadcrumbs */}
           <nav
@@ -441,6 +481,40 @@ export function PageView() {
 
               <button
                 type="button"
+                onClick={() => setZenMode((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+                  zenMode
+                    ? "border-indigo-500/50 bg-indigo-500/10 text-indigo-600 dark:text-indigo-300"
+                    : "border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+                }`}
+                title="Odak okuma modu"
+              >
+                {zenMode ? <Minimize2 className="h-3.5 w-3.5" /> : <Maximize2 className="h-3.5 w-3.5" />}
+                <span className="hidden sm:inline">{zenMode ? "Normal" : "Odak"}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={downloadMarkdown}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-2.5 py-1.5 text-xs font-medium text-zinc-600 transition hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+                title="Sayfayı Markdown (.md) olarak indir"
+              >
+                <Download className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">.md</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => window.print()}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-2.5 py-1.5 text-xs font-medium text-zinc-600 transition hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+                title="Yazdır veya PDF olarak kaydet"
+              >
+                <Printer className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">PDF</span>
+              </button>
+
+              <button
+                type="button"
                 onClick={copyLink}
                 className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 transition hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
               >
@@ -453,6 +527,44 @@ export function PageView() {
               </button>
             </div>
           </header>
+
+          {/* Mobile / Tablet Collapsible TOC */}
+          {page.toc.length > 1 && (
+            <div className="no-print mt-4 rounded-xl border border-zinc-200 bg-zinc-50/70 dark:border-zinc-800/80 dark:bg-zinc-900/40 xl:hidden">
+              <button
+                type="button"
+                onClick={() => setMobileTocOpen((v) => !v)}
+                className="flex w-full items-center justify-between px-3.5 py-2.5 text-xs font-semibold text-zinc-700 dark:text-zinc-200"
+              >
+                <span className="inline-flex items-center gap-2">
+                  <List className="h-3.5 w-3.5 text-indigo-500" />
+                  <span>İçindekiler ({page.toc.length} başlık)</span>
+                </span>
+                <ChevronDown
+                  className={`h-4 w-4 transition-transform ${mobileTocOpen ? "rotate-180" : ""}`}
+                />
+              </button>
+              {mobileTocOpen && (
+                <ul className="space-y-1 border-t border-zinc-200 px-3.5 py-2.5 text-xs dark:border-zinc-800">
+                  {page.toc.slice(0, 20).map((h) => (
+                    <li key={h.id} className={h.level === 3 ? "pl-3" : ""}>
+                      <a
+                        href={`#${h.id}`}
+                        onClick={(e) => {
+                          e.preventDefault()
+                          setMobileTocOpen(false)
+                          document.getElementById(h.id)?.scrollIntoView({ behavior: "smooth" })
+                        }}
+                        className="block truncate py-0.5 text-zinc-600 hover:text-indigo-500 dark:text-zinc-400"
+                      >
+                        {h.text}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
 
           {/* Personal Per-Page Study Notes */}
           {showNotes && (
@@ -611,6 +723,34 @@ export function PageView() {
             </ReactMarkdown>
           </div>
 
+          {/* Related Departments from Same Faculty / Group */}
+          {relatedDepts.length > 0 && (
+            <section className="no-print mt-10 border-t border-zinc-200 pt-6 dark:border-zinc-800/80">
+              <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+                İlgili Bölümler
+              </div>
+              <div className="grid gap-2.5 sm:grid-cols-2">
+                {relatedDepts.map((d) => (
+                  <Link
+                    key={d.page_slug}
+                    to={`/p/${d.page_slug}`}
+                    className="group flex items-center justify-between gap-2 rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900/40"
+                  >
+                    <div className="min-w-0">
+                      <div className="truncate text-xs font-semibold text-zinc-900 group-hover:text-indigo-600 dark:text-zinc-100 dark:group-hover:text-indigo-300">
+                        {d.name}
+                      </div>
+                      <div className="truncate text-[11px] text-zinc-500">
+                        {d.modules} modül · {d.monographs} monograf
+                      </div>
+                    </div>
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-zinc-400 group-hover:text-indigo-500" />
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
           {/* Prev / Next Navigation */}
           {(page.prev || page.next) && (
             <nav
@@ -651,7 +791,7 @@ export function PageView() {
         </article>
 
         {/* Sticky Right Table of Contents with Scrollspy */}
-        {page.toc.length > 0 && (
+        {!zenMode && page.toc.length > 0 && (
           <aside className="no-print hidden xl:block">
             <div className="sticky top-20 space-y-2.5">
               <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
@@ -684,6 +824,19 @@ export function PageView() {
           </aside>
         )}
       </div>
+
+      {/* Floating Back-to-Top Button */}
+      {showTopBtn && (
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="no-print fixed right-6 bottom-6 z-30 flex h-10 w-10 items-center justify-center rounded-full border border-zinc-200 bg-white/95 text-zinc-700 shadow-lg backdrop-blur transition hover:border-indigo-500/60 hover:text-indigo-600 dark:border-zinc-700 dark:bg-zinc-900/95 dark:text-zinc-200"
+          aria-label="Yukarı çık"
+          title="Yukarı çık"
+        >
+          <ArrowUp className="h-4 w-4" />
+        </button>
+      )}
     </>
   )
 }

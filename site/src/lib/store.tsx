@@ -56,6 +56,7 @@ interface AppContextValue {
   toggleBookmark: (entry: Omit<StudyEntry, "ts">) => void
   toggleCompleted: (entry: Omit<StudyEntry, "ts">) => void
   recordVisit: (entry: Omit<StudyEntry, "ts">) => void
+  importStudy: (incoming: StudyState) => void
   clearStudy: () => void
 }
 
@@ -161,6 +162,32 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     })
   }
 
+  const importStudy = (incoming: StudyState) => {
+    const mergeEntries = (a: StudyEntry[], b: StudyEntry[]) => {
+      const map = new Map<string, StudyEntry>()
+      for (const item of [...a, ...b]) {
+        if (item && typeof item.page_slug === "string" && typeof item.title === "string") {
+          const prev = map.get(item.page_slug)
+          if (!prev || (item.ts || 0) >= (prev.ts || 0)) {
+            map.set(item.page_slug, {
+              page_slug: item.page_slug,
+              title: item.title,
+              badge: item.badge || "",
+              ts: typeof item.ts === "number" ? item.ts : Date.now(),
+            })
+          }
+        }
+      }
+      return Array.from(map.values()).sort((x, y) => y.ts - x.ts)
+    }
+
+    persistStudy({
+      bookmarks: mergeEntries(study.bookmarks, Array.isArray(incoming.bookmarks) ? incoming.bookmarks : []),
+      completed: mergeEntries(study.completed, Array.isArray(incoming.completed) ? incoming.completed : []),
+      recent: mergeEntries(study.recent, Array.isArray(incoming.recent) ? incoming.recent : []).slice(0, 12),
+    })
+  }
+
   const clearStudy = () => persistStudy({ bookmarks: [], completed: [], recent: [] })
 
   const allDisciplines = useMemo(
@@ -195,6 +222,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     toggleBookmark,
     toggleCompleted,
     recordVisit,
+    importStudy,
     clearStudy,
   }
 

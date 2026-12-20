@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import React, { useEffect, useRef, useState } from "react"
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom"
 import {
   Bookmark,
@@ -11,9 +11,11 @@ import {
   GitCompareArrows,
   GraduationCap,
   Home,
+  Keyboard,
   LogIn,
   Menu,
   Moon,
+  Network,
   Search,
   ShieldCheck,
   Shuffle,
@@ -29,15 +31,55 @@ import { AuthModal } from "./AuthModal"
 import { AiDrawer } from "./AiDrawer"
 import { Footer } from "./Footer"
 import { ToastViewport } from "./Toast"
+import { ShortcutsModal } from "./ShortcutsModal"
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const { catalog, uniDisciplines, dark, toggleTheme, setPaletteOpen, study } = useApp()
   const { state, currentUser, setAuthModalOpen, setAiDrawerOpen, dismissAnnouncement } = usePlatform()
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [shortcutsOpen, setShortcutsOpen] = useState(false)
   const [showFak, setShowFak] = useState(true)
   const [showMyo, setShowMyo] = useState(true)
+  const gPrefixRef = useRef(0)
   const location = useLocation()
   const navigate = useNavigate()
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null
+      const tag = target?.tagName?.toLowerCase()
+      if (tag === "input" || tag === "textarea" || tag === "select" || target?.isContentEditable) {
+        return
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+
+      if (e.key === "?") {
+        e.preventDefault()
+        setShortcutsOpen((v) => !v)
+        return
+      }
+      if (e.key.toLowerCase() === "t") {
+        e.preventDefault()
+        toggleTheme()
+        return
+      }
+      const now = Date.now()
+      if (e.key.toLowerCase() === "g") {
+        gPrefixRef.current = now
+        return
+      }
+      if (now - gPrefixRef.current < 800) {
+        const k = e.key.toLowerCase()
+        gPrefixRef.current = 0
+        if (k === "h") navigate("/")
+        else if (k === "d") navigate("/directory")
+        else if (k === "m") navigate("/map")
+        else if (k === "a") navigate("/archive")
+      }
+    }
+    window.addEventListener("keydown", onKey)
+    return () => window.removeEventListener("keydown", onKey)
+  }, [navigate, toggleTheme])
   const activeAnn = state.announcements.find(
     (a) => a.active && !state.dismissedAnnouncementIds.includes(a.id),
   )
@@ -77,6 +119,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
       to: "/compare",
       label: "Karşılaştır",
       icon: GitCompareArrows,
+    },
+    {
+      to: "/map",
+      label: "Müfredat Haritası",
+      icon: Network,
     },
     {
       to: "/ai",
@@ -135,7 +182,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </span>
           <span className="text-sm font-bold tracking-tight">ULUĞ</span>
           <span className="rounded border border-zinc-200 bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] font-medium text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-            v7
+            v8
           </span>
         </Link>
 
@@ -426,6 +473,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
             <button
               type="button"
+              onClick={() => setShortcutsOpen(true)}
+              className="hidden rounded-lg border border-zinc-200 p-1.5 text-zinc-600 transition hover:border-zinc-300 hover:bg-zinc-50 sm:inline-flex dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:bg-zinc-900"
+              aria-label="Klavye kısayolları"
+              title="Klavye Kısayolları (?)"
+            >
+              <Keyboard className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
               onClick={openRandom}
               className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 px-2.5 py-1.5 text-xs font-medium text-zinc-700 transition hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-800 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:bg-zinc-900"
               title="Rastgele Bölüm Keşfet"
@@ -453,6 +509,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <CommandPalette />
       <AuthModal />
       <AiDrawer />
+      <ShortcutsModal open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
       <ToastViewport />
     </div>
   )

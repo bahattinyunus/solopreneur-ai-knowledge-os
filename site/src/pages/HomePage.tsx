@@ -7,6 +7,7 @@ import {
   FolderTree,
   GraduationCap,
   Layers,
+  Network,
   Search,
   Shuffle,
   Sparkles,
@@ -92,6 +93,13 @@ export function HomePage() {
               className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-white px-4 py-2 text-xs font-semibold text-zinc-700 transition hover:border-zinc-300 hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-zinc-700"
             >
               <span>Ön Lisans / MYO ({stats.onlisans})</span>
+            </Link>
+            <Link
+              to="/map"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/35 bg-indigo-500/10 px-3.5 py-2 text-xs font-semibold text-indigo-600 transition hover:bg-indigo-500/20 dark:text-indigo-300"
+            >
+              <Network className="h-3.5 w-3.5" />
+              <span>Müfredat Haritası</span>
             </Link>
             <button
               type="button"

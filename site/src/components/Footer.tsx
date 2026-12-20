@@ -16,7 +16,7 @@ export function Footer() {
               </svg>
             </span>
             <span className="font-bold tracking-tight">ULUĞ</span>
-            <span className="font-mono text-[10px] text-zinc-400">UAOS v7</span>
+            <span className="font-mono text-[10px] text-zinc-400">UAOS v8</span>
           </div>
           <p className="max-w-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
             13 Fakülte, 5 MYO ve 309 üniversite bölümünü standart 00–06 akademik protokolüyle sunan
@@ -73,6 +73,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/map" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+                Etkileşimli Müfredat Haritası
+              </Link>
+            </li>
+            <li>
               <Link to="/archive" className="hover:text-zinc-900 dark:hover:text-zinc-100">
                 Tam Depo Arşivi (Tüm Dosyalar)
               </Link>
@@ -107,7 +112,7 @@ export function Footer() {
             </li>
             <li>
               <a
-                href="https://github.com/bahattinyunus/university-courses"
+                href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-zinc-900 dark:hover:text-zinc-100"

@@ -218,6 +218,35 @@ export function ArchivePage() {
         </p>
       </div>
 
+      {/* Quick-Jump Presets */}
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+          Hızlı Erişim:
+        </span>
+        {[
+          { label: "Kök Belgeler (README, SUMMARY)", folder: "(root)", kind: "all" },
+          { label: "Python & Otomasyon Betikleri", folder: "scripts", kind: "code" },
+          { label: "Test Paketi", folder: "tests", kind: "code" },
+          { label: "Fakülte Rehberleri", folder: "all", kind: "faculty" },
+          { label: "00–06 Kademe Klasörleri", folder: "all", kind: "tier" },
+        ].map((preset) => (
+          <button
+            key={preset.label}
+            type="button"
+            onClick={() => {
+              const next = new URLSearchParams()
+              if (preset.folder !== "all") next.set("folder", preset.folder)
+              if (preset.kind !== "all") next.set("kind", preset.kind)
+              setQuery("")
+              setSearchParams(next, { replace: true })
+            }}
+            className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[11px] font-medium text-zinc-600 transition hover:border-indigo-500/50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:text-indigo-300"
+          >
+            {preset.label}
+          </button>
+        ))}
+      </div>
+
       {/* Search + Kind Filter Bar */}
       <div className="space-y-3">
         <div className="flex flex-wrap items-center gap-2.5">

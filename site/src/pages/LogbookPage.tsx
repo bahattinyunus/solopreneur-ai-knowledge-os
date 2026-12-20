@@ -1,9 +1,13 @@
+import { useRef } from "react"
 import { Link } from "react-router-dom"
-import { Bookmark, CheckCircle2, Clock, Download, Trash2 } from "lucide-react"
+import { Bookmark, CheckCircle2, Clock, Download, FileText, Trash2, Upload } from "lucide-react"
 import { useApp } from "../lib/store"
+import { usePlatform } from "../lib/auth"
 
 export function LogbookPage() {
-  const { study, toggleBookmark, toggleCompleted, clearStudy } = useApp()
+  const { study, toggleBookmark, toggleCompleted, importStudy, clearStudy } = useApp()
+  const { pushToast } = usePlatform()
+  const fileInputRef = useRef<HTMLInputElement>(null)
 
   const exportJson = () => {
     const blob = new Blob([JSON.stringify(study, null, 2)], { type: "application/json" })
@@ -13,6 +17,55 @@ export function LogbookPage() {
     a.download = "ulug-calisma-defteri.json"
     a.click()
     URL.revokeObjectURL(url)
+    pushToast("Çalışma defteri JSON olarak indirildi.", "success")
+  }
+
+  const exportMarkdown = () => {
+    const lines = [
+      "# ULUĞ Kişisel Çalışma Defteri",
+      "",
+      `- **Kayıtlı İçerik:** ${study.bookmarks.length}`,
+      `- **Tamamlanan İçerik:** ${study.completed.length}`,
+      `- **Son Ziyaret:** ${study.recent.length}`,
+      "",
+      "## Çalışma Listem",
+      ...(study.bookmarks.length
+        ? study.bookmarks.map((x) => `- [ ] **${x.title}** (${x.badge})`)
+        : ["- Henüz kayıt yok."]),
+      "",
+      "## Tamamlananlar",
+      ...(study.completed.length
+        ? study.completed.map((x) => `- [x] **${x.title}** (${x.badge})`)
+        : ["- Henüz tamamlanan yok."]),
+      "",
+    ]
+    const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement("a")
+    a.href = url
+    a.download = "ulug-calisma-raporu.md"
+    a.click()
+    URL.revokeObjectURL(url)
+    pushToast("Markdown çalışma raporu indirildi.", "success")
+  }
+
+  const handleImportFile = async (file?: File | null) => {
+    if (!file) return
+    try {
+      const text = await file.text()
+      const parsed = JSON.parse(text)
+      if (!parsed || typeof parsed !== "object") throw new Error("Geçersiz JSON")
+      importStudy({
+        bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
+        completed: Array.isArray(parsed.completed) ? parsed.completed : [],
+        recent: Array.isArray(parsed.recent) ? parsed.recent : [],
+      })
+      pushToast("Çalışma defteri yedeği başarıyla birleştirildi.", "success")
+    } catch {
+      pushToast("Yedek dosyası okunamadı. Geçerli bir ULUĞ JSON dosyası seçin.", "info")
+    } finally {
+      if (fileInputRef.current) fileInputRef.current.value = ""
+    }
   }
 
   return (
@@ -30,7 +83,30 @@ export function LogbookPage() {
           </p>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept="application/json,.json"
+            onChange={(e) => handleImportFile(e.target.files?.[0])}
+            className="hidden"
+          />
+          <button
+            type="button"
+            onClick={() => fileInputRef.current?.click()}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+          >
+            <Upload className="h-3.5 w-3.5" />
+            <span>JSON İçe Aktar</span>
+          </button>
+          <button
+            type="button"
+            onClick={exportMarkdown}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+          >
+            <FileText className="h-3.5 w-3.5" />
+            <span>Markdown Rapor</span>
+          </button>
           <button
             type="button"
             onClick={exportJson}
@@ -41,7 +117,10 @@ export function LogbookPage() {
           </button>
           <button
             type="button"
-            onClick={clearStudy}
+            onClick={() => {
+              clearStudy()
+              pushToast("Çalışma defteri temizlendi.", "info")
+            }}
             className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-500 hover:border-red-500/40 hover:text-red-500 dark:border-zinc-800 dark:bg-zinc-900"
           >
             <Trash2 className="h-3.5 w-3.5" />
