@@ -181,9 +181,10 @@ export async function askUlugAi(
     .map((l) => `- ${l.title} (${l.badge})`)
     .join("\n")
 
+  const stats = catalog.stats
   const systemPrompt =
     "Sen ULUĞ Evrensel Akademik Sisteminin Türkçe konuşan kıdemli akademik danışmanısın. " +
-    "Kısa, net, yapılandırılmış Markdown yanıtlar ver. ULUĞ kataloğunda 237 Lisans, 72 Ön Lisans (MYO), 156 ders modülü ve 50 monograf bulunur.\n" +
+    `Kısa, net, yapılandırılmış Markdown yanıtlar ver. ULUĞ kataloğunda ${stats.lisans} Lisans, ${stats.onlisans} Ön Lisans (MYO), ${stats.course_modules.toLocaleString("tr-TR")} ders modülü ve ${stats.monographs.toLocaleString("tr-TR")} araştırma monografı bulunur.\n` +
     (contextSummary ? `İlgili katalog kayıtları:\n${contextSummary}` : "")
 
   try {

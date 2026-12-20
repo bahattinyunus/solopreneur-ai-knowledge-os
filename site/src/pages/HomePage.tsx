@@ -23,7 +23,15 @@ export function HomePage() {
 
   const lisansGroups = uni_groups.filter((g) => g.degree_level === "lisans")
   const myoGroups = uni_groups.filter((g) => g.degree_level === "onlisans")
-  const flagships = uniDisciplines.filter((d) => d.flagship).slice(0, 9)
+  const flagships = [...uniDisciplines]
+    .sort(
+      (a, b) =>
+        Number(b.monographs > 0) - Number(a.monographs > 0) ||
+        Number(b.flagship) - Number(a.flagship) ||
+        b.modules - a.modules ||
+        a.name.localeCompare(b.name, "tr"),
+    )
+    .slice(0, 9)
 
   const continueItems = [
     ...study.bookmarks.slice(0, 3).map((x) => ({ ...x, tag: "Kayıtlı" })),
@@ -59,9 +67,11 @@ export function HomePage() {
           </h1>
 
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-400">
-            <strong>{stats.lisans} Lisans</strong> ve <strong>{stats.onlisans} Ön Lisans (MYO)</strong>{" "}
-            bölümüne, <strong>{stats.course_modules}</strong> ders modülüne ve{" "}
-            <strong>{stats.monographs}</strong> araştırma monografına saniyeler içinde ulaşın.
+            <strong>{stats.lisans.toLocaleString("tr-TR")} Lisans</strong> ve{" "}
+            <strong>{stats.onlisans.toLocaleString("tr-TR")} Ön Lisans (MYO)</strong> bölümüne,{" "}
+            <strong>{stats.course_modules.toLocaleString("tr-TR")}</strong> ders modülüne ve{" "}
+            <strong>{stats.monographs.toLocaleString("tr-TR")}</strong> araştırma monografına saniyeler
+            içinde ulaşın.
           </p>
 
           <div className="mx-auto mt-7 max-w-xl">
@@ -135,7 +145,7 @@ export function HomePage() {
                 <Icon className="h-4 w-4 transition group-hover:text-indigo-500" />
               </div>
               <div className="mt-2 font-mono text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
-                {stat.value}
+                {stat.value.toLocaleString("tr-TR")}
               </div>
             </Link>
           )

@@ -350,6 +350,7 @@ _SKIP_REPO_PATHS = {
 _SKIP_TOP_DIRS = {
     "site",
     "assets",
+    "datasets",
     "open_source_refs",
     "__pycache__",
     "node_modules",
@@ -437,27 +438,28 @@ def sync_web_app() -> dict:
     png_artworks = [a for a in SRC_ARTWORKS if a.endswith(".png")]
     _sync_asset_group(png_artworks, ASSETS_DIR)
 
-    # Mirror open-source Wikimedia Commons faculty/MYO visuals
-    src_fac_dir = os.path.join(ROOT_DIR, "assets", "faculties")
-    dst_fac_dir = os.path.join(ASSETS_DIR, "faculties")
-    if os.path.isdir(src_fac_dir):
-        os.makedirs(dst_fac_dir, exist_ok=True)
-        for fn in sorted(os.listdir(src_fac_dir)):
-            if not fn.endswith((".jpg", ".jpeg", ".png", ".webp", ".json")):
-                continue
-            src_p = os.path.join(src_fac_dir, fn)
-            dst_p = os.path.join(dst_fac_dir, fn)
-            if not os.path.isfile(src_p):
-                continue
-            with open(src_p, "rb") as rf:
-                raw_b = rf.read()
-            existing_b = None
-            if os.path.isfile(dst_p):
-                with open(dst_p, "rb") as ef:
-                    existing_b = ef.read()
-            if existing_b != raw_b:
-                with open(dst_p, "wb") as wf:
-                    wf.write(raw_b)
+    # Mirror open-source Wikimedia Commons faculty/MYO & department visuals
+    for sub_name in ("faculties", "departments"):
+        src_sub_dir = os.path.join(ROOT_DIR, "assets", sub_name)
+        dst_sub_dir = os.path.join(ASSETS_DIR, sub_name)
+        if os.path.isdir(src_sub_dir):
+            os.makedirs(dst_sub_dir, exist_ok=True)
+            for fn in sorted(os.listdir(src_sub_dir)):
+                if not fn.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".json")):
+                    continue
+                src_p = os.path.join(src_sub_dir, fn)
+                dst_p = os.path.join(dst_sub_dir, fn)
+                if not os.path.isfile(src_p):
+                    continue
+                with open(src_p, "rb") as rf:
+                    raw_b = rf.read()
+                existing_b = None
+                if os.path.isfile(dst_p):
+                    with open(dst_p, "rb") as ef:
+                        existing_b = ef.read()
+                if existing_b != raw_b:
+                    with open(dst_p, "wb") as wf:
+                        wf.write(raw_b)
 
     # Load per-department open-source Wikimedia Commons visuals (if fetched)
     dept_images_path = os.path.join(ROOT_DIR, "assets", "department_images.json")
@@ -468,6 +470,13 @@ def sync_web_app() -> dict:
                 dept_images = json.load(dfh)
         except Exception:
             dept_images = {}
+
+    def _resolve_dept_img(slug_key: str, fallback: str) -> str:
+        entry = dept_images.get(slug_key) or {}
+        local_rel = entry.get("local_file") or ""
+        if local_rel and os.path.isfile(os.path.join(ROOT_DIR, "assets", *local_rel.split("/"))):
+            return local_rel
+        return entry.get("url") or fallback
 
     raw_index = load_curriculum_data()
     payload = build_explorer_payload(raw_index)
@@ -685,7 +694,7 @@ def sync_web_app() -> dict:
             next_d = c_discs[i + 1] if i < len(c_discs) - 1 else None
             deg_lvl, grp_id, grp_title = _classify_discipline(ck, d["name"])
             fallback_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
-            dept_img = dept_images.get(ps, {}).get("url") or fallback_img
+            dept_img = _resolve_dept_img(ps, fallback_img)
 
             pages[ps] = {
                 "page_slug": ps,
@@ -713,7 +722,7 @@ def sync_web_app() -> dict:
                 "next": {"page_slug": dept_slug_map[(ck, next_d["slug"])], "title": next_d["name"]} if next_d else None,
             }
 
-    # 2. Generate Course Module Pages (156)
+    # 2. Generate Course Module Pages (all 00-06 course modules across 374 disciplines)
     modules_catalog = []
     sorted_mods = sorted(course_modules, key=lambda x: (x["tier"], x["container"], x["title"]))
     for idx, cm in enumerate(sorted_mods):
@@ -724,6 +733,7 @@ def sync_web_app() -> dict:
         d_obj = discipline_by_slug.get(cm["discipline_slug"])
         d_name = d_obj["name"] if d_obj else cm["discipline_slug"]
         d_ps = dept_slug_map.get((ck, cm["discipline_slug"]), "")
+        _, grp_id, grp_title = _classify_discipline(ck, d_name)
         tier_label = TIER_NAMES.get(cm["tier"], cm["tier"])
 
         raw = _read_source_md(cm["path"])
@@ -740,6 +750,8 @@ def sync_web_app() -> dict:
             "subtitle": f"Kademe {cm['tier']} ({tier_label}) · {d_name} · {c_title}",
             "kind": "module",
             "badge": f"KADEME {cm['tier']} · DERS MODÜLÜ",
+            "uni_group": grp_id,
+            "uni_group_title": grp_title,
             "faculty_key": ck,
             "faculty_title": c_title,
             "pillar_id": p_obj["id"],
@@ -755,18 +767,20 @@ def sync_web_app() -> dict:
             "next": {"page_slug": mod_slug_map[next_m["path"]], "title": next_m["title"]} if next_m else None,
         }
         modules_catalog.append({
-            "id": f"M-{idx + 1:03d}",
+            "id": f"M-{idx + 1:04d}",
             "page_slug": ps,
             "title": cm["title"],
             "tier": cm["tier"],
             "tier_label": tier_label,
             "dept_name": d_name,
             "dept_page_slug": d_ps,
+            "uni_group": grp_id,
+            "uni_group_title": grp_title,
             "faculty_key": ck,
             "faculty_title": c_title,
             "pillar_id": p_obj["id"],
             "read_min": rmin,
-            "search": _tr_fold(f"{cm['title']} {d_name} {c_title} kademe {cm['tier']} {tier_label}"),
+            "search": _tr_fold(f"{cm['title']} {d_name} {grp_title} {c_title} kademe {cm['tier']} {tier_label}"),
         })
 
     # 3. Generate Research Monograph Pages (50)
@@ -1361,7 +1375,7 @@ def sync_web_app() -> dict:
                 d_ps = dept_slug_map[(ck, d["slug"])]
                 deg_level, grp_id, grp_title = _classify_discipline(ck, d["name"])
                 fb_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
-                d_img = dept_images.get(d_ps, {}).get("url") or fb_img
+                d_img = _resolve_dept_img(d_ps, fb_img)
                 disc_rows.append({
                     "slug": d["slug"],
                     "page_slug": d_ps,

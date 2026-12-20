@@ -13,7 +13,7 @@
 [![Repo](https://img.shields.io/badge/REPO-university--courses-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/university-courses)
 [![Kapsam](https://img.shields.io/badge/KAPSAM-374_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Kademeler](https://img.shields.io/badge/KADEMELER-2618_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
-[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-156_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-2558_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
 [![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-60_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json)
 [![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
 
@@ -21,7 +21,7 @@
 
 | 🏛️ Tematik Fakülte | 📚 Akademik Disiplin | ⚙️ Modüler Kademe | 📘 Ders Modülü | 🔬 Araştırma Monografı |
 | :---: | :---: | :---: | :---: | :---: |
-| **`21` Konteyner** | **`374` Bölüm** | **`2618` Kademe (`00–06`)** | **`156` Modül (`21/21` Fakülte)** | **`60` Master Eser** |
+| **`21` Konteyner** | **`374` Bölüm** | **`2618` Kademe (`00–06`)** | **`2558` Modül (`21/21` Fakülte)** | **`60` Master Eser** |
 
 ---
 
@@ -75,8 +75,8 @@
 | ⚙️ **UAOS Mimarisi & 7 Kademe** | [Genel Bakış →](https://bahattinyunus.github.io/university-courses/genel-bakis/) | `00–06` protokolü, canlı istatistikler & CLI |
 | 🏛️ **21 Tematik Fakülte** | [Fakülteler →](https://bahattinyunus.github.io/university-courses/fakulteler/) | Tüm fakülte portalları & bağlı bölümler |
 | 📚 **374 Disiplin Kataloğu** | [Disiplinler →](https://bahattinyunus.github.io/university-courses/disiplinler/) | Tüm akademik disiplinler & amiral işaretleri |
-| 📘 **156 Ders Modülü** | [Modüller →](https://bahattinyunus.github.io/university-courses/moduller/) | KaTeX formüllü & Expressive Code'lu dersler |
-| 🔬 **50 Araştırma Monografı** | [Monograflar →](https://bahattinyunus.github.io/university-courses/monograflar/) | 21/21 fakülteden ileri araştırma raporları |
+| 📘 **2558 Ders Modülü** | [Modüller →](https://bahattinyunus.github.io/university-courses/moduller/) | KaTeX formüllü & Expressive Code'lu dersler |
+| 🔬 **60 Araştırma Monografı** | [Monograflar →](https://bahattinyunus.github.io/university-courses/monograflar/) | 21/21 fakülteden ileri araştırma raporları |
 | 🛤️ **6 Polimatik Rota** | [Rotalar →](https://bahattinyunus.github.io/university-courses/rotalar/) | Fakülteler arası sentez & uzmanlaşma yolları |
 | 🧠 **16 Zihinsel Model & Panteon** | [Modeller →](https://bahattinyunus.github.io/university-courses/zihinsel-modeller/) | Epistemik düşünce araçları & düşünür özdeyişleri |
 
@@ -943,7 +943,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 4:** Polimatik zihinsel modeller, düşünürler panteonu ve felsefi aksiyomların mimariye kazandırılması.
 - [x] **Faz 5:** İnteraktif CLI arama ve ağaç görselleştirme motoru (`scripts/search_curriculum.py`) ve 60 derin akademik araştırma monografı (`assets/curriculum_index.json`).
 - [x] **Faz 6:** Resmi **Astro Starlight** (`site/`) portal mimarisi, Pagefind tam metin arama, KaTeX formül işleme, 21/21 fakülte kapsayan 60 Master Araştırma Monografı ve otomatik konteyner portalları.
-- [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) 26 amiral portal, 156 ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
+- [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) 374 amiral portal, 2558 ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
 - [ ] **Faz 8:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 
 ---

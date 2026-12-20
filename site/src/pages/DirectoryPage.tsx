@@ -42,7 +42,12 @@ export function DirectoryPage() {
     return [...list].sort((a, b) => {
       if (sortBy === "alpha") return a.name.localeCompare(b.name, "tr")
       if (sortBy === "modules") return b.modules - a.modules || a.name.localeCompare(b.name, "tr")
-      return Number(b.flagship) - Number(a.flagship) || a.name.localeCompare(b.name, "tr")
+      return (
+        Number(b.monographs > 0) - Number(a.monographs > 0) ||
+        Number(b.flagship) - Number(a.flagship) ||
+        b.modules - a.modules ||
+        a.name.localeCompare(b.name, "tr")
+      )
     })
   }, [uniDisciplines, activeDegree, activeGroup, flagshipOnly, modulesOnly, monosOnly, query, sortBy])
 

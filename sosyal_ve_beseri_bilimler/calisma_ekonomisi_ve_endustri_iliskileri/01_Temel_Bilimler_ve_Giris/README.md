@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bölüme giriş niteliğindeki temel ders notları, genel kavramlar ve başlangıç kaynakları.
 
+## 📄 Mevcut Ders ve Kaynak Dosyaları
+
+- [**Çalışma Ekonomisi ve Endüstri İlişkileri: Temel Aksiyomlar ve Kuramsal Giriş**](./ders_01_temel_aksiyomlar_ve_giris.md)
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

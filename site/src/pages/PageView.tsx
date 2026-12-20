@@ -588,7 +588,12 @@ export function PageView() {
           {/* Department / Track / Tier Children Quick Access */}
           {page.children.length > 0 && (() => {
             const tierChildren = page.children.filter((ch) => ch.kind === "tier")
-            const otherChildren = page.children.filter((ch) => ch.kind !== "tier")
+            const monoChildren = page.children.filter((ch) => ch.kind === "monograph")
+            const modChildren = page.children.filter((ch) => ch.kind === "module")
+            const otherChildren = page.children.filter(
+              (ch) =>
+                ch.kind !== "tier" && ch.kind !== "monograph" && ch.kind !== "module",
+            )
             const renderChildIcon = (kind: string) => {
               if (kind === "monograph") return <FileText className="h-3.5 w-3.5 shrink-0 text-amber-500" />
               if (kind === "tier") return <Layers className="h-3.5 w-3.5 shrink-0 text-sky-500" />
@@ -597,57 +602,65 @@ export function PageView() {
               if (kind === "doc") return <FileText className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
               return <BookOpen className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
             }
+            const renderGroup = (
+              title: string,
+              items: typeof page.children,
+              hoverClass: string,
+              badgeClass: string,
+            ) => (
+              <section className="rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
+                <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+                  {title} ({items.length})
+                </div>
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {items.map((ch) => (
+                    <Link
+                      key={ch.page_slug}
+                      to={`/p/${ch.page_slug}`}
+                      className={`flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs transition ${hoverClass} dark:border-zinc-800 dark:bg-zinc-950`}
+                    >
+                      {renderChildIcon(ch.kind)}
+                      <span className="truncate font-medium text-zinc-800 dark:text-zinc-200">
+                        {ch.title}
+                      </span>
+                      <span className={`ml-auto shrink-0 font-mono text-[10px] ${badgeClass}`}>
+                        {ch.badge}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )
             return (
               <div className="mt-6 space-y-4">
-                {tierChildren.length > 0 && (
-                  <section className="rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
-                    <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
-                      00–06 Akademik Kademe Klasörleri ({tierChildren.length})
-                    </div>
-                    <div className="grid gap-2 sm:grid-cols-2">
-                      {tierChildren.map((ch) => (
-                        <Link
-                          key={ch.page_slug}
-                          to={`/p/${ch.page_slug}`}
-                          className="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs transition hover:border-sky-500/50 dark:border-zinc-800 dark:bg-zinc-950"
-                        >
-                          {renderChildIcon(ch.kind)}
-                          <span className="truncate font-medium text-zinc-800 dark:text-zinc-200">
-                            {ch.title}
-                          </span>
-                          <span className="ml-auto shrink-0 font-mono text-[10px] text-sky-500">
-                            {ch.badge}
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-                  </section>
-                )}
-
-                {otherChildren.length > 0 && (
-                  <section className="rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
-                    <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
-                      Bağlı Dersler, Monograflar ve Dosyalar ({otherChildren.length})
-                    </div>
-                    <div className="grid gap-2 sm:grid-cols-2">
-                      {otherChildren.map((ch) => (
-                        <Link
-                          key={ch.page_slug}
-                          to={`/p/${ch.page_slug}`}
-                          className="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-950"
-                        >
-                          {renderChildIcon(ch.kind)}
-                          <span className="truncate font-medium text-zinc-800 dark:text-zinc-200">
-                            {ch.title}
-                          </span>
-                          <span className="ml-auto shrink-0 font-mono text-[10px] text-zinc-400">
-                            {ch.badge}
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-                  </section>
-                )}
+                {monoChildren.length > 0 &&
+                  renderGroup(
+                    "Araştırma Monografları",
+                    monoChildren,
+                    "hover:border-amber-500/50",
+                    "text-amber-500",
+                  )}
+                {modChildren.length > 0 &&
+                  renderGroup(
+                    "Ders Modülleri",
+                    modChildren,
+                    "hover:border-emerald-500/50",
+                    "text-emerald-600 dark:text-emerald-400",
+                  )}
+                {tierChildren.length > 0 &&
+                  renderGroup(
+                    "00–06 Akademik Kademe Klasörleri",
+                    tierChildren,
+                    "hover:border-sky-500/50",
+                    "text-sky-500",
+                  )}
+                {otherChildren.length > 0 &&
+                  renderGroup(
+                    "Bağlı Bölümler ve Dosyalar",
+                    otherChildren,
+                    "hover:border-indigo-500/50",
+                    "text-zinc-400",
+                  )}
               </div>
             )
           })()}

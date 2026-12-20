@@ -1,7 +1,10 @@
 import { Link } from "react-router-dom"
+import { useApp } from "../lib/store"
 
 export function Footer() {
+  const { catalog } = useApp()
   const year = new Date().getFullYear()
+  const stats = catalog?.stats
 
   return (
     <footer className="no-print mt-16 border-t border-zinc-200/80 pt-10 pb-8 text-xs text-zinc-500 dark:border-zinc-800/80 dark:text-zinc-400">
@@ -31,22 +34,22 @@ export function Footer() {
           <ul className="space-y-1.5">
             <li>
               <Link to="/directory?degree=lisans" className="hover:text-zinc-900 dark:hover:text-zinc-100">
-                Lisans Fakülteleri (237)
+                Lisans Fakülteleri ({(stats?.lisans ?? 237).toLocaleString("tr-TR")})
               </Link>
             </li>
             <li>
               <Link to="/directory?degree=onlisans" className="hover:text-zinc-900 dark:hover:text-zinc-100">
-                Meslek Yüksekokulları (72)
+                Meslek Yüksekokulları ({(stats?.onlisans ?? 72).toLocaleString("tr-TR")})
               </Link>
             </li>
             <li>
               <Link to="/modules" className="hover:text-zinc-900 dark:hover:text-zinc-100">
-                Ders Modülleri (156)
+                Ders Modülleri ({(stats?.course_modules ?? 2558).toLocaleString("tr-TR")})
               </Link>
             </li>
             <li>
               <Link to="/monographs" className="hover:text-zinc-900 dark:hover:text-zinc-100">
-                Araştırma Monografları (60)
+                Araştırma Monografları ({(stats?.monographs ?? 60).toLocaleString("tr-TR")})
               </Link>
             </li>
           </ul>

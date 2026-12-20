@@ -5,6 +5,10 @@
 ## 📖 Açıklama
 Bitirme projeleri, staj raporları, seminer çalışmaları ve akademik araştırma notları.
 
+## 📄 Mevcut Ders ve Kaynak Dosyaları
+
+- [**Dış Ticaret: Araştırma Metodolojisi ve Bitirme Projesi**](./ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+
 ---
 
 ## 📝 Bu Klasöre Nasıl Katkı Yapılır?

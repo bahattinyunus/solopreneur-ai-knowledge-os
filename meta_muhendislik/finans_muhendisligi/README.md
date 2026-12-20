@@ -1,25 +1,87 @@
-# Finans Mühendisliği
+[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
-Bu klasör **Finans Mühendisliği** alanına ait akademik notlar, araştırmalar, lisansüstü çalışmalar ve sektörel standartlar içindir.
+# 📉 Finans Mühendisliği
+
+> *“Risk, ne yaptığınızı bilmemekten doğar.” — **Warren Buffett***
+
+**Finans Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Finans Mühendisliği, Stokastik Kalkülüs ve Kantitatif Risk** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
-## 📂 Çekirdek Ders Ağacı
-Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için önerilen ve standartlaştırılmış klasör yapısı:
+## 🏛️ Epistemik Çekirdek ve Tasarım İlkeleri
 
-- [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/)
-- [01 — Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/)
-- [02 — Alan Dersleri ve Pratik](02_Alan_Dersleri/)
-- [03 — Seçmeli, İleri ve Uzmanlık Dersleri](03_Secmeli_ve_Ileri_Uygulama/)
-- [04 — Bitirme, Araştırma ve Çapraz Projeler](04_Arastirma_ve_Bitirme/)
-- [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/)
-- [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/)
+- **Bütünsel Sistem Düşüncesi:** Yerel alt-optimizasyon yerine tüm değer zincirinin toplam maliyet, kalite ve çevrim süresini gözetmek.
+- **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
+- **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
+
+---
+
+## 📂 7 Katmanlı Çekirdek Müfredat Mimarisi
+
+| Katman | Çekirdek Modül | Hedeflenen Yetkinlik | Çıktı / Teslimat |
+| :--- | :--- | :--- | :--- |
+| [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/) | TR/EN terminoloji, notasyon, okuma stratejisi ve önkoşullar | Birincil literatürü okuma ve ortam kurulumu | Terminoloji sözlüğü & hazırlık listesi |
+| [01 — Temel Bilimler ve Giriş](01_Temel_Bilimler_ve_Giris/) | Aksiyomatik çerçeve, temel ilkeler ve giriş problemleri | Kavramsal ve nicel temelin sağlamlaştırılması | İlke analizi & başlangıç uygulaması |
+| [02 — Alan Dersleri](02_Alan_Dersleri/) | 14 haftalık çekirdek müfredat, akış diyagramı ve vaka/lab | Ana araç setiyle bağımsız problem çözümü | Laboratuvar / klinik / saha çıktısı |
+| [03 — Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/) | Uzmanlaşma hatları, mimari/proje tasarımı ve ödünleşim | Karmaşık senaryolarda ileri sentez | Proje tasarım ve doğrulama dosyası |
+| [04 — Araştırma ve Bitirme](04_Arastirma_ve_Bitirme/) | Araştırma metodolojisi, açık problemler ve bitirme tezi | Bilimsel/uygulamalı soru üretimi ve kanıt sentezi | Araştırma monografı |
+| [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/) | Amiral dergiler, literatür okuma ve yayın metodolojisi | Hakemli değerlendirme ve akademik proje yazımı | Literatür sentezi & araştırma önerisi |
+| [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/) | Küresel standartlar, sertifikalar, kariyer ve portfolyo | Mesleki yetkinlik ve üretim/kalite uyumu | Standart uyumlu portfolyo dosyası |
+
+---
+
+## 🧭 Kademeli Yetkinlik Yol Haritası
+
+1. **Aşama 1 — Temel & Hazırlık (`00–01`):** Finans Mühendisliği terminolojisine, gösterim standartlarına ve temel aksiyomlara tam hakimiyet.
+2. **Aşama 2 — Çekirdek Uygulama (`02`):** 14 haftalık ana müfredatın kavram, diyagram ve uygulamalı laboratuvar/vaka çıktılarıyla tamamlanması.
+3. **Aşama 3 — İleri Uzmanlık & Araştırma (`03–04`):** Seçilen odak alanında uçtan uca tasarım, doğrulama ve bitirme çalışması.
+4. **Aşama 4 — Akademik & Endüstriyel Ustalık (`05–06`):** Güncel literatür sentezi, küresel standart uyumu ve doğrulanabilir kariyer portfolyosu.
+
+---
+
+## 🔬 Öne Çıkan Araştırma Monografı
+
+> [!IMPORTANT]
+> **Ana Araştırma Raporu:** [Stokastik Kalkülüs, Heston Volatilite Modelleri ve Yüksek Frekanslı Piyasa Mikroyapısı](./04_Arastirma_ve_Bitirme/arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md)
+>
+> Itô Kalkülüsü, Black–Scholes–Merton Kısmi Diferansiyel Denklemi, Heston Stokastik Volatilite Modeli, Almgren–Chriss Optimal İcra ve Limit Emir Defteri (LOB) Mikroyapısı
+
+---
+
+## 📚 Kanonik Kaynaklar ve Araç Seti
+
+### Temel Ders Kitapları ve Başvuru Eserleri
+- **W. L. Winston** — *Operations Research: Applications and Algorithms*: Yöneylem araştırması kanonu.
+- **Wallace J. Hopp & Mark L. Spearman** — *Factory Physics*: Üretim ve akış fiziğinin temel yasaları.
+- **Douglas C. Montgomery** — *Introduction to Statistical Quality Control*: SPC ve deney tasarımı.
+- **Sunil Chopra** — *Supply Chain Management*: Strateji, planlama ve tedarik ağı tasarımı.
+
+### Açık Kaynak ve Sektörel Araç Yığını
+- **Optimizasyon:** `Google OR-Tools`, `PuLP`, `Pyomo`, `HiGHS`, `SCIP`
+- **Simülasyon & Analiz:** `SimPy`, `Python (pandas/statsmodels)`, `R`, `Arena`
+- **Süreç & BI:** `BPMN/Camunda`, `Power BI/Metabase`, `SQL`, `Excel Solver`
+
+---
+
+## 🎯 İleri Uzmanlaşma Odakları (Specialization Tracks)
+
+| Odak Alanı | Çekirdek Problem Uzayı | Hedeflenen Başyapıt Çıktısı |
+| :--- | :--- | :--- |
+| **Optimizasyon & Karar Analitiği** | MILP, meta-sezgiseller, araç rotalama ve fiyatlandırma | Çözücü tabanlı rotalama/atama aracı |
+| **Tedarik Zinciri & Lojistik** | Dayanıklı tedarik ağları, envanter politikaları ve S&OP | Çok kademeli stok simülasyonu |
+| **Kalite & Yalın Dönüşüm** | Six Sigma, OEE artırma, TPM ve fabrika tasarımı | Doğrulanmış DMAIC projesi |
+| **Veri Bilimi & İş Zekası** | Talep tahmini, süreç madenciliği ve karar destek panoları | Otomatik KPI/tahmin hattı |
+
+---
+
+## 🌉 Disiplinlerarası UAOS Köprüleri
+
+- [Endüstri Mühendisliği](../../meta_muhendislik/endustri_muhendisligi/README.md) — Yöneylem, üretim planlama ve kalite sistemleri
+- [İktisat](../../sosyal_ve_beseri_bilimler/iktisat/README.md) — Karar teorisi, mikroekonomi ve piyasa analizi
+- [Yapay Zeka ve Veri Mühendisliği](../../meta_muhendislik/yapay_zeka_ve_veri_muhendisligi/README.md) — Tahminleme ve büyük ölçekli analitik
+- [Six Sigma (Green / Black Belt)](../../kariyer_ve_sertifikasyonlar/six_sigma_green_black_belt/README.md) — DMAIC ve istatistiksel kalite sertifikasyonu
+
+---
 
 > [!TIP]
-> Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
-
-
---- 
-
-## 📚 Kaynakça & Başvuru
-Önerilen Bibliyografya: Boylestad, Sedra/Smith, Stallings, Knuth, Hibbeler.
+> Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.

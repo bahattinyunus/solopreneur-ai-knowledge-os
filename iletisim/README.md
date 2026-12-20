@@ -8,7 +8,7 @@ Medya ekolojisi, gazetecilik, dijital anlatı, halkla ilişkiler ve görsel-işi
 
 | 🏛️ Fakülte Konteyneri | 📚 Disiplin Sayısı | ⚙️ Standart Kademe | 📘 Ders Modülü | 🔬 Master Araştırma Monografı |
 | :--- | :---: | :---: | :---: | :---: |
-| `iletisim` | **4** | **28** | **6** | **1** |
+| `iletisim` | **4** | **28** | **27** | **1** |
 
 ---
 
@@ -20,10 +20,31 @@ Medya ekolojisi, gazetecilik, dijital anlatı, halkla ilişkiler ve görsel-işi
 
 ---
 
-## 📘 Öne Çıkan Ders ve Uygulama Modülleri (6 Modül)
+## 📘 Öne Çıkan Ders ve Uygulama Modülleri (27 Modül)
 
 | Kademe | Ders Modülü | Disiplin |
 | :---: | :--- | :--- |
+| **`00`** | [Gazetecilik Terminolojisi ve Akademik Hazırlık Modülü](./gazetecilik/00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | [Gazetecilik](./gazetecilik/) |
+| **`01`** | [Gazetecilik: Temel Aksiyomlar ve Kuramsal Giriş](./gazetecilik/01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | [Gazetecilik](./gazetecilik/) |
+| **`02`** | [Gazetecilik: Çekirdek Kuram ve Uygulama](./gazetecilik/02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | [Gazetecilik](./gazetecilik/) |
+| **`03`** | [Gazetecilik: İleri Uzmanlık ve Proje Tasarımı](./gazetecilik/03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | [Gazetecilik](./gazetecilik/) |
+| **`04`** | [Gazetecilik: Araştırma Metodolojisi ve Bitirme Projesi](./gazetecilik/04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md) | [Gazetecilik](./gazetecilik/) |
+| **`05`** | [Gazetecilik: Lisansüstü Literatür ve Araştırma Metodolojisi](./gazetecilik/05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md) | [Gazetecilik](./gazetecilik/) |
+| **`06`** | [Gazetecilik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](./gazetecilik/06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md) | [Gazetecilik](./gazetecilik/) |
+| **`00`** | [Halkla İlişkiler ve Reklamcılık Terminolojisi ve Akademik Hazırlık Modülü](./halkla_iliskiler_ve_reklamcilik/00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`01`** | [Halkla İlişkiler ve Reklamcılık: Temel Aksiyomlar ve Kuramsal Giriş](./halkla_iliskiler_ve_reklamcilik/01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`02`** | [Halkla İlişkiler ve Reklamcılık: Çekirdek Kuram ve Uygulama](./halkla_iliskiler_ve_reklamcilik/02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`03`** | [Halkla İlişkiler ve Reklamcılık: İleri Uzmanlık ve Proje Tasarımı](./halkla_iliskiler_ve_reklamcilik/03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`04`** | [Halkla İlişkiler ve Reklamcılık: Araştırma Metodolojisi ve Bitirme Projesi](./halkla_iliskiler_ve_reklamcilik/04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`05`** | [Halkla İlişkiler ve Reklamcılık: Lisansüstü Literatür ve Araştırma Metodolojisi](./halkla_iliskiler_ve_reklamcilik/05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`06`** | [Halkla İlişkiler ve Reklamcılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](./halkla_iliskiler_ve_reklamcilik/06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md) | [Halkla İlişkiler ve Reklamcılık](./halkla_iliskiler_ve_reklamcilik/) |
+| **`00`** | [Radyo Televizyon ve Sinema Terminolojisi ve Akademik Hazırlık Modülü](./radyo_televizyon_ve_sinema/00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
+| **`01`** | [Radyo Televizyon ve Sinema: Temel Aksiyomlar ve Kuramsal Giriş](./radyo_televizyon_ve_sinema/01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
+| **`02`** | [Radyo Televizyon ve Sinema: Çekirdek Kuram ve Uygulama](./radyo_televizyon_ve_sinema/02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
+| **`03`** | [Radyo Televizyon ve Sinema: İleri Uzmanlık ve Proje Tasarımı](./radyo_televizyon_ve_sinema/03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
+| **`04`** | [Radyo Televizyon ve Sinema: Araştırma Metodolojisi ve Bitirme Projesi](./radyo_televizyon_ve_sinema/04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
+| **`05`** | [Radyo Televizyon ve Sinema: Lisansüstü Literatür ve Araştırma Metodolojisi](./radyo_televizyon_ve_sinema/05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
+| **`06`** | [Radyo Televizyon ve Sinema: Endüstriyel Standartlar ve Sertifikasyon Rehberi](./radyo_televizyon_ve_sinema/06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md) | [Radyo Televizyon ve Sinema](./radyo_televizyon_ve_sinema/) |
 | **`00`** | [Yeni Medya Terminolojisi, Ağ Dili ve Dijital Okuryazarlık Hazırlığı](./yeni_medya_ve_iletisim/00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | [Yeni Medya ve İletişim](./yeni_medya_ve_iletisim/) |
 | **`01`** | [İletişim Kuramları, Ağ Bilimi ve Enformasyon Kuramı Aksiyomları](./yeni_medya_ve_iletisim/01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | [Yeni Medya ve İletişim](./yeni_medya_ve_iletisim/) |
 | **`02`** | [Veri Gazeteciliği, Algoritmik Öneri Sistemleri ve Dijital Hikâye Anlatımı](./yeni_medya_ve_iletisim/02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | [Yeni Medya ve İletişim](./yeni_medya_ve_iletisim/) |

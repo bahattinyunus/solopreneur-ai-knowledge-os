@@ -1,25 +1,86 @@
-# Elektrik Elektronik Mühendisliği
+[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
-Bu klasör **Elektrik-Elektronik Mühendisliği** alanına ait akademik notlar, araştırmalar, lisansüstü çalışmalar ve sektörel standartlar içindir.
+# ⚡ Elektrik-Elektronik Mühendisliği
+
+> *“Doğanın enerjisini anlamak ve onu insanlığın hizmetine dönüştürmek mühendisliğin en saf sanatlarındandır.” — **Nikola Tesla***
+
+**Elektrik-Elektronik Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Elektrik, Elektronik, Sinyal ve Enerji Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
-## 📂 Çekirdek Ders Ağacı
-Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için önerilen ve standartlaştırılmış klasör yapısı:
+## 🏛️ Epistemik Çekirdek ve Tasarım İlkeleri
 
-- [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/)
-- [01 — Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/)
-- [02 — Alan Dersleri ve Pratik](02_Alan_Dersleri/)
-- [03 — Seçmeli, İleri ve Uzmanlık Dersleri](03_Secmeli_ve_Ileri_Uygulama/)
-- [04 — Bitirme, Araştırma ve Çapraz Projeler](04_Arastirma_ve_Bitirme/)
-- [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/)
-- [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/)
+- **Alan ve Devre Dualitesi:** Maxwell denklemlerinin toplu elemanlı devre modellerine indirgenmesi ve sınır koşullarının korunması.
+- **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
+- **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
+
+---
+
+## 📂 7 Katmanlı Çekirdek Müfredat Mimarisi
+
+| Katman | Çekirdek Modül | Hedeflenen Yetkinlik | Çıktı / Teslimat |
+| :--- | :--- | :--- | :--- |
+| [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/) | TR/EN terminoloji, notasyon, okuma stratejisi ve önkoşullar | Birincil literatürü okuma ve ortam kurulumu | Terminoloji sözlüğü & hazırlık listesi |
+| [01 — Temel Bilimler ve Giriş](01_Temel_Bilimler_ve_Giris/) | Aksiyomatik çerçeve, temel ilkeler ve giriş problemleri | Kavramsal ve nicel temelin sağlamlaştırılması | İlke analizi & başlangıç uygulaması |
+| [02 — Alan Dersleri](02_Alan_Dersleri/) | 14 haftalık çekirdek müfredat, akış diyagramı ve vaka/lab | Ana araç setiyle bağımsız problem çözümü | Laboratuvar / klinik / saha çıktısı |
+| [03 — Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/) | Uzmanlaşma hatları, mimari/proje tasarımı ve ödünleşim | Karmaşık senaryolarda ileri sentez | Proje tasarım ve doğrulama dosyası |
+| [04 — Araştırma ve Bitirme](04_Arastirma_ve_Bitirme/) | Araştırma metodolojisi, açık problemler ve bitirme tezi | Bilimsel/uygulamalı soru üretimi ve kanıt sentezi | Araştırma monografı |
+| [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/) | Amiral dergiler, literatür okuma ve yayın metodolojisi | Hakemli değerlendirme ve akademik proje yazımı | Literatür sentezi & araştırma önerisi |
+| [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/) | Küresel standartlar, sertifikalar, kariyer ve portfolyo | Mesleki yetkinlik ve üretim/kalite uyumu | Standart uyumlu portfolyo dosyası |
+
+---
+
+## 🧭 Kademeli Yetkinlik Yol Haritası
+
+1. **Aşama 1 — Temel & Hazırlık (`00–01`):** Elektrik-Elektronik Mühendisliği terminolojisine, gösterim standartlarına ve temel aksiyomlara tam hakimiyet.
+2. **Aşama 2 — Çekirdek Uygulama (`02`):** 14 haftalık ana müfredatın kavram, diyagram ve uygulamalı laboratuvar/vaka çıktılarıyla tamamlanması.
+3. **Aşama 3 — İleri Uzmanlık & Araştırma (`03–04`):** Seçilen odak alanında uçtan uca tasarım, doğrulama ve bitirme çalışması.
+4. **Aşama 4 — Akademik & Endüstriyel Ustalık (`05–06`):** Güncel literatür sentezi, küresel standart uyumu ve doğrulanabilir kariyer portfolyosu.
+
+---
+
+## 🔬 Öne Çıkan Araştırma Monografı
+
+> [!IMPORTANT]
+> **Ana Araştırma Raporu:** [Silikon Fotonik Entegre Devreler, Kuantum Anahtar Dağıtımı (QKD) ve 6G Terahertz Haberleşme Mimarisi](./04_Arastirma_ve_Bitirme/arastirma_silikon_fotonik_ve_kuantum_haberlesme_mimari.md)
+>
+> Silikon Fotonik (SiPh), Mach–Zehnder Modülatörleri, Kuantum Anahtar Dağıtımı (BB84 / CV-QKD), 6G Terahertz (THz) Kanal Modellemesi ve Yeniden Yapılandırılabilir Akıllı Yüzeyler (RIS)
+
+---
+
+## 📚 Kanonik Kaynaklar ve Araç Seti
+
+### Temel Ders Kitapları ve Başvuru Eserleri
+- **Adel S. Sedra & Kenneth C. Smith** — *Microelectronic Circuits*: Analog ve sayısal elektronik devre tasarımının temel kaynağı.
+- **Alan V. Oppenheim & Alan S. Willsky** — *Signals and Systems*: Zaman-frekans analizi ve doğrusal sistem teorisi.
+- **David K. Cheng / M. N. O. Sadiku** — *Field and Wave Electromagnetics*: Elektromanyetik alan ve dalga yayılım temelleri.
+- **Muhammad H. Rashid** — *Power Electronics*: Anahtarlamalı güç dönüştürücüleri ve motor sürücüleri.
+
+### Açık Kaynak ve Sektörel Araç Yığını
+- **Devre & PCB EDA:** `KiCad`, `LTspice`, `ngspice`, `Altium Designer`, `EasyEDA`
+- **Simülasyon & Kontrol:** `MATLAB/Simulink`, `GNU Octave`, `Python (scipy.signal, control)`
+- **Gömülü & RF:** `STM32Cube`, `Yosys/Verilator`, `GNU Radio`, `OpenEMS`, `Sigrok`
+
+---
+
+## 🎯 İleri Uzmanlaşma Odakları (Specialization Tracks)
+
+| Odak Alanı | Çekirdek Problem Uzayı | Hedeflenen Başyapıt Çıktısı |
+| :--- | :--- | :--- |
+| **Analog / RF / Tümleşik Devre** | CMOS IC, MMIC, yüksek hızlı veri yolları ve anten dizileri | Bant genişliği doğrulanmış RF/IC tasarımı |
+| **Güç Sistemleri ve Akıllı Şebekeler** | HVDC, yenilenebilir entegrasyon, batarya yönetim (BMS) | Yük akışı ve koruma koordinasyonu raporu |
+| **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
+| **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
+
+---
+
+## 🌉 Disiplinlerarası UAOS Köprüleri
+
+- [Kontrol ve Otomasyon Mühendisliği](../../meta_muhendislik/kontrol_ve_otomasyon_muhendisligi/README.md) — Geri besleme, durum uzayı ve endüstriyel otomasyon
+- [Fizik](../../temel_bilimler/fizik/README.md) — Elektromanyetizma, katıhal ve optik temelleri
+- [Bilgisayar Mühendisliği](../../meta_muhendislik/bilgisayar_muhendisligi/README.md) — Sayısal mantık, gömülü sistemler ve donanım-yazılım arayüzü
+
+---
 
 > [!TIP]
-> Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
-
-
---- 
-
-## 📚 Kaynakça & Başvuru
-Önerilen Bibliyografya: Boylestad, Sedra/Smith, Stallings, Knuth, Hibbeler.
+> Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.

@@ -1,19 +1,78 @@
-# Muhasebe ve Vergi Uygulamaları
+[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
-Bu klasör **Muhasebe ve Vergi Uygulamaları** alanına ait akademik notlar, araştırmalar, lisansüstü çalışmalar ve sektörel standartlar içindir.
+# 📋 Muhasebe ve Vergi Uygulamaları
+
+> *“Düzen, doğru kayıt ve adil uygulama; kurumların güvenilirliğini inşa eden sessiz güçtür.” — **Ahi Evran***
+
+**Muhasebe ve Vergi Uygulamaları**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Uygulamalı Sosyal, İdari, Adalet, Güvenlik ve Hizmet Programları (MYO)** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
-## 📂 Çekirdek Ders Ağacı
-Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için önerilen ve standartlaştırılmış klasör yapısı:
+## 🏛️ Epistemik Çekirdek ve Tasarım İlkeleri
 
-- [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/)
-- [01 — Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/)
-- [02 — Alan Dersleri ve Pratik](02_Alan_Dersleri/)
-- [03 — Seçmeli, İleri ve Uzmanlık Dersleri](03_Secmeli_ve_Ileri_Uygulama/)
-- [04 — Bitirme, Araştırma ve Çapraz Projeler](04_Arastirma_ve_Bitirme/)
-- [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/)
-- [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/)
+- **Mevzuata Uygunluk ve Şeffaflık:** Tüm belge, işlem, tahsilat ve bildirimleri güncel yasa ve yönetmelik çerçevesinde yürütmek.
+- **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
+- **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
+
+---
+
+## 📂 7 Katmanlı Çekirdek Müfredat Mimarisi
+
+| Katman | Çekirdek Modül | Hedeflenen Yetkinlik | Çıktı / Teslimat |
+| :--- | :--- | :--- | :--- |
+| [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/) | TR/EN terminoloji, notasyon, okuma stratejisi ve önkoşullar | Birincil literatürü okuma ve ortam kurulumu | Terminoloji sözlüğü & hazırlık listesi |
+| [01 — Temel Bilimler ve Giriş](01_Temel_Bilimler_ve_Giris/) | Aksiyomatik çerçeve, temel ilkeler ve giriş problemleri | Kavramsal ve nicel temelin sağlamlaştırılması | İlke analizi & başlangıç uygulaması |
+| [02 — Alan Dersleri](02_Alan_Dersleri/) | 14 haftalık çekirdek müfredat, akış diyagramı ve vaka/lab | Ana araç setiyle bağımsız problem çözümü | Laboratuvar / klinik / saha çıktısı |
+| [03 — Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/) | Uzmanlaşma hatları, mimari/proje tasarımı ve ödünleşim | Karmaşık senaryolarda ileri sentez | Proje tasarım ve doğrulama dosyası |
+| [04 — Araştırma ve Bitirme](04_Arastirma_ve_Bitirme/) | Araştırma metodolojisi, açık problemler ve bitirme tezi | Bilimsel/uygulamalı soru üretimi ve kanıt sentezi | Bitirme projesi & araştırma raporu |
+| [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/) | Amiral dergiler, literatür okuma ve yayın metodolojisi | Hakemli değerlendirme ve akademik proje yazımı | Literatür sentezi & araştırma önerisi |
+| [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/) | Küresel standartlar, sertifikalar, kariyer ve portfolyo | Mesleki yetkinlik ve üretim/kalite uyumu | Standart uyumlu portfolyo dosyası |
+
+---
+
+## 🧭 Kademeli Yetkinlik Yol Haritası
+
+1. **Aşama 1 — Temel & Hazırlık (`00–01`):** Muhasebe ve Vergi Uygulamaları terminolojisine, gösterim standartlarına ve temel aksiyomlara tam hakimiyet.
+2. **Aşama 2 — Çekirdek Uygulama (`02`):** 14 haftalık ana müfredatın kavram, diyagram ve uygulamalı laboratuvar/vaka çıktılarıyla tamamlanması.
+3. **Aşama 3 — İleri Uzmanlık & Araştırma (`03–04`):** Seçilen odak alanında uçtan uca tasarım, doğrulama ve bitirme çalışması.
+4. **Aşama 4 — Akademik & Endüstriyel Ustalık (`05–06`):** Güncel literatür sentezi, küresel standart uyumu ve doğrulanabilir kariyer portfolyosu.
+
+---
+
+## 📚 Kanonik Kaynaklar ve Araç Seti
+
+### Temel Ders Kitapları ve Başvuru Eserleri
+- **T.C. Mevzuat Sistemi** — *İlgili Temel Kanun ve Yönetmelikler*: Birincil yasal başvuru kaynağı.
+- **TÜBİSAD / MEB Modülleri** — *Büro, Ofis ve İletişim Uygulamaları*: Uygulamalı mesleki rehberler.
+- **K. Gözler** — *Hukukun Temel Kavramları (Özet)*: Hukuk devleti ve norm bilgisi.
+- **D. Carnegie** — *İnsan İlişkileri ve Etkili İletişim*: Kurumsal ve vatandaşa yönelik iletişim.
+
+### Açık Kaynak ve Sektörel Araç Yığını
+- **Ofis & Tablo:** `LibreOffice Writer/Calc`, `Excel/Sheets`, `PDF Araçları`
+- **Takip & Arşiv:** `Notion`, `Google Calendar`, `Yerel Yedekleme`
+- **Mevzuat & Bilgi:** `mevzuat.gov.tr`, `Resmi Gazete`, `Anki`
+
+---
+
+## 🎯 İleri Uzmanlaşma Odakları (Specialization Tracks)
+
+| Odak Alanı | Çekirdek Problem Uzayı | Hedeflenen Başyapıt Çıktısı |
+| :--- | :--- | :--- |
+| **Resmi Süreç & Dokümantasyon** | Arşiv, evrak yönetimi, dilekçe ve süre takibi | Örnek yazışma ve arşiv seti |
+| **Finansal & İdari İşlemler** | Muhasebe, vergi, banka mutabakatı ve raporlama | Aylık kontrol ve bilanço özeti |
+| **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
+| **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
+
+---
+
+## 🌉 Disiplinlerarası UAOS Köprüleri
+
+- [Hukuk](../../hukuk_bilimi/hukuk/README.md) — Hukuk devleti ve temel mevzuat altyapısı
+- [İşletme](../../sosyal_ve_beseri_bilimler/isletme/README.md) — Yönetim, muhasebe ve organizasyon
+- [Siyaset Bilimi ve Kamu Yönetimi](../../sosyal_ve_beseri_bilimler/siyaset_bilimi_ve_kamu_yonetimi/README.md) — Kamu kurumları ve idari işleyiş
+- [Afet Yönetimi ve Acil Durum Teknolojileri](../../genel/afet_yonetimi_ve_acil_durum_teknolojileri/README.md) — Acil durum ve afet koordinasyonu
+
+---
 
 > [!TIP]
-> Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
+> Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.

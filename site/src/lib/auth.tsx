@@ -138,8 +138,8 @@ const DEFAULT_STATE: PlatformState = {
   announcements: [
     {
       id: "ann-1",
-      text: "ULUĞ v8 yayında: 3.393 okunabilir sayfa, 60 araştırma monografı, Müfredat Haritası ve Google ile Giriş aktif.",
-      linkTo: "/map",
+      text: "ULUĞ v8.5 yayında: 374/374 bölümde 7/7 kademe tam alt içerik, 2.558 ders modülü, 60 araştırma monografı ve 5.795+ okunabilir sayfa aktif.",
+      linkTo: "/modules",
       active: true,
       tone: "indigo",
     },

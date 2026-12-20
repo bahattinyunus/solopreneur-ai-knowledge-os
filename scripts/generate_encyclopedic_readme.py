@@ -151,8 +151,8 @@ def generate_encyclopedic_readme():
 | ⚙️ **UAOS Mimarisi & 7 Kademe** | [Genel Bakış →](https://bahattinyunus.github.io/university-courses/genel-bakis/) | `00–06` protokolü, canlı istatistikler & CLI |
 | 🏛️ **21 Tematik Fakülte** | [Fakülteler →](https://bahattinyunus.github.io/university-courses/fakulteler/) | Tüm fakülte portalları & bağlı bölümler |
 | 📚 **374 Disiplin Kataloğu** | [Disiplinler →](https://bahattinyunus.github.io/university-courses/disiplinler/) | Tüm akademik disiplinler & amiral işaretleri |
-| 📘 **156 Ders Modülü** | [Modüller →](https://bahattinyunus.github.io/university-courses/moduller/) | KaTeX formüllü & Expressive Code'lu dersler |
-| 🔬 **50 Araştırma Monografı** | [Monograflar →](https://bahattinyunus.github.io/university-courses/monograflar/) | 21/21 fakülteden ileri araştırma raporları |
+| 📘 **{total_course_modules} Ders Modülü** | [Modüller →](https://bahattinyunus.github.io/university-courses/moduller/) | KaTeX formüllü & Expressive Code'lu dersler |
+| 🔬 **{total_monographs} Araştırma Monografı** | [Monograflar →](https://bahattinyunus.github.io/university-courses/monograflar/) | 21/21 fakülteden ileri araştırma raporları |
 | 🛤️ **6 Polimatik Rota** | [Rotalar →](https://bahattinyunus.github.io/university-courses/rotalar/) | Fakülteler arası sentez & uzmanlaşma yolları |
 | 🧠 **16 Zihinsel Model & Panteon** | [Modeller →](https://bahattinyunus.github.io/university-courses/zihinsel-modeller/) | Epistemik düşünce araçları & düşünür özdeyişleri |
 

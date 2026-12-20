@@ -1,13 +1,21 @@
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Link } from "react-router-dom"
 import { BookOpen, Clock, Search } from "lucide-react"
 import { foldTurkish, useApp } from "../lib/store"
+
+const PAGE_SIZE = 48
 
 export function ModulesPage() {
   const { catalog } = useApp()
   const [query, setQuery] = useState("")
   const [tier, setTier] = useState("all")
   const [pillar, setPillar] = useState("all")
+  const [uniGroup, setUniGroup] = useState("all")
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE)
+  }, [query, tier, pillar, uniGroup])
 
   if (!catalog) return null
 
@@ -17,10 +25,14 @@ export function ModulesPage() {
     return catalog.modules.filter((m) => {
       if (tier !== "all" && m.tier !== tier) return false
       if (pillar !== "all" && m.pillar_id !== pillar) return false
+      if (uniGroup !== "all" && (m.uni_group || "diger") !== uniGroup) return false
       if (tokens.length > 0 && !tokens.every((t) => m.search.includes(t))) return false
       return true
     })
-  }, [catalog.modules, query, tier, pillar])
+  }, [catalog.modules, query, tier, pillar, uniGroup])
+
+  const shown = filtered.slice(0, visibleCount)
+  const remaining = Math.max(0, filtered.length - shown.length)
 
   return (
     <div className="space-y-6 pb-12">
@@ -30,11 +42,11 @@ export function ModulesPage() {
             00–06 Müfredat Arşivi
           </div>
           <h1 className="mt-1 text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
-            {catalog.stats.course_modules} Tam Ders Modülü
+            {catalog.stats.course_modules.toLocaleString("tr-TR")} Tam Ders Modülü
           </h1>
         </div>
         <span className="font-mono text-xs text-zinc-500">
-          {filtered.length} / {catalog.modules.length} modül
+          {filtered.length.toLocaleString("tr-TR")} / {catalog.modules.length.toLocaleString("tr-TR")} modül
         </span>
       </div>
 
@@ -52,8 +64,23 @@ export function ModulesPage() {
             />
           </div>
           <select
+            value={uniGroup}
+            onChange={(e) => setUniGroup(e.target.value)}
+            aria-label="Fakülte veya MYO Filtresi"
+            className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium dark:border-zinc-800 dark:bg-zinc-950"
+          >
+            <option value="all">Tüm Fakülte &amp; MYO</option>
+            {catalog.uni_groups.map((g) => (
+              <option key={g.id} value={g.id}>
+                {g.code} · {g.title}
+              </option>
+            ))}
+            <option value="diger">Diğer Kaynaklar</option>
+          </select>
+          <select
             value={pillar}
             onChange={(e) => setPillar(e.target.value)}
+            aria-label="Bilim Alanı Filtresi"
             className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium dark:border-zinc-800 dark:bg-zinc-950"
           >
             <option value="all">Tüm Bilim Alanları</option>
@@ -88,7 +115,7 @@ export function ModulesPage() {
                   : "border border-zinc-200 bg-white text-zinc-600 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-400"
               }`}
             >
-              {t.code} · {t.label.split(" ")[0]} ({t.module_count})
+              {t.code} · {t.label.split(" ")[0]} ({t.module_count.toLocaleString("tr-TR")})
             </button>
           ))}
         </div>
@@ -96,7 +123,7 @@ export function ModulesPage() {
 
       {/* Cards */}
       <div className="grid gap-3 sm:grid-cols-2">
-        {filtered.map((m) => (
+        {shown.map((m) => (
           <Link
             key={m.page_slug}
             to={`/p/${m.page_slug}`}
@@ -118,12 +145,24 @@ export function ModulesPage() {
             <div className="mt-3 flex items-center gap-1.5 text-xs text-zinc-500">
               <BookOpen className="h-3.5 w-3.5 shrink-0 opacity-70" />
               <span className="truncate">
-                {m.dept_name} · {m.faculty_title}
+                {m.dept_name} · {m.uni_group_title || m.faculty_title}
               </span>
             </div>
           </Link>
         ))}
       </div>
+
+      {remaining > 0 && (
+        <div className="flex justify-center pt-2">
+          <button
+            type="button"
+            onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}
+            className="rounded-xl border border-zinc-200 bg-white px-5 py-2.5 text-xs font-semibold text-zinc-800 transition hover:border-indigo-500/50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:border-indigo-500/50 dark:hover:text-indigo-300"
+          >
+            Daha Fazla Göster ({remaining.toLocaleString("tr-TR")} modül kaldı)
+          </button>
+        </div>
+      )}
     </div>
   )
 }

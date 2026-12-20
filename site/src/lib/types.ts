@@ -97,6 +97,8 @@ export interface ModuleItem {
   tier_label: string
   dept_name: string
   dept_page_slug: string
+  uni_group?: string
+  uni_group_title?: string
   faculty_key: string
   faculty_title: string
   pillar_id: string

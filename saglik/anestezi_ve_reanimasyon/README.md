@@ -1,25 +1,78 @@
-# Anestezi ve Reanimasyon
+[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
-Bu klasör **Anestezi ve Reanimasyon** alanına ait akademik notlar, araştırmalar, lisansüstü çalışmalar ve sektörel standartlar içindir.
+# 🫁 Anestezi ve Reanimasyon
+
+> *“İyi uygulayıcı hastalığı tedavi eder; büyük uygulayıcı ise hastayı bütünüyle anlar ve korur.” — **William Osler***
+
+**Anestezi ve Reanimasyon**, **Sağlık Bilimleri, Klinik Tıp & Yaşam** çatısı altında **Anesteziyoloji, Reanimasyon ve Perioperatif Yaşam Desteği** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
-## 📂 Çekirdek Ders Ağacı
-Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için önerilen ve standartlaştırılmış klasör yapısı:
+## 🏛️ Epistemik Çekirdek ve Tasarım İlkeleri
 
-- [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/)
-- [01 — Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/)
-- [02 — Alan Dersleri ve Pratik](02_Alan_Dersleri/)
-- [03 — Seçmeli, İleri ve Uzmanlık Dersleri](03_Secmeli_ve_Ileri_Uygulama/)
-- [04 — Bitirme, Araştırma ve Çapraz Projeler](04_Arastirma_ve_Bitirme/)
-- [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/)
-- [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/)
+- **Kanıta Dayalı Uygulama:** Klinik kararları güncel sistematik derlemeler, randomize çalışmalar ve ulusal/uluslararası kılavuzlara dayandırmak.
+- **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
+- **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
+
+---
+
+## 📂 7 Katmanlı Çekirdek Müfredat Mimarisi
+
+| Katman | Çekirdek Modül | Hedeflenen Yetkinlik | Çıktı / Teslimat |
+| :--- | :--- | :--- | :--- |
+| [00 — Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/) | TR/EN terminoloji, notasyon, okuma stratejisi ve önkoşullar | Birincil literatürü okuma ve ortam kurulumu | Terminoloji sözlüğü & hazırlık listesi |
+| [01 — Temel Bilimler ve Giriş](01_Temel_Bilimler_ve_Giris/) | Aksiyomatik çerçeve, temel ilkeler ve giriş problemleri | Kavramsal ve nicel temelin sağlamlaştırılması | İlke analizi & başlangıç uygulaması |
+| [02 — Alan Dersleri](02_Alan_Dersleri/) | 14 haftalık çekirdek müfredat, akış diyagramı ve vaka/lab | Ana araç setiyle bağımsız problem çözümü | Laboratuvar / klinik / saha çıktısı |
+| [03 — Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/) | Uzmanlaşma hatları, mimari/proje tasarımı ve ödünleşim | Karmaşık senaryolarda ileri sentez | Proje tasarım ve doğrulama dosyası |
+| [04 — Araştırma ve Bitirme](04_Arastirma_ve_Bitirme/) | Araştırma metodolojisi, açık problemler ve bitirme tezi | Bilimsel/uygulamalı soru üretimi ve kanıt sentezi | Bitirme projesi & araştırma raporu |
+| [05 — Lisansüstü ve Akademik Kariyer](05_Lisansustu_ve_Akademik_Kariyer/) | Amiral dergiler, literatür okuma ve yayın metodolojisi | Hakemli değerlendirme ve akademik proje yazımı | Literatür sentezi & araştırma önerisi |
+| [06 — Sertifikasyon ve Endüstriyel Standartlar](06_Sertifikasyon_ve_Endustriyel_Standartlar/) | Küresel standartlar, sertifikalar, kariyer ve portfolyo | Mesleki yetkinlik ve üretim/kalite uyumu | Standart uyumlu portfolyo dosyası |
+
+---
+
+## 🧭 Kademeli Yetkinlik Yol Haritası
+
+1. **Aşama 1 — Temel & Hazırlık (`00–01`):** Anestezi ve Reanimasyon terminolojisine, gösterim standartlarına ve temel aksiyomlara tam hakimiyet.
+2. **Aşama 2 — Çekirdek Uygulama (`02`):** 14 haftalık ana müfredatın kavram, diyagram ve uygulamalı laboratuvar/vaka çıktılarıyla tamamlanması.
+3. **Aşama 3 — İleri Uzmanlık & Araştırma (`03–04`):** Seçilen odak alanında uçtan uca tasarım, doğrulama ve bitirme çalışması.
+4. **Aşama 4 — Akademik & Endüstriyel Ustalık (`05–06`):** Güncel literatür sentezi, küresel standart uyumu ve doğrulanabilir kariyer portfolyosu.
+
+---
+
+## 📚 Kanonik Kaynaklar ve Araç Seti
+
+### Temel Ders Kitapları ve Başvuru Eserleri
+- **J. Loscalzo, A. Fauci et al.** — *Harrison's Principles of Internal Medicine*: Klinik muhakeme ve iç hastalıkları referansı.
+- **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.
+- **J. E. Hall** — *Guyton and Hall Textbook of Medical Physiology*: İnsan fizyolojisi ve homeostaz.
+- **B. G. Katzung** — *Basic & Clinical Pharmacology*: Klinik farmakoloji ve ilaç güvenliği.
+
+### Açık Kaynak ve Sektörel Araç Yığını
+- **Literatür & Kanıt:** `PubMed`, `Cochrane Library`, `GRADEpro`, `Zotero`
+- **Veri & Biyoistatistik:** `R (epiR, survival)`, `Jamovi`, `SPSS`, `REDCap`
+- **Klinik Referans & Eğitim:** `WHO ICD-11`, `UpToDate`, `Anki`, `3D Organon/BioDigital`
+
+---
+
+## 🎯 İleri Uzmanlaşma Odakları (Specialization Tracks)
+
+| Odak Alanı | Çekirdek Problem Uzayı | Hedeflenen Başyapıt Çıktısı |
+| :--- | :--- | :--- |
+| **Akut ve Yoğun Klinik Bakım** | Kritik hasta izlemi, erken uyarı skorları ve hızlı müdahale | Simülasyonlu acil olgu portföyü |
+| **Kronik Hastalık ve Rehabilitasyon** | Uzun dönem yönetim, uyum izlemi ve fonksiyonel iyileşme | Çok disiplinli bakım protokolü |
+| **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
+| **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
+
+---
+
+## 🌉 Disiplinlerarası UAOS Köprüleri
+
+- [Tıp](../../saglik/tip/README.md) — Temel klinik tanı ve patofizyoloji çerçevesi
+- [Eczacılık](../../saglik/eczacilik/README.md) — Farmakoterapi ve akılcı ilaç güvenliği
+- [Moleküler Biyoloji ve Genetik](../../saglik/molekuler_biyoloji_ve_genetik/README.md) — Hastalıkların moleküler ve genetik temelleri
+- [Biyoistatistik](../../temel_bilimler/biyoistatistik/README.md) — Klinik araştırma tasarımı ve biyoistatistiksel çıkarım
+
+---
 
 > [!TIP]
-> Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
-
-
---- 
-
-## 📚 Kaynakça & Başvuru
-Önerilen Bibliyografya: Guyton & Hall, Sobotta, Robbins, Harrison.
+> Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.

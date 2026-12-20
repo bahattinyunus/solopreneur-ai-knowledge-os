@@ -112,7 +112,8 @@ class TestWebPortalDataSync(unittest.TestCase):
         self.assertEqual(len(catalog["faculties"]), 21)
         self.assertEqual(sum(len(f["disciplines"]) for f in catalog["faculties"]), 374)
         self.assertEqual(len(catalog["tiers"]), 7)
-        self.assertEqual(len(catalog["modules"]), 156)
+        self.assertGreaterEqual(len(catalog["modules"]), 2500)
+        self.assertEqual(catalog["stats"]["flagships"], 374)
         self.assertGreaterEqual(len(catalog["monographs"]), 60)
         self.assertEqual(len(catalog["tracks"]), 6)
         self.assertEqual(len(catalog["labs"]), 5)
@@ -120,12 +121,12 @@ class TestWebPortalDataSync(unittest.TestCase):
         self.assertEqual(len(catalog["mental_models"]), 16)
 
         page_files = list(self.pages_dir.glob("*.json"))
-        self.assertGreaterEqual(len(page_files), 3300)
-        self.assertGreaterEqual(catalog["stats"].get("archive_files", 0), 3300)
+        self.assertGreaterEqual(len(page_files), 5700)
+        self.assertGreaterEqual(catalog["stats"].get("archive_files", 0), 5700)
 
         archive = json.loads((self.data_dir / "archive.json").read_text(encoding="utf-8"))
         self.assertEqual(archive["total"], len(archive["files"]))
-        self.assertGreaterEqual(archive["total"], 3300)
+        self.assertGreaterEqual(archive["total"], 5700)
         self.assertGreaterEqual(len(archive["folders"]), 20)
 
     def test_zero_github_content_redirects(self):

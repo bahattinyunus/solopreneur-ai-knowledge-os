@@ -20,16 +20,24 @@ export function AiDrawer() {
     usePlatform()
   const [input, setInput] = useState("")
   const [busy, setBusy] = useState(false)
-  const [messages, setMessages] = useState<AiChatMessage[]>([
-    {
-      id: "welcome",
-      role: "assistant",
-      content:
-        "Merhaba! Ben **ULUĞ AI**. 309 üniversite bölümü, 156 ders modülü ve 50 monograf üzerinde sana çalışma planı çıkarabilir, bölüm karşılaştırabilir veya quiz üretebilirim.",
-      ts: Date.now(),
-    },
-  ])
+  const [messages, setMessages] = useState<AiChatMessage[]>([])
   const scrollRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!catalog) return
+    setMessages((prev) => {
+      if (prev.length > 0) return prev
+      const s = catalog.stats
+      return [
+        {
+          id: "welcome",
+          role: "assistant",
+          content: `Merhaba! Ben **ULUĞ AI**. ${s.uni_disciplines.toLocaleString("tr-TR")} üniversite bölümü, ${s.course_modules.toLocaleString("tr-TR")} ders modülü ve ${s.monographs.toLocaleString("tr-TR")} araştırma monografı üzerinde sana çalışma planı çıkarabilir, bölüm karşılaştırabilir veya quiz üretebilirim.`,
+          ts: Date.now(),
+        },
+      ]
+    })
+  }, [catalog])
 
   const sendPrompt = async (text: string) => {
     const trimmed = text.trim()
