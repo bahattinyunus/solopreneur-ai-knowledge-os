@@ -7,25 +7,35 @@ import {
   ChevronRight,
   FileText,
   FolderKanban,
+  GitCompareArrows,
   GraduationCap,
   Home,
+  LogIn,
   Menu,
   Moon,
   Search,
+  ShieldCheck,
   Shuffle,
+  Sparkles,
   Sun,
+  User,
   X,
 } from "lucide-react"
 import { useApp } from "../lib/store"
+import { usePlatform } from "../lib/auth"
 import { CommandPalette } from "./CommandPalette"
+import { AuthModal } from "./AuthModal"
+import { AiDrawer } from "./AiDrawer"
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const { catalog, uniDisciplines, dark, toggleTheme, setPaletteOpen, study } = useApp()
+  const { state, currentUser, setAuthModalOpen, setAiDrawerOpen } = usePlatform()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [showFak, setShowFak] = useState(true)
   const [showMyo, setShowMyo] = useState(true)
   const location = useLocation()
   const navigate = useNavigate()
+  const activeAnn = state.announcements.find((a) => a.active)
 
   const openRandom = () => {
     if (uniDisciplines.length === 0) return
@@ -57,6 +67,27 @@ export function Layout({ children }: { children: React.ReactNode }) {
       label: "Monograflar",
       icon: FileText,
       badge: catalog?.stats.monographs,
+    },
+    {
+      to: "/compare",
+      label: "Karşılaştır",
+      icon: GitCompareArrows,
+    },
+    {
+      to: "/ai",
+      label: "ULUĞ AI Stüdyo",
+      icon: Sparkles,
+    },
+    {
+      to: "/member",
+      label: "Üye Paneli",
+      icon: User,
+      badge: currentUser ? `${currentUser.xp} XP` : undefined,
+    },
+    {
+      to: "/admin",
+      label: "Admin Paneli",
+      icon: ShieldCheck,
     },
     {
       to: "/logbook",
@@ -289,6 +320,22 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
       {/* Main Content Shell */}
       <div className="flex min-h-screen flex-col lg:pl-64">
+        {/* Live Admin-Controlled Announcement Banner */}
+        {activeAnn && (
+          <Link
+            to={activeAnn.linkTo || "/"}
+            className={`no-print block border-b px-4 py-2 text-center text-xs font-medium transition hover:opacity-90 ${
+              activeAnn.tone === "emerald"
+                ? "border-emerald-500/25 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
+                : activeAnn.tone === "amber"
+                  ? "border-amber-500/25 bg-amber-500/10 text-amber-700 dark:text-amber-300"
+                  : "border-indigo-500/25 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300"
+            }`}
+          >
+            {activeAnn.text} →
+          </Link>
+        )}
+
         <header className="sticky top-0 z-20 flex h-14 items-center justify-between gap-3 border-b border-zinc-200/80 bg-white/80 px-4 backdrop-blur-md lg:px-8 dark:border-zinc-800/70 dark:bg-zinc-950/80">
           <div className="flex items-center gap-2.5">
             <button
@@ -314,12 +361,39 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
 
           <div className="flex items-center gap-2">
-            <Link
-              to="/extras"
-              className="hidden rounded-lg px-2.5 py-1.5 text-xs font-medium text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 md:inline-flex dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
+            <button
+              type="button"
+              onClick={() => setAiDrawerOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-2.5 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-indigo-500"
+              title="ULUĞ AI Asistanını aç (Alt+A)"
             >
-              Diğer Kaynaklar
-            </Link>
+              <Sparkles className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">ULUĞ AI</span>
+            </button>
+
+            {currentUser ? (
+              <Link
+                to={currentUser.role === "admin" ? "/admin" : "/member"}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 px-2.5 py-1.5 text-xs font-medium text-zinc-700 transition hover:border-indigo-500/50 dark:border-zinc-800 dark:text-zinc-200"
+              >
+                {currentUser.role === "admin" ? (
+                  <ShieldCheck className="h-3.5 w-3.5 text-amber-500" />
+                ) : (
+                  <User className="h-3.5 w-3.5 text-indigo-500" />
+                )}
+                <span className="hidden md:inline">{currentUser.name.split(" ")[0]}</span>
+              </Link>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setAuthModalOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 px-2.5 py-1.5 text-xs font-medium text-zinc-700 transition hover:border-indigo-500/50 dark:border-zinc-800 dark:text-zinc-200"
+              >
+                <LogIn className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">Giriş</span>
+              </button>
+            )}
+
             <button
               type="button"
               onClick={openRandom}
@@ -327,7 +401,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
               title="Rastgele Bölüm Keşfet"
             >
               <Shuffle className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Keşfet</span>
             </button>
             <button
               type="button"
@@ -345,6 +418,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </div>
 
       <CommandPalette />
+      <AuthModal />
+      <AiDrawer />
     </div>
   )
 }

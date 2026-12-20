@@ -1,5 +1,6 @@
 import { HashRouter, Navigate, Route, Routes } from "react-router-dom"
 import { AppProvider, useApp } from "./lib/store"
+import { PlatformProvider } from "./lib/auth"
 import { Layout } from "./components/Layout"
 import { HomePage } from "./pages/HomePage"
 import { DirectoryPage } from "./pages/DirectoryPage"
@@ -8,6 +9,10 @@ import { MonographsPage } from "./pages/MonographsPage"
 import { ExtrasPage } from "./pages/ExtrasPage"
 import { LogbookPage } from "./pages/LogbookPage"
 import { PageView } from "./pages/PageView"
+import { AiStudioPage } from "./pages/AiStudioPage"
+import { MemberDashboardPage } from "./pages/MemberDashboardPage"
+import { AdminDashboardPage } from "./pages/AdminDashboardPage"
+import { ComparePage } from "./pages/ComparePage"
 
 function AppRoutes() {
   const { loading, error } = useApp()
@@ -36,6 +41,10 @@ function AppRoutes() {
       <Route path="/directory" element={<DirectoryPage />} />
       <Route path="/modules" element={<ModulesPage />} />
       <Route path="/monographs" element={<MonographsPage />} />
+      <Route path="/compare" element={<ComparePage />} />
+      <Route path="/ai" element={<AiStudioPage />} />
+      <Route path="/member" element={<MemberDashboardPage />} />
+      <Route path="/admin" element={<AdminDashboardPage />} />
       <Route path="/extras" element={<ExtrasPage />} />
       <Route path="/tracks" element={<Navigate to="/extras?tab=tracks" replace />} />
       <Route path="/labs" element={<Navigate to="/extras?tab=labs" replace />} />
@@ -50,9 +59,11 @@ export default function App() {
   return (
     <HashRouter>
       <AppProvider>
-        <Layout>
-          <AppRoutes />
-        </Layout>
+        <PlatformProvider>
+          <Layout>
+            <AppRoutes />
+          </Layout>
+        </PlatformProvider>
       </AppProvider>
     </HashRouter>
   )

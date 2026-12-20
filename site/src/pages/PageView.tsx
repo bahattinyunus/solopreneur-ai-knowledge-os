@@ -15,9 +15,12 @@ import {
   Clock,
   FileText,
   Link2,
+  NotebookPen,
+  Sparkles,
 } from "lucide-react"
 import type { PageData } from "../lib/types"
 import { slugifyHeading, useApp } from "../lib/store"
+import { usePlatform } from "../lib/auth"
 
 function extractText(node: React.ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node)
@@ -36,10 +39,13 @@ function resolveImg(src?: string): string {
 export function PageView() {
   const { slug } = useParams<{ slug: string }>()
   const { isBookmarked, isCompleted, toggleBookmark, toggleCompleted, recordVisit } = useApp()
+  const { state, saveNote, openAiWithPrompt, addXp } = usePlatform()
   const [page, setPage] = useState<PageData | null>(null)
   const [loading, setLoading] = useState(true)
   const [notFound, setNotFound] = useState(false)
   const [copied, setCopied] = useState(false)
+  const [showNotes, setShowNotes] = useState(false)
+  const [largeText, setLargeText] = useState(false)
 
   useEffect(() => {
     if (!slug) return
@@ -237,13 +243,14 @@ export function PageView() {
 
             <button
               type="button"
-              onClick={() =>
+              onClick={() => {
+                if (!completed) addXp(15)
                 toggleCompleted({
                   page_slug: page.page_slug,
                   title: page.title,
                   badge: page.badge,
                 })
-              }
+              }}
               className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition ${
                 completed
                   ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-600 dark:text-emerald-300"
@@ -256,6 +263,39 @@ export function PageView() {
 
             <button
               type="button"
+              onClick={() => setShowNotes((v) => !v)}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition ${
+                showNotes || state.notesBySlug[page.page_slug]
+                  ? "border-sky-500/50 bg-sky-500/10 text-sky-600 dark:text-sky-300"
+                  : "border-zinc-200 bg-white text-zinc-700 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+              }`}
+            >
+              <NotebookPen className="h-3.5 w-3.5" />
+              <span>Notlarım</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() =>
+                openAiWithPrompt(`${page.title} için 4 haftalık çalışma planı ve 3 soruluk quiz oluştur`)
+              }
+              className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/40 bg-indigo-500/10 px-3 py-1.5 text-xs font-semibold text-indigo-600 transition hover:bg-indigo-500/20 dark:text-indigo-300"
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              <span>AI Plan &amp; Quiz</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setLargeText((v) => !v)}
+              className="inline-flex items-center rounded-lg border border-zinc-200 bg-white px-2.5 py-1.5 font-mono text-xs text-zinc-600 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+              title="Yazı boyutunu büyüt / küçült"
+            >
+              {largeText ? "A-" : "A+"}
+            </button>
+
+            <button
+              type="button"
               onClick={copyLink}
               className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 transition hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
             >
@@ -264,6 +304,25 @@ export function PageView() {
             </button>
           </div>
         </header>
+
+        {/* Personal Per-Page Study Notes */}
+        {showNotes && (
+          <section className="no-print mt-5 rounded-xl border border-sky-500/30 bg-sky-500/5 p-4">
+            <div className="mb-2 flex items-center justify-between text-xs font-semibold text-sky-600 dark:text-sky-300">
+              <span>Bu Sayfa İçin Kişisel Ders Notların (Otomatik Kaydedilir)</span>
+              <Link to="/member" className="font-normal hover:underline">
+                Tüm Notlarım →
+              </Link>
+            </div>
+            <textarea
+              rows={4}
+              value={state.notesBySlug[page.page_slug] || ""}
+              onChange={(e) => saveNote(page.page_slug, e.target.value)}
+              placeholder="Önemli formüller, özetler veya sınav notlarını buraya yaz..."
+              className="w-full rounded-lg border border-zinc-200 bg-white p-3 text-xs text-zinc-900 outline-none focus:border-sky-500 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-100"
+            />
+          </section>
+        )}
 
         {/* Department / Track Children Quick Access */}
         {page.children.length > 0 && (
@@ -296,7 +355,11 @@ export function PageView() {
         )}
 
         {/* Markdown Body */}
-        <div className="ulug-prose prose prose-zinc dark:prose-invert mt-7 max-w-none prose-headings:scroll-mt-20 prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-indigo-600 dark:prose-a:text-indigo-400 prose-img:rounded-xl prose-img:border prose-img:border-zinc-200 dark:prose-img:border-zinc-800">
+        <div
+          className={`ulug-prose prose prose-zinc dark:prose-invert mt-7 max-w-none prose-headings:scroll-mt-20 prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-indigo-600 dark:prose-a:text-indigo-400 prose-img:rounded-xl prose-img:border prose-img:border-zinc-200 dark:prose-img:border-zinc-800 ${
+            largeText ? "prose-lg" : ""
+          }`}
+        >
           <ReactMarkdown
             remarkPlugins={[remarkGfm, remarkMath]}
             rehypePlugins={[rehypeKatex]}
