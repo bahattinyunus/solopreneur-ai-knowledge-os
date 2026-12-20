@@ -27,12 +27,17 @@ export function MemberDashboardPage() {
     state,
     currentUser,
     setAuthModalOpen,
+    updateCurrentProfile,
     logout,
     addXp,
     addPlannerTask,
     togglePlannerTask,
     deletePlannerTask,
   } = usePlatform()
+
+  const [editingProfile, setEditingProfile] = useState(false)
+  const [editName, setEditName] = useState(currentUser?.name || "")
+  const [editDept, setEditDept] = useState(currentUser?.targetDept || "")
 
   // Pomodoro state (25 min focus / 5 min break)
   const [pomoMode, setPomoMode] = useState<"focus" | "break">("focus")
@@ -120,6 +125,17 @@ export function MemberDashboardPage() {
         </div>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              setEditName(currentUser.name)
+              setEditDept(currentUser.targetDept)
+              setEditingProfile((v) => !v)
+            }}
+            className="rounded-lg border border-zinc-200 px-3 py-2 text-xs font-medium text-zinc-700 hover:border-indigo-500/50 dark:border-zinc-800 dark:text-zinc-300"
+          >
+            Profili Düzenle
+          </button>
           {currentUser.role === "admin" && (
             <Link
               to="/admin"
@@ -138,6 +154,42 @@ export function MemberDashboardPage() {
           </button>
         </div>
       </section>
+
+      {editingProfile && (
+        <form
+          onSubmit={(e) => {
+            e.preventDefault()
+            updateCurrentProfile(editName, editDept)
+            setEditingProfile(false)
+          }}
+          className="flex flex-wrap items-end gap-3 rounded-2xl border border-indigo-500/30 bg-indigo-500/5 p-4"
+        >
+          <div className="min-w-[180px] flex-1">
+            <label className="mb-1 block text-[11px] font-medium text-zinc-500">Ad Soyad</label>
+            <input
+              type="text"
+              value={editName}
+              onChange={(e) => setEditName(e.target.value)}
+              className="w-full rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs dark:border-zinc-800 dark:bg-zinc-950"
+            />
+          </div>
+          <div className="min-w-[200px] flex-1">
+            <label className="mb-1 block text-[11px] font-medium text-zinc-500">Hedef Bölüm</label>
+            <input
+              type="text"
+              value={editDept}
+              onChange={(e) => setEditDept(e.target.value)}
+              className="w-full rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs dark:border-zinc-800 dark:bg-zinc-950"
+            />
+          </div>
+          <button
+            type="submit"
+            className="rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
+          >
+            Kaydet
+          </button>
+        </form>
+      )}
 
       {/* 4 Telemetry Cards */}
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">

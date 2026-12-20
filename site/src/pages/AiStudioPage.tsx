@@ -2,10 +2,55 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import ReactMarkdown from "react-markdown"
 import remarkGfm from "remark-gfm"
-import { ArrowUpRight, Bot, KeyRound, Send, Settings2, Sparkles } from "lucide-react"
+import { ArrowUpRight, Bot, CheckCircle2, ClipboardCheck, KeyRound, Send, Settings2, Sparkles } from "lucide-react"
 import { useApp } from "../lib/store"
 import { usePlatform, type AiSettings } from "../lib/auth"
 import { askUlugAi, type AiChatMessage } from "../lib/aiEngine"
+
+interface QuizQuestion {
+  q: string
+  options: string[]
+  answerIdx: number
+  explanation: string
+}
+
+function buildDeptQuiz(deptName: string, facultyTitle: string, isMyo: boolean): QuizQuestion[] {
+  return [
+    {
+      q: `${deptName} programında ULUĞ 00–06 müfredat protokolüne göre ilk öğrenilmesi gereken katman hangisidir?`,
+      options: [
+        "Kademe 00 — Temel Kavramlar, Ön Koşullar ve Metodoloji",
+        "Kademe 06 — İleri Araştırma Monografları",
+        "Yalnızca son sınıf seçmeli proje dersleri",
+        "Hiçbir ön koşul olmadan tez yazımı",
+      ],
+      answerIdx: 0,
+      explanation: "ULUĞ protokolü her disiplinde önce Kademe 00 temelleriyle sağlam kavramsal zemin kurar.",
+    },
+    {
+      q: `${deptName} programı ULUĞ akademik sınıflandırmasında hangi birim altında yer alır?`,
+      options: [
+        facultyTitle,
+        "Diğer Kaynaklar (Bölüm Dışı)",
+        "Yalnızca Doktora Enstitüsü",
+        "Sertifika Programları",
+      ],
+      answerIdx: 0,
+      explanation: `${deptName}, ${facultyTitle} bünyesinde ${isMyo ? "2 yıllık Ön Lisans (MYO)" : "4 yıllık Lisans"} programı olarak sınıflandırılır.`,
+    },
+    {
+      q: `${deptName} alanında kalıcı uzmanlık kazanmak için en etkili çalışma döngüsü hangisidir?`,
+      options: [
+        "Kademe 00–06 sırasıyla ilerlemek, kişisel sayfa notları almak ve Pomodoro + quiz ile pekiştirmek",
+        "Sadece ders başlıklarına göz atıp not tutmamak",
+        "Temel dersleri atlayıp yalnızca ileri makale okumak",
+        "Tek seferde mola vermeden ezber yapmak",
+      ],
+      answerIdx: 0,
+      explanation: "Aktif hatırlama (quiz), aralıklı tekrar (Pomodoro) ve kendi notlarını üretmek öğrenme verimini en üst düzeye çıkarır.",
+    },
+  ]
+}
 
 const STUDIO_PRESETS = [
   {
@@ -27,11 +72,27 @@ const STUDIO_PRESETS = [
 ]
 
 export function AiStudioPage() {
-  const { catalog } = useApp()
-  const { state, updateAiSettings, addXp } = usePlatform()
+  const { catalog, uniDisciplines } = useApp()
+  const { state, updateAiSettings, addXp, pushToast } = usePlatform()
+  const [studioTab, setStudioTab] = useState<"chat" | "quiz">("chat")
   const [showSettings, setShowSettings] = useState(false)
   const [input, setInput] = useState("")
   const [busy, setBusy] = useState(false)
+
+  // Interactive Quiz State
+  const [quizSlug, setQuizSlug] = useState(
+    uniDisciplines.find((d) => d.slug === "bilgisayar_muhendisligi")?.page_slug ||
+      uniDisciplines[0]?.page_slug ||
+      "",
+  )
+  const [answers, setAnswers] = useState<Record<number, number>>({})
+  const [submitted, setSubmitted] = useState(false)
+
+  const quizDept = uniDisciplines.find((d) => d.page_slug === quizSlug) || uniDisciplines[0]
+  const quizQuestions = quizDept
+    ? buildDeptQuiz(quizDept.name, quizDept.uni_group_title, quizDept.degree_level === "onlisans")
+    : []
+  const score = quizQuestions.filter((qq, idx) => answers[idx] === qq.answerIdx).length
   const [messages, setMessages] = useState<AiChatMessage[]>([
     {
       id: "init",
@@ -80,14 +141,42 @@ export function AiStudioPage() {
           </h1>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setShowSettings((v) => !v)}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200"
-        >
-          <Settings2 className="h-3.5 w-3.5" />
-          <span>API Ayarları (BYOK)</span>
-        </button>
+        <div className="flex items-center gap-2">
+          <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100/70 p-0.5 text-xs dark:border-zinc-800 dark:bg-zinc-900">
+            <button
+              type="button"
+              onClick={() => setStudioTab("chat")}
+              className={`rounded-md px-3 py-1.5 font-medium transition ${
+                studioTab === "chat"
+                  ? "bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white"
+                  : "text-zinc-500"
+              }`}
+            >
+              AI Sohbet
+            </button>
+            <button
+              type="button"
+              onClick={() => setStudioTab("quiz")}
+              className={`inline-flex items-center gap-1 rounded-md px-3 py-1.5 font-medium transition ${
+                studioTab === "quiz"
+                  ? "bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white"
+                  : "text-zinc-500"
+              }`}
+            >
+              <ClipboardCheck className="h-3.5 w-3.5" />
+              <span>İnteraktif Sınav</span>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setShowSettings((v) => !v)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-700 hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200"
+          >
+            <Settings2 className="h-3.5 w-3.5" />
+            <span>API Ayarları</span>
+          </button>
+        </div>
       </div>
 
       {/* Optional BYOK Settings Panel */}
@@ -137,6 +226,115 @@ export function AiStudioPage() {
         </div>
       )}
 
+      {studioTab === "quiz" ? (
+        <div className="space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900/40">
+            <div className="min-w-[240px] flex-1">
+              <label className="mb-1 block font-mono text-[10px] uppercase text-zinc-400">
+                Sınav Bölümü Seç
+              </label>
+              <select
+                value={quizSlug}
+                onChange={(e) => {
+                  setQuizSlug(e.target.value)
+                  setAnswers({})
+                  setSubmitted(false)
+                }}
+                className="w-full rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium dark:border-zinc-800 dark:bg-zinc-950"
+              >
+                {[...uniDisciplines]
+                  .sort((a, b) => a.name.localeCompare(b.name, "tr"))
+                  .map((d) => (
+                    <option key={d.page_slug} value={d.page_slug}>
+                      {d.name} ({d.uni_group_title})
+                    </option>
+                  ))}
+              </select>
+            </div>
+            {submitted && (
+              <div className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-xs font-semibold text-emerald-600 dark:text-emerald-300">
+                <CheckCircle2 className="h-4 w-4" />
+                <span>
+                  Skor: {score} / {quizQuestions.length}
+                </span>
+              </div>
+            )}
+          </div>
+
+          <div className="space-y-4">
+            {quizQuestions.map((item, qIdx) => (
+              <div
+                key={item.q}
+                className="rounded-xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900/40"
+              >
+                <div className="text-sm font-semibold text-zinc-950 dark:text-white">
+                  {qIdx + 1}. {item.q}
+                </div>
+                <div className="mt-3 grid gap-2">
+                  {item.options.map((opt, oIdx) => {
+                    const picked = answers[qIdx] === oIdx
+                    const isRight = submitted && oIdx === item.answerIdx
+                    const isWrong = submitted && picked && oIdx !== item.answerIdx
+                    return (
+                      <button
+                        key={opt}
+                        type="button"
+                        disabled={submitted}
+                        onClick={() => setAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
+                        className={`rounded-lg border px-3.5 py-2.5 text-left text-xs transition ${
+                          isRight
+                            ? "border-emerald-500 bg-emerald-500/15 font-medium text-emerald-700 dark:text-emerald-300"
+                            : isWrong
+                              ? "border-red-500 bg-red-500/15 text-red-600 dark:text-red-300"
+                              : picked
+                                ? "border-indigo-500 bg-indigo-500/10 font-medium text-indigo-600 dark:text-indigo-300"
+                                : "border-zinc-200 bg-zinc-50/70 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-950"
+                        }`}
+                      >
+                        {opt}
+                      </button>
+                    )
+                  })}
+                </div>
+                {submitted && (
+                  <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+                    <strong>Açıklama:</strong> {item.explanation}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="flex gap-2">
+            {!submitted ? (
+              <button
+                type="button"
+                disabled={Object.keys(answers).length < quizQuestions.length}
+                onClick={() => {
+                  setSubmitted(true)
+                  addXp(20)
+                  pushToast(`Sınav tamamlandı: ${score}/${quizQuestions.length} (+20 XP).`, "success")
+                }}
+                className="rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-semibold text-white hover:bg-indigo-500 disabled:opacity-40"
+              >
+                Sınavı Bitir &amp; Puanla (+20 XP)
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  setAnswers({})
+                  setSubmitted(false)
+                }}
+                className="rounded-xl border border-zinc-200 px-4 py-2.5 text-xs font-semibold dark:border-zinc-800"
+              >
+                Tekrar Çöz
+              </button>
+            )}
+          </div>
+        </div>
+      ) : (
+      <>
       {/* Quick Presets */}
       <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
         {STUDIO_PRESETS.map((p) => (
@@ -226,6 +424,8 @@ export function AiStudioPage() {
           </button>
         </form>
       </div>
+      </>
+      )}
     </div>
   )
 }

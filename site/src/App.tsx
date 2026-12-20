@@ -1,4 +1,5 @@
 import { HashRouter, Navigate, Route, Routes } from "react-router-dom"
+import { ErrorBoundary } from "./components/ErrorBoundary"
 import { AppProvider, useApp } from "./lib/store"
 import { PlatformProvider } from "./lib/auth"
 import { Layout } from "./components/Layout"
@@ -57,14 +58,16 @@ function AppRoutes() {
 
 export default function App() {
   return (
-    <HashRouter>
-      <AppProvider>
-        <PlatformProvider>
-          <Layout>
-            <AppRoutes />
-          </Layout>
-        </PlatformProvider>
-      </AppProvider>
-    </HashRouter>
+    <ErrorBoundary>
+      <HashRouter>
+        <AppProvider>
+          <PlatformProvider>
+            <Layout>
+              <AppRoutes />
+            </Layout>
+          </PlatformProvider>
+        </AppProvider>
+      </HashRouter>
+    </ErrorBoundary>
   )
 }

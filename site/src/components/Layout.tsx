@@ -26,16 +26,20 @@ import { usePlatform } from "../lib/auth"
 import { CommandPalette } from "./CommandPalette"
 import { AuthModal } from "./AuthModal"
 import { AiDrawer } from "./AiDrawer"
+import { Footer } from "./Footer"
+import { ToastViewport } from "./Toast"
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const { catalog, uniDisciplines, dark, toggleTheme, setPaletteOpen, study } = useApp()
-  const { state, currentUser, setAuthModalOpen, setAiDrawerOpen } = usePlatform()
+  const { state, currentUser, setAuthModalOpen, setAiDrawerOpen, dismissAnnouncement } = usePlatform()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [showFak, setShowFak] = useState(true)
   const [showMyo, setShowMyo] = useState(true)
   const location = useLocation()
   const navigate = useNavigate()
-  const activeAnn = state.announcements.find((a) => a.active)
+  const activeAnn = state.announcements.find(
+    (a) => a.active && !state.dismissedAnnouncementIds.includes(a.id),
+  )
 
   const openRandom = () => {
     if (uniDisciplines.length === 0) return
@@ -84,11 +88,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
       icon: User,
       badge: currentUser ? `${currentUser.xp} XP` : undefined,
     },
-    {
-      to: "/admin",
-      label: "Admin Paneli",
-      icon: ShieldCheck,
-    },
+    ...(currentUser?.role === "admin"
+      ? [
+          {
+            to: "/admin",
+            label: "Admin Paneli",
+            icon: ShieldCheck,
+          },
+        ]
+      : []),
     {
       to: "/logbook",
       label: "Çalışma Defterim",
@@ -273,24 +281,29 @@ export function Layout({ children }: { children: React.ReactNode }) {
         )}
       </nav>
 
-      {/* Bottom Footer Actions */}
-      <div className="flex items-center justify-between border-t border-zinc-200 px-3 py-2.5 text-xs text-zinc-500 dark:border-zinc-800/80">
-        <a
-          href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os"
-          target="_blank"
-          rel="noreferrer"
-          className="hover:text-zinc-900 dark:hover:text-zinc-200"
-        >
-          GitHub · MIT
-        </a>
+      {/* Bottom Account Switcher Pill */}
+      <div className="border-t border-zinc-200 p-2.5 dark:border-zinc-800/80">
         <button
           type="button"
-          onClick={openRandom}
-          className="inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
-          title="Rastgele üniversite bölümü keşfet"
+          onClick={() => {
+            setMobileOpen(false)
+            setAuthModalOpen(true)
+          }}
+          className="flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-left transition hover:bg-zinc-100 dark:hover:bg-zinc-900"
         >
-          <Shuffle className="h-3.5 w-3.5" />
-          <span>Rastgele</span>
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-600/15 font-mono text-[11px] font-bold text-indigo-600 dark:text-indigo-300">
+            {currentUser ? currentUser.name.slice(0, 2).toUpperCase() : "G"}
+          </span>
+          <div className="min-w-0 flex-1">
+            <div className="truncate text-xs font-semibold text-zinc-900 dark:text-zinc-100">
+              {currentUser ? currentUser.name : "Misafir Oturumu"}
+            </div>
+            <div className="truncate font-mono text-[10px] text-zinc-400">
+              {currentUser
+                ? `${currentUser.role === "admin" ? "Yönetici" : "Öğrenci"} · Hesap Değiştir`
+                : "Giriş Yap / Kayıt Ol"}
+            </div>
+          </div>
         </button>
       </div>
     </div>
@@ -320,11 +333,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
       {/* Main Content Shell */}
       <div className="flex min-h-screen flex-col lg:pl-64">
-        {/* Live Admin-Controlled Announcement Banner */}
+        {/* Live Dismissible Admin Announcement Banner */}
         {activeAnn && (
-          <Link
-            to={activeAnn.linkTo || "/"}
-            className={`no-print block border-b px-4 py-2 text-center text-xs font-medium transition hover:opacity-90 ${
+          <div
+            className={`no-print flex items-center justify-between gap-2 border-b px-4 py-2 text-xs font-medium ${
               activeAnn.tone === "emerald"
                 ? "border-emerald-500/25 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
                 : activeAnn.tone === "amber"
@@ -332,8 +344,19 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   : "border-indigo-500/25 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300"
             }`}
           >
-            {activeAnn.text} →
-          </Link>
+            <div className="w-5 shrink-0" />
+            <Link to={activeAnn.linkTo || "/"} className="truncate text-center hover:underline">
+              {activeAnn.text} →
+            </Link>
+            <button
+              type="button"
+              onClick={() => dismissAnnouncement(activeAnn.id)}
+              className="rounded p-0.5 opacity-70 hover:opacity-100"
+              aria-label="Duyuruyu kapat"
+            >
+              <X className="h-3.5 w-3.5" />
+            </button>
+          </div>
         )}
 
         <header className="sticky top-0 z-20 flex h-14 items-center justify-between gap-3 border-b border-zinc-200/80 bg-white/80 px-4 backdrop-blur-md lg:px-8 dark:border-zinc-800/70 dark:bg-zinc-950/80">
@@ -414,12 +437,16 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
         </header>
 
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 lg:px-8">{children}</main>
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 lg:px-8">
+          {children}
+          <Footer />
+        </main>
       </div>
 
       <CommandPalette />
       <AuthModal />
       <AiDrawer />
+      <ToastViewport />
     </div>
   )
 }

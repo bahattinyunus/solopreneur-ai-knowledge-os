@@ -64,7 +64,7 @@ export function AdminDashboardPage() {
           onClick={() => loginAs("u-admin")}
           className="mt-5 rounded-lg bg-amber-500 px-5 py-2.5 text-xs font-semibold text-zinc-950 hover:bg-amber-400"
         >
-          Demo Admin Olarak Giriş Yap
+          Yönetici Oturumuna Geç
         </button>
       </div>
     )
@@ -367,13 +367,31 @@ export function AdminDashboardPage() {
                     </div>
                     {dr.summary && <p className="mt-1.5 text-zinc-500">{dr.summary}</p>}
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => deleteCustomDraft(dr.id)}
-                    className="text-zinc-400 hover:text-red-500"
-                  >
-                    <Trash2 className="h-3.5 w-3.5" />
-                  </button>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const md = `---\ntitle: "${dr.title}"\nfaculty: "${dr.facultyGroup}"\nkind: "${dr.kind}"\ncreated_by: "${dr.createdBy}"\ndate: "${dr.createdAt}"\n---\n\n# ${dr.title}\n\n${dr.summary}\n`
+                        const blob = new Blob([md], { type: "text/markdown" })
+                        const url = URL.createObjectURL(blob)
+                        const a = document.createElement("a")
+                        a.href = url
+                        a.download = `${dr.id}.md`
+                        a.click()
+                        URL.revokeObjectURL(url)
+                      }}
+                      className="rounded-md border border-zinc-200 px-2 py-1 font-mono text-[10px] text-zinc-600 hover:border-indigo-500/50 hover:text-indigo-500 dark:border-zinc-800 dark:text-zinc-300"
+                    >
+                      .md İndir
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => deleteCustomDraft(dr.id)}
+                      className="text-zinc-400 hover:text-red-500"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                    </button>
+                  </div>
                 </div>
               ))
             )}

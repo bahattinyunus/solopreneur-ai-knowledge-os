@@ -46,12 +46,19 @@ export interface AiSettings {
   model: string
 }
 
+export interface ToastMessage {
+  id: string
+  text: string
+  tone: "success" | "info" | "ai"
+}
+
 interface PlatformState {
   users: UserAccount[]
   currentUserId: string | null
   notesBySlug: Record<string, string>
   planner: PlannerTask[]
   announcements: SiteAnnouncement[]
+  dismissedAnnouncementIds: string[]
   customDrafts: CustomDraftItem[]
   aiSettings: AiSettings
 }
@@ -108,12 +115,13 @@ const DEFAULT_STATE: PlatformState = {
   announcements: [
     {
       id: "ann-1",
-      text: "ULUĞ v7 yayında: 13 Fakülte, 5 MYO, ULUĞ AI Çalışma Stüdyosu ve Üye/Admin Panelleri aktif!",
+      text: "ULUĞ v7 yayında: 13 Fakülte, 5 MYO, ULUĞ AI Stüdyo ve Üye/Admin Panelleri aktif.",
       linkTo: "/ai",
       active: true,
       tone: "indigo",
     },
   ],
+  dismissedAnnouncementIds: [],
   customDrafts: [],
   aiSettings: {
     provider: "local",
@@ -132,6 +140,9 @@ function loadState(): PlatformState {
       ...parsed,
       users: Array.isArray(parsed.users) && parsed.users.length > 0 ? parsed.users : DEFAULT_STATE.users,
       announcements: Array.isArray(parsed.announcements) ? parsed.announcements : DEFAULT_STATE.announcements,
+      dismissedAnnouncementIds: Array.isArray(parsed.dismissedAnnouncementIds)
+        ? parsed.dismissedAnnouncementIds
+        : [],
       planner: Array.isArray(parsed.planner) ? parsed.planner : DEFAULT_STATE.planner,
       customDrafts: Array.isArray(parsed.customDrafts) ? parsed.customDrafts : [],
       notesBySlug: parsed.notesBySlug && typeof parsed.notesBySlug === "object" ? parsed.notesBySlug : {},
@@ -145,6 +156,8 @@ function loadState(): PlatformState {
 interface PlatformContextValue {
   state: PlatformState
   currentUser: UserAccount | null
+  toasts: ToastMessage[]
+  pushToast: (text: string, tone?: ToastMessage["tone"]) => void
   authModalOpen: boolean
   setAuthModalOpen: (open: boolean) => void
   aiDrawerOpen: boolean
@@ -155,6 +168,7 @@ interface PlatformContextValue {
   loginAs: (userId: string) => void
   loginWithEmail: (email: string) => boolean
   registerUser: (name: string, email: string, targetDept: string, role?: UserRole) => void
+  updateCurrentProfile: (name: string, targetDept: string) => void
   logout: () => void
   addXp: (amount: number, incrementPomodoro?: boolean) => void
   saveNote: (slug: string, text: string) => void
@@ -165,6 +179,7 @@ interface PlatformContextValue {
   deleteUser: (userId: string) => void
   saveAnnouncement: (ann: Omit<SiteAnnouncement, "id">) => void
   toggleAnnouncement: (id: string) => void
+  dismissAnnouncement: (id: string) => void
   deleteAnnouncement: (id: string) => void
   addCustomDraft: (draft: Omit<CustomDraftItem, "id" | "createdAt">) => void
   deleteCustomDraft: (id: string) => void
@@ -176,9 +191,18 @@ const PlatformContext = createContext<PlatformContextValue | null>(null)
 
 export function PlatformProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<PlatformState>(() => loadState())
+  const [toasts, setToasts] = useState<ToastMessage[]>([])
   const [authModalOpen, setAuthModalOpen] = useState(false)
   const [aiDrawerOpen, setAiDrawerOpen] = useState(false)
   const [aiContextPrompt, setAiContextPrompt] = useState<string | null>(null)
+
+  const pushToast = (text: string, tone: ToastMessage["tone"] = "success") => {
+    const id = `t-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`
+    setToasts((prev) => [...prev.slice(-2), { id, text, tone }])
+    window.setTimeout(() => {
+      setToasts((prev) => prev.filter((x) => x.id !== id))
+    }, 2800)
+  }
 
   useEffect(() => {
     try {
@@ -207,8 +231,10 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
   }
 
   const loginAs = (userId: string) => {
+    const hit = state.users.find((u) => u.id === userId)
     setState((s) => ({ ...s, currentUserId: userId }))
     setAuthModalOpen(false)
+    if (hit) pushToast(`${hit.name} olarak oturum açıldı.`, "info")
   }
 
   const loginWithEmail = (email: string): boolean => {
@@ -217,6 +243,7 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
     if (!hit) return false
     setState((s) => ({ ...s, currentUserId: hit.id }))
     setAuthModalOpen(false)
+    pushToast(`Hoş geldin, ${hit.name}!`, "success")
     return true
   }
 
@@ -238,9 +265,32 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
       currentUserId: newUser.id,
     }))
     setAuthModalOpen(false)
+    pushToast("Hesap oluşturuldu (+50 XP).", "success")
   }
 
-  const logout = () => setState((s) => ({ ...s, currentUserId: null }))
+  const updateCurrentProfile = (name: string, targetDept: string) => {
+    setState((s) => {
+      if (!s.currentUserId) return s
+      return {
+        ...s,
+        users: s.users.map((u) =>
+          u.id === s.currentUserId
+            ? {
+                ...u,
+                name: name.trim() || u.name,
+                targetDept: targetDept.trim() || u.targetDept,
+              }
+            : u,
+        ),
+      }
+    })
+    pushToast("Profil bilgileri güncellendi.", "success")
+  }
+
+  const logout = () => {
+    setState((s) => ({ ...s, currentUserId: null }))
+    pushToast("Oturum kapatıldı.", "info")
+  }
 
   const addXp = (amount: number, incrementPomodoro = false) => {
     setState((s) => {
@@ -314,12 +364,20 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
       ...s,
       announcements: [{ ...ann, id: `ann-${Date.now()}` }, ...s.announcements],
     }))
+    pushToast("Yeni duyuru bandı yayınlandı.", "success")
   }
 
   const toggleAnnouncement = (id: string) => {
     setState((s) => ({
       ...s,
       announcements: s.announcements.map((a) => (a.id === id ? { ...a, active: !a.active } : a)),
+    }))
+  }
+
+  const dismissAnnouncement = (id: string) => {
+    setState((s) => ({
+      ...s,
+      dismissedAnnouncementIds: Array.from(new Set([...s.dismissedAnnouncementIds, id])),
     }))
   }
 
@@ -360,6 +418,8 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
       value={{
         state,
         currentUser,
+        toasts,
+        pushToast,
         authModalOpen,
         setAuthModalOpen,
         aiDrawerOpen,
@@ -370,6 +430,7 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
         loginAs,
         loginWithEmail,
         registerUser,
+        updateCurrentProfile,
         logout,
         addXp,
         saveNote,
@@ -380,6 +441,7 @@ export function PlatformProvider({ children }: { children: React.ReactNode }) {
         deleteUser,
         saveAnnouncement,
         toggleAnnouncement,
+        dismissAnnouncement,
         deleteAnnouncement,
         addCustomDraft,
         deleteCustomDraft,

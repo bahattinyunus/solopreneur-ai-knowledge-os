@@ -58,7 +58,7 @@ export function AuthModal() {
           </button>
         </div>
 
-        {/* One-Click Demo Accounts */}
+        {/* Quick Preview Sessions */}
         <div className="mt-4 grid grid-cols-2 gap-2">
           <button
             type="button"
@@ -66,7 +66,7 @@ export function AuthModal() {
             className="flex items-center justify-center gap-2 rounded-xl border border-indigo-500/30 bg-indigo-500/10 px-3 py-2.5 text-xs font-semibold text-indigo-600 transition hover:bg-indigo-500/20 dark:text-indigo-300"
           >
             <User className="h-3.5 w-3.5" />
-            <span>Demo Öğrenci</span>
+            <span>Öğrenci Oturumu</span>
           </button>
           <button
             type="button"
@@ -74,7 +74,7 @@ export function AuthModal() {
             className="flex items-center justify-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2.5 text-xs font-semibold text-amber-600 transition hover:bg-amber-500/20 dark:text-amber-300"
           >
             <ShieldCheck className="h-3.5 w-3.5" />
-            <span>Demo Admin</span>
+            <span>Yönetici Oturumu</span>
           </button>
         </div>
 
