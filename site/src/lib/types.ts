@@ -1,0 +1,207 @@
+export interface Stats {
+  pillars: number
+  containers: number
+  faculties: number
+  disciplines: number
+  modules: number
+  flagships: number
+  course_modules: number
+  monographs: number
+  tracks: number
+  labs: number
+  extra_docs: number
+  mental_models: number
+  total_pages: number
+}
+
+export interface Pillar {
+  id: string
+  code: string
+  order: number
+  title: string
+  subtitle: string
+  faculty_count: number
+  dept_count: number
+  flagship_count: number
+  module_count: number
+  monograph_count: number
+  faculty_keys: string[]
+}
+
+export interface DisciplineItem {
+  slug: string
+  page_slug: string
+  name: string
+  faculty_key: string
+  faculty_title: string
+  pillar_id: string
+  tier_count: number
+  flagship: boolean
+  modules: number
+  monographs: number
+  search: string
+}
+
+export interface Faculty {
+  key: string
+  title: string
+  summary: string
+  pillar_id: string
+  pillar_title: string
+  dept_count: number
+  flagship_count: number
+  module_count: number
+  monograph_count: number
+  disciplines: DisciplineItem[]
+}
+
+export interface TierItem {
+  code: string
+  label: string
+  summary: string
+  outcome: string
+  module_count: number
+}
+
+export interface ModuleItem {
+  id: string
+  page_slug: string
+  title: string
+  tier: string
+  tier_label: string
+  dept_name: string
+  dept_page_slug: string
+  faculty_key: string
+  faculty_title: string
+  pillar_id: string
+  read_min: number
+  search: string
+}
+
+export interface MonographItem {
+  id: string
+  page_slug: string
+  title: string
+  focus: string
+  dept_name: string
+  dept_page_slug: string
+  faculty_key: string
+  faculty_title: string
+  pillar_id: string
+  read_min: number
+  search: string
+}
+
+export interface TrackStop {
+  name: string
+  page_slug: string
+  faculty_title: string
+  modules: number
+  monographs: number
+}
+
+export interface TrackItem {
+  id: string
+  code: string
+  page_slug: string
+  title: string
+  subtitle: string
+  banner: string
+  stop_count: number
+  stops: TrackStop[]
+}
+
+export interface LabItem {
+  slug: string
+  page_slug: string
+  title: string
+  lang: string
+  file_count: number
+  files: string[]
+  dept_name: string
+  dept_page_slug: string
+  faculty_title: string
+}
+
+export interface ExtraDocItem {
+  slug: string
+  page_slug: string
+  title: string
+  dept_name: string
+  faculty_title: string
+}
+
+export interface MentalModelItem {
+  code: string
+  name: string
+  thinker: string
+  desc: string
+  page_slug: string
+}
+
+export interface CoreGuideItem {
+  page_slug: string
+  title: string
+  subtitle: string
+}
+
+export interface CatalogData {
+  stats: Stats
+  pillars: Pillar[]
+  faculties: Faculty[]
+  tiers: TierItem[]
+  modules: ModuleItem[]
+  monographs: MonographItem[]
+  tracks: TrackItem[]
+  labs: LabItem[]
+  extra_docs: ExtraDocItem[]
+  mental_models: MentalModelItem[]
+  core_guides: CoreGuideItem[]
+}
+
+export interface PageChild {
+  kind: string
+  badge: string
+  title: string
+  page_slug: string
+}
+
+export interface TocHeading {
+  id: string
+  text: string
+  level: number
+}
+
+export interface PageData {
+  page_slug: string
+  title: string
+  subtitle: string
+  kind: "department" | "module" | "monograph" | "track" | "lab" | "extra" | "guide"
+  badge: string
+  faculty_key: string
+  faculty_title: string
+  pillar_id: string
+  pillar_title: string
+  dept_name: string
+  dept_page_slug: string
+  read_min: number
+  tags: string[]
+  markdown: string
+  toc: TocHeading[]
+  children: PageChild[]
+  prev: { page_slug: string; title: string } | null
+  next: { page_slug: string; title: string } | null
+}
+
+export interface StudyEntry {
+  page_slug: string
+  title: string
+  badge: string
+  ts: number
+}
+
+export interface StudyState {
+  bookmarks: StudyEntry[]
+  completed: StudyEntry[]
+  recent: StudyEntry[]
+}

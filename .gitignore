@@ -63,10 +63,14 @@ site/.quartz-cache/
 site/dist/
 site/content/
 site/public/
+site/public/data/
+site/public/assets/
 site/src/content/docs/
 site/src/data/
 site/src/assets/
-site/public/assets/
+site/public/
+site/public/data/
+site/public/assets/assets/
 
 # PDF and large files (optional - uncomment if needed)
 # *.pdf

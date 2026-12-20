@@ -1,0 +1,810 @@
+#!/usr/bin/env python3
+"""
+ULUĞ (UAOS v6.0) -> Modern Vite + React + Tailwind Web App Sync Engine.
+
+Generates deterministic, zero-latency static JSON data under `site/public/data/`:
+  - `site/public/data/catalog.json` (complete index for 5 pillars, 21 faculties,
+    374 departments, 156 course modules, 50 monographs, 6 tracks, 5 code labs,
+    12 extra guides, 16 mental models, and core guides)
+  - `site/public/data/pages/<page_slug>.json` (lazy-loaded full Markdown + TOC +
+    prev/next + department children for every single page, 100% in-app links)
+  - `site/public/assets/*.png` (mirrored artworks)
+"""
+
+import json
+import os
+import posixpath
+import re
+import sys
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
+SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, SCRIPTS_DIR)
+
+from sync_starlight_site import (
+    ACADEMIC_PILLARS,
+    CODE_LAB_SPECS,
+    EXTRA_CURRICULUM_DOCS,
+    EXTRA_GUIDES,
+    MENTAL_MODELS,
+    PILLAR_BY_CONTAINER,
+    POLYMATH_TRACKS,
+    ROOT_DIR,
+    SRC_ARTWORKS,
+    TIER_NAMES,
+    TIER_STUDY_GUIDE,
+    TRACK_BANNER_BY_ID,
+    _clean_heading,
+    _fence_code,
+    _prune_stale_files,
+    _read_source_md,
+    _resolve_repo_rel,
+    _sync_asset_group,
+    _write_text_if_changed,
+    build_explorer_payload,
+    load_curriculum_data,
+)
+
+SITE_DIR = os.path.join(ROOT_DIR, "site")
+PUBLIC_DIR = os.path.join(SITE_DIR, "public")
+DATA_DIR = os.path.join(PUBLIC_DIR, "data")
+PAGES_DIR = os.path.join(DATA_DIR, "pages")
+ASSETS_DIR = os.path.join(PUBLIC_DIR, "assets")
+
+_TR_FOLD_MAP = str.maketrans({
+    "ç": "c", "Ç": "c",
+    "ğ": "g", "Ğ": "g",
+    "ı": "i", "İ": "i", "I": "i",
+    "ö": "o", "Ö": "o",
+    "ş": "s", "Ş": "s",
+    "ü": "u", "Ü": "u",
+})
+
+
+def _tr_fold(text: str) -> str:
+    return (text or "").translate(_TR_FOLD_MAP).lower().strip()
+
+
+def _slugify_heading(text: str) -> str:
+    clean = re.sub(r"[`*_~\[\]()]", "", text or "")
+    folded = _tr_fold(clean)
+    slug = re.sub(r"[^a-z0-9]+", "-", folded).strip("-")
+    return slug or "section"
+
+
+def _estimate_read_min(text: str) -> int:
+    words = len(re.findall(r"\S+", text or ""))
+    return max(1, round(words / 210))
+
+
+def _extract_toc(markdown: str) -> list:
+    toc = []
+    seen = {}
+    in_fence = False
+    for line in markdown.splitlines():
+        stripped = line.strip()
+        if re.match(r"^(```+|~~~+)", stripped):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        m = re.match(r"^(#{2,3})\s+(.+?)\s*$", stripped)
+        if not m:
+            continue
+        level = len(m.group(1))
+        raw_text = re.sub(r"\s*#+\s*$", "", m.group(2)).strip()
+        clean_text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", raw_text)
+        clean_text = re.sub(r"[`*_]", "", clean_text).strip()
+        if not clean_text:
+            continue
+        base_id = _slugify_heading(clean_text)
+        count = seen.get(base_id, 0)
+        seen[base_id] = count + 1
+        hid = f"{base_id}-{count}" if count > 0 else base_id
+        toc.append({"id": hid, "text": clean_text, "level": level})
+    return toc
+
+
+def _sanitize_markdown(
+    raw_md: str,
+    source_rel_path: str,
+    slug_by_repo_rel: dict,
+) -> str:
+    text = (raw_md or "").replace("\r\n", "\n")
+    if text.startswith("---\n"):
+        end_idx = text.find("\n---\n", 4)
+        if end_idx != -1:
+            text = text[end_idx + 5:]
+
+    lines = text.split("\n")
+    out_lines = []
+    skipped_first_h1 = False
+    in_fence = False
+
+    def rewrite_link(m: re.Match) -> str:
+        bang = m.group(1) or ""
+        label = m.group(2)
+        target = m.group(3).strip()
+        if not target or target.startswith(("#", "mailto:", "tel:")):
+            return m.group(0)
+        if target.startswith(("http://", "https://")):
+            gh_match = re.match(
+                r"^https?://github\.com/bahattinyunus/university-courses/(?:tree|blob)/main/(.+)$",
+                target,
+            )
+            if gh_match:
+                repo_rel = gh_match.group(1).split("#", 1)[0].strip("/")
+                mapped = slug_by_repo_rel.get(repo_rel) or slug_by_repo_rel.get(f"{repo_rel}/README.md")
+                if mapped:
+                    return f"{bang}[{label}](#/p/{mapped})"
+                return label
+            return m.group(0)
+
+        clean_target = target.split("#", 1)[0]
+        resolved, _frag = _resolve_repo_rel(source_rel_path, clean_target)
+        if not resolved:
+            return label if not bang else ""
+        if bang == "!":
+            fname = posixpath.basename(resolved)
+            if fname.endswith(".png") and os.path.isfile(os.path.join(ROOT_DIR, "assets", fname)):
+                return f"![{label}](./assets/{fname})"
+            return ""
+        mapped = (
+            slug_by_repo_rel.get(resolved)
+            or slug_by_repo_rel.get(f"{resolved}/README.md")
+            or slug_by_repo_rel.get(resolved.rstrip("/"))
+        )
+        if mapped:
+            return f"[{label}](#/p/{mapped})"
+        return label
+
+    link_re = re.compile(r"(!?)\[([^\]]*)\]\(([^)]+)\)")
+
+    for line in lines:
+        stripped = line.strip()
+        if re.match(r"^(```+|~~~+)", stripped):
+            in_fence = not in_fence
+            out_lines.append(line)
+            continue
+        if in_fence:
+            out_lines.append(line)
+            continue
+        if not skipped_first_h1 and re.match(r"^#\s+", stripped):
+            skipped_first_h1 = True
+            continue
+        # Strip noisy shield/badge image rows at top of legacy READMEs
+        if "img.shields.io" in stripped:
+            continue
+        line = link_re.sub(rewrite_link, line)
+        out_lines.append(line)
+
+    result = "\n".join(out_lines).strip()
+    result = re.sub(r"\n{3,}", "\n\n", result)
+    return result
+
+
+def sync_web_app() -> dict:
+    """Sync canonical repository curriculum into Vite + React static JSON data."""
+    os.makedirs(PAGES_DIR, exist_ok=True)
+    os.makedirs(ASSETS_DIR, exist_ok=True)
+
+    png_artworks = [a for a in SRC_ARTWORKS if a.endswith(".png")]
+    _sync_asset_group(png_artworks, ASSETS_DIR)
+
+    raw_index = load_curriculum_data()
+    payload = build_explorer_payload(raw_index)
+
+    containers = payload["containers"]
+    disciplines = payload["disciplines"]
+    course_modules = payload["course_modules"]
+    monographs = payload["monographs"]
+    tracks = payload["tracks"]
+
+    container_by_key = {c["key"]: c for c in containers}
+    discipline_by_slug = {d["slug"]: d for d in disciplines}
+
+    # Build deterministic flat page_slug registry + repo_rel -> page_slug lookup
+    slug_by_repo_rel = {}
+    dept_slug_map = {}
+    mod_slug_map = {}
+    mono_slug_map = {}
+    track_slug_map = {}
+    lab_slug_map = {}
+    extra_slug_map = {}
+
+    for d in disciplines:
+        ps = f"dept--{d['container']}--{d['slug']}"
+        dept_slug_map[(d["container"], d["slug"])] = ps
+        slug_by_repo_rel[f"{d['container']}/{d['slug']}"] = ps
+        slug_by_repo_rel[f"{d['container']}/{d['slug']}/README.md"] = ps
+
+    for idx, cm in enumerate(course_modules, 1):
+        ps = f"mod--{idx:03d}--{cm['discipline_slug']}--{cm['tier']}"
+        mod_slug_map[cm["path"]] = ps
+        slug_by_repo_rel[cm["path"]] = ps
+
+    for idx, m in enumerate(monographs, 1):
+        ps = f"mono--{idx:03d}--{m['discipline_slug']}"
+        mono_slug_map[m["path"]] = ps
+        slug_by_repo_rel[m["path"]] = ps
+
+    for tr in tracks:
+        ps = f"track--{tr['id']}"
+        track_slug_map[tr["id"]] = ps
+
+    for lab in CODE_LAB_SPECS:
+        ps = f"lab--{lab['slug']}"
+        lab_slug_map[lab["slug"]] = ps
+        slug_by_repo_rel[lab["dir"]] = ps
+        slug_by_repo_rel[f"{lab['dir']}/README.md"] = ps
+
+    for ex_path, ex_slug, _, _, _ in EXTRA_CURRICULUM_DOCS:
+        ps = f"extra--{ex_slug}"
+        extra_slug_map[ex_slug] = ps
+        slug_by_repo_rel[ex_path] = ps
+
+    core_guides_spec = [
+        ("guide--ulug-mimarisi", "genel/SISTEM_MIMARISI.md", "ULUĞ Sistem Mimarisi (00–06)", "7 kademeli akademik protokol ve epistemolojik omurga."),
+        ("guide--sozluk", "genel/SOZLUK.md", "Evrensel Akademik Sözlük", "Disiplinlerarası temel kavramlar ve terimler rehberi."),
+        ("guide--ders-sablonu", "templates/COURSE_TEMPLATE.md", "Standart Ders Modülü Şablonu", "Yeni ders modülü ve müfredat katkı standardı."),
+        ("guide--katki-rehberi", "CONTRIBUTING.md", "Katkı Rehberi", "Açık bilim ağına ders, monograf ve kod ekleme kılavuzu."),
+        ("guide--davranis-kurallari", "CODE_OF_CONDUCT.md", "Topluluk Davranış Kuralları", "Açık akademik işbirliği ilkeleri."),
+        ("guide--lisans", "LICENSE", "MIT Açık Lisansı", "Özgür kullanım, paylaşım ve türetme koşulları."),
+    ]
+    for ps, rel, _, _ in core_guides_spec:
+        slug_by_repo_rel[rel] = ps
+
+    pages = {}
+
+    # 1. Generate Department Pages (374)
+    mods_by_dept = {}
+    for cm in course_modules:
+        mods_by_dept.setdefault((cm["container"], cm["discipline_slug"]), []).append(cm)
+    monos_by_dept = {}
+    for m in monographs:
+        monos_by_dept.setdefault((m["container"], m["discipline_slug"]), []).append(m)
+
+    for c in containers:
+        ck = c["key"]
+        c_title = _clean_heading(c["title"])
+        p_obj = PILLAR_BY_CONTAINER[ck]
+        c_discs = sorted(
+            [d for d in disciplines if d["container"] == ck],
+            key=lambda x: (0 if x["is_full_tier"] else 1, x["name"]),
+        )
+        for i, d in enumerate(c_discs):
+            ps = dept_slug_map[(ck, d["slug"])]
+            readme_rel = f"{ck}/{d['slug']}/README.md"
+            raw = _read_source_md(readme_rel)
+            md = _sanitize_markdown(raw, readme_rel, slug_by_repo_rel)
+            if not md:
+                md = f"**{d['name']}**, {c_title} fakültesi altında yer alan ve standart `00–06` akademik kademe protokolünü izleyen bölümdür."
+
+            d_mods = mods_by_dept.get((ck, d["slug"]), [])
+            d_monos = monos_by_dept.get((ck, d["slug"]), [])
+
+            children = []
+            for cm in sorted(d_mods, key=lambda x: (x["tier"], x["title"])):
+                children.append({
+                    "kind": "module",
+                    "badge": f"KADEME {cm['tier']}",
+                    "title": cm["title"],
+                    "page_slug": mod_slug_map[cm["path"]],
+                })
+            for m in d_monos:
+                children.append({
+                    "kind": "monograph",
+                    "badge": "MONOGRAF",
+                    "title": m["title"],
+                    "page_slug": mono_slug_map[m["path"]],
+                })
+
+            prev_d = c_discs[i - 1] if i > 0 else None
+            next_d = c_discs[i + 1] if i < len(c_discs) - 1 else None
+
+            pages[ps] = {
+                "page_slug": ps,
+                "title": d["name"],
+                "subtitle": f"{c_title} · {d['tier_count']}/7 Kademe · {len(d_mods)} Modül · {len(d_monos)} Monograf",
+                "kind": "department",
+                "badge": "AMİRAL BÖLÜM (7/7)" if d["is_full_tier"] else "AKADEMİK BÖLÜM",
+                "faculty_key": ck,
+                "faculty_title": c_title,
+                "pillar_id": p_obj["id"],
+                "pillar_title": p_obj["title"],
+                "dept_name": d["name"],
+                "dept_page_slug": ps,
+                "read_min": _estimate_read_min(md),
+                "tags": ["amiral-bolum" if d["is_full_tier"] else "bolum", p_obj["id"], ck],
+                "markdown": md,
+                "toc": _extract_toc(md),
+                "children": children,
+                "prev": {"page_slug": dept_slug_map[(ck, prev_d["slug"])], "title": prev_d["name"]} if prev_d else None,
+                "next": {"page_slug": dept_slug_map[(ck, next_d["slug"])], "title": next_d["name"]} if next_d else None,
+            }
+
+    # 2. Generate Course Module Pages (156)
+    modules_catalog = []
+    sorted_mods = sorted(course_modules, key=lambda x: (x["tier"], x["container"], x["title"]))
+    for idx, cm in enumerate(sorted_mods):
+        ps = mod_slug_map[cm["path"]]
+        ck = cm["container"]
+        c_title = _clean_heading(container_by_key[ck]["title"])
+        p_obj = PILLAR_BY_CONTAINER[ck]
+        d_obj = discipline_by_slug.get(cm["discipline_slug"])
+        d_name = d_obj["name"] if d_obj else cm["discipline_slug"]
+        d_ps = dept_slug_map.get((ck, cm["discipline_slug"]), "")
+        tier_label = TIER_NAMES.get(cm["tier"], cm["tier"])
+
+        raw = _read_source_md(cm["path"])
+        md = _sanitize_markdown(raw, cm["path"], slug_by_repo_rel)
+        rmin = _estimate_read_min(md)
+
+        prev_m = sorted_mods[idx - 1] if idx > 0 else None
+        next_m = sorted_mods[idx + 1] if idx < len(sorted_mods) - 1 else None
+
+        pages[ps] = {
+            "page_slug": ps,
+            "title": cm["title"],
+            "subtitle": f"Kademe {cm['tier']} ({tier_label}) · {d_name} · {c_title}",
+            "kind": "module",
+            "badge": f"KADEME {cm['tier']} · DERS MODÜLÜ",
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "pillar_title": p_obj["title"],
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": rmin,
+            "tags": ["ders-modulu", f"kademe-{cm['tier']}", p_obj["id"]],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": [],
+            "prev": {"page_slug": mod_slug_map[prev_m["path"]], "title": prev_m["title"]} if prev_m else None,
+            "next": {"page_slug": mod_slug_map[next_m["path"]], "title": next_m["title"]} if next_m else None,
+        }
+        modules_catalog.append({
+            "id": f"M-{idx + 1:03d}",
+            "page_slug": ps,
+            "title": cm["title"],
+            "tier": cm["tier"],
+            "tier_label": tier_label,
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "read_min": rmin,
+            "search": _tr_fold(f"{cm['title']} {d_name} {c_title} kademe {cm['tier']} {tier_label}"),
+        })
+
+    # 3. Generate Research Monograph Pages (50)
+    monographs_catalog = []
+    sorted_monos = sorted(monographs, key=lambda x: (x["container"], x["title"]))
+    for idx, m in enumerate(sorted_monos):
+        ps = mono_slug_map[m["path"]]
+        ck = m["container"]
+        c_title = _clean_heading(container_by_key[ck]["title"])
+        p_obj = PILLAR_BY_CONTAINER[ck]
+        d_obj = discipline_by_slug.get(m["discipline_slug"])
+        d_name = d_obj["name"] if d_obj else m["discipline_slug"]
+        d_ps = dept_slug_map.get((ck, m["discipline_slug"]), "")
+
+        raw = _read_source_md(m["path"])
+        md = _sanitize_markdown(raw, m["path"], slug_by_repo_rel)
+        rmin = _estimate_read_min(md)
+
+        prev_mo = sorted_monos[idx - 1] if idx > 0 else None
+        next_mo = sorted_monos[idx + 1] if idx < len(sorted_monos) - 1 else None
+
+        pages[ps] = {
+            "page_slug": ps,
+            "title": m["title"],
+            "subtitle": f"{d_name} · {c_title}",
+            "kind": "monograph",
+            "badge": f"MONOGRAF · R-{idx + 1:02d}",
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "pillar_title": p_obj["title"],
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": rmin,
+            "tags": ["arastirma-monografi", p_obj["id"]],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": [],
+            "prev": {"page_slug": mono_slug_map[prev_mo["path"]], "title": prev_mo["title"]} if prev_mo else None,
+            "next": {"page_slug": mono_slug_map[next_mo["path"]], "title": next_mo["title"]} if next_mo else None,
+        }
+        monographs_catalog.append({
+            "id": f"R-{idx + 1:02d}",
+            "page_slug": ps,
+            "title": m["title"],
+            "focus": m.get("focus", ""),
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "read_min": rmin,
+            "search": _tr_fold(f"{m['title']} {m.get('focus', '')} {d_name} {c_title}"),
+        })
+
+    # 4. Generate 6 Polymath Tracks
+    tracks_catalog = []
+    for idx, tr in enumerate(tracks):
+        ps = track_slug_map[tr["id"]]
+        banner_info = TRACK_BANNER_BY_ID.get(tr["id"], ("uaos_constellation_nebula.png", tr["title"]))
+        stops_rows = []
+        md_lines = [f"![{banner_info[1]}](./assets/{banner_info[0]})\n\n", f"{tr['subtitle']}\n\n## Rota Durakları\n\n"]
+        children = []
+        for step_i, d_slug in enumerate(tr["slugs"], 1):
+            d_obj = discipline_by_slug.get(d_slug)
+            if not d_obj:
+                continue
+            d_ps = dept_slug_map[(d_obj["container"], d_slug)]
+            f_title = _clean_heading(d_obj["container_title"])
+            stops_rows.append({
+                "name": d_obj["name"],
+                "page_slug": d_ps,
+                "faculty_title": f_title,
+                "modules": d_obj["course_module_count"],
+                "monographs": len(d_obj["research_papers"]),
+            })
+            children.append({
+                "kind": "department",
+                "badge": f"DURAK {step_i:02d}",
+                "title": f"{d_obj['name']} ({f_title})",
+                "page_slug": d_ps,
+            })
+            md_lines.append(
+                f"{step_i}. **[{d_obj['name']}](#/p/{d_ps})** — {f_title} "
+                f"({d_obj['course_module_count']} ders modülü · {len(d_obj['research_papers'])} monograf)\n"
+            )
+        md = "".join(md_lines)
+        prev_t = tracks[idx - 1] if idx > 0 else None
+        next_t = tracks[idx + 1] if idx < len(tracks) - 1 else None
+        pages[ps] = {
+            "page_slug": ps,
+            "title": tr["title"],
+            "subtitle": tr["subtitle"],
+            "kind": "track",
+            "badge": f"POLİMATİK ROTA · {tr['order']:02d}",
+            "faculty_key": "",
+            "faculty_title": "Polimatik Rotalar",
+            "pillar_id": "",
+            "pillar_title": "Disiplinlerarası Sentez",
+            "dept_name": "",
+            "dept_page_slug": "",
+            "read_min": _estimate_read_min(md),
+            "tags": ["polimatik-rota"],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": children,
+            "prev": {"page_slug": track_slug_map[prev_t["id"]], "title": prev_t["title"]} if prev_t else None,
+            "next": {"page_slug": track_slug_map[next_t["id"]], "title": next_t["title"]} if next_t else None,
+        }
+        tracks_catalog.append({
+            "id": tr["id"],
+            "code": f"ROTA {tr['order']:02d}",
+            "page_slug": ps,
+            "title": tr["title"],
+            "subtitle": tr["subtitle"],
+            "banner": banner_info[0],
+            "stop_count": len(stops_rows),
+            "stops": stops_rows,
+        })
+
+    # 5. Generate 5 Code Labs
+    labs_catalog = []
+    lang_map = {".py": "python", ".sh": "bash", ".sql": "sql"}
+    for idx, lab in enumerate(CODE_LAB_SPECS):
+        ps = lab_slug_map[lab["slug"]]
+        ck = lab["container"]
+        c_title = _clean_heading(container_by_key[ck]["title"])
+        p_obj = PILLAR_BY_CONTAINER[ck]
+        d_obj = discipline_by_slug.get(lab["discipline_slug"])
+        d_name = d_obj["name"] if d_obj else lab["discipline_slug"]
+        d_ps = dept_slug_map.get((ck, lab["discipline_slug"]), "")
+
+        readme_rel = f"{lab['dir']}/README.md"
+        raw_l = _read_source_md(readme_rel)
+        san_l = _sanitize_markdown(raw_l, readme_rel, slug_by_repo_rel) if raw_l else ""
+        parts = []
+        if san_l:
+            parts.append(san_l + "\n\n---\n\n")
+        parts.append("## Kaynak Kod Dosyaları\n\n")
+        for cfn in lab["files"]:
+            c_txt = _read_source_md(f"{lab['dir']}/{cfn}")
+            ext = posixpath.splitext(cfn)[1].lower()
+            parts.append(f"### `{cfn}`\n\n")
+            parts.append(_fence_code(c_txt, lang_map.get(ext, "text"), cfn))
+        md = "".join(parts)
+
+        prev_l = CODE_LAB_SPECS[idx - 1] if idx > 0 else None
+        next_l = CODE_LAB_SPECS[idx + 1] if idx < len(CODE_LAB_SPECS) - 1 else None
+        pages[ps] = {
+            "page_slug": ps,
+            "title": lab["title"],
+            "subtitle": f"{d_name} · {lab['lang_badge']} · {len(lab['files'])} kaynak dosya",
+            "kind": "lab",
+            "badge": f"KOD LAB · {lab['lang_badge']}",
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "pillar_title": p_obj["title"],
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": _estimate_read_min(md),
+            "tags": ["kod-laboratuvari", p_obj["id"]],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": [],
+            "prev": {"page_slug": lab_slug_map[prev_l["slug"]], "title": prev_l["title"]} if prev_l else None,
+            "next": {"page_slug": lab_slug_map[next_l["slug"]], "title": next_l["title"]} if next_l else None,
+        }
+        labs_catalog.append({
+            "slug": lab["slug"],
+            "page_slug": ps,
+            "title": lab["title"],
+            "lang": lab["lang_badge"],
+            "file_count": len(lab["files"]),
+            "files": list(lab["files"]),
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "faculty_title": c_title,
+        })
+
+    # 6. Generate 12 Extra Guides
+    extras_catalog = []
+    for idx, (ex_path, ex_slug, ex_title, ex_cont, ex_dept) in enumerate(EXTRA_CURRICULUM_DOCS):
+        ps = extra_slug_map[ex_slug]
+        c_title = _clean_heading(container_by_key[ex_cont]["title"])
+        p_obj = PILLAR_BY_CONTAINER[ex_cont]
+        d_obj = discipline_by_slug.get(ex_dept)
+        d_name = d_obj["name"] if d_obj else ex_dept
+        d_ps = dept_slug_map.get((ex_cont, ex_dept), "")
+        raw_ex = _read_source_md(ex_path)
+        md = _sanitize_markdown(raw_ex, ex_path, slug_by_repo_rel) if raw_ex else ""
+
+        prev_e = EXTRA_CURRICULUM_DOCS[idx - 1] if idx > 0 else None
+        next_e = EXTRA_CURRICULUM_DOCS[idx + 1] if idx < len(EXTRA_CURRICULUM_DOCS) - 1 else None
+        pages[ps] = {
+            "page_slug": ps,
+            "title": ex_title,
+            "subtitle": f"{d_name} · {c_title}",
+            "kind": "extra",
+            "badge": "EK ALAN REHBERİ",
+            "faculty_key": ex_cont,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "pillar_title": p_obj["title"],
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": _estimate_read_min(md),
+            "tags": ["ek-rehber", p_obj["id"]],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": [],
+            "prev": {"page_slug": extra_slug_map[prev_e[1]], "title": prev_e[2]} if prev_e else None,
+            "next": {"page_slug": extra_slug_map[next_e[1]], "title": next_e[2]} if next_e else None,
+        }
+        extras_catalog.append({
+            "slug": ex_slug,
+            "page_slug": ps,
+            "title": ex_title,
+            "dept_name": d_name,
+            "faculty_title": c_title,
+        })
+
+    # 7. Generate Core Guides & 16 Mental Models Page
+    core_guides_catalog = []
+    for ps, rel, g_title, g_sub in core_guides_spec:
+        raw_g = _read_source_md(rel)
+        md = _sanitize_markdown(raw_g, rel, slug_by_repo_rel) if raw_g else ""
+        if rel == "LICENSE":
+            md = f"```text\n{raw_g.strip()}\n```"
+        pages[ps] = {
+            "page_slug": ps,
+            "title": g_title,
+            "subtitle": g_sub,
+            "kind": "guide",
+            "badge": "ÇEKİRDEK REHBER",
+            "faculty_key": "",
+            "faculty_title": "Başlangıç & Mimari",
+            "pillar_id": "",
+            "pillar_title": "ULUĞ Protokolü",
+            "dept_name": "",
+            "dept_page_slug": "",
+            "read_min": _estimate_read_min(md),
+            "tags": ["rehber"],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": [],
+            "prev": None,
+            "next": None,
+        }
+        core_guides_catalog.append({"page_slug": ps, "title": g_title, "subtitle": g_sub})
+
+    mm_lines = ["Disiplinlerarası problem çözme ve üst düzey düşünme için 16 zihinsel model:\n\n"]
+    mental_models_catalog = []
+    for mm in MENTAL_MODELS:
+        code = f"M{mm['id']:02d}"
+        name = mm["name"]
+        thinker = mm["thinker"]
+        desc = mm["desc"]
+        mm_lines.append(f"## {code} — {name}\n\n**Düşünür:** {thinker}\n\n{desc}\n\n")
+        mental_models_catalog.append({
+            "code": code,
+            "name": name,
+            "thinker": thinker,
+            "desc": desc,
+            "page_slug": "guide--16-zihinsel-model",
+        })
+    mm_md = "".join(mm_lines)
+    pages["guide--16-zihinsel-model"] = {
+        "page_slug": "guide--16-zihinsel-model",
+        "title": "16 Zihinsel Model",
+        "subtitle": "Epistemolojik araç seti ve düşünürler panteonu.",
+        "kind": "guide",
+        "badge": "EPİSTEMOLOJİ",
+        "faculty_key": "",
+        "faculty_title": "Başlangıç & Mimari",
+        "pillar_id": "",
+        "pillar_title": "ULUĞ Protokolü",
+        "dept_name": "",
+        "dept_page_slug": "",
+        "read_min": _estimate_read_min(mm_md),
+        "tags": ["zihinsel-model"],
+        "markdown": mm_md,
+        "toc": _extract_toc(mm_md),
+        "children": [],
+        "prev": None,
+        "next": None,
+    }
+    core_guides_catalog.insert(1, {
+        "page_slug": "guide--16-zihinsel-model",
+        "title": "16 Zihinsel Model",
+        "subtitle": "Epistemolojik araç seti ve düşünürler panteonu.",
+    })
+
+    # Write all individual page JSON files
+    written_pages = 0
+    valid_page_files = set()
+    for ps, page_obj in sorted(pages.items()):
+        fname = f"{ps}.json"
+        valid_page_files.add(fname)
+        out_path = os.path.join(PAGES_DIR, fname)
+        body = json.dumps(page_obj, ensure_ascii=False, separators=(",", ":"))
+        if _write_text_if_changed(out_path, body):
+            written_pages += 1
+    removed_pages = _prune_stale_files(PAGES_DIR, valid_page_files)
+
+    # Assemble compact master catalog.json
+    pillars_catalog = []
+    faculties_catalog = []
+    for p in ACADEMIC_PILLARS:
+        p_id = p["id"]
+        p_discs = [d for d in disciplines if d["container"] in p["containers"]]
+        p_mods = [cm for cm in course_modules if cm["container"] in p["containers"]]
+        p_monos = [m for m in monographs if m["container"] in p["containers"]]
+        pillars_catalog.append({
+            "id": p_id,
+            "code": f"{p['order']:02d}",
+            "order": p["order"],
+            "title": p["title"],
+            "subtitle": p["subtitle"],
+            "faculty_count": len(p["containers"]),
+            "dept_count": len(p_discs),
+            "flagship_count": sum(1 for d in p_discs if d["is_full_tier"]),
+            "module_count": len(p_mods),
+            "monograph_count": len(p_monos),
+            "faculty_keys": list(p["containers"]),
+        })
+        for ck in p["containers"]:
+            c_obj = container_by_key[ck]
+            c_title = _clean_heading(c_obj["title"])
+            c_discs = sorted(
+                [d for d in disciplines if d["container"] == ck],
+                key=lambda x: (0 if x["is_full_tier"] else 1, x["name"]),
+            )
+            c_mods = [cm for cm in course_modules if cm["container"] == ck]
+            c_monos = [m for m in monographs if m["container"] == ck]
+            disc_rows = []
+            for d in c_discs:
+                d_ps = dept_slug_map[(ck, d["slug"])]
+                disc_rows.append({
+                    "slug": d["slug"],
+                    "page_slug": d_ps,
+                    "name": d["name"],
+                    "faculty_key": ck,
+                    "faculty_title": c_title,
+                    "pillar_id": p_id,
+                    "tier_count": d["tier_count"],
+                    "flagship": bool(d["is_full_tier"]),
+                    "modules": d["course_module_count"],
+                    "monographs": len(d["research_papers"]),
+                    "search": _tr_fold(f"{d['name']} {c_title} {p['title']}"),
+                })
+            faculties_catalog.append({
+                "key": ck,
+                "title": c_title,
+                "summary": c_obj.get("summary", ""),
+                "pillar_id": p_id,
+                "pillar_title": p["title"],
+                "dept_count": len(c_discs),
+                "flagship_count": sum(1 for d in c_discs if d["is_full_tier"]),
+                "module_count": len(c_mods),
+                "monograph_count": len(c_monos),
+                "disciplines": disc_rows,
+            })
+
+    tiers_catalog = []
+    for code in sorted(TIER_NAMES.keys()):
+        label = TIER_NAMES[code]
+        guide = TIER_STUDY_GUIDE.get(code, ("", ""))
+        g_summary = guide[0] if isinstance(guide, (tuple, list)) and len(guide) > 0 else ""
+        g_outcome = guide[1] if isinstance(guide, (tuple, list)) and len(guide) > 1 else ""
+        tiers_catalog.append({
+            "code": code,
+            "label": label,
+            "summary": g_summary,
+            "outcome": g_outcome,
+            "module_count": sum(1 for cm in course_modules if cm["tier"] == code),
+        })
+
+    stats = {
+        "pillars": len(pillars_catalog),
+        "containers": len(faculties_catalog),
+        "faculties": len(faculties_catalog),
+        "disciplines": len(disciplines),
+        "modules": sum(d["tier_count"] for d in disciplines),
+        "flagships": sum(1 for d in disciplines if d["is_full_tier"]),
+        "course_modules": len(course_modules),
+        "monographs": len(monographs),
+        "tracks": len(tracks_catalog),
+        "labs": len(labs_catalog),
+        "extra_docs": len(extras_catalog),
+        "mental_models": len(mental_models_catalog),
+        "total_pages": len(pages),
+    }
+
+    catalog = {
+        "stats": stats,
+        "pillars": pillars_catalog,
+        "faculties": faculties_catalog,
+        "tiers": tiers_catalog,
+        "modules": modules_catalog,
+        "monographs": monographs_catalog,
+        "tracks": tracks_catalog,
+        "labs": labs_catalog,
+        "extra_docs": extras_catalog,
+        "mental_models": mental_models_catalog,
+        "core_guides": core_guides_catalog,
+    }
+
+    catalog_path = os.path.join(DATA_DIR, "catalog.json")
+    _write_text_if_changed(catalog_path, json.dumps(catalog, ensure_ascii=False, separators=(",", ":")))
+
+    print(
+        f"[OK] ULUĞ Web App verisi senkronize edildi: {len(pages)} sayfa "
+        f"(yazılan={written_pages}, silinen={removed_pages}, "
+        f"{stats['pillars']} Alan, {stats['faculties']} Fakülte, "
+        f"{stats['disciplines']} Bölüm, {stats['course_modules']} Modül, {stats['monographs']} Monograf)"
+    )
+    return {
+        "stats": stats,
+        "pages": len(pages),
+        "written": written_pages,
+        "removed": removed_pages,
+    }
+
+
+if __name__ == "__main__":
+    sync_web_app()

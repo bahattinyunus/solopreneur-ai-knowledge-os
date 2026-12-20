@@ -1,4 +1,4 @@
-name: Deploy ULUG Quartz 4 Portal
+name: Deploy ULUG Web Portal
 
 on:
   push:
@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    name: Sync & Build Quartz 4 Knowledge Vault
+    name: Sync & Build ULUG Vite + React Portal
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -27,23 +27,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Sync ULUĞ curriculum into Quartz 4 content vault
-        run: python scripts/sync_quartz_site.py
+      - name: Sync ULUĞ curriculum into static JSON catalog & pages
+        run: python scripts/sync_web_app.py
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Install Quartz 4 dependencies
+      - name: Install Vite + React dependencies
         working-directory: site
         run: npm install --no-audit --no-fund
 
-      - name: Build Quartz 4 portal
+      - name: Build ULUG production bundle
         working-directory: site
         run: |
-          npx quartz build
-          python3 -c "import json, pathlib; p = pathlib.Path('public/static/contentIndex.json'); d = json.loads(p.read_text()); assert pathlib.Path('public/index.html').is_file() and len(d) >= 600, f'Unexpected node count: {len(d)}'; print(f'Verified {len(d)} indexed Quartz nodes')"
+          npm run build
+          python3 -c "import json, pathlib; c = json.loads(pathlib.Path('dist/data/catalog.json').read_text(encoding='utf-8')); assert pathlib.Path('dist/index.html').is_file() and c['stats']['disciplines'] == 374 and c['stats']['total_pages'] >= 600, f'Unexpected stats: {c[\"stats\"]}'; print(f'Verified ULUG build: {c[\"stats\"][\"total_pages\"]} pages, {c[\"stats\"][\"disciplines\"]} disciplines')"
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -51,7 +51,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site/public
+          path: site/dist
 
   deploy:
     name: Deploy to GitHub Pages
