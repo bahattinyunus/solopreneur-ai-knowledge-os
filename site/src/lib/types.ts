@@ -56,6 +56,7 @@ export interface DisciplineItem {
   uni_group: string
   uni_group_title: string
   image: string
+  fallback_image?: string
   tier_count: number
   flagship: boolean
   modules: number
@@ -202,6 +203,7 @@ export interface PageData {
   kind: "department" | "module" | "monograph" | "track" | "lab" | "extra" | "guide"
   badge: string
   image?: string
+  fallback_image?: string
   uni_group?: string
   uni_group_title?: string
   faculty_key: string

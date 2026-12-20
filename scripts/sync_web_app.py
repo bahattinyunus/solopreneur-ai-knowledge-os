@@ -347,6 +347,16 @@ def sync_web_app() -> dict:
                 with open(dst_p, "wb") as wf:
                     wf.write(raw_b)
 
+    # Load per-department open-source Wikimedia Commons visuals (if fetched)
+    dept_images_path = os.path.join(ROOT_DIR, "assets", "department_images.json")
+    dept_images = {}
+    if os.path.isfile(dept_images_path):
+        try:
+            with open(dept_images_path, "r", encoding="utf-8") as dfh:
+                dept_images = json.load(dfh)
+        except Exception:
+            dept_images = {}
+
     raw_index = load_curriculum_data()
     payload = build_explorer_payload(raw_index)
 
@@ -458,7 +468,8 @@ def sync_web_app() -> dict:
             prev_d = c_discs[i - 1] if i > 0 else None
             next_d = c_discs[i + 1] if i < len(c_discs) - 1 else None
             deg_lvl, grp_id, grp_title = _classify_discipline(ck, d["name"])
-            cover_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
+            fallback_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
+            dept_img = dept_images.get(ps, {}).get("url") or fallback_img
 
             pages[ps] = {
                 "page_slug": ps,
@@ -466,7 +477,8 @@ def sync_web_app() -> dict:
                 "subtitle": f"{grp_title} · {d['tier_count']}/7 Kademe · {len(d_mods)} Modül · {len(d_monos)} Monograf",
                 "kind": "department",
                 "badge": "AMİRAL BÖLÜM (7/7)" if d["is_full_tier"] else ("ÖN LİSANS · MYO" if deg_lvl == "onlisans" else ("DİĞER KAYNAK" if deg_lvl == "extra" else "LİSANS BÖLÜMÜ")),
-                "image": cover_img,
+                "image": dept_img,
+                "fallback_image": fallback_img,
                 "uni_group": grp_id,
                 "uni_group_title": grp_title,
                 "faculty_key": ck,
@@ -876,6 +888,8 @@ def sync_web_app() -> dict:
             for d in c_discs:
                 d_ps = dept_slug_map[(ck, d["slug"])]
                 deg_level, grp_id, grp_title = _classify_discipline(ck, d["name"])
+                fb_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
+                d_img = dept_images.get(d_ps, {}).get("url") or fb_img
                 disc_rows.append({
                     "slug": d["slug"],
                     "page_slug": d_ps,
@@ -886,7 +900,8 @@ def sync_web_app() -> dict:
                     "degree_level": deg_level,
                     "uni_group": grp_id,
                     "uni_group_title": grp_title,
-                    "image": f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else "",
+                    "image": d_img,
+                    "fallback_image": fb_img,
                     "tier_count": d["tier_count"],
                     "flagship": bool(d["is_full_tier"]),
                     "modules": d["course_module_count"],

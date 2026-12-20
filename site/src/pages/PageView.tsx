@@ -28,6 +28,11 @@ function extractText(node: React.ReactNode): string {
   return ""
 }
 
+function resolveImg(src?: string): string {
+  if (!src) return ""
+  return src.startsWith("http") ? src : `./assets/${src}`
+}
+
 export function PageView() {
   const { slug } = useParams<{ slug: string }>()
   const { isBookmarked, isCompleted, toggleBookmark, toggleCompleted, recordVisit } = useApp()
@@ -177,9 +182,16 @@ export function PageView() {
         {page.image && (
           <div className="mb-5 overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
             <img
-              src={`./assets/${page.image}`}
+              src={resolveImg(page.image)}
               alt={page.title}
-              className="h-40 w-full object-cover sm:h-52"
+              referrerPolicy="no-referrer"
+              onError={(e) => {
+                const fb = resolveImg(page.fallback_image)
+                if (fb && e.currentTarget.src !== fb) {
+                  e.currentTarget.src = fb
+                }
+              }}
+              className="h-44 w-full object-cover sm:h-56"
             />
           </div>
         )}

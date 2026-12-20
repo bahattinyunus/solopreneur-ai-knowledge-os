@@ -5,6 +5,11 @@ import { foldTurkish, useApp } from "../lib/store"
 
 type SortKey = "flagship" | "alpha" | "modules"
 
+function resolveImg(src?: string): string {
+  if (!src) return ""
+  return src.startsWith("http") ? src : `./assets/${src}`
+}
+
 export function DirectoryPage() {
   const { catalog, uniDisciplines, isBookmarked, isCompleted } = useApp()
   const [searchParams, setSearchParams] = useSearchParams()
@@ -276,11 +281,18 @@ export function DirectoryPage() {
                 className="group flex flex-col overflow-hidden rounded-xl border border-zinc-200 bg-white transition hover:border-indigo-500/50 dark:border-zinc-800/80 dark:bg-zinc-900/40 dark:hover:border-indigo-500/50"
               >
                 {d.image && (
-                  <div className="relative h-24 overflow-hidden bg-zinc-900">
+                  <div className="relative h-28 overflow-hidden bg-zinc-900">
                     <img
-                      src={`./assets/${d.image}`}
+                      src={resolveImg(d.image)}
                       alt={d.name}
                       loading="lazy"
+                      referrerPolicy="no-referrer"
+                      onError={(e) => {
+                        const fb = resolveImg(d.fallback_image)
+                        if (fb && e.currentTarget.src !== fb) {
+                          e.currentTarget.src = fb
+                        }
+                      }}
                       className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
