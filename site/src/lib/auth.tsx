@@ -66,7 +66,8 @@ interface PlatformState {
   googleClientId: string
 }
 
-const STORAGE_KEY = "ulug_platform_v7"
+const STORAGE_KEY = "ulug_platform_v8"
+const LEGACY_STORAGE_KEY = "ulug_platform_v7"
 const ENV_GOOGLE_CLIENT_ID =
   (typeof import.meta !== "undefined" &&
     (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_GOOGLE_CLIENT_ID) ||
@@ -102,7 +103,7 @@ const DEFAULT_STATE: PlatformState = {
     },
     {
       id: "u-student",
-      name: "Ayşe Yılmaz",
+      name: "Demo Öğrenci",
       email: "ogrenci@ulug.edu.tr",
       role: "member",
       targetDept: "Yapay Zeka ve Veri Mühendisliği",
@@ -112,7 +113,7 @@ const DEFAULT_STATE: PlatformState = {
       joinedAt: "2026-11-12",
     },
   ],
-  currentUserId: "u-student",
+  currentUserId: null,
   notesBySlug: {},
   planner: [
     {
@@ -155,13 +156,33 @@ const DEFAULT_STATE: PlatformState = {
 
 function loadState(): PlatformState {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY)
+    const rawV8 = localStorage.getItem(STORAGE_KEY)
+    const raw = rawV8 || localStorage.getItem(LEGACY_STORAGE_KEY)
     if (!raw) return DEFAULT_STATE
     const parsed = JSON.parse(raw)
+    const migratedFromLegacy = !rawV8
+    const parsedUsers: UserAccount[] =
+      Array.isArray(parsed.users) && parsed.users.length > 0
+        ? parsed.users.map((u: UserAccount) =>
+            u.id === "u-student" && u.name === "Ayşe Yılmaz"
+              ? { ...u, name: "Demo Öğrenci" }
+              : u,
+          )
+        : DEFAULT_STATE.users
+
+    // If migrating from v7 and user was only on the default demo student account, start cleanly logged out
+    const resolvedUserId =
+      migratedFromLegacy && parsed.currentUserId === "u-student"
+        ? null
+        : typeof parsed.currentUserId === "string"
+          ? parsed.currentUserId
+          : null
+
     return {
       ...DEFAULT_STATE,
       ...parsed,
-      users: Array.isArray(parsed.users) && parsed.users.length > 0 ? parsed.users : DEFAULT_STATE.users,
+      users: parsedUsers,
+      currentUserId: resolvedUserId,
       announcements: Array.isArray(parsed.announcements) ? parsed.announcements : DEFAULT_STATE.announcements,
       dismissedAnnouncementIds: Array.isArray(parsed.dismissedAnnouncementIds)
         ? parsed.dismissedAnnouncementIds
