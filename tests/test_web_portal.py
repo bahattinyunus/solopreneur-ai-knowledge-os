@@ -87,11 +87,14 @@ class TestWebPortalDataSync(unittest.TestCase):
     def test_catalog_and_page_counts(self):
         catalog = json.loads((self.data_dir / "catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(len(catalog["pillars"]), 5)
-        self.assertEqual(len(catalog["uni_groups"]), 9)
+        self.assertEqual(len(catalog["uni_groups"]), 18)
         self.assertEqual(catalog["stats"]["lisans"], 237)
         self.assertEqual(catalog["stats"]["onlisans"], 72)
         self.assertEqual(catalog["stats"]["uni_disciplines"], 309)
         self.assertEqual(catalog["stats"]["extra_disciplines"], 65)
+        for g in catalog["uni_groups"]:
+            img_path = self.public_dir / "assets" / g["image"]
+            self.assertTrue(img_path.is_file() and img_path.stat().st_size > 10_000, f"Missing faculty visual: {g['image']}")
         self.assertEqual(len(catalog["faculties"]), 21)
         self.assertEqual(sum(len(f["disciplines"]) for f in catalog["faculties"]), 374)
         self.assertEqual(len(catalog["tiers"]), 7)

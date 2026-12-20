@@ -75,16 +75,29 @@ EXTRA_CONTAINERS = {
 }
 
 UNI_GROUPS = [
-    ("bilisim-yz", "01", "Bilişim, Bilgisayar & Yapay Zeka", "Bilgisayar, yazılım, yapay zeka, siber güvenlik ve veri bilimi bölümleri."),
-    ("muhendislik", "02", "Mühendislik & Teknoloji", "Elektrik-elektronik, makine, inşaat, endüstri, havacılık ve ileri mühendislik."),
-    ("tip-saglik", "03", "Tıp, Sağlık & Yaşam Bilimleri", "Tıp, diş hekimliği, eczacılık, hemşirelik, tarım, veterinerlik ve spor bilimleri."),
-    ("fen-bilimleri", "04", "Fen & Temel Bilimler", "Matematik, fizik, kimya, biyoloji, astronomi ve istatistik."),
-    ("iktisat-isletme", "05", "İktisat, İşletme & Yönetim (İİBF)", "İktisat, işletme, finans, maliye, uluslararası ticaret ve yönetim bilimleri."),
-    ("hukuk-sosyal", "06", "Hukuk, Siyaset & Sosyal Bilimler", "Hukuk, uluslararası ilişkiler, psikoloji, sosyoloji, tarih, felsefe, ilahiyat ve savunma."),
-    ("egitim", "07", "Eğitim & Öğretmenlik", "Pedagoji, fen/matematik, dil ve özel eğitim öğretmenlik bölümleri."),
-    ("mimarlik-sanat-dil", "08", "Mimarlık, Sanat, İletişim, Dil & Turizm", "Mimarlık, tasarım, güzel sanatlar, medya, filoloji, edebiyat ve gastronomi."),
-    ("onlisans", "09", "Ön Lisans & Meslek Yüksekokulu (MYO)", "2 yıllık uygulamalı teknik, sağlık, bilişim ve mesleki yüksekokul programları."),
+    # 13 Lisans Fakülteleri (Modern + Geleneksel Dengeli)
+    ("fak-bilisim", "F01", "Bilişim ve Yapay Zeka Fakültesi", "Bilgisayar, yazılım, yapay zeka, veri bilimi, siber güvenlik ve bilişim sistemleri.", "lisans"),
+    ("fak-muhendislik", "F02", "Mühendislik Fakültesi", "Elektrik-elektronik, makine, inşaat, endüstri, havacılık, biyomedikal ve enerji mühendislikleri.", "lisans"),
+    ("fak-tip-saglik", "F03", "Tıp ve Sağlık Bilimleri Fakültesi", "Tıp, diş hekimliği, eczacılık, hemşirelik, fizyoterapi, beslenme ve klinik sağlık bilimleri.", "lisans"),
+    ("fak-fen", "F04", "Fen Bilimleri Fakültesi", "Matematik, fizik, kimya, biyoloji, astronomi ve istatistik temel bilimleri.", "lisans"),
+    ("fak-iibf", "F05", "İktisadi ve İdari Bilimler Fakültesi", "İktisat, işletme, maliye, ekonometri, finans, uluslararası ticaret ve yönetim bilimleri.", "lisans"),
+    ("fak-hukuk-siyasal", "F06", "Hukuk ve Siyasal Bilgiler Fakültesi", "Hukuk, uluslararası ilişkiler, siyaset bilimi, kamu yönetimi ve savunma bilimleri.", "lisans"),
+    ("fak-insan-toplum", "F07", "İnsan ve Toplum Bilimleri Fakültesi", "Psikoloji, sosyoloji, felsefe, tarih, arkeoloji, antropoloji, coğrafya ve ilahiyat.", "lisans"),
+    ("fak-egitim", "F08", "Eğitim Fakültesi", "Pedagoji, fen/matematik, sosyal bilimler, yabancı dil ve özel eğitim öğretmenlikleri.", "lisans"),
+    ("fak-mimarlik", "F09", "Mimarlık ve Tasarım Fakültesi", "Mimarlık, iç mimarlık, şehir ve bölge planlama, peyzaj ve endüstriyel tasarım.", "lisans"),
+    ("fak-sanat-iletisim", "F10", "Güzel Sanatlar ve İletişim Fakültesi", "Görsel sanatlar, müzik, sahne sanatları, gazetecilik, sinema ve dijital medya.", "lisans"),
+    ("fak-dil-edebiyat", "F11", "Dil ve Edebiyat Fakültesi", "Türk ve dünya edebiyatları, filoloji, dilbilim ve mütercim-tercümanlık.", "lisans"),
+    ("fak-tarim-doga", "F12", "Tarım ve Doğa Bilimleri Fakültesi", "Ziraat, tarım teknolojileri, biyosistem ve sürdürülebilir doğa bilimleri.", "lisans"),
+    ("fak-spor-turizm", "F13", "Spor, Turizm ve Gastronomi Fakültesi", "Spor bilimleri, antrenörlük, turizm işletmeciliği ve gastronomi sanatları.", "lisans"),
+    # 5 Tematik Meslek Yüksekokulu (MYO)
+    ("myo-saglik", "M01", "Sağlık Hizmetleri MYO", "İlk ve acil yardım, anestezi, diyaliz, optisyenlik, radyoterapi ve klinik teknik programlar.", "onlisans"),
+    ("myo-teknik", "M02", "Teknik Bilimler ve Bilişim MYO", "Bilgisayar programcılığı, elektronik, mekatronik, inşaat, makine, raylı sistemler ve tasarım.", "onlisans"),
+    ("myo-ulastirma", "M03", "Ulaştırma, Havacılık ve Denizcilik MYO", "Uçak teknolojisi, kabin hizmetleri, deniz ulaştırma, gemi inşaatı ve lojistik.", "onlisans"),
+    ("myo-sosyal-adalet", "M04", "Sosyal Bilimler, Adalet ve Güvenlik MYO", "Adalet, bankacılık, muhasebe, dış ticaret, turizm, aşçılık, polis ve güvenlik programları.", "onlisans"),
+    ("myo-tarim-gida", "M05", "Tarım, Gıda ve Doğa MYO", "Organik tarım, seracılık, arıcılık, hayvancılık, su ürünleri ve gıda teknolojileri.", "onlisans"),
 ]
+
+_UNI_GROUP_BY_ID = {g[0]: g for g in UNI_GROUPS}
 
 _CS_KEYWORDS = (
     "bilgisayar", "yazilim", "yapay zeka", "siber guvenlik", "adli bilisim",
@@ -99,40 +112,87 @@ _IIBF_KEYWORDS = (
     "enerji yonetimi", "yenilik yonetimi", "stratejik hammadde", "su sektoru ekonomisi",
 )
 
+_LAW_POL_KEYWORDS = (
+    "siyaset", "kamu yonetimi", "uluslararasi iliskiler", "bolgesel ve ulke",
+)
+
+_MYO_SAGLIK_KW = (
+    "agiz ve dis", "diyaliz", "eczane", "elektronorofizyoloji", "evde hasta",
+    "ilk ve acil", "nukleer tip", "optisyen", "ortopedik", "patoloji",
+    "perfuzyon", "podoloji", "radyoterapi", "saglik kurumlari",
+    "tibbi dokumantasyon", "tibbi tanitim", "yasli bakimi", "is ve ugrasi",
+)
+
+_MYO_ULASTIRMA_KW = (
+    "ucak", "kabin", "sivil hava", "deniz ulastirma", "gemi", "yat isletme", "lojistik",
+)
+
+_MYO_TARIM_KW = (
+    "aricilik", "avcilik", "bagcilik", "buyukbas", "cay tarimi", "fidan",
+    "organik tarim", "seracilik", "su urunleri", "sut ve besi",
+    "tibbi ve aromatik", "un ve unlu",
+)
+
+_MYO_SOSYAL_KW = (
+    "adalet", "bankacilik", "buro yonetimi", "dis ticaret", "halkla iliskiler",
+    "muhasebe", "polis", "ozel guvenlik", "sivil savunma", "itfaiyecilik",
+    "sosyal hizmetler", "yerel yonetimler", "turizm", "ascilik",
+)
+
 
 def _classify_discipline(container_key: str, dept_name: str) -> tuple:
-    """Return (degree_level, group_id, group_title) for clean academic UI taxonomy."""
+    """Return (degree_level, group_id, group_title) for clean Faculty & MYO taxonomy."""
     if container_key in EXTRA_CONTAINERS:
         return ("extra", "diger", EXTRA_CONTAINERS[container_key])
-    if container_key == "on_lisans_programlari":
-        return ("onlisans", "onlisans", "Ön Lisans & Meslek Yüksekokulu (MYO)")
 
     folded = _tr_fold(dept_name)
+
+    if container_key == "on_lisans_programlari":
+        if any(k in folded for k in _MYO_SAGLIK_KW):
+            gid = "myo-saglik"
+        elif any(k in folded for k in _MYO_ULASTIRMA_KW):
+            gid = "myo-ulastirma"
+        elif any(k in folded for k in _MYO_TARIM_KW):
+            gid = "myo-tarim-gida"
+        elif any(k in folded for k in _MYO_SOSYAL_KW):
+            gid = "myo-sosyal-adalet"
+        else:
+            gid = "myo-teknik"
+        return ("onlisans", gid, _UNI_GROUP_BY_ID[gid][2])
+
     if container_key == "meta_muhendislik":
+        gid = "fak-bilisim" if any(k in folded for k in _CS_KEYWORDS) else "fak-muhendislik"
+    elif container_key == "temel_bilimler":
+        gid = "fak-fen"
+    elif container_key == "saglik":
+        gid = "fak-tip-saglik"
+    elif container_key == "tarim_ve_ziraat_bilimleri":
+        gid = "fak-tarim-doga"
+    elif container_key in ("spor_bilimleri", "turizm_ve_gastronomi"):
+        gid = "fak-spor-turizm"
+    elif container_key == "sosyal_ve_beseri_bilimler":
         if any(k in folded for k in _CS_KEYWORDS):
-            return ("lisans", "bilisim-yz", "Bilişim, Bilgisayar & Yapay Zeka")
-        return ("lisans", "muhendislik", "Mühendislik & Teknoloji")
+            gid = "fak-bilisim"
+        elif any(k in folded for k in _IIBF_KEYWORDS):
+            gid = "fak-iibf"
+        elif any(k in folded for k in _LAW_POL_KEYWORDS):
+            gid = "fak-hukuk-siyasal"
+        else:
+            gid = "fak-insan-toplum"
+    elif container_key in ("hukuk_bilimi", "askeri_bilimler_ve_savunma_teknolojileri"):
+        gid = "fak-hukuk-siyasal"
+    elif container_key == "ilahiyat_ve_din":
+        gid = "fak-insan-toplum"
+    elif container_key == "ogretmenlik":
+        gid = "fak-egitim"
+    elif container_key == "mimarlik_ve_tasarim":
+        gid = "fak-mimarlik"
+    elif container_key in ("guzel_sanatlar", "iletisim"):
+        gid = "fak-sanat-iletisim"
+    else:
+        gid = "fak-dil-edebiyat"
 
-    if container_key == "temel_bilimler":
-        return ("lisans", "fen-bilimleri", "Fen & Temel Bilimler")
-
-    if container_key in ("saglik", "tarim_ve_ziraat_bilimleri", "spor_bilimleri"):
-        return ("lisans", "tip-saglik", "Tıp, Sağlık & Yaşam Bilimleri")
-
-    if container_key == "sosyal_ve_beseri_bilimler":
-        if any(k in folded for k in _CS_KEYWORDS):
-            return ("lisans", "bilisim-yz", "Bilişim, Bilgisayar & Yapay Zeka")
-        if any(k in folded for k in _IIBF_KEYWORDS):
-            return ("lisans", "iktisat-isletme", "İktisat, İşletme & Yönetim (İİBF)")
-        return ("lisans", "hukuk-sosyal", "Hukuk, Siyaset & Sosyal Bilimler")
-
-    if container_key in ("hukuk_bilimi", "ilahiyat_ve_din", "askeri_bilimler_ve_savunma_teknolojileri"):
-        return ("lisans", "hukuk-sosyal", "Hukuk, Siyaset & Sosyal Bilimler")
-
-    if container_key == "ogretmenlik":
-        return ("lisans", "egitim", "Eğitim & Öğretmenlik")
-
-    return ("lisans", "mimarlik-sanat-dil", "Mimarlık, Sanat, İletişim, Dil & Turizm")
+    return ("lisans", gid, _UNI_GROUP_BY_ID[gid][2])
 
 
 def _tr_fold(text: str) -> str:
@@ -265,6 +325,28 @@ def sync_web_app() -> dict:
     png_artworks = [a for a in SRC_ARTWORKS if a.endswith(".png")]
     _sync_asset_group(png_artworks, ASSETS_DIR)
 
+    # Mirror open-source Wikimedia Commons faculty/MYO visuals
+    src_fac_dir = os.path.join(ROOT_DIR, "assets", "faculties")
+    dst_fac_dir = os.path.join(ASSETS_DIR, "faculties")
+    if os.path.isdir(src_fac_dir):
+        os.makedirs(dst_fac_dir, exist_ok=True)
+        for fn in sorted(os.listdir(src_fac_dir)):
+            if not fn.endswith((".jpg", ".jpeg", ".png", ".webp", ".json")):
+                continue
+            src_p = os.path.join(src_fac_dir, fn)
+            dst_p = os.path.join(dst_fac_dir, fn)
+            if not os.path.isfile(src_p):
+                continue
+            with open(src_p, "rb") as rf:
+                raw_b = rf.read()
+            existing_b = None
+            if os.path.isfile(dst_p):
+                with open(dst_p, "rb") as ef:
+                    existing_b = ef.read()
+            if existing_b != raw_b:
+                with open(dst_p, "wb") as wf:
+                    wf.write(raw_b)
+
     raw_index = load_curriculum_data()
     payload = build_explorer_payload(raw_index)
 
@@ -375,13 +457,18 @@ def sync_web_app() -> dict:
 
             prev_d = c_discs[i - 1] if i > 0 else None
             next_d = c_discs[i + 1] if i < len(c_discs) - 1 else None
+            deg_lvl, grp_id, grp_title = _classify_discipline(ck, d["name"])
+            cover_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
 
             pages[ps] = {
                 "page_slug": ps,
                 "title": d["name"],
-                "subtitle": f"{c_title} · {d['tier_count']}/7 Kademe · {len(d_mods)} Modül · {len(d_monos)} Monograf",
+                "subtitle": f"{grp_title} · {d['tier_count']}/7 Kademe · {len(d_mods)} Modül · {len(d_monos)} Monograf",
                 "kind": "department",
-                "badge": "AMİRAL BÖLÜM (7/7)" if d["is_full_tier"] else "AKADEMİK BÖLÜM",
+                "badge": "AMİRAL BÖLÜM (7/7)" if d["is_full_tier"] else ("ÖN LİSANS · MYO" if deg_lvl == "onlisans" else ("DİĞER KAYNAK" if deg_lvl == "extra" else "LİSANS BÖLÜMÜ")),
+                "image": cover_img,
+                "uni_group": grp_id,
+                "uni_group_title": grp_title,
                 "faculty_key": ck,
                 "faculty_title": c_title,
                 "pillar_id": p_obj["id"],
@@ -799,6 +886,7 @@ def sync_web_app() -> dict:
                     "degree_level": deg_level,
                     "uni_group": grp_id,
                     "uni_group_title": grp_title,
+                    "image": f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else "",
                     "tier_count": d["tier_count"],
                     "flagship": bool(d["is_full_tier"]),
                     "modules": d["course_module_count"],
@@ -821,14 +909,15 @@ def sync_web_app() -> dict:
 
     all_disc_rows = [d for f in faculties_catalog for d in f["disciplines"]]
     uni_groups_catalog = []
-    for g_id, g_code, g_title, g_sub in UNI_GROUPS:
+    for g_id, g_code, g_title, g_sub, g_deg in UNI_GROUPS:
         g_discs = [d for d in all_disc_rows if d["uni_group"] == g_id]
         uni_groups_catalog.append({
             "id": g_id,
             "code": g_code,
             "title": g_title,
             "subtitle": g_sub,
-            "degree_level": "onlisans" if g_id == "onlisans" else "lisans",
+            "degree_level": g_deg,
+            "image": f"faculties/{g_id}.jpg",
             "dept_count": len(g_discs),
             "flagship_count": sum(1 for d in g_discs if d["flagship"]),
             "module_count": sum(d["modules"] for d in g_discs),

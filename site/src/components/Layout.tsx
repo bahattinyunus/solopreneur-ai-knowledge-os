@@ -3,6 +3,8 @@ import { Link, NavLink, useLocation, useNavigate } from "react-router-dom"
 import {
   Bookmark,
   BookOpen,
+  ChevronDown,
+  ChevronRight,
   FileText,
   FolderKanban,
   GraduationCap,
@@ -20,6 +22,8 @@ import { CommandPalette } from "./CommandPalette"
 export function Layout({ children }: { children: React.ReactNode }) {
   const { catalog, uniDisciplines, dark, toggleTheme, setPaletteOpen, study } = useApp()
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [showFak, setShowFak] = useState(true)
+  const [showMyo, setShowMyo] = useState(true)
   const location = useLocation()
   const navigate = useNavigate()
 
@@ -152,33 +156,87 @@ export function Layout({ children }: { children: React.ReactNode }) {
           })}
         </div>
 
-        {/* Clean University Groups (Lisans 01-08 + Ön Lisans 09) */}
+        {/* Clean Faculty (13) & MYO (5) Trees */}
         {catalog && (
-          <div>
-            <div className="mb-1.5 px-2.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
-              Üniversite Alanları
+          <div className="space-y-4">
+            <div>
+              <button
+                type="button"
+                onClick={() => setShowFak((v) => !v)}
+                className="mb-1 flex w-full items-center justify-between px-2.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400 hover:text-zinc-200 dark:text-zinc-500"
+              >
+                <span className="flex items-center gap-1">
+                  {showFak ? <ChevronDown className="h-3 w-3" /> : <ChevronRight className="h-3 w-3" />}
+                  <span>Fakülteler ({catalog.uni_groups.filter((g) => g.degree_level === "lisans").length})</span>
+                </span>
+                <span>{catalog.stats.lisans}</span>
+              </button>
+              {showFak && (
+                <div className="space-y-0.5">
+                  {catalog.uni_groups
+                    .filter((g) => g.degree_level === "lisans")
+                    .map((g) => {
+                      const isActive = activeGroup === g.id
+                      return (
+                        <Link
+                          key={g.id}
+                          to={`/directory?group=${encodeURIComponent(g.id)}`}
+                          onClick={() => setMobileOpen(false)}
+                          className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs transition ${
+                            isActive
+                              ? "bg-indigo-500/10 font-medium text-indigo-600 dark:text-indigo-300"
+                              : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
+                          }`}
+                        >
+                          <span className="truncate">{g.title.replace(" Fakültesi", "")}</span>
+                          <span className="ml-2 shrink-0 font-mono text-[10px] opacity-70">
+                            {g.dept_count}
+                          </span>
+                        </Link>
+                      )
+                    })}
+                </div>
+              )}
             </div>
-            <div className="space-y-0.5">
-              {catalog.uni_groups.map((g) => {
-                const isActive = activeGroup === g.id
-                return (
-                  <Link
-                    key={g.id}
-                    to={`/directory?group=${encodeURIComponent(g.id)}`}
-                    onClick={() => setMobileOpen(false)}
-                    className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs transition ${
-                      isActive
-                        ? "bg-indigo-500/10 font-medium text-indigo-600 dark:text-indigo-300"
-                        : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
-                    }`}
-                  >
-                    <span className="truncate">{g.title}</span>
-                    <span className="ml-2 shrink-0 font-mono text-[10px] opacity-70">
-                      {g.dept_count}
-                    </span>
-                  </Link>
-                )
-              })}
+
+            <div>
+              <button
+                type="button"
+                onClick={() => setShowMyo((v) => !v)}
+                className="mb-1 flex w-full items-center justify-between px-2.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400 hover:text-zinc-200 dark:text-zinc-500"
+              >
+                <span className="flex items-center gap-1">
+                  {showMyo ? <ChevronDown className="h-3 w-3" /> : <ChevronRight className="h-3 w-3" />}
+                  <span>MYO ({catalog.uni_groups.filter((g) => g.degree_level === "onlisans").length})</span>
+                </span>
+                <span>{catalog.stats.onlisans}</span>
+              </button>
+              {showMyo && (
+                <div className="space-y-0.5">
+                  {catalog.uni_groups
+                    .filter((g) => g.degree_level === "onlisans")
+                    .map((g) => {
+                      const isActive = activeGroup === g.id
+                      return (
+                        <Link
+                          key={g.id}
+                          to={`/directory?group=${encodeURIComponent(g.id)}`}
+                          onClick={() => setMobileOpen(false)}
+                          className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs transition ${
+                            isActive
+                              ? "bg-sky-500/10 font-medium text-sky-600 dark:text-sky-300"
+                              : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
+                          }`}
+                        >
+                          <span className="truncate">{g.title.replace(" MYO", "")}</span>
+                          <span className="ml-2 shrink-0 font-mono text-[10px] opacity-70">
+                            {g.dept_count}
+                          </span>
+                        </Link>
+                      )
+                    })}
+                </div>
+              )}
             </div>
           </div>
         )}

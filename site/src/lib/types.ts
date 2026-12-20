@@ -24,6 +24,7 @@ export interface UniGroup {
   title: string
   subtitle: string
   degree_level: "lisans" | "onlisans"
+  image: string
   dept_count: number
   flagship_count: number
   module_count: number
@@ -54,6 +55,7 @@ export interface DisciplineItem {
   degree_level: "lisans" | "onlisans" | "extra"
   uni_group: string
   uni_group_title: string
+  image: string
   tier_count: number
   flagship: boolean
   modules: number
@@ -199,6 +201,9 @@ export interface PageData {
   subtitle: string
   kind: "department" | "module" | "monograph" | "track" | "lab" | "extra" | "guide"
   badge: string
+  image?: string
+  uni_group?: string
+  uni_group_title?: string
   faculty_key: string
   faculty_title: string
   pillar_id: string

@@ -140,16 +140,25 @@ export function PageView() {
           <Link to="/" className="hover:text-zinc-900 dark:hover:text-zinc-100">
             ULUĞ
           </Link>
-          {page.faculty_key && (
+          {page.uni_group && page.uni_group !== "diger" ? (
             <>
               <ChevronRight className="h-3.5 w-3.5 opacity-60" />
               <Link
-                to={`/directory?faculty=${encodeURIComponent(page.faculty_key)}`}
+                to={`/directory?group=${encodeURIComponent(page.uni_group)}`}
                 className="hover:text-zinc-900 dark:hover:text-zinc-100"
               >
-                {page.faculty_title}
+                {page.uni_group_title}
               </Link>
             </>
+          ) : (
+            page.faculty_key && (
+              <>
+                <ChevronRight className="h-3.5 w-3.5 opacity-60" />
+                <Link to="/extras" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+                  Diğer Kaynaklar
+                </Link>
+              </>
+            )
           )}
           {page.dept_page_slug && page.dept_page_slug !== page.page_slug && (
             <>
@@ -163,6 +172,17 @@ export function PageView() {
             </>
           )}
         </nav>
+
+        {/* Department Cover Visual */}
+        {page.image && (
+          <div className="mb-5 overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
+            <img
+              src={`./assets/${page.image}`}
+              alt={page.title}
+              className="h-40 w-full object-cover sm:h-52"
+            />
+          </div>
+        )}
 
         {/* Page Header */}
         <header className="border-b border-zinc-200 pb-6 dark:border-zinc-800/80">

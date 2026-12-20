@@ -62,6 +62,10 @@ export function DirectoryPage() {
 
   const selectedGroupObj =
     activeGroup !== "all" ? catalog.uni_groups.find((g) => g.id === activeGroup) : null
+  const visibleGroups =
+    activeDegree === "all"
+      ? catalog.uni_groups
+      : catalog.uni_groups.filter((g) => g.degree_level === activeDegree)
 
   return (
     <div className="space-y-6 pb-12">
@@ -113,6 +117,26 @@ export function DirectoryPage() {
         </div>
       </div>
 
+      {/* Selected Faculty / MYO Visual Banner */}
+      {selectedGroupObj && (
+        <div className="relative overflow-hidden rounded-2xl border border-zinc-200 dark:border-zinc-800">
+          <img
+            src={`./assets/${selectedGroupObj.image}`}
+            alt={selectedGroupObj.title}
+            className="h-36 w-full object-cover sm:h-44"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/15" />
+          <div className="absolute right-5 bottom-4 left-5 text-white">
+            <span className="rounded bg-white/15 px-2 py-0.5 font-mono text-[10px] font-semibold backdrop-blur-xs">
+              {selectedGroupObj.code} ·{" "}
+              {selectedGroupObj.degree_level === "onlisans" ? "MESLEK YÜKSEKOKULU" : "LİSANS FAKÜLTESİ"}
+            </span>
+            <h2 className="mt-1.5 text-lg font-bold sm:text-xl">{selectedGroupObj.title}</h2>
+            <p className="mt-0.5 text-xs text-white/80">{selectedGroupObj.subtitle}</p>
+          </div>
+        </div>
+      )}
+
       {/* Filter Bar */}
       <div className="space-y-3 rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
         <div className="flex flex-wrap items-center gap-2.5">
@@ -157,7 +181,7 @@ export function DirectoryPage() {
             >
               Tüm Alanlar
             </button>
-            {catalog.uni_groups.map((g) => (
+            {visibleGroups.map((g) => (
               <button
                 key={g.id}
                 type="button"
@@ -168,7 +192,7 @@ export function DirectoryPage() {
                     : "border border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-400"
                 }`}
               >
-                {g.title.split(",")[0].split(" & ")[0]} ({g.dept_count})
+                {g.title.replace(" Fakültesi", "").replace(" MYO", "")} ({g.dept_count})
               </button>
             ))}
           </div>
@@ -249,37 +273,48 @@ export function DirectoryPage() {
               <Link
                 key={d.page_slug}
                 to={`/p/${d.page_slug}`}
-                className="group flex flex-col justify-between rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-indigo-500/50 dark:border-zinc-800/80 dark:bg-zinc-900/40 dark:hover:border-indigo-500/50"
+                className="group flex flex-col overflow-hidden rounded-xl border border-zinc-200 bg-white transition hover:border-indigo-500/50 dark:border-zinc-800/80 dark:bg-zinc-900/40 dark:hover:border-indigo-500/50"
               >
-                <div>
-                  <div className="flex items-start justify-between gap-2">
-                    <span className="text-sm font-semibold text-zinc-900 group-hover:text-indigo-600 dark:text-zinc-100 dark:group-hover:text-indigo-300">
-                      {d.name}
-                    </span>
-                    <div className="flex shrink-0 items-center gap-1">
-                      {done && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />}
-                      {bm && <Bookmark className="h-3.5 w-3.5 fill-indigo-500 text-indigo-500" />}
+                {d.image && (
+                  <div className="relative h-24 overflow-hidden bg-zinc-900">
+                    <img
+                      src={`./assets/${d.image}`}
+                      alt={d.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
+                    <div className="absolute right-2.5 bottom-2 flex items-center gap-1">
+                      {done && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />}
+                      {bm && <Bookmark className="h-3.5 w-3.5 fill-indigo-400 text-indigo-400" />}
                       {d.flagship ? (
-                        <span className="rounded bg-amber-500/15 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-amber-600 dark:text-amber-400">
+                        <span className="rounded bg-amber-500/90 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-zinc-950">
                           7/7
                         </span>
                       ) : (
-                        <span className="rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400">
+                        <span className="rounded bg-black/60 px-1.5 py-0.5 font-mono text-[10px] text-white/90 backdrop-blur-xs">
                           {d.degree_level === "onlisans" ? "MYO" : "Lisans"}
                         </span>
                       )}
                     </div>
                   </div>
-                  <div className="mt-1 truncate text-xs text-zinc-500 dark:text-zinc-400">
-                    {d.uni_group_title}
+                )}
+                <div className="flex flex-1 flex-col justify-between p-4">
+                  <div>
+                    <span className="text-sm font-semibold text-zinc-900 group-hover:text-indigo-600 dark:text-zinc-100 dark:group-hover:text-indigo-300">
+                      {d.name}
+                    </span>
+                    <div className="mt-1 truncate text-xs text-zinc-500 dark:text-zinc-400">
+                      {d.uni_group_title}
+                    </div>
                   </div>
-                </div>
-                <div className="mt-3 flex items-center gap-2 font-mono text-[11px] text-zinc-400">
-                  <span>{d.tier_count}/7 Kademe</span>
-                  <span>·</span>
-                  <span>{d.modules} Modül</span>
-                  <span>·</span>
-                  <span>{d.monographs} Monograf</span>
+                  <div className="mt-3 flex items-center gap-2 font-mono text-[11px] text-zinc-400">
+                    <span>{d.tier_count}/7 Kademe</span>
+                    <span>·</span>
+                    <span>{d.modules} Modül</span>
+                    <span>·</span>
+                    <span>{d.monographs} Monograf</span>
+                  </div>
                 </div>
               </Link>
             )
