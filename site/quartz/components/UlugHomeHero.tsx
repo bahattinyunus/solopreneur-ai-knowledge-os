@@ -110,6 +110,14 @@ export default (() => {
               <button
                 type="button"
                 class="ulug-btn ulug-btn-ghost"
+                data-ulug-random-node=""
+              >
+                <span>Rastgele Bölüm</span>
+              </button>
+
+              <button
+                type="button"
+                class="ulug-btn ulug-btn-ghost"
                 data-ulug-open-search=""
               >
                 <span>Tam Metin Ara (Ctrl K)</span>
@@ -170,6 +178,25 @@ export default (() => {
             <span class="ulug-kpi-value">{stats.flagships}</span>
             <span class="ulug-kpi-label">Amiral Bölüm (7/7)</span>
           </a>
+        </section>
+
+        {/* 2b. Personalized Continue Studying Strip (hydrated from localStorage) */}
+        <section
+          class="ulug-continue-strip"
+          data-ulug-continue-strip=""
+          aria-label="Kişisel Çalışmaya Devam Et"
+          hidden
+        >
+          <div class="ulug-continue-head">
+            <div>
+              <span class="ulug-section-kicker">Kişisel Gözlemevi Kaydı</span>
+              <strong class="ulug-continue-title">Kaldığın Yerden Devam Et</strong>
+            </div>
+            <button type="button" class="ulug-inline-btn" data-ulug-open-logbook="">
+              Tüm Defteri Aç →
+            </button>
+          </div>
+          <div class="ulug-continue-chips" data-ulug-continue-chips="" />
         </section>
 
         {/* 3. Asymmetric 5 Academic Pillars Bento (`2 + 3`) */}
@@ -233,7 +260,7 @@ export default (() => {
                 {stats.faculties} Fakülte &amp; {stats.disciplines} Akademik Bölüm
               </h2>
             </div>
-            <span class="ulug-match-counter" data-ulug-match-count="">
+            <span class="ulug-match-counter" data-ulug-match-count="" aria-live="polite">
               {stats.disciplines} bölüm · {stats.faculties} fakülte
             </span>
           </div>
@@ -279,6 +306,24 @@ export default (() => {
                 aria-pressed="false"
               >
                 Yalnızca Amiral (7/7)
+              </button>
+
+              <button
+                type="button"
+                class="ulug-filter-btn"
+                data-ulug-modules-toggle=""
+                aria-pressed="false"
+              >
+                Ders Modüllü
+              </button>
+
+              <button
+                type="button"
+                class="ulug-filter-btn"
+                data-ulug-monos-filter-toggle=""
+                aria-pressed="false"
+              >
+                Monograflı
               </button>
             </div>
 
@@ -391,8 +436,11 @@ export default (() => {
                         class={`ulug-dept-card internal${d.flagship ? " is-flagship" : ""}`}
                         href={resolveRelative(slug, d.slug as SimpleSlug)}
                         data-ulug-dept=""
+                        data-slug={d.slug}
                         data-search={d.search}
                         data-flagship={d.flagship ? "1" : "0"}
+                        data-modules={String(d.modules)}
+                        data-monographs={String(d.monographs)}
                       >
                         <div class="ulug-dept-card-top">
                           <span class="ulug-dept-card-name" data-ulug-dept-name="">

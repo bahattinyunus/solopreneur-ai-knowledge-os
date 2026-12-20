@@ -1,7 +1,12 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { FullSlug, SimpleSlug, resolveRelative } from "../util/path"
+import { concatenateResources } from "../util/resources"
 // @ts-ignore
 import script from "./scripts/ulugTopNav.inline"
+// @ts-ignore
+import studyScript from "./scripts/ulugStudy.inline"
+// @ts-ignore
+import studyStyle from "./styles/ulugStudy.scss"
 
 const NAV_ITEMS: ReadonlyArray<{ label: string; slug: string }> = [
   { label: "Keşfet", slug: "index" },
@@ -25,6 +30,7 @@ export default (() => {
     const homeHref = resolveRelative(slug, "index" as SimpleSlug)
 
     return (
+      <>
       <nav class="ulug-topnav" aria-label="Birincil Gezinme">
         <a class="ulug-topnav-brand internal" href={homeHref}>
           <svg
@@ -102,6 +108,22 @@ export default (() => {
 
           <button
             type="button"
+            class="ulug-nav-btn"
+            data-ulug-open-logbook=""
+            aria-label="Kişisel Çalışma Defterini aç"
+            title="Çalışma Listem ve İlerleme"
+          >
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+            </svg>
+            <span class="ulug-nav-btn-text">Defterim</span>
+            <span class="ulug-logbook-badge" data-ulug-logbook-badge="" hidden>
+              0
+            </span>
+          </button>
+
+          <button
+            type="button"
             class="ulug-nav-btn ulug-theme-btn"
             data-ulug-toggle-theme=""
             aria-label="Aydınlık ve karanlık tema arasında geçiş yap"
@@ -117,11 +139,79 @@ export default (() => {
           </button>
         </div>
       </nav>
+
+      <div class="ulug-drawer-backdrop" data-ulug-drawer-backdrop="" hidden />
+      <aside
+        class="ulug-drawer"
+        data-ulug-drawer=""
+        role="dialog"
+        aria-modal="true"
+        aria-label="ULUĞ Kişisel Çalışma Defteri"
+        hidden
+      >
+        <div class="ulug-drawer-head">
+          <div>
+            <div class="ulug-drawer-kicker">Gözlemevi Kayıt Defteri</div>
+            <h3 class="ulug-drawer-title">Çalışma Defterim</h3>
+          </div>
+          <button
+            type="button"
+            class="ulug-drawer-close"
+            data-ulug-drawer-close=""
+            aria-label="Defteri kapat"
+          >
+            ×
+          </button>
+        </div>
+
+        <div class="ulug-drawer-stats">
+          <div class="ulug-drawer-stat">
+            <strong data-ulug-stat-bookmarks="">0</strong>
+            <span>Kayıtlı</span>
+          </div>
+          <div class="ulug-drawer-stat">
+            <strong data-ulug-stat-completed="">0</strong>
+            <span>Tamamlanan</span>
+          </div>
+          <div class="ulug-drawer-stat">
+            <strong data-ulug-stat-recent="">0</strong>
+            <span>Son Ziyaret</span>
+          </div>
+        </div>
+
+        <div class="ulug-drawer-section">
+          <h4>Çalışma Listem</h4>
+          <div class="ulug-drawer-list" data-ulug-list-bookmarks="" />
+        </div>
+
+        <div class="ulug-drawer-section">
+          <h4>Tamamlananlar</h4>
+          <div class="ulug-drawer-list" data-ulug-list-completed="" />
+        </div>
+
+        <div class="ulug-drawer-section">
+          <h4>Son Ziyaret Edilenler</h4>
+          <div class="ulug-drawer-list" data-ulug-list-recent="" />
+        </div>
+
+        <div class="ulug-drawer-foot">
+          <button type="button" class="ulug-study-btn ulug-study-btn-accent" data-ulug-random-node="">
+            Rastgele Keşfet
+          </button>
+          <button type="button" class="ulug-study-btn" data-ulug-export-logbook="">
+            JSON Dışa Aktar
+          </button>
+          <button type="button" class="ulug-study-btn" data-ulug-clear-logbook="">
+            Temizle
+          </button>
+        </div>
+      </aside>
+      </>
     )
   }
 
-  UlugTopNav.afterDOMLoaded = script
-  UlugTopNav.css = `
+  UlugTopNav.afterDOMLoaded = concatenateResources(script, studyScript)
+  UlugTopNav.css = concatenateResources(studyStyle, `
 .page > #quartz-body > .page-header,
 .page > #quartz-body .center > header {
   max-width: 100%;
@@ -264,6 +354,25 @@ export default (() => {
   padding: 0.38rem 0.5rem;
 }
 
+.ulug-logbook-badge {
+  font-family: var(--codeFont);
+  font-size: 0.64rem;
+  font-weight: 700;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--secondary);
+  color: var(--light);
+}
+
+.ulug-logbook-badge[hidden] {
+  display: none !important;
+}
+
 :root[saved-theme="dark"] .ulug-theme-btn .ulug-moon {
   display: none;
 }
@@ -291,7 +400,7 @@ export default (() => {
     display: none;
   }
 }
-`
+`)
 
   return UlugTopNav
 }) satisfies QuartzComponentConstructor

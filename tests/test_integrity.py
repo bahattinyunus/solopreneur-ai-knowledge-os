@@ -151,7 +151,7 @@ class TestRepositoryIntegrity(unittest.TestCase):
             )
 
     def test_knowledge_explorer_html(self):
-        """Verify Astro Starlight site scaffold, docs/.nojekyll, and docs/index.html portal entry."""
+        """Verify Quartz 4 site scaffold, docs/.nojekyll, and docs/index.html portal entry."""
         html_path = os.path.join(ROOT_DIR, "docs", "index.html")
         self.assertTrue(
             os.path.isfile(html_path),
@@ -167,21 +167,23 @@ class TestRepositoryIntegrity(unittest.TestCase):
             "docs/index.html must begin with a <!DOCTYPE html> declaration.",
         )
         self.assertIn(
-            "Astro Starlight",
+            "Quartz 4",
             html_content,
-            "docs/index.html must reference the Astro Starlight portal.",
+            "docs/index.html must reference the Quartz 4 portal.",
         )
         for site_rel in (
             "site/package.json",
-            "site/astro.config.mjs",
-            "site/src/content.config.ts",
-            "site/src/components/Footer.astro",
-            "site/src/styles/uaos-theme.css",
+            "site/quartz.config.ts",
+            "site/quartz.layout.ts",
+            "site/quartz/components/Footer.tsx",
+            "site/quartz/components/UlugTopNav.tsx",
+            "site/quartz/components/UlugHomeHero.tsx",
+            "site/quartz/styles/custom.scss",
         ):
             abs_site = os.path.join(ROOT_DIR, site_rel)
             self.assertTrue(
                 os.path.isfile(abs_site) and os.path.getsize(abs_site) > 0,
-                f"Missing Astro Starlight file: {site_rel}",
+                f"Missing Quartz 4 file: {site_rel}",
             )
         self.assertNotIn(
             "../README.md",

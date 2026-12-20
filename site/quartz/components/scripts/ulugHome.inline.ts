@@ -12,6 +12,7 @@ function foldTurkish(text: string): string {
 
 interface JumpEntry {
   title: string
+  foldedTitle: string
   sub: string
   kind: string
   href: string
@@ -56,6 +57,7 @@ document.addEventListener("nav", () => {
         const extra = a.dataset.search ?? ""
         entries.push({
           title,
+          foldedTitle: foldTurkish(title),
           sub,
           kind,
           href,
@@ -120,6 +122,15 @@ document.addEventListener("nav", () => {
 
       const matches = entries
         .filter((item) => tokens.every((t) => item.search.includes(t)))
+        .sort((a, b) => {
+          const score = (e: JumpEntry) => {
+            if (e.foldedTitle === folded) return 0
+            if (e.foldedTitle.startsWith(folded)) return 1
+            if (tokens.every((t) => e.foldedTitle.includes(t))) return 2
+            return 3
+          }
+          return score(a) - score(b) || a.title.localeCompare(b.title, "tr")
+        })
         .slice(0, 8)
 
       heroResults.innerHTML = ""
@@ -218,6 +229,16 @@ document.addEventListener("nav", () => {
     }
     document.addEventListener("click", handleDocClick)
     cleanups.push(() => document.removeEventListener("click", handleDocClick))
+
+    const handleSlashShortcut = (e: KeyboardEvent) => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return
+      const tag = (document.activeElement?.tagName || "").toLowerCase()
+      if (tag === "input" || tag === "textarea" || tag === "select") return
+      e.preventDefault()
+      heroInput.focus()
+    }
+    document.addEventListener("keydown", handleSlashShortcut)
+    cleanups.push(() => document.removeEventListener("keydown", handleSlashShortcut))
   }
 
   // 2. Master-Detail Observatory Catalog (`#ulug-catalog`)
@@ -229,6 +250,8 @@ document.addEventListener("nav", () => {
   const emptyEl = root.querySelector<HTMLElement>("[data-ulug-empty]")
   const resetBtn = root.querySelector<HTMLButtonElement>("[data-ulug-reset-filters]")
   const flagshipBtn = root.querySelector<HTMLButtonElement>("[data-ulug-flagship-toggle]")
+  const modulesBtn = root.querySelector<HTMLButtonElement>("[data-ulug-modules-toggle]")
+  const monosFilterBtn = root.querySelector<HTMLButtonElement>("[data-ulug-monos-filter-toggle]")
   const mobileSelect = root.querySelector<HTMLSelectElement>("[data-ulug-mobile-select]")
 
   const pillarTabs = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-ulug-pillar-tab]"))
@@ -240,19 +263,21 @@ document.addEventListener("nav", () => {
 
   let activePillar = "all"
   let flagshipOnly = false
+  let modulesOnly = false
+  let monosOnly = false
   let rawQuery = ""
   let activeFacultyKey = railBtns[0]?.dataset.ulugRailBtn ?? ""
 
   const applyCatalogState = () => {
     const folded = foldTurkish(rawQuery)
     const tokens = folded ? folded.split(/\s+/).filter(Boolean) : []
-    const isSearching = tokens.length > 0
+    const isSearching = tokens.length > 0 || modulesOnly || monosOnly
 
     if (catShell) {
       catShell.classList.toggle("is-searching", isSearching)
     }
     if (clearBtn) {
-      clearBtn.hidden = !isSearching
+      clearBtn.hidden = tokens.length === 0
     }
     for (const tab of pillarTabs) {
       const active = tab.dataset.ulugPillarTab === activePillar
@@ -262,6 +287,14 @@ document.addEventListener("nav", () => {
     if (flagshipBtn) {
       flagshipBtn.classList.toggle("is-active", flagshipOnly)
       flagshipBtn.setAttribute("aria-pressed", flagshipOnly ? "true" : "false")
+    }
+    if (modulesBtn) {
+      modulesBtn.classList.toggle("is-active", modulesOnly)
+      modulesBtn.setAttribute("aria-pressed", modulesOnly ? "true" : "false")
+    }
+    if (monosFilterBtn) {
+      monosFilterBtn.classList.toggle("is-active", monosOnly)
+      monosFilterBtn.setAttribute("aria-pressed", monosOnly ? "true" : "false")
     }
 
     // Update rail & mobile select visibility in browse mode
@@ -311,18 +344,22 @@ document.addEventListener("nav", () => {
         continue
       }
 
-      const facultyMatchesQuery = isSearching && tokens.every((t) => fSearch.includes(t))
+      const facultyMatchesQuery = tokens.length > 0 && tokens.every((t) => fSearch.includes(t))
       const deptLinks = Array.from(panel.querySelectorAll<HTMLElement>("[data-ulug-dept]"))
 
       let panelMatchedDepts = 0
       for (const link of deptLinks) {
         const dSearch = link.dataset.search ?? ""
         const isFlagship = link.dataset.flagship === "1"
+        const hasModules = Number(link.dataset.modules ?? "0") > 0
+        const hasMonos = Number(link.dataset.monographs ?? "0") > 0
         const flagshipOk = !flagshipOnly || isFlagship
+        const modulesOk = !modulesOnly || hasModules
+        const monosOk = !monosOnly || hasMonos
         const queryOk =
-          !isSearching || facultyMatchesQuery || tokens.every((t) => dSearch.includes(t))
+          tokens.length === 0 || facultyMatchesQuery || tokens.every((t) => dSearch.includes(t))
 
-        if (flagshipOk && queryOk) {
+        if (flagshipOk && modulesOk && monosOk && queryOk) {
           link.hidden = false
           panelMatchedDepts += 1
         } else {
@@ -421,9 +458,21 @@ document.addEventListener("nav", () => {
     applyCatalogState()
   })
 
+  bind(modulesBtn, "click", () => {
+    modulesOnly = !modulesOnly
+    applyCatalogState()
+  })
+
+  bind(monosFilterBtn, "click", () => {
+    monosOnly = !monosOnly
+    applyCatalogState()
+  })
+
   bind(resetBtn, "click", () => {
     activePillar = "all"
     flagshipOnly = false
+    modulesOnly = false
+    monosOnly = false
     rawQuery = ""
     if (searchInput) searchInput.value = ""
     activeFacultyKey = railBtns[0]?.dataset.ulugRailBtn ?? ""
@@ -468,6 +517,86 @@ document.addEventListener("nav", () => {
     modelsToggle.textContent = expanded ? "İlk 8 Modele Daralt" : "16 Modelin Tümünü Göster"
     modelsToggle.setAttribute("aria-expanded", expanded ? "true" : "false")
   })
+
+  // 6. Hydrate Continue Studying Strip & Catalog Study Badges from localStorage
+  const continueStrip = root.querySelector<HTMLElement>("[data-ulug-continue-strip]")
+  const continueChips = root.querySelector<HTMLElement>("[data-ulug-continue-chips]")
+  const allDeptCards = Array.from(root.querySelectorAll<HTMLAnchorElement>("[data-ulug-dept]"))
+
+  const syncHomeStudyState = () => {
+    try {
+      const raw = localStorage.getItem("ulug_study_logbook_v1")
+      const state = raw ? JSON.parse(raw) : { bookmarks: [], completed: [], recent: [] }
+      const bookmarks: Array<{ slug: string; title: string; kind: string }> = Array.isArray(
+        state.bookmarks,
+      )
+        ? state.bookmarks
+        : []
+      const completed: Array<{ slug: string; title: string; kind: string }> = Array.isArray(
+        state.completed,
+      )
+        ? state.completed
+        : []
+      const recent: Array<{ slug: string; title: string; kind: string }> = Array.isArray(
+        state.recent,
+      )
+        ? state.recent
+        : []
+
+      const bmSet = new Set(bookmarks.map((b) => b.slug))
+      const doneSet = new Set(completed.map((c) => c.slug))
+
+      for (const card of allDeptCards) {
+        const s = card.dataset.slug ?? ""
+        card.classList.toggle("is-bookmarked", bmSet.has(s))
+        card.classList.toggle("is-completed", doneSet.has(s))
+      }
+
+      if (continueStrip && continueChips) {
+        const combined: Array<{ slug: string; title: string; badge: string }> = []
+        const seen = new Set<string>()
+        for (const item of bookmarks.slice(0, 4)) {
+          if (seen.has(item.slug)) continue
+          seen.add(item.slug)
+          combined.push({ slug: item.slug, title: item.title, badge: "★ Listemde" })
+        }
+        for (const item of recent.slice(0, 5)) {
+          if (seen.has(item.slug) || combined.length >= 6) continue
+          seen.add(item.slug)
+          combined.push({ slug: item.slug, title: item.title, badge: item.kind || "Son Ziyaret" })
+        }
+
+        if (combined.length === 0) {
+          continueStrip.hidden = true
+          continueChips.innerHTML = ""
+        } else {
+          continueStrip.hidden = false
+          continueChips.innerHTML = ""
+          for (const entry of combined) {
+            const a = document.createElement("a")
+            a.className = "ulug-continue-chip internal"
+            a.href = `./${entry.slug}`
+
+            const tag = document.createElement("span")
+            tag.className = "ulug-continue-badge"
+            tag.textContent = entry.badge
+            a.appendChild(tag)
+
+            const titleEl = document.createElement("strong")
+            titleEl.textContent = entry.title
+            a.appendChild(titleEl)
+
+            continueChips.appendChild(a)
+          }
+        }
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }
+
+  bind(window, "ulug:study-updated", syncHomeStudyState)
+  syncHomeStudyState()
 
   applyCatalogState()
 

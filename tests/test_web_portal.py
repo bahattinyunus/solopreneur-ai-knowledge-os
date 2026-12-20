@@ -35,9 +35,14 @@ class TestQuartzInfrastructure(unittest.TestCase):
             "site/quartz/components/PageTitle.tsx",
             "site/quartz/components/UlugTopNav.tsx",
             "site/quartz/components/UlugHomeHero.tsx",
+            "site/quartz/components/UlugStudyBar.tsx",
+            "site/quartz/components/UlugPrevNext.tsx",
+            "site/quartz/components/pages/404.tsx",
             "site/quartz/components/scripts/ulugTopNav.inline.ts",
             "site/quartz/components/scripts/ulugHome.inline.ts",
+            "site/quartz/components/scripts/ulugStudy.inline.ts",
             "site/quartz/components/styles/ulugHome.scss",
+            "site/quartz/components/styles/ulugStudy.scss",
             "site/quartz/data/ulugData.ts",
             "site/quartz/styles/custom.scss",
             "site/quartz/static/icon.png",
@@ -60,10 +65,19 @@ class TestQuartzInfrastructure(unittest.TestCase):
 
         topnav = (ROOT / "site" / "quartz" / "components" / "UlugTopNav.tsx").read_text(encoding="utf-8")
         self.assertIn("data-ulug-toggle-theme", topnav)
+        self.assertIn("data-ulug-open-logbook", topnav)
+        self.assertIn("data-ulug-drawer", topnav)
 
         home_hero = (ROOT / "site" / "quartz" / "components" / "UlugHomeHero.tsx").read_text(encoding="utf-8")
         self.assertIn("ulug-cat-rail", home_hero)
         self.assertIn("data-ulug-hero-jump", home_hero)
+        self.assertIn("data-ulug-continue-strip", home_hero)
+        self.assertIn("data-ulug-modules-toggle", home_hero)
+        self.assertIn("data-ulug-monos-filter-toggle", home_hero)
+
+        not_found = (ROOT / "site" / "quartz" / "components" / "pages" / "404.tsx").read_text(encoding="utf-8")
+        self.assertIn("ulug-404", not_found)
+        self.assertIn("data-ulug-random-node", not_found)
 
         footer = (ROOT / "site" / "quartz" / "components" / "Footer.tsx").read_text(encoding="utf-8")
         self.assertIn("Arat Dynamics", footer)
@@ -75,10 +89,14 @@ class TestQuartzInfrastructure(unittest.TestCase):
         self.assertIn("Component.Backlinks(", layout)
         self.assertIn("Component.UlugTopNav(", layout)
         self.assertIn("Component.UlugHomeHero(", layout)
+        self.assertIn("Component.UlugStudyBar(", layout)
+        self.assertIn("Component.UlugPrevNext(", layout)
 
         comp_barrel = (ROOT / "site" / "quartz" / "components" / "index.ts").read_text(encoding="utf-8")
         self.assertIn("UlugTopNav", comp_barrel)
         self.assertIn("UlugHomeHero", comp_barrel)
+        self.assertIn("UlugStudyBar", comp_barrel)
+        self.assertIn("UlugPrevNext", comp_barrel)
 
         wf = (ROOT / ".github" / "workflows" / "deploy-pages.yml").read_text(encoding="utf-8")
         self.assertIn("sync_quartz_site.py", wf)

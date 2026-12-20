@@ -2,8 +2,8 @@
 """
 UAOS v5.5 — Web Portal Synchronization & Docs Entry Entrypoint.
 
-Delegates full Astro Starlight portal generation to `sync_starlight_site.py`
-and writes a lightweight fallback entrypoint under `docs/index.html`.
+Delegates full Quartz 4 knowledge vault generation to `sync_quartz_site.py`
+and writes a lightweight Semerkant Observatory fallback entrypoint under `docs/index.html`.
 """
 
 import os
@@ -51,13 +51,13 @@ def _write_if_changed(path: str, content: str) -> None:
 
 
 def _build_fallback_index_html(stats: dict) -> str:
-    """Render a minimal, clean fallback entry page pointing to the Astro Starlight portal."""
+    """Render a minimal, clean Semerkant Observatory fallback entry page pointing to the Quartz 4 portal."""
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UAOS v5.5 — Evrensel Akademik İşletim Sistemi Portalı</title>
+  <title>ULUĞ · UAOS v5.5 — Açık Bilim Gözlemevi</title>
   <meta http-equiv="refresh" content="0; url={PAGES_URL}" />
   <link rel="canonical" href="{PAGES_URL}" />
   <style>
@@ -67,37 +67,53 @@ def _build_fallback_index_html(stats: dict) -> str:
       min-height: 100vh;
       display: grid;
       place-items: center;
-      background: #080d17;
-      color: #dce4f0;
+      background: radial-gradient(circle at 20% 20%, rgba(226, 183, 91, 0.12), transparent 55%), #070A11;
+      color: #F7F5EF;
       font-family: system-ui, -apple-system, Segoe UI, sans-serif;
       padding: 2rem;
     }}
     main {{
-      max-width: 600px;
-      background: #0c1321;
-      border: 1px solid rgba(148, 163, 184, 0.22);
-      border-radius: 14px;
-      padding: 2rem;
-      line-height: 1.6;
+      max-width: 620px;
+      background: #0D121F;
+      border: 1px solid #1D2434;
+      border-radius: 16px;
+      padding: 2.2rem;
+      line-height: 1.65;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
     }}
-    h1 {{ margin-top: 0; font-size: 1.5rem; color: #9ceef4; }}
-    .meta {{ color: #94a3b8; font-size: 0.92rem; }}
-    .actions {{ display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }}
+    .badge {{
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #E2B75B;
+      background: rgba(226, 183, 91, 0.12);
+      border: 1px solid rgba(226, 183, 91, 0.35);
+      border-radius: 999px;
+      padding: 0.2rem 0.65rem;
+      margin-bottom: 0.75rem;
+    }}
+    h1 {{ margin: 0 0 0.65rem; font-size: 1.6rem; color: #F7F5EF; letter-spacing: -0.02em; }}
+    p {{ color: #D5DAE6; }}
+    .meta {{ color: #8A94A8; font-size: 0.9rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }}
+    .actions {{ display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.4rem; }}
     a {{
       display: inline-block;
-      padding: 0.6rem 1.1rem;
-      border-radius: 8px;
+      padding: 0.62rem 1.15rem;
+      border-radius: 10px;
       text-decoration: none;
       font-weight: 600;
+      font-size: 0.9rem;
     }}
-    a.primary {{ background: #12b8c4; color: #080d17; }}
-    a.secondary {{ border: 1px solid rgba(148, 163, 184, 0.35); color: #dce4f0; }}
+    a.primary {{ background: #E2B75B; color: #070A11; }}
+    a.secondary {{ border: 1px solid #2A344B; color: #F7F5EF; }}
   </style>
 </head>
 <body>
   <main>
-    <h1>UAOS v5.5 — Evrensel Akademik İşletim Sistemi</h1>
-    <p>Bu portal artık resmi <strong>Quartz 4</strong> bilgi grafiği altyapısı ile <code>site/</code> altından yayınlanmaktadır.</p>
+    <span class="badge">UAOS v5.5 · SEMERKANT RASATHANESİ</span>
+    <h1>ULUĞ — Açık Bilim Gözlemevi</h1>
+    <p>Bu portal resmi <strong>Quartz 4</strong> bilgi grafiği altyapısı ile <code>site/</code> altından yayınlanmaktadır.</p>
     <p class="meta">{stats['containers']} Fakülte · {stats['disciplines']} Disiplin · {stats['modules']} Kademe · {stats['course_modules']} Ders Modülü · {stats['monographs']} Araştırma Monografı</p>
     <div class="actions">
       <a class="primary" href="{PAGES_URL}">ULUĞ Portalına Git →</a>

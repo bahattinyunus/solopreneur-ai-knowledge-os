@@ -161,3 +161,46 @@ article th {
     scroll-behavior: auto;
   }
 }
+
+// 5. Keyboard Accessibility & Clean Academic Print Stylesheet
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+@media print {
+  .ulug-topnav,
+  .ulug-progress-track,
+  .ulug-study-bar,
+  .ulug-back-top,
+  .ulug-prevnext,
+  .ulug-drawer,
+  .ulug-drawer-backdrop,
+  .sidebar,
+  footer.ulug-footer {
+    display: none !important;
+  }
+
+  .page,
+  .page > #quartz-body,
+  .page > #quartz-body > .center {
+    display: block !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  article {
+    font-size: 11pt;
+    line-height: 1.55;
+    color: #000 !important;
+  }
+
+  article pre,
+  article blockquote {
+    break-inside: avoid;
+  }
+}

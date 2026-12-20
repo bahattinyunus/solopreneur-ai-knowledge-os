@@ -4,7 +4,12 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [Component.UlugTopNav()],
-  afterBody: [],
+  afterBody: [
+    Component.ConditionalRender({
+      component: Component.UlugPrevNext(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+  ],
   footer: Component.Footer({
     links: {
       "ULUĞ Mimarisi": "00-Baslangic/ulug-mimarisi",
@@ -37,6 +42,10 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.ConditionalRender({
       component: Component.TagList(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
+    Component.ConditionalRender({
+      component: Component.UlugStudyBar(),
       condition: (page) => page.fileData.slug !== "index",
     }),
   ],

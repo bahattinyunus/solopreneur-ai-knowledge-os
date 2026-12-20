@@ -1324,3 +1324,75 @@
     padding: 1.3rem;
   }
 }
+
+/* Personalized Continue Studying Strip */
+.ulug-continue-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem 1.2rem;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--secondary) 28%, var(--lightgray));
+  background: color-mix(in srgb, var(--secondary) 5%, var(--light));
+}
+
+.ulug-continue-strip[hidden] {
+  display: none !important;
+}
+
+.ulug-continue-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ulug-continue-title {
+  display: block;
+  font-family: var(--titleFont);
+  font-size: 1.05rem;
+  color: var(--dark);
+}
+
+.ulug-continue-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.ulug-continue-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.72rem;
+  border-radius: 9px;
+  border: 1px solid var(--lightgray);
+  background: var(--light) !important;
+  color: var(--dark);
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ulug-continue-chip:hover {
+  border-color: var(--secondary);
+  background: var(--highlight) !important;
+}
+
+.ulug-continue-badge {
+  font-family: var(--codeFont);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--tertiary);
+}
+
+/* Catalog card bookmark & completion indicators */
+.ulug-dept-card.is-bookmarked {
+  box-shadow: inset 3px 0 0 var(--secondary);
+}
+
+.ulug-dept-card.is-completed {
+  box-shadow: inset 3px 0 0 var(--tertiary);
+  background: color-mix(in srgb, var(--tertiary) 6%, transparent) !important;
+}

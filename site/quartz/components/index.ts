@@ -25,6 +25,8 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import UlugTopNav from "./UlugTopNav"
 import UlugHomeHero from "./UlugHomeHero"
+import UlugStudyBar from "./UlugStudyBar"
+import UlugPrevNext from "./UlugPrevNext"
 
 export {
   ArticleTitle,
@@ -54,4 +56,6 @@ export {
   ConditionalRender,
   UlugTopNav,
   UlugHomeHero,
+  UlugStudyBar,
+  UlugPrevNext,
 }
