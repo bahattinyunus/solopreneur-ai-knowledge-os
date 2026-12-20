@@ -6,11 +6,11 @@ import { foldTurkish, useApp } from "../lib/store"
 type SortKey = "flagship" | "alpha" | "modules"
 
 export function DirectoryPage() {
-  const { catalog, allDisciplines, isBookmarked, isCompleted } = useApp()
+  const { catalog, uniDisciplines, isBookmarked, isCompleted } = useApp()
   const [searchParams, setSearchParams] = useSearchParams()
 
-  const activePillar = searchParams.get("pillar") || "all"
-  const activeFaculty = searchParams.get("faculty") || "all"
+  const activeGroup = searchParams.get("group") || "all"
+  const activeDegree = searchParams.get("degree") || (activeGroup === "onlisans" ? "onlisans" : "all")
   const flagshipOnly = searchParams.get("flagship") === "1"
 
   const [query, setQuery] = useState(searchParams.get("q") || "")
@@ -20,21 +20,13 @@ export function DirectoryPage() {
 
   if (!catalog) return null
 
-  const availableFaculties = useMemo(
-    () =>
-      activePillar === "all"
-        ? catalog.faculties
-        : catalog.faculties.filter((f) => f.pillar_id === activePillar),
-    [catalog.faculties, activePillar],
-  )
-
   const filtered = useMemo(() => {
     const folded = foldTurkish(query)
     const tokens = folded ? folded.split(/\s+/).filter(Boolean) : []
 
-    const list = allDisciplines.filter((d) => {
-      if (activePillar !== "all" && d.pillar_id !== activePillar) return false
-      if (activeFaculty !== "all" && d.faculty_key !== activeFaculty) return false
+    const list = uniDisciplines.filter((d) => {
+      if (activeDegree !== "all" && d.degree_level !== activeDegree) return false
+      if (activeGroup !== "all" && d.uni_group !== activeGroup) return false
       if (flagshipOnly && !d.flagship) return false
       if (modulesOnly && d.modules === 0) return false
       if (monosOnly && d.monographs === 0) return false
@@ -47,13 +39,16 @@ export function DirectoryPage() {
       if (sortBy === "modules") return b.modules - a.modules || a.name.localeCompare(b.name, "tr")
       return Number(b.flagship) - Number(a.flagship) || a.name.localeCompare(b.name, "tr")
     })
-  }, [allDisciplines, activePillar, activeFaculty, flagshipOnly, modulesOnly, monosOnly, query, sortBy])
+  }, [uniDisciplines, activeDegree, activeGroup, flagshipOnly, modulesOnly, monosOnly, query, sortBy])
 
   const updateParam = (key: string, val: string | null) => {
     const next = new URLSearchParams(searchParams)
     if (!val || val === "all" || val === "0") next.delete(key)
     else next.set(key, val)
-    if (key === "pillar") next.delete("faculty")
+    if (key === "degree") next.delete("group")
+    if (key === "group" && val && val !== "all") {
+      next.delete("degree")
+    }
     setSearchParams(next, { replace: true })
   }
 
@@ -65,29 +60,56 @@ export function DirectoryPage() {
     setSearchParams({}, { replace: true })
   }
 
-  const selectedFacultyObj =
-    activeFaculty !== "all" ? catalog.faculties.find((f) => f.key === activeFaculty) : null
+  const selectedGroupObj =
+    activeGroup !== "all" ? catalog.uni_groups.find((g) => g.id === activeGroup) : null
 
   return (
     <div className="space-y-6 pb-12">
-      {/* Header */}
+      {/* Header + Degree Level Switcher */}
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-zinc-200 pb-5 dark:border-zinc-800/80">
         <div>
           <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-indigo-500">
-            Akademik Bölüm Dizini
+            Üniversite Bölümleri Dizini
           </div>
           <h1 className="mt-1 text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
-            {selectedFacultyObj ? selectedFacultyObj.title : "374 Akademik Bölüm"}
+            {selectedGroupObj
+              ? selectedGroupObj.title
+              : activeDegree === "lisans"
+                ? `Lisans Bölümleri (${catalog.stats.lisans})`
+                : activeDegree === "onlisans"
+                  ? `Ön Lisans / MYO Programları (${catalog.stats.onlisans})`
+                  : `Tüm Üniversite Bölümleri (${catalog.stats.uni_disciplines})`}
           </h1>
-          {selectedFacultyObj?.summary && (
+          {selectedGroupObj?.subtitle && (
             <p className="mt-1 max-w-2xl text-xs text-zinc-500 dark:text-zinc-400">
-              {selectedFacultyObj.summary}
+              {selectedGroupObj.subtitle}
             </p>
           )}
         </div>
-        <div className="font-mono text-xs text-zinc-500 dark:text-zinc-400">
-          <strong className="text-zinc-900 dark:text-zinc-100">{filtered.length}</strong> /{" "}
-          {allDisciplines.length} bölüm
+
+        {/* Degree Level Segmented Control */}
+        <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100/70 p-0.5 text-xs dark:border-zinc-800 dark:bg-zinc-900">
+          {[
+            { id: "all", label: `Tümü (${catalog.stats.uni_disciplines})` },
+            { id: "lisans", label: `Lisans (${catalog.stats.lisans})` },
+            { id: "onlisans", label: `Ön Lisans (${catalog.stats.onlisans})` },
+          ].map((tab) => {
+            const active = activeGroup === "all" && activeDegree === tab.id
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => updateParam("degree", tab.id)}
+                className={`rounded-md px-3 py-1.5 font-medium transition ${
+                  active
+                    ? "bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white"
+                    : "text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
+                }`}
+              >
+                {tab.label}
+              </button>
+            )
+          })}
         </div>
       </div>
 
@@ -100,24 +122,10 @@ export function DirectoryPage() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Bölüm veya fakülte adına göre anında süz..."
+              placeholder="Bölüm adına göre anında süz (örn: bilgisayar, tıp, hukuk, iktisat)..."
               className="w-full rounded-lg border border-zinc-200 bg-white py-2 pr-3 pl-9 text-sm text-zinc-900 placeholder-zinc-400 outline-none focus:border-indigo-500 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-100"
             />
           </div>
-
-          <select
-            value={activeFaculty}
-            onChange={(e) => updateParam("faculty", e.target.value)}
-            aria-label="Fakülte seç"
-            className="rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs font-medium text-zinc-700 outline-none focus:border-indigo-500 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-200"
-          >
-            <option value="all">Tüm Fakülteler ({availableFaculties.length})</option>
-            {availableFaculties.map((f) => (
-              <option key={f.key} value={f.key}>
-                {f.title} ({f.dept_count})
-              </option>
-            ))}
-          </select>
 
           <select
             value={sortBy}
@@ -129,34 +137,38 @@ export function DirectoryPage() {
             <option value="alpha">Alfabetik (A–Z)</option>
             <option value="modules">En Çok Modül</option>
           </select>
+
+          <span className="font-mono text-xs text-zinc-500">
+            <strong className="text-zinc-900 dark:text-zinc-100">{filtered.length}</strong> sonuç
+          </span>
         </div>
 
-        {/* Pillar Pills & Facet Toggles */}
+        {/* 9 University Group Pills */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
             <button
               type="button"
-              onClick={() => updateParam("pillar", "all")}
+              onClick={() => updateParam("group", "all")}
               className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
-                activePillar === "all"
+                activeGroup === "all"
                   ? "bg-indigo-600 text-white"
                   : "border border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-400"
               }`}
             >
-              Tümü
+              Tüm Alanlar
             </button>
-            {catalog.pillars.map((p) => (
+            {catalog.uni_groups.map((g) => (
               <button
-                key={p.id}
+                key={g.id}
                 type="button"
-                onClick={() => updateParam("pillar", p.id)}
+                onClick={() => updateParam("group", g.id)}
                 className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
-                  activePillar === p.id
+                  activeGroup === g.id
                     ? "bg-indigo-600 text-white"
                     : "border border-zinc-200 bg-white text-zinc-600 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-400"
                 }`}
               >
-                {p.code}. {p.title.split(",")[0].split(" ve ")[0]}
+                {g.title.split(",")[0].split(" & ")[0]} ({g.dept_count})
               </button>
             ))}
           </div>
@@ -195,8 +207,8 @@ export function DirectoryPage() {
             >
               Monograflı
             </button>
-            {(activePillar !== "all" ||
-              activeFaculty !== "all" ||
+            {(activeGroup !== "all" ||
+              activeDegree !== "all" ||
               flagshipOnly ||
               modulesOnly ||
               monosOnly ||
@@ -218,7 +230,7 @@ export function DirectoryPage() {
       {filtered.length === 0 ? (
         <div className="rounded-xl border border-dashed border-zinc-300 py-16 text-center dark:border-zinc-800">
           <p className="text-sm font-medium text-zinc-700 dark:text-zinc-300">
-            Seçili filtrelere uyan bölüm bulunamadı.
+            Seçili filtrelere uyan üniversite bölümü bulunamadı.
           </p>
           <button
             type="button"
@@ -247,15 +259,19 @@ export function DirectoryPage() {
                     <div className="flex shrink-0 items-center gap-1">
                       {done && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />}
                       {bm && <Bookmark className="h-3.5 w-3.5 fill-indigo-500 text-indigo-500" />}
-                      {d.flagship && (
+                      {d.flagship ? (
                         <span className="rounded bg-amber-500/15 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-amber-600 dark:text-amber-400">
                           7/7
+                        </span>
+                      ) : (
+                        <span className="rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400">
+                          {d.degree_level === "onlisans" ? "MYO" : "Lisans"}
                         </span>
                       )}
                     </div>
                   </div>
                   <div className="mt-1 truncate text-xs text-zinc-500 dark:text-zinc-400">
-                    {d.faculty_title}
+                    {d.uni_group_title}
                   </div>
                 </div>
                 <div className="mt-3 flex items-center gap-2 font-mono text-[11px] text-zinc-400">

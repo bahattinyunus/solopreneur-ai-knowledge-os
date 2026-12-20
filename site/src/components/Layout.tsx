@@ -3,11 +3,8 @@ import { Link, NavLink, useLocation, useNavigate } from "react-router-dom"
 import {
   Bookmark,
   BookOpen,
-  ChevronDown,
-  ChevronRight,
-  Code2,
-  Compass,
   FileText,
+  FolderKanban,
   GraduationCap,
   Home,
   Menu,
@@ -21,33 +18,29 @@ import { useApp } from "../lib/store"
 import { CommandPalette } from "./CommandPalette"
 
 export function Layout({ children }: { children: React.ReactNode }) {
-  const { catalog, allDisciplines, dark, toggleTheme, setPaletteOpen, study } = useApp()
+  const { catalog, uniDisciplines, dark, toggleTheme, setPaletteOpen, study } = useApp()
   const [mobileOpen, setMobileOpen] = useState(false)
-  const [openPillars, setOpenPillars] = useState<Record<string, boolean>>({
-    "fen-muhendislik": true,
-  })
   const location = useLocation()
   const navigate = useNavigate()
 
-  const togglePillar = (id: string) =>
-    setOpenPillars((prev) => ({ ...prev, [id]: !prev[id] }))
-
   const openRandom = () => {
-    if (allDisciplines.length === 0) return
-    const pick = allDisciplines[Math.floor(Math.random() * allDisciplines.length)]
+    if (uniDisciplines.length === 0) return
+    const pick = uniDisciplines[Math.floor(Math.random() * uniDisciplines.length)]
     setMobileOpen(false)
     navigate(`/p/${pick.page_slug}`)
   }
 
   const savedCount = study.bookmarks.length + study.completed.length
+  const activeGroup =
+    location.pathname === "/directory" ? new URLSearchParams(location.search).get("group") : null
 
   const primaryLinks = [
     { to: "/", label: "Keşfet", icon: Home, end: true },
     {
       to: "/directory",
-      label: "374 Bölüm Dizini",
+      label: "Üniversite Bölümleri",
       icon: GraduationCap,
-      badge: catalog?.stats.disciplines,
+      badge: catalog?.stats.uni_disciplines,
     },
     {
       to: "/modules",
@@ -61,13 +54,16 @@ export function Layout({ children }: { children: React.ReactNode }) {
       icon: FileText,
       badge: catalog?.stats.monographs,
     },
-    { to: "/tracks", label: "Polimatik Rotalar", icon: Compass, badge: catalog?.stats.tracks },
-    { to: "/labs", label: "Kod Laboratuvarı", icon: Code2, badge: catalog?.stats.labs },
     {
       to: "/logbook",
       label: "Çalışma Defterim",
       icon: Bookmark,
       badge: savedCount > 0 ? savedCount : undefined,
+    },
+    {
+      to: "/extras",
+      label: "Diğer Kaynaklar",
+      icon: FolderKanban,
     },
   ]
 
@@ -115,7 +111,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         >
           <span className="flex items-center gap-2">
             <Search className="h-3.5 w-3.5" />
-            <span>Hızlı ara...</span>
+            <span>Bölüm ara...</span>
           </span>
           <kbd className="rounded border border-zinc-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-zinc-400 dark:border-zinc-700 dark:bg-zinc-950">
             Ctrl K
@@ -123,7 +119,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         </button>
       </div>
 
-      {/* Primary Nav + Expandable 5 Pillars -> 21 Faculties */}
+      {/* Primary Nav + 9 Clean University Groups */}
       <nav className="flex-1 space-y-5 overflow-y-auto px-3 pb-6">
         <div className="space-y-0.5">
           {primaryLinks.map((item) => {
@@ -156,63 +152,31 @@ export function Layout({ children }: { children: React.ReactNode }) {
           })}
         </div>
 
-        {/* 5 Pillars -> 21 Faculties Tree */}
+        {/* Clean University Groups (Lisans 01-08 + Ön Lisans 09) */}
         {catalog && (
           <div>
             <div className="mb-1.5 px-2.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
-              5 Bilim Alanı · 21 Fakülte
+              Üniversite Alanları
             </div>
-            <div className="space-y-1">
-              {catalog.pillars.map((p) => {
-                const isOpen = !!openPillars[p.id]
-                const facs = catalog.faculties.filter((f) => f.pillar_id === p.id)
+            <div className="space-y-0.5">
+              {catalog.uni_groups.map((g) => {
+                const isActive = activeGroup === g.id
                 return (
-                  <div key={p.id}>
-                    <button
-                      type="button"
-                      onClick={() => togglePillar(p.id)}
-                      className="flex w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-left text-xs font-medium text-zinc-700 transition hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-900"
-                    >
-                      <span className="flex items-center gap-1.5 truncate">
-                        {isOpen ? (
-                          <ChevronDown className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
-                        ) : (
-                          <ChevronRight className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
-                        )}
-                        <span className="truncate">{p.title}</span>
-                      </span>
-                      <span className="ml-2 shrink-0 font-mono text-[10px] text-zinc-400">
-                        {p.dept_count}
-                      </span>
-                    </button>
-
-                    {isOpen && (
-                      <div className="mt-0.5 ml-3.5 space-y-0.5 border-l border-zinc-200 pl-2.5 dark:border-zinc-800">
-                        {facs.map((f) => {
-                          const active =
-                            location.pathname === "/directory" &&
-                            new URLSearchParams(location.search).get("faculty") === f.key
-                          return (
-                            <Link
-                              key={f.key}
-                              to={`/directory?faculty=${encodeURIComponent(f.key)}`}
-                              onClick={() => setMobileOpen(false)}
-                              className={`flex items-center justify-between rounded-md px-2 py-1.5 text-xs transition ${
-                                active
-                                  ? "bg-indigo-500/10 font-medium text-indigo-600 dark:text-indigo-300"
-                                  : "text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-200"
-                              }`}
-                            >
-                              <span className="truncate">{f.title}</span>
-                              <span className="ml-1.5 shrink-0 font-mono text-[10px] opacity-70">
-                                {f.dept_count}
-                              </span>
-                            </Link>
-                          )
-                        })}
-                      </div>
-                    )}
-                  </div>
+                  <Link
+                    key={g.id}
+                    to={`/directory?group=${encodeURIComponent(g.id)}`}
+                    onClick={() => setMobileOpen(false)}
+                    className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs transition ${
+                      isActive
+                        ? "bg-indigo-500/10 font-medium text-indigo-600 dark:text-indigo-300"
+                        : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
+                    }`}
+                  >
+                    <span className="truncate">{g.title}</span>
+                    <span className="ml-2 shrink-0 font-mono text-[10px] opacity-70">
+                      {g.dept_count}
+                    </span>
+                  </Link>
                 )
               })}
             </div>
@@ -234,7 +198,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           type="button"
           onClick={openRandom}
           className="inline-flex items-center gap-1 rounded-md px-2 py-1 font-medium text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
-          title="Rastgele bir bölüm keşfet"
+          title="Rastgele üniversite bölümü keşfet"
         >
           <Shuffle className="h-3.5 w-3.5" />
           <span>Rastgele</span>
@@ -267,7 +231,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
       {/* Main Content Shell */}
       <div className="flex min-h-screen flex-col lg:pl-64">
-        {/* Clean Minimal Sticky Header */}
         <header className="sticky top-0 z-20 flex h-14 items-center justify-between gap-3 border-b border-zinc-200/80 bg-white/80 px-4 backdrop-blur-md lg:px-8 dark:border-zinc-800/70 dark:bg-zinc-950/80">
           <div className="flex items-center gap-2.5">
             <button
@@ -285,7 +248,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               className="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs text-zinc-500 transition hover:border-zinc-300 hover:text-zinc-800 sm:w-80 dark:border-zinc-800 dark:bg-zinc-900/70 dark:text-zinc-400 dark:hover:border-zinc-700 dark:hover:text-zinc-200"
             >
               <Search className="h-3.5 w-3.5 shrink-0" />
-              <span className="truncate">Bölüm, fakülte veya ders modülü ara...</span>
+              <span className="truncate">Üniversite bölümü, ders modülü veya monograf ara...</span>
               <kbd className="ml-auto hidden rounded border border-zinc-200 bg-white px-1.5 py-0.5 font-mono text-[10px] sm:inline dark:border-zinc-700 dark:bg-zinc-950">
                 Ctrl K
               </kbd>
@@ -294,10 +257,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
           <div className="flex items-center gap-2">
             <Link
-              to="/p/guide--ulug-mimarisi"
+              to="/extras"
               className="hidden rounded-lg px-2.5 py-1.5 text-xs font-medium text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 md:inline-flex dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100"
             >
-              Mimari (00–06)
+              Diğer Kaynaklar
             </Link>
             <button
               type="button"
@@ -320,7 +283,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
         </header>
 
-        {/* Page Body */}
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 lg:px-8">{children}</main>
       </div>
 

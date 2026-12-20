@@ -42,6 +42,8 @@ function readStudy(): StudyState {
 interface AppContextValue {
   catalog: CatalogData | null
   allDisciplines: DisciplineItem[]
+  uniDisciplines: DisciplineItem[]
+  extraDisciplines: DisciplineItem[]
   loading: boolean
   error: string | null
   dark: boolean
@@ -166,9 +168,21 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     [catalog],
   )
 
+  const uniDisciplines = useMemo(
+    () => allDisciplines.filter((d) => d.degree_level !== "extra"),
+    [allDisciplines],
+  )
+
+  const extraDisciplines = useMemo(
+    () => allDisciplines.filter((d) => d.degree_level === "extra"),
+    [allDisciplines],
+  )
+
   const value: AppContextValue = {
     catalog,
     allDisciplines,
+    uniDisciplines,
+    extraDisciplines,
     loading,
     error,
     dark,

@@ -65,6 +65,75 @@ _TR_FOLD_MAP = str.maketrans({
     "ü": "u", "Ü": "u",
 })
 
+# Non-university / extra containers tucked under "Diğer Kaynaklar"
+EXTRA_CONTAINERS = {
+    "ozel_arastirma_alanlari": "Özel & Sınır Araştırma",
+    "kariyer_ve_sertifikasyonlar": "Kariyer & Sertifikasyon",
+    "meta_yetkinlikler_ve_gelisim": "Meta-Yetkinlikler",
+    "epistemik": "Epistemoloji & Bilim Felsefesi",
+    "genel": "Genel Metodoloji & Arşiv",
+}
+
+UNI_GROUPS = [
+    ("bilisim-yz", "01", "Bilişim, Bilgisayar & Yapay Zeka", "Bilgisayar, yazılım, yapay zeka, siber güvenlik ve veri bilimi bölümleri."),
+    ("muhendislik", "02", "Mühendislik & Teknoloji", "Elektrik-elektronik, makine, inşaat, endüstri, havacılık ve ileri mühendislik."),
+    ("tip-saglik", "03", "Tıp, Sağlık & Yaşam Bilimleri", "Tıp, diş hekimliği, eczacılık, hemşirelik, tarım, veterinerlik ve spor bilimleri."),
+    ("fen-bilimleri", "04", "Fen & Temel Bilimler", "Matematik, fizik, kimya, biyoloji, astronomi ve istatistik."),
+    ("iktisat-isletme", "05", "İktisat, İşletme & Yönetim (İİBF)", "İktisat, işletme, finans, maliye, uluslararası ticaret ve yönetim bilimleri."),
+    ("hukuk-sosyal", "06", "Hukuk, Siyaset & Sosyal Bilimler", "Hukuk, uluslararası ilişkiler, psikoloji, sosyoloji, tarih, felsefe, ilahiyat ve savunma."),
+    ("egitim", "07", "Eğitim & Öğretmenlik", "Pedagoji, fen/matematik, dil ve özel eğitim öğretmenlik bölümleri."),
+    ("mimarlik-sanat-dil", "08", "Mimarlık, Sanat, İletişim, Dil & Turizm", "Mimarlık, tasarım, güzel sanatlar, medya, filoloji, edebiyat ve gastronomi."),
+    ("onlisans", "09", "Ön Lisans & Meslek Yüksekokulu (MYO)", "2 yıllık uygulamalı teknik, sağlık, bilişim ve mesleki yüksekokul programları."),
+]
+
+_CS_KEYWORDS = (
+    "bilgisayar", "yazilim", "yapay zeka", "siber guvenlik", "adli bilisim",
+    "bilisim sistemleri", "yonetim bilisim", "beyin-bilgisayar", "modelleme ve simulasyon",
+    "akilli gorsel", "uzay zaman bilgi",
+)
+
+_IIBF_KEYWORDS = (
+    "iktisat", "ekonomi", "ekonometri", "isletme", "maliye", "muhasebe", "finans",
+    "dis ticaret", "uluslararasi ticaret", "lojistik", "girisimcilik", "aktuerya",
+    "sigortacilik", "insan kaynaklari", "calisma ekonomisi", "havacilik yonetimi",
+    "enerji yonetimi", "yenilik yonetimi", "stratejik hammadde", "su sektoru ekonomisi",
+)
+
+
+def _classify_discipline(container_key: str, dept_name: str) -> tuple:
+    """Return (degree_level, group_id, group_title) for clean academic UI taxonomy."""
+    if container_key in EXTRA_CONTAINERS:
+        return ("extra", "diger", EXTRA_CONTAINERS[container_key])
+    if container_key == "on_lisans_programlari":
+        return ("onlisans", "onlisans", "Ön Lisans & Meslek Yüksekokulu (MYO)")
+
+    folded = _tr_fold(dept_name)
+    if container_key == "meta_muhendislik":
+        if any(k in folded for k in _CS_KEYWORDS):
+            return ("lisans", "bilisim-yz", "Bilişim, Bilgisayar & Yapay Zeka")
+        return ("lisans", "muhendislik", "Mühendislik & Teknoloji")
+
+    if container_key == "temel_bilimler":
+        return ("lisans", "fen-bilimleri", "Fen & Temel Bilimler")
+
+    if container_key in ("saglik", "tarim_ve_ziraat_bilimleri", "spor_bilimleri"):
+        return ("lisans", "tip-saglik", "Tıp, Sağlık & Yaşam Bilimleri")
+
+    if container_key == "sosyal_ve_beseri_bilimler":
+        if any(k in folded for k in _CS_KEYWORDS):
+            return ("lisans", "bilisim-yz", "Bilişim, Bilgisayar & Yapay Zeka")
+        if any(k in folded for k in _IIBF_KEYWORDS):
+            return ("lisans", "iktisat-isletme", "İktisat, İşletme & Yönetim (İİBF)")
+        return ("lisans", "hukuk-sosyal", "Hukuk, Siyaset & Sosyal Bilimler")
+
+    if container_key in ("hukuk_bilimi", "ilahiyat_ve_din", "askeri_bilimler_ve_savunma_teknolojileri"):
+        return ("lisans", "hukuk-sosyal", "Hukuk, Siyaset & Sosyal Bilimler")
+
+    if container_key == "ogretmenlik":
+        return ("lisans", "egitim", "Eğitim & Öğretmenlik")
+
+    return ("lisans", "mimarlik-sanat-dil", "Mimarlık, Sanat, İletişim, Dil & Turizm")
+
 
 def _tr_fold(text: str) -> str:
     return (text or "").translate(_TR_FOLD_MAP).lower().strip()
@@ -719,6 +788,7 @@ def sync_web_app() -> dict:
             disc_rows = []
             for d in c_discs:
                 d_ps = dept_slug_map[(ck, d["slug"])]
+                deg_level, grp_id, grp_title = _classify_discipline(ck, d["name"])
                 disc_rows.append({
                     "slug": d["slug"],
                     "page_slug": d_ps,
@@ -726,11 +796,14 @@ def sync_web_app() -> dict:
                     "faculty_key": ck,
                     "faculty_title": c_title,
                     "pillar_id": p_id,
+                    "degree_level": deg_level,
+                    "uni_group": grp_id,
+                    "uni_group_title": grp_title,
                     "tier_count": d["tier_count"],
                     "flagship": bool(d["is_full_tier"]),
                     "modules": d["course_module_count"],
                     "monographs": len(d["research_papers"]),
-                    "search": _tr_fold(f"{d['name']} {c_title} {p['title']}"),
+                    "search": _tr_fold(f"{d['name']} {c_title} {grp_title}"),
                 })
             faculties_catalog.append({
                 "key": ck,
@@ -738,12 +811,33 @@ def sync_web_app() -> dict:
                 "summary": c_obj.get("summary", ""),
                 "pillar_id": p_id,
                 "pillar_title": p["title"],
+                "is_extra": ck in EXTRA_CONTAINERS,
                 "dept_count": len(c_discs),
                 "flagship_count": sum(1 for d in c_discs if d["is_full_tier"]),
                 "module_count": len(c_mods),
                 "monograph_count": len(c_monos),
                 "disciplines": disc_rows,
             })
+
+    all_disc_rows = [d for f in faculties_catalog for d in f["disciplines"]]
+    uni_groups_catalog = []
+    for g_id, g_code, g_title, g_sub in UNI_GROUPS:
+        g_discs = [d for d in all_disc_rows if d["uni_group"] == g_id]
+        uni_groups_catalog.append({
+            "id": g_id,
+            "code": g_code,
+            "title": g_title,
+            "subtitle": g_sub,
+            "degree_level": "onlisans" if g_id == "onlisans" else "lisans",
+            "dept_count": len(g_discs),
+            "flagship_count": sum(1 for d in g_discs if d["flagship"]),
+            "module_count": sum(d["modules"] for d in g_discs),
+            "monograph_count": sum(d["monographs"] for d in g_discs),
+        })
+
+    lisans_count = sum(1 for d in all_disc_rows if d["degree_level"] == "lisans")
+    onlisans_count = sum(1 for d in all_disc_rows if d["degree_level"] == "onlisans")
+    extra_disc_count = sum(1 for d in all_disc_rows if d["degree_level"] == "extra")
 
     tiers_catalog = []
     for code in sorted(TIER_NAMES.keys()):
@@ -764,6 +858,10 @@ def sync_web_app() -> dict:
         "containers": len(faculties_catalog),
         "faculties": len(faculties_catalog),
         "disciplines": len(disciplines),
+        "uni_disciplines": lisans_count + onlisans_count,
+        "lisans": lisans_count,
+        "onlisans": onlisans_count,
+        "extra_disciplines": extra_disc_count,
         "modules": sum(d["tier_count"] for d in disciplines),
         "flagships": sum(1 for d in disciplines if d["is_full_tier"]),
         "course_modules": len(course_modules),
@@ -777,6 +875,7 @@ def sync_web_app() -> dict:
 
     catalog = {
         "stats": stats,
+        "uni_groups": uni_groups_catalog,
         "pillars": pillars_catalog,
         "faculties": faculties_catalog,
         "tiers": tiers_catalog,

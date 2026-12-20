@@ -37,7 +37,7 @@ class TestWebPortalInfrastructure(unittest.TestCase):
             "site/src/pages/DirectoryPage.tsx",
             "site/src/pages/ModulesPage.tsx",
             "site/src/pages/MonographsPage.tsx",
-            "site/src/pages/TracksAndLabsPage.tsx",
+            "site/src/pages/ExtrasPage.tsx",
             "site/src/pages/LogbookPage.tsx",
             "site/src/pages/PageView.tsx",
             "scripts/sync_web_app.py",
@@ -87,6 +87,11 @@ class TestWebPortalDataSync(unittest.TestCase):
     def test_catalog_and_page_counts(self):
         catalog = json.loads((self.data_dir / "catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(len(catalog["pillars"]), 5)
+        self.assertEqual(len(catalog["uni_groups"]), 9)
+        self.assertEqual(catalog["stats"]["lisans"], 237)
+        self.assertEqual(catalog["stats"]["onlisans"], 72)
+        self.assertEqual(catalog["stats"]["uni_disciplines"], 309)
+        self.assertEqual(catalog["stats"]["extra_disciplines"], 65)
         self.assertEqual(len(catalog["faculties"]), 21)
         self.assertEqual(sum(len(f["disciplines"]) for f in catalog["faculties"]), 374)
         self.assertEqual(len(catalog["tiers"]), 7)

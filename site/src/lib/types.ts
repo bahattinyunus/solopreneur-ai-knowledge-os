@@ -3,6 +3,10 @@ export interface Stats {
   containers: number
   faculties: number
   disciplines: number
+  uni_disciplines: number
+  lisans: number
+  onlisans: number
+  extra_disciplines: number
   modules: number
   flagships: number
   course_modules: number
@@ -12,6 +16,18 @@ export interface Stats {
   extra_docs: number
   mental_models: number
   total_pages: number
+}
+
+export interface UniGroup {
+  id: string
+  code: string
+  title: string
+  subtitle: string
+  degree_level: "lisans" | "onlisans"
+  dept_count: number
+  flagship_count: number
+  module_count: number
+  monograph_count: number
 }
 
 export interface Pillar {
@@ -35,6 +51,9 @@ export interface DisciplineItem {
   faculty_key: string
   faculty_title: string
   pillar_id: string
+  degree_level: "lisans" | "onlisans" | "extra"
+  uni_group: string
+  uni_group_title: string
   tier_count: number
   flagship: boolean
   modules: number
@@ -48,6 +67,7 @@ export interface Faculty {
   summary: string
   pillar_id: string
   pillar_title: string
+  is_extra: boolean
   dept_count: number
   flagship_count: number
   module_count: number
@@ -147,6 +167,7 @@ export interface CoreGuideItem {
 
 export interface CatalogData {
   stats: Stats
+  uni_groups: UniGroup[]
   pillars: Pillar[]
   faculties: Faculty[]
   tiers: TierItem[]

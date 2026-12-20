@@ -5,7 +5,7 @@ import { HomePage } from "./pages/HomePage"
 import { DirectoryPage } from "./pages/DirectoryPage"
 import { ModulesPage } from "./pages/ModulesPage"
 import { MonographsPage } from "./pages/MonographsPage"
-import { LabsPage, TracksPage } from "./pages/TracksAndLabsPage"
+import { ExtrasPage } from "./pages/ExtrasPage"
 import { LogbookPage } from "./pages/LogbookPage"
 import { PageView } from "./pages/PageView"
 
@@ -36,8 +36,9 @@ function AppRoutes() {
       <Route path="/directory" element={<DirectoryPage />} />
       <Route path="/modules" element={<ModulesPage />} />
       <Route path="/monographs" element={<MonographsPage />} />
-      <Route path="/tracks" element={<TracksPage />} />
-      <Route path="/labs" element={<LabsPage />} />
+      <Route path="/extras" element={<ExtrasPage />} />
+      <Route path="/tracks" element={<Navigate to="/extras?tab=tracks" replace />} />
+      <Route path="/labs" element={<Navigate to="/extras?tab=labs" replace />} />
       <Route path="/logbook" element={<LogbookPage />} />
       <Route path="/p/:slug" element={<PageView />} />
       <Route path="*" element={<Navigate to="/" replace />} />

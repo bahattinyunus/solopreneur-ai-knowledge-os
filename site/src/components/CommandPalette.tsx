@@ -2,18 +2,16 @@ import { useEffect, useMemo, useRef, useState } from "react"
 import { useNavigate } from "react-router-dom"
 import {
   BookOpen,
-  Code2,
-  Compass,
   FileText,
+  FolderKanban,
   GraduationCap,
-  Layers,
   Search,
   Sparkles,
   X,
 } from "lucide-react"
 import { foldTurkish, useApp } from "../lib/store"
 
-type SearchKind = "all" | "department" | "faculty" | "module" | "monograph" | "track" | "lab"
+type SearchKind = "all" | "department" | "module" | "monograph" | "extra"
 
 interface SearchHit {
   id: string
@@ -29,16 +27,14 @@ interface SearchHit {
 
 const TABS: Array<{ id: SearchKind; label: string }> = [
   { id: "all", label: "Tümü" },
-  { id: "department", label: "Bölümler" },
-  { id: "faculty", label: "Fakülteler" },
+  { id: "department", label: "Üni Bölümleri" },
   { id: "module", label: "Ders Modülleri" },
   { id: "monograph", label: "Monograflar" },
-  { id: "track", label: "Rotalar" },
-  { id: "lab", label: "Kod Lab" },
+  { id: "extra", label: "Diğer Kaynaklar" },
 ]
 
 export function CommandPalette() {
-  const { catalog, paletteOpen, setPaletteOpen } = useApp()
+  const { catalog, uniDisciplines, extraDisciplines, paletteOpen, setPaletteOpen } = useApp()
   const navigate = useNavigate()
   const inputRef = useRef<HTMLInputElement>(null)
   const [query, setQuery] = useState("")
@@ -49,30 +45,22 @@ export function CommandPalette() {
     if (!catalog) return []
     const items: SearchHit[] = []
 
-    for (const f of catalog.faculties) {
+    for (const d of uniDisciplines) {
       items.push({
-        id: `fac-${f.key}`,
-        kind: "faculty",
-        kindLabel: "Fakülte",
-        title: f.title,
-        subtitle: `${f.dept_count} bölüm · ${f.module_count} modül · ${f.pillar_title}`,
-        to: `/directory?faculty=${encodeURIComponent(f.key)}`,
-        foldedTitle: foldTurkish(f.title),
-        search: foldTurkish(`${f.title} ${f.pillar_title} ${f.summary}`),
+        id: `dept-${d.page_slug}`,
+        kind: "department",
+        kindLabel: d.flagship
+          ? "Amiral 7/7"
+          : d.degree_level === "onlisans"
+            ? "Ön Lisans"
+            : "Lisans",
+        title: d.name,
+        subtitle: `${d.uni_group_title} · ${d.modules} modül · ${d.monographs} monograf`,
+        to: `/p/${d.page_slug}`,
+        foldedTitle: foldTurkish(d.name),
+        search: d.search,
+        flagship: d.flagship,
       })
-      for (const d of f.disciplines) {
-        items.push({
-          id: `dept-${d.page_slug}`,
-          kind: "department",
-          kindLabel: d.flagship ? "Amiral 7/7" : "Bölüm",
-          title: d.name,
-          subtitle: `${d.faculty_title} · ${d.modules} modül · ${d.monographs} monograf`,
-          to: `/p/${d.page_slug}`,
-          foldedTitle: foldTurkish(d.name),
-          search: d.search,
-          flagship: d.flagship,
-        })
-      }
     }
 
     for (const m of catalog.modules) {
@@ -101,26 +89,38 @@ export function CommandPalette() {
       })
     }
 
+    // Non-department resources grouped cleanly under "Diğer Kaynaklar"
+    for (const d of extraDisciplines) {
+      items.push({
+        id: `extra-d-${d.page_slug}`,
+        kind: "extra",
+        kindLabel: d.uni_group_title,
+        title: d.name,
+        subtitle: `Diğer Kaynaklar · ${d.faculty_title}`,
+        to: `/p/${d.page_slug}`,
+        foldedTitle: foldTurkish(d.name),
+        search: d.search,
+      })
+    }
     for (const tr of catalog.tracks) {
       items.push({
-        id: `track-${tr.id}`,
-        kind: "track",
+        id: `extra-tr-${tr.id}`,
+        kind: "extra",
         kindLabel: tr.code,
         title: tr.title,
-        subtitle: `${tr.stop_count} disiplin durağı · ${tr.subtitle}`,
+        subtitle: `Polimatik Rota · ${tr.stop_count} durak`,
         to: `/p/${tr.page_slug}`,
         foldedTitle: foldTurkish(tr.title),
         search: foldTurkish(`${tr.title} ${tr.subtitle}`),
       })
     }
-
     for (const lab of catalog.labs) {
       items.push({
-        id: `lab-${lab.slug}`,
-        kind: "lab",
+        id: `extra-lab-${lab.slug}`,
+        kind: "extra",
         kindLabel: lab.lang,
         title: lab.title,
-        subtitle: `${lab.dept_name} · ${lab.file_count} kaynak dosya`,
+        subtitle: `Kod Laboratuvarı · ${lab.file_count} dosya`,
         to: `/p/${lab.page_slug}`,
         foldedTitle: foldTurkish(lab.title),
         search: foldTurkish(`${lab.title} ${lab.lang} ${lab.dept_name}`),
@@ -128,7 +128,7 @@ export function CommandPalette() {
     }
 
     return items
-  }, [catalog])
+  }, [catalog, uniDisciplines, extraDisciplines])
 
   const results = useMemo(() => {
     const folded = foldTurkish(query)
@@ -137,7 +137,7 @@ export function CommandPalette() {
 
     if (tokens.length === 0) {
       return scoped
-        .filter((i) => (kind === "all" ? i.flagship || i.kind === "faculty" || i.kind === "track" : true))
+        .filter((i) => (kind === "all" ? i.kind === "department" && i.flagship : true))
         .slice(0, 14)
     }
 
@@ -145,10 +145,11 @@ export function CommandPalette() {
       .filter((item) => tokens.every((t) => item.search.includes(t)))
       .sort((a, b) => {
         const rank = (x: SearchHit) => {
-          if (x.foldedTitle === folded) return 0
-          if (x.foldedTitle.startsWith(folded)) return 1
-          if (tokens.every((t) => x.foldedTitle.includes(t))) return 2
-          return 3
+          const deptBoost = x.kind === "department" ? 0 : x.kind === "extra" ? 2 : 1
+          if (x.foldedTitle === folded) return deptBoost
+          if (x.foldedTitle.startsWith(folded)) return 10 + deptBoost
+          if (tokens.every((t) => x.foldedTitle.includes(t))) return 20 + deptBoost
+          return 30 + deptBoost
         }
         return rank(a) - rank(b) || a.title.localeCompare(b.title, "tr")
       })
@@ -177,18 +178,14 @@ export function CommandPalette() {
 
   const iconFor = (k: SearchHit["kind"]) => {
     switch (k) {
-      case "faculty":
-        return <Layers className="h-4 w-4 text-indigo-400" />
       case "department":
-        return <GraduationCap className="h-4 w-4 text-zinc-400" />
+        return <GraduationCap className="h-4 w-4 text-indigo-400" />
       case "module":
         return <BookOpen className="h-4 w-4 text-emerald-400" />
       case "monograph":
         return <FileText className="h-4 w-4 text-amber-400" />
-      case "track":
-        return <Compass className="h-4 w-4 text-sky-400" />
-      case "lab":
-        return <Code2 className="h-4 w-4 text-violet-400" />
+      case "extra":
+        return <FolderKanban className="h-4 w-4 text-zinc-400" />
     }
   }
 
@@ -204,7 +201,6 @@ export function CommandPalette() {
         aria-modal="true"
         aria-label="Hızlı Arama ve Komut Paleti"
       >
-        {/* Search Input */}
         <div className="flex items-center gap-3 border-b border-zinc-200 px-4 py-3.5 dark:border-zinc-800">
           <Search className="h-4 w-4 shrink-0 text-zinc-400" />
           <input
@@ -226,7 +222,7 @@ export function CommandPalette() {
                 go(results[activeIdx])
               }
             }}
-            placeholder="374 bölüm, 21 fakülte, 156 ders modülü veya 50 monografta ara..."
+            placeholder="Üniversite bölümü, ders modülü veya monograf ara..."
             className="w-full bg-transparent text-sm text-zinc-900 placeholder-zinc-400 outline-none dark:text-zinc-100 dark:placeholder-zinc-500"
           />
           <button
@@ -239,7 +235,6 @@ export function CommandPalette() {
           </button>
         </div>
 
-        {/* Category Filter Tabs */}
         <div className="flex items-center gap-1.5 overflow-x-auto border-b border-zinc-200 px-4 py-2 dark:border-zinc-800/80">
           {TABS.map((t) => (
             <button
@@ -257,7 +252,6 @@ export function CommandPalette() {
           ))}
         </div>
 
-        {/* Results */}
         <div className="max-h-[55vh] overflow-y-auto p-2">
           {results.length === 0 ? (
             <div className="flex flex-col items-center justify-center py-12 text-center">
@@ -266,7 +260,7 @@ export function CommandPalette() {
                 Eşleşen sonuç bulunamadı
               </p>
               <p className="mt-1 text-xs text-zinc-500">
-                Farklı bir anahtar kelime deneyin (örn: bilgisayar, hukuk, kuantum, tıp).
+                Farklı bir anahtar kelime deneyin (örn: bilgisayar, tıp, hukuk, iktisat).
               </p>
             </div>
           ) : (
@@ -301,7 +295,6 @@ export function CommandPalette() {
           )}
         </div>
 
-        {/* Footer Hints */}
         <div className="flex items-center justify-between border-t border-zinc-200 bg-zinc-50 px-4 py-2 text-[11px] text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900/50">
           <div className="flex items-center gap-3">
             <span>
