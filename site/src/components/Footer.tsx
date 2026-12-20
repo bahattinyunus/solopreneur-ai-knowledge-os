@@ -73,6 +73,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/archive" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+                Tam Depo Arşivi (Tüm Dosyalar)
+              </Link>
+            </li>
+            <li>
               <Link to="/extras" className="hover:text-zinc-900 dark:hover:text-zinc-100">
                 Diğer Kaynaklar
               </Link>
@@ -102,7 +107,7 @@ export function Footer() {
             </li>
             <li>
               <a
-                href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os"
+                href="https://github.com/bahattinyunus/university-courses"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-zinc-900 dark:hover:text-zinc-100"

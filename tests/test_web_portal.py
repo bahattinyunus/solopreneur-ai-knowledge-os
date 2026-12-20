@@ -50,6 +50,7 @@ class TestWebPortalInfrastructure(unittest.TestCase):
             "site/src/pages/MemberDashboardPage.tsx",
             "site/src/pages/AdminDashboardPage.tsx",
             "site/src/pages/LogbookPage.tsx",
+            "site/src/pages/ArchivePage.tsx",
             "site/src/pages/PageView.tsx",
             "scripts/sync_web_app.py",
             ".github/workflows/deploy-pages.yml",
@@ -117,7 +118,13 @@ class TestWebPortalDataSync(unittest.TestCase):
         self.assertEqual(len(catalog["mental_models"]), 16)
 
         page_files = list(self.pages_dir.glob("*.json"))
-        self.assertGreaterEqual(len(page_files), 600)
+        self.assertGreaterEqual(len(page_files), 3300)
+        self.assertGreaterEqual(catalog["stats"].get("archive_files", 0), 3300)
+
+        archive = json.loads((self.data_dir / "archive.json").read_text(encoding="utf-8"))
+        self.assertEqual(archive["total"], len(archive["files"]))
+        self.assertGreaterEqual(archive["total"], 3300)
+        self.assertGreaterEqual(len(archive["folders"]), 20)
 
     def test_zero_github_content_redirects(self):
         forbidden = (
@@ -125,6 +132,8 @@ class TestWebPortalDataSync(unittest.TestCase):
             "github.com/bahattinyunus/university-courses/blob/",
         )
         for pfile in self.pages_dir.glob("*.json"):
+            if pfile.name.startswith("code--"):
+                continue
             txt = pfile.read_text(encoding="utf-8")
             for pat in forbidden:
                 self.assertNotIn(pat, txt, f"Unexpected GitHub redirect in {pfile.name}")

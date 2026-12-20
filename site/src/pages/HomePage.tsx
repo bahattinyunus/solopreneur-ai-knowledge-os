@@ -4,6 +4,7 @@ import {
   BookOpen,
   FileText,
   FolderKanban,
+  FolderTree,
   GraduationCap,
   Layers,
   Search,
@@ -318,11 +319,31 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 5. Compact Single Entry for All Non-Department Resources */}
-      <section>
+      {/* 5. Compact Entries for Non-Department Resources & Full Repo Archive */}
+      <section className="grid gap-3 sm:grid-cols-2">
+        <Link
+          to="/archive"
+          className="group flex items-center justify-between gap-4 rounded-xl border border-indigo-500/30 bg-indigo-500/5 px-5 py-4 transition hover:border-indigo-500/60"
+        >
+          <div className="flex items-center gap-3.5">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-indigo-500/30 bg-indigo-500/10 text-indigo-600 dark:text-indigo-300">
+              <FolderTree className="h-4 w-4" />
+            </div>
+            <div>
+              <div className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+                Tam Depo Arşivi ({(stats.archive_files || stats.total_pages).toLocaleString("tr-TR")} Dosya)
+              </div>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                Repodaki tüm 00–06 klasörleri, belgeler, betikler ve şablonlar %100 site içinde okunabilir.
+              </p>
+            </div>
+          </div>
+          <ArrowRight className="h-4 w-4 shrink-0 text-indigo-500 transition group-hover:translate-x-0.5" />
+        </Link>
+
         <Link
           to="/extras"
-          className="group flex flex-wrap items-center justify-between gap-4 rounded-xl border border-zinc-200 bg-white px-5 py-4 transition hover:border-zinc-300 dark:border-zinc-800/80 dark:bg-zinc-900/30 dark:hover:border-zinc-700"
+          className="group flex items-center justify-between gap-4 rounded-xl border border-zinc-200 bg-white px-5 py-4 transition hover:border-zinc-300 dark:border-zinc-800/80 dark:bg-zinc-900/30 dark:hover:border-zinc-700"
         >
           <div className="flex items-center gap-3.5">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
@@ -333,15 +354,11 @@ export function HomePage() {
                 Diğer Kaynaklar
               </div>
               <p className="text-xs text-zinc-500 dark:text-zinc-400">
-                Özel Araştırma Alanları, Kariyer &amp; Sertifikasyon, Meta-Yetkinlikler, Polimatik
-                Rotalar, Kod Laboratuvarları ve Zihinsel Modeller tek başlık altında.
+                Özel Araştırma, Kariyer, Polimatik Rotalar, Kod Laboratuvarları ve Zihinsel Modeller.
               </p>
             </div>
           </div>
-          <span className="inline-flex items-center gap-1 text-xs font-medium text-zinc-600 group-hover:text-indigo-500 dark:text-zinc-400">
-            <span>İncele</span>
-            <ArrowRight className="h-3.5 w-3.5" />
-          </span>
+          <ArrowRight className="h-4 w-4 shrink-0 text-zinc-400 transition group-hover:translate-x-0.5 group-hover:text-indigo-500" />
         </Link>
       </section>
     </div>

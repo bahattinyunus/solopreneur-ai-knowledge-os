@@ -11,11 +11,14 @@ Generates deterministic, zero-latency static JSON data under `site/public/data/`
   - `site/public/assets/*.png` (mirrored artworks)
 """
 
+import hashlib
 import json
 import os
 import posixpath
 import re
+import subprocess
 import sys
+import urllib.parse
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -243,12 +246,25 @@ def _sanitize_markdown(
     raw_md: str,
     source_rel_path: str,
     slug_by_repo_rel: dict,
+    slug_by_repo_rel_lower: dict | None = None,
 ) -> str:
     text = (raw_md or "").replace("\r\n", "\n")
     if text.startswith("---\n"):
         end_idx = text.find("\n---\n", 4)
         if end_idx != -1:
             text = text[end_idx + 5:]
+
+    lower_map = slug_by_repo_rel_lower or {k.lower(): v for k, v in slug_by_repo_rel.items()}
+
+    def lookup_slug(rel_candidate: str) -> str | None:
+        cand = urllib.parse.unquote(rel_candidate or "").strip().strip("/")
+        if not cand:
+            return None
+        for probe in (cand, f"{cand}/README.md", f"{cand}/readme.md"):
+            hit = slug_by_repo_rel.get(probe) or lower_map.get(probe.lower())
+            if hit:
+                return hit
+        return None
 
     lines = text.split("\n")
     out_lines = []
@@ -263,31 +279,27 @@ def _sanitize_markdown(
             return m.group(0)
         if target.startswith(("http://", "https://")):
             gh_match = re.match(
-                r"^https?://github\.com/bahattinyunus/university-courses/(?:tree|blob)/main/(.+)$",
+                r"^https?://github\.com/bahattinyunus/university-courses/(?:tree|blob)/[^/]+/(.+)$",
                 target,
             )
             if gh_match:
                 repo_rel = gh_match.group(1).split("#", 1)[0].strip("/")
-                mapped = slug_by_repo_rel.get(repo_rel) or slug_by_repo_rel.get(f"{repo_rel}/README.md")
+                mapped = lookup_slug(repo_rel)
                 if mapped:
                     return f"{bang}[{label}](#/p/{mapped})"
                 return label
             return m.group(0)
 
-        clean_target = target.split("#", 1)[0]
+        clean_target = urllib.parse.unquote(target.split("#", 1)[0])
         resolved, _frag = _resolve_repo_rel(source_rel_path, clean_target)
         if not resolved:
             return label if not bang else ""
         if bang == "!":
             fname = posixpath.basename(resolved)
-            if fname.endswith(".png") and os.path.isfile(os.path.join(ROOT_DIR, "assets", fname)):
+            if fname.lower().endswith((".png", ".jpg", ".jpeg", ".webp", ".svg")) and os.path.isfile(os.path.join(ROOT_DIR, "assets", fname)):
                 return f"![{label}](./assets/{fname})"
             return ""
-        mapped = (
-            slug_by_repo_rel.get(resolved)
-            or slug_by_repo_rel.get(f"{resolved}/README.md")
-            or slug_by_repo_rel.get(resolved.rstrip("/"))
-        )
+        mapped = lookup_slug(resolved)
         if mapped:
             return f"[{label}](#/p/{mapped})"
         return label
@@ -315,6 +327,106 @@ def _sanitize_markdown(
     result = "\n".join(out_lines).strip()
     result = re.sub(r"\n{3,}", "\n\n", result)
     return result
+
+
+_READABLE_CODE_EXTS = {
+    ".py": ("python", "Python"),
+    ".sh": ("bash", "Shell"),
+    ".sql": ("sql", "SQL"),
+    ".yml": ("yaml", "YAML"),
+    ".yaml": ("yaml", "YAML"),
+    ".json": ("json", "JSON"),
+    ".cff": ("yaml", "CITATION"),
+    ".txt": ("text", "Metin"),
+}
+
+_SKIP_REPO_PATHS = {
+    ".gitignore",
+    "docs/.nojekyll",
+    "docs/index.html",
+    "test.txt",
+}
+
+_SKIP_TOP_DIRS = {
+    "site",
+    "assets",
+    "open_source_refs",
+    "__pycache__",
+    "node_modules",
+    ".git",
+}
+
+_FOLDER_LABELS = {
+    "(root)": "Kök Dizin & Sistem Belgeleri",
+    ".github": "GitHub Şablonları & CI İş Akışları",
+    "scripts": "Otomasyon & Senkronizasyon Betikleri",
+    "tests": "Test & Bütünlük Doğrulama Paketi",
+    "templates": "Müfredat & Ders Şablonları",
+    "genel": "Genel Metodoloji & Sözlük",
+}
+
+
+def _discover_repo_files() -> list:
+    """Fast, deterministic list of all readable repository files (excluding site/ & binary assets)."""
+    raw_files = []
+    try:
+        out = subprocess.check_output(
+            ["git", "-c", "core.quotepath=false", "ls-files"],
+            cwd=ROOT_DIR,
+            text=True,
+            encoding="utf-8",
+            stderr=subprocess.DEVNULL,
+        )
+        raw_files = [ln.strip().replace("\\", "/") for ln in out.splitlines() if ln.strip()]
+    except Exception:
+        for dirpath, dirnames, filenames in os.walk(ROOT_DIR):
+            dirnames[:] = [d for d in sorted(dirnames) if d not in _SKIP_TOP_DIRS]
+            for fn in sorted(filenames):
+                full = os.path.join(dirpath, fn)
+                raw_files.append(os.path.relpath(full, ROOT_DIR).replace("\\", "/"))
+
+    readable = []
+    for rel in sorted(set(raw_files)):
+        if rel in _SKIP_REPO_PATHS:
+            continue
+        top = rel.split("/", 1)[0]
+        if top in _SKIP_TOP_DIRS:
+            continue
+        ext = posixpath.splitext(rel)[1].lower()
+        base = posixpath.basename(rel)
+        if ext == ".md" or ext in _READABLE_CODE_EXTS or base == "LICENSE":
+            if os.path.isfile(os.path.join(ROOT_DIR, *rel.split("/"))):
+                readable.append(rel)
+    return readable
+
+
+def _safe_path_slug(prefix: str, rel_path: str, used: set) -> str:
+    no_ext = posixpath.splitext(rel_path)[0]
+    folded = _tr_fold(no_ext)
+    clean = re.sub(r"[^a-z0-9]+", "-", folded).strip("-") or "file"
+    if len(clean) > 76:
+        h = hashlib.sha1(rel_path.encode("utf-8")).hexdigest()[:8]
+        clean = f"{clean[:67].rstrip('-')}-{h}"
+    cand = f"{prefix}--{clean}"
+    if cand in used:
+        h = hashlib.sha1(rel_path.encode("utf-8")).hexdigest()[:8]
+        cand = f"{prefix}--{clean[:67].rstrip('-')}-{h}"
+    used.add(cand)
+    return cand
+
+
+def _extract_md_title(raw_md: str, rel_path: str) -> str:
+    for line in (raw_md or "").splitlines():
+        m = re.match(r"^\s*#\s+(.+?)\s*$", line)
+        if m:
+            title = _clean_heading(m.group(1))
+            if title:
+                return title
+    stem = posixpath.splitext(posixpath.basename(rel_path))[0]
+    if stem.lower() == "readme":
+        parent = posixpath.basename(posixpath.dirname(rel_path)) or rel_path
+        stem = parent
+    return stem.replace("_", " ").replace("-", " ").strip().title()
 
 
 def sync_web_app() -> dict:
@@ -410,15 +522,101 @@ def sync_web_app() -> dict:
         slug_by_repo_rel[ex_path] = ps
 
     core_guides_spec = [
-        ("guide--ulug-mimarisi", "genel/SISTEM_MIMARISI.md", "ULUĞ Sistem Mimarisi (00–06)", "7 kademeli akademik protokol ve epistemolojik omurga."),
-        ("guide--sozluk", "genel/SOZLUK.md", "Evrensel Akademik Sözlük", "Disiplinlerarası temel kavramlar ve terimler rehberi."),
+        ("guide--ulug-mimarisi", "readme.md", "ULUĞ Ana Manifesto & Sistem Mimarisi (00–06)", "7 kademeli akademik protokol, fakülteler ve tam sistem omurgası."),
+        ("guide--summary", "SUMMARY.md", "Tam İçindekiler Dizini (SUMMARY)", "Depodaki tüm fakülte, bölüm ve müfredat ağaç haritası."),
+        ("guide--english-readme", "README.en.md", "English Master Guide (README.en)", "International English overview of ULUG Academic OS."),
+        ("guide--sozluk", "genel/sozluk.md", "Evrensel Akademik Sözlük", "Disiplinlerarası temel kavramlar ve terimler rehberi."),
         ("guide--ders-sablonu", "templates/COURSE_TEMPLATE.md", "Standart Ders Modülü Şablonu", "Yeni ders modülü ve müfredat katkı standardı."),
         ("guide--katki-rehberi", "CONTRIBUTING.md", "Katkı Rehberi", "Açık bilim ağına ders, monograf ve kod ekleme kılavuzu."),
         ("guide--davranis-kurallari", "CODE_OF_CONDUCT.md", "Topluluk Davranış Kuralları", "Açık akademik işbirliği ilkeleri."),
+        ("guide--git-komutlari", "GIT_KOMUTLARI.md", "Git & Depo Komutları Rehberi", "Sürüm kontrolü, senkronizasyon ve katkı komutları."),
+        ("guide--audit-report", "AUDIT_REPORT.md", "Müfredat Denetim Raporu", "Depo bütünlük ve kalite denetim özeti."),
+        ("guide--restoration", "MASTER_RESTORATION.md", "Restorasyon & Bütünlük Kaydı", "Depo mimari restorasyon ve doğrulama geçmişi."),
+        ("guide--citation", "CITATION.cff", "Akademik Atıf Bilgisi (CITATION.cff)", "Bilimsel çalışmalarda ULUĞ deposuna atıf formatı."),
         ("guide--lisans", "LICENSE", "MIT Açık Lisansı", "Özgür kullanım, paylaşım ve türetme koşulları."),
     ]
     for ps, rel, _, _ in core_guides_spec:
         slug_by_repo_rel[rel] = ps
+
+    # Discover 100% of readable files across the entire repository
+    all_repo_files = _discover_repo_files()
+    used_slugs = set(slug_by_repo_rel.values()) | set(track_slug_map.values()) | {"guide--16-zihinsel-model"}
+
+    # Pass 1B: Register every remaining repo file BEFORE sanitizing any Markdown
+    faculty_hub_map = {}   # container_key -> (rel_path, page_slug)
+    tier_readme_map = {}   # (container, dept_slug, tier_code) -> (rel_path, tier_dir, page_slug)
+    extra_md_files = []    # (rel_path, page_slug)
+    code_files_list = []   # (rel_path, page_slug)
+
+    registered_lower = {k.lower(): v for k, v in slug_by_repo_rel.items()}
+    tier_dir_re = re.compile(r"^(0[0-6])_(.+)$")
+
+    for rel in all_repo_files:
+        if rel.lower() in registered_lower:
+            continue
+        parts = rel.split("/")
+        ext = posixpath.splitext(rel)[1].lower()
+        base = posixpath.basename(rel)
+
+        # Faculty / Container Hub README (<container>/README.md)
+        if len(parts) == 2 and base.lower() == "readme.md" and parts[0] in container_by_key:
+            ck = parts[0]
+            ps = f"fac--{ck}"
+            used_slugs.add(ps)
+            faculty_hub_map[ck] = (rel, ps)
+            slug_by_repo_rel[rel] = ps
+            slug_by_repo_rel[ck] = ps
+            registered_lower[rel.lower()] = ps
+            registered_lower[ck.lower()] = ps
+            continue
+
+        # Department Tier README (<container>/<dept>/00..06_.../README.md)
+        if (
+            len(parts) == 4
+            and base.lower() == "readme.md"
+            and (parts[0], parts[1]) in dept_slug_map
+            and tier_dir_re.match(parts[2])
+        ):
+            ck, d_slug, t_dir = parts[0], parts[1], parts[2]
+            t_code = tier_dir_re.match(t_dir).group(1)
+            ps = f"tier--{ck}--{d_slug}--{t_code}"
+            used_slugs.add(ps)
+            tier_readme_map[(ck, d_slug, t_code)] = (rel, t_dir, ps)
+            slug_by_repo_rel[rel] = ps
+            slug_by_repo_rel[f"{ck}/{d_slug}/{t_dir}"] = ps
+            registered_lower[rel.lower()] = ps
+            registered_lower[f"{ck}/{d_slug}/{t_dir}".lower()] = ps
+            continue
+
+        # Code / Script / Workflow / Config files
+        if ext in _READABLE_CODE_EXTS:
+            ps = _safe_path_slug("code", rel, used_slugs)
+            code_files_list.append((rel, ps))
+            slug_by_repo_rel[rel] = ps
+            registered_lower[rel.lower()] = ps
+            continue
+
+        # Any remaining Markdown file anywhere in the repo
+        if ext == ".md":
+            ps = _safe_path_slug("doc", rel, used_slugs)
+            extra_md_files.append((rel, ps))
+            slug_by_repo_rel[rel] = ps
+            registered_lower[rel.lower()] = ps
+            continue
+
+    slug_by_repo_rel_lower = {k.lower(): v for k, v in slug_by_repo_rel.items()}
+
+    # Index extra subfiles per department and per tier for rich parent->child navigation
+    subfiles_by_dept = {}
+    subfiles_by_tier = {}
+    for rel, ps in extra_md_files + code_files_list:
+        parts = rel.split("/")
+        if len(parts) >= 3 and (parts[0], parts[1]) in dept_slug_map:
+            subfiles_by_dept.setdefault((parts[0], parts[1]), []).append((rel, ps))
+            if len(parts) >= 4:
+                tm = tier_dir_re.match(parts[2])
+                if tm:
+                    subfiles_by_tier.setdefault((parts[0], parts[1], tm.group(1)), []).append((rel, ps))
 
     pages = {}
 
@@ -442,7 +640,7 @@ def sync_web_app() -> dict:
             ps = dept_slug_map[(ck, d["slug"])]
             readme_rel = f"{ck}/{d['slug']}/README.md"
             raw = _read_source_md(readme_rel)
-            md = _sanitize_markdown(raw, readme_rel, slug_by_repo_rel)
+            md = _sanitize_markdown(raw, readme_rel, slug_by_repo_rel, slug_by_repo_rel_lower)
             if not md:
                 md = f"**{d['name']}**, {c_title} fakültesi altında yer alan ve standart `00–06` akademik kademe protokolünü izleyen bölümdür."
 
@@ -450,6 +648,16 @@ def sync_web_app() -> dict:
             d_monos = monos_by_dept.get((ck, d["slug"]), [])
 
             children = []
+            # Attach all 00-06 tier folders for this department
+            for t_code in sorted(TIER_NAMES.keys()):
+                t_info = tier_readme_map.get((ck, d["slug"], t_code))
+                if t_info:
+                    children.append({
+                        "kind": "tier",
+                        "badge": f"KADEME {t_code}",
+                        "title": f"{t_code} — {TIER_NAMES[t_code]}",
+                        "page_slug": t_info[2],
+                    })
             for cm in sorted(d_mods, key=lambda x: (x["tier"], x["title"])):
                 children.append({
                     "kind": "module",
@@ -464,6 +672,14 @@ def sync_web_app() -> dict:
                     "title": m["title"],
                     "page_slug": mono_slug_map[m["path"]],
                 })
+            for sub_rel, sub_ps in subfiles_by_dept.get((ck, d["slug"]), []):
+                sub_ext = posixpath.splitext(sub_rel)[1].lower()
+                children.append({
+                    "kind": "code" if sub_ext in _READABLE_CODE_EXTS else "doc",
+                    "badge": _READABLE_CODE_EXTS[sub_ext][1].upper() if sub_ext in _READABLE_CODE_EXTS else "BELGE",
+                    "title": posixpath.basename(sub_rel),
+                    "page_slug": sub_ps,
+                })
 
             prev_d = c_discs[i - 1] if i > 0 else None
             next_d = c_discs[i + 1] if i < len(c_discs) - 1 else None
@@ -473,6 +689,7 @@ def sync_web_app() -> dict:
 
             pages[ps] = {
                 "page_slug": ps,
+                "source_path": readme_rel,
                 "title": d["name"],
                 "subtitle": f"{grp_title} · {d['tier_count']}/7 Kademe · {len(d_mods)} Modül · {len(d_monos)} Monograf",
                 "kind": "department",
@@ -510,7 +727,7 @@ def sync_web_app() -> dict:
         tier_label = TIER_NAMES.get(cm["tier"], cm["tier"])
 
         raw = _read_source_md(cm["path"])
-        md = _sanitize_markdown(raw, cm["path"], slug_by_repo_rel)
+        md = _sanitize_markdown(raw, cm["path"], slug_by_repo_rel, slug_by_repo_rel_lower)
         rmin = _estimate_read_min(md)
 
         prev_m = sorted_mods[idx - 1] if idx > 0 else None
@@ -518,6 +735,7 @@ def sync_web_app() -> dict:
 
         pages[ps] = {
             "page_slug": ps,
+            "source_path": cm["path"],
             "title": cm["title"],
             "subtitle": f"Kademe {cm['tier']} ({tier_label}) · {d_name} · {c_title}",
             "kind": "module",
@@ -564,7 +782,7 @@ def sync_web_app() -> dict:
         d_ps = dept_slug_map.get((ck, m["discipline_slug"]), "")
 
         raw = _read_source_md(m["path"])
-        md = _sanitize_markdown(raw, m["path"], slug_by_repo_rel)
+        md = _sanitize_markdown(raw, m["path"], slug_by_repo_rel, slug_by_repo_rel_lower)
         rmin = _estimate_read_min(md)
 
         prev_mo = sorted_monos[idx - 1] if idx > 0 else None
@@ -572,6 +790,7 @@ def sync_web_app() -> dict:
 
         pages[ps] = {
             "page_slug": ps,
+            "source_path": m["path"],
             "title": m["title"],
             "subtitle": f"{d_name} · {c_title}",
             "kind": "monograph",
@@ -683,7 +902,7 @@ def sync_web_app() -> dict:
 
         readme_rel = f"{lab['dir']}/README.md"
         raw_l = _read_source_md(readme_rel)
-        san_l = _sanitize_markdown(raw_l, readme_rel, slug_by_repo_rel) if raw_l else ""
+        san_l = _sanitize_markdown(raw_l, readme_rel, slug_by_repo_rel, slug_by_repo_rel_lower) if raw_l else ""
         parts = []
         if san_l:
             parts.append(san_l + "\n\n---\n\n")
@@ -699,6 +918,7 @@ def sync_web_app() -> dict:
         next_l = CODE_LAB_SPECS[idx + 1] if idx < len(CODE_LAB_SPECS) - 1 else None
         pages[ps] = {
             "page_slug": ps,
+            "source_path": readme_rel,
             "title": lab["title"],
             "subtitle": f"{d_name} · {lab['lang_badge']} · {len(lab['files'])} kaynak dosya",
             "kind": "lab",
@@ -739,12 +959,13 @@ def sync_web_app() -> dict:
         d_name = d_obj["name"] if d_obj else ex_dept
         d_ps = dept_slug_map.get((ex_cont, ex_dept), "")
         raw_ex = _read_source_md(ex_path)
-        md = _sanitize_markdown(raw_ex, ex_path, slug_by_repo_rel) if raw_ex else ""
+        md = _sanitize_markdown(raw_ex, ex_path, slug_by_repo_rel, slug_by_repo_rel_lower) if raw_ex else ""
 
         prev_e = EXTRA_CURRICULUM_DOCS[idx - 1] if idx > 0 else None
         next_e = EXTRA_CURRICULUM_DOCS[idx + 1] if idx < len(EXTRA_CURRICULUM_DOCS) - 1 else None
         pages[ps] = {
             "page_slug": ps,
+            "source_path": ex_path,
             "title": ex_title,
             "subtitle": f"{d_name} · {c_title}",
             "kind": "extra",
@@ -775,11 +996,15 @@ def sync_web_app() -> dict:
     core_guides_catalog = []
     for ps, rel, g_title, g_sub in core_guides_spec:
         raw_g = _read_source_md(rel)
-        md = _sanitize_markdown(raw_g, rel, slug_by_repo_rel) if raw_g else ""
         if rel == "LICENSE":
-            md = f"```text\n{raw_g.strip()}\n```"
+            md = f"```text\n{(raw_g or '').strip()}\n```"
+        elif rel.endswith(".cff"):
+            md = f"```yaml\n{(raw_g or '').strip()}\n```"
+        else:
+            md = _sanitize_markdown(raw_g, rel, slug_by_repo_rel, slug_by_repo_rel_lower) if raw_g else ""
         pages[ps] = {
             "page_slug": ps,
+            "source_path": rel,
             "title": g_title,
             "subtitle": g_sub,
             "kind": "guide",
@@ -841,6 +1066,253 @@ def sync_web_app() -> dict:
         "title": "16 Zihinsel Model",
         "subtitle": "Epistemolojik araç seti ve düşünürler panteonu.",
     })
+
+    # 8. Generate Faculty / Container Hub README Pages
+    for ck, (rel, ps) in sorted(faculty_hub_map.items()):
+        c_obj = container_by_key[ck]
+        c_title = _clean_heading(c_obj["title"])
+        p_obj = PILLAR_BY_CONTAINER[ck]
+        raw_h = _read_source_md(rel)
+        md = _sanitize_markdown(raw_h, rel, slug_by_repo_rel, slug_by_repo_rel_lower)
+        c_discs = sorted(
+            [d for d in disciplines if d["container"] == ck],
+            key=lambda x: (0 if x["is_full_tier"] else 1, x["name"]),
+        )
+        children = [
+            {
+                "kind": "department",
+                "badge": "7/7 AMİRAL" if d["is_full_tier"] else "BÖLÜM",
+                "title": d["name"],
+                "page_slug": dept_slug_map[(ck, d["slug"])],
+            }
+            for d in c_discs
+        ]
+        pages[ps] = {
+            "page_slug": ps,
+            "source_path": rel,
+            "title": c_title,
+            "subtitle": f"Fakülte / Alan Ana Dizini · {len(c_discs)} Bölüm",
+            "kind": "faculty",
+            "badge": "FAKÜLTE / ALAN REHBERİ",
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "pillar_title": p_obj["title"],
+            "dept_name": "",
+            "dept_page_slug": "",
+            "read_min": _estimate_read_min(md),
+            "tags": ["fakulte-rehberi", p_obj["id"], ck],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": children,
+            "prev": None,
+            "next": None,
+        }
+
+    # 9. Generate ALL 00–06 Department Tier README Pages
+    mods_by_tier = {}
+    for cm in course_modules:
+        mods_by_tier.setdefault((cm["container"], cm["discipline_slug"], cm["tier"]), []).append(cm)
+    monos_by_tier = {}
+    for m in monographs:
+        m_parts = m["path"].split("/")
+        if len(m_parts) >= 4:
+            tm = tier_dir_re.match(m_parts[2])
+            if tm:
+                monos_by_tier.setdefault((m["container"], m["discipline_slug"], tm.group(1)), []).append(m)
+
+    tier_codes_sorted = sorted(TIER_NAMES.keys())
+    for (ck, d_slug, t_code), (rel, t_dir, ps) in sorted(tier_readme_map.items()):
+        c_title = _clean_heading(container_by_key[ck]["title"])
+        p_obj = PILLAR_BY_CONTAINER[ck]
+        d_obj = discipline_by_slug.get(d_slug)
+        d_name = d_obj["name"] if d_obj else d_slug
+        d_ps = dept_slug_map[(ck, d_slug)]
+        _, grp_id, grp_title = _classify_discipline(ck, d_name)
+        tier_label = TIER_NAMES.get(t_code, t_code)
+
+        raw_t = _read_source_md(rel)
+        md = _sanitize_markdown(raw_t, rel, slug_by_repo_rel, slug_by_repo_rel_lower)
+
+        children = []
+        for cm in sorted(mods_by_tier.get((ck, d_slug, t_code), []), key=lambda x: x["title"]):
+            children.append({
+                "kind": "module",
+                "badge": f"KADEME {cm['tier']}",
+                "title": cm["title"],
+                "page_slug": mod_slug_map[cm["path"]],
+            })
+        for m in monos_by_tier.get((ck, d_slug, t_code), []):
+            children.append({
+                "kind": "monograph",
+                "badge": "MONOGRAF",
+                "title": m["title"],
+                "page_slug": mono_slug_map[m["path"]],
+            })
+        for sub_rel, sub_ps in subfiles_by_tier.get((ck, d_slug, t_code), []):
+            sub_ext = posixpath.splitext(sub_rel)[1].lower()
+            children.append({
+                "kind": "code" if sub_ext in _READABLE_CODE_EXTS else "doc",
+                "badge": _READABLE_CODE_EXTS[sub_ext][1].upper() if sub_ext in _READABLE_CODE_EXTS else "BELGE",
+                "title": posixpath.basename(sub_rel),
+                "page_slug": sub_ps,
+            })
+
+        t_idx = tier_codes_sorted.index(t_code) if t_code in tier_codes_sorted else -1
+        prev_t = None
+        if t_idx > 0:
+            p_code = tier_codes_sorted[t_idx - 1]
+            if (ck, d_slug, p_code) in tier_readme_map:
+                prev_t = {"page_slug": tier_readme_map[(ck, d_slug, p_code)][2], "title": f"{p_code} — {TIER_NAMES[p_code]}"}
+        next_t = None
+        if 0 <= t_idx < len(tier_codes_sorted) - 1:
+            n_code = tier_codes_sorted[t_idx + 1]
+            if (ck, d_slug, n_code) in tier_readme_map:
+                next_t = {"page_slug": tier_readme_map[(ck, d_slug, n_code)][2], "title": f"{n_code} — {TIER_NAMES[n_code]}"}
+
+        pages[ps] = {
+            "page_slug": ps,
+            "source_path": rel,
+            "title": f"{t_code} — {tier_label} · {d_name}",
+            "subtitle": f"{d_name} · {grp_title} · {t_dir}",
+            "kind": "tier",
+            "badge": f"KADEME {t_code} · KLASÖR REHBERİ",
+            "uni_group": grp_id,
+            "uni_group_title": grp_title,
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"],
+            "pillar_title": p_obj["title"],
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": _estimate_read_min(md),
+            "tags": ["kademe-klasoru", f"kademe-{t_code}", p_obj["id"]],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": children,
+            "prev": prev_t,
+            "next": next_t,
+        }
+
+    # 10. Generate ALL Remaining Markdown Documents in Repo
+    for rel, ps in extra_md_files:
+        parts = rel.split("/")
+        top = parts[0] if len(parts) > 1 else "(root)"
+        ck = top if top in container_by_key else ""
+        c_title = _clean_heading(container_by_key[ck]["title"]) if ck else _FOLDER_LABELS.get(top, top)
+        p_obj = PILLAR_BY_CONTAINER.get(ck)
+        d_slug = parts[1] if ck and len(parts) >= 3 and (ck, parts[1]) in dept_slug_map else ""
+        d_obj = discipline_by_slug.get(d_slug) if d_slug else None
+        d_name = d_obj["name"] if d_obj else ""
+        d_ps = dept_slug_map.get((ck, d_slug), "") if d_slug else ""
+
+        raw_doc = _read_source_md(rel)
+        title = _extract_md_title(raw_doc, rel)
+        md = _sanitize_markdown(raw_doc, rel, slug_by_repo_rel, slug_by_repo_rel_lower)
+        if not md:
+            md = f"`{rel}` belgesi."
+
+        pages[ps] = {
+            "page_slug": ps,
+            "source_path": rel,
+            "title": title,
+            "subtitle": f"Depo Belgesi · {rel}",
+            "kind": "doc",
+            "badge": "DEPO BELGESİ",
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"] if p_obj else "",
+            "pillar_title": p_obj["title"] if p_obj else "Depo Arşivi",
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": _estimate_read_min(md),
+            "tags": ["depo-belgesi", top],
+            "markdown": md,
+            "toc": _extract_toc(md),
+            "children": [],
+            "prev": None,
+            "next": None,
+        }
+
+    # 11. Generate ALL Code, Script, Workflow & Config Source Pages
+    for rel, ps in code_files_list:
+        parts = rel.split("/")
+        top = parts[0] if len(parts) > 1 else "(root)"
+        ck = top if top in container_by_key else ""
+        c_title = _clean_heading(container_by_key[ck]["title"]) if ck else _FOLDER_LABELS.get(top, top)
+        p_obj = PILLAR_BY_CONTAINER.get(ck)
+        d_slug = parts[1] if ck and len(parts) >= 3 and (ck, parts[1]) in dept_slug_map else ""
+        d_obj = discipline_by_slug.get(d_slug) if d_slug else None
+        d_name = d_obj["name"] if d_obj else ""
+        d_ps = dept_slug_map.get((ck, d_slug), "") if d_slug else ""
+
+        ext = posixpath.splitext(rel)[1].lower()
+        lang_id, lang_label = _READABLE_CODE_EXTS.get(ext, ("text", "Kod"))
+        raw_code = _read_source_md(rel)
+        line_count = len((raw_code or "").splitlines())
+        md = f"**Kaynak Dosya:** `{rel}` · **{line_count} satır** · **{lang_label}**\n\n" + _fence_code(raw_code, lang_id, posixpath.basename(rel))
+
+        pages[ps] = {
+            "page_slug": ps,
+            "source_path": rel,
+            "title": posixpath.basename(rel),
+            "subtitle": f"{lang_label} Kaynak Dosyası · {rel} ({line_count} satır)",
+            "kind": "code",
+            "badge": f"KAYNAK KOD · {lang_label.upper()}",
+            "faculty_key": ck,
+            "faculty_title": c_title,
+            "pillar_id": p_obj["id"] if p_obj else "",
+            "pillar_title": p_obj["title"] if p_obj else "Kaynak Kod & Otomasyon",
+            "dept_name": d_name,
+            "dept_page_slug": d_ps,
+            "read_min": _estimate_read_min(raw_code),
+            "tags": ["kaynak-kod", lang_id, top],
+            "markdown": md,
+            "toc": [],
+            "children": [],
+            "prev": None,
+            "next": None,
+        }
+
+    # Build compact lazy-loaded archive.json for 100% repository file browsing
+    archive_files = []
+    folder_counts = {}
+    kind_counts = {}
+    for rel in all_repo_files:
+        ps = slug_by_repo_rel.get(rel) or slug_by_repo_rel_lower.get(rel.lower())
+        if not ps or ps not in pages:
+            continue
+        p_data = pages[ps]
+        top = rel.split("/", 1)[0] if "/" in rel else "(root)"
+        ext = posixpath.splitext(rel)[1].lower() or "txt"
+        folder_counts[top] = folder_counts.get(top, 0) + 1
+        kind_counts[p_data["kind"]] = kind_counts.get(p_data["kind"], 0) + 1
+        archive_files.append({
+            "p": rel,
+            "s": ps,
+            "t": p_data["title"],
+            "k": p_data["kind"],
+            "f": top,
+            "e": ext.lstrip("."),
+            "m": p_data["read_min"],
+        })
+
+    archive_folders = []
+    for f_key, cnt in sorted(folder_counts.items(), key=lambda kv: (0 if kv[0] == "(root)" else 1, kv[0])):
+        if f_key in container_by_key:
+            f_label = _clean_heading(container_by_key[f_key]["title"])
+        else:
+            f_label = _FOLDER_LABELS.get(f_key, f_key)
+        archive_folders.append({"key": f_key, "label": f_label, "count": cnt})
+
+    archive_payload = {
+        "total": len(archive_files),
+        "folders": archive_folders,
+        "kinds": kind_counts,
+        "files": archive_files,
+    }
+    archive_path = os.path.join(DATA_DIR, "archive.json")
+    _write_text_if_changed(archive_path, json.dumps(archive_payload, ensure_ascii=False, separators=(",", ":")))
 
     # Write all individual page JSON files
     written_pages = 0
@@ -974,6 +1446,9 @@ def sync_web_app() -> dict:
         "labs": len(labs_catalog),
         "extra_docs": len(extras_catalog),
         "mental_models": len(mental_models_catalog),
+        "archive_files": len(archive_files),
+        "tier_pages": len(tier_readme_map),
+        "code_files": len(code_files_list),
         "total_pages": len(pages),
     }
 

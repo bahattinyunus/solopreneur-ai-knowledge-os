@@ -7,6 +7,7 @@ import {
   ChevronRight,
   FileText,
   FolderKanban,
+  FolderTree,
   GitCompareArrows,
   GraduationCap,
   Home,
@@ -108,6 +109,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
       label: "Diğer Kaynaklar",
       icon: FolderKanban,
     },
+    {
+      to: "/archive",
+      label: "Tam Depo Arşivi",
+      icon: FolderTree,
+      badge: catalog?.stats.archive_files,
+    },
   ]
 
   const sidebarContent = (
@@ -128,7 +135,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </span>
           <span className="text-sm font-bold tracking-tight">ULUĞ</span>
           <span className="rounded border border-zinc-200 bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] font-medium text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-            v6
+            v7
           </span>
         </Link>
 

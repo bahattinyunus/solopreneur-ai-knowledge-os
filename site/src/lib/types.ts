@@ -15,6 +15,9 @@ export interface Stats {
   labs: number
   extra_docs: number
   mental_models: number
+  archive_files?: number
+  tier_pages?: number
+  code_files?: number
   total_pages: number
 }
 
@@ -196,11 +199,46 @@ export interface TocHeading {
   level: number
 }
 
+export interface ArchiveFolder {
+  key: string
+  label: string
+  count: number
+}
+
+export interface ArchiveFile {
+  p: string
+  s: string
+  t: string
+  k: PageData["kind"]
+  f: string
+  e: string
+  m: number
+}
+
+export interface ArchiveData {
+  total: number
+  folders: ArchiveFolder[]
+  kinds: Record<string, number>
+  files: ArchiveFile[]
+}
+
 export interface PageData {
   page_slug: string
+  source_path?: string
   title: string
   subtitle: string
-  kind: "department" | "module" | "monograph" | "track" | "lab" | "extra" | "guide"
+  kind:
+    | "department"
+    | "module"
+    | "monograph"
+    | "track"
+    | "lab"
+    | "extra"
+    | "guide"
+    | "faculty"
+    | "tier"
+    | "doc"
+    | "code"
   badge: string
   image?: string
   fallback_image?: string

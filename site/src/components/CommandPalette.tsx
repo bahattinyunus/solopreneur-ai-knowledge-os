@@ -126,6 +126,30 @@ export function CommandPalette() {
         search: foldTurkish(`${lab.title} ${lab.lang} ${lab.dept_name}`),
       })
     }
+    for (const g of catalog.core_guides) {
+      items.push({
+        id: `extra-guide-${g.page_slug}`,
+        kind: "extra",
+        kindLabel: "Rehber",
+        title: g.title,
+        subtitle: g.subtitle,
+        to: `/p/${g.page_slug}`,
+        foldedTitle: foldTurkish(g.title),
+        search: foldTurkish(`${g.title} ${g.subtitle}`),
+      })
+    }
+    for (const ex of catalog.extra_docs) {
+      items.push({
+        id: `extra-doc-${ex.slug}`,
+        kind: "extra",
+        kindLabel: "Ek Rehber",
+        title: ex.title,
+        subtitle: `${ex.dept_name} · ${ex.faculty_title}`,
+        to: `/p/${ex.page_slug}`,
+        foldedTitle: foldTurkish(ex.title),
+        search: foldTurkish(`${ex.title} ${ex.dept_name} ${ex.faculty_title}`),
+      })
+    }
 
     return items
   }, [catalog, uniDisciplines, extraDisciplines])
@@ -316,7 +340,20 @@ export function CommandPalette() {
               Kapat
             </span>
           </div>
-          <span className="font-mono">{results.length} sonuç</span>
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              onClick={() => {
+                const q = query.trim()
+                setPaletteOpen(false)
+                navigate(q ? `/archive?q=${encodeURIComponent(q)}` : "/archive")
+              }}
+              className="font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              Tam Depo Arşivinde Ara ({catalog?.stats.archive_files?.toLocaleString("tr-TR") || "3300+"} dosya) →
+            </button>
+            <span className="font-mono">{results.length} sonuç</span>
+          </div>
         </div>
       </div>
     </div>

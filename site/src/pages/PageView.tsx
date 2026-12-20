@@ -15,8 +15,12 @@ import {
   ChevronRight,
   Clock,
   Copy,
+  FileCode2,
   FileText,
+  FolderTree,
+  GraduationCap,
   Info,
+  Layers,
   Lightbulb,
   Link2,
   NotebookPen,
@@ -331,6 +335,16 @@ export function PageView() {
               <span className="inline-flex items-center gap-1 font-mono text-xs text-zinc-400">
                 <Clock className="h-3.5 w-3.5" /> ~{page.read_min} dk okuma
               </span>
+              {page.source_path && (
+                <Link
+                  to={`/archive?folder=${encodeURIComponent(page.source_path.includes("/") ? page.source_path.split("/")[0] : "(root)")}`}
+                  className="inline-flex items-center gap-1 rounded-md border border-zinc-200 bg-zinc-50 px-2 py-0.5 font-mono text-[11px] text-zinc-500 transition hover:border-indigo-500/50 hover:text-indigo-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400 dark:hover:text-indigo-300"
+                  title="Depo arşivinde bu klasörü aç"
+                >
+                  <FolderTree className="h-3 w-3 shrink-0" />
+                  <span className="max-w-[260px] truncate sm:max-w-[400px]">{page.source_path}</span>
+                </Link>
+              )}
             </div>
 
             <h1 className="mt-3 text-2xl font-bold tracking-tight text-zinc-950 sm:text-3xl dark:text-white">
@@ -459,35 +473,72 @@ export function PageView() {
             </section>
           )}
 
-          {/* Department / Track Children Quick Access */}
-          {page.children.length > 0 && (
-            <section className="mt-6 rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
-              <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
-                Bu Sayfaya Bağlı İçerikler ({page.children.length})
+          {/* Department / Track / Tier Children Quick Access */}
+          {page.children.length > 0 && (() => {
+            const tierChildren = page.children.filter((ch) => ch.kind === "tier")
+            const otherChildren = page.children.filter((ch) => ch.kind !== "tier")
+            const renderChildIcon = (kind: string) => {
+              if (kind === "monograph") return <FileText className="h-3.5 w-3.5 shrink-0 text-amber-500" />
+              if (kind === "tier") return <Layers className="h-3.5 w-3.5 shrink-0 text-sky-500" />
+              if (kind === "code") return <FileCode2 className="h-3.5 w-3.5 shrink-0 text-rose-500" />
+              if (kind === "department") return <GraduationCap className="h-3.5 w-3.5 shrink-0 text-indigo-500" />
+              if (kind === "doc") return <FileText className="h-3.5 w-3.5 shrink-0 text-zinc-400" />
+              return <BookOpen className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
+            }
+            return (
+              <div className="mt-6 space-y-4">
+                {tierChildren.length > 0 && (
+                  <section className="rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
+                    <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+                      00–06 Akademik Kademe Klasörleri ({tierChildren.length})
+                    </div>
+                    <div className="grid gap-2 sm:grid-cols-2">
+                      {tierChildren.map((ch) => (
+                        <Link
+                          key={ch.page_slug}
+                          to={`/p/${ch.page_slug}`}
+                          className="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs transition hover:border-sky-500/50 dark:border-zinc-800 dark:bg-zinc-950"
+                        >
+                          {renderChildIcon(ch.kind)}
+                          <span className="truncate font-medium text-zinc-800 dark:text-zinc-200">
+                            {ch.title}
+                          </span>
+                          <span className="ml-auto shrink-0 font-mono text-[10px] text-sky-500">
+                            {ch.badge}
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </section>
+                )}
+
+                {otherChildren.length > 0 && (
+                  <section className="rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800/80 dark:bg-zinc-900/40">
+                    <div className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+                      Bağlı Dersler, Monograflar ve Dosyalar ({otherChildren.length})
+                    </div>
+                    <div className="grid gap-2 sm:grid-cols-2">
+                      {otherChildren.map((ch) => (
+                        <Link
+                          key={ch.page_slug}
+                          to={`/p/${ch.page_slug}`}
+                          className="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-950"
+                        >
+                          {renderChildIcon(ch.kind)}
+                          <span className="truncate font-medium text-zinc-800 dark:text-zinc-200">
+                            {ch.title}
+                          </span>
+                          <span className="ml-auto shrink-0 font-mono text-[10px] text-zinc-400">
+                            {ch.badge}
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </section>
+                )}
               </div>
-              <div className="grid gap-2 sm:grid-cols-2">
-                {page.children.map((ch) => (
-                  <Link
-                    key={ch.page_slug}
-                    to={`/p/${ch.page_slug}`}
-                    className="flex items-center gap-2.5 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-xs transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-950"
-                  >
-                    {ch.kind === "monograph" ? (
-                      <FileText className="h-3.5 w-3.5 shrink-0 text-amber-500" />
-                    ) : (
-                      <BookOpen className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
-                    )}
-                    <span className="truncate font-medium text-zinc-800 dark:text-zinc-200">
-                      {ch.title}
-                    </span>
-                    <span className="ml-auto shrink-0 font-mono text-[10px] text-zinc-400">
-                      {ch.badge}
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            </section>
-          )}
+            )
+          })()}
 
           {/* Markdown Body with Styled Callouts & Copyable Code */}
           <div

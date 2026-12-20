@@ -14,6 +14,7 @@ import { AiStudioPage } from "./pages/AiStudioPage"
 import { MemberDashboardPage } from "./pages/MemberDashboardPage"
 import { AdminDashboardPage } from "./pages/AdminDashboardPage"
 import { ComparePage } from "./pages/ComparePage"
+import { ArchivePage } from "./pages/ArchivePage"
 
 function AppRoutes() {
   const { loading, error } = useApp()
@@ -47,6 +48,7 @@ function AppRoutes() {
       <Route path="/member" element={<MemberDashboardPage />} />
       <Route path="/admin" element={<AdminDashboardPage />} />
       <Route path="/extras" element={<ExtrasPage />} />
+      <Route path="/archive" element={<ArchivePage />} />
       <Route path="/tracks" element={<Navigate to="/extras?tab=tracks" replace />} />
       <Route path="/labs" element={<Navigate to="/extras?tab=labs" replace />} />
       <Route path="/logbook" element={<LogbookPage />} />
