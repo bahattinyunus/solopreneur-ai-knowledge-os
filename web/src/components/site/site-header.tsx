@@ -1,0 +1,98 @@
+import { useState } from "react";
+import { Link } from "@tanstack/react-router";
+import { Menu, Search } from "lucide-react";
+import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { GITHUB_URL } from "@/lib/catalog";
+import { BrandMark, GithubIcon } from "./brand";
+import { useSearch } from "./search";
+
+const NAV = [
+  { to: "/fakulteler", label: "Fakülteler" },
+  { to: "/monograflar", label: "Monograflar" },
+  { to: "/metodoloji", label: "Metodoloji" },
+  { to: "/panteon", label: "Panteon" },
+] as const;
+
+export function SiteHeader() {
+  const { open } = useSearch();
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-xl">
+      <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-5 sm:px-8">
+        <Link to="/" className="flex shrink-0 items-center gap-2.5 text-primary" aria-label="UAOS ana sayfa">
+          <BrandMark />
+          <span className="font-display text-xl font-medium tracking-tight text-foreground">UAOS</span>
+        </Link>
+
+        <nav className="hidden items-center gap-1 md:flex" aria-label="Ana menü">
+          {NAV.map((item) => (
+            <Link
+              key={item.to}
+              to={item.to}
+              className="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              activeProps={{ className: "text-foreground" }}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="ml-auto flex items-center gap-2">
+          <button
+            type="button"
+            onClick={open}
+            className="flex h-9 items-center gap-2 rounded-md border border-border bg-card px-3 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"
+          >
+            <Search className="h-4 w-4" />
+            <span className="hidden sm:inline">Müfredatta ara</span>
+            <kbd className="ml-2 hidden rounded border border-border px-1.5 font-mono text-[10px] lg:inline">
+              Ctrl K
+            </kbd>
+          </button>
+          <a
+            href={GITHUB_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="hidden h-9 items-center gap-2 rounded-md px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:flex"
+          >
+            <GithubIcon />
+            GitHub
+          </a>
+          <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
+            <SheetTrigger
+              className="flex h-9 w-9 items-center justify-center rounded-md border border-border text-foreground md:hidden"
+              aria-label="Menüyü aç"
+            >
+              <Menu className="h-4 w-4" />
+            </SheetTrigger>
+            <SheetContent side="right" className="w-72 border-border bg-background">
+              <SheetTitle className="font-display text-xl font-medium">UAOS</SheetTitle>
+              <SheetDescription className="sr-only">Site menüsü</SheetDescription>
+              <nav className="mt-6 flex flex-col" aria-label="Mobil menü">
+                {NAV.map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    onClick={() => setMenuOpen(false)}
+                    className="border-b border-border py-4 font-display text-2xl text-foreground"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+                <a
+                  href={GITHUB_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-6 flex items-center gap-2 text-sm text-muted-foreground"
+                >
+                  <GithubIcon /> GitHub deposu
+                </a>
+              </nav>
+            </SheetContent>
+          </Sheet>
+        </div>
+      </div>
+    </header>
+  );
+}
