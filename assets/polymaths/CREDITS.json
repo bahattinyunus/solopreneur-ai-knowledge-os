@@ -1,0 +1,530 @@
+{
+  "ada_lovelace": {
+    "bytes": 1816077,
+    "file": "ada_lovelace.png",
+    "name": "Ada Lovelace",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Ada Lovelace",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "adam_smith": {
+    "bytes": 180904,
+    "file": "adam_smith.jpg",
+    "name": "Adam Smith",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Adam Smith",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Adam_Smith_The_Muir_portrait.jpg/960px-Adam_Smith_The_Muir_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "al_farabi": {
+    "bytes": 683321,
+    "file": "al_farabi.png",
+    "name": "Al-Farabi",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Al-Farabi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alpharabius_in_Liber_Chronicarum_1493_AD.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "al_khwarizmi": {
+    "bytes": 82971,
+    "file": "al_khwarizmi.jpg",
+    "name": "Muhammad ibn Musa al-Khwarizmi",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Al-Khwarizmi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Madrid_-_Ciudad_Universitaria%2C_Monumento_a_Muhammad_al-Juarismi_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "alan_kay": {
+    "bytes": 102848,
+    "file": "alan_kay.jpg",
+    "name": "Alan Kay",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Alan Kay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Alan_Kay_and_the_prototype_of_the_Dynabook_%283009206205%29.jpg/960px-Alan_Kay_and_the_prototype_of_the_Dynabook_%283009206205%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "alan_turing": {
+    "bytes": 143128,
+    "file": "alan_turing.jpg",
+    "name": "Alan Turing",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Alan Turing",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "albert_einstein": {
+    "bytes": 244652,
+    "file": "albert_einstein.jpg",
+    "name": "Albert Einstein",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Albert Einstein",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/960px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "alexis_de_tocqueville": {
+    "bytes": 285211,
+    "file": "alexis_de_tocqueville.jpg",
+    "name": "Alexis de Tocqueville",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Alexis de Tocqueville",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Portrait_of_Alexis_de_Tocqueville.jpg/960px-Portrait_of_Alexis_de_Tocqueville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ali_qushji": {
+    "bytes": 25525,
+    "file": "ali_qushji.jpg",
+    "name": "Ali Qushji",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Ali Qushji",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ali_Ku%C5%9F%C3%A7u_Portre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "archimedes": {
+    "bytes": 519391,
+    "file": "archimedes.jpg",
+    "name": "Archimedes",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Archimedes",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Domenico-Fetti_Archimedes_1620.jpg/960px-Domenico-Fetti_Archimedes_1620.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "aristotle": {
+    "bytes": 245154,
+    "file": "aristotle.jpg",
+    "name": "Aristotle",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Aristotle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/960px-Aristotle_Altemps_Inv8575.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "arnold_toynbee": {
+    "bytes": 244439,
+    "file": "arnold_toynbee.jpg",
+    "name": "Arnold J. Toynbee",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Arnold J. Toynbee",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Arnold_J._Toynbee_Anefo.jpg/960px-Arnold_J._Toynbee_Anefo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "aziz_sancar": {
+    "bytes": 162127,
+    "file": "aziz_sancar.jpg",
+    "name": "Aziz Sancar",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Aziz Sancar",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aziz_Sancar_0060.jpg/960px-Aziz_Sancar_0060.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "baruch_spinoza": {
+    "bytes": 279335,
+    "file": "baruch_spinoza.jpg",
+    "name": "Baruch Spinoza",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Baruch Spinoza",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Spinoza.jpg/960px-Spinoza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cahit_arf": {
+    "bytes": 76591,
+    "file": "cahit_arf.jpg",
+    "name": "Cahit Arf",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Cahit Arf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cahit_Arf_10_lira.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "carl_friedrich_gauss": {
+    "bytes": 214262,
+    "file": "carl_friedrich_gauss.jpg",
+    "name": "Carl Friedrich Gauss",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Carl Friedrich Gauss",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg/960px-Carl_Friedrich_Gauss_1840_by_Jensen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "carl_sagan": {
+    "bytes": 124697,
+    "file": "carl_sagan.jpg",
+    "name": "Carl Sagan",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Carl Sagan",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Carl_Sagan_Planetary_Society.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "carl_von_clausewitz": {
+    "bytes": 339951,
+    "file": "carl_von_clausewitz.jpg",
+    "name": "Carl von Clausewitz",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Carl von Clausewitz",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Clausewitz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "charles_darwin": {
+    "bytes": 267144,
+    "file": "charles_darwin.jpg",
+    "name": "Charles Darwin",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Charles Darwin",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Charles_Darwin_seated_crop.jpg/960px-Charles_Darwin_seated_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "claude_shannon": {
+    "bytes": 326056,
+    "file": "claude_shannon.jpg",
+    "name": "Claude Shannon",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Claude Shannon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg/960px-C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "edsger_dijkstra": {
+    "bytes": 335850,
+    "file": "edsger_dijkstra.jpg",
+    "name": "Edsger W. Dijkstra",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Edsger W. Dijkstra",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Edsger_Wybe_Dijkstra.jpg/960px-Edsger_Wybe_Dijkstra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "emmy_noether": {
+    "bytes": 203943,
+    "file": "emmy_noether.jpg",
+    "name": "Emmy Noether",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Emmy Noether",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Emmy_Noether_%283x4_cropped%29.jpg/960px-Emmy_Noether_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "erwin_schrodinger": {
+    "bytes": 326853,
+    "file": "erwin_schrodinger.jpg",
+    "name": "Erwin Schrödinger",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Erwin Schrödinger",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg/960px-Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_%281-E-939%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "francis_crick": {
+    "bytes": 234599,
+    "file": "francis_crick.jpg",
+    "name": "Francis Crick",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Francis Crick",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Francis_Crick_crop.jpg/960px-Francis_Crick_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "friedrich_nietzsche": {
+    "bytes": 360842,
+    "file": "friedrich_nietzsche.jpg",
+    "name": "Friedrich Nietzsche",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Friedrich Nietzsche",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nietzsche187a.jpg/960px-Nietzsche187a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "galileo_galilei": {
+    "bytes": 139179,
+    "file": "galileo_galilei.jpg",
+    "name": "Galileo Galilei",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "SS Galileo Galilei",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Liner_Galileo_Galilei_at_overseas_Term_Circular_Quay_Sydney_%28cropped%29.jpg/960px-Liner_Galileo_Galilei_at_overseas_Term_Circular_Quay_Sydney_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "halil_inalcik": {
+    "bytes": 23679,
+    "file": "halil_inalcik.jpg",
+    "name": "Halil İnalcık",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Halil İnalcık",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Halil_%C4%B0nalc%C4%B1k%2C_Ottoman_documents_and_the_Black_Sea_region_colloquium%2C_HURI%2C_March_1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "henri_poincare": {
+    "bytes": 532811,
+    "file": "henri_poincare.png",
+    "name": "Henri Poincaré",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Henri Poincaré",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/PSM_V82_D416_Henri_Poincare.png/960px-PSM_V82_D416_Henri_Poincare.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ibn_al_haytham": {
+    "bytes": 410199,
+    "file": "ibn_al_haytham.jpg",
+    "name": "Ibn al-Haytham",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Ibn al-Haytham",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ibn_al-Haytham_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "ibn_khaldun": {
+    "bytes": 397672,
+    "file": "ibn_khaldun.jpg",
+    "name": "Ibn Khaldun",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Ibn Khaldun",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/960px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ibn_rushd": {
+    "bytes": 375098,
+    "file": "ibn_rushd.jpg",
+    "name": "Averroes",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Averroes",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Andrea_di_bonaiuto%2C_apoteosi_di_san_tommaso_d%27aquino%2C_11_averro%C3%A8.jpg/960px-Andrea_di_bonaiuto%2C_apoteosi_di_san_tommaso_d%27aquino%2C_11_averro%C3%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ibn_sina": {
+    "bytes": 357249,
+    "file": "ibn_sina.jpg",
+    "name": "Avicenna",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Avicenna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Avicenna_Bust%2C_left_profile_%28cropped%29.jpg/960px-Avicenna_Bust%2C_left_profile_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "immanuel_kant": {
+    "bytes": 167019,
+    "file": "immanuel_kant.jpg",
+    "name": "Immanuel Kant",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Immanuel Kant",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Immanuel_Kant_-_Gemaelde_1.jpg/960px-Immanuel_Kant_-_Gemaelde_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "isaac_newton": {
+    "bytes": 295256,
+    "file": "isaac_newton.jpg",
+    "name": "Isaac Newton",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Isaac Newton",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg/960px-Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "james_clerk_maxwell": {
+    "bytes": 111880,
+    "file": "james_clerk_maxwell.jpg",
+    "name": "James Clerk Maxwell",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "James Clerk Maxwell",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "jennifer_doudna": {
+    "bytes": 150697,
+    "file": "jennifer_doudna.jpg",
+    "name": "Jennifer Doudna",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Jennifer Doudna",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg/960px-Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "johann_wolfgang_von_goethe": {
+    "bytes": 252107,
+    "file": "johann_wolfgang_von_goethe.jpg",
+    "name": "Johann Wolfgang von Goethe",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Johann Wolfgang von Goethe",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Goethe_%28Stieler_1828%29.jpg/960px-Goethe_%28Stieler_1828%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "johannes_kepler": {
+    "bytes": 221955,
+    "file": "johannes_kepler.jpg",
+    "name": "Johannes Kepler",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Johannes Kepler",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/JKepler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "john_von_neumann": {
+    "bytes": 170511,
+    "file": "john_von_neumann.jpg",
+    "name": "John von Neumann",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Von Neumann entropy",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/JohnvonNeumann-LosAlamos.jpg/960px-JohnvonNeumann-LosAlamos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "karl_popper": {
+    "bytes": 86349,
+    "file": "karl_popper.jpg",
+    "name": "Karl Popper",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Karl Popper",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Karl_Popper.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "lao_tzu": {
+    "bytes": 293102,
+    "file": "lao_tzu.jpg",
+    "name": "Laozi",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Tao Te Ching",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mawangdui_LaoTsu_Ms2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "leonhard_euler": {
+    "bytes": 220621,
+    "file": "leonhard_euler.jpg",
+    "name": "Leonhard Euler",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Leonhard Euler",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg/960px-Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ludwig_wittgenstein": {
+    "bytes": 235080,
+    "file": "ludwig_wittgenstein.jpg",
+    "name": "Ludwig Wittgenstein",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Ludwig Wittgenstein",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ludwig_Wittgenstein_1929.jpg/960px-Ludwig_Wittgenstein_1929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "marcus_aurelius": {
+    "bytes": 173361,
+    "file": "marcus_aurelius.jpg",
+    "name": "Marcus Aurelius",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Marcus Aurelius",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MSR-ra-61-b-1-DM.jpg/960px-MSR-ra-61-b-1-DM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "marie_curie": {
+    "bytes": 219464,
+    "file": "marie_curie.jpg",
+    "name": "Marie Curie",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Marie Curie",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/960px-Marie_Curie_c._1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "max_weber": {
+    "bytes": 380780,
+    "file": "max_weber.jpg",
+    "name": "Max Weber",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Max Weber",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Max_Weber%2C_1918.jpg/960px-Max_Weber%2C_1918.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "mevlana_rumi": {
+    "bytes": 41123,
+    "file": "mevlana_rumi.jpg",
+    "name": "Rumi",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Rumi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "michael_faraday": {
+    "bytes": 169926,
+    "file": "michael_faraday.jpg",
+    "name": "Michael Faraday",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Michael Faraday",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Michael_Faraday_sitting_crop.jpg/960px-Michael_Faraday_sitting_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "michelangelo": {
+    "bytes": 337737,
+    "file": "michelangelo.jpg",
+    "name": "Michelangelo",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Michelangelo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg/960px-Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "mimar_sinan": {
+    "bytes": 249853,
+    "file": "mimar_sinan.jpg",
+    "name": "Mimar Sinan",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Mimar Sinan Fine Arts University",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Istanbul_Bosphorus_Mimar_Sinan_Fine_Arts_University_IMG_7561_1800.jpg/960px-Istanbul_Bosphorus_Mimar_Sinan_Fine_Arts_University_IMG_7561_1800.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "mustafa_kemal_ataturk": {
+    "bytes": 403582,
+    "file": "mustafa_kemal_ataturk.jpg",
+    "name": "Mustafa Kemal Atatürk",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Mustafa Kemal Atatürk",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "nikola_tesla": {
+    "bytes": 411897,
+    "file": "nikola_tesla.jpg",
+    "name": "Nikola Tesla",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Nikola Tesla",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tesla_circa_1890.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "norbert_wiener": {
+    "bytes": 140657,
+    "file": "norbert_wiener.png",
+    "name": "Norbert Wiener",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Norbert Wiener",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Norbert_Wiener.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "pablo_picasso": {
+    "bytes": 31819,
+    "file": "pablo_picasso.jpg",
+    "name": "Pablo Picasso",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Pablo Picasso",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "paul_dirac": {
+    "bytes": 107411,
+    "file": "paul_dirac.jpg",
+    "name": "Paul Dirac",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Paul Dirac",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Dirac%2C_1933.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "plato": {
+    "bytes": 1525093,
+    "file": "plato.png",
+    "name": "Plato",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Plato",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png/960px-Plato_Silanion_Musei_Capitolini_MC1377.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "plutarch": {
+    "bytes": 524923,
+    "file": "plutarch.jpg",
+    "name": "Plutarch",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Plutarch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Portrait_of_a_philosopher%2C_maybe_Plutarch%2C_2nd_century_BC%2C_AM_Delphi%2C_0135.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "rene_descartes": {
+    "bytes": 155042,
+    "file": "rene_descartes.jpg",
+    "name": "René Descartes",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "René Descartes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "richard_feynman": {
+    "bytes": 377778,
+    "file": "richard_feynman.jpg",
+    "name": "Richard Feynman",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Richard Feynman",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/42/Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "richard_hamming": {
+    "bytes": 184892,
+    "file": "richard_hamming.jpg",
+    "name": "Richard Hamming",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/HD.3F.131_%2811237959596%29.jpg/960px-HD.3F.131_%2811237959596%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "roger_bacon": {
+    "bytes": 50003,
+    "file": "roger_bacon.jpg",
+    "name": "Roger Bacon",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Roger Bacon",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Roger-bacon-statue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "seneca": {
+    "bytes": 322370,
+    "file": "seneca.jpg",
+    "name": "Seneca the Younger",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Seneca the Younger",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg/960px-Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "socrates": {
+    "bytes": 288791,
+    "file": "socrates.jpg",
+    "name": "Socrates",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Socrates",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Socrates_Louvre.jpg/960px-Socrates_Louvre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "stephen_hawking": {
+    "bytes": 79183,
+    "file": "stephen_hawking.jpg",
+    "name": "Stephen Hawking",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Stephen Hawking",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stephen_Hawking.StarChild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "sun_tzu": {
+    "bytes": 26685,
+    "file": "sun_tzu.jpg",
+    "name": "Sun Tzu",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Sun Tzu",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "yunus_emre": {
+    "bytes": 269849,
+    "file": "yunus_emre.jpg",
+    "name": "Yunus Emre",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Yunus Emre",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Karaman_Yunus_Emre_monument_4725.jpg/960px-Karaman_Yunus_Emre_monument_4725.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+}

@@ -201,6 +201,39 @@ Synthesize high-leverage cross-domain mastery without being confined to a single
 | **💼 5. Solopreneur Leverage & FinTech** | Independent Founder & Systems Strategist | [Economics](./sosyal_ve_beseri_bilimler/iktisat/) ➔ [Financial Eng.](./meta_muhendislik/finans_muhendisligi/) ➔ [FinTech AI](./ozel_arastirma_alanlari/fintek_ai/) ➔ [Blockchain & Web3](./ozel_arastirma_alanlari/blokzincir_ve_web3/) ➔ [Monk Mode](./meta_yetkinlikler_ve_gelisim/monk_mode_disiplin_sistemi/) ➔ [Negotiation & Persuasion](./meta_yetkinlikler_ve_gelisim/muzakere_ve_ikna_sanati/) |
 | **🏛️ 6. Civilization, Aesthetics & Spatial Design** | Design Philosopher & Cultural Architect | [History](./sosyal_ve_beseri_bilimler/tarih/) ➔ [Mind Architecture](./epistemik/zihin_mimarisi/) ➔ [Architecture](./mimarlik_ve_tasarim/mimarlik/) ➔ [Urban & Regional Planning](./mimarlik_ve_tasarim/sehir_ve_bolge_planlama/) ➔ [Industrial Design](./mimarlik_ve_tasarim/endustriyel_tasarim/) ➔ [Art History](./sosyal_ve_beseri_bilimler/sanat_tarihi/) |
 
+
+---
+
+## 📦 Open Academic Data & Visual Corpus (`datasets/` & `assets/`)
+
+UAOS bundles **`16,686` locally harvested open-license academic records (`39.53 MB`)** and **`899` verified local visuals (`151.82 MB`)**, fully searchable in the web portal under **`/corpus`** and surfaced contextually on every department page.
+
+### Structured Curriculum & Research Datasets
+
+| Dataset | Path | Records | Size | License |
+| :--- | :--- | ---: | ---: | :--- |
+| **MIT OpenCourseWare Ders Kataloğu** | `datasets/mit_ocw/mit_ocw_courses.jsonl` | 2,585 | 3.54 MB | CC BY-NC-SA 4.0 |
+| **OpenAlex Küresel Bilgi Taksonomisi** | `datasets/openalex_taxonomy/topics_all.jsonl` | 4,516 | 14.28 MB | CC0 1.0 |
+| **OpenAlex En Çok Atıf Alan Açık Erişim Makaleleri (21 Fakülte)** | `datasets/openalex_papers/papers_by_faculty` | 4,200 | 8.25 MB | CC0 metadata / OA |
+| **Wikipedia (TR) 374 Disiplin Korpusu** | `datasets/wikipedia_corpus/disciplines_tr.jsonl` | 357 | 2.93 MB | CC BY-SA 4.0 |
+| **Wikipedia (EN) 374 Disiplin Korpusu** | `datasets/wikipedia_corpus/disciplines_en.jsonl` | 312 | 4.49 MB | CC BY-SA 4.0 |
+| **OpenStax Hakemli Açık Ders Kitapları** | `datasets/openstax_textbooks/books.jsonl` | 130 | 0.24 MB | CC BY 4.0 / CC BY-NC-SA |
+| **OpenLibrary Üniversite Ders Kitabı Bibliyografyası** | `datasets/openlibrary_textbooks/textbooks.jsonl` | 2,792 | 1.26 MB | CC0 / Public Metadata |
+| **arXiv Bilimsel Ön Baskı Makaleleri (20 Kategori)** | `datasets/arxiv_papers/arxiv_papers.jsonl` | 1,794 | 2.57 MB | arXiv / Open Metadata |
+
+### Local Open-License Visual Collections
+
+| Collection | Directory | Files | Size |
+| :--- | :--- | ---: | ---: |
+| **departments** | `assets/departments/` | 368 | 77.25 MB |
+| **diagrams** | `assets/diagrams/` | 180 | 35.13 MB |
+| **faculties** | `assets/faculties/` | 18 | 13.38 MB |
+| **mit_ocw** | `assets/mit_ocw/` | 140 | 6.61 MB |
+| **polymaths** | `assets/polymaths/` | 66 | 17.87 MB |
+| **textbooks** | `assets/textbooks/` | 127 | 1.58 MB |
+
+> **Catalog & Scripts:** [DATASET_CATALOG.md](./datasets/DATASET_CATALOG.md) · [MANIFEST.json](./datasets/MANIFEST.json) · [VISUAL_CORPUS_MANIFEST.json](./assets/VISUAL_CORPUS_MANIFEST.json) · [harvest_curriculum_data.py](./scripts/harvest_curriculum_data.py) · [harvest_visual_corpus.py](./scripts/harvest_visual_corpus.py)
+
 ---
 
 ## 📚 Academic Citation (BibTeX)

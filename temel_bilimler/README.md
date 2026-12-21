@@ -121,4 +121,24 @@ Matematik, kuramsal fizik, kuantum kimyası, yapısal biyoloji, astronomi ve ist
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Maps of random walks on complex networks reveal community structure](https://pmc.ncbi.nlm.nih.gov/articles/PMC2234100/pdf/zpq1118.pdf) | Martin Rosvall, Carl T. Bergstrom | 2008 | 5,339 | Proceedings of the National Academy of Sciences |
+| [Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges](https://arxiv.org/pdf/2104.13478) | Michael M. Bronstein, Joan Bruna et al. | 2021 | 3,096 | arXiv |
+| [Artificial intelligence: A powerful paradigm for scientific research](https://www.cell.com/article/S2666675821001041/pdf) | Yongjun Xu, Xin Liu et al. | 2021 | 2,829 | The Innovation |
+| [Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems](https://dl.acm.org/doi/pdf/10.1145/3514228) | Jared D. Willard, Xiaowei Jia et al. | 2022 | 2,335 | ACM Computing Surveys |
+| [World Scientists’ Warning to Humanity: A Second Notice](https://academic.oup.com/bioscience/article-pdf/67/12/1026/22538550/bix125.pdf) | William J. Ripple, Christopher Wolf et al. | 2017 | 1,865 | BioScience |
+| [The Role of Anomalous Data in Knowledge Acquisition: A Theoretical Framework and Implications for Science Instruction](https://www.ideals.illinois.edu/items/17657/bitstreams/63442/data.pdf) | Clark A. Chinn, William F. Brewer | 1993 | 1,841 | Review of Educational Research |
+| [A Transdisciplinary Review of Deep Learning Research and Its Relevance for Water Resources Scientists](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2018WR022643) | Chaopeng Shen | 2018 | 1,668 | Water Resources Research |
+| [A Survey of AI-Generated Content (AIGC)](https://arxiv.org/pdf/2303.04226) | Yihan Cao, Siyu Li et al. | 2025 | 1,611 | ACM Computing Surveys |
+| [Galactica: A Large Language Model for Science](https://arxiv.org/pdf/2211.09085) | Ross Taylor, Marcin Kardas et al. | 2022 | 1,564 | arXiv |
+| [A Comprehensive Survey on Particle Swarm Optimization Algorithm and Its Applications](https://downloads.hindawi.com/journals/mpe/2015/931256.pdf) | Yudong Zhang, Shuihua Wang et al. | 2015 | 1,453 | Mathematical Problems in Engineering |
+
+> Tüm fakülte literatürü: [`temel_bilimler.jsonl`](../datasets/openalex_papers/papers_by_faculty/temel_bilimler.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

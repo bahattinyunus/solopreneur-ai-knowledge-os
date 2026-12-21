@@ -6,8 +6,14 @@ export interface AiChatMessage {
   id: string
   role: "user" | "assistant"
   content: string
+  mode?: string
   links?: Array<{ title: string; to: string; badge: string }>
   ts: number
+}
+
+export interface AiHistoryTurn {
+  role: "user" | "assistant"
+  content: string
 }
 
 function findMatchingDepts(query: string, catalog: CatalogData): DisciplineItem[] {
@@ -117,9 +123,113 @@ function runLocalAcademicAi(
       "",
       `**3. Disiplinlerarası Sentez:** ${topic} ile yapay zeka veya veri analitiğini birleştiren somut bir proje fikri tasarla.`,
       "",
-      "> **İpucu:** Cevaplarını bölüm sayfasındaki **Kişisel Ders Notları** alanına yazarak kendi çalışma arşivini oluşturabilirsin. Daha derin etkileşimli soru-cevap için **AI Ayarları** üzerinden kendi Gemini/OpenAI anahtarını bağlayabilirsin.",
+      "> **İpucu:** 5 soruluk çoktan seçmeli etkileşimli sınav için **AI Stüdyo → İnteraktif Sınav** sekmesine geçebilir veya kendi Gemini/OpenAI anahtarını bağlayabilirsin.",
     ].join("\n")
     return { text, links: links.slice(0, 3) }
+  }
+
+  // 3b. Open Academic Data Corpus & Visual Gallery intent
+  if (
+    folded.includes("mit") ||
+    folded.includes("ocw") ||
+    folded.includes("makale") ||
+    folded.includes("paper") ||
+    folded.includes("arxiv") ||
+    folded.includes("openalex") ||
+    folded.includes("kitap") ||
+    folded.includes("openstax") ||
+    folded.includes("openlibrary") ||
+    folded.includes("diyagram") ||
+    folded.includes("galeri") ||
+    folded.includes("wikipedia") ||
+    folded.includes("taksonomi")
+  ) {
+    const s = catalog.stats
+    const corpusLinks: Array<{ title: string; to: string; badge: string }> = [
+      { title: "MIT OpenCourseWare", to: "/corpus?tab=mit", badge: `${(s.mit_courses || 0).toLocaleString("tr-TR")} Ders` },
+      { title: "OpenAlex & arXiv Makaleler", to: "/corpus?tab=papers", badge: `${((s.openalex_papers || 0) + (s.arxiv_papers || 0)).toLocaleString("tr-TR")} Makale` },
+      { title: "OpenAlex Bilgi Taksonomisi", to: "/corpus?tab=taxonomy", badge: `${(s.openalex_topics || 0).toLocaleString("tr-TR")} Konu` },
+      { title: "OpenStax & OpenLibrary Kitapları", to: "/corpus?tab=books", badge: `${((s.openstax_books || 0) + (s.openlibrary_books || 0)).toLocaleString("tr-TR")} Kitap` },
+      { title: "Diyagram & Polimat Galerisi", to: "/corpus?tab=gallery", badge: `${(s.diagrams_count || 0) + (s.polymaths_count || 0)} Görsel` },
+      { title: "Wikipedia TR/EN Ansiklopedisi", to: "/corpus?tab=wiki", badge: "374 Disiplin" },
+    ]
+    const text = [
+      "### Açık Akademik Veri & Görsel Korpusu",
+      "",
+      `ULUĞ içinde yerel olarak indekslenmiş **${(s.corpus_records || 0).toLocaleString("tr-TR")} açık akademik kayıt** ve **${(s.corpus_images || 0).toLocaleString("tr-TR")} doğrulanmış görsel** bulunuyor:`,
+      "",
+      `- **MIT OCW:** ${(s.mit_courses || 0).toLocaleString("tr-TR")} ders müfredatı`,
+      `- **OpenAlex & arXiv:** ${((s.openalex_papers || 0) + (s.arxiv_papers || 0)).toLocaleString("tr-TR")} makale ve özet (tek tık APA/BibTeX kopyalama)`,
+      `- **Bilgi Taksonomisi:** ${(s.openalex_topics || 0).toLocaleString("tr-TR")} küresel bilimsel konu`,
+      `- **Ders Kitapları:** ${(s.openstax_books || 0).toLocaleString("tr-TR")} OpenStax + ${(s.openlibrary_books || 0).toLocaleString("tr-TR")} OpenLibrary kaynağı`,
+      `- **Görsel Galeri:** ${(s.diagrams_count || 0)} bilimsel diyagram ve ${(s.polymaths_count || 0)} polimat portresi`,
+      "",
+      "Doğrudan ilgili sekmeye geçmek için aşağıdaki bağlantılara tıklayabilirsin.",
+    ].join("\n")
+    return { text, links: corpusLinks }
+  }
+
+  // 3c. Research Monographs intent
+  if (folded.includes("monograf") || folded.includes("arastirma") || folded.includes("tez")) {
+    const queryWords = folded
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length >= 3 && !["monograf", "monograflar", "arastirma", "tez", "icin", "bana", "oner"].includes(w))
+    const monoHits =
+      queryWords.length > 0
+        ? catalog.monographs.filter((m) => queryWords.some((w) => m.search.includes(w))).slice(0, 5)
+        : catalog.monographs.slice(0, 5)
+    const finalMonos = monoHits.length > 0 ? monoHits : catalog.monographs.slice(0, 5)
+    const monoLinks = finalMonos.map((m) => ({
+      title: m.title,
+      to: `/p/${m.page_slug}`,
+      badge: m.id,
+    }))
+    const text = [
+      `### Araştırma Monografları (${catalog.stats.monographs} Eser)`,
+      "",
+      "Sorunla eşleşen seçilmiş ileri düzey araştırma monografları:",
+      "",
+      ...finalMonos.map((m) => `- **${m.id} · ${m.title}** — *${m.dept_name}* (~${m.read_min} dk)`),
+      "",
+      "Tüm monografları filtrelemek için **Monograflar** dizinini açabilirsin.",
+    ].join("\n")
+    return { text, links: monoLinks }
+  }
+
+  // 3d. Polymath Tracks & Mental Models intent
+  if (
+    folded.includes("rota") ||
+    folded.includes("polimat") ||
+    folded.includes("zihinsel model") ||
+    folded.includes("epistemoloji")
+  ) {
+    const trackLinks = catalog.tracks.slice(0, 4).map((t) => ({
+      title: t.title,
+      to: `/p/${t.page_slug}`,
+      badge: t.code,
+    }))
+    trackLinks.push({
+      title: "16 Zihinsel Model",
+      to: "/p/guide--16-zihinsel-model",
+      badge: "Epistemoloji",
+    })
+    trackLinks.push({
+      title: "Etkileşimli Müfredat Haritası",
+      to: "/map",
+      badge: "Harita",
+    })
+    const sampleModels = catalog.mental_models.slice(0, 4)
+    const text = [
+      "### Polimatik Rotalar & 16 Zihinsel Model",
+      "",
+      `ULUĞ, disiplinlerarası sentez için **${catalog.tracks.length} polimatik rota** ve **${catalog.mental_models.length} epistemolojik zihinsel model** sunar.`,
+      "",
+      "**Örnek Modeller:**",
+      ...sampleModels.map((mm) => `- **${mm.code} · ${mm.name}** (*${mm.thinker}*): ${mm.desc}`),
+      "",
+      "Rotaların fakülteler arası bağlantılarını **Etkileşimli Müfredat Haritası** üzerinde canlı olarak inceleyebilirsin.",
+    ].join("\n")
+    return { text, links: trackLinks }
   }
 
   // 4. General Recommendation / Discovery
@@ -169,6 +279,7 @@ export async function askUlugAi(
   prompt: string,
   catalog: CatalogData,
   settings: AiSettings,
+  history: AiHistoryTurn[] = [],
 ): Promise<{ text: string; links: Array<{ title: string; to: string; badge: string }>; mode: string }> {
   const local = runLocalAcademicAi(prompt, catalog)
 
@@ -184,12 +295,21 @@ export async function askUlugAi(
   const stats = catalog.stats
   const systemPrompt =
     "Sen ULUĞ Evrensel Akademik Sisteminin Türkçe konuşan kıdemli akademik danışmanısın. " +
-    `Kısa, net, yapılandırılmış Markdown yanıtlar ver. ULUĞ kataloğunda ${stats.lisans} Lisans, ${stats.onlisans} Ön Lisans (MYO), ${stats.course_modules.toLocaleString("tr-TR")} ders modülü ve ${stats.monographs.toLocaleString("tr-TR")} araştırma monografı bulunur.\n` +
+    `Kısa, net, yapılandırılmış Markdown yanıtlar ver. ULUĞ kataloğunda ${stats.lisans} Lisans, ${stats.onlisans} Ön Lisans (MYO), ${stats.course_modules.toLocaleString("tr-TR")} ders modülü, ${stats.monographs.toLocaleString("tr-TR")} araştırma monografı ve ${(stats.corpus_records || 0).toLocaleString("tr-TR")} açık akademik veri kaydı (MIT OCW, OpenAlex, arXiv, OpenStax, Wikipedia TR/EN) bulunur.\n` +
     (contextSummary ? `İlgili katalog kayıtları:\n${contextSummary}` : "")
+
+  const recentHistory = history.slice(-6).filter((h) => h.content.trim().length > 0)
 
   try {
     if (settings.provider === "gemini") {
       const model = settings.model || "gemini-2.5-flash"
+      const contents = [
+        ...recentHistory.map((h) => ({
+          role: h.role === "assistant" ? "model" : "user",
+          parts: [{ text: h.content }],
+        })),
+        { role: "user", parts: [{ text: prompt }] },
+      ]
       const res = await fetch(
         `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(settings.apiKey.trim())}`,
         {
@@ -197,7 +317,7 @@ export async function askUlugAi(
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             systemInstruction: { parts: [{ text: systemPrompt }] },
-            contents: [{ role: "user", parts: [{ text: prompt }] }],
+            contents,
           }),
         },
       )
@@ -217,6 +337,12 @@ export async function askUlugAi(
       settings.model ||
       (settings.provider === "openrouter" ? "google/gemini-2.5-flash" : "gpt-4o-mini")
 
+    const messages = [
+      { role: "system", content: systemPrompt },
+      ...recentHistory.map((h) => ({ role: h.role, content: h.content })),
+      { role: "user", content: prompt },
+    ]
+
     const res = await fetch(endpoint, {
       method: "POST",
       headers: {
@@ -225,10 +351,7 @@ export async function askUlugAi(
       },
       body: JSON.stringify({
         model,
-        messages: [
-          { role: "system", content: systemPrompt },
-          { role: "user", content: prompt },
-        ],
+        messages,
       }),
     })
     if (!res.ok) throw new Error(`LLM HTTP ${res.status}`)

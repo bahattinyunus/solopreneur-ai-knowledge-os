@@ -92,4 +92,24 @@ Stoisizm, Monk Mode disiplini, hızlı öğrenme, finansal okuryazarlık ve stra
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [The effects of over-reliance on AI dialogue systems on students' cognitive abilities: a systematic review](https://slejournal.springeropen.com/counter/pdf/10.1186/s40561-024-00316-7) | Chunpeng Zhai, Santoso Wibowo et al. | 2024 | 3,553 | Smart Learning Environments |
+| [The trouble with overconfidence.](https://doi.org/10.2139/ssrn.1001821) | Don A. Moore, Paul J. Healy | 2008 | 3,147 | Psychological Review |
+| [Three generations of distance education pedagogy](https://doi.org/10.19173/irrodl.v12i3.890) | Terry D. Anderson, Jon Dron | 2011 | 2,408 | The International Review of Research in Open and Distributed Learning |
+| [Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://arxiv.org/pdf/2506.08872) | Nataliya Kosmyna, Eugene Hauptmann et al. | 2025 | 2,377 | arXiv |
+| [Beyond Dichotomies: Competence Viewed as a Continuum](https://hdl.handle.net/10852/50494) | Sigrid Blömeke, Jan‐Eric Gustafsson et al. | 2015 | 2,237 | Zeitschrift für Psychologie |
+| [Creativity, Critical Thinking, Communication, and Collaboration: Assessment, Certification, and Promotion of 21st Century Skills for the Future of Work and Education](https://www.mdpi.com/2079-3200/11/3/54/pdf?version=1679291508) | Branden Thornhill-Miller, Anaëlle Camarda et al. | 2023 | 2,181 | Journal of Intelligence |
+| [Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance](https://arxiv.org/pdf/2412.09315) | Yizhou Fan, Luzhen Tang et al. | 2024 | 2,141 | British Journal of Educational Technology |
+| [Consumers and Artificial Intelligence: An Experiential Perspective](https://pure.eur.nl/en/publications/49e2d725-6467-47cf-aa80-11101e504609) | Stefano Puntoni, Rebecca Walker Reczek et al. | 2020 | 2,066 | Journal of Marketing |
+| [Innovation in education: what works, what doesn’t, and what to do about it?](https://www.emeraldinsight.com/doi/pdfplus/10.1108/JRIT-10-2016-0007) | Peter Serdyukov | 2017 | 1,596 | Journal of Research in Innovative Teaching & Learning |
+| [Addressing the Challenges of Inquiry-Based Learning Through Technology and Curriculum Design](https://telearn.hal.science/hal-00190609/document) | Daniel C. Edelson, Douglas N. Gordin et al. | 1999 | 1,397 | Journal of the Learning Sciences |
+
+> Tüm fakülte literatürü: [`meta_yetkinlikler_ve_gelisim.jsonl`](../datasets/openalex_papers/papers_by_faculty/meta_yetkinlikler_ve_gelisim.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

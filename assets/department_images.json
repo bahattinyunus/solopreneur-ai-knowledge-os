@@ -1,1495 +1,2213 @@
 {
   "dept--askeri_bilimler_ve_savunma_teknolojileri--askeri_havacilik_ve_uzay": {
+    "local_file": "departments/dept_askeri_bilimler_ve_savunma_teknolojileri_askeri_havacilik_ve_uzay.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Havacılık ve uzay",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Havac%C4%B1l%C4%B1k_ve_Uzay.jpg/960px-Havac%C4%B1l%C4%B1k_ve_Uzay.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--askeri_bilimler_ve_savunma_teknolojileri--askeri_istihbarat_analizi": {
+    "local_file": "departments/dept_askeri_bilimler_ve_savunma_teknolojileri_askeri_istihbarat_analizi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Askerî istihbarat",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ie_defence_positions.png/960px-Ie_defence_positions.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--askeri_bilimler_ve_savunma_teknolojileri--deniz_harp_ve_su_alti_stratejileri": {
+    "local_file": "departments/dept_askeri_bilimler_ve_savunma_teknolojileri_deniz_harp_ve_su_alti_strateji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yüzey savaşı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Fleet_5_nations.jpg/960px-Fleet_5_nations.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--askeri_bilimler_ve_savunma_teknolojileri--komuta_kontrol_ve_strateji": {
+    "local_file": "departments/dept_askeri_bilimler_ve_savunma_teknolojileri_komuta_kontrol_ve_strateji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Askeriye",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/141113-A-QS211-509_-_Soldiers_of_the_1st_Brigade_Combat_Team%2C_1st_Cavalry_Division%2C_and_2nd_Cavalry_Regiment_participate_in_the_closing_ceremony_for_Iron_Sword_2014.jpg/960px-thumbnail.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--askeri_bilimler_ve_savunma_teknolojileri--savunma_yonetimi_ve_lojistik": {
+    "local_file": "departments/dept_askeri_bilimler_ve_savunma_teknolojileri_savunma_yonetimi_ve_lojistik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ulusal Savunma Bakanlığı (Çin)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/ChinaDOD.jpg/960px-ChinaDOD.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--askeri_bilimler_ve_savunma_teknolojileri--siber_savunma_ve_elektronik_harp": {
+    "local_file": "departments/dept_askeri_bilimler_ve_savunma_teknolojileri_siber_savunma_ve_elektronik_ha.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Zagros (gemi)",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Zolfaghar_1403_-_Final_naval_review_%2819%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--alman_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_alman_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Dil_ve_Tarih_Co%C4%9Frafya_Fak%C3%BCltesi_Binas%C4%B1%2C_Ankara.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--arap_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_arap_dili_ve_edebiyati.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Arap harfleri",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Arabic-script.png/960px-Arabic-script.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--cin_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_cin_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çin şiiri",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Quatrain_on_Heavenly_Mountain.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--cin_klasik_calismalari": {
+    "local_file": "departments/dept_edebiyat_ve_diller_cin_klasik_calismalari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çin Camii",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Interior_of_China_mosque.JPG/960px-Interior_of_China_mosque.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--dogu_kulturleri_ve_bolge_arastirmalari": {
+    "local_file": "departments/dept_edebiyat_ve_diller_dogu_kulturleri_ve_bolge_arastirmalari.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Halaf kültürü",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mesopotamia_Per%C3%ADodo_6.PNG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--fars_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_fars_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Fars edebiyatı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%22The_Concourse_of_the_Birds%22%2C_Folio_11r_from_a_Mantiq_al-tair_%28Language_of_the_Birds%29_MET_DT227734.jpg/960px-%22The_Concourse_of_the_Birds%22%2C_Folio_11r_from_a_Mantiq_al-tair_%28Language_of_the_Birds%29_MET_DT227734.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--fransiz_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_fransiz_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ermenistan Fransız Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/French_University_in_Armenia.jpg/960px-French_University_in_Armenia.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--hititoloji": {
+    "local_file": "departments/dept_edebiyat_ve_diller_hititoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hans Gustav Güterbock",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hans_Gustav_G%C3%BCterbock%2C_North_District_of_Israel_%28997008136669305171%29_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--ingiliz_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_ingiliz_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kamil Aydın",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kamil_Ayd%C4%B1n_-_2_%28cropped%29.jpg/960px-Kamil_Ayd%C4%B1n_-_2_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--ispanyol_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_ispanyol_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Azerbaycan Diller Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Universtitetinbaku.JPG/960px-Universtitetinbaku.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--italyan_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_italyan_dili_ve_edebiyati.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İtalyanca",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Idioma_italiano.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--japon_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_japon_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kokugaku",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Suzunoya_Gaikan.jpg/960px-Suzunoya_Gaikan.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--kore_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_kore_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çin edebiyatı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/LiBai-Kalligraphie.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--mutercim_ve_tercumanlik": {
+    "local_file": "departments/dept_edebiyat_ve_diller_mutercim_ve_tercumanlik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ankara Sosyal Bilimler Üniversitesi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ankara_Sosyal_Bilimler_Yaz%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--rus_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_rus_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Rus edebiyatı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tolstoy_and_chekhov.jpg/960px-Tolstoy_and_chekhov.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--edebiyat_ve_diller--sumeroloji": {
+    "local_file": "departments/dept_edebiyat_ve_diller_sumeroloji.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Veysel Donbaz",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Veysel_Donbaz.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--edebiyat_ve_diller--turk_dili_ve_edebiyati": {
+    "local_file": "departments/dept_edebiyat_ve_diller_turk_dili_ve_edebiyati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Türk edebiyatı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ozan.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
+  "dept--epistemik--bilgi_ontolojisi": {
+    "local_file": "departments/dept_epistemik_bilgi_ontolojisi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Maurizio Lazzarato",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Maurizio_Lazzarato_DCRL_Interview.jpg/960px-Maurizio_Lazzarato_DCRL_Interview.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--epistemik--felsefi_sorgulama": {
+    "local_file": "departments/dept_epistemik_felsefi_sorgulama.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Sokrates",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Socrates_Louvre.jpg/960px-Socrates_Louvre.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--epistemik--zihin_mimarisi": {
+    "local_file": "departments/dept_epistemik_zihin_mimarisi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "İngiliz Rönesansı",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/El_nacimiento_de_Venus%2C_por_Sandro_Botticelli.jpg/960px-El_nacimiento_de_Venus%2C_por_Sandro_Botticelli.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--genel--afet_yonetimi_ve_acil_durum_teknolojileri": {
+    "local_file": "departments/dept_genel_afet_yonetimi_ve_acil_durum_teknolojileri.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Amatör telsiz afet iletişimi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Camporee.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--genel--erasmus_ve_global_degisim_programlari": {
+    "local_file": "departments/dept_genel_erasmus_ve_global_degisim_programlari.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Öğrenci değişim programı",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/AGSEP%28J%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--genel--staj_ve_profesyonel_is_hayati_giris": {
+    "local_file": "departments/dept_genel_staj_ve_profesyonel_is_hayati_giris.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Sara Josephine Baker",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/S_Josephine_Baker_MD.jpg/960px-S_Josephine_Baker_MD.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "dept--guzel_sanatlar--dijital_tiyatro": {
+    "local_file": "departments/dept_guzel_sanatlar_dijital_tiyatro.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dijital sanat",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Stepan_Ryabchenko._Melissa._From_the_Computer_Viruses_series.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--guzel_sanatlar--el_sanatlari": {
+    "local_file": "departments/dept_guzel_sanatlar_el_sanatlari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "El sanatları",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ottoman_cavalvry_shield-on_display_2-IMG_9628-black.jpg/960px-Ottoman_cavalvry_shield-on_display_2-IMG_9628-black.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--guzel_sanatlar--fotograf": {
+    "local_file": "departments/dept_guzel_sanatlar_fotograf.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Fotoğraf",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Praktica.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--guzel_sanatlar--geleneksel_cin_operasi_ve_muzigi": {
+    "local_file": "departments/dept_guzel_sanatlar_geleneksel_cin_operasi_ve_muzigi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tataristan müziği",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sofia_Gubaidulina_July1981_Sortavala_%C2%A9DSmirnov.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--guzel_sanatlar--geleneksel_turk_sanatlari": {
+    "local_file": "departments/dept_guzel_sanatlar_geleneksel_turk_sanatlari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Türk sanatı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Blue_Turkish_Tiles.JPG/960px-Blue_Turkish_Tiles.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--guzel_sanatlar--guzel_sanatlar_arastirma": {
+    "local_file": "departments/dept_guzel_sanatlar_guzel_sanatlar_arastirma.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Mimar Sinan Güzel Sanatlar Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mimar_Sinan_Fine_Arts_University_2.jpg/960px-Mimar_Sinan_Fine_Arts_University_2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--guzel_sanatlar--heykel": {
+    "local_file": "departments/dept_guzel_sanatlar_heykel.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Heykel",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dying_gaul.jpg/960px-Dying_gaul.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--guzel_sanatlar--resim": {
+    "local_file": "departments/dept_guzel_sanatlar_resim.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Resim",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Afghanistan_oil_Paintings.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--hukuk_bilimi--deniz_hukuku_ve_stratejisi": {
+    "local_file": "departments/dept_hukuk_bilimi_deniz_hukuku_ve_stratejisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Adriyatik Denizi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Adriatic_Sea_2003.jpg/960px-Adriatic_Sea_2003.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--hukuk_bilimi--hukuk": {
+    "local_file": "departments/dept_hukuk_bilimi_hukuk.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Üniversitesi Hukuk Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hukuk_Mektebi.tif/lossy-page1-960px-Hukuk_Mektebi.tif.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--ilahiyat_ve_din--ilahiyat": {
+    "local_file": "departments/dept_ilahiyat_ve_din_ilahiyat.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İlahiyat",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Sandro_Botticelli_050.jpg/960px-Sandro_Botticelli_050.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--iletisim--gazetecilik": {
+    "local_file": "departments/dept_iletisim_gazetecilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İliştirilmiş gazetecilik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Army.mil-2007-06-26-111327.jpg/960px-Army.mil-2007-06-26-111327.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--iletisim--halkla_iliskiler_ve_reklamcilik": {
+    "local_file": "departments/dept_iletisim_halkla_iliskiler_ve_reklamcilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Örgütsel iletişim",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bundesarchiv_Bild_183-59803-0001%2C_Gerald_G%C3%B6tting_mit_Mitarbeitern_des_CDU-Parteivorstands.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--iletisim--radyo_televizyon_ve_sinema": {
+    "local_file": "departments/dept_iletisim_radyo_televizyon_ve_sinema.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İran Radyo Televizyon Kurumu",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/IRIB_png.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--iletisim--yeni_medya_ve_iletisim": {
+    "local_file": "departments/dept_iletisim_yeni_medya_ve_iletisim.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yeni medya sanatı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Roy-csnewskool.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
+  "dept--kariyer_ve_sertifikasyonlar--aws_certified_architect": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_aws_certified_architect.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Java (yazılım ortamı)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Java_Platforms.PNG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--cfa_chartered_financial_analyst": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_cfa_chartered_financial_analyst.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Orta Afrika CFA frangı",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/%D0%9A%D1%83%D0%BF%D1%8E%D1%80%D0%B0_%D0%B2_1000_%D1%84%D1%80%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2_%D0%9A%D0%A4%D0%90._%D0%9B%D0%B8%D1%86%D0%B5%D0%B2%D0%B0%D1%8F_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--cisco_ccna_ccnp": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_cisco_ccna_ccnp.jpg",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "New Era University College",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/New_Era_University_College_%28220709%29_01.jpg/960px-New_Era_University_College_%28220709%29_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--comptia_a_plus_sec_plus": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_comptia_a_plus_sec_plus.jpg",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Hardware security module",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/NCipher_nShield_F3_Hardware_Security_Module.jpg/960px-NCipher_nShield_F3_Hardware_Security_Module.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--delf_dalf_fransizca": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_delf_dalf_fransizca.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Delfshaven",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Delfshaven_view2.jpg/960px-Delfshaven_view2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--goethe_zertifikat_almanca": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_goethe_zertifikat_almanca.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Almanca",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lutherbibel.jpg/960px-Lutherbibel.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--google_cloud_professional": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_google_cloud_professional.jpg",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Google data centers",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Google_datacenter_%282007%29_-_panoramio_-_erwinboogert_%282%29.jpg/960px-Google_datacenter_%282007%29_-_panoramio_-_erwinboogert_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--microsoft_azure_solutions": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_microsoft_azure_solutions.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "EPYC",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/EpycProcessor.jpg/960px-EpycProcessor.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--pmp_proje_yonetimi": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_pmp_proje_yonetimi.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "PMP sertifikası",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Development-of-PMP-Credential-Holders-1995-2008.png/960px-Development-of-PMP-Credential-Holders-1995-2008.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--six_sigma_green_black_belt": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_six_sigma_green_black_belt.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "ExtendSim",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/ExtendSim.Modell.jpg/960px-ExtendSim.Modell.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--kariyer_ve_sertifikasyonlar--toefl_ielts_ingilizce": {
+    "local_file": "departments/dept_kariyer_ve_sertifikasyonlar_toefl_ielts_ingilizce.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "TOEFL",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/TOEFL_Comparison_with_BELIT_Testing.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
   "dept--meta_muhendislik--adli_bilisim_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_adli_bilisim_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Adli bilimler",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Teerahertz_near-field_array_for_%CE%BCm-scale_surface_imaging_%28cropped%29.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--akilli_gorsel_isitsel_muhendislik": {
+    "local_file": "departments/dept_meta_muhendislik_akilli_gorsel_isitsel_muhendislik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hareket grafikleri",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Abstract_Motion_graphics.webm/960px-Abstract_Motion_graphics.webm.jpg"
   },
   "dept--meta_muhendislik--akilli_molekuler_muhendislik": {
+    "local_file": "departments/dept_meta_muhendislik_akilli_molekuler_muhendislik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Malzeme bilimi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Diamond_cuboctahedron.jpg/960px-Diamond_cuboctahedron.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--akilli_sebeke_bilgi_ve_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_akilli_sebeke_bilgi_ve_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "HTC",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/HTC_%E5%8F%B0%E5%8C%97%E6%96%B0%E5%BA%97%E7%B8%BD%E9%83%A8%E5%A4%A7%E6%A8%93.jpg/960px-HTC_%E5%8F%B0%E5%8C%97%E6%96%B0%E5%BA%97%E7%B8%BD%E9%83%A8%E5%A4%A7%E6%A8%93.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--ambalaj_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_ambalaj_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ambalaj",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Food_packages_%281%29.jpg/960px-Food_packages_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--basim_teknolojileri": {
+    "local_file": "departments/dept_meta_muhendislik_basim_teknolojileri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bas konuş",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Citizens_Band_CB_Cobra_18_WX_ST_II_with_microphone.jpeg/960px-Citizens_Band_CB_Cobra_18_WX_ST_II_with_microphone.jpeg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--beyin_bilgisayar_arayuzu_bci_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_beyin_bilgisayar_arayuzu_bci_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kullanıcı arayüzü",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/XFCE-4.10-Desktop.png/960px-XFCE-4.10-Desktop.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--bilgisayar_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_bilgisayar_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bilgisayar mühendisliği",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Altera_StratixIVGX_FPGA.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--bilisim_sistemleri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_bilisim_sistemleri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Endüstri mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Industrial_Engineer_Working.jpg/960px-Industrial_Engineer_Working.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--biyokimya_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_biyokimya_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Biyokimya mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/BTEC_Bioreactors.jpg/960px-BTEC_Bioreactors.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--biyomedikal_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_biyomedikal_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Biyomedikal mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F._%D0%A4%D0%A6%D0%9D_%28%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C%29_01.JPG/960px-%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F._%D0%A4%D0%A6%D0%9D_%28%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C%29_01.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--biyosistem_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_biyosistem_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Şırnak Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%C5%9E%C4%B1rnak_%C3%9Cniversitesi.jpg/960px-%C5%9E%C4%B1rnak_%C3%9Cniversitesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--cevher_hazirlama_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_cevher_hazirlama_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Maden mühendisliği",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kalgoorlie_open_cast_mine.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--cevre_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_cevre_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çevre mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/The_Earth_seen_from_Apollo_17_with_transparent_background.png/960px-The_Earth_seen_from_Apollo_17_with_transparent_background.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--deniz_ulastirma_isletme_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_deniz_ulastirma_isletme_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ulaştırma bakanlığı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/DER_%289582827067%29.jpg/960px-DER_%289582827067%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--deri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_deri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Deri",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Menschliche_Haut.jpg/960px-Menschliche_Haut.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--dusuk_irtifa_teknolojisi_ve_iha": {
+    "local_file": "departments/dept_meta_muhendislik_dusuk_irtifa_teknolojisi_ve_iha.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Uçak",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A350_First_Flight_-_Low_pass_03.jpg/960px-A350_First_Flight_-_Low_pass_03.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--elektrik_elektronik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_elektrik_elektronik_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Türkiye'de elektrik mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Tesla2.jpg/960px-Tesla2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--elektronik_ve_haberlesme_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_elektronik_ve_haberlesme_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Elektronik mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Arduino_ftdi_chip-1.jpg/960px-Arduino_ftdi_chip-1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--endustri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_endustri_muhendisligi.jpg",
     "source": "Wikimedia Commons",
     "title": "File:ODTÜ Endüstri önündeki heykel.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ODT%C3%9C_End%C3%BCstri_%C3%B6n%C3%BCndeki_heykel.jpg/960px-ODT%C3%9C_End%C3%BCstri_%C3%B6n%C3%BCndeki_heykel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--endustriyel_tasarim_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_endustriyel_tasarim_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Endüstriyel tasarım",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Olivetti-mc24-marcello-nizzoli.jpg/960px-Olivetti-mc24-marcello-nizzoli.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--enerji_sistemleri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_enerji_sistemleri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Enerji sistemleri mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Centrale_Eolica_Frigento.jpg/960px-Centrale_Eolica_Frigento.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--finans_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_finans_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Finans",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Philippine-stock-market-board.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--fizik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_fizik_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Uygulamalı fizik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Military_laser_experiment.jpg/960px-Military_laser_experiment.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--gemi_insaati_ve_gemi_makineleri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_gemi_insaati_ve_gemi_makineleri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gemi inşaatı ve gemi makineleri mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Maersk_-_Triple-E_-_Semi-launch_time-lapse.webm/960px-Maersk_-_Triple-E_-_Semi-launch_time-lapse.webm.jpg"
   },
   "dept--meta_muhendislik--gemi_makineleri_isletme_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_gemi_makineleri_isletme_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gemi makinisti",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Chief_engineer_at_work_on_main_engine.JPG/960px-Chief_engineer_at_work_on_main_engine.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--geomatik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_geomatik_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Geomatik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Survey_instruments-2.png/960px-Survey_instruments-2.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--gida_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_gida_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gıda mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Factory_Automation_Robotics_Palettizing_Bread.jpg/960px-Factory_Automation_Robotics_Palettizing_Bread.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--harita_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_harita_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Harita",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kitab-i_Bahriye_Marmaris.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--havacilik_ve_uzay_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_havacilik_ve_uzay_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Havacılık ve uzay mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Apollo_13_Mailbox_at_Mission_Control.jpg/960px-Apollo_13_Mailbox_at_Mission_Control.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--imalat_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_imalat_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İmalat",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Atat%C3%BCrk_Forest_Farm%2C_Pasteurized_Milk_Factory%2C_workers%2C_1939_%2816851408511%29.jpg/960px-Atat%C3%BCrk_Forest_Farm%2C_Pasteurized_Milk_Factory%2C_workers%2C_1939_%2816851408511%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--insaat_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_insaat_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bükreş İnşaat Mühendisliği Teknik Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Faculatea_de_constructii_Bucuresti.JPG/960px-Faculatea_de_constructii_Bucuresti.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--ipek_muhendisligi_ve_serikultur": {
+    "local_file": "departments/dept_meta_muhendislik_ipek_muhendisligi_ve_serikultur.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Elektrik mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Silego_clock_generator.JPG/960px-Silego_clock_generator.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--isletme_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_isletme_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Teknik Üniversitesi İşletme Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Macka_karakolhane_binas%C4%B1.jpg/960px-Macka_karakolhane_binas%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--jeofizik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_jeofizik_muhendisligi.jpg",
     "source": "Wikimedia Commons",
     "title": "File:김상우 증명사진.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%EA%B9%80%EC%83%81%EC%9A%B0_%EC%A6%9D%EB%AA%85%EC%82%AC%EC%A7%84.jpg/960px-%EA%B9%80%EC%83%81%EC%9A%B0_%EC%A6%9D%EB%AA%85%EC%82%AC%EC%A7%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--jeoloji_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_jeoloji_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Mühendislik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dampfturbine_Montage01.jpg/960px-Dampfturbine_Montage01.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--kagit_bilimi_ve_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_kagit_bilimi_ve_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kâğıt",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Stack_of_Copy_Paper.jpg/960px-Stack_of_Copy_Paper.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--karbon_notr_bilimi_ve_teknolojisi": {
+    "local_file": "departments/dept_meta_muhendislik_karbon_notr_bilimi_ve_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Akıllı cam",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Shtiever_1.jpg/960px-Shtiever_1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--kimya_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_kimya_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kimya mühendisliği",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Distillation_Columns_at_Saltend_-_geograph.org.uk_-_1384125.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--kontrol_ve_otomasyon_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_kontrol_ve_otomasyon_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Teknik Üniversitesi Elektrik-Elektronik Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/ITU_Faculty_of_Electrical_and_Electronics2.jpg/960px-ITU_Faculty_of_Electrical_and_Electronics2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--maden_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_maden_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Orta Doğu Teknik Üniversitesi Mühendislik Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ODT%C3%9C_Petrol.jpg/960px-ODT%C3%9C_Petrol.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--makine_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_makine_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Makine mühendisliği",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mechanical_components.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--matematik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_matematik_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Telekomünikasyon mühendisliği",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/AEHF_1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--mekatronik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_mekatronik_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Mekatronik",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/MekatronikDiyagrami.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--metalurji_ve_malzeme_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_metalurji_ve_malzeme_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Metalurji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Processing_gold.jpg/960px-Processing_gold.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--mikro_nano_sistemler_ve_mems": {
+    "local_file": "departments/dept_meta_muhendislik_mikro_nano_sistemler_ve_mems.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Nanoteknoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Comparison_of_nanomaterials_sizes.jpg/960px-Comparison_of_nanomaterials_sizes.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--modelleme_ve_simulasyon": {
+    "local_file": "departments/dept_meta_muhendislik_modelleme_ve_simulasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sistemler Modelleme",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/IDEF_Diagram_Example.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
+  "dept--meta_muhendislik--nanoteknoloji_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_nanoteknoloji_muhendisligi.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:Ktü mühendislik fakültesi 3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kt%C3%BC_m%C3%BChendislik_fak%C3%BCltesi_3.jpg/960px-Kt%C3%BC_m%C3%BChendislik_fak%C3%BCltesi_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
   "dept--meta_muhendislik--nukleer_enerji_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_nukleer_enerji_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hacettepe Üniversitesi Mühendislik Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_M%C3%BChendislik_Fak%C3%BCltesi_%281%29%2C_2018.jpg/960px-Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_M%C3%BChendislik_Fak%C3%BCltesi_%281%29%2C_2018.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--orman_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_orman_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Orman",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Autumn_leaves%2C_Talcott_Mountain_State_Park.jpg/960px-Autumn_leaves%2C_Talcott_Mountain_State_Park.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--otomotiv_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_otomotiv_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Otomotiv endüstrisi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Workers_in_Fiat_factories%2C_Turin.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--rayli_sistemler_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_rayli_sistemler_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Demiryolu mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/WCML_freight_train.jpg/960px-WCML_freight_train.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--seramik_tasarimi_ve_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_seramik_tasarimi_ve_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Grafik tasarım",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_chap_book.jpg/960px-The_chap_book.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--siber_guvenlik_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_siber_guvenlik_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Teknik Üniversitesi Bilgisayar ve Bilişim Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/ITU_Faculty_of_Computer_and_Informatics.jpg/960px-ITU_Faculty_of_Computer_and_Informatics.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--su_urunleri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_su_urunleri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Deniz ürünleri",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Plateau_van_zeevruchten.jpg/960px-Plateau_van_zeevruchten.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--tarim_makineleri_ve_teknolojileri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_tarim_makineleri_ve_teknolojileri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yaşar Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ya%C5%9Far_%C3%9Cniversitesi.jpg/960px-Ya%C5%9Far_%C3%9Cniversitesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--tekstil_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_tekstil_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tekstil",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Karachi_-_Pakistan-market.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--ucak_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_ucak_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Uçak mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/F-22F119.JPG/960px-F-22F119.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--ulasim_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_ulasim_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sivil mühendislik",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Viaduct_in_Puxi%2C_Shanghai.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--meta_muhendislik--uzay_zaman_bilgi_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_uzay_zaman_bilgi_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Uzay",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Galactic_treasure_chest_RXC_J0142.9%2B4438.jpg/960px-Galactic_treasure_chest_RXC_J0142.9%2B4438.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--yapay_zeka_ve_veri_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_yapay_zeka_ve_veri_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yapay zekâ mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg/960px-Artificial_Intelligence_%26_AI_%26_Machine_Learning_-_30212411048.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--yazilim_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_yazilim_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Otomotiv mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Volkswagen_Bluesport--DC.jpg/960px-Volkswagen_Bluesport--DC.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--yuksek_guclu_yariiletken_bilimi_ve_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_yuksek_guclu_yariiletken_bilimi_ve_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Japonya ekonomisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/960px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--meta_muhendislik--ziraat_muhendisligi": {
+    "local_file": "departments/dept_meta_muhendislik_ziraat_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ziraat mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Ueberladewagen_%28jha%29.jpg/960px-Ueberladewagen_%28jha%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
+  "dept--meta_yetkinlikler_ve_gelisim--finansal_okuryazarlik_ve_yatirim": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_finansal_okuryazarlik_ve_yatirim.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Sermaye Piyasası Kurulu",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sermayepiyasas%C4%B1kurulu.jpg/960px-Sermayepiyasas%C4%B1kurulu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--hizli_ogrenme_teknikleri": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_hizli_ogrenme_teknikleri.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "E-öğrenme",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_young_boy_studies_at_home_during_the_2020_Covid_19_Lockdown.jpg/960px-A_young_boy_studies_at_home_during_the_2020_Covid_19_Lockdown.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--liderlik_ve_ekip_yonetimi": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_liderlik_ve_ekip_yonetimi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Toplam kalite yönetimi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Quality_model_%28inverted%29.jpg/960px-Quality_model_%28inverted%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--monk_mode_disiplin_sistemi": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_monk_mode_disiplin_sistemi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Sörpan",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Manifattura_italiana%2C_Serpentone%2C_fine_sec._XVIII._Museo_Civico_di_Modena%2C_foto_P._Terzi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--muzakere_ve_ikna_sanati": {
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Emevîler",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Umayyad_Flag.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--stoisizm_ve_mental_dayaniklilik": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_stoisizm_ve_mental_dayaniklilik.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Stoacılık",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Paolo_Monti_-_Servizio_fotografico_%28Napoli%2C_1969%29_-_BEIC_6353768.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--sun_tzu_stratejik_dusunce": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_sun_tzu_stratejik_dusunce.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Sun Tzu",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Enchoen27n3200.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--meta_yetkinlikler_ve_gelisim--zaman_yonetimi_ve_u_u": {
+    "local_file": "departments/dept_meta_yetkinlikler_ve_gelisim_zaman_yonetimi_ve_u_u.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Yazılım kategorileri",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/IBM_PC_DOS_1.0_screenshot.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
   "dept--mimarlik_ve_tasarim--cizgi_film_ve_animasyon": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_cizgi_film_ve_animasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çizgi film",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1894_-_Autour_D%27une_Cabine.webm/250px-1894_-_Autour_D%27une_Cabine.webm.jpg"
   },
   "dept--mimarlik_ve_tasarim--endustriyel_tasarim": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_endustriyel_tasarim.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tasarım",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Braun_ABW30_%28schwarz%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--mimarlik_ve_tasarim--gorsel_iletisim_tasarimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_gorsel_iletisim_tasarimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hasip Pektaş",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Hasip_Pektas.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--mimarlik_ve_tasarim--grafik_tasarimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_grafik_tasarimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Vinyet (grafik tasarımı)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/William_Brown_Macdougall00.jpg/960px-William_Brown_Macdougall00.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--ic_mimarlik_ve_cevre_tasarimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_ic_mimarlik_ve_cevre_tasarimi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çevre tasarımı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Vitex_secondary.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--mimarlik_ve_tasarim--kultur_varliklarini_koruma_ve_onarim": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_kultur_varliklarini_koruma_ve_onarim.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Restorasyon (onarım)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/IMG_6170_-_MI_-_Sant%27Eustorgio_-_Sottocoro_-_Restauratrice_-_Foto_Giovanni_Dall%27Orto_-_1-Mar-2007.jpg/960px-IMG_6170_-_MI_-_Sant%27Eustorgio_-_Sottocoro_-_Restauratrice_-_Foto_Giovanni_Dall%27Orto_-_1-Mar-2007.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--kuyumculuk_ve_mucevher_tasarimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_kuyumculuk_ve_mucevher_tasarimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Pandora (kuyumculuk)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Pandora_corporate_headquarters_in_Copenhagen.jpg/960px-Pandora_corporate_headquarters_in_Copenhagen.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--mimarlik": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_mimarlik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Mimarlık",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/View_of_Santa_Maria_del_Fiore_in_Florence.jpg/960px-View_of_Santa_Maria_del_Fiore_in_Florence.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--mucevherat_ve_degerli_tas_bilimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_mucevherat_ve_degerli_tas_bilimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yeşim (taş)",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jadestein.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--mimarlik_ve_tasarim--muzik": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_muzik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Müzik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Sounds_of_Earth_-_GPN-2000-001976.jpg/960px-The_Sounds_of_Earth_-_GPN-2000-001976.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--peyzaj_mimarligi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_peyzaj_mimarligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Peyzaj mimarlığı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Central_Park%2C_November_2001.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--mimarlik_ve_tasarim--sehir_ve_bolge_planlama": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_sehir_ve_bolge_planlama.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Şehir plancısı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/FEMA_-_31031_-_Community_planner_working_to_rebuild_Greensubrg%2C_KS.jpg/960px-FEMA_-_31031_-_Community_planner_working_to_rebuild_Greensubrg%2C_KS.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--seramik_ve_cam_tasarimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_seramik_ve_cam_tasarimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hacettepe Üniversitesi Güzel Sanatlar Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_G%C3%BCzel_Sanatlar_Fak%C3%BCltesi%2C_2018.jpg/960px-Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_G%C3%BCzel_Sanatlar_Fak%C3%BCltesi%2C_2018.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--tekstil_ve_moda_tasarimi": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_tekstil_ve_moda_tasarimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Stilistlik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fashion_stylists_-_Jorj_Barber_-_Mashhad_City_-_Iran_Country_04.jpg/960px-Fashion_stylists_-_Jorj_Barber_-_Mashhad_City_-_Iran_Country_04.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--mimarlik_ve_tasarim--tiyatro_oyunculuk": {
+    "local_file": "departments/dept_mimarlik_ve_tasarim_tiyatro_oyunculuk.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tiyatro",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Maly_Theatre_foto_2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--ogretmenlik--beden_egitimi_ve_spor_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_beden_egitimi_ve_spor_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Caner Büke",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Caner_B%C3%BCke_from_World_Taekwondo_Junior_Championships.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--ogretmenlik--bilgisayar_ve_ogretim_teknolojileri_egitimi": {
+    "local_file": "departments/dept_ogretmenlik_bilgisayar_ve_ogretim_teknolojileri_egitimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bilgisayar",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg/960px-Babbage_Difference_Engine_%28Setting_the_input_parameters%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--ogretmenlik--din_kulturu_ve_ahlak_bilgisi_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_din_kulturu_ve_ahlak_bilgisi_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İbrahim Karaosmanoğlu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%C4%B0brahim_Karaosmano%C4%9Flu.jpg/960px-%C4%B0brahim_Karaosmano%C4%9Flu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--ogretmenlik--egitim_yonetimi": {
+    "local_file": "departments/dept_ogretmenlik_egitim_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gazi Eğitim Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gazi_Institute_of_Education%2C_1930s_%2816879009857%29.jpg/960px-Gazi_Institute_of_Education%2C_1930s_%2816879009857%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--ogretmenlik--fen_bilgisi_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_fen_bilgisi_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Öğretmen",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bundesarchiv_B_145_Bild-F079064-0006%2C_Bonn%2C_Gymnasium.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--ogretmenlik--ilkogretim_matematik_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_ilkogretim_matematik_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Matematik eğitimi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Euclid.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--ogretmenlik--ingilizce_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_ingilizce_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yabancı dil olarak İngilizce eğitimi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/ESL_1918.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--ogretmenlik--muzik_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_muzik_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Akın Aral",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ak%C4%B1n_aral.jpg/960px-Ak%C4%B1n_aral.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
+  "dept--ogretmenlik--okul_oncesi_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_okul_oncesi_ogretmenligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Okul öncesi eğitim",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rising_Ground_Brownell_preschool.jpg/960px-Rising_Ground_Brownell_preschool.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "dept--ogretmenlik--ozel_egitim_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_ozel_egitim_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hazar Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Khazar_University_flag.jpg/960px-Khazar_University_flag.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
+  "dept--ogretmenlik--rehberlik_ve_psikolojik_danismanlik": {
+    "local_file": "departments/dept_ogretmenlik_rehberlik_ve_psikolojik_danismanlik.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Türk Psikolojik Danışma ve Rehberlik Derneği",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Turkpdr-720x720.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ogretmenlik--resim_is_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_resim_is_ogretmenligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Ramiz Aydın",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ramizaydinv.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ogretmenlik--saglik_bilgisi_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_saglik_bilgisi_ogretmenligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Veteriner sağlık teknikeri",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/US_Navy_110222-N-KF478-102_Dental_officers_prepare_a_sedated_U.S._Customs_and_Border_Protection_working_dog_for_a_root_canal.jpg/960px-US_Navy_110222-N-KF478-102_Dental_officers_prepare_a_sedated_U.S._Customs_and_Border_Protection_working_dog_for_a_root_canal.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ogretmenlik--sinif_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_sinif_ogretmenligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Serkan Topal",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/MRLL1421.jpg/960px-MRLL1421.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "dept--ogretmenlik--sosyal_bilgiler_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_sosyal_bilgiler_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sosyal medya",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/A_serviceman_accesses_social_media_channels_using_a_smart_phone%2C_outside_MOD_Main_Building_in_London_MOD_45156046.jpg/960px-A_serviceman_accesses_social_media_channels_using_a_smart_phone%2C_outside_MOD_Main_Building_in_London_MOD_45156046.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--ogretmenlik--turkce_ogretmenligi": {
+    "local_file": "departments/dept_ogretmenlik_turkce_ogretmenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Abdulhamit Çintan",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Abd%C3%BClhamid_Hamdi_Bey_%282%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--adalet": {
+    "local_file": "departments/dept_on_lisans_programlari_adalet.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Adalet",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Iustitia_van_Heemskerck.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--agiz_ve_dis_sagligi": {
+    "local_file": "departments/dept_on_lisans_programlari_agiz_ve_dis_sagligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Diş ipi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Dental_floss_%28whole%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--aricilik": {
+    "local_file": "departments/dept_on_lisans_programlari_aricilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Arıcılık",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kovan_i%C3%A7i.jpg/960px-Kovan_i%C3%A7i.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--asansor_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_asansor_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kone",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Konebuilding1.jpg/960px-Konebuilding1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--ascilik": {
+    "local_file": "departments/dept_on_lisans_programlari_ascilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Aşçılık",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/UAA_Culinary_Arts_and_Hospitality_Administration_-_2019_02.jpg/960px-UAA_Culinary_Arts_and_Hospitality_Administration_-_2019_02.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--atik_yonetimi": {
+    "local_file": "departments/dept_on_lisans_programlari_atik_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Atık yönetimi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Air_pollution3.jpg/960px-Air_pollution3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--avcilik_ve_yaban_hayati": {
+    "local_file": "departments/dept_on_lisans_programlari_avcilik_ve_yaban_hayati.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kaçak avlanma",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Le_braconnier_par_Fr%C3%A9d%C3%A9ric_Rouge.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--bagcilik": {
+    "local_file": "departments/dept_on_lisans_programlari_bagcilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bağ (tarım)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ba%C4%9F.jpg/960px-Ba%C4%9F.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--bankacilik_ve_sigortacilik": {
+    "local_file": "departments/dept_on_lisans_programlari_bankacilik_ve_sigortacilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Crédit Agricole",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Campus_Evergreen.jpg/960px-Campus_Evergreen.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--bankacilik_ve_sigortacilik_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_bankacilik_ve_sigortacilik_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İslami bankacılık",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bank_Islam_Brunei_Darussalam_%28Seria%29.jpg/960px-Bank_Islam_Brunei_Darussalam_%28Seria%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--bilgisayar_destekli_tasarim_ve_animasyon": {
+    "local_file": "departments/dept_on_lisans_programlari_bilgisayar_destekli_tasarim_ve_animasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dizüstü bilgisayar",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Late_2016_MacBook_Pro.jpg/960px-Late_2016_MacBook_Pro.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--bilgisayar_programciligi": {
+    "local_file": "departments/dept_on_lisans_programlari_bilgisayar_programciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bilgisayar programcılığı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Two_women_operating_ENIAC_%28full_resolution%29.jpg/960px-Two_women_operating_ENIAC_%28full_resolution%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--buro_yonetimi_ve_yonetici_asistanligi": {
+    "local_file": "departments/dept_on_lisans_programlari_buro_yonetimi_ve_yonetici_asistanligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Adnan Menderes Üniversitesi Aydın Meslek Yüksekokulu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Aydin-meslek-yuksekokulu.jpg/960px-Aydin-meslek-yuksekokulu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--buyukbas_hayvan_yetistiriciligi": {
+    "local_file": "departments/dept_on_lisans_programlari_buyukbas_hayvan_yetistiriciligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Purus várzea",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ecoregion_NT0156.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--cay_tarimi_ve_isleme": {
+    "local_file": "departments/dept_on_lisans_programlari_cay_tarimi_ve_isleme.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Plantasyon",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cuba_canna_da_zucchero.jpg/960px-Cuba_canna_da_zucchero.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--deniz_ulastirma_ve_isletme_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_deniz_ulastirma_ve_isletme_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Taşucu Limanı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Port_of_Ta%C5%9Fucu.jpg/960px-Port_of_Ta%C5%9Fucu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
+  "dept--on_lisans_programlari--dis_ticaret_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_dis_ticaret_onlisans.png",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Second Bedirkhanis Revolt",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Second_Bedirkhan_Revolt.png/960px-Second_Bedirkhan_Revolt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "dept--on_lisans_programlari--diyaliz": {
+    "local_file": "departments/dept_on_lisans_programlari_diyaliz.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Diyaliz",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Patient_receiving_dialysis_03.jpg/960px-Patient_receiving_dialysis_03.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--eczane_hizmetleri": {
+    "local_file": "departments/dept_on_lisans_programlari_eczane_hizmetleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Eczane",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Apotheke_Elisabethinenkloster_Klagenfurt.jpg/960px-Apotheke_Elisabethinenkloster_Klagenfurt.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--elektronik_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_elektronik_teknolojisi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Elektronik mürekkep",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Electronic_paper_%28Side_view_of_Electrophoretic_display%29.PNG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
+  "dept--on_lisans_programlari--elektronorofizyoloji": {
+    "local_file": "departments/dept_on_lisans_programlari_elektronorofizyoloji.jpg",
+    "source": "Wikimedia Commons",
+    "title": "File:İvrindi Sağlık Hizmetleri MYO.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%C4%B0vrindi_Sa%C4%9Fl%C4%B1k_Hizmetleri_MYO.jpg/960px-%C4%B0vrindi_Sa%C4%9Fl%C4%B1k_Hizmetleri_MYO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
   "dept--on_lisans_programlari--evde_hasta_bakimi": {
+    "local_file": "departments/dept_on_lisans_programlari_evde_hasta_bakimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hasta yatağı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hospital_bed_at_Pok_Oi_Hospital.jpg/960px-Hospital_bed_at_Pok_Oi_Hospital.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--fidan_yetistiriciligi": {
+    "local_file": "departments/dept_on_lisans_programlari_fidan_yetistiriciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kesswil",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/G%C3%BCttingerstrasse_3_und_Hafenstrasse_1_in_Kesswil.jpg/960px-G%C3%BCttingerstrasse_3_und_Hafenstrasse_1_in_Kesswil.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--gemi_insaati_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_gemi_insaati_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gemi inşaatı ve deniz mühendisliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/SP-57_A_to_WD-89_%2811442548985%29.jpg/960px-SP-57_A_to_WD-89_%2811442548985%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--gemi_makineleri_isletme_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_gemi_makineleri_isletme_onlisans.jpg",
     "source": "Wikimedia Commons",
     "title": "File:Schiffsingenieur Deutschland.JPG",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Schiffsingenieur_Deutschland.JPG/960px-Schiffsingenieur_Deutschland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--grafik_tasarimi_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_grafik_tasarimi_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Grafik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg/960px-Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--halkla_iliskiler_ve_tanitim_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_halkla_iliskiler_ve_tanitim_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Üniversitesi İletişim Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%C4%B0stanbul_%C3%9Cniversitesi_%C4%B0leti%C5%9Fim_Fak%C3%BCltesi_Binas%C4%B1.jpg/960px-%C4%B0stanbul_%C3%9Cniversitesi_%C4%B0leti%C5%9Fim_Fak%C3%BCltesi_Binas%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--harita_ve_kadastro": {
+    "local_file": "departments/dept_on_lisans_programlari_harita_ve_kadastro.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kadastro",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Matrikkel-3.jpg/960px-Matrikkel-3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--ilk_ve_acil_yardim": {
+    "local_file": "departments/dept_on_lisans_programlari_ilk_ve_acil_yardim.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İlk yardım",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Checking_respiration2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--insaat_teknolojisi_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_insaat_teknolojisi_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kalıp (inşaat)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Togg_%C5%9Fantiyesinden_bir_k%C3%B6r_kal%C4%B1p_sistemi_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC.jpg/960px-Togg_%C5%9Fantiyesinden_bir_k%C3%B6r_kal%C4%B1p_sistemi_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--is_sagligi_ve_guvenligi": {
+    "local_file": "departments/dept_on_lisans_programlari_is_sagligi_ve_guvenligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İş kazası",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Cave-in_%28indust%29.jpg/960px-Cave-in_%28indust%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--is_sagligi_ve_guvenligi_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_is_sagligi_ve_guvenligi_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Halk sağlığı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Community_Health_Worker_treats_child_%2819165929668%29.jpg/960px-Community_Health_Worker_treats_child_%2819165929668%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--is_ve_ugrasi_terapisi_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_is_ve_ugrasi_terapisi_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İş insanı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BG_Group-CNOOC_signing_ceremony_in_Brisbane_hosted_by_QGC_%288712724787%29.jpg/960px-BG_Group-CNOOC_signing_ceremony_in_Brisbane_hosted_by_QGC_%288712724787%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--itfaiyecilik_ve_sivil_savunma": {
+    "local_file": "departments/dept_on_lisans_programlari_itfaiyecilik_ve_sivil_savunma.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İtfaiye",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Itfaiye_yang%C4%B1n.jpg/960px-Itfaiye_yang%C4%B1n.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--kabin_hizmetleri": {
+    "local_file": "departments/dept_on_lisans_programlari_kabin_hizmetleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kaptan-ı derya",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kaptan_pasa.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--laboratuvar_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_laboratuvar_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tıbbi laboratuvar",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/LabMachines.jpg/960px-LabMachines.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--lojistik_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_lojistik_onlisans.jpg",
     "source": "Wikimedia Commons",
     "title": "File:Log Sector, Cox's Bazar.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Log_Sector%2C_Cox%27s_Bazar.jpg/960px-Log_Sector%2C_Cox%27s_Bazar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--makine_resim_ve_konstruksiyon": {
+    "local_file": "departments/dept_on_lisans_programlari_makine_resim_ve_konstruksiyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Takı tasarımı",
     "url": "https://upload.wikimedia.org/wikipedia/tr/7/72/M%C3%BCcevher_tasar%C4%B1m%C4%B1_kolye_fors.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--mekatronik_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_mekatronik_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Sağlık ve Teknoloji Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%C4%B0ST%C3%9CN1IMG_0065.jpg/960px-%C4%B0ST%C3%9CN1IMG_0065.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--muhasebe_ve_vergi_uygulamalari": {
+    "local_file": "departments/dept_on_lisans_programlari_muhasebe_ve_vergi_uygulamalari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Vergi cenneti",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Government-Vedder-Highsmith-detail-1.jpeg/960px-Government-Vedder-Highsmith-detail-1.jpeg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--nukleer_tip_teknikleri": {
+    "local_file": "departments/dept_on_lisans_programlari_nukleer_tip_teknikleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Nükleer tıp",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Scintigraphie_osseuse.jpg/960px-Scintigraphie_osseuse.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--optisyenlik": {
+    "local_file": "departments/dept_on_lisans_programlari_optisyenlik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Optisyen",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Beim_Optiker.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--organik_tarim": {
+    "local_file": "departments/dept_on_lisans_programlari_organik_tarim.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Organik tarım",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/13-09-01-kochtreffen-wien-RalfR-02.jpg/960px-13-09-01-kochtreffen-wien-RalfR-02.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--ortopedik_protez_ve_ortez": {
+    "local_file": "departments/dept_on_lisans_programlari_ortopedik_protez_ve_ortez.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ortopedi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/X_ray_internal_fixation_leg_fracture.jpg/960px-X_ray_internal_fixation_leg_fracture.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--ozel_guvenlik_ve_koruma": {
+    "local_file": "departments/dept_on_lisans_programlari_ozel_guvenlik_ve_koruma.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Özel güvenlik görevlisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Yogyakarta_Indonesia_Prambanan-temple-complex-21.jpg/960px-Yogyakarta_Indonesia_Prambanan-temple-complex-21.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--patoloji_laboratuvar_teknikleri": {
+    "local_file": "departments/dept_on_lisans_programlari_patoloji_laboratuvar_teknikleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Patoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/ZEN_browser_for_Virtual_Microscopy_%289318136341%29.jpg/960px-ZEN_browser_for_Virtual_Microscopy_%289318136341%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--perfuzyon_teknikleri": {
+    "local_file": "departments/dept_on_lisans_programlari_perfuzyon_teknikleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Miyokard perfüzyon sintigrafisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Isquemia_lateral.jpg/960px-Isquemia_lateral.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--podoloji": {
+    "local_file": "departments/dept_on_lisans_programlari_podoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Podoloji",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Podolojik_frez_ile_nas%C4%B1r_rezerasyonu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--polis_meslek_yuksekokulu_dersleri": {
+    "local_file": "departments/dept_on_lisans_programlari_polis_meslek_yuksekokulu_dersleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Polis",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Turkish_Provincial_Reconstruction_Team_police.jpg/960px-Turkish_Provincial_Reconstruction_Team_police.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--radyoterapi": {
+    "local_file": "departments/dept_on_lisans_programlari_radyoterapi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Radyoterapi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ghanaian_Radiotherapists_at_work.jpg/960px-Ghanaian_Radiotherapists_at_work.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--rayli_sistemler_elektrik_elektronik_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_rayli_sistemler_elektrik_elektronik_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Demiryolu elektrifikasyon sistemi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%C4%B0ZBAN_train_arriving_at_%C3%87i%C4%9Fli.JPG/960px-%C4%B0ZBAN_train_arriving_at_%C3%87i%C4%9Fli.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--rayli_sistemler_isletmeciligi": {
+    "local_file": "departments/dept_on_lisans_programlari_rayli_sistemler_isletmeciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hafif raylı sistem",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Metro_Gold_Line_AnsaldoBreda_P2550.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--rayli_sistemler_makine_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_rayli_sistemler_makine_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Monoray",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chongqing_Rail_Transit_Line_3_Monorail_Train_near_Xuetangwan_Station.jpg/960px-Chongqing_Rail_Transit_Line_3_Monorail_Train_near_Xuetangwan_Station.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--saglik_kurumlari_isletmeciligi": {
+    "local_file": "departments/dept_on_lisans_programlari_saglik_kurumlari_isletmeciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sağlık ocağı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Saglik_ocagi.jpg/960px-Saglik_ocagi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--seracilik": {
+    "local_file": "departments/dept_on_lisans_programlari_seracilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sera",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tomato_P5260299b.jpg/960px-Tomato_P5260299b.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--sivil_hava_ulastirma_isletmeciligi_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_sivil_hava_ulastirma_isletmeciligi_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Konya Havalimanı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/KONYA_AIRPORT_-_panoramio_%281%29.jpg/960px-KONYA_AIRPORT_-_panoramio_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--sivil_havacilik_kabin_hizmetleri": {
+    "local_file": "departments/dept_on_lisans_programlari_sivil_havacilik_kabin_hizmetleri.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Avrupa Sivil Havacılık Konferansı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/ECAC_members.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--sivil_savunma_ve_itfaiyecilik": {
+    "local_file": "departments/dept_on_lisans_programlari_sivil_savunma_ve_itfaiyecilik.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sivil savunma",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sivil_savunma.png/960px-Sivil_savunma.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--sosyal_hizmetler_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_sosyal_hizmetler_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sosyal ağ hizmeti",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Social_networking_services.jpg/960px-Social_networking_services.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--su_urunleri_isletme_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_su_urunleri_isletme_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Üniversitesi Su Bilimleri Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C4%B0stanbul_%C3%9Cniversitesi_Su_Bilimleri_Fak%C3%BCltesi.jpg/960px-%C4%B0stanbul_%C3%9Cniversitesi_Su_Bilimleri_Fak%C3%BCltesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--sualti_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_sualti_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çok ölçekli kamuflaj",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CADPAT_digital_camouflage_pattern_%28Temperate_Woodland_variant%29.jpg/960px-CADPAT_digital_camouflage_pattern_%28Temperate_Woodland_variant%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--sut_ve_besi_hayvanciligi": {
+    "local_file": "departments/dept_on_lisans_programlari_sut_ve_besi_hayvanciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Süt",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--tibbi_tanitim_ve_pazarlama": {
+    "local_file": "departments/dept_on_lisans_programlari_tibbi_tanitim_ve_pazarlama.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Satış",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Liquidation_toute_%2831273056085%29.jpg/960px-Liquidation_toute_%2831273056085%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--tibbi_ve_aromatik_bitkiler": {
+    "local_file": "departments/dept_on_lisans_programlari_tibbi_ve_aromatik_bitkiler.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çemen otu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Illustration_Trigonella_foenum-graecum0_clean.jpg/960px-Illustration_Trigonella_foenum-graecum0_clean.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--turizm_ve_otel_isletmeciligi_onlisans": {
+    "local_file": "departments/dept_on_lisans_programlari_turizm_ve_otel_isletmeciligi_onlisans.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Belen tava",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Belen_Tava.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--on_lisans_programlari--turizm_ve_seyahat_hizmetleri": {
+    "local_file": "departments/dept_on_lisans_programlari_turizm_ve_seyahat_hizmetleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dilek Öcalan",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Dilek_%C3%96calan.jpg/960px-Dilek_%C3%96calan.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--ucak_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_ucak_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Askerî uçak",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/F-16_Fighting_Falcon.jpg/960px-F-16_Fighting_Falcon.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--un_ve_unlu_mamuller_teknolojisi": {
+    "local_file": "departments/dept_on_lisans_programlari_un_ve_unlu_mamuller_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Rusya ve Belarus boykotu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Russian_vodka_boycott_Raley%27s.jpg/960px-Russian_vodka_boycott_Raley%27s.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--yasli_bakimi": {
+    "local_file": "departments/dept_on_lisans_programlari_yasli_bakimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Huzurevi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Langley_therapy_dog.jpg/960px-Langley_therapy_dog.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--yat_isletme_ve_yonetimi": {
+    "local_file": "departments/dept_on_lisans_programlari_yat_isletme_ve_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "AkzoNobel",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Akzo_Nobel_Headquarters_%281%29.jpg/960px-Akzo_Nobel_Headquarters_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--on_lisans_programlari--yerel_yonetimler": {
+    "local_file": "departments/dept_on_lisans_programlari_yerel_yonetimler.jpg",
     "source": "Wikimedia Commons",
     "title": "File:Nigeria traditional chiefs and their official wears. Akwa Ibom State.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_traditional_chiefs_and_their_official_wears._Akwa_Ibom_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
+  "dept--ozel_arastirma_alanlari--3d_print_ai": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_3d_print_ai.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Google Cardboard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Google-Cardboard.jpg/960px-Google-Cardboard.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--agro_tek_ve_topraksiz_tarim": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_agro_tek_ve_topraksiz_tarim.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Abhazya Devlet Üniversitesi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sukhumi_State_University_%282013%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--akustik_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_akustik_muhendisligi.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Ses mühendisliği",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Engineer_at_audio_console_at_Danish_Broadcasting_Corporation.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--algorithmic_governance": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_algorithmic_governance.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Dijital diplomasi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IIP_Coordinator_Phillips_Responds_to_a_Question_%2812621374484%29.jpg/960px-IIP_Coordinator_Phillips_Responds_to_a_Question_%2812621374484%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--artirilmis_gerceklik_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_artirilmis_gerceklik_muhendisligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Sanal gerçeklik",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Reality_check_ESA384313.jpg/960px-Reality_check_ESA384313.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--bci": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_bci.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Simüle gerçeklik",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/A-Experimental-design-b-first-person-view-and-c-automatic-performance-metrics-generated-by-the-Voxel-Man-TempoSurg-simul.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--bio_hacking_ve_longevity": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_bio_hacking_ve_longevity.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Hackathon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Yahoo%21_Hack_Day.jpg/960px-Yahoo%21_Hack_Day.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--biyoinformatik": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_biyoinformatik.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Biyoenformatik",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Genome_viewer_screenshot_small.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--blokzincir_ve_web3": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_blokzincir_ve_web3.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Blok zinciri",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg/960px-%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--climate_tech_ve_karbon_yakalama": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_climate_tech_ve_karbon_yakalama.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Güneş paneli",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Photovoltaik_Dachanlage_Hannover_-_Schwarze_Heide_-_1_MW.jpg/960px-Photovoltaik_Dachanlage_Hannover_-_Schwarze_Heide_-_1_MW.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--contex_engineering": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_contex_engineering.png",
+    "source": "Wikipedia (EN) / Wikimedia Commons",
+    "title": "Agent harness",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Agent_harness.png/960px-Agent_harness.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--cyber_physical_systems": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_cyber_physical_systems.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Acil tahliye",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rita_evacuees_from_Houston_Texas_September_21_2005.jpg/960px-Rita_evacuees_from_Houston_Texas_September_21_2005.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--guvenlik_bilimleri_ve_strateji": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_guvenlik_bilimleri_ve_strateji.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Alparslan Savunma Bilimleri ve Millî Güvenlik Enstitüsü",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Savben_%281%29.png/960px-Savben_%281%29.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--hukuk_ve_ai_etigi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_hukuk_ve_ai_etigi.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "İlgi alanı bilgisi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ilgi_alanlar%C4%B1.png/960px-Ilgi_alanlar%C4%B1.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--kamu_guvenligi_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_kamu_guvenligi_muhendisligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Kamu güvenliği",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Republican_Guard_%C3%89lys%C3%A9e_Palace_1.JPG/960px-Republican_Guard_%C3%89lys%C3%A9e_Palace_1.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--kuantum_iletisim_ve_kriptografi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_kuantum_iletisim_ve_kriptografi.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Kuantum kriptografi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Three_stage_quantum_cryptography_protocol.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--kuantum_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_kuantum_muhendisligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Kuantum optiği",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/20_Universit%C3%A4t_Wien_Boltzmanngasse_Physik_Labor_Aspelmeyer_Quantenoptik_Ian_Ehm.jpg/960px-20_Universit%C3%A4t_Wien_Boltzmanngasse_Physik_Labor_Aspelmeyer_Quantenoptik_Ian_Ehm.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--longevity_science_advanced": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_longevity_science_advanced.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Ölüm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Hendrick_Andriezsoon_-_Vanitas.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--merkeziyetsiz_finans_defi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_merkeziyetsiz_finans_defi.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Uniswap",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Uniswap_Screenshot.png/960px-Uniswap_Screenshot.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--metaverse": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_metaverse.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Metaverse",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Metaverse_Market_Map_%2851115182865%29.jpg/960px-Metaverse_Market_Map_%2851115182865%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--muhendislik_ortak": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_muhendislik_ortak.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Tersine mühendislik",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ReverseEngineering_Silberpfeil_notext.png/960px-ReverseEngineering_Silberpfeil_notext.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--nanoteknoloji_ai": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_nanoteknoloji_ai.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Yapay zekânın kontrolü devralması",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Capek_RUR.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--neuro_design": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_neuro_design.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Bilgisayar mimarisi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nvidia_NV43_die_shot_-_39350248694.jpg/960px-Nvidia_NV43_die_shot_-_39350248694.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--noro_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_noro_muhendisligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Hesaplamalı nörobilim",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/International_Neuroscience_Institute_INI_Hanover_Germany.jpg/960px-International_Neuroscience_Institute_INI_Hanover_Germany.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--optik_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_optik_muhendisligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Fiziksel optik",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Laser_Interference.JPG/960px-Laser_Interference.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--osint_ileri_seviye": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_osint_ileri_seviye.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Kuzeydoğu Ukrayna Taarruzu",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2022_Sumy_Offensive.png/960px-2022_Sumy_Offensive.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--osint_ve_siber_istihbarat": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_osint_ve_siber_istihbarat.png",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Servis dışı bırakma saldırısı",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ddos-attack-ex.png/960px-Ddos-attack-ex.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--patlayici_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_patlayici_muhendisligi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Reaktif zırh",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/M60A1-Patton-Blazer-latrun-2.jpg/960px-M60A1-Patton-Blazer-latrun-2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--prompt_engineering_pro": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_prompt_engineering_pro.webp",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Grok",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Grok_chatbot_example_screenshot.webp?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--prompt_muhendisligi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_prompt_muhendisligi.png",
+    "source": "Wikimedia Commons",
+    "title": "File:Multimodal prompt injection.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Multimodal_prompt_injection.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--psikolojik_harp_ve_sosyal_muhendislik": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_psikolojik_harp_ve_sosyal_muhendislik.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Özel kuvvetler",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Iraqi_Special_Operations_Forces_%28ISOF%29_March_2020.jpg/960px-Iraqi_Special_Operations_Forces_%28ISOF%29_March_2020.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--regenerative_medicine": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_regenerative_medicine.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Rejeneratif tıp",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Humanstemcell.JPG/960px-Humanstemcell.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--savunma_sanayii_stratejileri": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_savunma_sanayii_stratejileri.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Türk savunma sanayii",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/RoketsanIDEF2015_%287%29.JPG/960px-RoketsanIDEF2015_%287%29.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--ton_os_ekosistemi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_ton_os_ekosistemi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Tana Gölü",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Lake_tana.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "dept--ozel_arastirma_alanlari--ulusal_guvenlik_arastirmalari_ileri": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_ulusal_guvenlik_arastirmalari_ileri.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Ulusal Nükleer Araştırmalar Üniversitesi",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%D0%9D%D0%98%D0%AF%D0%A3_%C2%AB%D0%9C%D0%98%D0%A4%D0%98%C2%BB%2C_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D0%B8_%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%2C_12.12.12.JPG/960px-%D0%9D%D0%98%D0%AF%D0%A3_%C2%AB%D0%9C%D0%98%D0%A4%D0%98%C2%BB%2C_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D0%B8_%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%2C_12.12.12.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--uzay_madenciligi_ve_lojistigi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_uzay_madenciligi_ve_lojistigi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Asteroit madenciliği",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/433eros.jpg/960px-433eros.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dept--ozel_arastirma_alanlari--yurtdisi_cikarlarin_guvenligi_ve_korunmasi": {
+    "local_file": "departments/dept_ozel_arastirma_alanlari_yurtdisi_cikarlarin_guvenligi_ve_korunmasi.jpg",
+    "source": "Wikipedia (TR) / Wikimedia Commons",
+    "title": "Türkiye Cumhuriyeti Anayasası",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf/page1-960px-Constitution_of_the_Republic_of_T%C3%BCrkiye_%281982%29.pdf.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "dept--saglik--acil_yardim_ve_afet_yonetimi": {
+    "local_file": "departments/dept_saglik_acil_yardim_ve_afet_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Afet ve Acil Durum Yönetimi Başkanlığı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/AFAD_Ekipleri.JPG/960px-AFAD_Ekipleri.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--akupunktur_ve_moxibustion": {
+    "local_file": "departments/dept_saglik_akupunktur_ve_moxibustion.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Akupunktur noktası",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/1963-03_1963%E5%B9%B4_%E5%8C%97%E4%BA%AC%E4%B8%AD%E5%8C%BB%E5%AD%A6%E9%99%A2%E5%AD%A6%E7%94%9F%E8%BE%A8%E5%88%AB%E7%A9%B4%E4%BD%8D.jpg/960px-1963-03_1963%E5%B9%B4_%E5%8C%97%E4%BA%AC%E4%B8%AD%E5%8C%BB%E5%AD%A6%E9%99%A2%E5%AD%A6%E7%94%9F%E8%BE%A8%E5%88%AB%E7%A9%B4%E4%BD%8D.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--ameliyathane_hizmetleri": {
+    "local_file": "departments/dept_saglik_ameliyathane_hizmetleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/K%C4%B1br%C4%B1s_Sa%C4%9Fl%C4%B1k_ve_Toplum_Bilimleri_%C3%9Cniversitesi.jpg/960px-K%C4%B1br%C4%B1s_Sa%C4%9Fl%C4%B1k_ve_Toplum_Bilimleri_%C3%9Cniversitesi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--anestezi_ve_reanimasyon": {
+    "local_file": "departments/dept_saglik_anestezi_ve_reanimasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Niyazi Nefi Kara",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Niyazinefikara2.jpg/960px-Niyazinefikara2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--beslenme_ve_diyetetik": {
+    "local_file": "departments/dept_saglik_beslenme_ve_diyetetik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Şahika Ercümen",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%C5%9Eahika_Erc%C3%BCmen_%282%29.jpg/960px-%C5%9Eahika_Erc%C3%BCmen_%282%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--cocuk_gelisimi": {
+    "local_file": "departments/dept_saglik_cocuk_gelisimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çocuk gelişimi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/USMC-13550.jpg/960px-USMC-13550.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--dil_ve_konusma_terapisi": {
+    "local_file": "departments/dept_saglik_dil_ve_konusma_terapisi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dil ve konuşma patolojisi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/BrocasAreaSmall.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--saglik--dis_hekimligi": {
+    "local_file": "departments/dept_saglik_dis_hekimligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Diş hekimliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Dental_surgery_aboard_USS_Eisenhower%2C_January_1990.JPEG/960px-Dental_surgery_aboard_USS_Eisenhower%2C_January_1990.JPEG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--ebelik": {
+    "local_file": "departments/dept_saglik_ebelik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ebelik",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Eucharius_R%C3%B6%C3%9Flin_Rosgarten_Childbirth.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--saglik--eczacilik": {
+    "local_file": "departments/dept_saglik_eczacilik.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Uluslararası Eczacılık Öğrencileri Federasyonu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/IPSF_Green.png/960px-IPSF_Green.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--ergoterapi": {
+    "local_file": "departments/dept_saglik_ergoterapi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ergoterapi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/US_Navy_Occupational_therapists_working_with_outpatients.png/960px-US_Navy_Occupational_therapists_working_with_outpatients.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--fizyoterapi_ve_rehabilitasyon": {
+    "local_file": "departments/dept_saglik_fizyoterapi_ve_rehabilitasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Fizik tedavi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Polio_physical_therapy.jpg/960px-Polio_physical_therapy.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--geleneksel_cin_tibbi": {
+    "local_file": "departments/dept_saglik_geleneksel_cin_tibbi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Geleneksel Çin tıbbı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ChineseMedicine-HK.JPG/960px-ChineseMedicine-HK.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--geleneksel_cin_veteriner_hekimligi": {
+    "local_file": "departments/dept_saglik_geleneksel_cin_veteriner_hekimligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Geleneksel tıp",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Market_Pharmacy_Tana_MS5179.jpg/960px-Market_Pharmacy_Tana_MS5179.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--gerontoloji": {
+    "local_file": "departments/dept_saglik_gerontoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gerontoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/FIDELITY.jpg/960px-FIDELITY.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--hemsirelik": {
+    "local_file": "departments/dept_saglik_hemsirelik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hemşirelik",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/British_woman_tending_to_a_baby.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--saglik--is_ve_ugrasi_terapisi": {
+    "local_file": "departments/dept_saglik_is_ve_ugrasi_terapisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Türkiye İş Bankası",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%C4%B0%C5%9F_Bank_Tower.jpg/960px-%C4%B0%C5%9F_Bank_Tower.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--medikal_cihaz_ve_ekipman_muhendisligi": {
+    "local_file": "departments/dept_saglik_medikal_cihaz_ve_ekipman_muhendisligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İhlas Holding",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/TGRT.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--saglik--molekuler_biyoloji_ve_genetik": {
+    "local_file": "departments/dept_saglik_molekuler_biyoloji_ve_genetik.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Moleküler genetik",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/RNA-comparedto-DNA_thymineAndUracilCorrected.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--saglik--nukleer_eczacilik": {
+    "local_file": "departments/dept_saglik_nukleer_eczacilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Eczacı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Man_consults_with_pharmacist_%282%29.jpg/960px-Man_consults_with_pharmacist_%282%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--odyoloji": {
+    "local_file": "departments/dept_saglik_odyoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Odyoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Audiologists_-_DPLA_-_591ee4a5f06cf4641dd5001ef56de176.jpg/960px-Audiologists_-_DPLA_-_591ee4a5f06cf4641dd5001ef56de176.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--ozurluluk_calismalari": {
+    "local_file": "departments/dept_saglik_ozurluluk_calismalari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Zekâ geriliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/A_Special_Olympics_%28SO%29_athlete_crosses_the_finish_line_after_completing_the_last_leg_of_a_400_meter_relay_race_during_the_Kadena_Air_Base_SO_event_in_Okinawa%2C_Japan%2C_Nov_111105-F-FL863-002.jpg/960px-thumbnail.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--perfuzyon": {
+    "local_file": "departments/dept_saglik_perfuzyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Perfüzyon",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Lindbergh_perfusion_pump_in_Putnam_Gallery%2C_2009-11-24.jpg/960px-Lindbergh_perfusion_pump_in_Putnam_Gallery%2C_2009-11-24.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--saglik_bilimi_ve_teknolojisi": {
+    "local_file": "departments/dept_saglik_saglik_bilimi_ve_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sağlık bilişimi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Electronic_medical_record.jpg/960px-Electronic_medical_record.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--saglik_ve_tibbi_guvenlik": {
+    "local_file": "departments/dept_saglik_saglik_ve_tibbi_guvenlik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İş sağlığı ve güvenliği",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ruby_Loftus_screwing_a_Breech-ring_%281943%29_%28Art._IWM_LD_2850%29.jpg/960px-Ruby_Loftus_screwing_a_Breech-ring_%281943%29_%28Art._IWM_LD_2850%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--saglik_yonetimi": {
+    "local_file": "departments/dept_saglik_saglik_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sağlık yönetimi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg/960px-%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--tibbi_goruntuleme_teknikleri": {
+    "local_file": "departments/dept_saglik_tibbi_goruntuleme_teknikleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tıbbi görüntüleme",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/113abcd_Medical_Imaging_Techniques.jpg/960px-113abcd_Medical_Imaging_Techniques.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--tibbi_laboratuvar_teknikleri": {
+    "local_file": "departments/dept_saglik_tibbi_laboratuvar_teknikleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Laborant",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%D7%A0%D7%95%D7%99_%D7%99%D7%95%D7%A0%D7%AA%D7%9F_%D7%9C%D7%91%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%AA_%D7%9E%D7%A8%D7%AA%D7%94.jpg/960px-%D7%A0%D7%95%D7%99_%D7%99%D7%95%D7%A0%D7%AA%D7%9F_%D7%9C%D7%91%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%AA_%D7%9E%D7%A8%D7%AA%D7%94.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--saglik--tip": {
+    "local_file": "departments/dept_saglik_tip.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tıp",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Asklepios.3.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--saglik--veterinerlik": {
+    "local_file": "departments/dept_saglik_veterinerlik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Veteriner hekim",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/US_Navy_040129-N-8937A-023_Army_Capt._Sandi_Parriott_conducts_a_routine_spaying_procedure_on_a_DOD_family_housecat.jpg/960px-US_Navy_040129-N-8937A-023_Army_Capt._Sandi_Parriott_conducts_a_routine_spaying_procedure_on_a_DOD_family_housecat.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--aktuarya_bilimleri": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_aktuarya_bilimleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hacettepe Üniversitesi Fen Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_Fen_Fak%C3%BCltesi_%282%29%2C_2018.jpg/960px-Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_Fen_Fak%C3%BCltesi_%282%29%2C_2018.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--antropoloji": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_antropoloji.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dilbilimsel antropoloji",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Speech_bubbles_clipart.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--sosyal_ve_beseri_bilimler--arkeoloji": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_arkeoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Arkeoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Gizeh_Cheops_BW_1.jpg/960px-Gizeh_Cheops_BW_1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--bolgesel_ve_ulke_arastirmalari": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_bolgesel_ve_ulke_arastirmalari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Bölgesel üniversite",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Regional_Maritime_University_024.jpg/960px-Regional_Maritime_University_024.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--calisma_ekonomisi_ve_endustri_iliskileri": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_calisma_ekonomisi_ve_endustri_iliskileri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İktisadi ve idari bilimler fakültesi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mekteb-i_M%C3%BClkiye-i_F%C3%BCnun-u_%C5%9Eahane.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--sosyal_ve_beseri_bilimler--cografya": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_cografya.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Coğrafya",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg/960px-Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--dilbilim": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_dilbilim.jpg",
     "source": "Wikimedia Commons",
     "title": "File:Detail of mangrove roots.jpg",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Detail_of_mangrove_roots.jpg/960px-Detail_of_mangrove_roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--dis_ticaret": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_dis_ticaret.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Uluslararası ticaret",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Storck_Harbour_scene.jpg/960px-Storck_Harbour_scene.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--ekonometri": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_ekonometri.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ekonometri",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Countries_by_GDP_%28PPP%29_per_capita_in_2019.png/960px-Countries_by_GDP_%28PPP%29_per_capita_in_2019.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--ekonomi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_ekonomi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Nobel Ekonomi Ödülü sahipleri listesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nobel2008Economics_news_conference1.jpg/960px-Nobel2008Economics_news_conference1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--enerji_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_enerji_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Enerji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Sun_in_February_%28black_version%29.jpg/960px-Sun_in_February_%28black_version%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--felsefe": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_felsefe.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Felsefe",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/960px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--girisimcilik": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_girisimcilik.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sosyal girişimcilik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Imece-ashoka_a%C4%9F_haritas%C4%B1.png/960px-Imece-ashoka_a%C4%9F_haritas%C4%B1.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--halk_bilimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_halk_bilimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Türk folkloru",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Girl_in_turkish_traditional_folk_costume.jpg/960px-Girl_in_turkish_traditional_folk_costume.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--halkbilimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_halkbilimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Nordiska Müzesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nordiska_museet_sett_fr%C3%A5n_Skansen_2005-07-29.jpg/960px-Nordiska_museet_sett_fr%C3%A5n_Skansen_2005-07-29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--havacilik_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_havacilik_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Vecihi Hürkuş Havacılık Parkı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/F4_Eski%C5%9Fehir_Hava_M%C3%BCzesi_-_panoramio.jpg/960px-F4_Eski%C5%9Fehir_Hava_M%C3%BCzesi_-_panoramio.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--iktisat": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_iktisat.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ekonomi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/960px-Luchtfoto_van_Lower_Manhattan.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--insan_kaynaklari_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_insan_kaynaklari_yonetimi.png",
     "source": "Wikimedia Commons",
     "title": "File:Workplace Humour Helps.png",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Workplace_Humour_Helps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   "dept--sosyal_ve_beseri_bilimler--isletme": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_isletme.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İşletme",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Norwich_Market_-_geograph.org.uk_-_2224675.jpg/960px-Norwich_Market_-_geograph.org.uk_-_2224675.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--kutuphanecilik_ve_bilgi_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_kutuphanecilik_ve_bilgi_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kütüphanecilik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ancientlibraryalex.jpg/960px-Ancientlibraryalex.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--lojistik_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_lojistik_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Lojistik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Automatisches_Kleinteilelager.jpg/960px-Automatisches_Kleinteilelager.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--maliye": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_maliye.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hazine ve Maliye Bakanlığı (Türkiye)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Vergidenetimkurulu.jpg/960px-Vergidenetimkurulu.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--muhasebe_ve_finans_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_muhasebe_ve_finans_yonetimi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Muhasebe",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ledger.png/960px-Ledger.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--muze_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_muze_yonetimi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Müze",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/World_museums.png/960px-World_museums.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--muzeoloji_ve_arsivcilik": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_muzeoloji_ve_arsivcilik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dalila Rodrigues",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dalila_Rodrigues_RitaCarmo.jpg/960px-Dalila_Rodrigues_RitaCarmo.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--psikoloji": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_psikoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Klinik psikoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Trastorno-de-personalidad-tratamiento.jpg/960px-Trastorno-de-personalidad-tratamiento.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--sanat_tarihi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_sanat_tarihi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sanat tarihi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/South_Ionian_Wild_Goat_Style_SiA_Ic_-_Swallow_Painter_-_krater_-_men_and_mythological_animals_-_Roma_MNEVG_-_08.jpg/960px-South_Ionian_Wild_Goat_Style_SiA_Ic_-_Swallow_Painter_-_krater_-_men_and_mythological_animals_-_Roma_MNEVG_-_08.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--sanat_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_sanat_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "En İyi Yapım Tasarımı Akademi Ödülü",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Catherine_Martin_%28Australian_designer%29.jpg/960px-Catherine_Martin_%28Australian_designer%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--sigortacilik_ve_risk_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_sigortacilik_ve_risk_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sigorta",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Coast_review_%281910%29_%2814760820941%29.jpg/960px-Coast_review_%281910%29_%2814760820941%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--siyaset_bilimi_ve_kamu_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_siyaset_bilimi_ve_kamu_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Hacettepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_%C4%B0ktisadi_ve_%C4%B0dari_Bilimler_Fak%C3%BCltesi%2C_2020_02.jpg/960px-Hacettepe_%C3%9Cniversitesi%2C_Beytepe_Kamp%C3%BCs%C3%BC%2C_%C4%B0ktisadi_ve_%C4%B0dari_Bilimler_Fak%C3%BCltesi%2C_2020_02.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--sosyal_hizmet": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_sosyal_hizmet.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sosyal hizmet",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Benue_mission_field.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--sosyal_ve_beseri_bilimler--sosyoloji": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_sosyoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sosyoloji sosyolojisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%C5%81%C3%B3d%C5%BA-Faculty_of_Economics_and_Sociology_main_entrance.jpg/960px-%C5%81%C3%B3d%C5%BA-Faculty_of_Economics_and_Sociology_main_entrance.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--stratejik_hammadde_ekonomisi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_stratejik_hammadde_ekonomisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Türkiye ekonomisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IFM_G%C3%B6rsel_%28cropped%29.jpg/960px-IFM_G%C3%B6rsel_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--su_sektoru_ekonomisi_ve_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_su_sektoru_ekonomisi_ve_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Seks sektörü",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Casino_da_P%C3%B3voa.jpg/960px-Casino_da_P%C3%B3voa.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--tarih": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_tarih.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Tarih",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Herodotus_Massimo_Inv124478.jpg/960px-Herodotus_Massimo_Inv124478.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--uluslararasi_iliskiler": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_uluslararasi_iliskiler.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Realizm (uluslararası ilişkiler)",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg/960px-Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--uluslararasi_ticaret_ve_lojistik": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_uluslararasi_ticaret_ve_lojistik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ticaret",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Wojciech_Gerson_-_Gda%C5%84sk_in_the_XVII_century.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--sosyal_ve_beseri_bilimler--yenilik_yonetimi": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_yenilik_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Mühendislik yönetimi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Robonaut_2%27s_back.jpg/960px-Robonaut_2%27s_back.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--sosyal_ve_beseri_bilimler--yonetim_bilisim_sistemleri": {
+    "local_file": "departments/dept_sosyal_ve_beseri_bilimler_yonetim_bilisim_sistemleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Akademik bilişim konferansı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mustafa_Akgul_AB2017.jpg/960px-Mustafa_Akgul_AB2017.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--spor_bilimleri--antrenorluk_egitimi": {
+    "local_file": "departments/dept_spor_bilimleri_antrenorluk_egitimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Antrenör",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/27-09-2015_-_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82_-_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%2821741870366%29.jpg/960px-27-09-2015_-_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82_-_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%2821741870366%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--spor_bilimleri--beden_egitimi_ve_spor_bilimleri": {
+    "local_file": "departments/dept_spor_bilimleri_beden_egitimi_ve_spor_bilimleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Beden eğitimi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kasten14.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--spor_bilimleri--buz_ve_kar_dansi_performansi": {
+    "local_file": "departments/dept_spor_bilimleri_buz_ve_kar_dansi_performansi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dimash Kudaibergen",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kudaibergen_at_New_Wave_in_2019.jpg/960px-Kudaibergen_at_New_Wave_in_2019.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--spor_bilimleri--futbol_bilimi": {
+    "local_file": "departments/dept_spor_bilimleri_futbol_bilimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Avustralya futbolu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Stoppage_in_an_AFL_game.jpg/960px-Stoppage_in_an_AFL_game.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--spor_bilimleri--geleneksel_cin_savas_sanatlari_wushu": {
+    "local_file": "departments/dept_spor_bilimleri_geleneksel_cin_savas_sanatlari_wushu.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Dövüş sanatları",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Young_boxers_fresco%2C_Akrotiri%2C_Greece.jpg/960px-Young_boxers_fresco%2C_Akrotiri%2C_Greece.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--spor_bilimleri--havacilik_sporlari": {
+    "local_file": "departments/dept_spor_bilimleri_havacilik_sporlari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Sivil havacılık",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ben_Gurion_Airport_terminal_1a.jpg/960px-Ben_Gurion_Airport_terminal_1a.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--spor_bilimleri--rekreasyon": {
+    "local_file": "departments/dept_spor_bilimleri_rekreasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Aşık Veysel Rekreasyon Alanı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A%C5%9F%C4%B1k_Veysel_Rekreasyon_Alan%C4%B1.jpg/960px-A%C5%9F%C4%B1k_Veysel_Rekreasyon_Alan%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--tarim_ve_ziraat_bilimleri--bahce_bitkileri": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_bahce_bitkileri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Süs bitkisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Petunie.jpg/960px-Petunie.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--tarim_ve_ziraat_bilimleri--bitki_koruma": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_bitki_koruma.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "World Checklist of Selected Plant Families",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/KEW_WCSP.png/960px-KEW_WCSP.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--tarim_ve_ziraat_bilimleri--biyolojik_islah_teknolojisi": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_biyolojik_islah_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Membran biyoreaktör sistemi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/MBR_Schematic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--tarim_ve_ziraat_bilimleri--cay_bilimi_ve_teknolojisi": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_cay_bilimi_ve_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gıda teknolojisi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/LUA%2C_Faculty_of_Food_Technology_bakery.jpg/960px-LUA%2C_Faculty_of_Food_Technology_bakery.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--tarim_ve_ziraat_bilimleri--tarla_bitkileri": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_tarla_bitkileri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kuru tarım",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Camposcala.JPG/960px-Camposcala.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--tarim_ve_ziraat_bilimleri--toprak_bilimi_ve_bitki_besleme": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_toprak_bilimi_ve_bitki_besleme.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Botanik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Myris_fragr_Fr_080112-3294_ltn.jpg/960px-Myris_fragr_Fr_080112-3294_ltn.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--tarim_ve_ziraat_bilimleri--tutun_bilimi": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_tutun_bilimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çiğneme tütünü",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Dipping_tobacco_in_mouth.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--tarim_ve_ziraat_bilimleri--zootekni": {
+    "local_file": "departments/dept_tarim_ve_ziraat_bilimleri_zootekni.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Koyun",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/960px-Flock_of_sheep.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--astronomi_ve_uzay_bilimleri": {
+    "local_file": "departments/dept_temel_bilimler_astronomi_ve_uzay_bilimleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Astronomi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Titan_in_front_of_the_ring_and_Saturn.jpg/960px-Titan_in_front_of_the_ring_and_Saturn.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--biyoistatistik": {
+    "local_file": "departments/dept_temel_bilimler_biyoistatistik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ufuk Üniversitesi Tıp Fakültesi",
     "url": "https://upload.wikimedia.org/wikipedia/tr/e/eb/Ufuk_%C3%BCni.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--temel_bilimler--biyoloji": {
+    "local_file": "departments/dept_temel_bilimler_biyoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Biyoloji",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Biology-0001.jpg/960px-Biology-0001.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--deniz_bilimleri_ve_teknolojisi": {
+    "local_file": "departments/dept_temel_bilimler_deniz_bilimleri_ve_teknolojisi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Çanakkale Onsekiz Mart Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%C3%87anakkale_Onsekiz_Mart_University_%281%29.jpg/960px-%C3%87anakkale_Onsekiz_Mart_University_%281%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--ekolojik_restorasyon": {
+    "local_file": "departments/dept_temel_bilimler_ekolojik_restorasyon.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Florya Atatürk Kent Ormanı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Florya_AKO7.jpg/960px-Florya_AKO7.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--fizik": {
+    "local_file": "departments/dept_temel_bilimler_fizik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Nobel Fizik Ödülü",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Marie_and_Pierre_Curie%27s_Nobel_Prize_in_Physics_1903.jpg/960px-Marie_and_Pierre_Curie%27s_Nobel_Prize_in_Physics_1903.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--istatistik": {
+    "local_file": "departments/dept_temel_bilimler_istatistik.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Betimsel istatistik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DVD_Rental_Query.png/960px-DVD_Rental_Query.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--jeoloji": {
+    "local_file": "departments/dept_temel_bilimler_jeoloji.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Londra Jeoloji Topluluğu",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Geological_Society_of_London.jpg/960px-Geological_Society_of_London.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--kimya": {
+    "local_file": "departments/dept_temel_bilimler_kimya.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Farmasötik kimya",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Farmas%C3%B6tik_kimya_50_y%C4%B1l_gelisim.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--temel_bilimler--matematik": {
+    "local_file": "departments/dept_temel_bilimler_matematik.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Ayrık matematik",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Agda_proof.jpg/960px-Agda_proof.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--sulak_alan_bilimi_ve_yonetimi": {
+    "local_file": "departments/dept_temel_bilimler_sulak_alan_bilimi_ve_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Milleyha Sulak Alanı",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Milleyha_Sulak_Alan%C4%B1_ve_%C3%87evresi.jpg/960px-Milleyha_Sulak_Alan%C4%B1_ve_%C3%87evresi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--temel_bilimler--yer_bilimleri": {
+    "local_file": "departments/dept_temel_bilimler_yer_bilimleri.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Yer bilimleri",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/DirkvdM_rocks.jpg/960px-DirkvdM_rocks.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--turizm_ve_gastronomi--gastronomi_ve_mutfak_sanatlari": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_gastronomi_ve_mutfak_sanatlari.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Gastronomi",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Produits_r%C3%A9gionaux_-_photo_CPPR.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--turizm_ve_gastronomi--kahve_bilimi_ve_muhendisligi": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_kahve_bilimi_ve_muhendisligi.png",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "İstanbul Nişantaşı Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mavi.png/960px-Mavi.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--turizm_ve_gastronomi--konaklama_isletmeciligi": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_konaklama_isletmeciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Otel",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/PNY_Exterior_with_Rolls_Royce.jpg/960px-PNY_Exterior_with_Rolls_Royce.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--turizm_ve_gastronomi--turizm_isletmeciligi": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_turizm_isletmeciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kurtuluş Karamustafa",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Prof._Dr._Kurtulu%C5%9F_Karamustafa.jpg/960px-Prof._Dr._Kurtulu%C5%9F_Karamustafa.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--turizm_ve_gastronomi--turizm_rehberligi": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_turizm_rehberligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Rehber",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/TuristRehberi.jpg/960px-TuristRehberi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "dept--turizm_ve_gastronomi--uluslararasi_kruvaziyer_yonetimi": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_uluslararasi_kruvaziyer_yonetimi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Fatih Takmaklı",
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Fatih_takmakli_2015.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   "dept--turizm_ve_gastronomi--yiyecek_icecek_isletmeciligi": {
+    "local_file": "departments/dept_turizm_ve_gastronomi_yiyecek_icecek_isletmeciligi.jpg",
     "source": "Wikipedia (TR) / Wikimedia Commons",
     "title": "Kırgızistan-Türkiye Manas Üniversitesi",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Manas_University.jpg/960px-Manas_University.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail"

@@ -14,7 +14,11 @@ const SHORTCUTS = [
   { keys: ["G", "H"], desc: "Ana Sayfa (Keşfet)" },
   { keys: ["G", "D"], desc: "Üniversite Bölümleri Dizini" },
   { keys: ["G", "M"], desc: "Etkileşimli Müfredat Haritası" },
-  { keys: ["G", "A"], desc: "Tam Depo Arşivi (3.376+ dosya)" },
+  { keys: ["G", "A"], desc: "Tam Depo Arşivi" },
+  { keys: ["G", "C"], desc: "Açık Veri & Görsel Galeri" },
+  { keys: ["G", "S"], desc: "ULUĞ AI Stüdyo & Sınav" },
+  { keys: ["G", "L"], desc: "Çalışma Defterim" },
+  { keys: ["G", "P"], desc: "Üye Paneli & Pomodoro" },
   { keys: ["Esc"], desc: "Açık pencere veya arama paletini kapat" },
 ]
 

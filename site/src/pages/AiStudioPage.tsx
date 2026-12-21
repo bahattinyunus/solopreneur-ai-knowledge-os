@@ -1,11 +1,12 @@
-import { useState } from "react"
-import { Link } from "react-router-dom"
+import { useEffect, useMemo, useState } from "react"
+import { Link, useSearchParams } from "react-router-dom"
 import ReactMarkdown from "react-markdown"
 import remarkGfm from "remark-gfm"
-import { ArrowUpRight, Bot, CheckCircle2, ClipboardCheck, KeyRound, Send, Settings2, Sparkles } from "lucide-react"
+import { ArrowUpRight, Award, Bot, CheckCircle2, ClipboardCheck, KeyRound, Send, Settings2, Sparkles } from "lucide-react"
 import { useApp } from "../lib/store"
 import { usePlatform, type AiSettings } from "../lib/auth"
 import { askUlugAi, type AiChatMessage } from "../lib/aiEngine"
+import type { CatalogData, DisciplineItem } from "../lib/types"
 
 interface QuizQuestion {
   q: string
@@ -14,40 +15,180 @@ interface QuizQuestion {
   explanation: string
 }
 
-function buildDeptQuiz(deptName: string, facultyTitle: string, isMyo: boolean): QuizQuestion[] {
+const QUIZ_SCORES_KEY = "ulug_quiz_scores_v1"
+
+function loadBestScores(): Record<string, { score: number; total: number; ts: number }> {
+  try {
+    const raw = localStorage.getItem(QUIZ_SCORES_KEY)
+    return raw ? JSON.parse(raw) : {}
+  } catch {
+    return {}
+  }
+}
+
+function hashSeed(input: string): number {
+  let h = 2166136261
+  for (let i = 0; i < input.length; i++) {
+    h ^= input.charCodeAt(i)
+    h = Math.imul(h, 16777619)
+  }
+  return Math.abs(h)
+}
+
+function shuffleWithCorrect(
+  correct: string,
+  distractors: string[],
+  seed: string,
+): { options: string[]; answerIdx: number } {
+  const unique = [correct]
+  for (const d of distractors) {
+    const clean = d.trim()
+    if (clean && !unique.includes(clean)) unique.push(clean)
+    if (unique.length === 4) break
+  }
+  const fallbackPool = [
+    "Genel Kültür ve Seçmeli Dersler",
+    "Diğer Kaynaklar (Bölüm Dışı)",
+    "Sadece Lisansüstü Seminer Programı",
+    "Bağımsız Sertifika Atölyesi",
+  ]
+  for (const fb of fallbackPool) {
+    if (unique.length === 4) break
+    if (!unique.includes(fb)) unique.push(fb)
+  }
+  const indexed = unique.map((text, idx) => ({ text, isCorrect: idx === 0 }))
+  const h = hashSeed(seed)
+  // Deterministic Fisher-Yates shuffle
+  let s = h || 1
+  const nextRand = () => {
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0
+    return s / 0xffffffff
+  }
+  for (let i = indexed.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRand() * (i + 1))
+    const tmp = indexed[i]
+    indexed[i] = indexed[j]
+    indexed[j] = tmp
+  }
+  return {
+    options: indexed.map((x) => x.text),
+    answerIdx: indexed.findIndex((x) => x.isCorrect),
+  }
+}
+
+function buildCatalogDeptQuiz(dept: DisciplineItem, catalog: CatalogData): QuizQuestion[] {
+  const isMyo = dept.degree_level === "onlisans"
+  const otherGroups = catalog.uni_groups
+    .filter((g) => g.id !== dept.uni_group)
+    .map((g) => g.title)
+  const gStart = hashSeed(dept.page_slug) % Math.max(1, otherGroups.length - 3)
+  const q1 = shuffleWithCorrect(
+    dept.uni_group_title,
+    otherGroups.slice(gStart, gStart + 4),
+    `${dept.page_slug}-q1`,
+  )
+
+  const deptMods = catalog.modules.filter((m) => m.dept_page_slug === dept.page_slug)
+  const otherMods = catalog.modules.filter((m) => m.dept_page_slug !== dept.page_slug)
+  const mIdx = hashSeed(`${dept.page_slug}-m`) % Math.max(1, deptMods.length)
+  const targetMod = deptMods[mIdx]
+  const omStart = hashSeed(`${dept.page_slug}-om`) % Math.max(1, otherMods.length - 4)
+  const q2 = targetMod
+    ? shuffleWithCorrect(
+        `${targetMod.title} (Kademe ${targetMod.tier})`,
+        otherMods.slice(omStart, omStart + 5).map((m) => `${m.title} (Kademe ${m.tier})`),
+        `${dept.page_slug}-q2`,
+      )
+    : shuffleWithCorrect(
+        "Kademe 00 — Temel Kavramlar ve Akademik Hazırlık",
+        [
+          "Kademe 06 — İleri Araştırma Monografları",
+          "Yalnızca Bitirme Tezi Savunması",
+          "Hiçbir ön koşul olmadan staj",
+        ],
+        `${dept.page_slug}-q2`,
+      )
+
+  const q3 = shuffleWithCorrect(
+    isMyo ? "Ön Lisans (MYO · 2 Yıl)" : "Lisans (Fakülte · 4 Yıl)",
+    [
+      isMyo ? "Lisans (Fakülte · 4 Yıl)" : "Ön Lisans (MYO · 2 Yıl)",
+      "Yalnızca Doktora (4 Yıl)",
+      "Hafta Sonu Mikro-Sertifika (2 Hafta)",
+    ],
+    `${dept.page_slug}-q3`,
+  )
+
+  const q4 = shuffleWithCorrect(
+    "Kademe 00 (Temeller) → 01–03 (Çekirdek & Uygulama) → 04–06 (Araştırma & Sentez)",
+    [
+      "Kademe 06 (Araştırma) → 00 (Temeller) sırasıyla tersine ilerlemek",
+      "Sadece ders başlıklarına göz atıp not tutmamak",
+      "Tüm temel kademeleri atlayıp doğrudan monograf yazmak",
+    ],
+    `${dept.page_slug}-q4`,
+  )
+
+  const deptMonos = catalog.monographs.filter((m) => m.dept_page_slug === dept.page_slug)
+  const otherMonos = catalog.monographs.filter((m) => m.dept_page_slug !== dept.page_slug)
+  const moStart = hashSeed(`${dept.page_slug}-mo`) % Math.max(1, otherMonos.length - 4)
+  const q5 =
+    deptMonos.length > 0
+      ? shuffleWithCorrect(
+          deptMonos[0].title,
+          otherMonos.slice(moStart, moStart + 5).map((m) => m.title),
+          `${dept.page_slug}-q5`,
+        )
+      : shuffleWithCorrect(
+          "Kademe notları, aktif hatırlama (quiz), Pomodoro döngüleri ve açık veri literatürü sentezi",
+          [
+            "Tek seferde mola vermeden pasif okuma ve ezber",
+            "Kaynak ve atıf doğrulamadan özet çıkarmak",
+            "Disiplinlerarası bağlantıları tamamen görmezden gelmek",
+          ],
+          `${dept.page_slug}-q5`,
+        )
+
   return [
     {
-      q: `${deptName} programında ULUĞ 00–06 müfredat protokolüne göre ilk öğrenilmesi gereken katman hangisidir?`,
-      options: [
-        "Kademe 00 — Temel Kavramlar, Ön Koşullar ve Metodoloji",
-        "Kademe 06 — İleri Araştırma Monografları",
-        "Yalnızca son sınıf seçmeli proje dersleri",
-        "Hiçbir ön koşul olmadan tez yazımı",
-      ],
-      answerIdx: 0,
-      explanation: "ULUĞ protokolü her disiplinde önce Kademe 00 temelleriyle sağlam kavramsal zemin kurar.",
+      q: `${dept.name} programı ULUĞ akademik yapısında hangi Fakülte veya MYO altında yer alır?`,
+      options: q1.options,
+      answerIdx: q1.answerIdx,
+      explanation: `${dept.name}, ${dept.uni_group_title} bünyesinde yer almaktadır.`,
     },
     {
-      q: `${deptName} programı ULUĞ akademik sınıflandırmasında hangi birim altında yer alır?`,
-      options: [
-        facultyTitle,
-        "Diğer Kaynaklar (Bölüm Dışı)",
-        "Yalnızca Doktora Enstitüsü",
-        "Sertifika Programları",
-      ],
-      answerIdx: 0,
-      explanation: `${deptName}, ${facultyTitle} bünyesinde ${isMyo ? "2 yıllık Ön Lisans (MYO)" : "4 yıllık Lisans"} programı olarak sınıflandırılır.`,
+      q: targetMod
+        ? `Aşağıdaki ders modüllerinden hangisi doğrudan ${dept.name} müfredatına aittir?`
+        : `${dept.name} programında ULUĞ 00–06 protokolüne göre ilk tamamlanması gereken katman hangisidir?`,
+      options: q2.options,
+      answerIdx: q2.answerIdx,
+      explanation: targetMod
+        ? `"${targetMod.title}", ${dept.name} bölümünün Kademe ${targetMod.tier} (${targetMod.tier_label}) modülüdür.`
+        : "ULUĞ protokolü her disiplinde önce Kademe 00 temelleriyle sağlam kavramsal zemin kurar.",
     },
     {
-      q: `${deptName} alanında kalıcı uzmanlık kazanmak için en etkili çalışma döngüsü hangisidir?`,
-      options: [
-        "Kademe 00–06 sırasıyla ilerlemek, kişisel sayfa notları almak ve Pomodoro + quiz ile pekiştirmek",
-        "Sadece ders başlıklarına göz atıp not tutmamak",
-        "Temel dersleri atlayıp yalnızca ileri makale okumak",
-        "Tek seferde mola vermeden ezber yapmak",
-      ],
-      answerIdx: 0,
-      explanation: "Aktif hatırlama (quiz), aralıklı tekrar (Pomodoro) ve kendi notlarını üretmek öğrenme verimini en üst düzeye çıkarır.",
+      q: `${dept.name} hangi derece düzeyinde ve sürede yapılandırılmıştır?`,
+      options: q3.options,
+      answerIdx: q3.answerIdx,
+      explanation: `${dept.name}, ${isMyo ? "2 yıllık uygulamalı Ön Lisans (MYO)" : "4 yıllık Lisans"} programı olarak sınıflandırılır.`,
+    },
+    {
+      q: `${dept.name} alanında kalıcı uzmanlık için ULUĞ 00–06 kademe sırası nasıl izlenmelidir?`,
+      options: q4.options,
+      answerIdx: q4.answerIdx,
+      explanation: "Kademe 00 temellerinden başlayıp 06 araştırma ve sentez katmanına aşamalı yükselmek en yüksek verimi sağlar.",
+    },
+    {
+      q:
+        deptMonos.length > 0
+          ? `Aşağıdaki araştırma monograflarından hangisi ${dept.name} bölümüne aittir?`
+          : `${dept.name} çalışmasında en etkili bilimsel öğrenme stratejisi hangisidir?`,
+      options: q5.options,
+      answerIdx: q5.answerIdx,
+      explanation:
+        deptMonos.length > 0
+          ? `"${deptMonos[0].title}" (${deptMonos[0].id}), ${dept.name} bölümünün hakemli düzeydeki araştırma monografıdır.`
+          : "Aktif hatırlama, aralıklı tekrar ve açık erişim makale sentezi uzun süreli uzmanlık oluşturur.",
     },
   ]
 }
@@ -66,40 +207,63 @@ const STUDIO_PRESETS = [
     prompt: "Bilgisayar Mühendisliği vs Yazılım Mühendisliği karşılaştır",
   },
   {
-    title: "Hızlı Quiz Oluştur",
-    prompt: "Psikoloji bölümü için 3 soruluk hızlı quiz oluştur",
+    title: "Açık Veri & MIT OCW",
+    prompt: "MIT OCW, OpenAlex makaleler ve açık ders kitaplarına nasıl ulaşırım?",
   },
 ]
 
 export function AiStudioPage() {
   const { catalog, uniDisciplines } = useApp()
   const { state, updateAiSettings, addXp, pushToast } = usePlatform()
-  const [studioTab, setStudioTab] = useState<"chat" | "quiz">("chat")
+  const [searchParams, setSearchParams] = useSearchParams()
+  const [studioTab, setStudioTab] = useState<"chat" | "quiz">(() =>
+    searchParams.get("tab") === "quiz" ? "quiz" : "chat",
+  )
   const [showSettings, setShowSettings] = useState(false)
   const [input, setInput] = useState("")
   const [busy, setBusy] = useState(false)
+  const [bestScores, setBestScores] = useState(() => loadBestScores())
 
   // Interactive Quiz State
-  const [quizSlug, setQuizSlug] = useState(
-    uniDisciplines.find((d) => d.slug === "bilgisayar_muhendisligi")?.page_slug ||
+  const [quizSlug, setQuizSlug] = useState(() => {
+    const paramDept = searchParams.get("dept")
+    if (paramDept && uniDisciplines.some((d) => d.page_slug === paramDept)) return paramDept
+    return (
+      uniDisciplines.find((d) => d.slug === "bilgisayar_muhendisligi")?.page_slug ||
       uniDisciplines[0]?.page_slug ||
-      "",
-  )
+      ""
+    )
+  })
   const [answers, setAnswers] = useState<Record<number, number>>({})
   const [submitted, setSubmitted] = useState(false)
 
+  useEffect(() => {
+    const t = searchParams.get("tab")
+    if (t === "quiz" || t === "chat") setStudioTab(t)
+    const d = searchParams.get("dept")
+    if (d && uniDisciplines.some((x) => x.page_slug === d) && d !== quizSlug) {
+      setQuizSlug(d)
+      setAnswers({})
+      setSubmitted(false)
+    }
+  }, [searchParams, uniDisciplines])
+
   const quizDept = uniDisciplines.find((d) => d.page_slug === quizSlug) || uniDisciplines[0]
-  const quizQuestions = quizDept
-    ? buildDeptQuiz(quizDept.name, quizDept.uni_group_title, quizDept.degree_level === "onlisans")
-    : []
+  const quizQuestions = useMemo(
+    () => (quizDept && catalog ? buildCatalogDeptQuiz(quizDept, catalog) : []),
+    [quizDept, catalog],
+  )
   const score = quizQuestions.filter((qq, idx) => answers[idx] === qq.answerIdx).length
+  const bestForDept = quizDept ? bestScores[quizDept.page_slug] : undefined
+
   const [messages, setMessages] = useState<AiChatMessage[]>([
     {
       id: "init",
       role: "assistant",
+      mode: "Yerel Akademik Motor",
       content:
         "### ULUĞ AI Çalışma Stüdyosuna Hoş Geldin\n\n" +
-        "Şu an **Yerel Akademik Motor** ile ücretsiz ve anlık çalışıyorsun. İstersen sağ üstteki **API Ayarları** bölümünden kendi **Gemini, OpenAI veya OpenRouter** anahtarını ekleyerek canlı LLM moduna geçebilirsin.",
+        "Şu an **Yerel Akademik Motor** ile ücretsiz ve anlık çalışıyorsun. İstersen sağ üstteki **API Ayarları** bölümünden kendi **Gemini, OpenAI veya OpenRouter** anahtarını ekleyerek çok turlu canlı LLM moduna geçebilirsin.",
       ts: Date.now(),
     },
   ])
@@ -107,19 +271,21 @@ export function AiStudioPage() {
   const send = async (text: string) => {
     const trimmed = text.trim()
     if (!trimmed || !catalog || busy) return
+    const history = messages.map((m) => ({ role: m.role, content: m.content }))
     setMessages((prev) => [
       ...prev,
       { id: `u-${Date.now()}`, role: "user", content: trimmed, ts: Date.now() },
     ])
     setInput("")
     setBusy(true)
-    const res = await askUlugAi(trimmed, catalog, state.aiSettings)
+    const res = await askUlugAi(trimmed, catalog, state.aiSettings, history)
     addXp(5)
     setMessages((prev) => [
       ...prev,
       {
         id: `a-${Date.now()}`,
         role: "assistant",
+        mode: res.mode,
         content: res.text,
         links: res.links,
         ts: Date.now(),
@@ -145,7 +311,10 @@ export function AiStudioPage() {
           <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100/70 p-0.5 text-xs dark:border-zinc-800 dark:bg-zinc-900">
             <button
               type="button"
-              onClick={() => setStudioTab("chat")}
+              onClick={() => {
+                setStudioTab("chat")
+                setSearchParams({ tab: "chat" }, { replace: true })
+              }}
               className={`rounded-md px-3 py-1.5 font-medium transition ${
                 studioTab === "chat"
                   ? "bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white"
@@ -156,7 +325,13 @@ export function AiStudioPage() {
             </button>
             <button
               type="button"
-              onClick={() => setStudioTab("quiz")}
+              onClick={() => {
+                setStudioTab("quiz")
+                setSearchParams(
+                  quizSlug ? { tab: "quiz", dept: quizSlug } : { tab: "quiz" },
+                  { replace: true },
+                )
+              }}
               className={`inline-flex items-center gap-1 rounded-md px-3 py-1.5 font-medium transition ${
                 studioTab === "quiz"
                   ? "bg-white text-zinc-950 shadow-xs dark:bg-zinc-800 dark:text-white"
@@ -164,7 +339,7 @@ export function AiStudioPage() {
               }`}
             >
               <ClipboardCheck className="h-3.5 w-3.5" />
-              <span>İnteraktif Sınav</span>
+              <span>İnteraktif Sınav (5 Soru)</span>
             </button>
           </div>
 
@@ -251,14 +426,24 @@ export function AiStudioPage() {
                   ))}
               </select>
             </div>
-            {submitted && (
-              <div className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-xs font-semibold text-emerald-600 dark:text-emerald-300">
-                <CheckCircle2 className="h-4 w-4" />
-                <span>
-                  Skor: {score} / {quizQuestions.length}
-                </span>
-              </div>
-            )}
+            <div className="flex flex-wrap items-center gap-2">
+              {bestForDept && (
+                <div className="inline-flex items-center gap-1.5 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-xs font-semibold text-amber-600 dark:text-amber-300">
+                  <Award className="h-4 w-4" />
+                  <span>
+                    En İyi: {bestForDept.score}/{bestForDept.total}
+                  </span>
+                </div>
+              )}
+              {submitted && (
+                <div className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-xs font-semibold text-emerald-600 dark:text-emerald-300">
+                  <CheckCircle2 className="h-4 w-4" />
+                  <span>
+                    Skor: {score} / {quizQuestions.length}
+                  </span>
+                </div>
+              )}
+            </div>
           </div>
 
           <div className="space-y-4">
@@ -313,6 +498,26 @@ export function AiStudioPage() {
                 onClick={() => {
                   setSubmitted(true)
                   addXp(20)
+                  if (quizDept) {
+                    setBestScores((prev) => {
+                      const prevBest = prev[quizDept.page_slug]
+                      if (prevBest && prevBest.score >= score) return prev
+                      const next = {
+                        ...prev,
+                        [quizDept.page_slug]: {
+                          score,
+                          total: quizQuestions.length,
+                          ts: Date.now(),
+                        },
+                      }
+                      try {
+                        localStorage.setItem(QUIZ_SCORES_KEY, JSON.stringify(next))
+                      } catch {
+                        // ignore
+                      }
+                      return next
+                    })
+                  }
                   pushToast(`Sınav tamamlandı: ${score}/${quizQuestions.length} (+20 XP).`, "success")
                 }}
                 className="rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-semibold text-white hover:bg-indigo-500 disabled:opacity-40"
@@ -366,8 +571,15 @@ export function AiStudioPage() {
                 }`}
               >
                 {m.role === "assistant" ? (
-                  <div className="prose prose-sm prose-zinc dark:prose-invert max-w-none">
-                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
+                  <div className="space-y-1.5">
+                    {m.mode && (
+                      <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-indigo-500">
+                        {m.mode}
+                      </div>
+                    )}
+                    <div className="prose prose-sm prose-zinc dark:prose-invert max-w-none">
+                      <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
+                    </div>
                   </div>
                 ) : (
                   m.content

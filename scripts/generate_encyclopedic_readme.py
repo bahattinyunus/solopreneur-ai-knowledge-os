@@ -3,6 +3,7 @@
 University Courses (UC) - Encyclopedic README Generator
 Evrensel Akademik İşletim Sistemi & Solopreneur Bilgi Mimarisi
 """
+import json
 import os
 import sys
 
@@ -67,6 +68,81 @@ def generate_encyclopedic_readme():
     monographs = discover_all_monographs()
     total_monographs = len(monographs)
 
+    # Load Open Academic Corpus & Visual Corpus manifests (optional)
+    ds_manifest_path = os.path.join(ROOT_DIR, 'datasets', 'MANIFEST.json')
+    vis_manifest_path = os.path.join(ROOT_DIR, 'assets', 'VISUAL_CORPUS_MANIFEST.json')
+    ds_manifest = {}
+    vis_manifest = {}
+    if os.path.isfile(ds_manifest_path):
+        try:
+            with open(ds_manifest_path, 'r', encoding='utf-8') as f:
+                ds_manifest = json.load(f)
+        except Exception:
+            ds_manifest = {}
+    if os.path.isfile(vis_manifest_path):
+        try:
+            with open(vis_manifest_path, 'r', encoding='utf-8') as f:
+                vis_manifest = json.load(f)
+        except Exception:
+            vis_manifest = {}
+
+    corpus_records = ds_manifest.get('total_records', 0)
+    corpus_mb = ds_manifest.get('total_mb', 0)
+    visual_images = vis_manifest.get('total_images', 0)
+    visual_mb = vis_manifest.get('total_mb', 0)
+
+    corpus_badge = ""
+    if corpus_records or visual_images:
+        corpus_badge = (
+            f"\n[![Açık Veri Korpusu](https://img.shields.io/badge/A%C3%87IK_VER%C4%B0-"
+            f"{corpus_records}_Kay%C4%B1t_%C2%B7_{visual_images}_G%C3%B6rsel-2563eb"
+            f"?style=for-the-badge&logo=databricks&logoColor=white)](./datasets/DATASET_CATALOG.md)"
+        )
+
+    corpus_section = ""
+    if ds_manifest or vis_manifest:
+        ds_rows = []
+        for d in ds_manifest.get('datasets', []):
+            ds_rows.append(
+                f"| **{d['name']}** | `{d['path']}` | {d['records']:,} | {d['size_mb']:.2f} MB | {d['license']} |"
+            )
+        ds_table = "\n".join(ds_rows)
+        vis_labels = {
+            'departments': 'Bölüm Görselleri (368/374 yerel)',
+            'diagrams': 'Bilimsel & Akademik Diyagramlar (40 kategori)',
+            'polymaths': 'Polimatlar Panteonu Portreleri',
+            'mit_ocw': 'MIT OCW Öne Çıkan Ders Görselleri',
+            'textbooks': 'OpenStax Ders Kitabı Kapakları',
+            'faculties': 'Fakülte & MYO Görselleri',
+        }
+        vis_rows = []
+        for k, v in vis_manifest.get('collections', {}).items():
+            vis_rows.append(
+                f"| **{vis_labels.get(k, k)}** | `assets/{k}/` | {v['files']:,} | {v['size_mb']:.2f} MB |"
+            )
+        vis_table = "\n".join(vis_rows)
+        corpus_section = f"""
+---
+
+## 📦 AÇIK AKADEMİK VERİ & GÖRSEL KORPUSU (`datasets/` & `assets/`)
+
+UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik kayıt (`{corpus_mb} MB`)** ve **`{visual_images:,}` doğrulanmış görsel (`{visual_mb} MB`)** ile zenginleştirilmiştir. Tüm veriler web portalında **`/corpus`** rotası altında etkileşimli olarak aranabilir ve bölüm sayfalarında canlı bağlam olarak sunulur.
+
+### Yapılandırılmış Müfredat & Araştırma Veri Setleri
+
+| Veri Seti | Konum | Kayıt | Boyut | Lisans |
+| :--- | :--- | ---: | ---: | :--- |
+{ds_table}
+
+### Yerel Görsel Koleksiyonları
+
+| Koleksiyon | Klasör | Dosya | Boyut |
+| :--- | :--- | ---: | ---: |
+{vis_table}
+
+> **Kaynaklar ve Yeniden Üretim:** [Veri Kataloğu (`DATASET_CATALOG.md`)](./datasets/DATASET_CATALOG.md) · [Veri Manifesti (`MANIFEST.json`)](./datasets/MANIFEST.json) · [Görsel Manifesti (`VISUAL_CORPUS_MANIFEST.json`)](./assets/VISUAL_CORPUS_MANIFEST.json) · [Veri İndirme Betiği](./scripts/harvest_curriculum_data.py) · [Görsel İndirme Betiği](./scripts/harvest_visual_corpus.py)
+"""
+
     monograph_rows = []
     for idx, m in enumerate(monographs, 1):
         monograph_rows.append(
@@ -90,7 +166,7 @@ def generate_encyclopedic_readme():
 [![Kapsam](https://img.shields.io/badge/KAPSAM-{total_depts}_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Kademeler](https://img.shields.io/badge/KADEMELER-{total_tiers}_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
 [![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-{total_course_modules}_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
-[![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-{total_monographs}_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json)
+[![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-{total_monographs}_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json){corpus_badge}
 [![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
 
 <br/>
@@ -514,6 +590,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) {full_tier_depts} amiral portal, {total_course_modules} ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
 - [ ] **Faz 8:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 
+{corpus_section}
 ---
 
 ## ❓ SIKÇA SORULAN SORULAR (SSS)

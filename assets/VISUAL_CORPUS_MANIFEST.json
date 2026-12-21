@@ -1,0 +1,38 @@
+{
+  "collections": {
+    "departments": {
+      "bytes": 81007269,
+      "files": 368,
+      "size_mb": 77.25
+    },
+    "diagrams": {
+      "bytes": 36832234,
+      "files": 180,
+      "size_mb": 35.13
+    },
+    "faculties": {
+      "bytes": 14030241,
+      "files": 18,
+      "size_mb": 13.38
+    },
+    "mit_ocw": {
+      "bytes": 6930605,
+      "files": 140,
+      "size_mb": 6.61
+    },
+    "polymaths": {
+      "bytes": 18738554,
+      "files": 66,
+      "size_mb": 17.87
+    },
+    "textbooks": {
+      "bytes": 1654421,
+      "files": 127,
+      "size_mb": 1.58
+    }
+  },
+  "generated_at": "2026-12-20T14:59:37.080184+00:00",
+  "total_bytes": 159193324,
+  "total_images": 899,
+  "total_mb": 151.82
+}

@@ -253,4 +253,24 @@ Klinik tıp, eczacılık, moleküler genetik, biyomedikal güvenlik, rehabilitas
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Global, regional, and national incidence, prevalence, and years lived with disability for 354 diseases and injuries for 195 countries and territories, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017](https://www.thelancet.com/article/S0140673618322797/pdf) | Spencer Lewis James, Degu Abate et al. | 2018 | 16,260 | The Lancet |
+| [Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide](https://www.bmj.com/content/bmj/348/bmj.g1687.full.pdf) | Tammy C Hoffmann, Paul Glasziou et al. | 2014 | 11,428 | BMJ |
+| [Global, regional, and national burden of stroke and its risk factors, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019](https://www.thelancet.com/article/S1474442221002520/pdf) | Valery L. Feigin, Benjamin A. Stark et al. | 2021 | 10,489 | The Lancet Neurology |
+| [Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016](https://www.thelancet.com/article/S0140673617321542/pdf) | Theo Vos, Amanuel Alemu Abajobir et al. | 2017 | 9,519 | The Lancet |
+| [Global, regional, and national age-sex-specific mortality for 282 causes of death in 195 countries and territories, 1980–2017: a systematic analysis for the Global Burden of Disease Study 2017](https://www.thelancet.com/article/S0140673618322037/pdf) | Gregory A. Roth, Degu Abate et al. | 2018 | 8,897 | The Lancet |
+| [Global, regional, and national incidence, prevalence, and years lived with disability for 310 diseases and injuries, 1990–2015: a systematic analysis for the Global Burden of Disease Study 2015](https://www.thelancet.com/article/S0140673616316786/pdf) | Theo Vos, Christine Allen et al. | 2016 | 8,793 | The Lancet |
+| [Global, regional, and national burden of chronic kidney disease, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017](https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(20)30045-3.pdf) | Boris T. Bikbov, Caroline A. Purcell et al. | 2020 | 8,589 | The Lancet |
+| [Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: an analysis for the Global Burden of Disease Study 2019](https://www.thelancet.com/pdfs/journals/lanpub/PIIS2468-2667(21)00249-8.pdf) | Emma Nichols, Jaimie D Steinmetz et al. | 2022 | 7,581 | The Lancet Public Health |
+| [Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021](https://doi.org/10.1016/s0140-6736(24)00757-8) | Alize J Ferrari, Damian Francesco Santomauro et al. | 2024 | 6,741 | The Lancet |
+| [Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021](https://www.thelancet.com/article/S0140673623013016/pdf) | Kanyin Liane Ong, Lauryn K Stafford et al. | 2023 | 6,611 | The Lancet |
+
+> Tüm fakülte literatürü: [`saglik.jsonl`](../datasets/openalex_papers/papers_by_faculty/saglik.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

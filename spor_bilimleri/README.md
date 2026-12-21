@@ -92,4 +92,24 @@ Kinetik performans, antrenman bilimi, biyomekanik, rekreasyon ve spor yöneticil
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Global, regional, and national burden of osteoarthritis, 1990–2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021](https://www.thelancet.com/article/S2665991323001637/pdf) | Jaimie D Steinmetz, Garland T Culbreth et al. | 2023 | 3,321 | The Lancet Rheumatology |
+| [Global, regional, and national burden of low back pain, 1990–2020, its attributable risk factors, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021](https://www.thelancet.com/article/S266599132300098X/pdf) | Manuela Loureiro Ferreira, Katie E. de Luca et al. | 2023 | 3,223 | The Lancet Rheumatology |
+| [Rate of force development: physiological and methodological considerations](https://link.springer.com/content/pdf/10.1007/s00421-016-3346-6.pdf) | Nicola Angelo Maffiuletti, Per Aagaard et al. | 2016 | 1,894 | European Journal of Applied Physiology |
+| [OpenSim: Simulating musculoskeletal dynamics and neuromuscular control to study human and animal movement](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1006223&type=printable) | Ajay Seth, Jennifer L. Hicks et al. | 2018 | 1,671 | PLoS Computational Biology |
+| [Mobility in Older Adults: A Comprehensive Framework](https://mspace.lib.umanitoba.ca/bitstreams/01285dcd-ab4f-4398-b322-9fde8c1cc960/download) | Sandra C. Webber, Michelle M. Porter et al. | 2010 | 1,119 | The Gerontologist |
+| [An Updated Model of Chronic Ankle Instability](https://meridian.allenpress.com/jat/article-pdf/54/6/572/2369325/1062-6050-344-18.pdf) | Jay N. Hertel, Revay O. Corbett | 2019 | 1,077 | Journal of Athletic Training |
+| [Trends Supporting the In-Field Use of Wearable Inertial Sensors for Sport Performance Evaluation: A Systematic Review](https://dx.doi.org/10.3390/s18030873) | Valentina Camomilla, Elena Bergamini et al. | 2018 | 856 | Sensors |
+| [Evidence review for the 2016 International Ankle Consortium consensus statement on the prevalence, impact and long-term consequences of lateral ankle sprains](https://pure.amsterdamumc.nl/en/publications/a434d5d7-3830-4458-8c24-2ae40c955ac5) | Phillip A. Gribble, Chris Bleakley et al. | 2016 | 849 | British Journal of Sports Medicine |
+| [On the reliability and validity of manual muscle testing: a literature review](https://chiromt.biomedcentral.com/counter/pdf/10.1186/1746-1340-15-4) | Scott C. Cuthbert, George J Goodheart | 2007 | 742 | Chiropractic & Manual Therapies |
+| [On the categorization of demand patterns](https://www.tandfonline.com/doi/pdf/10.1057/palgrave.jors.2601841?needAccess=true) | Aris A Syntetos, John E. Boylan et al. | 2005 | 726 | Journal of the Operational Research Society |
+
+> Tüm fakülte literatürü: [`spor_bilimleri.jsonl`](../datasets/openalex_papers/papers_by_faculty/spor_bilimleri.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

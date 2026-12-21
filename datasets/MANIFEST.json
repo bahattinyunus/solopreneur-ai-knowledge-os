@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-20T14:45:31.722095+00:00",
+  "total_records": 16686,
+  "total_files": 35,
+  "total_bytes": 41450396,
+  "total_mb": 39.53,
+  "datasets": [
+    {
+      "id": "mit_ocw",
+      "name": "MIT OpenCourseWare Ders Kataloğu",
+      "path": "datasets/mit_ocw/mit_ocw_courses.jsonl",
+      "records": 2585,
+      "bytes": 3709612,
+      "size_mb": 3.54,
+      "license": "CC BY-NC-SA 4.0",
+      "source": "https://ocw.mit.edu"
+    },
+    {
+      "id": "openalex_taxonomy",
+      "name": "OpenAlex Küresel Bilgi Taksonomisi",
+      "path": "datasets/openalex_taxonomy/topics_all.jsonl",
+      "records": 4516,
+      "bytes": 14971288,
+      "size_mb": 14.28,
+      "license": "CC0 1.0",
+      "source": "https://api.openalex.org/topics"
+    },
+    {
+      "id": "openalex_papers",
+      "name": "OpenAlex En Çok Atıf Alan Açık Erişim Makaleleri (21 Fakülte)",
+      "path": "datasets/openalex_papers/papers_by_faculty",
+      "records": 4200,
+      "bytes": 8655709,
+      "size_mb": 8.25,
+      "license": "CC0 metadata / OA",
+      "source": "https://api.openalex.org/works"
+    },
+    {
+      "id": "wikipedia_tr",
+      "name": "Wikipedia (TR) 374 Disiplin Korpusu",
+      "path": "datasets/wikipedia_corpus/disciplines_tr.jsonl",
+      "records": 357,
+      "bytes": 3072590,
+      "size_mb": 2.93,
+      "license": "CC BY-SA 4.0",
+      "source": "https://tr.wikipedia.org"
+    },
+    {
+      "id": "wikipedia_en",
+      "name": "Wikipedia (EN) 374 Disiplin Korpusu",
+      "path": "datasets/wikipedia_corpus/disciplines_en.jsonl",
+      "records": 312,
+      "bytes": 4703410,
+      "size_mb": 4.49,
+      "license": "CC BY-SA 4.0",
+      "source": "https://en.wikipedia.org"
+    },
+    {
+      "id": "openstax_textbooks",
+      "name": "OpenStax Hakemli Açık Ders Kitapları",
+      "path": "datasets/openstax_textbooks/books.jsonl",
+      "records": 130,
+      "bytes": 255272,
+      "size_mb": 0.24,
+      "license": "CC BY 4.0 / CC BY-NC-SA",
+      "source": "https://openstax.org"
+    },
+    {
+      "id": "openlibrary_textbooks",
+      "name": "OpenLibrary Üniversite Ders Kitabı Bibliyografyası",
+      "path": "datasets/openlibrary_textbooks/textbooks.jsonl",
+      "records": 2792,
+      "bytes": 1319836,
+      "size_mb": 1.26,
+      "license": "CC0 / Public Metadata",
+      "source": "https://openlibrary.org"
+    },
+    {
+      "id": "arxiv_papers",
+      "name": "arXiv Bilimsel Ön Baskı Makaleleri (20 Kategori)",
+      "path": "datasets/arxiv_papers/arxiv_papers.jsonl",
+      "records": 1794,
+      "bytes": 2694440,
+      "size_mb": 2.57,
+      "license": "arXiv / Open Metadata",
+      "source": "https://arxiv.org"
+    }
+  ]
+}

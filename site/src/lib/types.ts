@@ -19,6 +19,17 @@ export interface Stats {
   tier_pages?: number
   code_files?: number
   total_pages: number
+  corpus_records?: number
+  corpus_images?: number
+  mit_courses?: number
+  openalex_topics?: number
+  openalex_papers?: number
+  arxiv_papers?: number
+  openstax_books?: number
+  openlibrary_books?: number
+  wiki_articles?: number
+  diagrams_count?: number
+  polymaths_count?: number
 }
 
 export interface UniGroup {
@@ -259,6 +270,158 @@ export interface PageData {
   children: PageChild[]
   prev: { page_slug: string; title: string } | null
   next: { page_slug: string; title: string } | null
+  wiki_summary?: WikiSummary
+  related_diagrams?: RelatedDiagram[]
+}
+
+export interface WikiLangSummary {
+  title: string
+  url: string
+  intro: string
+  categories?: string[]
+}
+
+export interface WikiSummary {
+  tr?: WikiLangSummary
+  en?: WikiLangSummary
+}
+
+export interface RelatedDiagram {
+  file: string
+  title: string
+  category: string
+  license: string
+  source_url: string
+}
+
+export interface CorpusSummary {
+  generated_at: string
+  total_records: number
+  total_images: number
+  total_dataset_mb: number
+  total_visual_mb: number
+  counts: {
+    mit_ocw: number
+    openalex_topics: number
+    openalex_papers: number
+    arxiv_papers: number
+    openstax_books: number
+    openlibrary_books: number
+    wiki_tr: number
+    wiki_en: number
+    departments: number
+    diagrams: number
+    polymaths: number
+    mit_ocw_visuals: number
+    textbooks: number
+    faculties: number
+  }
+  faculties_papers: Array<{ key: string; title: string; count: number }>
+  diagram_categories: Array<{ key: string; count: number }>
+}
+
+export interface MitCourseItem {
+  n: string
+  t: string
+  y: string
+  tm: string
+  lv: string[]
+  dp: string[]
+  tp: string[]
+  desc: string
+  inst: string[]
+  u: string
+  img: string
+}
+
+export interface OpenAlexTopicItem {
+  id: string
+  n: string
+  d: string
+  f: string
+  sf: string
+  desc: string
+  kw: string[]
+  w: number
+  c: number
+}
+
+export interface OpenAlexTaxonomyData {
+  stats: { domains?: number; fields?: number; subfields?: number; topics?: number }
+  domains: string[]
+  topics: OpenAlexTopicItem[]
+}
+
+export interface OpenAlexPaperItem {
+  t: string
+  y: number | null
+  c: number
+  au: string[]
+  v: string
+  tp: string
+  u: string
+  doi: string
+  ab: string
+}
+
+export interface ArxivPaperItem {
+  id: string
+  t: string
+  cat: string
+  cats: string[]
+  au: string[]
+  pub: string
+  pdf: string
+  u: string
+  ab: string
+}
+
+export interface OpenStaxBookItem {
+  id: number
+  t: string
+  slug: string
+  desc: string
+  sub: string[]
+  au: string[]
+  cov: string
+  web: string
+  pdf: string
+  yr: string
+  lic: string
+}
+
+export interface OpenLibraryBookItem {
+  k: string
+  t: string
+  au: string[]
+  y: number | null
+  ed: number
+  qs: string[]
+  sub: string[]
+  cov: number | null
+}
+
+export interface WikiIndexItem {
+  slug: string
+  name: string
+  fk: string
+  tr: { t: string; u: string; ch: number; intro: string } | null
+  en: { t: string; u: string; ch: number; intro: string } | null
+}
+
+export interface GalleryData {
+  diagrams: RelatedDiagram[]
+  diagram_categories: Array<{ key: string; count: number }>
+  polymaths: Array<{ slug: string; name: string; file: string; source: string; url: string }>
+  mit_ocw: Array<{
+    file: string
+    title: string
+    course_number: string
+    department: string
+    course_url: string
+    license: string
+  }>
+  textbooks: Array<{ file: string; title: string; subjects: string[]; license: string; url: string }>
 }
 
 export interface StudyEntry {

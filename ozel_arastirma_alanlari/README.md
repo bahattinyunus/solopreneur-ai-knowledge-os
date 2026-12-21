@@ -319,4 +319,24 @@ Kuantum mühendisliği, BCI, longevity, Web3/zk-SNARKs, fintek AI, uzay madencil
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [QSAR Modeling: Where Have You Been? Where Are You Going To?](https://pmc.ncbi.nlm.nih.gov/articles/PMC4074254/pdf/nihms553656.pdf) | Artem R Cherkasov, Eugene N. Muratov et al. | 2014 | 2,649 | Journal of Medicinal Chemistry |
+| [Exploring treatment options in cancer: tumor treatment strategies](https://www.nature.com/articles/s41392-024-01856-7.pdf) | Beilei Liu, Hongyu Zhou et al. | 2024 | 1,598 | Signal Transduction and Targeted Therapy |
+| [Recent advances and applications of deep learning methods in materials science](https://www.nature.com/articles/s41524-022-00734-6.pdf) | Kamal Kumar Choudhary, Brian L. DeCost et al. | 2022 | 1,552 | npj Computational Materials |
+| [Nanotechnology: A Revolution in Modern Industry](https://www.mdpi.com/1420-3049/28/2/661/pdf?version=1673915749) | Shiza Malik, Khalid Muhammad et al. | 2023 | 1,490 | Molecules |
+| [Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design](https://www.nature.com/articles/s41524-019-0153-8.pdf) | Turab Lookman, Prasanna V. Balachandran et al. | 2019 | 1,246 | npj Computational Materials |
+| [Our future in the Anthropocene biosphere](https://link.springer.com/content/pdf/10.1007/s13280-021-01544-8.pdf) | Carl Folke, Stephen Polasky et al. | 2021 | 1,120 | AMBIO |
+| [QSAR without borders](https://pubs.rsc.org/en/content/articlepdf/2020/cs/d0cs00098a) | Eugene N. Muratov, Jürgen Bajorath et al. | 2020 | 1,104 | Chemical Society Reviews |
+| [Joint Optimization of Radio and Computational Resources for Multicell Mobile-Edge Computing](https://arxiv.org/pdf/1412.8416) | Stefania Sardellitti, Gesualdo Scutari et al. | 2015 | 995 | IEEE Transactions on Signal and Information Processing over Networks |
+| [Less is more: Sampling chemical space with active learning](https://arxiv.org/pdf/1801.09319) | Justin Steven Smith, Benjamin Tyler Nebgen et al. | 2018 | 978 | The Journal of Chemical Physics |
+| [Big Data for Health](https://ieeexplore.ieee.org/ielx7/6221020/7165693/07154395.pdf) | Javier Andreu-Pérez, Carmen C. Y. Poon et al. | 2015 | 856 | IEEE Journal of Biomedical and Health Informatics |
+
+> Tüm fakülte literatürü: [`ozel_arastirma_alanlari.jsonl`](../datasets/openalex_papers/papers_by_faculty/ozel_arastirma_alanlari.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

@@ -2,10 +2,13 @@ import { Link, useNavigate } from "react-router-dom"
 import {
   ArrowRight,
   BookOpen,
+  Database,
   FileText,
   FolderKanban,
   FolderTree,
+  Globe,
   GraduationCap,
+  Images,
   Layers,
   Network,
   Search,
@@ -336,6 +339,101 @@ export function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* 4b. Open Academic Data & Visual Corpus Library */}
+      {(stats.corpus_records || 0) > 0 && (
+        <section className="space-y-4">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h2 className="flex items-center gap-2 text-lg font-semibold tracking-tight text-zinc-950 dark:text-white">
+                <Database className="h-5 w-5 text-indigo-500" />
+                Açık Akademik Veri &amp; Görsel Kütüphanesi
+              </h2>
+              <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                Yerel olarak indirilen {(stats.corpus_records || 0).toLocaleString("tr-TR")} açık
+                lisanslı akademik kayıt ve {(stats.corpus_images || 0).toLocaleString("tr-TR")}{" "}
+                doğrulanmış görsel doğrudan site içinde aranabilir.
+              </p>
+            </div>
+            <Link
+              to="/corpus"
+              className="text-xs font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              Tümünü Keşfet →
+            </Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                to: "/corpus?tab=mit",
+                title: "MIT OpenCourseWare",
+                sub: `${(stats.mit_courses || 0).toLocaleString("tr-TR")} gerçek ders müfredatı ve görselleri`,
+                badge: "MIT",
+                icon: GraduationCap,
+              },
+              {
+                to: "/corpus?tab=papers",
+                title: "OpenAlex & arXiv Makaleler",
+                sub: `${((stats.openalex_papers || 0) + (stats.arxiv_papers || 0)).toLocaleString("tr-TR")} açık erişim makale ve özet`,
+                badge: "OA",
+                icon: FileText,
+              },
+              {
+                to: "/corpus?tab=taxonomy",
+                title: "Küresel Bilgi Taksonomisi",
+                sub: `${(stats.openalex_topics || 0).toLocaleString("tr-TR")} bilimsel konu (4 alan / 26 dal)`,
+                badge: "OpenAlex",
+                icon: Layers,
+              },
+              {
+                to: "/corpus?tab=books",
+                title: "OpenStax & OpenLibrary Kitapları",
+                sub: `${((stats.openstax_books || 0) + (stats.openlibrary_books || 0)).toLocaleString("tr-TR")} ders kitabı ve bibliyografya`,
+                badge: "CC BY",
+                icon: BookOpen,
+              },
+              {
+                to: "/corpus?tab=gallery",
+                title: "Bilimsel Diyagramlar & Polimatlar",
+                sub: `${(stats.diagrams_count || 0)} diyagram · ${(stats.polymaths_count || 0)} portre`,
+                badge: "Galeri",
+                icon: Images,
+              },
+              {
+                to: "/corpus?tab=wiki",
+                title: "Wikipedia (TR/EN) Ansiklopedisi",
+                sub: `${(stats.wiki_articles || 0).toLocaleString("tr-TR")} disiplin makalesi özeti`,
+                badge: "374 Alan",
+                icon: Globe,
+              },
+            ].map((card) => {
+              const Icon = card.icon
+              return (
+                <Link
+                  key={card.to}
+                  to={card.to}
+                  className="group flex items-start gap-3.5 rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-indigo-500/50 dark:border-zinc-800/80 dark:bg-zinc-900/40"
+                >
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-500">
+                    <Icon className="h-4 w-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="truncate text-sm font-semibold text-zinc-900 group-hover:text-indigo-600 dark:text-zinc-100 dark:group-hover:text-indigo-300">
+                        {card.title}
+                      </span>
+                      <span className="shrink-0 rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400">
+                        {card.badge}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">{card.sub}</p>
+                  </div>
+                </Link>
+              )
+            })}
+          </div>
+        </section>
+      )}
 
       {/* 5. Compact Entries for Non-Department Resources & Full Repo Archive */}
       <section className="grid gap-3 sm:grid-cols-2">

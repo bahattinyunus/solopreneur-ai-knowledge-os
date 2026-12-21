@@ -3,6 +3,7 @@
 University Courses (UAOS) - SUMMARY.md Generator
 Generates the deterministic master curriculum and research monograph index.
 """
+import json
 import os
 import sys
 
@@ -116,6 +117,33 @@ def generate_summary() -> None:
         m_focus = _escape_md_cell(m['focus'])
         summary_md += f"| **{idx:02d}** | [{m_title}]({m['rel_path']}) | {m_dept} | {m_cont} | {m_focus} |\n"
     summary_md += "\n"
+
+    # Append Open Academic Data & Visual Corpus Index if manifests exist
+    ds_manifest_path = os.path.join(ROOT_DIR, 'datasets', 'MANIFEST.json')
+    vis_manifest_path = os.path.join(ROOT_DIR, 'assets', 'VISUAL_CORPUS_MANIFEST.json')
+    if os.path.isfile(ds_manifest_path) or os.path.isfile(vis_manifest_path):
+        ds_m = json.load(open(ds_manifest_path, encoding='utf-8')) if os.path.isfile(ds_manifest_path) else {}
+        vis_m = json.load(open(vis_manifest_path, encoding='utf-8')) if os.path.isfile(vis_manifest_path) else {}
+        summary_md += (
+            f"## 📦 Açık Akademik Veri & Görsel Korpusu İndeksi "
+            f"({ds_m.get('total_records', 0):,} Kayıt · {vis_m.get('total_images', 0):,} Görsel)\n\n"
+        )
+        if ds_m.get('datasets'):
+            summary_md += "| Veri Seti | Konum | Kayıt | Boyut (MB) | Lisans |\n"
+            summary_md += "| :--- | :--- | ---: | ---: | :--- |\n"
+            for d in ds_m['datasets']:
+                summary_md += f"| **{d['name']}** | `{d['path']}` | {d['records']:,} | {d['size_mb']:.2f} | {d['license']} |\n"
+            summary_md += "\n"
+        if vis_m.get('collections'):
+            summary_md += "| Görsel Koleksiyonu | Klasör | Dosya | Boyut (MB) |\n"
+            summary_md += "| :--- | :--- | ---: | ---: |\n"
+            for k, v in vis_m['collections'].items():
+                summary_md += f"| **{k}** | `assets/{k}/` | {v['files']:,} | {v['size_mb']:.2f} |\n"
+            summary_md += "\n"
+        summary_md += (
+            "Detaylar: [Veri Kataloğu (`datasets/DATASET_CATALOG.md`)](datasets/DATASET_CATALOG.md) · "
+            "[Görsel Manifesti (`assets/VISUAL_CORPUS_MANIFEST.json`)](assets/VISUAL_CORPUS_MANIFEST.json)\n\n"
+        )
 
     with open(os.path.join(ROOT_DIR, 'SUMMARY.md'), 'w', encoding='utf-8') as f:
         f.write(summary_md)

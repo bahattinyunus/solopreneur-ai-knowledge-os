@@ -126,6 +126,65 @@ export function CommandPalette() {
         search: foldTurkish(`${lab.title} ${lab.lang} ${lab.dept_name}`),
       })
     }
+    // Quick-jump entries for Open Academic Data & Visual Corpus tabs
+    const st = catalog.stats
+    const corpusEntries = [
+      {
+        id: "corpus-mit",
+        label: "MIT OCW",
+        title: "MIT OpenCourseWare Ders Kataloğu",
+        subtitle: `Açık Veri & Galeri · ${(st.mit_courses || 0).toLocaleString("tr-TR")} ders müfredatı`,
+        to: "/corpus?tab=mit",
+      },
+      {
+        id: "corpus-papers",
+        label: "Makale",
+        title: "OpenAlex & arXiv Akademik Makaleler",
+        subtitle: `Açık Veri & Galeri · ${((st.openalex_papers || 0) + (st.arxiv_papers || 0)).toLocaleString("tr-TR")} makale`,
+        to: "/corpus?tab=papers",
+      },
+      {
+        id: "corpus-tax",
+        label: "Taksonomi",
+        title: "OpenAlex Küresel Bilgi Taksonomisi",
+        subtitle: `Açık Veri & Galeri · ${(st.openalex_topics || 0).toLocaleString("tr-TR")} bilimsel konu`,
+        to: "/corpus?tab=taxonomy",
+      },
+      {
+        id: "corpus-books",
+        label: "Kitap",
+        title: "OpenStax & OpenLibrary Ders Kitapları",
+        subtitle: `Açık Veri & Galeri · ${((st.openstax_books || 0) + (st.openlibrary_books || 0)).toLocaleString("tr-TR")} kitap`,
+        to: "/corpus?tab=books",
+      },
+      {
+        id: "corpus-gallery",
+        label: "Galeri",
+        title: "Bilimsel Diyagramlar & Polimat Galerisi",
+        subtitle: `Açık Veri & Galeri · ${st.diagrams_count || 0} diyagram, ${st.polymaths_count || 0} portre`,
+        to: "/corpus?tab=gallery",
+      },
+      {
+        id: "corpus-wiki",
+        label: "Wikipedia",
+        title: "Wikipedia (TR/EN) 374 Disiplin Ansiklopedisi",
+        subtitle: `Açık Veri & Galeri · ${(st.wiki_articles || 0).toLocaleString("tr-TR")} iki dilli özet`,
+        to: "/corpus?tab=wiki",
+      },
+    ]
+    for (const ce of corpusEntries) {
+      items.push({
+        id: ce.id,
+        kind: "extra",
+        kindLabel: ce.label,
+        title: ce.title,
+        subtitle: ce.subtitle,
+        to: ce.to,
+        foldedTitle: foldTurkish(ce.title),
+        search: foldTurkish(`${ce.title} ${ce.subtitle} acik veri korpus corpus`),
+      })
+    }
+
     for (const g of catalog.core_guides) {
       items.push({
         id: `extra-guide-${g.page_slug}`,
@@ -340,7 +399,18 @@ export function CommandPalette() {
               Kapat
             </span>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => {
+                const q = query.trim()
+                setPaletteOpen(false)
+                navigate(q ? `/corpus?q=${encodeURIComponent(q)}` : "/corpus")
+              }}
+              className="font-medium text-sky-600 hover:underline dark:text-sky-400"
+            >
+              Açık Veri &amp; Galeride Ara →
+            </button>
             <button
               type="button"
               onClick={() => {
@@ -350,7 +420,7 @@ export function CommandPalette() {
               }}
               className="font-medium text-indigo-600 hover:underline dark:text-indigo-400"
             >
-              Tam Depo Arşivinde Ara ({catalog?.stats.archive_files?.toLocaleString("tr-TR") || "3300+"} dosya) →
+              Arşivde Ara ({catalog?.stats.archive_files?.toLocaleString("tr-TR") || "5.700+"}) →
             </button>
             <span className="font-mono">{results.length} sonuç</span>
           </div>

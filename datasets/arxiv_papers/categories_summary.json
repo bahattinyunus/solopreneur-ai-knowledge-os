@@ -1,0 +1,25 @@
+{
+  "total_papers": 1794,
+  "categories": {
+    "astro-ph": 100,
+    "cond-mat": 100,
+    "cs.AI": 44,
+    "cs.CL": 88,
+    "cs.CR": 83,
+    "cs.LG": 39,
+    "cs.RO": 87,
+    "cs.SE": 97,
+    "econ.TH": 99,
+    "eess.SP": 94,
+    "eess.SY": 100,
+    "hep-th": 100,
+    "math.NT": 100,
+    "math.OC": 79,
+    "physics.comp-ph": 99,
+    "q-bio.GN": 99,
+    "q-bio.NC": 97,
+    "q-fin.PM": 99,
+    "quant-ph": 91,
+    "stat.ML": 99
+  }
+}

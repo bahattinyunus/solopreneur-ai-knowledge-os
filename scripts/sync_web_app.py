@@ -16,6 +16,7 @@ import json
 import os
 import posixpath
 import re
+import shutil
 import subprocess
 import sys
 import urllib.parse
@@ -430,6 +431,431 @@ def _extract_md_title(raw_md: str, rel_path: str) -> str:
     return stem.replace("_", " ").replace("-", " ").strip().title()
 
 
+FACULTY_DIAGRAM_CATS: dict[str, list[str]] = {
+    "askeri_bilimler_ve_savunma_teknolojileri": ["radar_principle", "satellite_orbit", "cryptography"],
+    "edebiyat_ve_diller": ["historical_maps", "musical_notation", "color_theory"],
+    "epistemik": ["neural_network", "machine_learning", "fractal_geometry"],
+    "genel": ["normal_distribution", "historical_maps", "climate_map"],
+    "guzel_sanatlar": ["color_theory", "musical_notation", "architecture_plan"],
+    "hukuk_bilimi": ["historical_maps", "cryptography", "economics_supply_demand"],
+    "ilahiyat_ve_din": ["historical_maps", "architecture_plan", "solar_system"],
+    "iletisim": ["electromagnetic_spectrum", "radar_principle", "color_theory"],
+    "kariyer_ve_sertifikasyonlar": ["machine_learning", "computer_architecture", "sorting_algorithm"],
+    "meta_muhendislik": ["computer_architecture", "electronic_circuit", "neural_network", "rocket_engine"],
+    "meta_yetkinlikler_ve_gelisim": ["human_brain", "normal_distribution", "economics_supply_demand"],
+    "mimarlik_ve_tasarim": ["architecture_plan", "bridge_truss", "color_theory"],
+    "ogretmenlik": ["human_brain", "normal_distribution", "color_theory"],
+    "on_lisans_programlari": ["electronic_circuit", "bridge_truss", "microscope"],
+    "ozel_arastirma_alanlari": ["quantum_mechanics", "crispr", "rocket_engine", "satellite_orbit"],
+    "saglik": ["anatomy", "human_heart", "human_brain", "cell_biology"],
+    "sosyal_ve_beseri_bilimler": ["economics_supply_demand", "historical_maps", "normal_distribution"],
+    "spor_bilimleri": ["anatomy", "human_heart", "human_brain"],
+    "tarim_ve_ziraat_bilimleri": ["botany_flower", "ecology_food_web", "climate_map"],
+    "temel_bilimler": ["periodic_table", "dna_structure", "quantum_mechanics", "calculus"],
+    "turizm_ve_gastronomi": ["historical_maps", "climate_map", "organic_chemistry"],
+}
+
+
+def _read_jsonl(path: str) -> list[dict]:
+    if not os.path.isfile(path):
+        return []
+    rows: list[dict] = []
+    with open(path, "r", encoding="utf-8") as fh:
+        for line in fh:
+            if line.strip():
+                try:
+                    rows.append(json.loads(line))
+                except Exception:
+                    pass
+    return rows
+
+
+def _read_json_safe(path: str, default):
+    if not os.path.isfile(path):
+        return default
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return default
+
+
+def _sync_open_corpus() -> tuple[dict, dict, dict]:
+    """Export lazy-loaded JSON shards under site/public/data/corpus/."""
+    ds_dir = os.path.join(ROOT_DIR, "datasets")
+    corpus_dir = os.path.join(DATA_DIR, "corpus")
+    oa_out_dir = os.path.join(corpus_dir, "openalex_papers")
+    os.makedirs(oa_out_dir, exist_ok=True)
+
+    # 1. Visual Gallery CREDITS -> gallery.json
+    diagrams_cred = _read_json_safe(os.path.join(ROOT_DIR, "assets", "diagrams", "CREDITS.json"), {})
+    polymaths_cred = _read_json_safe(os.path.join(ROOT_DIR, "assets", "polymaths", "CREDITS.json"), {})
+    mit_cred = _read_json_safe(os.path.join(ROOT_DIR, "assets", "mit_ocw", "CREDITS.json"), {})
+    textbooks_cred = _read_json_safe(os.path.join(ROOT_DIR, "assets", "textbooks", "CREDITS.json"), {})
+
+    diagrams_list = []
+    diagrams_by_cat: dict[str, list[dict]] = {}
+    for rel, info in sorted(diagrams_cred.items()):
+        rel_clean = (info.get("file") or rel).replace("\\", "/")
+        abs_p = os.path.join(ROOT_DIR, "assets", "diagrams", *rel_clean.split("/"))
+        if not os.path.isfile(abs_p):
+            continue
+        cat = info.get("category") or rel_clean.split("/")[0]
+        obj = {
+            "file": f"diagrams/{rel_clean}",
+            "title": re.sub(r"^File:", "", info.get("title") or rel_clean).rsplit(".", 1)[0],
+            "category": cat,
+            "license": info.get("license") or "Wikimedia Commons",
+            "source_url": info.get("source_url") or info.get("url") or "",
+        }
+        diagrams_list.append(obj)
+        diagrams_by_cat.setdefault(cat, []).append(obj)
+
+    diagram_categories = [
+        {"key": k, "count": len(v)} for k, v in sorted(diagrams_by_cat.items())
+    ]
+
+    polymaths_list = []
+    for slug, info in sorted(polymaths_cred.items()):
+        fn = info.get("file") or ""
+        if not fn or not os.path.isfile(os.path.join(ROOT_DIR, "assets", "polymaths", fn)):
+            continue
+        polymaths_list.append({
+            "slug": slug,
+            "name": info.get("name") or info.get("title") or slug,
+            "file": f"polymaths/{fn}",
+            "source": info.get("source") or "Wikimedia Commons",
+            "url": info.get("url") or "",
+        })
+
+    mit_img_by_course: dict[str, str] = {}
+    mit_gallery = []
+    for key, info in sorted(mit_cred.items()):
+        fn = info.get("file") or ""
+        if not fn or not os.path.isfile(os.path.join(ROOT_DIR, "assets", "mit_ocw", fn)):
+            continue
+        c_url = info.get("course_url") or ""
+        c_num = info.get("course_number") or ""
+        if c_url:
+            mit_img_by_course[c_url] = f"mit_ocw/{fn}"
+        if c_num and c_num not in mit_img_by_course:
+            mit_img_by_course[c_num] = f"mit_ocw/{fn}"
+        mit_gallery.append({
+            "file": f"mit_ocw/{fn}",
+            "title": info.get("title") or key,
+            "course_number": c_num,
+            "department": str(info.get("department") or ""),
+            "course_url": c_url,
+            "license": info.get("license") or "CC BY-NC-SA 4.0",
+        })
+
+    tb_img_by_title: dict[str, str] = {}
+    textbooks_gallery = []
+    for slug, info in sorted(textbooks_cred.items()):
+        fn = info.get("file") or ""
+        if not fn or not os.path.isfile(os.path.join(ROOT_DIR, "assets", "textbooks", fn)):
+            continue
+        t_name = info.get("title") or slug
+        tb_img_by_title[t_name.lower()] = f"textbooks/{fn}"
+        tb_img_by_title[slug.lower()] = f"textbooks/{fn}"
+        textbooks_gallery.append({
+            "file": f"textbooks/{fn}",
+            "title": t_name,
+            "subjects": info.get("subjects") or [],
+            "license": info.get("license") or "CC BY",
+            "url": info.get("url") or "",
+        })
+
+    gallery_payload = {
+        "diagrams": diagrams_list,
+        "diagram_categories": diagram_categories,
+        "polymaths": polymaths_list,
+        "mit_ocw": mit_gallery,
+        "textbooks": textbooks_gallery,
+    }
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "gallery.json"),
+        json.dumps(gallery_payload, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    # 2. MIT OpenCourseWare -> mit_ocw.json
+    mit_raw = _read_jsonl(os.path.join(ds_dir, "mit_ocw", "mit_ocw_courses.jsonl"))
+    mit_out = []
+    for r in mit_raw:
+        u = r.get("url") or ""
+        cn = r.get("course_number") or ""
+        img = mit_img_by_course.get(u) or mit_img_by_course.get(cn) or ""
+        mit_out.append({
+            "n": cn,
+            "t": r.get("title") or "",
+            "y": str(r.get("year") or ""),
+            "tm": r.get("term") or "",
+            "lv": r.get("level") or [],
+            "dp": [str(x) for x in (r.get("department_numbers") or [])],
+            "tp": [t[0] for t in (r.get("topics") or []) if isinstance(t, list) and t][:3],
+            "desc": (r.get("description") or "")[:420],
+            "inst": (r.get("instructors") or [])[:4],
+            "u": u,
+            "img": img,
+        })
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "mit_ocw.json"),
+        json.dumps(mit_out, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    # 3. OpenAlex Global Taxonomy -> openalex_taxonomy.json
+    tax_raw = _read_jsonl(os.path.join(ds_dir, "openalex_taxonomy", "topics_all.jsonl"))
+    tax_hier = _read_json_safe(os.path.join(ds_dir, "openalex_taxonomy", "hierarchy.json"), {})
+    domains_set = set()
+    tax_out = []
+    for t in tax_raw:
+        dom = t.get("domain") or ""
+        if dom:
+            domains_set.add(dom)
+        tax_out.append({
+            "id": t.get("id") or "",
+            "n": t.get("display_name") or "",
+            "d": dom,
+            "f": t.get("field") or "",
+            "sf": t.get("subfield") or "",
+            "desc": (t.get("description") or "")[:360],
+            "kw": (t.get("keywords") or [])[:6],
+            "w": int(t.get("works_count") or 0),
+            "c": int(t.get("cited_by_count") or 0),
+        })
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "openalex_taxonomy.json"),
+        json.dumps(
+            {
+                "stats": tax_hier.get("stats") or {"domains": len(domains_set), "topics": len(tax_out)},
+                "domains": sorted(domains_set),
+                "topics": tax_out,
+            },
+            ensure_ascii=False,
+            separators=(",", ":"),
+        ),
+    )
+
+    # 4. OpenAlex Papers by Faculty -> openalex_papers/<container>.json
+    oa_src_dir = os.path.join(ds_dir, "openalex_papers", "papers_by_faculty")
+    oa_summary = _read_json_safe(os.path.join(ds_dir, "openalex_papers", "papers_summary.json"), {})
+    oa_by_fac = oa_summary.get("by_faculty") or {}
+    faculties_papers = []
+    total_oa_papers = 0
+    if os.path.isdir(oa_src_dir):
+        for fn in sorted(os.listdir(oa_src_dir)):
+            if not fn.endswith(".jsonl"):
+                continue
+            fk = fn[:-6]
+            rows = _read_jsonl(os.path.join(oa_src_dir, fn))
+            rows.sort(key=lambda x: -(x.get("cited_by_count") or 0))
+            compact = [
+                {
+                    "t": r.get("title") or "",
+                    "y": r.get("publication_year"),
+                    "c": int(r.get("cited_by_count") or 0),
+                    "au": (r.get("authors") or [])[:5],
+                    "v": r.get("venue") or "",
+                    "tp": r.get("primary_topic") or "",
+                    "u": r.get("oa_url") or r.get("doi") or "",
+                    "doi": r.get("doi") or "",
+                    "ab": (r.get("abstract") or "")[:900],
+                }
+                for r in rows[:200]
+            ]
+            _write_text_if_changed(
+                os.path.join(oa_out_dir, f"{fk}.json"),
+                json.dumps(compact, ensure_ascii=False, separators=(",", ":")),
+            )
+            total_oa_papers += len(compact)
+            faculties_papers.append({
+                "key": fk,
+                "title": (oa_by_fac.get(fk) or {}).get("faculty_title") or fk.replace("_", " ").title(),
+                "count": len(compact),
+            })
+
+    # 5. arXiv Preprints -> arxiv_papers.json
+    arxiv_raw = _read_jsonl(os.path.join(ds_dir, "arxiv_papers", "arxiv_papers.jsonl"))
+    arxiv_out = [
+        {
+            "id": r.get("id") or "",
+            "t": r.get("title") or "",
+            "cat": r.get("query_category") or "",
+            "cats": (r.get("categories") or [])[:4],
+            "au": (r.get("authors") or [])[:5],
+            "pub": (r.get("published") or "")[:10],
+            "pdf": r.get("pdf_url") or "",
+            "u": r.get("abs_url") or r.get("id") or "",
+            "ab": (r.get("summary") or "")[:900],
+        }
+        for r in arxiv_raw
+    ]
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "arxiv_papers.json"),
+        json.dumps(arxiv_out, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    # 6. OpenStax Textbooks -> openstax.json
+    ostax_raw = _read_jsonl(os.path.join(ds_dir, "openstax_textbooks", "books.jsonl"))
+    ostax_out = []
+    for b in ostax_raw:
+        slug = (b.get("slug") or "").lower()
+        t_name = b.get("title") or ""
+        slug_key = re.sub(r"[^a-z0-9]+", "_", slug).strip("_")
+        cov = tb_img_by_title.get(t_name.lower()) or tb_img_by_title.get(slug) or tb_img_by_title.get(slug_key) or ""
+        ostax_out.append({
+            "id": b.get("id"),
+            "t": t_name,
+            "slug": b.get("slug") or "",
+            "desc": (b.get("description") or "")[:450],
+            "sub": b.get("subjects") or [],
+            "au": (b.get("authors") or [])[:5],
+            "cov": cov,
+            "web": b.get("webview_url") or b.get("details_url") or "",
+            "pdf": b.get("pdf_url") or "",
+            "yr": (b.get("publish_date") or "")[:4],
+            "lic": b.get("license") or "CC BY",
+        })
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "openstax.json"),
+        json.dumps(ostax_out, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    # 7. OpenLibrary Textbooks -> openlibrary.json
+    olib_raw = _read_jsonl(os.path.join(ds_dir, "openlibrary_textbooks", "textbooks.jsonl"))
+    olib_out = [
+        {
+            "k": b.get("key") or "",
+            "t": b.get("title") or "",
+            "au": (b.get("author_name") or [])[:4],
+            "y": b.get("first_publish_year"),
+            "ed": int(b.get("edition_count") or 0),
+            "qs": b.get("query_subjects") or [],
+            "sub": (b.get("subjects") or [])[:5],
+            "cov": b.get("cover_i"),
+        }
+        for b in olib_raw
+    ]
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "openlibrary.json"),
+        json.dumps(olib_out, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    # 8. Wikipedia TR & EN Discipline Corpus -> wikipedia_index.json + per-dept summary map
+    tr_raw = _read_jsonl(os.path.join(ds_dir, "wikipedia_corpus", "disciplines_tr.jsonl"))
+    en_raw = _read_jsonl(os.path.join(ds_dir, "wikipedia_corpus", "disciplines_en.jsonl"))
+    tr_map = {r["page_slug"]: r for r in tr_raw if r.get("page_slug")}
+    en_map = {r["page_slug"]: r for r in en_raw if r.get("page_slug")}
+    all_w_slugs = sorted(set(tr_map.keys()) | set(en_map.keys()))
+
+    wiki_index = []
+    wiki_by_slug: dict[str, dict] = {}
+    for slug in all_w_slugs:
+        tr_r = tr_map.get(slug)
+        en_r = en_map.get(slug)
+        name = (tr_r or en_r or {}).get("discipline_name") or slug
+        fk = (tr_r or en_r or {}).get("faculty_key") or ""
+        tr_obj = None
+        en_obj = None
+        dept_w: dict = {}
+        if tr_r:
+            intro_tr = re.sub(r"\s+", " ", (tr_r.get("extract") or "")).strip()[:900]
+            tr_obj = {
+                "t": tr_r.get("title") or name,
+                "u": tr_r.get("url") or "",
+                "ch": int(tr_r.get("char_count") or 0),
+                "intro": intro_tr[:360],
+            }
+            dept_w["tr"] = {
+                "title": tr_r.get("title") or name,
+                "url": tr_r.get("url") or "",
+                "intro": intro_tr,
+                "categories": (tr_r.get("categories") or [])[:8],
+            }
+        if en_r:
+            intro_en = re.sub(r"\s+", " ", (en_r.get("extract") or "")).strip()[:900]
+            en_obj = {
+                "t": en_r.get("title") or name,
+                "u": en_r.get("url") or "",
+                "ch": int(en_r.get("char_count") or 0),
+                "intro": intro_en[:360],
+            }
+            dept_w["en"] = {
+                "title": en_r.get("title") or name,
+                "url": en_r.get("url") or "",
+                "intro": intro_en,
+            }
+        wiki_index.append({
+            "slug": slug,
+            "name": name,
+            "fk": fk,
+            "tr": tr_obj,
+            "en": en_obj,
+        })
+        if dept_w:
+            wiki_by_slug[slug] = dept_w
+
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "wikipedia_index.json"),
+        json.dumps(wiki_index, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    # 9. Summary manifest -> summary.json
+    ds_manifest = _read_json_safe(os.path.join(ds_dir, "MANIFEST.json"), {})
+    vis_manifest = _read_json_safe(os.path.join(ROOT_DIR, "assets", "VISUAL_CORPUS_MANIFEST.json"), {})
+    total_records = int(
+        len(mit_out) + len(tax_out) + total_oa_papers + len(arxiv_out)
+        + len(ostax_out) + len(olib_out) + len(tr_raw) + len(en_raw)
+    )
+    total_images = int(vis_manifest.get("total_images") or (
+        len(diagrams_list) + len(polymaths_list) + len(mit_gallery) + len(textbooks_gallery)
+    ))
+    summary = {
+        "generated_at": ds_manifest.get("generated_at") or "",
+        "total_records": total_records,
+        "total_images": total_images,
+        "total_dataset_mb": ds_manifest.get("total_mb") or 0,
+        "total_visual_mb": vis_manifest.get("total_mb") or 0,
+        "counts": {
+            "mit_ocw": len(mit_out),
+            "openalex_topics": len(tax_out),
+            "openalex_papers": total_oa_papers,
+            "arxiv_papers": len(arxiv_out),
+            "openstax_books": len(ostax_out),
+            "openlibrary_books": len(olib_out),
+            "wiki_tr": len(tr_raw),
+            "wiki_en": len(en_raw),
+            "departments": (vis_manifest.get("collections") or {}).get("departments", {}).get("files", 0),
+            "diagrams": len(diagrams_list),
+            "polymaths": len(polymaths_list),
+            "mit_ocw_visuals": len(mit_gallery),
+            "textbooks": len(textbooks_gallery),
+            "faculties": (vis_manifest.get("collections") or {}).get("faculties", {}).get("files", 0),
+        },
+        "faculties_papers": faculties_papers,
+        "diagram_categories": diagram_categories,
+    }
+    _write_text_if_changed(
+        os.path.join(corpus_dir, "summary.json"),
+        json.dumps(summary, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    corpus_stats = {
+        "corpus_records": total_records,
+        "corpus_images": total_images,
+        "mit_courses": len(mit_out),
+        "openalex_topics": len(tax_out),
+        "openalex_papers": total_oa_papers,
+        "arxiv_papers": len(arxiv_out),
+        "openstax_books": len(ostax_out),
+        "openlibrary_books": len(olib_out),
+        "wiki_articles": len(tr_raw) + len(en_raw),
+        "diagrams_count": len(diagrams_list),
+        "polymaths_count": len(polymaths_list),
+    }
+    return corpus_stats, wiki_by_slug, diagrams_by_cat
+
+
 def sync_web_app() -> dict:
     """Sync canonical repository curriculum into Vite + React static JSON data."""
     os.makedirs(PAGES_DIR, exist_ok=True)
@@ -438,28 +864,39 @@ def sync_web_app() -> dict:
     png_artworks = [a for a in SRC_ARTWORKS if a.endswith(".png")]
     _sync_asset_group(png_artworks, ASSETS_DIR)
 
-    # Mirror open-source Wikimedia Commons faculty/MYO & department visuals
-    for sub_name in ("faculties", "departments"):
-        src_sub_dir = os.path.join(ROOT_DIR, "assets", sub_name)
-        dst_sub_dir = os.path.join(ASSETS_DIR, sub_name)
-        if os.path.isdir(src_sub_dir):
-            os.makedirs(dst_sub_dir, exist_ok=True)
-            for fn in sorted(os.listdir(src_sub_dir)):
-                if not fn.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".json")):
+    # Fast recursive mirror for open-license local visual collections
+    def _mirror_asset_tree(src_root: str, dst_root: str) -> int:
+        if not os.path.isdir(src_root):
+            return 0
+        copied = 0
+        allowed_exts = (".jpg", ".jpeg", ".png", ".webp", ".svg", ".json")
+        for dp, _, fns in os.walk(src_root):
+            rel_dir = os.path.relpath(dp, src_root)
+            out_dir = dst_root if rel_dir == "." else os.path.join(dst_root, rel_dir)
+            os.makedirs(out_dir, exist_ok=True)
+            for fn in fns:
+                if not fn.lower().endswith(allowed_exts):
                     continue
-                src_p = os.path.join(src_sub_dir, fn)
-                dst_p = os.path.join(dst_sub_dir, fn)
-                if not os.path.isfile(src_p):
-                    continue
-                with open(src_p, "rb") as rf:
-                    raw_b = rf.read()
-                existing_b = None
-                if os.path.isfile(dst_p):
-                    with open(dst_p, "rb") as ef:
-                        existing_b = ef.read()
-                if existing_b != raw_b:
-                    with open(dst_p, "wb") as wf:
-                        wf.write(raw_b)
+                src_p = os.path.join(dp, fn)
+                dst_p = os.path.join(out_dir, fn)
+                try:
+                    src_sz = os.path.getsize(src_p)
+                    if os.path.isfile(dst_p) and os.path.getsize(dst_p) == src_sz:
+                        continue
+                    shutil.copy2(src_p, dst_p)
+                    copied += 1
+                except OSError:
+                    pass
+        return copied
+
+    for sub_name in ("faculties", "departments", "polymaths", "textbooks", "mit_ocw", "diagrams"):
+        _mirror_asset_tree(
+            os.path.join(ROOT_DIR, "assets", sub_name),
+            os.path.join(ASSETS_DIR, sub_name),
+        )
+
+    # Export lazy-loaded Open Academic Corpus & Visual Gallery JSON shards
+    corpus_stats, wiki_by_slug, diagrams_by_cat = _sync_open_corpus()
 
     # Load per-department open-source Wikimedia Commons visuals (if fetched)
     dept_images_path = os.path.join(ROOT_DIR, "assets", "department_images.json")
@@ -695,6 +1132,15 @@ def sync_web_app() -> dict:
             deg_lvl, grp_id, grp_title = _classify_discipline(ck, d["name"])
             fallback_img = f"faculties/{grp_id}.jpg" if grp_id in _UNI_GROUP_BY_ID else ""
             dept_img = _resolve_dept_img(ps, fallback_img)
+            dept_wiki = wiki_by_slug.get(ps)
+            rel_diagrams = []
+            for d_cat in FACULTY_DIAGRAM_CATS.get(ck, []):
+                for diag_obj in diagrams_by_cat.get(d_cat, [])[:3]:
+                    rel_diagrams.append(diag_obj)
+                    if len(rel_diagrams) >= 6:
+                        break
+                if len(rel_diagrams) >= 6:
+                    break
 
             pages[ps] = {
                 "page_slug": ps,
@@ -707,6 +1153,8 @@ def sync_web_app() -> dict:
                 "fallback_image": fallback_img,
                 "uni_group": grp_id,
                 "uni_group_title": grp_title,
+                **({"wiki_summary": dept_wiki} if dept_wiki else {}),
+                **({"related_diagrams": rel_diagrams} if rel_diagrams else {}),
                 "faculty_key": ck,
                 "faculty_title": c_title,
                 "pillar_id": p_obj["id"],
@@ -1464,6 +1912,7 @@ def sync_web_app() -> dict:
         "tier_pages": len(tier_readme_map),
         "code_files": len(code_files_list),
         "total_pages": len(pages),
+        **corpus_stats,
     }
 
     catalog = {

@@ -15,6 +15,7 @@
 [![Kademeler](https://img.shields.io/badge/KADEMELER-2618_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
 [![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-2558_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
 [![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-60_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json)
+[![Açık Veri Korpusu](https://img.shields.io/badge/A%C3%87IK_VER%C4%B0-16686_Kay%C4%B1t_%C2%B7_899_G%C3%B6rsel-2563eb?style=for-the-badge&logo=databricks&logoColor=white)](./datasets/DATASET_CATALOG.md)
 [![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
 
 <br/>
@@ -945,6 +946,39 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 6:** Resmi **Astro Starlight** (`site/`) portal mimarisi, Pagefind tam metin arama, KaTeX formül işleme, 21/21 fakülte kapsayan 60 Master Araştırma Monografı ve otomatik konteyner portalları.
 - [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) 374 amiral portal, 2558 ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
 - [ ] **Faz 8:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
+
+
+---
+
+## 📦 AÇIK AKADEMİK VERİ & GÖRSEL KORPUSU (`datasets/` & `assets/`)
+
+UAOS, yerel olarak indirilen **`16,686` açık lisanslı akademik kayıt (`39.53 MB`)** ve **`899` doğrulanmış görsel (`151.82 MB`)** ile zenginleştirilmiştir. Tüm veriler web portalında **`/corpus`** rotası altında etkileşimli olarak aranabilir ve bölüm sayfalarında canlı bağlam olarak sunulur.
+
+### Yapılandırılmış Müfredat & Araştırma Veri Setleri
+
+| Veri Seti | Konum | Kayıt | Boyut | Lisans |
+| :--- | :--- | ---: | ---: | :--- |
+| **MIT OpenCourseWare Ders Kataloğu** | `datasets/mit_ocw/mit_ocw_courses.jsonl` | 2,585 | 3.54 MB | CC BY-NC-SA 4.0 |
+| **OpenAlex Küresel Bilgi Taksonomisi** | `datasets/openalex_taxonomy/topics_all.jsonl` | 4,516 | 14.28 MB | CC0 1.0 |
+| **OpenAlex En Çok Atıf Alan Açık Erişim Makaleleri (21 Fakülte)** | `datasets/openalex_papers/papers_by_faculty` | 4,200 | 8.25 MB | CC0 metadata / OA |
+| **Wikipedia (TR) 374 Disiplin Korpusu** | `datasets/wikipedia_corpus/disciplines_tr.jsonl` | 357 | 2.93 MB | CC BY-SA 4.0 |
+| **Wikipedia (EN) 374 Disiplin Korpusu** | `datasets/wikipedia_corpus/disciplines_en.jsonl` | 312 | 4.49 MB | CC BY-SA 4.0 |
+| **OpenStax Hakemli Açık Ders Kitapları** | `datasets/openstax_textbooks/books.jsonl` | 130 | 0.24 MB | CC BY 4.0 / CC BY-NC-SA |
+| **OpenLibrary Üniversite Ders Kitabı Bibliyografyası** | `datasets/openlibrary_textbooks/textbooks.jsonl` | 2,792 | 1.26 MB | CC0 / Public Metadata |
+| **arXiv Bilimsel Ön Baskı Makaleleri (20 Kategori)** | `datasets/arxiv_papers/arxiv_papers.jsonl` | 1,794 | 2.57 MB | arXiv / Open Metadata |
+
+### Yerel Görsel Koleksiyonları
+
+| Koleksiyon | Klasör | Dosya | Boyut |
+| :--- | :--- | ---: | ---: |
+| **Bölüm Görselleri (368/374 yerel)** | `assets/departments/` | 368 | 77.25 MB |
+| **Bilimsel & Akademik Diyagramlar (40 kategori)** | `assets/diagrams/` | 180 | 35.13 MB |
+| **Fakülte & MYO Görselleri** | `assets/faculties/` | 18 | 13.38 MB |
+| **MIT OCW Öne Çıkan Ders Görselleri** | `assets/mit_ocw/` | 140 | 6.61 MB |
+| **Polimatlar Panteonu Portreleri** | `assets/polymaths/` | 66 | 17.87 MB |
+| **OpenStax Ders Kitabı Kapakları** | `assets/textbooks/` | 127 | 1.58 MB |
+
+> **Kaynaklar ve Yeniden Üretim:** [Veri Kataloğu (`DATASET_CATALOG.md`)](./datasets/DATASET_CATALOG.md) · [Veri Manifesti (`MANIFEST.json`)](./datasets/MANIFEST.json) · [Görsel Manifesti (`VISUAL_CORPUS_MANIFEST.json`)](./assets/VISUAL_CORPUS_MANIFEST.json) · [Veri İndirme Betiği](./scripts/harvest_curriculum_data.py) · [Görsel İndirme Betiği](./scripts/harvest_visual_corpus.py)
 
 ---
 

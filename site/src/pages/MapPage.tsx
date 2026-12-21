@@ -8,9 +8,11 @@ import {
   GraduationCap,
   Layers,
   Network,
+  Search,
   Sparkles,
+  X,
 } from "lucide-react"
-import { useApp } from "../lib/store"
+import { foldTurkish, useApp } from "../lib/store"
 
 type MapMode = "constellation" | "tracks"
 
@@ -19,6 +21,7 @@ export function MapPage() {
   const [mode, setMode] = useState<MapMode>("constellation")
   const [selectedGroupId, setSelectedGroupId] = useState<string>("fak-bilisim")
   const [selectedTrackId, setSelectedTrackId] = useState<string>("")
+  const [mapQuery, setMapQuery] = useState("")
 
   if (!catalog) return null
 
@@ -34,15 +37,36 @@ export function MapPage() {
   const activeTrack =
     catalog.tracks.find((t) => t.id === selectedTrackId) || catalog.tracks[0] || null
 
-  const activeTrackGroupIds = useMemo(() => {
-    if (mode !== "tracks" || !activeTrack) return new Set<string>()
-    const slugSet = new Set(activeTrack.stops.map((s) => s.page_slug))
+  const foldedTokens = useMemo(() => {
+    const f = foldTurkish(mapQuery)
+    return f ? f.split(/\s+/).filter(Boolean) : []
+  }, [mapQuery])
+
+  const searchMatchingDepts = useMemo(() => {
+    if (foldedTokens.length === 0) return []
+    return uniDisciplines.filter((d) => foldedTokens.every((t) => d.search.includes(t)))
+  }, [uniDisciplines, foldedTokens])
+
+  const searchMatchingGroupIds = useMemo(() => {
     const ids = new Set<string>()
-    for (const d of uniDisciplines) {
-      if (slugSet.has(d.page_slug)) ids.add(d.uni_group)
-    }
+    for (const d of searchMatchingDepts) ids.add(d.uni_group)
     return ids
+  }, [searchMatchingDepts])
+
+  const activeTrackGroupOrder = useMemo(() => {
+    if (mode !== "tracks" || !activeTrack) return []
+    const deptBySlug = new Map(uniDisciplines.map((d) => [d.page_slug, d]))
+    const ordered: string[] = []
+    for (const s of activeTrack.stops) {
+      const d = deptBySlug.get(s.page_slug)
+      if (d && ordered[ordered.length - 1] !== d.uni_group) {
+        ordered.push(d.uni_group)
+      }
+    }
+    return ordered
   }, [mode, activeTrack, uniDisciplines])
+
+  const activeTrackGroupIds = useMemo(() => new Set(activeTrackGroupOrder), [activeTrackGroupOrder])
 
   const selectedGroup =
     catalog.uni_groups.find((g) => g.id === selectedGroupId) || catalog.uni_groups[0]
@@ -90,6 +114,20 @@ export function MapPage() {
   })
 
   const allNodes = [...lisansNodes, ...myoNodes]
+  const nodeById = new Map(allNodes.map((n) => [n.group.id, n]))
+  const trackSegments =
+    mode === "tracks"
+      ? activeTrackGroupOrder
+          .slice(0, -1)
+          .map((fromId, idx) => {
+            const toId = activeTrackGroupOrder[idx + 1]
+            const a = nodeById.get(fromId)
+            const b = nodeById.get(toId)
+            if (!a || !b || fromId === toId) return null
+            return { key: `${fromId}-${toId}-${idx}`, x1: a.x, y1: a.y, x2: b.x, y2: b.y }
+          })
+          .filter((s): s is NonNullable<typeof s> => Boolean(s))
+      : []
 
   return (
     <div className="space-y-6 pb-12">
@@ -109,7 +147,29 @@ export function MapPage() {
           </p>
         </div>
 
-        <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100/70 p-0.5 text-xs dark:border-zinc-800 dark:bg-zinc-900">
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="relative">
+            <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-zinc-400" />
+            <input
+              type="text"
+              value={mapQuery}
+              onChange={(e) => setMapQuery(e.target.value)}
+              placeholder="Haritada bölüm ara..."
+              className="w-48 rounded-lg border border-zinc-200 bg-white py-1.5 pr-7 pl-8 text-xs outline-none focus:border-indigo-500 dark:border-zinc-800 dark:bg-zinc-900"
+            />
+            {mapQuery && (
+              <button
+                type="button"
+                onClick={() => setMapQuery("")}
+                className="absolute top-1/2 right-2 -translate-y-1/2 text-zinc-400 hover:text-zinc-200"
+                aria-label="Temizle"
+              >
+                <X className="h-3 w-3" />
+              </button>
+            )}
+          </div>
+
+          <div className="inline-flex rounded-lg border border-zinc-200 bg-zinc-100/70 p-0.5 text-xs dark:border-zinc-800 dark:bg-zinc-900">
           <button
             type="button"
             onClick={() => setMode("constellation")}
@@ -132,6 +192,7 @@ export function MapPage() {
           >
             Polimatik Rotalar ({catalog.tracks.length})
           </button>
+        </div>
         </div>
       </div>
 
@@ -162,6 +223,17 @@ export function MapPage() {
                 <stop offset="0%" stopColor="#6366f1" stopOpacity="0.45" />
                 <stop offset="100%" stopColor="#6366f1" stopOpacity="0" />
               </radialGradient>
+              <marker
+                id="trackArrow"
+                viewBox="0 0 10 10"
+                refX="7"
+                refY="5"
+                markerWidth="5"
+                markerHeight="5"
+                orient="auto-start-reverse"
+              >
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+              </marker>
             </defs>
 
             {/* Orbital Guide Ellipses */}
@@ -204,6 +276,35 @@ export function MapPage() {
                   stroke={stroke}
                   strokeWidth={isSelected || inTrack ? 2 : 1}
                 />
+              )
+            })}
+
+            {/* Cross-Faculty Glowing Track Path Connections */}
+            {trackSegments.map((seg) => {
+              const mx = (seg.x1 + seg.x2) / 2
+              const my = (seg.y1 + seg.y2) / 2
+              const dx = seg.x2 - seg.x1
+              const dy = seg.y2 - seg.y1
+              const qx = mx - dy * 0.14
+              const qy = my + dx * 0.14
+              return (
+                <g key={seg.key}>
+                  <path
+                    d={`M ${seg.x1} ${seg.y1} Q ${qx} ${qy} ${seg.x2} ${seg.y2}`}
+                    fill="none"
+                    stroke="#38bdf8"
+                    strokeOpacity={0.28}
+                    strokeWidth={6}
+                  />
+                  <path
+                    d={`M ${seg.x1} ${seg.y1} Q ${qx} ${qy} ${seg.x2} ${seg.y2}`}
+                    fill="none"
+                    stroke="#7dd3fc"
+                    strokeWidth={2}
+                    strokeDasharray="6 4"
+                    markerEnd="url(#trackArrow)"
+                  />
+                </g>
               )
             })}
 
@@ -251,7 +352,10 @@ export function MapPage() {
                 .replace(" Fakültesi", "")
                 .replace(" MYO", "")
                 .split(" ")[0]
-              const dimmed = mode === "tracks" && !inTrack
+              const hasSearch = foldedTokens.length > 0
+              const matchesSearch = hasSearch && searchMatchingGroupIds.has(group.id)
+              const dimmed =
+                (mode === "tracks" && !inTrack) || (hasSearch && !matchesSearch)
 
               return (
                 <g
@@ -263,15 +367,15 @@ export function MapPage() {
                   className="cursor-pointer"
                   opacity={dimmed ? 0.3 : 1}
                 >
-                  {(isSelected || inTrack) && (
+                  {(isSelected || inTrack || matchesSearch) && (
                     <circle
                       cx={x}
                       cy={y}
                       r={r + 6}
                       fill="none"
-                      stroke={isLisans ? "#818cf8" : "#38bdf8"}
+                      stroke={matchesSearch ? "#34d399" : isLisans ? "#818cf8" : "#38bdf8"}
                       strokeWidth={1.5}
-                      strokeOpacity={0.75}
+                      strokeOpacity={0.85}
                     />
                   )}
                   <circle
@@ -359,7 +463,51 @@ export function MapPage() {
 
         {/* Right: Live Inspector Panel */}
         <aside className="flex flex-col rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800/80 dark:bg-zinc-900/40">
-          {mode === "tracks" && activeTrack ? (
+          {foldedTokens.length > 0 ? (
+            <div className="flex h-full flex-col">
+              <div className="flex items-center justify-between">
+                <span className="rounded-md bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-600 dark:text-emerald-300">
+                  ARAMA · {searchMatchingDepts.length} EŞLEŞME
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setMapQuery("")}
+                  className="text-xs font-medium text-indigo-500 hover:underline"
+                >
+                  Temizle
+                </button>
+              </div>
+              <h2 className="mt-2 text-lg font-bold text-zinc-950 dark:text-white">
+                &ldquo;{mapQuery}&rdquo;
+              </h2>
+              <p className="mt-1 text-xs text-zinc-500">
+                {searchMatchingGroupIds.size} fakülte/MYO düğümü haritada vurgulandı.
+              </p>
+              <div className="mt-4 flex-1 space-y-1.5 overflow-y-auto pr-1" style={{ maxHeight: "360px" }}>
+                {searchMatchingDepts.length === 0 ? (
+                  <div className="rounded-xl border border-dashed border-zinc-300 p-6 text-center text-xs text-zinc-500 dark:border-zinc-800">
+                    Eşleşen bölüm bulunamadı.
+                  </div>
+                ) : (
+                  searchMatchingDepts.map((d) => (
+                    <Link
+                      key={d.page_slug}
+                      to={`/p/${d.page_slug}`}
+                      className="group flex items-center justify-between gap-2 rounded-lg border border-zinc-200/80 px-3 py-2 text-xs transition hover:border-indigo-500/50 dark:border-zinc-800/80"
+                    >
+                      <div className="min-w-0">
+                        <div className="truncate font-semibold text-zinc-900 group-hover:text-indigo-500 dark:text-zinc-100">
+                          {d.name}
+                        </div>
+                        <div className="truncate text-[10px] text-zinc-500">{d.uni_group_title}</div>
+                      </div>
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0 text-zinc-400 group-hover:text-indigo-500" />
+                    </Link>
+                  ))
+                )}
+              </div>
+            </div>
+          ) : mode === "tracks" && activeTrack ? (
             <div className="flex h-full flex-col">
               <div className="mb-3 flex flex-wrap gap-1.5">
                 {catalog.tracks.map((tr) => (

@@ -33,6 +33,7 @@ class TestWebPortalInfrastructure(unittest.TestCase):
             "site/src/lib/store.tsx",
             "site/src/lib/auth.tsx",
             "site/src/lib/aiEngine.ts",
+            "site/src/lib/citations.ts",
             "site/src/components/Layout.tsx",
             "site/src/components/CommandPalette.tsx",
             "site/src/components/AuthModal.tsx",
@@ -52,6 +53,7 @@ class TestWebPortalInfrastructure(unittest.TestCase):
             "site/src/pages/AdminDashboardPage.tsx",
             "site/src/pages/LogbookPage.tsx",
             "site/src/pages/ArchivePage.tsx",
+            "site/src/pages/CorpusPage.tsx",
             "site/src/pages/MapPage.tsx",
             "site/src/pages/PageView.tsx",
             "scripts/sync_web_app.py",
@@ -128,6 +130,27 @@ class TestWebPortalDataSync(unittest.TestCase):
         self.assertEqual(archive["total"], len(archive["files"]))
         self.assertGreaterEqual(archive["total"], 5700)
         self.assertGreaterEqual(len(archive["folders"]), 20)
+
+        # Open Academic Corpus & Visual Gallery verification
+        self.assertGreaterEqual(catalog["stats"].get("corpus_records", 0), 16000)
+        corpus_dir = self.data_dir / "corpus"
+        for fname in (
+            "summary.json",
+            "gallery.json",
+            "mit_ocw.json",
+            "openstax.json",
+            "openalex_taxonomy.json",
+            "wikipedia_index.json",
+        ):
+            fp = corpus_dir / fname
+            self.assertTrue(fp.is_file() and fp.stat().st_size > 100, f"Missing corpus shard: {fname}")
+
+        dept_imgs = [p for p in (self.public_dir / "assets" / "departments").iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")]
+        diag_imgs = [p for p in (self.public_dir / "assets" / "diagrams").rglob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")]
+        poly_imgs = [p for p in (self.public_dir / "assets" / "polymaths").iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")]
+        self.assertGreater(len(dept_imgs), 350)
+        self.assertGreater(len(diag_imgs), 150)
+        self.assertGreater(len(poly_imgs), 50)
 
     def test_zero_github_content_redirects(self):
         forbidden = (

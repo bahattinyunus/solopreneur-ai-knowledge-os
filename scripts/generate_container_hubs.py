@@ -3,6 +3,7 @@
 University Courses (UC) - Container Hub README Generator
 21 kanonik fakülte konteyneri için standart README.md merkez sayfaları üretir.
 """
+import json
 import os
 import re
 import sys
@@ -239,6 +240,50 @@ def _render_container_readme(container: str, meta: dict, data: dict) -> str:
         while len(row_cells) < cols:
             row_cells.append(" ")
         lines.append(f"| {' | '.join(row_cells)} |")
+
+    # Append OpenAlex top-cited open-access literature table for this container
+    oa_rel = f"datasets/openalex_papers/papers_by_faculty/{container}.jsonl"
+    oa_abs = os.path.join(ROOT_DIR, *oa_rel.split('/'))
+    if os.path.isfile(oa_abs):
+        top_papers = []
+        try:
+            with open(oa_abs, 'r', encoding='utf-8') as pfh:
+                for line in pfh:
+                    if not line.strip():
+                        continue
+                    rec = json.loads(line)
+                    if rec.get('title'):
+                        top_papers.append(rec)
+            top_papers.sort(key=lambda r: -(r.get('cited_by_count') or 0))
+            top_papers = top_papers[:10]
+        except Exception:
+            top_papers = []
+        if top_papers:
+            lines.extend([
+                "",
+                "---",
+                "",
+                "## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)",
+                "",
+                "| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |",
+                "| :--- | :--- | :---: | ---: | :--- |",
+            ])
+            for p in top_papers:
+                p_title = _escape_table_cell(p.get('title', 'Untitled'))
+                p_url = (p.get('oa_url') or p.get('doi') or '').strip()
+                title_cell = f"[{p_title}]({p_url})" if p_url.startswith('http') else p_title
+                aus = p.get('authors') or []
+                au_str = ", ".join(aus[:2]) + (" et al." if len(aus) > 2 else "") if aus else "—"
+                au_cell = _escape_table_cell(au_str)
+                yr = p.get('publication_year') or '—'
+                cites = f"{int(p.get('cited_by_count') or 0):,}"
+                venue = _escape_table_cell(p.get('venue') or '—')
+                lines.append(f"| {title_cell} | {au_cell} | {yr} | {cites} | {venue} |")
+            lines.extend([
+                "",
+                f"> Tüm fakülte literatürü: [`{container}.jsonl`](../{oa_rel})",
+                "",
+            ])
 
     lines.extend([
         "",

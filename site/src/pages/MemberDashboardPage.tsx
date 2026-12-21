@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Link } from "react-router-dom"
 import {
   Award,
+  BarChart3,
   Bookmark,
   Calendar,
   CheckCircle2,
@@ -12,17 +13,48 @@ import {
   Play,
   Plus,
   RotateCcw,
+  Sparkles,
   Timer,
   Trash2,
   UserCheck,
+  Volume2,
+  VolumeX,
 } from "lucide-react"
-import { useApp } from "../lib/store"
+import { foldTurkish, useApp } from "../lib/store"
 import { usePlatform } from "../lib/auth"
 
 const DAYS = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+const POMO_PRESETS = [
+  { id: "classic", label: "25 / 5", focus: 25, rest: 5 },
+  { id: "deep", label: "50 / 10", focus: 50, rest: 10 },
+  { id: "sprint", label: "15 / 3", focus: 15, rest: 3 },
+]
+
+function playGentleChime() {
+  try {
+    const AudioCtx =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
+    if (!AudioCtx) return
+    const ctx = new AudioCtx()
+    const osc = ctx.createOscillator()
+    const gain = ctx.createGain()
+    osc.type = "sine"
+    osc.frequency.setValueAtTime(528, ctx.currentTime)
+    osc.frequency.exponentialRampToValueAtTime(660, ctx.currentTime + 0.18)
+    gain.gain.setValueAtTime(0.08, ctx.currentTime)
+    gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.7)
+    osc.connect(gain)
+    gain.connect(ctx.destination)
+    osc.start()
+    osc.stop(ctx.currentTime + 0.75)
+  } catch {
+    // Web Audio not available or blocked
+  }
+}
 
 export function MemberDashboardPage() {
-  const { study } = useApp()
+  const { catalog, allDisciplines, uniDisciplines, study } = useApp()
   const {
     state,
     currentUser,
@@ -33,16 +65,20 @@ export function MemberDashboardPage() {
     addPlannerTask,
     togglePlannerTask,
     deletePlannerTask,
+    pushToast,
   } = usePlatform()
 
   const [editingProfile, setEditingProfile] = useState(false)
   const [editName, setEditName] = useState(currentUser?.name || "")
   const [editDept, setEditDept] = useState(currentUser?.targetDept || "")
 
-  // Pomodoro state (25 min focus / 5 min break)
+  // Pomodoro state with presets & muteable chime
+  const [presetId, setPresetId] = useState("classic")
+  const activePreset = POMO_PRESETS.find((p) => p.id === presetId) || POMO_PRESETS[0]
   const [pomoMode, setPomoMode] = useState<"focus" | "break">("focus")
-  const [secondsLeft, setSecondsLeft] = useState(25 * 60)
+  const [secondsLeft, setSecondsLeft] = useState(activePreset.focus * 60)
   const [running, setRunning] = useState(false)
+  const [soundOn, setSoundOn] = useState(true)
 
   // Planner input
   const [taskDay, setTaskDay] = useState("Pazartesi")
@@ -54,19 +90,55 @@ export function MemberDashboardPage() {
       setSecondsLeft((prev) => {
         if (prev <= 1) {
           setRunning(false)
+          if (soundOn) playGentleChime()
           if (pomoMode === "focus") {
             addXp(25, true)
+            pushToast("Pomodoro odak oturumu tamamlandı (+25 XP)!", "success")
             setPomoMode("break")
-            return 5 * 60
+            return activePreset.rest * 60
           }
+          pushToast("Mola bitti — yeni odak oturumuna hazırsın!", "info")
           setPomoMode("focus")
-          return 25 * 60
+          return activePreset.focus * 60
         }
         return prev - 1
       })
     }, 1000)
     return () => window.clearInterval(id)
-  }, [running, pomoMode, addXp])
+  }, [running, pomoMode, addXp, soundOn, activePreset, pushToast])
+
+  // Build slug -> human-readable title lookup for personal notes
+  const titleBySlug = useMemo(() => {
+    const map = new Map<string, string>()
+    for (const d of allDisciplines) map.set(d.page_slug, d.name)
+    if (catalog) {
+      for (const m of catalog.modules) map.set(m.page_slug, m.title)
+      for (const mo of catalog.monographs) map.set(mo.page_slug, mo.title)
+      for (const tr of catalog.tracks) map.set(tr.page_slug, tr.title)
+      for (const lab of catalog.labs) map.set(lab.page_slug, lab.title)
+      for (const g of catalog.core_guides) map.set(g.page_slug, g.title)
+    }
+    return map
+  }, [allDisciplines, catalog])
+
+  // Live Faculty / MYO completion analytics
+  const facultyProgress = useMemo(() => {
+    if (!catalog) return []
+    const completedSet = new Set(study.completed.map((c) => c.page_slug))
+    const byGroup = new Map<string, { id: string; title: string; code: string; total: number; done: number }>()
+    for (const g of catalog.uni_groups) {
+      byGroup.set(g.id, { id: g.id, title: g.title, code: g.code, total: g.dept_count, done: 0 })
+    }
+    for (const d of uniDisciplines) {
+      if (completedSet.has(d.page_slug)) {
+        const row = byGroup.get(d.uni_group)
+        if (row) row.done += 1
+      }
+    }
+    const all = Array.from(byGroup.values())
+    const active = all.filter((x) => x.done > 0).sort((a, b) => b.done - a.done)
+    return (active.length > 0 ? active : all.slice(0, 6)).slice(0, 8)
+  }, [catalog, uniDisciplines, study.completed])
 
   if (!currentUser) {
     return (
@@ -74,8 +146,8 @@ export function MemberDashboardPage() {
         <UserCheck className="mx-auto h-8 w-8 text-indigo-500" />
         <h1 className="mt-3 text-xl font-bold">Üye Paneline Giriş Yap</h1>
         <p className="mt-2 text-xs text-zinc-500">
-          Çalışma planlayıcısı, Pomodoro (+XP), kişisel ders notları ve ilerleme takibi için giriş
-          yapın veya tek tıkla demo hesabı deneyin.
+          Çalışma planlayıcısı, Pomodoro (+XP), rozetler, fakülte ilerleme analitiği ve kişisel
+          ders notları için giriş yapın.
         </p>
         <button
           type="button"
@@ -93,6 +165,84 @@ export function MemberDashboardPage() {
   const mm = String(Math.floor(secondsLeft / 60)).padStart(2, "0")
   const ss = String(secondsLeft % 60).padStart(2, "0")
   const noteEntries = Object.entries(state.notesBySlug)
+
+  const achievements = [
+    {
+      id: "first-step",
+      title: "İlk Adım",
+      desc: "İlk içeriğini tamamla veya 50+ XP kazan",
+      unlocked: study.completed.length >= 1 || currentUser.xp >= 50,
+    },
+    {
+      id: "tier-explorer",
+      title: "Kademe Kaşifi",
+      desc: "3+ içeriği çalışma listene ekle",
+      unlocked: study.bookmarks.length >= 3,
+    },
+    {
+      id: "pomo-master",
+      title: "Pomodoro Ustası",
+      desc: "5+ Pomodoro odak oturumu tamamla",
+      unlocked: currentUser.pomodorosDone >= 5,
+    },
+    {
+      id: "note-taker",
+      title: "Not Tutucu",
+      desc: "2+ farklı sayfaya kişisel not ekle",
+      unlocked: noteEntries.length >= 2,
+    },
+    {
+      id: "researcher",
+      title: "Araştırmacı",
+      desc: "5+ içerik tamamla veya 500+ XP kazan",
+      unlocked: study.completed.length >= 5 || currentUser.xp >= 500,
+    },
+    {
+      id: "polymath",
+      title: "Polimat Adayı",
+      desc: "7+ günlük seri veya 1.000+ XP ulaş",
+      unlocked: currentUser.streakDays >= 7 || currentUser.xp >= 1000,
+    },
+  ]
+
+  const unlockedCount = achievements.filter((a) => a.unlocked).length
+
+  const generatePlanFromTargetDept = () => {
+    if (!catalog) return
+    const targetFold = foldTurkish(currentUser.targetDept)
+    const matchedDept =
+      uniDisciplines.find((d) => foldTurkish(d.name) === targetFold) ||
+      uniDisciplines.find((d) => targetFold && foldTurkish(d.name).includes(targetFold)) ||
+      uniDisciplines.find((d) => d.flagship)
+
+    if (!matchedDept) {
+      pushToast("Hedef bölüm eşleştirilemedi. Profili güncelleyebilirsin.", "info")
+      return
+    }
+
+    const completedSet = new Set(study.completed.map((c) => c.page_slug))
+    const existingTaskSlugs = new Set(state.planner.map((p) => p.pageSlug).filter(Boolean))
+    const candidates = catalog.modules
+      .filter(
+        (m) =>
+          m.dept_page_slug === matchedDept.page_slug &&
+          !completedSet.has(m.page_slug) &&
+          !existingTaskSlugs.has(m.page_slug),
+      )
+      .slice(0, 5)
+
+    if (candidates.length === 0) {
+      pushToast(`${matchedDept.name} için eklenecek yeni modül bulunamadı.`, "info")
+      return
+    }
+
+    const weekdays = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma"]
+    candidates.forEach((m, idx) => {
+      addPlannerTask(weekdays[idx % weekdays.length], `[${m.tier}] ${m.title}`, m.page_slug)
+    })
+    addXp(10)
+    pushToast(`${matchedDept.name} için ${candidates.length} modül plana eklendi (+10 XP).`, "success")
+  }
 
   return (
     <div className="space-y-8 pb-12">
@@ -230,7 +380,7 @@ export function MemberDashboardPage() {
       </section>
 
       {/* Pomodoro + Weekly Study Planner */}
-      <section className="grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
+      <section className="grid gap-5 lg:grid-cols-[330px_minmax(0,1fr)]">
         {/* Pomodoro Widget */}
         <div className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800/80 dark:bg-zinc-900/40">
           <div>
@@ -238,18 +388,52 @@ export function MemberDashboardPage() {
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold">
                 <Timer className="h-4 w-4 text-indigo-500" /> Pomodoro Odak
               </span>
-              <span className="font-mono text-[10px] text-zinc-400">
-                {currentUser.pomodorosDone} oturum · +25 XP
-              </span>
+              <div className="flex items-center gap-2">
+                <span className="font-mono text-[10px] text-zinc-400">
+                  {currentUser.pomodorosDone} oturum
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setSoundOn((v) => !v)}
+                  className="rounded p-1 text-zinc-400 hover:bg-zinc-100 hover:text-zinc-700 dark:hover:bg-zinc-800 dark:hover:text-zinc-200"
+                  title={soundOn ? "Zil sesini kapat" : "Zil sesini aç"}
+                  aria-label="Ses"
+                >
+                  {soundOn ? <Volume2 className="h-3.5 w-3.5 text-indigo-500" /> : <VolumeX className="h-3.5 w-3.5" />}
+                </button>
+              </div>
             </div>
 
-            <div className="mt-4 flex gap-1.5">
+            {/* Duration Presets */}
+            <div className="mt-3 flex gap-1.5">
+              {POMO_PRESETS.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => {
+                    setRunning(false)
+                    setPresetId(p.id)
+                    setPomoMode("focus")
+                    setSecondsLeft(p.focus * 60)
+                  }}
+                  className={`flex-1 rounded-md py-1 font-mono text-[10px] font-semibold transition ${
+                    presetId === p.id
+                      ? "bg-indigo-500/15 text-indigo-600 ring-1 ring-indigo-500/40 dark:text-indigo-300"
+                      : "border border-zinc-200 text-zinc-500 dark:border-zinc-800"
+                  }`}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="mt-3 flex gap-1.5">
               <button
                 type="button"
                 onClick={() => {
                   setRunning(false)
                   setPomoMode("focus")
-                  setSecondsLeft(25 * 60)
+                  setSecondsLeft(activePreset.focus * 60)
                 }}
                 className={`flex-1 rounded-lg py-1.5 text-xs font-medium ${
                   pomoMode === "focus"
@@ -257,14 +441,14 @@ export function MemberDashboardPage() {
                     : "border border-zinc-200 dark:border-zinc-800"
                 }`}
               >
-                Odak (25 dk)
+                Odak ({activePreset.focus} dk)
               </button>
               <button
                 type="button"
                 onClick={() => {
                   setRunning(false)
                   setPomoMode("break")
-                  setSecondsLeft(5 * 60)
+                  setSecondsLeft(activePreset.rest * 60)
                 }}
                 className={`flex-1 rounded-lg py-1.5 text-xs font-medium ${
                   pomoMode === "break"
@@ -272,7 +456,7 @@ export function MemberDashboardPage() {
                     : "border border-zinc-200 dark:border-zinc-800"
                 }`}
               >
-                Mola (5 dk)
+                Mola ({activePreset.rest} dk)
               </button>
             </div>
 
@@ -294,7 +478,7 @@ export function MemberDashboardPage() {
               type="button"
               onClick={() => {
                 setRunning(false)
-                setSecondsLeft(pomoMode === "focus" ? 25 * 60 : 5 * 60)
+                setSecondsLeft((pomoMode === "focus" ? activePreset.focus : activePreset.rest) * 60)
               }}
               className="rounded-xl border border-zinc-200 px-3 text-zinc-500 hover:text-zinc-900 dark:border-zinc-800 dark:hover:text-zinc-100"
               aria-label="Sıfırla"
@@ -306,13 +490,23 @@ export function MemberDashboardPage() {
 
         {/* Weekly Study Planner */}
         <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800/80 dark:bg-zinc-900/40">
-          <div className="mb-4 flex items-center justify-between">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
               <Calendar className="h-4 w-4 text-indigo-500" /> Haftalık Çalışma Planlayıcısı
             </span>
-            <span className="font-mono text-xs text-zinc-400">
-              {state.planner.filter((p) => p.done).length}/{state.planner.length} tamamlandı
-            </span>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={generatePlanFromTargetDept}
+                className="inline-flex items-center gap-1 rounded-lg border border-indigo-500/35 bg-indigo-500/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-600 transition hover:bg-indigo-500/20 dark:text-indigo-300"
+              >
+                <Sparkles className="h-3 w-3" />
+                <span>Hedef Bölümden Plan Oluştur</span>
+              </button>
+              <span className="font-mono text-xs text-zinc-400">
+                {state.planner.filter((p) => p.done).length}/{state.planner.length}
+              </span>
+            </div>
           </div>
 
           <form
@@ -369,9 +563,18 @@ export function MemberDashboardPage() {
                   <span className="shrink-0 rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] text-zinc-500 dark:bg-zinc-800">
                     {task.day}
                   </span>
-                  <span className={`truncate ${task.done ? "text-zinc-400 line-through" : ""}`}>
-                    {task.title}
-                  </span>
+                  {task.pageSlug ? (
+                    <Link
+                      to={`/p/${task.pageSlug}`}
+                      className={`truncate hover:text-indigo-500 hover:underline ${task.done ? "text-zinc-400 line-through" : ""}`}
+                    >
+                      {task.title}
+                    </Link>
+                  ) : (
+                    <span className={`truncate ${task.done ? "text-zinc-400 line-through" : ""}`}>
+                      {task.title}
+                    </span>
+                  )}
                 </label>
                 <button
                   type="button"
@@ -387,7 +590,81 @@ export function MemberDashboardPage() {
         </div>
       </section>
 
-      {/* Personal Page Notes */}
+      {/* Academic Achievements + Faculty Progress Analytics */}
+      <section className="grid gap-5 lg:grid-cols-2">
+        <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800/80 dark:bg-zinc-900/40">
+          <div className="mb-3 flex items-center justify-between">
+            <h2 className="inline-flex items-center gap-2 text-sm font-semibold">
+              <Award className="h-4 w-4 text-amber-500" /> Akademik Rozetler
+            </h2>
+            <span className="font-mono text-xs text-zinc-400">
+              {unlockedCount} / {achievements.length} kazanıldı
+            </span>
+          </div>
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+            {achievements.map((a) => (
+              <div
+                key={a.id}
+                className={`rounded-xl border p-3 transition ${
+                  a.unlocked
+                    ? "border-amber-500/40 bg-amber-500/10"
+                    : "border-zinc-200/70 bg-zinc-50/50 opacity-55 dark:border-zinc-800 dark:bg-zinc-950/40"
+                }`}
+              >
+                <div className="flex items-center gap-1.5">
+                  <Award className={`h-3.5 w-3.5 shrink-0 ${a.unlocked ? "text-amber-500" : "text-zinc-400"}`} />
+                  <span className="truncate text-xs font-semibold text-zinc-900 dark:text-zinc-100">
+                    {a.title}
+                  </span>
+                </div>
+                <p className="mt-1 text-[10px] leading-snug text-zinc-500 dark:text-zinc-400">
+                  {a.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800/80 dark:bg-zinc-900/40">
+          <div className="mb-3 flex items-center justify-between">
+            <h2 className="inline-flex items-center gap-2 text-sm font-semibold">
+              <BarChart3 className="h-4 w-4 text-indigo-500" /> Fakülte &amp; MYO İlerlemesi
+            </h2>
+            <Link to="/map" className="text-xs font-medium text-indigo-500 hover:underline">
+              Haritada Gör →
+            </Link>
+          </div>
+          <div className="space-y-3">
+            {facultyProgress.map((row) => {
+              const pct = row.total > 0 ? Math.min(100, Math.round((row.done / row.total) * 100)) : 0
+              return (
+                <div key={row.id}>
+                  <div className="mb-1 flex items-center justify-between text-xs">
+                    <Link
+                      to={`/directory?group=${encodeURIComponent(row.id)}`}
+                      className="truncate font-medium text-zinc-800 hover:text-indigo-500 dark:text-zinc-200"
+                    >
+                      <span className="mr-1.5 font-mono text-[10px] text-zinc-400">{row.code}</span>
+                      {row.title}
+                    </Link>
+                    <span className="ml-2 shrink-0 font-mono text-[10px] text-zinc-500">
+                      {row.done}/{row.total} ({pct}%)
+                    </span>
+                  </div>
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-zinc-200 dark:bg-zinc-800">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all"
+                      style={{ width: `${pct}%` }}
+                    />
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Personal Page Notes with Human-Readable Titles */}
       <section className="space-y-3">
         <div className="flex items-center justify-between">
           <h2 className="inline-flex items-center gap-2 text-sm font-semibold">
@@ -401,7 +678,7 @@ export function MemberDashboardPage() {
         {noteEntries.length === 0 ? (
           <div className="rounded-xl border border-dashed border-zinc-300 p-6 text-center text-xs text-zinc-500 dark:border-zinc-800">
             Henüz sayfa notu eklemedin. Herhangi bir bölüm veya ders modülü sayfasını açıp{" "}
-            <strong>Kişisel Notlar</strong> bölümüne yazabilirsin.
+            <strong>Notlarım</strong> bölümüne yazabilirsin.
           </div>
         ) : (
           <div className="grid gap-3 sm:grid-cols-2">
@@ -411,7 +688,9 @@ export function MemberDashboardPage() {
                 to={`/p/${slug}`}
                 className="rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-indigo-500/50 dark:border-zinc-800/80 dark:bg-zinc-900/40"
               >
-                <div className="font-mono text-[11px] text-indigo-500">{slug}</div>
+                <div className="truncate text-xs font-semibold text-indigo-600 dark:text-indigo-400">
+                  {titleBySlug.get(slug) || slug}
+                </div>
                 <p className="mt-1.5 line-clamp-3 whitespace-pre-wrap text-xs text-zinc-600 dark:text-zinc-300">
                   {content}
                 </p>

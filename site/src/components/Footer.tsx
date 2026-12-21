@@ -19,7 +19,7 @@ export function Footer() {
               </svg>
             </span>
             <span className="font-bold tracking-tight">ULUĞ</span>
-            <span className="font-mono text-[10px] text-zinc-400">UAOS v8</span>
+            <span className="font-mono text-[10px] text-zinc-400">UAOS v9</span>
           </div>
           <p className="max-w-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
             13 Fakülte, 5 MYO ve 309 üniversite bölümünü standart 00–06 akademik protokolüyle sunan
@@ -81,6 +81,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/corpus" className="hover:text-zinc-900 dark:hover:text-zinc-100">
+                Açık Veri &amp; Galeri
+              </Link>
+            </li>
+            <li>
               <Link to="/archive" className="hover:text-zinc-900 dark:hover:text-zinc-100">
                 Tam Depo Arşivi (Tüm Dosyalar)
               </Link>
@@ -115,7 +120,7 @@ export function Footer() {
             </li>
             <li>
               <a
-                href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os"
+                href="https://github.com/bahattinyunus/university-courses"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-zinc-900 dark:hover:text-zinc-100"
@@ -129,7 +134,7 @@ export function Footer() {
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-zinc-200/70 pt-5 text-[11px] text-zinc-400 dark:border-zinc-800/70">
         <span>© {year} ULUĞ Açık Akademik İşletim Sistemi · MIT Lisansı</span>
-        <span>Bölüm görselleri: Wikimedia Commons (CC) · Fakülte kapakları: Nano Banana</span>
+        <span>Açık Korpus: MIT OCW · OpenAlex · arXiv · OpenStax · Wikimedia Commons (CC)</span>
       </div>
     </footer>
   )

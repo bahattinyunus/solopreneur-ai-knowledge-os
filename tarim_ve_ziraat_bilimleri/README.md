@@ -92,4 +92,24 @@ Toprak bilimi, bitki koruma, biyolojik ıslah, zootekni ve sürdürülebilir agr
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Significant Remote Sensing Vegetation Indices: A Review of Developments and Applications](https://downloads.hindawi.com/journals/js/2017/1353691.pdf) | Jinru Xue, Baofeng Su | 2017 | 3,412 | Journal of Sensors |
+| [A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda](https://www.tandfonline.com/doi/pdf/10.1016/j.njas.2019.100315?needAccess=true) | Laurens Klerkx, Emma Jakku et al. | 2019 | 2,898 | NJAS - Wageningen Journal of Life Sciences |
+| [The FLUXNET2015 dataset and the ONEFlux processing pipeline for eddy covariance data](https://www.nature.com/articles/s41597-020-0534-3.pdf) | Gilberto Zonta Pastorello Junior, Carlo Trotta et al. | 2020 | 2,290 | Scientific Data |
+| [Plant tolerance to high temperature in a changing environment: scientific fundamentals and production of heat stress-tolerant crops](https://www.frontiersin.org/articles/10.3389/fpls.2013.00273/pdf) | Craita E. Bita, Tom Gerats | 2013 | 2,258 | Frontiers in Plant Science |
+| [Impact of Climate Change on Crops Adaptation and Strategies to Tackle Its Outcome: A Review](https://www.mdpi.com/2223-7747/8/2/34/pdf?version=1548840989) | Ali Raza, Ali Razzaq et al. | 2019 | 2,215 | Plants |
+| [Applications of Remote Sensing in Precision Agriculture: A Review](https://www.mdpi.com/2072-4292/12/19/3136/pdf?version=1602214473) | Rajendra P. Sishodia, Ram Lakhan Ray et al. | 2020 | 2,044 | Remote Sensing |
+| [A Review on UAV-Based Applications for Precision Agriculture](https://www.mdpi.com/2078-2489/10/11/349/pdf?version=1573470851) | Dimosthenis C. Tsouros, Stamatia Bibi et al. | 2019 | 1,726 | Information |
+| [Agricultural diversification promotes multiple ecosystem services without compromising yield](https://advances.sciencemag.org/content/advances/6/45/eaba1715.full.pdf) | Giovanni Tamburini, Riccardo Bommarco et al. | 2020 | 1,508 | Science Advances |
+| [Sustainable intensification in agricultural systems](https://pmc.ncbi.nlm.nih.gov/articles/PMC4649696/pdf/mcu205.pdf) | Jules Pretty, Zareen Pervez Bharucha | 2014 | 1,499 | Annals of Botany |
+| [Applications of Nanotechnology in Plant Growth and Crop Protection: A Review](https://www.mdpi.com/1420-3049/24/14/2558/pdf?version=1563170385) | Yifen Shang, Md. Kamrul Hasan et al. | 2019 | 1,461 | Molecules |
+
+> Tüm fakülte literatürü: [`tarim_ve_ziraat_bilimleri.jsonl`](../datasets/openalex_papers/papers_by_faculty/tarim_ve_ziraat_bilimleri.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

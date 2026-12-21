@@ -121,4 +121,24 @@ Bulut mimarisi (AWS/Azure/GCP), siber güvenlik, finans (CFA), proje yönetimi (
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [SciPy 1.0: fundamental algorithms for scientific computing in Python](https://doi.org/10.1038/s41592-019-0686-2) | Pauli Virtanen, Ralf Gommers et al. | 2020 | 58,816 | Nature Methods |
+| [The Business Model: Recent Developments and Future Research](https://econpapers.repec.org/RePEc:ebg:iesewp:d-0862) | Christoph Zott, Raphael H Amit et al. | 2011 | 7,414 | Journal of Management |
+| [Developing a framework for responsible innovation](https://doi.org/10.1016/j.respol.2013.05.008) | Jack Stilgoe, Richard Owen et al. | 2013 | 4,590 | Research Policy |
+| [Green Human Resource Management: A Review and Research Agenda](https://durham-repository.worktribe.com/file/1536636/1/Accepted%20Journal%20Article) | Douglas Renwick, Tom Redman et al. | 2012 | 4,303 | International Journal of Management Reviews |
+| [Metaverse beyond the hype: Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy](https://www.sciencedirect.com/science/article/pii/S0268401222000767/pdf) | Yogesh Kumar Dwivedi, Laurie Hughes et al. | 2022 | 4,087 | International Journal of Information Management |
+| [Unmanned aerial systems for photogrammetry and remote sensing: A review](https://www.sciencedirect.com/science/article/pii/S0924271614000501/pdf) | Ismael Colomina, Pere Molina | 2014 | 3,889 | ISPRS Journal of Photogrammetry and Remote Sensing |
+| [World Development Report 2018: Learning to Realize Education's Promise](https://doi.org/10.1596/978-1-4648-1096-1) | World Bank | 2017 | 3,202 | World Bank, Washington, DC eBooks |
+| [Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments](https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.4.69) | Joshua David Angrist, Alan B. Krueger | 2001 | 2,825 | The Journal of Economic Perspectives |
+| [AI competency framework for teachers](https://discovery.ucl.ac.uk/id/eprint/10196729/1/UNESCO_AI_CFT_Final.pdf) | Miao, Fengchun, Mutlu Cukurova | 2024 | 2,685 | UNESCO eBooks |
+| [Rethinking models of feedback for learning: the challenge of design](https://opus.lib.uts.edu.au/bitstream/10453/26940/4/Rethinking%20Models%20Of%20Feedback%20For%20Learning.pdf) | David J. Boud, Elizabeth Molloy | 2012 | 2,600 | Assessment & Evaluation in Higher Education |
+
+> Tüm fakülte literatürü: [`kariyer_ve_sertifikasyonlar.jsonl`](../datasets/openalex_papers/papers_by_faculty/kariyer_ve_sertifikasyonlar.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

@@ -159,3 +159,15 @@ Dünya dilleri, karşılaştırmalı edebiyat, antik filoloji, çeviribilim ve d
 ---
 
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      214603) | Greville G. Corbett | 2007 | 585 | Language |
+| [Fundamentals of Language](http://hdl.handle.net/11858/00-001M-0000-002B-AE53-D) | Roman Jakobson, Moris Halle | 1980 | 401 | De Gruyter eBooks |
+| [The tonal phonology of Chinese](https://dspace.mit.edu/bitstreams/ab71eb75-622f-4cf1-b0e4-12cb899be80c/download) | Moira Yip | 1980 | 381 | DSpace@MIT (Massachusetts Institute of Technology) |
+| [Race, Culture, Identity: Misunderstood Connections](https://philpapers.org/archive/APPRCI.pdf) | Kwame Anthony Appiah | 1998 | 371 | Princeton University Press eBooks |
+| [Literal salience in on-line processing of idiomatic expressions by second language learners](https://hal.science/hal-00572096v1/file/PEER_stage2_10.1191%252F0267658306sr263oa.pdf) | Anna B. Cieślicka | 2006 | 367 | Second language Research |
+
+> Tüm fakülte literatürü: [`edebiyat_ve_diller.jsonl`](../datasets/openalex_papers/papers_by_faculty/edebiyat_ve_diller.jsonl)
+
+
+---
+
+[← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

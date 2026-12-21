@@ -11,17 +11,22 @@ import {
   ArrowUp,
   Bookmark,
   BookOpen,
+  CalendarPlus,
   Check,
   CheckCircle2,
   ChevronDown,
   ChevronRight,
+  ClipboardCheck,
   Clock,
   Copy,
   Download,
+  ExternalLink,
   FileCode2,
   FileText,
   FolderTree,
+  Globe,
   GraduationCap,
+  Images,
   Info,
   Layers,
   Lightbulb,
@@ -33,10 +38,343 @@ import {
   Printer,
   ShieldAlert,
   Sparkles,
+  X,
 } from "lucide-react"
-import type { PageData } from "../lib/types"
+import type { OpenAlexPaperItem, PageData, RelatedDiagram } from "../lib/types"
 import { slugifyHeading, useApp } from "../lib/store"
 import { usePlatform } from "../lib/auth"
+import {
+  copyToClipboard,
+  formatApaPaper,
+  formatApaUlugPage,
+  formatBibtexPaper,
+  formatBibtexUlugPage,
+} from "../lib/citations"
+
+const deptOaCache = new Map<string, OpenAlexPaperItem[]>()
+
+function DeptOpenResources({ page }: { page: PageData }) {
+  const { openAiWithPrompt, pushToast } = usePlatform()
+  const [wikiLang, setWikiLang] = useState<"tr" | "en">(() =>
+    page.wiki_summary?.tr ? "tr" : "en",
+  )
+  const [papers, setPapers] = useState<OpenAlexPaperItem[] | null>(
+    () => deptOaCache.get(page.faculty_key) || null,
+  )
+  const [openAb, setOpenAb] = useState<number | null>(null)
+  const [zoom, setZoom] = useState<RelatedDiagram | null>(null)
+
+  useEffect(() => {
+    setWikiLang(page.wiki_summary?.tr ? "tr" : "en")
+    setOpenAb(null)
+  }, [page.page_slug, page.wiki_summary])
+
+  useEffect(() => {
+    if (!page.faculty_key) return
+    const cached = deptOaCache.get(page.faculty_key)
+    if (cached) {
+      setPapers(cached)
+      return
+    }
+    let alive = true
+    fetch(`./data/corpus/openalex_papers/${page.faculty_key}.json`)
+      .then((res) => (res.ok ? (res.json() as Promise<OpenAlexPaperItem[]>) : []))
+      .then((data) => {
+        deptOaCache.set(page.faculty_key, data)
+        if (alive) setPapers(data)
+      })
+      .catch(() => {
+        if (alive) setPapers([])
+      })
+    return () => {
+      alive = false
+    }
+  }, [page.faculty_key])
+
+  const activeWiki =
+    wikiLang === "tr"
+      ? page.wiki_summary?.tr || page.wiki_summary?.en
+      : page.wiki_summary?.en || page.wiki_summary?.tr
+  const topPapers = (papers || []).slice(0, 6)
+  const diagrams = page.related_diagrams || []
+
+  if (!activeWiki && topPapers.length === 0 && diagrams.length === 0) return null
+
+  return (
+    <section className="no-print mt-10 space-y-6 border-t border-zinc-200 pt-6 dark:border-zinc-800/80">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-indigo-500">
+          <Sparkles className="h-3.5 w-3.5" />
+          <span>Açık Akademik Kaynaklar &amp; Referanslar</span>
+        </div>
+        <div className="flex flex-wrap items-center gap-2 text-[11px]">
+          <Link
+            to={`/corpus?tab=mit&q=${encodeURIComponent(page.title)}`}
+            className="rounded-md border border-zinc-200 bg-white px-2 py-0.5 font-medium text-zinc-600 hover:border-indigo-500/40 hover:text-indigo-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+          >
+            MIT OCW&apos;de Ara
+          </Link>
+          <Link
+            to={`/corpus?tab=books&q=${encodeURIComponent(page.title)}`}
+            className="rounded-md border border-zinc-200 bg-white px-2 py-0.5 font-medium text-zinc-600 hover:border-indigo-500/40 hover:text-indigo-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+          >
+            Açık Kitaplarda Ara
+          </Link>
+          <Link
+            to={`/corpus?tab=taxonomy&q=${encodeURIComponent(page.title)}`}
+            className="rounded-md border border-zinc-200 bg-white px-2 py-0.5 font-medium text-zinc-600 hover:border-indigo-500/40 hover:text-indigo-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+          >
+            Taksonomide Ara
+          </Link>
+          <Link
+            to="/corpus"
+            className="font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+          >
+            Açık Veri Kütüphanesi →
+          </Link>
+        </div>
+      </div>
+
+      {/* Wikipedia TR / EN Summary */}
+      {activeWiki && (
+        <div className="rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 dark:border-zinc-800 dark:bg-zinc-900/40">
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-900 dark:text-zinc-100">
+              <Globe className="h-3.5 w-3.5 text-sky-500" />
+              <span>Wikipedia Özeti — {activeWiki.title}</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              {page.wiki_summary?.tr && page.wiki_summary?.en && (
+                <div className="inline-flex rounded-lg border border-zinc-200 bg-white p-0.5 text-[10px] font-mono dark:border-zinc-700 dark:bg-zinc-900">
+                  <button
+                    type="button"
+                    onClick={() => setWikiLang("tr")}
+                    className={`rounded px-1.5 py-0.5 ${wikiLang === "tr" ? "bg-indigo-600 text-white" : "text-zinc-500"}`}
+                  >
+                    TR
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setWikiLang("en")}
+                    className={`rounded px-1.5 py-0.5 ${wikiLang === "en" ? "bg-indigo-600 text-white" : "text-zinc-500"}`}
+                  >
+                    EN
+                  </button>
+                </div>
+              )}
+              {activeWiki.url && (
+                <a
+                  href={activeWiki.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-[11px] font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+                >
+                  Wikipedia <ExternalLink className="h-3 w-3" />
+                </a>
+              )}
+            </div>
+          </div>
+          <p className="text-xs leading-relaxed text-zinc-600 dark:text-zinc-300">
+            {activeWiki.intro}
+          </p>
+        </div>
+      )}
+
+      {/* OpenAlex Top 6 Papers */}
+      {topPapers.length > 0 && (
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-xs font-semibold text-zinc-900 dark:text-zinc-100">
+              Bu Fakültenin En Çok Atıf Alan Açık Erişim Makaleleri (OpenAlex)
+            </h3>
+            <Link
+              to={`/corpus?tab=papers&faculty=${encodeURIComponent(page.faculty_key)}`}
+              className="text-[11px] font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              Tüm 200 Makaleyi Açık Veri Kütüphanesinde Gör →
+            </Link>
+          </div>
+          <div className="space-y-2">
+            {topPapers.map((p, idx) => (
+              <div
+                key={idx}
+                className="rounded-xl border border-zinc-200 bg-white p-3 dark:border-zinc-800 dark:bg-zinc-900/40"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0 flex-1">
+                    <div className="text-xs font-semibold text-zinc-900 dark:text-zinc-100">
+                      {p.t}
+                    </div>
+                    <div className="mt-0.5 text-[11px] text-zinc-500">
+                      {p.au.slice(0, 2).join(", ")}
+                      {p.au.length > 2 ? " et al." : ""}
+                      {p.y ? ` · ${p.y}` : ""}
+                      {p.v ? ` · ${p.v}` : ""}
+                    </div>
+                  </div>
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    <span className="rounded bg-amber-500/15 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-amber-600 dark:text-amber-300">
+                      {p.c.toLocaleString("tr-TR")} atıf
+                    </span>
+                    {p.u && (
+                      <a
+                        href={p.u}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-0.5 rounded border border-indigo-500/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-medium text-indigo-600 dark:text-indigo-300"
+                      >
+                        OA <ExternalLink className="h-2.5 w-2.5" />
+                      </a>
+                    )}
+                  </div>
+                </div>
+                <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                  {p.ab && (
+                    <button
+                      type="button"
+                      onClick={() => setOpenAb(openAb === idx ? null : idx)}
+                      className="rounded border border-zinc-200 px-1.5 py-0.5 text-[10px] font-medium text-zinc-500 hover:text-indigo-500 dark:border-zinc-700"
+                    >
+                      {openAb === idx ? "Özeti gizle" : "Özeti göster"}
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      const ok = await copyToClipboard(
+                        formatApaPaper({
+                          title: p.t,
+                          authors: p.au,
+                          year: p.y,
+                          venue: p.v,
+                          url: p.u,
+                          doi: p.doi,
+                        }),
+                      )
+                      pushToast(ok ? "APA atıfı panoya kopyalandı." : "Kopyalanamadı.", ok ? "success" : "info")
+                    }}
+                    className="rounded border border-zinc-200 px-1.5 py-0.5 font-mono text-[10px] text-zinc-500 hover:text-indigo-500 dark:border-zinc-700"
+                  >
+                    APA
+                  </button>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      const ok = await copyToClipboard(
+                        formatBibtexPaper({
+                          title: p.t,
+                          authors: p.au,
+                          year: p.y,
+                          venue: p.v,
+                          url: p.u,
+                          doi: p.doi,
+                        }),
+                      )
+                      pushToast(ok ? "BibTeX atıfı panoya kopyalandı." : "Kopyalanamadı.", ok ? "success" : "info")
+                    }}
+                    className="rounded border border-zinc-200 px-1.5 py-0.5 font-mono text-[10px] text-zinc-500 hover:text-indigo-500 dark:border-zinc-700"
+                  >
+                    BibTeX
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      openAiWithPrompt(
+                        `"${p.t}" (${p.y || ""}) başlıklı makaleyi ${page.title} perspektifinden Türkçe özetle`,
+                      )
+                    }
+                    className="inline-flex items-center gap-0.5 rounded border border-indigo-500/30 bg-indigo-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-600 dark:text-indigo-300"
+                  >
+                    <Sparkles className="h-2.5 w-2.5" /> AI Özet
+                  </button>
+                </div>
+                {p.ab && openAb === idx && (
+                  <p className="mt-1.5 rounded-lg bg-zinc-50 p-2 text-[11px] leading-relaxed text-zinc-600 dark:bg-zinc-950/60 dark:text-zinc-300">
+                    {p.ab}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Related Scientific Diagrams */}
+      {diagrams.length > 0 && (
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-900 dark:text-zinc-100">
+              <Images className="h-3.5 w-3.5 text-indigo-500" />
+              <span>İlgili Bilimsel Diyagramlar</span>
+            </h3>
+            <Link
+              to="/corpus?tab=gallery"
+              className="text-[11px] font-medium text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              Tüm Görsel Galeri →
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+            {diagrams.map((d) => (
+              <button
+                key={d.file}
+                type="button"
+                onClick={() => setZoom(d)}
+                className="group overflow-hidden rounded-xl border border-zinc-200 bg-white text-left transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900/40"
+              >
+                <div className="aspect-[4/3] bg-zinc-100 dark:bg-zinc-900">
+                  <img
+                    src={`./assets/${d.file}`}
+                    alt={d.title}
+                    loading="lazy"
+                    className="h-full w-full object-contain p-1 transition group-hover:scale-105"
+                  />
+                </div>
+                <div className="truncate px-2.5 py-1.5 text-[11px] font-medium text-zinc-700 dark:text-zinc-200">
+                  {d.title}
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {zoom && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          onClick={() => setZoom(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-h-[90vh] w-full max-w-3xl overflow-hidden rounded-2xl border border-zinc-700 bg-zinc-950"
+          >
+            <button
+              type="button"
+              onClick={() => setZoom(null)}
+              className="absolute top-3 right-3 z-10 rounded-full bg-black/70 p-2 text-white"
+              aria-label="Kapat"
+            >
+              <X className="h-4 w-4" />
+            </button>
+            <div className="flex max-h-[70vh] items-center justify-center bg-zinc-900 p-4">
+              <img
+                src={`./assets/${zoom.file}`}
+                alt={zoom.title}
+                className="max-h-[65vh] w-auto max-w-full object-contain"
+              />
+            </div>
+            <div className="flex items-center justify-between gap-2 border-t border-zinc-800 p-3 text-xs text-zinc-200">
+              <span className="truncate font-semibold">{zoom.title}</span>
+              <span className="shrink-0 text-[11px] text-zinc-400">{zoom.license}</span>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  )
+}
 
 function resolveImg(src?: string): string {
   if (!src) return ""
@@ -134,7 +472,7 @@ function CodeBlock({
 export function PageView() {
   const { slug } = useParams<{ slug: string }>()
   const { allDisciplines, isBookmarked, isCompleted, toggleBookmark, toggleCompleted, recordVisit } = useApp()
-  const { state, saveNote, openAiWithPrompt, addXp, pushToast } = usePlatform()
+  const { state, saveNote, addPlannerTask, openAiWithPrompt, addXp, pushToast } = usePlatform()
   const [page, setPage] = useState<PageData | null>(null)
   const [loading, setLoading] = useState(true)
   const [notFound, setNotFound] = useState(false)
@@ -472,6 +810,70 @@ export function PageView() {
 
               <button
                 type="button"
+                onClick={() => {
+                  addPlannerTask("Çarşamba", page.title, page.page_slug)
+                  addXp(5)
+                  pushToast("Haftalık çalışma planlayıcısına eklendi (+5 XP).", "success")
+                }}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white px-2.5 py-1.5 text-xs font-medium text-zinc-700 transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+                title="Haftalık Çalışma Planlayıcısına ekle"
+              >
+                <CalendarPlus className="h-3.5 w-3.5 text-indigo-500" />
+                <span className="hidden sm:inline">Planlayıcıya Ekle</span>
+              </button>
+
+              {page.kind === "department" && (
+                <Link
+                  to={`/ai?tab=quiz&dept=${encodeURIComponent(page.page_slug)}`}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-1.5 text-xs font-semibold text-emerald-600 transition hover:bg-emerald-500/20 dark:text-emerald-300"
+                >
+                  <ClipboardCheck className="h-3.5 w-3.5" />
+                  <span>Sınav (Quiz)</span>
+                </Link>
+              )}
+
+              {(page.kind === "department" || page.kind === "module" || page.kind === "monograph") && (
+                <>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      const ok = await copyToClipboard(
+                        formatApaUlugPage({
+                          title: page.title,
+                          subtitle: page.subtitle,
+                          page_slug: page.page_slug,
+                          kind: page.kind,
+                        }),
+                      )
+                      pushToast(ok ? "APA atıfı panoya kopyalandı." : "Kopyalanamadı.", ok ? "success" : "info")
+                    }}
+                    className="inline-flex items-center gap-1 rounded-lg border border-zinc-200 bg-white px-2 py-1.5 font-mono text-[11px] font-medium text-zinc-600 transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+                    title="APA formatında atıf kopyala"
+                  >
+                    <Copy className="h-3 w-3" /> APA
+                  </button>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      const ok = await copyToClipboard(
+                        formatBibtexUlugPage({
+                          title: page.title,
+                          page_slug: page.page_slug,
+                          kind: page.kind,
+                        }),
+                      )
+                      pushToast(ok ? "BibTeX atıfı panoya kopyalandı." : "Kopyalanamadı.", ok ? "success" : "info")
+                    }}
+                    className="inline-flex items-center gap-1 rounded-lg border border-zinc-200 bg-white px-2 py-1.5 font-mono text-[11px] font-medium text-zinc-600 transition hover:border-indigo-500/50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
+                    title="BibTeX formatında atıf kopyala"
+                  >
+                    <Copy className="h-3 w-3" /> BibTeX
+                  </button>
+                </>
+              )}
+
+              <button
+                type="button"
                 onClick={() => setLargeText((v) => !v)}
                 className="inline-flex items-center rounded-lg border border-zinc-200 bg-white px-2.5 py-1.5 font-mono text-xs text-zinc-600 hover:border-zinc-300 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300"
                 title="Yazı boyutunu büyüt / küçült"
@@ -735,6 +1137,9 @@ export function PageView() {
               {page.markdown}
             </ReactMarkdown>
           </div>
+
+          {/* Open Academic Resources for Department Pages */}
+          {page.kind === "department" && <DeptOpenResources page={page} />}
 
           {/* Related Departments from Same Faculty / Group */}
           {relatedDepts.length > 0 && (

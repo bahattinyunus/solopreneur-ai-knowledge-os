@@ -55,4 +55,24 @@ Bilgi ontolojisi, felsefi sorgulama, zihin mimarisi ve ikinci beyin (PKM) temell
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective](https://philpapers.org/archive/HARSKT.pdf) | Donna Jeanne Haraway | 1988 | 31,780 | Feminist Studies |
+| [On the Opportunities and Risks of Foundation Models](https://arxiv.org/pdf/2108.07258) | Rishi Bommasani, Drew A. Hudson et al. | 2021 | 14,203 | arXiv |
+| [Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching](https://www.tandfonline.com/doi/pdf/10.1207/s15326985ep4102_1?needAccess=true&role=button) | Paul A. Kirschner, John Sweller et al. | 2006 | 10,747 | Educational Psychologist |
+| [The ethics of algorithms: Mapping the debate](https://doi.org/10.1177/2053951716679679) | Brent Daniel Mittelstadt, Patrick Allo et al. | 2016 | 6,818 | Big Data & Society |
+| [Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction](https://philpapers.org/archive/FACCTA.pdf) | Peter A. Facione | 1990 | 4,638 | PhilPapers (PhilPapers Foundation) |
+| [The Nature of Theory in Information Systems1](https://openresearch-repository.anu.edu.au/bitstreams/77077d0f-f636-40a8-89fb-d2d2365ad7ad/download) | Shirley Diane Gregor | 2006 | 4,629 | MIS Quarterly |
+| [To Explain or to Predict?](https://projecteuclid.org/journals/statistical-science/volume-25/issue-3/To-Explain-or-to-Predict/10.1214/10-STS330.pdf) | Galit Shmueli | 2010 | 4,544 | Statistical Science |
+| [Hermeneutic Phenomenology and Phenomenology: A Comparison of Historical and Methodological Considerations](https://journals.sagepub.com/doi/pdf/10.1177/160940690300200303) | Susann M. Laverty | 2003 | 4,099 | International Journal of Qualitative Methods |
+| [The Pile: An 800GB Dataset of Diverse Text for Language Modeling](https://arxiv.org/pdf/2101.00027) | Leo Gao, Stella Biderman et al. | 2021 | 3,912 | arXiv |
+| [Intersectionality's Definitional Dilemmas](https://www.annualreviews.org/doi/pdf/10.1146/annurev-soc-073014-112142) | Patrícia Hill Collins | 2015 | 3,839 | Annual Review of Sociology |
+
+> Tüm fakülte literatürü: [`epistemik.jsonl`](../datasets/openalex_papers/papers_by_faculty/epistemik.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

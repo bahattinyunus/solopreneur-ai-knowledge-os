@@ -3,6 +3,7 @@
 University Courses (UC) - English Overview README Generator
 Universal Academic Operating System & Solopreneur Knowledge Architecture
 """
+import json
 import os
 import sys
 
@@ -181,6 +182,60 @@ def generate_english_readme() -> None:
     monographs = discover_all_monographs(ROOT_DIR)
     total_monographs = len(monographs)
 
+    # Load Open Academic Corpus & Visual Corpus manifests (optional)
+    ds_manifest_path = os.path.join(ROOT_DIR, 'datasets', 'MANIFEST.json')
+    vis_manifest_path = os.path.join(ROOT_DIR, 'assets', 'VISUAL_CORPUS_MANIFEST.json')
+    ds_manifest = {}
+    vis_manifest = {}
+    if os.path.isfile(ds_manifest_path):
+        try:
+            with open(ds_manifest_path, 'r', encoding='utf-8') as f:
+                ds_manifest = json.load(f)
+        except Exception:
+            ds_manifest = {}
+    if os.path.isfile(vis_manifest_path):
+        try:
+            with open(vis_manifest_path, 'r', encoding='utf-8') as f:
+                vis_manifest = json.load(f)
+        except Exception:
+            vis_manifest = {}
+
+    corpus_section = ""
+    if ds_manifest or vis_manifest:
+        corpus_records = ds_manifest.get('total_records', 0)
+        corpus_mb = ds_manifest.get('total_mb', 0)
+        visual_images = vis_manifest.get('total_images', 0)
+        visual_mb = vis_manifest.get('total_mb', 0)
+        ds_rows = "\n".join(
+            f"| **{d['name']}** | `{d['path']}` | {d['records']:,} | {d['size_mb']:.2f} MB | {d['license']} |"
+            for d in ds_manifest.get('datasets', [])
+        )
+        vis_rows = "\n".join(
+            f"| **{k}** | `assets/{k}/` | {v['files']:,} | {v['size_mb']:.2f} MB |"
+            for k, v in vis_manifest.get('collections', {}).items()
+        )
+        corpus_section = f"""
+---
+
+## 📦 Open Academic Data & Visual Corpus (`datasets/` & `assets/`)
+
+UAOS bundles **`{corpus_records:,}` locally harvested open-license academic records (`{corpus_mb} MB`)** and **`{visual_images:,}` verified local visuals (`{visual_mb} MB`)**, fully searchable in the web portal under **`/corpus`** and surfaced contextually on every department page.
+
+### Structured Curriculum & Research Datasets
+
+| Dataset | Path | Records | Size | License |
+| :--- | :--- | ---: | ---: | :--- |
+{ds_rows}
+
+### Local Open-License Visual Collections
+
+| Collection | Directory | Files | Size |
+| :--- | :--- | ---: | ---: |
+{vis_rows}
+
+> **Catalog & Scripts:** [DATASET_CATALOG.md](./datasets/DATASET_CATALOG.md) · [MANIFEST.json](./datasets/MANIFEST.json) · [VISUAL_CORPUS_MANIFEST.json](./assets/VISUAL_CORPUS_MANIFEST.json) · [harvest_curriculum_data.py](./scripts/harvest_curriculum_data.py) · [harvest_visual_corpus.py](./scripts/harvest_visual_corpus.py)
+"""
+
     monograph_counts_by_container: dict[str, int] = {c: 0 for c in CANONICAL_CONTAINERS}
     for m in monographs:
         c = m['container']
@@ -334,6 +389,7 @@ Synthesize high-leverage cross-domain mastery without being confined to a single
 | **💼 5. Solopreneur Leverage & FinTech** | Independent Founder & Systems Strategist | [Economics](./sosyal_ve_beseri_bilimler/iktisat/) ➔ [Financial Eng.](./meta_muhendislik/finans_muhendisligi/) ➔ [FinTech AI](./ozel_arastirma_alanlari/fintek_ai/) ➔ [Blockchain & Web3](./ozel_arastirma_alanlari/blokzincir_ve_web3/) ➔ [Monk Mode](./meta_yetkinlikler_ve_gelisim/monk_mode_disiplin_sistemi/) ➔ [Negotiation & Persuasion](./meta_yetkinlikler_ve_gelisim/muzakere_ve_ikna_sanati/) |
 | **🏛️ 6. Civilization, Aesthetics & Spatial Design** | Design Philosopher & Cultural Architect | [History](./sosyal_ve_beseri_bilimler/tarih/) ➔ [Mind Architecture](./epistemik/zihin_mimarisi/) ➔ [Architecture](./mimarlik_ve_tasarim/mimarlik/) ➔ [Urban & Regional Planning](./mimarlik_ve_tasarim/sehir_ve_bolge_planlama/) ➔ [Industrial Design](./mimarlik_ve_tasarim/endustriyel_tasarim/) ➔ [Art History](./sosyal_ve_beseri_bilimler/sanat_tarihi/) |
 
+{corpus_section}
 ---
 
 ## 📚 Academic Citation (BibTeX)

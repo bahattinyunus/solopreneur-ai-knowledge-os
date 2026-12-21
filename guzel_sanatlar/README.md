@@ -92,4 +92,24 @@ Estetik felsefesi, görsel sanatlar, geleneksel zanaat, fotoğraf ve dijital sah
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Expression, Perception, and Induction of Musical Emotions: A Review and a Questionnaire Study of Everyday Listening](https://www.tandfonline.com/doi/pdf/10.1080/0929821042000317813?needAccess=true&role=button) | Patrik N. Juslin, Petri Laukka | 2004 | 1,588 | Journal of New Music Research |
+| [The Conflict of the Faculties. Perspectives on Artistic Research and Academia](https://doi.org/10.26530/oapen_595042) | Henk Borgdorff | 2012 | 1,023 | Leiden University Press eBooks |
+| [Adaptation and Appropriation](https://doi.org/10.25405/ncl.34276332) | Julie Sanders | 2015 | 546 | Routledge eBooks |
+| [The artful mind meets art history: Toward a psycho-historical framework for the science of art appreciation](https://researchers.mq.edu.au/files/64124287/Publisher%20version%20(open%20access).pdf) | Nicolas J. Bullot, Rolf Reber | 2013 | 452 | Behavioral and Brain Sciences |
+| [The construction and evaluation of statistical models of melodic structure in music perception and composition](https://openaccess.city.ac.uk/id/eprint/8459/1/The_construction_and_evaluation_of_statistical_models_of_melodic_structure_in_music_perception_and_composition.pdf) | Marcus Thomas Pearce | 2005 | 413 | City Research Online (City University London) |
+| [The Social and the Aesthetic: For a Post-Bourdieuian Theory of Cultural Production](https://ora.ox.ac.uk/objects/uuid:5b050e0a-b67e-4af3-b000-4ed6dcec57e5/files/med1de0d7b2aad207dccfc29cc4c3cdd4) | Georgina Born | 2010 | 388 | Cultural Sociology |
+| [Arts-based Methods in Socially Engaged Research Practice: A Classification Framework](https://doi.org/10.18432/r26g8p) | Qingchun Wang, Sara Coemans et al. | 2017 | 376 | Art/Research International: A Transdisciplinary Journal |
+| [Bakhtin’s Theory of the Literary Chronotope: Reflections, Applications, Perspectives](https://doi.org/10.26530/oapen_377572) | Nele Bemong, Pieter Borghart et al. | 2010 | 361 | Academia Press eBooks |
+| [The Non-diegetic Fallacy: Film, Music, and Narrative Space](https://oro.open.ac.uk/29647/2/15A73DFF.pdf) | Ben H. Winters | 2010 | 357 | Music and Letters |
+| [The prevalence and use of emerging technologies in STEAM education: A systematic review of the literature](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.12806) | Aisling Leavy, Lara K. Dick et al. | 2023 | 292 | Journal of Computer Assisted Learning |
+
+> Tüm fakülte literatürü: [`guzel_sanatlar.jsonl`](../datasets/openalex_papers/papers_by_faculty/guzel_sanatlar.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

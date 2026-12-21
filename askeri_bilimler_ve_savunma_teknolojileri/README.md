@@ -77,4 +77,24 @@ Harp doktrini, elektronik harp, siber savunma, istihbarat analizi ve stratejik k
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [The Ethics of AI Ethics: An Evaluation of Guidelines](https://link.springer.com/content/pdf/10.1007/s11023-020-09517-8.pdf) | Thilo Hagendorff | 2020 | 3,392 | Minds and Machines |
+| [Survey of intrusion detection systems: techniques, datasets and challenges](https://link.springer.com/content/pdf/10.1186/s42400-019-0038-7.pdf) | Ansam Khraisat, Iqbal Gondal et al. | 2019 | 3,086 | Cybersecurity |
+| [The Emergence of Deepfake Technology: A Review](https://timreview.ca/sites/default/files/article_PDF/TIMReview_November2019%20-%20D%20-%20Final.pdf) | Mika Westerlund | 2019 | 2,031 | Technology Innovation Management Review |
+| [Cyber-Physical Systems Security—A Survey](https://arxiv.org/pdf/1701.04525) | Abdulmalik A. Humayed, Jingqiang Lin et al. | 2017 | 1,675 | IEEE Internet of Things Journal |
+| [A comprehensive review study of cyber-attacks and cyber security; Emerging trends and recent developments](https://www.sciencedirect.com/science/article/pii/S2352484721007289/pdf) | Yuchong Li, Qinghui Liu | 2021 | 1,204 | Energy Reports |
+| [Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims](https://arxiv.org/pdf/2004.07213) | Miles Brundage, Shahar Avin et al. | 2020 | 1,043 | arXiv |
+| [Trust in AI: progress, challenges, and future directions](https://www.nature.com/articles/s41599-024-04044-8.pdf) | Saleh Afroogh, Ali Akbari et al. | 2024 | 1,003 | Humanities and Social Sciences Communications |
+| [Deep Reinforcement Learning for Cyber Security](https://arxiv.org/pdf/1906.05799) | Thanh Thi Nguyen, Vijay Janapa Reddi | 2021 | 980 | IEEE Transactions on Neural Networks and Learning Systems |
+| [The Chinese approach to artificial intelligence: an analysis of policy, ethics, and regulation](https://link.springer.com/content/pdf/10.1007/s00146-020-00992-2.pdf) | Huw Roberts, Josh Cowls et al. | 2020 | 939 | AI & Society |
+| [Digital Disaster, Cyber Security, and the Copenhagen School](https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2567410_code139145.pdf?abstractid=2567410&mirid=1) | Lene Hansen, Helen Fay Nissenbaum | 2009 | 842 | International Studies Quarterly |
+
+> Tüm fakülte literatürü: [`askeri_bilimler_ve_savunma_teknolojileri.jsonl`](../datasets/openalex_papers/papers_by_faculty/askeri_bilimler_ve_savunma_teknolojileri.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

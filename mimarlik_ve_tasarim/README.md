@@ -143,4 +143,24 @@ Mekânsal tasarım, şehircilik, endüstriyel tasarım, görsel iletişim ve hes
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [What a Waste 2.0: A Global Snapshot of Solid Waste Management to 2050](https://issuelab.org/resources/33858/33858.pdf) | Silpa Kaza, Lisa Yao et al. | 2018 | 9,885 | World Bank, Washington, DC eBooks |
+| [Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy](https://linkinghub.elsevier.com/science/article/pii/S0268401223000233/pdfft?md5=492895056a2fa29b1cb81876a1c57544&pid=1-s2.0-S0268401223000233-main.pdf) | Yogesh Kumar Dwivedi, Nir B Kshetri et al. | 2023 | 9,803 | International Journal of Information Management |
+| [Internet of Things for Smart Cities](https://ieeexplore.ieee.org/ielx7/6488907/6810798/06740844.pdf) | Andréa Zanella, Nicola Bui et al. | 2014 | 8,650 | IEEE Internet of Things Journal |
+| [The Shared Socioeconomic Pathways and their energy, land use, and greenhouse gas emissions implications: An overview](https://www.sciencedirect.com/science/article/am/pii/S0959378016300681?via%3Dihub) | Keywan Riahi, Detlef Peter van Vuuren et al. | 2016 | 8,211 | Global Environmental Change |
+| [Nano based drug delivery systems: recent developments and future prospects](https://jnanobiotechnology.biomedcentral.com/track/pdf/10.1186/s12951-018-0392-8) | Jayanta Kumar Patra, Gitishree Das et al. | 2018 | 7,961 | Journal of Nanobiotechnology |
+| [Business models and dynamic capabilities](https://www.sciencedirect.com/science/article/pii/S0024630117302868/pdf) | David J. Teece | 2017 | 7,207 | Long Range Planning |
+| [The Scenario Model Intercomparison Project (ScenarioMIP) for CMIP6](https://www.geosci-model-dev.net/9/3461/2016/gmd-9-3461-2016.pdf) | Brian C. O’Neill, Claudia Tebaldi et al. | 2016 | 6,587 | Geoscientific model development |
+| [TOWARD A THEORY OF PARADOX: A DYNAMIC EQUILIBRIUM MODEL OF ORGANIZING.](https://udspace.udel.edu/bitstreams/fcc8b283-9ae0-462c-b416-fd6514b5b13c/download) | Wendy K. Smith, Marianne W. Lewis | 2011 | 6,465 | Academy of Management Review |
+| [Wicked Problems in Design Thinking](https://revistasojs.ucaldas.edu.co/index.php/kepes/article/download/477/402) | Richard Buchanan | 1992 | 5,996 | Design Issues |
+| [Image Segmentation Using Deep Learning: A Survey](https://arxiv.org/pdf/2001.05566) | Shervin Minaee, Yuri Y. Boykov et al. | 2021 | 5,617 | IEEE Transactions on Pattern Analysis and Machine Intelligence |
+
+> Tüm fakülte literatürü: [`mimarlik_ve_tasarim.jsonl`](../datasets/openalex_papers/papers_by_faculty/mimarlik_ve_tasarim.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

@@ -138,8 +138,8 @@ const DEFAULT_STATE: PlatformState = {
   announcements: [
     {
       id: "ann-1",
-      text: "ULUĞ v8.5 yayında: 374/374 bölümde 7/7 kademe tam alt içerik, 2.558 ders modülü, 60 araştırma monografı ve 5.795+ okunabilir sayfa aktif.",
-      linkTo: "/modules",
+      text: "ULUĞ v9 yayında: 374 bölüm, 2.558 ders modülü, 60 monograf, 16.686 açık akademik kayıt ve 899 doğrulanmış görsel aktif.",
+      linkTo: "/corpus",
       active: true,
       tone: "indigo",
     },

@@ -5,6 +5,7 @@ import {
   BookOpen,
   ChevronDown,
   ChevronRight,
+  Database,
   FileText,
   FolderKanban,
   FolderTree,
@@ -75,6 +76,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
         else if (k === "d") navigate("/directory")
         else if (k === "m") navigate("/map")
         else if (k === "a") navigate("/archive")
+        else if (k === "c") navigate("/corpus")
+        else if (k === "l") navigate("/logbook")
+        else if (k === "s") navigate("/ai")
+        else if (k === "p") navigate("/member")
       }
     }
     window.addEventListener("keydown", onKey)
@@ -162,6 +167,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
       icon: FolderTree,
       badge: catalog?.stats.archive_files,
     },
+    {
+      to: "/corpus",
+      label: "Açık Veri & Galeri",
+      icon: Database,
+      badge: catalog?.stats.corpus_records
+        ? `${(catalog.stats.corpus_records / 1000).toFixed(1)}K`
+        : undefined,
+    },
   ]
 
   const sidebarContent = (
@@ -182,7 +195,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </span>
           <span className="text-sm font-bold tracking-tight">ULUĞ</span>
           <span className="rounded border border-zinc-200 bg-zinc-100 px-1.5 py-0.5 font-mono text-[10px] font-medium text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400">
-            v8
+            v9
           </span>
         </Link>
 

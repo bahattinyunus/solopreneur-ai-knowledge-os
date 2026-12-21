@@ -55,4 +55,24 @@ Afet yönetimi, uluslararası akademik değişim ve profesyonel iş hayatına ge
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [The qualitative content analysis process](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2648.2007.04569.x) | Satu Elo, Helvi Aulikki Kyngäs | 2008 | 34,849 | Journal of Advanced Nursing |
+| [Systematic review of research on artificial intelligence applications in higher education – where are the educators?](https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-019-0171-0) | Olaf Zawacki‐Richter, Victoria I. Marín et al. | 2019 | 18,521 | International Journal of Educational Technology in Higher Education |
+| [Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching](https://www.tandfonline.com/doi/pdf/10.1207/s15326985ep4102_1?needAccess=true&role=button) | Paul A. Kirschner, John Sweller et al. | 2006 | 10,747 | Educational Psychologist |
+| [Formative assessment and self‐regulated learning: a model and seven principles of good feedback practice](https://strathprints.strath.ac.uk/3235/1/nicol-2006-Formative-assessment.pdf) | David Nicol, Debra Macfarlane | 2006 | 10,187 | Studies in Higher Education |
+| [Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy](https://linkinghub.elsevier.com/science/article/pii/S0268401223000233/pdfft?md5=492895056a2fa29b1cb81876a1c57544&pid=1-s2.0-S0268401223000233-main.pdf) | Yogesh Kumar Dwivedi, Nir B Kshetri et al. | 2023 | 9,803 | International Journal of Information Management |
+| [Artificial Intelligence in Education: A Review](https://doi.org/10.1109/access.2020.2988510) | Lijia Chen, Pingping Chen et al. | 2020 | 8,830 | IEEE Access |
+| [Expansive Learning at Work: Toward an activity theoretical reconceptualization](https://www.tandfonline.com/doi/pdf/10.1080/13639080020028747?needAccess=true) | Yrjö Engeström | 2001 | 8,704 | Journal of Education and Work |
+| [Online Learning: A Panacea in the Time of COVID-19 Crisis](https://journals.sagepub.com/doi/pdf/10.1177/0047239520934018) | Shivangi Dhawan | 2020 | 8,087 | Journal of Educational Technology Systems |
+| [Implications for educational practice of the science of learning and development](https://www.tandfonline.com/doi/pdf/10.1080/10888691.2018.1537791) | Linda Darling‐Hammond, Lisa Flook et al. | 2019 | 6,730 | Applied Developmental Science |
+| [Understanding the role of digital technologies in education: A review](https://www.sciencedirect.com/science/article/pii/S2666412722000137/pdf) | Abid Haleem, Mohd Javaid et al. | 2022 | 6,319 | Sustainable Operations and Computers |
+
+> Tüm fakülte literatürü: [`genel.jsonl`](../datasets/openalex_papers/papers_by_faculty/genel.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

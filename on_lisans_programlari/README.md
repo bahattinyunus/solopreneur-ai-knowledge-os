@@ -561,4 +561,24 @@ Uygulamalı teknik uzmanlık, klinik teknikerlik, endüstriyel üretim ve meslek
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Systematic review of research on artificial intelligence applications in higher education – where are the educators?](https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-019-0171-0) | Olaf Zawacki‐Richter, Victoria I. Marín et al. | 2019 | 18,521 | International Journal of Educational Technology in Higher Education |
+| [A systematic review of immersive virtual reality applications for higher education: Design elements, lessons learned, and research agenda](https://www.sciencedirect.com/science/article/pii/S0360131519303276/pdf) | Jaziar Radianti, Tim Alexander Majchrzak et al. | 2019 | 6,230 | Computers & Education |
+| [Conceptualizing AI literacy: An exploratory review](https://www.sciencedirect.com/science/article/pii/S2666920X21000357/pdf) | Davy Tsz Kit Ng, Jac Ka Lok Leung et al. | 2021 | 5,713 | Computers and Education: Artificial Intelligence |
+| [Global Education Monitoring Report 2023: Technology in Education - A Tool on Whose Terms?](https://discovery.ucl.ac.uk/id/eprint/10195257/1/385723eng%20%283%29.pdf) | GEM Report UNESCO | 2023 | 5,623 | Global education monitoring report ... |
+| [Cognitive Architecture and Instructional Design: 20 Years Later](https://link.springer.com/content/pdf/10.1007/s10648-019-09465-5.pdf) | John Sweller, Jeroen J. G. van Merriënboer et al. | 2019 | 4,589 | Educational Psychology Review |
+| [The Delphi Method for Graduate Research](https://www.jite.org/documents/Vol6/JITEv6p001-021Skulmoski212.pdf) | Gregory James Skulmoski, Francis T. Hartman et al. | 2007 | 3,144 | Journal of Information Technology Education: Research |
+| [The future vision of simulation in health care](https://qualitysafety.bmj.com/content/qhc/13/suppl_1/i2.full.pdf) | David M. Gaba | 2004 | 2,953 | BMJ Quality & Safety |
+| [Artificial intelligence in education : challenges and opportunities for sustainable development](https://repositorio.minedu.gob.pe/bitstream/20.500.12799/6533/1/Artificial%20intelligence%20in%20education%20challenges%20and%20opportunities%20for%20sustainable%20development.pdf) | Francesc Pedró, Miguel Subosa et al. | 2019 | 2,663 | MINISTERIO DE EDUCACIÓN |
+| [Designing qualitative research](https://www.drugsandalcohol.ie/11280/1/Drugnet_19.pdf) | Shaliha, Farnaz, Mozaffari, Maryam et al. | 1989 | 2,525 | Choice Reviews Online |
+| [How Leadership Influences Student Learning](https://wallacefoundation.org/sites/default/files/2024-09/how-leadership-influences-student-learning.doi_.10.59656%252FEL-SB5787.001.pdf) | Kenneth A. Leithwood, Karen Seashore Louis et al. | 2004 | 2,446 | — |
+
+> Tüm fakülte literatürü: [`on_lisans_programlari.jsonl`](../datasets/openalex_papers/papers_by_faculty/on_lisans_programlari.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

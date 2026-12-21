@@ -16,6 +16,7 @@ import { AdminDashboardPage } from "./pages/AdminDashboardPage"
 import { ComparePage } from "./pages/ComparePage"
 import { ArchivePage } from "./pages/ArchivePage"
 import { MapPage } from "./pages/MapPage"
+import { CorpusPage } from "./pages/CorpusPage"
 
 function AppRoutes() {
   const { loading, error } = useApp()
@@ -50,6 +51,7 @@ function AppRoutes() {
       <Route path="/admin" element={<AdminDashboardPage />} />
       <Route path="/extras" element={<ExtrasPage />} />
       <Route path="/archive" element={<ArchivePage />} />
+      <Route path="/corpus" element={<CorpusPage />} />
       <Route path="/map" element={<MapPage />} />
       <Route path="/tracks" element={<Navigate to="/extras?tab=tracks" replace />} />
       <Route path="/labs" element={<Navigate to="/extras?tab=labs" replace />} />

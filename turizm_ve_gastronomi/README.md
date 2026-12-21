@@ -85,4 +85,24 @@ Gastronomi bilimi, kahve mühendisliği, ağırlama işletmeciliği ve uluslarar
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Pandemics, tourism and global change: a rapid assessment of COVID-19](https://www.tandfonline.com/doi/pdf/10.1080/09669582.2020.1758708) | Stefan Gößling, Daniel J. Scott et al. | 2020 | 6,993 | Journal of Sustainable Tourism |
+| [Metaverse beyond the hype: Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy](https://www.sciencedirect.com/science/article/pii/S0268401222000767/pdf) | Yogesh Kumar Dwivedi, Laurie Hughes et al. | 2022 | 4,087 | International Journal of Information Management |
+| [From Homo Economicus to Homo Sapiens](https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.1.133) | Richard H. Thaler | 2000 | 1,322 | The Journal of Economic Perspectives |
+| [Consumer behaviour in tourism: Concepts, influences and opportunities](https://www.tandfonline.com/doi/pdf/10.1080/13683500.2013.850064?needAccess=true&role=button) | Scott Allen Cohen, Girish Prayag et al. | 2013 | 1,271 | Current Issues in Tourism |
+| [Metaverse as a driver for customer experience and value co-creation: implications for hospitality and tourism management and marketing](https://eprints.bournemouth.ac.uk/37717/1/METAVERSE%20paper_IJCHM_R2_clean%201sept22.pdf) | Dimitrios Buhalis, Michael S. Lin et al. | 2022 | 761 | International Journal of Contemporary Hospitality Management |
+| [The role of business model innovation in the hospitality industry during the COVID-19 crisis](https://www.sciencedirect.com/science/article/pii/S0278431920302759/pdf) | Matthias Breier, Andreas Kallmuenzer et al. | 2020 | 634 | International Journal of Hospitality Management |
+| [What Happens When Evaluation Goes Online? Exploring Apparatuses of Valuation in the Travel Sector](https://eprints.lse.ac.uk/57602/1/What%20Happens%20When%20Evaluation%20.pdf) | Wanda J. Orlikowski, Susan Scott | 2013 | 597 | Organization Science |
+| [From Service to Experience: Understanding and Defining the Hospitality Business](https://eprints.bournemouth.ac.uk/836/1/Hemmington_Output_4.pdf) | Nigel Hemmington | 2007 | 552 | Service Industries Journal |
+| [Memorable tourism experience: A review and research agenda](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mar.21665) | Sameer Hosany, Erose Sthapit et al. | 2022 | 529 | Psychology and Marketing |
+| [Bibliometric analysis of publications on wine tourism in the databases Scopus and WoS](https://www.sciencedirect.com/science/article/pii/S2444883416300080/pdf) | Amador Durán‐Sánchez, María de la Cruz del Río‐Rama et al. | 2016 | 524 | European Research on Management and Business Economics |
+
+> Tüm fakülte literatürü: [`turizm_ve_gastronomi.jsonl`](../datasets/openalex_papers/papers_by_faculty/turizm_ve_gastronomi.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

@@ -1,0 +1,3375 @@
+{
+  "total_disciplines": 374,
+  "tr_matched": 357,
+  "en_matched": 312,
+  "tr_total_chars": 2560078,
+  "en_total_chars": 4396799,
+  "disciplines": [
+    {
+      "page_slug": "dept--temel_bilimler--astronomi_ve_uzay_bilimleri",
+      "name": "Astronomi ve Uzay Bilimleri",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "UZAYBİMER Gözlemevi",
+      "tr_chars": 2006,
+      "en_title": "Erciyes University Radio Observatory",
+      "en_chars": 1954
+    },
+    {
+      "page_slug": "dept--temel_bilimler--biyoistatistik",
+      "name": "Biyoistatistik",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Biyoistatistik",
+      "tr_chars": 571,
+      "en_title": "Biostatistics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--temel_bilimler--biyoloji",
+      "name": "Biyoloji",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Biyoloji",
+      "tr_chars": 25000,
+      "en_title": "Biology",
+      "en_chars": 12879
+    },
+    {
+      "page_slug": "dept--temel_bilimler--deniz_bilimleri_ve_teknolojisi",
+      "name": "Deniz Bilimleri ve Teknolojisi",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Deniz teknolojisi mühendisliği",
+      "tr_chars": 1924,
+      "en_title": "Marine engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--temel_bilimler--ekolojik_restorasyon",
+      "name": "Ekolojik Restorasyon",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Florya Atatürk Kent Ormanı",
+      "tr_chars": 632,
+      "en_title": "Florya Atatürk Forest",
+      "en_chars": 3220
+    },
+    {
+      "page_slug": "dept--temel_bilimler--fizik",
+      "name": "Fizik",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Fizik",
+      "tr_chars": 25000,
+      "en_title": "Physics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--temel_bilimler--jeoloji",
+      "name": "Jeoloji",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Jeoloji",
+      "tr_chars": 10576,
+      "en_title": "Geology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--temel_bilimler--kimya",
+      "name": "Kimya",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Kimya",
+      "tr_chars": 17091,
+      "en_title": "Chemistry",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--temel_bilimler--matematik",
+      "name": "Matematik",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Matematik",
+      "tr_chars": 15282,
+      "en_title": "Mathematics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--temel_bilimler--sulak_alan_bilimi_ve_yonetimi",
+      "name": "Sulak Alan Bilimi ve Yönetimi",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Milleyha Sulak Alanı",
+      "tr_chars": 2565,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--temel_bilimler--yer_bilimleri",
+      "name": "Yer Bilimleri",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "Yer bilimleri",
+      "tr_chars": 3064,
+      "en_title": "Earth science",
+      "en_chars": 12720
+    },
+    {
+      "page_slug": "dept--temel_bilimler--istatistik",
+      "name": "İstatistik",
+      "faculty_key": "temel_bilimler",
+      "tr_title": "İstatistik",
+      "tr_chars": 16823,
+      "en_title": "Statistics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--adli_bilisim_muhendisligi",
+      "name": "Adli Bilişim Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Adli bilimler",
+      "tr_chars": 4655,
+      "en_title": "Forensic science",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--akilli_gorsel_isitsel_muhendislik",
+      "name": "Akıllı Görsel İşitsel Mühendislik",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Akıllı tahta",
+      "tr_chars": 10353,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--akilli_molekuler_muhendislik",
+      "name": "Akıllı Moleküler Mühendislik",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Uygulamalı Bilimler Üniversitesi Technikum Wien",
+      "tr_chars": 8126,
+      "en_title": "University of Applied Sciences Technikum Wien",
+      "en_chars": 8283
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--akilli_sebeke_bilgi_ve_muhendisligi",
+      "name": "Akıllı Şebeke Bilgi ve Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Elektrik şebekesi",
+      "tr_chars": 22046,
+      "en_title": "Electrical grid",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--ambalaj_muhendisligi",
+      "name": "Ambalaj Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Ambalaj",
+      "tr_chars": 7086,
+      "en_title": "Packaging",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--basim_teknolojileri",
+      "name": "Basım Teknolojileri",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Bas konuş",
+      "tr_chars": 947,
+      "en_title": "Push-to-talk",
+      "en_chars": 3561
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--beyin_bilgisayar_arayuzu_bci_muhendisligi",
+      "name": "Beyin-Bilgisayar Arayüzü (BCI) Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Beyin-bilgisayar arayüzü",
+      "tr_chars": 11630,
+      "en_title": "Brain–computer interface",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--bilgisayar_muhendisligi",
+      "name": "Bilgisayar Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Bilgisayar mühendisliği",
+      "tr_chars": 3623,
+      "en_title": "Computer engineering",
+      "en_chars": 13201
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--bilisim_sistemleri_muhendisligi",
+      "name": "Bilişim Sistemleri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Bilişim sistemleri mühendisliği",
+      "tr_chars": 810,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--biyokimya_muhendisligi",
+      "name": "Biyokimya Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Biyokimya mühendisliği",
+      "tr_chars": 2864,
+      "en_title": "Biochemical engineering",
+      "en_chars": 7474
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--biyomedikal_muhendisligi",
+      "name": "Biyomedikal Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Biyomedikal mühendisliği",
+      "tr_chars": 1504,
+      "en_title": "Biomedical engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--biyosistem_muhendisligi",
+      "name": "Biyosistem Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Biyolojik sistem mühendisliği",
+      "tr_chars": 522,
+      "en_title": "Biological systems engineering",
+      "en_chars": 4101
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--cevher_hazirlama_muhendisligi",
+      "name": "Cevher Hazırlama Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Cevher hazırlama mühendisliği",
+      "tr_chars": 616,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--deniz_ulastirma_isletme_muhendisligi",
+      "name": "Deniz Ulaştırma İşletme Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Güler Alkan",
+      "tr_chars": 1908,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--deri_muhendisligi",
+      "name": "Deri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Deri mühendisliği",
+      "tr_chars": 2966,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--dusuk_irtifa_teknolojisi_ve_iha",
+      "name": "Düşük İrtifa Teknolojisi ve İHA",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Uçak",
+      "tr_chars": 7133,
+      "en_title": "Airplane",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--elektrik_elektronik_muhendisligi",
+      "name": "Elektrik-Elektronik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Elektrik mühendisliği",
+      "tr_chars": 19272,
+      "en_title": "Electrical engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--elektronik_ve_haberlesme_muhendisligi",
+      "name": "Elektronik ve Haberleşme Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Elektronik mühendisliği",
+      "tr_chars": 1227,
+      "en_title": "Electronics engineering",
+      "en_chars": 19450
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--endustri_muhendisligi",
+      "name": "Endüstri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Endüstri mühendisliği",
+      "tr_chars": 5942,
+      "en_title": "Industrial engineering",
+      "en_chars": 17345
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--endustriyel_tasarim_muhendisligi",
+      "name": "Endüstriyel Tasarım Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Endüstriyel tasarım",
+      "tr_chars": 15453,
+      "en_title": "Industrial design",
+      "en_chars": 18171
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--enerji_sistemleri_muhendisligi",
+      "name": "Enerji Sistemleri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Enerji sistemleri mühendisliği",
+      "tr_chars": 2203,
+      "en_title": "Energy engineering",
+      "en_chars": 11057
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--finans_muhendisligi",
+      "name": "Finans Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Finans mühendisliği",
+      "tr_chars": 898,
+      "en_title": "Financial engineering",
+      "en_chars": 6675
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--fizik_muhendisligi",
+      "name": "Fizik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Fizik mühendisliği",
+      "tr_chars": 14362,
+      "en_title": "Engineering physics",
+      "en_chars": 3801
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--gemi_makineleri_isletme_muhendisligi",
+      "name": "Gemi Makineleri İşletme Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Gemi makinisti",
+      "tr_chars": 1085,
+      "en_title": "Engine officer",
+      "en_chars": 3183
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--gemi_insaati_ve_gemi_makineleri_muhendisligi",
+      "name": "Gemi İnşaatı ve Gemi Makineleri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Gemi inşaatı ve gemi makineleri mühendisliği",
+      "tr_chars": 3244,
+      "en_title": "Naval architecture",
+      "en_chars": 12642
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--geomatik_muhendisligi",
+      "name": "Geomatik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Geomatik",
+      "tr_chars": 6591,
+      "en_title": "Geomatics",
+      "en_chars": 13236
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--gida_muhendisligi",
+      "name": "Gıda Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Gıda mühendisliği",
+      "tr_chars": 4834,
+      "en_title": "Food engineering",
+      "en_chars": 12613
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--harita_muhendisligi",
+      "name": "Harita Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Geomatik",
+      "tr_chars": 6591,
+      "en_title": "Geomatics",
+      "en_chars": 13236
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--havacilik_ve_uzay_muhendisligi",
+      "name": "Havacılık ve Uzay Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Havacılık ve uzay mühendisliği",
+      "tr_chars": 1282,
+      "en_title": "Aerospace engineering",
+      "en_chars": 11985
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--jeofizik_muhendisligi",
+      "name": "Jeofizik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Jeofizik mühendisliği",
+      "tr_chars": 443,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--jeoloji_muhendisligi",
+      "name": "Jeoloji Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Jeoloji mühendisliği",
+      "tr_chars": 4807,
+      "en_title": "Engineering geology",
+      "en_chars": 10997
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--karbon_notr_bilimi_ve_teknolojisi",
+      "name": "Karbon Nötr Bilimi ve Teknolojisi",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Biyoloji",
+      "tr_chars": 25000,
+      "en_title": "Biology",
+      "en_chars": 12879
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--kagit_bilimi_ve_muhendisligi",
+      "name": "Kağıt Bilimi ve Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Kâğıt",
+      "tr_chars": 6739,
+      "en_title": "Paper",
+      "en_chars": 18113
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--kimya_muhendisligi",
+      "name": "Kimya Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Kimya mühendisliği",
+      "tr_chars": 12471,
+      "en_title": "Chemical engineering",
+      "en_chars": 9432
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--kontrol_ve_otomasyon_muhendisligi",
+      "name": "Kontrol ve Otomasyon Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Kontrol mühendisliği",
+      "tr_chars": 3009,
+      "en_title": "Control engineering",
+      "en_chars": 13710
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--maden_muhendisligi",
+      "name": "Maden Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Maden mühendisliği",
+      "tr_chars": 2173,
+      "en_title": "Mining engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--makine_muhendisligi",
+      "name": "Makine Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Makine mühendisliği",
+      "tr_chars": 10807,
+      "en_title": "Mechanical engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--matematik_muhendisligi",
+      "name": "Matematik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Matematik mühendisliği",
+      "tr_chars": 2329,
+      "en_title": "Mathematical engineering",
+      "en_chars": 1065
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--mekatronik_muhendisligi",
+      "name": "Mekatronik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Mekatronik",
+      "tr_chars": 2977,
+      "en_title": "Mechatronics",
+      "en_chars": 11677
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--metalurji_ve_malzeme_muhendisligi",
+      "name": "Metalurji ve Malzeme Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Metalurji",
+      "tr_chars": 1943,
+      "en_title": "Metallurgy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--mikro_nano_sistemler_ve_mems",
+      "name": "Mikro-Nano Sistemler ve MEMS",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Mikro elektro-mekanik sistemler",
+      "tr_chars": 15266,
+      "en_title": "MEMS",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--modelleme_ve_simulasyon",
+      "name": "Modelleme ve Simülasyon",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Sistemler Modelleme",
+      "tr_chars": 6042,
+      "en_title": "Systems modeling",
+      "en_chars": 6233
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--nanoteknoloji_muhendisligi",
+      "name": "Nanoteknoloji Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Nanoteknoloji",
+      "tr_chars": 25000,
+      "en_title": "Nanotechnology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--nukleer_enerji_muhendisligi",
+      "name": "Nükleer Enerji Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Nükleer enerji mühendisliği",
+      "tr_chars": 1648,
+      "en_title": "Nuclear engineering",
+      "en_chars": 7222
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--orman_muhendisligi",
+      "name": "Orman Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Orman mühendisliği",
+      "tr_chars": 227,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--otomotiv_muhendisligi",
+      "name": "Otomotiv Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Otomotiv mühendisliği",
+      "tr_chars": 2735,
+      "en_title": "Automotive engineering",
+      "en_chars": 14218
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--rayli_sistemler_muhendisligi",
+      "name": "Raylı Sistemler Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Demiryolu mühendisliği",
+      "tr_chars": 1656,
+      "en_title": "Railway engineering",
+      "en_chars": 3089
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--seramik_tasarimi_ve_muhendisligi",
+      "name": "Seramik Tasarımı ve Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Malzeme bilimi",
+      "tr_chars": 25000,
+      "en_title": "Materials science",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--siber_guvenlik_muhendisligi",
+      "name": "Siber Güvenlik Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Siber güvenlik mühendisliği",
+      "tr_chars": 628,
+      "en_title": "Security engineering",
+      "en_chars": 13566
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--su_urunleri_muhendisligi",
+      "name": "Su Ürünleri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Su ürünleri mühendisliği",
+      "tr_chars": 2710,
+      "en_title": "Aquacultural engineering",
+      "en_chars": 2216
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--tarim_makineleri_ve_teknolojileri_muhendisligi",
+      "name": "Tarım Makineleri ve Teknolojileri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Mekatronik",
+      "tr_chars": 2977,
+      "en_title": "Mechatronics",
+      "en_chars": 11677
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--tekstil_muhendisligi",
+      "name": "Tekstil Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Tekstil mühendisliği",
+      "tr_chars": 4712,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--ulasim_muhendisligi",
+      "name": "Ulaşım Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--uzay_zaman_bilgi_muhendisligi",
+      "name": "Uzay Zaman Bilgi Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Uzay-zaman",
+      "tr_chars": 3052,
+      "en_title": "Spacetime",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--ucak_muhendisligi",
+      "name": "Uçak Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Uçak mühendisliği",
+      "tr_chars": 940,
+      "en_title": "Aviation engineering",
+      "en_chars": 3319
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--yapay_zeka_ve_veri_muhendisligi",
+      "name": "Yapay Zeka ve Veri Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Yapay zekâ",
+      "tr_chars": 24568,
+      "en_title": "Artificial intelligence",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--yazilim_muhendisligi",
+      "name": "Yazılım Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Yazılım mühendisliği",
+      "tr_chars": 1779,
+      "en_title": "Software engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--yuksek_guclu_yariiletken_bilimi_ve_muhendisligi",
+      "name": "Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Terahertz metamalzeme",
+      "tr_chars": 25000,
+      "en_title": "Terahertz metamaterial",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--ziraat_muhendisligi",
+      "name": "Ziraat Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Ziraat mühendisliği",
+      "tr_chars": 4172,
+      "en_title": "Agricultural engineering",
+      "en_chars": 7782
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--cevre_muhendisligi",
+      "name": "Çevre Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Çevre mühendisliği",
+      "tr_chars": 6823,
+      "en_title": "Environmental engineering",
+      "en_chars": 13570
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--imalat_muhendisligi",
+      "name": "İmalat Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "İmalat mühendisliği",
+      "tr_chars": 573,
+      "en_title": "Manufacturing engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--insaat_muhendisligi",
+      "name": "İnşaat Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "İnşaat mühendisliği",
+      "tr_chars": 18834,
+      "en_title": "Construction engineering",
+      "en_chars": 6121
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--ipek_muhendisligi_ve_serikultur",
+      "name": "İpek Mühendisliği ve Serikültür",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "Elektrik mühendisliği",
+      "tr_chars": 19272,
+      "en_title": "Electrical engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_muhendislik--isletme_muhendisligi",
+      "name": "İşletme Mühendisliği",
+      "faculty_key": "meta_muhendislik",
+      "tr_title": "İşletme mühendisliği",
+      "tr_chars": 1047,
+      "en_title": "Business process",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--3d_print_ai",
+      "name": "3D Print & AI",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Dart (programlama dili)",
+      "tr_chars": 10505,
+      "en_title": "Dart (programming language)",
+      "en_chars": 12174
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--agro_tek_ve_topraksiz_tarim",
+      "name": "Agro-Tek ve Topraksız Tarım",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Latina (il)",
+      "tr_chars": 1439,
+      "en_title": "Province of Latina",
+      "en_chars": 4702
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--akustik_muhendisligi",
+      "name": "Akustik Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Ses mühendisliği",
+      "tr_chars": 1996,
+      "en_title": "Audio engineer",
+      "en_chars": 17244
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--algorithmic_governance",
+      "name": "Algorithmic Governance",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Algokrasi",
+      "tr_chars": 1205,
+      "en_title": "Government by algorithm",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--artirilmis_gerceklik_muhendisligi",
+      "name": "Artırılmış Gerçeklik Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Sanal gerçeklik",
+      "tr_chars": 4320,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--bci",
+      "name": "Beyin-Bilgisayar Arayüzleri (BCI)",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--bio_hacking_ve_longevity",
+      "name": "Bio-Hacking ve Longevity",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "Timeline of aging research",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--biyoinformatik",
+      "name": "Biyoinformatik",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--biyoteknik_nanotip",
+      "name": "Biyoteknik Nanotıp",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--blokzincir_ve_web3",
+      "name": "Blokzincir ve Web3",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Decentralized web",
+      "tr_chars": 4199,
+      "en_title": "Decentralized web",
+      "en_chars": 3779
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--climate_tech_ve_karbon_yakalama",
+      "name": "Climate Tech ve Karbon Yakalama",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Güneş paneli",
+      "tr_chars": 25000,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--contex_engineering",
+      "name": "Context Engineering",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "Prompt engineering",
+      "en_chars": 19949
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--cyber_physical_systems",
+      "name": "Cyber-Physical Systems",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Siber fiziksel sistem",
+      "tr_chars": 12152,
+      "en_title": "Cyber-physical system",
+      "en_chars": 9155
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--fintek_ai",
+      "name": "Fintek AI",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--guvenlik_bilimleri_ve_strateji",
+      "name": "Güvenlik Bilimleri ve Strateji",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Atatürk Stratejik Araştırmalar ve Lisansüstü Eğitim Enstitüsü",
+      "tr_chars": 3053,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--hukuk_ve_ai_etigi",
+      "name": "Hukuk ve AI Etiği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Robotik hukuku",
+      "tr_chars": 4928,
+      "en_title": "Laws of robotics",
+      "en_chars": 7362
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--kamu_guvenligi_muhendisligi",
+      "name": "Kamu Güvenliği Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Fizik mühendisliği",
+      "tr_chars": 14362,
+      "en_title": "Engineering physics",
+      "en_chars": 3801
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--kuantum_muhendisligi",
+      "name": "Kuantum Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Kuantum optiği",
+      "tr_chars": 7467,
+      "en_title": "Quantum optics",
+      "en_chars": 10253
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--kuantum_iletisim_ve_kriptografi",
+      "name": "Kuantum İletişim ve Kriptografi",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Kuantum kriptografi",
+      "tr_chars": 25000,
+      "en_title": "Quantum cryptography",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--longevity_science_advanced",
+      "name": "Longevity Science Advanced",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Ölüm",
+      "tr_chars": 25000,
+      "en_title": "Death",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--merkeziyetsiz_finans_defi",
+      "name": "Merkeziyetsiz Finans (DeFi)",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Merkeziyetsiz finans",
+      "tr_chars": 2324,
+      "en_title": "Decentralized finance",
+      "en_chars": 15951
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--metaverse",
+      "name": "Metaverse",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Metaverse",
+      "tr_chars": 8365,
+      "en_title": "Metaverse",
+      "en_chars": 13615
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--muhendislik_ortak",
+      "name": "Mühendislik Ortak",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Mühendislik",
+      "tr_chars": 10812,
+      "en_title": "Engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--nanoteknoloji_ai",
+      "name": "Nanoteknoloji AI",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Üniversite yapay zekâ araştırma merkezleri listesi",
+      "tr_chars": 8603,
+      "en_title": "List of university artificial intelligence research centers",
+      "en_chars": 5452
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--neuro_design",
+      "name": "Neuro-Design",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Burçin Cem Arabacıoğlu",
+      "tr_chars": 1490,
+      "en_title": "Neuro-sama",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--noro_muhendisligi",
+      "name": "Nöro Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Nöro-sembolik yapay zekâ",
+      "tr_chars": 9806,
+      "en_title": "Neuro-symbolic AI",
+      "en_chars": 13994
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--osint_ve_siber_istihbarat",
+      "name": "OSINT ve Siber İstihbarat",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "İstihbarat Toplama Yöntemleri",
+      "tr_chars": 1323,
+      "en_title": "List of intelligence gathering disciplines",
+      "en_chars": 3834
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--osint_ileri_seviye",
+      "name": "OSINT İleri Seviye",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Servis dışı bırakma saldırısı",
+      "tr_chars": 25000,
+      "en_title": "Denial-of-service attack",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--optik_muhendisligi",
+      "name": "Optik Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Optik mühendisliği",
+      "tr_chars": 2899,
+      "en_title": "Optical engineering",
+      "en_chars": 1544
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--patlayici_muhendisligi",
+      "name": "Patlayıcı Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Patlayıcı cihaz",
+      "tr_chars": 2649,
+      "en_title": "Explosive device",
+      "en_chars": 1268
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--prompt_engineering_pro",
+      "name": "Prompt Engineering Pro",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "İstem mühendisliği",
+      "tr_chars": 1256,
+      "en_title": "Prompt engineering",
+      "en_chars": 19949
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--prompt_muhendisligi",
+      "name": "Prompt Mühendisliği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "İstem mühendisliği",
+      "tr_chars": 1256,
+      "en_title": "Prompt engineering",
+      "en_chars": 19949
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--psikolojik_harp_ve_sosyal_muhendislik",
+      "name": "Psikolojik Harp ve Sosyal Mühendislik",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Özel kuvvetler",
+      "tr_chars": 3872,
+      "en_title": "Special forces",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--regenerative_medicine",
+      "name": "Regenerative Medicine",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Rejeneratif tıp",
+      "tr_chars": 11668,
+      "en_title": "Regenerative medicine",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--savunma_sanayii_stratejileri",
+      "name": "Savunma Sanayii Stratejileri",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Türk savunma sanayii",
+      "tr_chars": 11810,
+      "en_title": "Defense industry of Turkey",
+      "en_chars": 15888
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--ton_os_ekosistemi",
+      "name": "TON OS Ekosistemi",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Telegram (yazılım)",
+      "tr_chars": 25000,
+      "en_title": "Telegram (software)",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--ulusal_guvenlik_arastirmalari_ileri",
+      "name": "Ulusal Güvenlik Araştırmaları İleri",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Ulusal Güvenlik Ajansı",
+      "tr_chars": 2317,
+      "en_title": "National Security Agency",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--uzay_madenciligi_ve_lojistigi",
+      "name": "Uzay Madenciliği ve Lojistiği",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Asteroit madenciliği",
+      "tr_chars": 5080,
+      "en_title": "Asteroid mining",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ozel_arastirma_alanlari--yurtdisi_cikarlarin_guvenligi_ve_korunmasi",
+      "name": "Yurtdışı Çıkarların Güvenliği ve Korunması",
+      "faculty_key": "ozel_arastirma_alanlari",
+      "tr_title": "Azerbaycan Cumhuriyeti Devlet Sınır Hizmeti",
+      "tr_chars": 5724,
+      "en_title": "State Border Service of Azerbaijan",
+      "en_chars": 8931
+    },
+    {
+      "page_slug": "dept--askeri_bilimler_ve_savunma_teknolojileri--askeri_havacilik_ve_uzay",
+      "name": "Askeri Havacılık ve Uzay",
+      "faculty_key": "askeri_bilimler_ve_savunma_teknolojileri",
+      "tr_title": "Havacılık ve uzay",
+      "tr_chars": 1388,
+      "en_title": "Aerospace",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--askeri_bilimler_ve_savunma_teknolojileri--askeri_istihbarat_analizi",
+      "name": "Askeri İstihbarat Analizi",
+      "faculty_key": "askeri_bilimler_ve_savunma_teknolojileri",
+      "tr_title": "İstihbarat teşkilatları listesi",
+      "tr_chars": 25000,
+      "en_title": "List of intelligence agencies",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--askeri_bilimler_ve_savunma_teknolojileri--deniz_harp_ve_su_alti_stratejileri",
+      "name": "Deniz Harp ve Su Altı Stratejileri",
+      "faculty_key": "askeri_bilimler_ve_savunma_teknolojileri",
+      "tr_title": "Harp ortamı",
+      "tr_chars": 881,
+      "en_title": "Battlespace",
+      "en_chars": 13965
+    },
+    {
+      "page_slug": "dept--askeri_bilimler_ve_savunma_teknolojileri--komuta_kontrol_ve_strateji",
+      "name": "Komuta Kontrol ve Strateji",
+      "faculty_key": "askeri_bilimler_ve_savunma_teknolojileri",
+      "tr_title": "Komuta ve kontrol",
+      "tr_chars": 175,
+      "en_title": "Command and control",
+      "en_chars": 7171
+    },
+    {
+      "page_slug": "dept--askeri_bilimler_ve_savunma_teknolojileri--savunma_yonetimi_ve_lojistik",
+      "name": "Savunma Yönetimi ve Lojistik",
+      "faculty_key": "askeri_bilimler_ve_savunma_teknolojileri",
+      "tr_title": "Millî Savunma Bakanlığı (Türkiye)",
+      "tr_chars": 3954,
+      "en_title": "Ministry of National Defence (Turkey)",
+      "en_chars": 1781
+    },
+    {
+      "page_slug": "dept--askeri_bilimler_ve_savunma_teknolojileri--siber_savunma_ve_elektronik_harp",
+      "name": "Siber Savunma ve Elektronik Harp",
+      "faculty_key": "askeri_bilimler_ve_savunma_teknolojileri",
+      "tr_title": "Savunma Sanayii Başkanlığı",
+      "tr_chars": 4313,
+      "en_title": "Defence Industry Agency",
+      "en_chars": 2788
+    },
+    {
+      "page_slug": "dept--saglik--acil_yardim_ve_afet_yonetimi",
+      "name": "Acil Yardım ve Afet Yönetimi",
+      "faculty_key": "saglik",
+      "tr_title": "Afet ve acil durum yönetimi",
+      "tr_chars": 7192,
+      "en_title": "Emergency management",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--akupunktur_ve_moxibustion",
+      "name": "Akupunktur ve Moxibustion",
+      "faculty_key": "saglik",
+      "tr_title": "Akupunktur noktası",
+      "tr_chars": 1131,
+      "en_title": "Acupuncture",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--ameliyathane_hizmetleri",
+      "name": "Ameliyathane Hizmetleri",
+      "faculty_key": "saglik",
+      "tr_title": "İstanbul Şişli Meslek Yüksekokulu",
+      "tr_chars": 1269,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--saglik--anestezi_ve_reanimasyon",
+      "name": "Anestezi ve Reanimasyon",
+      "faculty_key": "saglik",
+      "tr_title": "Önder Yüksel Eryiğit",
+      "tr_chars": 2676,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--saglik--beslenme_ve_diyetetik",
+      "name": "Beslenme ve Diyetetik",
+      "faculty_key": "saglik",
+      "tr_title": "Diyetisyen",
+      "tr_chars": 11568,
+      "en_title": "Dietitian",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--dil_ve_konusma_terapisi",
+      "name": "Dil ve Konuşma Terapisi",
+      "faculty_key": "saglik",
+      "tr_title": "Dil ve konuşma patolojisi",
+      "tr_chars": 782,
+      "en_title": "Speech–language pathology",
+      "en_chars": 15839
+    },
+    {
+      "page_slug": "dept--saglik--dis_hekimligi",
+      "name": "Diş Hekimliği",
+      "faculty_key": "saglik",
+      "tr_title": "Diş hekimi",
+      "tr_chars": 6219,
+      "en_title": "Dentist",
+      "en_chars": 13052
+    },
+    {
+      "page_slug": "dept--saglik--ebelik",
+      "name": "Ebelik",
+      "faculty_key": "saglik",
+      "tr_title": "Ebelik",
+      "tr_chars": 1695,
+      "en_title": "Midwifery",
+      "en_chars": 19244
+    },
+    {
+      "page_slug": "dept--saglik--eczacilik",
+      "name": "Eczacılık",
+      "faculty_key": "saglik",
+      "tr_title": "Eczacılık",
+      "tr_chars": 13436,
+      "en_title": "Pharmacy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--ergoterapi",
+      "name": "Ergoterapi",
+      "faculty_key": "saglik",
+      "tr_title": "Ergoterapi",
+      "tr_chars": 804,
+      "en_title": "Occupational therapy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--fizyoterapi_ve_rehabilitasyon",
+      "name": "Fizyoterapi ve Rehabilitasyon",
+      "faculty_key": "saglik",
+      "tr_title": "Fiziksel tıp ve rehabilitasyon",
+      "tr_chars": 1925,
+      "en_title": "Physical medicine and rehabilitation",
+      "en_chars": 11513
+    },
+    {
+      "page_slug": "dept--saglik--geleneksel_cin_tibbi",
+      "name": "Geleneksel Çin Tıbbi",
+      "faculty_key": "saglik",
+      "tr_title": "Geleneksel Çin tıbbı",
+      "tr_chars": 19357,
+      "en_title": "Traditional Chinese medicine",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--geleneksel_cin_veteriner_hekimligi",
+      "name": "Geleneksel Çin Veteriner Hekimliği",
+      "faculty_key": "saglik",
+      "tr_title": "Geleneksel tıp",
+      "tr_chars": 1990,
+      "en_title": "Traditional medicine",
+      "en_chars": 15617
+    },
+    {
+      "page_slug": "dept--saglik--gerontoloji",
+      "name": "Gerontoloji",
+      "faculty_key": "saglik",
+      "tr_title": "Gerontoloji",
+      "tr_chars": 1248,
+      "en_title": "Gerontology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--hemsirelik",
+      "name": "Hemşirelik",
+      "faculty_key": "saglik",
+      "tr_title": "Hemşirelik",
+      "tr_chars": 10953,
+      "en_title": "Nursing",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--medikal_cihaz_ve_ekipman_muhendisligi",
+      "name": "Medikal Cihaz ve Ekipman Mühendisliği",
+      "faculty_key": "saglik",
+      "tr_title": "Fizik mühendisliği",
+      "tr_chars": 14362,
+      "en_title": "Engineering physics",
+      "en_chars": 3801
+    },
+    {
+      "page_slug": "dept--saglik--molekuler_biyoloji_ve_genetik",
+      "name": "Moleküler Biyoloji ve Genetik",
+      "faculty_key": "saglik",
+      "tr_title": "Moleküler genetik",
+      "tr_chars": 569,
+      "en_title": "Molecular genetics",
+      "en_chars": 17813
+    },
+    {
+      "page_slug": "dept--saglik--nukleer_eczacilik",
+      "name": "Nükleer Eczacılık",
+      "faculty_key": "saglik",
+      "tr_title": "Eczacılık",
+      "tr_chars": 13436,
+      "en_title": "Pharmacy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--odyoloji",
+      "name": "Odyoloji",
+      "faculty_key": "saglik",
+      "tr_title": "Odyoloji",
+      "tr_chars": 15305,
+      "en_title": "Audiology",
+      "en_chars": 18577
+    },
+    {
+      "page_slug": "dept--saglik--perfuzyon",
+      "name": "Perfüzyon",
+      "faculty_key": "saglik",
+      "tr_title": "Perfüzyon",
+      "tr_chars": 608,
+      "en_title": "Perfusion",
+      "en_chars": 7065
+    },
+    {
+      "page_slug": "dept--saglik--saglik_bilimi_ve_teknolojisi",
+      "name": "Sağlık Bilimi ve Teknolojisi",
+      "faculty_key": "saglik",
+      "tr_title": "Sağlık teknolojisi",
+      "tr_chars": 2320,
+      "en_title": "Health technology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--saglik_yonetimi",
+      "name": "Sağlık Yönetimi",
+      "faculty_key": "saglik",
+      "tr_title": "Sağlık yönetimi",
+      "tr_chars": 12341,
+      "en_title": "Health administration",
+      "en_chars": 11705
+    },
+    {
+      "page_slug": "dept--saglik--saglik_ve_tibbi_guvenlik",
+      "name": "Sağlık ve Tıbbi Güvenlik",
+      "faculty_key": "saglik",
+      "tr_title": "İş sağlığı ve güvenliği",
+      "tr_chars": 6825,
+      "en_title": "Occupational safety and health",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--tibbi_goruntuleme_teknikleri",
+      "name": "Tıbbi Görüntüleme Teknikleri",
+      "faculty_key": "saglik",
+      "tr_title": "Tıbbi görüntüleme",
+      "tr_chars": 3750,
+      "en_title": "Medical imaging",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--tibbi_laboratuvar_teknikleri",
+      "name": "Tıbbi Laboratuvar Teknikleri",
+      "faculty_key": "saglik",
+      "tr_title": "Laborant",
+      "tr_chars": 2364,
+      "en_title": "Laboratory technician",
+      "en_chars": 981
+    },
+    {
+      "page_slug": "dept--saglik--tip",
+      "name": "Tıp",
+      "faculty_key": "saglik",
+      "tr_title": "Tıp",
+      "tr_chars": 25000,
+      "en_title": "Medicine",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--saglik--veterinerlik",
+      "name": "Veterinerlik",
+      "faculty_key": "saglik",
+      "tr_title": "Veteriner hekim",
+      "tr_chars": 18577,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--saglik--cocuk_gelisimi",
+      "name": "Çocuk Gelişimi",
+      "faculty_key": "saglik",
+      "tr_title": "Çocuk gelişimi",
+      "tr_chars": 3170,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--saglik--ozurluluk_calismalari",
+      "name": "Özürlülük Çalışmaları",
+      "faculty_key": "saglik",
+      "tr_title": "Serene Khader",
+      "tr_chars": 2472,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--saglik--is_ve_ugrasi_terapisi",
+      "name": "İş ve Uğraşı Terapisi",
+      "faculty_key": "saglik",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--bahce_bitkileri",
+      "name": "Bahçe Bitkileri",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Süs bitkisi",
+      "tr_chars": 536,
+      "en_title": "Ornamental plant",
+      "en_chars": 6229
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--bitki_koruma",
+      "name": "Bitki Koruma",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Tarımsal mücadele",
+      "tr_chars": 1720,
+      "en_title": "Pest control",
+      "en_chars": 18753
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--biyolojik_islah_teknolojisi",
+      "name": "Biyolojik Islah Teknolojisi",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Animal Justice Project (organizasyon)",
+      "tr_chars": 3109,
+      "en_title": "Animal Justice Project",
+      "en_chars": 2113
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--tarla_bitkileri",
+      "name": "Tarla Bitkileri",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Adil Sefer",
+      "tr_chars": 956,
+      "en_title": "Adel Safar",
+      "en_chars": 2457
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--toprak_bilimi_ve_bitki_besleme",
+      "name": "Toprak Bilimi ve Bitki Besleme",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Ziraat mühendisliği",
+      "tr_chars": 4172,
+      "en_title": "Agricultural engineering",
+      "en_chars": 7782
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--tutun_bilimi",
+      "name": "Tütün Bilimi",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Çiğneme tütünü",
+      "tr_chars": 3369,
+      "en_title": "Chewing tobacco",
+      "en_chars": 14325
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--zootekni",
+      "name": "Zootekni",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Zootekni",
+      "tr_chars": 420,
+      "en_title": "Zootechnics",
+      "en_chars": 584
+    },
+    {
+      "page_slug": "dept--tarim_ve_ziraat_bilimleri--cay_bilimi_ve_teknolojisi",
+      "name": "Çay Bilimi ve Teknolojisi",
+      "faculty_key": "tarim_ve_ziraat_bilimleri",
+      "tr_title": "Gıda teknolojisi",
+      "tr_chars": 5845,
+      "en_title": "Food technology",
+      "en_chars": 11038
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--antrenorluk_egitimi",
+      "name": "Antrenörlük Eğitimi",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Antrenör",
+      "tr_chars": 1668,
+      "en_title": "Coach (sport)",
+      "en_chars": 12761
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--beden_egitimi_ve_spor_bilimleri",
+      "name": "Beden Eğitimi ve Spor Bilimleri",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Beden eğitimi",
+      "tr_chars": 1906,
+      "en_title": "Physical education",
+      "en_chars": 18871
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--buz_ve_kar_dansi_performansi",
+      "name": "Buz ve Kar Dansı Performansı",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Jon Snow",
+      "tr_chars": 24469,
+      "en_title": "Jon Snow (character)",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--futbol_bilimi",
+      "name": "Futbol Bilimi",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Kıbrıs Türk Futbol Federasyonu",
+      "tr_chars": 1094,
+      "en_title": "Cyprus Turkish Football Association",
+      "en_chars": 887
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--geleneksel_cin_savas_sanatlari_wushu",
+      "name": "Geleneksel Çin Savaş Sanatları (Wushu)",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Dövüş sanatları",
+      "tr_chars": 9124,
+      "en_title": "Martial arts",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--havacilik_sporlari",
+      "name": "Havacılık Sporları",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Sivil havacılık",
+      "tr_chars": 666,
+      "en_title": "Civil aviation",
+      "en_chars": 5645
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--rekreasyon",
+      "name": "Rekreasyon",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Rekreasyon",
+      "tr_chars": 583,
+      "en_title": "Recreation",
+      "en_chars": 15916
+    },
+    {
+      "page_slug": "dept--spor_bilimleri--spor_yoneticiligi",
+      "name": "Spor Yöneticiliği",
+      "faculty_key": "spor_bilimleri",
+      "tr_title": "Gönen Üçer",
+      "tr_chars": 696,
+      "en_title": "Sibel Kolçak",
+      "en_chars": 1286
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--aktuarya_bilimleri",
+      "name": "Aktüerya Bilimleri",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Hacettepe Üniversitesi Fen Fakültesi",
+      "tr_chars": 1945,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--antropoloji",
+      "name": "Antropoloji",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Antropoloji",
+      "tr_chars": 8232,
+      "en_title": "Anthropology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--arkeoloji",
+      "name": "Arkeoloji",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Arkeoloji",
+      "tr_chars": 25000,
+      "en_title": "Archaeology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--bolgesel_ve_ulke_arastirmalari",
+      "name": "Bölgesel ve Ülke Araştırmaları",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Kurgusal ülke",
+      "tr_chars": 4646,
+      "en_title": "Fictional country",
+      "en_chars": 3634
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--cografya",
+      "name": "Coğrafya",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Coğrafya",
+      "tr_chars": 20588,
+      "en_title": "Geography",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--dilbilim",
+      "name": "Dilbilim",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Dilbilim",
+      "tr_chars": 25000,
+      "en_title": "Linguistics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--dis_ticaret",
+      "name": "Dış Ticaret",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Uluslararası ticaret",
+      "tr_chars": 4662,
+      "en_title": "International trade",
+      "en_chars": 16257
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--ekonometri",
+      "name": "Ekonometri",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Ekonometri",
+      "tr_chars": 4713,
+      "en_title": "Econometrics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--ekonomi",
+      "name": "Ekonomi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Ekonomi",
+      "tr_chars": 11161,
+      "en_title": "Economy",
+      "en_chars": 14194
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--enerji_yonetimi",
+      "name": "Enerji Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Enerji",
+      "tr_chars": 25000,
+      "en_title": "Energy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--felsefe",
+      "name": "Felsefe",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Felsefe",
+      "tr_chars": 18854,
+      "en_title": "Philosophy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--girisimcilik",
+      "name": "Girişimcilik",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Girişimcilik",
+      "tr_chars": 17325,
+      "en_title": "Entrepreneurship",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--halk_bilimi",
+      "name": "Halk Bilimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Folklor",
+      "tr_chars": 8799,
+      "en_title": "Folklore",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--halkbilimi",
+      "name": "Halkbilimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Yemek Kitabı (Tarih-Halkbilimi-Edebiyat)",
+      "tr_chars": 293,
+      "en_title": "Kapuska",
+      "en_chars": 847
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--havacilik_yonetimi",
+      "name": "Havacılık Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Vecihi Hürkuş Havacılık Parkı",
+      "tr_chars": 1181,
+      "en_title": "Vecihi Hürkuş Aviation Park",
+      "en_chars": 1622
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--kutuphanecilik_ve_bilgi_yonetimi",
+      "name": "Kütüphanecilik ve Bilgi Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Kütüphanecilik",
+      "tr_chars": 3951,
+      "en_title": "Library and information science",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--lojistik_yonetimi",
+      "name": "Lojistik Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Lojistik",
+      "tr_chars": 6143,
+      "en_title": "Logistics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--maliye",
+      "name": "Maliye",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Maliye",
+      "tr_chars": 3176,
+      "en_title": "Public finance",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--muhasebe_ve_finans_yonetimi",
+      "name": "Muhasebe ve Finans Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "İşletme yönetimi",
+      "tr_chars": 619,
+      "en_title": "Business administration",
+      "en_chars": 5834
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--muze_yonetimi",
+      "name": "Müze Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Müze",
+      "tr_chars": 14011,
+      "en_title": "Museum",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--muzeoloji_ve_arsivcilik",
+      "name": "Müzeoloji ve Arşivcilik",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Koleksiyon kataloğu",
+      "tr_chars": 4440,
+      "en_title": "Collection catalog",
+      "en_chars": 796
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--psikoloji",
+      "name": "Psikoloji",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Psikoloji",
+      "tr_chars": 25000,
+      "en_title": "Psychology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--sanat_tarihi",
+      "name": "Sanat Tarihi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Sanat tarihi (bilim)",
+      "tr_chars": 8204,
+      "en_title": "Art history",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--sanat_yonetimi",
+      "name": "Sanat Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Sanat yönetmeni",
+      "tr_chars": 1191,
+      "en_title": "Art director",
+      "en_chars": 5689
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--sigortacilik_ve_risk_yonetimi",
+      "name": "Sigortacılık ve Risk Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Sigorta",
+      "tr_chars": 14130,
+      "en_title": "Insurance",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--siyaset_bilimi_ve_kamu_yonetimi",
+      "name": "Siyaset Bilimi ve Kamu Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Hacettepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
+      "tr_chars": 5917,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--sosyal_hizmet",
+      "name": "Sosyal Hizmet",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Sosyal hizmet",
+      "tr_chars": 1191,
+      "en_title": "Social work",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--sosyoloji",
+      "name": "Sosyoloji",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Sosyoloji",
+      "tr_chars": 20885,
+      "en_title": "Sociology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--stratejik_hammadde_ekonomisi",
+      "name": "Stratejik Hammadde Ekonomisi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Türkiye ekonomisi",
+      "tr_chars": 25000,
+      "en_title": "Economy of Turkey",
+      "en_chars": 19872
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--su_sektoru_ekonomisi_ve_yonetimi",
+      "name": "Su Sektörü Ekonomisi ve Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Türkiye ekonomisi",
+      "tr_chars": 25000,
+      "en_title": "Economy of Turkey",
+      "en_chars": 19872
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--tarih",
+      "name": "Tarih",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Tarih",
+      "tr_chars": 20127,
+      "en_title": "History",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--uluslararasi_ticaret_ve_lojistik",
+      "name": "Uluslararası Ticaret ve Lojistik",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Türkiye'de lojistik",
+      "tr_chars": 3603,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--uluslararasi_iliskiler",
+      "name": "Uluslararası İlişkiler",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Uluslararası ilişkiler",
+      "tr_chars": 13093,
+      "en_title": "International relations",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--yenilik_yonetimi",
+      "name": "Yenilik Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Sağlık yönetimi",
+      "tr_chars": 12341,
+      "en_title": "Health administration",
+      "en_chars": 11705
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--yonetim_bilisim_sistemleri",
+      "name": "Yönetim Bilişim Sistemleri",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Yönetim bilişim sistemleri",
+      "tr_chars": 18092,
+      "en_title": "Management information system",
+      "en_chars": 15618
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--calisma_ekonomisi_ve_endustri_iliskileri",
+      "name": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Çalışma ekonomisi ve endüstri ilişkileri",
+      "tr_chars": 1793,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--iktisat",
+      "name": "İktisat",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "Ekonomi (bilim dalı)",
+      "tr_chars": 3257,
+      "en_title": "Economics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--insan_kaynaklari_yonetimi",
+      "name": "İnsan Kaynakları Yönetimi",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "İnsan kaynakları yönetimi",
+      "tr_chars": 8780,
+      "en_title": "Human resource management",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--sosyal_ve_beseri_bilimler--isletme",
+      "name": "İşletme",
+      "faculty_key": "sosyal_ve_beseri_bilimler",
+      "tr_title": "İşletme",
+      "tr_chars": 1714,
+      "en_title": "Business",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--hukuk_bilimi--deniz_hukuku_ve_stratejisi",
+      "name": "Deniz Hukuku ve Stratejisi",
+      "faculty_key": "hukuk_bilimi",
+      "tr_title": "Adriyatik Denizi",
+      "tr_chars": 25000,
+      "en_title": "Adriatic Sea",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--hukuk_bilimi--hukuk",
+      "name": "Hukuk",
+      "faculty_key": "hukuk_bilimi",
+      "tr_title": "Hukuk",
+      "tr_chars": 25000,
+      "en_title": "Law",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ogretmenlik--beden_egitimi_ve_spor_ogretmenligi",
+      "name": "Beden Eğitimi ve Spor Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Hacettepe Üniversitesi Spor Bilimleri Fakültesi",
+      "tr_chars": 1663,
+      "en_title": "Dilşat Yıldız",
+      "en_chars": 12124
+    },
+    {
+      "page_slug": "dept--ogretmenlik--bilgisayar_ve_ogretim_teknolojileri_egitimi",
+      "name": "Bilgisayar ve Öğretim Teknolojileri Eğitimi",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü",
+      "tr_chars": 1130,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--din_kulturu_ve_ahlak_bilgisi_ogretmenligi",
+      "name": "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Bozok Üniversitesi İlahiyat Fakültesi",
+      "tr_chars": 1153,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--egitim_yonetimi",
+      "name": "Eğitim Yönetimi",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Eğitim yönetimi",
+      "tr_chars": 14378,
+      "en_title": "Educational management",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ogretmenlik--fen_bilgisi_ogretmenligi",
+      "name": "Fen Bilgisi Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Fen bilgisi öğretmenliği",
+      "tr_chars": 829,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--muzik_ogretmenligi",
+      "name": "Müzik Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Şekerci Cemil Bey",
+      "tr_chars": 938,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--okul_oncesi_ogretmenligi",
+      "name": "Okul Öncesi Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Pedagoji",
+      "tr_chars": 3301,
+      "en_title": "Pedagogy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ogretmenlik--rehberlik_ve_psikolojik_danismanlik",
+      "name": "Rehberlik ve Psikolojik Danışmanlık",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Psikolojik danışmanlık ve rehberlik",
+      "tr_chars": 4998,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--resim_is_ogretmenligi",
+      "name": "Resim-İş Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "Erol Bulut (painter)",
+      "en_chars": 10108
+    },
+    {
+      "page_slug": "dept--ogretmenlik--saglik_bilgisi_ogretmenligi",
+      "name": "Sağlık Bilgisi Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--sosyal_bilgiler_ogretmenligi",
+      "name": "Sosyal Bilgiler Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--sinif_ogretmenligi",
+      "name": "Sınıf Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Hüseyin Ferhad",
+      "tr_chars": 903,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--turkce_ogretmenligi",
+      "name": "Türkçe Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "İskender Cenap Ege",
+      "tr_chars": 854,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--ozel_egitim_ogretmenligi",
+      "name": "Özel Eğitim Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Hasan Ali Yücel Eğitim Fakültesi",
+      "tr_chars": 1668,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--ilkogretim_matematik_ogretmenligi",
+      "name": "İlköğretim Matematik Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Fen bilgisi öğretmenliği",
+      "tr_chars": 829,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--ogretmenlik--ingilizce_ogretmenligi",
+      "name": "İngilizce Öğretmenliği",
+      "faculty_key": "ogretmenlik",
+      "tr_title": "Yabancı dil olarak İngilizce eğitimi",
+      "tr_chars": 6469,
+      "en_title": "English as a second or foreign language",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--iletisim--gazetecilik",
+      "name": "Gazetecilik",
+      "faculty_key": "iletisim",
+      "tr_title": "Gazetecilik",
+      "tr_chars": 7656,
+      "en_title": "Journalism",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--iletisim--halkla_iliskiler_ve_reklamcilik",
+      "name": "Halkla İlişkiler ve Reklamcılık",
+      "faculty_key": "iletisim",
+      "tr_title": "Halkla ilişkiler",
+      "tr_chars": 12474,
+      "en_title": "Public relations",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--iletisim--radyo_televizyon_ve_sinema",
+      "name": "Radyo Televizyon ve Sinema",
+      "faculty_key": "iletisim",
+      "tr_title": "Bayrak Radyo Televizyon Kurumu",
+      "tr_chars": 4289,
+      "en_title": "Bayrak",
+      "en_chars": 3903
+    },
+    {
+      "page_slug": "dept--iletisim--yeni_medya_ve_iletisim",
+      "name": "Yeni Medya ve İletişim",
+      "faculty_key": "iletisim",
+      "tr_title": "Yeni medya",
+      "tr_chars": 3367,
+      "en_title": "New media",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--endustriyel_tasarim",
+      "name": "Endüstriyel Tasarım",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Endüstriyel tasarım",
+      "tr_chars": 15453,
+      "en_title": "Industrial design",
+      "en_chars": 18171
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--grafik_tasarimi",
+      "name": "Grafik Tasarımı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Grafik tasarım",
+      "tr_chars": 9453,
+      "en_title": "Graphic design",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--gorsel_iletisim_tasarimi",
+      "name": "Görsel İletişim Tasarımı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "İletişim tasarımı",
+      "tr_chars": 5779,
+      "en_title": "Communication design",
+      "en_chars": 5464
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--kuyumculuk_ve_mucevher_tasarimi",
+      "name": "Kuyumculuk ve Mücevher Tasarımı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Pandora (kuyumculuk)",
+      "tr_chars": 1208,
+      "en_title": "Pandora (jewelry)",
+      "en_chars": 4263
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--kultur_varliklarini_koruma_ve_onarim",
+      "name": "Kültür Varlıklarını Koruma ve Onarım",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Kültür Varlıklarını Koruma Kurulu",
+      "tr_chars": 14274,
+      "en_title": "Kadı Bedrettin Mosque",
+      "en_chars": 1663
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--mimarlik",
+      "name": "Mimarlık",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Mimarlık",
+      "tr_chars": 5534,
+      "en_title": "Architecture",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--mucevherat_ve_degerli_tas_bilimi",
+      "name": "Mücevherat ve Değerli Taş Bilimi",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Yeşim (taş)",
+      "tr_chars": 6689,
+      "en_title": "Jade",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--muzik",
+      "name": "Müzik",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Müzik",
+      "tr_chars": 9013,
+      "en_title": "Music",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--peyzaj_mimarligi",
+      "name": "Peyzaj Mimarlığı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Peyzaj mimarlığı",
+      "tr_chars": 25000,
+      "en_title": "Landscape architecture",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--seramik_ve_cam_tasarimi",
+      "name": "Seramik ve Cam Tasarımı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Süleyman Aydan Belen",
+      "tr_chars": 2238,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--tekstil_ve_moda_tasarimi",
+      "name": "Tekstil ve Moda Tasarımı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "İstanbul Teknik Üniversitesi Tekstil Teknolojileri ve Tasarımı Fakültesi",
+      "tr_chars": 610,
+      "en_title": "Istanbul Technical University Faculty of Textile Technologies and Design",
+      "en_chars": 775
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--tiyatro_oyunculuk",
+      "name": "Tiyatro ve Oyunculuk",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Tiyatro",
+      "tr_chars": 12696,
+      "en_title": "Theatre",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--cizgi_film_ve_animasyon",
+      "name": "Çizgi Film ve Animasyon",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Animasyon",
+      "tr_chars": 4861,
+      "en_title": "Animation",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--ic_mimarlik_ve_cevre_tasarimi",
+      "name": "İç Mimarlık ve Çevre Tasarımı",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Çevre tasarımı",
+      "tr_chars": 120,
+      "en_title": "Environmental design",
+      "en_chars": 8927
+    },
+    {
+      "page_slug": "dept--mimarlik_ve_tasarim--sehir_ve_bolge_planlama",
+      "name": "Şehir ve Bölge Planlama",
+      "faculty_key": "mimarlik_ve_tasarim",
+      "tr_title": "Şehir planlaması",
+      "tr_chars": 3702,
+      "en_title": "Urban planning",
+      "en_chars": 18195
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--dijital_tiyatro",
+      "name": "Dijital Tiyatro",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Dijital sanat",
+      "tr_chars": 3539,
+      "en_title": "Digital art",
+      "en_chars": 15601
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--el_sanatlari",
+      "name": "El Sanatları",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "El sanatları",
+      "tr_chars": 971,
+      "en_title": "Handicraft",
+      "en_chars": 13547
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--fotograf",
+      "name": "Fotoğraf",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Fotoğraf",
+      "tr_chars": 4934,
+      "en_title": "Photograph",
+      "en_chars": 14335
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--geleneksel_turk_sanatlari",
+      "name": "Geleneksel Türk Sanatları",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Türk sanatı",
+      "tr_chars": 5907,
+      "en_title": "Turkish art",
+      "en_chars": 9021
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--geleneksel_cin_operasi_ve_muzigi",
+      "name": "Geleneksel Çin Operası ve Müziği",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Tataristan müziği",
+      "tr_chars": 1761,
+      "en_title": "Music in Tatarstan",
+      "en_chars": 2370
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--guzel_sanatlar_arastirma",
+      "name": "Güzel Sanatlar Araştırma",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Güzel sanatlar",
+      "tr_chars": 4450,
+      "en_title": "Fine art",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--heykel",
+      "name": "Heykel",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Heykel",
+      "tr_chars": 12663,
+      "en_title": "Sculpture",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--guzel_sanatlar--resim",
+      "name": "Resim",
+      "faculty_key": "guzel_sanatlar",
+      "tr_title": "Resim",
+      "tr_chars": 9404,
+      "en_title": "Painting",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--alman_dili_ve_edebiyati",
+      "name": "Alman Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Alman dili ve edebiyatı",
+      "tr_chars": 1341,
+      "en_title": "German studies",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--arap_dili_ve_edebiyati",
+      "name": "Arap Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Arap edebiyatı",
+      "tr_chars": 7115,
+      "en_title": "Arabic literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--dogu_kulturleri_ve_bolge_arastirmalari",
+      "name": "Doğu Kültürleri ve Bölge Araştırmaları",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Alata Bahçe Kültürleri Araştırma Enstitüsü",
+      "tr_chars": 3205,
+      "en_title": "Alata Research Institute of Horticulture",
+      "en_chars": 1354
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--fars_dili_ve_edebiyati",
+      "name": "Fars Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Fars edebiyatı",
+      "tr_chars": 7843,
+      "en_title": "Persian literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--fransiz_dili_ve_edebiyati",
+      "name": "Fransız Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Fransız edebiyatı",
+      "tr_chars": 25000,
+      "en_title": "French literature",
+      "en_chars": 14682
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--hititoloji",
+      "name": "Hititoloji",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Eski çağ dilleri ve kültürleri",
+      "tr_chars": 411,
+      "en_title": "Aruna (Hittite mythology)",
+      "en_chars": 7255
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--japon_dili_ve_edebiyati",
+      "name": "Japon Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi",
+      "tr_chars": 6268,
+      "en_title": "School of Language and History – Geography",
+      "en_chars": 1317
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--kore_dili_ve_edebiyati",
+      "name": "Kore Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "İstanbul Üniversitesi Edebiyat Fakültesi",
+      "tr_chars": 3603,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--mutercim_ve_tercumanlik",
+      "name": "Mütercim ve Tercümanlık",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Ankara Sosyal Bilimler Üniversitesi",
+      "tr_chars": 1406,
+      "en_title": "Social Sciences University of Ankara",
+      "en_chars": 1467
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--rus_dili_ve_edebiyati",
+      "name": "Rus Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Rus edebiyatı",
+      "tr_chars": 25000,
+      "en_title": "Russian literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--sumeroloji",
+      "name": "Sümeroloji",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Asuroloji",
+      "tr_chars": 1310,
+      "en_title": "Assyriology",
+      "en_chars": 14131
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--turk_dili_ve_edebiyati",
+      "name": "Türk Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Türk dili ve edebiyatı",
+      "tr_chars": 5665,
+      "en_title": "Istanbul University",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--cin_dili_ve_edebiyati",
+      "name": "Çin Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Çin edebiyatı",
+      "tr_chars": 1351,
+      "en_title": "Chinese literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--cin_klasik_calismalari",
+      "name": "Çin Klasik Çalışmaları",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "Çin şiiri",
+      "tr_chars": 1144,
+      "en_title": "Chinese poetry",
+      "en_chars": 18828
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--ingiliz_dili_ve_edebiyati",
+      "name": "İngiliz Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "İngilizce edebiyat",
+      "tr_chars": 24464,
+      "en_title": "English literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--ispanyol_dili_ve_edebiyati",
+      "name": "İspanyol Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "İspanyol edebiyatı",
+      "tr_chars": 8981,
+      "en_title": "Spanish literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--edebiyat_ve_diller--italyan_dili_ve_edebiyati",
+      "name": "İtalyan Dili ve Edebiyatı",
+      "faculty_key": "edebiyat_ve_diller",
+      "tr_title": "İtalyan edebiyatı",
+      "tr_chars": 9640,
+      "en_title": "Italian literature",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--ilahiyat_ve_din--ilahiyat",
+      "name": "İlahiyat",
+      "faculty_key": "ilahiyat_ve_din",
+      "tr_title": "İlahiyat",
+      "tr_chars": 5987,
+      "en_title": "Theology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--gastronomi_ve_mutfak_sanatlari",
+      "name": "Gastronomi ve Mutfak Sanatları",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Gastronomi ve mutfak sanatları",
+      "tr_chars": 1603,
+      "en_title": "Culinary arts",
+      "en_chars": 8393
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--kahve_bilimi_ve_muhendisligi",
+      "name": "Kahve Bilimi ve Mühendisliği",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Mühendislik",
+      "tr_chars": 10812,
+      "en_title": "Engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--konaklama_isletmeciligi",
+      "name": "Konaklama İşletmeciliği",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Otel",
+      "tr_chars": 9443,
+      "en_title": "Hotel",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--turizm_rehberligi",
+      "name": "Turizm Rehberliği",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Rehber",
+      "tr_chars": 5831,
+      "en_title": "Tour guide",
+      "en_chars": 10914
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--turizm_isletmeciligi",
+      "name": "Turizm İşletmeciliği",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Kurtuluş Karamustafa",
+      "tr_chars": 3756,
+      "en_title": "Koç Holding",
+      "en_chars": 5711
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--uluslararasi_kruvaziyer_yonetimi",
+      "name": "Uluslararası Kruvaziyer Yönetimi",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Fatih Takmaklı",
+      "tr_chars": 3504,
+      "en_title": "Fatih Takmaklı",
+      "en_chars": 3483
+    },
+    {
+      "page_slug": "dept--turizm_ve_gastronomi--yiyecek_icecek_isletmeciligi",
+      "name": "Yiyecek İçecek İşletmeciliği",
+      "faculty_key": "turizm_ve_gastronomi",
+      "tr_title": "Kırgızistan-Türkiye Manas Üniversitesi",
+      "tr_chars": 2504,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--adalet",
+      "name": "Adalet",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Adalet",
+      "tr_chars": 25000,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--aricilik",
+      "name": "Arıcılık",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "Cilicia",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--asansor_teknolojisi",
+      "name": "Asansör Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--atik_yonetimi",
+      "name": "Atık Yönetimi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Atık yönetimi",
+      "tr_chars": 5141,
+      "en_title": "Waste management",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--avcilik_ve_yaban_hayati",
+      "name": "Avcılık ve Yaban Hayatı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Yaban hayatı koruma",
+      "tr_chars": 2325,
+      "en_title": "Wildlife conservation",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--agiz_ve_dis_sagligi",
+      "name": "Ağız ve Diş Sağlığı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Diş hekimliği",
+      "tr_chars": 3341,
+      "en_title": "Dentistry",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--ascilik",
+      "name": "Aşçılık",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Aşçılık",
+      "tr_chars": 25000,
+      "en_title": "Cooking",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--bankacilik_ve_sigortacilik",
+      "name": "Bankacılık ve Sigortacılık",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Büro Emekçileri Sendikası",
+      "tr_chars": 862,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--bankacilik_ve_sigortacilik_onlisans",
+      "name": "Bankacılık ve Sigortacılık Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Büro Emekçileri Sendikası",
+      "tr_chars": 862,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--bagcilik",
+      "name": "Bağcılık",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Bağ (tarım)",
+      "tr_chars": 10803,
+      "en_title": "Vineyard",
+      "en_chars": 9589
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--bilgisayar_destekli_tasarim_ve_animasyon",
+      "name": "Bilgisayar Destekli Tasarım ve Animasyon",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Grafik tasarım",
+      "tr_chars": 9453,
+      "en_title": "Graphic design",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--bilgisayar_programciligi",
+      "name": "Bilgisayar Programcılığı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Bilgisayar programcılığı",
+      "tr_chars": 241,
+      "en_title": "Programmer",
+      "en_chars": 10714
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--buro_yonetimi_ve_yonetici_asistanligi",
+      "name": "Büro Yönetimi ve Yönetici Asistanlığı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Ankara Üniversitesi Açık ve Uzaktan Eğitim Fakültesi",
+      "tr_chars": 1195,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--buyukbas_hayvan_yetistiriciligi",
+      "name": "Büyükbaş Hayvan Yetiştiriciliği",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Hayvancılık",
+      "tr_chars": 3988,
+      "en_title": "Animal husbandry",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--deniz_ulastirma_ve_isletme_onlisans",
+      "name": "Deniz Ulaştırma ve İşletme Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Ulaştırma ve Altyapı Bakanlığı",
+      "tr_chars": 6920,
+      "en_title": "Ministry of Transport and Infrastructure (Turkey)",
+      "en_chars": 1850
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--diyaliz",
+      "name": "Diyaliz",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Diyaliz",
+      "tr_chars": 7315,
+      "en_title": "Kidney dialysis",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--dis_ticaret_onlisans",
+      "name": "Dış Ticaret Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Uluslararası ticaret",
+      "tr_chars": 4662,
+      "en_title": "International trade",
+      "en_chars": 16257
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--eczane_hizmetleri",
+      "name": "Eczane Hizmetleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Eczane",
+      "tr_chars": 2290,
+      "en_title": "Pharmacy (shop)",
+      "en_chars": 13103
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--elektronik_teknolojisi",
+      "name": "Elektronik Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Elektrik-Elektronik Teknolojisi Alanı",
+      "tr_chars": 912,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--elektronorofizyoloji",
+      "name": "Elektronörofizyoloji",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İzmir Konak Meslek Yüksekokulu",
+      "tr_chars": 1468,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--evde_hasta_bakimi",
+      "name": "Evde Hasta Bakımı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Hasta istismarı",
+      "tr_chars": 2723,
+      "en_title": "Patient abuse",
+      "en_chars": 7968
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--fidan_yetistiriciligi",
+      "name": "Fidan Yetiştiriciliği",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Boskoop",
+      "tr_chars": 1501,
+      "en_title": "Boskoop",
+      "en_chars": 5869
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--gemi_makineleri_isletme_onlisans",
+      "name": "Gemi Makineleri İşletme Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Gemi makinisti",
+      "tr_chars": 1085,
+      "en_title": "Engine officer",
+      "en_chars": 3183
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--gemi_insaati_onlisans",
+      "name": "Gemi İnşaatı Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Gemi inşaatı",
+      "tr_chars": 3091,
+      "en_title": "MV Ascension",
+      "en_chars": 4788
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--grafik_tasarimi_onlisans",
+      "name": "Grafik Tasarımı Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Grafik tasarım",
+      "tr_chars": 9453,
+      "en_title": "Graphic design",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--halkla_iliskiler_ve_tanitim_onlisans",
+      "name": "Halkla İlişkiler ve Tanıtım Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Halkla ilişkiler",
+      "tr_chars": 12474,
+      "en_title": "Public relations",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--harita_ve_kadastro",
+      "name": "Harita ve Kadastro",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Harita ve Kadastro Mühendisleri Odası",
+      "tr_chars": 477,
+      "en_title": "Land ownership in Turkey",
+      "en_chars": 7392
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--kabin_hizmetleri",
+      "name": "Kabin Hizmetleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Tek Kanatlılar",
+      "tr_chars": 3993,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--laboratuvar_teknolojisi",
+      "name": "Laboratuvar Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Sağlık teknolojisi",
+      "tr_chars": 2320,
+      "en_title": "Health technology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--lojistik_onlisans",
+      "name": "Lojistik Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Lojistik",
+      "tr_chars": 6143,
+      "en_title": "Logistics",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--makine_resim_ve_konstruksiyon",
+      "name": "Makine Resim ve Konstrüksiyon",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Adnan Menderes Üniversitesi Aydın Meslek Yüksekokulu",
+      "tr_chars": 2647,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--mekatronik_onlisans",
+      "name": "Mekatronik Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Mekatronik",
+      "tr_chars": 2977,
+      "en_title": "Mechatronics",
+      "en_chars": 11677
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--muhasebe_ve_vergi_uygulamalari",
+      "name": "Muhasebe ve Vergi Uygulamaları",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Vergi muhasebesi",
+      "tr_chars": 1020,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--nukleer_tip_teknikleri",
+      "name": "Nükleer Tıp Teknikleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Nükleer tıp",
+      "tr_chars": 11906,
+      "en_title": "Nuclear medicine",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--optisyenlik",
+      "name": "Optisyenlik",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Optisyen",
+      "tr_chars": 2388,
+      "en_title": "Optician",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--organik_tarim",
+      "name": "Organik Tarım",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Organik tarım",
+      "tr_chars": 5085,
+      "en_title": "Organic farming",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--ortopedik_protez_ve_ortez",
+      "name": "Ortopedik Protez ve Ortez",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İzmir Konak Meslek Yüksekokulu",
+      "tr_chars": 1468,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--patoloji_laboratuvar_teknikleri",
+      "name": "Patoloji Laboratuvar Teknikleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Patoloji",
+      "tr_chars": 10043,
+      "en_title": "Pathology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--perfuzyon_teknikleri",
+      "name": "Perfüzyon Teknikleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İzmir Konak Meslek Yüksekokulu",
+      "tr_chars": 1468,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--podoloji",
+      "name": "Podoloji",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Podoloji",
+      "tr_chars": 2205,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--polis_meslek_yuksekokulu_dersleri",
+      "name": "Polis Meslek Yüksekokulu Dersleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Polis meslek yüksekokulu",
+      "tr_chars": 638,
+      "en_title": "Hayrettin Demirbaş",
+      "en_chars": 783
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--radyoterapi",
+      "name": "Radyoterapi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Radyoterapi",
+      "tr_chars": 7661,
+      "en_title": "Radiation therapy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--rayli_sistemler_elektrik_elektronik_teknolojisi",
+      "name": "Raylı Sistemler Elektrik Elektronik Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Gümüşhane Üniversitesi",
+      "tr_chars": 6379,
+      "en_title": "Gümüşhane University",
+      "en_chars": 1035
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--rayli_sistemler_makine_teknolojisi",
+      "name": "Raylı Sistemler Makine Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Gümüşhane Üniversitesi",
+      "tr_chars": 6379,
+      "en_title": "Gümüşhane University",
+      "en_chars": 1035
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--rayli_sistemler_isletmeciligi",
+      "name": "Raylı Sistemler İşletmeciliği",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Beykoz Üniversitesi",
+      "tr_chars": 1306,
+      "en_title": "Beykoz University",
+      "en_chars": 1196
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--saglik_kurumlari_isletmeciligi",
+      "name": "Sağlık Kurumları İşletmeciliği",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Sibel Yiğitalp",
+      "tr_chars": 328,
+      "en_title": "Sibel Yiğitalp",
+      "en_chars": 2004
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--seracilik",
+      "name": "Seracılık",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Sera",
+      "tr_chars": 3080,
+      "en_title": "Greenhouse",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--sivil_hava_ulastirma_isletmeciligi_onlisans",
+      "name": "Sivil Hava Ulaştırma İşletmeciliği Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Dalaman Meslek Yüksekokulu",
+      "tr_chars": 559,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--sivil_havacilik_kabin_hizmetleri",
+      "name": "Sivil Havacılık Kabin Hizmetleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Tek Kanatlılar",
+      "tr_chars": 3993,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--sivil_savunma_ve_itfaiyecilik",
+      "name": "Sivil Savunma ve İtfaiyecilik",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Çankırı Karatekin Üniversitesi",
+      "tr_chars": 6772,
+      "en_title": "Çankırı Karatekin University",
+      "en_chars": 825
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--sosyal_hizmetler_onlisans",
+      "name": "Sosyal Hizmetler Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Aile ve Sosyal Hizmetler Bakanlığı",
+      "tr_chars": 6875,
+      "en_title": "Ministry of Family and Social Services",
+      "en_chars": 4585
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--su_urunleri_isletme_teknolojisi",
+      "name": "Su Ürünleri İşletme Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Su ürünleri mühendisliği",
+      "tr_chars": 2710,
+      "en_title": "Aquacultural engineering",
+      "en_chars": 2216
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--sualti_teknolojisi",
+      "name": "Sualtı Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Çok ölçekli kamuflaj",
+      "tr_chars": 312,
+      "en_title": "Multi-scale camouflage",
+      "en_chars": 5988
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--sut_ve_besi_hayvanciligi",
+      "name": "Süt ve Besi Hayvancılığı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Hayvancılık",
+      "tr_chars": 3988,
+      "en_title": "Animal husbandry",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--turizm_ve_otel_isletmeciligi_onlisans",
+      "name": "Turizm ve Otel İşletmeciliği Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Osman Sezener",
+      "tr_chars": 422,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--turizm_ve_seyahat_hizmetleri",
+      "name": "Turizm ve Seyahat Hizmetleri",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Dilek Öcalan",
+      "tr_chars": 443,
+      "en_title": "Dilek Öcalan",
+      "en_chars": 2642
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--tibbi_dokumantasyon_ve_sekreterlik",
+      "name": "Tıbbi Dokümantasyon ve Sekreterlik",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İstanbul Şişli Meslek Yüksekokulu",
+      "tr_chars": 1269,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--tibbi_tanitim_ve_pazarlama",
+      "name": "Tıbbi Tanıtım ve Pazarlama",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Atlas Üniversitesi",
+      "tr_chars": 3015,
+      "en_title": "Istanbul Atlas University",
+      "en_chars": 2625
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--tibbi_ve_aromatik_bitkiler",
+      "name": "Tıbbi ve Aromatik Bitkiler",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Tıbbi ve aromatik bitkiler",
+      "tr_chars": 1052,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--un_ve_unlu_mamuller_teknolojisi",
+      "name": "Un ve Unlu Mamuller Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Arjantin",
+      "tr_chars": 25000,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--ucak_teknolojisi",
+      "name": "Uçak Teknolojisi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Uçak",
+      "tr_chars": 7133,
+      "en_title": "Airplane",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--yat_isletme_ve_yonetimi",
+      "name": "Yat İşletme ve Yönetimi",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--yasli_bakimi",
+      "name": "Yaşlı Bakımı",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "",
+      "en_chars": 0
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--yerel_yonetimler",
+      "name": "Yerel Yönetimler",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "Morphou",
+      "en_chars": 5332
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--cay_tarimi_ve_isleme",
+      "name": "Çay Tarımı ve İşleme",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Çaykur",
+      "tr_chars": 2391,
+      "en_title": "Çaykur",
+      "en_chars": 909
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--ozel_guvenlik_ve_koruma",
+      "name": "Özel Güvenlik ve Koruma",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Özel Güvenlik Ve Koruma İşçileri Sendikası",
+      "tr_chars": 937,
+      "en_title": "General Directorate of Security (Turkey)",
+      "en_chars": 5132
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--ilk_ve_acil_yardim",
+      "name": "İlk ve Acil Yardım",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İlk yardım",
+      "tr_chars": 25000,
+      "en_title": "First aid",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--insaat_teknolojisi_onlisans",
+      "name": "İnşaat Teknolojisi Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Deniz teknolojisi mühendisliği",
+      "tr_chars": 1924,
+      "en_title": "Marine engineering",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--itfaiyecilik_ve_sivil_savunma",
+      "name": "İtfaiyecilik ve Sivil Savunma",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Çankırı Karatekin Üniversitesi",
+      "tr_chars": 6772,
+      "en_title": "Çankırı Karatekin University",
+      "en_chars": 825
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--is_sagligi_ve_guvenligi",
+      "name": "İş Sağlığı ve Güvenliği",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İş sağlığı ve güvenliği",
+      "tr_chars": 6825,
+      "en_title": "Occupational safety and health",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--is_sagligi_ve_guvenligi_onlisans",
+      "name": "İş Sağlığı ve Güvenliği Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "İş sağlığı ve güvenliği",
+      "tr_chars": 6825,
+      "en_title": "Occupational safety and health",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--on_lisans_programlari--is_ve_ugrasi_terapisi_onlisans",
+      "name": "İş ve Uğraşı Terapisi Ön Lisans",
+      "faculty_key": "on_lisans_programlari",
+      "tr_title": "Ergoterapi",
+      "tr_chars": 804,
+      "en_title": "Occupational therapy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--aws_certified_architect",
+      "name": "AWS Certified Architect",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Java (yazılım ortamı)",
+      "tr_chars": 1436,
+      "en_title": "Java (software platform)",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--cfa_chartered_financial_analyst",
+      "name": "CFA (Chartered Financial Analyst)",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Kıbrıs Futbol Federasyonu",
+      "tr_chars": 1055,
+      "en_title": "Cyprus Football Association",
+      "en_chars": 1649
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--cisco_ccna_ccnp",
+      "name": "Cisco CCNA / CCNP",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Cisco Systems",
+      "tr_chars": 1383,
+      "en_title": "Cisco",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--comptia_a_plus_sec_plus",
+      "name": "CompTIA A+ & Security+",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "CompTIA",
+      "tr_chars": 7717,
+      "en_title": "CompTIA",
+      "en_chars": 10358
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--delf_dalf_fransizca",
+      "name": "DELF / DALF Fransızca",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Türkçe ve Yabancı Dil Uygulama ve Araştırma Merkezi",
+      "tr_chars": 4465,
+      "en_title": "Ankara University, Turkish and Foreign Language Application and Research Center",
+      "en_chars": 3937
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--goethe_zertifikat_almanca",
+      "name": "Goethe-Zertifikat Almanca",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Almanca",
+      "tr_chars": 2772,
+      "en_title": "German language",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--google_cloud_professional",
+      "name": "Google Cloud Professional",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Google'ın ana hatları",
+      "tr_chars": 6834,
+      "en_title": "Outline of Google",
+      "en_chars": 6759
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--itil_v4_foundation",
+      "name": "ITIL v4 Foundation",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "",
+      "tr_chars": 0,
+      "en_title": "Information security",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--microsoft_azure_solutions",
+      "name": "Microsoft Azure Solutions",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Microsoft hesabı",
+      "tr_chars": 9012,
+      "en_title": "Microsoft account",
+      "en_chars": 10319
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--pmp_proje_yonetimi",
+      "name": "PMP Proje Yönetimi",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "PMP sertifikası",
+      "tr_chars": 5082,
+      "en_title": "Project Management Professional",
+      "en_chars": 7504
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--six_sigma_green_black_belt",
+      "name": "Six Sigma (Green / Black Belt)",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "Altı sigma",
+      "tr_chars": 21237,
+      "en_title": "Six Sigma",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--kariyer_ve_sertifikasyonlar--toefl_ielts_ingilizce",
+      "name": "TOEFL & IELTS İngilizce",
+      "faculty_key": "kariyer_ve_sertifikasyonlar",
+      "tr_title": "TOEFL",
+      "tr_chars": 2086,
+      "en_title": "Test of English as a Foreign Language",
+      "en_chars": 18240
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--finansal_okuryazarlik_ve_yatirim",
+      "name": "Finansal Okuryazarlık ve Yatırım",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Finansal okuryazarlık",
+      "tr_chars": 1571,
+      "en_title": "Financial literacy",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--hizli_ogrenme_teknikleri",
+      "name": "Hızlı Öğrenme Teknikleri",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "E-öğrenme",
+      "tr_chars": 18410,
+      "en_title": "Educational technology",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--liderlik_ve_ekip_yonetimi",
+      "name": "Liderlik ve Ekip Yönetimi",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Performans yönetimi",
+      "tr_chars": 1375,
+      "en_title": "Business performance management",
+      "en_chars": 7933
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--monk_mode_disiplin_sistemi",
+      "name": "Monk Mode Disiplin Sistemi",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Güvercin ırkları listesi",
+      "tr_chars": 10182,
+      "en_title": "List of pigeon breeds",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--muzakere_ve_ikna_sanati",
+      "name": "Müzakere ve İkna Sanatı",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Emevîler",
+      "tr_chars": 21180,
+      "en_title": "Umayyad Caliphate",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--stoisizm_ve_mental_dayaniklilik",
+      "name": "Stoisizm ve Mental Dayanıklılık",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Legalizm (Çin felsefesi)",
+      "tr_chars": 7052,
+      "en_title": "Legalism (Chinese philosophy)",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--sun_tzu_stratejik_dusunce",
+      "name": "Sun Tzu Stratejik Düşünce",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Topyekûn savaş",
+      "tr_chars": 17763,
+      "en_title": "Total war",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--meta_yetkinlikler_ve_gelisim--zaman_yonetimi_ve_u_u",
+      "name": "Zaman Yönetimi ve Üretkenlik Uygulamaları",
+      "faculty_key": "meta_yetkinlikler_ve_gelisim",
+      "tr_title": "Sağlık yönetimi",
+      "tr_chars": 12341,
+      "en_title": "Health administration",
+      "en_chars": 11705
+    },
+    {
+      "page_slug": "dept--epistemik--bilgi_ontolojisi",
+      "name": "Bilgi Ontolojisi",
+      "faculty_key": "epistemik",
+      "tr_title": "Gen Ontolojisi",
+      "tr_chars": 11300,
+      "en_title": "Gene Ontology",
+      "en_chars": 10012
+    },
+    {
+      "page_slug": "dept--epistemik--felsefi_sorgulama",
+      "name": "Felsefi Sorgulama",
+      "faculty_key": "epistemik",
+      "tr_title": "Felsefi kuruluşlar listesi",
+      "tr_chars": 52,
+      "en_title": "List of philosophical organizations",
+      "en_chars": 5029
+    },
+    {
+      "page_slug": "dept--epistemik--zihin_mimarisi",
+      "name": "Zihin Mimarisi",
+      "faculty_key": "epistemik",
+      "tr_title": "Mimarlık",
+      "tr_chars": 5534,
+      "en_title": "Architecture",
+      "en_chars": 20000
+    },
+    {
+      "page_slug": "dept--genel--afet_yonetimi_ve_acil_durum_teknolojileri",
+      "name": "Afet Yönetimi ve Acil Durum Teknolojileri",
+      "faculty_key": "genel",
+      "tr_title": "Amatör telsiz afet iletişimi",
+      "tr_chars": 3119,
+      "en_title": "Amateur radio emergency communications",
+      "en_chars": 13895
+    },
+    {
+      "page_slug": "dept--genel--erasmus_ve_global_degisim_programlari",
+      "name": "Erasmus ve Global Değişim Programları",
+      "faculty_key": "genel",
+      "tr_title": "Öğrenci değişim programı",
+      "tr_chars": 15186,
+      "en_title": "Student exchange program",
+      "en_chars": 11969
+    },
+    {
+      "page_slug": "dept--genel--staj_ve_profesyonel_is_hayati_giris",
+      "name": "Staj ve Profesyonel İş Hayatı Giriş",
+      "faculty_key": "genel",
+      "tr_title": "Almanya'da eğitim",
+      "tr_chars": 22561,
+      "en_title": "Education in Germany",
+      "en_chars": 20000
+    }
+  ]
+}

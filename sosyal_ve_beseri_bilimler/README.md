@@ -319,4 +319,24 @@
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Global, regional, and national incidence, prevalence, and years lived with disability for 354 diseases and injuries for 195 countries and territories, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017](https://www.thelancet.com/article/S0140673618322797/pdf) | Spencer Lewis James, Degu Abate et al. | 2018 | 16,260 | The Lancet |
+| [GPT-4o System Card](https://arxiv.org/pdf/2410.21276) | OpenAI, : et al. | 2024 | 12,094 | arXiv |
+| [Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016](https://www.thelancet.com/article/S0140673617321542/pdf) | Theo Vos, Amanuel Alemu Abajobir et al. | 2017 | 9,519 | The Lancet |
+| [Economics and Identity](http://hdl.handle.net/10161/1993) | George A. Akerlof, Rachel E. Kranton | 2000 | 7,250 | The Quarterly Journal of Economics |
+| [A Value-Belief-Norm Theory of Support for Social Movements: The Case of Environmentalism](https://cedar.wwu.edu/hcop_facpubs/1) | Paul C. Stern, Thomas M. Dietz et al. | 1999 | 6,452 | Western CEDAR (Western Washington University) |
+| [The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure.](https://ucalgary.scholaris.ca/bitstreams/2376d7f2-d1c3-4ffe-ae50-4b9f7d88841a/download) | Piers Steel | 2007 | 6,043 | Psychological Bulletin |
+| [Wicked Problems in Design Thinking](https://revistasojs.ucaldas.edu.co/index.php/kepes/article/download/477/402) | Richard Buchanan | 1992 | 5,996 | Design Issues |
+| [Identity and interaction: a sociocultural linguistic approach](https://escholarship.org/content/qt5tk670n8/qt5tk670n8.pdf) | Mary Bucholtz, Kira Hall | 2005 | 5,828 | Discourse Studies |
+| [Global, regional, and national age-sex specific mortality for 264 causes of death, 1980–2016: a systematic analysis for the Global Burden of Disease Study 2016](https://www.thelancet.com/article/S0140673617321529/pdf) | Mohsen Naghavi, Amanuel Alemu Abajobir et al. | 2017 | 5,818 | The Lancet |
+| [Are We There Yet? Data Saturation in Qualitative Research](https://nsuworks.nova.edu/cgi/viewcontent.cgi?article=2281&context=tqr) | Patricia I Fusch, Lawrence Ness | 2015 | 5,462 | The Qualitative Report |
+
+> Tüm fakülte literatürü: [`sosyal_ve_beseri_bilimler.jsonl`](../datasets/openalex_papers/papers_by_faculty/sosyal_ve_beseri_bilimler.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)

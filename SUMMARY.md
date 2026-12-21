@@ -592,3 +592,27 @@ Bu dosya otomatik olarak oluşturulmuştur. Tüm sektörler uluslararası akadem
 | **59** | [Kategori Teorisi, Homotopi Tip Teorisi (HoTT) ve Lean 4 ile Biçimsel İspat Mimarisi](temel_bilimler/matematik/04_Arastirma_ve_Bitirme/arastirma_kategori_teorisi_ve_formal_ispat_sistemleri.md) | Matematik | 🧪 Temel Fen | Functor/Doğal Dönüşüm, Curry-Howard Eşbiçimliliği, Lean 4 |
 | **60** | [Moleküler Gastronomi: Maillard Kinetiği, Isı İletimi ve Hassas Fermantasyon](turizm_ve_gastronomi/gastronomi_ve_mutfak_sanatlari/04_Arastirma_ve_Bitirme/arastirma_molekuler_gastronomi_maillard_kinetigi_ve_fermantasyon.md) | Gastronomi ve Mutfak Sanatları | 🏨 Turizm & Gastronomi | Maillard Reaksiyon Kinetiği, Fourier Isı Difüzyonu, Monod Fermantasyon Dinamiği, Enzimatik Lezzet Tasarımı |
 
+## 📦 Açık Akademik Veri & Görsel Korpusu İndeksi (16,686 Kayıt · 899 Görsel)
+
+| Veri Seti | Konum | Kayıt | Boyut (MB) | Lisans |
+| :--- | :--- | ---: | ---: | :--- |
+| **MIT OpenCourseWare Ders Kataloğu** | `datasets/mit_ocw/mit_ocw_courses.jsonl` | 2,585 | 3.54 | CC BY-NC-SA 4.0 |
+| **OpenAlex Küresel Bilgi Taksonomisi** | `datasets/openalex_taxonomy/topics_all.jsonl` | 4,516 | 14.28 | CC0 1.0 |
+| **OpenAlex En Çok Atıf Alan Açık Erişim Makaleleri (21 Fakülte)** | `datasets/openalex_papers/papers_by_faculty` | 4,200 | 8.25 | CC0 metadata / OA |
+| **Wikipedia (TR) 374 Disiplin Korpusu** | `datasets/wikipedia_corpus/disciplines_tr.jsonl` | 357 | 2.93 | CC BY-SA 4.0 |
+| **Wikipedia (EN) 374 Disiplin Korpusu** | `datasets/wikipedia_corpus/disciplines_en.jsonl` | 312 | 4.49 | CC BY-SA 4.0 |
+| **OpenStax Hakemli Açık Ders Kitapları** | `datasets/openstax_textbooks/books.jsonl` | 130 | 0.24 | CC BY 4.0 / CC BY-NC-SA |
+| **OpenLibrary Üniversite Ders Kitabı Bibliyografyası** | `datasets/openlibrary_textbooks/textbooks.jsonl` | 2,792 | 1.26 | CC0 / Public Metadata |
+| **arXiv Bilimsel Ön Baskı Makaleleri (20 Kategori)** | `datasets/arxiv_papers/arxiv_papers.jsonl` | 1,794 | 2.57 | arXiv / Open Metadata |
+
+| Görsel Koleksiyonu | Klasör | Dosya | Boyut (MB) |
+| :--- | :--- | ---: | ---: |
+| **departments** | `assets/departments/` | 368 | 77.25 |
+| **diagrams** | `assets/diagrams/` | 180 | 35.13 |
+| **faculties** | `assets/faculties/` | 18 | 13.38 |
+| **mit_ocw** | `assets/mit_ocw/` | 140 | 6.61 |
+| **polymaths** | `assets/polymaths/` | 66 | 17.87 |
+| **textbooks** | `assets/textbooks/` | 127 | 1.58 |
+
+Detaylar: [Veri Kataloğu (`datasets/DATASET_CATALOG.md`)](datasets/DATASET_CATALOG.md) · [Görsel Manifesti (`assets/VISUAL_CORPUS_MANIFEST.json`)](assets/VISUAL_CORPUS_MANIFEST.json)
+

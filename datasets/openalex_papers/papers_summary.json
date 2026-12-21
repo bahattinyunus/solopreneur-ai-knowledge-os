@@ -1,0 +1,132 @@
+{
+  "faculties": 21,
+  "total_papers": 4200,
+  "by_faculty": {
+    "askeri_bilimler_ve_savunma_teknolojileri": {
+      "faculty_title": "⚔️ Savunma Sanayii, Harp Doktrini & Askeri Strateji",
+      "query": "military strategy defense technology cybersecurity warfare",
+      "papers": 200,
+      "total_citations": 65406
+    },
+    "edebiyat_ve_diller": {
+      "faculty_title": "📚 Filoloji, Dilbilim & Dünya Edebiyatı",
+      "query": "linguistics comparative literature translation philology",
+      "papers": 200,
+      "total_citations": 34728
+    },
+    "epistemik": {
+      "faculty_title": "👁️ Epistemik Vizyon & Bilgi Felsefesi",
+      "query": "epistemology philosophy of science knowledge representation logic",
+      "papers": 200,
+      "total_citations": 284684
+    },
+    "genel": {
+      "faculty_title": "📂 Genel Metodoloji, Arşiv & Ortak Alanlar",
+      "query": "higher education curriculum design pedagogy learning science",
+      "papers": 200,
+      "total_citations": 534031
+    },
+    "guzel_sanatlar": {
+      "faculty_title": "🖼️ Güzel Sanatlar, Estetik & Görsel Kültür",
+      "query": "fine arts musicology visual culture aesthetics art history",
+      "papers": 200,
+      "total_citations": 14942
+    },
+    "hukuk_bilimi": {
+      "faculty_title": "⚖️ Adalet, Hukuk Kuramı & Yasal Düzen",
+      "query": "constitutional law international law jurisprudence legal theory",
+      "papers": 200,
+      "total_citations": 115622
+    },
+    "ilahiyat_ve_din": {
+      "faculty_title": "📚 İlahiyat, Dinler Tarihi & Karşılaştırmalı Felsefe",
+      "query": "theology comparative religion islamic philosophy religious studies",
+      "papers": 200,
+      "total_citations": 51015
+    },
+    "iletisim": {
+      "faculty_title": "📡 İletişim, Medya Ekolojisi & Dijital Anlatı",
+      "query": "mass communication journalism media studies digital media",
+      "papers": 200,
+      "total_citations": 255756
+    },
+    "kariyer_ve_sertifikasyonlar": {
+      "faculty_title": "🚀 Kariyer, Portfolyo, Standartlar & Sertifikasyon",
+      "query": "professional certification engineering standards competency framework",
+      "papers": 200,
+      "total_citations": 251233
+    },
+    "meta_muhendislik": {
+      "faculty_title": "🛠️ Mühendislik & İleri Teknoloji Bilimleri",
+      "query": "artificial intelligence software engineering robotics systems engineering",
+      "papers": 200,
+      "total_citations": 879259
+    },
+    "meta_yetkinlikler_ve_gelisim": {
+      "faculty_title": "🧠 Meta-Zihin, Otonom İrade & Bilişsel Disiplin",
+      "query": "critical thinking metacognition cognitive science productivity",
+      "papers": 200,
+      "total_citations": 88816
+    },
+    "mimarlik_ve_tasarim": {
+      "faculty_title": "🏛️ Mimarlık, Tasarım & Mekânsal Şehircilik",
+      "query": "architecture urban planning industrial design sustainable design",
+      "papers": 200,
+      "total_citations": 438787
+    },
+    "ogretmenlik": {
+      "faculty_title": "🎓 Eğitim Fakültesi, Pedagoji & Didaktik",
+      "query": "teacher education instructional design curriculum pedagogy",
+      "papers": 200,
+      "total_citations": 541716
+    },
+    "on_lisans_programlari": {
+      "faculty_title": "📋 Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler",
+      "query": "vocational education technical training applied sciences curriculum",
+      "papers": 200,
+      "total_citations": 208234
+    },
+    "ozel_arastirma_alanlari": {
+      "faculty_title": "🔬 Özel Araştırma, Füzyon & Sınır Disiplinler",
+      "query": "quantum computing bioinformatics nanotechnology space exploration",
+      "papers": 200,
+      "total_citations": 37345
+    },
+    "saglik": {
+      "faculty_title": "🩺 Sağlık Bilimleri, Klinik Tıp & Yaşam",
+      "query": "clinical medicine pharmacology nursing biomedical science epidemiology",
+      "papers": 200,
+      "total_citations": 297942
+    },
+    "sosyal_ve_beseri_bilimler": {
+      "faculty_title": "⚖️ Sosyal, Beşeri, İdari & Davranışsal Bilimler",
+      "query": "economics sociology psychology political science anthropology history",
+      "papers": 200,
+      "total_citations": 314240
+    },
+    "spor_bilimleri": {
+      "faculty_title": "🏅 Spor Bilimleri, Kinetik & Fiziksel Performans",
+      "query": "sports science exercise physiology biomechanics kinesiology",
+      "papers": 200,
+      "total_citations": 57226
+    },
+    "tarim_ve_ziraat_bilimleri": {
+      "faculty_title": "🌱 Tarım, Ziraat, Biyosistem & Doğa Bilimleri",
+      "query": "agronomy precision agriculture crop science soil science horticulture",
+      "papers": 200,
+      "total_citations": 122658
+    },
+    "temel_bilimler": {
+      "faculty_title": "🧪 Temel Fen Bilimleri (Fizik, Kimya, Matematik)",
+      "query": "mathematics theoretical physics chemistry molecular biology astronomy",
+      "papers": 200,
+      "total_citations": 81372
+    },
+    "turizm_ve_gastronomi": {
+      "faculty_title": "🏨 Turizm, Ağırlama & Gastronomi Sanatı",
+      "query": "tourism management hospitality gastronomy food science",
+      "papers": 200,
+      "total_citations": 55000
+    }
+  }
+}

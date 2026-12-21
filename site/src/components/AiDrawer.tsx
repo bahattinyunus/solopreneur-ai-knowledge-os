@@ -32,7 +32,7 @@ export function AiDrawer() {
         {
           id: "welcome",
           role: "assistant",
-          content: `Merhaba! Ben **ULUĞ AI**. ${s.uni_disciplines.toLocaleString("tr-TR")} üniversite bölümü, ${s.course_modules.toLocaleString("tr-TR")} ders modülü ve ${s.monographs.toLocaleString("tr-TR")} araştırma monografı üzerinde sana çalışma planı çıkarabilir, bölüm karşılaştırabilir veya quiz üretebilirim.`,
+          content: `Merhaba! Ben **ULUĞ AI**. ${s.uni_disciplines.toLocaleString("tr-TR")} üniversite bölümü, ${s.course_modules.toLocaleString("tr-TR")} ders modülü, ${s.monographs.toLocaleString("tr-TR")} araştırma monografı ve ${(s.corpus_records || 0).toLocaleString("tr-TR")} açık akademik veri kaydı (MIT OCW, OpenAlex, arXiv, OpenStax) üzerinde sana çalışma planı çıkarabilir, bölüm karşılaştırabilir veya quiz üretebilirim.`,
           ts: Date.now(),
         },
       ]
@@ -48,15 +48,17 @@ export function AiDrawer() {
       content: trimmed,
       ts: Date.now(),
     }
+    const history = messages.map((m) => ({ role: m.role, content: m.content }))
     setMessages((prev) => [...prev, userMsg])
     setInput("")
     setBusy(true)
-    const reply = await askUlugAi(trimmed, catalog, state.aiSettings)
+    const reply = await askUlugAi(trimmed, catalog, state.aiSettings, history)
     setMessages((prev) => [
       ...prev,
       {
         id: `a-${Date.now()}`,
         role: "assistant",
+        mode: reply.mode,
         content: reply.text,
         links: reply.links,
         ts: Date.now(),
@@ -140,8 +142,15 @@ export function AiDrawer() {
                 }`}
               >
                 {m.role === "assistant" ? (
-                  <div className="prose prose-xs prose-zinc dark:prose-invert max-w-none">
-                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
+                  <div className="space-y-1">
+                    {m.mode && (
+                      <div className="font-mono text-[9px] font-semibold uppercase tracking-wider text-indigo-500">
+                        {m.mode}
+                      </div>
+                    )}
+                    <div className="prose prose-xs prose-zinc dark:prose-invert max-w-none">
+                      <ReactMarkdown remarkPlugins={[remarkGfm]}>{m.content}</ReactMarkdown>
+                    </div>
                   </div>
                 ) : (
                   m.content

@@ -1,0 +1,1622 @@
+{
+  "anatomy/01_human_body.jpg": {
+    "bytes": 164132,
+    "category": "anatomy",
+    "file": "anatomy/01_human_body.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Human body",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Anatomical_Male_Figure_Showing_Heart%2C_Lungs%2C_and_Main_Arteries.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "anatomy/02_human_mouth.jpg": {
+    "bytes": 172487,
+    "category": "anatomy",
+    "file": "anatomy/02_human_mouth.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Human mouth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Detailed_view_of_the_inside_of_the_human_mouth.jpg/960px-Detailed_view_of_the_inside_of_the_human_mouth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "anatomy/03_human_brain.jpg": {
+    "bytes": 122598,
+    "category": "anatomy",
+    "file": "anatomy/03_human_brain.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Human brain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brain_autopsy_lateral_view.jpg/960px-Brain_autopsy_lateral_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "anatomy/04_male_reproductive_system.png": {
+    "bytes": 243632,
+    "category": "anatomy",
+    "file": "anatomy/04_male_reproductive_system.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Male reproductive system",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Male_anatomy_1.png/960px-Male_anatomy_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "anatomy/05_internal_pudendal_artery.png": {
+    "bytes": 809568,
+    "category": "anatomy",
+    "file": "anatomy/05_internal_pudendal_artery.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Internal pudendal artery",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Internal_iliac_branches.PNG/960px-Internal_iliac_branches.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "architecture_plan/01_seagram_building_floor_plan.png": {
+    "bytes": 371934,
+    "category": "architecture_plan",
+    "file": "architecture_plan/01_seagram_building_floor_plan.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Seagram_Building_Floor_Plan.png",
+    "title": "File:Seagram Building Floor Plan.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Seagram_Building_Floor_Plan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "architecture_plan/02_kur_umlija_madrasa_in_sarajevo_ground_floor_plan.png": {
+    "bytes": 257955,
+    "category": "architecture_plan",
+    "file": "architecture_plan/02_kur_umlija_madrasa_in_sarajevo_ground_floor_plan.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kur%C5%A1umlija_Madrasa_in_Sarajevo_-_ground_floor_plan_(1887).png",
+    "title": "File:Kuršumlija Madrasa in Sarajevo - ground floor plan (1887).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kur%C5%A1umlija_Madrasa_in_Sarajevo_-_ground_floor_plan_%281887%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "architecture_plan/03_palacio_de_aldama_havana_autocad_floor_plan_firs.jpg": {
+    "bytes": 73436,
+    "category": "architecture_plan",
+    "file": "architecture_plan/03_palacio_de_aldama_havana_autocad_floor_plan_firs.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palacio_de_Aldama_Havana_Autocad_Floor_Plan_First_Floor.jpg",
+    "title": "File:Palacio de Aldama Havana Autocad Floor Plan First Floor.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Palacio_de_Aldama_Havana_Autocad_Floor_Plan_First_Floor.jpg/960px-Palacio_de_Aldama_Havana_Autocad_Floor_Plan_First_Floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "architecture_plan/04_architectural_floor_plan_of_the_kamala_narayana.jpg": {
+    "bytes": 72702,
+    "category": "architecture_plan",
+    "file": "architecture_plan/04_architectural_floor_plan_of_the_kamala_narayana.jpg",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Architectural_floor_plan_of_the_Kamala_Narayana_temple,_Degaon_Karnataka.jpg",
+    "title": "File:Architectural floor plan of the Kamala Narayana temple, Degaon Karnataka.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Architectural_floor_plan_of_the_Kamala_Narayana_temple%2C_Degaon_Karnataka.jpg/960px-Architectural_floor_plan_of_the_Kamala_Narayana_temple%2C_Degaon_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "architecture_plan/05_notre_dame_de_paris_floor_plan_with_compendious.png": {
+    "bytes": 598521,
+    "category": "architecture_plan",
+    "file": "architecture_plan/05_notre_dame_de_paris_floor_plan_with_compendious.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_Floor_Plan_with_Compendious_List_and_Labels.png",
+    "title": "File:Notre-Dame de Paris Floor Plan with Compendious List and Labels.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Notre-Dame_de_Paris_Floor_Plan_with_Compendious_List_and_Labels.png/960px-Notre-Dame_de_Paris_Floor_Plan_with_Compendious_List_and_Labels.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "botany_flower/01_flowering_plant.jpg": {
+    "bytes": 165210,
+    "category": "botany_flower",
+    "file": "botany_flower/01_flowering_plant.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Flowering plant",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ranunculus_repens_1_%28cropped%29.JPG/960px-Ranunculus_repens_1_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "botany_flower/02_flower.jpg": {
+    "bytes": 136814,
+    "category": "botany_flower",
+    "file": "botany_flower/02_flower.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Flower",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Magnolia_grandiflora_-_flower_1.jpg/960px-Magnolia_grandiflora_-_flower_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "botany_flower/03_plant_stem.jpg": {
+    "bytes": 84258,
+    "category": "botany_flower",
+    "file": "botany_flower/03_plant_stem.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Plant stem",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Plant_nodes_c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "botany_flower/04_botany.jpg": {
+    "bytes": 184131,
+    "category": "botany_flower",
+    "file": "botany_flower/04_botany.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Botany",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Myris_fragr_Fr_080112-3294_ltn.jpg/960px-Myris_fragr_Fr_080112-3294_ltn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "botany_flower/05_pseudanthium.jpg": {
+    "bytes": 187250,
+    "category": "botany_flower",
+    "file": "botany_flower/05_pseudanthium.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Pseudanthium",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flower_July_2011-2_1_cropped.jpg/960px-Flower_July_2011-2_1_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "bridge_truss/01_long_truss_bushing_cb_versailles_sp_00003r.jpg": {
+    "bytes": 61987,
+    "category": "bridge_truss",
+    "file": "bridge_truss/01_long_truss_bushing_cb_versailles_sp_00003r.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Long_Truss_Bushing_CB_(Versailles_SP)_00003r.jpg",
+    "title": "File:Long Truss Bushing CB (Versailles SP) 00003r.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Long_Truss_Bushing_CB_%28Versailles_SP%29_00003r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "bridge_truss/02_hayden_bridge_spanning_mckenzie_river_at_souther.png": {
+    "bytes": 221928,
+    "category": "bridge_truss",
+    "file": "bridge_truss/02_hayden_bridge_spanning_mckenzie_river_at_souther.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hayden_Bridge,_Spanning_McKenzie_River_at_Southern_Pacific_Railroad_(moved_from_Springfield,_Lake_County,_OR),_Springfield,_Lane_County,_OR_HAER_ORE,20-SPRIF,2-_(sheet_3_of_4).png",
+    "title": "File:Hayden Bridge, Spanning McKenzie River at Southern Pacific Railroad (moved from Springfield, Lake County, OR), Springfield, Lane County, OR HAER ORE,20-SPRIF,2- (sheet 3 of 4).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hayden_Bridge%2C_Spanning_McKenzie_River_at_Southern_Pacific_Railroad_%28moved_from_Springfield%2C_Lake_County%2C_OR%29%2C_Springfield%2C_Lane_County%2C_OR_HAER_ORE%2C20-SPRIF%2C2-_%28sheet_3_of_4%29.png/960px-thumbnail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "bridge_truss/03_hayden_bridge_spanning_mckenzie_river_at_souther.png": {
+    "bytes": 192428,
+    "category": "bridge_truss",
+    "file": "bridge_truss/03_hayden_bridge_spanning_mckenzie_river_at_souther.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hayden_Bridge,_Spanning_McKenzie_River_at_Southern_Pacific_Railroad_(moved_from_Springfield,_Lake_County,_OR),_Springfield,_Lane_County,_OR_HAER_ORE,20-SPRIF,2-_(sheet_2_of_4).png",
+    "title": "File:Hayden Bridge, Spanning McKenzie River at Southern Pacific Railroad (moved from Springfield, Lake County, OR), Springfield, Lane County, OR HAER ORE,20-SPRIF,2- (sheet 2 of 4).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hayden_Bridge%2C_Spanning_McKenzie_River_at_Southern_Pacific_Railroad_%28moved_from_Springfield%2C_Lake_County%2C_OR%29%2C_Springfield%2C_Lane_County%2C_OR_HAER_ORE%2C20-SPRIF%2C2-_%28sheet_2_of_4%29.png/960px-thumbnail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "bridge_truss/04_hayden_bridge_banner.png": {
+    "bytes": 44755,
+    "category": "bridge_truss",
+    "file": "bridge_truss/04_hayden_bridge_banner.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hayden_Bridge_banner.png",
+    "title": "File:Hayden Bridge banner.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hayden_Bridge_banner.png/960px-Hayden_Bridge_banner.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "bridge_truss/05_inkedhayden_bridge_spanning_mckenzie_river_at_so.png": {
+    "bytes": 144398,
+    "category": "bridge_truss",
+    "file": "bridge_truss/05_inkedhayden_bridge_spanning_mckenzie_river_at_so.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:InkedHayden_Bridge,_Spanning_McKenzie_River_at_Southern_Pacific_Railroad_(moved_from_Springfield,_Lake_County,_OR),_Springfield,_Lane_County,_OR_HAER_ORE,20-SPRIF,2-_(sheet_1_of_4)_LI_(maps).png",
+    "title": "File:InkedHayden Bridge, Spanning McKenzie River at Southern Pacific Railroad (moved from Springfield, Lake County, OR), Springfield, Lane County, OR HAER ORE,20-SPRIF,2- (sheet 1 of 4) LI (maps).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/InkedHayden_Bridge%2C_Spanning_McKenzie_River_at_Southern_Pacific_Railroad_%28moved_from_Springfield%2C_Lake_County%2C_OR%29%2C_Springfield%2C_Lane_County%2C_OR_HAER_ORE%2C20-SPRIF%2C2-_%28sheet_1_of_4%29_LI_%28maps%29.png/960px-thumbnail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "calculus/01_antiderivative.png": {
+    "bytes": 6930,
+    "category": "calculus",
+    "file": "calculus/01_antiderivative.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Antiderivative",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Slope_Field.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "cell_biology/01_cell_cycle.png": {
+    "bytes": 323686,
+    "category": "cell_biology",
+    "file": "cell_biology/01_cell_cycle.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Cell cycle",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Normal_Cell_Life_Cycle.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "cell_biology/02_cell_nucleus.jpg": {
+    "bytes": 30683,
+    "category": "cell_biology",
+    "file": "cell_biology/02_cell_nucleus.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Cell nucleus",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/HeLa_cells_stained_with_Hoechst_33258.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "cell_biology/03_endoplasmic_reticulum.png": {
+    "bytes": 543006,
+    "category": "cell_biology",
+    "file": "cell_biology/03_endoplasmic_reticulum.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Endoplasmic reticulum",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Blausen_0350_EndoplasmicReticulum.png/960px-Blausen_0350_EndoplasmicReticulum.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cell_biology/04_protist.jpg": {
+    "bytes": 324919,
+    "category": "cell_biology",
+    "file": "cell_biology/04_protist.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Protist",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Protist_collage_2.jpg/960px-Protist_collage_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cell_biology/05_yeast.jpg": {
+    "bytes": 96881,
+    "category": "cell_biology",
+    "file": "cell_biology/05_yeast.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Yeast",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/S_cerevisiae_under_DIC_microscopy.jpg/960px-S_cerevisiae_under_DIC_microscopy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "climate_map/01_koppen_geiger_climate_classification_map_1980_20.png": {
+    "bytes": 236466,
+    "category": "climate_map",
+    "file": "climate_map/01_koppen_geiger_climate_classification_map_1980_20.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ppen-Geiger_Climate_Classification_Map_(1980%E2%80%932016)_no_borders.png",
+    "title": "File:Köppen-Geiger Climate Classification Map (1980–2016) no borders.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/K%C3%B6ppen-Geiger_Climate_Classification_Map_%281980%E2%80%932016%29_no_borders.png/960px-K%C3%B6ppen-Geiger_Climate_Classification_Map_%281980%E2%80%932016%29_no_borders.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "climate_map/02_koppen_geiger_climate_classification_1980_2016.png": {
+    "bytes": 360212,
+    "category": "climate_map",
+    "file": "climate_map/02_koppen_geiger_climate_classification_1980_2016.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ppen-Geiger_climate_classification_(1980-2016).png",
+    "title": "File:Köppen-Geiger climate classification (1980-2016).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/K%C3%B6ppen-Geiger_climate_classification_%281980-2016%29.png/960px-K%C3%B6ppen-Geiger_climate_classification_%281980-2016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "climate_map/03_koppen_geiger_climate_classification_map_2071_21.png": {
+    "bytes": 240871,
+    "category": "climate_map",
+    "file": "climate_map/03_koppen_geiger_climate_classification_map_2071_21.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6ppen-Geiger_Climate_Classification_Map_(2071%E2%80%932100)_no_borders.png",
+    "title": "File:Köppen-Geiger Climate Classification Map (2071–2100) no borders.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/K%C3%B6ppen-Geiger_Climate_Classification_Map_%282071%E2%80%932100%29_no_borders.png/960px-K%C3%B6ppen-Geiger_Climate_Classification_Map_%282071%E2%80%932100%29_no_borders.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "climate_map/04_koppen_classification_world_map_2071_2100_3c_bor.png": {
+    "bytes": 221562,
+    "category": "climate_map",
+    "file": "climate_map/04_koppen_classification_world_map_2071_2100_3c_bor.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Koppen_classification_world_map_2071-2100_-3C_borderless.png",
+    "title": "File:Koppen classification world map 2071-2100 -3C borderless.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Koppen_classification_world_map_2071-2100_-3C_borderless.png/960px-Koppen_classification_world_map_2071-2100_-3C_borderless.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "climate_map/05_koppen_classification_world_map_1991_2020_3c_bor.png": {
+    "bytes": 223246,
+    "category": "climate_map",
+    "file": "climate_map/05_koppen_classification_world_map_1991_2020_3c_bor.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Koppen_classification_world_map_1991-2020_-3C_borderless.png",
+    "title": "File:Koppen classification world map 1991-2020 -3C borderless.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Koppen_classification_world_map_1991-2020_-3C_borderless.png/960px-Koppen_classification_world_map_1991-2020_-3C_borderless.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "color_theory/01_color_wheel.png": {
+    "bytes": 168389,
+    "category": "color_theory",
+    "file": "color_theory/01_color_wheel.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Color wheel",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Linear_RGB_color_wheel.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "color_theory/02_color_theory.jpg": {
+    "bytes": 105550,
+    "category": "color_theory",
+    "file": "color_theory/02_color_theory.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Color theory",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/GoetheFarbkreis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "color_theory/03_color_triangle.jpg": {
+    "bytes": 104375,
+    "category": "color_theory",
+    "file": "color_theory/03_color_triangle.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Color triangle",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Lichtenberg_color_triangle_Tobias_Mayer_1775.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "color_theory/04_color.jpg": {
+    "bytes": 131757,
+    "category": "color_theory",
+    "file": "color_theory/04_color.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Color",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/960px-Colouring_pencils.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "color_theory/05_hue.png": {
+    "bytes": 63996,
+    "category": "color_theory",
+    "file": "color_theory/05_hue.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Hue",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Colors-i54-ring.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "computer_architecture/01_hack_computer_block_diagram.png": {
+    "bytes": 116180,
+    "category": "computer_architecture",
+    "file": "computer_architecture/01_hack_computer_block_diagram.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hack_Computer_Block_Diagram.png",
+    "title": "File:Hack Computer Block Diagram.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Hack_Computer_Block_Diagram.png/960px-Hack_Computer_Block_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "computer_architecture/02_mit_6_823_computer_system_architecture_fall_2005.jpg": {
+    "bytes": 326290,
+    "category": "computer_architecture",
+    "file": "computer_architecture/02_mit_6_823_computer_system_architecture_fall_2005.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MIT_6.823_Computer_System_Architecture,_Fall_2005_-_P-4_Microarchitecture_-_4472656667.jpg",
+    "title": "File:MIT 6.823 Computer System Architecture, Fall 2005 - P-4 Microarchitecture - 4472656667.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/MIT_6.823_Computer_System_Architecture%2C_Fall_2005_-_P-4_Microarchitecture_-_4472656667.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "computer_architecture/03_cdc_cyber_170_cpu_architecture.png": {
+    "bytes": 212265,
+    "category": "computer_architecture",
+    "file": "computer_architecture/03_cdc_cyber_170_cpu_architecture.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CDC_Cyber_170_CPU_architecture.png",
+    "title": "File:CDC Cyber 170 CPU architecture.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/CDC_Cyber_170_CPU_architecture.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "computer_architecture/04_item.jpg": {
+    "bytes": 28357,
+    "category": "computer_architecture",
+    "file": "computer_architecture/04_item.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D8%B4.jpg",
+    "title": "File:ذاكرة الكاش.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D8%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "crispr/01_the_schematic_diagram_of_crispr_cas9.webp": {
+    "bytes": 34514,
+    "category": "crispr",
+    "file": "crispr/01_the_schematic_diagram_of_crispr_cas9.webp",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_schematic_diagram_of_CRISPR-Cas9.webp",
+    "title": "File:The schematic diagram of CRISPR-Cas9.webp",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/The_schematic_diagram_of_CRISPR-Cas9.webp/960px-The_schematic_diagram_of_CRISPR-Cas9.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "crispr/02_crispr.png": {
+    "bytes": 565268,
+    "category": "crispr",
+    "file": "crispr/02_crispr.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "CRISPR",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/4QYZ.png/960px-4QYZ.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "crispr/03_cas9.png": {
+    "bytes": 696789,
+    "category": "crispr",
+    "file": "crispr/03_cas9.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Cas9",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png/960px-Streptococcus_pyogenes_Cas9-DNA-RNA_complex_PDB_4OO8.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "crispr/04_gene_knockout.png": {
+    "bytes": 85285,
+    "category": "crispr",
+    "file": "crispr/04_gene_knockout.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Gene knockout",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/XBio_illustration_%E2%80%93_Gene_Knockout.png/960px-XBio_illustration_%E2%80%93_Gene_Knockout.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "crispr/05_gene_targeting.jpg": {
+    "bytes": 177828,
+    "category": "crispr",
+    "file": "crispr/05_gene_targeting.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Gene targeting",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/ChimericMouseWithPups.jpg/960px-ChimericMouseWithPups.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cryptography/01_public_key_cryptography_confodentiality.png": {
+    "bytes": 57183,
+    "category": "cryptography",
+    "file": "cryptography/01_public_key_cryptography_confodentiality.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Public_Key_Cryptography_-_Confodentiality.png",
+    "title": "File:Public Key Cryptography - Confodentiality.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Public_Key_Cryptography_-_Confodentiality.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cryptography/02_public_key_cryptography_authentication.png": {
+    "bytes": 57934,
+    "category": "cryptography",
+    "file": "cryptography/02_public_key_cryptography_authentication.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Public_Key_Cryptography_-_Authentication.png",
+    "title": "File:Public Key Cryptography - Authentication.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Public_Key_Cryptography_-_Authentication.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cryptography/03_public_key_infrastructure.png": {
+    "bytes": 97725,
+    "category": "cryptography",
+    "file": "cryptography/03_public_key_infrastructure.png",
+    "license": "CC BY 2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Public_Key_Infrastructure.png",
+    "title": "File:Public Key Infrastructure.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Public_Key_Infrastructure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cryptography/04_ky_public_key.jpg": {
+    "bytes": 34470,
+    "category": "cryptography",
+    "file": "cryptography/04_ky_public_key.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ky_Public_key.JPG",
+    "title": "File:Ky Public key.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ky_Public_key.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "crystal_lattice/01_x_rays_and_crystal_structure_1915_14778089875.jpg": {
+    "bytes": 141581,
+    "category": "crystal_lattice",
+    "file": "crystal_lattice/01_x_rays_and_crystal_structure_1915_14778089875.jpg",
+    "license": "No restrictions",
+    "source_url": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14778089875).jpg",
+    "title": "File:X rays and crystal structure (1915) (14778089875).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/X_rays_and_crystal_structure_%281915%29_%2814778089875%29.jpg/960px-X_rays_and_crystal_structure_%281915%29_%2814778089875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "crystal_lattice/02_samarium_crystal_structure.png": {
+    "bytes": 51568,
+    "category": "crystal_lattice",
+    "file": "crystal_lattice/02_samarium_crystal_structure.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%CE%91-Samarium_crystal_structure.png",
+    "title": "File:Α-Samarium crystal structure.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/%CE%91-Samarium_crystal_structure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "crystal_lattice/03_x_rays_and_crystal_structure_1915_14777703612.jpg": {
+    "bytes": 123356,
+    "category": "crystal_lattice",
+    "file": "crystal_lattice/03_x_rays_and_crystal_structure_1915_14777703612.jpg",
+    "license": "No restrictions",
+    "source_url": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14777703612).jpg",
+    "title": "File:X rays and crystal structure (1915) (14777703612).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/X_rays_and_crystal_structure_%281915%29_%2814777703612%29.jpg/960px-X_rays_and_crystal_structure_%281915%29_%2814777703612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "crystal_lattice/04_x_rays_and_crystal_structure_1915_14775727234.jpg": {
+    "bytes": 151617,
+    "category": "crystal_lattice",
+    "file": "crystal_lattice/04_x_rays_and_crystal_structure_1915_14775727234.jpg",
+    "license": "No restrictions",
+    "source_url": "https://commons.wikimedia.org/wiki/File:X_rays_and_crystal_structure_(1915)_(14775727234).jpg",
+    "title": "File:X rays and crystal structure (1915) (14775727234).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/X_rays_and_crystal_structure_%281915%29_%2814775727234%29.jpg/960px-X_rays_and_crystal_structure_%281915%29_%2814775727234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "crystal_lattice/05_crystal_systems.jpg": {
+    "bytes": 132903,
+    "category": "crystal_lattice",
+    "file": "crystal_lattice/05_crystal_systems.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Crystal_systems.jpg",
+    "title": "File:Crystal systems.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Crystal_systems.jpg/960px-Crystal_systems.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "dna_structure/01_dna_double_helix_by_nhgri.jpg": {
+    "bytes": 130502,
+    "category": "dna_structure",
+    "file": "dna_structure/01_dna_double_helix_by_nhgri.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg",
+    "title": "File:DNA Double Helix by NHGRI.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DNA_Double_Helix_by_NHGRI.jpg/960px-DNA_Double_Helix_by_NHGRI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "dna_structure/02_dna_double_helix.png": {
+    "bytes": 219961,
+    "category": "dna_structure",
+    "file": "dna_structure/02_dna_double_helix.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix.png",
+    "title": "File:DNA Double Helix.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/DNA_Double_Helix.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "dna_structure/03_dna_translation_example.jpg": {
+    "bytes": 223296,
+    "category": "dna_structure",
+    "file": "dna_structure/03_dna_translation_example.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DNA_translation_example.jpg",
+    "title": "File:DNA translation example.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/DNA_translation_example.jpg/960px-DNA_translation_example.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "dna_structure/04_difference_dna_rna_kn.png": {
+    "bytes": 272258,
+    "category": "dna_structure",
+    "file": "dna_structure/04_difference_dna_rna_kn.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Difference_DNA_RNA_kn.png",
+    "title": "File:Difference DNA RNA kn.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Difference_DNA_RNA_kn.png/960px-Difference_DNA_RNA_kn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "dna_structure/05_0322_dna_nucleotides_numbered.jpg": {
+    "bytes": 216174,
+    "category": "dna_structure",
+    "file": "dna_structure/05_0322_dna_nucleotides_numbered.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:0322_DNA_Nucleotides_Numbered.jpg",
+    "title": "File:0322 DNA Nucleotides Numbered.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/0322_DNA_Nucleotides_Numbered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "ecology_food_web/01_food_web.jpg": {
+    "bytes": 606442,
+    "category": "ecology_food_web",
+    "file": "ecology_food_web/01_food_web.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Food web",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Aquatic_food_web.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "ecology_food_web/02_marine_food_web.jpg": {
+    "bytes": 169962,
+    "category": "ecology_food_web",
+    "file": "ecology_food_web/02_marine_food_web.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Marine food web",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Oceanic_Food_Web.jpg/960px-Oceanic_Food_Web.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ecology_food_web/03_ecological_niche.jpg": {
+    "bytes": 346955,
+    "category": "ecology_food_web",
+    "file": "ecology_food_web/03_ecological_niche.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Ecological niche",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg/960px-Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ecology_food_web/04_community_ecology.jpg": {
+    "bytes": 174810,
+    "category": "ecology_food_web",
+    "file": "ecology_food_web/04_community_ecology.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Community (ecology)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bear_predation_on_salmon_can_be_high_in_many_Alaskan_rivers.jpg/960px-Bear_predation_on_salmon_can_be_high_in_many_Alaskan_rivers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ecology_food_web/05_trophic_level.jpg": {
+    "bytes": 147120,
+    "category": "ecology_food_web",
+    "file": "ecology_food_web/05_trophic_level.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Trophic level",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Far_Pastures_-_geograph.org.uk_-_52967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "economics_supply_demand/01_law_of_demand.jpg": {
+    "bytes": 54426,
+    "category": "economics_supply_demand",
+    "file": "economics_supply_demand/01_law_of_demand.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Law of demand",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Illustration_of_law_of_demand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "economics_supply_demand/02_demand_shock.jpg": {
+    "bytes": 39797,
+    "category": "economics_supply_demand",
+    "file": "economics_supply_demand/02_demand_shock.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Demand shock",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/MIT_14.44_-_14.444_Energy_Economics%2C_Spring_2007_-_Demand_and_Network_Capacity.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "electromagnetic_spectrum/01_electromagnetic_spectrum_illustration_by_the_fda.jpg": {
+    "bytes": 53386,
+    "category": "electromagnetic_spectrum",
+    "file": "electromagnetic_spectrum/01_electromagnetic_spectrum_illustration_by_the_fda.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Electromagnetic_Spectrum_illustration_by_the_FDA.jpg",
+    "title": "File:Electromagnetic Spectrum illustration by the FDA.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Electromagnetic_Spectrum_illustration_by_the_FDA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "electromagnetic_spectrum/02_electromagnetic_spectrum_sch.png": {
+    "bytes": 99073,
+    "category": "electromagnetic_spectrum",
+    "file": "electromagnetic_spectrum/02_electromagnetic_spectrum_sch.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Electromagnetic_spectrum-sCH.png",
+    "title": "File:Electromagnetic spectrum-sCH.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Electromagnetic_spectrum-sCH.png/960px-Electromagnetic_spectrum-sCH.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "electromagnetic_spectrum/03_electromagnetic_spectrum_illustration_by_the_fda.png": {
+    "bytes": 43853,
+    "category": "electromagnetic_spectrum",
+    "file": "electromagnetic_spectrum/03_electromagnetic_spectrum_illustration_by_the_fda.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Electromagnetic_Spectrum_illustration_by_the_FDA-es.png",
+    "title": "File:Electromagnetic Spectrum illustration by the FDA-es.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Electromagnetic_Spectrum_illustration_by_the_FDA-es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "electromagnetic_spectrum/04_em_spectrum_properties.png": {
+    "bytes": 304071,
+    "category": "electromagnetic_spectrum",
+    "file": "electromagnetic_spectrum/04_em_spectrum_properties.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EM_Spectrum_Properties.png",
+    "title": "File:EM Spectrum Properties.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/EM_Spectrum_Properties.png/960px-EM_Spectrum_Properties.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "electromagnetic_spectrum/05_em_spectrum_vector_01.png": {
+    "bytes": 81183,
+    "category": "electromagnetic_spectrum",
+    "file": "electromagnetic_spectrum/05_em_spectrum_vector_01.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EM_Spectrum_VECTOR_01.png",
+    "title": "File:EM Spectrum VECTOR 01.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/EM_Spectrum_VECTOR_01.png/960px-EM_Spectrum_VECTOR_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "electronic_circuit/01_circuit_diagram_for_six_types_of_balanced_line_a.png": {
+    "bytes": 27201,
+    "category": "electronic_circuit",
+    "file": "electronic_circuit/01_circuit_diagram_for_six_types_of_balanced_line_a.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Circuit_diagram_for_six_types_of_balanced_line_antenna_tuners_(edited,_v_2).png",
+    "title": "File:Circuit diagram for six types of balanced line antenna tuners (edited, v 2).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Circuit_diagram_for_six_types_of_balanced_line_antenna_tuners_%28edited%2C_v_2%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "electronic_circuit/02_fig_13_2_simplified_schematic_of_the_input_switc.jpg": {
+    "bytes": 22273,
+    "category": "electronic_circuit",
+    "file": "electronic_circuit/02_fig_13_2_simplified_schematic_of_the_input_switc.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fig_13.2_Simplified_schematic_of_the_input_switching,measuring_range_selection,and_amplifier_for_a_dc_voltage_meter.jpg",
+    "title": "File:Fig 13.2 Simplified schematic of the input switching,measuring range selection,and amplifier for a dc voltage meter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Fig_13.2_Simplified_schematic_of_the_input_switching%2Cmeasuring_range_selection%2Cand_amplifier_for_a_dc_voltage_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "electronic_circuit/03_fig_13_3_simplified_schematic_of_the_input_switc.jpg": {
+    "bytes": 18944,
+    "category": "electronic_circuit",
+    "file": "electronic_circuit/03_fig_13_3_simplified_schematic_of_the_input_switc.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fig_13.3_Simplified_schematic_of_the_input_switching_and_ranging_sections_of_a_typical_ac_voltage_measurement_section.jpg",
+    "title": "File:Fig 13.3 Simplified schematic of the input switching and ranging sections of a typical ac voltage measurement section.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Fig_13.3_Simplified_schematic_of_the_input_switching_and_ranging_sections_of_a_typical_ac_voltage_measurement_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "electronic_circuit/04_mr55a_schaltplan_mit_funktionsblocks.png": {
+    "bytes": 486820,
+    "category": "electronic_circuit",
+    "file": "electronic_circuit/04_mr55a_schaltplan_mit_funktionsblocks.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MR55A_Schaltplan_mit_Funktionsblocks.png",
+    "title": "File:MR55A Schaltplan mit Funktionsblocks.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/MR55A_Schaltplan_mit_Funktionsblocks.png/960px-MR55A_Schaltplan_mit_Funktionsblocks.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "electronic_circuit/05_opamp_diagrams_and_pinout.png": {
+    "bytes": 34077,
+    "category": "electronic_circuit",
+    "file": "electronic_circuit/05_opamp_diagrams_and_pinout.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Opamp_diagrams_and_pinout.png",
+    "title": "File:Opamp diagrams and pinout.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Opamp_diagrams_and_pinout.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "fluid_dynamics/01_airfoil_control_volumes.jpg": {
+    "bytes": 46185,
+    "category": "fluid_dynamics",
+    "file": "fluid_dynamics/01_airfoil_control_volumes.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Airfoil_control_volumes.jpg",
+    "title": "File:Airfoil control volumes.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Airfoil_control_volumes.jpg/960px-Airfoil_control_volumes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "fluid_dynamics/02_afh_figure_4_2.jpg": {
+    "bytes": 37405,
+    "category": "fluid_dynamics",
+    "file": "fluid_dynamics/02_afh_figure_4_2.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:AFH_Figure_4-2.JPG",
+    "title": "File:AFH Figure 4-2.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/AFH_Figure_4-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "fluid_dynamics/03_lift_and_angle_of_attack.jpg": {
+    "bytes": 20948,
+    "category": "fluid_dynamics",
+    "file": "fluid_dynamics/03_lift_and_angle_of_attack.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lift_and_angle_of_attack.jpg",
+    "title": "File:Lift and angle of attack.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lift_and_angle_of_attack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "fractal_geometry/01_mandelbrot_set_multiplier_map.png": {
+    "bytes": 90873,
+    "category": "fractal_geometry",
+    "file": "fractal_geometry/01_mandelbrot_set_multiplier_map.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mandelbrot_set_-_multiplier_map.png",
+    "title": "File:Mandelbrot set - multiplier map.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mandelbrot_set_-_multiplier_map.png/960px-Mandelbrot_set_-_multiplier_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "fractal_geometry/02_mandelbrot_islands_of_consciousness.png": {
+    "bytes": 1485836,
+    "category": "fractal_geometry",
+    "file": "fractal_geometry/02_mandelbrot_islands_of_consciousness.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mandelbrot_Islands_of_Consciousness.png",
+    "title": "File:Mandelbrot Islands of Consciousness.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mandelbrot_Islands_of_Consciousness.png/960px-Mandelbrot_Islands_of_Consciousness.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "fractal_geometry/03_madelbrot_set_in_nature.jpg": {
+    "bytes": 112682,
+    "category": "fractal_geometry",
+    "file": "fractal_geometry/03_madelbrot_set_in_nature.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Madelbrot_Set_in_Nature.jpg",
+    "title": "File:Madelbrot Set in Nature.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Madelbrot_Set_in_Nature.jpg/960px-Madelbrot_Set_in_Nature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "fractal_geometry/04_dipl_ing_ingo_sturm_julia_menge_generiert_aus_we.png": {
+    "bytes": 134872,
+    "category": "fractal_geometry",
+    "file": "fractal_geometry/04_dipl_ing_ingo_sturm_julia_menge_generiert_aus_we.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dipl.-Ing._Ingo_Sturm-_Julia-Menge_generiert_aus_Web-App.png",
+    "title": "File:Dipl.-Ing. Ingo Sturm- Julia-Menge generiert aus Web-App.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dipl.-Ing._Ingo_Sturm-_Julia-Menge_generiert_aus_Web-App.png/960px-Dipl.-Ing._Ingo_Sturm-_Julia-Menge_generiert_aus_Web-App.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "fractal_geometry/05_escher_like_tiling_basilica_julia_set.png": {
+    "bytes": 176695,
+    "category": "fractal_geometry",
+    "file": "fractal_geometry/05_escher_like_tiling_basilica_julia_set.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Escher_like_tiling_Basilica_Julia_set.png",
+    "title": "File:Escher like tiling Basilica Julia set.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Escher_like_tiling_Basilica_Julia_set.png/960px-Escher_like_tiling_Basilica_Julia_set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "geology/01_cross_section_geology.png": {
+    "bytes": 415347,
+    "category": "geology",
+    "file": "geology/01_cross_section_geology.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Cross section (geology)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anadarko_Basin_Geologic_Cross_Section.png/960px-Anadarko_Basin_Geologic_Cross_Section.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "geology/02_geology.jpg": {
+    "bytes": 206688,
+    "category": "geology",
+    "file": "geology/02_geology.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Geology",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Grand_canyon_march_2013.jpg/960px-Grand_canyon_march_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "geology/03_fault_geology.jpg": {
+    "bytes": 155390,
+    "category": "geology",
+    "file": "geology/03_fault_geology.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Fault (geology)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Piqiang_Fault%2C_China_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "geology/04_history_of_geology.jpg": {
+    "bytes": 115024,
+    "category": "geology",
+    "file": "geology/04_history_of_geology.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "History of geology",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/An_Account_of_the_Eruption_of_Mount_Vesuvius%2C_in_1767-_In_a_Letter_to_the_Earl_of_Morton%2C_President_of_the_Royal_Society%2C_from_the_Honourable_William_Hamilton%2C_His_Majesty%27s_Envoy_Extraordinary_at_%2814744451476%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "geology/05_great_escarpment_southern_africa.jpg": {
+    "bytes": 84243,
+    "category": "geology",
+    "file": "geology/05_great_escarpment_southern_africa.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Great Escarpment, Southern Africa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Escarpment_and_the_Drakensberg.jpg/960px-The_Escarpment_and_the_Drakensberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "historical_maps/01_babylonian_map_of_the_world.jpg": {
+    "bytes": 181968,
+    "category": "historical_maps",
+    "file": "historical_maps/01_babylonian_map_of_the_world.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Babylonian Map of the World",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/The_Babylonian_map_of_the_world%2C_from_Sippar%2C_Mesopotamia..JPG/960px-The_Babylonian_map_of_the_world%2C_from_Sippar%2C_Mesopotamia..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "historical_maps/02_piri_reis_map.jpg": {
+    "bytes": 557269,
+    "category": "historical_maps",
+    "file": "historical_maps/02_piri_reis_map.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Piri Reis map",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Piri_reis_world_map_01.jpg/960px-Piri_reis_world_map_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "historical_maps/03_adams_synchronological_chart_or_map_of_history.webp": {
+    "bytes": 62708,
+    "category": "historical_maps",
+    "file": "historical_maps/03_adams_synchronological_chart_or_map_of_history.webp",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Adams Synchronological Chart or Map of History",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Adams_Synchronological_Chart_or_Map_of_History_cover.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "historical_maps/04_maurya_empire.png": {
+    "bytes": 1447303,
+    "category": "historical_maps",
+    "file": "historical_maps/04_maurya_empire.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Maurya Empire",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Maurya_Empire%2C_c.250_BCE_network_model_v01.png/960px-Maurya_Empire%2C_c.250_BCE_network_model_v01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "historical_maps/05_history_of_cartography.png": {
+    "bytes": 1422259,
+    "category": "historical_maps",
+    "file": "historical_maps/05_history_of_cartography.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "History of cartography",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Old_paper_map_vs_modern_aerial_photo.png/960px-Old_paper_map_vs_modern_aerial_photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "human_brain/01_anatomy_of_the_brain_lobes_and_cerebellum_wellco.jpg": {
+    "bytes": 870994,
+    "category": "human_brain",
+    "file": "human_brain/01_anatomy_of_the_brain_lobes_and_cerebellum_wellco.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_brain;_lobes_and_cerebellum_Wellcome_V0009499.jpg",
+    "title": "File:Anatomy of the brain; lobes and cerebellum Wellcome V0009499.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Anatomy_of_the_brain%3B_lobes_and_cerebellum_Wellcome_V0009499.jpg/960px-Anatomy_of_the_brain%3B_lobes_and_cerebellum_Wellcome_V0009499.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "human_brain/02_brain_diagram_hu.png": {
+    "bytes": 209967,
+    "category": "human_brain",
+    "file": "human_brain/02_brain_diagram_hu.png",
+    "license": "CC BY-SA 2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brain_diagram_hu.png",
+    "title": "File:Brain diagram hu.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Brain_diagram_hu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "human_brain/03_1511_the_limbic_lobe_vi.jpg": {
+    "bytes": 89541,
+    "category": "human_brain",
+    "file": "human_brain/03_1511_the_limbic_lobe_vi.jpg",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1511_The_Limbic_Lobe-vi.jpg",
+    "title": "File:1511 The Limbic Lobe-vi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/1511_The_Limbic_Lobe-vi.jpg/960px-1511_The_Limbic_Lobe-vi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "human_brain/04_a_text_book_of_human_physiology_1906_14770191352.jpg": {
+    "bytes": 147723,
+    "category": "human_brain",
+    "file": "human_brain/04_a_text_book_of_human_physiology_1906_14770191352.jpg",
+    "license": "No restrictions",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_text-book_of_human_physiology_(1906)_(14770191352).jpg",
+    "title": "File:A text-book of human physiology (1906) (14770191352).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A_text-book_of_human_physiology_%281906%29_%2814770191352%29.jpg/960px-A_text-book_of_human_physiology_%281906%29_%2814770191352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "human_brain/05_anatomical_technology_as_applied_to_the_domestic.jpg": {
+    "bytes": 364642,
+    "category": "human_brain",
+    "file": "human_brain/05_anatomical_technology_as_applied_to_the_domestic.jpg",
+    "license": "No restrictions",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anatomical_technology_as_applied_to_the_domestic_cat;_an_introduction_to_human,_veterinary,_and_comparative_anatomy_(1882)_(14762949854).jpg",
+    "title": "File:Anatomical technology as applied to the domestic cat; an introduction to human, veterinary, and comparative anatomy (1882) (14762949854).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Anatomical_technology_as_applied_to_the_domestic_cat%3B_an_introduction_to_human%2C_veterinary%2C_and_comparative_anatomy_%281882%29_%2814762949854%29.jpg/960px-Anatomical_technology_as_applied_to_the_domestic_cat%3B_an_introduction_to_human%2C_veterinary%2C_and_comparative_anatomy_%281882%29_%2814762949854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "human_heart/01_diagram_of_the_human_heart_cropped_az.png": {
+    "bytes": 121030,
+    "category": "human_heart",
+    "file": "human_heart/01_diagram_of_the_human_heart_cropped_az.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart_(cropped)_az.png",
+    "title": "File:Diagram of the human heart (cropped) az.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diagram_of_the_human_heart_%28cropped%29_az.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "human_heart/02_diagram_of_the_human_heart.jpg": {
+    "bytes": 134011,
+    "category": "human_heart",
+    "file": "human_heart/02_diagram_of_the_human_heart.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_Human_Heart.jpg",
+    "title": "File:Diagram of the Human Heart.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Diagram_of_the_Human_Heart.jpg/960px-Diagram_of_the_Human_Heart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "human_heart/03_heart_diagram.jpg": {
+    "bytes": 121691,
+    "category": "human_heart",
+    "file": "human_heart/03_heart_diagram.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Heart_diagram.jpg",
+    "title": "File:Heart diagram.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Heart_diagram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "human_heart/04_anatomy_heart_latin_tiesworks.jpg": {
+    "bytes": 637239,
+    "category": "human_heart",
+    "file": "human_heart/04_anatomy_heart_latin_tiesworks.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_Heart_Latin_Tiesworks.jpg",
+    "title": "File:Anatomy Heart Latin Tiesworks.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Anatomy_Heart_Latin_Tiesworks.jpg/960px-Anatomy_Heart_Latin_Tiesworks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "human_heart/05_anatomy_heart_tiesworks.jpg": {
+    "bytes": 145937,
+    "category": "human_heart",
+    "file": "human_heart/05_anatomy_heart_tiesworks.jpg",
+    "license": "CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_Heart_Tiesworks.jpg",
+    "title": "File:Anatomy Heart Tiesworks.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anatomy_Heart_Tiesworks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "machine_learning/01_pipeline_inspectie.png": {
+    "bytes": 132421,
+    "category": "machine_learning",
+    "file": "machine_learning/01_pipeline_inspectie.png",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pipeline_inspectie.png",
+    "title": "File:Pipeline inspectie.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Pipeline_inspectie.png/960px-Pipeline_inspectie.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "machine_learning/02_pipeline_metoda_1.png": {
+    "bytes": 169731,
+    "category": "machine_learning",
+    "file": "machine_learning/02_pipeline_metoda_1.png",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pipeline_metoda_1.png",
+    "title": "File:Pipeline metoda 1.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pipeline_metoda_1.png/960px-Pipeline_metoda_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "machine_learning/03_automl_diagram.png": {
+    "bytes": 69435,
+    "category": "machine_learning",
+    "file": "machine_learning/03_automl_diagram.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:AutoML_diagram.png",
+    "title": "File:AutoML diagram.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/AutoML_diagram.png/960px-AutoML_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "microscope/01_microscope_and_optical_diagram_wellcome_m0014298.jpg": {
+    "bytes": 265027,
+    "category": "microscope",
+    "file": "microscope/01_microscope_and_optical_diagram_wellcome_m0014298.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Microscope_and_optical_diagram_Wellcome_M0014298.jpg",
+    "title": "File:Microscope and optical diagram Wellcome M0014298.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Microscope_and_optical_diagram_Wellcome_M0014298.jpg/960px-Microscope_and_optical_diagram_Wellcome_M0014298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "microscope/02_microscope_compound_diagram.png": {
+    "bytes": 71998,
+    "category": "microscope",
+    "file": "microscope/02_microscope_compound_diagram.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Microscope_compound_diagram.png",
+    "title": "File:Microscope compound diagram.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Microscope_compound_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "microscope/03_optical_schematic_of_pc_enhanced_microscope.png": {
+    "bytes": 79285,
+    "category": "microscope",
+    "file": "microscope/03_optical_schematic_of_pc_enhanced_microscope.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Optical_schematic_of_PC-enhanced_microscope.png",
+    "title": "File:Optical schematic of PC-enhanced microscope.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Optical_schematic_of_PC-enhanced_microscope.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "microscope/04_micrographia_or_some_physiological_descriptions.jpg": {
+    "bytes": 417882,
+    "category": "microscope",
+    "file": "microscope/04_micrographia_or_some_physiological_descriptions.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Micrographia_-_or,_Some_physiological_descriptions_of_minute_bodies_made_by_magnifying_glasses._With_observations_and_inquiries_thereupon_-_DPLA_-_1826cc9639e9e3930fb94b913aad45a5_(page_3).jpg",
+    "title": "File:Micrographia - or, Some physiological descriptions of minute bodies made by magnifying glasses. With observations and inquiries thereupon - DPLA - 1826cc9639e9e3930fb94b913aad45a5 (page 3).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Micrographia_-_or%2C_Some_physiological_descriptions_of_minute_bodies_made_by_magnifying_glasses._With_observations_and_inquiries_thereupon_-_DPLA_-_1826cc9639e9e3930fb94b913aad45a5_%28page_3%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "microscope/05_afm_ir_using_opo_schematic.jpg": {
+    "bytes": 49885,
+    "category": "microscope",
+    "file": "microscope/05_afm_ir_using_opo_schematic.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:AFM-IR_using_OPO_schematic.jpg",
+    "title": "File:AFM-IR using OPO schematic.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/AFM-IR_using_OPO_schematic.jpg/960px-AFM-IR_using_OPO_schematic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "musical_notation/01_fingering_charts_trombone_72_dpi.jpg": {
+    "bytes": 448489,
+    "category": "musical_notation",
+    "file": "musical_notation/01_fingering_charts_trombone_72_dpi.jpg",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fingering-charts-trombone-72-dpi.jpg",
+    "title": "File:Fingering-charts-trombone-72-dpi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Fingering-charts-trombone-72-dpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "musical_notation/02_guitar_chord.jpg": {
+    "bytes": 156470,
+    "category": "musical_notation",
+    "file": "musical_notation/02_guitar_chord.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Guitar chord",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ry_Cooder_playing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "musical_notation/03_music_theory.png": {
+    "bytes": 400758,
+    "category": "musical_notation",
+    "file": "musical_notation/03_music_theory.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Music theory",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gaffurio_Pythagoras.png/960px-Gaffurio_Pythagoras.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "musical_notation/04_tin_whistle.jpg": {
+    "bytes": 227474,
+    "category": "musical_notation",
+    "file": "musical_notation/04_tin_whistle.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Tin whistle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tin_Whistles.jpg/960px-Tin_Whistles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "musical_notation/05_mbira.jpg": {
+    "bytes": 46235,
+    "category": "musical_notation",
+    "file": "musical_notation/05_mbira.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Mbira",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ene_mbira.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "neural_network/01_neural_networks_diagram.png": {
+    "bytes": 56103,
+    "category": "neural_network",
+    "file": "neural_network/01_neural_networks_diagram.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Neural_networks_diagram.png",
+    "title": "File:Neural networks diagram.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Neural_networks_diagram.png/960px-Neural_networks_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "neural_network/02_deep_neural_networks_diagram.png": {
+    "bytes": 101438,
+    "category": "neural_network",
+    "file": "neural_network/02_deep_neural_networks_diagram.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Deep_neural_networks_diagram.png",
+    "title": "File:Deep neural networks diagram.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deep_neural_networks_diagram.png/960px-Deep_neural_networks_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "neural_network/03_bidirectional_recurrent_neural_network.png": {
+    "bytes": 120015,
+    "category": "neural_network",
+    "file": "neural_network/03_bidirectional_recurrent_neural_network.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bidirectional_recurrent_neural_network.png",
+    "title": "File:Bidirectional recurrent neural network.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bidirectional_recurrent_neural_network.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "neural_network/04_neural_abstraction_pyramid.jpg": {
+    "bytes": 80466,
+    "category": "neural_network",
+    "file": "neural_network/04_neural_abstraction_pyramid.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Neural_Abstraction_Pyramid.jpg",
+    "title": "File:Neural Abstraction Pyramid.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Neural_Abstraction_Pyramid.jpg/960px-Neural_Abstraction_Pyramid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "neural_network/05_artificial_neuron_scheme.png": {
+    "bytes": 21922,
+    "category": "neural_network",
+    "file": "neural_network/05_artificial_neuron_scheme.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artificial_Neuron_Scheme.png",
+    "title": "File:Artificial Neuron Scheme.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Artificial_Neuron_Scheme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "normal_distribution/01_graph_of_inverse_of_the_normal_distribution.png": {
+    "bytes": 32250,
+    "category": "normal_distribution",
+    "file": "normal_distribution/01_graph_of_inverse_of_the_normal_distribution.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Graph_of_inverse_of_the_normal_distribution.png",
+    "title": "File:Graph of inverse of the normal distribution.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Graph_of_inverse_of_the_normal_distribution.png/960px-Graph_of_inverse_of_the_normal_distribution.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "normal_distribution/02_normal_probability_plot.png": {
+    "bytes": 6930,
+    "category": "normal_distribution",
+    "file": "normal_distribution/02_normal_probability_plot.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Normal probability plot",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Normprob.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "normal_distribution/03_trapezoidal_distribution.png": {
+    "bytes": 7662,
+    "category": "normal_distribution",
+    "file": "normal_distribution/03_trapezoidal_distribution.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Trapezoidal distribution",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Trapezoidal_PDF.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "nuclear_fission/01_chernobyl_lwr_comparison.png": {
+    "bytes": 77153,
+    "category": "nuclear_fission",
+    "file": "nuclear_fission/01_chernobyl_lwr_comparison.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chernobyl-LWR-comparison.PNG",
+    "title": "File:Chernobyl-LWR-comparison.PNG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Chernobyl-LWR-comparison.PNG/960px-Chernobyl-LWR-comparison.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "nuclear_fission/02_nuclear_weapon_design.jpg": {
+    "bytes": 147164,
+    "category": "nuclear_fission",
+    "file": "nuclear_fission/02_nuclear_weapon_design.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Nuclear weapon design",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_gadget_in_the_Trinity_Test_Site_tower_%281945%29.jpg/960px-The_gadget_in_the_Trinity_Test_Site_tower_%281945%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "nuclear_fission/03_nuclear_fusion.jpg": {
+    "bytes": 116929,
+    "category": "nuclear_fission",
+    "file": "nuclear_fission/03_nuclear_fusion.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Nuclear fusion",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/EAST_Tokamak_plasma_image3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "nuclear_fission/04_nuclear_pulse_propulsion.jpg": {
+    "bytes": 122130,
+    "category": "nuclear_fission",
+    "file": "nuclear_fission/04_nuclear_pulse_propulsion.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Nuclear pulse propulsion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/NASA-project-orion-artist.jpg/960px-NASA-project-orion-artist.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "nuclear_fission/05_chernobyl_disaster.jpg": {
+    "bytes": 537043,
+    "category": "nuclear_fission",
+    "file": "nuclear_fission/05_chernobyl_disaster.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Chernobyl disaster",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/IAEA_02790015_%285613115146%29.jpg/960px-IAEA_02790015_%285613115146%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "optics_refraction/01_refraction_of_light_at_a_prism_wellcome_m0010893.jpg": {
+    "bytes": 32034,
+    "category": "optics_refraction",
+    "file": "optics_refraction/01_refraction_of_light_at_a_prism_wellcome_m0010893.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Refraction_of_light_at_a_prism._Wellcome_M0010893.jpg",
+    "title": "File:Refraction of light at a prism. Wellcome M0010893.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Refraction_of_light_at_a_prism._Wellcome_M0010893.jpg/960px-Refraction_of_light_at_a_prism._Wellcome_M0010893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "optics_refraction/02_light_deflection_in_prism_glass.png": {
+    "bytes": 24518,
+    "category": "optics_refraction",
+    "file": "optics_refraction/02_light_deflection_in_prism_glass.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Light_Deflection_in_Prism_Glass.png",
+    "title": "File:Light Deflection in Prism Glass.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Light_Deflection_in_Prism_Glass.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "optics_refraction/03_deflection_of_light_ray_passing_through_prism.png": {
+    "bytes": 101167,
+    "category": "optics_refraction",
+    "file": "optics_refraction/03_deflection_of_light_ray_passing_through_prism.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Deflection_of_light_ray_passing_through_prism.png",
+    "title": "File:Deflection of light ray passing through prism.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Deflection_of_light_ray_passing_through_prism.png/960px-Deflection_of_light_ray_passing_through_prism.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "optics_refraction/04_refraction_at_a_prism_wellcome_m0010894.jpg": {
+    "bytes": 49020,
+    "category": "optics_refraction",
+    "file": "optics_refraction/04_refraction_at_a_prism_wellcome_m0010894.jpg",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Refraction_at_a_prism._Wellcome_M0010894.jpg",
+    "title": "File:Refraction at a prism. Wellcome M0010894.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Refraction_at_a_prism._Wellcome_M0010894.jpg/960px-Refraction_at_a_prism._Wellcome_M0010894.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "optics_refraction/05_lightrayplaneprism.png": {
+    "bytes": 64566,
+    "category": "optics_refraction",
+    "file": "optics_refraction/05_lightrayplaneprism.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LightRayPlanePrism.png",
+    "title": "File:LightRayPlanePrism.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/LightRayPlanePrism.png/960px-LightRayPlanePrism.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "organic_chemistry/01_arrow_pushing_mechanism_of_micheal_reaction.png": {
+    "bytes": 24698,
+    "category": "organic_chemistry",
+    "file": "organic_chemistry/01_arrow_pushing_mechanism_of_micheal_reaction.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arrow_pushing_mechanism_of_Micheal_reaction.png",
+    "title": "File:Arrow pushing mechanism of Micheal reaction.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Arrow_pushing_mechanism_of_Micheal_reaction.png/960px-Arrow_pushing_mechanism_of_Micheal_reaction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "organic_chemistry/02_organic_reactions_and_mechanism_by_sudhir_nama.jpg": {
+    "bytes": 363989,
+    "category": "organic_chemistry",
+    "file": "organic_chemistry/02_organic_reactions_and_mechanism_by_sudhir_nama.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Organic_Reactions_And_Mechanism_By_Sudhir_Nama.jpg",
+    "title": "File:Organic Reactions And Mechanism By Sudhir Nama.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Organic_Reactions_And_Mechanism_By_Sudhir_Nama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "organic_chemistry/03_knoevenagel_reaction_mechanism.png": {
+    "bytes": 169057,
+    "category": "organic_chemistry",
+    "file": "organic_chemistry/03_knoevenagel_reaction_mechanism.png",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Knoevenagel_Reaction_Mechanism.png",
+    "title": "File:Knoevenagel Reaction Mechanism.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Knoevenagel_Reaction_Mechanism.png/960px-Knoevenagel_Reaction_Mechanism.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "organic_chemistry/04_koenigs_knorr_reaction_mechanism.png": {
+    "bytes": 89167,
+    "category": "organic_chemistry",
+    "file": "organic_chemistry/04_koenigs_knorr_reaction_mechanism.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Koenigs%E2%80%93Knorr_Reaction_Mechanism.png",
+    "title": "File:Koenigs–Knorr Reaction Mechanism.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Koenigs%E2%80%93Knorr_Reaction_Mechanism.png/960px-Koenigs%E2%80%93Knorr_Reaction_Mechanism.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "organic_chemistry/05_mechanism_claisen.png": {
+    "bytes": 81275,
+    "category": "organic_chemistry",
+    "file": "organic_chemistry/05_mechanism_claisen.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mechanism_Claisen.png",
+    "title": "File:Mechanism Claisen.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mechanism_Claisen.png/960px-Mechanism_Claisen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "periodic_table/01_simple_periodic_table_of_elements.jpg": {
+    "bytes": 99495,
+    "category": "periodic_table",
+    "file": "periodic_table/01_simple_periodic_table_of_elements.jpg",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Simple_Periodic_Table_of_Elements.jpg",
+    "title": "File:Simple Periodic Table of Elements.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Simple_Periodic_Table_of_Elements.jpg/960px-Simple_Periodic_Table_of_Elements.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "periodic_table/02_periodic_chart_of_elements.jpg": {
+    "bytes": 98905,
+    "category": "periodic_table",
+    "file": "periodic_table/02_periodic_chart_of_elements.jpg",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periodic_Chart_of_Elements.jpg",
+    "title": "File:Periodic Chart of Elements.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Periodic_Chart_of_Elements.jpg/960px-Periodic_Chart_of_Elements.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "periodic_table/03_periodic_table_atomic_properties_of_the_elements.png": {
+    "bytes": 674308,
+    "category": "periodic_table",
+    "file": "periodic_table/03_periodic_table_atomic_properties_of_the_elements.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periodic_Table_-_Atomic_Properties_of_the_Elements.png",
+    "title": "File:Periodic Table - Atomic Properties of the Elements.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Periodic_Table_-_Atomic_Properties_of_the_Elements.png/960px-Periodic_Table_-_Atomic_Properties_of_the_Elements.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "periodic_table/04_1885_periodic_table_of_elements.jpg": {
+    "bytes": 172143,
+    "category": "periodic_table",
+    "file": "periodic_table/04_1885_periodic_table_of_elements.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1885_periodic_table_of_elements.jpg",
+    "title": "File:1885 periodic table of elements.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/1885_periodic_table_of_elements.jpg/960px-1885_periodic_table_of_elements.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "periodic_table/05_first_periodic_table_of_chemical_elements_demons.jpg": {
+    "bytes": 193596,
+    "category": "periodic_table",
+    "file": "periodic_table/05_first_periodic_table_of_chemical_elements_demons.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:First_periodic_table_of_chemical_elements_demonstrating_the_periodic_law_LCCN92517587.jpg",
+    "title": "File:First periodic table of chemical elements demonstrating the periodic law LCCN92517587.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/First_periodic_table_of_chemical_elements_demonstrating_the_periodic_law_LCCN92517587.jpg/960px-First_periodic_table_of_chemical_elements_demonstrating_the_periodic_law_LCCN92517587.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "plate_tectonics/01_plate_tectonics_ru.png": {
+    "bytes": 219245,
+    "category": "plate_tectonics",
+    "file": "plate_tectonics/01_plate_tectonics_ru.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Plate_Tectonics_ru.png",
+    "title": "File:Plate Tectonics ru.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Plate_Tectonics_ru.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "plate_tectonics/02_depth_temperature_relationships_heat_pipe_v_s_pl.png": {
+    "bytes": 93000,
+    "category": "plate_tectonics",
+    "file": "plate_tectonics/02_depth_temperature_relationships_heat_pipe_v_s_pl.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Depth-Temperature_relationships_(heat-pipe_v.s._plate_tectonics).png",
+    "title": "File:Depth-Temperature relationships (heat-pipe v.s. plate tectonics).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Depth-Temperature_relationships_%28heat-pipe_v.s._plate_tectonics%29.png/960px-Depth-Temperature_relationships_%28heat-pipe_v.s._plate_tectonics%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "plate_tectonics/03_tectonic_plate_boundaries2.png": {
+    "bytes": 89730,
+    "category": "plate_tectonics",
+    "file": "plate_tectonics/03_tectonic_plate_boundaries2.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tectonic_plate_boundaries2.png",
+    "title": "File:Tectonic plate boundaries2.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tectonic_plate_boundaries2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "plate_tectonics/04_six_evolutionary_temperature_simulations_showing.png": {
+    "bytes": 93432,
+    "category": "plate_tectonics",
+    "file": "plate_tectonics/04_six_evolutionary_temperature_simulations_showing.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Six_evolutionary_temperature_simulations_showing_the_transition_from_heat_pipe_tectonics_to_plate_tectonics.png",
+    "title": "File:Six evolutionary temperature simulations showing the transition from heat pipe tectonics to plate tectonics.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Six_evolutionary_temperature_simulations_showing_the_transition_from_heat_pipe_tectonics_to_plate_tectonics.png/960px-Six_evolutionary_temperature_simulations_showing_the_transition_from_heat_pipe_tectonics_to_plate_tectonics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "plate_tectonics/05_tectonic_plate_boundaries_pl.png": {
+    "bytes": 79686,
+    "category": "plate_tectonics",
+    "file": "plate_tectonics/05_tectonic_plate_boundaries_pl.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tectonic_plate_boundaries_pl.png",
+    "title": "File:Tectonic plate boundaries pl.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tectonic_plate_boundaries_pl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "quantum_mechanics/01_conscious_experience_in_orch_or_theory.png": {
+    "bytes": 118213,
+    "category": "quantum_mechanics",
+    "file": "quantum_mechanics/01_conscious_experience_in_orch_or_theory.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Conscious_experience_in_Orch-OR_theory.png",
+    "title": "File:Conscious experience in Orch-OR theory.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Conscious_experience_in_Orch-OR_theory.png/960px-Conscious_experience_in_Orch-OR_theory.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "quantum_mechanics/02_linear_potential.jpg": {
+    "bytes": 51331,
+    "category": "quantum_mechanics",
+    "file": "quantum_mechanics/02_linear_potential.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Linear_potential.jpg",
+    "title": "File:Linear potential.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Linear_potential.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "radar_principle/01_radar_data_acquisition_and_transfer_subsystem.png": {
+    "bytes": 167382,
+    "category": "radar_principle",
+    "file": "radar_principle/01_radar_data_acquisition_and_transfer_subsystem.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Radar_Data_Acquisition_and_Transfer_Subsystem.png",
+    "title": "File:Radar Data Acquisition and Transfer Subsystem.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Radar_Data_Acquisition_and_Transfer_Subsystem.png/960px-Radar_Data_Acquisition_and_Transfer_Subsystem.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "radar_principle/02_amdr_system_overview_1.jpg": {
+    "bytes": 136520,
+    "category": "radar_principle",
+    "file": "radar_principle/02_amdr_system_overview_1.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:AMDR-System-Overview-1.jpg",
+    "title": "File:AMDR-System-Overview-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/AMDR-System-Overview-1.jpg/960px-AMDR-System-Overview-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "radar_principle/03_bistatic_radar.png": {
+    "bytes": 29237,
+    "category": "radar_principle",
+    "file": "radar_principle/03_bistatic_radar.png",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Bistatic radar",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Bistatic_Radar.png/960px-Bistatic_Radar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "radar_principle/04_aegis_combat_system.jpg": {
+    "bytes": 170288,
+    "category": "radar_principle",
+    "file": "radar_principle/04_aegis_combat_system.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Aegis Combat System",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_%28CG_57%29_steams_in_the_Southern_California_operating_area.jpg/960px-US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_%28CG_57%29_steams_in_the_Southern_California_operating_area.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "radar_principle/05_apollo_guidance_computer.jpg": {
+    "bytes": 123968,
+    "category": "radar_principle",
+    "file": "radar_principle/05_apollo_guidance_computer.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Apollo Guidance Computer",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Agc_view.jpg/960px-Agc_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "rocket_engine/01_sabre_rocket_engine.jpg": {
+    "bytes": 97270,
+    "category": "rocket_engine",
+    "file": "rocket_engine/01_sabre_rocket_engine.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "SABRE (rocket engine)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/SABRE_engine_designed_for_Skylon_spaceplane%2C_1990s._%289660572897%29.jpg/960px-SABRE_engine_designed_for_Skylon_spaceplane%2C_1990s._%289660572897%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "rocket_engine/02_spacex_raptor.jpg": {
+    "bytes": 536769,
+    "category": "rocket_engine",
+    "file": "rocket_engine/02_spacex_raptor.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "SpaceX Raptor",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/SpaceX_sea-level_Raptor_at_Hawthorne_-_2.jpg/960px-SpaceX_sea-level_Raptor_at_Hawthorne_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "rocket_engine/03_rocket_engine.jpg": {
+    "bytes": 68625,
+    "category": "rocket_engine",
+    "file": "rocket_engine/03_rocket_engine.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Rocket engine",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/RS-68_rocket_engine_test.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "rocket_engine/04_powerhead_rocket_engine.jpg": {
+    "bytes": 147045,
+    "category": "rocket_engine",
+    "file": "rocket_engine/04_powerhead_rocket_engine.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Powerhead (rocket engine)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SSME_powerhead.jpg/960px-SSME_powerhead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "rocket_engine/05_rs_25.jpg": {
+    "bytes": 283618,
+    "category": "rocket_engine",
+    "file": "rocket_engine/05_rs_25.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "RS-25",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Shuttle_Main_Engine_Test_Firing.jpg/960px-Shuttle_Main_Engine_Test_Firing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "satellite_orbit/01_orbit_path_technical_diagram.png": {
+    "bytes": 54319,
+    "category": "satellite_orbit",
+    "file": "satellite_orbit/01_orbit_path_technical_diagram.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Orbit_Path_Technical_Diagram.png",
+    "title": "File:Orbit Path Technical Diagram.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Orbit_Path_Technical_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "satellite_orbit/02_orbit_globe_diagram.png": {
+    "bytes": 29983,
+    "category": "satellite_orbit",
+    "file": "satellite_orbit/02_orbit_globe_diagram.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Orbit_Globe_Diagram.png",
+    "title": "File:Orbit Globe Diagram.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Orbit_Globe_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "satellite_orbit/03_sun_synchronous_polar_orbit_diagram.png": {
+    "bytes": 55258,
+    "category": "satellite_orbit",
+    "file": "satellite_orbit/03_sun_synchronous_polar_orbit_diagram.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sun-synchronous_Polar_Orbit_Diagram.png",
+    "title": "File:Sun-synchronous Polar Orbit Diagram.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sun-synchronous_Polar_Orbit_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "satellite_orbit/04_comparison_satellite_navigation_orbits_mk.png": {
+    "bytes": 524353,
+    "category": "satellite_orbit",
+    "file": "satellite_orbit/04_comparison_satellite_navigation_orbits_mk.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Comparison_satellite_navigation_orbits-mk.png",
+    "title": "File:Comparison satellite navigation orbits-mk.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Comparison_satellite_navigation_orbits-mk.png/960px-Comparison_satellite_navigation_orbits-mk.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "satellite_orbit/05_satellite_tv_diagram.png": {
+    "bytes": 128437,
+    "category": "satellite_orbit",
+    "file": "satellite_orbit/05_satellite_tv_diagram.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Satellite_TV_diagram.png",
+    "title": "File:Satellite TV diagram.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Satellite_TV_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "solar_system/01_moons_of_solar_system_v7.jpg": {
+    "bytes": 101970,
+    "category": "solar_system",
+    "file": "solar_system/01_moons_of_solar_system_v7.jpg",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moons_of_solar_system_v7.jpg",
+    "title": "File:Moons of solar system v7.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Moons_of_solar_system_v7.jpg/960px-Moons_of_solar_system_v7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "solar_system/02_solar_system_graphic_by_nasa.png": {
+    "bytes": 235913,
+    "category": "solar_system",
+    "file": "solar_system/02_solar_system_graphic_by_nasa.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solar_System_graphic_by_NASA.png",
+    "title": "File:Solar System graphic by NASA.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Solar_System_graphic_by_NASA.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "solar_system/03_solar_system_existing_and_hypothetical_planets.jpg": {
+    "bytes": 240891,
+    "category": "solar_system",
+    "file": "solar_system/03_solar_system_existing_and_hypothetical_planets.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solar_System_Existing_and_Hypothetical_planets.jpg",
+    "title": "File:Solar System Existing and Hypothetical planets.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Solar_System_Existing_and_Hypothetical_planets.jpg/960px-Solar_System_Existing_and_Hypothetical_planets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "solar_system/04_solar_system_in_deep_space.png": {
+    "bytes": 465683,
+    "category": "solar_system",
+    "file": "solar_system/04_solar_system_in_deep_space.png",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solar_system_in_Deep_Space.png",
+    "title": "File:Solar system in Deep Space.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Solar_system_in_Deep_Space.png/960px-Solar_system_in_Deep_Space.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "solar_system/05_solar_system_graphic_by_nasa_wide.png": {
+    "bytes": 72556,
+    "category": "solar_system",
+    "file": "solar_system/05_solar_system_graphic_by_nasa_wide.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solar_System_graphic_by_NASA_(wide).png",
+    "title": "File:Solar System graphic by NASA (wide).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Solar_System_graphic_by_NASA_%28wide%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "sorting_algorithm/01_old_vs_current_holding_pattern.png": {
+    "bytes": 1469623,
+    "category": "sorting_algorithm",
+    "file": "sorting_algorithm/01_old_vs_current_holding_pattern.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Old_vs_current_holding_pattern.png",
+    "title": "File:Old vs current holding pattern.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Old_vs_current_holding_pattern.png/960px-Old_vs_current_holding_pattern.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "sorting_algorithm/02_ben_shneiderman.jpg": {
+    "bytes": 384668,
+    "category": "sorting_algorithm",
+    "file": "sorting_algorithm/02_ben_shneiderman.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Ben Shneiderman",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ben_Shneiderman_at_UNCC_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "sorting_algorithm/03_flow_cytometry.jpg": {
+    "bytes": 165952,
+    "category": "sorting_algorithm",
+    "file": "sorting_algorithm/03_flow_cytometry.jpg",
+    "license": "Free / Wikimedia Commons",
+    "source_url": "",
+    "title": "Flow cytometry",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/FACS-buisje.JPG/960px-FACS-buisje.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "thermodynamics/01_carnot_cycle_ts.png": {
+    "bytes": 23835,
+    "category": "thermodynamics",
+    "file": "thermodynamics/01_carnot_cycle_ts.png",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnot_cycle_TS.png",
+    "title": "File:Carnot cycle TS.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Carnot_cycle_TS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "thermodynamics/02_carnot_cycle_clapeyron.jpg": {
+    "bytes": 149374,
+    "category": "thermodynamics",
+    "file": "thermodynamics/02_carnot_cycle_clapeyron.jpg",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnot_cycle_Clapeyron.jpg",
+    "title": "File:Carnot cycle Clapeyron.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Carnot_cycle_Clapeyron.jpg/960px-Carnot_cycle_Clapeyron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "thermodynamics/03_carnot_cycle2a.png": {
+    "bytes": 42531,
+    "category": "thermodynamics",
+    "file": "thermodynamics/03_carnot_cycle2a.png",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnot_Cycle2a.png",
+    "title": "File:Carnot Cycle2a.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carnot_Cycle2a.png/960px-Carnot_Cycle2a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "thermodynamics/04_thermodynamic_cycle_carnot_lat.png": {
+    "bytes": 4755,
+    "category": "thermodynamics",
+    "file": "thermodynamics/04_thermodynamic_cycle_carnot_lat.png",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thermodynamic_cycle_carnot_lat.png",
+    "title": "File:Thermodynamic cycle carnot lat.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Thermodynamic_cycle_carnot_lat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "thermodynamics/05_carnot_cycle2.png": {
+    "bytes": 23721,
+    "category": "thermodynamics",
+    "file": "thermodynamics/05_carnot_cycle2.png",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carnot_Cycle2.png",
+    "title": "File:Carnot Cycle2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Carnot_Cycle2.png/960px-Carnot_Cycle2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+}

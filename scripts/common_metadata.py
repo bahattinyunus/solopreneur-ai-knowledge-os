@@ -35,7 +35,7 @@ CANONICAL_CONTAINERS: list[str] = [
 
 EXCLUDE_DIRS: set[str] = {
     '.git', '.vs', '.github', 'scripts', 'assets', 'templates',
-    'docs', 'tests', '__pycache__', 'api', 'core', 'knowledge',
+    'docs', 'tests', '__pycache__', 'api', 'core', 'knowledge', 'datasets',
 }
 
 TIER_NAMES: dict[str, str] = {
