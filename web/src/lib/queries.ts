@@ -9,11 +9,27 @@ export const facultyModulesQuery = (faculty: string) =>
     staleTime: Infinity,
   });
 
+/** During the static build the content repo is on disk (UAOS_CONTENT_DIR): read the lesson there. */
+async function readLocalDoc(path: string): Promise<string | undefined> {
+  const root = typeof process !== "undefined" ? process.env["UAOS_CONTENT_DIR"] : undefined;
+  if (!root) return undefined;
+  const { readFile } = await import("node:fs/promises");
+  try {
+    return await readFile(`${root.replace(/\/$/, "")}/${path}`, "utf8");
+  } catch {
+    return undefined;
+  }
+}
+
 /** A Markdown file of the repository, read straight from GitHub so it is always current. */
 export const docQuery = (path: string) =>
   queryOptions({
     queryKey: ["doc", path],
     queryFn: async () => {
+      if (import.meta.env.SSR) {
+        const local = await readLocalDoc(path);
+        if (local !== undefined) return local;
+      }
       const url = RAW_BASE + path.split("/").map(encodeURIComponent).join("/");
       const res = await fetch(url);
       if (res.status === 404) throw notFound();

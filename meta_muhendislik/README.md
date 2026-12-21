@@ -503,5 +503,24 @@ Bilgisayar, yapay zeka, havacılık, nükleer, biyomedikal, mekatronik ve ileri 
 
 ---
 
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [GPT-4 Technical Report](https://arxiv.org/pdf/2303.08774) | OpenAI, Joshua Achiam et al. | 2023 | 59,559 | arXiv |
+| [Systematic review of research on artificial intelligence applications in higher education – where are the educators?](https://educationaltechnologyjournal.springeropen.com/track/pdf/10.1186/s41239-019-0171-0) | Olaf Zawacki‐Richter, Victoria I. Marín et al. | 2019 | 18,521 | International Journal of Educational Technology in Higher Education |
+| [A survey on Image Data Augmentation for Deep Learning](https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-019-0197-0) | Connor Shorten, Taghi M. Khoshgoftaar | 2019 | 18,011 | Journal Of Big Data |
+| [Evaluating Large Language Models Trained on Code](https://arxiv.org/pdf/2107.03374) | Mark I-Cheng Chen, Jerry Tworek et al. | 2021 | 17,047 | arXiv |
+| [On the Opportunities and Risks of Foundation Models](https://arxiv.org/pdf/2108.07258) | Rishi Bommasani, Drew A. Hudson et al. | 2021 | 14,203 | arXiv |
+| [Digital transformation: A multidisciplinary reflection and research agenda](https://www.sciencedirect.com/science/article/pii/S0148296319305478/pdf) | Peter C. Verhoef, Thijs Broekhuizen et al. | 2019 | 12,686 | Journal of Business Research |
+| [GPT-4o System Card](https://arxiv.org/pdf/2410.21276) | OpenAI, : et al. | 2024 | 12,094 | arXiv |
+| [Reflexion: language agents with verbal reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf) | Noah Shinn, Federico Cassano et al. | 2023 | 11,919 | neural information processing systems |
+| [A Survey on Bias and Fairness in Machine Learning](https://arxiv.org/pdf/1908.09635) | Ninareh Mehrabi, Fred Morstatter et al. | 2021 | 11,007 | ACM Computing Surveys |
+| [Review of deep learning: concepts, CNN architectures, challenges, applications, future directions](https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-021-00444-8) | Laith Alzubaidi, Jinglan Zhang et al. | 2021 | 10,752 | Journal Of Big Data |
+
+> Tüm fakülte literatürü: [`meta_muhendislik.jsonl`](../datasets/openalex_papers/papers_by_faculty/meta_muhendislik.jsonl)
+
+
+---
+
 [← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

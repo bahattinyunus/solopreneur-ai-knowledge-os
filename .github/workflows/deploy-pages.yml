@@ -59,7 +59,10 @@ jobs:
           test -f fakulteler/index.html
           pages=$(find . -name index.html | wc -l)
           echo "Prerendered pages: $pages"
-          test "$pages" -ge 400
+          test "$pages" -ge 3000
+          lessons=$(find oku -name index.html | wc -l)
+          echo "Prerendered lessons: $lessons"
+          test "$lessons" -ge 2600
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

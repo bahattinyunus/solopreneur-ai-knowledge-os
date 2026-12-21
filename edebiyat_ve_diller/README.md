@@ -158,8 +158,16 @@ Dünya dilleri, karşılaştırmalı edebiyat, antik filoloji, çeviribilim ve d
 
 ---
 
-[← Ana Sayfaya Dön (`readme.md`)](../readme.md) · [🗂️ Müfredat İndeksi](../SUMMARY.md)
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      214603) | Greville G. Corbett | 2007 | 585 | Language |
+## 📚 Açık Erişim Akademik Literatür (OpenAlex — En Çok Atıf Alan İlk 10 Makale)
+
+| Makale | Yazarlar | Yıl | Atıf | Dergi / Kaynak |
+| :--- | :--- | :---: | ---: | :--- |
+| [Sometimes I’ll start a sentence in Spanish Y TERMINO EN ESPAÑOL: toward a typology of code-switching1](https://yorkspace.library.yorku.ca/bitstreams/7e08ffdf-f564-4e2b-890f-e93ce318d201/download) | Shana Poplack | 1980 | 2,743 | Linguistics |
+| [Theories of Lexical Semantics](https://lirias.kuleuven.be/retrieve/2e270f29-9b58-4cf9-8ce5-c9308cd37a1d) | Dirk Geeraerts | 2009 | 1,668 | Oxford University Press eBooks |
+| [American Institute of Certified Public Accountants (AICPA)](https://link.springer.com/content/pdf/10.1007%2F978-1-349-94186-5_84.pdf) | — | 2018 | 1,477 | Palgrave Macmillan UK eBooks |
+| [The Language of the Gods in the World of Men: Sanskrit, Culture, and Power in Premodern India](https://zenodo.org/record/3901953/files/Pollock%202006.pdf) | Sheldon Ivan Pollock | 2006 | 1,382 | University of California Press eBooks |
+| [The Meaning of Meaning](https://hdl.handle.net/11858/00-001M-0000-002C-0C05-4) | C. K. Ogden, I. A. Richards | 1923 | 982 | MPG.PuRe (Max Planck Society) |
+| [Canonical typology, suppletion, and possible words](https://muse.jhu.edu/pub/24/article/214603) | Greville G. Corbett | 2007 | 585 | Language |
 | [Fundamentals of Language](http://hdl.handle.net/11858/00-001M-0000-002B-AE53-D) | Roman Jakobson, Moris Halle | 1980 | 401 | De Gruyter eBooks |
 | [The tonal phonology of Chinese](https://dspace.mit.edu/bitstreams/ab71eb75-622f-4cf1-b0e4-12cb899be80c/download) | Moira Yip | 1980 | 381 | DSpace@MIT (Massachusetts Institute of Technology) |
 | [Race, Culture, Identity: Misunderstood Connections](https://philpapers.org/archive/APPRCI.pdf) | Kwame Anthony Appiah | 1998 | 371 | Princeton University Press eBooks |
