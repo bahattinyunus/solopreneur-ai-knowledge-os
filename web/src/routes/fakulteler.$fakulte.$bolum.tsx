@@ -1,0 +1,177 @@
+import { useSuspenseQuery } from "@tanstack/react-query";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { ArrowRight, ArrowUpRight, FlaskConical } from "lucide-react";
+import {
+  GITHUB_URL, TIERS, getDept, getFaculty, isMonographFile, modulePath,
+} from "@/lib/catalog";
+import { facultyModulesQuery } from "@/lib/queries";
+import { GithubIcon } from "@/components/site/brand";
+import { DeptImage } from "@/components/site/dept-image";
+import { Container, Crumbs, RouteMessage } from "@/components/site/page";
+
+export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
+  loader: async ({ params, context }) => {
+    const faculty = getFaculty(params.fakulte);
+    const dept = faculty ? getDept(faculty, params.bolum) : undefined;
+    if (!faculty || !dept) throw notFound();
+    await context.queryClient.ensureQueryData(facultyModulesQuery(faculty.slug));
+    return { name: dept.name, faculty: faculty.title };
+  },
+  head: ({ loaderData }) => {
+    if (!loaderData) return { meta: [{ title: "Bölüm bulunamadı — UAOS" }, { name: "robots", content: "noindex" }] };
+    const title = `${loaderData.name} — UAOS`;
+    const description = `${loaderData.name} bölümünün 00–06 kademeli müfredatı: akademik hazırlıktan araştırma ve sertifikasyona yedi modül.`;
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
+        { property: "og:type", content: "article" },
+        { name: "twitter:card", content: "summary_large_image" },
+      ],
+    };
+  },
+  notFoundComponent: () => (
+    <RouteMessage title="Bölüm bulunamadı" text="Bu adreste bir bölüm yok. Fakülte listesinden devam edebilirsiniz." />
+  ),
+  errorComponent: () => (
+    <RouteMessage title="Bölüm yüklenemedi" text="Bir şeyler ters gitti. Lütfen yeniden deneyin." />
+  ),
+  component: DeptPage,
+});
+
+function DeptPage() {
+  const { fakulte, bolum } = Route.useParams();
+  const { data: modules } = useSuspenseQuery(facultyModulesQuery(fakulte));
+  const faculty = getFaculty(fakulte);
+  const dept = faculty ? getDept(faculty, bolum) : undefined;
+  if (!faculty || !dept) return null;
+
+  const list = modules?.[dept.slug] ?? [];
+  const index = faculty.depts.findIndex((d) => d.slug === dept.slug);
+  const siblings = [faculty.depts[index - 1], faculty.depts[index + 1]].filter((d) => d !== undefined);
+  const first = list[0];
+
+  return (
+    <>
+      <section className="relative overflow-hidden border-b border-border">
+        <div className="absolute inset-0 bg-grid [mask-image:linear-gradient(to_bottom,black,transparent)]" aria-hidden="true" />
+        <Container className="relative grid gap-10 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:py-20">
+          <div>
+            <Crumbs
+              items={[
+                { label: "Fakülteler", to: <Link to="/fakulteler" className="hover:text-foreground">Fakülteler</Link> },
+                {
+                  label: faculty.title,
+                  to: (
+                    <Link to="/fakulteler/$fakulte" params={{ fakulte: faculty.slug }} className="hover:text-foreground">
+                      {faculty.title}
+                    </Link>
+                  ),
+                },
+                { label: dept.name },
+              ]}
+            />
+            <h1 className="mt-6 font-display text-4xl font-medium leading-[1.05] sm:text-6xl">{dept.name}</h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
+              Yedi kademede tam müfredat: terminoloji ve temel bilimlerden araştırma, lisansüstü ve
+              sertifikasyona.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              {first && (
+                <Link
+                  to="/oku/$"
+                  params={{ _splat: modulePath(faculty.slug, dept.slug, first) }}
+                  className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+                >
+                  Kademe 00'dan başla <ArrowRight className="h-4 w-4" />
+                </Link>
+              )}
+              <Link
+                to="/oku/$"
+                params={{ _splat: `${faculty.slug}/${dept.slug}/README.md` }}
+                className="inline-flex h-12 items-center gap-2 rounded-md border border-border bg-card px-5 text-sm transition-colors hover:border-primary/50"
+              >
+                Bölüm rehberi
+              </Link>
+              <a
+                href={`${GITHUB_URL}/tree/main/${faculty.slug}/${dept.slug}`}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-12 items-center gap-2 rounded-md px-4 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <GithubIcon /> Kaynak
+              </a>
+            </div>
+          </div>
+          <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-border shadow-lift">
+            <DeptImage dept={dept} priority className="h-full w-full" />
+          </div>
+        </Container>
+      </section>
+
+      <Container className="py-16">
+        <div className="flex items-end justify-between gap-6">
+          <div>
+            <p className="eyebrow">Müfredat</p>
+            <h2 className="mt-3 font-display text-3xl font-medium sm:text-4xl">Yedi kademe</h2>
+          </div>
+          <p className="font-mono text-xs text-muted-foreground">{list.length} modül</p>
+        </div>
+
+        <ol className="mt-10 space-y-px overflow-hidden rounded-lg border border-border bg-border">
+          {list.map((m, i) => {
+            const tier = TIERS[i];
+            const monograph = isMonographFile(m[1]);
+            return (
+              <li key={m[0]} className="bg-background">
+                <Link
+                  to="/oku/$"
+                  params={{ _splat: modulePath(faculty.slug, dept.slug, m) }}
+                  className="group grid gap-4 p-6 transition-colors hover:bg-card sm:grid-cols-[72px_1fr_auto] sm:items-center sm:p-7"
+                >
+                  <span className="font-display text-4xl font-medium text-primary/70 group-hover:text-primary">
+                    {tier?.code ?? String(i).padStart(2, "0")}
+                  </span>
+                  <div className="min-w-0">
+                    <p className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-widest text-muted-foreground">
+                      {tier?.label}
+                      {monograph && (
+                        <span className="inline-flex items-center gap-1 rounded-full border border-verdigris/40 px-2 py-0.5 normal-case tracking-normal text-verdigris">
+                          <FlaskConical className="h-3 w-3" /> Monograf
+                        </span>
+                      )}
+                    </p>
+                    <h3 className="mt-2 font-display text-xl font-medium leading-snug group-hover:text-primary">{m[2]}</h3>
+                  </div>
+                  <ArrowUpRight className="hidden h-5 w-5 text-muted-foreground transition-colors group-hover:text-primary sm:block" />
+                </Link>
+              </li>
+            );
+          })}
+        </ol>
+
+        {siblings.length > 0 && (
+          <div className="mt-16">
+            <p className="eyebrow">Aynı fakülteden</p>
+            <ul className="mt-5 grid gap-5 sm:grid-cols-2">
+              {siblings.map((d) => (
+                <li key={d.slug}>
+                  <Link
+                    to="/fakulteler/$fakulte/$bolum"
+                    params={{ fakulte: faculty.slug, bolum: d.slug }}
+                    className="group flex items-center justify-between gap-4 rounded-lg border border-border bg-card p-5 transition-colors hover:border-primary/50"
+                  >
+                    <span className="font-display text-lg font-medium group-hover:text-primary">{d.name}</span>
+                    <ArrowRight className="h-4 w-4 shrink-0 text-primary" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </Container>
+    </>
+  );
+}

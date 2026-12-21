@@ -1,0 +1,39 @@
+<!-- LOVABLE:BEGIN -->
+> [!IMPORTANT]
+> This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
+> published git history — force pushing, or rebasing/amending/squashing commits
+> that are already pushed — as it rewrites history on Lovable's side and the
+> user will likely lose their project history.
+>
+> Commits you push to the connected branch sync back to Lovable and show up in
+> the editor, so keep the branch in a working state.
+
+## What Lovable manages
+
+Rules outside this block are the project's own. Change the pieces below in
+Lovable, not by hand. With the [Lovable MCP](https://mcp.lovable.dev)
+connected, `send_message` asks Lovable to do it; otherwise ask the user to
+use the editor.
+
+- **Database.** Do not add or edit `supabase/migrations/` or `drizzle/`.
+  Ask Lovable to change the schema.
+- **Generated files.** Do not edit a file whose header says it is automatically
+  generated.
+- **AI gateway.** Keep model calls on Lovable's gateway, and keep
+  `LOVABLE_API_KEY` out of browser code.
+- **Connectors.** Lovable provides native connectors. `list_connectors` shows
+  which are enabled; `get_connector_setup_url` only returns the dashboard link. When a
+  connector is enabled, calls go through the connector gateway and need
+  `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
+  own key and store it in Secrets.
+- **Secrets.** Lovable manages them. Do not put secret values in the repo.
+<!-- LOVABLE:END -->
+
+## Content source
+- The site presents the GitHub repo `bahattinyunus/solopreneur-ai-knowledge-os`. The catalogue (faculties, departments, module titles, monographs) is generated into `src/data/` by `scripts/generate-catalog.py` from the repo's `assets/curriculum_index.json`; regenerate it instead of editing it by hand. Why: 374 departments must stay in step with the repo.
+- Lesson text is not copied into the project: `/oku/$` fetches each Markdown file from raw.githubusercontent.com at request time. Why: ~2,600 files would bloat the bundle and go stale.
+- UI copy is Turkish; one dark theme only, tokens in `src/styles.css`.
+
+## GitHub Pages build
+- The same code is also deployed as a static site from the content repo's `web/` folder: building with `GITHUB_PAGES_BASE=/<repo>/` (see `vite.config.ts`) skips nitro, prerenders every catalogue page into `dist/client` and writes the app shell to `404.html` for `/oku/*`. Why: GitHub Pages has no server and serves the site from a sub-path.
+- Never hard-code root-absolute URLs (`href="/…"`, `/favicon.svg`); use `<Link>` or `import.meta.env.BASE_URL`. Read URL search values that change what a prerendered page shows through `useUrlFilter` (`src/lib/static-site.ts`). Why: otherwise links break under the sub-path and filtered URLs fail hydration.

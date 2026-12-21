@@ -81,3 +81,10 @@ site/public/assets/assets/
 # notes/
 # private/
 
+
+# UAOS web site (web/) build output
+web/.output/
+web/.tanstack/
+web/.nitro/
+web/.oj-cache/
+web/*.tsbuildinfo

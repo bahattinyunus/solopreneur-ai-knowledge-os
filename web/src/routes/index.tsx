@@ -1,0 +1,406 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
+import { BIBTEX, DATASETS, FAQ, LEARNING_ROUTES, MENTAL_MODELS, QUOTES } from "@/data/content";
+import { GITHUB_URL, STATS, TIERS, facultyTotals, formatNumber } from "@/lib/catalog";
+import { GithubIcon } from "@/components/site/brand";
+import { FacultyIcon } from "@/components/site/faculty-icon";
+import { Orbit } from "@/components/site/orbit";
+import { Container, SectionHeading } from "@/components/site/page";
+import { useSearch } from "@/components/site/search";
+
+const TITLE = "UAOS — Evrensel Akademik İşletim Sistemi";
+const DESCRIPTION =
+  "Mültidisipliner solopreneurlar için açık kaynak bilgi mimarisi: 21 fakülte, 374 disiplin, 2.558 ders modülü ve 60 araştırma monografı, tek bir 7 kademeli arayüzde.";
+
+export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: Index,
+});
+
+const HERO_STATS = [
+  { value: STATS.faculties, label: "Tematik fakülte" },
+  { value: STATS.departments, label: "Akademik disiplin" },
+  { value: STATS.modules, label: "Ders modülü" },
+  { value: STATS.monographs, label: "Araştırma monografı" },
+];
+
+const FEATURED_MONOGRAPHS = [24, 40, 43, 3, 22, 58]
+  .map((i) => MONOGRAPHS[i])
+  .filter((m) => m !== undefined);
+
+function Index() {
+  const { open } = useSearch();
+
+  return (
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden border-b border-border">
+        <div className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_at_top,black,transparent_75%)]" aria-hidden="true" />
+        <Container className="relative grid items-center gap-10 pb-16 pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:pb-24 lg:pt-24">
+          <div>
+            <p className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span>Çekirdek v5.5</span>
+              <span className="h-1 w-1 rounded-full bg-primary" />
+              <span>Açık kaynak</span>
+              <span className="h-1 w-1 rounded-full bg-primary" />
+              <span>MIT Lisansı</span>
+            </p>
+            <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] sm:text-7xl">
+              Evrensel Akademik <span className="italic text-brass">İşletim Sistemi</span>
+            </h1>
+            <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
+              Bir üniversitenin tamamı, tek bir arayüzde. {STATS.departments} disiplinin her biri aynı
+              yedi kademeyle kurulu; böylece bir alandan diğerine sürtünmesiz geçersiniz.
+            </p>
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Link
+                to="/fakulteler"
+                className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+              >
+                Fakülteleri keşfet <ArrowRight className="h-4 w-4" />
+              </Link>
+              <button
+                type="button"
+                onClick={open}
+                className="inline-flex h-12 items-center gap-2 rounded-md border border-border bg-card px-5 text-sm text-foreground transition-colors hover:border-primary/50"
+              >
+                <Search className="h-4 w-4 text-primary" /> Bir bölüm ara
+              </button>
+              <a
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-12 items-center gap-2 rounded-md px-4 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              >
+                <GithubIcon /> GitHub'da incele
+              </a>
+            </div>
+          </div>
+          <div className="relative mx-auto aspect-square w-full max-w-[520px]">
+            <Orbit />
+          </div>
+        </Container>
+
+        <Container className="relative">
+          <dl className="grid grid-cols-2 gap-x-8 border-t border-border md:grid-cols-4">
+            {HERO_STATS.map((s) => (
+              <div key={s.label} className="py-8">
+                <dd className="font-display text-4xl font-medium sm:text-5xl">{formatNumber(s.value)}</dd>
+                <dt className="mt-2 font-mono text-xs uppercase tracking-widest text-muted-foreground">{s.label}</dt>
+              </div>
+            ))}
+          </dl>
+        </Container>
+      </section>
+
+      {/* Manifesto */}
+      <section className="border-b border-border py-24 sm:py-32">
+        <Container className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr]">
+          <div>
+            <p className="eyebrow">Manifesto</p>
+            <h2 className="mt-4 font-display text-3xl font-medium leading-tight sm:text-5xl">
+              Bir ders notu arşivi değil. Yüksek kaldıraçlı bireyin zihinsel karargâhı.
+            </h2>
+          </div>
+          <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
+            <p>
+              Bilginin hızla çoğaldığı ama derinliğin, odaklanmanın ve sentez gücünün aşındığı bir çağda
+              asıl üstünlük bilginin ham hacminde değil;{" "}
+              <span className="text-foreground">
+                bütüncül kavranışında, zihinsel modellerle sentezlenmesinde ve somut katma değere
+                dönüştürülmesindedir.
+              </span>
+            </p>
+            <p>
+              UAOS; İslam Altın Çağı'nın polimatik dehasını, Rönesans'ın evrensel araştırma merakını ve
+              modern bilişim çağının teknoloji disiplinini tek bir epistemik çatı altında birleştirir.
+            </p>
+            <div className="rounded-lg border border-border bg-card p-6">
+              <p className="eyebrow">Neden bir “işletim sistemi”?</p>
+              <p className="mt-3 text-base text-foreground/90">
+                Geleneksel eğitim bireyi dar bir dikey koridora hapseder. UAOS her disiplini aynı 7
+                kademeli arayüzle standartlaştırır: bir yazılım mühendisi hukuk teorisine, bir hekim
+                makine öğrenmesine aynı adımlarla girer.
+              </p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Tiers */}
+      <section className="border-b border-border bg-ink py-24 sm:py-32">
+        <Container>
+          <SectionHeading
+            eyebrow="00 – 06 protokolü"
+            title="Her disiplin aynı yedi kademe."
+            lead="Terminolojiden sertifikasyona kadar aynı sıra. Bir bölümde öğrendiğiniz yol haritası diğer 373 bölümde de geçerlidir."
+          />
+          <ol className="mt-14 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+            {TIERS.map((t) => (
+              <li key={t.code} className="bg-background p-6">
+                <span className="font-mono text-sm text-verdigris">{t.code}</span>
+                <h3 className="mt-6 font-display text-xl font-medium leading-snug">{t.label}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.summary}</p>
+              </li>
+            ))}
+            <li className="flex flex-col justify-between bg-card p-6">
+              <span className="font-mono text-sm text-primary">{formatNumber(STATS.tiers)}</span>
+              <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
+                kademe, {STATS.departments} disiplinin tamamında eksiksiz.
+              </p>
+            </li>
+          </ol>
+        </Container>
+      </section>
+
+      {/* Faculties */}
+      <section className="border-b border-border py-24 sm:py-32">
+        <Container>
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeading
+              eyebrow="Fakülteler"
+              title={`${STATS.faculties} tematik fakülte, tek kampüs.`}
+              lead="Temel bilimlerden savunma teknolojilerine, güzel sanatlardan gastronomiye."
+            />
+            <Link to="/fakulteler" className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+              Tümünü gör <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <ul className="mt-14 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+            {FACULTIES.map((f, i) => {
+              const totals = facultyTotals(f);
+              return (
+                <li key={f.slug} className="bg-background">
+                  <Link
+                    to="/fakulteler/$fakulte"
+                    params={{ fakulte: f.slug }}
+                    className="group flex h-full flex-col p-6 transition-colors hover:bg-card"
+                  >
+                    <div className="flex items-center justify-between">
+                      <FacultyIcon slug={f.slug} className="h-6 w-6 text-primary" />
+                      <span className="font-mono text-xs text-muted-foreground">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                    </div>
+                    <h3 className="mt-8 font-display text-xl font-medium leading-snug group-hover:text-primary">
+                      {f.title}
+                    </h3>
+                    <p className="mt-auto pt-6 font-mono text-xs text-muted-foreground">
+                      {totals.departments} bölüm · {totals.modules} modül
+                    </p>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </Container>
+      </section>
+
+      {/* Monographs */}
+      <section className="border-b border-border py-24 sm:py-32">
+        <Container>
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeading
+              eyebrow="Araştırma"
+              title={`${STATS.monographs} master monograf.`}
+              lead="Her biri LaTeX denklemleri, mimari diyagramlar, kanonik kaynakça ve çalışan referans algoritmalar içerir."
+            />
+            <Link to="/monograflar" className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+              Tüm monograflar <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <ul className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {FEATURED_MONOGRAPHS.map((m) => (
+              <li key={m.path}>
+                <Link
+                  to="/oku/$"
+                  params={{ _splat: m.path }}
+                  className="group flex h-full flex-col rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/50"
+                >
+                  <p className="font-mono text-xs uppercase tracking-widest text-verdigris">{m.deptName}</p>
+                  <h3 className="mt-4 font-display text-xl font-medium leading-snug group-hover:text-primary">
+                    {m.title}
+                  </h3>
+                  <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{m.focus}</p>
+                  <span className="mt-auto flex items-center gap-1.5 pt-6 text-sm text-primary">
+                    Oku <ArrowUpRight className="h-4 w-4" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      {/* Learning routes */}
+      <section className="border-b border-border bg-ink py-24 sm:py-32">
+        <Container>
+          <SectionHeading
+            eyebrow="Öğrenme rotaları"
+            title="Tek fakülteye sıkışmayan altı sentez yolu."
+            lead="Her durak bir bölüme açılır. Zinciri sırayla izleyin ya da ilgi alanınıza göre kendi rotanızı kurun."
+          />
+          <ol className="mt-14 space-y-px overflow-hidden rounded-lg border border-border bg-border">
+            {LEARNING_ROUTES.map((r, i) => (
+              <li key={r.title} className="grid gap-6 bg-background p-6 lg:grid-cols-[320px_1fr] lg:items-center lg:p-8">
+                <div>
+                  <span className="font-mono text-xs text-primary">Rota {String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="mt-2 font-display text-2xl font-medium leading-snug">{r.title}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">{r.profile}</p>
+                </div>
+                <ul className="flex flex-wrap items-center gap-x-2 gap-y-3">
+                  {r.stops.map((s, j) => (
+                    <li key={s.dept} className="flex items-center gap-2">
+                      {j > 0 && <ArrowRight className="h-3.5 w-3.5 text-muted-foreground/60" aria-hidden="true" />}
+                      <Link
+                        to="/fakulteler/$fakulte/$bolum"
+                        params={{ fakulte: s.faculty, bolum: s.dept }}
+                        className="rounded-full border border-border px-3.5 py-1.5 text-sm transition-colors hover:border-primary hover:text-primary"
+                      >
+                        {s.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </Container>
+      </section>
+
+      {/* Mental models + quotes */}
+      <section className="border-b border-border py-24 sm:py-32">
+        <Container className="grid gap-16 lg:grid-cols-2">
+          <div>
+            <SectionHeading
+              eyebrow="Düşünce alet çantası"
+              title="16 zihinsel model, 10 aksiyom."
+              lead="Karar alma, problem çözme ve sistem tasarımı için polimatın kullandığı akıl yürütme modelleri."
+            />
+            <ul className="mt-10 flex flex-wrap gap-2">
+              {MENTAL_MODELS.map((m) => (
+                <li key={m.name} className="rounded-full border border-border px-3.5 py-1.5 text-sm text-muted-foreground">
+                  {m.name}
+                </li>
+              ))}
+            </ul>
+            <Link to="/metodoloji" className="mt-10 inline-flex items-center gap-2 text-sm text-primary hover:underline">
+              Metodolojiyi incele <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <div className="space-y-10 lg:border-l lg:border-border lg:pl-16">
+            {QUOTES.map((q) => (
+              <figure key={q.author}>
+                <blockquote className="font-display text-2xl leading-snug sm:text-[1.7rem]">“{q.text}”</blockquote>
+                <figcaption className="mt-3 font-mono text-xs uppercase tracking-widest text-primary">
+                  {q.author}
+                </figcaption>
+              </figure>
+            ))}
+            <Link to="/panteon" className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+              Polimatlar panteonu <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </Container>
+      </section>
+
+      {/* Open data */}
+      <section className="border-b border-border bg-ink py-24 sm:py-32">
+        <Container className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+          <SectionHeading
+            eyebrow="Açık veri korpusu"
+            title="16.686 açık lisanslı akademik kayıt."
+            lead="Müfredat, 899 doğrulanmış görsel ve sekiz açık veri setiyle birlikte gelir; tamamı depoda, yeniden üretilebilir."
+          />
+          <div className="overflow-hidden rounded-lg border border-border">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-card text-left font-mono text-xs uppercase tracking-widest text-muted-foreground">
+                  <th className="px-5 py-3 font-medium">Veri seti</th>
+                  <th className="px-5 py-3 text-right font-medium">Kayıt</th>
+                  <th className="hidden px-5 py-3 font-medium sm:table-cell">Lisans</th>
+                </tr>
+              </thead>
+              <tbody>
+                {DATASETS.map((d) => (
+                  <tr key={d.name} className="border-t border-border">
+                    <td className="px-5 py-3.5">{d.name}</td>
+                    <td className="px-5 py-3.5 text-right font-mono text-primary">{formatNumber(d.records)}</td>
+                    <td className="hidden px-5 py-3.5 text-muted-foreground sm:table-cell">{d.license}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Container>
+      </section>
+
+      {/* FAQ */}
+      <section className="border-b border-border py-24 sm:py-32">
+        <Container className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
+          <SectionHeading eyebrow="SSS" title="Sıkça sorulan sorular." />
+          <Accordion type="single" collapsible defaultValue="faq-0" className="border-t border-border">
+            {FAQ.map((item, i) => (
+              <AccordionItem key={item.q} value={`faq-${i}`} className="border-border">
+                <AccordionTrigger className="py-5 font-display text-lg font-medium hover:text-primary hover:no-underline">
+                  {item.q}
+                </AccordionTrigger>
+                <AccordionContent className="pb-6 text-base leading-relaxed text-muted-foreground">
+                  {item.a}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </Container>
+      </section>
+
+      {/* Citation + CTA */}
+      <section className="py-24 sm:py-32">
+        <Container className="grid gap-14 lg:grid-cols-2 lg:items-center">
+          <div>
+            <p className="eyebrow">Katkı & atıf</p>
+            <h2 className="mt-4 font-display text-3xl font-medium leading-tight sm:text-5xl">
+              Kolektif aklın ve açık bilimin ürünü.
+            </h2>
+            <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground">
+              Yeni bir disiplin, monograf ya da düzeltme önerin. Çalışmalarınızda kullanırsanız yandaki
+              kayıtla atıf verebilirsiniz.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+              >
+                <GithubIcon /> Depoyu aç
+              </a>
+              <a
+                href={`${GITHUB_URL}/blob/main/CONTRIBUTING.md`}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-12 items-center gap-2 rounded-md border border-border px-5 text-sm transition-colors hover:border-primary/50"
+              >
+                Katkı rehberi <ArrowUpRight className="h-4 w-4" />
+              </a>
+            </div>
+          </div>
+          <pre className="overflow-x-auto rounded-lg border border-border bg-ink p-6 font-mono text-xs leading-relaxed text-muted-foreground sm:text-sm">
+            <code>{BIBTEX}</code>
+          </pre>
+        </Container>
+      </section>
+    </>
+  );
+}

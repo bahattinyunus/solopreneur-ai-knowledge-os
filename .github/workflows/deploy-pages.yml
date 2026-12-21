@@ -1,4 +1,4 @@
-name: Deploy ULUG Web Portal
+name: Deploy UAOS Web Site
 
 on:
   push:
@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    name: Sync & Build ULUG Vite + React Portal
+    name: Build static UAOS site (web/)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -27,25 +27,39 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Sync ULUĞ curriculum into static JSON catalog & pages
-        run: python scripts/sync_web_app.py
+      - name: Regenerate the site catalogue from assets/curriculum_index.json
+        run: python web/scripts/generate-catalog.py
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Install Vite + React dependencies
-        working-directory: site
-        run: npm install --no-audit --no-fund
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
 
-      - name: Build ULUG production bundle
-        working-directory: site
+      - name: Install dependencies
+        working-directory: web
+        run: bun install --frozen-lockfile
+
+      - name: Build static site for GitHub Pages
+        working-directory: web
         env:
-          VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID }}
+          # The site is served from https://<user>.github.io/<repository>/
+          GITHUB_PAGES_BASE: /${{ github.event.repository.name }}/
+        run: bun run build
+
+      - name: Verify build output
+        working-directory: web/dist/client
         run: |
-          npm run build
-          python3 -c "import json, pathlib; c = json.loads(pathlib.Path('dist/data/catalog.json').read_text(encoding='utf-8')); assert pathlib.Path('dist/index.html').is_file() and c['stats']['disciplines'] == 374 and c['stats']['total_pages'] >= 600, f'Unexpected stats: {c[\"stats\"]}'; print(f'Verified ULUG build: {c[\"stats\"][\"total_pages\"]} pages, {c[\"stats\"][\"disciplines\"]} disciplines')"
+          test -f index.html
+          test -f 404.html
+          test -f fakulteler/index.html
+          pages=$(find . -name index.html | wc -l)
+          echo "Prerendered pages: $pages"
+          test "$pages" -ge 400
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -53,7 +67,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site/dist
+          path: web/dist/client
 
   deploy:
     name: Deploy to GitHub Pages
