@@ -26,7 +26,7 @@ describe("resolveMarkdownLink", () => {
   it("keeps files outside the curriculum on GitHub", () => {
     expect(resolveMarkdownLink("fen_fakultesi/fizik/README.md", "../../SUMMARY.md")).toEqual({
       kind: "external",
-      href: "https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/blob/main/SUMMARY.md",
+      href: "https://github.com/bahattinyunus/Z.E.H.R.A./blob/main/SUMMARY.md",
     });
   });
 });

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Askeri Havacılık ve Uzay: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Askeri Havacılık ve Uzay · Kademe 06 Ders ve Uygulama Modülü*

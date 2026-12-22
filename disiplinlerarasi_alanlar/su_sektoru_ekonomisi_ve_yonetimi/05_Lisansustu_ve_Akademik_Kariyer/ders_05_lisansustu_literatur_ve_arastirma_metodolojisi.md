@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Su Sektörü Ekonomisi ve Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Su Sektörü Ekonomisi ve Yönetimi · Kademe 05 Ders ve Uygulama Modülü*

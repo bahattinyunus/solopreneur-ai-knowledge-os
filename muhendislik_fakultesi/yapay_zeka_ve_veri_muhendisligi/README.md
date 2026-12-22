@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧠 Yapay Zeka ve Veri Mühendisliği
 
 > *“Makineler düşünebilir mi sorusu, denizaltılar yüzebilir mi sorusundan daha anlamlı değildir.”* — **Edsger W. Dijkstra**
 
-**Yapay Zeka ve Veri Mühendisliği**, istatistiksel öğrenme teorisini büyük ölçekli dağıtık veri boru hatları, derin sinir ağı mimarileri ve çıkarım zamanı akıl yürütme sistemleriyle birleştiren ileri mühendislik alanıdır. UAOS bünyesinde bu portal; yüksek boyutlu tensör optimizasyonundan hizalanmış otonom ajan mimarilerine kadar uçtan uca bir zeka mühendisliği müfredatı sunar.
+**Yapay Zeka ve Veri Mühendisliği**, istatistiksel öğrenme teorisini büyük ölçekli dağıtık veri boru hatları, derin sinir ağı mimarileri ve çıkarım zamanı akıl yürütme sistemleriyle birleştiren ileri mühendislik alanıdır. ZEHRA bünyesinde bu portal; yüksek boyutlu tensör optimizasyonundan hizalanmış otonom ajan mimarilerine kadar uçtan uca bir zeka mühendisliği müfredatı sunar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [📊 İstatistik](../../fen_fakultesi/istatistik/README.md) — Çıkarımsal istatistik, hipotez testleri ve stokastik süreçler
 - [🏛️ Felsefe](../../edebiyat_fakultesi/felsefe/README.md) — Bilinç felsefesi, epistemoloji ve yapay genel zeka ontolojisi

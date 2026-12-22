@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚡ Mikro-Nano Sistemler ve MEMS
 
 > *“Doğanın enerjisini anlamak ve onu insanlığın hizmetine dönüştürmek mühendisliğin en saf sanatlarındandır.” — **Nikola Tesla***
 
-**Mikro-Nano Sistemler ve MEMS**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Elektrik, Elektronik, Sinyal ve Enerji Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Mikro-Nano Sistemler ve MEMS**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Elektrik, Elektronik, Sinyal ve Enerji Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Elektrik-Elektronik Mühendisliği](../../muhendislik_fakultesi/elektrik_elektronik_muhendisligi/README.md) — Çekirdek devre, sinyal ve güç mühendisliği omurgası
 - [Kontrol ve Otomasyon Mühendisliği](../../muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi/README.md) — Geri besleme, durum uzayı ve endüstriyel otomasyon

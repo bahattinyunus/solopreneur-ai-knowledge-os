@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Muhasebe ve Finans Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Muhasebe ve Finans Yönetimi · Kademe 01 Ders ve Uygulama Modülü*

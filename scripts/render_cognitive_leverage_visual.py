@@ -1,4 +1,4 @@
-"""Deterministic renderer for the UAOS v5.0 Cognitive Leverage & Polymathic System infographic.
+"""Deterministic renderer for the ZEHRA v5.0 Cognitive Leverage & Polymathic System infographic.
 
 Generates a 2400x1350 (1200x675 @ device_scale_factor=2) dark-academia cosmic plate
 at assets/uaos_cognitive_leverage.jpg via HTML5 + inline SVG + CSS + Playwright + PIL.
@@ -193,7 +193,7 @@ def build_html() -> str:
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1200, initial-scale=1.0" />
-<title>UAOS v5.0 — Bilişsel Kaldıraç Mimarisi</title>
+<title>ZEHRA v5.0 — Bilişsel Kaldıraç Mimarisi</title>
 <style>
   * {{
     box-sizing: border-box;
@@ -587,7 +587,7 @@ def build_html() -> str:
         <div class="ornament-line right"></div>
       </div>
       <div class="header-subtitle">
-        UAOS v5.0 <span class="dot">·</span> Uzmanlık Geometrisi <span class="dot">·</span> 4 Kaldıraç Katmanı <span class="dot">·</span> Haftalık Ritim
+        ZEHRA v5.0 <span class="dot">·</span> Uzmanlık Geometrisi <span class="dot">·</span> 4 Kaldıraç Katmanı <span class="dot">·</span> Haftalık Ritim
       </div>
     </header>
 
@@ -726,7 +726,7 @@ def build_html() -> str:
           <div class="info-card highlight-m">
             <div class="info-card-top">
               <span class="card-name">M-Tipi (Solopreneur Polymath)</span>
-              <span class="card-tag gold">UAOS HEDEFİ</span>
+              <span class="card-tag gold">ZEHRA HEDEFİ</span>
             </div>
             <div class="card-desc">Çoklu derin sütun + otomasyon &amp; kaldıraç · Kod, bilgi grafı ve medya ile çarpan etkisi.</div>
           </div>
@@ -809,7 +809,7 @@ def build_html() -> str:
             <polygon points="164,202 140,246 188,246" fill="url(#fulcrumGrad)" stroke="#fff0b8" stroke-width="1.1" filter="url(#celestialGlow)"/>
             <circle cx="164" cy="202" r="4.8" fill="#12d6df" stroke="#ffffff" stroke-width="1.1"/>
             <text x="164" y="261" text-anchor="middle" font-family="Consolas, monospace" font-size="8.2" font-weight="700" fill="#f2d27a">
-              DAYANAK: UAOS ÇEKİRDEĞİ
+              DAYANAK: ZEHRA ÇEKİRDEĞİ
             </text>
 
             <!-- Tilted Golden Celestial Lever Beam -->

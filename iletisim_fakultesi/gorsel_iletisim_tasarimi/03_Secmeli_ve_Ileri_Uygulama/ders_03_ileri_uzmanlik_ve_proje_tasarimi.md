@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Görsel İletişim Tasarımı: İleri Uzmanlık ve Proje Tasarımı
 ### *Görsel İletişim Tasarımı · Kademe 03 Ders ve Uygulama Modülü*

@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 📊 İktisat
 
 > *“İktisat teorisi bir dogmalar bütünü değil; bir yöntem, bir zihin aygıtı, sahibinin doğru sonuçlar çıkarmasına yardım eden bir düşünme tekniğidir.”* — **John Maynard Keynes**
 
-**İktisat**, kıt kaynakların zaman, belirsizlik ve stratejik etkileşim altında nasıl tahsis edildiğini inceleyen; bireysel optimizasyondan makroekonomik dengeye, para politikasından kurumsal teşvik tasarımlarına uzanan analitik sosyal bilimdir. UAOS çatısı altında bu bölüm; neoklasik ve oyun kuramsal temellerden ekonometrik nedensellik çıkarımına, Minsky finansal istikrarsızlık döngülerinden Merkez Bankası Dijital Paralarının (CBDC) bilanço aktarım mekanizmalarına uzanan kuramsal ve ampirik omurgayı temsil eder.
+**İktisat**, kıt kaynakların zaman, belirsizlik ve stratejik etkileşim altında nasıl tahsis edildiğini inceleyen; bireysel optimizasyondan makroekonomik dengeye, para politikasından kurumsal teşvik tasarımlarına uzanan analitik sosyal bilimdir. ZEHRA çatısı altında bu bölüm; neoklasik ve oyun kuramsal temellerden ekonometrik nedensellik çıkarımına, Minsky finansal istikrarsızlık döngülerinden Merkez Bankası Dijital Paralarının (CBDC) bilanço aktarım mekanizmalarına uzanan kuramsal ve ampirik omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [📐 Matematik](../../fen_fakultesi/matematik/README.md) — Konveks analiz, diferansiyel denklemler, sabit nokta teoremleri ve optimizasyon
 - [💹 Finans Mühendisliği](../../muhendislik_fakultesi/finans_muhendisligi/README.md) — Stokastik varlık fiyatlama, türev ürünler ve kantitatif risk yönetimi

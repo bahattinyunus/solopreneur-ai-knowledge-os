@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 📸 Fotoğraf
 
 > *“Fotoğraf bir makineyle değil, bir bakış açısı, ışık fiziği ve seçilmiş bir anın geometrisiyle çekilir.”* — **Henri Cartier-Bresson**
 
-**Fotoğraf**, optik fizik, fotokimyasal/sayısal sensör bilimi ve görsel anlam kuramını bir araya getirerek ışığı kalıcı bir anlatı ve ölçüm aracına dönüştüren sanat ve görüntüleme disiplinidir. UAOS çatısı altında bu bölüm; karanlık oda ve Zone System ustalığından hesaplamalı fotoğrafçılık, plenoptik ışık alanı yakalama ve Nöral Işınım Alanları (NeRF / 3D Gaussian Splatting) mühendisliğine uzanan çift yönlü (sanat + bilim) eğitim vizyonu sunar.
+**Fotoğraf**, optik fizik, fotokimyasal/sayısal sensör bilimi ve görsel anlam kuramını bir araya getirerek ışığı kalıcı bir anlatı ve ölçüm aracına dönüştüren sanat ve görüntüleme disiplinidir. ZEHRA çatısı altında bu bölüm; karanlık oda ve Zone System ustalığından hesaplamalı fotoğrafçılık, plenoptik ışık alanı yakalama ve Nöral Işınım Alanları (NeRF / 3D Gaussian Splatting) mühendisliğine uzanan çift yönlü (sanat + bilim) eğitim vizyonu sunar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🔬 Optik Mühendisliği](../../disiplinlerarasi_alanlar/optik_muhendisligi/README.md) — Mercek aberasyonları, kırınım fiziği ve fotonik sensör tasarımı
 - [🎨 Görsel İletişim Tasarımı](../../iletisim_fakultesi/gorsel_iletisim_tasarimi/README.md) — Tipografi, sayfa düzeni, editoryal tasarım ve sergi kimliği

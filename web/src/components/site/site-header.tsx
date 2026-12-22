@@ -25,9 +25,9 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 print:hidden border-b border-border bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-5 sm:px-8 lg:gap-6">
-        <Link to="/" className="flex shrink-0 items-center gap-2.5 text-primary" aria-label="UAOS ana sayfa">
+        <Link to="/" className="flex shrink-0 items-center gap-2.5 text-primary" aria-label="ZEHRA ana sayfa" title="Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası">
           <BrandMark />
-          <span className="font-display text-xl font-medium tracking-tight text-foreground">UAOS</span>
+          <span className="font-display text-xl font-medium tracking-tight text-foreground">ZEHRA</span>
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Ana menü">
@@ -72,7 +72,7 @@ export function SiteHeader() {
               <Menu className="h-4 w-4" />
             </SheetTrigger>
             <SheetContent side="right" className="w-72 border-border bg-background">
-              <SheetTitle className="font-display text-xl font-medium">UAOS</SheetTitle>
+              <SheetTitle className="font-display text-xl font-medium">ZEHRA</SheetTitle>
               <SheetDescription className="sr-only">Site menüsü</SheetDescription>
               <nav className="mt-6 flex flex-col" aria-label="Mobil menü">
                 {NAV.map((item) => (

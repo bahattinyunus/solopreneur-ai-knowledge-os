@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🌱 Bahçe Bitkileri Terminolojisi ve Akademik Hazırlık Modülü
 ### *Bahçe Bitkileri · Kademe 00 Ders ve Uygulama Modülü*

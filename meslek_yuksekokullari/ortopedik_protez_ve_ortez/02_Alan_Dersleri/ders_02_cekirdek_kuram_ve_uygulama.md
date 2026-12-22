@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Ortopedik Protez ve Ortez: Çekirdek Kuram ve Uygulama
 ### *Ortopedik Protez ve Ortez · Kademe 02 Ders ve Uygulama Modülü*

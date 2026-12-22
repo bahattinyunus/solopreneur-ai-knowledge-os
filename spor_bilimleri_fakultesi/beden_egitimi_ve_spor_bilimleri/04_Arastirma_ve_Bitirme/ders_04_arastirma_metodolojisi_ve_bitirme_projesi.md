@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Beden Eğitimi ve Spor Bilimleri: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Beden Eğitimi ve Spor Bilimleri · Kademe 04 Ders ve Uygulama Modülü*

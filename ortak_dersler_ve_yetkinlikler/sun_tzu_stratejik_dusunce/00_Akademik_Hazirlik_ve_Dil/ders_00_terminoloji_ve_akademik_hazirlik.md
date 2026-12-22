@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🧠 Sun Tzu Stratejik Düşünce Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sun Tzu Stratejik Düşünce · Kademe 00 Ders ve Uygulama Modülü*

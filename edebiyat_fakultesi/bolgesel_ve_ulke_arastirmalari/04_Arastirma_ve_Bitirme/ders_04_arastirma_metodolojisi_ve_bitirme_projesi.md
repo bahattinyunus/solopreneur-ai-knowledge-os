@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Bölgesel ve Ülke Araştırmaları: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Bölgesel ve Ülke Araştırmaları · Kademe 04 Ders ve Uygulama Modülü*

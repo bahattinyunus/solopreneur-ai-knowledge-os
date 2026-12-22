@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Basım ve Yayın Teknolojileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Basım ve Yayın Teknolojileri · Kademe 06 Ders ve Uygulama Modülü*

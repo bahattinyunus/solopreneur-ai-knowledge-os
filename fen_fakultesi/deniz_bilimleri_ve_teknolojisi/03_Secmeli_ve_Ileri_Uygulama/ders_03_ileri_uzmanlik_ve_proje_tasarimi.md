@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Deniz Bilimleri ve Teknolojisi: İleri Uzmanlık ve Proje Tasarımı
 ### *Deniz Bilimleri ve Teknolojisi · Kademe 03 Ders ve Uygulama Modülü*

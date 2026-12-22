@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🌐 Cisco CCNA / CCNP Terminolojisi ve Akademik Hazırlık Modülü
 ### *Cisco CCNA / CCNP · Kademe 00 Ders ve Uygulama Modülü*

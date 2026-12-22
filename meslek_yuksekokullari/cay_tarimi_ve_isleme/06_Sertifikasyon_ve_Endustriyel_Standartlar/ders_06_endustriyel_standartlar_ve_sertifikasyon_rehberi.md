@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Çay Tarımı ve İşleme: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Çay Tarımı ve İşleme · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 İş Sağlığı ve Güvenliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *İş Sağlığı ve Güvenliği · Kademe 01 Ders ve Uygulama Modülü*

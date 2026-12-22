@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🕌 İlahiyat
 
 > *“Nazar ve istidlalin hakikatini kavramayan kimse, kesin bilginin burhani temellerini de inşa edemez.”* — **İbn Sînâ**
 
-**İlahiyat**, vahiy merkezli temel İslam bilimlerini (Tefsir, Hadis, Fıkıh, Kelam), klasik İslam felsefesi ve mantık geleneğini ve karşılaştırmalı dinler tarihini tarihsel-filolojik titizlik ve biçimsel analitik yöntemlerle inceleyen köklü beşeri ve metafizik ilim disiplinidir. UAOS çatısı altında bu bölüm; klasik Arapça metin geleneği ile Müteahhirin dönemi mantık/kelam epistemolojisini modern zamansal-kiplik mantık ve Bayesçi istidlal modelleriyle buluşturur.
+**İlahiyat**, vahiy merkezli temel İslam bilimlerini (Tefsir, Hadis, Fıkıh, Kelam), klasik İslam felsefesi ve mantık geleneğini ve karşılaştırmalı dinler tarihini tarihsel-filolojik titizlik ve biçimsel analitik yöntemlerle inceleyen köklü beşeri ve metafizik ilim disiplinidir. ZEHRA çatısı altında bu bölüm; klasik Arapça metin geleneği ile Müteahhirin dönemi mantık/kelam epistemolojisini modern zamansal-kiplik mantık ve Bayesçi istidlal modelleriyle buluşturur.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🏛️ Felsefe](../../edebiyat_fakultesi/felsefe/README.md) — Analitik epistemoloji, metafizik, kiplik mantığı ve etik kuramlar
 - [📖 Arap Dili ve Edebiyatı](../../edebiyat_fakultesi/arap_dili_ve_edebiyati/README.md) — Klasik belagat, sarf-nahiv ve Arapça metin filolojisi

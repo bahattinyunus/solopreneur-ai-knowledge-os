@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Açık Kaynak İstihbaratı (OSINT): Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Açık Kaynak İstihbaratı (OSINT) · Kademe 05 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎨 Şehir ve Bölge Planlama Terminolojisi ve Akademik Hazırlık Modülü
 ### *Şehir ve Bölge Planlama · Kademe 00 Ders ve Uygulama Modülü*

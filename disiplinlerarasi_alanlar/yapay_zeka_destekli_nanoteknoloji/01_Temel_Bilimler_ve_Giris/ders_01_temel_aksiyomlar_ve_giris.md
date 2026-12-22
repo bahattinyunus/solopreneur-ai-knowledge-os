@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Yapay Zeka Destekli Nanoteknoloji: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Yapay Zeka Destekli Nanoteknoloji · Kademe 01 Ders ve Uygulama Modülü*

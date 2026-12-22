@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Laboratuvar Teknolojisi: Çekirdek Kuram ve Uygulama
 ### *Laboratuvar Teknolojisi · Kademe 02 Ders ve Uygulama Modülü*

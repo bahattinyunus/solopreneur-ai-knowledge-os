@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Anestezi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Anestezi · Kademe 06 Ders ve Uygulama Modülü*

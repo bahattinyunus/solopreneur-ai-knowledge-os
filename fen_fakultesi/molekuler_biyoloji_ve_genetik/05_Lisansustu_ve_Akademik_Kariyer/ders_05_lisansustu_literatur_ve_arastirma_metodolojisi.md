@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Moleküler Biyoloji ve Genetik: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Moleküler Biyoloji ve Genetik · Kademe 05 Ders ve Uygulama Modülü*

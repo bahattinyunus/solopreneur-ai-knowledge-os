@@ -181,15 +181,15 @@ export const FAQ = [
   { q: "CLI araçlarını çalıştırmak için ekstra paket kurmam gerekiyor mu?", a: "Hayır. scripts/search_curriculum.py ve scripts/manage_repo.py yalnızca Python standart kütüphanesiyle, sıfır bağımlılıkla çalışacak şekilde tasarlanmıştır." },
   { q: "Yeni bir disiplin veya araştırma monografı nasıl ekleyebilirim?", a: "İlgili disiplinin 04_Arastirma_ve_Bitirme/ klasörüne arastirma_<konu>.md formatında monografınızı ekleyin, ardından python scripts/manage_repo.py --build-all komutuyla indeksleri ve bütünlük testlerini güncelleyip Pull Request gönderin." },
   { q: "Bu depoyu Obsidian veya Notion gibi araçlarla kullanabilir miyim?", a: "Evet. Depo tamamen düz Markdown dosyalarından oluştuğu için doğrudan bir Obsidian kasası olarak açılabilir, graf görünümünde gezilebilir ve kişisel notlarınızla çatallanarak özelleştirilebilir." },
-  { q: "Akademik çalışmalarımda UAOS'a nasıl atıf verebilirim?", a: "Depo kök dizinindeki CITATION.cff dosyasını veya bu sayfanın sonundaki BibTeX kaydını doğrudan kullanabilirsiniz." },
+  { q: "Akademik çalışmalarımda ZEHRA'ya nasıl atıf verebilirim?", a: "Depo kök dizinindeki CITATION.cff dosyasını veya bu sayfanın sonundaki BibTeX kaydını doğrudan kullanabilirsiniz." },
 ];
 
-export const BIBTEX = `@dataset{cetin_2026_uaos,
+export const BIBTEX = `@dataset{cetin_2026_zehra,
   author    = {Çetin, Bahattin Yunus},
-  title     = {University Courses (UC): Evrensel Akademik İşletim Sistemi \\& Solopreneur Bilgi Mimarisi},
+  title     = {ZEHRA: Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası},
   year      = {2026},
   version   = {5.5.0},
   publisher = {GitHub},
-  url       = {https://github.com/bahattinyunus/solopreneur-ai-knowledge-os},
+  url       = {https://github.com/bahattinyunus/Z.E.H.R.A.},
   license   = {MIT}
 }`;

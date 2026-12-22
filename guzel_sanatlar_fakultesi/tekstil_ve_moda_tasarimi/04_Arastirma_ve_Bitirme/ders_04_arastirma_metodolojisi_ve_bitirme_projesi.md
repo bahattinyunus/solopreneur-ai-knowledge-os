@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Tekstil ve Moda Tasarımı: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Tekstil ve Moda Tasarımı · Kademe 04 Ders ve Uygulama Modülü*

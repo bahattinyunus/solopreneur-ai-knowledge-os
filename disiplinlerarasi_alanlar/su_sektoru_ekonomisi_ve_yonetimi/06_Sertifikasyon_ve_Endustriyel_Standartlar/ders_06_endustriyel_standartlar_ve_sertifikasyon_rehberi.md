@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Su Sektörü Ekonomisi ve Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Su Sektörü Ekonomisi ve Yönetimi · Kademe 06 Ders ve Uygulama Modülü*

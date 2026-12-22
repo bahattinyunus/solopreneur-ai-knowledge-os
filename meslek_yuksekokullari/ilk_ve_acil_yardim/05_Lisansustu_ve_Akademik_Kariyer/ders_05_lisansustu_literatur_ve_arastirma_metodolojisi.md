@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 İlk ve Acil Yardım: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *İlk ve Acil Yardım · Kademe 05 Ders ve Uygulama Modülü*

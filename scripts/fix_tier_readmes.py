@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-University Courses (UAOS v5.0) - Tier README Generator & Fixer
+University Courses (ZEHRA v5.0) - Tier README Generator & Fixer
 21 kanonik fakülte konteynerindeki 374 bölümün 00–06 kademe README.md dosyalarını
 deterministik biçimde günceller, ölü DERS_SABLONU.md referanslarını kaldırır
 ve mevcut araştırma monografları ile ders dosyalarını otomatik listeler.
@@ -106,7 +106,7 @@ def _render_tier_readme(
     description = TIER_DESCRIPTIONS[tier_code]
 
     lines: list[str] = [
-        "[← Bölüm Ana Sayfası](../README.md) · [🏛️ Fakülte](../../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Bölüm Ana Sayfası](../README.md) · [🏛️ Fakülte](../../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# 📂 {tier_code} — {tier_label} · {dept_name}",
         "",

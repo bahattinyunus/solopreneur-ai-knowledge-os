@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Seramik ve Cam Tasarımı: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Seramik ve Cam Tasarımı · Kademe 04 Ders ve Uygulama Modülü*

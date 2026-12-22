@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚖️ Açık Kaynak İstihbaratı (OSINT)
 
 > *“Adalet ve stratejik öngörü, devletlerin ve medeniyetlerin kalıcılığını belirleyen iki temel sütundur.” — **İbn-i Haldun***
 
-**Açık Kaynak İstihbaratı (OSINT)**, **Özel Araştırma, Füzyon & Sınır Disiplinler** çatısı altında **Hukuk, Siyaset, Uluslararası İlişkiler ve Stratejik Güvenlik** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Açık Kaynak İstihbaratı (OSINT)**, **Özel Araştırma, Füzyon & Sınır Disiplinler** çatısı altında **Hukuk, Siyaset, Uluslararası İlişkiler ve Stratejik Güvenlik** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Hukuk](../../hukuk_fakultesi/hukuk/README.md) — Anayasa, idare ve kamu hukuku temelleri
 - [Uluslararası İlişkiler](../../iktisadi_ve_idari_bilimler_fakultesi/uluslararasi_iliskiler/README.md) — Diplomatik tarih ve küresel rejimler

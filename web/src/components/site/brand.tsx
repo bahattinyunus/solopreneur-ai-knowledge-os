@@ -1,14 +1,13 @@
 import { cn } from "@/lib/utils";
 
-/** The UAOS mark: two orbits around a core, the same drawing as the favicon. */
+/** ZEHRA's compass and Z monogram, shared with the favicon. */
 export function BrandMark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={cn("h-7 w-7", className)} aria-hidden="true">
-      <circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" strokeWidth="2.5" />
-      <circle cx="32" cy="32" r="12" fill="none" stroke="currentColor" strokeWidth="2.5" opacity=".55" />
-      <circle cx="32" cy="32" r="3.8" fill="currentColor" />
-      <circle cx="54" cy="32" r="4.4" fill="currentColor" />
-      <circle cx="23.5" cy="23.5" r="3.2" className="fill-verdigris" />
+      <circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" strokeWidth="2" opacity=".65" />
+      <path d="M21 21h22L21 43h22" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="m32 3 4 7h-8z" className="fill-verdigris" />
+      <path d="m32 61-4-7h8z" fill="currentColor" />
     </svg>
   );
 }

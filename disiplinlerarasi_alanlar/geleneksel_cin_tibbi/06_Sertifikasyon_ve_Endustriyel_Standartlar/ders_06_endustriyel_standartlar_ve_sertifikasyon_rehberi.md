@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Geleneksel Çin Tıbbi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Geleneksel Çin Tıbbi · Kademe 06 Ders ve Uygulama Modülü*

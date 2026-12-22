@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Süt ve Besi Hayvancılığı: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Süt ve Besi Hayvancılığı · Kademe 06 Ders ve Uygulama Modülü*

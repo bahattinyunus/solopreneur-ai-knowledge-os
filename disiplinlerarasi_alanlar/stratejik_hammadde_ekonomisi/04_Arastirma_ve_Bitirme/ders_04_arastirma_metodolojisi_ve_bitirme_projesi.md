@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Stratejik Hammadde Ekonomisi: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Stratejik Hammadde Ekonomisi · Kademe 04 Ders ve Uygulama Modülü*

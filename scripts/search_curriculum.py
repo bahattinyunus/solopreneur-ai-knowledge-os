@@ -294,7 +294,7 @@ def list_all_course_modules(tier_filter: str = None, container_filter: str = Non
         return filtered
 
     print("=" * 80)
-    print(f" 📘 UAOS DERS VE UYGULAMA MODÜLLERİ ({len(filtered)} Modül)")
+    print(f" 📘 ZEHRA DERS VE UYGULAMA MODÜLLERİ ({len(filtered)} Modül)")
     print("=" * 80)
     for idx, m in enumerate(filtered, 1):
         print(f"[{idx:03d}] [{m['tier']}] {m['title']}")
@@ -434,14 +434,14 @@ def print_results(results: list, query: str):
             print(f"    🔬 Özgün Araştırma Monografları ({len(item['research_papers'])} Adet):")
             for rp in item["research_papers"]:
                 print(f"       • {rp['title']} (./{rp['path']})")
-        print(f"    Dizin    : https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/tree/main/{item['path']}")
+        print(f"    Dizin    : https://github.com/bahattinyunus/Z.E.H.R.A./tree/main/{item['path']}")
     print("\n" + "=" * 70)
 
 def list_all_research_papers():
     """Tüm depodaki ileri seviye araştırma monograflarını listeler."""
     all_papers = get_all_research_papers()
     print("=" * 75)
-    print(f" 📚 UAOS İLERİ AKADEMİK VE TEKNOLOJİK ARAŞTIRMA MONOGRAFLARI ({len(all_papers)} Eser)")
+    print(f" 📚 ZEHRA İLERİ AKADEMİK VE TEKNOLOJİK ARAŞTIRMA MONOGRAFLARI ({len(all_papers)} Eser)")
     print("=" * 75)
     for idx, (item, rp) in enumerate(all_papers, 1):
         print(f"[{idx:02d}] 📑 {rp['title']}")
@@ -484,7 +484,7 @@ def list_containers(as_json: bool = False):
     total_monographs = sum(r["monographs"] for r in rows)
 
     print("=" * 90)
-    print(f" 🏛️ UAOS KANONİK FAKÜLTE KONTEYNERLERİ ({len(rows)} Konteyner)")
+    print(f" 🏛️ ZEHRA KANONİK FAKÜLTE KONTEYNERLERİ ({len(rows)} Konteyner)")
     print("=" * 90)
     print(f" {'#':<3} {'SLUG':<38} {'BÖLÜM':<7} {'KADEME':<8} {'MONOGRAF':<9} {'BAŞLIK'}")
     print("-" * 90)
@@ -611,7 +611,7 @@ def print_statistics():
         )
 
     print("=" * 86)
-    print(" 📊 UNIVERSITY COURSES (UAOS) - EVRENSEL DİSİPLİN MATRİS İSTATİSTİKLERİ")
+    print(" 📊 UNIVERSITY COURSES (ZEHRA) - EVRENSEL DİSİPLİN MATRİS İSTATİSTİKLERİ")
     print("=" * 86)
     print(f"  🏛️ Toplam Konteyner Sayısı         : {len(container_stats)} Tematik Fakülte & Küme")
     print(f"  🎓 Toplam Akademik Disiplin       : {total_depts} Alan ({full_tier_count} Adet 7/7 Tam Müfredat)")
@@ -719,7 +719,7 @@ def interactive_mode():
     total_modules = len(get_all_course_modules())
     total_flagships = len(get_flagship_disciplines())
     print("=" * 70)
-    print(" 🌌 UAOS INTERAKTİF MÜFREDAT VE DİSİPLİN ARAMA TERMİNALİ")
+    print(" 🌌 ZEHRA INTERAKTİF MÜFREDAT VE DİSİPLİN ARAMA TERMİNALİ")
     print(" Komutlar:")
     print("   :stats, :s          - Depo istatistiklerini görüntüle")
     print("   :containers, :c     - Tüm konteynerleri bölüm ve monograf sayılarıyla listele")
@@ -780,7 +780,7 @@ def interactive_mode():
             break
 
 def main():
-    parser = argparse.ArgumentParser(description="UAOS Curriculum Search and Navigation Tool")
+    parser = argparse.ArgumentParser(description="ZEHRA Curriculum Search and Navigation Tool")
     parser.add_argument("query", nargs="?", default="", help="Arama sorgusu")
     parser.add_argument("--container", "-c", help="Konteyner filtresi (örn: muhendislik_fakultesi, fen_fakultesi)")
     parser.add_argument("--containers", "-C", action="store_true", help="Tüm 21 konteyneri bölüm ve monograf sayılarıyla listele")

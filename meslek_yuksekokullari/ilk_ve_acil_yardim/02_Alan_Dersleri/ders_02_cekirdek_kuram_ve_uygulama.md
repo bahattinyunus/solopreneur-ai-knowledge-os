@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ İlk ve Acil Yardım: Çekirdek Kuram ve Uygulama
 ### *İlk ve Acil Yardım · Kademe 02 Ders ve Uygulama Modülü*

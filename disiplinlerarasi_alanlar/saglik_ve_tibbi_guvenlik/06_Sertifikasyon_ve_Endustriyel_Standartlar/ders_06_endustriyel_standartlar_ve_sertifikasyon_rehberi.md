@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Sağlık ve Tıbbi Güvenlik: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Sağlık ve Tıbbi Güvenlik · Kademe 06 Ders ve Uygulama Modülü*

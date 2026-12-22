@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🧠 Staj ve Profesyonel İş Hayatı Giriş Terminolojisi ve Akademik Hazırlık Modülü
 ### *Staj ve Profesyonel İş Hayatı Giriş · Kademe 00 Ders ve Uygulama Modülü*

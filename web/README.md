@@ -1,8 +1,8 @@
-# UAOS web sitesi
+# ZEHRA web sitesi
 
-[`bahattinyunus/solopreneur-ai-knowledge-os`](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os) deposunun sitesi: üniversite bölümlerinin A'dan Z'ye listesi, 19 fakülte ve birim, 360 bölüm ve alan, tüm dersler ve araştırma monografları.
+[`bahattinyunus/Z.E.H.R.A.`](https://github.com/bahattinyunus/Z.E.H.R.A.) deposunun sitesi: üniversite bölümlerinin A'dan Z'ye listesi, 19 fakülte ve birim, 360 bölüm ve alan, tüm dersler ve araştırma monografları.
 
-- Canlı: <https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/>
+- Canlı: <https://bahattinyunus.github.io/Z.E.H.R.A./>
 - Yansı: <https://bahattinyunus.github.io/university-courses/>
 
 ## Neler var
@@ -12,8 +12,6 @@
 - `Ctrl K` ile bölüm, ders, monograf ve fakülte araması
 - İlerleme takibi: tamamlanan dersler, kaydedilen dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
 - Çalışma masam (`/masam`): tamamlanan ders, başlanan ve bitirilen bölüm sayıları, günlük seri, devam eden bölümler, kaydedilenler, fakültelere dağılım; ilerlemeyi `.json` yedeği olarak indirme, başka cihazda yükleyip birleştirme ve sıfırlama
-- Görsel atlas (`/atlas`): derslere yerleştirilen kavram görselleri fakülte fakülte; ders okuyucuda görseller şekil, “Kavram Odağı” notları kart olarak görünür. Görseller depodaki `assets/lessons/` klasöründen gelir; Pages yayını bunları `gorsel/` altına kopyalar
-- Araştırma gündemi (`/arastirma`): her bölüm için 2020'den beri en çok atıf alan çalışmalar, arama ve açık erişim süzgeciyle; veri `assets/research/digest.json` dosyasından `scripts/generate-catalog.py` ile `src/data/research/` altına yazılır
 - Ders notları: her derste "Bu derse notum" alanı; notlar masada listelenir ve yedeğe dahildir
 - Haftalık hedef ve çalışma takvimi: masada haftalık ders hedefi, son 16 haftanın gün gün dökümü ve öğrenme rotalarındaki ilerleme
 - Günün bölümü: ana sayfada her gün değişen bölüm önerisi (ziyaretçinin tarihine göre tarayıcıda seçilir)
@@ -56,7 +54,7 @@ Yayın akışı bunu her gönderimde kendisi çalıştırır.
 `.github/workflows/deploy-pages.yml`, `main` dalına yapılan her gönderimde siteyi statik olarak kurar:
 
 ```bash
-GITHUB_PAGES_BASE=/solopreneur-ai-knowledge-os/ bun run build   # çıktı: dist/client
+GITHUB_PAGES_BASE=/Z.E.H.R.A./ bun run build   # çıktı: dist/client
 ```
 
 Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak üretilir; ders metinleri depodaki dosyalardan okunur (`UAOS_CONTENT_DIR`, varsayılan `web/` klasörünün üstü). Site bir alt adreste yayınlandığı için kodda `/` ile başlayan sabit adres yazılmaz; `<Link>` ya da `import.meta.env.BASE_URL` kullanılır.

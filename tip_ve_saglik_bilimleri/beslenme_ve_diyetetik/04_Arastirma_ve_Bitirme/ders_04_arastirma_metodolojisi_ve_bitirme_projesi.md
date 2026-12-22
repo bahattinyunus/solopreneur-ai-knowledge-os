@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Beslenme ve Diyetetik: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Beslenme ve Diyetetik · Kademe 04 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Turizm ve Seyahat Hizmetleri: Çekirdek Kuram ve Uygulama
 ### *Turizm ve Seyahat Hizmetleri · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Endüstriyel Standartlar, Kalite Güvencesi ve Sertifikasyon Rehberi
 ### *Yazılım Mühendisliği · Kademe 06 Ders ve Uygulama Modülü*

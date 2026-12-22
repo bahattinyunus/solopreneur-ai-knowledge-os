@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Heykel: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Heykel · Kademe 05 Ders ve Uygulama Modülü*

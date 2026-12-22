@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Hukuk ve Yapay Zeka Etiği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Hukuk ve Yapay Zeka Etiği · Kademe 05 Ders ve Uygulama Modülü*

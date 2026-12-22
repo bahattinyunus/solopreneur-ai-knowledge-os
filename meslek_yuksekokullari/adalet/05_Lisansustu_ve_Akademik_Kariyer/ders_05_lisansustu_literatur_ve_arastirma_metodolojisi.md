@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Adalet: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Adalet · Kademe 05 Ders ve Uygulama Modülü*

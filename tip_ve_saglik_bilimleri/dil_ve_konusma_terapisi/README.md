@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🩺 Dil ve Konuşma Terapisi
 
 > *“İyi uygulayıcı hastalığı tedavi eder; büyük uygulayıcı ise hastayı bütünüyle anlar ve korur.” — **William Osler***
 
-**Dil ve Konuşma Terapisi**, **Sağlık Bilimleri, Klinik Tıp & Yaşam** çatısı altında **Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Dil ve Konuşma Terapisi**, **Sağlık Bilimleri, Klinik Tıp & Yaşam** çatısı altında **Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Tıp](../../tip_ve_saglik_bilimleri/tip/README.md) — Temel klinik tanı ve patofizyoloji çerçevesi
 - [Eczacılık](../../tip_ve_saglik_bilimleri/eczacilik/README.md) — Farmakoterapi ve akılcı ilaç güvenliği

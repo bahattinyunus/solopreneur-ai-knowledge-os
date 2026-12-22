@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚛️ Kuantum Mühendisliği
 
 > *“Doğa klasik değildir; eğer doğanın bir simülasyonunu yapmak istiyorsanız, onu kuantum mekaniği cinsinden inşa etmek zorundasınız.”* — **Richard Feynman**
 
-**Kuantum Mühendisliği**, süperpozisyon, dolanıklık ve kuantum girişimi gibi mikroskobik ilkeleri kontrol edilebilir donanım mimarilerine, hata düzeltmeli kuantum işlemcilere ve ultra hassas algılama/iletişim sistemlerine dönüştüren ileri teknoloji disiplinidir. UAOS bünyesinde bu bölüm; Hilbert uzayı cebrinden kriyojenik süperiletken Transmon çiplerine ve yüzey kodlarına (Surface Codes) uzanan tam yığın (full-stack) bir kuantum mühendisliği yolu sunar.
+**Kuantum Mühendisliği**, süperpozisyon, dolanıklık ve kuantum girişimi gibi mikroskobik ilkeleri kontrol edilebilir donanım mimarilerine, hata düzeltmeli kuantum işlemcilere ve ultra hassas algılama/iletişim sistemlerine dönüştüren ileri teknoloji disiplinidir. ZEHRA bünyesinde bu bölüm; Hilbert uzayı cebrinden kriyojenik süperiletken Transmon çiplerine ve yüzey kodlarına (Surface Codes) uzanan tam yığın (full-stack) bir kuantum mühendisliği yolu sunar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🌌 Fizik](../../fen_fakultesi/fizik/README.md) — Kuantum mekaniği, yoğun madde fiziği ve kuantum optik
 - [💻 Bilgisayar Mühendisliği](../../muhendislik_fakultesi/bilgisayar_muhendisligi/README.md) — Karmaşıklık sınıfları (BQP), derleyici tasarımı ve kontrol sistemleri

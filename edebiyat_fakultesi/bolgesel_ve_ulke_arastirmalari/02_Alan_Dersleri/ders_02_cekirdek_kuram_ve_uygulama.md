@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Bölgesel ve Ülke Araştırmaları: Çekirdek Kuram ve Uygulama
 ### *Bölgesel ve Ülke Araştırmaları · Kademe 02 Ders ve Uygulama Modülü*

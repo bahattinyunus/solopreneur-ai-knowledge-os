@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Tarım Teknolojileri ve Topraksız Tarım: Çekirdek Kuram ve Uygulama
 ### *Tarım Teknolojileri ve Topraksız Tarım · Kademe 02 Ders ve Uygulama Modülü*

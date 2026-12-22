@@ -10,7 +10,7 @@ import { DeptImage } from "@/components/site/dept-image";
 import { Container, PageHeader } from "@/components/site/page";
 import { cn } from "@/lib/utils";
 
-const TITLE = "Tüm Bölümler A'dan Z'ye — UAOS";
+const TITLE = "Tüm Bölümler A'dan Z'ye — ZEHRA";
 const DESCRIPTION = `Üniversite bölümlerinin tam listesi: ${kindCount("fakulte")} lisans bölümü, ${kindCount("myo")} ön lisans programı ve henüz bölümü olmayan ${kindCount("alan")} alan, A'dan Z'ye tek sayfada.`;
 
 export const Route = createFileRoute("/bolumler")({

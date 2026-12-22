@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Muhasebe ve Vergi Uygulamaları: Çekirdek Kuram ve Uygulama
 ### *Muhasebe ve Vergi Uygulamaları · Kademe 02 Ders ve Uygulama Modülü*

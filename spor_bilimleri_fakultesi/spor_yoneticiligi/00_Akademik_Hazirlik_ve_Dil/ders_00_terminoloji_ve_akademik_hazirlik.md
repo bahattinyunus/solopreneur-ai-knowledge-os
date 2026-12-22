@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏅 Spor Yöneticiliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Spor Yöneticiliği · Kademe 00 Ders ve Uygulama Modülü*

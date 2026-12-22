@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Yat İşletme ve Yönetimi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Yat İşletme ve Yönetimi · Kademe 00 Ders ve Uygulama Modülü*

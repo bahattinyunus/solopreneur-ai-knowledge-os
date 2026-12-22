@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧬 Biyoinformatik
 
 > *“Yaşam, moleküler bilginin termodinamik ve evrimsel zaman içinde ustaca orkestrasyonudur.” — **Francis Crick***
 
-**Biyoinformatik**, **Özel Araştırma, Füzyon & Sınır Disiplinler** çatısı altında **Moleküler Bilimler, Eczacılık ve Biyoteknoloji** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Biyoinformatik**, **Özel Araştırma, Füzyon & Sınır Disiplinler** çatısı altında **Moleküler Bilimler, Eczacılık ve Biyoteknoloji** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Eczacılık](../../tip_ve_saglik_bilimleri/eczacilik/README.md) — Farmakokinetik, formülasyon ve ilaç güvenliği
 - [Moleküler Biyoloji ve Genetik](../../fen_fakultesi/molekuler_biyoloji_ve_genetik/README.md) — Genomik, CRISPR ve hücresel mekanizmalar

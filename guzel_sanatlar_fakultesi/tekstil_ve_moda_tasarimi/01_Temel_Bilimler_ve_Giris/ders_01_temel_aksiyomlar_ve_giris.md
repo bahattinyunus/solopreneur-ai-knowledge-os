@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Tekstil ve Moda Tasarımı: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Tekstil ve Moda Tasarımı · Kademe 01 Ders ve Uygulama Modülü*

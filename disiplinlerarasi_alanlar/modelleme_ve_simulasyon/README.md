@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 💻 Modelleme ve Simülasyon
 
 > *“Basitlik ve güvenilirlik, mühendislik zarafetinin ayrılmaz iki yüzüdür.” — **Edsger W. Dijkstra***
 
-**Modelleme ve Simülasyon**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Bilişim ve Hesaplamalı Sistemler** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Modelleme ve Simülasyon**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Bilişim ve Hesaplamalı Sistemler** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Bilgisayar Mühendisliği](../../muhendislik_fakultesi/bilgisayar_muhendisligi/README.md) — Çekirdek sistem mimarisi, işletim sistemleri ve algoritmalar
 - [Yazılım Mühendisliği](../../muhendislik_fakultesi/yazilim_muhendisligi/README.md) — Büyük ölçekli tasarım, test ve yaşam döngüsü yönetimi

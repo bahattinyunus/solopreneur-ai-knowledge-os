@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧭 ITIL v4 Foundation
 
 > *“Ustalık, sınav günü değil; laboratuvarda defalarca kırıp onardığınız sistemlerin toplamıdır.” — **W. Edwards Deming***
 
-**ITIL v4 Foundation**, **Kariyer, Portfolyo, Standartlar & Sertifikasyon** çatısı altında **ITIL v4 Foundation — BT Hizmet Yönetimi ve Değer Sistemi** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**ITIL v4 Foundation**, **Kariyer, Portfolyo, Standartlar & Sertifikasyon** çatısı altında **ITIL v4 Foundation — BT Hizmet Yönetimi ve Değer Sistemi** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [AWS Certified Architect](../../sertifika_programlari/aws_certified_architect/README.md) — Bulut mimarisi ve yüksek erişilebilirlik
 - [Siber Güvenlik Mühendisliği](../../muhendislik_fakultesi/siber_guvenlik_muhendisligi/README.md) — Savunma, güvenlik ve risk ilkeleri

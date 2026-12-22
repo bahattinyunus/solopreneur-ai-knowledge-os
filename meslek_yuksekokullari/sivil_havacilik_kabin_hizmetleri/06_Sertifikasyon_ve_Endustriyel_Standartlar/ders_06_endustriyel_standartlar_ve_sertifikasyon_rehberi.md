@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Sivil Havacılık Kabin Hizmetleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Sivil Havacılık Kabin Hizmetleri · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,8 +1,8 @@
-# 🤝 University Courses (UAOS v5.5) Katkı Rehberi
+# 🤝 University Courses (ZEHRA v5.5) Katkı Rehberi
 
 > *“Eğer daha uzağı görebildiysem, bu benden önceki devlerin omuzlarında durduğum içindir.”* — **Sir Isaac Newton**
 
-Bu proje, akademik bilgi birikimini organize etmeyi, evrensel standartlara kavuşturmayı ve herkesin özgürce erişimine sunmayı amaçlayan **Evrensel Akademik İşletim Sistemi (UAOS v5.5)** deposudur. Katkılarınızla değer kazanır ve büyür! 🌟
+Bu proje, akademik bilgi birikimini organize etmeyi, evrensel standartlara kavuşturmayı ve herkesin özgürce erişimine sunmayı amaçlayan **Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası (ZEHRA v5.5)** deposudur. Katkılarınızla değer kazanır ve büyür! 🌟
 
 ---
 
@@ -30,14 +30,14 @@ Her akademik disiplin aşağıdaki 7 standart kademe dizininden oluşur:
 
 ---
 
-## 🚀 UAOS v5.5 Katkı İş Akışı (Workflow)
+## 🚀 ZEHRA v5.5 Katkı İş Akışı (Workflow)
 
 > *“Paylaşılan bilgi çoğalan tek hazinedir.”* — **Farabi**
 
 ### 1. 📚 Yeni Ders Notu veya Modül Ekleme
 1. İlgili fakülte ya da birim, bölüm ve kademe (`00-06`) dizinine gidin. Yol her zaman `<fakülte veya birim>/<bölüm>/<kademe>/` biçimindedir; tüm bölümlerin listesi [`BOLUMLER.md`](./BOLUMLER.md) dosyasındadır.
 2. Kök dizindeki [`templates/COURSE_TEMPLATE.md`](templates/COURSE_TEMPLATE.md) şablonunu temel alın (eski `DERS_SABLONU.md` referanslarını kullanmayın).
-3. Şablondaki UAOS üstbilgi (metadata) alanlarını, göreli bağlantıları, kuramsal temelleri (LaTeX formülleri ve Mermaid diyagramları dahil), pratik kod örneklerini ve kaynakçayı doldurun.
+3. Şablondaki ZEHRA üstbilgi (metadata) alanlarını, göreli bağlantıları, kuramsal temelleri (LaTeX formülleri ve Mermaid diyagramları dahil), pratik kod örneklerini ve kaynakçayı doldurun.
 
 ### 1.1 Mevcut Dersleri Derinleştirme
 
@@ -69,7 +69,7 @@ python scripts/manage_repo.py --build-all
 # 2. Yapısal bütünlük denetimini çalıştırın
 python scripts/final_sanity_check.py
 
-# 3. UAOS birim ve bütünlük test paketini çalıştırın
+# 3. ZEHRA birim ve bütünlük test paketini çalıştırın
 python -m unittest discover -s tests -v
 
 # 4. Çalışma ağacının temiz ve senkronize olduğunu doğrulayın

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 İpek Mühendisliği ve Serikültür: Araştırma Metodolojisi ve Bitirme Projesi
 ### *İpek Mühendisliği ve Serikültür · Kademe 04 Ders ve Uygulama Modülü*

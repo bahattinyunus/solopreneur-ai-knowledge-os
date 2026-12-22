@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🩺 Tıbbi Görüntüleme Teknikleri Terminolojisi ve Akademik Hazırlık Modülü
 ### *Tıbbi Görüntüleme Teknikleri · Kademe 00 Ders ve Uygulama Modülü*

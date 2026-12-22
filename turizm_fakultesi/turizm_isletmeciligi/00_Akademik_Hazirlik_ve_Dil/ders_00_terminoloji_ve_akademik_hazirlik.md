@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏅 Turizm İşletmeciliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Turizm İşletmeciliği · Kademe 00 Ders ve Uygulama Modülü*

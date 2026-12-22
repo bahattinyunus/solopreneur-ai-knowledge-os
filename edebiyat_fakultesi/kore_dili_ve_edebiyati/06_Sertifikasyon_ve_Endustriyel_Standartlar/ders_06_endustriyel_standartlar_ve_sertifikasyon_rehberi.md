@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Kore Dili ve Edebiyatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Kore Dili ve Edebiyatı · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Japon Dili ve Edebiyatı: İleri Uzmanlık ve Proje Tasarımı
 ### *Japon Dili ve Edebiyatı · Kademe 03 Ders ve Uygulama Modülü*

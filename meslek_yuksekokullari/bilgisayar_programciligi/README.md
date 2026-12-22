@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⌨️ Bilgisayar Programcılığı
 
 > *“Kötü programcılar kod hakkında endişelenir. İyi programcılar ise veri yapıları ve aralarındaki ilişkiler hakkında endişelenir.”* — **Linus Torvalds**
 
-**Bilgisayar Programcılığı**, soyut problem tanımlarını hızlı, güvenilir, bakımı kolay ve üretime hazır yazılım ürünlerine dönüştüren uygulamalı mühendislik ve zanaat disiplinidir. UAOS çatısı altında bu ön lisans programı; yüksek düzeyli web/veritabanı uygulama geliştirmeden düşük seviyeli bellek güvenliğine, donanım uyumlu veri odaklı tasarımdan modern DevOps otomasyonuna uzanan pratik ve derin teknik omurgayı temsil eder.
+**Bilgisayar Programcılığı**, soyut problem tanımlarını hızlı, güvenilir, bakımı kolay ve üretime hazır yazılım ürünlerine dönüştüren uygulamalı mühendislik ve zanaat disiplinidir. ZEHRA çatısı altında bu ön lisans programı; yüksek düzeyli web/veritabanı uygulama geliştirmeden düşük seviyeli bellek güvenliğine, donanım uyumlu veri odaklı tasarımdan modern DevOps otomasyonuna uzanan pratik ve derin teknik omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [💻 Bilgisayar Mühendisliği](../../muhendislik_fakultesi/bilgisayar_muhendisligi/README.md) — İşletim sistemleri, bilgisayar mimarisi ve dağıtık konsensüs kuramı
 - [🛡️ Yazılım Mühendisliği](../../muhendislik_fakultesi/yazilim_muhendisligi/README.md) — Yazılım mimarisi, biçimsel doğrulama ve büyük ölçekli yaşam döngüsü yönetimi

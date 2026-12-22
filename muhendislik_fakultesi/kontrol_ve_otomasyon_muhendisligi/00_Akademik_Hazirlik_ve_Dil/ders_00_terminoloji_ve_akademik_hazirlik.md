@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚡ Kontrol ve Otomasyon Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Kontrol ve Otomasyon Mühendisliği · Kademe 00 Ders ve Uygulama Modülü*

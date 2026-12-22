@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Harita Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Harita Mühendisliği · Kademe 01 Ders ve Uygulama Modülü*

@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🎓 Din Kültürü ve Ahlak Bilgisi Öğretmenliği
 
 > *“Eğitim, bilgi aktarmaktan ibaret değil; öğrenenin düşünme kapasitesini özgürleştirmektir.” — **John Dewey***
 
-**Din Kültürü ve Ahlak Bilgisi Öğretmenliği**, **Eğitim Fakültesi, Pedagoji & Didaktik** çatısı altında **Eğitim Bilimleri, Öğretim Teknolojileri ve Pedagoji** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Din Kültürü ve Ahlak Bilgisi Öğretmenliği**, **Eğitim Fakültesi, Pedagoji & Didaktik** çatısı altında **Eğitim Bilimleri, Öğretim Teknolojileri ve Pedagoji** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Bilgisayar ve Öğretim Teknolojileri Eğitimi](../../egitim_fakultesi/bilgisayar_ve_ogretim_teknolojileri_egitimi/README.md) — Dijital pedagoji ve öğrenme tasarımı
 - [Psikoloji](../../edebiyat_fakultesi/psikoloji/README.md) — Gelişim, bellek ve motivasyon psikolojisi

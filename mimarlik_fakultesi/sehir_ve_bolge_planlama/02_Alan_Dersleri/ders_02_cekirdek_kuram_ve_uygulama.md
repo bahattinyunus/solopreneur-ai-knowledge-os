@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Şehir ve Bölge Planlama: Çekirdek Kuram ve Uygulama
 ### *Şehir ve Bölge Planlama · Kademe 02 Ders ve Uygulama Modülü*

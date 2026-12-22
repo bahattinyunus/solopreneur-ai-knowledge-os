@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Geleneksel Çin Savaş Sanatları (Wushu): Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Geleneksel Çin Savaş Sanatları (Wushu) · Kademe 06 Ders ve Uygulama Modülü*

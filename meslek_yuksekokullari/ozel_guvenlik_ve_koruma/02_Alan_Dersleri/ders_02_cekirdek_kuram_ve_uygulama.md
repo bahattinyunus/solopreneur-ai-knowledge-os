@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Özel Güvenlik ve Koruma: Çekirdek Kuram ve Uygulama
 ### *Özel Güvenlik ve Koruma · Kademe 02 Ders ve Uygulama Modülü*

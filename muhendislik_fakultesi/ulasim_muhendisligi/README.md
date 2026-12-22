@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏗️ Ulaşım Mühendisliği
 
 > *“Sağlam bir yapı yalnızca yükü taşımaz; zamanı, depremi ve doğanın dengesini saygıyla karşılar.” — **Mimar Sinan***
 
-**Ulaşım Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **İnşaat, Yapı, Altyapı, Harita ve Çevre Mühendisliği** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Ulaşım Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **İnşaat, Yapı, Altyapı, Harita ve Çevre Mühendisliği** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [İnşaat Mühendisliği](../../muhendislik_fakultesi/insaat_muhendisligi/README.md) — Yapı statiği, deprem ve geoteknik temeller
 - [Mimarlık](../../mimarlik_fakultesi/mimarlik/README.md) — Mekansal tasarım ve taşıyıcı sistem entegrasyonu

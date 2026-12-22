@@ -28,7 +28,7 @@ jobs:
         run: |
           python scripts/final_sanity_check.py
 
-      - name: Run UAOS Unit Test Suite
+      - name: Run ZEHRA Unit Test Suite
         run: |
           python -m unittest discover -s tests -v
 

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Su Ürünleri Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Su Ürünleri Mühendisliği · Kademe 05 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Sağlık ve Tıbbi Güvenlik: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Sağlık ve Tıbbi Güvenlik · Kademe 05 Ders ve Uygulama Modülü*

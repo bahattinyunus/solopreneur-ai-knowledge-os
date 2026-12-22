@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Monk Mode Disiplin Sistemi: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Monk Mode Disiplin Sistemi · Kademe 01 Ders ve Uygulama Modülü*

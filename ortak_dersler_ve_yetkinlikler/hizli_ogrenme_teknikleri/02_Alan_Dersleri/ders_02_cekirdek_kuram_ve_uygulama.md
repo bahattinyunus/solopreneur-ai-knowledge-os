@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Hızlı Öğrenme Teknikleri: Çekirdek Kuram ve Uygulama
 ### *Hızlı Öğrenme Teknikleri · Kademe 02 Ders ve Uygulama Modülü*

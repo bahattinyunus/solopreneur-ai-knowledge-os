@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Turizm ve Otel İşletmeciliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Turizm ve Otel İşletmeciliği · Kademe 04 Ders ve Uygulama Modülü*

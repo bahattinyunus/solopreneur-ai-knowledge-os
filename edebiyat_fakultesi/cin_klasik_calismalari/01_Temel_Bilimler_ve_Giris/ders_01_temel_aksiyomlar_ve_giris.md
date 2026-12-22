@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Çin Klasik Çalışmaları: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Çin Klasik Çalışmaları · Kademe 01 Ders ve Uygulama Modülü*

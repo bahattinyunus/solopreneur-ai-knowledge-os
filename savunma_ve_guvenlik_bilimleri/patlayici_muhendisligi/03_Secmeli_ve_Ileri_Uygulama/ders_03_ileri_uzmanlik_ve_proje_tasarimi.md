@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Patlayıcı Mühendisliği: İleri Uzmanlık ve Proje Tasarımı
 ### *Patlayıcı Mühendisliği · Kademe 03 Ders ve Uygulama Modülü*

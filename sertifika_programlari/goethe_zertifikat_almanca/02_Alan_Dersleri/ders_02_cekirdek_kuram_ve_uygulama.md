@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Goethe-Zertifikat Almanca: Çekirdek Kuram ve Uygulama
 ### *Goethe-Zertifikat Almanca · Kademe 02 Ders ve Uygulama Modülü*

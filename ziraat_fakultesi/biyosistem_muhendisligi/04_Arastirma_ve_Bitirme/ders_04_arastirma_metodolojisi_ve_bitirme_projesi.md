@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Biyosistem Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Biyosistem Mühendisliği · Kademe 04 Ders ve Uygulama Modülü*

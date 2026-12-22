@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Yapay Zeka Destekli 3B Baskı: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Yapay Zeka Destekli 3B Baskı · Kademe 04 Ders ve Uygulama Modülü*

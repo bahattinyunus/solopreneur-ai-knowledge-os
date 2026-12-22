@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Jeoloji Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Jeoloji Mühendisliği · Kademe 05 Ders ve Uygulama Modülü*

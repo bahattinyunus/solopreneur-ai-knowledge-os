@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📋 Özel Güvenlik ve Koruma Terminolojisi ve Akademik Hazırlık Modülü
 ### *Özel Güvenlik ve Koruma · Kademe 00 Ders ve Uygulama Modülü*

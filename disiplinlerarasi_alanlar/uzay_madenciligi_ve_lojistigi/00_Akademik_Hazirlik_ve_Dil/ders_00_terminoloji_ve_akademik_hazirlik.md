@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Uzay Madenciliği ve Lojistiği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Uzay Madenciliği ve Lojistiği · Kademe 00 Ders ve Uygulama Modülü*

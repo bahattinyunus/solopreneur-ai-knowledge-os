@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 📐 Matematik
 
 > *“Matematik, nesnelerin kendisinden ziyade nesneler arasındaki ilişkilerin bilimidir; başka şeylere aynı adı verme sanatıdır.”* — **Henri Poincaré**
 
-**Matematik**, tüm doğa bilimlerinin ve hesaplama kuramlarının ortak aksiyomatik dilidir. UAOS ekosisteminde Matematik bölümü; yalnızca hesaplama tekniklerini değil, soyut cebirsel yapılardan topolojik değişmezlere, kategori teorisinden bilgisayar destekli biçimsel ispat sistemlerine (Lean 4 / Coq) uzanan saf düşünsel mimariyi inşa eder.
+**Matematik**, tüm doğa bilimlerinin ve hesaplama kuramlarının ortak aksiyomatik dilidir. ZEHRA ekosisteminde Matematik bölümü; yalnızca hesaplama tekniklerini değil, soyut cebirsel yapılardan topolojik değişmezlere, kategori teorisinden bilgisayar destekli biçimsel ispat sistemlerine (Lean 4 / Coq) uzanan saf düşünsel mimariyi inşa eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [💻 Bilgisayar Mühendisliği](../../muhendislik_fakultesi/bilgisayar_muhendisligi/README.md) — Tip teorisi, lambda kalkülüs ve algoritma karmaşıklığı
 - [🏛️ Felsefe](../../edebiyat_fakultesi/felsefe/README.md) — Matematik felsefesi, Gödel eksiklik teoremleri ve biçimsel mantık

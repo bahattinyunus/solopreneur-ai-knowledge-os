@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Konaklama İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Konaklama İşletmeciliği · Kademe 05 Ders ve Uygulama Modülü*

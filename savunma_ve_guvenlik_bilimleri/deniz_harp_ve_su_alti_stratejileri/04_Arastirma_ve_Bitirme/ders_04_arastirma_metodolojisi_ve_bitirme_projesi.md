@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Deniz Harp ve Su Altı Stratejileri: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Deniz Harp ve Su Altı Stratejileri · Kademe 04 Ders ve Uygulama Modülü*

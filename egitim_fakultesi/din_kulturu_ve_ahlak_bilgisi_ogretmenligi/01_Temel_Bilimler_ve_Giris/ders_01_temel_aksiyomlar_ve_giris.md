@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Din Kültürü ve Ahlak Bilgisi Öğretmenliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Din Kültürü ve Ahlak Bilgisi Öğretmenliği · Kademe 01 Ders ve Uygulama Modülü*

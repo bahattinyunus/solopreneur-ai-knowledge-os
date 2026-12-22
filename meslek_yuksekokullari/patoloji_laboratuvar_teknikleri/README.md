@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏥 Patoloji Laboratuvar Teknikleri
 
 > *“Sağlıkta mükemmeliyet, her ölçümün, her kaydın ve her sterilizasyon adımının kusursuz tekrarındadır.” — **Florence Nightingale***
 
-**Patoloji Laboratuvar Teknikleri**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Uygulamalı Sağlık Hizmetleri ve Klinik Teknikerlik (MYO)** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Patoloji Laboratuvar Teknikleri**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Uygulamalı Sağlık Hizmetleri ve Klinik Teknikerlik (MYO)** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Tıp](../../tip_ve_saglik_bilimleri/tip/README.md) — Klinik terminoloji ve hasta güvenliği omurgası
 - [Hemşirelik](../../tip_ve_saglik_bilimleri/hemsirelik/README.md) — Bakım protokolleri ve asepsi ilkeleri

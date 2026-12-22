@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Moleküler Biyoloji ve Genetik: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Moleküler Biyoloji ve Genetik · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Sivil Hava Ulaştırma İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Sivil Hava Ulaştırma İşletmeciliği · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚖️ Güvenlik Bilimleri ve Strateji Terminolojisi ve Akademik Hazırlık Modülü
 ### *Güvenlik Bilimleri ve Strateji · Kademe 00 Ders ve Uygulama Modülü*

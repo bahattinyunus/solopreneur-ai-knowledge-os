@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🍽️ Gastronomi ve Mutfak Sanatları
 
 > *“Yeni bir yemeğin keşfi, insanlığın mutluluğu için yeni bir yıldızın keşfinden daha fazlasını yapar.”* — **Jean Anthelme Brillat-Savarin**
 
-**Gastronomi ve Mutfak Sanatları**, mutfak zanaatını ve kültürel miras bilgisini termodinamik ısı transferi, koloidal fizikokimya, reaksiyon kinetiği ve mikrobiyal fermantasyon bilimiyle bütünleştiren uygulamalı sanat ve gıda bilimi disiplinidir. UAOS çatısı altında bu bölüm; bıçak tekniği ve klasik sos temellerinden Maillard reaksiyon kinetiğine, sous-vide ısı difüzyon modellemesinden *Aspergillus oryzae* (koji) tabanlı hassas fermantasyona uzanan lezzet mühendisliği omurgasını temsil eder.
+**Gastronomi ve Mutfak Sanatları**, mutfak zanaatını ve kültürel miras bilgisini termodinamik ısı transferi, koloidal fizikokimya, reaksiyon kinetiği ve mikrobiyal fermantasyon bilimiyle bütünleştiren uygulamalı sanat ve gıda bilimi disiplinidir. ZEHRA çatısı altında bu bölüm; bıçak tekniği ve klasik sos temellerinden Maillard reaksiyon kinetiğine, sous-vide ısı difüzyon modellemesinden *Aspergillus oryzae* (koji) tabanlı hassas fermantasyona uzanan lezzet mühendisliği omurgasını temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🏭 Gıda Mühendisliği](../../muhendislik_fakultesi/gida_muhendisligi/README.md) — Kütle/ısı transferi, endüstriyel proses tasarımı ve raf ömrü kinetiği
 - [🧪 Kimya](../../fen_fakultesi/kimya/README.md) — Organik reaksiyon mekanizmaları, pH dengesi ve uçucu bileşik analizi

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Uçak Teknolojisi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Uçak Teknolojisi · Kademe 00 Ders ve Uygulama Modülü*

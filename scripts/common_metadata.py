@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-University Courses (UAOS) - Shared Metadata, Normalization & Monograph Discovery
+University Courses (ZEHRA) - Shared Metadata, Normalization & Monograph Discovery
 Single source of truth for canonical containers, Turkish formatting, and research monographs.
 """
 import os

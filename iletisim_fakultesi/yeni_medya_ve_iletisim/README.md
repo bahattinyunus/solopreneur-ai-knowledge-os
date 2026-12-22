@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🌐 Yeni Medya ve İletişim
 
 > *“Araç mesajın kendisidir; günümüzde ise öneri algoritması hem aracın hem de kamusal dikkatin mimarıdır.”* — **Marshall McLuhan (uyarlama)**
 
-**Yeni Medya ve İletişim**, dijital platformların, sosyal ağ topolojilerinin ve üretken yapay zeka ekosistemlerinin toplumsal bilgi akışını, kamusal alanı ve kültürel üretimi nasıl dönüştürdüğünü inceleyen disiplinlerarası iletişim bilimidir. UAOS çatısı altında bu bölüm; McLuhan ve Habermas'ın medya-kamusal alan kuramlarını ağ bilimi, Hawkes nokta süreçleri ve hesaplamalı dezenformasyon analiziyle birleştirir.
+**Yeni Medya ve İletişim**, dijital platformların, sosyal ağ topolojilerinin ve üretken yapay zeka ekosistemlerinin toplumsal bilgi akışını, kamusal alanı ve kültürel üretimi nasıl dönüştürdüğünü inceleyen disiplinlerarası iletişim bilimidir. ZEHRA çatısı altında bu bölüm; McLuhan ve Habermas'ın medya-kamusal alan kuramlarını ağ bilimi, Hawkes nokta süreçleri ve hesaplamalı dezenformasyon analiziyle birleştirir.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [👥 Sosyoloji](../../edebiyat_fakultesi/sosyoloji/README.md) — Toplumsal tabakalaşma, kolektif davranış ve dijital kamusallık
 - [🧠 Yapay Zeka ve Veri Mühendisliği](../../muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/README.md) — Öneri sistemleri, büyük dil modelleri ve çizge sinir ağları

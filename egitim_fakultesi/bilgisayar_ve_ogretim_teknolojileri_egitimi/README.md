@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 💻 Bilgisayar ve Öğretim Teknolojileri Eğitimi (BÖTE)
 
 > *“Eğitim bir kovanın doldurulması değil, bir ateşin yakılmasıdır.”* — **William Butler Yeats**
 
-**Bilgisayar ve Öğretim Teknolojileri Eğitimi (BÖTE)**; bilişsel psikolojiyi, öğretim tasarımı modellerini ve yazılım mühendisliği araçlarını sentezleyerek insan öğrenmesini ölçeklenebilir, kişiselleştirilebilir ve ölçülebilir sistemlere dönüştüren disiplinlerarası eğitim mühendisliği alanıdır. UAOS çatısı altında bu bölüm; bilişsel yük kuramından akıllı öğretim sistemlerine (ITS), Bayesyen bilgi izleme modellerinden etkileşimli öğrenme analitiğine uzanan bilimsel omurgayı temsil eder.
+**Bilgisayar ve Öğretim Teknolojileri Eğitimi (BÖTE)**; bilişsel psikolojiyi, öğretim tasarımı modellerini ve yazılım mühendisliği araçlarını sentezleyerek insan öğrenmesini ölçeklenebilir, kişiselleştirilebilir ve ölçülebilir sistemlere dönüştüren disiplinlerarası eğitim mühendisliği alanıdır. ZEHRA çatısı altında bu bölüm; bilişsel yük kuramından akıllı öğretim sistemlerine (ITS), Bayesyen bilgi izleme modellerinden etkileşimli öğrenme analitiğine uzanan bilimsel omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🤖 Yapay Zeka ve Veri Mühendisliği](../../muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/README.md) — Dizi modelleme, bilgi grafikleri ve kişiselleştirilmiş öneri algoritmaları
 - [🧠 Psikoloji](../../edebiyat_fakultesi/psikoloji/README.md) — Bilişsel gelişim, bellek süreçleri, motivasyon ve psikometrik ölçme

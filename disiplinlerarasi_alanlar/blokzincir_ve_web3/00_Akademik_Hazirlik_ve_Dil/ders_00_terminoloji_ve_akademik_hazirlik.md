@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Blokzincir ve Web3 Terminolojisi ve Akademik Hazırlık Modülü
 ### *Blokzincir ve Web3 · Kademe 00 Ders ve Uygulama Modülü*

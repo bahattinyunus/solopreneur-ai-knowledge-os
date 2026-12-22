@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Avcılık ve Yaban Hayatı: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Avcılık ve Yaban Hayatı · Kademe 06 Ders ve Uygulama Modülü*

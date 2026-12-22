@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Toprak Bilimi ve Bitki Besleme: Çekirdek Kuram ve Uygulama
 ### *Toprak Bilimi ve Bitki Besleme · Kademe 02 Ders ve Uygulama Modülü*

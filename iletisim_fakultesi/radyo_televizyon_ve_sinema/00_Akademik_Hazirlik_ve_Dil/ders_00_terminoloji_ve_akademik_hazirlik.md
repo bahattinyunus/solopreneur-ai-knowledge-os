@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📡 Radyo Televizyon ve Sinema Terminolojisi ve Akademik Hazırlık Modülü
 ### *Radyo Televizyon ve Sinema · Kademe 00 Ders ve Uygulama Modülü*

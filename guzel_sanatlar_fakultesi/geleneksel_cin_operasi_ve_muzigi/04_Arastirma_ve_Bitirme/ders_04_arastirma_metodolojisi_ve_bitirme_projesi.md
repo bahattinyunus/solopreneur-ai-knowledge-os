@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Geleneksel Çin Operası ve Müziği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Geleneksel Çin Operası ve Müziği · Kademe 04 Ders ve Uygulama Modülü*

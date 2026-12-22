@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Süt ve Besi Hayvancılığı: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Süt ve Besi Hayvancılığı · Kademe 01 Ders ve Uygulama Modülü*

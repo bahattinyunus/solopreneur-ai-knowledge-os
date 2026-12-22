@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚗️ Gıda Mühendisliği
 
 > *“Doğada hiçbir şey yoktan var olmaz, var olan da yok olmaz; yalnızca biçim değiştirir.” — **Antoine Lavoisier***
 
-**Gıda Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Kimya, Malzeme, Süreç ve Polimer/Tekstil Mühendisliği** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Gıda Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Kimya, Malzeme, Süreç ve Polimer/Tekstil Mühendisliği** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Kimya](../../fen_fakultesi/kimya/README.md) — Termokimya, organik ve analitik kimya temelleri
 - [Kimya Mühendisliği](../../muhendislik_fakultesi/kimya_muhendisligi/README.md) — Proses, reaktör ve taşınım olayları

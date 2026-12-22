@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Metalurji ve Malzeme Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Metalurji ve Malzeme Mühendisliği · Kademe 01 Ders ve Uygulama Modülü*

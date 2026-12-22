@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Deniz Hukuku ve Stratejisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Deniz Hukuku ve Stratejisi · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚗️ Basım ve Yayın Teknolojileri Terminolojisi ve Akademik Hazırlık Modülü
 ### *Basım ve Yayın Teknolojileri · Kademe 00 Ders ve Uygulama Modülü*

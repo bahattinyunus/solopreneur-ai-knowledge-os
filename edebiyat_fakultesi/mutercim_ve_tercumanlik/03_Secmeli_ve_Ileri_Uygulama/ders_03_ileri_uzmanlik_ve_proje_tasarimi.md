@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Mütercim ve Tercümanlık: İleri Uzmanlık ve Proje Tasarımı
 ### *Mütercim ve Tercümanlık · Kademe 03 Ders ve Uygulama Modülü*

@@ -32,8 +32,8 @@ export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
     return { name: dept.name, faculty: faculty.title };
   },
   head: ({ loaderData }) => {
-    if (!loaderData) return { meta: [{ title: "Bölüm bulunamadı — UAOS" }, { name: "robots", content: "noindex" }] };
-    const title = `${loaderData.name} — UAOS`;
+    if (!loaderData) return { meta: [{ title: "Bölüm bulunamadı — ZEHRA" }, { name: "robots", content: "noindex" }] };
+    const title = `${loaderData.name} — ZEHRA`;
     const description = `${loaderData.name} bölümünün 00–06 kademeli müfredatı: akademik hazırlıktan araştırma ve sertifikasyona yedi modül.`;
     return {
       meta: [

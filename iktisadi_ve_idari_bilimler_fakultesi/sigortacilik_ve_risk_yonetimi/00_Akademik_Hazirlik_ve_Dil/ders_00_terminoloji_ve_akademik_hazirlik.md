@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📈 Sigortacılık ve Risk Yönetimi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sigortacılık ve Risk Yönetimi · Kademe 00 Ders ve Uygulama Modülü*

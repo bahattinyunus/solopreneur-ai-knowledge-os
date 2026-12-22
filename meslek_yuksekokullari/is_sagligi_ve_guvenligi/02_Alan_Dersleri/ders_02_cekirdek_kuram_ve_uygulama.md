@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ İş Sağlığı ve Güvenliği: Çekirdek Kuram ve Uygulama
 ### *İş Sağlığı ve Güvenliği · Kademe 02 Ders ve Uygulama Modülü*

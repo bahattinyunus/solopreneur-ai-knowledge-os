@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Radyo Televizyon ve Sinema: İleri Uzmanlık ve Proje Tasarımı
 ### *Radyo Televizyon ve Sinema · Kademe 03 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Zaman Yönetimi ve Üretkenlik: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Zaman Yönetimi ve Üretkenlik · Kademe 06 Ders ve Uygulama Modülü*

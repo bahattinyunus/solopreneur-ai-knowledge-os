@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Sivil Savunma ve İtfaiyecilik Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sivil Savunma ve İtfaiyecilik · Kademe 00 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Tarım Makineleri ve Teknolojileri Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Tarım Makineleri ve Teknolojileri Mühendisliği · Kademe 06 Ders ve Uygulama Modülü*

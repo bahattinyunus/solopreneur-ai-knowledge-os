@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ULUĞ / UAOS — Massive Bulk Open-License Curriculum Data Harvester
+ULUĞ / ZEHRA — Massive Bulk Open-License Curriculum Data Harvester
 
 Downloads 7 structured, open-license academic curriculum datasets under `datasets/`:
   1. MIT OpenCourseWare (`datasets/mit_ocw/`)          — ~2,588 courses
@@ -1003,7 +1003,7 @@ def build_manifest() -> dict:
     _write_json(os.path.join(DATASETS_DIR, "MANIFEST.json"), manifest)
 
     md_lines = [
-        "# ULUĞ / UAOS Açık Akademik Veri Korpusu (`datasets/`)",
+        "# ULUĞ / ZEHRA Açık Akademik Veri Korpusu (`datasets/`)",
         "",
         f"> **Oluşturulma Zamanı:** `{ts}`  ",
         f"> **Toplam Kayıt:** **`{total_records:,}`** · **Toplam Dosya:** `{file_count}` · **Toplam Boyut:** **`{manifest['total_mb']} MB`**",

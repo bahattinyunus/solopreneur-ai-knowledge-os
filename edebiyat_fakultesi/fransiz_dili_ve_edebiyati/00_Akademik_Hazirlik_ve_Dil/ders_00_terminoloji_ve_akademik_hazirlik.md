@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🇫🇷 Fransız Dili ve Edebiyatı Terminolojisi ve Akademik Hazırlık Modülü
 ### *Fransız Dili ve Edebiyatı · Kademe 00 Ders ve Uygulama Modülü*

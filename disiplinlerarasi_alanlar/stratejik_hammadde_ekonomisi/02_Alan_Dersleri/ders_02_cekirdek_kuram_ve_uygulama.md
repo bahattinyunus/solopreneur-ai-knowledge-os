@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Stratejik Hammadde Ekonomisi: Çekirdek Kuram ve Uygulama
 ### *Stratejik Hammadde Ekonomisi · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Metalurji ve Malzeme Mühendisliği: Çekirdek Kuram ve Uygulama
 ### *Metalurji ve Malzeme Mühendisliği · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🩺 Sağlık ve Tıbbi Güvenlik Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sağlık ve Tıbbi Güvenlik · Kademe 00 Ders ve Uygulama Modülü*

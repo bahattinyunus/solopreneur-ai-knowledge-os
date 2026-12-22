@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-University Courses (UAOS) - SUMMARY.md Generator
+University Courses (ZEHRA) - SUMMARY.md Generator
 Generates the deterministic master curriculum and research monograph index.
 """
 import json

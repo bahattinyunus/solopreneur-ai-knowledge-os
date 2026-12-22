@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Uzay Zaman Bilgi Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Uzay Zaman Bilgi Mühendisliği · Kademe 04 Ders ve Uygulama Modülü*

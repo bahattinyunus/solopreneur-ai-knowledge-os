@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Beyin-Bilgisayar Arayüzü (BCI) Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Beyin-Bilgisayar Arayüzü (BCI) Mühendisliği · Kademe 04 Ders ve Uygulama Modülü*

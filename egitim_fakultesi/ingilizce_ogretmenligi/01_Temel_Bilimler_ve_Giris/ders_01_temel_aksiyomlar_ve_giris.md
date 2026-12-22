@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 İngilizce Öğretmenliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *İngilizce Öğretmenliği · Kademe 01 Ders ve Uygulama Modülü*

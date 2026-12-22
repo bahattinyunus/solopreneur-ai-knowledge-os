@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Tütün Bilimi: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Tütün Bilimi · Kademe 05 Ders ve Uygulama Modülü*

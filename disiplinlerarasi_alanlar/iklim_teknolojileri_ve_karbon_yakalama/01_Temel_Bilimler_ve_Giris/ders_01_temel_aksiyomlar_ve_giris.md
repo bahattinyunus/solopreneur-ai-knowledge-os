@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 İklim Teknolojileri ve Karbon Yakalama: Temel Aksiyomlar ve Kuramsal Giriş
 ### *İklim Teknolojileri ve Karbon Yakalama · Kademe 01 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Savunma Sanayii Stratejileri: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Savunma Sanayii Stratejileri · Kademe 01 Ders ve Uygulama Modülü*

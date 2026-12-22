@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🌱 İklim Teknolojileri ve Karbon Yakalama Terminolojisi ve Akademik Hazırlık Modülü
 ### *İklim Teknolojileri ve Karbon Yakalama · Kademe 00 Ders ve Uygulama Modülü*

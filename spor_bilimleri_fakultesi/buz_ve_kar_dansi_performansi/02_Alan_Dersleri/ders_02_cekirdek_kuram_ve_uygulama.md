@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Buz ve Kar Dansı Performansı: Çekirdek Kuram ve Uygulama
 ### *Buz ve Kar Dansı Performansı · Kademe 02 Ders ve Uygulama Modülü*

@@ -27,7 +27,7 @@ const atlas: FacultyAtlas = {
 describe("lesson illustrations", () => {
   it("reads a lesson picture from the content repository", () => {
     expect(lessonImageUrl("laser.webp")).toBe(
-      "https://raw.githubusercontent.com/bahattinyunus/solopreneur-ai-knowledge-os/main/assets/lessons/laser.webp",
+      "https://raw.githubusercontent.com/bahattinyunus/Z.E.H.R.A./main/assets/lessons/laser.webp",
     );
   });
 

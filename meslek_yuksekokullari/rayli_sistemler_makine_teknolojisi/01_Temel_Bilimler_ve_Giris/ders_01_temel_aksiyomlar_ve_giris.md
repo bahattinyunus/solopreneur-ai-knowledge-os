@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Raylı Sistemler Makine Teknolojisi: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Raylı Sistemler Makine Teknolojisi · Kademe 01 Ders ve Uygulama Modülü*

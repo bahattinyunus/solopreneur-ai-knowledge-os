@@ -11,7 +11,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-// GitHub Pages build: set GITHUB_PAGES_BASE (e.g. "/solopreneur-ai-knowledge-os/") to get a fully
+// GitHub Pages build: set GITHUB_PAGES_BASE (e.g. "/Z.E.H.R.A./") to get a fully
 // static site in dist/client, served from that sub-path. Unset, the build is the normal Lovable one.
 const pagesBase = process.env["GITHUB_PAGES_BASE"];
 // Read by src/lib/static-site.ts; Vite picks VITE_* up from the environment.

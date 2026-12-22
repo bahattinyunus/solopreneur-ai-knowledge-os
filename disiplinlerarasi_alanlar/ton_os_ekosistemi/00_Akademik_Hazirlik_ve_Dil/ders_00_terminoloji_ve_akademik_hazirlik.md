@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 TON OS Ekosistemi Terminolojisi ve Akademik Hazırlık Modülü
 ### *TON OS Ekosistemi · Kademe 00 Ders ve Uygulama Modülü*

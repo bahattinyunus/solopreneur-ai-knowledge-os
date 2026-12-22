@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏥 Ortopedik Protez ve Ortez Terminolojisi ve Akademik Hazırlık Modülü
 ### *Ortopedik Protez ve Ortez · Kademe 00 Ders ve Uygulama Modülü*

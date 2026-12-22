@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Resim-İş Öğretmenliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Resim-İş Öğretmenliği · Kademe 00 Ders ve Uygulama Modülü*

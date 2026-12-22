@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Sigortacılık ve Risk Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Sigortacılık ve Risk Yönetimi · Kademe 05 Ders ve Uygulama Modülü*

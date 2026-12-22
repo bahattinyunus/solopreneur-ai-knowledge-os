@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚖️ Savunma Yönetimi ve Lojistik Terminolojisi ve Akademik Hazırlık Modülü
 ### *Savunma Yönetimi ve Lojistik · Kademe 00 Ders ve Uygulama Modülü*

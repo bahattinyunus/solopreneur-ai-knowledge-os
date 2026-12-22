@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Raylı Sistemler Elektrik Elektronik Teknolojisi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Raylı Sistemler Elektrik Elektronik Teknolojisi · Kademe 00 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎨 Geleneksel Çin Operası ve Müziği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Geleneksel Çin Operası ve Müziği · Kademe 00 Ders ve Uygulama Modülü*

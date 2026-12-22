@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Tıbbi Dokümantasyon ve Sekreterlik: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Tıbbi Dokümantasyon ve Sekreterlik · Kademe 01 Ders ve Uygulama Modülü*

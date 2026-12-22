@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Makine Resim ve Konstrüksiyon: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Makine Resim ve Konstrüksiyon · Kademe 01 Ders ve Uygulama Modülü*

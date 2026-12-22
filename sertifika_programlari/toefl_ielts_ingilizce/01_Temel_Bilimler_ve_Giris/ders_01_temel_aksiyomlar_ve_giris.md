@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 TOEFL & IELTS İngilizce: Temel Aksiyomlar ve Kuramsal Giriş
 ### *TOEFL & IELTS İngilizce · Kademe 01 Ders ve Uygulama Modülü*

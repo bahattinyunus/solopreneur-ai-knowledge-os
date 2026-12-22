@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Uzay Zaman Bilgi Mühendisliği: Çekirdek Kuram ve Uygulama
 ### *Uzay Zaman Bilgi Mühendisliği · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-UAOS / ULUĞ — Comprehensive Sub-Content Expansion Engine (374/374 Full 7-Tier Coverage)
+ZEHRA / ULUĞ — Comprehensive Sub-Content Expansion Engine (374/374 Full 7-Tier Coverage)
 
 Expands every unpopulated department across all 21 canonical containers so that:
   - All 374 departments achieve 7/7 tier coverage (00_ ... 06_).
@@ -4004,13 +4004,13 @@ def _render_dept_readme(
     c_title = re.sub(r"^[^\wÇĞİÖŞÜçğıöşü]+", "", c_meta.get("title", container)).strip()
 
     lines: list[str] = [
-        "[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)",
+        "[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)",
         "",
         f"# {p['emoji']} {dept_name}",
         "",
         f"> *{p['quote']}*",
         "",
-        f"**{dept_name}**, **{c_title}** çatısı altında **{p['domain_label']}** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.",
+        f"**{dept_name}**, **{c_title}** çatısı altında **{p['domain_label']}** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.",
         "",
         "---",
         "",
@@ -4092,7 +4092,7 @@ def _render_dept_readme(
             "",
             "---",
             "",
-            "## 🌉 Disiplinlerarası UAOS Köprüleri",
+            "## 🌉 Disiplinlerarası ZEHRA Köprüleri",
             "",
         ])
         for c_key, d_slug, desc in bridges:
@@ -4112,7 +4112,7 @@ def _render_dept_readme(
 
 def _render_tier_00(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# {p['emoji']} {dept_name} Terminolojisi ve Akademik Hazırlık Modülü",
         f"### *{dept_name} · Kademe 00 Ders ve Uygulama Modülü*",
@@ -4174,7 +4174,7 @@ def _render_tier_00(dept_name: str, p: dict) -> str:
 
 def _render_tier_01(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# 📐 {dept_name}: Temel Aksiyomlar ve Kuramsal Giriş",
         f"### *{dept_name} · Kademe 01 Ders ve Uygulama Modülü*",
@@ -4243,7 +4243,7 @@ def _render_tier_01(dept_name: str, p: dict) -> str:
 
 def _render_tier_02(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# ⚙️ {dept_name}: Çekirdek Kuram ve Uygulama",
         f"### *{dept_name} · Kademe 02 Ders ve Uygulama Modülü*",
@@ -4303,7 +4303,7 @@ def _render_tier_02(dept_name: str, p: dict) -> str:
 
 def _render_tier_03(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# 🚀 {dept_name}: İleri Uzmanlık ve Proje Tasarımı",
         f"### *{dept_name} · Kademe 03 Ders ve Uygulama Modülü*",
@@ -4359,7 +4359,7 @@ def _render_tier_03(dept_name: str, p: dict) -> str:
 
 def _render_tier_04(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# 🔬 {dept_name}: Araştırma Metodolojisi ve Bitirme Projesi",
         f"### *{dept_name} · Kademe 04 Ders ve Uygulama Modülü*",
@@ -4426,7 +4426,7 @@ def _render_tier_04(dept_name: str, p: dict) -> str:
 
 def _render_tier_05(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# 🎓 {dept_name}: Lisansüstü Literatür ve Araştırma Metodolojisi",
         f"### *{dept_name} · Kademe 05 Ders ve Uygulama Modülü*",
@@ -4491,7 +4491,7 @@ def _render_tier_05(dept_name: str, p: dict) -> str:
 
 def _render_tier_06(dept_name: str, p: dict) -> str:
     lines = [
-        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)",
+        "[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)",
         "",
         f"# 🏆 {dept_name}: Endüstriyel Standartlar ve Sertifikasyon Rehberi",
         f"### *{dept_name} · Kademe 06 Ders ve Uygulama Modülü*",

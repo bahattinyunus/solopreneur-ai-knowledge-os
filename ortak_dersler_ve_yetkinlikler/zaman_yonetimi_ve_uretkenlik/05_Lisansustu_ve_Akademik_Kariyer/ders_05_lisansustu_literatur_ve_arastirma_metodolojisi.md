@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Zaman Yönetimi ve Üretkenlik: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Zaman Yönetimi ve Üretkenlik · Kademe 05 Ders ve Uygulama Modülü*

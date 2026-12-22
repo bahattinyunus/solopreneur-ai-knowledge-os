@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Tarım Teknolojileri ve Topraksız Tarım: İleri Uzmanlık ve Proje Tasarımı
 ### *Tarım Teknolojileri ve Topraksız Tarım · Kademe 03 Ders ve Uygulama Modülü*

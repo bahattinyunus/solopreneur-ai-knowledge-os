@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 📜 Türk Dili ve Edebiyatı
 
 > *“Dil, milletin ortak hafızası; edebiyat ise bu hafızanın estetik ve tarihsel bilince dönüştüğü kurucu mekandır.”* — **Ahmet Hamdi Tanpınar**
 
-**Türk Dili ve Edebiyatı**, Orhun Abideleri'nden Cumhuriyet dönemi anlatılarına ve çağdaş dijital metinlere uzanan bin üç yüz yılı aşkın yazılı ve sözlü geleneği filolojik titizlik ile modern hesaplamalı yöntemlerle inceleyen temel beşeri bilim disiplinidir. UAOS çatısı altında bu bölüm; metin tenkidi, Osmanlı Türkçesi paleografyası ve biçembilim (stilistik) mirasını artzamanlı derlem dilbilimi ve istatistiksel stilometriyle buluşturur.
+**Türk Dili ve Edebiyatı**, Orhun Abideleri'nden Cumhuriyet dönemi anlatılarına ve çağdaş dijital metinlere uzanan bin üç yüz yılı aşkın yazılı ve sözlü geleneği filolojik titizlik ile modern hesaplamalı yöntemlerle inceleyen temel beşeri bilim disiplinidir. ZEHRA çatısı altında bu bölüm; metin tenkidi, Osmanlı Türkçesi paleografyası ve biçembilim (stilistik) mirasını artzamanlı derlem dilbilimi ve istatistiksel stilometriyle buluşturur.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🗣️ Dilbilim](../../edebiyat_fakultesi/dilbilim/README.md) — Fonoloji, biçimbilim, sözdizimi ve anlam kuramlarının evrensel ilkeleri
 - [🏺 Tarih](../../edebiyat_fakultesi/tarih/README.md) — Osmanlı arşivciliği, kaynak tenkidi ve tarihsel bağlamlandırma

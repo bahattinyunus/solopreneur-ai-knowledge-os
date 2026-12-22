@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Kontrol ve Otomasyon Mühendisliği: Çekirdek Kuram ve Uygulama
 ### *Kontrol ve Otomasyon Mühendisliği · Kademe 02 Ders ve Uygulama Modülü*

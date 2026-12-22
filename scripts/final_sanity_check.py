@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-University Courses (UAOS) - Repository Integrity & Sanity Check
+University Courses (ZEHRA) - Repository Integrity & Sanity Check
 Verifies canonical containers, departments, 00-06 tiers, markdown links,
 monograph quality thresholds, and root README local image references.
 """
@@ -83,7 +83,7 @@ def _verify_readme_images(root_dir: str, errors: list[str], filename: str = 'rea
 
 
 def final_sanity_check() -> bool:
-    """Run full integrity verification across canonical UAOS containers."""
+    """Run full integrity verification across canonical ZEHRA containers."""
     errors: list[str] = []
     container_count = 0
     dept_count = 0

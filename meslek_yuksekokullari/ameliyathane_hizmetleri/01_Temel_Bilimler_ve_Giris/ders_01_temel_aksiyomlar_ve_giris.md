@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Ameliyathane Hizmetleri: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Ameliyathane Hizmetleri · Kademe 01 Ders ve Uygulama Modülü*

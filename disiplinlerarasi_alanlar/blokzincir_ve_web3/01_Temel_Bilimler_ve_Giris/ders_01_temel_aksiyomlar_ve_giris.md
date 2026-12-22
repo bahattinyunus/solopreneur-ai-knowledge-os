@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Blokzincir ve Web3: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Blokzincir ve Web3 · Kademe 01 Ders ve Uygulama Modülü*

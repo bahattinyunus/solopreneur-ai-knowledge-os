@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🤖 Mekatronik Mühendisliği
 
 > *“Mekanik, elektronik ve yazılımın uyumu otonom sistemin ruhudur.” — **El-Cezerî***
 
-**Mekatronik Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Mekatronik, Robotik, Sensör Füzyonu ve Gömülü Kontrol** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Mekatronik Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Mekatronik, Robotik, Sensör Füzyonu ve Gömülü Kontrol** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Makine Mühendisliği](../../muhendislik_fakultesi/makine_muhendisligi/README.md) — Termodinamik, mukavemet ve mekanik tasarım çekirdeği
 - [Metalurji ve Malzeme Mühendisliği](../../muhendislik_fakultesi/metalurji_ve_malzeme_muhendisligi/README.md) — Malzeme seçimi, mikroyapı ve yorulma dayanımı

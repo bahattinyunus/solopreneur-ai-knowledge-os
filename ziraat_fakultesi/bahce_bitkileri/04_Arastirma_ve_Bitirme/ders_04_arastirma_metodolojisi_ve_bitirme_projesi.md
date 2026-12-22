@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Bahçe Bitkileri: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Bahçe Bitkileri · Kademe 04 Ders ve Uygulama Modülü*

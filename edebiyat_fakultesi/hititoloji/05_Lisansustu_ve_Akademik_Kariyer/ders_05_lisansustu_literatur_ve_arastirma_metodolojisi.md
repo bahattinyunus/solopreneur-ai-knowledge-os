@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Hititoloji: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Hititoloji · Kademe 05 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Longevity Science Advanced: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Longevity Science Advanced · Kademe 04 Ders ve Uygulama Modülü*

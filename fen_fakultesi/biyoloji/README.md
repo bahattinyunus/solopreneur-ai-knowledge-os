@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧪 Biyoloji
 
 > *“Doğa yalnızca en sade ve en derin yasalarla konuşur; deney ise tek hakemdir.” — **Richard Feynman***
 
-**Biyoloji**, **Temel Fen Bilimleri (Fizik, Kimya, Matematik)** çatısı altında **Doğa Bilimleri, Fizik, Kimya, Biyoloji ve Yer/Deniz Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Biyoloji**, **Temel Fen Bilimleri (Fizik, Kimya, Matematik)** çatısı altında **Doğa Bilimleri, Fizik, Kimya, Biyoloji ve Yer/Deniz Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Fizik](../../fen_fakultesi/fizik/README.md) — Mekanik, alanlar ve temel doğa yasaları
 - [Kimya](../../fen_fakultesi/kimya/README.md) — Madde yapısı, tepkime ve analitik yöntemler

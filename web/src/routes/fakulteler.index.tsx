@@ -4,7 +4,7 @@ import { STATS } from "@/lib/catalog";
 import { FacultyCard } from "@/components/site/faculty-card";
 import { Container, PageHeader } from "@/components/site/page";
 
-const TITLE = "Fakülteler — UAOS";
+const TITLE = "Fakülteler — ZEHRA";
 const DESCRIPTION =
   "Fakülteler, meslek yüksekokulları ve alanlar: mühendislikten tıbba, hukuktan güzel sanatlara üniversite bölümlerinin tamamı.";
 

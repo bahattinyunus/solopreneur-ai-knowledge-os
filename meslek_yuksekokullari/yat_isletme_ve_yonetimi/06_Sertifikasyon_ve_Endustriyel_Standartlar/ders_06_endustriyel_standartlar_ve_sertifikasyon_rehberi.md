@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Yat İşletme ve Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Yat İşletme ve Yönetimi · Kademe 06 Ders ve Uygulama Modülü*

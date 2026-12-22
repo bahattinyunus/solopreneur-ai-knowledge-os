@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Kültür Varlıklarını Koruma ve Onarım: Çekirdek Kuram ve Uygulama
 ### *Kültür Varlıklarını Koruma ve Onarım · Kademe 02 Ders ve Uygulama Modülü*

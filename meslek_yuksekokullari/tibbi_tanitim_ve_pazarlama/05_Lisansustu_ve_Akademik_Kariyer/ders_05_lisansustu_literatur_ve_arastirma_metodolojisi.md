@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Tıbbi Tanıtım ve Pazarlama: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Tıbbi Tanıtım ve Pazarlama · Kademe 05 Ders ve Uygulama Modülü*

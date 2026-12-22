@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏛️ Mimarlık
 
 > *“Mimarlık, ışık altında bir araya getirilen kütlelerin bilge, doğru ve görkemli oyunudur.”* — **Le Corbusier**
 
-**Mimarlık**, insan ölçeğindeki mekân deneyimini taşıyıcı strüktür mekaniği, yapı fiziği, malzeme tektoniği ve çevresel ekolojiyle bütünleştiren kurucu tasarım ve mühendislik disiplinidir. UAOS çatısı altında bu bölüm; Vitruvius'un *firmitas, utilitas, venustas* üçlüsünden parametrik morfogeneze, pasif iklimlendirme simülasyonlarından net-sıfır karbonlu biyomimetik yapılara uzanan tektonik ve hesaplamalı omurgayı temsil eder.
+**Mimarlık**, insan ölçeğindeki mekân deneyimini taşıyıcı strüktür mekaniği, yapı fiziği, malzeme tektoniği ve çevresel ekolojiyle bütünleştiren kurucu tasarım ve mühendislik disiplinidir. ZEHRA çatısı altında bu bölüm; Vitruvius'un *firmitas, utilitas, venustas* üçlüsünden parametrik morfogeneze, pasif iklimlendirme simülasyonlarından net-sıfır karbonlu biyomimetik yapılara uzanan tektonik ve hesaplamalı omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🏗️ İnşaat Mühendisliği](../../muhendislik_fakultesi/insaat_muhendisligi/README.md) — Taşıyıcı sistem mekaniği, betonarme/çelik tasarım ve deprem mühendisliği
 - [🖨️ 3D Print & AI](../../disiplinlerarasi_alanlar/yapay_zeka_destekli_3b_baski/README.md) — Eklemeli beton üretimi, topolojik optimizasyon ve robotik şantiye

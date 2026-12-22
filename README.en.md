@@ -1,20 +1,22 @@
 <div align="center">
 
-![UAOS Banner](assets/uaos_hero_banner.png)
+![ZEHRA Banner](assets/zehra-banner.svg)
 
-# 🌌 UNIVERSITY COURSES (UC)
-### *Universal Academic Operating System & Solopreneur Knowledge Architecture* 🌐🧬🏗️
+# 🌌 ZEHRA
+### *Open Knowledge & Research Atlas* 🌐🧬🏗️
 
-🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [🚀 Live Site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · [Fallback](./docs/index.html)
+**Turkish name:** Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası. The name **ZEHRA** is shared across all languages.
 
-[![Live Portal](https://img.shields.io/badge/LIVE_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
-[![Integrity and Tests](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml)
+🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [🚀 Live Site](https://bahattinyunus.github.io/Z.E.H.R.A./) · [Fallback](./docs/index.html)
+
+[![Live Portal](https://img.shields.io/badge/LIVE_SITE-ZEHRA-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/Z.E.H.R.A./)
+[![Integrity and Tests](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml)
 [![Version](https://img.shields.io/badge/CORE-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
 [![Architect](https://img.shields.io/badge/ARCHITECT-Bahattin_Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/bahattinyunus)
-[![Repository](https://img.shields.io/badge/REPO-solopreneur--ai--knowledge--os-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os)
+[![Repository](https://img.shields.io/badge/REPO-ZEHRA-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/Z.E.H.R.A.)
 [![Scope](https://img.shields.io/badge/SCOPE-360_Disciplines-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Modules](https://img.shields.io/badge/TIERS-2520_Tiers-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
-[![Course Modules](https://img.shields.io/badge/COURSE_MODULES-2464_Modules-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
+[![Course Modules](https://img.shields.io/badge/COURSE_MODULES-2464_Modules-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/Z.E.H.R.A./)
 [![Monographs](https://img.shields.io/badge/MONOGRAPHS-60_Research_Papers-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json)
 [![License](https://img.shields.io/badge/LICENSE-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
 
@@ -33,7 +35,7 @@
 The repository now mirrors a university. Top-level folders are real academic units (faculties and vocational schools) and every folder inside them is a **department** or **programme**. Topics that have no degree programme yet are filed directly under their **field name**. Duplicate departments were merged and abbreviated folder names became proper department names.
 
 > [!TIP]
-> **One list of every department:** [`BOLUMLER.md`](./BOLUMLER.md) — 360 departments and fields from A to Z. On the site: [All Departments](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/).
+> **One list of every department:** [`BOLUMLER.md`](./BOLUMLER.md) — 360 departments and fields from A to Z. On the site: [All Departments](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/).
 
 | Type | Count | Where |
 | :--- | ---: | :--- |
@@ -53,26 +55,26 @@ The repository is both a readable knowledge base and a working learning website.
 
 | Improvement | What you get |
 | :--- | :--- |
-| **🎓 Department-first structure** | Folders now follow faculty → department; see the [A–Z list of all departments](./BOLUMLER.md) and the site's [All Departments](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) page. |
-| **🗂️ Study desk** | A [personal dashboard](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/) with finished lessons, departments in progress, saved lessons and a daily streak. No account is needed; a backup file moves progress between devices. |
+| **🎓 Department-first structure** | Folders now follow faculty → department; see the [A–Z list of all departments](./BOLUMLER.md) and the site's [All Departments](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/) page. |
+| **🗂️ Study desk** | A [personal dashboard](https://bahattinyunus.github.io/Z.E.H.R.A./masam/) with finished lessons, departments in progress, saved lessons and a daily streak. No account is needed; a backup file moves progress between devices. |
 | **📖 Better lesson reader** | Reading time and word count, three text sizes, a scroll progress bar, and the current section highlighted in the table of contents. |
-| **📝 Lesson notes and weekly goal** | Write your own note on any lesson, set a weekly lesson target, and follow a 16-week study calendar and route progress on the [study desk](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/). Notes and the goal are part of the backup file. |
-| **🖼️ Visual atlas** | Every department carries a concept picture and a short “Kavram Odağı” note in its first four tiers (1,386 placements); browse them all in the [atlas](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/atlas/). Credits: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
-| **📡 Research digest** | Every department folder has an `ARASTIRMA_GUNDEMI.md` with the ten most-cited works in its field since 2020 (332 departments, 3,316 works, from OpenAlex) and a reading guide; tier-05 lessons carry a “Güncel Literatür Taraması” block. Index: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), on the site under [Araştırma](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/arastirma/). |
+| **📝 Lesson notes and weekly goal** | Write your own note on any lesson, set a weekly lesson target, and follow a 16-week study calendar and route progress on the [study desk](https://bahattinyunus.github.io/Z.E.H.R.A./masam/). Notes and the goal are part of the backup file. |
+| **🖼️ Visual atlas** | Every department carries a concept picture and a short “Kavram Odağı” note in its first four tiers (1,386 placements); browse them all in the [atlas](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/). Credits: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
+| **📡 Research digest** | Every department folder has an `ARASTIRMA_GUNDEMI.md` with the ten most-cited works in its field since 2020 (332 departments, 3,316 works, from OpenAlex) and a reading guide; tier-05 lessons carry a “Güncel Literatür Taraması” block. Index: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), on the site under [Araştırma](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/). |
 | **🖨️ Printing and shortcuts** | Lessons print (or save as PDF) on a clean light layout; the ← and → keys move between tiers; the home page suggests a different **department of the day**. |
 | **🔗 Link checking and sitemap** | [`check_links.py`](./scripts/check_links.py) verifies the relative links of every Markdown file; the deploy workflow writes a `sitemap.xml` for search engines. |
-| **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) with ordered department stops and a synthesis project for each route. |
+| **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) with ordered department stops and a synthesis project for each route. |
 | **✅ Explained self-assessments** | Four-question knowledge checks in the `02` tier of computer, electrical/electronics, and industrial engineering. Answers include explanations; results stay temporary and no certificate is issued. |
 | **🧪 Worked examples and workshops** | One hundred and twelve `00–03` lessons across 43 departments — from engineering, law, economics and psychology to nursing, nutrition, gastronomy, agriculture, journalism and accounting — now connect theory to step-by-step calculations, design decisions, and practice. |
 | **🛡️ Quality automation** | [`audit_content.py`](./scripts/audit_content.py) checks lesson structure and reports editorial suggestions. Repository tests, web tests, and generated-document checks run in GitHub Actions. |
 
-**Read without installing anything:** open the [live site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/), choose a [faculty](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/), or start with a [learning route](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/).
+**Read without installing anything:** open the [live site](https://bahattinyunus.github.io/Z.E.H.R.A./), choose a [faculty](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/), or start with a [learning route](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/).
 
 For local development, Python 3.11+ and Bun are sufficient for the core tools and website:
 
 ```bash
-git clone https://github.com/bahattinyunus/solopreneur-ai-knowledge-os.git
-cd solopreneur-ai-knowledge-os
+git clone https://github.com/bahattinyunus/Z.E.H.R.A..git
+cd Z.E.H.R.A.
 
 # Scientific example test dependency, repository integrity, and content audit
 python -m pip install numpy==2.2.6
@@ -94,9 +96,9 @@ Regenerate all indexes and both READMEs with `python scripts/manage_repo.py --bu
 
 ## 📜 Manifesto & Architecture Overview
 
-**University Courses (UC)** is not a passive folder of lecture notes. It is an open-source **Universal Academic Operating System (UAOS)** and **Solopreneur Knowledge Architecture** designed for independent researchers, engineers, and modern polymaths.
+**ZEHRA** is not a passive folder of lecture notes. It is an open-source **Open Knowledge & Research Atlas (ZEHRA)** and **Solopreneur Knowledge Architecture** designed for independent researchers, engineers, and modern polymaths.
 
-Conventional higher education locks learners into narrow vertical silos. UAOS unifies the polymathic spirit of the Classical & Islamic Golden Age, the synthesis of the Renaissance, and modern computational rigor behind a single deterministic directory protocol.
+Conventional higher education locks learners into narrow vertical silos. ZEHRA unifies the polymathic spirit of the Classical & Islamic Golden Age, the synthesis of the Renaissance, and modern computational rigor behind a single deterministic directory protocol.
 
 > [!IMPORTANT]
 > **Why an Academic Operating System?**  
@@ -125,17 +127,17 @@ Conventional higher education locks learners into narrow vertical silos. UAOS un
 ## 🌐 Live Site & CLI Quickstart
 
 <div align="center">
-  <a href="https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/">
-    <img src="assets/uaos_portal_hero_v7.png" alt="UAOS v5.5 Live Site" width="100%" />
+  <a href="https://bahattinyunus.github.io/Z.E.H.R.A./">
+    <img src="assets/uaos_portal_hero_v7.png" alt="ZEHRA v5.5 Live Site" width="100%" />
   </a>
   <sub><i>Live on GitHub Pages: ready lesson pages, instant search, KaTeX math and Mermaid diagrams.</i></sub>
 </div>
 
 Explore all **19 containers**, **360 disciplines**, **2520 tiers**, **2464 course modules**, and **60 research monographs** online or directly from your terminal:
 
-* **Live Site:** [https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/), [Monographs](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/), [Pantheon](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) and [Methodology](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/).
+* **Live Site:** [https://bahattinyunus.github.io/Z.E.H.R.A./](https://bahattinyunus.github.io/Z.E.H.R.A./), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/), [Monographs](https://bahattinyunus.github.io/Z.E.H.R.A./monograflar/), [Pantheon](https://bahattinyunus.github.io/Z.E.H.R.A./panteon/) and [Methodology](https://bahattinyunus.github.io/Z.E.H.R.A./metodoloji/).
 * **Web App (`web/`):** TanStack Start + React; rebuilt by [deploy-pages.yml](./.github/workflows/deploy-pages.yml) on every push to `main`. Lessons come from the repository Markdown. `Ctrl K` searches lesson titles; progress and saved lessons are kept on the visitor's device and can be backed up from the study desk (`/masam`). See [web/README.md](./web/README.md) and the [fallback entry](./docs/index.html).
-* **Guided Learning Routes:** [Six interdisciplinary routes](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) link department stops with synthesis projects. Core lessons in computer, electrical/electronics and industrial engineering include four-question self-assessments with explanations; scores are temporary and do not grant certificates.
+* **Guided Learning Routes:** [Six interdisciplinary routes](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) link department stops with synthesis projects. Core lessons in computer, electrical/electronics and industrial engineering include four-question self-assessments with explanations; scores are temporary and do not grant certificates.
 * **Master Navigation Index:** Browse [`SUMMARY.md`](./SUMMARY.md) or query [`assets/curriculum_index.json`](./assets/curriculum_index.json).
 * **Full Turkish Encyclopedia:** Read the primary Turkish edition at [`readme.md`](./readme.md).
 
@@ -271,7 +273,7 @@ Synthesize high-leverage cross-domain mastery without being confined to a single
 
 ## 📦 Open Academic Data & Visual Corpus (`datasets/` & `assets/`)
 
-UAOS bundles **`16,686` locally harvested open-license academic records (`39.53 MB`)** and **`899` verified local visuals (`151.82 MB`)**, fully searchable in the web portal under **`/corpus`** and surfaced contextually on every department page.
+ZEHRA bundles **`16,686` locally harvested open-license academic records (`39.53 MB`)** and **`899` verified local visuals (`151.82 MB`)**, fully searchable in the web portal under **`/corpus`** and surfaced contextually on every department page.
 
 ### Structured Curriculum & Research Datasets
 
@@ -308,11 +310,11 @@ If you reference this academic operating system, curriculum architecture, or res
 ```bibtex
 @dataset{cetin_2026_uaos,
   author       = {Çetin, Bahattin Yunus},
-  title        = {University Courses (UC): Universal Academic Operating System \& Solopreneur Knowledge Architecture},
+  title        = {ZEHRA: Universal Academic Operating System \& Solopreneur Knowledge Architecture},
   year         = {2026},
   version      = {5.5.0},
   publisher    = {GitHub},
-  url          = {https://github.com/bahattinyunus/solopreneur-ai-knowledge-os},
+  url          = {https://github.com/bahattinyunus/Z.E.H.R.A.},
   license      = {MIT}
 }
 ```
@@ -321,7 +323,7 @@ If you reference this academic operating system, curriculum architecture, or res
 
 ## 🤝 Contributing & Community Governance
 
-UAOS grows through collective scholarship and open science. Please review [`CONTRIBUTING.md`](./CONTRIBUTING.md) before opening a Pull Request and [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) for community standards.
+ZEHRA grows through collective scholarship and open science. Please review [`CONTRIBUTING.md`](./CONTRIBUTING.md) before opening a Pull Request and [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) for community standards.
 
 ---
 
@@ -343,13 +345,13 @@ This project is licensed under the **MIT License** — knowledge is the shared h
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <a href="https://github.com/ARAT-DYNAMICS">
-  <img src="assets/arat-dynamics-footer.svg" width="100%" alt="University Courses (UAOS) — Arat Dynamics" />
+  <img src="assets/arat-dynamics-footer.svg" width="100%" alt="University Courses (ZEHRA) — Arat Dynamics" />
 </a>
 <br/>
 <sub>
   <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> ·
   <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> ·
-  Building What Comes Next · © 2024–2026 Universal Academic Operating System (UAOS) ·
+  Building What Comes Next · © 2024–2026 Open Knowledge & Research Atlas (ZEHRA) ·
   <a href="#readme">↑ Back to Top</a>
 </sub>
 <!-- /ARAT-DYNAMICS-BRAND -->

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Kuantum İletişim ve Kriptografi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Kuantum İletişim ve Kriptografi · Kademe 06 Ders ve Uygulama Modülü*

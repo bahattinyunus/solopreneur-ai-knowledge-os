@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Yapay Zeka Destekli 3B Baskı Terminolojisi ve Akademik Hazırlık Modülü
 ### *Yapay Zeka Destekli 3B Baskı · Kademe 00 Ders ve Uygulama Modülü*

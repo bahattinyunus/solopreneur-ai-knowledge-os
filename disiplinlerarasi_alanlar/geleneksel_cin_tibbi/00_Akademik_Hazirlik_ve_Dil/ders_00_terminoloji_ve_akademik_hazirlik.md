@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🩺 Geleneksel Çin Tıbbi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Geleneksel Çin Tıbbi · Kademe 00 Ders ve Uygulama Modülü*

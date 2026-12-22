@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏛️ Bilgi ve Belge Yönetimi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Bilgi ve Belge Yönetimi · Kademe 00 Ders ve Uygulama Modülü*

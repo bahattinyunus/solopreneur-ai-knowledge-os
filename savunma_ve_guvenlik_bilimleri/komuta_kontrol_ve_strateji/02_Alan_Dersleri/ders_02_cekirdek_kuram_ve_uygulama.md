@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Komuta Kontrol ve Strateji: Çekirdek Kuram ve Uygulama
 ### *Komuta Kontrol ve Strateji · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Dış Ticaret: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Dış Ticaret · Kademe 01 Ders ve Uygulama Modülü*

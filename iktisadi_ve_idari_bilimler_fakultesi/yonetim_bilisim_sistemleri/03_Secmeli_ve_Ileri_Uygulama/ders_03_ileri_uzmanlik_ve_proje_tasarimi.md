@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Yönetim Bilişim Sistemleri: İleri Uzmanlık ve Proje Tasarımı
 ### *Yönetim Bilişim Sistemleri · Kademe 03 Ders ve Uygulama Modülü*

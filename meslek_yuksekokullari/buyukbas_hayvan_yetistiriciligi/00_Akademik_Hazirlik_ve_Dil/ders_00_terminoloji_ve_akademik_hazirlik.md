@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🌱 Büyükbaş Hayvan Yetiştiriciliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Büyükbaş Hayvan Yetiştiriciliği · Kademe 00 Ders ve Uygulama Modülü*

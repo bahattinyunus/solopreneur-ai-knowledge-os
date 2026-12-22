@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Görsel İletişim Tasarımı: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Görsel İletişim Tasarımı · Kademe 05 Ders ve Uygulama Modülü*

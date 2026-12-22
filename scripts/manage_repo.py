@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Evrensel Akademik İşletim Sistemi (UAOS) - Repository Management Suite
+Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası (ZEHRA) - Repository Management Suite
 """
 import argparse
 import os
@@ -122,7 +122,7 @@ def print_repo_stats() -> None:
     monograph_count = len(discover_all_monographs(ROOT_DIR))
 
     print("==================================================")
-    print("      UAOS / UNIVERSITY COURSES REPO STATS        ")
+    print("      ZEHRA / UNIVERSITY COURSES REPO STATS        ")
     print("==================================================")
     print(f"Total Containers        : {container_count}")
     print(f"Total Academic Depts    : {dept_count} ({full_tier_depts} full 7/7 tier)")
@@ -136,7 +136,7 @@ def print_repo_stats() -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="UAOS Repository Management Suite")
+    parser = argparse.ArgumentParser(description="ZEHRA Repository Management Suite")
     parser.add_argument("--stats", action="store_true", help="Display repository statistics")
     parser.add_argument("--verify", action="store_true", help="Run repository sanity checks")
     parser.add_argument("--build-tiers", action="store_true", help="Regenerate 00-06 tier README.md files")

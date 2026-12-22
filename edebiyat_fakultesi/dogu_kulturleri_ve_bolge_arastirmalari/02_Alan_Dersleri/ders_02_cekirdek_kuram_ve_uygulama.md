@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Doğu Kültürleri ve Bölge Araştırmaları: Çekirdek Kuram ve Uygulama
 ### *Doğu Kültürleri ve Bölge Araştırmaları · Kademe 02 Ders ve Uygulama Modülü*

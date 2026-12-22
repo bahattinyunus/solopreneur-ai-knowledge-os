@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Halkla İlişkiler ve Reklamcılık: İleri Uzmanlık ve Proje Tasarımı
 ### *Halkla İlişkiler ve Reklamcılık · Kademe 03 Ders ve Uygulama Modülü*

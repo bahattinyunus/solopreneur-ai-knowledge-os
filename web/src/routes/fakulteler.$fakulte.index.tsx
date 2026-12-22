@@ -23,8 +23,8 @@ export const Route = createFileRoute("/fakulteler/$fakulte/")({
     return { title: faculty.title, departments: faculty.depts.length, summary: faculty.summary };
   },
   head: ({ loaderData }) => {
-    if (!loaderData) return { meta: [{ title: "Fakülte bulunamadı — UAOS" }, { name: "robots", content: "noindex" }] };
-    const title = `${loaderData.title} — UAOS`;
+    if (!loaderData) return { meta: [{ title: "Fakülte bulunamadı — ZEHRA" }, { name: "robots", content: "noindex" }] };
+    const title = `${loaderData.title} — ZEHRA`;
     const description = `${loaderData.title}: ${loaderData.departments} bölüm ve yedi kademeli müfredatları. ${loaderData.summary}.`;
     return {
       meta: [

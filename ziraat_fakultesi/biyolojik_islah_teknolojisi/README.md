@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧬 Biyolojik Islah Teknolojisi
 
 > *“Islah, doğanın milyonlarca yıllık genetik çeşitliliğini insanlığın gıda güvenliği ve ekolojik uyumu için öngörülü bir evrimsel tasarıma dönüştürme sanatıdır.”* — **Norman Borlaug**
 
-**Biyolojik Islah Teknolojisi**, klasik kantitatif genetiği yüksek verimli genomik dizileme, biyoinformatik tahmin modelleri ve nükleotid hassasiyetindeki CRISPR-Cas gen düzenleme araçlarıyla birleştiren ileri tarımsal biyoteknoloji disiplinidir. UAOS çatısı altında bu bölüm; Mendel kalıtımından GBLUP genomik seleksiyon matrislerine, hızlandırılmış ıslah (speed breeding) protokollerinden abiyotik/biyotik strese dayanıklı çeşit geliştirme hatlarına uzanan bilimsel omurgayı temsil eder.
+**Biyolojik Islah Teknolojisi**, klasik kantitatif genetiği yüksek verimli genomik dizileme, biyoinformatik tahmin modelleri ve nükleotid hassasiyetindeki CRISPR-Cas gen düzenleme araçlarıyla birleştiren ileri tarımsal biyoteknoloji disiplinidir. ZEHRA çatısı altında bu bölüm; Mendel kalıtımından GBLUP genomik seleksiyon matrislerine, hızlandırılmış ıslah (speed breeding) protokollerinden abiyotik/biyotik strese dayanıklı çeşit geliştirme hatlarına uzanan bilimsel omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🧬 Moleküler Biyoloji ve Genetik](../../fen_fakultesi/molekuler_biyoloji_ve_genetik/README.md) — Gen ekspresyonu, epigenetik düzenleme ve rekombinant DNA mekanizmaları
 - [💻 Biyoinformatik](../../disiplinlerarasi_alanlar/biyoinformatik/README.md) — Dizi hizalama, varyant çağırma ve yapısal protein katlanma analizi

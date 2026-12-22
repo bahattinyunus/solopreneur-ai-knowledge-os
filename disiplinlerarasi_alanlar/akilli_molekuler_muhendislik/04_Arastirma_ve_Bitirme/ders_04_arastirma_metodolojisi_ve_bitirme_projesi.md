@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Akıllı Moleküler Mühendislik: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Akıllı Moleküler Mühendislik · Kademe 04 Ders ve Uygulama Modülü*

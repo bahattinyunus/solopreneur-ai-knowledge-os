@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Deniz Hukuku ve Stratejisi: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Deniz Hukuku ve Stratejisi · Kademe 01 Ders ve Uygulama Modülü*

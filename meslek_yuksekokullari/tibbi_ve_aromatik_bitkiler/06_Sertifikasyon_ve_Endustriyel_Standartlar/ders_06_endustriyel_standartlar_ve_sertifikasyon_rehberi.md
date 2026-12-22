@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Tıbbi ve Aromatik Bitkiler: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Tıbbi ve Aromatik Bitkiler · Kademe 06 Ders ve Uygulama Modülü*

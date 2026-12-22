@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Modelleme ve Simülasyon: Çekirdek Kuram ve Uygulama
 ### *Modelleme ve Simülasyon · Kademe 02 Ders ve Uygulama Modülü*

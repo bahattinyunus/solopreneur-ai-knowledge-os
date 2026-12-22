@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚖️ Uluslararası İlişkiler
 
 > *“Adalet ve stratejik öngörü, devletlerin ve medeniyetlerin kalıcılığını belirleyen iki temel sütundur.” — **İbn-i Haldun***
 
-**Uluslararası İlişkiler**, **Sosyal, Beşeri, İdari & Davranışsal Bilimler** çatısı altında **Hukuk, Siyaset, Uluslararası İlişkiler ve Stratejik Güvenlik** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Uluslararası İlişkiler**, **Sosyal, Beşeri, İdari & Davranışsal Bilimler** çatısı altında **Hukuk, Siyaset, Uluslararası İlişkiler ve Stratejik Güvenlik** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Hukuk](../../hukuk_fakultesi/hukuk/README.md) — Anayasa, idare ve kamu hukuku temelleri
 - [Siber Savunma ve Elektronik Harp](../../savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp/README.md) — Siber savunma ve elektronik harp stratejisi

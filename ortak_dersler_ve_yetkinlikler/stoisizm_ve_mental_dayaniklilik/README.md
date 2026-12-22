@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏛️ Stoisizm ve Mental Dayanıklılık
 
 > *“Bazı şeyler bizim kontrolümüzdedir, bazı şeyler ise değildir; özgürlük ve sarsılmazlık, bu ayrımı kusursuz biçimde yapabilmektir.”* — **Epiktetos**
 
-**Stoisizm ve Mental Dayanıklılık**, Antik Yunan–Roma Stoacı felsefe geleneğini modern bilişsel davranışçı kuram (BDT), otonom sinir sistemi düzenleme ve belirsizlik altında karar kuramıyla birleştiren uygulamalı zihin ve karakter mimarisi disiplinidir. UAOS çatısı altında bu bölüm; *prohairesis* (kontrol dikotomisi) ve *premeditatio malorum* pratiklerini sınırlı rasyonellik modelleri, allostatik yük yönetimi ve kalp hızı değişkenliği (HRV) biyo-geribildirimiyle bütünleştirir.
+**Stoisizm ve Mental Dayanıklılık**, Antik Yunan–Roma Stoacı felsefe geleneğini modern bilişsel davranışçı kuram (BDT), otonom sinir sistemi düzenleme ve belirsizlik altında karar kuramıyla birleştiren uygulamalı zihin ve karakter mimarisi disiplinidir. ZEHRA çatısı altında bu bölüm; *prohairesis* (kontrol dikotomisi) ve *premeditatio malorum* pratiklerini sınırlı rasyonellik modelleri, allostatik yük yönetimi ve kalp hızı değişkenliği (HRV) biyo-geribildirimiyle bütünleştirir.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🧠 Psikoloji](../../edebiyat_fakultesi/psikoloji/README.md) — Bilişsel-davranışçı psikoterapi, duygu düzenleme ve stres psikobiyolojisi
 - [⚡ Zihin Mimarisi](../../ortak_dersler_ve_yetkinlikler/zihin_mimarisi/README.md) — Üstbiliş (metacognition), dikkat ekonomisi ve zihinsel model tasarımı

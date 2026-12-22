@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Finansal Okuryazarlık ve Yatırım: Çekirdek Kuram ve Uygulama
 ### *Finansal Okuryazarlık ve Yatırım · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-UAOS v5.0 — Interdisciplinary Polymathic Learning Tracks Infographic Renderer.
+ZEHRA v5.0 — Interdisciplinary Polymathic Learning Tracks Infographic Renderer.
 
 Generates a deterministic 2400x1350 (1200x675 @ device_scale_factor=2) dark-academia
 cosmic infographic at `assets/uaos_learning_tracks.jpg` via Playwright (system Chrome/Edge)
@@ -301,7 +301,7 @@ def build_starfield_svg() -> str:
 
 
 def build_track_cards_html() -> str:
-    """Build positioned HTML cards for all 6 UAOS interdisciplinary learning tracks."""
+    """Build positioned HTML cards for all 6 ZEHRA interdisciplinary learning tracks."""
     cards: list[str] = []
     for track in TRACKS:
         rect = CARD_RECTS[(track["side"], track["slot"])]
@@ -373,7 +373,7 @@ def build_html_document() -> str:
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=1200, initial-scale=1.0" />
-<title>UAOS v5.0 — Disiplinlerarası Polimatik Öğrenme Rotaları</title>
+<title>ZEHRA v5.0 — Disiplinlerarası Polimatik Öğrenme Rotaları</title>
 <style>
   * {{
     box-sizing: border-box;
@@ -502,7 +502,7 @@ def build_html_document() -> str:
     box-shadow: 0 0 8px rgba(242, 210, 122, 0.7);
   }}
 
-  /* Central UAOS v5.0 Compass Seal */
+  /* Central ZEHRA v5.0 Compass Seal */
   .compass-seal {{
     position: absolute;
     left: {CENTER_X - 72}px;
@@ -840,17 +840,17 @@ def build_html_document() -> str:
     </svg>
 
     <header class="top-header">
-      <div class="kicker">✦ Evrensel Akademik İşletim Sistemi · Polimatik Sentez Atlası ✦</div>
+      <div class="kicker">✦ Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası · Polimatik Sentez Atlası ✦</div>
       <h1>DİSİPLİNLERARASI POLİMATİK ÖĞRENME ROTALARI</h1>
       <p class="subtitle">
-        UAOS v5.0<span class="dot">·</span>6 Yüksek Kaldıraçlı Sentez Yörüngesi<span class="dot">·</span>21 Fakülte Ekosistemi
+        ZEHRA v5.0<span class="dot">·</span>6 Yüksek Kaldıraçlı Sentez Yörüngesi<span class="dot">·</span>21 Fakülte Ekosistemi
       </p>
       <div class="header-rule"></div>
     </header>
 
     <div class="compass-seal">
       <div class="seal-over">POLİMATİK</div>
-      <div class="seal-main">UAOS<span class="seal-version">v5.0</span></div>
+      <div class="seal-main">ZEHRA<span class="seal-version">v5.0</span></div>
       <div class="seal-divider"></div>
       <div class="seal-sub">Sentez Pusulası</div>
     </div>

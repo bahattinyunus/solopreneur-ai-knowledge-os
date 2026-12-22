@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Mütercim ve Tercümanlık: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Mütercim ve Tercümanlık · Kademe 01 Ders ve Uygulama Modülü*

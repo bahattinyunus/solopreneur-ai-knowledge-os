@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏮 Çin Dili ve Edebiyatı Terminolojisi ve Akademik Hazırlık Modülü
 ### *Çin Dili ve Edebiyatı · Kademe 00 Ders ve Uygulama Modülü*

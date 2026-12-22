@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚽ Futbol Bilimi
 
 > *“Futbol basit bir oyundur; zor olan onu basit oynamaktır.”* — **Johan Cruyff**
 
-**Futbol Bilimi**, saha içi teknik-taktik karar süreçlerini egzersiz fizyolojisi, spor biyomekaniği, motor öğrenme ve yüksek frekanslı uzay-zamansal veri analitiğiyle birleştiren modern spor bilimleri disiplinidir. UAOS çatısı altında bu bölüm; maç içi metabolik yük yönetiminden 25 Hz optik takip verisiyle mekânsal kontrol (Pitch Control) ve beklenen gol (xG) modellemesine uzanan bilimsel performans omurgasını temsil eder.
+**Futbol Bilimi**, saha içi teknik-taktik karar süreçlerini egzersiz fizyolojisi, spor biyomekaniği, motor öğrenme ve yüksek frekanslı uzay-zamansal veri analitiğiyle birleştiren modern spor bilimleri disiplinidir. ZEHRA çatısı altında bu bölüm; maç içi metabolik yük yönetiminden 25 Hz optik takip verisiyle mekânsal kontrol (Pitch Control) ve beklenen gol (xG) modellemesine uzanan bilimsel performans omurgasını temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🩺 Fizyoterapi ve Rehabilitasyon](../../tip_ve_saglik_bilimleri/fizyoterapi_ve_rehabilitasyon/README.md) — Spor yaralanmaları mekaniği, doku iyileşmesi ve sahaya dönüş protokolleri
 - [🤖 Yapay Zeka ve Veri Mühendisliği](../../muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/README.md) — Çok etmenli yörünge tahmini, bilgisayarla görü ve çizge sinir ağları

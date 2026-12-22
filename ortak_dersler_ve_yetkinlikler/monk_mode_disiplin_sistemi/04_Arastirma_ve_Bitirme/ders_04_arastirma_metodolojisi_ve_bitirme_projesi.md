@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Monk Mode Disiplin Sistemi: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Monk Mode Disiplin Sistemi · Kademe 04 Ders ve Uygulama Modülü*

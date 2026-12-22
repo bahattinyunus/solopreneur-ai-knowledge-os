@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Hızlı Öğrenme Teknikleri: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Hızlı Öğrenme Teknikleri · Kademe 01 Ders ve Uygulama Modülü*

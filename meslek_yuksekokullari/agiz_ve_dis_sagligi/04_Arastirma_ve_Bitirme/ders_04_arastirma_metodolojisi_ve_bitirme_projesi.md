@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Ağız ve Diş Sağlığı: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Ağız ve Diş Sağlığı · Kademe 04 Ders ve Uygulama Modülü*

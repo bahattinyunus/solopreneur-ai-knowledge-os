@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Goethe-Zertifikat Almanca: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Goethe-Zertifikat Almanca · Kademe 01 Ders ve Uygulama Modülü*

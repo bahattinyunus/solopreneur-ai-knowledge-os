@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Finansal Teknolojiler (FinTech): Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Finansal Teknolojiler (FinTech) · Kademe 06 Ders ve Uygulama Modülü*

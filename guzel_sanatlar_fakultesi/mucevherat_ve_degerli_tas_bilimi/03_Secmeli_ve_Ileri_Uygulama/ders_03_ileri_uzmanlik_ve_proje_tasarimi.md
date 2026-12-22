@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Mücevherat ve Değerli Taş Bilimi: İleri Uzmanlık ve Proje Tasarımı
 ### *Mücevherat ve Değerli Taş Bilimi · Kademe 03 Ders ve Uygulama Modülü*

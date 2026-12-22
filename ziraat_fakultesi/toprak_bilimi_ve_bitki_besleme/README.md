@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🌱 Toprak Bilimi ve Bitki Besleme
 
 > *“Toprağın sağlığı, toplumun sağlığının ve medeniyetin sürekliliğinin ilk koşuludur.” — **Norman Borlaug***
 
-**Toprak Bilimi ve Bitki Besleme**, **Tarım, Ziraat, Biyosistem & Doğa Bilimleri** çatısı altında **Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknolojileri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Toprak Bilimi ve Bitki Besleme**, **Tarım, Ziraat, Biyosistem & Doğa Bilimleri** çatısı altında **Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknolojileri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Biyolojik Islah Teknolojisi](../../ziraat_fakultesi/biyolojik_islah_teknolojisi/README.md) — Islah, genetik ve dayanıklı çeşit geliştirme
 - [Agro-Tek ve Topraksız Tarım](../../disiplinlerarasi_alanlar/tarim_teknolojileri_ve_topraksiz_tarim/README.md) — Akıllı sera ve topraksız tarım teknolojileri

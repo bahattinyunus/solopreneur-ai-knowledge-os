@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 💻 Bilgisayar Mühendisliği
 
 > *“Bilgisayar bilimi, en az teleskopların astronomi ile ilgili olduğu kadar bilgisayarlarla ilgilidir.”* — **Edsger W. Dijkstra**
 
-**Bilgisayar Mühendisliği**, hesaplama teorisinin soyut matematiksel sınırlarını silikon mimarisi, işletim sistemleri ve dağıtık ağ protokolleriyle birleştiren temel mühendislik disiplinidir. UAOS çatısı altında bu bölüm; Turing makinelerinden çok çekirdekli işlemci boru hatlarına, derleyici tasarımından hata toleranslı küresel dağıtık sistemlere uzanan epistemik omurgayı temsil eder.
+**Bilgisayar Mühendisliği**, hesaplama teorisinin soyut matematiksel sınırlarını silikon mimarisi, işletim sistemleri ve dağıtık ağ protokolleriyle birleştiren temel mühendislik disiplinidir. ZEHRA çatısı altında bu bölüm; Turing makinelerinden çok çekirdekli işlemci boru hatlarına, derleyici tasarımından hata toleranslı küresel dağıtık sistemlere uzanan epistemik omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [📐 Matematik](../../fen_fakultesi/matematik/README.md) — Ayrık yapılar, kategori teorisi ve biçimsel ispat temelleri
 - [⚛️ Kuantum Mühendisliği](../../disiplinlerarasi_alanlar/kuantum_muhendisligi/README.md) — Kuantum kapı devreleri ve post-klasik hesaplama modelleri

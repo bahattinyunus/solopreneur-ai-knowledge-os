@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği · Kademe 04 Ders ve Uygulama Modülü*

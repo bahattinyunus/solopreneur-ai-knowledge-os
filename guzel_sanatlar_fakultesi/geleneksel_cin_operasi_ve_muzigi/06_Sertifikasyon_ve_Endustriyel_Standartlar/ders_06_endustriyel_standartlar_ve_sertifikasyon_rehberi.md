@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Geleneksel Çin Operası ve Müziği: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Geleneksel Çin Operası ve Müziği · Kademe 06 Ders ve Uygulama Modülü*

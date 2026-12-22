@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🛡️ Siber Savunma ve Elektronik Harp
 
 > *“Elektronik spektrumu kontrol eden, savaş alanındaki algıyı ve komuta-kontrol döngüsünü kontrol eder.”* — **Thomas P. Ehrhard**
 
-**Siber Savunma ve Elektronik Harp**, dijital ağların savunulması ile elektromanyetik spektrumun (EMS) askeri hakimiyetini tek bir siber-fiziksel harekat doktrininde birleştiren stratejik savunma disiplinidir. UAOS çatısı altında bu bölüm; RF sinyal istihbaratından (SIGINT) sayısal RF bellek (DRFM) aldatma mimarilerine, sıfır-güven askeri ağlarından bilişsel radar karıştırma algoritmalarına uzanan yüksek dayanıklılıklı mühendislik omurgasını kurar.
+**Siber Savunma ve Elektronik Harp**, dijital ağların savunulması ile elektromanyetik spektrumun (EMS) askeri hakimiyetini tek bir siber-fiziksel harekat doktrininde birleştiren stratejik savunma disiplinidir. ZEHRA çatısı altında bu bölüm; RF sinyal istihbaratından (SIGINT) sayısal RF bellek (DRFM) aldatma mimarilerine, sıfır-güven askeri ağlarından bilişsel radar karıştırma algoritmalarına uzanan yüksek dayanıklılıklı mühendislik omurgasını kurar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🛡️ Siber Güvenlik Mühendisliği](../../muhendislik_fakultesi/siber_guvenlik_muhendisligi/README.md) — Ağ güvenliği, kriptografik protokoller ve zafiyet analizi temelleri
 - [📡 Elektronik ve Haberleşme Mühendisliği](../../muhendislik_fakultesi/elektronik_ve_haberlesme_muhendisligi/README.md) — RF devre tasarımı, anten kuramı ve sayısal sinyal işleme

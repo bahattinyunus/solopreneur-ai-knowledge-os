@@ -5,7 +5,7 @@ import {
 } from "@/data/content";
 import { Container, PageHeader, SectionHeading } from "@/components/site/page";
 
-const TITLE = "Metodoloji — UAOS";
+const TITLE = "Metodoloji — ZEHRA";
 const DESCRIPTION =
   "Polimatik öğrenme metodolojisi: 16 zihinsel model, 10 epistemik aksiyom, haftalık çalışma ritmi, uzmanlık geometrisi ve bilim kronolojisi.";
 
@@ -34,6 +34,14 @@ function MethodologyPage() {
         title="Nasıl öğrenilir, nasıl sentezlenir."
         lead="Müfredat neyi öğreneceğinizi söyler. Bu sayfa nasıl düşüneceğinizi: zihinsel modeller, aksiyomlar, çalışma ritmi ve polimatların yöntemleri."
       />
+
+      <section className="border-b border-border bg-ink py-12">
+        <Container>
+          <p className="eyebrow">ZEHRA'nın anlamı</p>
+          <h2 className="mt-4 max-w-3xl font-display text-3xl leading-snug">Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası</h2>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">Zihinsel etkileşim, disiplinler arasında bağ kurmayı; hakikat, bilgiyi kanıt ve kaynaklarla sorgulamayı; rehberlik atlası ise öğrenme yolunu görünür kılmayı ifade eder. ZEHRA, bu üç yaklaşımı açık bir bilgi mimarisinde bir araya getirir.</p>
+        </Container>
+      </section>
 
       <section className="border-b border-border py-20 sm:py-28">
         <Container>

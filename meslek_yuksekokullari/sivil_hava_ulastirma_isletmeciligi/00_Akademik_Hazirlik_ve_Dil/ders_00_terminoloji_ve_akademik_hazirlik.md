@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Sivil Hava Ulaştırma İşletmeciliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sivil Hava Ulaştırma İşletmeciliği · Kademe 00 Ders ve Uygulama Modülü*

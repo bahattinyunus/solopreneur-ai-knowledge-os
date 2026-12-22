@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Sivil Havacılık Kabin Hizmetleri: Çekirdek Kuram ve Uygulama
 ### *Sivil Havacılık Kabin Hizmetleri · Kademe 02 Ders ve Uygulama Modülü*

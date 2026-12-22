@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Uçak Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Uçak Mühendisliği · Kademe 05 Ders ve Uygulama Modülü*

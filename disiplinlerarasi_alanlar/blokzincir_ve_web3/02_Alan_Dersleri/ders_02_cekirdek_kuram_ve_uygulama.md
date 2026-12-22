@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Blokzincir ve Web3: Çekirdek Kuram ve Uygulama
 ### *Blokzincir ve Web3 · Kademe 02 Ders ve Uygulama Modülü*

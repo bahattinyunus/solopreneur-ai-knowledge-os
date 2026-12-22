@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Makine Resim ve Konstrüksiyon Terminolojisi ve Akademik Hazırlık Modülü
 ### *Makine Resim ve Konstrüksiyon · Kademe 00 Ders ve Uygulama Modülü*

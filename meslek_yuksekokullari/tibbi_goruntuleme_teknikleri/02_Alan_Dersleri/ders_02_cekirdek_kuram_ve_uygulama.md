@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Tıbbi Görüntüleme Teknikleri: Çekirdek Kuram ve Uygulama
 ### *Tıbbi Görüntüleme Teknikleri · Kademe 02 Ders ve Uygulama Modülü*

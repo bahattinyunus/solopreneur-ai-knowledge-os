@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Yönetim Bilişim Sistemleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Yönetim Bilişim Sistemleri · Kademe 06 Ders ve Uygulama Modülü*

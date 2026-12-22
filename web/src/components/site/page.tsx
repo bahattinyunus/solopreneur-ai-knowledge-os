@@ -82,7 +82,7 @@ export function Crumbs({ items }: { items: { label: string; to?: ReactNode }[] }
 export function RouteMessage({ title, text }: { title: string; text: string }) {
   return (
     <Container className="flex min-h-[60vh] flex-col items-center justify-center py-24 text-center">
-      <p className="eyebrow">UAOS</p>
+      <p className="eyebrow">ZEHRA</p>
       <h1 className="mt-4 font-display text-4xl font-medium">{title}</h1>
       <p className="mt-3 max-w-md text-muted-foreground">{text}</p>
       <Link

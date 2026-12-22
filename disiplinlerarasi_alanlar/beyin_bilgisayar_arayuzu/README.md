@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🔬 Beyin-Bilgisayar Arayüzü (BCI)
 
 > *“Geleceği tahmin etmenin en güvenilir yolu, onu ilk ilkelerden başlayarak inşa etmektir.” — **Alan Kay***
 
-**Beyin-Bilgisayar Arayüzü (BCI)**, **Özel Araştırma, Füzyon & Sınır Disiplinler** çatısı altında **Sınır Teknolojiler, Derin Hesaplama ve İleri Araştırma** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Beyin-Bilgisayar Arayüzü (BCI)**, **Özel Araştırma, Füzyon & Sınır Disiplinler** çatısı altında **Sınır Teknolojiler, Derin Hesaplama ve İleri Araştırma** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Kuantum Mühendisliği](../../disiplinlerarasi_alanlar/kuantum_muhendisligi/README.md) — Kuantum hesaplama ve fiziksel sınırlar
 - [Yapay Zeka ve Veri Mühendisliği](../../muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/README.md) — Modelleme, veri ve sistem mühendisliği

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ ITIL v4 Foundation: Çekirdek Kuram ve Uygulama
 ### *ITIL v4 Foundation · Kademe 02 Ders ve Uygulama Modülü*

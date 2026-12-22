@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Medikal Cihaz ve Ekipman Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Medikal Cihaz ve Ekipman Mühendisliği · Kademe 04 Ders ve Uygulama Modülü*

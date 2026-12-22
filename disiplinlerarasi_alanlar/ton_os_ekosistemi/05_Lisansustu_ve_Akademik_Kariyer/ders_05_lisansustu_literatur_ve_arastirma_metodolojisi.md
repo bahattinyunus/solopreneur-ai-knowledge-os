@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 TON OS Ekosistemi: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *TON OS Ekosistemi · Kademe 05 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🧠 Zaman Yönetimi ve Üretkenlik Terminolojisi ve Akademik Hazırlık Modülü
 ### *Zaman Yönetimi ve Üretkenlik · Kademe 00 Ders ve Uygulama Modülü*

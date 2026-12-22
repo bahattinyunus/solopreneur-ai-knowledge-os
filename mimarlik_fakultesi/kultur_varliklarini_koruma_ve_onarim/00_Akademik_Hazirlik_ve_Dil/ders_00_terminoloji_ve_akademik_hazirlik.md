@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎨 Kültür Varlıklarını Koruma ve Onarım Terminolojisi ve Akademik Hazırlık Modülü
 ### *Kültür Varlıklarını Koruma ve Onarım · Kademe 00 Ders ve Uygulama Modülü*

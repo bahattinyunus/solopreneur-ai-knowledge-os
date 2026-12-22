@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ✈️ Havacılık ve Uzay Mühendisliği
 
 > *“Uçmak, yerçekimini inkâr etmek değil; fiziğin yasalarını kusursuz bir hassasiyetle yönetmektir.” — **Orville Wright***
 
-**Havacılık ve Uzay Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Havacılık, Uzay ve Otonom Uçuş Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Havacılık ve Uzay Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Havacılık, Uzay ve Otonom Uçuş Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Kontrol ve Otomasyon Mühendisliği](../../muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi/README.md) — GNC, durum kestirimi ve kararlılık kuramı
 - [Siber Savunma ve Elektronik Harp](../../savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp/README.md) — Elektronik harp ve güvenli haberleşme bağlantıları

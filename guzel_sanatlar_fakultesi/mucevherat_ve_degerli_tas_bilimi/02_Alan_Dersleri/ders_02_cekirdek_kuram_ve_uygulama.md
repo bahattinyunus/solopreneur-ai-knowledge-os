@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Mücevherat ve Değerli Taş Bilimi: Çekirdek Kuram ve Uygulama
 ### *Mücevherat ve Değerli Taş Bilimi · Kademe 02 Ders ve Uygulama Modülü*

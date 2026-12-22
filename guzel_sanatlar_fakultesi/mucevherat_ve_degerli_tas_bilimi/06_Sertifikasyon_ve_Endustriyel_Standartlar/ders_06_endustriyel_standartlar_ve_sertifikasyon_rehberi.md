@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Mücevherat ve Değerli Taş Bilimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Mücevherat ve Değerli Taş Bilimi · Kademe 06 Ders ve Uygulama Modülü*

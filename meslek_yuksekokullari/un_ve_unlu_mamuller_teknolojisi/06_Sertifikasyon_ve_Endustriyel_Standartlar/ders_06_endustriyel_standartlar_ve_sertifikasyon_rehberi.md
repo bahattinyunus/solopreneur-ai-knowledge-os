@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Un ve Unlu Mamuller Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Un ve Unlu Mamuller Teknolojisi · Kademe 06 Ders ve Uygulama Modülü*

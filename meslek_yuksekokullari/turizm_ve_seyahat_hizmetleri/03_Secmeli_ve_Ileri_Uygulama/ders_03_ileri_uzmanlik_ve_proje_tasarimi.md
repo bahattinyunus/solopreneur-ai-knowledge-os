@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Turizm ve Seyahat Hizmetleri: İleri Uzmanlık ve Proje Tasarımı
 ### *Turizm ve Seyahat Hizmetleri · Kademe 03 Ders ve Uygulama Modülü*

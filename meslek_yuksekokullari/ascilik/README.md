@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏅 Aşçılık
 
 > *“Mükemmellik tek seferlik bir eylem değil; ölçülü antrenman, misafirperverlik ve sürekli disiplinin alışkanlığıdır.” — **Aristoteles***
 
-**Aşçılık**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Spor Bilimleri, Turizm, Konaklama ve Gastronomi** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Aşçılık**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Spor Bilimleri, Turizm, Konaklama ve Gastronomi** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Futbol Bilimi](../../spor_bilimleri_fakultesi/futbol_bilimi/README.md) — Performans analizi, periyodizasyon ve veri
 - [Gastronomi ve Mutfak Sanatları](../../turizm_fakultesi/gastronomi_ve_mutfak_sanatlari/README.md) — Mutfak bilimi, gıda güvenliği ve lezzet tasarımı

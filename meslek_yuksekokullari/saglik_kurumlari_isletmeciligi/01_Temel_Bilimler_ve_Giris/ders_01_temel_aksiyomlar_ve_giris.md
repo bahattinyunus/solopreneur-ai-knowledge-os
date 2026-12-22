@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Sağlık Kurumları İşletmeciliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Sağlık Kurumları İşletmeciliği · Kademe 01 Ders ve Uygulama Modülü*

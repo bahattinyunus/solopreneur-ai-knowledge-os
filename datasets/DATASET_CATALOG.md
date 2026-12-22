@@ -1,4 +1,4 @@
-# ULUĞ / UAOS Açık Akademik Veri Korpusu (`datasets/`)
+# ULUĞ / ZEHRA Açık Akademik Veri Korpusu (`datasets/`)
 
 > **Oluşturulma Zamanı:** `2026-12-20T14:45:31.722095+00:00`  
 > **Toplam Kayıt:** **`16,686`** · **Toplam Dosya:** `35` · **Toplam Boyut:** **`39.53 MB`**

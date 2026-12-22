@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏛️ Felsefe
 
 > *“Sorgulanmamış bir hayat yaşamaya değmez.”* — **Sokrates (Platon, *Apologia*)**
 
-**Felsefe**, varlığın doğasını (ontoloji), bilginin sınırlarını ve gerekçelendirilmesini (epistemoloji), geçerli çıkarımın kurallarını (mantık) ve iyi yaşam ile adaletin ilkelerini (etik ve siyaset felsefesi) en temel varsayımlara kadar sorgulayan kurucu disiplindir. UAOS içerisinde Felsefe bölümü; antik metin yorumundan modern analitik felsefeye, bilinç probleminden Yapay Genel Zeka (AGI) ontolojisine kadar tüm bilimlerin kavramsal temelini denetler.
+**Felsefe**, varlığın doğasını (ontoloji), bilginin sınırlarını ve gerekçelendirilmesini (epistemoloji), geçerli çıkarımın kurallarını (mantık) ve iyi yaşam ile adaletin ilkelerini (etik ve siyaset felsefesi) en temel varsayımlara kadar sorgulayan kurucu disiplindir. ZEHRA içerisinde Felsefe bölümü; antik metin yorumundan modern analitik felsefeye, bilinç probleminden Yapay Genel Zeka (AGI) ontolojisine kadar tüm bilimlerin kavramsal temelini denetler.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🌐 Bilgi Ontolojisi](../../ortak_dersler_ve_yetkinlikler/bilgi_ontolojisi/README.md) — Epistemik grafikler, taksonomi ve bilginin yapısal doğası
 - [🧠 Yapay Zeka ve Veri Mühendisliği](../../muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/README.md) — Akıl yürütme mimarileri, mekanistik yorumlanabilirlik ve hizalama

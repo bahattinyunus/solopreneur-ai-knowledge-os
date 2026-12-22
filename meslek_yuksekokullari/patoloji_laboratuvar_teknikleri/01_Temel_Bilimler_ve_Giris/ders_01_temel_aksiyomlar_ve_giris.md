@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Patoloji Laboratuvar Teknikleri: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Patoloji Laboratuvar Teknikleri · Kademe 01 Ders ve Uygulama Modülü*

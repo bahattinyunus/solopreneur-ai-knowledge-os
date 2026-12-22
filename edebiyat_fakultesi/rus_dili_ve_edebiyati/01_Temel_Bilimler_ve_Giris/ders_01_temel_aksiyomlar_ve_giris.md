@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Rus Dili ve Edebiyatı: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Rus Dili ve Edebiyatı · Kademe 01 Ders ve Uygulama Modülü*

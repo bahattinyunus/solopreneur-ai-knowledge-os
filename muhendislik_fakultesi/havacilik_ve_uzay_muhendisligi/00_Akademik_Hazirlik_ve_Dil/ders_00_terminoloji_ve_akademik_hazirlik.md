@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ✈️ Havacılık ve Uzay Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Havacılık ve Uzay Mühendisliği · Kademe 00 Ders ve Uygulama Modülü*

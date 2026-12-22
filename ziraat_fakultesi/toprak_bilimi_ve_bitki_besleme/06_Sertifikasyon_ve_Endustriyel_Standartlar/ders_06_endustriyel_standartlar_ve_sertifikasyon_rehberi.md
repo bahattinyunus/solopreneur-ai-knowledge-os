@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Toprak Bilimi ve Bitki Besleme: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Toprak Bilimi ve Bitki Besleme · Kademe 06 Ders ve Uygulama Modülü*

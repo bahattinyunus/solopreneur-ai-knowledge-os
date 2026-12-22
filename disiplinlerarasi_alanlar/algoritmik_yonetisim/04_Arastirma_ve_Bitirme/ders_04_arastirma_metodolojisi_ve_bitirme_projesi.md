@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Algoritmik Yönetişim: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Algoritmik Yönetişim · Kademe 04 Ders ve Uygulama Modülü*

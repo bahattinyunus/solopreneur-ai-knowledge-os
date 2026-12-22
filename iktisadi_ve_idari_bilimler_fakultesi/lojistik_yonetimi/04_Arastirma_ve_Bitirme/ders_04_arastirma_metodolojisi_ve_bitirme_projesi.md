@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Lojistik Yönetimi: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Lojistik Yönetimi · Kademe 04 Ders ve Uygulama Modülü*

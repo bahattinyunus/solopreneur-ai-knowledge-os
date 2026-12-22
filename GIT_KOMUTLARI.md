@@ -1,10 +1,10 @@
-# 🔧 Git ve UAOS Yönetim Komutları Rehberi
+# 🔧 Git ve ZEHRA Yönetim Komutları Rehberi
 
-Bu belge, **University Courses (UC) / Evrensel Akademik İşletim Sistemi (UAOS)** deposunun yerel yönetimi, arama araçları, indeksleme otomasyonu ve GitHub iş akışı için pratik rehberdir.
+Bu belge, **University Courses (UC) / Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası (ZEHRA)** deposunun yerel yönetimi, arama araçları, indeksleme otomasyonu ve GitHub iş akışı için pratik rehberdir.
 
 ---
 
-## 🚀 UAOS Yönetim Araçları (CLI)
+## 🚀 ZEHRA Yönetim Araçları (CLI)
 
 Repository içerisinde yerleşik olarak gelen Python yönetim araçlarını kullanarak repo durumunu kontrol edebilir, arama yapabilir ve indeksleri yeniden üretebilirsiniz:
 

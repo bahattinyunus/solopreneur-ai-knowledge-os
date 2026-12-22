@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏗️ Jeofizik Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Jeofizik Mühendisliği · Kademe 00 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Fidan Yetiştiriciliği: Çekirdek Kuram ve Uygulama
 ### *Fidan Yetiştiriciliği · Kademe 02 Ders ve Uygulama Modülü*

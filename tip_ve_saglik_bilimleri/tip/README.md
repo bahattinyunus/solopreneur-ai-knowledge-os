@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🩺 Tıp
 
 > *“İyi bir hekim hastalığı tedavi eder; büyük bir hekim ise hastalığa sahip olan hastayı tedavi eder.”* — **William Osler**
 
-**Tıp**, insan biyolojisinin moleküler, hücresel ve sistemik mekanizmalarını klinik akıl yürütme, kanıta dayalı tanı ve kişiselleştirilmiş terapötik müdahalelerle birleştiren uygulamalı yaşam bilimidir. UAOS bünyesinde Tıp portalı; anatomi ve fizyoloji temellerinden çoklu-omik (multi-omics) veri yorumlamasına, CRISPR gen düzenlemeden mRNA terapötiklerine kadar modern klinik ve translasyonel tıp mimarisini kapsar.
+**Tıp**, insan biyolojisinin moleküler, hücresel ve sistemik mekanizmalarını klinik akıl yürütme, kanıta dayalı tanı ve kişiselleştirilmiş terapötik müdahalelerle birleştiren uygulamalı yaşam bilimidir. ZEHRA bünyesinde Tıp portalı; anatomi ve fizyoloji temellerinden çoklu-omik (multi-omics) veri yorumlamasına, CRISPR gen düzenlemeden mRNA terapötiklerine kadar modern klinik ve translasyonel tıp mimarisini kapsar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🧬 Biyoinformatik](../../disiplinlerarasi_alanlar/biyoinformatik/README.md) — Genomik dizi hizalama, protein katlanması ve hesaplamalı biyoloji
 - [🦾 Biyomedikal Mühendisliği](../../muhendislik_fakultesi/biyomedikal_muhendisligi/README.md) — Medikal görüntüleme cihazları, biyosensörler ve yapay organlar

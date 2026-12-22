@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Çin Klasik Çalışmaları: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Çin Klasik Çalışmaları · Kademe 04 Ders ve Uygulama Modülü*

@@ -15,7 +15,7 @@ import { DeptOfTheDay } from "@/components/site/dept-of-the-day";
 import { Container, SectionHeading } from "@/components/site/page";
 import { useSearch } from "@/components/site/search";
 
-const TITLE = "UAOS — Evrensel Akademik İşletim Sistemi";
+const TITLE = "ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası";
 const DESCRIPTION =
   "Mültidisipliner solopreneurlar için açık kaynak bilgi mimarisi: üniversite bölümlerinin tamamı, 360 bölüm ve alan, 2.464 ders modülü ve 60 araştırma monografı, tek bir 7 kademeli arayüzde.";
 
@@ -67,7 +67,7 @@ function Index() {
               <span>MIT Lisansı</span>
             </p>
             <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] sm:text-7xl">
-              Evrensel Akademik <span className="italic text-brass">İşletim Sistemi</span>
+              ZEHRA<span className="mt-5 block text-2xl leading-snug text-brass sm:text-3xl">Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/80">
               Bir üniversitenin bütün bölümleri, tek bir arayüzde. {STATS.departments} bölüm ve alanın her biri aynı
@@ -138,13 +138,13 @@ function Index() {
               </span>
             </p>
             <p>
-              UAOS; İslam Altın Çağı'nın polimatik dehasını, Rönesans'ın evrensel araştırma merakını ve
+              ZEHRA; İslam Altın Çağı'nın polimatik dehasını, Rönesans'ın evrensel araştırma merakını ve
               modern bilişim çağının teknoloji disiplinini tek bir epistemik çatı altında birleştirir.
             </p>
             <div className="rounded-lg border border-border bg-card p-6">
-              <p className="eyebrow">Neden bir “işletim sistemi”?</p>
+              <p className="eyebrow">Neden bir rehberlik atlası?</p>
               <p className="mt-3 text-base text-foreground/90">
-                Geleneksel eğitim bireyi dar bir dikey koridora hapseder. UAOS her disiplini aynı 7
+                Geleneksel eğitim bireyi dar bir dikey koridora hapseder. ZEHRA her disiplini aynı 7
                 kademeli arayüzle standartlaştırır: bir yazılım mühendisi hukuk teorisine, bir hekim
                 makine öğrenmesine aynı adımlarla girer.
               </p>

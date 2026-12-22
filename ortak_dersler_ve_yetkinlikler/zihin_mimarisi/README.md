@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧠 Zihin Mimarisi
 
 > *“Zihin doldurulacak bir kap değil, tutuşturulacak bir ateştir.”* — **Plutarkhos**
 
-**Zihin Mimarisi**, bilginin yalnızca pasif biçimde depolanmasını değil; çalışma belleği kısıtları altında yüksek kaldıraçlı sentez, karar verme, meta-öğrenme ve dışsal bilgi grafikleriyle (İkinci Beyin) bütünleşik bilişsel sistem tasarımını konu alan UAOS epistemik çekirdeğidir. Düzensiz bir zihin, ne kadar veriye sahip olursa olsun onu stratejik içgörüye dönüştüremez; bu portal zihinsel işletim sisteminizi mühendislik disipliniyle yapılandırır.
+**Zihin Mimarisi**, bilginin yalnızca pasif biçimde depolanmasını değil; çalışma belleği kısıtları altında yüksek kaldıraçlı sentez, karar verme, meta-öğrenme ve dışsal bilgi grafikleriyle (İkinci Beyin) bütünleşik bilişsel sistem tasarımını konu alan ZEHRA epistemik çekirdeğidir. Düzensiz bir zihin, ne kadar veriye sahip olursa olsun onu stratejik içgörüye dönüştüremez; bu portal zihinsel işletim sisteminizi mühendislik disipliniyle yapılandırır.
 
 ---
 
@@ -79,7 +79,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🧬 Psikoloji](../../edebiyat_fakultesi/psikoloji/README.md) — Bilişsel psikoloji, dikkat mekanizmaları ve bellek süreçleri
 - [⚡ Hızlı Öğrenme Teknikleri](../../ortak_dersler_ve_yetkinlikler/hizli_ogrenme_teknikleri/README.md) — Meta-öğrenme, aktif geri çağırma ve beceri edinimi

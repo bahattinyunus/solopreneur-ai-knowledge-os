@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Sosyal Bilgiler Öğretmenliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sosyal Bilgiler Öğretmenliği · Kademe 00 Ders ve Uygulama Modülü*

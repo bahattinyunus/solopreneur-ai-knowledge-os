@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Kahve Bilimi ve Mühendisliği: Çekirdek Kuram ve Uygulama
 ### *Kahve Bilimi ve Mühendisliği · Kademe 02 Ders ve Uygulama Modülü*

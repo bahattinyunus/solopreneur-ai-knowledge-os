@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Yaşlı Bakımı: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Yaşlı Bakımı · Kademe 05 Ders ve Uygulama Modülü*

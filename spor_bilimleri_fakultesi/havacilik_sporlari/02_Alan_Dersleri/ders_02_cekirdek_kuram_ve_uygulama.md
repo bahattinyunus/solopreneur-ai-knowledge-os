@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Havacılık Sporları: Çekirdek Kuram ve Uygulama
 ### *Havacılık Sporları · Kademe 02 Ders ve Uygulama Modülü*

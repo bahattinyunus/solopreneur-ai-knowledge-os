@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Ekolojik Restorasyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Ekolojik Restorasyon · Kademe 06 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Yat İşletme ve Yönetimi: İleri Uzmanlık ve Proje Tasarımı
 ### *Yat İşletme ve Yönetimi · Kademe 03 Ders ve Uygulama Modülü*

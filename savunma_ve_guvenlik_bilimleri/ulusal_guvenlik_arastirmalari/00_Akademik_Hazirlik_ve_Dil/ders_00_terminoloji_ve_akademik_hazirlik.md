@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚖️ Ulusal Güvenlik Araştırmaları Terminolojisi ve Akademik Hazırlık Modülü
 ### *Ulusal Güvenlik Araştırmaları · Kademe 00 Ders ve Uygulama Modülü*

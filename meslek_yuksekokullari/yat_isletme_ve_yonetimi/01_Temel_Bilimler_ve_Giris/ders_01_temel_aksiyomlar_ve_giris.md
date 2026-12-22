@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Yat İşletme ve Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Yat İşletme ve Yönetimi · Kademe 01 Ders ve Uygulama Modülü*

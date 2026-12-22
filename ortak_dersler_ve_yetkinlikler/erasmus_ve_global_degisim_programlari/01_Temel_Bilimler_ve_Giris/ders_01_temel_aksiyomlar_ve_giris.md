@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Erasmus ve Global Değişim Programları: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Erasmus ve Global Değişim Programları · Kademe 01 Ders ve Uygulama Modülü*

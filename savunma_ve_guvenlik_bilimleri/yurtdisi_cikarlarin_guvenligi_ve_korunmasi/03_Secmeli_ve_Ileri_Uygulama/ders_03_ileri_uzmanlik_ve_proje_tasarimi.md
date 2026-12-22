@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Yurtdışı Çıkarların Güvenliği ve Korunması: İleri Uzmanlık ve Proje Tasarımı
 ### *Yurtdışı Çıkarların Güvenliği ve Korunması · Kademe 03 Ders ve Uygulama Modülü*

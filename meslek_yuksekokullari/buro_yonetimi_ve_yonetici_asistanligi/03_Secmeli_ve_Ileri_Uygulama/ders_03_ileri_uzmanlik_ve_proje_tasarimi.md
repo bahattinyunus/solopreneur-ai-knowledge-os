@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Büro Yönetimi ve Yönetici Asistanlığı: İleri Uzmanlık ve Proje Tasarımı
 ### *Büro Yönetimi ve Yönetici Asistanlığı · Kademe 03 Ders ve Uygulama Modülü*

@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 📋 Sağlık Kurumları İşletmeciliği
 
 > *“Düzen, doğru kayıt ve adil uygulama; kurumların güvenilirliğini inşa eden sessiz güçtür.” — **Ahi Evran***
 
-**Sağlık Kurumları İşletmeciliği**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Uygulamalı Sosyal, İdari, Adalet, Güvenlik ve Hizmet Programları (MYO)** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Sağlık Kurumları İşletmeciliği**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Uygulamalı Sosyal, İdari, Adalet, Güvenlik ve Hizmet Programları (MYO)** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Hukuk](../../hukuk_fakultesi/hukuk/README.md) — Hukuk devleti ve temel mevzuat altyapısı
 - [İşletme](../../iktisadi_ve_idari_bilimler_fakultesi/isletme/README.md) — Yönetim, muhasebe ve organizasyon

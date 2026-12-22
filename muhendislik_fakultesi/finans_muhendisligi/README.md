@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 📉 Finans Mühendisliği
 
 > *“Risk, ne yaptığınızı bilmemekten doğar.” — **Warren Buffett***
 
-**Finans Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Finans Mühendisliği, Stokastik Kalkülüs ve Kantitatif Risk** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Finans Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Finans Mühendisliği, Stokastik Kalkülüs ve Kantitatif Risk** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Endüstri Mühendisliği](../../muhendislik_fakultesi/endustri_muhendisligi/README.md) — Yöneylem, üretim planlama ve kalite sistemleri
 - [İktisat](../../iktisadi_ve_idari_bilimler_fakultesi/iktisat/README.md) — Karar teorisi, mikroekonomi ve piyasa analizi

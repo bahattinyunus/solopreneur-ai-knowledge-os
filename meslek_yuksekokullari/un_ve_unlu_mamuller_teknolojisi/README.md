@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🌱 Un ve Unlu Mamuller Teknolojisi
 
 > *“Toprağın sağlığı, toplumun sağlığının ve medeniyetin sürekliliğinin ilk koşuludur.” — **Norman Borlaug***
 
-**Un ve Unlu Mamuller Teknolojisi**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknolojileri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Un ve Unlu Mamuller Teknolojisi**, **Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler** çatısı altında **Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknolojileri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Biyolojik Islah Teknolojisi](../../ziraat_fakultesi/biyolojik_islah_teknolojisi/README.md) — Islah, genetik ve dayanıklı çeşit geliştirme
 - [Toprak Bilimi ve Bitki Besleme](../../ziraat_fakultesi/toprak_bilimi_ve_bitki_besleme/README.md) — Toprak sağlığı ve besin dengesi

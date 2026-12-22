@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Cisco CCNA / CCNP: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Cisco CCNA / CCNP · Kademe 01 Ders ve Uygulama Modülü*

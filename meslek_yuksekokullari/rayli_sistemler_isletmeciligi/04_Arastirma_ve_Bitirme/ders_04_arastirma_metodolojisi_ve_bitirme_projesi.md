@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Raylı Sistemler İşletmeciliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Raylı Sistemler İşletmeciliği · Kademe 04 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Rehberlik ve Psikolojik Danışmanlık: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Rehberlik ve Psikolojik Danışmanlık · Kademe 01 Ders ve Uygulama Modülü*

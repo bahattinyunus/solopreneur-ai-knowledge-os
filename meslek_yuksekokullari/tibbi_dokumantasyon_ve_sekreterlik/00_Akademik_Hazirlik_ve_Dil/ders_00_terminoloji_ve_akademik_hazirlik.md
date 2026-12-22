@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏥 Tıbbi Dokümantasyon ve Sekreterlik Terminolojisi ve Akademik Hazırlık Modülü
 ### *Tıbbi Dokümantasyon ve Sekreterlik · Kademe 00 Ders ve Uygulama Modülü*

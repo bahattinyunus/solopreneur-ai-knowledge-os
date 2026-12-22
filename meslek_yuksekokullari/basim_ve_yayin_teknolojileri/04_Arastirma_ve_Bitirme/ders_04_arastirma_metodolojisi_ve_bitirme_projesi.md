@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Basım ve Yayın Teknolojileri: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Basım ve Yayın Teknolojileri · Kademe 04 Ders ve Uygulama Modülü*

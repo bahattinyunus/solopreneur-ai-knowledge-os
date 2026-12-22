@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚖️ Komuta Kontrol ve Strateji Terminolojisi ve Akademik Hazırlık Modülü
 ### *Komuta Kontrol ve Strateji · Kademe 00 Ders ve Uygulama Modülü*

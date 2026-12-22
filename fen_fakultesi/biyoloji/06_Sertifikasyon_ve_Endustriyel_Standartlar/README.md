@@ -1,4 +1,4 @@
-[← Bölüm Ana Sayfası](../README.md) · [🏛️ Fakülte](../../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Bölüm Ana Sayfası](../README.md) · [🏛️ Fakülte](../../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📂 06 — Sertifikasyon ve Endüstriyel Standartlar · Biyoloji
 

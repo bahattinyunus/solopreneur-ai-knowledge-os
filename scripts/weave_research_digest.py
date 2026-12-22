@@ -159,7 +159,7 @@ def weave_readme(text: str, block: str | None) -> str:
 
 def root_page(digest: dict, names: dict[str, str], containers: dict[str, str]) -> str:
     rows = [
-        "# 📡 UAOS Araştırma Gündemi",
+        "# 📡 ZEHRA Araştırma Gündemi",
         "",
         f"Her bölüm için {digest['since']}'den beri en çok atıf alan çalışmalar. "
         f"[OpenAlex](https://openalex.org) açık verisinden derlenir (son derleme: {digest['generated']}): "

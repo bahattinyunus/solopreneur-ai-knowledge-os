@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Basım ve Yayın Teknolojileri: Çekirdek Kuram ve Uygulama
 ### *Basım ve Yayın Teknolojileri · Kademe 02 Ders ve Uygulama Modülü*

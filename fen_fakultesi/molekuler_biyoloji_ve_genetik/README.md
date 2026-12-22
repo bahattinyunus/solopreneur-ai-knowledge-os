@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧬 Moleküler Biyoloji ve Genetik
 
 > *“Yaşam, moleküler bilginin termodinamik ve evrimsel zaman içinde ustaca orkestrasyonudur.” — **Francis Crick***
 
-**Moleküler Biyoloji ve Genetik**, **Sağlık Bilimleri, Klinik Tıp & Yaşam** çatısı altında **Moleküler Bilimler, Eczacılık ve Biyoteknoloji** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Moleküler Biyoloji ve Genetik**, **Sağlık Bilimleri, Klinik Tıp & Yaşam** çatısı altında **Moleküler Bilimler, Eczacılık ve Biyoteknoloji** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Eczacılık](../../tip_ve_saglik_bilimleri/eczacilik/README.md) — Farmakokinetik, formülasyon ve ilaç güvenliği
 - [Biyoinformatik](../../disiplinlerarasi_alanlar/biyoinformatik/README.md) — Hesaplamalı biyoloji ve çoklu-omik boru hatları

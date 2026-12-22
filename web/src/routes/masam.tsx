@@ -16,7 +16,7 @@ import {
 import { cn } from "@/lib/utils";
 import { Container, PageHeader } from "@/components/site/page";
 
-const TITLE = "Çalışma masam — UAOS";
+const TITLE = "Çalışma masam — ZEHRA";
 const DESCRIPTION =
   "Tamamladığın dersler, haftalık hedefin, çalışma takvimin, notların ve kaydettiğin dersler tek sayfada. İlerlemen yalnızca kendi cihazında saklanır; yedeğini alıp başka cihaza taşıyabilirsin.";
 
@@ -96,7 +96,7 @@ function DeskPage() {
     const url = URL.createObjectURL(new Blob([currentBackup()], { type: "application/json" }));
     const link = document.createElement("a");
     link.href = url;
-    link.download = `uaos-ilerleme-${new Date().toISOString().slice(0, 10)}.json`;
+    link.download = `zehra-ilerleme-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -111,7 +111,7 @@ function DeskPage() {
       setNotice(
         ok
           ? { tone: "ok", text: "Yedek yüklendi; bu cihazdaki ilerlemenle birleştirildi." }
-          : { tone: "error", text: "Bu dosya bir UAOS yedeği değil. Buradan indirdiğin .json dosyasını seç." },
+          : { tone: "error", text: "Bu dosya bir ZEHRA yedeği değil. Buradan indirdiğin .json dosyasını seç." },
       );
     } catch {
       setNotice({ tone: "error", text: "Dosya okunamadı. Yeniden dene." });

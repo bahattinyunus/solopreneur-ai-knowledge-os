@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Siber-Fiziksel Sistemler: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Siber-Fiziksel Sistemler · Kademe 05 Ders ve Uygulama Modülü*

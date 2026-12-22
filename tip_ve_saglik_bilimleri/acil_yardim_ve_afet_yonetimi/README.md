@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🚨 Acil Yardım ve Afet Yönetimi
 
 > *“Afetler doğanın kaçınılmaz tehlikelerinden doğar; ancak felakete dönüşmeleri mühendislik, hazırlık ve karar bilimi eksikliğinin sonucudur.”* — **Gilbert F. White**
 
-**Acil Yardım ve Afet Yönetimi**, deprem, sel, yangın ve çoklu tehlike senaryolarını gerçek zamanlı sensör ağları, coğrafi bilgi sistemleri (CBS) ve stokastik yöneylem araştırmasıyla yöneten bütünleşik dayanıklılık disiplinidir. UAOS çatısı altında bu bölüm; P-dalgası erken uyarı fiziğinden insani yardım tedarik zinciri optimizasyonuna, acil haberleşme ağlarından kentsel dirençlilik planlamasına uzanan yaşam kurtarıcı teknoloji mimarisini kurar.
+**Acil Yardım ve Afet Yönetimi**, deprem, sel, yangın ve çoklu tehlike senaryolarını gerçek zamanlı sensör ağları, coğrafi bilgi sistemleri (CBS) ve stokastik yöneylem araştırmasıyla yöneten bütünleşik dayanıklılık disiplinidir. ZEHRA çatısı altında bu bölüm; P-dalgası erken uyarı fiziğinden insani yardım tedarik zinciri optimizasyonuna, acil haberleşme ağlarından kentsel dirençlilik planlamasına uzanan yaşam kurtarıcı teknoloji mimarisini kurar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🚑 Acil Yardım ve Afet Yönetimi](../../tip_ve_saglik_bilimleri/acil_yardim_ve_afet_yonetimi/README.md) — Saha triyajı, toplu yaralanma yönetimi ve medikal müdahale protokolleri
 - [🌋 Jeofizik Mühendisliği](../../muhendislik_fakultesi/jeofizik_muhendisligi/README.md) — Sismik dalga yayılımı, fay mekaniği ve yer hareketi kayıt analizi

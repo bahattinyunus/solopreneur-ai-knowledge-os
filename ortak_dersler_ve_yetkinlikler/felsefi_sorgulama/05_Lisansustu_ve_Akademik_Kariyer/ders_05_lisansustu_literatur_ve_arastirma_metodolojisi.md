@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Felsefi Sorgulama: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Felsefi Sorgulama · Kademe 05 Ders ve Uygulama Modülü*

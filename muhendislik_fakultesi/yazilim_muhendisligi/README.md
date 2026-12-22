@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🛡️ Yazılım Mühendisliği
 
 > *“Program testi yalnızca hataların varlığını gösterebilir; yokluğunu asla kanıtlayamaz.”* — **Edsger W. Dijkstra**
 
-**Yazılım Mühendisliği**, karmaşık sosyo-teknik gereksinimleri biçimsel spesifikasyonlar, modüler mimari sınırlar, evrimleşebilir veri sözleşmeleri ve doğrulanabilir kalite güvencesiyle büyük ölçekli sistemlere dönüştüren mühendislik disiplinidir. UAOS çatısı altında bu bölüm; biçimsel diller ve otomata teorisinden alan güdümlü tasarıma (DDD), TLA+ durum uzayı model kontrolünden görev-kritik dağıtık sistem güvenilirliğine uzanan mimari omurgayı temsil eder.
+**Yazılım Mühendisliği**, karmaşık sosyo-teknik gereksinimleri biçimsel spesifikasyonlar, modüler mimari sınırlar, evrimleşebilir veri sözleşmeleri ve doğrulanabilir kalite güvencesiyle büyük ölçekli sistemlere dönüştüren mühendislik disiplinidir. ZEHRA çatısı altında bu bölüm; biçimsel diller ve otomata teorisinden alan güdümlü tasarıma (DDD), TLA+ durum uzayı model kontrolünden görev-kritik dağıtık sistem güvenilirliğine uzanan mimari omurgayı temsil eder.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [📐 Matematik](../../fen_fakultesi/matematik/README.md) — Matematiksel mantık, küme kuramı, kategori teorisi ve biçimsel ispat teknikleri
 - [🕸️ Bilgi Ontolojisi](../../ortak_dersler_ve_yetkinlikler/bilgi_ontolojisi/README.md) — Kavramsal alan modelleme, taksonomiler ve semantik tutarlılık ilkeleri

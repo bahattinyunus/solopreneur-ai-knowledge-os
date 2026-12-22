@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚖️ Bölgesel ve Ülke Araştırmaları Terminolojisi ve Akademik Hazırlık Modülü
 ### *Bölgesel ve Ülke Araştırmaları · Kademe 00 Ders ve Uygulama Modülü*

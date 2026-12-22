@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ İngiliz Dili ve Edebiyatı: Çekirdek Kuram ve Uygulama
 ### *İngiliz Dili ve Edebiyatı · Kademe 02 Ders ve Uygulama Modülü*

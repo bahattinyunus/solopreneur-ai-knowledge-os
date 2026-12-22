@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 Sualtı Teknolojisi Terminolojisi ve Akademik Hazırlık Modülü
 ### *Sualtı Teknolojisi · Kademe 00 Ders ve Uygulama Modülü*

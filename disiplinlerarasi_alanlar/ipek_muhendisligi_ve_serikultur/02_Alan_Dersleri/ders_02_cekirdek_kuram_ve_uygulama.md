@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ İpek Mühendisliği ve Serikültür: Çekirdek Kuram ve Uygulama
 ### *İpek Mühendisliği ve Serikültür · Kademe 02 Ders ve Uygulama Modülü*

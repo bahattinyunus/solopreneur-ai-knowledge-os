@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Evde Hasta Bakımı: İleri Uzmanlık ve Proje Tasarımı
 ### *Evde Hasta Bakımı · Kademe 03 Ders ve Uygulama Modülü*

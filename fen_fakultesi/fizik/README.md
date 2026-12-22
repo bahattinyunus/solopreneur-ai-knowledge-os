@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🌌 Fizik
 
 > *“Doğa, mümkün olan en basit matematiksel fikirlerin gerçekleşmesidir.”* — **Albert Einstein**
 
-**Fizik**, evrenin temel yapı taşlarını, simetrilerini ve dinamik yasalarını atom-altı ölçekten kozmolojik ufuklara kadar tek bir tutarlı kuramsal çerçevede birleştiren temel doğa bilimidir. UAOS bünyesinde Fizik portalı; klasik mekaniğin varyasyonel ilkelerinden kuantum alan teorisi ve kuantum kütleçekimi arayışlarına uzanan analitik bir yolculuk sunar.
+**Fizik**, evrenin temel yapı taşlarını, simetrilerini ve dinamik yasalarını atom-altı ölçekten kozmolojik ufuklara kadar tek bir tutarlı kuramsal çerçevede birleştiren temel doğa bilimidir. ZEHRA bünyesinde Fizik portalı; klasik mekaniğin varyasyonel ilkelerinden kuantum alan teorisi ve kuantum kütleçekimi arayışlarına uzanan analitik bir yolculuk sunar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [⚛️ Kuantum Mühendisliği](../../disiplinlerarasi_alanlar/kuantum_muhendisligi/README.md) — Süperiletken kübitler, devre QED ve kuantum hata düzeltme
 - [🔬 Fizik Mühendisliği](../../muhendislik_fakultesi/fizik_muhendisligi/README.md) — Fotonik, yarıiletken aygıtlar ve uygulamalı enstrümantasyon

@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚖️ Hukuk
 
 > *“Hukuk, iyilik ve hakkaniyet sanatıdır (Ius est ars boni et aequi).”* — **Celsus (Corpus Iuris Civilis)**
 
-**Hukuk**, toplumsal düzeni, temel hak ve özgürlükleri ve ekonomik/teknolojik ilişkileri normatif ilkeler, yorum metodolojisi ve kurumsal yaptırım mekanizmaları aracılığıyla güvence altına alan normatif bilimdir. UAOS çatısı altında Hukuk portalı; Roma hukuku ve anayasal demokrasiden ticaret/ceza hukukuna ve yapay zeka çağının algoritmik sorumluluk rejimlerine uzanan bütüncül bir hukuk mimarisi kurar.
+**Hukuk**, toplumsal düzeni, temel hak ve özgürlükleri ve ekonomik/teknolojik ilişkileri normatif ilkeler, yorum metodolojisi ve kurumsal yaptırım mekanizmaları aracılığıyla güvence altına alan normatif bilimdir. ZEHRA çatısı altında Hukuk portalı; Roma hukuku ve anayasal demokrasiden ticaret/ceza hukukuna ve yapay zeka çağının algoritmik sorumluluk rejimlerine uzanan bütüncül bir hukuk mimarisi kurar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🤖 Hukuk ve AI Etiği](../../disiplinlerarasi_alanlar/hukuk_ve_yapay_zeka_etigi/README.md) — Algoritmik adalet, şeffaflık ve otonom karar etiği
 - [🧠 Yapay Zeka ve Veri Mühendisliği](../../muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/README.md) — LLM yönetişimi, veri hattı denetimi ve teknik güvenlik önlemleri

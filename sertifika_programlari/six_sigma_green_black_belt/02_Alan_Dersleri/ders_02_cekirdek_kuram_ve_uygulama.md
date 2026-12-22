@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Six Sigma (Green / Black Belt): Çekirdek Kuram ve Uygulama
 ### *Six Sigma (Green / Black Belt) · Kademe 02 Ders ve Uygulama Modülü*

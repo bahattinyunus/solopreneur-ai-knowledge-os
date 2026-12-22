@@ -49,9 +49,9 @@ export const Route = createFileRoute("/oku/$")({
   head: ({ loaderData }) => {
     const katex = { rel: "stylesheet", href: "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" };
     if (!loaderData) {
-      return { meta: [{ title: "Ders bulunamadı — UAOS" }, { name: "robots", content: "noindex" }], links: [katex] };
+      return { meta: [{ title: "Ders bulunamadı — ZEHRA" }, { name: "robots", content: "noindex" }], links: [katex] };
     }
-    const title = `${loaderData.title} — UAOS`;
+    const title = `${loaderData.title} — ZEHRA`;
     const description = `${loaderData.context} müfredatından: ${loaderData.title}.`;
     return {
       meta: [

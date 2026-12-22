@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Liderlik ve Ekip Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Liderlik ve Ekip Yönetimi · Kademe 01 Ders ve Uygulama Modülü*

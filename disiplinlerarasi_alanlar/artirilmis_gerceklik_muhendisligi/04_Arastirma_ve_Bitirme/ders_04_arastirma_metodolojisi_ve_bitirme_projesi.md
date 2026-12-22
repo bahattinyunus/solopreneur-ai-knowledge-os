@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Artırılmış Gerçeklik Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Artırılmış Gerçeklik Mühendisliği · Kademe 04 Ders ve Uygulama Modülü*

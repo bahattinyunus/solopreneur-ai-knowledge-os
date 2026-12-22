@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Seramik Tasarımı ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Seramik Tasarımı ve Mühendisliği · Kademe 05 Ders ve Uygulama Modülü*

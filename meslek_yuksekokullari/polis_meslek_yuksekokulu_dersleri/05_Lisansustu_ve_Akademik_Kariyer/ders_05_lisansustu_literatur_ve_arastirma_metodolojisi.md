@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Polis Meslek Yüksekokulu Dersleri: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Polis Meslek Yüksekokulu Dersleri · Kademe 05 Ders ve Uygulama Modülü*

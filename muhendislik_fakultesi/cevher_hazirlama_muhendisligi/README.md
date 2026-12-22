@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚙️ Cevher Hazırlama Mühendisliği
 
 > *“Bilim var olanı inceler; mühendislik ise hiç var olmamış olanı inşa eder.” — **Theodore von Kármán***
 
-**Cevher Hazırlama Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Makine, Mekanik, Termodinamik ve İmalat Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Cevher Hazırlama Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Makine, Mekanik, Termodinamik ve İmalat Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Makine Mühendisliği](../../muhendislik_fakultesi/makine_muhendisligi/README.md) — Termodinamik, mukavemet ve mekanik tasarım çekirdeği
 - [Metalurji ve Malzeme Mühendisliği](../../muhendislik_fakultesi/metalurji_ve_malzeme_muhendisligi/README.md) — Malzeme seçimi, mikroyapı ve yorulma dayanımı

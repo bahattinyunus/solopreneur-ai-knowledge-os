@@ -81,13 +81,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "UAOS — Evrensel Akademik İşletim Sistemi" },
+      { title: "ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" },
       {
         name: "description",
-        content: `Mültidisipliner solopreneurlar için açık kaynak akademik işletim sistemi: ${STATS.faculties} fakülte ve birim, ${STATS.departments} bölüm ve 7 kademeli müfredat.`,
+        content: `Mültidisipliner solopreneurlar için açık kaynak öğrenme ve araştırma atlası: ${STATS.faculties} fakülte ve birim, ${STATS.departments} bölüm ve 7 kademeli müfredat.`,
       },
       { name: "author", content: "Bahattin Yunus Çetin" },
-      { property: "og:site_name", content: "UAOS" },
+      { property: "og:site_name", content: "ZEHRA" },
+      { property: "og:title", content: "ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" },
+      { property: "og:description", content: "Disiplinlerarası öğrenme, açık bilim ve araştırma için rehberlik atlası." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

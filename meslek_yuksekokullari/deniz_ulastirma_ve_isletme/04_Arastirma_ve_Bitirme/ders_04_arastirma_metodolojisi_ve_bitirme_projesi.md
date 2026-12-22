@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Deniz Ulaştırma ve İşletme: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Deniz Ulaştırma ve İşletme · Kademe 04 Ders ve Uygulama Modülü*

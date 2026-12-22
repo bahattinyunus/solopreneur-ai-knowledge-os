@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Gemi İnşaatı: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Gemi İnşaatı · Kademe 04 Ders ve Uygulama Modülü*

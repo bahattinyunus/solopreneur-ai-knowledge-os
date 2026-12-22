@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Sosyal Bilgiler Öğretmenliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Sosyal Bilgiler Öğretmenliği · Kademe 01 Ders ve Uygulama Modülü*

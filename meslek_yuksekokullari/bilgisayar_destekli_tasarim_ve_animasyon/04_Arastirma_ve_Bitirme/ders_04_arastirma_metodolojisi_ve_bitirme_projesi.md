@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Bilgisayar Destekli Tasarım ve Animasyon: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Bilgisayar Destekli Tasarım ve Animasyon · Kademe 04 Ders ve Uygulama Modülü*

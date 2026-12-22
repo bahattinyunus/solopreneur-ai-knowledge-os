@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🎨 Şehir ve Bölge Planlama
 
 > *“İyi tasarım olabildiğince az tasarımdır; biçim, işlev ve duygunun dürüst dengesidir.” — **Dieter Rams***
 
-**Şehir ve Bölge Planlama**, **Mimarlık, Tasarım & Mekânsal Şehircilik** çatısı altında **Mimarlık, Tasarım, Güzel Sanatlar ve Görsel Kültür** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Şehir ve Bölge Planlama**, **Mimarlık, Tasarım & Mekânsal Şehircilik** çatısı altında **Mimarlık, Tasarım, Güzel Sanatlar ve Görsel Kültür** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Mimarlık](../../mimarlik_fakultesi/mimarlik/README.md) — Mekan, oran ve sürdürülebilir çevre tasarımı
 - [Fotoğraf](../../guzel_sanatlar_fakultesi/fotograf/README.md) — Işık, kadraj ve görsel anlatı dili

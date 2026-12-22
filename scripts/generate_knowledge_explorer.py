@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-UAOS v5.5 — Web Portal Synchronization & Docs Entry Entrypoint.
+ZEHRA v5.5 — Web Portal Synchronization & Docs Entry Entrypoint.
 
 Produces only the lightweight fallback entry for the web/ site
 and writes a lightweight Semerkant Observatory fallback entrypoint under `docs/index.html`.
@@ -21,8 +21,8 @@ if SCRIPTS_DIR not in sys.path:
 
 from common_metadata import ROOT_DIR, discover_all_monographs
 from search_curriculum import load_index
-PAGES_URL = "https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/"
-REPO_URL = "https://github.com/bahattinyunus/solopreneur-ai-knowledge-os"
+PAGES_URL = "https://bahattinyunus.github.io/Z.E.H.R.A./"
+REPO_URL = "https://github.com/bahattinyunus/Z.E.H.R.A."
 
 DOCS_DIR = os.path.join(ROOT_DIR, "docs")
 OUTPUT_PATH = os.path.join(DOCS_DIR, "index.html")
@@ -58,7 +58,7 @@ def _build_fallback_index_html(stats: dict) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ULUĞ · UAOS v5.5 — Açık Bilim Gözlemevi</title>
+  <title>ULUĞ · ZEHRA v5.5 — Açık Bilim Gözlemevi</title>
   <meta http-equiv="refresh" content="0; url={PAGES_URL}" />
   <link rel="canonical" href="{PAGES_URL}" />
   <style>
@@ -112,7 +112,7 @@ def _build_fallback_index_html(stats: dict) -> str:
 </head>
 <body>
   <main>
-    <span class="badge">UAOS v5.5 · SEMERKANT RASATHANESİ</span>
+    <span class="badge">ZEHRA v5.5 · SEMERKANT RASATHANESİ</span>
     <h1>ULUĞ — Açık Bilim Gözlemevi</h1>
     <p>Bu portal modern <strong>Vite + React</strong> altyapısı ile <code>web/</code> altından yayınlanmaktadır.</p>
     <p class="meta">{stats['containers']} Fakülte · {stats['disciplines']} Disiplin · {stats['modules']} Kademe · {stats['course_modules']} Ders Modülü · {stats['monographs']} Araştırma Monografı</p>

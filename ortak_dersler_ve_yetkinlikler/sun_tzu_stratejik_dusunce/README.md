@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🧠 Sun Tzu Stratejik Düşünce
 
 > *“Kendi zihnini ve alışkanlıklarını yöneten insan, dış dünyanın dalgalanmaları karşısında sarsılmaz.” — **Marcus Aurelius***
 
-**Sun Tzu Stratejik Düşünce**, **Meta-Zihin, Otonom İrade & Bilişsel Disiplin** çatısı altında **Meta-Yetkinlikler, Bilişsel Disiplin ve Epistemik Sistemler** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Sun Tzu Stratejik Düşünce**, **Meta-Zihin, Otonom İrade & Bilişsel Disiplin** çatısı altında **Meta-Yetkinlikler, Bilişsel Disiplin ve Epistemik Sistemler** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Zihin Mimarisi](../../ortak_dersler_ve_yetkinlikler/zihin_mimarisi/README.md) — Bilişsel mimari ve ikinci beyin (PKM)
 - [Stoisizm ve Mental Dayanıklılık](../../ortak_dersler_ve_yetkinlikler/stoisizm_ve_mental_dayaniklilik/README.md) — İrade, sükunet ve kontrol dikotomisi

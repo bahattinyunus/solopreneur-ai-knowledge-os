@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Goethe-Zertifikat Almanca: İleri Uzmanlık ve Proje Tasarımı
 ### *Goethe-Zertifikat Almanca · Kademe 03 Ders ve Uygulama Modülü*

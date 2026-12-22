@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ✈️ Düşük İrtifa Teknolojisi ve İHA
 
 > *“Uçmak, yerçekimini inkâr etmek değil; fiziğin yasalarını kusursuz bir hassasiyetle yönetmektir.” — **Orville Wright***
 
-**Düşük İrtifa Teknolojisi ve İHA**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Havacılık, Uzay ve Otonom Uçuş Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Düşük İrtifa Teknolojisi ve İHA**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Havacılık, Uzay ve Otonom Uçuş Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Havacılık ve Uzay Mühendisliği](../../muhendislik_fakultesi/havacilik_ve_uzay_muhendisligi/README.md) — Aerodinamik, itki ve uçuş mekaniği çekirdeği
 - [Kontrol ve Otomasyon Mühendisliği](../../muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi/README.md) — GNC, durum kestirimi ve kararlılık kuramı

@@ -1,4 +1,4 @@
-# 📡 UAOS Araştırma Gündemi
+# 📡 ZEHRA Araştırma Gündemi
 
 Her bölüm için 2020'den beri en çok atıf alan çalışmalar. [OpenAlex](https://openalex.org) açık verisinden derlenir (son derleme: 2026-12-22): **332 bölüm, 3.316 çalışma.**
 

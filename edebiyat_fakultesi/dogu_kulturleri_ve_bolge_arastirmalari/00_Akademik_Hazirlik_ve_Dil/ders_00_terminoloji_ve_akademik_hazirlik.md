@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📚 Doğu Kültürleri ve Bölge Araştırmaları Terminolojisi ve Akademik Hazırlık Modülü
 ### *Doğu Kültürleri ve Bölge Araştırmaları · Kademe 00 Ders ve Uygulama Modülü*

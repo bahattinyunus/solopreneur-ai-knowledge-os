@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚡ Mikro-Nano Sistemler ve MEMS Terminolojisi ve Akademik Hazırlık Modülü
 ### *Mikro-Nano Sistemler ve MEMS · Kademe 00 Ders ve Uygulama Modülü*

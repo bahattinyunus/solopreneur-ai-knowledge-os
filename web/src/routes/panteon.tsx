@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PANTHEON } from "@/data/catalog.generated";
 import { Container, PageHeader } from "@/components/site/page";
 
-const TITLE = "Polimatlar Panteonu — UAOS";
+const TITLE = "Polimatlar Panteonu — ZEHRA";
 const DESCRIPTION =
   "Tarihin büyük düşünürlerinden dokuz epistemik alanda seçilmiş özdeyişler: bilimden stratejiye, estetikten bağımsız üretime.";
 

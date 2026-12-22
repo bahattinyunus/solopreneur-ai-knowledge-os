@@ -16,7 +16,7 @@ import { Container, PageHeader } from "@/components/site/page";
 import { ResearchList, ResearchPulseBars } from "@/components/site/research-list";
 import { cn } from "@/lib/utils";
 
-const TITLE = "Araştırma Gündemi — UAOS";
+const TITLE = "Araştırma Gündemi — ZEHRA";
 const DESCRIPTION = `${RESEARCH_DEPTS} bölüm için ${RESEARCH_SINCE}'den beri en çok atıf alan ${formatNumber(RESEARCH_TOTAL)} çalışma: yazarlar, dergiler, atıf sayıları ve açık erişim bağlantılarıyla güncel literatür.`;
 const DEFAULT_FACULTY = FACULTIES[0]?.slug ?? "";
 

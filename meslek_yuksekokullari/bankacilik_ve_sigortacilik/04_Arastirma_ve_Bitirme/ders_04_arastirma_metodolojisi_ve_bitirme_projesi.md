@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Bankacılık ve Sigortacılık: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Bankacılık ve Sigortacılık · Kademe 04 Ders ve Uygulama Modülü*

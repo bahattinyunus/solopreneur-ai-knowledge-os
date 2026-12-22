@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Muhasebe ve Vergi Uygulamaları: İleri Uzmanlık ve Proje Tasarımı
 ### *Muhasebe ve Vergi Uygulamaları · Kademe 03 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Karbon Nötr Bilimi ve Teknolojisi: Çekirdek Kuram ve Uygulama
 ### *Karbon Nötr Bilimi ve Teknolojisi · Kademe 02 Ders ve Uygulama Modülü*

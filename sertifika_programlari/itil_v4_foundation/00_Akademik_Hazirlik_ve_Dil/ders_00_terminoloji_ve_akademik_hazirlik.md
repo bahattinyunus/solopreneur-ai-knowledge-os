@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🧭 ITIL v4 Foundation Terminolojisi ve Akademik Hazırlık Modülü
 ### *ITIL v4 Foundation · Kademe 00 Ders ve Uygulama Modülü*

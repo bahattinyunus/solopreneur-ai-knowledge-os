@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📋 Muhasebe ve Vergi Uygulamaları Terminolojisi ve Akademik Hazırlık Modülü
 ### *Muhasebe ve Vergi Uygulamaları · Kademe 00 Ders ve Uygulama Modülü*

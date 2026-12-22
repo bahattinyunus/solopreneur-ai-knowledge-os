@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎨 Kuyumculuk ve Mücevher Tasarımı Terminolojisi ve Akademik Hazırlık Modülü
 ### *Kuyumculuk ve Mücevher Tasarımı · Kademe 00 Ders ve Uygulama Modülü*

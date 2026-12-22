@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Kuantum İletişim ve Kriptografi: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Kuantum İletişim ve Kriptografi · Kademe 04 Ders ve Uygulama Modülü*

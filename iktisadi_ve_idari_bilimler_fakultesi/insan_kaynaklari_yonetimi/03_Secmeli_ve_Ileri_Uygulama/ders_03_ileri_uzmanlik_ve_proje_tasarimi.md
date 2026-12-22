@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 İnsan Kaynakları Yönetimi: İleri Uzmanlık ve Proje Tasarımı
 ### *İnsan Kaynakları Yönetimi · Kademe 03 Ders ve Uygulama Modülü*

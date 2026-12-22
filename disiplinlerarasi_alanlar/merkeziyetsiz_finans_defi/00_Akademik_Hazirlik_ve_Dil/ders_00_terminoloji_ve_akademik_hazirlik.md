@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📈 Merkeziyetsiz Finans (DeFi) Terminolojisi ve Akademik Hazırlık Modülü
 ### *Merkeziyetsiz Finans (DeFi) · Kademe 00 Ders ve Uygulama Modülü*

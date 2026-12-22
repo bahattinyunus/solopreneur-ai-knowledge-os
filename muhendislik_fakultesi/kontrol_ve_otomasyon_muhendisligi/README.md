@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ⚡ Kontrol ve Otomasyon Mühendisliği
 
 > *“Doğanın enerjisini anlamak ve onu insanlığın hizmetine dönüştürmek mühendisliğin en saf sanatlarındandır.” — **Nikola Tesla***
 
-**Kontrol ve Otomasyon Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Elektrik, Elektronik, Sinyal ve Enerji Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Kontrol ve Otomasyon Mühendisliği**, **Mühendislik & İleri Teknoloji Bilimleri** çatısı altında **Elektrik, Elektronik, Sinyal ve Enerji Sistemleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Elektrik-Elektronik Mühendisliği](../../muhendislik_fakultesi/elektrik_elektronik_muhendisligi/README.md) — Çekirdek devre, sinyal ve güç mühendisliği omurgası
 - [Fizik](../../fen_fakultesi/fizik/README.md) — Elektromanyetizma, katıhal ve optik temelleri

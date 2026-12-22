@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 İş ve Uğraşı Terapisi: Araştırma Metodolojisi ve Bitirme Projesi
 ### *İş ve Uğraşı Terapisi · Kademe 04 Ders ve Uygulama Modülü*

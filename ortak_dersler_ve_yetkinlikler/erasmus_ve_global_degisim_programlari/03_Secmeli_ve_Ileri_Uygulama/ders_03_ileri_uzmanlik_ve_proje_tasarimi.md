@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Erasmus ve Global Değişim Programları: İleri Uzmanlık ve Proje Tasarımı
 ### *Erasmus ve Global Değişim Programları · Kademe 03 Ders ve Uygulama Modülü*

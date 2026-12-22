@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Yapay Zeka Destekli 3B Baskı: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Yapay Zeka Destekli 3B Baskı · Kademe 01 Ders ve Uygulama Modülü*

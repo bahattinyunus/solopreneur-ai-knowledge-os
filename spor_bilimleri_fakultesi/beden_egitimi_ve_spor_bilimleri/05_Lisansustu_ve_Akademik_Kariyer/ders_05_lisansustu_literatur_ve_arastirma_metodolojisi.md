@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Beden Eğitimi ve Spor Bilimleri: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Beden Eğitimi ve Spor Bilimleri · Kademe 05 Ders ve Uygulama Modülü*

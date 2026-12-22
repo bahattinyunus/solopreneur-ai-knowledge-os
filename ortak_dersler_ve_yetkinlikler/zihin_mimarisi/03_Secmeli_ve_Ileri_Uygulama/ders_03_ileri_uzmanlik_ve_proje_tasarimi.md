@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 İleri Uzmanlık ve Proje Tasarımı: Yapay Zeka Destekli İkinci Beyin ve Graph-RAG PKM Mimarisi
 

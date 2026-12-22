@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Raylı Sistemler Elektrik Elektronik Teknolojisi: Çekirdek Kuram ve Uygulama
 ### *Raylı Sistemler Elektrik Elektronik Teknolojisi · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔧 İş Sağlığı ve Güvenliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *İş Sağlığı ve Güvenliği · Kademe 00 Ders ve Uygulama Modülü*

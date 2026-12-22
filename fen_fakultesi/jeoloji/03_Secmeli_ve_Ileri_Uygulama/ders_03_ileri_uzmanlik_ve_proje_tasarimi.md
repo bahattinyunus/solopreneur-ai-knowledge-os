@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Jeoloji: İleri Uzmanlık ve Proje Tasarımı
 ### *Jeoloji · Kademe 03 Ders ve Uygulama Modülü*

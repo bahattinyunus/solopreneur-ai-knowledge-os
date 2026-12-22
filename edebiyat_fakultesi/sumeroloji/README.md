@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 𒀀 Sümeroloji
 
 > *“Tarih Sümer'de başlar.” — **Samuel Noah Kramer***
 
-**Sümeroloji**, **Filoloji, Dilbilim & Dünya Edebiyatı** çatısı altında **Sümeroloji, Mezopotamya Çivi Yazısı ve İlk Yazılı Kültür** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Sümeroloji**, **Filoloji, Dilbilim & Dünya Edebiyatı** çatısı altında **Sümeroloji, Mezopotamya Çivi Yazısı ve İlk Yazılı Kültür** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -74,7 +74,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Türk Dili ve Edebiyatı](../../edebiyat_fakultesi/turk_dili_ve_edebiyati/README.md) — Karşılaştırmalı edebiyat ve Türkoloji köprüsü
 - [Dilbilim](../../edebiyat_fakultesi/dilbilim/README.md) — Sesbilim, sözdizim ve edimbilim temelleri

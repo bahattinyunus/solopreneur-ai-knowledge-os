@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Sağlık Bilgisi Öğretmenliği: Çekirdek Kuram ve Uygulama
 ### *Sağlık Bilgisi Öğretmenliği · Kademe 02 Ders ve Uygulama Modülü*

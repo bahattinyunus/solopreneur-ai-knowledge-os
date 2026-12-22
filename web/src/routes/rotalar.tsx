@@ -10,7 +10,7 @@ import { DeptImage } from "@/components/site/dept-image";
 import { Visual } from "@/components/site/visual";
 import { routeVisualName } from "@/lib/visuals";
 
-const TITLE = "Rehberli öğrenme rotaları — UAOS";
+const TITLE = "Rehberli öğrenme rotaları — ZEHRA";
 const DESCRIPTION = "Altı disiplinlerarası öğrenme rotası: hedefini seç, bölüm duraklarını sırayla keşfet ve somut bir sentez projesi hazırla.";
 const PROJECTS = [
   "Bir veri kümesi üzerinde tahmin modeli kur; hata analizi, hesaplama maliyeti ve etik sınırlamaları aynı raporda tartış.",

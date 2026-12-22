@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Çalışma Ekonomisi ve Endüstri İlişkileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Çalışma Ekonomisi ve Endüstri İlişkileri · Kademe 06 Ders ve Uygulama Modülü*

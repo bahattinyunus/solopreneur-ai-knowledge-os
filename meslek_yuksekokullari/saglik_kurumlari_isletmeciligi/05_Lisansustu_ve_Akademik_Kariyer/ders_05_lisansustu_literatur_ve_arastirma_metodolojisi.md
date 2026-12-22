@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Sağlık Kurumları İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Sağlık Kurumları İşletmeciliği · Kademe 05 Ders ve Uygulama Modülü*

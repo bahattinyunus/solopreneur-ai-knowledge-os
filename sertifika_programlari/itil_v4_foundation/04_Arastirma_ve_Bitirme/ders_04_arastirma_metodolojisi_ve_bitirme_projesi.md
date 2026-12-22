@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 ITIL v4 Foundation: Araştırma Metodolojisi ve Bitirme Projesi
 ### *ITIL v4 Foundation · Kademe 04 Ders ve Uygulama Modülü*

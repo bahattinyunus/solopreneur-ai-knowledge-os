@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-UAOS - Tüm Bölümler A-Z Dizini (BOLUMLER.md)
+ZEHRA - Tüm Bölümler A-Z Dizini (BOLUMLER.md)
 Her fakülte, meslek yüksekokulu ve alan klasörünü tarar; üniversite bölümlerini ve henüz bölümü
 olmayan alanları tek bir alfabetik listede toplar.
 """

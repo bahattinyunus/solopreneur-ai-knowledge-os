@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚖️ Savunma Sanayii Stratejileri Terminolojisi ve Akademik Hazırlık Modülü
 ### *Savunma Sanayii Stratejileri · Kademe 00 Ders ve Uygulama Modülü*

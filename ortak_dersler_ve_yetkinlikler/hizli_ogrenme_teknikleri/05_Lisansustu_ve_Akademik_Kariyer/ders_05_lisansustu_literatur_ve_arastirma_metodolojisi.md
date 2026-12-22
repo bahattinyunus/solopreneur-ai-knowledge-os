@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Hızlı Öğrenme Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Hızlı Öğrenme Teknikleri · Kademe 05 Ders ve Uygulama Modülü*

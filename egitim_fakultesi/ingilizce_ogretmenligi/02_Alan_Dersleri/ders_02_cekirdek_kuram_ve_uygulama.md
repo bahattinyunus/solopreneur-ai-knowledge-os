@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ İngilizce Öğretmenliği: Çekirdek Kuram ve Uygulama
 ### *İngilizce Öğretmenliği · Kademe 02 Ders ve Uygulama Modülü*

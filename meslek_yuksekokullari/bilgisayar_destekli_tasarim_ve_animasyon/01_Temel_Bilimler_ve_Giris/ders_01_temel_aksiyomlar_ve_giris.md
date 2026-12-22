@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Bilgisayar Destekli Tasarım ve Animasyon: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Bilgisayar Destekli Tasarım ve Animasyon · Kademe 01 Ders ve Uygulama Modülü*

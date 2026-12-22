@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Ağız ve Diş Sağlığı: Çekirdek Kuram ve Uygulama
 ### *Ağız ve Diş Sağlığı · Kademe 02 Ders ve Uygulama Modülü*

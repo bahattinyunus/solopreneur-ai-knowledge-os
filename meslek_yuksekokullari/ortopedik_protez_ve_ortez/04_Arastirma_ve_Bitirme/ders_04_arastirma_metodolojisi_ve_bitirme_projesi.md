@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Ortopedik Protez ve Ortez: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Ortopedik Protez ve Ortez · Kademe 04 Ders ve Uygulama Modülü*

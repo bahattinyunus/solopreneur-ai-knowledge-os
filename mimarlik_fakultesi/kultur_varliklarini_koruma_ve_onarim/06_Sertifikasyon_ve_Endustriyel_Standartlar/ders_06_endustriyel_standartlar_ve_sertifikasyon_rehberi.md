@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Kültür Varlıklarını Koruma ve Onarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Kültür Varlıklarını Koruma ve Onarım · Kademe 06 Ders ve Uygulama Modülü*

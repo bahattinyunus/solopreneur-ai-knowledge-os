@@ -1,6 +1,6 @@
 # [Ders Kodu] - [Ders Adı]
 
-> **UAOS Sürüm:** `v5.5` | **Konteyner:** `[konteyner_slug]` | **Bölüm:** `[bolum_slug]`  
+> **ZEHRA Sürüm:** `v5.5` | **Konteyner:** `[konteyner_slug]` | **Bölüm:** `[bolum_slug]`  
 > **Kademe:** `[00–06 Kademe Adı]` | **Odak Alanı:** `[Kısa odak özeti ve anahtar kavramlar]`
 
 [← Kademe Dizini](./README.md) · [← Bölüm Ana Sayfası](../README.md) · [← Evrensel Katalog (SUMMARY)](../../../SUMMARY.md) · [← Ana Sayfa](../../../readme.md)

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ☢️ Nükleer Enerji Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü
 ### *Nükleer Enerji Mühendisliği · Kademe 00 Ders ve Uygulama Modülü*

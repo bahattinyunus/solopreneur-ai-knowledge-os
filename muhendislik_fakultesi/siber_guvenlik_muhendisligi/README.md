@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🛡️ Siber Güvenlik Mühendisliği
 
 > *“Güvenlik bir ürün değil, sürekli doğrulanan bir süreçtir; saldırgan yalnızca tek bir açık bulmaya ihtiyaç duyarken savunmacı tüm saldırı yüzeyini kapatmak zorundadır.”* — **Bruce Schneier**
 
-**Siber Güvenlik Mühendisliği**, kriptografinin matematiksel kesinliğini işletim sistemi çekirdeği, ağ protokolleri ve donanım sınırlarındaki savunma/saldırı mühendisliğiyle birleştiren kritik güvenlik disiplinidir. UAOS kapsamında bu portal; bellek güvenliği ve tersine mühendislikten post-kuantum kriptografi ve Sıfır Güven (Zero Trust) mimarilerine uzanan bütüncül bir mühendislik yol haritası sunar.
+**Siber Güvenlik Mühendisliği**, kriptografinin matematiksel kesinliğini işletim sistemi çekirdeği, ağ protokolleri ve donanım sınırlarındaki savunma/saldırı mühendisliğiyle birleştiren kritik güvenlik disiplinidir. ZEHRA kapsamında bu portal; bellek güvenliği ve tersine mühendislikten post-kuantum kriptografi ve Sıfır Güven (Zero Trust) mimarilerine uzanan bütüncül bir mühendislik yol haritası sunar.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [🔐 Kuantum İletişim ve Kriptografi](../../disiplinlerarasi_alanlar/kuantum_iletisim_ve_kriptografi/README.md) — QKD protokolleri ve kuantum ağ güvenliği
 - [📐 Matematik](../../fen_fakultesi/matematik/README.md) — Kafes teorisi (LWE/SIS), eliptik eğriler ve sayılar teorisi

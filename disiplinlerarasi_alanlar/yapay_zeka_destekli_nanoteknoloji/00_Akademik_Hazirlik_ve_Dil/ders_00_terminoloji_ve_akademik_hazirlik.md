@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Yapay Zeka Destekli Nanoteknoloji Terminolojisi ve Akademik Hazırlık Modülü
 ### *Yapay Zeka Destekli Nanoteknoloji · Kademe 00 Ders ve Uygulama Modülü*

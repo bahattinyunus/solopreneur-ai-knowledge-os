@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Çizgi Film ve Animasyon: Çekirdek Kuram ve Uygulama
 ### *Çizgi Film ve Animasyon · Kademe 02 Ders ve Uygulama Modülü*

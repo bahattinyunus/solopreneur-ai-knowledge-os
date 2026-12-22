@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Büyükbaş Hayvan Yetiştiriciliği: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Büyükbaş Hayvan Yetiştiriciliği · Kademe 05 Ders ve Uygulama Modülü*

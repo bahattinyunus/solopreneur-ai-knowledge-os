@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Akıllı Şebeke Bilgi ve Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Akıllı Şebeke Bilgi ve Mühendisliği · Kademe 01 Ders ve Uygulama Modülü*

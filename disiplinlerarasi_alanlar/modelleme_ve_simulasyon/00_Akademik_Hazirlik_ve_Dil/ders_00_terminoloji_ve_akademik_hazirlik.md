@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 💻 Modelleme ve Simülasyon Terminolojisi ve Akademik Hazırlık Modülü
 ### *Modelleme ve Simülasyon · Kademe 00 Ders ve Uygulama Modülü*

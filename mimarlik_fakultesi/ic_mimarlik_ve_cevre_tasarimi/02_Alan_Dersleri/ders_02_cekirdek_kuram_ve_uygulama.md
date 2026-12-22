@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ İç Mimarlık ve Çevre Tasarımı: Çekirdek Kuram ve Uygulama
 ### *İç Mimarlık ve Çevre Tasarımı · Kademe 02 Ders ve Uygulama Modülü*

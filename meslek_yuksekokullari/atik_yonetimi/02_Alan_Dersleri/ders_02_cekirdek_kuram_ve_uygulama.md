@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Atık Yönetimi: Çekirdek Kuram ve Uygulama
 ### *Atık Yönetimi · Kademe 02 Ders ve Uygulama Modülü*

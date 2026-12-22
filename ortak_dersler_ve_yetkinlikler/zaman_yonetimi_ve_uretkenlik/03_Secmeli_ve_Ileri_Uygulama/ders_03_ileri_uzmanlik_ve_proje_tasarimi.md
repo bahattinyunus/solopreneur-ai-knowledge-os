@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 Zaman Yönetimi ve Üretkenlik: İleri Uzmanlık ve Proje Tasarımı
 ### *Zaman Yönetimi ve Üretkenlik · Kademe 03 Ders ve Uygulama Modülü*

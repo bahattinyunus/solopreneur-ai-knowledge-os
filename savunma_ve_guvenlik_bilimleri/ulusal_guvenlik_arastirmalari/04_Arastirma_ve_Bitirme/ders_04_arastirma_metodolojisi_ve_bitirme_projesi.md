@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Ulusal Güvenlik Araştırmaları: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Ulusal Güvenlik Araştırmaları · Kademe 04 Ders ve Uygulama Modülü*

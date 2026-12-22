@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Spor Yöneticiliği: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Spor Yöneticiliği · Kademe 04 Ders ve Uygulama Modülü*

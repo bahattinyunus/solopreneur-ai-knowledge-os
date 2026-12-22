@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # ⚙️ Sağlık Bilimi ve Teknolojisi: Çekirdek Kuram ve Uygulama
 ### *Sağlık Bilimi ve Teknolojisi · Kademe 02 Ders ve Uygulama Modülü*

@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🎓 Güvenlik Bilimleri ve Strateji: Lisansüstü Literatür ve Araştırma Metodolojisi
 ### *Güvenlik Bilimleri ve Strateji · Kademe 05 Ders ve Uygulama Modülü*

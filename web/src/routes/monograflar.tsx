@@ -7,7 +7,7 @@ import { STATS, fold } from "@/lib/catalog";
 import { Container, PageHeader } from "@/components/site/page";
 import { Visual } from "@/components/site/visual";
 
-const TITLE = "Araştırma Monografları — UAOS";
+const TITLE = "Araştırma Monografları — ZEHRA";
 const DESCRIPTION =
   "60 master araştırma monografı: büyük dil modellerinden kuantum hata düzeltmeye, CRISPR'dan nükleer füzyona; denklemler, diyagramlar ve referans algoritmalarla.";
 

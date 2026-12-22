@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🚀 CompTIA A+ & Security+: İleri Uzmanlık ve Proje Tasarımı
 ### *CompTIA A+ & Security+ · Kademe 03 Ders ve Uygulama Modülü*

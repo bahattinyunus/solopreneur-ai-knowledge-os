@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Ziraat Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Ziraat Mühendisliği · Kademe 06 Ders ve Uygulama Modülü*

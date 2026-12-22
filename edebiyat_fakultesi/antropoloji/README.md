@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # 🏛️ Antropoloji
 
 > *“Kendini tanımak ve toplumu anlamak, geçmişin hafızasıyla geleceğin muhakemesini birleştirir.” — **İbn-i Haldun***
 
-**Antropoloji**, **Sosyal, Beşeri, İdari & Davranışsal Bilimler** çatısı altında **İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri** odağında yapılandırılmış 7 kademeli (`00–06`) UAOS disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
+**Antropoloji**, **Sosyal, Beşeri, İdari & Davranışsal Bilimler** çatısı altında **İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri** odağında yapılandırılmış 7 kademeli (`00–06`) ZEHRA disiplinidir. Bu bölüm; terminoloji ve hazırlık aşamasından çekirdek kurama, ileri uzmanlık projelerinden lisansüstü araştırma metodolojisine ve uluslararası endüstriyel standartlara kadar kesintisiz bir öğrenme omurgası sunar.
 
 ---
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [Felsefe](../../edebiyat_fakultesi/felsefe/README.md) — Bilim felsefesi, etik ve kavram analizi
 - [Sosyoloji](../../edebiyat_fakultesi/sosyoloji/README.md) — Toplumsal yapı, kurumlar ve eşitsizlik

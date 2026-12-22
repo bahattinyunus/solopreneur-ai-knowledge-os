@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Karbon Nötr Bilimi ve Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Karbon Nötr Bilimi ve Teknolojisi · Kademe 06 Ders ve Uygulama Modülü*

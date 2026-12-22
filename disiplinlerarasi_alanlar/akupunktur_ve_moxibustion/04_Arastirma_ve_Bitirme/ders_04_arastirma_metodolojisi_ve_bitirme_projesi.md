@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Akupunktur ve Moxibustion: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Akupunktur ve Moxibustion · Kademe 04 Ders ve Uygulama Modülü*

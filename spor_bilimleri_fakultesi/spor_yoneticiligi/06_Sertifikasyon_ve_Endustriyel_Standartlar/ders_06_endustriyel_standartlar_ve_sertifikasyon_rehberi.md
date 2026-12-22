@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Spor Yöneticiliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Spor Yöneticiliği · Kademe 06 Ders ve Uygulama Modülü*

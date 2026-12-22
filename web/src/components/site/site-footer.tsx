@@ -9,10 +9,10 @@ export function SiteFooter() {
         <div>
           <div className="flex items-center gap-2.5 text-primary">
             <BrandMark />
-            <span className="font-display text-xl font-medium text-foreground">UAOS</span>
+            <span className="font-display text-xl font-medium text-foreground">ZEHRA</span>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            Evrensel Akademik İşletim Sistemi. Mültidisipliner solopreneurlar için açık kaynak bilgi
+            Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası. Mültidisipliner solopreneurlar için açık kaynak bilgi
             mimarisi.
           </p>
           <p className="mt-6 font-display text-base italic text-foreground/80">
@@ -59,7 +59,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-5 font-mono text-xs text-muted-foreground sm:px-8">
-          <span>UAOS v5.5 · MIT Lisansı</span>
+          <span>ZEHRA v5.5 · MIT Lisansı</span>
           <span>Bilgi insanlığın ortak mirasıdır.</span>
         </div>
       </div>

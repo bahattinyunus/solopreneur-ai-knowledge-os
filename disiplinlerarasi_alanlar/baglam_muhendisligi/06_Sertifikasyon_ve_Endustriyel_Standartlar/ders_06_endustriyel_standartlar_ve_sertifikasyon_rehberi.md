@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🏆 Bağlam Mühendisliği (Context Engineering): Endüstriyel Standartlar ve Sertifikasyon Rehberi
 ### *Bağlam Mühendisliği (Context Engineering) · Kademe 06 Ders ve Uygulama Modülü*

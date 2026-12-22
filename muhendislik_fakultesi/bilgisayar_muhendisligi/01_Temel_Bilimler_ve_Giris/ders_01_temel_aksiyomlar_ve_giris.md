@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🧱 Bilgisayar Mühendisliğinin Temel Aksiyomları ve İlk İlkeler Girişi
 ### *Bilgisayar Mühendisliği · Kademe 01 Ders ve Uygulama Modülü*

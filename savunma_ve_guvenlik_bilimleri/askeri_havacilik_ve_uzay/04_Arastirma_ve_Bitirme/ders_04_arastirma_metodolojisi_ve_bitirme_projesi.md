@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Askeri Havacılık ve Uzay: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Askeri Havacılık ve Uzay · Kademe 04 Ders ve Uygulama Modülü*

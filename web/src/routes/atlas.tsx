@@ -12,7 +12,7 @@ import { AtlasCard } from "@/components/site/atlas-card";
 import { Container, PageHeader } from "@/components/site/page";
 import { cn } from "@/lib/utils";
 
-const TITLE = "Görsel Atlas — UAOS";
+const TITLE = "Görsel Atlas — ZEHRA";
 const DESCRIPTION = `Derslerin içine yerleştirilmiş ${formatNumber(ATLAS_TOTAL)} kavram görseli: her bölüm için fotoğraflar, çizimler ve kısa ansiklopedik notlar, fakülte fakülte.`;
 const DEFAULT_FACULTY = FACULTIES[0]?.slug ?? "";
 const TIER_CODES = ["00", "01", "02", "03"];

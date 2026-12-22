@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🌱 Bitki Koruma Terminolojisi ve Akademik Hazırlık Modülü
 ### *Bitki Koruma · Kademe 00 Ders ve Uygulama Modülü*

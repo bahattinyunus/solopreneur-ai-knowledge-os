@@ -1,10 +1,10 @@
-[← Fakülte Ana Sayfası](../README.md) · [🌌 UAOS Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
+[← Fakülte Ana Sayfası](../README.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md) · [🗂️ Müfredat İndeksi](../../SUMMARY.md)
 
 # ☁️ AWS Certified Architect (Bulut Çözüm Mimarisi)
 
 > *“Her şey her an bozulur; bu yüzden mimari, hatayı önlemeyi değil, hata altında kesintisiz ve güvenli çalışmayı tasarlamaktır.”* — **Werner Vogels**
 
-**AWS Certified Architect**, küresel ölçekli dağıtık bulut altyapılarını Amazon Web Services (AWS) ekosistemi üzerinde yüksek erişilebilirlik, sıfır-güven güvenliği, operasyonel mükemmeliyet ve maliyet (FinOps) optimizasyonu ilkeleriyle tasarlama disiplinidir. UAOS çatısı altında bu program; SAA-C03 ve SAP-C02 sertifikasyon standartlarını çok bölgeli (multi-region) aktif-aktif topolojiler, hücresel izolasyon (cell-based architecture) ve kaos mühendisliğiyle derinleştirir.
+**AWS Certified Architect**, küresel ölçekli dağıtık bulut altyapılarını Amazon Web Services (AWS) ekosistemi üzerinde yüksek erişilebilirlik, sıfır-güven güvenliği, operasyonel mükemmeliyet ve maliyet (FinOps) optimizasyonu ilkeleriyle tasarlama disiplinidir. ZEHRA çatısı altında bu program; SAA-C03 ve SAP-C02 sertifikasyon standartlarını çok bölgeli (multi-region) aktif-aktif topolojiler, hücresel izolasyon (cell-based architecture) ve kaos mühendisliğiyle derinleştirir.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ---
 
-## 🌉 Disiplinlerarası UAOS Köprüleri
+## 🌉 Disiplinlerarası ZEHRA Köprüleri
 
 - [💻 Bilgisayar Mühendisliği](../../muhendislik_fakultesi/bilgisayar_muhendisligi/README.md) — İşletim sistemleri, sanallaştırma ve dağıtık konsensüs kuramı
 - [🛡️ Siber Güvenlik Mühendisliği](../../muhendislik_fakultesi/siber_guvenlik_muhendisligi/README.md) — Kriptografik anahtar yönetimi, sıfır-güven ağları ve tehdit modelleme

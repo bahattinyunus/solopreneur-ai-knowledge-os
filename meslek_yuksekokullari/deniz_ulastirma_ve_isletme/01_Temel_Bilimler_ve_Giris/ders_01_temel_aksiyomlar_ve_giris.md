@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 📐 Deniz Ulaştırma ve İşletme: Temel Aksiyomlar ve Kuramsal Giriş
 ### *Deniz Ulaştırma ve İşletme · Kademe 01 Ders ve Uygulama Modülü*

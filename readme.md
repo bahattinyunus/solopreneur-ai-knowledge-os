@@ -1,20 +1,20 @@
 <div align="center">
 
-![UAOS Banner](assets/uaos_hero_banner.png)
+![ZEHRA Banner](assets/zehra-banner.svg)
 
-# 🌌 UNIVERSITY COURSES (UC)
-### *Evrensel Akademik İşletim Sistemi & Solopreneur Bilgi Mimarisi* 🌐🧬🏗️
+# 🌌 ZEHRA
+### *Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası* 🌐🧬🏗️
 
-🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · [Yedek Giriş](./docs/index.html)
+🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/Z.E.H.R.A./) · [Yedek Giriş](./docs/index.html)
 
-[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
-[![Bütünlük ve Testler](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml)
+[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-ZEHRA-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/Z.E.H.R.A./)
+[![Bütünlük ve Testler](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml)
 [![Versiyon](https://img.shields.io/badge/%C3%87EK%C4%B0RDEK-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
 [![Mimar](https://img.shields.io/badge/M%C4%B0MAR-Bahattin_Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/bahattinyunus)
-[![Repo](https://img.shields.io/badge/REPO-solopreneur--ai--knowledge--os-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os)
+[![Repo](https://img.shields.io/badge/REPO-ZEHRA-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/Z.E.H.R.A.)
 [![Kapsam](https://img.shields.io/badge/KAPSAM-360_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Kademeler](https://img.shields.io/badge/KADEMELER-2520_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
-[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-2464_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
+[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-2464_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/Z.E.H.R.A./)
 [![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-60_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json)
 [![Açık Veri Korpusu](https://img.shields.io/badge/A%C3%87IK_VER%C4%B0-16686_Kay%C4%B1t_%C2%B7_899_G%C3%B6rsel-2563eb?style=for-the-badge&logo=databricks&logoColor=white)](./datasets/DATASET_CATALOG.md)
 [![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
@@ -63,28 +63,28 @@
 ## 🌐 CANLI WEB PORTALI
 
 <div align="center">
-  <a href="https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/">
-    <img src="assets/uaos_portal_hero_v7.png" alt="UAOS canlı web sitesi" width="100%" />
+  <a href="https://bahattinyunus.github.io/Z.E.H.R.A./">
+    <img src="assets/uaos_portal_hero_v7.png" alt="ZEHRA canlı web sitesi" width="100%" />
   </a>
   <sub><i>Tüm fakülteler, bölümler, dersler ve monograflar; tek arayüzde.</i></sub>
 </div>
 
 > [!TIP]
-> **Canlı site:** [https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
+> **Canlı site:** [https://bahattinyunus.github.io/Z.E.H.R.A./](https://bahattinyunus.github.io/Z.E.H.R.A./) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
 > Her `main` gönderiminde GitHub Actions siteyi `web/` klasöründen yeniden kurar. Dersler bu depodaki Markdown dosyalarından hazır HTML sayfaları olarak üretilir.
 
 | Sayfa | Bağlantı | İçerik |
 | :--- | :--- | :--- |
-| Ana sayfa | [Aç →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) | Manifesto, kademeler, öğrenme rotaları, SSS |
-| Tüm Bölümler | [Bölümler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) | A'dan Z'ye 360 bölüm ve alan; lisans, ön lisans ve alan süzgeçleri, harf dizini |
-| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) | 19 fakülte ve birim, bölüm içi arama |
-| Monograflar | [Monograflar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/) | Fakültelere göre araştırma raporları |
-| Rotalar | [Rotalar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
-| Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
-| Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
-| Çalışma Masam | [Masam →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/) | Tamamlanan dersler, devam eden bölümler, kaydedilenler, günlük seri ve ilerleme yedeği |
-| Görsel Atlas | [Atlas →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/atlas/) | Derslere yerleştirilen 1.386 kavram görseli ve kısa notlar, fakülte fakülte |
-| Araştırma Gündemi | [Araştırma →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/arastirma/) | 332 bölüm için 2020'den beri en çok atıf alan 3.316 çalışma; yazar, dergi, atıf ve açık erişim bilgisiyle |
+| Ana sayfa | [Aç →](https://bahattinyunus.github.io/Z.E.H.R.A./) | Manifesto, kademeler, öğrenme rotaları, SSS |
+| Tüm Bölümler | [Bölümler →](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/) | A'dan Z'ye 360 bölüm ve alan; lisans, ön lisans ve alan süzgeçleri, harf dizini |
+| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/) | 19 fakülte ve birim, bölüm içi arama |
+| Monograflar | [Monograflar →](https://bahattinyunus.github.io/Z.E.H.R.A./monograflar/) | Fakültelere göre araştırma raporları |
+| Rotalar | [Rotalar →](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
+| Panteon | [Panteon →](https://bahattinyunus.github.io/Z.E.H.R.A./panteon/) | Dokuz alanda düşünürlerden seçkiler |
+| Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/Z.E.H.R.A./metodoloji/) | Zihinsel modeller ve çalışma ritmi |
+| Çalışma Masam | [Masam →](https://bahattinyunus.github.io/Z.E.H.R.A./masam/) | Tamamlanan dersler, devam eden bölümler, kaydedilenler, günlük seri ve ilerleme yedeği |
+| Görsel Atlas | [Atlas →](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/) | Derslere yerleştirilen 1.386 kavram görseli ve kısa notlar, fakülte fakülte |
+| Araştırma Gündemi | [Araştırma →](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/) | 332 bölüm için 2020'den beri en çok atıf alan 3.316 çalışma; yazar, dergi, atıf ve açık erişim bilgisiyle |
 
 `Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları, okuma süresi, yazı boyutu ayarı, **Kaydet** ve **Tamamlandı** düğmeleri vardır. İlerleme yalnızca kendi cihazınızda saklanır; **Çalışma Masam** sayfasından yedeğini indirip başka bir cihaza taşıyabilirsiniz. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
@@ -97,7 +97,7 @@ Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/R
 Depo artık **üniversite bölümleri** etrafında düzenlenir. Üst klasörler gerçek akademik birimlerdir (fakülteler ve meslek yüksekokulları); içlerindeki her klasör bir **bölüm** ya da **programdır**. Üniversitelerde henüz bölümü açılmamış konular doğrudan **alan adıyla** yer alır. Yinelenen bölümler birleştirildi, yabancı ve kısaltmalı klasör adları Türkçe bölüm adlarına çevrildi.
 
 > [!TIP]
-> **Bütün bölümlerin tek listesi:** [`BOLUMLER.md`](./BOLUMLER.md) — A'dan Z'ye 360 bölüm ve alan. Sitede: [Tüm Bölümler](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/).
+> **Bütün bölümlerin tek listesi:** [`BOLUMLER.md`](./BOLUMLER.md) — A'dan Z'ye 360 bölüm ve alan. Sitede: [Tüm Bölümler](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/).
 
 | Tür | Sayı | Nerede? |
 | :--- | ---: | :--- |
@@ -135,30 +135,30 @@ Klasör yolu her yerde aynıdır: `<fakülte veya birim>/<bölüm>/<00–06 kade
 
 ## ✨ Yenilikler ve Hızlı Başlangıç
 
-UAOS yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite araçları birbirine bağlanan çalışan bir öğrenme sitesidir. Son geliştirme turunda eklenenler:
+ZEHRA yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite araçları birbirine bağlanan çalışan bir öğrenme sitesidir. Son geliştirme turunda eklenenler:
 
 | Yenilik | Ne sağlıyor? |
 | :--- | :--- |
-| **🎓 Bölüm odaklı yapı** | Klasörler fakülte → bölüm düzenine geçti; [tüm bölümlerin A–Z listesi](./BOLUMLER.md) ve sitede [Tüm Bölümler](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) sayfası eklendi. |
-| **🗂️ Çalışma masam** | [Kişisel pano](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/): tamamlanan dersler, devam eden bölümler, kaydedilen dersler ve günlük seri. İlerleme hesap gerektirmez; yedek dosyasıyla cihazlar arasında taşınır. |
+| **🎓 Bölüm odaklı yapı** | Klasörler fakülte → bölüm düzenine geçti; [tüm bölümlerin A–Z listesi](./BOLUMLER.md) ve sitede [Tüm Bölümler](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/) sayfası eklendi. |
+| **🗂️ Çalışma masam** | [Kişisel pano](https://bahattinyunus.github.io/Z.E.H.R.A./masam/): tamamlanan dersler, devam eden bölümler, kaydedilen dersler ve günlük seri. İlerleme hesap gerektirmez; yedek dosyasıyla cihazlar arasında taşınır. |
 | **📖 Gelişmiş ders okuyucu** | Okuma süresi ve kelime sayısı, üç kademeli yazı boyutu, kaydırma ilerleme çubuğu ve içindekilerde bulunduğunuz bölümün vurgusu. |
-| **📝 Ders notları ve haftalık hedef** | Her derse kendi notunu yaz; haftalık ders hedefi koy, 16 haftalık çalışma takvimini ve rotalardaki ilerlemeni [masada](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/) izle. Notlar ve hedef de yedeğe dahildir. |
-| **🖼️ Görsel atlas** | Her bölümün ilk dört kademesinde bir kavram görseli ve “Kavram Odağı” notu; tamamı [atlasta](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/atlas/). Künyeler: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
-| **📡 Araştırma gündemi** | Her bölümün klasöründe `ARASTIRMA_GUNDEMI.md`: alanda 2020'den beri en çok atıf alan on çalışma ve okuma önerileri; 05 kademe derslerinde “Güncel Literatür Taraması”. Dizin: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), sitede [Araştırma](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/arastirma/). Kaynak: OpenAlex (CC0). |
+| **📝 Ders notları ve haftalık hedef** | Her derse kendi notunu yaz; haftalık ders hedefi koy, 16 haftalık çalışma takvimini ve rotalardaki ilerlemeni [masada](https://bahattinyunus.github.io/Z.E.H.R.A./masam/) izle. Notlar ve hedef de yedeğe dahildir. |
+| **🖼️ Görsel atlas** | Her bölümün ilk dört kademesinde bir kavram görseli ve “Kavram Odağı” notu; tamamı [atlasta](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/). Künyeler: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
+| **📡 Araştırma gündemi** | Her bölümün klasöründe `ARASTIRMA_GUNDEMI.md`: alanda 2020'den beri en çok atıf alan on çalışma ve okuma önerileri; 05 kademe derslerinde “Güncel Literatür Taraması”. Dizin: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), sitede [Araştırma](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/). Kaynak: OpenAlex (CC0). |
 | **🖨️ Yazdırma ve kısayollar** | Dersler açık zeminli, sade bir düzenle yazdırılır ya da PDF olarak kaydedilir; ← ve → tuşları kademeler arasında geçer; ana sayfada her gün başka bir **Günün bölümü** önerilir. |
 | **🔗 Bağlantı denetimi ve site haritası** | [`check_links.py`](./scripts/check_links.py) depodaki bütün Markdown dosyalarının göreli bağlantılarını doğrular; yayın akışı arama motorları için `sitemap.xml` üretir. |
-| **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
+| **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
 | **✅ Açıklamalı bilgi kontrolü** | Bilgisayar, elektrik-elektronik ve endüstri mühendisliğinin `02` kademesinde dörder soruluk kontrol. Her yanıtın açıklaması vardır; sonuç geçicidir ve sertifika üretmez. |
 | **🧪 Çözümlü örnekler ve atölyeler** | Mühendislikten hukuka, hemşirelikten gastronomiye 43 bölümdeki 112 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |
 | **🛡️ Kalite otomasyonu** | [`audit_content.py`](./scripts/audit_content.py) ders yapısını denetler ve editoryal öneriler üretir. Depo testleri, site testleri ve üretilen belge kontrolleri GitHub Actions'ta çalışır. |
 
-**Kurulum yapmadan okuyun:** [canlı siteyi](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) açın, bir [fakülte seçin](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) veya [öğrenme rotasıyla](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) başlayın.
+**Kurulum yapmadan okuyun:** [canlı siteyi](https://bahattinyunus.github.io/Z.E.H.R.A./) açın, bir [fakülte seçin](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/) veya [öğrenme rotasıyla](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) başlayın.
 
 Yerel geliştirme için temel araçlarda Python 3.11+, sitede Bun yeterlidir:
 
 ```bash
-git clone https://github.com/bahattinyunus/solopreneur-ai-knowledge-os.git
-cd solopreneur-ai-knowledge-os
+git clone https://github.com/bahattinyunus/Z.E.H.R.A..git
+cd Z.E.H.R.A.
 
 # Bilimsel örnek testinin bağımlılığı, depo bütünlüğü ve içerik denetimi
 python -m pip install numpy==2.2.6
@@ -180,7 +180,7 @@ Tüm indeksleri ve iki README'yi depo kökünden `python scripts/manage_repo.py 
 
 ## 📜 EVRENSEL AKIL VE BİREYSEL EGEMENLİK MANİFESTOSU
 
-**University Courses (UC)**; sıradan bir ders notu arşivi veya pasif bir dokümantasyon havuzu değildir. **Yüksek Kaldıraçlı Bireyin (Solopreneur Polymath) Zihinsel Karargâhı, Bilişsel İşletim Sistemi ve Epistemik Sermaye Mimarisi**dir.
+**ZEHRA**; sıradan bir ders notu arşivi veya pasif bir dokümantasyon havuzu değildir. **Yüksek Kaldıraçlı Bireyin (Solopreneur Polymath) Zihinsel Karargâhı, Bilişsel İşletim Sistemi ve Epistemik Sermaye Mimarisi**dir.
 
 Bilginin hızla çoğaldığı ama derinliğin, odaklanmanın ve sentez gücünün aşındığı modern bilgi çağında, asıl üstünlük bilginin ham hacminde değil; onun **bütüncül kavranışında, felsefi temellendirilişinde, zihinsel modellerle sentezlenmesinde ve somut katma değere dönüştürülme mimarisindedir.**
 
@@ -188,7 +188,7 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 
 > [!IMPORTANT]
 > **Neden Bir "Akademik İşletim Sistemi"?**  
-> Geleneksel eğitim modeli bireyi dar bir dikey koridora hapseder. UAOS ise her disiplini aynı 7-kademeli arayüzle (`00-06`) standartlaştırır; böylece bir yazılım mühendisi biyoinformatik veya hukuk teorisine, bir hekim makine öğrenmesi veya sistem mühendisliğine sıfır sürtünmeyle geçiş yapabilir.
+> Geleneksel eğitim modeli bireyi dar bir dikey koridora hapseder. ZEHRA ise her disiplini aynı 7-kademeli arayüzle (`00-06`) standartlaştırır; böylece bir yazılım mühendisi biyoinformatik veya hukuk teorisine, bir hekim makine öğrenmesi veya sistem mühendisliğine sıfır sürtünmeyle geçiş yapabilir.
 
 ---
 
@@ -304,7 +304,7 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
   <sub><i>Antik Çağ'dan Polimatik Yapay Zeka Çağı'na kesintisiz 5.000 yıllık bilim ve medeniyet nehri.</i></sub>
 </div>
 
-UAOS bilgi mimarisi, insanlığın beş bin yıllık birikimini kesintisiz bir akıl zinciri olarak görür:
+ZEHRA bilgi mimarisi, insanlığın beş bin yıllık birikimini kesintisiz bir akıl zinciri olarak görür:
 
 | Dönem | Tarih Aralığı | Epistemik Kırılma | Öncü Polimatlar & Kurumlar |
 | :--- | :---: | :--- | :--- |
@@ -313,7 +313,7 @@ UAOS bilgi mimarisi, insanlığın beş bin yıllık birikimini kesintisiz bir a
 | **Rönesans & Bilimsel Devrim** | 15. – 17. Yüzyıl | Gözlemsel astronomi, kalkülüs, mekanik yasalar, sanat-bilim sentezi | Ali Kuşçu, Leonardo da Vinci, Mimar Sinan, Kopernik, Galileo, Kepler, Descartes, Newton, Leibniz |
 | **Aydınlanma & Endüstriyel Çağ** | 18. – 19. Yüzyıl | Termodinamik, elektromanyetizma, evrim teorisi, modern kimya ve iktisat | Euler, Gauss, Lavoisier, Faraday, Maxwell, Darwin, Mendel, Ada Lovelace, Nikola Tesla |
 | **Kuantum & Bilişim Çağı** | 20. Yüzyıl | Görelilik, kuantum mekaniği, hesaplama kuramı, enformasyon teorisi, moleküler biyoloji | Einstein, Dirac, Turing, von Neumann, Shannon, Wiener, Feynman, Cahit Arf, Aziz Sancar |
-| **Polimatik Yapay Zeka Çağı (UAOS)** | 21. Yüzyıl | Büyük dil modelleri, nöroteknoloji, sentetik biyoloji, kuantum hesaplama ve bireysel kaldıraç | Açık bilim toplulukları, otonom araştırma sistemleri ve Solopreneur Polymath mimarisi |
+| **Polimatik Yapay Zeka Çağı (ZEHRA)** | 21. Yüzyıl | Büyük dil modelleri, nöroteknoloji, sentetik biyoloji, kuantum hesaplama ve bireysel kaldıraç | Açık bilim toplulukları, otonom araştırma sistemleri ve Solopreneur Polymath mimarisi |
 
 ---
 
@@ -403,7 +403,7 @@ Modern polimatın karar alma, problem çözme ve sistem tasarımı için kulland
   <sub><i>Disiplinlerarası Polimatik Öğrenme Rotaları: 6 yüksek kaldıraçlı sentez yolunun göksel yıldız haritası.</i></sub>
 </div>
 
-Tek bir fakülteye sıkışmadan, yüksek kaldıraçlı sentez becerisi kazanmak isteyenler için UAOS içindeki doğrudan bağlantılı 6 örnek polimatik rota:
+Tek bir fakülteye sıkışmadan, yüksek kaldıraçlı sentez becerisi kazanmak isteyenler için ZEHRA içindeki doğrudan bağlantılı 6 örnek polimatik rota:
 
 | Rota | Hedef Profil | Önerilen Disiplin Zinciri (Doğrudan Erişim) |
 | :--- | :--- | :--- |
@@ -836,11 +836,11 @@ Her fakülte başlığına tıklayarak bölümlerini açın. Tam liste [SUMMARY.
 
 </details>
 
-## 🔬 UAOS İLERİ AKADEMİK VE TEKNOLOJİK ARAŞTIRMA MONOGRAFLARI (60 MASTER ESER)
+## 🔬 ZEHRA İLERİ AKADEMİK VE TEKNOLOJİK ARAŞTIRMA MONOGRAFLARI (60 MASTER ESER)
 
 <div align="center">
-  <img src="assets/uaos_monographs_lab.jpg" alt="UAOS İleri Araştırma Laboratuvarı" width="100%" />
-  <sub><i>UAOS Sınır Araştırma Laboratuvarı: Kuantum hesaplama, CRISPR/biyoloji ve yapay zeka monografları.</i></sub>
+  <img src="assets/uaos_monographs_lab.jpg" alt="ZEHRA İleri Araştırma Laboratuvarı" width="100%" />
+  <sub><i>ZEHRA Sınır Araştırma Laboratuvarı: Kuantum hesaplama, CRISPR/biyoloji ve yapay zeka monografları.</i></sub>
 </div>
 
 Her biri alanın en ileri matematiksel, algoritmik ve kuramsal sınırlarını ele alan, LaTeX denklemleri, Mermaid mimari diyagramları, kanonik kaynakçalar ve somut referans algoritmalar içeren 60 başyapıt araştırma monografı:
@@ -928,7 +928,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 
 ### ⏱️ Haftalık Polimatik Çalışma Ritmi (Örnek Şablon)
 
-| Zaman Bloğu | Odak Modu | UAOS Kademesi | Somut Üretim Hedefi |
+| Zaman Bloğu | Odak Modu | ZEHRA Kademesi | Somut Üretim Hedefi |
 | :--- | :--- | :---: | :--- |
 | **Pazartesi – Çarşamba (Sabah)** | Deep Work (90+90 dk) | `01` – `02` | Ana dikey disiplinde kuram, problem çözümü ve kod/laboratuvar pratiği |
 | **Perşembe – Cuma (Sabah)** | Sentez & Prototipleme | `03` – `04` | Açık kaynak PoC, simülasyon veya araştırma monografı taslağı |
@@ -937,7 +937,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 
 ### 🏛️ Uzmanlık Geometrisi & 4 Kaldıraç Katmanı
 
-| Uzmanlık Profili | Yapısı | UAOS Karşılığı | Stratejik Avantajı |
+| Uzmanlık Profili | Yapısı | ZEHRA Karşılığı | Stratejik Avantajı |
 | :--- | :--- | :--- | :--- |
 | **I-Tipi (Dar Uzman)** | Tek dikey sütun | 1 Disiplin (`00–06`) | Standart kurumsal rol; teknolojik kırılmalara karşı kırılgan |
 | **T-Tipi (Genelci Uzman)** | 1 derin dikey + geniş yatay | 1 Ana + 5 Yardımcı (`00–01`) | Disiplinlerarası iletişim ve sistem mimarisi kurma gücü |
@@ -945,7 +945,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 | **M-Tipi (Solopreneur Polymath)** | Çoklu derin sütun + otomasyon | 3+ Disiplin + CLI & Araştırma | Tek başına bir Ar-Ge enstitüsü ve ürün stüdyosu ölçeğinde çıktı |
 
 > [!NOTE]
-> **4 Kaldıraç Katmanı:** Bilgi tek başına statiktir; kaldıraçla birleştiğinde üstel etki doğurur. UAOS çıktılarınızı şu dört eksende somutlaştırın: **1) Kod & Otomasyon** (sıfır marjinal maliyetli yazılımlar), **2) Açık Bilim & Medya** (monograflar, teknik makaleler, eğitim serileri), **3) Epistemik Sermaye** (Zettelkasten ağları ve patent/standart üretimi), **4) Topluluk & Kurumsal Mimari** (açık kaynak ekosistemler).
+> **4 Kaldıraç Katmanı:** Bilgi tek başına statiktir; kaldıraçla birleştiğinde üstel etki doğurur. ZEHRA çıktılarınızı şu dört eksende somutlaştırın: **1) Kod & Otomasyon** (sıfır marjinal maliyetli yazılımlar), **2) Açık Bilim & Medya** (monograflar, teknik makaleler, eğitim serileri), **3) Epistemik Sermaye** (Zettelkasten ağları ve patent/standart üretimi), **4) Topluluk & Kurumsal Mimari** (açık kaynak ekosistemler).
 
 ---
 
@@ -967,7 +967,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 
 ## 📦 AÇIK AKADEMİK VERİ & GÖRSEL KORPUSU (`datasets/` & `assets/`)
 
-UAOS, yerel olarak indirilen **`16,686` açık lisanslı akademik kayıt (`39.53 MB`)** ve **`899` doğrulanmış görsel (`151.82 MB`)** ile zenginleştirilmiştir. Veri setleri `datasets/`, görseller `assets/` altında erişilebilir.
+ZEHRA, yerel olarak indirilen **`16,686` açık lisanslı akademik kayıt (`39.53 MB`)** ve **`899` doğrulanmış görsel (`151.82 MB`)** ile zenginleştirilmiştir. Veri setleri `datasets/`, görseller `assets/` altında erişilebilir.
 
 ### Yapılandırılmış Müfredat & Araştırma Veri Setleri
 
@@ -1036,7 +1036,7 @@ Evet. Depo tamamen düz Markdown (<code>.md</code>) dosyalarından oluştuğu i�
 </details>
 
 <details>
-<summary><b>7. Akademik çalışmalarımda UAOS'a nasıl atıf verebilirim?</b></summary>
+<summary><b>7. Akademik çalışmalarımda ZEHRA'ya nasıl atıf verebilirim?</b></summary>
 <br/>
 Depo kök dizinindeki <a href="./CITATION.cff">CITATION.cff</a> dosyasını veya aşağıdaki BibTeX kaydını doğrudan kullanabilirsiniz.
 </details>
@@ -1050,11 +1050,11 @@ Bu akademik işletim sistemini, müfredat mimarisini veya araştırma monografla
 ```bibtex
 @dataset{cetin_2026_uaos,
   author       = {Çetin, Bahattin Yunus},
-  title        = {University Courses (UC): Evrensel Akademik İşletim Sistemi \& Solopreneur Bilgi Mimarisi},
+  title        = {ZEHRA: Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası \& Solopreneur Bilgi Mimarisi},
   year         = {2026},
   version      = {5.5.0},
   publisher    = {GitHub},
-  url          = {https://github.com/bahattinyunus/solopreneur-ai-knowledge-os},
+  url          = {https://github.com/bahattinyunus/Z.E.H.R.A.},
   license      = {MIT}
 }
 ```
@@ -1086,13 +1086,13 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır. Bilgi insanlığın ortak
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <a href="https://github.com/ARAT-DYNAMICS">
-  <img src="assets/arat-dynamics-footer.svg" width="100%" alt="University Courses (UAOS) — Arat Dynamics" />
+  <img src="assets/arat-dynamics-footer.svg" width="100%" alt="University Courses (ZEHRA) — Arat Dynamics" />
 </a>
 <br/>
 <sub>
   <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> ·
   <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> ·
-  Building What Comes Next · © 2024–2026 Evrensel Akademik İşletim Sistemi (UAOS) ·
+  Building What Comes Next · © 2024–2026 Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası (ZEHRA) ·
   <a href="#readme">↑ Başa Dön</a>
 </sub>
 <!-- /ARAT-DYNAMICS-BRAND -->

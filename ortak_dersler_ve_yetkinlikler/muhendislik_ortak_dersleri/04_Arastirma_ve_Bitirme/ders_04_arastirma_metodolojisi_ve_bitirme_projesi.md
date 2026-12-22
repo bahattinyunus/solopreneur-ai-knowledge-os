@@ -1,4 +1,4 @@
-[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 UAOS Ana Sayfa](../../../readme.md)
+[← Kademe](./README.md) · [📚 Bölüm](../README.md) · [🌌 ZEHRA Ana Sayfa](../../../readme.md)
 
 # 🔬 Mühendislik Ortak Dersleri: Araştırma Metodolojisi ve Bitirme Projesi
 ### *Mühendislik Ortak Dersleri · Kademe 04 Ders ve Uygulama Modülü*

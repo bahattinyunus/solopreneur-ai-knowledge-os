@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-ULUĞ / UAOS — Massive Open-License Visual Corpus Harvester
+ULUĞ / ZEHRA — Massive Open-License Visual Corpus Harvester
 
 Downloads 5 verified, attributed visual collections locally under `assets/`:
-  1. `assets/departments/` — All 374/374 UAOS departments (updates `assets/department_images.json` with `local_file`)
+  1. `assets/departments/` — All 374/374 ZEHRA departments (updates `assets/department_images.json` with `local_file`)
   2. `assets/polymaths/`   — ~65 Polymath Pantheon thinker & scientist portraits
   3. `assets/diagrams/`    — 40 curriculum categories x ~5 scientific/technical diagrams (~200 total)
   4. `assets/textbooks/`   — OpenStax peer-reviewed open textbook covers (from `datasets/openstax_textbooks/books.json`)
@@ -385,7 +385,7 @@ def _write_json(path: str, data: object) -> None:
 
 
 # ---------------------------------------------------------------------------
-# 1. All 374/374 UAOS Departments
+# 1. All 374/374 ZEHRA Departments
 # ---------------------------------------------------------------------------
 def harvest_departments() -> dict:
     print("\n=== [1/5] Downloading All 374/374 Department Visuals ===")
@@ -904,7 +904,7 @@ def build_visual_manifest() -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Harvest massive local open-license visual corpus.")
     parser.add_argument("--all", action="store_true", help="Download all visual collections")
-    parser.add_argument("--departments", action="store_true", help="All 374/374 UAOS department visuals")
+    parser.add_argument("--departments", action="store_true", help="All 374/374 ZEHRA department visuals")
     parser.add_argument("--polymaths", action="store_true", help="Polymath Pantheon portraits")
     parser.add_argument("--diagrams", action="store_true", help="Scientific & academic diagrams")
     parser.add_argument("--textbooks", action="store_true", help="OpenStax textbook covers")
