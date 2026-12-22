@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Kekemelik](../../../assets/lessons/stuttering.webp)
+
+> **🔎 Kavram Odağı · Kekemelik** — Kekemelik, sessiz duraksamalar ve kekemelerin ses üretememesi sonucu ortaya çıkan blokların yanı sıra istemsiz tekrarlar, ses, hece ve kelimelerin istemsiz uzamasıyla konuşmanın doğal akışının bozulması sonucu ortaya çıkan bir konuşma bozukluğudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kekemelik)
+>
+> *Görsel: Xoaw · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tartamudez_escrita.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

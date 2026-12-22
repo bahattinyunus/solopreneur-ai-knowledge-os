@@ -15,6 +15,14 @@ Bu modül, **Finansal Okuryazarlık ve Yatırım** disiplinini ayakta tutan teme
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Bileşik faiz](../../../assets/lessons/compound_interest.webp)
+
+> **🔎 Kavram Odağı · Bileşik faiz** — Bileşik faiz, her devre kazanılan faizin ana paraya ilave edilerek, bu miktara tekrar faiz işletilmesi usulüdür. Faiz hesaplamasında, anapara üzerine hesap dönemi için işletilen faizin anaparaya eklenmediği, böylece her hesap dönemi için aynı kalan anapara üzerinden aynı oranda faiz işletilmesini sağlayan basit faiz yönteminden… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bile%C5%9Fik_faiz)
+>
+> *Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compound_interest.webp)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

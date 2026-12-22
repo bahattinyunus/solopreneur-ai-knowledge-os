@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Stop motion](../../../assets/lessons/stop_motion.webp)
+
+> **🔎 Kavram Odağı · Stop motion** — Stop motion veya Duraklı çekim, durağan 3 boyutlu objeleri hareket edermiş gibi gösteren bir animasyon türüdür. Kuklalar veya oyun hamuru ile yapılmış modeller kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Stop_motion)
+>
+> *Görsel: User Janke on en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claychick.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Halkla İlişkiler ve Tanıtım** (Uygulamalı Sosyal, İdari, Adal
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Halkla ilişkiler](../../../assets/lessons/public_relations.webp)
+
+> **🔎 Kavram Odağı · Halkla ilişkiler** — Halkla ilişkiler bir işletmenin, kurumun ya da örgütün bağlantı kurduğu ya da kurabileceği kimselerin anlayış, sempati ve desteğini elde etmek ve bunu devam ettirmek için yaptığı sürekli ve örgütlenmiş bir yönetim fonksiyonudur. Temelinde ikna, retorik, algı kavramları yatmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Halkla_ili%C5%9Fkiler)
+>
+> *Görsel: Richard O'Reilly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FEMA_-_42468_-_Participants_at_Joint_Field_Office_News_Media_Conference.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

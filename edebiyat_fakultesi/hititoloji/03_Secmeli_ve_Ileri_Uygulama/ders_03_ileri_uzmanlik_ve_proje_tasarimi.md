@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Kadeş Antlaşması](../../../assets/lessons/treaty_of_kadesh.webp)
+
+> **🔎 Kavram Odağı · Kadeş Antlaşması** — Kadeş Antlaşması, ayrıca Mısır-Hitit barış antlaşması, Ebedi Antlaşma veya Gümüş Antlaşma olarak da bilinir, her iki tarafın da versiyonlarının günümüze ulaştığı tek Antik Yakın Doğu antlaşmasıdır. Aynı zamanda bilinen en eski barış antlaşmasıdır. Antlaşma, Mısır firavunu II. Ramses ile Hitit İmparatorluğu kralı III. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kade%C5%9F_Antla%C5%9Fmas%C4%B1)
+>
+> *Görsel: Olaf Tausch · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![Hidroelektrik](../../../assets/lessons/hydroelectricity.webp)
+
+> **🔎 Kavram Odağı · Hidroelektrik** — Hidroelektrik, hidrolik güç'den (su gücü) üretilen elektriktir. Hidroelektrik, 2020 yılında neredeyse 4500 TWh olan dünya elektriğinin altıda birini sağlıyor. Bu, diğer tüm yenilenebilir kaynakların toplamından ve ayrıca nükleer enerjiden daha fazladır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hidroelektrik)
+>
+> *Görsel: Source file: Le Grand Portage Derivative work: Rehman · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

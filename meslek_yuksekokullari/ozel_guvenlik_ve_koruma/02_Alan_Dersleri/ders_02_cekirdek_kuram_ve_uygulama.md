@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Metal dedektörü](../../../assets/lessons/metal_detector.webp)
+
+> **🔎 Kavram Odağı · Metal dedektörü** — Metal dedektörü, yakındaki metal varlığını tespit eden bir araçtır. Metal dedektörleri yüzeyde, yeraltında ve su altında metal nesneleri bulmak için kullanılır. Yaygın bir türü tam vücut tarayıcı ve sabit "geçişli" metal dedektörleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Metal_dedekt%C3%B6r%C3%BC)
+>
+> *Görsel: U.S. Army photo by Spc. Bill Putnam/131st MPAD · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B020311e_-_PFC_Generett_and_SGT_Rutledge_probe_in_yard_of_house.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

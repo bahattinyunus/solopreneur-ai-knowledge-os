@@ -15,6 +15,14 @@ Bu modül, **Biyosistem Mühendisliği** disiplinini ayakta tutan temel aksiyoml
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Sulama](../../../assets/lessons/irrigation.webp)
+
+> **🔎 Kavram Odağı · Sulama** — Sulama, mahsullerin, peyzaj bitkilerinin ve çimenlerin büyümesine yardımcı olmak için toprağa kontrollü olarak su verilmesidir. Sulama, 5.000 yılı aşkın bir süredir tarımın ana özelliklerinden biri olmuştur ve dünya çapında birçok kültür tarafından geliştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sulama)
+>
+> *Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fields_SW_from_Sevilla.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ekonometri](../../assets/lessons/econometrics.webp)](https://tr.wikipedia.org/wiki/Ekonometri) | [![Regresyon analizi](../../assets/lessons/regression_analysis.webp)](https://tr.wikipedia.org/wiki/Regresyon_analizi) | [![Zaman serisi](../../assets/lessons/time_series.webp)](https://tr.wikipedia.org/wiki/Zaman_serisi) | [![Lineer regresyon](../../assets/lessons/linear_regression.webp)](https://tr.wikipedia.org/wiki/Lineer_regresyon) |
+| :---: | :---: | :---: | :---: |
+| **Ekonometri** | **Regresyon analizi** | **Zaman serisi** | **Lineer regresyon** |
+<!-- /uaos:atlas -->

@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, iktisat biliminin çekirdek kavram dağarcığını (mikroiktisat, makroiktisat ve ekonometri ekseninde), iktisadi modellerde kullanılan standart matematiksel ve istatistiksel notasyonu ve uluslararası akademik atıf kurallarını sistematik biçimde kazandırır. Öğrenci, sözel iktisadi argümanları biçimsel değişkenlere dönüştürebilmeli ve birincil veri kaynaklarını (TÜİK, TCMB EVDS, FRED, World Bank WDI) tanımalıdır.
 
+<!-- uaos:gorsel -->
+![Ekonomi](../../../assets/lessons/economics.webp)
+
+> **🔎 Kavram Odağı · Ekonomi** — Ekonomi veya İktisat, mal ve hizmetlerin üretim, dağıtım ve tüketimini inceleyen sosyal bilimdir. Ekonomi, ekonomik aktörlerin davranış ve etkileşimlerine ve ekonomilerin nasıl işlediğine odaklanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekonomi_%28bilim_dal%C4%B1%29)
+>
+> *Görsel: SilverStar at English Wikipedia · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supply-demand-right-shift-demand.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📖 Temel İktisat Terminolojisi (TR / EN / Klasik Köken)

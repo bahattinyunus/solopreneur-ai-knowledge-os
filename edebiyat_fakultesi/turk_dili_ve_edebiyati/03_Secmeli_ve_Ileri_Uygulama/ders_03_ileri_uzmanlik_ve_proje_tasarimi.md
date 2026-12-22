@@ -17,6 +17,14 @@
 | **Karşılaştırmalı Mitoloji & Halkbilimi** | Aarne-Thompson-Uther masal tipleri ve Dede Korkut motif indeksleme | `Thompson Motif Index`, `QGIS`, `Python` | Motif haritası ve yapısal inceleme |
 | **Modern Roman & Söylem Analizi** | Bakhtin çoksesliliği, bilinç akışı ve ideolojik söylem çözümlemesi | `Voyant Tools`, `NVivo` / `Python` | Anlatı ağı ve söylem raporu |
 
+<!-- uaos:gorsel -->
+![Dede Korkut Kitabı](../../../assets/lessons/book_of_dede_korkut.webp)
+
+> **🔎 Kavram Odağı · Dede Korkut Kitabı** — Dede Korkut Kitabı (Dresden yazmasının adıyla: Kitāb-ı Dedem Ḳorḳud Alā Lisān-ı Tāife-i Oġuzân; Vatikan yazmasının adıyla: Hikâyet-i Oğuznâme, Kazan Beğ ve Gayrı), Oğuz Türklerinin bilinen en eski epik destansı hikâyeleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dede_Korkut_Kitab%C4%B1)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kitab-%C4%B1_Dede_Korkut_ala-lisan-i_Ta%27ife-i_O%C4%9Fuzhan,_Dresden.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Araç Yığını

@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Vitray](../../../assets/lessons/stained_glass.webp)
+
+> **🔎 Kavram Odağı · Vitray** — Vitray, hem renkli camların birleşmesiyle oluşturulan yapıyı hem de bunu yapma sanatını ifade etmek için kullanılır. Camilerde revzen ya da elvan pencere adı altında bilinmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Vitray)
+>
+> *Görsel: PtrQs · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chartres_RosetteNord_121_DSC08241.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

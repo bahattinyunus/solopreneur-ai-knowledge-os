@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Konvoy](../../../assets/lessons/convoy.webp)
+
+> **🔎 Kavram Odağı · Konvoy** — Konvoy, karşılıklı destek ve koruma için birlikte seyahat eden, genellikle motorlu taşıt veya gemilerden oluşan bir grup araçtır. Genellikle silahlı savunma desteğiyle bir konvoy düzenlenir. Ayrıca, uzak bölgelerden geçerken örneğin askeri olmayan bir anlamda da kullanılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konvoy_%28ta%C5%9F%C4%B1t%29)
+>
+> *Görsel: The U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Convoy_Operations.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

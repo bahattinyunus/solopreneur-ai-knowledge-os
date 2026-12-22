@@ -15,6 +15,14 @@ Bu modül, **Polis Meslek Yüksekokulu Dersleri** disiplinini ayakta tutan temel
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Parmak izi](../../../assets/lessons/fingerprint.webp)
+
+> **🔎 Kavram Odağı · Parmak izi** — Parmak izi, parmakların son eklemi ve uç kısmındaki kıvrımların oluşturduğu iz. Parmak izi, insan bedeninin doğal durumu kullanılarak bulunmuş ve bugün kişi belirlenmesinde çok kullanılan bir yöntemdir. İnsanın dış derisinde bulunan her kıvrımda ter gözenekleri vardır. Bunların hepsi iç deriye kadar uzanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Parmak_izi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fingerprintonfinger.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

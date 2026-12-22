@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Grafik tasarım](../../assets/lessons/graphic_design.webp)](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m) | [![Tipografi](../../assets/lessons/typography.webp)](https://tr.wikipedia.org/wiki/Tipografi) | [![Afiş](../../assets/lessons/poster.webp)](https://tr.wikipedia.org/wiki/Afi%C5%9F) | [![Renk teorisi](../../assets/lessons/color_theory.webp)](https://tr.wikipedia.org/wiki/Renk_teorisi) |
+| :---: | :---: | :---: | :---: |
+| **Grafik tasarım** | **Tipografi** | **Afiş** | **Renk teorisi** |
+<!-- /uaos:atlas -->

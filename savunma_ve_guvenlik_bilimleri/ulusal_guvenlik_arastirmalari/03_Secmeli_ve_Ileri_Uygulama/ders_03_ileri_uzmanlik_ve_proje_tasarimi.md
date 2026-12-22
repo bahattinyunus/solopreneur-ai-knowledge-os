@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![İstihbarat teşkilatı](../../../assets/lessons/intelligence_agency.webp)
+
+> **🔎 Kavram Odağı · İstihbarat teşkilatı** — İstihbarat teşkilatı, kolluk, millî güvenlik, savunma ve dış politika hedeflerine destek amacıyla analiz ederek veya araştırarak bilgi ve istihbarat toplamaktan sorumlu kamu kurumudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0stihbarat_te%C5%9Fkilat%C4%B1)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secret_Intelligence_Service_building_-_Vauxhall_Cross_-_Vauxhall_-_London_-_24042004.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

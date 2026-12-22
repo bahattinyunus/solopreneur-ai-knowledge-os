@@ -26,6 +26,14 @@ Bu modül, **Geleneksel Çin Tıbbi** (Klinik Sağlık, Tanı, Tedavi ve Bakım 
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Geleneksel Çin tıbbı](../../../assets/lessons/traditional_chinese_medicine.webp)
+
+> **🔎 Kavram Odağı · Geleneksel Çin tıbbı** — Geleneksel Çin Tıbbı (GÇT), (Klasik Çin Tıbbı veya Çin Tıbbı da denir) (Çince (basitleştirilmiş): 中医学; Çince (geleneksel): 中醫學; pinyin: Zhōngyī xué), Antik Çin'de ortaya çıkıp günümüze dek süregelen ve Doğu Asya'da yaygın olarak kullanılan, temeli Dao evren anlayışına dayanan hekimlik bilgilerinin tümüne denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1)
+>
+> *Görsel: Félix An · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NanningTianchiShanPharmacy.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

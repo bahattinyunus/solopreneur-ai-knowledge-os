@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Audiogram](../../../assets/lessons/audiogram.webp)
+
+> **🔎 Kavram Odağı · Audiogram** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Audiogram)
+>
+> *Görsel: Audiology6 (talk) (Uploads) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Audio23.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

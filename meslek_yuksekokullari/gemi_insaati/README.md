@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tersane](../../assets/lessons/shipyard.webp)](https://tr.wikipedia.org/wiki/Tersane) | [![Gemi inşaatı ve deniz mühendisliği](../../assets/lessons/shipbuilding.webp)](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_deniz_m%C3%BChendisli%C4%9Fi) | [![Havuz](../../assets/lessons/dry_dock.webp)](https://tr.wikipedia.org/wiki/Havuz_%28Tersane%29) | [![Salma](../../assets/lessons/keel.webp)](https://en.wikipedia.org/wiki/Keel) |
+| :---: | :---: | :---: | :---: |
+| **Tersane** | **Gemi inşaatı ve deniz mühendisliği** | **Havuz** | **Salma** |
+<!-- /uaos:atlas -->

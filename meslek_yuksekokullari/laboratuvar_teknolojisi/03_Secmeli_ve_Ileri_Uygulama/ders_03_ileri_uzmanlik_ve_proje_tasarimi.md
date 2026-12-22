@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Spektrofotometri](../../../assets/lessons/spectrophotometry.webp)
+
+> **🔎 Kavram Odağı · Spektrofotometri** — Spektrofotometri, bir malzemenin yansıma veya iletim özelliklerinin dalga boyuna bağlı olarak nicel ölçümüyle ilgilenen bir elektromanyetik spektroskopi dalıdır. Spektrofotometri, farklı dalga boylarında bir ışık demetinin yoğunluğunu ölçebilen spektrofotometreler olarak bilinen fotometreler kullanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Spektrofotometri)
+>
+> *Görsel: Skorpion87 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spektrofotometri.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

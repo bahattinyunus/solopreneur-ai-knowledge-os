@@ -15,6 +15,14 @@ Bu modül, **Yaşlı Bakımı** disiplinini ayakta tutan temel aksiyomları, kav
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Huzurevi](../../../assets/lessons/nursing_home.webp)
+
+> **🔎 Kavram Odağı · Huzurevi** — Huzurevi; belli bir yaşın üzerinde hayatını tek başına idame ettirmekte zorlanan yaşlıların 24 saat ve yaşam boyu bakımlarının yapıldığı, sosyal bir yaşam sunan ve çoğu zaman ücretli bakım merkezidir. Çoğunlukla yardımlı yaşam, yaşlı bakımı, bakıcı'lar, hemşirelik bakımı ve acil tıp bakım hizmetleri ile sağlanırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Huzurevi)
+>
+> *Görsel: Jacek Halicki · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_%C5%9Acinawka_Dolna,_Dom_Pomocy_Spo%C5%82ecznej_(1).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

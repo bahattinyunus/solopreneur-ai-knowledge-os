@@ -17,6 +17,14 @@
 | **Sistem & Performans Programlama** | Bellek-güvenli, eşzamanlı ve düşük gecikmeli servisler | `Rust`, `Go`, `tokio`, `io_uring` | Yük testinden geçmiş yüksek verimli servis |
 | **Veri & Otomasyon** | Veri kazıma, ETL ve zamanlanmış iş akışları | `Python`, `pandas`, `Airflow`, `cron` | Otomatik raporlama hattı |
 
+<!-- uaos:gorsel -->
+![Ada Lovelace](../../../assets/lessons/ada_lovelace.webp)
+
+> **🔎 Kavram Odağı · Ada Lovelace** — Augusta Ada King, Lovelace Kontesi (10 Aralık 1815, Londra - 27 Kasım 1852, Londra), Augusta Ada Byron adıyla doğan ve günümüzde yaygın olarak Ada Lovelace adıyla bilinen, İngiliz matematikçi ve yazardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ada_Lovelace)
+>
+> *Görsel: Antoine Claudet · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Araç Yığını

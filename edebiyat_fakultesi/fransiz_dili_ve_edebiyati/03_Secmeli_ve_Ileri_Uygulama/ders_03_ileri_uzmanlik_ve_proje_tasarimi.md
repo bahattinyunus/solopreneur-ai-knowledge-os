@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Fransız Akademisi](../../../assets/lessons/academie_francaise.webp)
+
+> **🔎 Kavram Odağı · Fransız Akademisi** — Fransız Akademisi (Fransızca: Académie française), Fransızca ile ilgili konularda Fransa'nın asli kurumu niteliğindedir. Akademi, resmî olarak 1635 yılında Kral XIII. Louis'in başbakanı Kardinal Richelieu tarafından kurulmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Frans%C4%B1z_Akademisi)
+>
+> *Görsel: Dennis G. Jarvis · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:French_Institute,_Paris_2014_002.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

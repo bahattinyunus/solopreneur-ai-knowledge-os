@@ -26,6 +26,14 @@ Bu modül, **Su Ürünleri İşletme Teknolojisi** (Tarım, Ziraat, Hayvancılı
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Balık işleme](../../../assets/lessons/fish_processing.webp)
+
+> **🔎 Kavram Odağı · Balık işleme** — Balık işleme, balıkçılık endüstrisi'nde en önemli işlemlerden biridir. Balık ve balık ürünleri ile ilgili süreçleri ifade eder. Terim özel olarak balıklara atıfta bulunmasına rağmen, pratikte ticari amaçlarla hasat edilen deniz ürünleri ve tüm su ekosistemi'ni kapsayacak şekilde genişletilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal%C4%B1k_i%C5%9Fleme)
+>
+> *Görsel: Bartolomeo Passarotti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_-_The_fish_stall.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

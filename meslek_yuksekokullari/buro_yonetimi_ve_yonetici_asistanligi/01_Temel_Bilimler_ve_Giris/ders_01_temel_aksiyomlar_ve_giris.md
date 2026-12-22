@@ -15,6 +15,14 @@ Bu modül, **Büro Yönetimi ve Yönetici Asistanlığı** disiplinini ayakta tu
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Sekreter](../../../assets/lessons/secretary.webp)
+
+> **🔎 Kavram Odağı · Sekreter** — Sekreter, kâtip ya da yazman, bir şirket veya yönetici için temel büro, kurum ve ofis sorumluluklarını yerine getiren mesleki san. Sekreter, ofise gelen insanlara uzmanlaşmış bir karşılama sunarak iş imgesini yansıtır. Birçok şirket ve kurumlarda sekreterler kişisel asistan olarak çalışırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sekreter)
+>
+> *Görsel: Holy Trinity Lutheran Church, Thousand Oaks, California · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secretary_at_work.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Uygulamalı matematik](../../assets/lessons/applied_mathematics.webp)](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_matematik) | [![Fourier dönüşümü](../../assets/lessons/fourier_transform.webp)](https://tr.wikipedia.org/wiki/Fourier_d%C3%B6n%C3%BC%C5%9F%C3%BCm%C3%BC) | [![Sonlu elemanlar yöntemi](../../assets/lessons/finite_element_method.webp)](https://tr.wikipedia.org/wiki/Sonlu_elemanlar_y%C3%B6ntemi) | [![Sayısal analiz](../../assets/lessons/numerical_analysis.webp)](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz) |
+| :---: | :---: | :---: | :---: |
+| **Uygulamalı matematik** | **Fourier dönüşümü** | **Sonlu elemanlar yöntemi** | **Sayısal analiz** |
+<!-- /uaos:atlas -->

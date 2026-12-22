@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Espresso](../../../assets/lessons/espresso.webp)
+
+> **🔎 Kavram Odağı · Espresso** — Espresso, yaklaşık 9 bar basınç altındaki 90-96 °C sıcaklıktaki suyun, ince öğütülmüş kahve yatağından geçirilerek 20-30 saniye gibi kısa bir sürede demlenmesiyle elde edilen, yoğun gövdeli ve üzerinde crema adı verilen altın-kahverengi renkte, emülsiyon halindeki aromatik bir tabakaya sahip kahve türüdür."Specialty Coffee… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Espresso)
+>
+> *Görsel: Lemone · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

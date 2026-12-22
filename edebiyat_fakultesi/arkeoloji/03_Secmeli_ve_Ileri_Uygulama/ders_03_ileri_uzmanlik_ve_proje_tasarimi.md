@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Dijital Beşeri Bilimler & Miras** | 3B belgeleme, metin/ağ analizi ve dijital kürasyon | Etkileşimli dijital arşiv |
 | **Kamu & Toplumsal Uygulama** | Sosyal politika, toplumsal müdahale ve eğitim tasarımı | Uygulamalı değerlendirme dosyası |
 
+<!-- uaos:gorsel -->
+![Troya](../../../assets/lessons/troy.webp)
+
+> **🔎 Kavram Odağı · Troya** — Troya veya Truva (Yunanca: Τροία Troia veya Ίλιον İlion, Latince: Troia veya Ilium, Hititçe: 𒌷𒃾𒇻𒊭 Wilusa/Vilusa veya 𒋫𒊒𒄿𒊭 Truwisa/Truvisa), Kaz Dağı (İda) eteklerinde tarihî bir kenttir. Çanakkale il sınırları içinde, günümüzde Hisarlık olarak adlandırılan arkeolojik bölgede yer alır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Troya)
+>
+> *Görsel: CherryX · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

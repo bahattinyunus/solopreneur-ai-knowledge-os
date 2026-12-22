@@ -26,6 +26,14 @@ Bu modül, **Akustik Mühendisliği** (Sınır Teknolojiler, Derin Hesaplama ve 
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Akustik](../../../assets/lessons/acoustics.webp)
+
+> **🔎 Kavram Odağı · Akustik** — Akustik (ses bilimi), sesi inceleyen bir bilim dalıdır. Katı, sıvı veya gaz halindeki maddelerde dalga yayılımının fiziksel özelliklerini inceler. Bunlar arasında gürültüye yol açan titreşimlerin ve gürültünün kontrolü de vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Akustik)
+>
+> *Görsel: Amitchell125 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lindsay%27s_Wheel_of_Acoustics.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

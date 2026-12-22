@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Afiş](../../../assets/lessons/poster.webp)
+
+> **🔎 Kavram Odağı · Afiş** — Afiş (Fransızca: affiche) veya poster, Türk Dil Kurumu'nun tanımına göre; "bir şeyi duyurmak veya tanıtmak için hazırlanan, kalabalığın görebileceği yere asılmış, genellikle resimli duvar ilanı, ası" şeklinde tanımlanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Afi%C5%9F)
+>
+> *Görsel: Louis Tauzin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vichy-Louis_Tauzin.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

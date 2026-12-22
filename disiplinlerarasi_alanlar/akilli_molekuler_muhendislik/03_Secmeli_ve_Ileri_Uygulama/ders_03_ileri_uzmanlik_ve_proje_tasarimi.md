@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Drug design](../../../assets/lessons/drug_design.webp)
+
+> **🔎 Kavram Odağı · Drug design** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Drug_design)
+>
+> *Görsel: Boghog · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drug_discovery_cycle.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

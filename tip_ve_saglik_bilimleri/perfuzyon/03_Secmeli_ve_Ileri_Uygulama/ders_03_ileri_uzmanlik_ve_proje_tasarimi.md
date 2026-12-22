@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Perfusionist](../../../assets/lessons/perfusionist.webp)
+
+> **🔎 Kavram Odağı · Perfusionist** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Perfusionist)
+>
+> *Görsel: Jerry Hecht · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657C-PH.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

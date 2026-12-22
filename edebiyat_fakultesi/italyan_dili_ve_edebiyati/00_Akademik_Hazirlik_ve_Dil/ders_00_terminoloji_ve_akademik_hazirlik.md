@@ -26,6 +26,14 @@ Bu modül, **İtalyan Dili ve Edebiyatı** (İtalyan Filolojisi, Rönesans Metin
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Dante](../../../assets/lessons/dante_alighieri.webp)
+
+> **🔎 Kavram Odağı · Dante** — Dante Alighieri (Mayıs-Haziran 1265, Floransa - 14 Eylül 1321, Ravenna), İtalyan şair ve siyasetçidir. En bilinen eseri, ahirete yapılan bir yolculuğu anlattığı İlahi Komedya'dır (La Divina Commedia). Bu eser Cehennem, Araf ve Cennet isimlerinde üç ciltten oluşmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dante)
+>
+> *Görsel: Antonio Cotti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antonio_Cotti_-_Dante_a_Verona.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

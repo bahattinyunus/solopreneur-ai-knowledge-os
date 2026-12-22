@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Dış temsilcilik](../../assets/lessons/diplomatic_mission.webp)](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_temsilcilik) | [![Peacekeeping](../../assets/lessons/peacekeeping.webp)](https://en.wikipedia.org/wiki/Peacekeeping) | [![Hürmüz Boğazı](../../assets/lessons/strait_of_hormuz.webp)](https://tr.wikipedia.org/wiki/H%C3%BCrm%C3%BCz_Bo%C4%9Faz%C4%B1) | [![Somali'de korsanlık](../../assets/lessons/piracy_off_the_coast_of_somalia.webp)](https://tr.wikipedia.org/wiki/Somali%27de_korsanl%C4%B1k) |
+| :---: | :---: | :---: | :---: |
+| **Dış temsilcilik** | **Peacekeeping** | **Hürmüz Boğazı** | **Somali'de korsanlık** |
+<!-- /uaos:atlas -->

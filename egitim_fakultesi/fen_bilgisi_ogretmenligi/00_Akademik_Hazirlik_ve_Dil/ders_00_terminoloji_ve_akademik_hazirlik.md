@@ -26,6 +26,14 @@ Bu modül, **Fen Bilgisi Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknolo
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Science education](../../../assets/lessons/science_education.webp)
+
+> **🔎 Kavram Odağı · Science education** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Science_education)
+>
+> *Görsel: MiguelS1981 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LABORATORIO_FLEPP.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

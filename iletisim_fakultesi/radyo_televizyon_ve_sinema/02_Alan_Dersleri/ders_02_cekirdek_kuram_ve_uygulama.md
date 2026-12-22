@@ -21,6 +21,14 @@
 | 11–12 | Dijital Strateji, PR ve Kriz | Hedef kitle, kampanya planlama, medya ilişkileri, kriz kiti | Kampanya & kriz iletişim planı |
 | 13–14 | Yayın Hukuku ve Yapım Portfolyosu | Telif, kişilik hakları, festival/yayın dağıtımı | Yayın hazır bitirme yapımı |
 
+<!-- uaos:gorsel -->
+![Film kamerası](../../../assets/lessons/movie_camera.webp)
+
+> **🔎 Kavram Odağı · Film kamerası** — Film kamerası (sine-kamera olarak da bilinir), bir ekranda görüntülenecek hareketli bir görüntü üretmek için film stoğu veya bir görüntü sensörü üzerine hızlı bir şekilde bir dizi fotoğraf çeken bir fotoğraf makinesi türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Film_kameras%C4%B1)
+>
+> *Görsel: Wikimedia Commons · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMAX_camera_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

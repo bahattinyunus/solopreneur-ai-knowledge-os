@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Sağlık hizmeti sistemi](../../../assets/lessons/health_system.webp)
+
+> **🔎 Kavram Odağı · Sağlık hizmeti sistemi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Health_system)
+>
+> *Görsel: Max Roser · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Life_expectancy_vs_healthcare_spending.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

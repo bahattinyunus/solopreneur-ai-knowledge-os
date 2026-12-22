@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Movable type](../../../assets/lessons/movable_type.webp)
+
+> **🔎 Kavram Odağı · Movable type** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Movable_type)
+>
+> *Görsel: Willi Heidelbach · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

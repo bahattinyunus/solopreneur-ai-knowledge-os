@@ -15,6 +15,14 @@ Bu modül, **Türkçe Öğretmenliği** disiplinini ayakta tutan temel aksiyomla
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Türk alfabesi](../../../assets/lessons/turkish_alphabet.webp)
+
+> **🔎 Kavram Odağı · Türk alfabesi** — Türk alfabesi, Türkçenin yazımında kullanılan Latin alfabesi temelli alfabedir. 1 Kasım 1928 tarihli ve 1353 sayılı yasayla tespit ve kabul edilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C3%BCrk_alfabesi)
+>
+> *Görsel: Presidency of the Republic of Turkey · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

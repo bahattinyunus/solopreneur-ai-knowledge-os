@@ -28,6 +28,14 @@ Bu modül, **Bilgisayar Mühendisliği** lisans ve ileri araştırma müfredatı
 | **Determinizm** | Determinism | Aynı girdi ve başlangıç durumu için bir sistemin her çalıştırmada özdeş çıktı üretmesi özelliği. |
 | **Durum Makinesi** | State Machine | Sonlu sayıda durum, girdi alfabesi ve geçiş fonksiyonuyla sistem davranışını modelleyen matematiksel yapı. |
 
+<!-- uaos:gorsel -->
+![Bilgisayar mühendisliği](../../../assets/lessons/computer_engineering.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar mühendisliği** — Bilgisayar mühendisliği, bilgisayar sistemlerinin tasarımı, geliştirilmesi, analizi ve uygulanmasıyla ilgilenen mühendislik dalıdır. Bilgisayar mühendisleri, programlama dilleri, yazılım tasarımı ve yazılım - donanım tümleştirmesi eğitimi alırlar. Yazılımların neyi yapabileceği neyi yapamayacağı (bk. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: ZeptoBars · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:STM32F100C4T6B-HD.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel ve Biçimsel Konvansiyonlar

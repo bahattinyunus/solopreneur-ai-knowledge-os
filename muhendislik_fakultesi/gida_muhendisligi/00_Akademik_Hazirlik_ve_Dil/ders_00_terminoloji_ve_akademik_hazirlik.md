@@ -26,6 +26,14 @@ Bu modül, **Gıda Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Tekstil 
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Gıda mühendisliği](../../../assets/lessons/food_engineering.webp)
+
+> **🔎 Kavram Odağı · Gıda mühendisliği** — Gıda mühendisliği, bilimsel bilgiler ve mühendislik bilgileri yardımıyla gıdaların güvenilir bir şekilde üretimini, hazırlanmasını, işlenmesini, paketlenmesini, dağıtılmasını ve gıdalardan uygun bir şekilde yararlanılmasını sağlayan mühendislik dalıdır. Temel amacı insanların sağlıklı beslenmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C4%B1da_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: KUKA Roboter GmbH, Bachmann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

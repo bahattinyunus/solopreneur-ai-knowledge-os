@@ -15,6 +15,14 @@ Bu modül, **Toprak Bilimi ve Bitki Besleme** disiplinini ayakta tutan temel aks
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Toprak horizonları](../../../assets/lessons/soil_horizon.webp)
+
+> **🔎 Kavram Odağı · Toprak horizonları** — Horizon, kelime anlamı olarak toprağı meydana getiren katmanlara horizon adı verilir. Toprak profiline yüzeyden alta doğru bakıldığında toprağın renk, yapı ve bünye gibi fiziksel özellikleri ile asitlik, besin kapasitesi gibi kimyasal özelliklerinin değiştiği görülür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Toprak_horizonlar%C4%B1)
+>
+> *Görsel: Original: Wilsonbiggs Vector: EssensStrassen · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soil_Horizons.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

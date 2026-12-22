@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Fourth Industrial Revolution](../../../assets/lessons/industry_4_0.webp)
+
+> **🔎 Kavram Odağı · Fourth Industrial Revolution** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Fourth_Industrial_Revolution)
+>
+> *Görsel: ChristophRoser. Please credit "Christoph Roser at AllAboutLean.com". · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Industry_4.0.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

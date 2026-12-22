@@ -12,6 +12,14 @@
 
 Kademe 03, klasik dava ve danışmanlık pratiğinin ötesine geçerek küresel hukuk piyasasının yüksek katma değerli uzmanlık alanlarına odaklanır. **Yapay Zekâ ve Teknoloji Hukuku**, **Uluslararası Ticari ve Yatırım Tahkimi**, **Birleşme-Devralmalar (M&A) ve Rekabet Hukuku** ile **İklim-ESG Regülasyonu** kulvarlarında derinleşen öğrenciler; bir farazi dava (*Moot Court*) veya kapsamlı mevzuat/uyum politikası bitirme projesi tasarlar.
 
+<!-- uaos:gorsel -->
+![Courtroom](../../../assets/lessons/courtroom.webp)
+
+> **🔎 Kavram Odağı · Courtroom** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Courtroom)
+>
+> *Görsel: Adrian Grycuk · CC BY-SA 3.0 pl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 🧭 İleri Hukuk Uzmanlık Kulvarları Karşılaştırma Matrisi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Uydu görüntüleri](../../assets/lessons/satellite_imagery.webp)](https://tr.wikipedia.org/wiki/Uydu_g%C3%B6r%C3%BCnt%C3%BCleri) | [![Geopositioning](../../assets/lessons/geolocation.webp)](https://en.wikipedia.org/wiki/Geopositioning) | [![Arama motoru](../../assets/lessons/web_search_engine.webp)](https://tr.wikipedia.org/wiki/Arama_motoru) |
+| :---: | :---: | :---: |
+| **Uydu görüntüleri** | **Geopositioning** | **Arama motoru** |
+<!-- /uaos:atlas -->

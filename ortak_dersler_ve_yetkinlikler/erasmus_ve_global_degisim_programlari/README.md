@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Erasmus Programı](../../assets/lessons/erasmus_programme.webp)](https://tr.wikipedia.org/wiki/Erasmus_Program%C4%B1) | [![Desiderius Erasmus](../../assets/lessons/erasmus.webp)](https://tr.wikipedia.org/wiki/Desiderius_Erasmus) | [![Öğrenci değişim programı](../../assets/lessons/student_exchange_program.webp)](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci_de%C4%9Fi%C5%9Fim_program%C4%B1) | [![Bologna Üniversitesi](../../assets/lessons/university_of_bologna.webp)](https://tr.wikipedia.org/wiki/Bologna_%C3%9Cniversitesi) |
+| :---: | :---: | :---: | :---: |
+| **Erasmus Programı** | **Desiderius Erasmus** | **Öğrenci değişim programı** | **Bologna Üniversitesi** |
+<!-- /uaos:atlas -->

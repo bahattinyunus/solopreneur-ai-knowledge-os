@@ -26,6 +26,14 @@ Bu modül, **Hızlı Öğrenme Teknikleri** (Meta-Yetkinlikler, Bilişsel Disipl
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Zihin haritası](../../../assets/lessons/mind_map.webp)
+
+> **🔎 Kavram Odağı · Zihin haritası** — Zihin haritası başlangıç olarak anahtar kelimeler ve şekiller kullanılarak gerçekleştirilen bir not tutma tekniği olarak ortaya çıkmıştır. Bu not tutma tekniğinin temelini Exeter Üniversitesi'nden Dr. Gordon Howe ve arkadaşlarının yaptığı araştırma sonuçları oluşturmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Zihin_haritas%C4%B1)
+>
+> *Görsel: Maen K. Househ · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cubital_Fossa2.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

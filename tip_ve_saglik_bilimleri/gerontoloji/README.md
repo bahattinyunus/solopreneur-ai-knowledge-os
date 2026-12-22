@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Gerontoloji](../../assets/lessons/gerontology.webp)](https://tr.wikipedia.org/wiki/Gerontoloji) | [![Yaşlanma](../../assets/lessons/ageing.webp)](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma) | [![Yaş piramidi](../../assets/lessons/population_pyramid.webp)](https://tr.wikipedia.org/wiki/Ya%C5%9F_piramidi) | [![Alzheimer hastalığı](../../assets/lessons/alzheimer_s_disease.webp)](https://tr.wikipedia.org/wiki/Alzheimer_hastal%C4%B1%C4%9F%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Gerontoloji** | **Yaşlanma** | **Yaş piramidi** | **Alzheimer hastalığı** |
+<!-- /uaos:atlas -->

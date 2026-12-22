@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Aksiyon potansiyeli](../../../assets/lessons/action_potential.webp)
+
+> **🔎 Kavram Odağı · Aksiyon potansiyeli** — Elektrofizyolojide, aksiyon potansiyel, bir hücrenin elektriksel zar potansiyelinin kısa bir süre içinde aniden yükselmesi ve azalmasıdır. Aksiyon potansiyeli, zar potansiyeli olarak adlandırılan hayvan hücrelerinde birkaç türde meydana gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Aksiyon_potansiyeli)
+>
+> *Görsel: Christinelmiller · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Resting_Potential.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Dilbilim](../../assets/lessons/linguistics.webp)](https://tr.wikipedia.org/wiki/Dilbilim) | [![Uluslararası Fonetik Alfabe](../../assets/lessons/international_phonetic_alphabet.webp)](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Fonetik_Alfabe) | [![Rosetta Taşı](../../assets/lessons/rosetta_stone.webp)](https://tr.wikipedia.org/wiki/Rosetta_Ta%C5%9F%C4%B1) | [![Dil ailesi](../../assets/lessons/language_family.webp)](https://tr.wikipedia.org/wiki/Dil_ailesi) |
+| :---: | :---: | :---: | :---: |
+| **Dilbilim** | **Uluslararası Fonetik Alfabe** | **Rosetta Taşı** | **Dil ailesi** |
+<!-- /uaos:atlas -->

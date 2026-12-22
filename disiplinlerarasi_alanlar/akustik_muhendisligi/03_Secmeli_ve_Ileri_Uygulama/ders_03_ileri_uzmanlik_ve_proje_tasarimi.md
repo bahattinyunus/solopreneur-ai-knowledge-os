@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Konser salonları listesi](../../../assets/lessons/concert_hall.webp)
+
+> **🔎 Kavram Odağı · Konser salonları listesi** — Konser salonu özellikle enstrümantal müzik için icra yeri olarak kullanılan kültürel alanların bulunduğu binadır. Çoğu konser salonu birkaç diğer konser salonuyla beraber aynı sahne sanatları merkezi içinde yer alır ve uygun olduğu yerde sanat merkezi ismiyle birlikte geçer. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konser_salonlar%C4%B1_listesi)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teatro_dal_Verme_Interior_Circa_1875.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

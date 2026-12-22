@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Tahvil](../../../assets/lessons/bond_finance.webp)
+
+> **🔎 Kavram Odağı · Tahvil** — Tahvil, anonim şirketlerin kaynak bulmak amacıyla, ticaret ya da sermaye piyasası kanunlarına göre, itibarî kıymetleri eşit ve ibareleri aynı olmak üzere çıkardıkları, vadesi bir yıldan uzun borç senedidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tahvil)
+>
+> *Görsel: Jacob Cornelisz. van Neck (Necq) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

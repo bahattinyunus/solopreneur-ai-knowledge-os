@@ -15,6 +15,14 @@ Bu modül, **Evde Hasta Bakımı** disiplinini ayakta tutan temel aksiyomları, 
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Hastabakıcı](../../../assets/lessons/caregiver.webp)
+
+> **🔎 Kavram Odağı · Hastabakıcı** — Hastabakıcı, hastanelerde doktorun hastaların tedavisiyle ilgili emirlerini yerine getiren ve hemşirelere yardım eden görevli. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hastabak%C4%B1c%C4%B1)
+>
+> *Görsel: Hauoratrust · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St_John_of_God_Hauora_Trust.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

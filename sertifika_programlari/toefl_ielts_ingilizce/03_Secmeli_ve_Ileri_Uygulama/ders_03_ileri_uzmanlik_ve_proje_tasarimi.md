@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Oxford English Dictionary](../../../assets/lessons/oxford_english_dictionary.webp)
+
+> **🔎 Kavram Odağı · Oxford English Dictionary** — Oxford English Dictionary (OED), İngilizceden İngilizceye açıklamalı sözlük. İlk sürümü, A New English Dictionary on Historical Principles'ın düzeltilmiş ve geliştirilmiş hâlidir. İlk kez 1 Şubat 1884'te yayımlanmaya başladı. 19 Nisan 1928'e kadar, 12. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Oxford_English_Dictionary)
+>
+> *Görsel: Dan (mrpolyonymous on Flickr) · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

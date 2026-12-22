@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Blister paketi](../../../assets/lessons/blister_pack.webp)
+
+> **🔎 Kavram Odağı · Blister paketi** — Blister, tablet veya kapsüllerin korunmasını sağlayan bir ambalaj çeşididir. İçerisindeki ürünü nem, toz, mikroorganizma gibi dış etmenlerden uzun süre korur. Şeffaf olduğu gibi, saydam olmayan blisterler ürünü gün ışığından korumada etkilidir. Blister Ambalajlarda PVC ve PET hammadde kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Blister_paketi)
+>
+> *Görsel: Michiel4 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pharmaceutical_Blister_Pack_b.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

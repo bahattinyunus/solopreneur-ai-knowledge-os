@@ -15,6 +15,14 @@ Bu modül, **Siyaset Bilimi ve Kamu Yönetimi** disiplinini ayakta tutan temel a
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Parlamento](../../../assets/lessons/parliament.webp)
+
+> **🔎 Kavram Odağı · Parlamento** — Parlamento ya da yasama kurulu, birincil görevi yürütmeyi denetlemek olan, yasama gücüne ve yetkisine sahip meclis veya meclislerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Parlamento)
+>
+> *Görsel: UK government · OGL 3 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_of_Commons_2010.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

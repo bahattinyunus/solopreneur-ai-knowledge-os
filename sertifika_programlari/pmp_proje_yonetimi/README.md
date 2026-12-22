@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Proje yönetimi](../../assets/lessons/project_management.webp)](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi) | [![Gantt çizelgesi](../../assets/lessons/gantt_chart.webp)](https://tr.wikipedia.org/wiki/Gantt_%C3%A7izelgesi) | [![Work breakdown structure](../../assets/lessons/work_breakdown_structure.webp)](https://en.wikipedia.org/wiki/Work_breakdown_structure) | [![Kritik yol metodu](../../assets/lessons/critical_path_method.webp)](https://en.wikipedia.org/wiki/Critical_path_method) |
+| :---: | :---: | :---: | :---: |
+| **Proje yönetimi** | **Gantt çizelgesi** | **Work breakdown structure** | **Kritik yol metodu** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hemşirelik](../../assets/lessons/nursing.webp)](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik) | [![Florence Nightingale](../../assets/lessons/florence_nightingale.webp)](https://tr.wikipedia.org/wiki/Florence_Nightingale) | [![Yoğun bakım ünitesi](../../assets/lessons/intensive_care_unit.webp)](https://en.wikipedia.org/wiki/Intensive_care_unit) | [![Stetoskop](../../assets/lessons/stethoscope.webp)](https://tr.wikipedia.org/wiki/Stetoskop) |
+| :---: | :---: | :---: | :---: |
+| **Hemşirelik** | **Florence Nightingale** | **Yoğun bakım ünitesi** | **Stetoskop** |
+<!-- /uaos:atlas -->

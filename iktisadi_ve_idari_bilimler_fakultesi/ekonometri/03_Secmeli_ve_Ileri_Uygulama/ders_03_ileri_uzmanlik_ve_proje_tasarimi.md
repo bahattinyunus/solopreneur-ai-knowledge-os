@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Lineer regresyon](../../../assets/lessons/linear_regression.webp)
+
+> **🔎 Kavram Odağı · Lineer regresyon** — İstatistikte lineer regresyon veya doğrusal regresyon, skaler bir yanıt ile bir veya daha fazla açıklayıcı değişken (bağımlı ve bağımsız değişkenler) arasındaki ilişkiyi modellemek için kullanılan doğrusal bir yaklaşımdır. Bir açıklayıcı değişkenin durumu, basit doğrusal regresyon olarak adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lineer_regresyon)
+>
+> *Görsel: Krishnavedala · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linear_least_squares_example2.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -15,6 +15,14 @@ Bu modül, **İspanyol Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiy
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Miguel de Cervantes](../../../assets/lessons/miguel_de_cervantes.webp)
+
+> **🔎 Kavram Odağı · Miguel de Cervantes** — Miguel de Cervantes Saavedra (29 Eylül 1547 - 22 Nisan 1616), İspanyol romancı, şair ve oyun yazarıdır. Modern Avrupa'nın ilk romanı olarak kabul edilen başyapıtı Don Kişot, Batı edebiyatının klasikleri arasında yer alır ve bugüne kadar yazılmış en iyi kurgusal eserlerden biri sayılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Miguel_de_Cervantes)
+>
+> *Görsel: Attributed to Juan de Jáuregui · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

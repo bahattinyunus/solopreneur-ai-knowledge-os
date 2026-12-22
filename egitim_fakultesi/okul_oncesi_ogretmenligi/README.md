@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Okul öncesi eğitim](../../assets/lessons/preschool.webp)](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) | [![Anaokulu](../../assets/lessons/kindergarten.webp)](https://tr.wikipedia.org/wiki/Anaokulu) | [![Montessori eğitim yöntemi](../../assets/lessons/montessori_education.webp)](https://tr.wikipedia.org/wiki/Montessori_e%C4%9Fitim_y%C3%B6ntemi) | [![Oyun](../../assets/lessons/play_activity.webp)](https://tr.wikipedia.org/wiki/Oyun_%28aktivite%29) |
+| :---: | :---: | :---: | :---: |
+| **Okul öncesi eğitim** | **Anaokulu** | **Montessori eğitim yöntemi** | **Oyun** |
+<!-- /uaos:atlas -->

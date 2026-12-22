@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Metro](../../../assets/lessons/rapid_transit.webp)
+
+> **🔎 Kavram Odağı · Metro** — Metro, genellikle kentsel alanlarda bulunan yüksek kapasiteli toplu taşıma türüdür. Otobüslerden, fünikülerden veya tramvaylardan farklı olarak, genellikle metro sistemleri özel bir geçiş hakkı üzerinde çalışan, yayalar veya diğer araçlar tarafından erişilemeyen ve tünellerde bulunan demiryollarıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Metro)
+>
+> *Görsel: LERK · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seoul-metro-2009-20180916-103548.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

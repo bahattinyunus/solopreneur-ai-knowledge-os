@@ -26,6 +26,14 @@ Bu modül, **Tarım Makineleri ve Teknolojileri Mühendisliği** (Tarım, Ziraat
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Traktör](../../../assets/lessons/tractor.webp)
+
+> **🔎 Kavram Odağı · Traktör** — Traktör, tarla, bahçe, bağlarda ve şehirlerin parklarında kullanılan tarım aletlerine (pulluk, orak makinesi, mibzer, pülverizatör, ekin biçme makinesi vb.) çekicilik yapan kendinden itimli motoru olan kara taşıtıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Trakt%C3%B6r)
+>
+> *Görsel: Mulad · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ford_8N.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

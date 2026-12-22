@@ -26,6 +26,14 @@ Bu modül, **Cisco CCNA / CCNP** (Cisco CCNA / CCNP Ağ Yönlendirme, Anahtarlam
 | **Uyumluluk Denetimi** | Compliance Audit | Sistemlerin politika ve düzenleyici kurallarla doğrulanması. |
 | **Performans Tabanlı Soru** | PBQ / Lab | Teorik şık yerine canlı senaryo yapılandırması isteyen sınav bölümü. |
 
+<!-- uaos:gorsel -->
+![Yönlendirici](../../../assets/lessons/router_computing.webp)
+
+> **🔎 Kavram Odağı · Yönlendirici** — Yönlendirici (İngilizce: router), aynı ağ iletişim kurallarını kullanan iki bilgisayar ağı arasında veri çerçevelerinin iletimini sağlayan ağ donanımıdır. Yönlendirme için OSI yedi katman modelinin üçüncüsü olan ağ katmanı kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%B6nlendirici)
+>
+> *Görsel: The original uploader was Redfox hq at Romanian Wikipedia. · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ASR9006.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

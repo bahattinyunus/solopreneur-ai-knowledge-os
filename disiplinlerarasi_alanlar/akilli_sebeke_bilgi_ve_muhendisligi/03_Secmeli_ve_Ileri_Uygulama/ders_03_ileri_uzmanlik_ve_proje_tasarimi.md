@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Elektrik iletim hattı](../../../assets/lessons/electric_power_transmission.webp)
+
+> **🔎 Kavram Odağı · Elektrik iletim hattı** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Electric_power_transmission)
+>
+> *Görsel: Varistor60 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:500kV_3-Phase_Transmission_Lines.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

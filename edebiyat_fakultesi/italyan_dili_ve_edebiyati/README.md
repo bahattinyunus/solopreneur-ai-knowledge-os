@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Dante](../../assets/lessons/dante_alighieri.webp)](https://tr.wikipedia.org/wiki/Dante) | [![İlahi Komedya](../../assets/lessons/divine_comedy.webp)](https://tr.wikipedia.org/wiki/%C4%B0lahi_Komedya) | [![İtalyan edebiyatı](../../assets/lessons/italian_literature.webp)](https://tr.wikipedia.org/wiki/%C4%B0talyan_edebiyat%C4%B1) | [![Petrarca](../../assets/lessons/petrarch.webp)](https://tr.wikipedia.org/wiki/Petrarca) |
+| :---: | :---: | :---: | :---: |
+| **Dante** | **İlahi Komedya** | **İtalyan edebiyatı** | **Petrarca** |
+<!-- /uaos:atlas -->

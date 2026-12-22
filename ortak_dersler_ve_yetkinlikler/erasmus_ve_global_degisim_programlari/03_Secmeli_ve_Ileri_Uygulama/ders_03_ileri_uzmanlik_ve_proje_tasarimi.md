@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Bologna Üniversitesi](../../../assets/lessons/university_of_bologna.webp)
+
+> **🔎 Kavram Odağı · Bologna Üniversitesi** — Bologna Üniversitesi (İtalyanca: Alma Mater Studiorum - Università di Bologna, İngilizce: University of Bologna, UNIBO) İtalya'nın Bologna şehrinde bulunan bir araştırma üniversitesidir. 1088 yılında organize bir öğrenci loncası (dolayısıyla studiorum) tarafından kurulan, dünyada sürekli faaliyet gösteren en eski üniversitedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bologna_%C3%9Cniversitesi)
+>
+> *Görsel: Vectorized by User:Nandhp · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seal_of_the_University_of_Bologna.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

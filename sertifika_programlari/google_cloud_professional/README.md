@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Google data centers](../../assets/lessons/google_data_centers.webp)](https://en.wikipedia.org/wiki/Google_data_centers) | [![Kubernetes](../../assets/lessons/kubernetes.webp)](https://tr.wikipedia.org/wiki/Kubernetes) | [![Sanal makine](../../assets/lessons/virtual_machine.webp)](https://tr.wikipedia.org/wiki/Sanal_makine) |
+| :---: | :---: | :---: |
+| **Google data centers** | **Kubernetes** | **Sanal makine** |
+<!-- /uaos:atlas -->

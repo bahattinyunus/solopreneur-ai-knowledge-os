@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Partisyon](../../../assets/lessons/sheet_music.webp)
+
+> **🔎 Kavram Odağı · Partisyon** — Partisyon; orkestra, oda müziği topluluğu, koro, bando gibi topluluklar için yazılan eserlerin bir bütün halinde görülmesini sağlayan notadır. Partisyonda bulunan bir çalgının tek bir çalgının ya da grup olarak çalınan bir enstrümanın notasına parti denir. Örneğin: Flüt partisi ya da birinci keman partisi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Partisyon)
+>
+> *Görsel: Johann Sebastian Bach · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DwtkII-as-dur-fuga.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

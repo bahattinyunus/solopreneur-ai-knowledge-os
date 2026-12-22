@@ -26,6 +26,14 @@ Bu modül, **İşletme** (İşletme, Yönetim, Strateji, Ticaret ve Lojistik Bil
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![İşletme yönetimi](../../../assets/lessons/business_administration.webp)
+
+> **🔎 Kavram Odağı · İşletme yönetimi** — İşletme yönetimi, bir şirket ve işletmenin yönetimidir. İş operasyonlarını kontrolü ve denetiminin tüm yönlerini içerir. Yönetim ve liderlik açısından muhasebe, finans, proje yönetimi ve pazarlamayı içeren alanları da kapsar. Henri Fayol (1841-1925), yöneticinin bu "işlevlerini" "idarenin beş öğesi" olarak tanımlamıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fletme_y%C3%B6netimi)
+>
+> *Görsel: Original: MisterMatt Vector: MesserWoland · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Society.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

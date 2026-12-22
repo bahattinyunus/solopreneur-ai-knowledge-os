@@ -17,6 +17,10 @@ sys.path.insert(0,os.path.join(ROOT,'scripts'))
 from common_metadata import CONTAINER_META
 idx=json.load(open(R+'curriculum_index.json'))
 imgs=json.load(open(R+'department_images.json'))
+# Lesson illustrations (assets/lessons/manifest.json, written by scripts/fetch_lesson_visuals.py).
+man_path=R+'lessons/manifest.json'
+man=json.load(open(man_path,encoding='utf8')) if os.path.isfile(man_path) else {'topics':{},'departments':{}}
+atlas=collections.defaultdict(dict)
 def strip_emoji(t):
     return re.sub(r'^[^\wÇĞİÖŞÜçğıöşü]+','',t).strip()
 facs=collections.OrderedDict()
@@ -30,6 +34,12 @@ for x in idx:
         u=im['url'].split('?')[0]
         m=re.match(r'https://thumb\.wikimedia\.org/wikipedia/commons/thumb/(.+)/960px-(.+)$',u)
         if m: d['wm']=m.group(1)+'|'+m.group(2)
+    tops=[man['topics'][t] for t in man['departments'].get(x['container']+'/'+x['slug'],[]) if t in man['topics']]
+    if tops:
+        # The cover is the first landscape picture that came straight from the article.
+        wide=[t for t in tops if not t.get('fallback') and t['width']>=t['height']]
+        d['cover']=(wide or tops)[0]['file']
+    atlas[x['container']][x['slug']]=[[t['file'],t['title'],t.get('summary',''),t['artist'],t['license'],t['source'],t['page'],t['width'],t['height']] for t in tops]
     f['depts'].append(d)
     for p in x['research_papers']:
         monos.append({'title':p['title'],'focus':p['focus'],'path':p['path'],'faculty':x['container'],'dept':x['slug'],'deptName':x['name']})
@@ -40,6 +50,13 @@ for x in idx:
 for f in os.listdir(O+'faculties'): os.remove(O+'faculties/'+f)
 for k,v in detail.items():
     json.dump(v,open(O+'faculties/%s.json'%k,'w'),ensure_ascii=False,separators=(',',':'))
+os.makedirs(O+'atlas',exist_ok=True)
+for f in os.listdir(O+'atlas'): os.remove(O+'atlas/'+f)
+for k,v in atlas.items():
+    json.dump(v,open(O+'atlas/%s.json'%k,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+HIGHLIGHTS='hubble_space_telescope mona_lisa gobekli_tepe international_space_station the_school_of_athens large_hadron_collider selimiye_mosque mandelbrot_set coral_reef dna wind_turbine rosetta_stone'.split()
+highlights=[[man['topics'][h]['file'],man['topics'][h]['title']] for h in HIGHLIGHTS if h in man['topics']]
+atlas_total=sum(len(v) for a in atlas.values() for v in a.values())
 # pantheon
 lines=open(os.path.join(ROOT,'readme.md'),encoding='utf8').read().split('\n')
 pan=[];cur=None
@@ -53,13 +70,16 @@ for l in lines[start:end]:
     if m and cur: cur['quotes'].append({'text':m.group(1),'author':m.group(2)})
 print([(p['title'],len(p['quotes'])) for p in pan])
 ts='// Generated from the repository index (assets/curriculum_index.json). Do not edit by hand.\n'
-ts+='export type Dept = { slug: string; name: string; modules: number; monographs: number; img?: string; wm?: string };\n'
+ts+='export type Dept = { slug: string; name: string; modules: number; monographs: number; img?: string; wm?: string; cover?: string };\n'
 ts+='export type UnitKind = "fakulte" | "myo" | "alan" | "sertifika" | "ortak";\n'
 ts+='export type Faculty = { slug: string; title: string; kind: UnitKind; summary: string; depts: Dept[] };\n'
 ts+='export type Monograph = { title: string; focus: string; path: string; faculty: string; dept: string; deptName: string };\n'
 ts+='export type PantheonGroup = { title: string; quotes: { text: string; author: string }[] };\n'
 ts+='export const FACULTIES: Faculty[] = '+json.dumps(list(facs.values()),ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='export const MONOGRAPHS: Monograph[] = '+json.dumps(monos,ensure_ascii=False,separators=(',',':'))+';\n'
+ts+='/** Lesson illustrations: how many are placed in lessons, and a few to show on the home page. */\n'
+ts+='export const ATLAS_TOTAL = %d;\n'%atlas_total
+ts+='export const ATLAS_HIGHLIGHTS: [file: string, title: string][] = '+json.dumps(highlights,ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='export const PANTHEON: PantheonGroup[] = '+json.dumps(pan,ensure_ascii=False,separators=(',',':'))+';\n'
 open(O+'catalog.generated.ts','w',encoding='utf8').write(ts)
 legacy=json.load(open(R+'legacy_paths.json',encoding='utf8'))

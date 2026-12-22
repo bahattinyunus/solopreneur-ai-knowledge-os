@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kuramsal & Hesaplamalı Modelleme** | Sayısal simülasyon, diferansiyel modeller ve veri bilimi | Açık kaynak simülasyon paketi |
 | **Bilim İletişimi & Politika** | Bilimsel veri sentezi, raporlama ve doğa politikası | Kanıt temelli politika özeti |
 
+<!-- uaos:gorsel -->
+![Gözlemevi](../../../assets/lessons/observatory.webp)
+
+> **🔎 Kavram Odağı · Gözlemevi** — Gözlemevi ya da Rasathane; rasat gözlem, hane ise ev anlamına gelir. Uzaydaki her çeşit değişikliği gözlemlemek, veriler toplamak, incelemek için kurulabilirler. Rasathaneler yıldızların hareketlerini gözlemek için kurulmuşlardır. Rasathaneler uzayı gözlemlemek için yapılırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%B6zlemevi)
+>
+> *Görsel: Adusha · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Royal_observatory_Greenwich.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

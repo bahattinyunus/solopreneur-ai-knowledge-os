@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Film](../../assets/lessons/film.webp)](https://tr.wikipedia.org/wiki/Film) | [![Televizyon stüdyosu](../../assets/lessons/television_studio.webp)](https://tr.wikipedia.org/wiki/Televizyon_st%C3%BCdyosu) | [![Film kamerası](../../assets/lessons/movie_camera.webp)](https://tr.wikipedia.org/wiki/Film_kameras%C4%B1) | [![Radyo yayıncılığı](../../assets/lessons/radio_broadcasting.webp)](https://tr.wikipedia.org/wiki/Radyo_yay%C4%B1nc%C4%B1l%C4%B1%C4%9F%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Film** | **Televizyon stüdyosu** | **Film kamerası** | **Radyo yayıncılığı** |
+<!-- /uaos:atlas -->

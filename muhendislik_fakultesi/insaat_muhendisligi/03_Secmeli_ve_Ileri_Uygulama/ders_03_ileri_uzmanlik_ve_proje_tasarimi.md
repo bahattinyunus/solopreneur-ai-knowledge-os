@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Geomatik, CBS ve Uzaktan Algılama** | LiDAR, uydu fotogrametrisi ve afet risk haritalama | Otomatik CBS risk portalı |
 | **Su ve Çevre Teknolojileri** | Döngüsel su ekonomisi, katı atık, hava kalitesi ve arıtma | Entegre havza/arıtma modeli |
 
+<!-- uaos:gorsel -->
+![Baraj](../../../assets/lessons/dam.webp)
+
+> **🔎 Kavram Odağı · Baraj** — Baraj, eski zamanlardan beri insanlığın su ihtiyacını karşılamak ve tarımsal alanların sulanması amacıyla inşa edilen su yapılarıdır. Günümüzün modern barajları stratejik öneme sahiplerdir. Çünkü; Enerji üretiminde gelişmekte olan ülkelerde büyük pay sahibidirler. Ülkenin tarımsal hayatı için büyük önem taşırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Baraj)
+>
+> *Görsel: Wiki Commons users Qurren at… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takato_Dam.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

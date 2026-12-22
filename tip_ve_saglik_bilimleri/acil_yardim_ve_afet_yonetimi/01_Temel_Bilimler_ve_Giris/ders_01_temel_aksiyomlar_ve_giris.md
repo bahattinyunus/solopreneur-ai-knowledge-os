@@ -12,6 +12,14 @@
 
 Kademe 01, afet riskinin matematiksel modellenmesini, sismik ve hidrometeorolojik tehlike fiziğini ve kriz anında kaosu önleyen Olay Komuta Sistemi (ICS) yapısal ilkelerini kurar.
 
+<!-- uaos:gorsel -->
+![Ambulans](../../../assets/lessons/ambulance.webp)
+
+> **🔎 Kavram Odağı · Ambulans** — Ambulans ya da cankurtaran, acil sağlık hizmetleri yapmak, hastaneler arasında ya da hastaneye ulaştırmak amacıyla hasta veya yaralı taşımaya yarayan bir çeşit özel donanımlı motorlu panelvan türü araç. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ambulans)
+>
+> *Görsel: AleWi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stockholm,_ambulans,_2014,_21.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Afet Biliminin Temel Aksiyomları

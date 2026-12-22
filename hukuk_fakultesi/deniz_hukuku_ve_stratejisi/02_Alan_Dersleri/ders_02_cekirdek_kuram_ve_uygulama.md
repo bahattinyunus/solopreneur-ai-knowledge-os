@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Karasuları](../../../assets/lessons/territorial_waters.webp)
+
+> **🔎 Kavram Odağı · Karasuları** — Karasuları, egemen bir devletin kara topraklarına bitişik, genişliğini uluslararası hukuka göre kendisinin belirlediği, hakimiyeti kıyı devletine ait olan deniz alanını belirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Karasular%C4%B1)
+>
+> *Görsel: U.S. Department of State as modified by NOAA to add Three Nautical… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maritime_Zones_under_International_Law.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

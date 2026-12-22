@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Balık işleme](../../assets/lessons/fish_processing.webp)](https://tr.wikipedia.org/wiki/Bal%C4%B1k_i%C5%9Fleme) | [![Balık pazarı](../../assets/lessons/fish_market.webp)](https://tr.wikipedia.org/wiki/Bal%C4%B1k_pazar%C4%B1) | [![Trawling](../../assets/lessons/trawling.webp)](https://en.wikipedia.org/wiki/Trawling) | [![Kültür balıkçılığı](../../assets/lessons/aquaculture.webp)](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Balık işleme** | **Balık pazarı** | **Trawling** | **Kültür balıkçılığı** |
+<!-- /uaos:atlas -->

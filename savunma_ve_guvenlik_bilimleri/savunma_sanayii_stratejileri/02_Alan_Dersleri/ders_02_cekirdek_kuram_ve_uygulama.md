@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Baykar Bayraktar TB2](../../../assets/lessons/baykar_bayraktar_tb2.webp)
+
+> **🔎 Kavram Odağı · Baykar Bayraktar TB2** — Baykar Bayraktar TB2 (Taktik Blok 2),Türkiye merkezli Baykar Teknoloji tarafından üretilen silahlı insansız hava aracıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Baykar_Bayraktar_TB2)
+>
+> *Görsel: Bayhaluk · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_Runway.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

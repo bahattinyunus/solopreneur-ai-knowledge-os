@@ -15,6 +15,14 @@ Bu modül, **Gemi Makineleri İşletme Mühendisliği** disiplinini ayakta tutan
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Gemi makineleri](../../../assets/lessons/marine_propulsion.webp)
+
+> **🔎 Kavram Odağı · Gemi makineleri** — Gemi makineleri, bir geminin ilerlemesini sağlayan gücü ve ihtiyaç duyulan elektriği, suyu, buharı üreten; kullanılan, ihtiyaç duyulan ya da atık olan her türlü akışkanın dolaşımını, ısı değişimini, arıtılmasını ve bertarafını sağlayan; yüklerin transferini sağlayan; seyir halinde, limanda veya demirleme esnasında geminin… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gemi_makineleri)
+>
+> *Görsel: Nimbus227 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RR_Marine_Spey_RRHT_Derby.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

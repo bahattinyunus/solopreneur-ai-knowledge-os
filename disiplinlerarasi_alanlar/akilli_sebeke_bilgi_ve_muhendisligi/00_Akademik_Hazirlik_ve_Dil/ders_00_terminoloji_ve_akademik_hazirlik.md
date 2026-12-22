@@ -26,6 +26,14 @@ Bu modül, **Akıllı Şebeke Bilgi ve Mühendisliği** (Elektrik, Elektronik, S
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Akıllı şebeke](../../../assets/lessons/smart_grid.webp)
+
+> **🔎 Kavram Odağı · Akıllı şebeke** — Akıllı şebekeler, içlerinde çeşitli işlemlerin yürütüldüğü, akıllı sayaçlar ile enerji ölçümlerinin yapıldığı ve yenilenebilir enerji kaynakları ile birlikte diğer verimli enerji kaynaklarının bulunduğu bir çeşit elektrik şebekeleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_%C5%9Febeke)
+>
+> *Görsel: Bartz/Stockmar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Staying_big_or_getting_smaller.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

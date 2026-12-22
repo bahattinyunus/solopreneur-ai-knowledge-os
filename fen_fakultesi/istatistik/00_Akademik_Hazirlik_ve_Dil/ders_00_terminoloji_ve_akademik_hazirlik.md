@@ -26,6 +26,14 @@ Bu modül, **İstatistik** (Matematik, İstatistik, Olasılık ve Aktüerya Bili
 | **Kuyruk Riski (VaR/CVaR)** | Tail Risk | Ekstrem kayıp olasılıklarını ölçen aktüeryal ve finansal risk metrikleri. |
 | **İzomorfi** | Isomorphism | İki cebirsel veya topolojik yapının tüm işlemlerini koruyan birebir eşleşme. |
 
+<!-- uaos:gorsel -->
+![İstatistik](../../../assets/lessons/statistics.webp)
+
+> **🔎 Kavram Odağı · İstatistik** — İstatistik veya sayım bilimi, belirli bir amaç için veri toplama, tablo ve grafiklerle özetleme, sonuçları yorumlama, sonuçların güven derecelerini açıklama, örneklerden elde edilen sonuçları kitle için genelleme, özellikler arasındaki ilişkiyi araştırma, çeşitli konularda geleceğe ilişkin tahmin yapma, deney düzenleme ve… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0statistik)
+>
+> *Görsel: Д.Ильин: vectorization · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Standard_Normal_Distribution-en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

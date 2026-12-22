@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Bütünleştirme](../../../assets/lessons/inclusion_education.webp)
+
+> **🔎 Kavram Odağı · Bütünleştirme** — Eğitimde Bütünleştirme veya Toplumsallaşma, tüm öğrencilerin eğitime ve öğrenmeye eşit erişim ve fırsatlara sahip olmasını sağlayan bir yaklaşımdır .Bütünleştirme yaklaşımı, özel eğitim bağlamında, bireyselleştirilmiş eğitim programı gibi uygulamalarla birlikte ortaya çıkmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnle%C5%9Ftirme_%28e%C4%9Fitim%29)
+>
+> *Görsel: International Citizen Service · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Students_in_Ghana_in_a_parade_for_inclusive_education.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

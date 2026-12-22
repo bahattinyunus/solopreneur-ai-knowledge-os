@@ -26,6 +26,14 @@ Bu modül, **Turizm Rehberliği** (Spor Bilimleri, Turizm, Konaklama ve Gastrono
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Rehber](../../../assets/lessons/tour_guide.webp)
+
+> **🔎 Kavram Odağı · Rehber** — Rehber veya profesyonel turist rehberi, turistlere seçtikleri dilde tarih, kültür, coğrafya, sanat ve doğa gibi konularda bilgi sunarak gezi programlarını yürüten kişidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Rehber)
+>
+> *Görsel: Si Griffiths · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tour_Guide.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

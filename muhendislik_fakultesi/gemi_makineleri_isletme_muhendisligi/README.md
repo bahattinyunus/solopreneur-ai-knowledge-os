@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Engine room](../../assets/lessons/engine_room.webp)](https://en.wikipedia.org/wiki/Engine_room) | [![Gemi makineleri](../../assets/lessons/marine_propulsion.webp)](https://tr.wikipedia.org/wiki/Gemi_makineleri) | [![Dizel motor](../../assets/lessons/diesel_engine.webp)](https://tr.wikipedia.org/wiki/Dizel_motor) |
+| :---: | :---: | :---: |
+| **Engine room** | **Gemi makineleri** | **Dizel motor** |
+<!-- /uaos:atlas -->

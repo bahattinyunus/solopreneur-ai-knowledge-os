@@ -26,6 +26,14 @@ Bu modül, **İmalat Mühendisliği** (Makine, Mekanik, Termodinamik ve İmalat 
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![İmalat mühendisliği](../../../assets/lessons/manufacturing_engineering.webp)
+
+> **🔎 Kavram Odağı · İmalat mühendisliği** — İmalat mühendisliği veya diğer adıyla üretim mühendisliği temel olarak, soyut halde bulunan tasarımı en nitelikli, en hızlı ve en düşük maliyetle somut hale getirme becerisini kazandırmayı amaçlayan mühendislik dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0malat_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Howard R. Hollem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B-24_bomber_at_Willow_Run.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

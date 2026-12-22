@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Haiku](../../../assets/lessons/haiku.webp)
+
+> **🔎 Kavram Odağı · Haiku** — Haiku (Japonca 俳句, Türkçesi eğlenceli mısra) bugün tüm dünyada meşhur olan geleneksel bir Japon şiir türüdür. Dünyanın en kısa şiir türü sayılır. En önemli haiku şairleri arasında Matsuo Bashō (1644-1694), Yosa Buson (1716-1783), Kobayashi Issa (1763-1827) ve Masaoka Shiki (1867-1902) gösterilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Haiku)
+>
+> *Görsel: Matsuo Basho · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basho_Horohoroto.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

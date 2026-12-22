@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kimya mühendisliği](../../assets/lessons/chemical_engineering.webp)](https://tr.wikipedia.org/wiki/Kimya_m%C3%BChendisli%C4%9Fi) | [![Petrol rafinerisi](../../assets/lessons/oil_refinery.webp)](https://tr.wikipedia.org/wiki/Petrol_rafinerisi) | [![Damıtma](../../assets/lessons/distillation.webp)](https://tr.wikipedia.org/wiki/Dam%C4%B1tma) | [![Kimyasal reaktör](../../assets/lessons/chemical_reactor.webp)](https://tr.wikipedia.org/wiki/Kimyasal_reakt%C3%B6r) |
+| :---: | :---: | :---: | :---: |
+| **Kimya mühendisliği** | **Petrol rafinerisi** | **Damıtma** | **Kimyasal reaktör** |
+<!-- /uaos:atlas -->

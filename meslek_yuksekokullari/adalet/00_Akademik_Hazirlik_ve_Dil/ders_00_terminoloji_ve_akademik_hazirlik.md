@@ -26,6 +26,14 @@ Bu modül, **Adalet** (Uygulamalı Sosyal, İdari, Adalet, Güvenlik ve Hizmet P
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Mahkeme](../../../assets/lessons/court.webp)
+
+> **🔎 Kavram Odağı · Mahkeme** — Mahkeme, taraflar arasındaki hukukî anlaşmazlıkları (davaları) hukukun üstünlüğüne uygun olarak sivil ya da askerî, adlî veya idarî konularda adaleti sağlamak üzere yetkilendirilmiş, toplum yapısına ve kültüre göre değişiklikler gösterebilen bir yargılama formudur. Mahkemeler genellikle bir devlet kurumu şeklinde teşkilatlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mahkeme)
+>
+> *Görsel: Thomas Rowlandson and Augustus Pugin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

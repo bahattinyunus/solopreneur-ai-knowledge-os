@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Aktüerya ve Kantitatif Risk** | Hayat/hayat dışı sigorta, VaR/CVaR ve rezerv modelleme | Solvency uyumlu risk raporu |
 | **Optimizasyon & Sayısal Analiz** | Dışbükey optimizasyon, FEM/FDM ve bilimsel hesaplama | Yakınsama analizi kodu |
 
+<!-- uaos:gorsel -->
+![Histogram](../../../assets/lessons/histogram.webp)
+
+> **🔎 Kavram Odağı · Histogram** — Histogram, gruplandırılmış bir veri dağılımının sütun grafiğiyle gösterimidir. Diğer bir ifadeyle, tekrarlı sayılardan oluşan verilerin, uygulanan işlemlerden sonra önce tabloya, tablodan yararlanarak grafiğe aktarılması, yani veri gruplarının grafiğinin dikdörtgen sütunlar halinde gösterilmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Histogram)
+>
+> *Görsel: Wikimedia Commons · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Black_cherry_tree_histogram.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

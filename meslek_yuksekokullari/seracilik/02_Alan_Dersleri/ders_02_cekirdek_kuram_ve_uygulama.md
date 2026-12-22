@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Domates](../../../assets/lessons/tomato.webp)
+
+> **🔎 Kavram Odağı · Domates** — Domates (Solanum lycopersicum), patlıcangiller (Solanaceae) ailesinden, anavatanı Güney ve Orta Amerika olan, meyvesi yenebilen otsu bitki türü. Domatesin eş anlamlısı kızanak sözcüğüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Domates)
+>
+> *Görsel: Softeis · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tomato_je.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

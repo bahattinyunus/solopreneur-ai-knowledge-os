@@ -26,6 +26,14 @@ Bu modül, **Geleneksel Türk Sanatları** (Mimarlık, Tasarım, Güzel Sanatlar
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![İznik çinisi](../../../assets/lessons/iznik_pottery.webp)
+
+> **🔎 Kavram Odağı · İznik çinisi** — İznik çinisi, ilk olarak 15. yüzyılda Çin'den gelen mavi ve beyaz seramiklerden etkilenerek ortaya çıkmıştır. O dönemde yapılan Bursa Yeşil Camii ve türbesinde (1421), Bursa Muradiye Camii'nde (1426) ilk örneklerine rastlanır. 16. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0znik_%C3%A7inisi)
+>
+> *Görsel: Turkey; Iznik · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turkey;_Iznik_-_Two_Tiles_-_Google_Art_Project.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

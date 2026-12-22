@@ -26,6 +26,14 @@ Bu modül, **Mekatronik** (Uygulamalı Teknik Bilimler, Otomasyon ve Endüstri T
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Mekatronik](../../../assets/lessons/mechatronics.webp)
+
+> **🔎 Kavram Odağı · Mekatronik** — Mekatronik, mekanik ve elektronik kelimelerinin uygun bir şekilde birleştirilmesinden oluşmuştur ve ilk kez 1969 yılında Japon Yasukawa Elektrik Şirketi'nden bir mühendis makine ve elektronik mühendisliği alanlarının birleşmesi anlamında "mekatronik" kelimesini kullanmıştır.Mekatronik kelimesi aynı zamanda Avrupa Kıtası'nda da… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mekatronik)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_worker.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

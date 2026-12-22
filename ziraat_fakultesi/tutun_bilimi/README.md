@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tütün](../../assets/lessons/tobacco.webp)](https://tr.wikipedia.org/wiki/T%C3%BCt%C3%BCn) | [![Nicotiana tabacum](../../assets/lessons/nicotiana_tabacum.webp)](https://tr.wikipedia.org/wiki/Nicotiana_tabacum) | [![Tütün yetişticiliği](../../assets/lessons/cultivation_of_tobacco.webp)](https://en.wikipedia.org/wiki/Cultivation_of_tobacco) | [![Curing of tobacco](../../assets/lessons/curing_of_tobacco.webp)](https://en.wikipedia.org/wiki/Curing_of_tobacco) |
+| :---: | :---: | :---: | :---: |
+| **Tütün** | **Nicotiana tabacum** | **Tütün yetişticiliği** | **Curing of tobacco** |
+<!-- /uaos:atlas -->

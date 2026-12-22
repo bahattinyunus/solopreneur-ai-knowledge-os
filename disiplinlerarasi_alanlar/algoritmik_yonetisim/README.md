@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Algoritma](../../assets/lessons/algorithm.webp)](https://tr.wikipedia.org/wiki/Algoritma) | [![Algokrasi](../../assets/lessons/government_by_algorithm.webp)](https://tr.wikipedia.org/wiki/Algokrasi) | [![Akış şeması](../../assets/lessons/flowchart.webp)](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9F_%C5%9Femas%C4%B1) | [![E-devlet](../../assets/lessons/e_government.webp)](https://tr.wikipedia.org/wiki/E-devlet) |
+| :---: | :---: | :---: | :---: |
+| **Algoritma** | **Algokrasi** | **Akış şeması** | **E-devlet** |
+<!-- /uaos:atlas -->

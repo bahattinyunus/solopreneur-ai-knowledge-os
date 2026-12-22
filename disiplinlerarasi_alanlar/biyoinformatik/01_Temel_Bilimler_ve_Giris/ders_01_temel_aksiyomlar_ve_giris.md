@@ -15,6 +15,14 @@ Bu modül, **Biyoinformatik** disiplinini ayakta tutan temel aksiyomları, kavra
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![DNA dizileme](../../../assets/lessons/dna_sequencing.webp)
+
+> **🔎 Kavram Odağı · DNA dizileme** — DNA dizilemesi, bir DNA molekülündeki nükleotit bazlarının (adenin, guanin, sitozin ve timin) sırasının belirlenmesidir. DNA dizilerinin bilinmesi temel biyoloji, biyoteknoloji, adli bilim, viroloji ve tıbbi tanı koyma gibi pek çok sahada vazgeçilmez hâle gelmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/DNA_dizileme)
+>
+> *Görsel: Original: Darekk2, SVG: Palosirkka · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hybridogenesis_in_water_frogs_gametes.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

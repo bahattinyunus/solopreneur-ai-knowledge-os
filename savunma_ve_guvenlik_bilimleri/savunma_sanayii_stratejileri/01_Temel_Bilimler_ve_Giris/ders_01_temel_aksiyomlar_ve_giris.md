@@ -15,6 +15,14 @@ Bu modül, **Savunma Sanayii Stratejileri** disiplinini ayakta tutan temel aksiy
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Ana muharebe tankı](../../../assets/lessons/main_battle_tank.webp)
+
+> **🔎 Kavram Odağı · Ana muharebe tankı** — Ana muharebe tankı (AMT; İngilizce: main battle tank, MBT), ateş gücü, hareket kabiliyeti ve zırh korumasını tek bir araçta birleştiren ve modern ordularda zırhlı birliklerin temel muharebe aracı olarak kullanılan tank türüdür. II. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ana_muharebe_tank%C4%B1)
+>
+> *Görsel: Dhatfield · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M1_Abrams-TUSK.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

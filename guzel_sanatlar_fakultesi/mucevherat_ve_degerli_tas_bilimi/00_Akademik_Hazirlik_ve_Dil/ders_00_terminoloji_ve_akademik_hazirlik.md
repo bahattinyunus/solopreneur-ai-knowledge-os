@@ -26,6 +26,14 @@ Bu modül, **Mücevherat ve Değerli Taş Bilimi** (Mimarlık, Tasarım, Güzel 
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Gemoloji](../../../assets/lessons/gemology.webp)
+
+> **🔎 Kavram Odağı · Gemoloji** — Gemoloji, (kıymetli taş bilimi), mücevherlerde kullanılan kıymetli taşların ve süs taşlarının tanımlanması ve sınıflandırılmasıdır. Taşların oluşumunu, çıktığı yerleri, fiziksel ve kimyasal özelliklerini inceler. Aynı zamanda sentetik, taklit ve işlem görmüş taşlar hakkında bilgi verir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gemoloji)
+>
+> *Görsel: Sara Abey · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemmological_microscopic_examination.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

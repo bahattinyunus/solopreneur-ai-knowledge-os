@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Max Weber](../../../assets/lessons/max_weber.webp)
+
+> **🔎 Kavram Odağı · Max Weber** — Max Weber (21 Nisan 1864 - 14 Haziran 1920), Alman düşünür, sosyolog ve ekonomi politik uzmanı. Modern antipozitivistik toplumbilimi incelemesinin öncüsü olduğu düşünülür. Sosyolojiyi yöntembilimsel olgunluğa eriştirmiştir. Weber, siyaset sosyolojisi ve eğitim sosyolojisi alanında yaptığı araştırmalarıyla da tanınır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Max_Weber)
+>
+> *Görsel: Ernst Gottmann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

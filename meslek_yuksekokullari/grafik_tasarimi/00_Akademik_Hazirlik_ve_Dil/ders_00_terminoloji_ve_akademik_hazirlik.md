@@ -26,6 +26,14 @@ Bu modül, **Grafik Tasarımı** (Uygulamalı Teknik Bilimler, Otomasyon ve End�
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Grafik tasarım](../../../assets/lessons/graphic_design.webp)
+
+> **🔎 Kavram Odağı · Grafik tasarım** — Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşünceyi görselleştirmek için metnin ve görsellerin algılanabilir ve görülebilir bir düzlemde, iki boyutlu, üç boyut ve dört boyut olarak organize edilmesini içeren yaratıcı bir süreçtir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m)
+>
+> *Görsel: Dintrex · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graphic-designer-application-projects-collage-2.0.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

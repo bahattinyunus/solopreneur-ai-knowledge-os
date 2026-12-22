@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mekatronik](../../assets/lessons/mechatronics.webp)](https://tr.wikipedia.org/wiki/Mekatronik) | [![Robot](../../assets/lessons/robot.webp)](https://tr.wikipedia.org/wiki/Robot) | [![Servo motor](../../assets/lessons/servomotor.webp)](https://tr.wikipedia.org/wiki/Servo_motor) | [![Arduino](../../assets/lessons/arduino.webp)](https://tr.wikipedia.org/wiki/Arduino) |
+| :---: | :---: | :---: | :---: |
+| **Mekatronik** | **Robot** | **Servo motor** | **Arduino** |
+<!-- /uaos:atlas -->

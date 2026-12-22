@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Gardens of Versailles](../../../assets/lessons/gardens_of_versailles.webp)
+
+> **🔎 Kavram Odağı · Gardens of Versailles** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Gardens_of_Versailles)
+>
+> *Görsel: ToucanWings · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_le_20_ao%C3%BBt_2014_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_22.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Electronic health record](../../../assets/lessons/electronic_health_record.webp)
+
+> **🔎 Kavram Odağı · Electronic health record** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Electronic_health_record)
+>
+> *Görsel: Wikimedia Commons · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electronic_medical_record.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Peyzaj mimarlığı](../../assets/lessons/landscape_architecture.webp)](https://tr.wikipedia.org/wiki/Peyzaj_mimarl%C4%B1%C4%9F%C4%B1) | [![Bahçe](../../assets/lessons/garden.webp)](https://tr.wikipedia.org/wiki/Bah%C3%A7e) | [![Central Park](../../assets/lessons/central_park.webp)](https://tr.wikipedia.org/wiki/Central_Park) | [![Gardens of Versailles](../../assets/lessons/gardens_of_versailles.webp)](https://en.wikipedia.org/wiki/Gardens_of_Versailles) |
+| :---: | :---: | :---: | :---: |
+| **Peyzaj mimarlığı** | **Bahçe** | **Central Park** | **Gardens of Versailles** |
+<!-- /uaos:atlas -->

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Kimyasal reaktör](../../../assets/lessons/chemical_reactor.webp)
+
+> **🔎 Kavram Odağı · Kimyasal reaktör** — Kimyasal reaktörler bir kimyasal reaksiyonun gerçekleştirildiği proses ekipmanlarıdır. Kimya mühendisliğinde proses tasarımı ve analizinde sık kullanılan klasik bir ünite prosesidir. Bir kimyasal reaktörün tasarımı, kimya mühendisliğinin birden fazla unsurunun kullanılmasını gerektirir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kimyasal_reakt%C3%B6r)
+>
+> *Görsel: Agriculturalengineer96 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jpg250210929-1120373.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

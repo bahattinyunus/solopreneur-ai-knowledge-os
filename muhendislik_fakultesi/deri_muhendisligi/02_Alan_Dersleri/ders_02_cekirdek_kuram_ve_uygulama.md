@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Tabaklama](../../../assets/lessons/tannery.webp)
+
+> **🔎 Kavram Odağı · Tabaklama** — Sepileme olarak da bilinen tabaklama (bazı yörelerde dabaklama), deri liflerinin yani deri kolajeninin; bozunmalara, mikroorganizmalara ve parçalanmalara karşı dayanıklılığını arttıran bir işlemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tabaklama)
+>
+> *Görsel: Alexarosatti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JBS_Tannery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

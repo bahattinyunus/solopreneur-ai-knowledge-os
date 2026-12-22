@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Yolcu uçağı](../../../assets/lessons/airliner.webp)
+
+> **🔎 Kavram Odağı · Yolcu uçağı** — Yolcu uçağı, genel anlamda sadece yolcu taşıma amacına yönelik olarak üretilmiş uçak. Yolcuların yanı sıra yolculara ait bagajların ve kısmen diğer malzemelerin nakliyesinde de kullanılırlar. Yolcu uçağı tabiriyle daha çok havayolları tarafından kullanılan yüksek kapasiteli ve performanslı uçaklar kastedilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1)
+>
+> *Görsel: G BNZ · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

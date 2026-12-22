@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Kobalt](../../../assets/lessons/cobalt.webp)
+
+> **🔎 Kavram Odağı · Kobalt** — Kobalt kimyasal bir elementtir. Sembolü Co ve atom numarası 27'dir. Nikel gibi kobalt da, doğal meteorik demir alaşımlarında bulunan küçük birikintiler dışında, yer kabuğunda yalnızca kimyasal olarak birleşik formda bulunur. İndirgeyici eritme yoluyla üretilen serbest element sert, parlak, gümüş rengi bir metal'dir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kobalt)
+>
+> *Görsel: Alchemist-hp (talk) (www.pse-mendelejew.de) · FAL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kobalt_electrolytic_and_1cm3_cube.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Doğal dil işleme](../../../assets/lessons/natural_language_processing.webp)
+
+> **🔎 Kavram Odağı · Doğal dil işleme** — Doğal Dil İşleme, yaygın olarak NLP (Natural Language Processing) olarak bilinen yapay zekâ ve dilbilim alt kategorisidir. Türkçe, İngilizce, Almanca, Fransızca gibi doğal dillerin işlenmesi ve kullanılması amacı ile araştırma yapan bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme)
+>
+> *Görsel: Siobhán Grayson · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T-SNE_visualisation_of_word_embeddings_generated_using_19th_century_literature.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

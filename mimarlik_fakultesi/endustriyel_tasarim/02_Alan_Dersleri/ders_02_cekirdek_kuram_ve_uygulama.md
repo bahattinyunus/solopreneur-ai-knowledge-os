@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Dieter Rams](../../../assets/lessons/dieter_rams.webp)
+
+> **🔎 Kavram Odağı · Dieter Rams** — Dieter Rams (20 Mayıs 1932, Wiesbaden, Hessen), tüketici ürünleri şirketi Braun, mobilya şirketi Vitsœ ve endüstriyel tasarımın fonksiyonellik ekolü ile yakından ilişkili olan Alman endüstriyel tasarımcı ve emekli akademisyendir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dieter_Rams)
+>
+> *Görsel: Vitsœ at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Designer-Dieter_Rams.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

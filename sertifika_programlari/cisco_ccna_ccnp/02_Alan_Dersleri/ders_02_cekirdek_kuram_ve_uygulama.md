@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![OSI modeli](../../../assets/lessons/osi_model.webp)
+
+> **🔎 Kavram Odağı · OSI modeli** — Open Systems Interconnection (OSI) modeli ISO (International Organization for Standardization) tarafından geliştirilmiştir. Bu modelle, ağ farkındalığına sahip cihazlarda çalışan uygulamaların birbirleriyle nasıl iletişim kuracakları tanımlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/OSI_modeli)
+>
+> *Görsel: Runtux · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSI-model-Communication.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

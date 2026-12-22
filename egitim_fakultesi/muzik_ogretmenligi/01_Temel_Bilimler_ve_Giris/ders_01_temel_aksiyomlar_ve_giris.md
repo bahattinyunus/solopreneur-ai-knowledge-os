@@ -15,6 +15,14 @@ Bu modül, **Müzik Öğretmenliği** disiplinini ayakta tutan temel aksiyomlar�
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Müzik notasyonu](../../../assets/lessons/musical_notation.webp)
+
+> **🔎 Kavram Odağı · Müzik notasyonu** — Müzik notasyonu veya müzikal nota, dinlenme gibi sesin olmadığı süreler için notasyon da dahil olmak üzere yazılı, basılı veya başka şekilde üretilmiş semboller kullanılarak enstrümanlarla çalınan veya insan sesiyle söylenen işitsel olarak algılanan müziği görsel olarak temsil etmek için kullanılan herhangi bir sistemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCzik_notasyonu)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bachlut1.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

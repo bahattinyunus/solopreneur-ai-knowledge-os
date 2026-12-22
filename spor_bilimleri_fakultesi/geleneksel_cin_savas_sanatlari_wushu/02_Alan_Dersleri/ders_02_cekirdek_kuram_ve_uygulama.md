@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Taiciçüen](../../../assets/lessons/tai_chi.webp)
+
+> **🔎 Kavram Odağı · Taiciçüen** — Taiciçüen (太極拳, pinyin Tàijíquán) genellikle Tai-Chi olarak bilinen Çin Tao öğretisinden ortaya çıkmış evrenle uyumlanma, içrek savaş sanatıdır. Buradaki savaş sözcüğünü çatışma ile ilişkilendirilmemelidir. Dayanma gücü, dirlik, uyumu bulma mücadelesi daha uygun olacaktır. Tai-Chi'nin temel kökleri kadim iki kitaba dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Taici%C3%A7%C3%BCen)
+>
+> *Görsel: No machine-readable author provided. Mjoseph assumed (based on… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Associaci%C3%B3_Catalana_de_Choy_Li_Fut,_Tai_Chi_Chuan_i_Chi_Kung.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

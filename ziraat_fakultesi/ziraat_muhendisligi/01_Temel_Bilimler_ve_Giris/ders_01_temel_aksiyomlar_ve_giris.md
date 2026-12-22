@@ -15,6 +15,14 @@ Bu modül, **Ziraat Mühendisliği** disiplinini ayakta tutan temel aksiyomları
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Tarım bilimi](../../../assets/lessons/agricultural_science.webp)
+
+> **🔎 Kavram Odağı · Tarım bilimi** — Tarım bilimleri veya nadiren tarım bilimi, insan ve hayvan gıdalarının yanı sıra yenilenebilir hammaddelerin (tarım sektörü) yetiştirilmesiyle ilgili tüm konularla ilgilenen bilimsel bir alandır. Kurucularından biri İngiliz ziraat mühendisi Jethro Tull ve Alman ziraat mühendisi Albrecht Thaer'dir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tar%C4%B1m_bilimi)
+>
+> *Görsel: Painter of the burial chamber of Sennedjem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

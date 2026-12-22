@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Okul](../../assets/lessons/school.webp)](https://tr.wikipedia.org/wiki/Okul) | [![Üniversite](../../assets/lessons/university.webp)](https://tr.wikipedia.org/wiki/%C3%9Cniversite) | [![Sınıf](../../assets/lessons/classroom.webp)](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_%28e%C4%9Fitim%29) |
+| :---: | :---: | :---: |
+| **Okul** | **Üniversite** | **Sınıf** |
+<!-- /uaos:atlas -->

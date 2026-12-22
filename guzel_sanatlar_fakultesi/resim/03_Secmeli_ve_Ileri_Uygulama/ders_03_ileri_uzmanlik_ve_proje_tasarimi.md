@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![İzlenim: Gün Doğumu](../../../assets/lessons/impression_sunrise.webp)
+
+> **🔎 Kavram Odağı · İzlenim: Gün Doğumu** — İzlenim: Gün Doğumu (Fransızca: Impression, soleil levant), Claude Monet'nin 1872 tarihli bir tablosudur ve ilk olarak Nisan 1874'te Paris'te "İzlenimciler Sergisi" olarak bilinecek sergide gösterilmiştir. Tablonun, izlenimcilik akımına adını vermesine ilham kaynağı olduğu kabul edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0zlenim%3A_G%C3%BCn_Do%C4%9Fumu)
+>
+> *Görsel: Claude Monet · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

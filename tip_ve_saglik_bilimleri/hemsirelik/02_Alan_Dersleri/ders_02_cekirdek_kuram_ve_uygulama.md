@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Yoğun bakım ünitesi](../../../assets/lessons/intensive_care_unit.webp)
+
+> **🔎 Kavram Odağı · Yoğun bakım ünitesi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Intensive_care_unit)
+>
+> *Görsel: U.S. Navy photo by Mass Communication Specialist 3rd Class Jake… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_090814-N-6326B-001_A_mock_set-up_of_the_new_pod_design_in_the_Neonatal_Intensive_Care_Unit_(NICU)_at_Naval_Medical_Center_San_Diego_(NMCSD)_is_on_display_during_an_open_house.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

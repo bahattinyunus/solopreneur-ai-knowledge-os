@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Hisse senedi piyasası](../../../assets/lessons/stock_market.webp)
+
+> **🔎 Kavram Odağı · Hisse senedi piyasası** — Hisse senedi piyasası, işletmeler üzerindeki sahiplik iddialarını temsil eden ve stok alışverişi yapan alıcı ve satıcıların toplamasıdır. Bunlar halka açık bir borsada listelenen menkul kıymetleri içerebilir. Hisse senedi kitle fonlaması platformları aracılığıyla yatırımcılara satılan özel şirketlerin hisseleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hisse_senedi_piyasas%C4%B1)
+>
+> *Görsel: Katrina.Tuliao · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philippine-stock-market-board.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

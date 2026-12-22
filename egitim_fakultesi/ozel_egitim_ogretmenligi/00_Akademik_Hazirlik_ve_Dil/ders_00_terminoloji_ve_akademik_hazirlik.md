@@ -26,6 +26,14 @@ Bu modül, **Özel Eğitim Öğretmenliği** (Eğitim Bilimleri, Öğretim Tekno
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Özel eğitim](../../../assets/lessons/special_education.webp)
+
+> **🔎 Kavram Odağı · Özel eğitim** — Özel eğitim, öğrencilerin bireysel farklılıklarına; akademik, sosyal, günlük yaşam ve benzeri yetersizliklerine hitap eden geliştirilmiş ve bireyselleştirilmiş eğitim anlayışıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%96zel_e%C4%9Fitim)
+>
+> *Görsel: Horacio Cambeiro · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Docente_y_alumno_de_la_Escuela_Especial_36_de_Capiov%C3%AD,_Provincia_de_Misiones,_Argentina.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

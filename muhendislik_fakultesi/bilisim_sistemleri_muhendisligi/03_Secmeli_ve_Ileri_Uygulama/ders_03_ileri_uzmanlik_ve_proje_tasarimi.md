@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Veri & Uygulamalı Zeka** | Büyük ölçekli veri akışları, model eğitimi ve değerlendirme | Üretime hazır ML/veri hattı |
 | **Güvenlik & Adli Analiz** | Tehdit tespiti, güvenli kodlama ve olay müdahale otomasyonu | Tehdit modeli & sertleştirme raporu |
 
+<!-- uaos:gorsel -->
+![Bilgisayar ağı](../../../assets/lessons/computer_network.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar ağı** — Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgisayarların ve/veya iletişim cihazını iletişim hatları aracılığıyla birbirine bağlandığı, dolayısıyla bilgi ve sistem kaynaklarının farklı kullanıcılar tarafından paylaşıldığı, bir yerden başka bir yere veri aktarımının mümkün olduğu iletişim sistemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1)
+>
+> *Görsel: The Opte Project · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

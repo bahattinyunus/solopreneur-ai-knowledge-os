@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Gavel](../../../assets/lessons/gavel.webp)
+
+> **🔎 Kavram Odağı · Gavel** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Gavel)
+>
+> *Görsel: Jonathunder · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CourtGavel.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

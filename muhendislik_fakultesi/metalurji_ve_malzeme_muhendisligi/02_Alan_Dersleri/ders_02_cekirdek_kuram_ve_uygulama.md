@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Çelik](../../../assets/lessons/steel.webp)
+
+> **🔎 Kavram Odağı · Çelik** — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır. Çelik alaşımındaki karbon miktarları çeliğin sınıflandırılmasında etkin rol oynar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87elik)
+>
+> *Görsel: ArcelorMittal Kryvyi Rih · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

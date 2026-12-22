@@ -26,6 +26,14 @@ Bu modül, **Diyaliz** (Uygulamalı Sağlık Hizmetleri ve Klinik Teknikerlik (M
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Dialysis](../../../assets/lessons/dialysis_chemistry.webp)
+
+> **🔎 Kavram Odağı · Dialysis** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Dialysis_%28chemistry%29)
+>
+> *Görsel: Potcherboy · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dialysis_Figure.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

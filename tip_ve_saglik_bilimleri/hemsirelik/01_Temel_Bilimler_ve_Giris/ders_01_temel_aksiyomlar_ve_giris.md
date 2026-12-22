@@ -15,6 +15,14 @@ Bu modül, **Hemşirelik** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Florence Nightingale](../../../assets/lessons/florence_nightingale.webp)
+
+> **🔎 Kavram Odağı · Florence Nightingale** — Florence Nightingale, İngiliz sosyal reformcu, istatistikçi ve hemşiredir. Modern hemşireliğin kurucusudur. Kırım Savaşı sırasında eğitim alan hemşirelerin yöneticisi olarak öne çıkmış, savaşta yaralanan askerlerin tedavi ve bakımlarını yapmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Florence_Nightingale)
+>
+> *Görsel: Henry Hering (1814-1893) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

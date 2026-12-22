@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![CRISPR](../../../assets/lessons/crispr.webp)
+
+> **🔎 Kavram Odağı · CRISPR** — CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats), DNA dizilimleri kümesidir. Düzenli aralıklarla bölünmüş palindromik tekrar kümeleri (CRISPR), kısa tekrarı baz dizileri içeren prokaryot DNA segmentleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/CRISPR)
+>
+> *Görsel: Boghog · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4QYZ.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

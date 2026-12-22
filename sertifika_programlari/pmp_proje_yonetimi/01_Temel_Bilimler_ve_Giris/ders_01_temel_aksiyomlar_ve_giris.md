@@ -15,6 +15,14 @@ Bu modül, **PMP Proje Yönetimi** disiplinini ayakta tutan temel aksiyomları, 
 - **Ezber Yerine Hands-On Laboratuvar:** Her kavramı sanal laboratuvar, yapılandırma dosyası veya vaka senaryosuyla bizzat doğrulamak.
 - **Gerçek Dünya Mimari Muhakemesi:** Soruları en ucuz, en güvenli, en dayanıklı ve standarda en uygun çözüm mantığıyla okumak.
 
+<!-- uaos:gorsel -->
+![Gantt çizelgesi](../../../assets/lessons/gantt_chart.webp)
+
+> **🔎 Kavram Odağı · Gantt çizelgesi** — Gantt çizelgesi, Henry Gantt tarafından tasarlanan, iş yönetiminde planlılığı sağlamaya yönelik grafik tasarımıdır. Gantt çizelgeleri, yükleme ve planlamada yararlı olan görsel yardımcılardır. Grafikler, iş merkezleri ve işgücü gibi kaynakların kullanımını göstermektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gantt_%C3%A7izelgesi)
+>
+> *Görsel: GanttChartAnatomy.png: Original uploader was Garrybooker at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GanttChartAnatomy.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

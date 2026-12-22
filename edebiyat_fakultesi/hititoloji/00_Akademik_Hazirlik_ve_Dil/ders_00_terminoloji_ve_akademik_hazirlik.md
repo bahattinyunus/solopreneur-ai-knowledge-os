@@ -26,6 +26,14 @@ Bu modül, **Hititoloji** (Hititoloji, Çivi Yazısı ve Anadolu Eskiçağ Filol
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Hititler](../../../assets/lessons/hittites.webp)
+
+> **🔎 Kavram Odağı · Hititler** — Hititler veya Etiler, Batı Asya'da Tunç Çağı'nın ilk büyük medeniyetlerinden birini kuran Anadolulu, Hint-Avrupa halkıdır. Muhtemelen Karadeniz'in ötesinden gelerek MÖ 2. milenyumun başlarında günümüz Türkiye topraklarına yerleşmişlerdir. Hititler, Kuzey-Orta Anadolu'da bir dizi siyasal oluşum meydana getirdi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hititler)
+>
+> *Görsel: Ennomus · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Empire_of_the_Hitties.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

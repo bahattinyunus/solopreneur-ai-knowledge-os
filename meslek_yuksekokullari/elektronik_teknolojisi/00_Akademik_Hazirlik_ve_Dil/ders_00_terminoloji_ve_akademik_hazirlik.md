@@ -26,6 +26,14 @@ Bu modül, **Elektronik Teknolojisi** (Uygulamalı Teknik Bilimler, Otomasyon ve
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Elektronik](../../../assets/lessons/electronics.webp)
+
+> **🔎 Kavram Odağı · Elektronik** — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektronik)
+>
+> *Görsel: DustyDingo · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_ftdi_chip-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -26,6 +26,14 @@ Bu modül, **Tıbbi Dokümantasyon ve Sekreterlik** (Uygulamalı Sağlık Hizmet
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Medical record](../../../assets/lessons/medical_record.webp)
+
+> **🔎 Kavram Odağı · Medical record** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Medical_record)
+>
+> *Görsel: U.S. Navy photo by Photographer's Mate 3rd Class Jason T. Poplin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_041019-N-5821P-019_Airman_Lauren_Thurgood_of_Las_Vegas,_Nev.,_pulls_patient_medical_records_in_the_inpatient_ward_aboard_the_conventionally_powered_aircraft_carrier_USS_Kitty_Hawk.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

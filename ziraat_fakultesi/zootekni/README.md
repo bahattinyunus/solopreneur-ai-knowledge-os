@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hayvancılık](../../assets/lessons/animal_husbandry.webp)](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k) | [![Sığır](../../assets/lessons/cattle.webp)](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) | [![Ovis aries](../../assets/lessons/sheep.webp)](https://tr.wikipedia.org/wiki/Ovis_aries) | [![Tavukçuluk](../../assets/lessons/poultry_farming.webp)](https://tr.wikipedia.org/wiki/Tavuk%C3%A7uluk) |
+| :---: | :---: | :---: | :---: |
+| **Hayvancılık** | **Sığır** | **Ovis aries** | **Tavukçuluk** |
+<!-- /uaos:atlas -->

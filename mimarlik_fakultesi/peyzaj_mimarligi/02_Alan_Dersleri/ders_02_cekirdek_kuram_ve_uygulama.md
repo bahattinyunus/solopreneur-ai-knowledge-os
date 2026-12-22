@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Central Park](../../../assets/lessons/central_park.webp)
+
+> **🔎 Kavram Odağı · Central Park** — Central Park, New York şehrindeki Manhattan'ın Yukarı Batı Yakası ve Yukarı Doğu Yakası mahalleleri arasında yer alan Central Park, Amerika Birleşik Devletleri'ndeki ilk peyzajlı parktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Central_Park)
+>
+> *Görsel: Anthony Quintano from Hillsborough, NJ, United States · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_(15351915006).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

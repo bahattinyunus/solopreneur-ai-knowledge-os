@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Haberleşme uydusu](../../../assets/lessons/communications_satellite.webp)
+
+> **🔎 Kavram Odağı · Haberleşme uydusu** — Haberleşme uyduları iletişim amacıyla uzayda konuşlu olan suni uydulardır. Günümüzde haberleşme uyduları Yersabit Yörünge, Molniya Yörünge ve Alçak Kutupsal Yörüngelerde konumludurlar. Haberleşme uyduları, sabit iletişim hizmetleri için denizaltı fiberoptik iletişim ağlarını tamamlayıcı bir teknolojiyi sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme_uydusu)
+>
+> *Görsel: Flickr user ideonexus · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

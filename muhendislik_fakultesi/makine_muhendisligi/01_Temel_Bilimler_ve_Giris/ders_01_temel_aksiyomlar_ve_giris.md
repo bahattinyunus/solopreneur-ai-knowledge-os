@@ -15,6 +15,14 @@ Bu modül, **Makine Mühendisliği** disiplinini ayakta tutan temel aksiyomları
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Dişli çark](../../../assets/lessons/gear.webp)
+
+> **🔎 Kavram Odağı · Dişli çark** — Dişliler ya da dişli çarklar, tork ve hız iletmek veya dönüştürmek üzere başka uyumlu dişli çark parçasıyla birbirine geçen kesilmiş dişlere veya bazı durumlarda sonradan eklenmiş dişlere sahip dairesel bir makine elemanıdır. Dişlilerin çalışmasındaki temel prensip kaldıraçların temel prensibine benzemektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Di%C5%9Fli_%C3%A7ark)
+>
+> *Görsel: Inductiveload · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spur_Gear_12mm,_18t.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

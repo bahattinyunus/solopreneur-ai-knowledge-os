@@ -26,6 +26,14 @@ Bu modül, **Sivil Hava Ulaştırma İşletmeciliği** (Uygulamalı Teknik Bilim
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Havalimanı terminali](../../../assets/lessons/airport_terminal.webp)
+
+> **🔎 Kavram Odağı · Havalimanı terminali** — Havalimanı terminali veya havaalanı terminali, bir havalimanında yer alan ve yolcuların havalimanına gelişleri ile en son kalkmadan önce uçağa binişlerini sağlamak amacıyla yapılmış olan ve çeşitli bölümlerden oluşan bir binadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Havaliman%C4%B1_terminali)
+>
+> *Görsel: Benoît Prieur · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_wiew_of_Los_Angeles_International_Airport,_Juy_2022_(2).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

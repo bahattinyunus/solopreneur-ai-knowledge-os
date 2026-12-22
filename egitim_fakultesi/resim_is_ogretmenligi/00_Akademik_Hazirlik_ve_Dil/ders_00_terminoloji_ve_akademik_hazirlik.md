@@ -26,6 +26,14 @@ Bu modül, **Resim-İş Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknoloj
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Sanat eğitimi](../../../assets/lessons/visual_arts_education.webp)
+
+> **🔎 Kavram Odağı · Sanat eğitimi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Visual_arts_education)
+>
+> *Görsel: Marie Bashkirtseva · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bashkirtseff_-_In_the_Studio.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

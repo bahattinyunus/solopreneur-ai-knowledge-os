@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Grimm Kardeşler](../../../assets/lessons/brothers_grimm.webp)
+
+> **🔎 Kavram Odağı · Grimm Kardeşler** — Grimm Kardeşler: Jacob Grimm (1785-1863) ve Wilhelm Grimm (1786-1859), tanınmış iki Alman masal yazarıdır. Grimm Kardeşler çeşitli mahalli lehçeleri incelemişler, daha sonra köy köy, kasaba kasaba dolaşarak, akşam sohbetlerinde yüzyıllardan beri anlatılagelen eski Alman şiirlerini, efsanelerini ve masallarını derleyip, edebi… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grimm_Karde%C5%9Fler)
+>
+> *Görsel: Elisabeth Baumann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grimm.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

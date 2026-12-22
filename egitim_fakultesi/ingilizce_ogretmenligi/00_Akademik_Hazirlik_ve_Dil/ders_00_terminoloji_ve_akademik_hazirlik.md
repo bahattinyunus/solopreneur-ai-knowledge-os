@@ -26,6 +26,14 @@ Bu modül, **İngilizce Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknoloj
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Yabancı dil olarak İngilizce eğitimi](../../../assets/lessons/english_as_a_second_or_foreign_language.webp)
+
+> **🔎 Kavram Odağı · Yabancı dil olarak İngilizce eğitimi** — Yabancı dil olarak İngilizce eğitimi, anadili İngilizce olmayan kimselere, İngilizce konuşulan ülkelerde veya kendi yaşadıkları ülkelerde verilen İngilizce eğitimidir. 20 ve 21. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yabanc%C4%B1_dil_olarak_%C4%B0ngilizce_e%C4%9Fitimi)
+>
+> *Görsel: Thomas Taylor Hammond (1920-1993) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_classes_in_Moscow_school,_1964_46.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

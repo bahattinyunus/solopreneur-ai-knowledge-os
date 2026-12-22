@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kayıt tutma](../../assets/lessons/bookkeeping.webp)](https://tr.wikipedia.org/wiki/Kay%C4%B1t_tutma) | [![Fatura](../../assets/lessons/invoice.webp)](https://tr.wikipedia.org/wiki/Fatura) | [![Hesap makinesi](../../assets/lessons/calculator.webp)](https://tr.wikipedia.org/wiki/Hesap_makinesi) |
+| :---: | :---: | :---: |
+| **Kayıt tutma** | **Fatura** | **Hesap makinesi** |
+<!-- /uaos:atlas -->

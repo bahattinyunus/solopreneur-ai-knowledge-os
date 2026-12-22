@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Akupunktur](../../assets/lessons/acupuncture.webp)](https://tr.wikipedia.org/wiki/Akupunktur) | [![Moksibüsyon](../../assets/lessons/moxibustion.webp)](https://tr.wikipedia.org/wiki/Moksib%C3%BCsyon) | [![Meridian](../../assets/lessons/meridian_chinese_medicine.webp)](https://en.wikipedia.org/wiki/Meridian_%28Chinese_medicine%29) | [![Kupa tedavisi](../../assets/lessons/cupping_therapy.webp)](https://tr.wikipedia.org/wiki/Kupa_tedavisi) |
+| :---: | :---: | :---: | :---: |
+| **Akupunktur** | **Moksibüsyon** | **Meridian** | **Kupa tedavisi** |
+<!-- /uaos:atlas -->

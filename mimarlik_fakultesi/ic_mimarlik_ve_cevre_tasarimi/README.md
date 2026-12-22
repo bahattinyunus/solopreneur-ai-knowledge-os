@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İç tasarım](../../assets/lessons/interior_design.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_tasar%C4%B1m) | [![İç mimarlık](../../assets/lessons/interior_architecture.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_mimarl%C4%B1k) | [![Mobilya](../../assets/lessons/furniture.webp)](https://tr.wikipedia.org/wiki/Mobilya) | [![Aydınlatma tasarımcısı](../../assets/lessons/lighting_design.webp)](https://en.wikipedia.org/wiki/Lighting_design) |
+| :---: | :---: | :---: | :---: |
+| **İç tasarım** | **İç mimarlık** | **Mobilya** | **Aydınlatma tasarımcısı** |
+<!-- /uaos:atlas -->

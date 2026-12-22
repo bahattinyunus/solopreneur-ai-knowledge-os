@@ -26,6 +26,14 @@ Bu modül, **Felsefi Sorgulama** (Meta-Yetkinlikler, Bilişsel Disiplin ve Epist
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Sokrates](../../../assets/lessons/socrates.webp)
+
+> **🔎 Kavram Odağı · Sokrates** — Sokrates, Batı felsefesinin kurucularından biri olarak kabul edilen ve ahlaki düşünce geleneğine öncülük eden Atinalı bir Yunan filozoftur. Hiçbir yazılı eser bırakmayan Sokrates'in düşünceleri, büyük ölçüde öğrencileri Platon ve Ksenofon’un aktardığı diyaloglar aracılığıyla günümüze ulaştı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sokrates)
+>
+> *Görsel: Copy of Lysippos (?) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Ramsar Sözleşmesi](../../../assets/lessons/ramsar_convention.webp)
+
+> **🔎 Kavram Odağı · Ramsar Sözleşmesi** — Ramsar Sözleşmesi (Özellikle Su Kuşları Yaşama Ortamı Olarak Uluslararası Öneme Sahip Sulak Alanlar Hakkında Sözleşme) sulak alanların korunması ve sürdürülebilir kullanımını sağlamayı amaçlayan uluslararası bir sözleşmedir. Sözleşme adını 2 Şubat 1971 tarihinde İran'da imzalandığı şehir olan Ramsar şehrinden almaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ramsar_S%C3%B6zle%C5%9Fmesi)
+>
+> *Görsel: Powell.Ramsar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Archipel_Bolama-Bijagos_Ramsar_Site_in_Guinea-Bissau.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

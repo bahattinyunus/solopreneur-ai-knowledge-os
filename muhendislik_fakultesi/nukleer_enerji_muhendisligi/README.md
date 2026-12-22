@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nükleer reaktör](../../assets/lessons/nuclear_reactor.webp)](https://tr.wikipedia.org/wiki/N%C3%BCkleer_reakt%C3%B6r) | [![Nükleer enerji santrali](../../assets/lessons/nuclear_power_plant.webp)](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji_santrali) | [![Nükleer fisyon](../../assets/lessons/nuclear_fission.webp)](https://tr.wikipedia.org/wiki/N%C3%BCkleer_fisyon) | [![Çerenkov radyasyonu](../../assets/lessons/cherenkov_radiation.webp)](https://tr.wikipedia.org/wiki/%C3%87erenkov_radyasyonu) |
+| :---: | :---: | :---: | :---: |
+| **Nükleer reaktör** | **Nükleer enerji santrali** | **Nükleer fisyon** | **Çerenkov radyasyonu** |
+<!-- /uaos:atlas -->

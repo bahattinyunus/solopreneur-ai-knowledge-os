@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Yüzük](../../../assets/lessons/ring_jewellery.webp)
+
+> **🔎 Kavram Odağı · Yüzük** — Yüzük, çoğu zaman süs eşyası olarak kullanılan ya da nişan, evlilik gibi kurumların simgesi olarak parmağa takılan madenî halkadır. Varlıkları tarih öncesi çağlara dayanan yüzüğün ilk örnekleri Tunç Çağı'nda görülür. Bunlar çok kaba biçimde yapılmış çemberlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%BCz%C3%BCk)
+>
+> *Görsel: Anonymous (Category:Roman Empire)Unknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roman_-_Crouching_Venus_-_Walters_421007_-_Three_Quarter.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Jeoloji Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çev
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Geological engineering](../../../assets/lessons/geological_engineering.webp)
+
+> **🔎 Kavram Odağı · Geological engineering** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Geological_engineering)
+>
+> *Görsel: RockDocDrDay · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rock_tunnel_and_rockfall_fence.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

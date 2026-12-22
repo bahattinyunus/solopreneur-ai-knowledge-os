@@ -15,6 +15,14 @@ Bu modül, **Süt ve Besi Hayvancılığı** disiplinini ayakta tutan temel aksi
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Sağım](../../../assets/lessons/milking.webp)
+
+> **🔎 Kavram Odağı · Sağım** — Sağım, sığır, manda, insan, keçi, koyun ve daha nadiren deve, at ve eşeklerin meme bezlerinden sütün çıkarılması eylemidir. Sağım elle veya makineyle yapılabilir ve hayvanın halihazırda veya yakın zamanda hamile olmasını gerektirir. Sağımcı, sütü üreten hayvana veya söz konusu hayvanı sağan kişiye atıfta bulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sa%C4%9F%C4%B1m)
+>
+> *Görsel: Timothy Akolamazima · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mark_Milking.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

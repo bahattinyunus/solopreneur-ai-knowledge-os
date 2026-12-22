@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Silah ihracatına göre ülkeler listesi](../../assets/lessons/arms_industry.webp)](https://en.wikipedia.org/wiki/Arms_industry) | [![Ana muharebe tankı](../../assets/lessons/main_battle_tank.webp)](https://tr.wikipedia.org/wiki/Ana_muharebe_tank%C4%B1) | [![Baykar Bayraktar TB2](../../assets/lessons/baykar_bayraktar_tb2.webp)](https://tr.wikipedia.org/wiki/Baykar_Bayraktar_TB2) | [![Askerî teknoloji](../../assets/lessons/military_technology.webp)](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) |
+| :---: | :---: | :---: | :---: |
+| **Silah ihracatına göre ülkeler listesi** | **Ana muharebe tankı** | **Baykar Bayraktar TB2** | **Askerî teknoloji** |
+<!-- /uaos:atlas -->

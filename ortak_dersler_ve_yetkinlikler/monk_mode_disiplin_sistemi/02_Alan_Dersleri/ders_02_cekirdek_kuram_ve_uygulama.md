@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Zen](../../../assets/lessons/zen.webp)
+
+> **🔎 Kavram Odağı · Zen** — Zen (Japonca: 禪, hiragana: ぜん), kökeni Hindistan'daki dhyana (ध्यान) ekolüne kadar uzanan bir Mahāyāna Budist ekolünün Japoncadaki ismidir. Hindistan'dan Çin'e geçen eköl, burada ch'an (禪) olarak ismini duyurmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Zen)
+>
+> *Görsel: Christopher J. Fynn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ashtamangala_Lotus.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Birleşmiş Milletler Güvenlik Konseyi](../../../assets/lessons/united_nations_security_council.webp)
+
+> **🔎 Kavram Odağı · Birleşmiş Milletler Güvenlik Konseyi** — Birleşmiş Milletler Güvenlik Konseyi (BMGK), Birleşmiş Milletler'in üye ülkeler arasında güvenlik ve barışı korumakla yükümlü en güçlü organı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_G%C3%BCvenlik_Konseyi)
+>
+> *Görsel: Joowwww · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Nations.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Radyo Televizyon ve Sinema** (İletişim, Gazetecilik, Sinema ve Di
 | **Telif ve Adil Kullanım** | Copyright | Eser kullanımında izin, atıf ve kaynak hakları. |
 | **Çoklu Mecra Anlatısı** | Transmedia | Bir hikayenin farklı platformlarda birbirini tamamlayarak yayılması. |
 
+<!-- uaos:gorsel -->
+![Film](../../../assets/lessons/film.webp)
+
+> **🔎 Kavram Odağı · Film** — Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir yapıttır. Filmin eş anlamlısı yanka sözcüğüdür. Filmler, gerçek insan ve objelerin kamerayla kayıt edilmesiyle veya animasyon teknikleri, özel efektler gibi teknikler ile her iki unsurun yaratılmasıyla ortaya çıkar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Film)
+>
+> *Görsel: Georges Méliès · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

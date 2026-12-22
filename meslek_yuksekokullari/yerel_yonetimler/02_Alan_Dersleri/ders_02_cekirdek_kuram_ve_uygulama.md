@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Belediye](../../../assets/lessons/municipality.webp)
+
+> **🔎 Kavram Odağı · Belediye** — Belediye, kurumsal bir yapısı ile bölgesel ya da ulusal kanunlar tarafından kendisini yönetme hakkı tanınan idari bölünüştür. Belediye ifadesi aynı zamanda; bir şehir veya ilçenin temizlik, veterinerlik, itfaiye, aydınlatma, su ve elektrik gibi ortak ihtiyaçlarını ve hizmetlerini gören örgüt anlamında da kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Belediye)
+>
+> *Görsel: User:Mtmelendez · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ponce_City_Hall.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

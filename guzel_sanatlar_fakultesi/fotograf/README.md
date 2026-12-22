@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fotoğrafçılık](../../assets/lessons/photography.webp)](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1k) | [![Fotoğraf makinesi](../../assets/lessons/camera.webp)](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi) | [![Le Gras'daki Pencereden Manzara](../../assets/lessons/view_from_the_window_at_le_gras.webp)](https://tr.wikipedia.org/wiki/Le_Gras%27daki_Pencereden_Manzara) | [![Karanlık oda](../../assets/lessons/darkroom.webp)](https://tr.wikipedia.org/wiki/Karanl%C4%B1k_oda) |
+| :---: | :---: | :---: | :---: |
+| **Fotoğrafçılık** | **Fotoğraf makinesi** | **Le Gras'daki Pencereden Manzara** | **Karanlık oda** |
+<!-- /uaos:atlas -->

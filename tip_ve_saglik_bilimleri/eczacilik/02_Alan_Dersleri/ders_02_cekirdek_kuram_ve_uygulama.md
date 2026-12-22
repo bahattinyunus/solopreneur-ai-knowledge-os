@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Tablet](../../../assets/lessons/tablet_pharmacy.webp)
+
+> **🔎 Kavram Odağı · Tablet** — Tablet, ilacın dozaj şekillerinden biridir. Toz halindeki hammaddelerin karıştırılıp, basılarak katı hale getirilmesiyle elde edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tablet_%28ila%C3%A7%29)
+>
+> *Görsel: David Richfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

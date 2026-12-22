@@ -12,6 +12,14 @@
 
 Kademe 01; Antik Stoacı mantık–fizik–etik bütünlüğünü modern **bilişsel psikoloji (ABC modeli)** ve **otonom sinir sistemi fizyolojisi (sempatik vs. parasempatik/vagal düzenleme)** ile aksiyomatik olarak birleştirir.
 
+<!-- uaos:gorsel -->
+![Marcus Aurelius](../../../assets/lessons/marcus_aurelius.webp)
+
+> **🔎 Kavram Odağı · Marcus Aurelius** — Marcus Aurelius Antoninus, 161 ile 180 yılları arasında Roma imparatoru olan Stoacı bir filozoftur. Nerva-Antoninus hanedanının bir üyesi, daha sonra Beş İyi İmparator olarak bilinen yöneticilerin sonuncusu ve Roma İmparatorluğu için MÖ 27'den MS 180'e kadar süren göreceli bir barış, sükûnet ve istikrar çağı olan Pax Romana'nın… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Marcus_Aurelius)
+>
+> *Görsel: Daniel Martin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Mental Dayanıklılığın Temel Aksiyomları

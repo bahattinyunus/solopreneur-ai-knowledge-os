@@ -15,6 +15,14 @@ Bu modül, **Akıllı Şebeke Bilgi ve Mühendisliği** disiplinini ayakta tutan
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Akıllı sayaç](../../../assets/lessons/smart_meter.webp)
+
+> **🔎 Kavram Odağı · Akıllı sayaç** — Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj seviyeleri, akım ve güç faktörü gibi bilgileri kaydeder. Akıllı sayaçlar, tüketim davranışının daha net olması için tüketiciye sistem izleme ve müşteri faturalandırması için elektrik tedarikçilerini iletir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7)
+>
+> *Görsel: EVB Energy Ltd (no mention of the photographer required) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intelligenter_zaehler-_Smart_meter.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

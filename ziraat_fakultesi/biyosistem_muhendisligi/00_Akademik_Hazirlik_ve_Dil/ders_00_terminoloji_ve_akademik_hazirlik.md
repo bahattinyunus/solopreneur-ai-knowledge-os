@@ -26,6 +26,14 @@ Bu modül, **Biyosistem Mühendisliği** (Tarım, Ziraat, Hayvancılık, Gıda v
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Ziraat mühendisliği](../../../assets/lessons/agricultural_engineering.webp)
+
+> **🔎 Kavram Odağı · Ziraat mühendisliği** — Ziraat mühendisliği, bitkisel üretim (tarla bitkileri, bahçe bitkileri) ve zootekni (büyükbaş ve küçükbaş hayvan yetiştirme ve ıslahı, kümes hayvanları, arıcılık, yemler ve hayvan besleme, biyometri ve genetik) yanında süt teknolojisi, tarımsal biyoteknoloji, tarım makineleri, tarımsal enerji sistemleri, tarımsal yapılar… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ziraat_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: U.S. Navy photo by Javier Chagoya · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_060427-N-1825C-001_Combat_Systems_Sciences_and_Technology_Program_Naval_Postgraduate_student_Ensign_Tom_Dunbar,_works_with_an_autonomous_robot_originally_designed_to_maneuver_in_agricultural_settings.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

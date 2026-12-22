@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kuramsal & Hesaplamalı Modelleme** | Sayısal simülasyon, diferansiyel modeller ve veri bilimi | Açık kaynak simülasyon paketi |
 | **Bilim İletişimi & Politika** | Bilimsel veri sentezi, raporlama ve doğa politikası | Kanıt temelli politika özeti |
 
+<!-- uaos:gorsel -->
+![Kayaç döngüsü](../../../assets/lessons/rock_cycle.webp)
+
+> **🔎 Kavram Odağı · Kayaç döngüsü** — Yer kabuğunu oluşturan üç temel kayaç türü vardır. Bunlar; magmatik kayaçlar, tortul kayaçlar ve başkalaşım kayaçlarıdır. Bu kayaçlar oluştukları günden bugüne kadar geçen zamanda birçok değişikliğe uğramışlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kaya%C3%A7_d%C3%B6ng%C3%BCs%C3%BC)
+>
+> *Görsel: Emily Haddad · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rock_cycle_diagram.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

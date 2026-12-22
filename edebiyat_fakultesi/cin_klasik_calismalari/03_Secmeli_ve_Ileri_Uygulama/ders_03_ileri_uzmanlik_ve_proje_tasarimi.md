@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Kehanet kemiği yazısı](../../../assets/lessons/oracle_bone_script.webp)
+
+> **🔎 Kavram Odağı · Kehanet kemiği yazısı** — Kehanet kemiği yazısı (Çince: 甲骨文; pinyin: jiǎgǔwén), piromantik kehanette kullanılan kehanet kemikleri - hayvan kemikleri veya kaplumbağa plastronları - üzerine oyulmuş eski bir Çince karakter biçimidir. Kehanet kemiği yazısı, MÖ 2. binyılın sonlarında kullanıldı ve bilinen en eski Çince yazı biçimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kehanet_kemi%C4%9Fi_yaz%C4%B1s%C4%B1)
+>
+> *Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shang_Inscribed_Ox_Scapula_(for_divination).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

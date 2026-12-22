@@ -15,6 +15,14 @@ Bu modül, **Tekstil Mühendisliği** disiplinini ayakta tutan temel aksiyomlar�
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Dokuma tezgâhı](../../../assets/lessons/loom.webp)
+
+> **🔎 Kavram Odağı · Dokuma tezgâhı** — Dokuma tezgâhı, dokumacılıkta kullanılan bir alettir. Dokuma tezgâhlarının temel amacı, atkı ve çözgü ipliklerinin dikey açı yapacak şekilde, birbirinin altından üstünden geçirilmesini kolaylaştırmaktır. Tezgâhların şekli ve mekaniği farklı olabilmekle birlikte temel işlevleri aynıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dokuma_tezg%C3%A2h%C4%B1)
+>
+> *Görsel: G-Lignum · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Loom_2,_Lesbos_(Skala_Sykamias).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

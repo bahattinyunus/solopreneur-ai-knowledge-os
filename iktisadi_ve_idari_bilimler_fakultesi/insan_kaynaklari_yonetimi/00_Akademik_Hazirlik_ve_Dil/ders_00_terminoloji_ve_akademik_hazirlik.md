@@ -26,6 +26,14 @@ Bu modül, **İnsan Kaynakları Yönetimi** (İşletme, Yönetim, Strateji, Tica
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![İnsan kaynakları yönetimi](../../../assets/lessons/human_resource_management.webp)
+
+> **🔎 Kavram Odağı · İnsan kaynakları yönetimi** — İnsan kaynakları yönetimi (İKY), herhangi bir organizasyonda insan kaynaklarının organizasyona, bireye ve çevreye yararlı olacak şekilde bulunulan yerin yasalarına ters düşmeyecek şekilde, etken yönetilmesini sağlayan fonksiyon ve çalışmalarının tümüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nsan_kaynaklar%C4%B1_y%C3%B6netimi)
+>
+> *Görsel: Vikaschuahan · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_Resource_Management.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

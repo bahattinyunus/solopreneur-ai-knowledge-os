@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İmalat mühendisliği](../../assets/lessons/manufacturing_engineering.webp)](https://tr.wikipedia.org/wiki/%C4%B0malat_m%C3%BChendisli%C4%9Fi) | [![Sayısal kontrol](../../assets/lessons/numerical_control.webp)](https://tr.wikipedia.org/wiki/Say%C4%B1sal_kontrol) | [![Torna tezgâhı](../../assets/lessons/lathe.webp)](https://tr.wikipedia.org/wiki/Torna_tezg%C3%A2h%C4%B1) | [![Kaynak](../../assets/lessons/welding.webp)](https://tr.wikipedia.org/wiki/Kaynak_%28imalat%29) |
+| :---: | :---: | :---: | :---: |
+| **İmalat mühendisliği** | **Sayısal kontrol** | **Torna tezgâhı** | **Kaynak** |
+<!-- /uaos:atlas -->

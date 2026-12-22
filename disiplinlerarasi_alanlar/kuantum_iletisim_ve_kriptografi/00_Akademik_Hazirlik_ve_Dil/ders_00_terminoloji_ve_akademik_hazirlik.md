@@ -26,6 +26,14 @@ Bu modül, **Kuantum İletişim ve Kriptografi** (Sınır Teknolojiler, Derin He
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Kuantum kriptografi](../../../assets/lessons/quantum_cryptography.webp)
+
+> **🔎 Kavram Odağı · Kuantum kriptografi** — Kuantum kriptografi, kriptografik görevleri gerçekleştirmek için kuantum mekaniği özelliklerinden yararlanma bilimidir. Kuantum kriptografinin en iyi bilinen örneği anahtar değişimi sorununa bilgi teorik açıdan güvenli olan bir çözüm sunan "kuantum anahtar dağıtımı"dır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kuantum_kriptografi)
+>
+> *Görsel: Gauntman1 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_stage_quantum_cryptography_protocol.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

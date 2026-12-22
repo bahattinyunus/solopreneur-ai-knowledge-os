@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; klasik Fransız mutfak terminolojisini, mutfak organizasyonunu (*brigade de cuisine*), gıda güvenliği ve gıda kimyası temel kavramlarını iki dilli olarak kazandırır. Amaç, öğrenciyi tarif takip eden ev aşçılığından **ölçen, açıklayan ve tekrarlayabilen profesyonel mutfak disiplinine** hazırlamaktır.
 
+<!-- uaos:gorsel -->
+![Gastronomi](../../../assets/lessons/gastronomy.webp)
+
+> **🔎 Kavram Odağı · Gastronomi** — Gastronomi, eski Yunanca γαστήρ -τρός "mide" ve -νομία "-kural" sözcüklerinden türetilen bileşik bir kelimedir. Yemek ve kültür arasındaki ilişkiyi, zengin veya hassas ve iştah açıcı yiyecekleri hazırlama ve sunma sanatı, belirli bölgelerin pişirme stilleri ve iyi yeme biliminin incelenmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gastronomi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produits_r%C3%A9gionaux_-_photo_CPPR.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Gastronomi Terminolojisi (TR / FR / EN Sözlük)

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İnsansız hava aracı](../../assets/lessons/unmanned_aerial_vehicle.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1) | [![Kuadkopter](../../assets/lessons/quadcopter.webp)](https://tr.wikipedia.org/wiki/Kuadkopter) | [![Teslimat dronu](../../assets/lessons/delivery_drone.webp)](https://tr.wikipedia.org/wiki/Teslimat_dronu) | [![EVTOL](../../assets/lessons/evtol.webp)](https://tr.wikipedia.org/wiki/EVTOL) |
+| :---: | :---: | :---: | :---: |
+| **İnsansız hava aracı** | **Kuadkopter** | **Teslimat dronu** | **EVTOL** |
+<!-- /uaos:atlas -->

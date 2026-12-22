@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Handshake](../../../assets/lessons/handshake.webp)
+
+> **🔎 Kavram Odağı · Handshake** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Handshake)
+>
+> *Görsel: Rufino · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

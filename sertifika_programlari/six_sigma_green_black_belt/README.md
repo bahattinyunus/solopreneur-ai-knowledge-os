@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Altı sigma](../../assets/lessons/six_sigma.webp)](https://tr.wikipedia.org/wiki/Alt%C4%B1_sigma) | [![Kontrol diyagramı](../../assets/lessons/control_chart.webp)](https://tr.wikipedia.org/wiki/Kontrol_diyagram%C4%B1) | [![Balık kılçığı diyagramı](../../assets/lessons/ishikawa_diagram.webp)](https://tr.wikipedia.org/wiki/Bal%C4%B1k_k%C4%B1l%C3%A7%C4%B1%C4%9F%C4%B1_diyagram%C4%B1) | [![Pareto diyagramı](../../assets/lessons/pareto_chart.webp)](https://tr.wikipedia.org/wiki/Pareto_diyagram%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Altı sigma** | **Kontrol diyagramı** | **Balık kılçığı diyagramı** | **Pareto diyagramı** |
+<!-- /uaos:atlas -->

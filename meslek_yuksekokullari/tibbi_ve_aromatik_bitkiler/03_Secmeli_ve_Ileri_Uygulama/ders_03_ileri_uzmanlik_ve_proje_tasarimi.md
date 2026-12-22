@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Fitoterapi](../../../assets/lessons/herbal_medicine.webp)
+
+> **🔎 Kavram Odağı · Fitoterapi** — Fitoterapi, bitkilerle doğal tedavi anlamına gelmektedir. Terim ilk olarak Fransız hekim Henri Lenclerc (1870-1953) tarafından La Presce Medical adlı tıp dergisinde kullanılmıştır. Hastalıkları tedavi etmek için insanoğlu çok eski çağlardan beri bitkilerden fayda ummuş ve karşılığını da almıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fitoterapi)
+>
+> *Görsel: Øyvind Holmstad · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Et_assortert_utvalg_urtemedisiner_fra_apoteket_%C3%98rnen_ved_Glomdalsmuseet.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

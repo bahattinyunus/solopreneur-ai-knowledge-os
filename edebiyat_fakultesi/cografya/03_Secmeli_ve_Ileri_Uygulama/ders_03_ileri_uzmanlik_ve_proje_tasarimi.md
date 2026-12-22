@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Dijital Beşeri Bilimler & Miras** | 3B belgeleme, metin/ağ analizi ve dijital kürasyon | Etkileşimli dijital arşiv |
 | **Kamu & Toplumsal Uygulama** | Sosyal politika, toplumsal müdahale ve eğitim tasarımı | Uygulamalı değerlendirme dosyası |
 
+<!-- uaos:gorsel -->
+![Köppen iklim sınıflandırması](../../../assets/lessons/koppen_climate_classification.webp)
+
+> **🔎 Kavram Odağı · Köppen iklim sınıflandırması** — Köppen iklim sınıflandırması, tüm dünyada en sık kullanılan iklim sınıflandırma yöntemlerinden biridir. Bu yöntem 1900'lü yıllarda Alman klimatolog Wladimir Köppen tarafından ortaya atılmış ve 1918 ile 1936 yılları arasında yine Köppen tarafından büyük ölçüde geliştirilmiştir.Köppen-Geiger iklim sınıflandırması, iklim tiplerini… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%B6ppen_iklim_s%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1)
+>
+> *Görsel: Beck, H.E., McVicar, T.R., Vergopolan, N., Alexis, B., Lutsko, N.J.,… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koppen-Geiger_Map_v2_World_1991%E2%80%932020.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

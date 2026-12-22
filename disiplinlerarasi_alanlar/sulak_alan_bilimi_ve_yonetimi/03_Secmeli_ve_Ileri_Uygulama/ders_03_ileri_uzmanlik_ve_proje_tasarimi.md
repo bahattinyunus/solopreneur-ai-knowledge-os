@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kuramsal & Hesaplamalı Modelleme** | Sayısal simülasyon, diferansiyel modeller ve veri bilimi | Açık kaynak simülasyon paketi |
 | **Bilim İletişimi & Politika** | Bilimsel veri sentezi, raporlama ve doğa politikası | Kanıt temelli politika özeti |
 
+<!-- uaos:gorsel -->
+![Mangrov](../../../assets/lessons/mangrove.webp)
+
+> **🔎 Kavram Odağı · Mangrov** — Mangrov, gelgit sonucu oluşan haliçlerde, tuzlu bataklıklarda ve çamurlu kıyılarda sık ormanlar oluşturan bazı ağaç ve çalı türlerine ve oluşturdukları ormanlara verilen addır. Verbenaceae, Rhizophoraceae, Arecaceae (Palmae) ve Sonneratiaceae familyalarında yer alan bu bitkiler geliştirdikleri destek köklerle ayırt edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mangrov)
+>
+> *Görsel: Ariefrahman · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonneratia_alba_-_Manado_(2).JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

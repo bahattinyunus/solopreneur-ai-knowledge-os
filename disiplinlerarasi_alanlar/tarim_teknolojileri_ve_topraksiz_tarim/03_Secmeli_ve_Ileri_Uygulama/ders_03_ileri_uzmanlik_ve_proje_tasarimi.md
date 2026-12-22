@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Tarımsal drone](../../../assets/lessons/agricultural_drone.webp)
+
+> **🔎 Kavram Odağı · Tarımsal drone** — Bir tarımsal drone, tarım operasyonlarını optimize etmeye, mahsul üretimini artırmaya ve mahsul büyümesini izlemeye yardımcı olmak için kullanılan insansız bir hava aracıdır. Sensörler ve dijital görüntüleme yetenekleri, çiftçilere tarlalarının daha zengin bir resmini sunabilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tar%C4%B1msal_drone)
+>
+> *Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drone_crop_fertilizer.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

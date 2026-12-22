@@ -15,6 +15,14 @@ Bu modül, **Askeri Havacılık ve Uzay** disiplinini ayakta tutan temel aksiyom
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Avcı uçağı](../../../assets/lessons/fighter_aircraft.webp)
+
+> **🔎 Kavram Odağı · Avcı uçağı** — Avcı uçağı veya av uçağı, öncelikli görevi diğer savaş uçaklarını avlamak olan savaş uçağı. Avcı uçakları genellikle küçük, hafif, hızlı ve manevra kabiliyeti yüksek uçaklardır. Pek çoğu aerobasi kabiliyetine sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Avc%C4%B1_u%C3%A7a%C4%9F%C4%B1)
+>
+> *Görsel: U.S. Air Force photo by J.M. Eddins Jr · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Formation_of_a_Legacy,_Heritage_flight_merges_aviation_past_and_present_86-16-51-22.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

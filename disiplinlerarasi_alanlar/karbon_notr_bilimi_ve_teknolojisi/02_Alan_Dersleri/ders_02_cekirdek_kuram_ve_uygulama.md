@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Yenilenebilir enerji](../../../assets/lessons/renewable_energy.webp)
+
+> **🔎 Kavram Odağı · Yenilenebilir enerji** — Yenilenebilir enerji, güneş ışığı, rüzgar, yağmur, gelgitler, dalgalar ve jeotermal ısı gibi doğal süreçlerle sürekli yenilenen ve insan zaman ölçeğinde tükenmeyen enerji kaynaklarından elde edilen enerjidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yenilenebilir_enerji)
+>
+> *Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andasol_Guadix_4.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -15,6 +15,14 @@ Bu modül, **Yapay Zeka Destekli 3B Baskı** disiplinini ayakta tutan temel aksi
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Fused filament fabrication](../../../assets/lessons/fused_filament_fabrication.webp)
+
+> **🔎 Kavram Odağı · Fused filament fabrication** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Fused_filament_fabrication)
+>
+> *Görsel: John Abella · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

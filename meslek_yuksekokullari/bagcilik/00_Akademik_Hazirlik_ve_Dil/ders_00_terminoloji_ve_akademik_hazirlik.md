@@ -26,6 +26,14 @@ Bu modül, **Bağcılık** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknol
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Vitikültür](../../../assets/lessons/viticulture.webp)
+
+> **🔎 Kavram Odağı · Vitikültür** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Viticulture)
+>
+> *Görsel: Fir0002 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wine_grapes03.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

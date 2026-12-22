@@ -15,6 +15,14 @@ Bu modül, **Okul Öncesi Öğretmenliği** disiplinini ayakta tutan temel aksiy
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Anaokulu](../../../assets/lessons/kindergarten.webp)
+
+> **🔎 Kavram Odağı · Anaokulu** — Anaokulu, 36-72 aylık çocukları, hayata ve ilkokula hazırlamak için, yarım gün veya tam gün eğitim veren okul öncesi eğitim kurumu. Resmi ya da özel olarak kurulabilirler. Orman anaokulu türü de bulunur. Ana sınıfı ile anaokulunu birbirine karıştırmamak gerekir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Anaokulu)
+>
+> *Görsel: woodleywonderworks · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kindergarten_is_fun_(2908834379).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

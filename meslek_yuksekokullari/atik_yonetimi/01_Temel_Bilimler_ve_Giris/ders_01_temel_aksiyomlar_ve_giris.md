@@ -15,6 +15,14 @@ Bu modül, **Atık Yönetimi** disiplinini ayakta tutan temel aksiyomları, kavr
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Geri dönüşüm](../../../assets/lessons/recycling.webp)
+
+> **🔎 Kavram Odağı · Geri dönüşüm** — Geri dönüşüm terim olarak, kullanım dışı kalan geri dönüştürülebilir atık malzemelerin çeşitli geri dönüşüm yöntemleri ile ham madde olarak tekrar imalat süreçlerine kazandırılmasıdır. Tüketilen maddelerin yeniden geri dönüşüm halkası içine katılabilmesi ile öncelikle ham madde ihtiyacı azalır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Geri_d%C3%B6n%C3%BC%C5%9F%C3%BCm)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RecyclingSymbolGreen.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

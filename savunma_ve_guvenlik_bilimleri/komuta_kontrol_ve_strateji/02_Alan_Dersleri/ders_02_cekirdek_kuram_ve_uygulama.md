@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![OODA loop](../../../assets/lessons/ooda_loop.webp)
+
+> **🔎 Kavram Odağı · OODA loop** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/OODA_loop)
+>
+> *Görsel: Patrick Edwin Moran · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OODA.Boyd.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

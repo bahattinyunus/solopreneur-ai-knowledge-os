@@ -15,6 +15,14 @@ Bu modül, **Raylı Sistemler Mühendisliği** disiplinini ayakta tutan temel ak
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Demiryolu ulaşımı](../../../assets/lessons/rail_transport.webp)
+
+> **🔎 Kavram Odağı · Demiryolu ulaşımı** — Bir yerden bir yere madeni bir yol üzerinde, mekanik bir güçle hareket ettirilen araçlar içinde, insan ve eşya taşımasını temin eden tesislerin hepsine birden demiryolu denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1)
+>
+> *Görsel: Carl Chapman from Phoenix · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alaska_Railroad_oil_train_at_Nenna.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

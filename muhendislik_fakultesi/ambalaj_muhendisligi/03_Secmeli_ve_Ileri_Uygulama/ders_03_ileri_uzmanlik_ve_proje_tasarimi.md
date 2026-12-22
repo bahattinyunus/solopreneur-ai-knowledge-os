@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Alüminyum kutu](../../../assets/lessons/aluminium_can.webp)
+
+> **🔎 Kavram Odağı · Alüminyum kutu** — Bazen hatalı bir şekilde "konserve kutusu" olarak adlandırılan bir alüminyum teneke kutu, öncelikle alüminyumdan yapılan ambalajlar için bir kaptır. Genellikle süt ve çorba gibi yiyecek ve içeceklerde, ayrıca yağ, kimyasallar ve diğer sıvılar gibi ürünler için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Al%C3%BCminyum_kutu)
+>
+> *Görsel: Marcos André · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drinking_can_ring-pull_tab.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

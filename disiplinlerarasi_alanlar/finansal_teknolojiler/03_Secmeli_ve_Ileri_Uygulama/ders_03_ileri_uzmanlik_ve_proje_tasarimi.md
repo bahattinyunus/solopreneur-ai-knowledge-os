@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Dijital bankacılık](../../../assets/lessons/digital_banking.webp)
+
+> **🔎 Kavram Odağı · Dijital bankacılık** — Dijital bankacılık, telefon bankacılığı ve çevrimiçi bankacılığ'ın daha gelişmiş bir türüdür. Burada bankacılık hizmetleri internet üzerinden verilmektedir. Dijital bankacılık, bankacılık ürünlerini sunmak ve işlem sağlamak için yüksek düzeyde süreç otomasyonu, mobil uygulama, mobil ödeme ve web tabanlı hizmetler içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dijital_bankac%C4%B1l%C4%B1k)
+>
+> *Görsel: Frap · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bank_account_(UML_class_diagram).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

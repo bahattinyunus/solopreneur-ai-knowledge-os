@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Sigorta](../../../assets/lessons/insurance.webp)
+
+> **🔎 Kavram Odağı · Sigorta** — Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için kullanılan mali araçtır. Sigorta sözleşmesi, sigorta yapılması için hukuken gerekli sözleşmedir. Sigorta şirketi, sigorta işlerinin yönetilmesi, işletilmesi, satışı ile ilgilenen şirkettir. Sigortacılık, bu işlerle ilgilenen meslektir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sigorta)
+>
+> *Görsel: Internet Archive Book Images · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

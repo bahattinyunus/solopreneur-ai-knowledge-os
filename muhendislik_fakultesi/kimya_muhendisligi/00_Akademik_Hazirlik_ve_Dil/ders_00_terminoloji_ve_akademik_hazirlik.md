@@ -26,6 +26,14 @@ Bu modül, **Kimya Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Tekstil 
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Kimya mühendisliği](../../../assets/lessons/chemical_engineering.webp)
+
+> **🔎 Kavram Odağı · Kimya mühendisliği** — Kimya mühendisliği, kimya, matematik, fizik, biyoloji, mikrobiyoloji, biyokimya,ve ekonomi bilimlerini, ham maddelerin ya da kimyasalların daha kullanışlı ve değerli biçimlere dönüştürüldüğü proseslere uygulayan mühendislik dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kimya_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: User:Luigi Chiesa · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colonne_distillazione.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

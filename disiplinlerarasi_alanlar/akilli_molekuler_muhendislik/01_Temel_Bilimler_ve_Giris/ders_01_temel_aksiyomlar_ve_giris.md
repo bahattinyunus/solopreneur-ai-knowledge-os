@@ -15,6 +15,14 @@ Bu modül, **Akıllı Moleküler Mühendislik** disiplinini ayakta tutan temel a
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Protein yapısı](../../../assets/lessons/protein_structure.webp)
+
+> **🔎 Kavram Odağı · Protein yapısı** — Proteinler her organizmada bulunan önemli bir makromolekül sınıfıdır. Proteinler, 20 farklı tip L-α-amino asitten meydana gelen polimerlerdir. Amino asitler birbiriyle reaksiyona girdikten sonra meydana gelen polimerde bu amino asitlerden arta kalan birimlere amino asit kalıntısı denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Protein_yap%C4%B1s%C4%B1)
+>
+> *Görsel: Jmarchn, from Thomas Shafee · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Protein_structure_(full)-en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

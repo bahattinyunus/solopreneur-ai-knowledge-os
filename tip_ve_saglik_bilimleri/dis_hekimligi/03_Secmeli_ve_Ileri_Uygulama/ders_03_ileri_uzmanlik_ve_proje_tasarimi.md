@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Diş teli](../../../assets/lessons/dental_braces.webp)
+
+> **🔎 Kavram Odağı · Diş teli** — Diş teli (ayrıca ortodontik tel veya braket olarak da bilinir), kozmetik diş hekimliği ve diş hekimliğinin ihtisas dallarından olan ortodontide, tedavinin başlıca araçlarından biridir. Ortodontik tedavide diş üzerine yapıştırılan ve üzerinde tellerin geçebileceği oluklara sahip olan aygıtlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Di%C5%9F_teli)
+>
+> *Görsel: MAKY.OREL · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orthobraces_-_dental_braces_lower_upper_jaw.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

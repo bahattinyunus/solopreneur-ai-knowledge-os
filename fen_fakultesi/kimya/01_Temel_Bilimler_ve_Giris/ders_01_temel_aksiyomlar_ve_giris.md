@@ -15,6 +15,14 @@ Bu modül, **Kimya** disiplinini ayakta tutan temel aksiyomları, kavramsal yasa
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Periyodik tablo](../../../assets/lessons/periodic_table.webp)
+
+> **🔎 Kavram Odağı · Periyodik tablo** — Periyodik tablo, periyodik cetvel ya da Mendeleyev cetveli, kimyasal elementlerin sınıflandırılması için geliştirilmiş tablodur. Bu tablo bilinen bütün elementlerin artan atom numaralarına (buna proton sayısı da denir) göre sıralanışıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Periyodik_tablo)
+>
+> *Görsel: Lekritz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colour_18-col_PT_with_labels.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

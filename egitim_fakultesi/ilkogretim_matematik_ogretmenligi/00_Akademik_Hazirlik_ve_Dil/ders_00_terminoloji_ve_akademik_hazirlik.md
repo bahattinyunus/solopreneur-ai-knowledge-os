@@ -26,6 +26,14 @@ Bu modül, **İlköğretim Matematik Öğretmenliği** (Eğitim Bilimleri, Öğr
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Matematik eğitimi](../../../assets/lessons/mathematics_education.webp)
+
+> **🔎 Kavram Odağı · Matematik eğitimi** — Matematik, bilimde olduğu kadar günlük hayatımızda karşılaştığımız sorunların çözümünde kullandığımız önemli bir araçtır. Bundan dolayı matematikle ilgili davranışlar ilköğretimden yükseköğretim programına kadar her alanda yer alır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi)
+>
+> *Görsel: Dr. Klaus Retzlaff at German WikipediaOriginal text: Autor des… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konkretismus_(DSC04014).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

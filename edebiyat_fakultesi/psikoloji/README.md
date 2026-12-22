@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sigmund Freud](../../assets/lessons/sigmund_freud.webp)](https://tr.wikipedia.org/wiki/Sigmund_Freud) | [![İnsan beyni](../../assets/lessons/human_brain.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) | [![Klasik koşullanma](../../assets/lessons/classical_conditioning.webp)](https://tr.wikipedia.org/wiki/Klasik_ko%C5%9Fullanma) |
+| :---: | :---: | :---: |
+| **Sigmund Freud** | **İnsan beyni** | **Klasik koşullanma** |
+<!-- /uaos:atlas -->

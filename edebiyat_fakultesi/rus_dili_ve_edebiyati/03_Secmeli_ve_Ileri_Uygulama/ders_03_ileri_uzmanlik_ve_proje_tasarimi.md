@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Aleksandr Puşkin](../../../assets/lessons/alexander_pushkin.webp)
+
+> **🔎 Kavram Odağı · Aleksandr Puşkin** — Aleksandr Puşkin (Rusça: Алекса́ндр Серге́евич Пу́шкин; 6 Haziran 1799 - Jülyen takvimine göre 29 Ocak 10, Miladi takvime göre Şubat 1837), Rus şair ve yazardır. Rusya'nın "ulusal şair"i ve modern Rus edebiyatının kurucusu olarak kabul edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Aleksandr_Pu%C5%9Fkin)
+>
+> *Görsel: Orest Kiprensky · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

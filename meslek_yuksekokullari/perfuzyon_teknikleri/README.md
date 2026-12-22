@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Cardiopulmonary bypass](../../assets/lessons/cardiopulmonary_bypass.webp)](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass) | [![Kalp ve damar cerrahisi](../../assets/lessons/cardiac_surgery.webp)](https://tr.wikipedia.org/wiki/Kalp_ve_damar_cerrahisi) | [![Oxygenator](../../assets/lessons/oxygenator.webp)](https://en.wikipedia.org/wiki/Oxygenator) | [![Dolaşım sistemi](../../assets/lessons/circulatory_system.webp)](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi) |
+| :---: | :---: | :---: | :---: |
+| **Cardiopulmonary bypass** | **Kalp ve damar cerrahisi** | **Oxygenator** | **Dolaşım sistemi** |
+<!-- /uaos:atlas -->

@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kurumsal kaynak planlaması](../../assets/lessons/enterprise_resource_planning.webp)](https://tr.wikipedia.org/wiki/Kurumsal_kaynak_planlamas%C4%B1) | [![Veritabanı](../../assets/lessons/database.webp)](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) |
+| :---: | :---: |
+| **Kurumsal kaynak planlaması** | **Veritabanı** |
+<!-- /uaos:atlas -->

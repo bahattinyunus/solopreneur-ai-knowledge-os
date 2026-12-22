@@ -15,6 +15,14 @@ Bu modül, **Tıbbi Görüntüleme Teknikleri** disiplinini ayakta tutan temel a
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![X ışını](../../../assets/lessons/x_ray.webp)
+
+> **🔎 Kavram Odağı · X ışını** — X ışınları veya Röntgen ışınları, 0,125 ile 125 keV enerji aralığında veya buna karşılık, dalgaboyu 10 ile 0,01 nm aralığında olan elektromanyetik dalgalar veya foton demetidir. 30 ile 30.000 PHz (1015 hertz) aralığındaki titreşim sayısı aralığına eşdeğerdir. X ışınları özellikle tıpta tanısal amaçlarla kullanılmaktadırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/X_%C4%B1%C5%9F%C4%B1n%C4%B1)
+>
+> *Görsel: NickSpiker · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Color_X-ray_photogram.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

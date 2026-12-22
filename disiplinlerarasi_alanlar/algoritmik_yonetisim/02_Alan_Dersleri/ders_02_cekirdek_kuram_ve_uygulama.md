@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Akış şeması](../../../assets/lessons/flowchart.webp)
+
+> **🔎 Kavram Odağı · Akış şeması** — Akış şeması algoritmaları ve işlemleri birbirine oklarla bağlı değişik tiplerdeki kutular içerisinde gösteren yaygın bir şema tipidir. Akış şemaları çeşitli alanlardaki işlem ve uygulamaların yönetilmesi, belgelendirilmesi, tasarlanması ve çözümlenmesinde kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9F_%C5%9Femas%C4%B1)
+>
+> *Görsel: ImYourTurboLover · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Total_Eclipse_of_the_Heart_flowchart_lyrics.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

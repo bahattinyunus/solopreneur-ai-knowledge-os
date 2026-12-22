@@ -15,6 +15,14 @@ Bu modül, **Sağlık Kurumları İşletmeciliği** disiplinini ayakta tutan tem
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Sağlık hizmetleri](../../../assets/lessons/health_care.webp)
+
+> **🔎 Kavram Odağı · Sağlık hizmetleri** — Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir. Sağlık hizmetleri, sağlık profesyonelleri ve ilgili sağlık kuruluşları tarafından verilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri)
+>
+> *Görsel: Infographic: Our World in DataData: World Health Organization (Global… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physicians-per-1000-people.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ebelik](../../assets/lessons/midwifery.webp)](https://tr.wikipedia.org/wiki/Ebelik) | [![Çocuk doğurma](../../assets/lessons/childbirth.webp)](https://tr.wikipedia.org/wiki/%C3%87ocuk_do%C4%9Furma) | [![Obstetric ultrasonography](../../assets/lessons/obstetric_ultrasonography.webp)](https://en.wikipedia.org/wiki/Obstetric_ultrasonography) | [![Ebe](../../assets/lessons/midwife.webp)](https://tr.wikipedia.org/wiki/Ebe) |
+| :---: | :---: | :---: | :---: |
+| **Ebelik** | **Çocuk doğurma** | **Obstetric ultrasonography** | **Ebe** |
+<!-- /uaos:atlas -->

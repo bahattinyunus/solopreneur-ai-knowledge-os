@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Tea processing](../../../assets/lessons/tea_processing.webp)
+
+> **🔎 Kavram Odağı · Tea processing** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Tea_processing)
+>
+> *Görsel: Sjschen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teaprocessing.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

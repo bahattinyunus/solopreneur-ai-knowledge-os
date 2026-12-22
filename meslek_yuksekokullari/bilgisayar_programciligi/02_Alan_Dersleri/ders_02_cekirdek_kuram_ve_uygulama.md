@@ -20,6 +20,14 @@
 | **11–12** | Test & Kalite | Birim/entegrasyon testi, kod kapsamı, lint, tip denetimi | `pytest` ile %80+ kapsam |
 | **13–14** | Dağıtım & DevOps | Docker, docker-compose, GitHub Actions CI | Konteynerize edilmiş API |
 
+<!-- uaos:gorsel -->
+![Programlama dili](../../../assets/lessons/programming_language.webp)
+
+> **🔎 Kavram Odağı · Programlama dili** — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Programlama_dili)
+>
+> *Görsel: Esquivalience · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C_Hello_World_Program.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Karma Tablolar ve Veritabanı İndeksleri

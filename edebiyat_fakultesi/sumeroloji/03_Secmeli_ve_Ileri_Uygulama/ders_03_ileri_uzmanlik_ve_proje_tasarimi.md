@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Gılgamış Destanı](../../../assets/lessons/epic_of_gilgamesh.webp)
+
+> **🔎 Kavram Odağı · Gılgamış Destanı** — Gılgamış Destanı, antik Mezopotamya'dan günümüze ulaşan en eski edebiyat eseri ve Piramit metinlerinden sonra en eski ikinci dini metin olarak kabul edilen destansı bir şiirdir. Gılgamış'ın yazınsal tarihi, Üçüncü Ur Hanedanlığı'ndan (y. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F_Destan%C4%B1)
+>
+> *Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

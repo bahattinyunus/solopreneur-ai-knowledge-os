@@ -15,6 +15,14 @@ Bu modül, **Patoloji Laboratuvar Teknikleri** disiplinini ayakta tutan temel ak
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Mikrotom](../../../assets/lessons/microtome.webp)
+
+> **🔎 Kavram Odağı · Mikrotom** — Mikrotom (Yunanca; mikros (küçük) ve temnein (kesmek)), alınan doku örneklerinin son derece ince bir şekilde kesilerek incelenmesine imkân tanıyan kesme aracı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mikrotom)
+>
+> *Görsel: Michal Maňas · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electrical_microtome.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

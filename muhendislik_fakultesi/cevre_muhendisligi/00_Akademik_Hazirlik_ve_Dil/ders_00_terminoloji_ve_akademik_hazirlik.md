@@ -26,6 +26,14 @@ Bu modül, **Çevre Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çevr
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Atık su arıtımı](../../../assets/lessons/sewage_treatment.webp)
+
+> **🔎 Kavram Odağı · Atık su arıtımı** — Atık su arıtma, gün geçtikçe hızlı bir şekilde kirlenmekte olan temel yaşam kaynağı olan suyun evsel veya endüstriyel amaçlarla kullanıldıktan sonra arıtılması işidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1t%C4%B1m%C4%B1)
+>
+> *Görsel: A.Savin · FAL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moscow_Kuryanovo_wastewater_plant_asv2018-08.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

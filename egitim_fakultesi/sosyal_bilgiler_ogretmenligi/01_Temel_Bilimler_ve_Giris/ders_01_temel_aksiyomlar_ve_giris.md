@@ -15,6 +15,14 @@ Bu modül, **Sosyal Bilgiler Öğretmenliği** disiplinini ayakta tutan temel ak
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Vatandaşlık](../../../assets/lessons/citizenship.webp)
+
+> **🔎 Kavram Odağı · Vatandaşlık** — Vatandaşlık ya da yurttaşlık, genellikle bir ülke olan politik kurumların bir parçası olmak demektir. Anayasal ülkelerde, o ülkede yaşayanların devlet tarafından anayasada vadedilen haklardan yararlanmaları için o ülkeye vatandaşlık bağı ile bağlı olmaları gereklidir. Bu kişilere vatandaş denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Vatanda%C5%9Fl%C4%B1k)
+>
+> *Görsel: Commonwealth of Australia · CC BY 3.0 au · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peter_Dutton_at_Australian_Citizenship_Ceremony,_2017.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

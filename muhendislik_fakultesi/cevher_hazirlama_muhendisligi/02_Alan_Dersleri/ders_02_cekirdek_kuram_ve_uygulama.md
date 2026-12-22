@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Ball mill](../../../assets/lessons/ball_mill.webp)
+
+> **🔎 Kavram Odağı · Ball mill** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Ball_mill)
+>
+> *Görsel: Rusch, Heather, creator · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcy_Ball_Mill_-_Shenandoah-Dives_Mill,_135_County_Road_2,_Silverton,_San_Juan_County,_CO_HAER_CO-91_(sheet_21_of_27)_(cropped).png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

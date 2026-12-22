@@ -25,6 +25,14 @@ Kademe 03, ideal gürültüsüz devrelerden çıkıp **gerçekçi gürültü kan
 ### Parkur C — Kriyojenik Mikrodalga Kontrol Yığını
 - **10 mK Seyreltme Buzdolabı:** 300 K oda sıcaklığından 4 K, 800 mK ve 10 mK karıştırma odasına inen zayıflatıcı (attenuator) ve izolatör zinciri; DRAG darbeleriyle $\lvert 1 \rangle \to \lvert 2 \rangle$ sızıntı bastırması.
 
+<!-- uaos:gorsel -->
+![Dilution refrigerator](../../../assets/lessons/dilution_refrigerator.webp)
+
+> **🔎 Kavram Odağı · Dilution refrigerator** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Dilution_refrigerator)
+>
+> *Görsel: Mets501 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Helium_phase_diagram.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Donanım Platformu ve Yaklaşım Ödünleşim Matrisi

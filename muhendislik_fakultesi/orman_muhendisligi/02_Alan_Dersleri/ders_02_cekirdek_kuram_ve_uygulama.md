@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Kütük](../../../assets/lessons/logging.webp)
+
+> **🔎 Kavram Odağı · Kütük** — Kütük, kalın ve kabaca kesilmiş ağaç gövdesine denir. Ormanların gençleştirilmesinde ağaçların kütükler oluşturularak kesilmesnin büyük önemi vardır. Kütükler kesildikten sonra bütün dal, ur ve şişkinliklerden temizlenir, kabukları soyulur ve istenilen boylara bölünür. Bu şekilde temizlenmiş kütüklere tomruk denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCk_%28a%C4%9Fa%C3%A7%29)
+>
+> *Görsel: Charles Kerry or Kerry and Co. via Tyrrell Photographic Collection,… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felling_a_gumtree_c1884-1917_Powerhouse_Museum.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Nedimeler](../../../assets/lessons/las_meninas.webp)
+
+> **🔎 Kavram Odağı · Nedimeler** — Nedimeler (İspanyolca: Las Meninas), Geç Orta Çağ İspanyası'nın en önemli ressamı sayılan Diego Velazquez'in 1656 tarihli tablosudur. Velazquez'in 1656 yılında yaptığı bu tablo, İspanyol sanatının örneklerindendir. Ayrıca, sanat tarihinin de ilk üç boyutlu tablosu olarak kabul edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nedimeler_%28tablo%29)
+>
+> *Görsel: Diego Velázquez · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

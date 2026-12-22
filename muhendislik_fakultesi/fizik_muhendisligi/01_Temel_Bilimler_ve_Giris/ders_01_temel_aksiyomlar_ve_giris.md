@@ -15,6 +15,14 @@ Bu modül, **Fizik Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Lazer](../../../assets/lessons/laser.webp)
+
+> **🔎 Kavram Odağı · Lazer** — Lazer (İngilizce: Laser) ışığın uyarılmış radyasyon ile yükseltilmesini sağlayan bir optik düzenektir. İsmini "Light Amplification by Stimulated Emission of Radiation" kelimelerinin baş harflerinden alır ve bu, "ışığın uyarılmış ışıma ile yükseltilmesi" anlamına gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lazer)
+>
+> *Görsel: ESO/A. Ghizzi Panizza (www.albertoghizzipanizza.com) · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guiding_the_Milky_Way_(potw2222a).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

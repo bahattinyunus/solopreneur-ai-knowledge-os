@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, lisans düzeyindeki soyut matematik derslerine (Gerçel Analiz, Soyut Cebir, Topoloji) geçiş yapmadan önce öğrencinin **biçimsel mantık dilini**, **küme kuramsal notasyonu** ve **uluslararası İngilizce–Türkçe matematik literatürünü** akıcı biçimde okuyup yazabilmesini hedefler. Lise düzeyindeki işlemsel (hesaplamalı) matematik alışkanlığından, üniversite düzeyindeki **aksiyomatik ve ispat temelli** düşünme disiplinine geçişin temel köprüsüdür.
 
+<!-- uaos:gorsel -->
+![Matematik](../../../assets/lessons/mathematics.webp)
+
+> **🔎 Kavram Odağı · Matematik** — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir. Matematikçiler ve filozoflar arasında matematiğin kesin kapsamı ve tanımı konusunda görüş ayrılığı vardır. Matematikçiler örüntüleri araştırır ve bunları yeni konjektürler formüle etmekte kullanırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Matematik)
+>
+> *Görsel: Attributed to Meliacin Master · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Matematik Terminolojisi (TR / EN Sözlük)

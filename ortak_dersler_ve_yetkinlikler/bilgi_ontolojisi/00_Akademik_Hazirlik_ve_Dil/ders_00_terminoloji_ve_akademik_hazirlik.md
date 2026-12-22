@@ -26,6 +26,14 @@ Bu modül, **Bilgi Ontolojisi** (Meta-Yetkinlikler, Bilişsel Disiplin ve Episte
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Ontoloji](../../../assets/lessons/ontology_information_science.webp)
+
+> **🔎 Kavram Odağı · Ontoloji** — Bilgisayar bilimi ve bilgi biliminde ontoloji, kavramlar, veriler ve varlıklar arasındaki, özelliklerin ve ilişkilerin bir temsilini, resmî ismini ve tanımını içerir. Her alan içerisinde, karmaşıklığı sınırlamak ve bilgileri (enformasyonu), veri ve bilgi olarak düzenlemek için ontolojiler yaratılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ontoloji_%28bilgi_bilimi%29)
+>
+> *Görsel: Peter Shames & Joseph Skipper. NASA, JPL. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MBED_Top_Level_Ontology.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

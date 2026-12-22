@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Özel eğitim](../../assets/lessons/special_education.webp)](https://tr.wikipedia.org/wiki/%C3%96zel_e%C4%9Fitim) | [![Braille alfabesi](../../assets/lessons/braille.webp)](https://tr.wikipedia.org/wiki/Braille_alfabesi) | [![İşaret dili](../../assets/lessons/sign_language.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Faret_dili) | [![Bütünleştirme](../../assets/lessons/inclusion_education.webp)](https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnle%C5%9Ftirme_%28e%C4%9Fitim%29) |
+| :---: | :---: | :---: | :---: |
+| **Özel eğitim** | **Braille alfabesi** | **İşaret dili** | **Bütünleştirme** |
+<!-- /uaos:atlas -->

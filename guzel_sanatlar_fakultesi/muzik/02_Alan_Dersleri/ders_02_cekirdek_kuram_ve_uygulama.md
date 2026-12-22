@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Keman](../../../assets/lessons/violin.webp)
+
+> **🔎 Kavram Odağı · Keman** — Keman veya viyolon, yaylı çalgılar ailesinin en küçük ve en yüksek tonda çalan üyesidir. Viyola ve viyolonsel ile aynı aileye mensup olan keman, dört tele sahiptir. Bu teller en pes tondan en tiz tona doğru sol (G), re (D), la (A) ve mi (E) olarak akort edilir. Kemanın çalınmasını sağlayan yaya arşe adı verilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Keman)
+>
+> *Görsel: Just plain Bill · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Violin_VL100.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

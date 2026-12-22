@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Prizma](../../../assets/lessons/prism_optics.webp)
+
+> **🔎 Kavram Odağı · Prizma** — Prizma, ışığın kırılması ve ayrıştırılması prensibine dayanan bir optik araçtır. Prizmalar, cam ya da plastik gibi saydam malzemelerden yapılmış, üçgen biçimindeki bir optik elemandır. Bir prizma, ışığın farklı dalga boylarına göre farklı bir şekilde kırılması nedeniyle, beyaz ışığı ayrıştırabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Prizma)
+>
+> *Görsel: Kelvinsong · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dispersive_prism.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

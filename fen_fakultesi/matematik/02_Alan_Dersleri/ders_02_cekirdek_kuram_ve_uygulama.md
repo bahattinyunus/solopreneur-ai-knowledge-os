@@ -22,6 +22,14 @@ Kademe 02, lisans matematik eğitiminin üç ana sütununu (**Gerçel/Karmaşık
 | **11–12** | Genel Topoloji | Topolojik uzaylar, bazlar, çarpım/bölüm topolojisi, ayrılma aksiyomları | Tychonoff Teoremi & Urysohn Lemması |
 | **13–14** | Karmaşık Analiz | Holomorf fonksiyonlar, Cauchy–Riemann denklemleri, rezidü hesabı | Cauchy İntegral Formülü & Liouville Teoremi |
 
+<!-- uaos:gorsel -->
+![Pisagor teoremi](../../../assets/lessons/pythagorean_theorem.webp)
+
+> **🔎 Kavram Odağı · Pisagor teoremi** — Pisagor teoremi (Yunanca: Πυθαγόρειο θεώρημα) veya Pisagor bağıntısı, Öklid geometrisinde üçgenin kenarları arasındaki temel ilişkiyi kuran ilk teoremlerden biridir. Teoreme gerçek hayattan örnek olarak telli çalgılar gösterilebilir; 'telin uzunluğu arttıkça titreşim artar' prensibine dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pisagor_teoremi)
+>
+> *Görsel: en:User:Wapcaplet · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pythagorean.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Denklemler ve Yapısal İlişkiler

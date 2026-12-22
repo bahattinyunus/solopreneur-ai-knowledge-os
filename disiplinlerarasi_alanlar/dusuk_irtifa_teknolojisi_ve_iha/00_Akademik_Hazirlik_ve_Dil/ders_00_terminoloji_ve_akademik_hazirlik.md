@@ -26,6 +26,14 @@ Bu modül, **Düşük İrtifa Teknolojisi ve İHA** (Havacılık, Uzay ve Otonom
 | **Kalman Filtresi** | Sensor Fusion | IMU, GPS ve barometre verilerini optimal birleştiren durum kestiricisi. |
 | **Tsiolkovsky Denklemi** | Rocket Equation | Yakıt kütlesi oranı ve egzoz hızından elde edilen $\Delta v$ sınırı. |
 
+<!-- uaos:gorsel -->
+![İnsansız hava aracı](../../../assets/lessons/unmanned_aerial_vehicle.webp)
+
+> **🔎 Kavram Odağı · İnsansız hava aracı** — İnsansız hava aracı (İHA) veya dron, fiziksel olarak içinde insan bulunmayan bir tür uçan araçtır. Bazen helikopter anlamındaki dikuçar sözcüğünün insansız hava aracı anlamında kullanıldığı da görülmektedir. İHA'ların en önemli ve olmazsa olmaz bileşeni, yer tabanlı bir kontrolör ile uçak arasında bir iletişim sistemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1)
+>
+> *Görsel: Lt. Col. Leslie Pratt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

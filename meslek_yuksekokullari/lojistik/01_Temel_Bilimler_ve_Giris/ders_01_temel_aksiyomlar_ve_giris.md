@@ -15,6 +15,14 @@ Bu modül, **Lojistik** disiplinini ayakta tutan temel aksiyomları, kavramsal y
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Palet](../../../assets/lessons/pallet.webp)
+
+> **🔎 Kavram Odağı · Palet** — Palet, dış ambalajın en önemli parçası olup, paketlenmiş ürünlerin forklift ya da transpalet aracılığı ile kolaylıkla taşınabilmesi için ahşap, plastik, metal veya bunların bileşiminden hazırlanmış malzemelerdir. Genellikle ahşap malzemeden üretilen paletler, daha dayanıklı olması için nervürlü özel çivilerle birleştirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Palet_%28ambalaj%29)
+>
+> *Görsel: Dbenbenn · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wooden_pallet_with_glove.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

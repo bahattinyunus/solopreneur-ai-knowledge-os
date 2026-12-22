@@ -26,6 +26,14 @@ Bu modül, **Mikro-Nano Sistemler ve MEMS** (Elektrik, Elektronik, Sinyal ve Ene
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Mikro elektro-mekanik sistemler](../../../assets/lessons/mems.webp)
+
+> **🔎 Kavram Odağı · Mikro elektro-mekanik sistemler** — Mikroelektro-mekanik sistemler (MEMS) günümüzde var olan mekanik ve elektrik sistemlerin entegre ve minyatürize versiyonları olup mikron boyutlarında olan bu sistemleri nanoelektromekanik sistemler (NEMS) vasıtası ile nanoteknoloji uygulamaları için de kullanmak da mümkündür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mikro_elektro-mekanik_sistemler)
+>
+> *Görsel: Patrick C. Fletcher (talk) 17:48, 20 May 2008 (UTC) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MEMS_Microcantilever_in_Resonance.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

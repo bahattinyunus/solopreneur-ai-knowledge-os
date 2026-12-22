@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Geomatik, CBS ve Uzaktan Algılama** | LiDAR, uydu fotogrametrisi ve afet risk haritalama | Otomatik CBS risk portalı |
 | **Su ve Çevre Teknolojileri** | Döngüsel su ekonomisi, katı atık, hava kalitesi ve arıtma | Entegre havza/arıtma modeli |
 
+<!-- uaos:gorsel -->
+![Toplu ulaşım](../../../assets/lessons/public_transport.webp)
+
+> **🔎 Kavram Odağı · Toplu ulaşım** — Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişilebilir olan kişi, mal veya hizmet trafiğinin bir parçasıdır. Özellikle kamu yük taşımacılığı, kamu yolcu taşımacılığı ve kamuya açık posta ve telekomünikasyon hizmetleri, bu kapsamda değerlendirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Toplu_ula%C5%9F%C4%B1m)
+>
+> *Görsel: MaedaAkihiko · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Series-E235-0_9.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

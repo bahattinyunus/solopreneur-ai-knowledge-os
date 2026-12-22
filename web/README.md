@@ -12,6 +12,7 @@
 - `Ctrl K` ile bölüm, ders, monograf ve fakülte araması
 - İlerleme takibi: tamamlanan dersler, kaydedilen dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
 - Çalışma masam (`/masam`): tamamlanan ders, başlanan ve bitirilen bölüm sayıları, günlük seri, devam eden bölümler, kaydedilenler, fakültelere dağılım; ilerlemeyi `.json` yedeği olarak indirme, başka cihazda yükleyip birleştirme ve sıfırlama
+- Görsel atlas (`/atlas`): derslere yerleştirilen kavram görselleri fakülte fakülte; ders okuyucuda görseller şekil, “Kavram Odağı” notları kart olarak görünür. Görseller depodaki `assets/lessons/` klasöründen gelir; Pages yayını bunları `gorsel/` altına kopyalar
 - Ders notları: her derste "Bu derse notum" alanı; notlar masada listelenir ve yedeğe dahildir
 - Haftalık hedef ve çalışma takvimi: masada haftalık ders hedefi, son 16 haftanın gün gün dökümü ve öğrenme rotalarındaki ilerleme
 - Günün bölümü: ana sayfada her gün değişen bölüm önerisi (ziyaretçinin tarihine göre tarayıcıda seçilir)

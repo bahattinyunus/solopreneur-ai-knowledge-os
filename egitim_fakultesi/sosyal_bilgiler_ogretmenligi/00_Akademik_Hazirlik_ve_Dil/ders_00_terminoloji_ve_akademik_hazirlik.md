@@ -26,6 +26,14 @@ Bu modül, **Sosyal Bilgiler Öğretmenliği** (Eğitim Bilimleri, Öğretim Tek
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Atlas](../../../assets/lessons/atlas.webp)
+
+> **🔎 Kavram Odağı · Atlas** — Atlas, belirli bir alanı ya da bütün dünyayı göstererek, coğrafya, astronomi, dilbilim vb. bir ya da birkaç konuyu açıklamak için hazırlanmış haritalar derlemesidir. Coğrafya atlasları ilgili bölge konusunda iklim, yerbilim, bitki örtüsü ya da nüfus gibi konuları içeren tematik bilgiler de kapsayabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Atlas_%28harita%29)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercator_-_Atlas_-_1595.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

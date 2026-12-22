@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Yabancı diller eğitimi](../../../assets/lessons/language_education.webp)
+
+> **🔎 Kavram Odağı · Yabancı diller eğitimi** — Yabancı diller eğitimi, bireylerin anadili dışında bir veya birden fazla dili öğrenmesini ve bu dillerde etkili iletişim kurabilmesini amaçlayan sistemli bir öğretim sürecidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yabanc%C4%B1_diller_e%C4%9Fitimi)
+>
+> *Görsel: Thomas Taylor Hammond (1920-1993) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_classes_in_Moscow_school,_1964_46.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

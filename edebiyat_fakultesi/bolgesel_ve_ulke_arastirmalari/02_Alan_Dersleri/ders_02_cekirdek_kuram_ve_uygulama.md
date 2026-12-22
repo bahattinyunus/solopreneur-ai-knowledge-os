@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![İpek Yolu](../../../assets/lessons/silk_road.webp)
+
+> **🔎 Kavram Odağı · İpek Yolu** — İpek Yolu (Arapça: طريق الحرير: Çince: 丝绸之路; Farsça: جاده ابریشم; Rusça: Великий Шёлковый Путь; Kırgızca: Cibek Colu), Çin'den başlayarak Anadolu ve Akdeniz aracılığıyla Avrupa'ya kadar uzanan ve dünyaca ünlü ticaret yoludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu)
+>
+> *Görsel: User:Kelvin Case User:Turkish Flame User:SmallJarsWithGreenLabels · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silk_road_Kazakhstan.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

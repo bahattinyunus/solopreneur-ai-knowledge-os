@@ -15,6 +15,14 @@ Bu modül, **Çizgi Film ve Animasyon** disiplinini ayakta tutan temel aksiyomla
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Hikâye çizimi](../../../assets/lessons/storyboard.webp)
+
+> **🔎 Kavram Odağı · Hikâye çizimi** — Hikâye çizimi, bir grafik çizim türüdür. Bir illüstrasyon, animasyon, hareketli grafik, resimlerden veya görüntülerden oluşur. Karikatür öykü, film, sinema, roman, tiyatro, etkileşimli medyada uygulanır. Bugün bilinen şekliyle hikâye oluşturma süreci, 1930'ların başlarında Walt Disney Animation Studios'ta geliştirildi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hik%C3%A2ye_%C3%A7izimi)
+>
+> *Görsel: https://www.flickr.com/photos/tmray02/ · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

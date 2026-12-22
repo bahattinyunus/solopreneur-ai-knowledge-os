@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Geomatik, CBS ve Uzaktan Algılama** | LiDAR, uydu fotogrametrisi ve afet risk haritalama | Otomatik CBS risk portalı |
 | **Su ve Çevre Teknolojileri** | Döngüsel su ekonomisi, katı atık, hava kalitesi ve arıtma | Entegre havza/arıtma modeli |
 
+<!-- uaos:gorsel -->
+![Sera etkisi](../../../assets/lessons/greenhouse_effect.webp)
+
+> **🔎 Kavram Odağı · Sera etkisi** — Sera etkisi, bir gezegenin atmosferinden gelen radyasyonun, gezegenin yüzeyini normalden daha yüksek bir sıcaklığa ulaştırarak ısıtması sürecine denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sera_etkisi)
+>
+> *Görsel: Efbrazil · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Climate_Change_Schematic.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

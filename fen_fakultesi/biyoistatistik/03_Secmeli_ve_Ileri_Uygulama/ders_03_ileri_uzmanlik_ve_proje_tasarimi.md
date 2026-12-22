@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Aktüerya ve Kantitatif Risk** | Hayat/hayat dışı sigorta, VaR/CVaR ve rezerv modelleme | Solvency uyumlu risk raporu |
 | **Optimizasyon & Sayısal Analiz** | Dışbükey optimizasyon, FEM/FDM ve bilimsel hesaplama | Yakınsama analizi kodu |
 
+<!-- uaos:gorsel -->
+![Klinik çalışma](../../../assets/lessons/clinical_trial.webp)
+
+> **🔎 Kavram Odağı · Klinik çalışma** — Klinik çalışmalar veya klinik deneyler, yeni tedaviler (yeni aşılar, ilaçlar, diyet seçenekleri, besin takviyeleri ve tıbbi cihazlar gibi) ve daha fazla çalışma ve karşılaştırma gerektiren bilinen müdahaleler dahil olmak üzere biyomedikal veya davranışsal müdahaleler hakkında belirli soruları yanıtlamak için tasarlanmış insan… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma)
+>
+> *Görsel: NIAID · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

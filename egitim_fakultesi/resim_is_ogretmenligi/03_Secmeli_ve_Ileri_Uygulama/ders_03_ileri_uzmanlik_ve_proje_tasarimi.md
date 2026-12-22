@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Suluboya](../../../assets/lessons/watercolor_painting.webp)
+
+> **🔎 Kavram Odağı · Suluboya** — Sulu boya ya da sulu boya resim, bir boya türünü ve resim tekniğini anlatan terim. Sulu boya çeşitlerinde pigmentler su-bazlı bir solüsyon içerisinde bulunur. Sulu boya resim tekniğinde ise ıslatılmış fırça bir palette boya ile karıştırılır ve kâğıt ya da başka bir yüzey üzerinde uygulanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Suluboya)
+>
+> *Görsel: Dongio · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolceacqua43_-_Artista_locale_mentre_dipinge_un_acquarello.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

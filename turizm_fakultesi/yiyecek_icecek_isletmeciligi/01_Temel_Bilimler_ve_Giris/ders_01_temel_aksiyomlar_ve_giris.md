@@ -15,6 +15,14 @@ Bu modül, **Yiyecek İçecek İşletmeciliği** disiplinini ayakta tutan temel 
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Food service](../../../assets/lessons/foodservice.webp)
+
+> **🔎 Kavram Odağı · Food service** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Food_service)
+>
+> *Görsel: Karsten Seiferlin · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Curry_dishes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

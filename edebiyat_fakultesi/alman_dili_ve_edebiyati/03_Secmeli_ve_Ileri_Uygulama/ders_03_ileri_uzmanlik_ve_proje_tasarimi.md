@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Gutenberg Kutsal Kitabı](../../../assets/lessons/gutenberg_bible.webp)
+
+> **🔎 Kavram Odağı · Gutenberg Kutsal Kitabı** — Gutenberg Kutsal Kitabı, 42 satırlık Kutsal Kitap veya Mazarin Kutsal Kitabı, Avrupa'da hareketli parçalı matbaa kullanılarak seri üretim ile basılan en eski kitaplardan biri. Gutenberg Kutsal Kitabı, Gutenberg Devrimi'nin ve Batı'daki basılı kitap çağının başlangıcı kabul edilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gutenberg_Kutsal_Kitab%C4%B1)
+>
+> *Görsel: NYC Wanderer (Kevin Eng) · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

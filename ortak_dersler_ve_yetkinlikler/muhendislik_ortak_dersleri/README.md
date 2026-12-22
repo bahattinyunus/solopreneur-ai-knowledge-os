@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mühendislik](../../assets/lessons/engineering.webp)](https://tr.wikipedia.org/wiki/M%C3%BChendislik) | [![Kalkülüs](../../assets/lessons/calculus.webp)](https://tr.wikipedia.org/wiki/Kalk%C3%BCl%C3%BCs) | [![Teknik resim](../../assets/lessons/technical_drawing.webp)](https://tr.wikipedia.org/wiki/Teknik_resim) | [![Sürgülü hesap cetveli](../../assets/lessons/slide_rule.webp)](https://tr.wikipedia.org/wiki/S%C3%BCrg%C3%BCl%C3%BC_hesap_cetveli) |
+| :---: | :---: | :---: | :---: |
+| **Mühendislik** | **Kalkülüs** | **Teknik resim** | **Sürgülü hesap cetveli** |
+<!-- /uaos:atlas -->

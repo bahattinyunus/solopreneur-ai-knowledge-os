@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Nöroprotez](../../../assets/lessons/neuroprosthetics.webp)
+
+> **🔎 Kavram Odağı · Nöroprotez** — Nöroprotez (sinir protezi olarak da adlandırılır), sinir bilimi ve biyomedikal mühendisliği ile ilgili, sinir protezlerinin geliştirilmesiyle ilgilenen bir bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%B6roprotez)
+>
+> *Görsel: PaulWicks at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BrainGate.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

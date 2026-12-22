@@ -15,6 +15,14 @@ Bu modül, **Turizm ve Otel İşletmeciliği** disiplinini ayakta tutan temel ak
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Resepsiyon memuru](../../../assets/lessons/receptionist.webp)
+
+> **🔎 Kavram Odağı · Resepsiyon memuru** — Resepsiyon memuru, resepsiyon, ofis ve idari destek işlevi yapan, konaklama işletmesine giriş yapan müşterileri kabul etmekle görevlendirilmiş ön ofis personelidir. Üst rütbeleri genel olarak sırasıyla vardiya şefi, resepsiyon şefi, ön büro müdürü ve işletme müdürüdür. Alt rütbeleri ise ofisboy ve bellboydur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Resepsiyon_memuru)
+>
+> *Görsel: Evan Bench from paris, france · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Receptionists.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

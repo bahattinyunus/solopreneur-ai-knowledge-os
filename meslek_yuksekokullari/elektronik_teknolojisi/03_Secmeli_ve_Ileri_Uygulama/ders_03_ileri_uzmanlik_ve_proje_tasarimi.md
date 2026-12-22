@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Breadboard](../../../assets/lessons/breadboard.webp)
+
+> **🔎 Kavram Odağı · Breadboard** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Breadboard)
+>
+> *Görsel: Guhuru · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breadboard.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

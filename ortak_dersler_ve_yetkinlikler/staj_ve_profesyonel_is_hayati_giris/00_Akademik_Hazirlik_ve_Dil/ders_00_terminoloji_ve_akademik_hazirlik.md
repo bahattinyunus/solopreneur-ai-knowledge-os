@@ -26,6 +26,14 @@ Bu modül, **Staj ve Profesyonel İş Hayatı Giriş** (Meta-Yetkinlikler, Bili�
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Staj](../../../assets/lessons/internship.webp)
+
+> **🔎 Kavram Odağı · Staj** — Staj (Fransızca: stage), herhangi bir meslek edinecek olan kimsenin geçirdiği uygulamalı öğrenme dönemi ve bu kimsenin, meslek bilgisini artırmak için bir kurumun bir veya birçok bölümünde çalışarak geçirdiği dönemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Staj)
+>
+> *Görsel: Золоторёв Павел · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KhRPH_%E2%84%961_(internship).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Geometri](../../../assets/lessons/geometry.webp)
+
+> **🔎 Kavram Odağı · Geometri** — Geometri (eski adı Hendese), matematiğin uzamsal ilişkiler ile ilgilenen alt dalıdır. Geometri sözcüğü, Eski Yunanca γεωμετρῐ́ᾱ (geōmetríā) sözcüğünden köken almaktadır. (γεω- = “yeryüzü, dünya”, -μετρίᾱ = “ölçüm”) Geometri, arazi ölçümü sözcüklerinden türetilmiştir. Herodot (M.Ö. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Geometri)
+>
+> *Görsel: Anonymous painter,15th century · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Westerner_and_Arab_practicing_geometry_15th_century_manuscript.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

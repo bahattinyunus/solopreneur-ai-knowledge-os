@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Havacılık ve uzay mühendisliği](../../assets/lessons/aerospace_engineering.webp)](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay_m%C3%BChendisli%C4%9Fi) | [![Rüzgâr tüneli](../../assets/lessons/wind_tunnel.webp)](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCneli) | [![Roket motoru](../../assets/lessons/rocket_engine.webp)](https://tr.wikipedia.org/wiki/Roket_motoru) | [![Uluslararası Uzay İstasyonu](../../assets/lessons/international_space_station.webp)](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Uzay_%C4%B0stasyonu) |
+| :---: | :---: | :---: | :---: |
+| **Havacılık ve uzay mühendisliği** | **Rüzgâr tüneli** | **Roket motoru** | **Uluslararası Uzay İstasyonu** |
+<!-- /uaos:atlas -->

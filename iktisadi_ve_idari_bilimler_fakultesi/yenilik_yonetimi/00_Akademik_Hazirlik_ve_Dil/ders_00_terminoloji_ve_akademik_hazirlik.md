@@ -26,6 +26,14 @@ Bu modül, **Yenilik Yönetimi** (İşletme, Yönetim, Strateji, Ticaret ve Loji
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![İnovasyon](../../../assets/lessons/innovation.webp)
+
+> **🔎 Kavram Odağı · İnovasyon** — İnovasyon (günlük dilde yenilik), yeni yaratıcı fikirlerin veya buluşların ticaret, endüstri ve hizmet gibi ekonomik alanlara uygun hale getirilip uygulanmasıdır. Uluslararası ölçü standartları kurumu ISO, inovasyonu "değeri gerçekleştiren veya yeniden dağıtan yeni veya değiştirilmiş bir varlık" olarak tanımlamaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0novasyon)
+>
+> *Görsel: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

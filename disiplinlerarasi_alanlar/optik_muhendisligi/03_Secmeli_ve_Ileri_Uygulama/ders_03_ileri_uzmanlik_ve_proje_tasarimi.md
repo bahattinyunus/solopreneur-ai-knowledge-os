@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Optik fiber](../../../assets/lessons/optical_fiber.webp)
+
+> **🔎 Kavram Odağı · Optik fiber** — Fiberoptik ya da optik fiber, kendi boyunca içinden ışığın yönlendirebildiği plastik veya cam fiberlerden oluşmuş bir optik liftir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Optik_fiber)
+>
+> *Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

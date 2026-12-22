@@ -28,6 +28,14 @@ Bu modül, **Yazılım Mühendisliği** eğitimine başlayan öğrencinin küres
 | **Gözlemlenebilirlik** | Observability | Bir yazılım sisteminin iç durumunun yalnızca dış çıktılarından (log, metrik, iz/trace) çıkarsanabilme yeteneği. |
 | **Evrimsel Mimari** | Evolutionary Architecture | Mimari uygunluk fonksiyonları (fitness functions) aracılığıyla artımlı ve güdümlü değişimi destekleyen tasarım yaklaşımı. |
 
+<!-- uaos:gorsel -->
+![Yazılım mühendisliği](../../../assets/lessons/software_engineering.webp)
+
+> **🔎 Kavram Odağı · Yazılım mühendisliği** — Yazılım mühendisliği, yazılım geliştirme ile ilgilenen mühendislik dalıdır. Yazılım mühendisliği tanımı ilk olarak 1968 yılında Friedrich L. Bauer tarafından Almanya'da gerçekleştirilen NATO toplantısında gündeme gelmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Aflafla1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iterative_development_model.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel ve Modelleme Konvansiyonları

@@ -26,6 +26,14 @@ Bu modül, **Endüstriyel Tasarım Mühendisliği** (Endüstri, Yöneylem, Siste
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Endüstriyel tasarım](../../../assets/lessons/industrial_design.webp)
+
+> **🔎 Kavram Odağı · Endüstriyel tasarım** — Endüstri ürünleri tasarımı veya endüstriyel tasarım seri üretim için tüketici ihtiyaç ve sorunlarına yönelik, estetik, yaratıcılık, teknik avantaj, işlevsellik, ergonomi, malzeme bilgisi, pazarlanabilirlik, üretim yöntemleri ve olanakları gibi çeşitli kriterleri gözeterek, yenilikçi ve güncel ürünler tasarlamaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m)
+>
+> *Görsel: Lurelle Guild · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lurelle_Guild._Vacuum_Cleaner,_ca._1937..jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

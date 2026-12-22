@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Ses](../../../assets/lessons/sound.webp)
+
+> **🔎 Kavram Odağı · Ses** — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir. Fiziksel boyutta ses, katı, sıvı veya gaz ortamlarda oluşan basit bir mekanik düzensizliktir. Bir maddedeki moleküllerin titreşmesi sonucunda oluşur. Ses bir enerji türüdür. Ses titreşimle oluşur, titreşimi enerjiye dönüştürür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ses)
+>
+> *Görsel: Infrogmation of New Orleans · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thoth08BigasDrumEvansChalmette.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

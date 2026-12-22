@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Üzüm](../../../assets/lessons/grape.webp)
+
+> **🔎 Kavram Odağı · Üzüm** — Üzüm, çiçekli bitki cinsi Vitis'in yaprak döken odunsu asmalarının bir meyvesidir; botanik açıdan ise bir tür bakka olarak sınıflandırılır. Üzüm, genellikle salkımlar halinde oluşan, klimakterik olmayan bir meyve türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm)
+>
+> *Görsel: Vyacheslav Argenberg · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

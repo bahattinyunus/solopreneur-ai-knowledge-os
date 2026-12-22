@@ -26,6 +26,14 @@ Bu modül, **Yerel Yönetimler** (Uygulamalı Sosyal, İdari, Adalet, Güvenlik 
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Yerel yönetim](../../../assets/lessons/local_government.webp)
+
+> **🔎 Kavram Odağı · Yerel yönetim** — Yerel yönetimler, ulusal sınırlar içerisindeki değişik büyüklüklerdeki topluluklarda yaşayan insanların, ortak ve yerel nitelikteki gereksinimlerini karşılamak amacıyla kurulan ve hukuk düzeni içerisinde oluşturulmuş olan anayasal kuruluşlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yerel_y%C3%B6netim)
+>
+> *Görsel: Calwatch · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fullerton_City_Council.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

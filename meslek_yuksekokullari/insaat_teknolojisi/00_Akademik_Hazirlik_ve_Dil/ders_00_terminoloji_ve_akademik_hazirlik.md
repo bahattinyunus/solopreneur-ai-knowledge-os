@@ -26,6 +26,14 @@ Bu modül, **İnşaat Teknolojisi** (Uygulamalı Teknik Bilimler, Otomasyon ve E
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![İnşaat](../../../assets/lessons/construction.webp)
+
+> **🔎 Kavram Odağı · İnşaat** — İnşaat ya da yapım, bina, altyapı, endüstriyel sanayi yapıları gibi insan ihtiyaçlarına karşılık gelen, üretime dayalı her çeşit yapının amacına uygun inşa edilme sürecidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat)
+>
+> *Görsel: Whiteghost.ink · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_site_in_Cologne,_Germany_(2017).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

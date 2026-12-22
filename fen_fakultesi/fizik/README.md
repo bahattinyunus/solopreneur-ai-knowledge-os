@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fizik](../../assets/lessons/physics.webp)](https://tr.wikipedia.org/wiki/Fizik) | [![Çift yarık deneyi](../../assets/lessons/double_slit_experiment.webp)](https://tr.wikipedia.org/wiki/%C3%87ift_yar%C4%B1k_deneyi) | [![Büyük Hadron Çarpıştırıcısı](../../assets/lessons/large_hadron_collider.webp)](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Hadron_%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1s%C4%B1) | [![Genel görelilik](../../assets/lessons/general_relativity.webp)](https://tr.wikipedia.org/wiki/Genel_g%C3%B6relilik) |
+| :---: | :---: | :---: | :---: |
+| **Fizik** | **Çift yarık deneyi** | **Büyük Hadron Çarpıştırıcısı** | **Genel görelilik** |
+<!-- /uaos:atlas -->

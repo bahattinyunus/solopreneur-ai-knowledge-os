@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Rekreasyon](../../assets/lessons/recreation.webp)](https://tr.wikipedia.org/wiki/Rekreasyon) | [![Doğa yürüyüşü](../../assets/lessons/hiking.webp)](https://tr.wikipedia.org/wiki/Do%C4%9Fa_y%C3%BCr%C3%BCy%C3%BC%C5%9F%C3%BC) | [![Kamp](../../assets/lessons/camping.webp)](https://tr.wikipedia.org/wiki/Kamp) | [![Millî park](../../assets/lessons/national_park.webp)](https://tr.wikipedia.org/wiki/Mill%C3%AE_park) |
+| :---: | :---: | :---: | :---: |
+| **Rekreasyon** | **Doğa yürüyüşü** | **Kamp** | **Millî park** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sanat tarihi](../../assets/lessons/art_history.webp)](https://tr.wikipedia.org/wiki/Sanat_tarihi_%28bilim%29) | [![Mona Lisa](../../assets/lessons/mona_lisa.webp)](https://tr.wikipedia.org/wiki/Mona_Lisa) | [![Ayasofya](../../assets/lessons/hagia_sophia.webp)](https://tr.wikipedia.org/wiki/Ayasofya) | [![Yıldızlı Gece](../../assets/lessons/the_starry_night.webp)](https://tr.wikipedia.org/wiki/Y%C4%B1ld%C4%B1zl%C4%B1_Gece) |
+| :---: | :---: | :---: | :---: |
+| **Sanat tarihi** | **Mona Lisa** | **Ayasofya** | **Yıldızlı Gece** |
+<!-- /uaos:atlas -->

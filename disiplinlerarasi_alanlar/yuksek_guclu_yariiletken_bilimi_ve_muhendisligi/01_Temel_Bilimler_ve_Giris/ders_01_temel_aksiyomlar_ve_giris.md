@@ -15,6 +15,14 @@ Bu modül, **Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği** disiplinin
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Silisyum karbür](../../../assets/lessons/silicon_carbide.webp)
+
+> **🔎 Kavram Odağı · Silisyum karbür** — Silisyum karbür, silisyum dioksitin (SiO2) kok kömürü (grafit) ile elektrikli fırında indirgenmesi sonucunda gerçekleşen, saf olarak silisyum eldesi sırasında gerekenden daha fazla karbon kullanılması durumunda oluşan bileşiktir (SiC). Genellikle aşınmayı önleyici olarak kullanılır. Mucidi Edward Goodrich Acheson'dır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Silisyum_karb%C3%BCr)
+>
+> *Görsel: David Monniaux · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SiC_p1390066.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **ITIL v4 Foundation** disiplinini ayakta tutan temel aksiyomları, k
 - **Ezber Yerine Hands-On Laboratuvar:** Her kavramı sanal laboratuvar, yapılandırma dosyası veya vaka senaryosuyla bizzat doğrulamak.
 - **Gerçek Dünya Mimari Muhakemesi:** Soruları en ucuz, en güvenli, en dayanıklı ve standarda en uygun çözüm mantığıyla okumak.
 
+<!-- uaos:gorsel -->
+![Yardım masası](../../../assets/lessons/help_desk.webp)
+
+> **🔎 Kavram Odağı · Yardım masası** — Yardım masası, genellikle elektronik veya bilgisayar sorunları için yardım ve bilgi sağlayan bir bölüm veya kişidir. Yardım masası yazılımı, kurumsal yazılım ve iş yazılımı kullanılır. Büyük yardım masalarında, gelen istekleri yönetmekten sorumlu ekip bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yard%C4%B1m_masas%C4%B1)
+>
+> *Görsel: Teaching and Learning with Technology · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ITS_Help_Desk.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

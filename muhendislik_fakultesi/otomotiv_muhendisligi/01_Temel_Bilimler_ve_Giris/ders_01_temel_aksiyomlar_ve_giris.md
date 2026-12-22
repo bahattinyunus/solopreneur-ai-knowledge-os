@@ -15,6 +15,14 @@ Bu modül, **Otomotiv Mühendisliği** disiplinini ayakta tutan temel aksiyomlar
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Otomobil](../../../assets/lessons/car.webp)
+
+> **🔎 Kavram Odağı · Otomobil** — Otomobil, yolcu veya yük taşımak üzere tasarlanmış, motorlu ve tekerlekli kara ulaşım aracı. Otomobil, yakıtla çalışan bir motor sayesinde hayvan gücü kullanılmadan, itmeden veya çekmeden hareket edebilen ve üzerindekileri de taşıyabilen bir taşıttır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Otomobil)
+>
+> *Görsel: Daniel Lu (User:dllu) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

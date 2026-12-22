@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Tekstil üretimi](../../../assets/lessons/textile_manufacturing.webp)
+
+> **🔎 Kavram Odağı · Tekstil üretimi** — Tekstil üretimi; lifin önce ipliğe, daha sonra giysiye dönüştürülmesine dayanan bir endüstri dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tekstil_%C3%BCretimi)
+>
+> *Görsel: Museokeskus Vapriikki · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Finlaysonin_kutojia_vuonna_1951._Kuva_Veikko_Kanninen,_Vapriikin_kuva-arkisto._(16248493129).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

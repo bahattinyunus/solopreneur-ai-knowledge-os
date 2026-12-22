@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Cardiopulmonary bypass](../../assets/lessons/cardiopulmonary_bypass.webp)](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass) | [![Kalp](../../assets/lessons/heart.webp)](https://tr.wikipedia.org/wiki/Kalp) | [![Ekstrakorporeal membran oksijenizasyonu](../../assets/lessons/extracorporeal_membrane_oxygenation.webp)](https://tr.wikipedia.org/wiki/Ekstrakorporeal_membran_oksijenizasyonu) | [![Perfusionist](../../assets/lessons/perfusionist.webp)](https://en.wikipedia.org/wiki/Perfusionist) |
+| :---: | :---: | :---: | :---: |
+| **Cardiopulmonary bypass** | **Kalp** | **Ekstrakorporeal membran oksijenizasyonu** | **Perfusionist** |
+<!-- /uaos:atlas -->

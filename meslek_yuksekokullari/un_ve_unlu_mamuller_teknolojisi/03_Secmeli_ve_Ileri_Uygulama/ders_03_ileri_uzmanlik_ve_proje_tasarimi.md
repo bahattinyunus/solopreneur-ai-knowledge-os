@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Grist değirmeni](../../../assets/lessons/gristmill.webp)
+
+> **🔎 Kavram Odağı · Grist değirmeni** — Grist değirmeni (ayrıca: grist değirmeni, mısır değirmeni, un değirmeni, yem değirmeni) tahıl tanelerini un ve ufalama haline getirmektedir. Terim, öğütme mekanizmasına veya onu tutan binaya atıfta bulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grist_de%C4%9Firmeni)
+>
+> *Görsel: Richerman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allied_Mills,_Manchester.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

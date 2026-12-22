@@ -26,6 +26,14 @@ Lagranjiyen sürekli bir dönüşüm altında değişmez kalıyorsa korunan bir 
 - **Uzay öteleme simetrisi** ($\partial L / \partial x = 0$) $\implies$ **Çizgisel Momentumun Korunumu**.
 - **Uzay dönme simetrisi** ($\partial L / \partial \phi = 0$) $\implies$ **Açısal Momentumun Korunumu**.
 
+<!-- uaos:gorsel -->
+![Çift yarık deneyi](../../../assets/lessons/double_slit_experiment.webp)
+
+> **🔎 Kavram Odağı · Çift yarık deneyi** — Modern fizikte Young deneyi olarak da bilinen çift-yarık deneyi, ışığın dalga özelliği sergilediğini gösterir. Fotoelektrik etkisi ışığın dalga özelliğinin yanı sıra parçacık özelliği de sergilediğini gösterir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ift_yar%C4%B1k_deneyi)
+>
+> *Görsel: Original: NekoJaNekoJa Vector: Johannes Kalliauer · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double-slit.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı Diyagramı (Mermaid)

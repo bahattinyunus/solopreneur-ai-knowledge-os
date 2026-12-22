@@ -26,6 +26,14 @@ Bu modül, **Uluslararası Ticaret ve Lojistik** (İşletme, Yönetim, Strateji,
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Konteyner terminali](../../../assets/lessons/container_port.webp)
+
+> **🔎 Kavram Odağı · Konteyner terminali** — Konteyner terminali veya konteyner limanı, yük konteynerlerinin farklı taşıma araçları arasında ileri nakliye için aktarıldığı bir tesistir. Deniz konteyner limanları genellikle daha büyük bir limanın parçası olma eğilimindedir ve en büyük deniz konteyner limanları büyük limanların çevresinde bulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konteyner_terminali)
+>
+> *Görsel: Dkvtig · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haven_van_Rotterdam_2023_(04).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

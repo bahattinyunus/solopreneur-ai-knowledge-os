@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Askerî teknoloji](../../../assets/lessons/military_technology.webp)
+
+> **🔎 Kavram Odağı · Askerî teknoloji** — Askerî teknoloji, savaş hâlinde kullanılan teknoloji tatbikatı. İmkânı dahilinde uygulaması askerî olan ve sivil olmayan teknoloji türünü kapsar. Genellikle yararlı veya yasal sivil uygulamaların eksikliği nedeniyle askerî eğitim olmadan kullanılması tehlikelidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji)
+>
+> *Görsel: Walké · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schema_Grenade-i18n.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

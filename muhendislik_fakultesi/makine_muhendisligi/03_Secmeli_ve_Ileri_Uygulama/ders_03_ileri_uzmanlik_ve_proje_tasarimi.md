@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![İçten yanmalı motor](../../../assets/lessons/internal_combustion_engine.webp)
+
+> **🔎 Kavram Odağı · İçten yanmalı motor** — İçten yanmalı motorlar, yakıtın motor içinde yanma odası adı verilen sınırlı bir alan içinde yakılması ile oluşan basıncın, piston denen parçayı hareket ettirmesi ile oluşan makinelerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7ten_yanmal%C4%B1_motor)
+>
+> *Görsel: User:Wapcaplet · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Four_stroke_engine_diagram.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

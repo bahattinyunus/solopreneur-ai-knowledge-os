@@ -26,6 +26,14 @@ Bu modül, **Modelleme ve Simülasyon** (Bilişim ve Hesaplamalı Sistemler) mü
 | **Önbellek Yerelliği** | Cache Locality | Zamansal ve uzamsal erişim yakınlığından yararlanarak bellek gecikmesini düşürme. |
 | **Sıfır Güven Mimarisi** | Zero Trust Architecture | Ağ konumundan bağımsız olarak her istekte sürekli kimlik doğrulama ve yetkilendirme ilkesi. |
 
+<!-- uaos:gorsel -->
+![Bilgisayar simülasyonu](../../../assets/lessons/computer_simulation.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar simülasyonu** — Bilgisayar simülasyonu bir bilgisayar tarafından Matematiksel modelleme yöntemi ile, gerçek veya fiziksel dünyanın tahmini için modellenmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_sim%C3%BClasyonu)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FAE_visualization.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

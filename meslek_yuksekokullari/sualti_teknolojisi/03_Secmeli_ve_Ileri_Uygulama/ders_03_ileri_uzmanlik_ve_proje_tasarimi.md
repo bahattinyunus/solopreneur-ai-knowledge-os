@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Dalgıç çanı](../../../assets/lessons/diving_bell.webp)
+
+> **🔎 Kavram Odağı · Dalgıç çanı** — Dalgıç çanı, insanlık tarihinin en eski ve en ilkel dalış aletlerindendir. Bu aletin amacı, dalgıçların suyun içerisinde nefes alacakları bir ortam oluşturmaktır. Uygulanması kolaydır, evde de imal edilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_%C3%A7an%C4%B1)
+>
+> *Görsel: Davidhv22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Campana_h%C3%BAmeda.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

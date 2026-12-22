@@ -15,6 +15,14 @@ Bu modül, **Bilgi Ontolojisi** disiplinini ayakta tutan temel aksiyomları, kav
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Semantic network](../../../assets/lessons/semantic_network.webp)
+
+> **🔎 Kavram Odağı · Semantic network** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Semantic_network)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Semantic_Net.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

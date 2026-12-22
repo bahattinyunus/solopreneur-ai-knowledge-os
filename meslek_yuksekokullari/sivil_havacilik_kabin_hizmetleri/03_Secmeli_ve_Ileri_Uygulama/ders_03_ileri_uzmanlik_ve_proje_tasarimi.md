@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Evacuation slide](../../../assets/lessons/evacuation_slide.webp)
+
+> **🔎 Kavram Odağı · Evacuation slide** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Evacuation_slide)
+>
+> *Görsel: Anton Denisov / Антон Денисов · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RIAN_archive_344644_Emergency_drill_at_Sheremetyevo_airport.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

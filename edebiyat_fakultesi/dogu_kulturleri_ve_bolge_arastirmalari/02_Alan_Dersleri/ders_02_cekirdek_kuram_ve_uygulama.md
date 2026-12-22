@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Semerkant](../../../assets/lessons/samarkand.webp)
+
+> **🔎 Kavram Odağı · Semerkant** — Semerkant, Özbekistan'ın 12 ilinden biri olan Semerkant ilinin yönetim merkezi olan şehir. Zerefşan Nehri vadisinde, başkent Taşkent'in 275 km güneybatısında yer alır. Nüfus açısından Özbekistan'ın en büyük ikinci şehri, tarihi ve sosyo-kültürel açıdan en önemli şehridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Semerkant)
+>
+> *Görsel: Registan-Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative… · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

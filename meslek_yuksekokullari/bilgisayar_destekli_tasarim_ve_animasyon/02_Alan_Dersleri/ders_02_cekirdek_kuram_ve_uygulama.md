@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Bilgisayar animasyonu](../../../assets/lessons/computer_animation.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar animasyonu** — Bilgisayar animasyonu, animasyonlu görüntüler üretmek için kullanılan işlemdir. Bilgisayar üretimli imgeleme (CGI) daha genel bir terim olarak hem statik hem de dinamik görüntüleri kapsarken, bilgisayar animasyonu yalnızca hareketli görüntüleri ifade eder. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_animasyonu)
+>
+> *Görsel: SnoopLoops · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rendering_Side-by-side.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

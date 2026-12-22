@@ -15,6 +15,14 @@ Bu modül, **Sosyal Hizmetler** disiplinini ayakta tutan temel aksiyomları, kav
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Toplum merkezi](../../../assets/lessons/community_centre.webp)
+
+> **🔎 Kavram Odağı · Toplum merkezi** — Toplum merkezi, bir toplulukta yaşayan bireylerin çeşitli sosyal, kültürel, eğitsel ve dinlenme amaçlı faaliyetlerde bulunmaları için kullanılan bir tesistir. Bu merkezler genellikle belediyeler, sivil toplum kuruluşları, vakıflar veya kâr amacı gütmeyen kuruluşlar tarafından işletilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Toplum_merkezi)
+>
+> *Görsel: Sanfranman59 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonoma_Grammar_School,_276_E._Napa_St.,_Sonoma,_CA_6-12-2010_5-02-54_PM.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

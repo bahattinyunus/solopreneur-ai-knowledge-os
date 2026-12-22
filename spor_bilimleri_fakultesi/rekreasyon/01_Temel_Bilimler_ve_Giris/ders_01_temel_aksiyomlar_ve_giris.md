@@ -15,6 +15,14 @@ Bu modül, **Rekreasyon** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Doğa yürüyüşü](../../../assets/lessons/hiking.webp)
+
+> **🔎 Kavram Odağı · Doğa yürüyüşü** — Doğa yürüyüşü veya hiking, genellikle kırsal kesimdeki patikalarda veya parkurlarda yapılan uzun ve tempolu bir yürüyüştür. En popüler macera yolculuğu türlerinden biri olan bu etkinlik, doğayla iç içe olmayı sevenler için hem fiziksel hem de zihinsel sağlık açısından yararlıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Do%C4%9Fa_y%C3%BCr%C3%BCy%C3%BC%C5%9F%C3%BC)
+>
+> *Görsel: Paxson Woelber · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

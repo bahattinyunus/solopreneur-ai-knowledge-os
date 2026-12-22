@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Buz dansı](../../assets/lessons/ice_dance.webp)](https://tr.wikipedia.org/wiki/Buz_dans%C4%B1) | [![Artistik buz pateni](../../assets/lessons/figure_skating.webp)](https://tr.wikipedia.org/wiki/Artistik_buz_pateni) | [![Buz pateni pisti](../../assets/lessons/ice_rink.webp)](https://tr.wikipedia.org/wiki/Buz_pateni_pisti) | [![Figür pateni](../../assets/lessons/figure_skate.webp)](https://tr.wikipedia.org/wiki/Fig%C3%BCr_pateni) |
+| :---: | :---: | :---: | :---: |
+| **Buz dansı** | **Artistik buz pateni** | **Buz pateni pisti** | **Figür pateni** |
+<!-- /uaos:atlas -->

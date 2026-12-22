@@ -15,6 +15,14 @@ Bu modül, **Beden Eğitimi ve Spor Öğretmenliği** disiplinini ayakta tutan t
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Jimnastik](../../../assets/lessons/gymnastics.webp)
+
+> **🔎 Kavram Odağı · Jimnastik** — Olimpiyatlarda yarışma düzenlenen dalı için bakınız: Artistik jimnastik Jimnastik veya cimnastik, bedeni, fiziksel yapısını düzeltme güçlendirme ve geliştirme amacıyla düzenli hareket ettirme sanatıdır. Denge, güç antrenmanı, esneklik, çeviklik, koordinasyon ve dayanıklılık gerektiren fiziksel egzersizleri içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jimnastik)
+>
+> *Görsel: Fernando Frazão/Agência Brasil · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_(28849586476).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

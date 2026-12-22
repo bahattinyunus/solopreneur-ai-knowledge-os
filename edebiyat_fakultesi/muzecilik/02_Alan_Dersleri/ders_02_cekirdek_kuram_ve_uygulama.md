@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Müzeoloji](../../../assets/lessons/museology.webp)
+
+> **🔎 Kavram Odağı · Müzeoloji** — Müzeoloji veya müzebilim, müzelerin düzenlenmesi, barındırdıkları eserlerin korunması ve sergilenmesi konularıyla ilgilenen bilim dalıdır. Müzelerdeki eserlerin korunması ve sergilenmesinde akıl ve bilimin temel alınması amaçlayan ilk araştırmalar Fransa'da XVII. yy. sonunda Angiviller kontunun önclüğünde başlamıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCzeoloji)
+>
+> *Görsel: Xicotencatl · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Museum_of_Anthropology_at_UBC_11.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

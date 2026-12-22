@@ -26,6 +26,14 @@ Bu modül, **Coğrafya** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Coğrafya](../../../assets/lessons/geography.webp)
+
+> **🔎 Kavram Odağı · Coğrafya** — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır. Yer ve insanlar arasındaki ilişkiler coğrafyanın konusunu oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Co%C4%9Frafya)
+>
+> *Görsel: Tom Patterson · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Equal-Earth-Map-0-EN_B.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

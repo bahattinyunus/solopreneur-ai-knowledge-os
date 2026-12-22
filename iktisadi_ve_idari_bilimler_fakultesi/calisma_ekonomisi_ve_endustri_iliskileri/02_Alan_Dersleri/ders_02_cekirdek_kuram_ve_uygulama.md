@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Grev](../../../assets/lessons/strike_action.webp)
+
+> **🔎 Kavram Odağı · Grev** — Grev; çalışanların, yaptıkları işi toplu reddedişinden kaynaklanan iş durdurma eylemidir. Grev genellikle çalışanların yaşadıkları memnuniyetsizliklere karşılık olarak meydana gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grev)
+>
+> *Görsel: Mihály Munkácsy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

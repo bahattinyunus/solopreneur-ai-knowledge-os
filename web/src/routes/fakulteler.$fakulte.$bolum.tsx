@@ -6,8 +6,9 @@ import {
 } from "@/lib/catalog";
 import { resolveLegacyPath } from "@/lib/legacy";
 import { countDone, nextUnfinished, useProgress } from "@/lib/progress";
-import { facultyModulesQuery } from "@/lib/queries";
+import { facultyAtlasQuery, facultyModulesQuery } from "@/lib/queries";
 import { GithubIcon } from "@/components/site/brand";
+import { AtlasCard } from "@/components/site/atlas-card";
 import { DeptImage } from "@/components/site/dept-image";
 import { Container, Crumbs, RouteMessage } from "@/components/site/page";
 
@@ -21,7 +22,10 @@ export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
       if (fakulte && bolum) throw redirect({ to: "/fakulteler/$fakulte/$bolum", params: { fakulte, bolum }, replace: true });
       throw notFound();
     }
-    await context.queryClient.ensureQueryData(facultyModulesQuery(faculty.slug));
+    await Promise.all([
+      context.queryClient.ensureQueryData(facultyModulesQuery(faculty.slug)),
+      context.queryClient.ensureQueryData(facultyAtlasQuery(faculty.slug)),
+    ]);
     return { name: dept.name, faculty: faculty.title };
   },
   head: ({ loaderData }) => {
@@ -51,6 +55,7 @@ export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
 function DeptPage() {
   const { fakulte, bolum } = Route.useParams();
   const { data: modules } = useSuspenseQuery(facultyModulesQuery(fakulte));
+  const { data: atlas } = useSuspenseQuery(facultyAtlasQuery(fakulte));
   const faculty = getFaculty(fakulte);
   const dept = faculty ? getDept(faculty, bolum) : undefined;
   if (!faculty || !dept) return null;
@@ -63,10 +68,14 @@ function DeptPage() {
   const finished = countDone(progress, paths);
   const resume = finished > 0 ? nextUnfinished(progress, paths) : undefined;
   const start = resume ?? paths[0];
+  const visuals = atlas?.[dept.slug] ?? [];
 
   return (
     <>
       <section className="relative overflow-hidden border-b border-border">
+        {/* The cover, blurred far out of focus, tints each department's header differently. */}
+        <DeptImage dept={dept} className="absolute inset-0 size-full scale-125 opacity-25 blur-3xl saturate-150" />
+        <div className="absolute inset-0 bg-linear-to-r from-background via-background/70 to-transparent" aria-hidden="true" />
         <div className="absolute inset-0 bg-grid [mask-image:linear-gradient(to_bottom,black,transparent)]" aria-hidden="true" />
         <Container className="relative grid gap-10 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:py-20">
           <div>
@@ -117,7 +126,7 @@ function DeptPage() {
               </a>
             </div>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-border shadow-lift">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-border bg-card shadow-lift ring-1 ring-primary/15">
             <DeptImage dept={dept} priority className="h-full w-full" />
           </div>
         </Container>
@@ -183,6 +192,30 @@ function DeptPage() {
             );
           })}
         </ol>
+
+        {visuals.length > 0 && (
+          <section className="mt-20" aria-labelledby="gorsel-atlas">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="eyebrow">Görsel atlas</p>
+                <h2 id="gorsel-atlas" className="mt-3 font-display text-3xl font-medium sm:text-4xl">Bu bölümün kavramları</h2>
+                <p className="mt-3 max-w-2xl text-muted-foreground">
+                  Derslerin içinde karşına çıkacak görseller ve kısa notlar. Bir karta dokunarak büyütebilirsin.
+                </p>
+              </div>
+              <Link to="/atlas" search={{ fakulte: faculty.slug }} className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+                Fakültenin atlası <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {visuals.map((item, i) => (
+                <li key={item.file}>
+                  <AtlasCard item={item} tier={TIERS[i]?.code ?? ""} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {siblings.length > 0 && (
           <div className="mt-16">

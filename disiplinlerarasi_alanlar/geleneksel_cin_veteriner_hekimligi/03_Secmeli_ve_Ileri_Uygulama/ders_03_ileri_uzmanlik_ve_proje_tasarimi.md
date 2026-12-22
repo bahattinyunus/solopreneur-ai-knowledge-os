@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Veteriner tıp](../../../assets/lessons/veterinary_medicine.webp)
+
+> **🔎 Kavram Odağı · Veteriner tıp** — Veteriner tıp; hayvan hastalıkları, bozuklukları ve yaralanmalarının önlenmesi, teşhisi ve tedavisi uygulamalarının yanı sıra hayvan besleme, genetik ıslah, hijyen ve gıda güvenliği, salgın hastalıkların önlenmesi, insan ve çevre sağlığı konularıyla ilgilenen bir tıp alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p)
+>
+> *Görsel: US Army Africa · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Veterinary_Outreach_Hawaye_Kebele_Ethiopia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

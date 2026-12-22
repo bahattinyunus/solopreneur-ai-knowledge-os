@@ -26,6 +26,14 @@ Bu modül, **Deniz Hukuku ve Stratejisi** (Hukuk, Siyaset, Uluslararası İlişk
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Birleşmiş Milletler Deniz Hukuku Sözleşmesi](../../../assets/lessons/united_nations_convention_on_the_law_of_the_sea.webp)
+
+> **🔎 Kavram Odağı · Birleşmiş Milletler Deniz Hukuku Sözleşmesi** — Birleşmiş Milletler Deniz Hukuku Sözleşmesi (İngilizce: United Nations Convention on the Law of the Sea - UNCLOS ), aynı zamanda Deniz Hukuku Sözleşmesi veya Deniz Hukuku Antlaşması olarak da adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi)
+>
+> *Görsel: Original uploader was Japinderum at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Convention_on_the_Law_of_the_Sea.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

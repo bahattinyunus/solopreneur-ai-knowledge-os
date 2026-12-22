@@ -15,6 +15,14 @@ Bu modül, **Mütercim ve Tercümanlık** disiplinini ayakta tutan temel aksiyom
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Sözlü çeviri](../../../assets/lessons/language_interpretation.webp)
+
+> **🔎 Kavram Odağı · Sözlü çeviri** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Language_interpretation)
+>
+> *Görsel: Ed Edahl · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FEMA_-_18226_-_Photograph_by_Ed_Edahl_taken_on_10-31-2005_in_Texas.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

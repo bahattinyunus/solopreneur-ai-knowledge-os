@@ -26,6 +26,14 @@ Bu modül, **Eczane Hizmetleri** (Uygulamalı Sağlık Hizmetleri ve Klinik Tekn
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Eczane](../../../assets/lessons/pharmacy_shop.webp)
+
+> **🔎 Kavram Odağı · Eczane** — Eczane, Türk Dil Kurumunun sözlüğünde ilaçların yapıldığı ve satıldığı yer olarak tanımlanmaktadır. Eczane kelimesi Arapça 'Ecza' ve Farsça 'hane' kelimelerinin birleşiminden oluşmuş ve zamanla evrimleşerek eczane olarak kısalmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Eczane)
+>
+> *Görsel: Daniel Stockman · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pharmacie,_Paris_2010.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

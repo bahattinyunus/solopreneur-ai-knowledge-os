@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Molière](../../../assets/lessons/moliere.webp)
+
+> **🔎 Kavram Odağı · Molière** — Jean-Baptiste Poquelin daha bilinen adıyla Molière (15 Ocak 1622 – 17 Şubat 1673), Fransız oyun yazarı ve oyuncu. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Moli%C3%A8re)
+>
+> *Görsel: Pierre Mignard I · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

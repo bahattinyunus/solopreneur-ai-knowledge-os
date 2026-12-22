@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![Şalt sahası](../../../assets/lessons/electrical_substation.webp)
+
+> **🔎 Kavram Odağı · Şalt sahası** — Şalt sahası, transformatörler kullanılarak gerilimin yükseltildiği veya alçaltıldığı elektrik üretim, iletim ve dağıtım sisteminin bir alt istasyonudur. Genellikle gerilim, üretim santrali yakınında yükseltilir, tüketilecegi yer yakınında düşürülür. Şalt sahaları enterkonnekte sistemin birer parçasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Ealt_sahas%C4%B1)
+>
+> *Görsel: Allalone89 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Melbourne_Terminal_Station.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

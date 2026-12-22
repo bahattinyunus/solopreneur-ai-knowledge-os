@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kişisel bilgisayar](../../assets/lessons/personal_computer.webp)](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar) | [![Bilgisayar donanımı](../../assets/lessons/computer_hardware.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_donan%C4%B1m%C4%B1) | [![RAM](../../assets/lessons/random_access_memory.webp)](https://tr.wikipedia.org/wiki/RAM) | [![Bilgisayar güvenliği](../../assets/lessons/computer_security.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) |
+| :---: | :---: | :---: | :---: |
+| **Kişisel bilgisayar** | **Bilgisayar donanımı** | **RAM** | **Bilgisayar güvenliği** |
+<!-- /uaos:atlas -->

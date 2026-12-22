@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kimya](../../assets/lessons/chemistry.webp)](https://tr.wikipedia.org/wiki/Kimya) | [![Periyodik tablo](../../assets/lessons/periodic_table.webp)](https://tr.wikipedia.org/wiki/Periyodik_tablo) | [![Laboratory glassware](../../assets/lessons/laboratory_glassware.webp)](https://en.wikipedia.org/wiki/Laboratory_glassware) | [![Kimyasal reaksiyon](../../assets/lessons/chemical_reaction.webp)](https://tr.wikipedia.org/wiki/Kimyasal_reaksiyon) |
+| :---: | :---: | :---: | :---: |
+| **Kimya** | **Periyodik tablo** | **Laboratory glassware** | **Kimyasal reaksiyon** |
+<!-- /uaos:atlas -->

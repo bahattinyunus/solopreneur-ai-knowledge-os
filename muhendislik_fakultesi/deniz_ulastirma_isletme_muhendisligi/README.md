@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Konteyner gemisi](../../assets/lessons/container_ship.webp)](https://tr.wikipedia.org/wiki/Konteyner_gemisi) | [![Köprü üstü](../../assets/lessons/bridge_nautical.webp)](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BC_%C3%BCst%C3%BC) | [![Nautical chart](../../assets/lessons/nautical_chart.webp)](https://en.wikipedia.org/wiki/Nautical_chart) | [![Liman](../../assets/lessons/port.webp)](https://tr.wikipedia.org/wiki/Liman) |
+| :---: | :---: | :---: | :---: |
+| **Konteyner gemisi** | **Köprü üstü** | **Nautical chart** | **Liman** |
+<!-- /uaos:atlas -->

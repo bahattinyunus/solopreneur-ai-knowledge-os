@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İşletme yönetimi](../../assets/lessons/business_administration.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fletme_y%C3%B6netimi) | [![İdarecilik](../../assets/lessons/management.webp)](https://tr.wikipedia.org/wiki/%C4%B0darecilik) | [![Pazarlama](../../assets/lessons/marketing.webp)](https://tr.wikipedia.org/wiki/Pazarlama) | [![Fabrika](../../assets/lessons/factory.webp)](https://tr.wikipedia.org/wiki/Fabrika) |
+| :---: | :---: | :---: | :---: |
+| **İşletme yönetimi** | **İdarecilik** | **Pazarlama** | **Fabrika** |
+<!-- /uaos:atlas -->

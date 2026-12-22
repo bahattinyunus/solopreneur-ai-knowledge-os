@@ -20,6 +20,14 @@
 | **11–12** | Taktik Ağ & ICS Savunması | Zero-Trust taktik ağlar, RF-to-Cyber köprüleri, firmware bütünlüğü | Zeek/Suricata ile ICS anomali tespiti |
 | **13–14** | Çoklu Sensör Füzyonu | Kalman/IMM hedef takibi, elektronik muharebe düzeni (EOB) | Birleşik CEMA senaryo tatbikatı |
 
+<!-- uaos:gorsel -->
+![Siber savaş](../../../assets/lessons/cyberwarfare.webp)
+
+> **🔎 Kavram Odağı · Siber savaş** — Siber savaş, bir devletin, başka bir devletin bilgisayar sistemlerine veya ağlarına hasar vermek ya da kesinti yaratmak üzere gerçekleştirilen sızma faaliyetleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F)
+>
+> *Görsel: U.S. Army Cyber Command · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cyber_support_to_1st_Cavalry_Division_at_National_Training_Center_(47019434371).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal İlişkiler ve Sistem Mimarisi

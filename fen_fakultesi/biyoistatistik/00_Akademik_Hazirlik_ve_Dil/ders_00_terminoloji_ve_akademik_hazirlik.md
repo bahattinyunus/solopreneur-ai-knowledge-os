@@ -26,6 +26,14 @@ Bu modül, **Biyoistatistik** (Matematik, İstatistik, Olasılık ve Aktüerya B
 | **Kuyruk Riski (VaR/CVaR)** | Tail Risk | Ekstrem kayıp olasılıklarını ölçen aktüeryal ve finansal risk metrikleri. |
 | **İzomorfi** | Isomorphism | İki cebirsel veya topolojik yapının tüm işlemlerini koruyan birebir eşleşme. |
 
+<!-- uaos:gorsel -->
+![Biyoistatistik](../../../assets/lessons/biostatistics.webp)
+
+> **🔎 Kavram Odağı · Biyoistatistik** — Biyoistatistik, biyolojik araştırmalarda nedensellik varsayımlarının geçerliliğini, araştırma yöntembilimi ilkeleri çerçevesinde ve istatistik biliminin olanaklarından yararlanarak değerlendirmeyi sağlayan bilim dalı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Biyoistatistik)
+>
+> *Görsel: Eyoungstrom · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arlene_substance_use_nomogram_example.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

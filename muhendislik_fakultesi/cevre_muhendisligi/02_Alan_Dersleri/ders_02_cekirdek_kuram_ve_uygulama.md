@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Hava kirliliği](../../../assets/lessons/air_pollution.webp)
+
+> **🔎 Kavram Odağı · Hava kirliliği** — Hava kirliliği, canlıların sağlığını olumsuz yönde etkileyen ve havadaki yabancı maddelerin, normalin üzerinde miktar ve yoğunluğa ulaşmasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hava_kirlili%C4%9Fi)
+>
+> *Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Power_plant_Burshtyn_TES,_Ukraine-6057a.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

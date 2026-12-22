@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Güzel sanatlar](../../assets/lessons/fine_art.webp)](https://tr.wikipedia.org/wiki/G%C3%BCzel_sanatlar) | [![Sanat müzesi](../../assets/lessons/art_museum.webp)](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzesi) | [![Art criticism](../../assets/lessons/art_criticism.webp)](https://en.wikipedia.org/wiki/Art_criticism) | [![Nedimeler](../../assets/lessons/las_meninas.webp)](https://tr.wikipedia.org/wiki/Nedimeler_%28tablo%29) |
+| :---: | :---: | :---: | :---: |
+| **Güzel sanatlar** | **Sanat müzesi** | **Art criticism** | **Nedimeler** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Oyunculuk](../../assets/lessons/acting.webp)](https://tr.wikipedia.org/wiki/Oyunculuk) | [![Tiyatro](../../assets/lessons/theatre.webp)](https://tr.wikipedia.org/wiki/Tiyatro) | [![Konstantin Stanislavski](../../assets/lessons/konstantin_stanislavski.webp)](https://tr.wikipedia.org/wiki/Konstantin_Stanislavski) | [![Antik Yunan tiyatrosu](../../assets/lessons/theatre_of_ancient_greece.webp)](https://tr.wikipedia.org/wiki/Antik_Yunan_tiyatrosu) |
+| :---: | :---: | :---: | :---: |
+| **Oyunculuk** | **Tiyatro** | **Konstantin Stanislavski** | **Antik Yunan tiyatrosu** |
+<!-- /uaos:atlas -->

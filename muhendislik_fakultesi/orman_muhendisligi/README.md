@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ormancılık](../../assets/lessons/forestry.webp)](https://tr.wikipedia.org/wiki/Ormanc%C4%B1l%C4%B1k) | [![Orman](../../assets/lessons/forest.webp)](https://tr.wikipedia.org/wiki/Orman) | [![Kütük](../../assets/lessons/logging.webp)](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCk_%28a%C4%9Fa%C3%A7%29) | [![Dendrokronoloji](../../assets/lessons/dendrochronology.webp)](https://tr.wikipedia.org/wiki/Dendrokronoloji) |
+| :---: | :---: | :---: | :---: |
+| **Ormancılık** | **Orman** | **Kütük** | **Dendrokronoloji** |
+<!-- /uaos:atlas -->

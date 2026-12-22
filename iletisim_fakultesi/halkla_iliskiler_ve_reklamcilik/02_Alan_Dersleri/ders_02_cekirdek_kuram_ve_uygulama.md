@@ -21,6 +21,14 @@
 | 11–12 | Dijital Strateji, PR ve Kriz | Hedef kitle, kampanya planlama, medya ilişkileri, kriz kiti | Kampanya & kriz iletişim planı |
 | 13–14 | Yayın Hukuku ve Yapım Portfolyosu | Telif, kişilik hakları, festival/yayın dağıtımı | Yayın hazır bitirme yapımı |
 
+<!-- uaos:gorsel -->
+![Reklam panosu](../../../assets/lessons/billboard.webp)
+
+> **🔎 Kavram Odağı · Reklam panosu** — Reklam panosu, genellikle kalabalık yolların kenarında bulunan bir sokak reklamı yapısı. Reklam panoları yoldan geçen sürücüler ve yayalara büyük reklamlar sunar. Ayrıca iç mekan reklamı gibi de uygulanır. Genellikle büyük yazılmış bir slogan ya da görsel ve video barındırır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Reklam_panosu)
+>
+> *Görsel: Magpieturtle · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pelican_hot_tubs_sale_billboard_reading_%E2%80%9CPelican_beat_the_tariffs!%E2%80%9D.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

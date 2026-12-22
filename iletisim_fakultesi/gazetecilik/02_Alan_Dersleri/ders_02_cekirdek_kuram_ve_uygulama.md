@@ -21,6 +21,14 @@
 | 11–12 | Dijital Strateji, PR ve Kriz | Hedef kitle, kampanya planlama, medya ilişkileri, kriz kiti | Kampanya & kriz iletişim planı |
 | 13–14 | Yayın Hukuku ve Yapım Portfolyosu | Telif, kişilik hakları, festival/yayın dağıtımı | Yayın hazır bitirme yapımı |
 
+<!-- uaos:gorsel -->
+![Baskı makinesi](../../../assets/lessons/printing_press.webp)
+
+> **🔎 Kavram Odağı · Baskı makinesi** — Baskı makinası kâğıt ya da kumaş gibi bir yüzey üzerine, boya taşıyan bir başka yüzey ile mekanik baskı uygulayarak görüntüyü aktaran, matbaacılığın temel aracıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi)
+>
+> *Görsel: International Printing Museum · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gutenberg_press.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

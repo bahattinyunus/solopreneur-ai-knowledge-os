@@ -26,6 +26,14 @@ Bu modül, **Merkeziyetsiz Finans (DeFi)** (İktisat, Finans, Muhasebe, Ekonomet
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Merkeziyetsiz finans](../../../assets/lessons/decentralized_finance.webp)
+
+> **🔎 Kavram Odağı · Merkeziyetsiz finans** — Merkeziyetsiz Finans (Decentralized Finance ya da kısaltılmış ismiyle DeFi), süreç içerisinde hiçbir merkezi bir yapı barındırmayan ve tamamıyla blokzinciri üzerinde çalışan yazılımların işleyişi yönettiği finans ekosistemidir. Kripto paraların popüler olmasıyla birlikte finansal ekosistem içerisinde popülerliği artmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Merkeziyetsiz_finans)
+>
+> *Görsel: Dennis Consorte · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SXSW_2022_-_Larry_Sharpe_at_Radix_booth_(decentralized_finance).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

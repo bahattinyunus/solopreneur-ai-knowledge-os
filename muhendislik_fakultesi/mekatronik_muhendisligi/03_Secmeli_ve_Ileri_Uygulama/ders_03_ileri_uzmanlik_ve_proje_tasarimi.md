@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![Arduino](../../../assets/lessons/arduino.webp)
+
+> **🔎 Kavram Odağı · Arduino** — Arduino bir G/Ç (I/O) kartı ve Processing/Wiring dilinin bir uygulamasını içeren geliştirme ortamından oluşan bir fiziksel programlama platformudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arduino)
+>
+> *Görsel: Harvie · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_IDE_-_v0011_Alpha.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

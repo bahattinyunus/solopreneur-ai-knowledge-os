@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Astronomi](../../assets/lessons/astronomy.webp)](https://tr.wikipedia.org/wiki/Astronomi) | [![Hubble Uzay Teleskobu](../../assets/lessons/hubble_space_telescope.webp)](https://tr.wikipedia.org/wiki/Hubble_Uzay_Teleskobu) | [![Samanyolu](../../assets/lessons/milky_way.webp)](https://tr.wikipedia.org/wiki/Samanyolu) | [![Gözlemevi](../../assets/lessons/observatory.webp)](https://tr.wikipedia.org/wiki/G%C3%B6zlemevi) |
+| :---: | :---: | :---: | :---: |
+| **Astronomi** | **Hubble Uzay Teleskobu** | **Samanyolu** | **Gözlemevi** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Bilişim Sistemleri Mühendisliği** (Bilişim ve Hesaplamalı Sist
 | **Önbellek Yerelliği** | Cache Locality | Zamansal ve uzamsal erişim yakınlığından yararlanarak bellek gecikmesini düşürme. |
 | **Sıfır Güven Mimarisi** | Zero Trust Architecture | Ağ konumundan bağımsız olarak her istekte sürekli kimlik doğrulama ve yetkilendirme ilkesi. |
 
+<!-- uaos:gorsel -->
+![Veri merkezi](../../../assets/lessons/data_center.webp)
+
+> **🔎 Kavram Odağı · Veri merkezi** — Veri merkezi (İngilizce: data center), bilgisayar sistemleri ile telekomünikasyon ve veri ambarı sistemleri gibi ek sistemleri barındıran bir tesistir. Sunucu odası veya sistem odası olarak da adlandırılan bu tesisler işletmelere ait sunucu ve veri ambarlarının bulunduğu alanlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veri_merkezi)
+>
+> *Görsel: Swilsonmc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

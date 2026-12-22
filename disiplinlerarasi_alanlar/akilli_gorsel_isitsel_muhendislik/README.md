@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bilgisayarlı görü](../../assets/lessons/computer_vision.webp)](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_g%C3%B6r%C3%BC) | [![Mikrofon](../../assets/lessons/microphone.webp)](https://tr.wikipedia.org/wiki/Mikrofon) | [![Spektrogram](../../assets/lessons/spectrogram.webp)](https://tr.wikipedia.org/wiki/Spektrogram) | [![Dijital fotoğraf makinesi](../../assets/lessons/digital_camera.webp)](https://tr.wikipedia.org/wiki/Dijital_foto%C4%9Fraf_makinesi) |
+| :---: | :---: | :---: | :---: |
+| **Bilgisayarlı görü** | **Mikrofon** | **Spektrogram** | **Dijital fotoğraf makinesi** |
+<!-- /uaos:atlas -->

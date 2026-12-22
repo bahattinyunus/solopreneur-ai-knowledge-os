@@ -15,6 +15,14 @@ Bu modül, **Maliye** disiplinini ayakta tutan temel aksiyomları, kavramsal yas
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Vergi](../../../assets/lessons/tax.webp)
+
+> **🔎 Kavram Odağı · Vergi** — Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştiren herkesten tahsil ettiği karşılıksız bir ödemedir. Vergi mükelleffiyeti, hem gerçek kişileri, hem de tüzel kişileri kapsar. Gelir elde etmek ikincil bir amaç olabilir. Ücretler ve katkı payları ise belirli görevler ve hizmetler için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Vergi)
+>
+> *Görsel: Pieter Brueghel the Younger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger,_%27Paying_the_Tax_(The_Tax_Collector)%27_oil_on_panel,_1620-1640._USC_Fisher_Museum_of_Art.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

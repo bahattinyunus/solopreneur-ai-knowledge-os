@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kamu güvenliği](../../assets/lessons/public_security.webp)](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi) | [![Acil telefon numarası](../../assets/lessons/emergency_telephone_number.webp)](https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1) | [![Kapalı devre televizyon](../../assets/lessons/closed_circuit_television.webp)](https://tr.wikipedia.org/wiki/Kapal%C4%B1_devre_televizyon) | [![Crowd control](../../assets/lessons/crowd_control.webp)](https://en.wikipedia.org/wiki/Crowd_control) |
+| :---: | :---: | :---: | :---: |
+| **Kamu güvenliği** | **Acil telefon numarası** | **Kapalı devre televizyon** | **Crowd control** |
+<!-- /uaos:atlas -->

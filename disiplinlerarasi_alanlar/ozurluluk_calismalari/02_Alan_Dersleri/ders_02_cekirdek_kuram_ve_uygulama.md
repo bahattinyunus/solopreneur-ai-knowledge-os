@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Evrensel tasarım](../../../assets/lessons/universal_design.webp)
+
+> **🔎 Kavram Odağı · Evrensel tasarım** — Evrensel tasarım, üretilecek bir yapının, ürünlerin, yazılımın veya ortamların; dünyadaki tüm insanların fizyolojik özelliklerine, yaşına, cinsiyetine, ırkına, boyuna, kilosuna, yetersizliğine, ekonomik ve eğitim düzeyine vb bakılmaksızın herkes için eşit kullanılabilir tasarlanması anlamına gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Evrensel_tasar%C4%B1m)
+>
+> *Görsel: Tdorante10 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Center_Blvd_48th_Av_td_(2019-04-14)_06.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Liderlik ve Ekip Yönetimi** (Meta-Yetkinlikler, Bilişsel Disiplin
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Liderlik](../../../assets/lessons/leadership.webp)
+
+> **🔎 Kavram Odağı · Liderlik** — Lider ya da önder, bulunduğu çevreye yarar sağlayan, süregelen gelenekte köklü değişiklikler yapan ve çevreyi yönetmek için sorumluluğu; sezgi, zeka ve bilgiye dayalı karar ve uygulamalarla taşıyan kişiye denir. Lider; elindeki gücü kullanabilme kapasitesine bağlı olarak, çevresini etkileyen kişidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Liderlik)
+>
+> *Görsel: ABAC Indonesia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wishnu_Wardhana_-_Opening_APEC_CEO_Summit_2013.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

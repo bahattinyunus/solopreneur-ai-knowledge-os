@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Temassız ödeme](../../../assets/lessons/contactless_payment.webp)
+
+> **🔎 Kavram Odağı · Temassız ödeme** — Temassız ödeme, kullanıcı ödeme aracı (kredi kartları, banka kartları, temassız kartlar, akıllı telefonlar ve diğer mobil cihazlar da dahil) ve POS cihazı arasında temas olmadan yapılan ödeme işlemlerine verilen isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Temass%C4%B1z_%C3%B6deme)
+>
+> *Görsel: AmarinderBrar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Contactless_Payment_Card_opened_to_show_RF_antenna.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

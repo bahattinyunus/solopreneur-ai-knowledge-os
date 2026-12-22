@@ -26,6 +26,14 @@ Bu modül, **Elektrik-Elektronik Mühendisliği** (Elektrik, Elektronik, Sinyal 
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Elektrik mühendisliği](../../../assets/lessons/electrical_engineering.webp)
+
+> **🔎 Kavram Odağı · Elektrik mühendisliği** — Dünyada Elektrik mühendisliği; genellikle elektrik, elektronikle ilgili tüm mühendislik disiplinlerinin genel adı olarak kullanılır. bu madde Elektrik-Elektronik Mühendisliği ile ilgilidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektrik_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Ikar.us · CC BY 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Umspannwerk-Pulverdingen_380kV-Trennschalter.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Çin karakterleri](../../assets/lessons/chinese_characters.webp)](https://tr.wikipedia.org/wiki/%C3%87in_karakterleri) | [![Çin kaligrafisi](../../assets/lessons/chinese_calligraphy.webp)](https://tr.wikipedia.org/wiki/%C3%87in_kaligrafisi) | [![Batı'ya Yolculuk](../../assets/lessons/journey_to_the_west.webp)](https://tr.wikipedia.org/wiki/Bat%C4%B1%27ya_Yolculuk) | [![Çin edebiyatı](../../assets/lessons/chinese_literature.webp)](https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Çin karakterleri** | **Çin kaligrafisi** | **Batı'ya Yolculuk** | **Çin edebiyatı** |
+<!-- /uaos:atlas -->

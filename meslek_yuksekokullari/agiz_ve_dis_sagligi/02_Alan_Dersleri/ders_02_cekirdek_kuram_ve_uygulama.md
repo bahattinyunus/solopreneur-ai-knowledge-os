@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Diş fırçası](../../../assets/lessons/toothbrush.webp)
+
+> **🔎 Kavram Odağı · Diş fırçası** — Diş fırçası, dişleri temizlemek için kullanılan bir fırça türü. Normal bir diş fırçasında kırk adet kıl demeti ve her demette ortalama 40-50 adet kıl bulunmaktadır. Geliştirildiği zamandan beri diş fırçalarında genellikle sentetik fiber kullanılmaktadır, fakat bazen yapımında hayvan kıllarından da faydalanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Di%C5%9F_f%C4%B1r%C3%A7as%C4%B1)
+>
+> *Görsel: Jonas Bergsten · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

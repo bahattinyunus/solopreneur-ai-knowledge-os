@@ -26,6 +26,14 @@ Bu modül, **Aktüerya Bilimleri** (İktisat, Finans, Muhasebe, Ekonometri ve Ri
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Actuarial science](../../../assets/lessons/actuarial_science.webp)
+
+> **🔎 Kavram Odağı · Actuarial science** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Actuarial_science)
+>
+> *Görsel: NellyF · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Historicka_VaR.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

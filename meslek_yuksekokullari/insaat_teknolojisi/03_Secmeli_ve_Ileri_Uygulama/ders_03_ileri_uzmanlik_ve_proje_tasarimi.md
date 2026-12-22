@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Kalıp](../../../assets/lessons/formwork.webp)
+
+> **🔎 Kavram Odağı · Kalıp** — Kalıp, beton ya da benzeri inşaat malzemelerinin, belirli bir şekli alması amacıyla döküldüğü sistemlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kal%C4%B1p_%28in%C5%9Faat%29)
+>
+> *Görsel: Alexander.t482 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D0%B0%D0%BB%D1%83%D0%B1%D0%BA%D0%B0.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

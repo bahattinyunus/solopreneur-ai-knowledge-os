@@ -26,6 +26,14 @@ Bu modül, **Dil ve Konuşma Terapisi** (Klinik Sağlık, Tanı, Tedavi ve Bakı
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Dil ve konuşma patolojisi](../../../assets/lessons/speechlanguage_pathology.webp)
+
+> **🔎 Kavram Odağı · Dil ve konuşma patolojisi** — Konuşma dili patolojisi veya logopedi, odyoloji, optometri, ergoterapi, rehabilitasyon psikolojisi, fiziksel tıp ve rehabilitasyon, davranışçılık ve diğerleri ile beraber "profesyonel sağlık mesleği"'dir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi)
+>
+> *Görsel: UX Stalin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_-_Broca%27s_and_Wernicke%27s_area_Diagram.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

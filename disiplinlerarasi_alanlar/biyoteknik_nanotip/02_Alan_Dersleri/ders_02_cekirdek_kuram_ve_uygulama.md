@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Nanopartikül](../../../assets/lessons/nanoparticle.webp)
+
+> **🔎 Kavram Odağı · Nanopartikül** — Nanopartikül veya nanoparçacık, bir maddenin boyutları 100 nanometre ve altında kalan toz parçalarına verilen addır. Nanoteknolojinin temelini oluşturmaktadır. Nanopartiküller hacimsel yapılı malzemelerden çok daha üstün özellikler sergilemektedir. Nanopartikül demir, çinko, demiroksit ve magnetaktik cisimlerden elde edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl)
+>
+> *Görsel: Nandiyanto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mesoporous_Silica_Nanoparticle.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

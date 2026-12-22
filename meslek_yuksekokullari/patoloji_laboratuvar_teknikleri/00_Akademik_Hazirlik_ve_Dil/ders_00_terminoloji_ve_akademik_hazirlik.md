@@ -26,6 +26,14 @@ Bu modül, **Patoloji Laboratuvar Teknikleri** (Uygulamalı Sağlık Hizmetleri 
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Histoloji](../../../assets/lessons/histology.webp)
+
+> **🔎 Kavram Odağı · Histoloji** — Histoloji veya doku bilimi, bitki ve hayvan dokularının bileşimini ve yapısını özelleşmiş işlevleriyle bağlantılı olarak inceleyen bilim dalıdır. Doku biliminin temel amacı dokuların hücre ve hücreler arası maddelerden organlara dek tüm yapı aşamalarındaki düzenini saptamaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Histoloji)
+>
+> *Görsel: Waughd · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Slide_under_a_microscope.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

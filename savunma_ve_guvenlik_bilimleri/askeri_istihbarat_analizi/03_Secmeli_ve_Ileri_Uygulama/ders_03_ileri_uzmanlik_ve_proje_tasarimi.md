@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Bletchley Park](../../../assets/lessons/bletchley_park.webp)
+
+> **🔎 Kavram Odağı · Bletchley Park** — Bletchley Park, Milton Keynes - İngiltere'de Bletchley kasabasındadır. II. Dünya Savaşı boyunca, Birleşik Krallık şifre çözücüleri tarafından Nazi Almanyası'nın Enigma ve Lorenz şifrelerinin çözülmesi amacıyla üs olarak kullanılmıştır. Şifre çözüm operasyonları, Ultra kod adı ile savaş sonuna kadar sürmüştü. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bletchley_Park)
+>
+> *Görsel: DeFacto · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

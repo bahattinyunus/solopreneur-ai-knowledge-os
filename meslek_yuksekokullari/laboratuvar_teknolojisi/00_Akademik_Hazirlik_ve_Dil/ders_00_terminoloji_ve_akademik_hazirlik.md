@@ -26,6 +26,14 @@ Bu modül, **Laboratuvar Teknolojisi** (Uygulamalı Teknik Bilimler, Otomasyon v
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Laboratuvar](../../../assets/lessons/laboratory.webp)
+
+> **🔎 Kavram Odağı · Laboratuvar** — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir. Laboratuvarlarda buluş ve keşifler, analizler, testler, adli araştırmalar, hammadde ve mamul malların kalite kontrolü yapılır. Laboratuvar çalışanına laborant denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Laboratuvar)
+>
+> *Görsel: Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

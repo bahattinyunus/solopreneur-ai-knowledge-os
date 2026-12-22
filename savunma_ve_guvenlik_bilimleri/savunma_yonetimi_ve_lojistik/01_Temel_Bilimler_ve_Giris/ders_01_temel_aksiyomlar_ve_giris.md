@@ -15,6 +15,14 @@ Bu modül, **Savunma Yönetimi ve Lojistik** disiplinini ayakta tutan temel aksi
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Askerî tedarik zinciri yönetimi](../../../assets/lessons/military_supply_chain_management.webp)
+
+> **🔎 Kavram Odağı · Askerî tedarik zinciri yönetimi** — Askerî tedarik zinciri yönetimi, askeriyede tedarik zinciri yönetimidir. Bu, askerî malzeme uygulamaları için ürün ve hizmetlerin tedarik edilmesi, imalat ve sunulmasına yönelik çapraz fonksiyonlu bir yaklaşımdır. Geniş yönetim kapsamı alt tedarikçileri, tedarikçileri, dahili bilgileri fonlamanı içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi)
+>
+> *Görsel: Navy Petty Officer 2nd Class Damon Grosvenor · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Navy_Petty_Officer_fires_a_line_to_the_USNS_Supply_in_the_Baltic_Sea.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Fen Bilgisi Öğretmenliği** disiplinini ayakta tutan temel aksiyo
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Mikroskop](../../../assets/lessons/microscope.webp)
+
+> **🔎 Kavram Odağı · Mikroskop** — Mikroskop (Yunanca: μικρός mikrós, "küçük"; σκοπεῖν skopeîn, "görüntü"), çıplak gözle görülemeyecek kadar küçük cisimlerin birkaç çeşit mercek yardımıyla büyütülerek görüntüsünün incelenmesini sağlayan bir alettir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mikroskop)
+>
+> *Görsel: Ann 2000 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

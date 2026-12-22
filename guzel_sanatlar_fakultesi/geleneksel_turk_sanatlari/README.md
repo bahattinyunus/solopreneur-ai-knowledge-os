@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İznik çinisi](../../assets/lessons/iznik_pottery.webp)](https://tr.wikipedia.org/wiki/%C4%B0znik_%C3%A7inisi) | [![Osmanlı minyatürü](../../assets/lessons/ottoman_miniature.webp)](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_minyat%C3%BCr%C3%BC) | [![Hüsn-i hat](../../assets/lessons/islamic_calligraphy.webp)](https://tr.wikipedia.org/wiki/H%C3%BCsn-i_hat) |
+| :---: | :---: | :---: |
+| **İznik çinisi** | **Osmanlı minyatürü** | **Hüsn-i hat** |
+<!-- /uaos:atlas -->

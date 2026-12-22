@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Konteyner](../../../assets/lessons/intermodal_container.webp)
+
+> **🔎 Kavram Odağı · Konteyner** — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır. Konteyner, içindeki malzeme boşaltılmaksızın farklı taşımacılık şekilleriyle taşınabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konteyner)
+>
+> *Görsel: KMJ at German Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

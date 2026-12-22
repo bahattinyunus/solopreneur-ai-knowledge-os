@@ -26,6 +26,14 @@ Bu modül, **Bilgi ve Belge Yönetimi** (İnsan, Toplum, Tarih, Arkeoloji ve Kü
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Kütüphane](../../../assets/lessons/library.webp)
+
+> **🔎 Kavram Odağı · Kütüphane** — Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kullanılan ‘bibliothek’ kelimesinin aslı Eski Yunancadır ve biblion kitap, baskılı ürünlerin saklandığı yer demektir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane)
+>
+> *Görsel: Joe Crawford from Moorpark, California, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

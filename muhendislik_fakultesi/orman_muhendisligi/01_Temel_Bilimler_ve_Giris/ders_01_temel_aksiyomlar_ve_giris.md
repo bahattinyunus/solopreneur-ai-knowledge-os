@@ -15,6 +15,14 @@ Bu modül, **Orman Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Orman](../../../assets/lessons/forest.webp)
+
+> **🔎 Kavram Odağı · Orman** — Orman, belirli yükseklikteki ve büyüklükteki çeşitli ağaçlar, çalılar, otsu bitkiler, mantarlar, mikroorganizmalar, böcekler ve hayvanlar bütününü içeren, topraklı alanda genellikle doğal yollardan oluşmuş bir kara ekosistemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Orman)
+>
+> *Görsel: lubasi · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

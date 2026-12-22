@@ -15,6 +15,14 @@ Bu modül, **Kültür Varlıklarını Koruma ve Onarım** disiplinini ayakta tut
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Fresk](../../../assets/lessons/fresco.webp)
+
+> **🔎 Kavram Odağı · Fresk** — Fresk, ıslak kireç sıva üstüne, ezildikten sonra su ya da su ve kireç bileşimi bir bağlayıcı ile karıştırılan pigmentlerle yapılan resim. Yüzey kurudukça kireç, pigmentin sıvaya nüfuz etmesini sağlar. Fresk tekniği Antik Çağlardan beri kullanılmaktadır ve İtalyan Rönesansı'nda resimle yakından ilişkilidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fresk)
+>
+> *Görsel: Michelangelo · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n_(Miguel_%C3%81ngel).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

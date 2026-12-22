@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Mutfak yönetimi](../../../assets/lessons/kitchen_brigade.webp)
+
+> **🔎 Kavram Odağı · Mutfak yönetimi** — Mutfak yönetimi, bir yemek hizmeti işletmesinde mutfak operasyonlarının etkili bir şekilde planlanması, düzenlenmesi ve yönetilmesi sürecidir. Bu, menü planlaması, malzeme alımı, personel yönetimi, maliyet kontrolü, gıda güvenliği ve hijyen standartlarının sağlanması gibi çeşitli görevleri içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mutfak_y%C3%B6netimi)
+>
+> *Görsel: Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos… · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centro_de_Formaci%C3%B3n_Profesional_(8001298786).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

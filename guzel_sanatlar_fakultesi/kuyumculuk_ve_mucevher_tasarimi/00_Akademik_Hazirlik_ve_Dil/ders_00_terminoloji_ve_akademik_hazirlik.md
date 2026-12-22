@@ -26,6 +26,14 @@ Bu modül, **Kuyumculuk ve Mücevher Tasarımı** (Mimarlık, Tasarım, Güzel S
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Mücevher](../../../assets/lessons/jewellery.webp)
+
+> **🔎 Kavram Odağı · Mücevher** — Mücevher; altın, gümüş gibi değerli madenler ve elmas, zümrüt gibi değerli taşlar kullanılarak yapılan; genellikle vücuda veya elbiselere takılan; kolye, küpe, yüzük vb. süs eşyasıdır. Değerine bakılmaksızın vücuda ve elbiselere takılan tüm süs eşyalarına takı denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCcevher)
+>
+> *Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pectoral_and_Necklace_of_Sithathoryunet_with_the_Name_of_Senwosret_II_MET_DT531.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

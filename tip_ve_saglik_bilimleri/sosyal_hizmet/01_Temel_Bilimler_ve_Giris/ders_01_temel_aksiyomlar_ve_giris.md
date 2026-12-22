@@ -15,6 +15,14 @@ Bu modül, **Sosyal Hizmet** disiplinini ayakta tutan temel aksiyomları, kavram
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Jane Addams](../../../assets/lessons/jane_addams.webp)
+
+> **🔎 Kavram Odağı · Jane Addams** — Jane Addams, Amerikalı toplumsal reformcu, barış yanlısı ve kadın hakları savunucusudur. 1889'da, İngiltere'deki derneklerden etkilenerek Şikago'da kendisinin ve diğer sosyal reformcuların oturduğu, kentin yoksul semtlerindeki koşulları düzeltmek için çalışmalar yaptıkları bir kurum olan Hull House'u kurdu. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jane_Addams)
+>
+> *Görsel: Adam Cuerden · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jane_Addams_-_Bain_News_Service.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

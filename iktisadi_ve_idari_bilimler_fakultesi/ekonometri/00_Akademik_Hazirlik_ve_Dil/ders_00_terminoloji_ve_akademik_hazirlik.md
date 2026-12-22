@@ -26,6 +26,14 @@ Bu modül, **Ekonometri** (İktisat, Finans, Muhasebe, Ekonometri ve Risk Yönet
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Ekonometri](../../../assets/lessons/econometrics.webp)
+
+> **🔎 Kavram Odağı · Ekonometri** — Ekonometri, iki veya daha fazla verinin, birbirleri arasındaki ilişkiyi ve bu ilişkiden yola çıkarak, matematik, istatistik ve bilgisayar bilimi aracılığıyla ekonomik ilişkilerin ampirik bir biçimde değerlendirilerek, bu veriler arasındaki ilişkiyi inceleyen bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekonometri)
+>
+> *Görsel: JackintheBox · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Countries_by_GDP_(PPP)_per_capita_in_2019.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

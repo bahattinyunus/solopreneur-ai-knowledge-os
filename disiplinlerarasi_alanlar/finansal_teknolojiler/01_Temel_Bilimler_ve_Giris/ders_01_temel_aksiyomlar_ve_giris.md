@@ -15,6 +15,14 @@ Bu modül, **Finansal Teknolojiler (FinTech)** disiplinini ayakta tutan temel ak
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Mobil ödeme](../../../assets/lessons/mobile_payment.webp)
+
+> **🔎 Kavram Odağı · Mobil ödeme** — Mobil ödeme (Mobil para, mobil para transferi ve mobil cüzdan olarak da bilinir) mobil bankacılık'da en yaygın ödeme şekilleri'nden biridir. Genel olarak finansal düzenlemeler altında işletilir. Dijital cüzdanın ana sınıfı olarak mobil cihazdan veya bir mobil cihaz aracılığıyla gerçekleştirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mobil_%C3%B6deme)
+>
+> *Görsel: World Bank (2021) – with minor processing by Our World in Data · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mobile_money_account_usage,_World,_2022_(cropped).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

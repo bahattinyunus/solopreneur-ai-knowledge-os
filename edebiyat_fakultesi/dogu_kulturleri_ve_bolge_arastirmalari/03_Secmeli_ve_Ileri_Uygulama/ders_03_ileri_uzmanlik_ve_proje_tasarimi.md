@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Çin Seddi](../../../assets/lessons/great_wall_of_china.webp)
+
+> **🔎 Kavram Odağı · Çin Seddi** — Çin Seddi, Çin'de bulunan bir dizi tahkimattır. Bu yapılar, Avrasya Bozkırı'ndan gelen çeşitli göçebe gruplara karşı korunmak amacıyla, antik Çin devletlerinin ve İmparatorluk Çin'inin tarihsel kuzey sınırları boyunca inşa edilmiştir. İlk duvarlar MÖ 7. yüzyıla kadar uzanır; bunlar Çing Hanedanlığı döneminde birleştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_Seddi)
+>
+> *Görsel: Severin.stalder · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

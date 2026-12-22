@@ -26,6 +26,14 @@ Bu modül, **Özürlülük Çalışmaları** (Klinik Sağlık, Tanı, Tedavi ve 
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Engellilik](../../../assets/lessons/disability.webp)
+
+> **🔎 Kavram Odağı · Engellilik** — Engelli, yaralanma ya da fiziksel veya zihinsel bir rahatsızlık nedeniyle bazı hareketleri, duyuları veya işlevleri kısıtlanan kişidir. Engeller doğuştan gelebilir veya sonradan geçirilen hastalıklar sonucu ortaya çıkabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Engellilik)
+>
+> *Görsel: Ltljltlj (talk · contribs) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MUTCD_D9-6.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

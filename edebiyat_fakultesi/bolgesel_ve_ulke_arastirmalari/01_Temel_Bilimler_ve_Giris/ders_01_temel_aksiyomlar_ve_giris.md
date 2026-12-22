@@ -15,6 +15,14 @@ Bu modül, **Bölgesel ve Ülke Araştırmaları** disiplinini ayakta tutan teme
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Dünya haritası](../../../assets/lessons/world_map.webp)
+
+> **🔎 Kavram Odağı · Dünya haritası** — Dünya haritası, Dünya yüzeyinin tamamını herhangi bir harita projeksiyonu kullanarak gösteren haritadır. Dünya haritaları çoğunlukla siyasi ya da fiziksel olarak çizilir. Siyasi haritalar, ülkeler, bölgeler, sınırlar gibi varlıkları gösterir. Fiziksel haritalar ise yeryüzü şekillerini gösterir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%BCnya_haritas%C4%B1)
+>
+> *Görsel: Tom Patterson · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Equal-Earth-Physical-No-Type_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, felsefe disiplininde sistematik düşünme, birincil metinleri (Antik Yunanca, Latince, Almanca, İngilizce kavramsal kökenleriyle) eleştirel okuma ve analitik argüman kurma becerilerinin temelini atar. Öğrenci; epistemoloji, ontoloji, mantık, etik ve dil felsefesindeki çekirdek terimlerin semantik sınırlarını ayırt edebilmeli, felsefi literatürde kullanılan standart atıf ve biçimsel notasyon kurallarına hâkim olmalıdır.
 
+<!-- uaos:gorsel -->
+![Felsefe](../../../assets/lessons/philosophy.webp)
+
+> **🔎 Kavram Odağı · Felsefe** — Felsefe veya düşünbilim; varlık, bilgi, değerler, gerçek, doğruluk, zihin ve dil gibi konularla ilgili soyut, genel ve temel problemlere ilişkin yapılan sistematik çalışmalardır. Felsefe ile uğraşan kişilere filozof denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Felsefe)
+>
+> *Görsel: Kaisching · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📖 Temel Felsefe Terminolojisi (TR / EN / Klasik Köken)

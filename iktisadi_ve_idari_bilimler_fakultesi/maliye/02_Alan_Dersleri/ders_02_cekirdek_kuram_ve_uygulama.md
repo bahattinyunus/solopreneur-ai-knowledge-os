@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Devlet bütçesi](../../../assets/lessons/government_budget.webp)
+
+> **🔎 Kavram Odağı · Devlet bütçesi** — Devlet bütçesi, kamu gelir ve giderlerinin, yasama organı tarafından onaylanarak, hükûmet tarafından yürütülüp uygulanmasına izin veren bir kanun, bir hukuki belgedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Devlet_b%C3%BCt%C3%A7esi)
+>
+> *Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

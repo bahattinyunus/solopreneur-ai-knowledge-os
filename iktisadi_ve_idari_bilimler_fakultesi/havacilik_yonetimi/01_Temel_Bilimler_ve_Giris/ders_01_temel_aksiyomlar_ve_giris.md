@@ -15,6 +15,14 @@ Bu modül, **Havacılık Yönetimi** disiplinini ayakta tutan temel aksiyomları
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Hava trafik kontrol](../../../assets/lessons/air_traffic_control.webp)
+
+> **🔎 Kavram Odağı · Hava trafik kontrol** — Hava trafik kontrol hizmeti (ATC), hava araçlarının manevra sahasında, apronda veya uçuşun herhangi bir safhasında birbirleriyle ve manialarla çarpışmalarını önlemek; emniyetli, verimli ve düzenli hava trafik akışını sağlamak amacıyla verilen hava trafik hizmeti (ATS) türü. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hava_trafik_kontrol)
+>
+> *Görsel: Yatrik Sheth · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New-MIAL-ATC-Tower.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

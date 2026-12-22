@@ -26,6 +26,14 @@ Bu modül, **Yapay Zeka Destekli Nanoteknoloji** (Sınır Teknolojiler, Derin He
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Nanoteknoloji](../../../assets/lessons/nanotechnology.webp)
+
+> **🔎 Kavram Odağı · Nanoteknoloji** — Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kontrolüdür. Nanoteknolojinin bugün moleküler nanoteknoloji olarak bahsedilen en eski ve yaygın tanımı, tam olarak makroölçek ürünlerinin imalatı için atomların ve moleküllerin kontrolünün belirli bir amacını ifade etmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nanoteknoloji)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fullerene_Nanogears_-_GPN-2000-001535.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

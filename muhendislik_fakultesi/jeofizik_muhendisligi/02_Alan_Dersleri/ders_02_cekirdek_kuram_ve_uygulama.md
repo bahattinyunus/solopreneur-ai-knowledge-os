@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Dünya'nın manyetik alanı](../../../assets/lessons/earth_s_magnetic_field.webp)
+
+> **🔎 Kavram Odağı · Dünya'nın manyetik alanı** — Dünya'nın manyetik alanı, diğer adıyla jeomanyetik alan, Dünya'dan uzaya doğru uzanan manyetik alandır. Dünya'dan çıkan manyetik alan, Güneş'ten gelen yüklü parçacıklardan oluşan Güneş rüzgarlarıyla buluşur. Manyetik alanın büyüklüğü, Dünya yüzeyinde 25 ve 65 microtesla arasıdır (0,25 ve 0,65 gauss arası). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%BCnya%27n%C4%B1n_manyetik_alan%C4%B1)
+>
+> *Görsel: http://www.ngdc.noaa.gov/seg/geomag/operobs.shtml · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Total_Magnetic_Field_for_2000.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

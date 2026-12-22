@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Dört Kitap ve Beş Klasik](../../../assets/lessons/four_books_and_five_classics.webp)
+
+> **🔎 Kavram Odağı · Dört Kitap ve Beş Klasik** — Dört Kitap ve Beş Klasik (Çince: 四書五經; pinyin: Sìshū Wǔjīng), Çin'de Konfüçyüsçülük hakkında MÖ 300'den önce yazılmış yetkili kitaplardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%B6rt_Kitap_ve_Be%C5%9F_Klasik)
+>
+> *Görsel: Aethelwolf Emsworth. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E9%90%B8_---_Confucian_wooden-clapper_bell.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -15,6 +15,14 @@ Bu modül, **Hititoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Hattuşa](../../../assets/lessons/hattusa.webp)
+
+> **🔎 Kavram Odağı · Hattuşa** — Hattuşa (Hititçe: 𒌷𒄩𒀜𒌅𒊭) ya da Hattuşaş, Hititler'in Geç Tunç Çağı dönemindeki başkentidir. Çorum il merkezinin 82 km güneybatısındaki Boğazkale ilçesinde bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hattu%C5%9Fa)
+>
+> *Görsel: Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lion_Gate,_Hattusa_13_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

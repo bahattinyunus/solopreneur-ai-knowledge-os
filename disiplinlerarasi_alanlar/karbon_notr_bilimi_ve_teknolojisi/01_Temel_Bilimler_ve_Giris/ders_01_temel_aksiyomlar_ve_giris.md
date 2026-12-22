@@ -15,6 +15,14 @@ Bu modül, **Karbon Nötr Bilimi ve Teknolojisi** disiplinini ayakta tutan temel
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Karbon döngüsü](../../../assets/lessons/carbon_cycle.webp)
+
+> **🔎 Kavram Odağı · Karbon döngüsü** — Karbon döngüsü, ekosistemdeki canlıların yapısını oluşturan en önemli elementlerden biri karbondur. Karbon, canlılardaki bütün organik bileşiklerin yapısında bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Karbon_d%C3%B6ng%C3%BCs%C3%BC)
+>
+> *Görsel: Diagram adapted from U.S. DOE, Biological and Environmental Research… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carbon_cycle.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

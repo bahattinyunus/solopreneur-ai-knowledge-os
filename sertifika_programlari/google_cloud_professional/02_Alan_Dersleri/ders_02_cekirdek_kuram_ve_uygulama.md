@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![Sanal makine](../../../assets/lessons/virtual_machine.webp)
+
+> **🔎 Kavram Odağı · Sanal makine** — Sanal makine, bilgisayar biliminde programları gerçek bir bilgisayar sistemindeki gibi çalıştıran mekanizmaların yazılım uyarlamasıdır. Sanal Makine, işletim sistemi ile bilgisayar platformu arasında bir sanal ortam yaratır ve bu sanal ortam üzerinde yazılımların çalıştırabilmesine imkân verir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanal_makine)
+>
+> *Görsel: Software: Haiku, Inc. and Red Hat, Inc. Screenshot: VulcanSphere · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Virt-manager_3.2.0_QEMU_KVM_screenshot.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

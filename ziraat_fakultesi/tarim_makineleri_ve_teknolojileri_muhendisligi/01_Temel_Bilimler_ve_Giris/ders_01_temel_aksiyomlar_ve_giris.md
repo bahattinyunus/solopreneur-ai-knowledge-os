@@ -15,6 +15,14 @@ Bu modül, **Tarım Makineleri ve Teknolojileri Mühendisliği** disiplinini aya
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Biçerdöver](../../../assets/lessons/combine_harvester.webp)
+
+> **🔎 Kavram Odağı · Biçerdöver** — Biçerdöver, tahıl hasadında kullanılan ve hasat ve harman işlerini aynı anda yapan bir tarım makinesidir. Claas, John Deere, Massey Ferguson ve Fendt gibi biçerdöver üreticilerinin yanında ayrıca Grimme gibi patates, Ropa ve Holmer gibi de pancar hasadı için özel kombine biçerdöver üreticileri de vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver)
+>
+> *Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corn_combine_harvest_with_grain_cart-4.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

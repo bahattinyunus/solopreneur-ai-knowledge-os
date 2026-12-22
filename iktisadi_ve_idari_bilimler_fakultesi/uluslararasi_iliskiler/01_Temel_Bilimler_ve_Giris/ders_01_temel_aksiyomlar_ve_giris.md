@@ -15,6 +15,14 @@ Bu modül, **Uluslararası İlişkiler** disiplinini ayakta tutan temel aksiyoml
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Birleşmiş Milletler](../../../assets/lessons/united_nations.webp)
+
+> **🔎 Kavram Odağı · Birleşmiş Milletler** — Birleşmiş Milletler (İngilizce: United Nations), resmî kısaltmasıyla BM (İngilizce: UN), 26 Haziran 1945 tarihinde Birleşmiş Milletler Antlaşması'nın imzalanmasıyla kurulan, uluslararası barış ve güvenliği korumak, devletler arasında dostane ilişkiler geliştirmek, uluslararası işbirliğini teşvik etmek ve bu hedeflere ulaşmak… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler)
+>
+> *Görsel: U.S. Department of State from United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

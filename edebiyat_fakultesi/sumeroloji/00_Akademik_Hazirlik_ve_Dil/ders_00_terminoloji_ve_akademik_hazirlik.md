@@ -26,6 +26,14 @@ Bu modül, **Sümeroloji** (Sümeroloji, Mezopotamya Çivi Yazısı ve İlk Yaz�
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Sümerler](../../../assets/lessons/sumer.webp)
+
+> **🔎 Kavram Odağı · Sümerler** — Sümerler (Sümerce: 𒅴𒄀 eme-gi veya 𒅴𒂠 eme-g̃ir), yaklaşık MÖ 4000-2000 yılları arasında Irak'ın güneyinde (Güney Mezopotamya) ilk kentleri kurmuş ve medeniyetin beşiği olarak bilinen coğrafi bölgede yaşamış bir uygarlıktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/S%C3%BCmerler)
+>
+> *Görsel: NASA Overlay: पाटलिपुत्र (talk) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sumer_satellite_map.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

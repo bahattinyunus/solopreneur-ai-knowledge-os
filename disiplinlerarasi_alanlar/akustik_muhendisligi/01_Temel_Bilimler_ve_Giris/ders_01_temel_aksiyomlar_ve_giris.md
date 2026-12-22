@@ -15,6 +15,14 @@ Bu modül, **Akustik Mühendisliği** disiplinini ayakta tutan temel aksiyomlar�
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Anechoic chamber](../../../assets/lessons/anechoic_chamber.webp)
+
+> **🔎 Kavram Odağı · Anechoic chamber** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Anechoic_chamber)
+>
+> *Görsel: Daniel Wong-McSweeney · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:360_anechoic_chamber_salford_university_uk.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

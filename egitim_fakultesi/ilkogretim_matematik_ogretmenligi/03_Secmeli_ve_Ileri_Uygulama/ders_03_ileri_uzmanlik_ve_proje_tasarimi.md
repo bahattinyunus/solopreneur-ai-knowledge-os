@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Kesir](../../../assets/lessons/fraction.webp)
+
+> **🔎 Kavram Odağı · Kesir** — Kesir, bir birimin bölündüğü parçalardan birinin veya birkaçının bütüne oranını ifade eden sayı. Kesir kavramı, ondalık sayılardan ve yüzdelerden ayırmak amacıyla sıklıkla sadece "bayağı kesirleri" tanımlamak için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kesir)
+>
+> *Görsel: R. S. Shaw · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cake_quarters.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

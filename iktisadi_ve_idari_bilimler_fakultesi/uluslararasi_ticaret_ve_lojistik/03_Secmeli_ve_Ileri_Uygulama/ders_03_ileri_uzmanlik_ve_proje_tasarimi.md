@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![Havayolu kargosu](../../../assets/lessons/air_cargo.webp)
+
+> **🔎 Kavram Odağı · Havayolu kargosu** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Air_cargo)
+>
+> *Görsel: Maarten Visser from Capelle aan den IJssel, Nederland · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:N885FD_B777F_Fedex_(7001569004).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Adli bilimler](../../../assets/lessons/forensic_science.webp)
+
+> **🔎 Kavram Odağı · Adli bilimler** — Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla suçların ve hukuki uyuşmazlıkların çözümüne çalışılan bilimler demeti. Kimi kaynaklarda "bilimsel polislik" olarak da nitelenmektedir. Ceza hukuku ve medeni hukuk konularında hukuki karar almayı destekler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Adli_bilimler)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Army_CID_agents_at_crime_scene.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Johann Wolfgang von Goethe](../../assets/lessons/johann_wolfgang_von_goethe.webp)](https://tr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) | [![Alman edebiyatı](../../assets/lessons/german_literature.webp)](https://tr.wikipedia.org/wiki/Alman_edebiyat%C4%B1) | [![Grimm Kardeşler](../../assets/lessons/brothers_grimm.webp)](https://tr.wikipedia.org/wiki/Grimm_Karde%C5%9Fler) | [![Gutenberg Kutsal Kitabı](../../assets/lessons/gutenberg_bible.webp)](https://tr.wikipedia.org/wiki/Gutenberg_Kutsal_Kitab%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Johann Wolfgang von Goethe** | **Alman edebiyatı** | **Grimm Kardeşler** | **Gutenberg Kutsal Kitabı** |
+<!-- /uaos:atlas -->

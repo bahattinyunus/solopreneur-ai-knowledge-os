@@ -20,6 +20,14 @@
 | **11–12** | Oyunlaştırma & Simülasyon | Öz-Belirleme Kuramı (Özerklik, Yetkinlik, İlişkililik), WebXR temelleri | Eğitsel mini oyun veya sanal lab |
 | **13–14** | Erişilebilirlik & Değerlendirme | Kirkpatrick 4 Düzeyi, WCAG 2.2, A/B pedagojik etki testi | Etki değerlendirme ve erişilebilirlik raporu |
 
+<!-- uaos:gorsel -->
+![Scratch](../../../assets/lessons/scratch_programming_language.webp)
+
+> **🔎 Kavram Odağı · Scratch** — Scratch, ABD’de bulunan MIT’in (Massachusetts Teknoloji Enstitüsü) geliştirdiği, 8-16 yaş arası çocukların kullanımına göre tasarlanmış ve basit bir arayüze sahip bir programlama dilidir. Geleneksel programlama dillerinin aksine kullanıcı, istediği fonksiyonları fareyle tıklayıp sürükleyerek animasyonlar, oyunlar yaratabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Scratch_%28programlama_dili%29)
+>
+> *Görsel: MouseCursor · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scratch_editor_screenshot.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Bayesyen Bilgi İzleme (BKT) ve xAPI Ekosistemi

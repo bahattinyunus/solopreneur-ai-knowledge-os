@@ -15,6 +15,14 @@ Bu modül, **Güvenlik Bilimleri ve Strateji** disiplinini ayakta tutan temel ak
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Carl von Clausewitz](../../../assets/lessons/carl_von_clausewitz.webp)
+
+> **🔎 Kavram Odağı · Carl von Clausewitz** — Carl Philipp Gottlieb von Clausewitz (1 Temmuz 1780 - 16 Kasım 1831), Prusyalı general ve entelektüel. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Carl_von_Clausewitz)
+>
+> *Görsel: Wilhelm Wach · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clausewitz.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

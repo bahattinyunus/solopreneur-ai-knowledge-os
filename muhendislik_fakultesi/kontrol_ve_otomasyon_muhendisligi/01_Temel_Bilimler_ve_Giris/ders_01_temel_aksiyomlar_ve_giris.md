@@ -15,6 +15,14 @@ Bu modül, **Kontrol ve Otomasyon Mühendisliği** disiplinini ayakta tutan teme
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![PLC](../../../assets/lessons/programmable_logic_controller.webp)
+
+> **🔎 Kavram Odağı · PLC** — PLC (Programlanabilir Mantıksal Denetleyici, İngilizce: programmable logic controller) fabrikalardaki imalat hatları veya makinelerin kontrolü gibi işleçlerin denetiminde kullanılan özel bilgisayar. İlk PLC 1968 yılında şimdiki adı Modicon olan Associates firması tarafından üretilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/PLC)
+>
+> *Görsel: Pierre75000 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Automate_industriel_WAGO_pour_un_syst%C3%A8me_de_monitoring_en_industrie_pharmaceutique.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

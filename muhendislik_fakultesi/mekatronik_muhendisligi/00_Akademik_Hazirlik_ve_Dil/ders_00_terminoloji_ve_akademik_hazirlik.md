@@ -26,6 +26,14 @@ Bu modül, **Mekatronik Mühendisliği** (Mekatronik, Robotik, Sensör Füzyonu 
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Mekatronik](../../../assets/lessons/mechatronics.webp)
+
+> **🔎 Kavram Odağı · Mekatronik** — Mekatronik, mekanik ve elektronik kelimelerinin uygun bir şekilde birleştirilmesinden oluşmuştur ve ilk kez 1969 yılında Japon Yasukawa Elektrik Şirketi'nden bir mühendis makine ve elektronik mühendisliği alanlarının birleşmesi anlamında "mekatronik" kelimesini kullanmıştır.Mekatronik kelimesi aynı zamanda Avrupa Kıtası'nda da… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mekatronik)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_worker.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

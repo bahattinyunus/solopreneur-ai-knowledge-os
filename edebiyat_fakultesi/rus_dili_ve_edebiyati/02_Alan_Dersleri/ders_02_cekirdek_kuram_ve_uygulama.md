@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Rus edebiyatı](../../../assets/lessons/russian_literature.webp)
+
+> **🔎 Kavram Odağı · Rus edebiyatı** — Rus edebiyatı, Rusya’nın, Rus diasporası ve Rusça yazılmış edebiyatın tümünü kapsar. Rus edebiyatına katkıda bulunanlar, örneğin Kırgız romancı Cengiz Aytmatov gibi iki dilli yazarlar da dahil olmak üzere farklı etnik kökenlerden gelen yazarlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Rus_edebiyat%C4%B1)
+>
+> *Görsel: Sergenko, Petr Alekseevič · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tolstoy_and_chekhov.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

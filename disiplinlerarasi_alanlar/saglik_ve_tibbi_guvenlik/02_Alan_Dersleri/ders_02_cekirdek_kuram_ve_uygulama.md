@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Pandemi](../../../assets/lessons/pandemic.webp)
+
+> **🔎 Kavram Odağı · Pandemi** — Pandemiler veya pandemik hastalıklar, dünyada birden fazla ülkede veya kıtada, çok geniş bir alanda yayılan ve etkisini gösteren salgın hastalıklara (epidemilere) verilen genel isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pandemi)
+>
+> *Görsel: Maryland GovPics · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Field_Hospital_Visit_(49746816753).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Süt ve Besi Hayvancılığı** (Tarım, Ziraat, Hayvancılık, Gı
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Süt çiftliği](../../../assets/lessons/dairy_farming.webp)
+
+> **🔎 Kavram Odağı · Süt çiftliği** — Süt çiftliği, uzun vadeli süt ve süt ürünleri üretimi için kurulan bir tarım tesisidir. 20. yüzyılın başlarından itibaren, döner sağımhaneler, sağım boru hattı ve otomatik sağım sistemi gibi yeniliklerle büyük ölçekli sağım'lar yapıldı. Süt çiftlikleri tipik olarak yüksek verimli sağmal ineklerden oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/S%C3%BCt_%C3%A7iftli%C4%9Fi)
+>
+> *Görsel: Quentin Melson · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:5F9A4124.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İpek Yolu](../../assets/lessons/silk_road.webp)](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) | [![Oryantalizm](../../assets/lessons/orientalism.webp)](https://tr.wikipedia.org/wiki/Oryantalizm) | [![Semerkant](../../assets/lessons/samarkand.webp)](https://tr.wikipedia.org/wiki/Semerkant) | [![Çin Seddi](../../assets/lessons/great_wall_of_china.webp)](https://tr.wikipedia.org/wiki/%C3%87in_Seddi) |
+| :---: | :---: | :---: | :---: |
+| **İpek Yolu** | **Oryantalizm** | **Semerkant** | **Çin Seddi** |
+<!-- /uaos:atlas -->

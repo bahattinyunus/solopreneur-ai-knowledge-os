@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Siyaset bilimi](../../assets/lessons/political_science.webp)](https://tr.wikipedia.org/wiki/Siyaset_bilimi) | [![Parlamento](../../assets/lessons/parliament.webp)](https://tr.wikipedia.org/wiki/Parlamento) | [![Kuvvetler ayrılığı](../../assets/lessons/separation_of_powers.webp)](https://tr.wikipedia.org/wiki/Kuvvetler_ayr%C4%B1l%C4%B1%C4%9F%C4%B1) | [![Seçim](../../assets/lessons/election.webp)](https://tr.wikipedia.org/wiki/Se%C3%A7im) |
+| :---: | :---: | :---: | :---: |
+| **Siyaset bilimi** | **Parlamento** | **Kuvvetler ayrılığı** | **Seçim** |
+<!-- /uaos:atlas -->

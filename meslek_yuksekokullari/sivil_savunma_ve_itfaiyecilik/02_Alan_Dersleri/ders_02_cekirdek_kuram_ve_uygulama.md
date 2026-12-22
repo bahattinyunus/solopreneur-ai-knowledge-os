@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Sivil savunma](../../../assets/lessons/civil_defense.webp)
+
+> **🔎 Kavram Odağı · Sivil savunma** — Sivil savunma, savaş silahlarının cephe gerisine uzanan etkileri göz önüne alınarak, I. Dünya Savaşı'ndan sonra sivil halkın bu silahların etkisinden korunması bakımından bir örgütlenmeye gidilmesi fikri ile ortaya çıkmıştır. II. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sivil_savunma)
+>
+> *Görsel: Shorepine · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:International_distinctive_sign_of_Civil_Defense_(roundel).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

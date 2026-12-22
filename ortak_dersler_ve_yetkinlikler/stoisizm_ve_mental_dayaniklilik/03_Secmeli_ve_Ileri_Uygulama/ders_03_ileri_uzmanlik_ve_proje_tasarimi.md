@@ -17,6 +17,14 @@
 | **Solopreneur Monk Mode Mimarisi** | Dikkat parçalanmasına karşı uzun derin çalışma (Deep Work) blokları | `Obsidian`, `Zettelkasten`, `Time-blocking` | 90 günlük derin üretim protokolü |
 | **Uygulamalı Stoacı Koçluk** | Bireylerde erteleme, mükemmeliyetçilik ve tükenmişliği azaltma | `REBT ABC Günlüğü`, `Bilişsel Defüzyon` | Yapılandırılmış 6 haftalık çalışma kiti |
 
+<!-- uaos:gorsel -->
+![Epiktetos](../../../assets/lessons/epictetus.webp)
+
+> **🔎 Kavram Odağı · Epiktetos** — Epiktetos (Grekçe: Ἐπίκτητος), Yunan stoacı filozof. Muhtemelen Hierapolis, Frigya'da köle olarak doğdu. Kuzeybatı Yunanistan'daki Nicopolis'e sürülene kadar Antik Roma'da yaşadı, hayatının büyük bölümü Nicopolis'de geçti ve orada da öldü. Şayet bir isim verilmişse, ailesince verilen ismi bilinmiyor. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Epiktetos)
+>
+> *Görsel: William Sonmans / Michael Burghers · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak ve Kişisel Ölçüm Araç Yığını

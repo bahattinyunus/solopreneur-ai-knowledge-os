@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Hassas tarım](../../../assets/lessons/precision_agriculture.webp)
+
+> **🔎 Kavram Odağı · Hassas tarım** — Hassas tarım, tarımsal üretimin sürdürülebilirliğini artırmak için zamansal ve mekansal değişkenlikleri gözlemlemeye, ölçmeye ve buna yanıt vermeye dayalı bir tarım yönetimi stratejisidir. Hem bitkisel hem de hayvansal üretimde kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hassas_tar%C4%B1m)
+>
+> *Görsel: Susan Moran, Landsat 7 Science Team and USDA Agricultural Research… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daedelus_comparison,_remote_sensing_in_precision_farming.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

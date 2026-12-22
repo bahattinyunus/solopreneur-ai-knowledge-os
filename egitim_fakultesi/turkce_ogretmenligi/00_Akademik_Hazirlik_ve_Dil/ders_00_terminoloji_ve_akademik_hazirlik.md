@@ -26,6 +26,14 @@ Bu modül, **Türkçe Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknolojil
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Türkçe](../../../assets/lessons/turkish_language.webp)
+
+> **🔎 Kavram Odağı · Türkçe** — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir. Türk dilleri ailesinin Oğuz dilleri grubundan bir Batı Oğuz dili olan Osmanlı Türkçesinin devamını oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e)
+>
+> *Görsel: Kurmanbek · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map_of_Turkish_Language.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

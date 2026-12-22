@@ -1,5 +1,5 @@
 import { FACULTIES } from "@/data/catalog.generated";
-import { GITHUB_URL, RAW_BASE } from "@/lib/catalog";
+import { GITHUB_URL, RAW_BASE, lessonImageUrl } from "@/lib/catalog";
 
 export type ResolvedLink =
   | { kind: "external"; href: string }
@@ -52,6 +52,8 @@ export function resolveMarkdownLink(fromFile: string, rawHref: string): Resolved
 export function resolveImageSrc(fromFile: string, src: string): string {
   if (/^(https?:|data:)/i.test(src)) return src;
   const path = src.startsWith("/") ? src.replace(/^\/+/, "") : resolveRepoPath(fromFile, src);
+  const lesson = /^assets\/lessons\/([^/]+\.webp)$/.exec(path);
+  if (lesson?.[1]) return lessonImageUrl(lesson[1]);
   return RAW_BASE + path.split("/").map(encodeURIComponent).join("/");
 }
 

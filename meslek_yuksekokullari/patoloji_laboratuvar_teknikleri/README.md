@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Histoloji](../../assets/lessons/histology.webp)](https://tr.wikipedia.org/wiki/Histoloji) | [![Mikrotom](../../assets/lessons/microtome.webp)](https://tr.wikipedia.org/wiki/Mikrotom) | [![Hematoksilen-Eozin Boyası](../../assets/lessons/h_e_stain.webp)](https://tr.wikipedia.org/wiki/Hematoksilen-Eozin_Boyas%C4%B1) | [![Patoloji](../../assets/lessons/pathology.webp)](https://tr.wikipedia.org/wiki/Patoloji) |
+| :---: | :---: | :---: | :---: |
+| **Histoloji** | **Mikrotom** | **Hematoksilen-Eozin Boyası** | **Patoloji** |
+<!-- /uaos:atlas -->

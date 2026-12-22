@@ -15,6 +15,14 @@ Bu modül, **Siber-Fiziksel Sistemler** disiplinini ayakta tutan temel aksiyomla
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Nesnelerin interneti](../../../assets/lessons/internet_of_things.webp)
+
+> **🔎 Kavram Odağı · Nesnelerin interneti** — Nesnelerin interneti (İngilizce: internet of things, IoT), fiziksel nesnelerin birbirleriyle veya daha büyük sistemlerle bağlantılı olduğu iletişim ağıdır. İnternet üzerinden diğer cihazlara ve sistemlere bağlanmak ve veri alışverişi yapmak amacıyla sensörler, yazılımlar ve diğer teknolojilerle gömülüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nesnelerin_interneti)
+>
+> *Görsel: Leenaborbarua · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Internet_of_Things_using_NEST.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Security studies](../../assets/lessons/security_studies.webp)](https://en.wikipedia.org/wiki/Security_studies) | [![Carl von Clausewitz](../../assets/lessons/carl_von_clausewitz.webp)](https://tr.wikipedia.org/wiki/Carl_von_Clausewitz) | [![Nükleer caydırıcılık](../../assets/lessons/deterrence_theory.webp)](https://tr.wikipedia.org/wiki/N%C3%BCkleer_cayd%C4%B1r%C4%B1c%C4%B1l%C4%B1k) | [![NATO](../../assets/lessons/nato.webp)](https://tr.wikipedia.org/wiki/NATO) |
+| :---: | :---: | :---: | :---: |
+| **Security studies** | **Carl von Clausewitz** | **Nükleer caydırıcılık** | **NATO** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Tekstil Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Teksti
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Tekstil](../../../assets/lessons/textile.webp)
+
+> **🔎 Kavram Odağı · Tekstil** — Tekstil veya dokumacılık, hayvansal, bitkisel veya kimyasal lifli kullanım ürünleridir. Giyilebilen her şey ve bazı dekorasyon ürünlerini de içine alan üretim sektörüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tekstil)
+>
+> *Görsel: John Hritz from Ann Arbor, MI, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warp_in_Progress.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

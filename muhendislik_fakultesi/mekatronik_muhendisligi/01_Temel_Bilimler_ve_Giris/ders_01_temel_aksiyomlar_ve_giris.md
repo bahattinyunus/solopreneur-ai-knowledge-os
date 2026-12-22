@@ -15,6 +15,14 @@ Bu modül, **Mekatronik Mühendisliği** disiplinini ayakta tutan temel aksiyoml
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Robot](../../../assets/lessons/robot.webp)
+
+> **🔎 Kavram Odağı · Robot** — Robot, otonom veya önceden programlanmış görevleri yerine getirebilen elektro-mekanik bir makinedir. Güncel tanımı ile robotlar, elektronik ve mekanik birimlerden oluşan, algılama yeteneğine sahip olan ve programlanabilen cihazlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Robot)
+>
+> *Görsel: Gnsin · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

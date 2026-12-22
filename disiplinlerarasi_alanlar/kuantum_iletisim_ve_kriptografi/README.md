@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kuantum kriptografi](../../assets/lessons/quantum_cryptography.webp)](https://tr.wikipedia.org/wiki/Kuantum_kriptografi) | [![Kuantum anahtar dağıtımı](../../assets/lessons/quantum_key_distribution.webp)](https://en.wikipedia.org/wiki/Quantum_key_distribution) | [![Kuantum dolanıklığı](../../assets/lessons/quantum_entanglement.webp)](https://tr.wikipedia.org/wiki/Kuantum_dolan%C4%B1kl%C4%B1%C4%9F%C4%B1) |
+| :---: | :---: | :---: |
+| **Kuantum kriptografi** | **Kuantum anahtar dağıtımı** | **Kuantum dolanıklığı** |
+<!-- /uaos:atlas -->

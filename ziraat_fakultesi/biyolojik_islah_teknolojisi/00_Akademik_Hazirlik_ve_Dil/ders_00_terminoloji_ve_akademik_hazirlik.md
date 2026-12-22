@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; klasik Mendel genetiğinden kantitatif genetiğe, moleküler markörlerden genom düzenlemeye uzanan bitki ıslahı terminolojisini iki dilli olarak kazandırır. Amaç, öğrenciyi tarlada gözle seçim yapan geleneksel yaklaşımdan **veriye ve genoma dayalı ıslah mühendisliğine** hazırlamaktır.
 
+<!-- uaos:gorsel -->
+![Bitki ıslahı](../../../assets/lessons/plant_breeding.webp)
+
+> **🔎 Kavram Odağı · Bitki ıslahı** — Bitki ıslahı, istenen özelliklere sahip tarım ya da süs bitkileri elde etmek için, insan eliyle uygulanan eşleştirme ve seçme yöntemlerine verilen genel isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bitki_%C4%B1slah%C4%B1)
+>
+> *Görsel: Rosyaraur (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adelport_270.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Islah ve Genetik Terminolojisi (TR / EN Sözlük)

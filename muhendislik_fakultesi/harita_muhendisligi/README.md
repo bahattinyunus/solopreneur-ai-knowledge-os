@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yerölçüm](../../assets/lessons/surveying.webp)](https://tr.wikipedia.org/wiki/Yer%C3%B6l%C3%A7%C3%BCm) | [![Takeometre](../../assets/lessons/total_station.webp)](https://tr.wikipedia.org/wiki/Takeometre) | [![Jeodezi](../../assets/lessons/geodesy.webp)](https://tr.wikipedia.org/wiki/Jeodezi) | [![Fotogrametri](../../assets/lessons/photogrammetry.webp)](https://tr.wikipedia.org/wiki/Fotogrametri) |
+| :---: | :---: | :---: | :---: |
+| **Yerölçüm** | **Takeometre** | **Jeodezi** | **Fotogrametri** |
+<!-- /uaos:atlas -->

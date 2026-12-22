@@ -15,6 +15,14 @@ Bu modül, **Tiyatro ve Oyunculuk** disiplinini ayakta tutan temel aksiyomları,
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Tiyatro](../../../assets/lessons/theatre.webp)
+
+> **🔎 Kavram Odağı · Tiyatro** — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir. Farklı bir şekilde duyguların ve olayların hareket (jest) ve konuşmalarla anlatılmasıdır. Genel olarak temsil edilen eser anlamında da kullanılır. Tiyatro eseri, olayları oluş yoluyla gösterir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tiyatro)
+>
+> *Görsel: Lafayette Photo, London · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

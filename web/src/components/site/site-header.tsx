@@ -11,6 +11,7 @@ const NAV = [
   { to: "/fakulteler", label: "Fakülteler" },
   { to: "/monograflar", label: "Monograflar" },
   { to: "/rotalar", label: "Rotalar" },
+  { to: "/atlas", label: "Atlas" },
   { to: "/metodoloji", label: "Metodoloji" },
   { to: "/panteon", label: "Panteon" },
   { to: "/masam", label: "Masam" },
@@ -22,7 +23,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 print:hidden border-b border-border bg-background/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-5 sm:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-5 sm:px-8 lg:gap-6">
         <Link to="/" className="flex shrink-0 items-center gap-2.5 text-primary" aria-label="UAOS ana sayfa">
           <BrandMark />
           <span className="font-display text-xl font-medium tracking-tight text-foreground">UAOS</span>
@@ -33,7 +34,7 @@ export function SiteHeader() {
             <Link
               key={item.to}
               to={item.to}
-              className="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="rounded-md px-2.5 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
               activeProps={{ className: "text-foreground" }}
             >
               {item.label}
@@ -48,7 +49,7 @@ export function SiteHeader() {
             className="flex h-9 items-center gap-2 rounded-md border border-border bg-card px-3 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"
           >
             <Search className="h-4 w-4" />
-            <span className="hidden sm:inline">Müfredatta ara</span>
+            <span className="hidden sm:inline md:hidden xl:inline">Müfredatta ara</span>
             <kbd className="ml-2 hidden rounded border border-border px-1.5 font-mono text-[10px] lg:inline">
               Ctrl K
             </kbd>
@@ -57,7 +58,7 @@ export function SiteHeader() {
             href={GITHUB_URL}
             target="_blank"
             rel="noreferrer"
-            className="hidden h-9 items-center gap-2 rounded-md px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:flex"
+            className="hidden h-9 items-center gap-2 rounded-md px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:flex md:hidden lg:flex"
           >
             <GithubIcon />
             GitHub

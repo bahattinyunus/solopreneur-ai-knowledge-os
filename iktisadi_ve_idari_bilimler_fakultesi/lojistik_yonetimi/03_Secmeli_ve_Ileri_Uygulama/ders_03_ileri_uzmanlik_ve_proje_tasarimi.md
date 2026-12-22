@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![Dağıtım merkezi](../../../assets/lessons/distribution_center.webp)
+
+> **🔎 Kavram Odağı · Dağıtım merkezi** — Dağıtım merkezi, ürünlerin nihai tüketicilere ulaştırılmadan önce depolandığı ve idare edildiği lojistik merkezidir. Ambar, depo, antrepo türünde olabilir. Dağıtım merkezleri; mal kabulünden depolamaya, sipariş işleme ve sevkiyata kadar bütün lojistik faaliyetlerini içermektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1t%C4%B1m_merkezi)
+>
+> *Görsel: Nick Saltmarsh · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

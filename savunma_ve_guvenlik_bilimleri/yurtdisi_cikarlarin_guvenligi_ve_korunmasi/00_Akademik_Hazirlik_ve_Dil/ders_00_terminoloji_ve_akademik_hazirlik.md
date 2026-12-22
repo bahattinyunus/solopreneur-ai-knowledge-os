@@ -26,6 +26,14 @@ Bu modül, **Yurtdışı Çıkarların Güvenliği ve Korunması** (Hukuk, Siyas
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Dış temsilcilik](../../../assets/lessons/diplomatic_mission.webp)
+
+> **🔎 Kavram Odağı · Dış temsilcilik** — Dış temsilcilik, bir devletin veya uluslararası bir örgütün başka bir devletteki temsilciliğidir. Bulunduğu ülkenin dış temsilciliği olmasının yanı sıra bir veya daha fazla ülkeye mukim olmayan daimi bir temsilcilik de olabilir. Büyükelçilikler ve konsolosluklar buna örnek olarak gösterilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_temsilcilik)
+>
+> *Görsel: John Jason Junior · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Besenval_garden_fa%C3%A7ade_IV.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

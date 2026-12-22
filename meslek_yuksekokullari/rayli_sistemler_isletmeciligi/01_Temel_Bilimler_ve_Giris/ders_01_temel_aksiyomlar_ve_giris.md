@@ -15,6 +15,14 @@ Bu modül, **Raylı Sistemler İşletmeciliği** disiplinini ayakta tutan temel 
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Tren istasyonu](../../../assets/lessons/train_station.webp)
+
+> **🔎 Kavram Odağı · Tren istasyonu** — Tren istasyonu, trenlerin yolcu veya yük alıp bırakmak için düzenli olarak durdukları demiryolu tesisidir. Genellikle en az bir platform ve bilet satışı ile bekleme odalarının olduğu bir istasyon binasına sahiptir. Daha büyük tren istasyonları gar olarak adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tren_istasyonu)
+>
+> *Görsel: Diliff · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gare_Du_Nord_Interior,_Paris,_France_-_Diliff_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

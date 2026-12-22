@@ -26,6 +26,14 @@ Bu modül, **El Sanatları** (Mimarlık, Tasarım, Güzel Sanatlar ve Görsel K�
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![El sanatları](../../../assets/lessons/handicraft.webp)
+
+> **🔎 Kavram Odağı · El sanatları** — El sanatları, kişinin kendi elleriyle üretimde bulunduğu hobi ve faaliyetleri kapsayan bir sanat dalıdır. Bu üretim zevk ya da ticari amaçlı olabilir. Bazı el sanatları halk sanatı olarak yüzyıllardan beri geçerli olan geleneklere dayanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/El_sanatlar%C4%B1)
+>
+> *Görsel: Stephen Kennedy · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Women_Making_Batik,_Ketelan_crop.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

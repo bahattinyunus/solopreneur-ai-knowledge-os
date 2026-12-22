@@ -15,6 +15,14 @@ Bu modül, **İnşaat Teknolojisi** disiplinini ayakta tutan temel aksiyomları,
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![İskele](../../../assets/lessons/scaffolding.webp)
+
+> **🔎 Kavram Odağı · İskele** — İskele ya da yapı iskelesi, binaların ve yapıların cephelerine kaba inşaat işleri bittikten sonra ince işlerde boya ve yalıtım işlerinde kullanılmak üzere kurulur. Genellikle çelik, kimi yerlerde ahşap ve Uzak Doğu'da bambunun bol bulunduğu yerlerde hafifliğinden ve sağlamlığından dolayı bambudan yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0skele_%28in%C5%9Faat%29)
+>
+> *Görsel: Felalo · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andamio_de_tres_cuerpos_de_Aneur.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

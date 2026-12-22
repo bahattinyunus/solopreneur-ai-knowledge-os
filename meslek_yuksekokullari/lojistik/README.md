@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Lojistik](../../assets/lessons/logistics.webp)](https://tr.wikipedia.org/wiki/Lojistik) | [![Palet](../../assets/lessons/pallet.webp)](https://tr.wikipedia.org/wiki/Palet_%28ambalaj%29) | [![Yarı römork kamyon](../../assets/lessons/semi_trailer_truck.webp)](https://tr.wikipedia.org/wiki/Yar%C4%B1_r%C3%B6mork_kamyon) | [![Depo](../../assets/lessons/warehouse.webp)](https://tr.wikipedia.org/wiki/Depo) |
+| :---: | :---: | :---: | :---: |
+| **Lojistik** | **Palet** | **Yarı römork kamyon** | **Depo** |
+<!-- /uaos:atlas -->

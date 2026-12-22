@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Matematik eğitimi](../../assets/lessons/mathematics_education.webp)](https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi) | [![Abaküs](../../assets/lessons/abacus.webp)](https://tr.wikipedia.org/wiki/Abak%C3%BCs) | [![Geometri](../../assets/lessons/geometry.webp)](https://tr.wikipedia.org/wiki/Geometri) | [![Kesir](../../assets/lessons/fraction.webp)](https://tr.wikipedia.org/wiki/Kesir) |
+| :---: | :---: | :---: | :---: |
+| **Matematik eğitimi** | **Abaküs** | **Geometri** | **Kesir** |
+<!-- /uaos:atlas -->

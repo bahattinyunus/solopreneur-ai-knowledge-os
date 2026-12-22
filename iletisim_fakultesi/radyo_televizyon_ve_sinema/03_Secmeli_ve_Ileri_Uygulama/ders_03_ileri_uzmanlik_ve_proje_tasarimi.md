@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Stratejik İletişim & Marka** | PR, kampanya yönetimi ve itibar/kriz iletişimi | Bütünleşik iletişim stratejisi |
 | **Dijital Platform & Podcast** | Çok kanallı anlatı, izleyici büyüme ve sesli yayıncılık | Pilot seri ve analitik raporu |
 
+<!-- uaos:gorsel -->
+![Radyo yayıncılığı](../../../assets/lessons/radio_broadcasting.webp)
+
+> **🔎 Kavram Odağı · Radyo yayıncılığı** — Radyo yayıncılığı, sesin (bazen ilgili metadatalar) geniş bir kitleye ulaşması amacıyla radyo dalgalarıyla iletilmesidir. FM yayını (FM radyo) ve AM yayını en yaygın yayınlardır. İstasyonlar, radyo yayınlarına ortak bir radyo formatı yayınlamak için bağlanabilir veya yayın sendikasyonunda kullanılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Radyo_yay%C4%B1nc%C4%B1l%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Alex Brasetvik · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tyholt_taarnet.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

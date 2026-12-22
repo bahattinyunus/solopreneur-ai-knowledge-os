@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Asteroit madenciliği](../../assets/lessons/asteroid_mining.webp)](https://tr.wikipedia.org/wiki/Asteroit_madencili%C4%9Fi) | [![433 Eros](../../assets/lessons/433_eros.webp)](https://tr.wikipedia.org/wiki/433_Eros) | [![Lunar resources](../../assets/lessons/lunar_resources.webp)](https://en.wikipedia.org/wiki/Lunar_resources) | [![OSIRIS-REx](../../assets/lessons/osiris_rex.webp)](https://tr.wikipedia.org/wiki/OSIRIS-REx) |
+| :---: | :---: | :---: | :---: |
+| **Asteroit madenciliği** | **433 Eros** | **Lunar resources** | **OSIRIS-REx** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Eğitim Yönetimi** (Eğitim Bilimleri, Öğretim Teknolojileri ve 
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Okul](../../../assets/lessons/school.webp)
+
+> **🔎 Kavram Odağı · Okul** — Okul, eğitim-öğretim verilen kurum ve bu faaliyetlerin gerçekleştirildiği eğitim kurumu ve diğer tesislerdir. Ayrıca temel öğrenim, ortaokul, lise ve üniversite (genellikle 4 ancak 2 veya 6 yıl da olabilir) toplam 16 yıldır. Öğretmenlerin rehberliğinde öğrencilerin öğretimi için öğrenme alanı ve öğrenme ortamı sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Okul)
+>
+> *Görsel: S. Kleinmichel · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_%E2%84%962_%D0%B3._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

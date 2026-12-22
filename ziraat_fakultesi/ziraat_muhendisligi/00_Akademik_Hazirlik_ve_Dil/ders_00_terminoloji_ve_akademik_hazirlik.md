@@ -26,6 +26,14 @@ Bu modül, **Ziraat Mühendisliği** (Tarım, Ziraat, Hayvancılık, Gıda ve Do
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Tarım](../../../assets/lessons/agriculture.webp)
+
+> **🔎 Kavram Odağı · Tarım** — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tar%C4%B1m)
+>
+> *Görsel: Laura Wilson farm , USDA Natural Resources Conservation Service · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

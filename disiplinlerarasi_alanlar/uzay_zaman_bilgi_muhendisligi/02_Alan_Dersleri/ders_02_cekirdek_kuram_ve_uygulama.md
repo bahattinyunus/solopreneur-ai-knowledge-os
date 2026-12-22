@@ -21,6 +21,14 @@ Hesaplamalı kuram, sistem mimarisi, veri mühendisliği ve güvenli uygulama ge
 | 11–12 | Ölçeklenebilir ve Dağıtık Sistemler | Replikasyon, önbellekleme, mesaj kuyrukları ve hata toleransı | Yük testi ve arıza senaryosu |
 | 13–14 | Gözlemlenebilirlik ve Siber Dayanıklılık | Telemetri, tehdit analizi, SLO/SLI hata bütçeleri | Bütünleşik sistem teslimi |
 
+<!-- uaos:gorsel -->
+![Küresel uydu seyrüsefer sistemi](../../../assets/lessons/satellite_navigation.webp)
+
+> **🔎 Kavram Odağı · Küresel uydu seyrüsefer sistemi** — Küresel Konum Belirleme Sistemi (KKBS, İng.: Global Navigation Satellite Systems - GNSS), uydu konum belirleme sistemleri için kullanılan bir terimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi)
+>
+> *Görsel: U.S. Air Force · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

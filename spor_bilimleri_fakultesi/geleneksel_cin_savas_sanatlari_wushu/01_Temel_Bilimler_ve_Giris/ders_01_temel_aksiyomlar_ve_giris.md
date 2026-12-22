@@ -15,6 +15,14 @@ Bu modül, **Geleneksel Çin Savaş Sanatları (Wushu)** disiplinini ayakta tuta
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Çin dövüş sanatları](../../../assets/lessons/chinese_martial_arts.webp)
+
+> **🔎 Kavram Odağı · Çin dövüş sanatları** — Çin dövüş sanatları, sıklıkla "kung fu" (Çince: 功夫; pinyin: gōng fu) ve "wushu" (Çince: 武术; pinyin: wǔshù) şemsiye terimleriyle bilinir, Çin'de yüzyıllar boyunca geliştirilen yüzlerce dövüş tarzlarıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_d%C3%B6v%C3%BC%C5%9F_sanatlar%C4%B1)
+>
+> *Görsel: Shi Deru (a.k.a. Shawn Xiangyang Liu) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shi_DeRu_and_Shi_DeYang.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

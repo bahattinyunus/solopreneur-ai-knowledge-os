@@ -15,6 +15,14 @@ Bu modül, **Liderlik ve Ekip Yönetimi** disiplinini ayakta tutan temel aksiyom
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Teamwork](../../../assets/lessons/teamwork.webp)
+
+> **🔎 Kavram Odağı · Teamwork** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Teamwork)
+>
+> *Görsel: UNICEF Ukraine from Kyiv, Ukraine · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UNICEF_DSC03709_(21074874624).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Elektronörofizyoloji** disiplinini ayakta tutan temel aksiyomları
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Elektromiyografi](../../../assets/lessons/electromyography.webp)
+
+> **🔎 Kavram Odağı · Elektromiyografi** — EMG veya elektromiyografi, sinir ve çizgili kasların elektrik potansiyelinin incelenmesine dayanan bir nörolojik tetkik yöntemidir. Bu yöntemde kullanılan tıbbi cihaza elektromiyograf, cihazın kaydettiği veriye elektromiyogram denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektromiyografi)
+>
+> *Görsel: D. Gordon E. Robertson · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EMG_-_SIMI.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

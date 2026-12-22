@@ -26,6 +26,14 @@ Bu modül, **Şehir ve Bölge Planlama** (Mimarlık, Tasarım, Güzel Sanatlar v
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Şehir planlaması](../../../assets/lessons/urban_planning.webp)
+
+> **🔎 Kavram Odağı · Şehir planlaması** — Şehir planlaması, bir şehrin ve insan ihtiyaçlarını karşılayan alt alanlarının gelecekte arzu edilen koşullarda geliştirilmesi ve bu istikamette uygulanmasıyla ilgilenen bilimsel disiplindir. Özellikle ekonomik, ekolojik, sosyal, yaratıcı ve teknik yönleri dikkate alarak mekâna yönelik kavramlar ve süreçler geliştirir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eehir_planlamas%C4%B1)
+>
+> *Görsel: The original uploader was MarianZubak at English Wikipedia. · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Partizanske4.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

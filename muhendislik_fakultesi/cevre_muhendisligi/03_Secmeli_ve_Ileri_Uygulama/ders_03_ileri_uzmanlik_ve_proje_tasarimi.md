@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Geomatik, CBS ve Uzaktan Algılama** | LiDAR, uydu fotogrametrisi ve afet risk haritalama | Otomatik CBS risk portalı |
 | **Su ve Çevre Teknolojileri** | Döngüsel su ekonomisi, katı atık, hava kalitesi ve arıtma | Entegre havza/arıtma modeli |
 
+<!-- uaos:gorsel -->
+![Çöplük](../../../assets/lessons/landfill.webp)
+
+> **🔎 Kavram Odağı · Çöplük** — Çöplük, katı atıkların geleneksel biçimde depolanarak bertaraf edildiği alanlardır. Yakma veya kompostlaştırma gibi bertaraf etme yöntemleri arasında en az maliyetli olduğu için yaygın şekilde tercih edilir. Çöp depolama alanlarında biriktirilen, katı atıklar biyolojik, kimyasal ve fiziksel değişimlere uğrar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87%C3%B6pl%C3%BCk)
+>
+> *Görsel: Michelle Arseneault · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landfill.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Piyano](../../../assets/lessons/piano.webp)
+
+> **🔎 Kavram Odağı · Piyano** — Piyano, İtalya'da Bartolomeo Cristofori tarafından 1700 yılı civarında icat edilmiş (tam olarak yıl belirsizdir) akustik, tuşlu bir müzik aletidir. Piyanoda ses, teller vasıtasıyla elde edilir. Piyanonun tuşlarına basıldığında içindeki tahta çekiç tellere vurarak sesi oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Piyano)
+>
+> *Görsel: Gryffindor · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

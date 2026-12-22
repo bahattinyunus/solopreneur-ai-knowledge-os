@@ -26,6 +26,14 @@ Bu modül, **Perfüzyon** (Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri) m
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Cardiopulmonary bypass](../../../assets/lessons/cardiopulmonary_bypass.webp)
+
+> **🔎 Kavram Odağı · Cardiopulmonary bypass** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass)
+>
+> *Görsel: Jerry Hecht · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657C-PH.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Sonar](../../../assets/lessons/sonar.webp)
+
+> **🔎 Kavram Odağı · Sonar** — Sonar (Sound Navigation and Ranging), ses dalgalarını kullanarak cismin boyut, uzaklık ve diğer verileri görmemize yarayan alet. Sesin su altında yayılmasını kullanarak su altında/ üstünde gezmeyi, haberleşmeyi ve diğer cisimleri tespit etmeyi sağlayan bir tekniktir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sonar)
+>
+> *Görsel: Jean-Michel Roche · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Motte-Picquet-tugged-sonar.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

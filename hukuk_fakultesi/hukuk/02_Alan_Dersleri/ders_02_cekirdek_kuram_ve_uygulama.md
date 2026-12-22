@@ -12,6 +12,14 @@
 
 Kademe 02, pozitif hukukun dört ana taşıyıcı sütununu (**Anayasa Hukuku**, **Medeni ve Borçlar Hukuku**, **Ceza Hukuku** ve **İdare Hukuku**) hem teorik sistematiği hem de yargısal uyuşmazlık çözüm mekanizmalarıyla bütünleştirir. Öğrencinin bir hukuki olayı çok disiplinli biçimde (kamu hukuku yaptırımı + özel hukuk tazminatı + anayasal hak boyutu) analiz etmesini sağlar.
 
+<!-- uaos:gorsel -->
+![Hammurabi Kanunları](../../../assets/lessons/code_of_hammurabi.webp)
+
+> **🔎 Kavram Odağı · Hammurabi Kanunları** — Hammurabi Kanunları, MÖ 1760 yılı civarında Mezopotamya'nın Babil ülkesinde ortaya çıkan, tarihin en iyi korunmuş yazılı yasalarından biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hammurabi_Kanunlar%C4%B1)
+>
+> *Görsel: Mbzt · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📅 12 Haftalık Çekirdek Hukuk Müfredat Tablosu

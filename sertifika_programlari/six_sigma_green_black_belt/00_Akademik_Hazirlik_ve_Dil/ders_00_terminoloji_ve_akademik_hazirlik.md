@@ -26,6 +26,14 @@ Bu modül, **Six Sigma (Green / Black Belt)** (Lean Six Sigma (Green / Black Bel
 | **Uyumluluk Denetimi** | Compliance Audit | Sistemlerin politika ve düzenleyici kurallarla doğrulanması. |
 | **Performans Tabanlı Soru** | PBQ / Lab | Teorik şık yerine canlı senaryo yapılandırması isteyen sınav bölümü. |
 
+<!-- uaos:gorsel -->
+![Altı sigma](../../../assets/lessons/six_sigma.webp)
+
+> **🔎 Kavram Odağı · Altı sigma** — Altı Sigma, operasyonlarda mükemmelliğin sağlanması amacıyla işletmelerde süreçlerin tanımlanması, ölçülmesi, analiz edilmesi, iyileştirilmesi ve kontrolü için kolay ve etkili istatistik araçlarının kullanıldığı bir yönetim stratejisi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Alt%C4%B1_sigma)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Six_sigma-2.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

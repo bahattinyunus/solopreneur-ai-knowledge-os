@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![Kırıcı](../../../assets/lessons/crusher.webp)
+
+> **🔎 Kavram Odağı · Kırıcı** — Kırıcı, madenlerde ortaya çıkan ürünün işlenmesinde ilk aşama sayılır. Açık maden işletmeciliğinde alınan taşlar belli oranlarda küçültülmek için kullanılır. Çeneli kırıcı, paletli kırıcı, çekiçli kırıcı gibi modelleri vardır. Madencilikte ve inşaatlarda beton kırma amaçlı kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C4%B1r%C4%B1c%C4%B1)
+>
+> *Görsel: Steve Ford Elliott · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rock_crusher_jaws.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

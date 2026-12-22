@@ -26,6 +26,14 @@ Bu modül, **Atık Yönetimi** (Uygulamalı Teknik Bilimler, Otomasyon ve Endüs
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Atık yönetimi](../../../assets/lessons/waste_management.webp)
+
+> **🔎 Kavram Odağı · Atık yönetimi** — Atık yönetimi veya atık bertarafı, atığın oluşumundan nihai bertarafına kadar geçen süreçteki tüm işlemleri ve eylemleri kapsar. Bu, atığın toplanması, taşınması, işlenmesi ve bertaraf edilmesinin yanı sıra atık yönetimi sürecinin izlenmesi, düzenlenmesi ve atıkla ilgili yasalar, teknolojiler ve ekonomik mekanizmaları kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/At%C4%B1k_y%C3%B6netimi)
+>
+> *Görsel: Holger.Ellgaard · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soph%C3%A4mtning_2010.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

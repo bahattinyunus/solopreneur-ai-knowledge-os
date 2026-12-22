@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![Radyofarmasötik](../../../assets/lessons/radiopharmaceutical.webp)
+
+> **🔎 Kavram Odağı · Radyofarmasötik** — Radyofarmasötikler, radyoaktif izotoplar içeren bir ilaç grubudur. Teşhis ve tedavi ajanı olarak kullanılabilirler. Radyofarmasötikler, dış elektromanyetizmayı veya ultrasonu emen veya değiştiren kontrast maddeden farklı olarak radyasyonu kendileri yayarlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Radyofarmas%C3%B6tik)
+>
+> *Görsel: Sahehco · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiopharmaceutical.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

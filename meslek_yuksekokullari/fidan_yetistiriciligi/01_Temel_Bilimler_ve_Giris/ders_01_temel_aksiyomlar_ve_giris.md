@@ -15,6 +15,14 @@ Bu modül, **Fidan Yetiştiriciliği** disiplinini ayakta tutan temel aksiyomlar
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Fide](../../../assets/lessons/seedling.webp)
+
+> **🔎 Kavram Odağı · Fide** — Fide tohumdan bitki embriyosundan gelişen genç bir sporofittir. Fide gelişimi tohumun çimlenmesiyle başlar. Tipik bir genç fide üç ana bölümden oluşur: kök (embriyonik kök), hipokotil (embriyonik sürgün) ve kotiledonlar (tohum yaprakları). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fide)
+>
+> *Görsel: Amphis · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quercus_robur_-_sprouting_acorn.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

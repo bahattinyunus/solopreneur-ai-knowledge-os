@@ -15,6 +15,14 @@ Bu modül, **Uluslararası Ticaret ve Lojistik** disiplinini ayakta tutan temel 
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Dünya Ticaret Örgütü](../../../assets/lessons/world_trade_organization.webp)
+
+> **🔎 Kavram Odağı · Dünya Ticaret Örgütü** — Dünya Ticaret Örgütü (DTÖ) (İngilizce: World Trade Organization, WTO), çok taraflı ticaret sisteminin yasal ve kurumsal organıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%BCnya_Ticaret_%C3%96rg%C3%BCt%C3%BC)
+>
+> *Görsel: BlankMap-World6.svg: Happenstance et al / derivative work: Danlaycock · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WTO_members_and_observers.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

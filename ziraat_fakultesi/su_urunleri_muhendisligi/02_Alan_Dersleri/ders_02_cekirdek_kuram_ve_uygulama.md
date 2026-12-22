@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Balıkçılık](../../../assets/lessons/fishery.webp)
+
+> **🔎 Kavram Odağı · Balıkçılık** — Balıkçılık, insanlar tarafıdan yerleşik hayata geçilmeden önce bile yapılan, insanlık tarihi kadar eski bir faaliyettir. Tabii balıkçılık zamanla büyük bir gelişim göstermiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k)
+>
+> *Görsel: U.S. Fish and Wildlife Service · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Becharof_Wilderness_Salmon.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

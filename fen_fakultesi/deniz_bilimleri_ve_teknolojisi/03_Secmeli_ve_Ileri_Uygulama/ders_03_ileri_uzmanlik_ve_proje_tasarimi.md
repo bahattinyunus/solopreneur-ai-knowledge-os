@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kuramsal & Hesaplamalı Modelleme** | Sayısal simülasyon, diferansiyel modeller ve veri bilimi | Açık kaynak simülasyon paketi |
 | **Bilim İletişimi & Politika** | Bilimsel veri sentezi, raporlama ve doğa politikası | Kanıt temelli politika özeti |
 
+<!-- uaos:gorsel -->
+![Okyanus akıntısı](../../../assets/lessons/ocean_current.webp)
+
+> **🔎 Kavram Odağı · Okyanus akıntısı** — Okyanus akıntısı, dalga kırılması, rüzgâr, Coriolis etkisi, gelgitler, sıcaklık ve tuzluluk farklılıkları gibi ortalama akışa etki eden kuvvetlerin yönlendirdiği deniz suyu hareketidir. Derinlik konturları, kıyı şeridi konfigürasyonları ve diğer akımlarla olan etkileşimler bir akımın yönünü ve gücünü etkilemektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Okyanus_ak%C4%B1nt%C4%B1s%C4%B1)
+>
+> *Görsel: Dr. Michael Pidwirny (see http://www.physicalgeography.net) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corrientes-oceanicas.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

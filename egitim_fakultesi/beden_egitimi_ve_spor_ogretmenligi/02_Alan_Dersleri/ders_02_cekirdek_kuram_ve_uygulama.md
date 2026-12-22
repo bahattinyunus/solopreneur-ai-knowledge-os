@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Spor salonu](../../../assets/lessons/gym.webp)
+
+> **🔎 Kavram Odağı · Spor salonu** — Spor salonu beden eğitimi, jimnastik, atletizm ve jimnastik servisleri yapmak için kapalı bir mekandır. Bu kelime eski gymnasium kelimesinden türemiştir. Genellikle atletik, fitness merkezlerinde ve eğitim kurumlarında aktivite ve öğrenme alanları olarak bulunurlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Spor_salonu)
+>
+> *Görsel: Jorge Royan · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amsterdam_-_Gymnasium_-_0591.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

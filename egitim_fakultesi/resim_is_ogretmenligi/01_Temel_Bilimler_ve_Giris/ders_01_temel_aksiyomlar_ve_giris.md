@@ -15,6 +15,14 @@ Bu modül, **Resim-İş Öğretmenliği** disiplinini ayakta tutan temel aksiyom
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Çizim](../../../assets/lessons/drawing.webp)
+
+> **🔎 Kavram Odağı · Çizim** — Çizim ya da desen, pek çok farklı araçla çeşitli yüzeylerin üstüne yapılan iki boyutlu biçimlemeleri içeren görsel sanattır. Bu tabir, görsel bir etki yaratmak amacıyla yapılmış çizgi resimlerin tümünü kapsar. Çizimle uğraşan sanatçılar çizer, çizimci ya da teknik ressam olarak adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87izim)
+>
+> *Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

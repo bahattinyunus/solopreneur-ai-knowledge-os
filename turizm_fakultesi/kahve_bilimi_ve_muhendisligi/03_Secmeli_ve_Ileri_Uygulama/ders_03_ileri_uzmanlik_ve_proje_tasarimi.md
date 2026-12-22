@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Kahve çekirdeği](../../../assets/lessons/coffee_bean.webp)
+
+> **🔎 Kavram Odağı · Kahve çekirdeği** — Kahve çekirdeği, Coffea bitkisinin tohumdur ve kahvenin hammaddesini oluşturur. Kırmızı ya da mor renkteki meyvenin –genellik "kahve kirazı" olarak adlandırılır– iç kısmında yer alan çekirdektir. Bu meyve, kiraz gibi, çekirdekli bir meyvedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kahve_%C3%A7ekirde%C4%9Fi)
+>
+> *Görsel: MarkSweep · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

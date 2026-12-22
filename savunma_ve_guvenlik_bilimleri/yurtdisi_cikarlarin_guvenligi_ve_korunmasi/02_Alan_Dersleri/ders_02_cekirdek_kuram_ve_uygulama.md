@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Hürmüz Boğazı](../../../assets/lessons/strait_of_hormuz.webp)
+
+> **🔎 Kavram Odağı · Hürmüz Boğazı** — Hürmüz Boğazı (Farsça: تنگه هرمز, romanize: Tange-ye Hormoz; Arapça: مضيق هرمز, romanize: Madîk Hürmüz), Umman Körfezi ile Basra Körfezi'ni birbirine bağlayan boğazdır. Boğaz, Avesta'da adı geçen iyilik tanrısı Hürmüz'ün adını almıştır. Boğazın kuzey kıyısında İran, güney kıyısında ise Umman toprakları bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/H%C3%BCrm%C3%BCz_Bo%C4%9Faz%C4%B1)
+>
+> *Görsel: MODIS Land Rapid Response Team, NASA GSFC · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

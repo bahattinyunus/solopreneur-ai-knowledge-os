@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Kamp](../../../assets/lessons/camping.webp)
+
+> **🔎 Kavram Odağı · Kamp** — Kamp, çadır gibi temel bir geçici barınakta gecelemeyi içeren bir açık hava rekreasyonu veya açık hava eğitim biçimidir. Kamp ayrıca eğlence aracı, korunaklı kabin, kalıcı çadır, branda gibi barınak içerebilir veya içermeyebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kamp)
+>
+> *Görsel: Trougnouf (Benoit Brummer) · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

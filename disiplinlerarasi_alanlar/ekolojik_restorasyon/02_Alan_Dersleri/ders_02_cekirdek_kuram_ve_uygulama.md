@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Sulak alan](../../../assets/lessons/wetland.webp)
+
+> **🔎 Kavram Odağı · Sulak alan** — Sulak alanlar, yeryüzünün en zengin ve en üretken ekosistemlerini oluşturmaktadır. Bu alanlar yöre insanlarına ve ülkenin geneline geniş yelpazede hizmet veren oldukça karmaşık doğal sistemlerdir ve yeryüzündeki başka hiçbir ekosistemle karşılaştırılmayacak ölçüde işlev ve değerlere sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sulak_alan)
+>
+> *Görsel: Douglas A. Wilcox, Todd A. Thompson, Robert K. Booth, and J.R.… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coastal_marsh_profile.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

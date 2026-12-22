@@ -26,6 +26,14 @@ Bu modül, **Yönetim Bilişim Sistemleri** (İşletme, Yönetim, Strateji, Tica
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Kurumsal kaynak planlaması](../../../assets/lessons/enterprise_resource_planning.webp)
+
+> **🔎 Kavram Odağı · Kurumsal kaynak planlaması** — Kurumsal kaynak planlaması ya da işletme kaynak planlaması (İngilizce: enterprise resource planning - ERP), işletmelerde mal ve hizmet üretimi için gereken işgücü, makine, malzeme gibi kaynakların verimli bir şekilde kullanılmasını sağlayan bütünleşik yönetim sistemlerine verilen genel addır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kurumsal_kaynak_planlamas%C4%B1)
+>
+> *Görsel: Shing Hin Yeung · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ERP_modules.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

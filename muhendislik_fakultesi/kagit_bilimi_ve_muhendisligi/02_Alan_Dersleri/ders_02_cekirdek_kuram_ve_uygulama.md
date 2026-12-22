@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Papermaking](../../../assets/lessons/papermaking.webp)
+
+> **🔎 Kavram Odağı · Papermaking** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Papermaking)
+>
+> *Görsel: Matti&Keti · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paper_museum_20250309_144543.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

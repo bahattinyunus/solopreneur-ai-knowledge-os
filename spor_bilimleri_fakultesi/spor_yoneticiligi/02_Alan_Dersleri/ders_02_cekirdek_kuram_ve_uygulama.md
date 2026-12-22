@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Spor pazarlaması](../../../assets/lessons/sports_marketing.webp)
+
+> **🔎 Kavram Odağı · Spor pazarlaması** — Spor pazarlaması, spor türleri ile ilgili bir pazarlama'dır. Spor pazarlaması; spor yayıncılığı, reklam, sosyal medya, dijital platformlar, bilet satışları, ticaret ve topluluk ilişkileri dahil olmak üzere spor endüstrisinin çok çeşitli sektörlerini içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Spor_pazarlamas%C4%B1)
+>
+> *Görsel: Nike · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tour_de_France_2006_yellow_jersey_(Floyd_Landis).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

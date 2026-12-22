@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Veri & Uygulamalı Zeka** | Büyük ölçekli veri akışları, model eğitimi ve değerlendirme | Üretime hazır ML/veri hattı |
 | **Güvenlik & Adli Analiz** | Tehdit tespiti, güvenli kodlama ve olay müdahale otomasyonu | Tehdit modeli & sertleştirme raporu |
 
+<!-- uaos:gorsel -->
+![Uzaktan algılama](../../../assets/lessons/remote_sensing.webp)
+
+> **🔎 Kavram Odağı · Uzaktan algılama** — Uzaktan algılama, yeryüzünün ve yer kaynaklarının incelenmesinde onlarla fiziksel bağlantı kurmadan kaydetme ve inceleme tekniğidir. Yer ile herhangi bir temas olmaksızın yerin çeşitli özelliklerinin tespiti işidir. Uzaktan algılama kısa bir tanım yapılacak olursa, fiziksel temas olmadan cisimler hakkında bilgi almaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uzaktan_alg%C4%B1lama)
+>
+> *Görsel: NASA/JPL · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Death-valley-sar.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

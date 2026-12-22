@@ -15,6 +15,14 @@ Bu modül, **Perfüzyon Teknikleri** disiplinini ayakta tutan temel aksiyomları
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Kalp ve damar cerrahisi](../../../assets/lessons/cardiac_surgery.webp)
+
+> **🔎 Kavram Odağı · Kalp ve damar cerrahisi** — Kalp ve damar cerrahisi, kalp cerrahları tarafından gerçekleştirilen kalp veya dört büyük damar üzerinde yapılan cerrahi operasyonlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kalp_ve_damar_cerrahisi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657B-PH.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Organik Tarım** disiplinini ayakta tutan temel aksiyomları, kavra
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Kompost](../../../assets/lessons/compost.webp)
+
+> **🔎 Kavram Odağı · Kompost** — Kompost, bitkisel ve hayvansal atıkların nemli-oksijenli ortamda bozunarak dönüştüğü organik gübredir. Kompost değişik şekillerde ve değişik araçlar kullanarak elde edilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kompost)
+>
+> *Görsel: Crystalclear · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

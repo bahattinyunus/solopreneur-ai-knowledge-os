@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Yangın söndürücü](../../../assets/lessons/fire_extinguisher.webp)
+
+> **🔎 Kavram Odağı · Yangın söndürücü** — Yangın söndürücü, genellikle acil durumlarda küçük yangınları söndürmek veya kontrol etmek için kullanılan aktif bir yangından korunma cihazıdır. Tipik olarak, bir yangın söndürücü, yangını söndürmek için boşaltılabilen bir madde içeren, elde tutulan bir silindirik basınçlı kazan'dan oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yang%C4%B1n_s%C3%B6nd%C3%BCr%C3%BCc%C3%BC)
+>
+> *Görsel: z22 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wheeled_fire_extinguisher.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -61,9 +61,32 @@ export function Markdown({ source, path, size }: { source: string; path: string;
                 );
             }
           },
+          // A picture alone in its paragraph is a figure, captioned with its alt text.
+          p({ node, children }) {
+            const only = node?.children.length === 1 ? node.children[0] : undefined;
+            if (only?.type === "element" && only.tagName === "img") {
+              const src = only.properties["src"];
+              const alt = only.properties["alt"];
+              if (typeof src === "string" && src) {
+                const caption = typeof alt === "string" ? alt : "";
+                return (
+                  <figure>
+                    <img src={resolveImageSrc(path, src)} alt={caption} loading="lazy" decoding="async" />
+                    {caption && <figcaption>{caption}</figcaption>}
+                  </figure>
+                );
+              }
+            }
+            return <p>{children}</p>;
+          },
           img({ src, alt }) {
             if (typeof src !== "string" || !src) return null;
-            return <img src={resolveImageSrc(path, src)} alt={alt ?? ""} loading="lazy" />;
+            return <img src={resolveImageSrc(path, src)} alt={alt ?? ""} loading="lazy" decoding="async" />;
+          },
+          // "Kavram Odağı" notes (scripts/weave_lesson_visuals.py) read as a card, not as a pull quote.
+          blockquote({ children }) {
+            const focus = textOf(children).trimStart().startsWith("🔎");
+            return <blockquote className={focus ? "focus-note" : undefined}>{children}</blockquote>;
           },
           table({ children }) {
             return (

@@ -15,6 +15,14 @@ Bu modül, **Tıbbi Tanıtım ve Pazarlama** disiplinini ayakta tutan temel aksi
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![İlaç tedavisi](../../../assets/lessons/medication.webp)
+
+> **🔎 Kavram Odağı · İlaç tedavisi** — İlaç tedavisi, hastalığı teşhis etmek, iyileştirmek, tedavi etmek veya önlemek için ilaç ile kullanılan bir yöntemdir. İlaç tedavisi veya farmakoterapi tıp alanının önemli bir parçasıdır ve sürekli ilerleme için farmakoloji bilimine ve uygun yönetim için eczacılığa dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_tedavisi)
+>
+> *Görsel: Ralf Roletschek · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:12-08-18-tilidin-retard.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

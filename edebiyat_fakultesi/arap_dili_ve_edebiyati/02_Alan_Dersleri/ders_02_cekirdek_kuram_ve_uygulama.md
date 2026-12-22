@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Binbir Gece Masalları](../../../assets/lessons/one_thousand_and_one_nights.webp)
+
+> **🔎 Kavram Odağı · Binbir Gece Masalları** — Binbir Gece Masalları (kısaca Binbir Gece; Arapça: كتاب ألف ليلة وليلة, Kitāb 'Alf Layla wa-Layla; Farsça: هزار و یک شب, Hazâr-o Yak Šab), Orta Çağ'da kaleme alınmış olan Orta Doğu kökenli edebi eserdir. Prenses Şehrazad'ın hükümdar kocası Şehriyar'a anlattığı hikâyelerden oluşur. Arapçaya çevrildikten sonra yayılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Binbir_Gece_Masallar%C4%B1)
+>
+> *Görsel: Maxfield Parrish · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cassim.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

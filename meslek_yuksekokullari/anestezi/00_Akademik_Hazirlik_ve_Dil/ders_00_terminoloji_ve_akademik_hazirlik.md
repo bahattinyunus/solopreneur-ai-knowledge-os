@@ -26,6 +26,14 @@ Bu modül, **Anestezi** (Anesteziyoloji, Reanimasyon ve Perioperatif Yaşam Dest
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Anestezi](../../../assets/lessons/anesthesia.webp)
+
+> **🔎 Kavram Odağı · Anestezi** — Anestezi (Yunanca yoksunluk öneki an- ve aesthētos, "hissetmek"), genellikle cerrahi müdahalelerden önce uygulanan, bedenin tümünün ya da belli bir bölümünün ağrıya duyarsız hâle gelmesini sağlayan işleme verilen addır. Vücudun sadece belirli bir bölgesini uyuşturan anestezi türü ise lokal anestezidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Anestezi)
+>
+> *Görsel: William Campbell · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_gray_wolf_being_radio-collared.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

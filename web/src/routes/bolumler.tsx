@@ -6,6 +6,7 @@ import {
   ALL_DEPTS, KIND_ORDER, KINDS, STATS, filterDepts, groupByLetter, isUnitKind, kindCount,
 } from "@/lib/catalog";
 import { useUrlFilter } from "@/lib/static-site";
+import { DeptImage } from "@/components/site/dept-image";
 import { Container, PageHeader } from "@/components/site/page";
 import { cn } from "@/lib/utils";
 
@@ -123,8 +124,9 @@ function DepartmentsPage() {
                       <Link
                         to="/fakulteler/$fakulte/$bolum"
                         params={{ fakulte: faculty.slug, bolum: dept.slug }}
-                        className="group grid h-full grid-cols-[minmax(0,1fr)_auto] items-start gap-3 p-4 transition-colors hover:bg-background/60"
+                        className="group grid h-full grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-3 p-4 transition-colors hover:bg-background/60"
                       >
+                        <DeptImage dept={dept} className="h-14 w-14 shrink-0 rounded-md border border-border" />
                         <span className="min-w-0">
                           <span className="block font-medium leading-snug group-hover:text-primary">{dept.name}</span>
                           <span className="mt-1 block truncate text-sm text-muted-foreground">{faculty.title}</span>

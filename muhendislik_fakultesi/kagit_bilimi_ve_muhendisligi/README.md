@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kâğıt makinesi](../../assets/lessons/paper_machine.webp)](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_makinesi) | [![Kâğıt hamuru](../../assets/lessons/pulp_paper.webp)](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_hamuru) | [![Papermaking](../../assets/lessons/papermaking.webp)](https://en.wikipedia.org/wiki/Papermaking) | [![Kâğıt fabrikası](../../assets/lessons/paper_mill.webp)](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_fabrikas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Kâğıt makinesi** | **Kâğıt hamuru** | **Papermaking** | **Kâğıt fabrikası** |
+<!-- /uaos:atlas -->

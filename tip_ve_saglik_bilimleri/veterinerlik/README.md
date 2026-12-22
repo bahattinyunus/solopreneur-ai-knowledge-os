@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Veteriner tıp](../../assets/lessons/veterinary_medicine.webp)](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p) | [![Veteriner hekim](../../assets/lessons/veterinarian.webp)](https://tr.wikipedia.org/wiki/Veteriner_hekim) | [![At](../../assets/lessons/horse.webp)](https://tr.wikipedia.org/wiki/At) | [![Veteriner cerrahi](../../assets/lessons/veterinary_surgery.webp)](https://tr.wikipedia.org/wiki/Veteriner_cerrahi) |
+| :---: | :---: | :---: | :---: |
+| **Veteriner tıp** | **Veteriner hekim** | **At** | **Veteriner cerrahi** |
+<!-- /uaos:atlas -->

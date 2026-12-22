@@ -26,6 +26,14 @@ Bu modül, **Kimya** (Doğa Bilimleri, Fizik, Kimya, Biyoloji ve Yer/Deniz Siste
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Kimya](../../../assets/lessons/chemistry.webp)
+
+> **🔎 Kavram Odağı · Kimya** — Kimya, maddelerin yapısını, özelliklerini, birleşimlerini, etkileşimlerini, tepkimelerini araştıran ve uygulayan bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kimya)
+>
+> *Görsel: Grasso Luigi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reaction_Coordinate_Diagram.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

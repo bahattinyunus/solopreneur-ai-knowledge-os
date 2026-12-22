@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Yaş piramidi](../../../assets/lessons/population_pyramid.webp)
+
+> **🔎 Kavram Odağı · Yaş piramidi** — Nüfus piramidi ya da yaş-cinsiyet piramidi, bir ülke veya bölgedeki nüfusun yaş grupları ve cinsiyete göre dağılımını gösteren grafiksel bir gösterimdir. Nüfus artışının yüksek olduğu toplumlarda bu grafik genellikle piramit şeklinde görünür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ya%C5%9F_piramidi)
+>
+> *Görsel: Max Roser from OurWorldinData.org · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Global_Population-Pyramid-1950-to-2100.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

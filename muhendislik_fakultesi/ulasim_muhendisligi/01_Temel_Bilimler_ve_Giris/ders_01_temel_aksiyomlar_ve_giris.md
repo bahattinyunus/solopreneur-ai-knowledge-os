@@ -15,6 +15,14 @@ Bu modül, **Ulaşım Mühendisliği** disiplinini ayakta tutan temel aksiyomlar
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Köprülü kavşak](../../../assets/lessons/interchange_road.webp)
+
+> **🔎 Kavram Odağı · Köprülü kavşak** — Köprülü kavşak, en az iki farklı seviyeden (alt geçit ve üst geçit), tünellerden oluşan, kesintisiz ve güvenli trafik akışı sağlayan kavşaklardır. İki veya daha fazla karayolu veya otoyol arasında trafiğin hareketine izin vermek için seviye ayrımı kullanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BCl%C3%BC_kav%C5%9Fak)
+>
+> *Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lakalaivan_eritasoliittym%C3%A4_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

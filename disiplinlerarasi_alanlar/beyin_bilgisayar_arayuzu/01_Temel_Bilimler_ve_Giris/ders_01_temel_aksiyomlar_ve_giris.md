@@ -15,6 +15,14 @@ Bu modül, **Beyin-Bilgisayar Arayüzü (BCI)** disiplinini ayakta tutan temel a
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Elektroensefalografi](../../../assets/lessons/electroencephalography.webp)
+
+> **🔎 Kavram Odağı · Elektroensefalografi** — Elektroensefalografi (EEG) veya beyin çizgesi yöntemi, beyin dalgaları aktivitesinin elektriksel yöntemle izlenmesini ölçen yöntemdir. Hastaya elektrik akımı verilmediğinden ağrı ya da acı hissedilmez. Elektroensefalografla elde edilen kayda elektroensefalogram (EEG) denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektroensefalografi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spike-waves.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

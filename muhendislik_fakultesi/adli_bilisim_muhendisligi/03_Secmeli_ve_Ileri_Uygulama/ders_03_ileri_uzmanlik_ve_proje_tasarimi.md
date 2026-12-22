@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Veri & Uygulamalı Zeka** | Büyük ölçekli veri akışları, model eğitimi ve değerlendirme | Üretime hazır ML/veri hattı |
 | **Güvenlik & Adli Analiz** | Tehdit tespiti, güvenli kodlama ve olay müdahale otomasyonu | Tehdit modeli & sertleştirme raporu |
 
+<!-- uaos:gorsel -->
+![Hex editörü](../../../assets/lessons/hex_editor.webp)
+
+> **🔎 Kavram Odağı · Hex editörü** — Bir hex düzenleyici hex editör (veya ikili dosya düzenleyici veya bayt düzenleyici), bir bilgisayar dosyası oluşturan temel ikili verilerinin değiştirilmesine izin veren bir bilgisayar programıdır. 'Hex' adı, ikili verileri temsil etmek için standart bir sayısal format olan 'hexadecimal'dan gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hex_edit%C3%B6r%C3%BC)
+>
+> *Görsel: Authors of the Bless Hex Editor Screenshot by Watchduck · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PNG-Gradient_hex.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

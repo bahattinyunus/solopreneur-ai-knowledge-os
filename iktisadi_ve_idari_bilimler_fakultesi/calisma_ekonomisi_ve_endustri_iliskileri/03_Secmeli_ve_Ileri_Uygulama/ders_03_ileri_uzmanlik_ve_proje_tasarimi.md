@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Sanayi Devrimi](../../../assets/lessons/industrial_revolution.webp)
+
+> **🔎 Kavram Odağı · Sanayi Devrimi** — Sanayi Devrimi veya Endüstri Devrimi, insanlık tarihinin Tarım Devrimi'nden sonraki en köklü dönüşümlerinden biri olarak kabul edilen; üretim süreçlerinin daha yaygın, verimli ve mekanikleşmiş bir yapıya evrilmesiyle karakterize edilen küresel bir ekonomik ve toplumsal değişim dönemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanayi_Devrimi)
+>
+> *Görsel: Illustrator T. Allom, Engraver J. Tingle · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

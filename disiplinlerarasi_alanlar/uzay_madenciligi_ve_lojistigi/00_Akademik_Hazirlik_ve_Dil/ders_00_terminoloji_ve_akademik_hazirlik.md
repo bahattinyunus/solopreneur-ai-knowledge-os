@@ -26,6 +26,14 @@ Bu modül, **Uzay Madenciliği ve Lojistiği** (Sınır Teknolojiler, Derin Hesa
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Asteroit madenciliği](../../../assets/lessons/asteroid_mining.webp)
+
+> **🔎 Kavram Odağı · Asteroit madenciliği** — Asteroit madenciliği ya da uzay madenciliği, asteroitlerden ve dünyaya yakın küçük gezegenlerden hammadde çıkarılması işleminin adıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asteroit_madencili%C4%9Fi)
+>
+> *Görsel: Pablo Carlos Budassi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inner_solar_system_objects_top_view_for_wiki.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

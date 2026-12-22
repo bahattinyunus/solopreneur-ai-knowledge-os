@@ -26,6 +26,14 @@ Bu modül, **İlk ve Acil Yardım** (Uygulamalı Sağlık Hizmetleri ve Klinik T
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Paramedik](../../../assets/lessons/paramedic.webp)
+
+> **🔎 Kavram Odağı · Paramedik** — Paramedik (resmî adıyla ambulans ve acil bakım teknikeri) acil tıp hizmetlerinde, yaşam zincirinin anahtarı olarak tanımlanan ve hastane öncesi acil bakımın en önemli parçasını oluşturan; genellikle kritik durumdaki hastaya veya yaralıya ilk anda müdahale eden sağlık profesyonelidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Paramedik)
+>
+> *Görsel: Chris Wagner · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ACTAS_Paramedics-photo.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

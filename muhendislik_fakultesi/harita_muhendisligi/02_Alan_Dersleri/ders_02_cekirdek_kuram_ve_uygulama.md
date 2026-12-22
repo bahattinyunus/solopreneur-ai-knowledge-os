@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Jeodezi](../../../assets/lessons/geodesy.webp)
+
+> **🔎 Kavram Odağı · Jeodezi** — Jeodezi ya da yerölçüm, yerkürenin modellenmesiyle, yerkürede ve dış alanında dört boyutlu kesin koordinat sistemlerini tanımlayan, referans ağlarını oluşturan, mekansal bilgileri bu ağ ve sistemlerle ilişkilendiren ve zamana bağlı değişimini izleyen ve genel anlamda yerkürenin şeklini tespit ve yeryüzünü ölçme işlemlerini konu… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jeodezi)
+>
+> *Görsel: Brian Shaw/NOAA National Geodetic Survey · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_antenna_and_receiver_Mount_Blue_Sky_Colorado_23_August_2023.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

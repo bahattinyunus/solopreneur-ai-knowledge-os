@@ -12,6 +12,14 @@
 
 Kademe 02, preklinik bilimlerle klinik tıp arasındaki köprüyü kurar. Hücresel hasar mekanizmalarını (**Patoloji**), reseptör-ilaç etkileşimlerini (**Farmakoloji**) ve yatak başı tanı-tedavi algoritmalarını (**İç Hastalıkları, Cerrahi ve Pediatri çekirdeği**) bütüncül bir klinik muhakeme çerçevesinde birleştirir.
 
+<!-- uaos:gorsel -->
+![Cerrahi](../../../assets/lessons/surgery.webp)
+
+> **🔎 Kavram Odağı · Cerrahi** — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır. Tıbbın en eski dallarından biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Cerrahi)
+>
+> *Görsel: Pfree2014 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📅 12 Haftalık Entegre Klinik Müfredat Planı

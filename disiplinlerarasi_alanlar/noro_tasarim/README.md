@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Göz takibi](../../assets/lessons/eye_tracking.webp)](https://tr.wikipedia.org/wiki/G%C3%B6z_takibi) | [![Nöropazarlama](../../assets/lessons/neuromarketing.webp)](https://tr.wikipedia.org/wiki/N%C3%B6ropazarlama) | [![Functional magnetic resonance imaging](../../assets/lessons/functional_magnetic_resonance_imaging.webp)](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) |
+| :---: | :---: | :---: |
+| **Göz takibi** | **Nöropazarlama** | **Functional magnetic resonance imaging** |
+<!-- /uaos:atlas -->

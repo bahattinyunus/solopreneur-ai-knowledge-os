@@ -26,6 +26,14 @@ Bu modül, **Evde Hasta Bakımı** (Uygulamalı Sağlık Hizmetleri ve Klinik Te
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Home care](../../../assets/lessons/home_care.webp)
+
+> **🔎 Kavram Odağı · Home care** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Home_care)
+>
+> *Görsel: Lifecirclehealthservices · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Home_Care_Services_in_New_Delhi.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

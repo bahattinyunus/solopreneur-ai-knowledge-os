@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İlköğretim](../../assets/lessons/primary_education.webp)](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) | [![Sınıf](../../assets/lessons/classroom.webp)](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_%28e%C4%9Fitim%29) | [![Kara tahta](../../assets/lessons/blackboard.webp)](https://tr.wikipedia.org/wiki/Kara_tahta) | [![İlkokul](../../assets/lessons/primary_school.webp)](https://tr.wikipedia.org/wiki/%C4%B0lkokul) |
+| :---: | :---: | :---: | :---: |
+| **İlköğretim** | **Sınıf** | **Kara tahta** | **İlkokul** |
+<!-- /uaos:atlas -->

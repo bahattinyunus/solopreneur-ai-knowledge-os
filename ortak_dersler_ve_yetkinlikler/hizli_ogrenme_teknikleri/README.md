@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Zihin haritası](../../assets/lessons/mind_map.webp)](https://tr.wikipedia.org/wiki/Zihin_haritas%C4%B1) | [![Unutma eğrisi](../../assets/lessons/forgetting_curve.webp)](https://tr.wikipedia.org/wiki/Unutma_e%C4%9Frisi) | [![Aralıklı tekrarlama](../../assets/lessons/spaced_repetition.webp)](https://tr.wikipedia.org/wiki/Aral%C4%B1kl%C4%B1_tekrarlama) | [![Flashcard](../../assets/lessons/flashcard.webp)](https://en.wikipedia.org/wiki/Flashcard) |
+| :---: | :---: | :---: | :---: |
+| **Zihin haritası** | **Unutma eğrisi** | **Aralıklı tekrarlama** | **Flashcard** |
+<!-- /uaos:atlas -->

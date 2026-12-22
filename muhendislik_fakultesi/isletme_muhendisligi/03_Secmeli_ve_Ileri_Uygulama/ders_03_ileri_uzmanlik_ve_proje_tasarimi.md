@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kalite & Yalın Dönüşüm** | Six Sigma, OEE artırma, TPM ve fabrika tasarımı | Doğrulanmış DMAIC projesi |
 | **Veri Bilimi & İş Zekası** | Talep tahmini, süreç madenciliği ve karar destek panoları | Otomatik KPI/tahmin hattı |
 
+<!-- uaos:gorsel -->
+![Yöneylem araştırması](../../../assets/lessons/operations_research.webp)
+
+> **🔎 Kavram Odağı · Yöneylem araştırması** — Yöneylem araştırması (Amerikan İngilizcesiː operations research, İngiliz İngilizcesiː operational research), belirli kısıtların olduğu bir durumda, belirli bir amaca yönelik en uygun çözümün bulunması için geliştirilmiş bir yöntem. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%B6neylem_ara%C5%9Ft%C4%B1rmas%C4%B1)
+>
+> *Görsel: Wiki4des at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Design_Management_in_brief.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

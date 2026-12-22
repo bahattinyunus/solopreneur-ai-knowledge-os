@@ -15,6 +15,14 @@ Bu modül, **Blokzincir ve Web3** disiplinini ayakta tutan temel aksiyomları, k
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Bitcoin](../../../assets/lessons/bitcoin.webp)
+
+> **🔎 Kavram Odağı · Bitcoin** — Bitcoin, Satoshi Nakamoto adını kullanmış bilinmeyen bir kişi veya grup tarafından 2008'de icat edilmiş bir kripto paradır. 2009'da bir açık kaynak kodlu yazılım olarak piyasaya sürüldüğünde insanlar tarafından kullanılmaya başlandı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bitcoin)
+>
+> *Görsel: Bitcoin Developers · MIT · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bitcoin-core-v0.10.0.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

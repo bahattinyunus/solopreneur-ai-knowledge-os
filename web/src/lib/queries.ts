@@ -1,11 +1,20 @@
 import { queryOptions } from "@tanstack/react-query";
 import { notFound } from "@tanstack/react-router";
 import { RAW_BASE, loadFacultyModules } from "@/lib/catalog";
+import { loadFacultyAtlas } from "@/lib/atlas";
 
 export const facultyModulesQuery = (faculty: string) =>
   queryOptions({
     queryKey: ["faculty-modules", faculty],
     queryFn: () => loadFacultyModules(faculty),
+    staleTime: Infinity,
+  });
+
+/** The lesson illustrations of every department of one faculty. */
+export const facultyAtlasQuery = (faculty: string) =>
+  queryOptions({
+    queryKey: ["faculty-atlas", faculty],
+    queryFn: () => loadFacultyAtlas(faculty),
     staleTime: Infinity,
   });
 

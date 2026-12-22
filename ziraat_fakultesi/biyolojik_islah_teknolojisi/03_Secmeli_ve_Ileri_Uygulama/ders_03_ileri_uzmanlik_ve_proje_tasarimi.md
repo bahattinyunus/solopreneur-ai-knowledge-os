@@ -17,6 +17,14 @@
 | **Yüksek Verimli Fenotipleme** | İHA ve multispektral görüntüyle bitki özelliği ölçümü | `NDVI`, `OpenDroneMap`, `PlantCV` | Otomatik fenotip veri hattı |
 | **Abiyotik Stres Islahı** | Kuraklık, tuzluluk ve sıcaklık toleransı | Fizyolojik markörler, GWAS | Stres toleranslı hat seçimi |
 
+<!-- uaos:gorsel -->
+![Melez](../../../assets/lessons/hybrid_biology.webp)
+
+> **🔎 Kavram Odağı · Melez** — Melez, hibrid olarak da bilinir, iki farklı hayvanın veya bitkinin birleşmesinden ortaya çıkan yeni tür. Farklı türler arasında gerçekleştirilen hibridler dölverimsiz, kısır hayvanlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Melez_%28biyoloji%29)
+>
+> *Görsel: w:User:Dario u / User:Dario urruty · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juancito.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Araç Yığını

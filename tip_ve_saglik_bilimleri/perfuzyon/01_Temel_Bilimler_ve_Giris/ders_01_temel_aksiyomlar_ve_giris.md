@@ -15,6 +15,14 @@ Bu modül, **Perfüzyon** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Kalp](../../../assets/lessons/heart.webp)
+
+> **🔎 Kavram Odağı · Kalp** — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır. Bu organ dolaşım sisteminin kan damarları yoluyla kan pompalar. Pompalanan kan besin ve oksijeni vücudun gerekli yerlerine taşırken, karbondioksit gibi metabolik atıkları da gaz alışverişinin gerçekleştiği organlara (örneğin akciğerlere veya solungaçlara) taşır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kalp)
+>
+> *Görsel: Jerm · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Çiftçi pazarı](../../../assets/lessons/farmers_market.webp)
+
+> **🔎 Kavram Odağı · Çiftçi pazarı** — Çiftçi marketi veya çiftçi pazarı, gıdaları doğrudan çiftçiler tarafından tüketicilere satmayı amaçlayan perakende pazar alanıdır. Çiftçi pazarları kapalı mekânda veya açık alanda olabilir. Çiftçi pazarları dünya çapında birçok ülkede bulunmakta olup yerel kültür ve ekonomiyi yansıtmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i_pazar%C4%B1)
+>
+> *Görsel: No machine-readable author provided. Sstevenson24 assumed (based on… · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmers_and_Artisans_Market_at_Farmington_-_Michigan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Elektronik](../../assets/lessons/electronics.webp)](https://tr.wikipedia.org/wiki/Elektronik) | [![Lehimleme](../../assets/lessons/soldering.webp)](https://tr.wikipedia.org/wiki/Lehimleme) | [![Osiloskop](../../assets/lessons/oscilloscope.webp)](https://tr.wikipedia.org/wiki/Osiloskop) | [![Breadboard](../../assets/lessons/breadboard.webp)](https://en.wikipedia.org/wiki/Breadboard) |
+| :---: | :---: | :---: | :---: |
+| **Elektronik** | **Lehimleme** | **Osiloskop** | **Breadboard** |
+<!-- /uaos:atlas -->

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İleri / Profesyonel Seviye** | Associate/Foundation sonrası mimari/uzman seviye geçiş | Gerçek dünya vaka dokümanı |
 | **Sürekli Eğitim & Yenileme** | PDU/CPE kredileri ve güncel sürüm takibi | Yıllık güncelleme notları |
 
+<!-- uaos:gorsel -->
+![Pareto diyagramı](../../../assets/lessons/pareto_chart.webp)
+
+> **🔎 Kavram Odağı · Pareto diyagramı** — Pareto diyagramı, bir tür kalite diyagramıdır. İtalyan ekonomist Vilfredo Pareto 1897 yılında gelir dağılımının eşit olmadığını göstermek amacıyla bir formül geliştirmiştir. Ardından 1907 yılında Pareto'nun teorisine benzer bir teoriyi Amerikan iktisatçı M.C. Lorenz grafik olarak kullanmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pareto_diyagram%C4%B1)
+>
+> *Görsel: DanielPenfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pareto_chart_of_titanium_investment_casting_defects.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

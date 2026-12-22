@@ -26,6 +26,14 @@ Bu modül, **Patlayıcı Mühendisliği** (Sınır Teknolojiler, Derin Hesaplama
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Patlayıcı madde](../../../assets/lessons/explosive.webp)
+
+> **🔎 Kavram Odağı · Patlayıcı madde** — Patlayıcı madde, hararet veya şok tesiri ile kimyasal değişikliğe uğrayan, yüksek derecede ısı, çok hacimde gaz meydana getiren, katı, sıvı veya gaz hâlindeki kimyasal maddelerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1_madde)
+>
+> *Görsel: Petrovskyz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:17._%D0%95%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B7%D0%B8%D0%B2%D0%BD%D0%B8_%D1%81%D0%B2%D0%BE%D1%98%D1%81%D1%82%D0%B2%D0%B0_%D0%BD%D0%B0_%D1%82%D1%80%D0%B8_%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%BD%D0%B8_%D1%82%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8_%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B7%D0%B8%D0%B2%D0%B8.webm)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

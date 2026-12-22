@@ -21,6 +21,14 @@ Bu modül, yazılım mühendisliğinin çekirdek alan derslerini — **Biçimsel
 | 11–12 | Test Mühendisliği ve Doğrulama | Test piramidi, sahteleme (mock/stub), özellik tabanlı test | `pytest` + Hypothesis değişmez test paketi |
 | 13–14 | CI/CD, Statik Analiz ve Gözlemlenebilirlik | SAST, kod kapsamı, yapılandırılmış log, OpenTelemetry izleri | Otomatik kalite kapılı CI boru hattı |
 
+<!-- uaos:gorsel -->
+![UML](../../../assets/lessons/unified_modeling_language.webp)
+
+> **🔎 Kavram Odağı · UML** — Birleşik Modelleme Dili (İngilizce: Unified Modelling Language), iş sistemlerinin nasıl modellenebileceğini belirleyen ve açıklayan yöntemlerin bir araya toplanmış hâlidir. Daha çok yazılım geliştiriciler tarafından kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/UML)
+>
+> *Görsel: Luchi2022 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ADA-Esquemaresumen.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Altıgen Mimari (Ports & Adapters) Diyagramı

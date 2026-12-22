@@ -20,6 +20,14 @@
 | 11–12 | Evrişimli ve Öz-Dikkatli Mimariler (CNN & Transformer) | Evrişim, çok başlıklı öz-dikkat, konum kodlama | Küçük ölçekli Transformer kodlayıcı eğitimi |
 | 13–14 | Değerlendirme, Kalibrasyon ve Hata Analizi | ROC-AUC, PR-AUC, ECE, veri sızıntısı denetimi | Uçtan uca çapraz doğrulama raporu |
 
+<!-- uaos:gorsel -->
+![Grafik işlem birimi](../../../assets/lessons/graphics_processing_unit.webp)
+
+> **🔎 Kavram Odağı · Grafik işlem birimi** — Grafik işlemci birimi ya da kısaca GPU (İngilizce'de Graphics Processing Unit kelimelerin kısaltılmışı), kişisel bilgisayar, iş istasyonları veya oyun konsollarında grafik yaratımı için kullanılan aygıttır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grafik_i%C5%9Flem_birimi)
+>
+> *Görsel: ScotXW · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Biçimsel Modeller

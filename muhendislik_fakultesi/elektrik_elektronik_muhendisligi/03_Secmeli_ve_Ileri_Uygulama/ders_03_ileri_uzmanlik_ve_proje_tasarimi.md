@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Elektrik motoru](../../../assets/lessons/electric_motor.webp)
+
+> **🔎 Kavram Odağı · Elektrik motoru** — Elektrik motoru, elektrik enerjisini mekanik enerjiye dönüştüren aygıttır. Her elektrik motoru biri sabit (stator) ve diğeri kendi çevresinde dönen (rotor ya da endüvi) iki ana parçadan oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektrik_motoru)
+>
+> *Görsel: VEM motors GmbH · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VEM_motor_Wernigerode.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

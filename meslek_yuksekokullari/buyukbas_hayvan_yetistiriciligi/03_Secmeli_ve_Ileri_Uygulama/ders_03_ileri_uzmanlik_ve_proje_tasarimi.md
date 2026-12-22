@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Etçi sığır](../../../assets/lessons/beef_cattle.webp)
+
+> **🔎 Kavram Odağı · Etçi sığır** — Etçi sığır et (sığır eti ve dana eti) üretimi, damızlık ve dölleme için yetiştirilen sığırlardır. Dünyada en eski ve en yaygın hayvancılık kollarından biridir. Özellikle boğa ve öküz ırkları et endüstrisinde fazla tercih edilir. Etçi sığırlar, köylüler tarafından veya ticari çiftliklerde beslenilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Et%C3%A7i_s%C4%B1%C4%9F%C4%B1r)
+>
+> *Görsel: agriflanders · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WhiteBull.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

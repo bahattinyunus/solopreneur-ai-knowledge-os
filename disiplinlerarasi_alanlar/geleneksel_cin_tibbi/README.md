@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Geleneksel Çin tıbbı](../../assets/lessons/traditional_chinese_medicine.webp)](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1) | [![Çin bitki bilimi](../../assets/lessons/chinese_herbology.webp)](https://tr.wikipedia.org/wiki/%C3%87in_bitki_bilimi) | [![Bencao Gangmu](../../assets/lessons/compendium_of_materia_medica.webp)](https://en.wikipedia.org/wiki/Bencao_Gangmu) | [![Yin ile yang](../../assets/lessons/yin_and_yang.webp)](https://tr.wikipedia.org/wiki/Yin_ile_yang) |
+| :---: | :---: | :---: | :---: |
+| **Geleneksel Çin tıbbı** | **Çin bitki bilimi** | **Bencao Gangmu** | **Yin ile yang** |
+<!-- /uaos:atlas -->

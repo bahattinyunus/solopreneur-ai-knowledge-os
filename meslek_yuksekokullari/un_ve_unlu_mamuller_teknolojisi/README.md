@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ekmek](../../assets/lessons/bread.webp)](https://tr.wikipedia.org/wiki/Ekmek) | [![Un](../../assets/lessons/flour.webp)](https://tr.wikipedia.org/wiki/Un) | [![Ekmek fırını](../../assets/lessons/bakery.webp)](https://tr.wikipedia.org/wiki/Ekmek_f%C4%B1r%C4%B1n%C4%B1) | [![Grist değirmeni](../../assets/lessons/gristmill.webp)](https://tr.wikipedia.org/wiki/Grist_de%C4%9Firmeni) |
+| :---: | :---: | :---: | :---: |
+| **Ekmek** | **Un** | **Ekmek fırını** | **Grist değirmeni** |
+<!-- /uaos:atlas -->

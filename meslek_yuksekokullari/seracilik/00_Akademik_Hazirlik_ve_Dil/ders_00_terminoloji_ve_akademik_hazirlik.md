@@ -26,6 +26,14 @@ Bu modül, **Seracılık** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknol
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Sera](../../../assets/lessons/greenhouse.webp)
+
+> **🔎 Kavram Odağı · Sera** — Sera, bitkilerin yetişmesine uygun şartların sağlanması amacı ile çevre şartları kontrol edilebilen veya düzenlenebilen cam, plastik, fiberglas gibi ışığı geçiren materyallerle örtülü yapı. 1545 yılında, Padova'da ilk botanik bahçesinin açılmasından hemen sonra Daniel Barbaro, bu bahçede ilk serayı yaptı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sera)
+>
+> *Görsel: User:Владимир Иванов · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -12,6 +12,14 @@
 
 Siber Güvenlik Mühendisliği; kriptografi, ağ protokolleri, işletim sistemi çekirdeği, yazılım güvenliği ve tehdit istihbaratının kesişiminde yer alır. Bu hazırlık modülü, öğrencinin RFC dokümanlarını, CVE/CWE zafiyet kayıtlarını, MITRE ATT&CK matrisini ve uluslararası güvenlik makalelerini doğru kavramsal zeminle okuyabilmesi için temel terminoloji, notasyon ve hazırlık gereksinimlerini sunar.
 
+<!-- uaos:gorsel -->
+![Bilgisayar güvenliği](../../../assets/lessons/computer_security.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar güvenliği** — Bilgisayar güvenliği, bilgisayar sistemlerinin ve bu sistemlerde işlenen bilgilerin yetkisiz erişim, kullanım, değiştirme, ifşa, kesinti ve yok edilmeye karşı korunmasıyla ilgili önlem ve süreçleri kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi)
+>
+> *Görsel: Golftheman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Terminoloji Sözlüğü (TR / EN)

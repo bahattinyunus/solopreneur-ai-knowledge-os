@@ -20,6 +20,14 @@
 | 11–12 | Kimlik ve Erişim Yönetimi (IAM) | RBAC, ABAC, Bell–LaPadula / Biba modelleri, MFA/FIDO2 | Politika tabanlı erişim kontrol motoru |
 | 13–14 | Günlükleme, SIEM ve Olay Müdahalesi | Merkezi korelasyon, MITRE ATT&CK haritalama | Sahte ihlal senaryosunda kök neden analizi |
 
+<!-- uaos:gorsel -->
+![Enigma makinesi](../../../assets/lessons/enigma_machine.webp)
+
+> **🔎 Kavram Odağı · Enigma makinesi** — Enigma; II. Dünya Savaşı sırasında Nazi Almanyası tarafından gizli mesajların şifrelenmesi ve tekrar çözülmesi amacı ile kullanılan bir şifre makinesidir. Daha açık bir ifade ile Rotor makineleri ailesi ile ilişkili bir Elektro-Mekanik aygıttı ve birçok değişik türü vardı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Enigma_makinesi)
+>
+> *Görsel: Alessandro Nassiri · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Biçimsel Güvenlik Modelleri

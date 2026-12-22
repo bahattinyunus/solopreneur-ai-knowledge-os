@@ -15,6 +15,14 @@ Bu modül, **İklim Teknolojileri ve Karbon Yakalama** disiplinini ayakta tutan 
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Direct air capture](../../../assets/lessons/direct_air_capture.webp)
+
+> **🔎 Kavram Odağı · Direct air capture** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Direct_air_capture)
+>
+> *Görsel: StevenGandhi · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Direct_Air_Capture.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

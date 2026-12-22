@@ -15,6 +15,14 @@ Bu modül, **Artırılmış Gerçeklik Mühendisliği** disiplinini ayakta tutan
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Başa takılı ekran](../../../assets/lessons/head_mounted_display.webp)
+
+> **🔎 Kavram Odağı · Başa takılı ekran** — Başa takılı ekran (HMD) kullanıcı için sanal gerçeklik ve artırılmış gerçeklik sağlayan bir cihazdır. Kafa ya da bir kaskın bir parçası olarak giyilir. Önünde küçük bir ekran optik (monoküler veya binoküler HMD) bulunuyor. Ayrıca optik başa takılı ekran (OHMD) türü de vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran)
+>
+> *Görsel: Sergeant Rupert Frere RLC · OGL v1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soldier_Using_Virtual_Reality_Headset_MOD_45158483.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

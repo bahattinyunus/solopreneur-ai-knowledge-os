@@ -26,6 +26,14 @@ Bu modül, **Matematik Mühendisliği** (Endüstri, Yöneylem, Sistem ve Operasy
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Uygulamalı matematik](../../../assets/lessons/applied_mathematics.webp)
+
+> **🔎 Kavram Odağı · Uygulamalı matematik** — Uygulamalı matematik, fizik, mühendislik, tıp, biyoloji, finans, işletme, bilgisayar bilimi ve endüstri gibi farklı alanlar tarafından matematiksel yöntemlerin uygulanmasıdır. Bu nedenle, uygulamalı matematik, matematiksel bilimler ve özel bir alanda birikmiş ve uzmanlaşılmış bilginin bir birleşimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_matematik)
+>
+> *Görsel: Paddingtonstationlocationmap.svg: OpenStreetMap contributors (up by… · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vehicle_Routing_Problem_Example.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

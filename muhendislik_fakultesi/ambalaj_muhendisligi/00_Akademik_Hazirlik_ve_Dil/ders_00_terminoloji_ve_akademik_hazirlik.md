@@ -26,6 +26,14 @@ Bu modül, **Ambalaj Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Teksti
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Ambalaj](../../../assets/lessons/packaging.webp)
+
+> **🔎 Kavram Odağı · Ambalaj** — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir. Paketleme aynı zamanda paket tasarlama, değerlendirme ve üretme sürecini de ifade eder. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ambalaj)
+>
+> *Görsel: Astets · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_tubusu2_30x15.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

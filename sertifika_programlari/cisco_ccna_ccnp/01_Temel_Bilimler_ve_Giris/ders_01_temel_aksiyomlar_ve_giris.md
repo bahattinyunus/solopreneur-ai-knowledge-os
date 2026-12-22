@@ -15,6 +15,14 @@ Bu modül, **Cisco CCNA / CCNP** disiplinini ayakta tutan temel aksiyomları, ka
 - **Ezber Yerine Hands-On Laboratuvar:** Her kavramı sanal laboratuvar, yapılandırma dosyası veya vaka senaryosuyla bizzat doğrulamak.
 - **Gerçek Dünya Mimari Muhakemesi:** Soruları en ucuz, en güvenli, en dayanıklı ve standarda en uygun çözüm mantığıyla okumak.
 
+<!-- uaos:gorsel -->
+![Ağ anahtarı](../../../assets/lessons/network_switch.webp)
+
+> **🔎 Kavram Odağı · Ağ anahtarı** — Dağıtıcı (İngilizce: switch), bilgisayarların ve diğer ağ öğelerinin birbirlerine bağlanmasına olanak veren ağ donanımlarından biridir. OSI yedi katman modelinin 2. katmanında ve yeni dağıtıcılar IP routing yapabildiği için 3. katmanda da çalışır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/A%C4%9F_anahtar%C4%B1)
+>
+> *Görsel: Simon A. Eugster · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Netgear_Gigabit_Switch_5-port.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

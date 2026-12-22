@@ -26,6 +26,14 @@ Bu modül, **Özel Güvenlik ve Koruma** (Uygulamalı Sosyal, İdari, Adalet, G�
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Özel güvenlik görevlisi](../../../assets/lessons/security_guard.webp)
+
+> **🔎 Kavram Odağı · Özel güvenlik görevlisi** — Özel güvenlik görevlisi, kişileri, kurumları veya değerli varlıkları koruma işi yapan kişidir. Özel güvenlik görevlileri iletişim, yangın, afetler, patlayıcılar, kişi koruma, güvenlik sistemleri, olay yeri incelemesi, hukuk, ilk yardım, narkotik, silahlar, kalabalıklar konularında eğitim alır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%96zel_g%C3%BCvenlik_g%C3%B6revlisi)
+>
+> *Görsel: Chidgk1 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UN_security_COP26.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

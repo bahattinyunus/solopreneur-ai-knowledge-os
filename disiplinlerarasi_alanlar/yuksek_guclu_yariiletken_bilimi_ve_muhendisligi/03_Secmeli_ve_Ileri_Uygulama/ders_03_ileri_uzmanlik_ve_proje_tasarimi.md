@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Gallium nitride](../../../assets/lessons/gallium_nitride.webp)
+
+> **🔎 Kavram Odağı · Gallium nitride** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Gallium_nitride)
+>
+> *Görsel: https://commons.wikimedia.org/wiki/User:SolidState · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GaN_Wurtzite_polyhedra.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

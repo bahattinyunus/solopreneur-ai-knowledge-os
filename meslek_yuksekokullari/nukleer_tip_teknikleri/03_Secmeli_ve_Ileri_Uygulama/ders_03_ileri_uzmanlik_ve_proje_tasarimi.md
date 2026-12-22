@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![PET–CT](../../../assets/lessons/pet_ct.webp)
+
+> **🔎 Kavram Odağı · PET–CT** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/PET%E2%80%93CT)
+>
+> *Görsel: Mco44 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viewer_medecine_nucleaire_keosys.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

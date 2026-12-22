@@ -15,6 +15,14 @@ Bu modül, **Yenilik Yönetimi** disiplinini ayakta tutan temel aksiyomları, ka
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Diffusion of innovations](../../../assets/lessons/diffusion_of_innovations.webp)
+
+> **🔎 Kavram Odağı · Diffusion of innovations** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Diffusion_of_innovations)
+>
+> *Görsel: Rogers Everett · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diffusion_of_ideas.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

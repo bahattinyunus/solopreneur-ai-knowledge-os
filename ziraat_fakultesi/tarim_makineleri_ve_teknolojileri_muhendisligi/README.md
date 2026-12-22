@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Traktör](../../assets/lessons/tractor.webp)](https://tr.wikipedia.org/wiki/Trakt%C3%B6r) | [![Biçerdöver](../../assets/lessons/combine_harvester.webp)](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver) | [![Tarım makineleri](../../assets/lessons/agricultural_machinery.webp)](https://tr.wikipedia.org/wiki/Tar%C4%B1m_makineleri) | [![Saban](../../assets/lessons/plough.webp)](https://tr.wikipedia.org/wiki/Saban) |
+| :---: | :---: | :---: | :---: |
+| **Traktör** | **Biçerdöver** | **Tarım makineleri** | **Saban** |
+<!-- /uaos:atlas -->

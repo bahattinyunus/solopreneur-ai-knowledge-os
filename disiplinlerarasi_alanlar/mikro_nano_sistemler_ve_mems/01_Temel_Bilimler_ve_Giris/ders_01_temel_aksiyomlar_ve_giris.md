@@ -15,6 +15,14 @@ Bu modül, **Mikro-Nano Sistemler ve MEMS** disiplinini ayakta tutan temel aksiy
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Fotolitografi](../../../assets/lessons/photolithography.webp)
+
+> **🔎 Kavram Odağı · Fotolitografi** — Fotolitografi, bir fotomaske kullanılarak silikon devre levhası üzerinde kaplı olan fotorezistin şekillendirilmesi işlemidir. Özellikle mikroçip çekirdekleri ile cep telefonu parçalarının üretiminde kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fotolitografi)
+>
+> *Görsel: University College London Faculty of Mathematical & Physical Sciences · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photolithography_lab_in_the_LCN_cleanroom.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

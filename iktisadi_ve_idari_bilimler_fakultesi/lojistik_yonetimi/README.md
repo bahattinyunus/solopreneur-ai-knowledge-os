@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Lojistik](../../assets/lessons/logistics.webp)](https://tr.wikipedia.org/wiki/Lojistik) | [![Depo](../../assets/lessons/warehouse.webp)](https://tr.wikipedia.org/wiki/Depo) | [![Forklift](../../assets/lessons/forklift.webp)](https://tr.wikipedia.org/wiki/Forklift) | [![Dağıtım merkezi](../../assets/lessons/distribution_center.webp)](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1t%C4%B1m_merkezi) |
+| :---: | :---: | :---: | :---: |
+| **Lojistik** | **Depo** | **Forklift** | **Dağıtım merkezi** |
+<!-- /uaos:atlas -->

@@ -12,6 +12,14 @@
 
 Modern yapay zeka sistemleri sihirli kara kutular değil; **doğrusal cebir**, **olasılık kuramı**, **bilgi kuramı** ve **dışbükey/dışbükey-olmayan optimizasyon** aksiyomlarının yüksek boyutlu uzaylarda birleştirilmesidir. Bu modül, bir öğrenme algoritmasını sıfırdan türetebilmek için gerekli üç kurucu sütunu formalize eder.
 
+<!-- uaos:gorsel -->
+![Makine öğrenimi](../../../assets/lessons/machine_learning.webp)
+
+> **🔎 Kavram Odağı · Makine öğrenimi** — Makine öğrenimi (ML), veriden öğrenebilen ve görünmeyen verilere genelleştirebilen ve dolayısıyla açık talimatlar olmadan görevleri yerine getirebilen istatistiksel algoritmaların geliştirilmesi ve incelenmesiyle ilgilenen, yapay zekâda akademik bir disiplindir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Makine_%C3%B6%C4%9Frenimi)
+>
+> *Görsel: Original: Alisneaky Vector: Zirguezi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kernel_Machine.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kurucu Matematiksel Sütunlar

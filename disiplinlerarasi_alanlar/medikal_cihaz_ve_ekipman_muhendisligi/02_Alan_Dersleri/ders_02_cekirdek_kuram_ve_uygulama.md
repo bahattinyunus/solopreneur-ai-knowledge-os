@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Infusion pump](../../../assets/lessons/infusion_pump.webp)
+
+> **🔎 Kavram Odağı · Infusion pump** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Infusion_pump)
+>
+> *Görsel: Pflegewiki-User Würfel · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Infusionspumpe.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

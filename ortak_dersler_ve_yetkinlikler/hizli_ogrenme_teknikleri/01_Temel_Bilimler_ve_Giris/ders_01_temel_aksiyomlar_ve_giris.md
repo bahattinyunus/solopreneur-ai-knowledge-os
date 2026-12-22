@@ -15,6 +15,14 @@ Bu modül, **Hızlı Öğrenme Teknikleri** disiplinini ayakta tutan temel aksiy
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Unutma eğrisi](../../../assets/lessons/forgetting_curve.webp)
+
+> **🔎 Kavram Odağı · Unutma eğrisi** — Unutma eğrisi bellekte tutmanın zamanla azalması varsayımıdır. Bu eğri bilginin tutulmasına yönelik girişim yoksa nasıl yok olacağını gösterir. Hafızanın gücü bununla ilgili bir kavramdır ve belleğin beyindeki sağlamlığı ifade eder. Daha güçlü hafıza, bir kişinin daha uzun süre hatırlaması demektir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Unutma_e%C4%9Frisi)
+>
+> *Görsel: Minja Klarić · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Krivulja_zaboravljanja_(tipi%C4%8Dna)-bs.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

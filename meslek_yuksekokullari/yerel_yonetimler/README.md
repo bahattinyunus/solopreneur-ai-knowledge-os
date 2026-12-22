@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yerel yönetim](../../assets/lessons/local_government.webp)](https://tr.wikipedia.org/wiki/Yerel_y%C3%B6netim) | [![Belediye binası](../../assets/lessons/city_hall.webp)](https://tr.wikipedia.org/wiki/Belediye_binas%C4%B1) | [![Belediye](../../assets/lessons/municipality.webp)](https://tr.wikipedia.org/wiki/Belediye) | [![Toplu ulaşım](../../assets/lessons/public_transport.webp)](https://tr.wikipedia.org/wiki/Toplu_ula%C5%9F%C4%B1m) |
+| :---: | :---: | :---: | :---: |
+| **Yerel yönetim** | **Belediye binası** | **Belediye** | **Toplu ulaşım** |
+<!-- /uaos:atlas -->

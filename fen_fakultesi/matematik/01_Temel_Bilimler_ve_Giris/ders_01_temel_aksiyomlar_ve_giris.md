@@ -26,6 +26,14 @@ Rasyonel sayılar $\mathbb{Q}$ sıralı bir cisimdir ancak boşlukludur ($\sqrt{
 
 $$\lim_{x \to c} f(x) = L \iff \forall \varepsilon > 0, \; \exists \delta > 0 \text{ öyle ki } \forall x \in D, \; \left(0 < |x - c| < \delta \implies |f(x) - L| < \varepsilon\right)$$
 
+<!-- uaos:gorsel -->
+![Mandelbrot kümesi](../../../assets/lessons/mandelbrot_set.webp)
+
+> **🔎 Kavram Odağı · Mandelbrot kümesi** — Mandelbrot kümesi, Benoit Mandelbrot'un ikinci derece kompleks değişkenli polinomların dinamiklerini açıklamak için geliştirdiği ve incelediği kümedir. Mandelbrot kümesi, karmaşık düzlemin bir fraktal altkümesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mandelbrot_k%C3%BCmesi)
+>
+> *Görsel: Created by Wolfgang Beyer with the program Ultra Fractal 3. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mandel_zoom_00_mandelbrot_set.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kavramsal İnşa Akışı (Mermaid Diyagramı)

@@ -26,6 +26,14 @@ Bu modül, **Rejeneratif Tıp** (Moleküler Bilimler, Eczacılık ve Biyoteknolo
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Rejeneratif tıp](../../../assets/lessons/regenerative_medicine.webp)
+
+> **🔎 Kavram Odağı · Rejeneratif tıp** — Rejeneratif tıp, "normal işlevi eski haline getirmek veya kurmak için insan veya hayvan hücrelerini, dokularını veya organlarını değiştirme, mühendislik veya yenileme süreci" ile ilgilenir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Rejeneratif_t%C4%B1p)
+>
+> *Görsel: Ryddragyn at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Humanstemcell.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

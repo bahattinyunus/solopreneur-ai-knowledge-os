@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Folklor](../../assets/lessons/folklore.webp)](https://tr.wikipedia.org/wiki/Folklor) | [![Karagöz ve Hacivat](../../assets/lessons/karagoz_and_hacivat.webp)](https://tr.wikipedia.org/wiki/Karag%C3%B6z_ve_Hacivat) | [![Masal](../../assets/lessons/fairy_tale.webp)](https://tr.wikipedia.org/wiki/Masal) | [![Halk dansı](../../assets/lessons/folk_dance.webp)](https://tr.wikipedia.org/wiki/Halk_dans%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Folklor** | **Karagöz ve Hacivat** | **Masal** | **Halk dansı** |
+<!-- /uaos:atlas -->

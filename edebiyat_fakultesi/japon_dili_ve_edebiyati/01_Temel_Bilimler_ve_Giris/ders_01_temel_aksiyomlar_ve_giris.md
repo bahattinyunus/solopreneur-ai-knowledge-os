@@ -15,6 +15,14 @@ Bu modül, **Japon Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomla
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Japon yazı sistemi](../../../assets/lessons/japanese_writing_system.webp)
+
+> **🔎 Kavram Odağı · Japon yazı sistemi** — Modern Japon yazı sistemi, logografik kanji, heceyazısı kana ve rōmaji (latin alfabesi) olmak üzere üç yazı sisteminin bir kombinasyonudur. Kana ise hiragana ve katakana olmak üzere ikiye ayrılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Japon_yaz%C4%B1_sistemi)
+>
+> *Görsel: User:Hatukanezumi · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heibon-pp.10-11.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

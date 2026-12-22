@@ -15,6 +15,14 @@ Bu modül, **Matematik Mühendisliği** disiplinini ayakta tutan temel aksiyomla
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Fourier dönüşümü](../../../assets/lessons/fourier_transform.webp)
+
+> **🔎 Kavram Odağı · Fourier dönüşümü** — Fourier dönüşümü, fizik, mühendislik ve matematikte, bir fonksiyonu, içerdiği frekansların belirtildiği bir biçime dönüştüren bir integral dönüşümüdür. Dönüşümün çıktısı, frekansa bağlı karmaşık değerli bir fonksiyondur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fourier_d%C3%B6n%C3%BC%C5%9F%C3%BCm%C3%BC)
+>
+> *Görsel: Em3rgent0rdr · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CQT-piano-chord.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

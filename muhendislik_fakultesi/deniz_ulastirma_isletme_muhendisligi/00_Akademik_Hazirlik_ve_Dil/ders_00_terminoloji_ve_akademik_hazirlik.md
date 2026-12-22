@@ -26,6 +26,14 @@ Bu modül, **Deniz Ulaştırma İşletme Mühendisliği** (Endüstri, Yöneylem,
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Konteyner gemisi](../../../assets/lessons/container_ship.webp)
+
+> **🔎 Kavram Odağı · Konteyner gemisi** — Konteyner gemisi, konteyner taşımacılığı denilen teknikle tüm yükünü kamyon boyutundaki konteynerlerde taşıyan kargo gemisidir. Konteyner gemileri, ticari intermodal yük taşımacılığının yaygın bir yoludur ve artık çoğu denizde taşınan dökme olmayan kargoyu taşır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konteyner_gemisi)
+>
+> *Görsel: kees torn · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

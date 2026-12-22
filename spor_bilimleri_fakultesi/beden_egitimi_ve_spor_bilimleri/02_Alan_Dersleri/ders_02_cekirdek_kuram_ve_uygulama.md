@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Biyomekanik](../../../assets/lessons/biomechanics.webp)
+
+> **🔎 Kavram Odağı · Biyomekanik** — Biyomekanik, insan dokularının özellikleri ve mekanik streslere dokuların yanıtı ne olacaktır sorusuyla ilgilenen alandır. İş makinesinde çalışan kişilerin olası zararlardan korunması için kask, eldiven, maske vb kisisel koruyucu ekipman üretimi biyomekanik desteği alınarak sağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Biyomekanik)
+>
+> *Görsel: El gato Tito · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Biomechanics_human_model_in_MOCAP_system.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

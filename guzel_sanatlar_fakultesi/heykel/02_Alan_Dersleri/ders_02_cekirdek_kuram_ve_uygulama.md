@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Düşünen Adam](../../../assets/lessons/the_thinker.webp)
+
+> **🔎 Kavram Odağı · Düşünen Adam** — Düşünen Adam (Fransızca: Le Penseur), Fransız heykeltıraş Auguste Rodin tarafından üretilmiş sanat eseri. Dünyanın en ünlü heykellerinden birisi olan eser, genellikle felsefi düşünceyi anlatan bir simge olarak kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnen_Adam)
+>
+> *Görsel: Kaisching · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

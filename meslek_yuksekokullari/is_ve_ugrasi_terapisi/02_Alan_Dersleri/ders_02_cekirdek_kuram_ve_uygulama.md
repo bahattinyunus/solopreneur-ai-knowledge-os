@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Splint](../../../assets/lessons/splint_medicine.webp)
+
+> **🔎 Kavram Odağı · Splint** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Splint_%28medicine%29)
+>
+> *Görsel: Pagemaker787 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ankle_foot_orthosis_splint.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

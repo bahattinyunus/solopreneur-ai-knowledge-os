@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İnsan kaynakları yönetimi](../../assets/lessons/human_resource_management.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsan_kaynaklar%C4%B1_y%C3%B6netimi) | [![İş görüşmesi](../../assets/lessons/job_interview.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi) | [![Organizational chart](../../assets/lessons/organizational_chart.webp)](https://en.wikipedia.org/wiki/Organizational_chart) | [![İşe alım](../../assets/lessons/recruitment.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m) |
+| :---: | :---: | :---: | :---: |
+| **İnsan kaynakları yönetimi** | **İş görüşmesi** | **Organizational chart** | **İşe alım** |
+<!-- /uaos:atlas -->

@@ -12,6 +12,14 @@
 
 Hukuk bilimi, gündelik dildeki kelimelere kesin normatif sınırlar yükleyen teknik bir kavramsal sistemdir. Bu hazırlık modülü; Kıta Avrupası (*Civil Law*) ve Türk hukuk düzeninin temelini oluşturan **Roma hukuku özdeyişlerini (*brocarda*)**, anayasal-medeni-ceza hukuku terminolojisini, mevzuat ve içtihat okuma usulünü ve hukuki atıf kurallarını sistematik biçimde kazandırır.
 
+<!-- uaos:gorsel -->
+![Hukuk](../../../assets/lessons/law.webp)
+
+> **🔎 Kavram Odağı · Hukuk** — Hukuk ya da tüze birey, toplum ve devletin hareketlerini, birbirleriyle olan ilişkilerini; yetkili organlar tarafından usulüne uygun olarak çıkarılan, kamu gücüyle desteklenen, muhatabına genel olarak nasıl davranması yahut nasıl davranmaması gerektiğini gösteren ve bunun için ilgili bütün olasılıkları yürürlükte olan normlarla… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hukuk)
+>
+> *Görsel: HTGS · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Justice_scale_silhouette,_medium.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📖 Çekirdek Hukuk Terminolojisi ve Latince İlkeler Sözlüğü

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![E-devlet](../../../assets/lessons/e_government.webp)
+
+> **🔎 Kavram Odağı · E-devlet** — E-Devlet (Elektronik devlet), kamu yönetiminde bilgi ve iletişim teknolojilerinin kullanımıdır. E-Devlet kavramının idari boyutu kamu kurum ve kuruluşları ve yerel yönetim birimlerin kamusal nitelikteki bilgi ve hizmetleri bilgi ve iletişim teknolojilerini kullanarak vatandaşlara ve kamu yönetiminin diğer paydaşlarına sunmasını… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/E-devlet)
+>
+> *Görsel: Ahmed aboelfotoh22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Egyptian_E-government_portal.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

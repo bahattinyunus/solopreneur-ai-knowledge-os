@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Çay](../../../assets/lessons/tea.webp)
+
+> **🔎 Kavram Odağı · Çay** — Çay, çeşitli bitkilerin yapraklarının, çiçeklerinin, köklerinin, gövdelerinin, kabuklarının, tohumlarının kaynatılmasıyla veya haşlanmasıyla elde edilen bir içecek türüdür. Çay, çalının yapraklarının fermantasyonu, ısıtılması, kurutulması ve bazen diğer meyve veya bitkilerle karıştırılması sonucu hazırlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29)
+>
+> *Görsel: Difference engine · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

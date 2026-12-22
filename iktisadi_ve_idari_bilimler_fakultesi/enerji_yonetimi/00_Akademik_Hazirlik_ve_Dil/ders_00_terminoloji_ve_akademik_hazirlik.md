@@ -26,6 +26,14 @@ Bu modül, **Enerji Yönetimi** (İşletme, Yönetim, Strateji, Ticaret ve Lojis
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Energy management](../../../assets/lessons/energy_management.webp)
+
+> **🔎 Kavram Odağı · Energy management** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Energy_management)
+>
+> *Görsel: Jonfranconia · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HEMS_-_Home_Energy_Management_System.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Lojistik Yönetimi** disiplinini ayakta tutan temel aksiyomları, k
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Depo](../../../assets/lessons/warehouse.webp)
+
+> **🔎 Kavram Odağı · Depo** — Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla yapılmış özel yapılardır. Mamul mal üreticileri, ticari işletmeler, ithalat ve ihracat firmaları, toptan satıcılar, perakendeciler, nakliye firmaları gibi pek çok sektör tarafından kullanılmakta olan depolar, daha çok şehirlerin endüstriyel bölgelerinde… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Depo)
+>
+> *Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Alman Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomla
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Alman edebiyatı](../../../assets/lessons/german_literature.webp)
+
+> **🔎 Kavram Odağı · Alman edebiyatı** — Alman edebiyatı, Orta Avrupa'da yaşayan Almanca konuşan toplulukların edebi yaratısıdır. Almanya, Avusturya, İsviçre ve bunların yanındaki Alsas (Fransa), Bohemya (Çekya) ve Silezya (Polonya) gibi bölgelerdeki çalışmaları kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Alman_edebiyat%C4%B1)
+>
+> *Görsel: Lienhard Schulz · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Printing3_Walk_of_Ideas_Berlin.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

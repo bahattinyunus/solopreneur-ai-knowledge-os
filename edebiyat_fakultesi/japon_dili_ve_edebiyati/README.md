@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Genji'nin Hikâyesi](../../assets/lessons/the_tale_of_genji.webp)](https://tr.wikipedia.org/wiki/Genji%27nin_Hik%C3%A2yesi) | [![Japon yazı sistemi](../../assets/lessons/japanese_writing_system.webp)](https://tr.wikipedia.org/wiki/Japon_yaz%C4%B1_sistemi) | [![Haiku](../../assets/lessons/haiku.webp)](https://tr.wikipedia.org/wiki/Haiku) | [![Matsuo Bashō](../../assets/lessons/matsuo_basho.webp)](https://tr.wikipedia.org/wiki/Matsuo_Bash%C5%8D) |
+| :---: | :---: | :---: | :---: |
+| **Genji'nin Hikâyesi** | **Japon yazı sistemi** | **Haiku** | **Matsuo Bashō** |
+<!-- /uaos:atlas -->

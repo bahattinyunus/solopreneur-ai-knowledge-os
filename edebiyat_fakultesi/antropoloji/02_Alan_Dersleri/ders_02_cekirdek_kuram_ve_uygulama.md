@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Mağara ressamlığı](../../../assets/lessons/cave_painting.webp)
+
+> **🔎 Kavram Odağı · Mağara ressamlığı** — Mağara ressamlığı, yaklaşık 40.000 yıl önce çoğunlukla tarih öncesi kökenli mağara duvarlarında boyanmış çizimlerdir. Paleolitik mağara resimlerinin kesin amacı bilinmemektedir. Kanıtlar, bulundukları mağaraların devam eden izleri bulunmadığından, sadece yaşayan alanların süslemeleri olmadığını göstermektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ma%C4%9Fara_ressaml%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Mariano · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Risk](../../../assets/lessons/risk.webp)
+
+> **🔎 Kavram Odağı · Risk** — Risk veya riziko, bir olayın gerçekleşme olasılığı ve olaydan etkilenme olanağıdır. Değerler, fiziksel sağlık, toplumsal statü, duygusal durum ya da görülemeyen belirli bir eylem, aksiyon ya da eylemsizlik sonucu risk alındığında kazanılabilir ya da kaybedilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Risk)
+>
+> *Görsel: Keener, Jo L. · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_Alarm_Building_Fire.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

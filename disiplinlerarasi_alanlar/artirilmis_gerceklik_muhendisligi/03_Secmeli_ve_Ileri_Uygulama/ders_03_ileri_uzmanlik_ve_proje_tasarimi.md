@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Artırılmış gerçeklik](../../../assets/lessons/mixed_reality.webp)
+
+> **🔎 Kavram Odağı · Artırılmış gerçeklik** — Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen; ses, görüntü, grafik ve GPS verileriyle zenginleştirilerek meydana getirilen canlı veya dolaylı fiziksel görünümüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik)
+>
+> *Görsel: ChristinaC. · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augmented_Reality_for_eCommerce.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

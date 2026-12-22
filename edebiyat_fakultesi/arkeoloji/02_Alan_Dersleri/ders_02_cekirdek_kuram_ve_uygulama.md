@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Arkeolojik kazı](../../../assets/lessons/excavation_archaeology.webp)
+
+> **🔎 Kavram Odağı · Arkeolojik kazı** — Arkeolojide kazı arkeolojik kalıntıların ortaya çıkarılması, işlenmesi ve kaydedilmesidir. Bir kazı alanı veya "sit" tüm arkeolojik çalışmaların yapıldığı alandır. Bu konumlar bir proje sırasında bir seferde bir ila birkaç alan arasında değişir ve tüm çalışmalar, birkaç hafta ila birkaç yıl arasında yürütülebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arkeolojik_kaz%C4%B1)
+>
+> *Görsel: Tadeusz Biniewski · CC BY-SA 3.0 pl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Excavations_at_Faras_049.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

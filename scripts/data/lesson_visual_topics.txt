@@ -1,0 +1,381 @@
+# Ders görselleri için konu haritası: her bölüm için İngilizce Vikipedi madde başlıkları.
+# scripts/fetch_lesson_visuals.py bu maddelerin özgür lisanslı kapak görsellerini indirir.
+# muhendislik_fakultesi
+adli_bilisim_muhendisligi: Digital forensics; Hard disk drive; Write blocker; Hex editor
+ambalaj_muhendisligi: Packaging; Corrugated fiberboard; Blister pack; Aluminium can
+bilgisayar_muhendisligi: Computer engineering; Microprocessor; Motherboard; Logic gate
+bilisim_sistemleri_muhendisligi: Data center; Information system; Server (computing); Computer network
+biyokimya_muhendisligi: Bioreactor; Enzyme; Fermentation; Chromatography
+biyomedikal_muhendisligi: Biomedical engineering; Magnetic resonance imaging; Prosthesis; Artificial cardiac pacemaker
+cevher_hazirlama_muhendisligi: Mineral processing; Froth flotation; Ball mill; Crusher
+cevre_muhendisligi: Sewage treatment; Environmental engineering; Air pollution; Landfill
+deniz_ulastirma_isletme_muhendisligi: Container ship; Bridge (nautical); Nautical chart; Port
+deri_muhendisligi: Leather; Tanning (leather); Tannery; Leather crafting
+elektrik_elektronik_muhendisligi: Electrical engineering; Transformer; Printed circuit board; Electric motor
+elektronik_ve_haberlesme_muhendisligi: Telecommunications engineering; Antenna (radio); Optical fiber; Communications satellite
+endustri_muhendisligi: Industrial engineering; Assembly line; Kanban; Gantt chart
+endustriyel_tasarim_muhendisligi: Industrial design; Computer-aided design; Prototype; 3D printing
+enerji_sistemleri_muhendisligi: Wind turbine; Solar panel; Hydroelectricity; Electrical grid
+finans_muhendisligi: Financial engineering; Black–Scholes model; Stock exchange; Monte Carlo method
+fizik_muhendisligi: Engineering physics; Laser; Particle accelerator; Superconductivity
+gemi_insaati_ve_gemi_makineleri_muhendisligi: Naval architecture; Shipbuilding; Hull (watercraft); Marine propulsion
+gemi_makineleri_isletme_muhendisligi: Marine engineering; Engine room; Marine propulsion; Diesel engine
+gida_muhendisligi: Food engineering; Pasteurization; Food processing; Food packaging
+harita_muhendisligi: Surveying; Total station; Geodesy; Photogrammetry
+havacilik_ve_uzay_muhendisligi: Aerospace engineering; Wind tunnel; Rocket engine; International Space Station
+imalat_muhendisligi: Manufacturing engineering; Numerical control; Lathe; Welding
+insaat_muhendisligi: Civil engineering; Suspension bridge; Reinforced concrete; Dam
+isletme_muhendisligi: Engineering management; Supply chain; Project management; Operations research
+jeofizik_muhendisligi: Geophysics; Seismometer; Reflection seismology; Earth's magnetic field
+jeoloji_muhendisligi: Geological engineering; Core sample; Fault (geology); Landslide
+kagit_bilimi_ve_muhendisligi: Paper machine; Pulp (paper); Papermaking; Paper mill
+kimya_muhendisligi: Chemical engineering; Oil refinery; Distillation; Chemical reactor
+kontrol_ve_otomasyon_muhendisligi: Control theory; Programmable logic controller; Industrial robot; PID controller
+maden_muhendisligi: Mining engineering; Open-pit mining; Underground mining (hard rock); Bucket-wheel excavator
+makine_muhendisligi: Mechanical engineering; Gear; Steam engine; Internal combustion engine
+matematik_muhendisligi: Applied mathematics; Fourier transform; Finite element method; Numerical analysis
+mekatronik_muhendisligi: Mechatronics; Robot; Servomotor; Arduino
+metalurji_ve_malzeme_muhendisligi: Metallurgy; Blast furnace; Steel; Crystal structure
+nanoteknoloji_muhendisligi: Nanotechnology; Carbon nanotube; Scanning tunneling microscope; Graphene
+nukleer_enerji_muhendisligi: Nuclear reactor; Nuclear power plant; Nuclear fission; Cherenkov radiation
+orman_muhendisligi: Forestry; Forest; Logging; Dendrochronology
+otomotiv_muhendisligi: Automotive engineering; Car; Crash test; Electric vehicle
+rayli_sistemler_muhendisligi: High-speed rail; Rail transport; Railway track; Railway signalling
+seramik_tasarimi_ve_muhendisligi: Ceramic; Kiln; Porcelain; Ceramic engineering
+siber_guvenlik_muhendisligi: Computer security; Firewall (computing); Enigma machine; Public-key cryptography
+tekstil_muhendisligi: Textile; Loom; Spinning (textiles); Textile manufacturing
+ucak_muhendisligi: Jet engine; Airliner; Wing; Cockpit
+ulasim_muhendisligi: Transportation engineering; Interchange (road); Traffic light; Public transport
+yapay_zeka_ve_veri_muhendisligi: Artificial neural network; Machine learning; Graphics processing unit; Deep learning
+yazilim_muhendisligi: Software engineering; Source code; Unified Modeling Language; Git
+# fen_fakultesi
+astronomi_ve_uzay_bilimleri: Astronomy; Hubble Space Telescope; Milky Way; Observatory
+biyoistatistik: Biostatistics; Normal distribution; Kaplan–Meier estimator; Clinical trial
+biyoloji: Biology; Cell (biology); DNA; Evolution
+deniz_bilimleri_ve_teknolojisi: Oceanography; Coral reef; Research vessel; Ocean current
+fizik: Physics; Double-slit experiment; Large Hadron Collider; General relativity
+istatistik: Statistics; Normal distribution; Scatter plot; Histogram
+jeoloji: Geology; Stratigraphy; Plate tectonics; Volcano
+kimya: Chemistry; Periodic table; Laboratory glassware; Chemical reaction
+matematik: Mathematics; Mandelbrot set; Pythagorean theorem; Euclid's Elements
+molekuler_biyoloji_ve_genetik: Molecular biology; Polymerase chain reaction; Chromosome; CRISPR
+yer_bilimleri: Earth science; Structure of Earth; Earthquake; Rock cycle
+# edebiyat_fakultesi
+alman_dili_ve_edebiyati: Johann Wolfgang von Goethe; German literature; Brothers Grimm; Gutenberg Bible
+antropoloji: Anthropology; Lucy (Australopithecus); Ethnography; Cave painting
+arap_dili_ve_edebiyati: Arabic; Arabic calligraphy; One Thousand and One Nights; Arabic alphabet
+arkeoloji: Archaeology; Göbekli Tepe; Excavation (archaeology); Troy
+bilgi_ve_belge_yonetimi: Library; Archive; Library catalog; Library of Alexandria
+bolgesel_ve_ulke_arastirmalari: Area studies; World map; Silk Road; European Union
+cin_dili_ve_edebiyati: Chinese characters; Chinese calligraphy; Journey to the West; Chinese literature
+cin_klasik_calismalari: Confucius; Analects; Four Books and Five Classics; Oracle bone script
+cografya: Geography; Globe; Topographic map; Köppen climate classification
+dilbilim: Linguistics; International Phonetic Alphabet; Rosetta Stone; Language family
+dogu_kulturleri_ve_bolge_arastirmalari: Silk Road; Orientalism; Samarkand; Great Wall of China
+fars_dili_ve_edebiyati: Shahnameh; Persian literature; Hafez; Persian miniature
+felsefe: Philosophy; The School of Athens; Plato; Immanuel Kant
+fransiz_dili_ve_edebiyati: French literature; Victor Hugo; Molière; Académie Française
+halkbilimi: Folklore; Karagöz and Hacivat; Fairy tale; Folk dance
+hititoloji: Hittites; Hattusa; Hittite language; Treaty of Kadesh
+ingiliz_dili_ve_edebiyati: William Shakespeare; English literature; First Folio; Globe Theatre
+ispanyol_dili_ve_edebiyati: Don Quixote; Miguel de Cervantes; Spanish literature; Spanish language
+italyan_dili_ve_edebiyati: Dante Alighieri; Divine Comedy; Italian literature; Petrarch
+japon_dili_ve_edebiyati: The Tale of Genji; Japanese writing system; Haiku; Matsuo Bashō
+kore_dili_ve_edebiyati: Hangul; Sejong the Great; Korean language; Hunminjeongeum
+mutercim_ve_tercumanlik: Translation; Language interpretation; Rosetta Stone; Dictionary
+muzecilik: Museum; Louvre; Museology; British Museum
+psikoloji: Psychology; Sigmund Freud; Human brain; Classical conditioning
+rus_dili_ve_edebiyati: Leo Tolstoy; Fyodor Dostoevsky; Russian literature; Alexander Pushkin
+sanat_tarihi: Art history; Mona Lisa; Hagia Sophia; The Starry Night
+sosyoloji: Sociology; Émile Durkheim; Max Weber; Social network
+sumeroloji: Sumer; Cuneiform; Ziggurat of Ur; Epic of Gilgamesh
+tarih: History; Herodotus; Bayeux Tapestry; Fall of Constantinople
+turk_dili_ve_edebiyati: Orkhon inscriptions; Yunus Emre; Turkish literature; Book of Dede Korkut
+# iktisadi_ve_idari_bilimler_fakultesi
+aktuarya_bilimleri: Actuarial science; Life table; Insurance; Risk
+calisma_ekonomisi_ve_endustri_iliskileri: Labour economics; Trade union; Strike action; Industrial Revolution
+dis_ticaret: International trade; Container ship; Intermodal container; Port of Rotterdam
+ekonometri: Econometrics; Regression analysis; Time series; Linear regression
+enerji_yonetimi: Energy management; Electrical grid; Smart meter; Power station
+girisimcilik: Entrepreneurship; Startup company; Business Model Canvas; Venture capital
+havacilik_yonetimi: Airport; Air traffic control; Airline; Control tower
+iktisat: Economics; Supply and demand; Adam Smith; New York Stock Exchange
+insan_kaynaklari_yonetimi: Human resource management; Job interview; Organizational chart; Recruitment
+isletme: Business administration; Management; Marketing; Factory
+lojistik_yonetimi: Logistics; Warehouse; Forklift; Distribution center
+maliye: Public finance; Tax; Government budget; Central bank
+muhasebe_ve_finans_yonetimi: Accounting; Double-entry bookkeeping; Luca Pacioli; Balance sheet
+sanat_yonetimi: Arts administration; Art museum; Art auction; Art exhibition
+sigortacilik_ve_risk_yonetimi: Insurance; Lloyd's of London; Risk management; Reinsurance
+siyaset_bilimi_ve_kamu_yonetimi: Political science; Parliament; Separation of powers; Election
+uluslararasi_iliskiler: International relations; United Nations; Diplomacy; Peace of Westphalia
+uluslararasi_ticaret_ve_lojistik: Container port; World Trade Organization; Cargo ship; Air cargo
+yenilik_yonetimi: Innovation; Diffusion of innovations; Research and development; Technology adoption life cycle
+yonetim_bilisim_sistemleri: Management information system; Enterprise resource planning; Database; Dashboard (business)
+# hukuk_fakultesi
+deniz_hukuku_ve_stratejisi: United Nations Convention on the Law of the Sea; Exclusive economic zone; Territorial waters; Admiralty law
+hukuk: Law; Lady Justice; Code of Hammurabi; Courtroom
+# egitim_fakultesi
+beden_egitimi_ve_spor_ogretmenligi: Physical education; Gymnastics; Gym; Track and field
+bilgisayar_ve_ogretim_teknolojileri_egitimi: Educational technology; Interactive whiteboard; Scratch (programming language); Computer lab
+din_kulturu_ve_ahlak_bilgisi_ogretmenligi: Religious education; Quran; Ethics; Mosque
+egitim_yonetimi: Educational leadership; School; University; Classroom
+fen_bilgisi_ogretmenligi: Science education; Microscope; Laboratory; Solar System
+ilkogretim_matematik_ogretmenligi: Mathematics education; Abacus; Geometry; Fraction
+ingilizce_ogretmenligi: English as a second or foreign language; English language; Oxford English Dictionary; Language education
+muzik_ogretmenligi: Music education; Musical notation; Piano; Orff Schulwerk
+okul_oncesi_ogretmenligi: Preschool; Kindergarten; Montessori education; Play (activity)
+ozel_egitim_ogretmenligi: Special education; Braille; Sign language; Inclusion (education)
+rehberlik_ve_psikolojik_danismanlik: School counselor; Maslow's hierarchy of needs; Psychotherapy; Career counseling
+resim_is_ogretmenligi: Visual arts education; Drawing; Color wheel; Watercolor painting
+saglik_bilgisi_ogretmenligi: Health education; Hand washing; First aid; Food pyramid (nutrition)
+sinif_ogretmenligi: Primary education; Classroom; Blackboard; Primary school
+sosyal_bilgiler_ogretmenligi: Social studies; Atlas; Citizenship; Map
+turkce_ogretmenligi: Turkish language; Turkish alphabet; Reading; Turkish Language Association
+# tip_ve_saglik_bilimleri
+acil_yardim_ve_afet_yonetimi: Emergency management; Ambulance; Triage; Search and rescue
+beslenme_ve_diyetetik: Nutrition; Dietitian; Vitamin; Mediterranean diet
+cocuk_gelisimi: Child development; Jean Piaget; Play (activity); Infant
+dil_ve_konusma_terapisi: Speech–language pathology; Vocal cords; Stuttering; Larynx
+dis_hekimligi: Dentistry; Human tooth; Dental radiography; Dental braces
+ebelik: Midwifery; Childbirth; Obstetric ultrasonography; Midwife
+eczacilik: Pharmacy; Mortar and pestle; Tablet (pharmacy); Pharmacology
+ergoterapi: Occupational therapy; Assistive technology; Wheelchair; Activities of daily living
+fizyoterapi_ve_rehabilitasyon: Physical therapy; Skeletal muscle; Knee; Exercise
+gerontoloji: Gerontology; Ageing; Population pyramid; Alzheimer's disease
+hemsirelik: Nursing; Florence Nightingale; Intensive care unit; Stethoscope
+nukleer_eczacilik: Nuclear pharmacy; Positron emission tomography; Technetium-99m; Radiopharmaceutical
+odyoloji: Audiology; Ear; Audiogram; Cochlear implant
+perfuzyon: Cardiopulmonary bypass; Heart; Extracorporeal membrane oxygenation; Perfusionist
+saglik_yonetimi: Health administration; Hospital; Health system; Electronic health record
+sosyal_hizmet: Social work; Jane Addams; Community; Welfare
+tip: Medicine; Human heart; Surgery; Stethoscope
+veterinerlik: Veterinary medicine; Veterinarian; Horse; Veterinary surgery
+# mimarlik_fakultesi
+endustriyel_tasarim: Industrial design; Bauhaus; Dieter Rams; Chair
+ic_mimarlik_ve_cevre_tasarimi: Interior design; Interior architecture; Furniture; Lighting design
+kultur_varliklarini_koruma_ve_onarim: Conservation and restoration of cultural property; Fresco; Mosaic; Ephesus
+mimarlik: Architecture; Mimar Sinan; Selimiye Mosque; Fallingwater
+peyzaj_mimarligi: Landscape architecture; Garden; Central Park; Gardens of Versailles
+sehir_ve_bolge_planlama: Urban planning; City; Zoning; Garden city movement
+# guzel_sanatlar_fakultesi
+cizgi_film_ve_animasyon: Animation; Storyboard; Stop motion; Zoetrope
+dijital_tiyatro: Theatre; Motion capture; Stage lighting; Projection mapping
+el_sanatlari: Handicraft; Weaving; Carpet; Pottery
+fotograf: Photography; Camera; View from the Window at Le Gras; Darkroom
+geleneksel_cin_operasi_ve_muzigi: Peking opera; Chinese opera; Erhu; Guzheng
+geleneksel_turk_sanatlari: Ebru; İznik pottery; Ottoman miniature; Islamic calligraphy
+grafik_tasarimi: Graphic design; Typography; Poster; Color theory
+guzel_sanatlar_arastirma: Fine art; Art museum; Art criticism; Las Meninas
+heykel: Sculpture; David (Michelangelo); The Thinker; Bronze sculpture
+kuyumculuk_ve_mucevher_tasarimi: Jewellery; Goldsmith; Ring (jewellery); Lost-wax casting
+mucevherat_ve_degerli_tas_bilimi: Gemology; Diamond; Emerald; Gemstone
+muzik: Music; Orchestra; Violin; Sheet music
+resim: Painting; Oil painting; Easel; Impression, Sunrise
+seramik_ve_cam_tasarimi: Pottery; Glassblowing; Stained glass; Potter's wheel
+tekstil_ve_moda_tasarimi: Fashion design; Sewing machine; Haute couture; Fashion show
+tiyatro_oyunculuk: Acting; Theatre; Konstantin Stanislavski; Theatre of ancient Greece
+# iletisim_fakultesi
+gazetecilik: Journalism; Newspaper; Printing press; Newsroom
+gorsel_iletisim_tasarimi: Communication design; Infographic; Logo; User interface design
+halkla_iliskiler_ve_reklamcilik: Advertising; Public relations; Billboard; Press conference
+radyo_televizyon_ve_sinema: Film; Television studio; Movie camera; Radio broadcasting
+yeni_medya_ve_iletisim: New media; Social media; Smartphone; Podcast
+# ilahiyat_fakultesi
+ilahiyat: Theology; Quran; Süleymaniye Mosque; Al-Ghazali
+# ziraat_fakultesi
+bahce_bitkileri: Horticulture; Orchard; Grafting; Greenhouse
+bitki_koruma: Plant pathology; Integrated pest management; Aphid; Biological pest control
+biyolojik_islah_teknolojisi: Plant breeding; Gregor Mendel; Selective breeding; Hybrid (biology)
+biyosistem_muhendisligi: Agricultural engineering; Irrigation; Precision agriculture; Drip irrigation
+cay_bilimi_ve_teknolojisi: Tea; Camellia sinensis; Tea processing; Tea plantation
+su_urunleri_muhendisligi: Aquaculture; Fish farming; Fishery; Salmon
+tarim_makineleri_ve_teknolojileri_muhendisligi: Tractor; Combine harvester; Agricultural machinery; Plough
+tarla_bitkileri: Wheat; Maize; Crop rotation; Agronomy
+toprak_bilimi_ve_bitki_besleme: Soil science; Soil horizon; Fertilizer; Compost
+tutun_bilimi: Tobacco; Nicotiana tabacum; Cultivation of tobacco; Curing of tobacco
+ziraat_muhendisligi: Agriculture; Agricultural science; Harvest; Terrace (earthworks)
+zootekni: Animal husbandry; Cattle; Sheep; Poultry farming
+# spor_bilimleri_fakultesi
+antrenorluk_egitimi: Coach (sport); Sports periodization; Strength training; Interval training
+beden_egitimi_ve_spor_bilimleri: Sports science; Exercise physiology; Biomechanics; Olympic Games
+buz_ve_kar_dansi_performansi: Ice dance; Figure skating; Ice rink; Figure skate
+futbol_bilimi: Association football; Football pitch; Formation (association football); FIFA World Cup
+geleneksel_cin_savas_sanatlari_wushu: Wushu (sport); Chinese martial arts; Tai chi; Shaolin Monastery
+havacilik_sporlari: Paragliding; Gliding; Parachuting; Hot air ballooning
+rekreasyon: Recreation; Hiking; Camping; National park
+spor_yoneticiligi: Sport management; Stadium; International Olympic Committee; Sports marketing
+# turizm_fakultesi
+gastronomi_ve_mutfak_sanatlari: Gastronomy; Culinary arts; Chef; Turkish cuisine
+kahve_bilimi_ve_muhendisligi: Coffee; Coffee roasting; Espresso; Coffee bean
+konaklama_isletmeciligi: Hotel; Hospitality industry; Hotel manager; Resort
+turizm_isletmeciligi: Tourism; Travel agency; Cappadocia; Ecotourism
+turizm_rehberligi: Tour guide; Ephesus; Cultural tourism; Topkapı Palace
+uluslararasi_kruvaziyer_yonetimi: Cruise ship; Cruise line; Ocean liner; Cruise ship terminal
+yiyecek_icecek_isletmeciligi: Restaurant; Foodservice; Menu; Kitchen brigade
+# meslek_yuksekokullari
+adalet: Court; Courtroom; Judge; Gavel
+agiz_ve_dis_sagligi: Oral hygiene; Dental hygienist; Toothbrush; Dental plaque
+ameliyathane_hizmetleri: Operating theater; Surgical instrument; Asepsis; Surgical technologist
+anestezi: Anesthesia; Anaesthetic machine; Tracheal intubation; Anesthesiology
+aricilik: Beekeeping; Western honey bee; Beehive; Honey
+asansor_teknolojisi: Elevator; Elisha Otis; Escalator; Paternoster lift
+ascilik: Cooking; Chef; Kitchen knife; Kitchen
+atik_yonetimi: Waste management; Recycling; Incineration; Compost
+avcilik_ve_yaban_hayati: Wildlife management; Wildlife; Camera trap; Red deer
+bagcilik: Viticulture; Vineyard; Grape; Vitis vinifera
+bankacilik_ve_sigortacilik: Bank; Automated teller machine; Banknote; Insurance
+basim_ve_yayin_teknolojileri: Printing; Offset printing; Printing press; Movable type
+bilgisayar_destekli_tasarim_ve_animasyon: Computer-aided design; 3D modeling; Computer animation; Blender (software)
+bilgisayar_programciligi: Computer programming; Source code; Programming language; Ada Lovelace
+buro_yonetimi_ve_yonetici_asistanligi: Office; Secretary; Typewriter; Office management
+buyukbas_hayvan_yetistiriciligi: Cattle; Dairy farming; Holstein Friesian; Beef cattle
+cay_tarimi_ve_isleme: Tea plantation; Tea processing; Tea; Black tea
+deniz_ulastirma_ve_isletme: Maritime transport; Cargo ship; Port; Ship's wheel
+dis_ticaret: International trade; Bill of lading; Customs; Intermodal container
+diyaliz: Dialysis (chemistry); Hemodialysis; Kidney; Kidney dialysis
+eczane_hizmetleri: Pharmacy (shop); Pharmacy technician; Medication; Medical prescription
+elektronik_teknolojisi: Electronics; Soldering; Oscilloscope; Breadboard
+elektronorofizyoloji: Electroencephalography; Electromyography; Neuron; Action potential
+evde_hasta_bakimi: Home care; Caregiver; Hospital bed; Palliative care
+fidan_yetistiriciligi: Plant nursery; Seedling; Grafting; Tree planting
+gemi_insaati: Shipyard; Shipbuilding; Dry dock; Keel
+gemi_makineleri_isletme: Marine diesel engine; Engine room; Propeller; Marine engineering
+grafik_tasarimi: Graphic design; Typeface; Adobe Illustrator; Poster
+halkla_iliskiler_ve_tanitim: Public relations; Press release; News conference; Brand
+harita_ve_kadastro: Cadastre; Theodolite; Surveying; Geographic information system
+ilk_ve_acil_yardim: First aid; Paramedic; Cardiopulmonary resuscitation; Automated external defibrillator
+insaat_teknolojisi: Construction; Scaffolding; Crane (machine); Formwork
+is_sagligi_ve_guvenligi: Occupational safety and health; Personal protective equipment; Hard hat; Safety sign
+is_ve_ugrasi_terapisi: Occupational therapy; Hand; Splint (medicine); Art therapy
+laboratuvar_teknolojisi: Laboratory; Centrifuge; Pipette; Spectrophotometry
+lojistik: Logistics; Pallet; Semi-trailer truck; Warehouse
+makine_resim_ve_konstruksiyon: Technical drawing; Engineering drawing; Vernier caliper; Screw thread
+mekatronik: Mechatronics; Stepper motor; Sensor; Pneumatics
+muhasebe_ve_vergi_uygulamalari: Bookkeeping; Ledger; Invoice; Calculator
+nukleer_tip_teknikleri: Nuclear medicine; Gamma camera; Single-photon emission computed tomography; PET-CT
+optisyenlik: Glasses; Optician; Lens; Human eye
+organik_tarim: Organic farming; Compost; Cover crop; Farmers' market
+ortopedik_protez_ve_ortez: Prosthesis; Orthotics; Artificial limb; Human leg
+ozel_guvenlik_ve_koruma: Security guard; Closed-circuit television; Metal detector; Access control
+patoloji_laboratuvar_teknikleri: Histology; Microtome; H&E stain; Pathology
+perfuzyon_teknikleri: Cardiopulmonary bypass; Cardiac surgery; Oxygenator; Circulatory system
+podoloji: Podiatry; Foot; Human gait; Arches of the foot
+polis_meslek_yuksekokulu_dersleri: Police; Fingerprint; Forensic science; Police car
+radyoterapi: Radiation therapy; Linear particle accelerator; Brachytherapy; Medical physics
+rayli_sistemler_elektrik_elektronik_teknolojisi: Overhead line; Railway electrification; Pantograph (transport); Railway signal
+rayli_sistemler_isletmeciligi: Rail transport operations; Train station; Train dispatcher; Rapid transit
+rayli_sistemler_makine_teknolojisi: Locomotive; Bogie; Railway brake; Diesel locomotive
+saglik_kurumlari_isletmeciligi: Hospital; Health care; Clinic; Health insurance
+seracilik: Greenhouse; Hydroponics; Tomato; Polytunnel
+sivil_hava_ulastirma_isletmeciligi: Airport terminal; Airline; Runway; Ground support equipment
+sivil_havacilik_kabin_hizmetleri: Flight attendant; Aircraft cabin; Airliner; Evacuation slide
+sivil_savunma_ve_itfaiyecilik: Firefighter; Fire engine; Civil defense; Fire extinguisher
+sosyal_hizmetler: Social services; Social work; Community centre; Volunteering
+su_urunleri_isletme_teknolojisi: Fish processing; Fish market; Trawling; Aquaculture
+sualti_teknolojisi: Underwater diving; Scuba diving; Remotely operated underwater vehicle; Diving bell
+sut_ve_besi_hayvanciligi: Dairy farming; Milking; Dairy; Feedlot
+tibbi_dokumantasyon_ve_sekreterlik: Medical record; Medical classification; Hospital; Health informatics
+tibbi_goruntuleme_teknikleri: Medical imaging; X-ray; CT scan; Medical ultrasound
+tibbi_laboratuvar_teknikleri: Medical laboratory; Blood test; Microscope; Petri dish
+tibbi_tanitim_ve_pazarlama: Pharmaceutical industry; Pharmaceutical marketing; Medication; Medical device
+tibbi_ve_aromatik_bitkiler: Medicinal plants; Lavandula; Essential oil; Herbal medicine
+turizm_ve_otel_isletmeciligi: Hotel; Receptionist; Tourism; Housekeeping
+turizm_ve_seyahat_hizmetleri: Travel agency; Airline ticket; Tourist attraction; Passport
+ucak_teknolojisi: Aircraft maintenance; Hangar; Turbofan; Landing gear
+un_ve_unlu_mamuller_teknolojisi: Bread; Flour; Bakery; Gristmill
+yasli_bakimi: Elderly care; Nursing home; Old age; Geriatrics
+yat_isletme_ve_yonetimi: Yacht; Marina; Sailing; Yacht charter
+yerel_yonetimler: Local government; City hall; Municipality; Public transport
+# savunma_ve_guvenlik_bilimleri
+acik_kaynak_istihbarati: Open-source intelligence; Satellite imagery; Geolocation; Web search engine
+askeri_havacilik_ve_uzay: Military aviation; Fighter aircraft; Unmanned combat aerial vehicle; Reconnaissance satellite
+askeri_istihbarat_analizi: Military intelligence; Aerial reconnaissance; Signals intelligence; Bletchley Park
+deniz_harp_ve_su_alti_stratejileri: Naval warfare; Submarine; Aircraft carrier; Sonar
+guvenlik_bilimleri_ve_strateji: Security studies; Carl von Clausewitz; Deterrence theory; NATO
+kamu_guvenligi_muhendisligi: Public security; Emergency telephone number; Closed-circuit television; Crowd control
+komuta_kontrol_ve_strateji: Command and control; War room; Military strategy; OODA loop
+patlayici_muhendisligi: Explosive; Dynamite; Alfred Nobel; Drilling and blasting
+psikolojik_harp_ve_sosyal_muhendislik: Psychological warfare; Propaganda; Airborne leaflet propaganda; Social engineering (security)
+savunma_sanayii_stratejileri: Arms industry; Main battle tank; Baykar Bayraktar TB2; Military technology
+savunma_yonetimi_ve_lojistik: Military logistics; Military supply-chain management; Lockheed C-130 Hercules; Convoy
+siber_savunma_ve_elektronik_harp: Electronic warfare; Radar; Cyberwarfare; Radar jamming and deception
+ulusal_guvenlik_arastirmalari: National security; Geopolitics; United Nations Security Council; Intelligence agency
+yurtdisi_cikarlarin_guvenligi_ve_korunmasi: Diplomatic mission; Peacekeeping; Strait of Hormuz; Piracy off the coast of Somalia
+# disiplinlerarasi_alanlar
+akilli_gorsel_isitsel_muhendislik: Computer vision; Microphone; Spectrogram; Digital camera
+akilli_molekuler_muhendislik: Molecular engineering; Protein structure; Molecular machine; Drug design
+akilli_sebeke_bilgi_ve_muhendisligi: Smart grid; Smart meter; Electrical substation; Electric power transmission
+akupunktur_ve_moxibustion: Acupuncture; Moxibustion; Meridian (Chinese medicine); Cupping therapy
+akustik_muhendisligi: Acoustics; Anechoic chamber; Sound; Concert hall
+algoritmik_yonetisim: Algorithm; Government by algorithm; Flowchart; E-government
+artirilmis_gerceklik_muhendisligi: Augmented reality; Head-mounted display; Microsoft HoloLens; Mixed reality
+baglam_muhendisligi: Large language model; Transformer (deep learning architecture); Knowledge graph; Attention (machine learning)
+beyin_bilgisayar_arayuzu: Brain–computer interface; Electroencephalography; Neuron; Electrocorticography
+biyoinformatik: Bioinformatics; DNA sequencing; Phylogenetic tree; Protein Data Bank
+biyoteknik_nanotip: Nanomedicine; Liposome; Nanoparticle; Drug delivery
+blokzincir_ve_web3: Blockchain; Bitcoin; Ethereum; Merkle tree
+dusuk_irtifa_teknolojisi_ve_iha: Unmanned aerial vehicle; Quadcopter; Delivery drone; EVTOL
+ekolojik_restorasyon: Ecological restoration; Reforestation; Wetland; Rewilding
+finansal_teknolojiler: Financial technology; Mobile payment; Contactless payment; Digital banking
+geleneksel_cin_tibbi: Traditional Chinese medicine; Chinese herbology; Compendium of Materia Medica; Yin and yang
+geleneksel_cin_veteriner_hekimligi: Veterinary acupuncture; Horse; Chinese herbology; Veterinary medicine
+hukuk_ve_yapay_zeka_etigi: Ethics of artificial intelligence; Trolley problem; Self-driving car; Facial recognition system
+iklim_teknolojileri_ve_karbon_yakalama: Carbon capture and storage; Direct air capture; Keeling Curve; Climate change mitigation
+ipek_muhendisligi_ve_serikultur: Silk; Sericulture; Bombyx mori; Morus (plant)
+karbon_notr_bilimi_ve_teknolojisi: Carbon neutrality; Carbon cycle; Renewable energy; Greenhouse effect
+kuantum_iletisim_ve_kriptografi: Quantum cryptography; Quantum key distribution; Quantum entanglement; BB84
+kuantum_muhendisligi: Quantum computing; Qubit; Bloch sphere; Dilution refrigerator
+medikal_cihaz_ve_ekipman_muhendisligi: Medical device; Medical ventilator; Infusion pump; Defibrillation
+merkeziyetsiz_finans_defi: Decentralized finance; Smart contract; Ethereum; Cryptocurrency
+metaverse: Metaverse; Virtual reality; Second Life; Virtual world
+mikro_nano_sistemler_ve_mems: MEMS; Photolithography; Cleanroom; Wafer (electronics)
+modelleme_ve_simulasyon: Computer simulation; Computational fluid dynamics; Flight simulator; Agent-based model
+noro_muhendisligi: Neural engineering; Deep brain stimulation; Neuroprosthetics; Human brain
+noro_tasarim: Eye tracking; Neuromarketing; Functional magnetic resonance imaging; Gestalt psychology
+optik_muhendisligi: Optics; Lens; Prism (optics); Optical fiber
+ozurluluk_calismalari: Disability; Wheelchair; Universal design; Braille
+prompt_muhendisligi: Prompt engineering; Large language model; ChatGPT; Natural language processing
+rejeneratif_tip: Regenerative medicine; Stem cell; Tissue engineering; Organoid
+saglik_bilimi_ve_teknolojisi: Health technology; Telehealth; Wearable technology; Health informatics
+saglik_ve_tibbi_guvenlik: Patient safety; Surgical mask; Biosafety level; Pandemic
+siber_fiziksel_sistemler: Cyber-physical system; Internet of things; Industry 4.0; Digital twin
+stratejik_hammadde_ekonomisi: Rare-earth element; Lithium; Cobalt; Critical raw materials
+su_sektoru_ekonomisi_ve_yonetimi: Water resource management; Desalination; Water treatment; Aqueduct (water supply)
+sulak_alan_bilimi_ve_yonetimi: Wetland; Marsh; Ramsar Convention; Mangrove
+tarim_teknolojileri_ve_topraksiz_tarim: Hydroponics; Vertical farming; Aeroponics; Agricultural drone
+ton_os_ekosistemi: Telegram (software); TON (blockchain); Proof of stake; Cryptocurrency wallet
+uzay_madenciligi_ve_lojistigi: Asteroid mining; 433 Eros; Lunar resources; OSIRIS-REx
+uzay_zaman_bilgi_muhendisligi: Global Positioning System; Geographic information system; Satellite navigation; Remote sensing
+uzun_omur_bilimi: Life extension; Telomere; Senescence; Blue zone
+yapay_zeka_destekli_3b_baski: 3D printing; Fused filament fabrication; Generative design; Stereolithography
+yapay_zeka_destekli_nanoteknoloji: Nanotechnology; Atomic force microscopy; Molecular dynamics; Fullerene
+yuksek_guclu_yariiletken_bilimi_ve_muhendisligi: Power semiconductor device; Silicon carbide; Insulated-gate bipolar transistor; Gallium nitride
+# sertifika_programlari
+aws_certified_architect: Cloud computing; Amazon Web Services; Data center; Load balancing (computing)
+cfa_chartered_financial_analyst: Chartered Financial Analyst; Wall Street; Bond (finance); Candlestick chart
+cisco_ccna_ccnp: Router (computing); Network switch; OSI model; Ethernet
+comptia_a_plus_sec_plus: Personal computer; Computer hardware; Random-access memory; Computer security
+delf_dalf_fransizca: French language; Eiffel Tower; Francophonie; Sorbonne University
+goethe_zertifikat_almanca: German language; Goethe-Institut; Brandenburg Gate; Duden
+google_cloud_professional: Google Cloud Platform; Google data centers; Kubernetes; Virtual machine
+itil_v4_foundation: ITIL; IT service management; Help desk; Network operations center
+microsoft_azure_solutions: Microsoft Azure; Cloud computing; Virtualization; Server farm
+pmp_proje_yonetimi: Project management; Gantt chart; Work breakdown structure; Critical path method
+six_sigma_green_black_belt: Six Sigma; Control chart; Ishikawa diagram; Pareto chart
+toefl_ielts_ingilizce: English language; University of Cambridge; Standardized test; Oxford English Dictionary
+# ortak_dersler_ve_yetkinlikler
+bilgi_ontolojisi: Ontology (information science); Semantic network; Tree of Porphyry; Dewey Decimal Classification
+erasmus_ve_global_degisim_programlari: Erasmus Programme; Erasmus; Student exchange program; University of Bologna
+felsefi_sorgulama: Socrates; The Death of Socrates; Socratic method; The Thinker
+finansal_okuryazarlik_ve_yatirim: Financial literacy; Compound interest; Stock market; Coin
+hizli_ogrenme_teknikleri: Mind map; Forgetting curve; Spaced repetition; Flashcard
+liderlik_ve_ekip_yonetimi: Leadership; Teamwork; Rowing (sport); Conducting
+monk_mode_disiplin_sistemi: Monastery; Meditation; Zen; Scriptorium
+muhendislik_ortak_dersleri: Engineering; Calculus; Technical drawing; Slide rule
+muzakere_ve_ikna_sanati: Negotiation; Rhetoric; Handshake; Cicero
+staj_ve_profesyonel_is_hayati_giris: Internship; Résumé; Job interview; Office
+stoisizm_ve_mental_dayaniklilik: Stoicism; Marcus Aurelius; Seneca the Younger; Epictetus
+sun_tzu_stratejik_dusunce: Sun Tzu; The Art of War; Go (game); Terracotta Army
+zaman_yonetimi_ve_uretkenlik: Time management; Pomodoro Technique; Hourglass; Getting Things Done
+zihin_mimarisi: Method of loci; Memory; Hippocampus; Cognitive science

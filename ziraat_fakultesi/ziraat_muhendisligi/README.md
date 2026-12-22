@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tarım](../../assets/lessons/agriculture.webp)](https://tr.wikipedia.org/wiki/Tar%C4%B1m) | [![Tarım bilimi](../../assets/lessons/agricultural_science.webp)](https://tr.wikipedia.org/wiki/Tar%C4%B1m_bilimi) | [![Hasat](../../assets/lessons/harvest.webp)](https://tr.wikipedia.org/wiki/Hasat) | [![Teras](../../assets/lessons/terrace_earthworks.webp)](https://tr.wikipedia.org/wiki/Teras_%28tar%C4%B1m%29) |
+| :---: | :---: | :---: | :---: |
+| **Tarım** | **Tarım bilimi** | **Hasat** | **Teras** |
+<!-- /uaos:atlas -->

@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yapay sinir ağları](../../assets/lessons/artificial_neural_network.webp)](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) | [![Makine öğrenimi](../../assets/lessons/machine_learning.webp)](https://tr.wikipedia.org/wiki/Makine_%C3%B6%C4%9Frenimi) | [![Grafik işlem birimi](../../assets/lessons/graphics_processing_unit.webp)](https://tr.wikipedia.org/wiki/Grafik_i%C5%9Flem_birimi) | [![Derin öğrenme](../../assets/lessons/deep_learning.webp)](https://tr.wikipedia.org/wiki/Derin_%C3%B6%C4%9Frenme) |
+| :---: | :---: | :---: | :---: |
+| **Yapay sinir ağları** | **Makine öğrenimi** | **Grafik işlem birimi** | **Derin öğrenme** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Sınıf Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknolojile
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![İlköğretim](../../../assets/lessons/primary_education.webp)
+
+> **🔎 Kavram Odağı · İlköğretim** — İlköğretim, eğitimin ilk aşamasıdır. Okul öncesi eğitimin ardından gerçekleştirilir. Genellikle çoğu ülkelerde, çocuklar için ilköğretim zorunludur, ancak bu işlem sadece ebeveynlerin isteği ile gerçekleştirilebilir haldedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim)
+>
+> *Görsel: Pontificia Universidad Católica de Chile from Santiago, Chile · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ni%C3%B1os_estudiantes_chilenos.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

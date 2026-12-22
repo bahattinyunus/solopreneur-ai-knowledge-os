@@ -26,6 +26,14 @@ Bu modül, **Nükleer Tıp Teknikleri** (Uygulamalı Sağlık Hizmetleri ve Klin
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Nükleer tıp](../../../assets/lessons/nuclear_medicine.webp)
+
+> **🔎 Kavram Odağı · Nükleer tıp** — Nükleer tıp, canlılara verilen ışın etkin (radyoaktif) maddelerin yaydıkları ışınların özel yöntemler veya aygıtlarla dışarıdan sayımı (parıltı sayımı) ya da görüntü olarak izlenmesi ya da tanımlanması ile tanı konulmasını sağlayan tıp dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%BCkleer_t%C4%B1p)
+>
+> *Görsel: Mco44 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viewer_medecine_nucleaire_keosys.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

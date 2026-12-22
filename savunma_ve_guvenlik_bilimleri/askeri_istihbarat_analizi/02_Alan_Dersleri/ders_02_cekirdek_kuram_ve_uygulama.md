@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Sinyal istihbaratı](../../../assets/lessons/signals_intelligence.webp)
+
+> **🔎 Kavram Odağı · Sinyal istihbaratı** — Sinyal istihbaratı (İngilizce: Signals Intelligence, akronimiyle SIGINT), modern ve yüksek teknolojinin etkin kullanımına dayalı bir bilgi toplama yöntemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sinyal_istihbarat%C4%B1)
+>
+> *Görsel: Matt Crypto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menwith-hill-radomes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

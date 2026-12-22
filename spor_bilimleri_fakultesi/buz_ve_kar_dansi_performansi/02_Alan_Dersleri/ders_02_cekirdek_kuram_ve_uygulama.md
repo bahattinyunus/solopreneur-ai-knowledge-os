@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Buz pateni pisti](../../../assets/lessons/ice_rink.webp)
+
+> **🔎 Kavram Odağı · Buz pateni pisti** — Buz pateni pisti ya da buz pisti, insanların kış sporları veya buz pateni yapabilmesi amacıyla, çeşitli kimyasallar kullanılarak dondurularak sertleştirilmiş bir alandır. Buz pateni eğlence amacıyla yapılmasının yanı sıra, aynı alanda bandy, buz hokeyi, sürat pateni, artistik patinaj gibi yarışma ve buz gösterileri yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Buz_pateni_pisti)
+>
+> *Görsel: Bruin from Columbus, Ohio, U.S.A. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rockefeller-ice.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

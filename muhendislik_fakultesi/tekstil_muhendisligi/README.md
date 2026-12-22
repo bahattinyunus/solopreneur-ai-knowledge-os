@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tekstil](../../assets/lessons/textile.webp)](https://tr.wikipedia.org/wiki/Tekstil) | [![Dokuma tezgâhı](../../assets/lessons/loom.webp)](https://tr.wikipedia.org/wiki/Dokuma_tezg%C3%A2h%C4%B1) | [![Eğirme](../../assets/lessons/spinning_textiles.webp)](https://en.wikipedia.org/wiki/Spinning_%28textiles%29) | [![Tekstil üretimi](../../assets/lessons/textile_manufacturing.webp)](https://tr.wikipedia.org/wiki/Tekstil_%C3%BCretimi) |
+| :---: | :---: | :---: | :---: |
+| **Tekstil** | **Dokuma tezgâhı** | **Eğirme** | **Tekstil üretimi** |
+<!-- /uaos:atlas -->

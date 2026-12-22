@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mühendislik yönetimi](../../assets/lessons/engineering_management.webp)](https://tr.wikipedia.org/wiki/M%C3%BChendislik_y%C3%B6netimi) | [![Tedarik zinciri](../../assets/lessons/supply_chain.webp)](https://tr.wikipedia.org/wiki/Tedarik_zinciri) | [![Proje yönetimi](../../assets/lessons/project_management.webp)](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi) | [![Yöneylem araştırması](../../assets/lessons/operations_research.webp)](https://tr.wikipedia.org/wiki/Y%C3%B6neylem_ara%C5%9Ft%C4%B1rmas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Mühendislik yönetimi** | **Tedarik zinciri** | **Proje yönetimi** | **Yöneylem araştırması** |
+<!-- /uaos:atlas -->

@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Cover crop](../../../assets/lessons/cover_crop.webp)
+
+> **🔎 Kavram Odağı · Cover crop** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Cover_crop)
+>
+> *Görsel: Ethanstuckey · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_cover_crop_of_Tillage_Radish_in_early_November.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

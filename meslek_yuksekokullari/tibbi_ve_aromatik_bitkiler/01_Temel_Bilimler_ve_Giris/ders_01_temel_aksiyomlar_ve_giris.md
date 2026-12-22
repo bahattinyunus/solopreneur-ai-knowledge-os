@@ -15,6 +15,14 @@ Bu modül, **Tıbbi ve Aromatik Bitkiler** disiplinini ayakta tutan temel aksiyo
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Lavanta](../../../assets/lessons/lavandula.webp)
+
+> **🔎 Kavram Odağı · Lavanta** — Lavanta, ballıbabagiller (Lamiaceae) familyasından Lavandula cinsini oluşturan Akdeniz kökenli bitki türlerinin ortak adıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lavanta)
+>
+> *Görsel: User:Fir0002 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Single_lavender_flower02.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

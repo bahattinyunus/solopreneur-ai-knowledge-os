@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Kanvas iş modeli](../../../assets/lessons/business_model_canvas.webp)
+
+> **🔎 Kavram Odağı · Kanvas iş modeli** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Business_model_canvas)
+>
+> *Görsel: Business Model Alchemist and pharma industry · CC BY-SA 1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Business_Model_Canvas.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

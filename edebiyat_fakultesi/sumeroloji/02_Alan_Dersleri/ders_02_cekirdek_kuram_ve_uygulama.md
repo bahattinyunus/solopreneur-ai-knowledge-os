@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Ur Zigguratı](../../../assets/lessons/ziggurat_of_ur.webp)
+
+> **🔎 Kavram Odağı · Ur Zigguratı** — Ur Zigguratı ya da Ur'un Büyük Zigguratı (Sümerce: 𒂍𒋼𒅎𒅍; é-temen-ní-gùru "Etemenniguru", anlamı "temeli korkudan oluşan tapınak") Irak'ın bugünkü Zi Kar bölgesinde yer alan Nasıriye yakınlarındaki antik Sümer şehir devleti Ur'da kurulan Üçüncü Ur Hanedanı'na ait bir ziggurattır. Yapı, Erken Tunç Çağı'nda (MÖ 21. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ur_Ziggurat%C4%B1)
+>
+> *Görsel: Tla2006 at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

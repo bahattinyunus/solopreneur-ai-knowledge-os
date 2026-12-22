@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Laboratory glassware](../../../assets/lessons/laboratory_glassware.webp)
+
+> **🔎 Kavram Odağı · Laboratory glassware** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Laboratory_glassware)
+>
+> *Görsel: Tweenk · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

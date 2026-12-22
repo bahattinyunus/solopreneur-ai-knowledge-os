@@ -16,6 +16,14 @@ Kademe 03 öğrencisi, çekirdek yeterliliklerin üzerine aşağıdaki üç yük
 2. **Pekiştirmeli Öğrenme (RL) ve Hizalama Sistemleri:** Markov Karar Süreçleri (MDP), politika gradyanları (PPO, GRPO), insan geri bildirimiyle pekiştirmeli öğrenme (RLHF / DPO) ve güvenli keşif stratejileri.
 3. **Çok Kipli (Multimodal) ve Üretken Sistemler (GenAI & RAG):** Görsel-dil modelleri (VLM), difüzyon modelleri, hibrit erişim destekli üretim (BM25 + yoğun vektör + yeniden sıralama), bağlam yönetimi ve halüsinasyon azaltma.
 
+<!-- uaos:gorsel -->
+![Derin öğrenme](../../../assets/lessons/deep_learning.webp)
+
+> **🔎 Kavram Odağı · Derin öğrenme** — Derin öğrenme (aynı zamanda derin yapılandırılmış öğrenme, hiyerarşik öğrenme ya da derin makine öğrenmesi) bir veya daha fazla gizli katman içeren yapay sinir ağları ve benzeri makine öğrenme algoritmalarını kapsayan çalışma alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Derin_%C3%B6%C4%9Frenme)
+>
+> *Görsel: Sven Behnke · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Mimari Ödünleşim (Trade-off) Matrisi

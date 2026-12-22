@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Biyoenformatik](../../assets/lessons/bioinformatics.webp)](https://tr.wikipedia.org/wiki/Biyoenformatik) | [![DNA dizileme](../../assets/lessons/dna_sequencing.webp)](https://tr.wikipedia.org/wiki/DNA_dizileme) | [![Filogenetik ağacı](../../assets/lessons/phylogenetic_tree.webp)](https://tr.wikipedia.org/wiki/Filogenetik_a%C4%9Fac%C4%B1) |
+| :---: | :---: | :---: |
+| **Biyoenformatik** | **DNA dizileme** | **Filogenetik ağacı** |
+<!-- /uaos:atlas -->

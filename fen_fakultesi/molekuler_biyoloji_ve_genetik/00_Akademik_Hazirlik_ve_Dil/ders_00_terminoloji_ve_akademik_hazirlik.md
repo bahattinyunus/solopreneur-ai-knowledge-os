@@ -26,6 +26,14 @@ Bu modül, **Moleküler Biyoloji ve Genetik** (Moleküler Bilimler, Eczacılık 
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Moleküler biyoloji](../../../assets/lessons/molecular_biology.webp)
+
+> **🔎 Kavram Odağı · Moleküler biyoloji** — Moleküler biyoloji, canlılardaki olayları moleküler seviyede inceleyen biyoloji dalıdır. Moleküler biyoloji, prokaryotik ve ökaryotik hücre yapılarını ile işlevlerini ve hücreler arasındaki etkileşimi moleküler seviyede laboratuvarda inceleyerek ortaya çıkaran bir bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji)
+>
+> *Görsel: David S. Goodsell & Keren Lasker · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Caulobacter-polar-microdomain.tif)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

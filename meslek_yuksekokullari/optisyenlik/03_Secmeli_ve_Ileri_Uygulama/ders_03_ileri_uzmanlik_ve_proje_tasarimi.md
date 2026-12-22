@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![İnsan gözü](../../../assets/lessons/human_eye.webp)
+
+> **🔎 Kavram Odağı · İnsan gözü** — İnsan gözü, görünür ışığa tepki veren ve görsel bilgilerin, nesneleri görmek, dengeyi korumak ve günlük ritmi korumak gibi çeşitli amaçlarla kullanılmasına izin veren duyusal sinir sisteminin organıdır. Göz yaşayan bir optik cihaz olarak düşünülebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nsan_g%C3%B6z%C3%BC)
+>
+> *Görsel: ROTFLOLEB · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

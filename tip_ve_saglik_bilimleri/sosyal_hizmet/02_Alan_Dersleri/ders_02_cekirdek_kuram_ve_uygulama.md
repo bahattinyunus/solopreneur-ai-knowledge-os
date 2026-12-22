@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Topluluk](../../../assets/lessons/community.webp)
+
+> **🔎 Kavram Odağı · Topluluk** — Topluluk, ortak değerleri paylaşma, aynı mekânda yaşama, benzer yaşama deneyimlerine, ortak çıkarlara sahip olma gibi ortaklıklara sahip insanların (ya da canlıların) meydana getirdiği sosyal birimleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Topluluk)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bigdayout_crowd2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

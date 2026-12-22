@@ -15,6 +15,14 @@ Bu modül, **Erasmus ve Global Değişim Programları** disiplinini ayakta tutan
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Desiderius Erasmus](../../../assets/lessons/erasmus.webp)
+
+> **🔎 Kavram Odağı · Desiderius Erasmus** — Desiderius Erasmus (28 Ekim 1466, Rotterdam - 12 Temmuz 1536, Basel), Kuzey Avrupa Rönesansı'nın önemli Felemenk katolik Augustinian rahibi, felsefeci, klasik edebiyat araştırmacısı, hümanist bilgin ve ilahiyatçı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Desiderius_Erasmus)
+>
+> *Görsel: Hans Holbein the Younger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

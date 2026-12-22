@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![El sanatları](../../assets/lessons/handicraft.webp)](https://tr.wikipedia.org/wiki/El_sanatlar%C4%B1) | [![Dokuma](../../assets/lessons/weaving.webp)](https://tr.wikipedia.org/wiki/Dokuma) | [![Halı](../../assets/lessons/carpet.webp)](https://tr.wikipedia.org/wiki/Hal%C4%B1) | [![Çömlekçilik](../../assets/lessons/pottery.webp)](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik) |
+| :---: | :---: | :---: | :---: |
+| **El sanatları** | **Dokuma** | **Halı** | **Çömlekçilik** |
+<!-- /uaos:atlas -->

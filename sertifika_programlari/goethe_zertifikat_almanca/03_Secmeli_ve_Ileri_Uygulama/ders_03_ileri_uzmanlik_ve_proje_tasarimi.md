@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Duden](../../../assets/lessons/duden.webp)
+
+> **🔎 Kavram Odağı · Duden** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Duden)
+>
+> *Görsel: Konrad Duden · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duden_woerterbuch_iii.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Kohlear implant](../../../assets/lessons/cochlear_implant.webp)
+
+> **🔎 Kavram Odağı · Kohlear implant** — Kohlear implant (KI) orta veya ağır şiddette sensörinöral işitme kaybı olan insanlara sesi modifiye ederek iletmeye yarayan bir nöroprotezdir. KI işitmenin kulak fazının atlanarak elektronik olarak gerçekleşmesini ve iletinin direkt olarak akustik sinire aktarılmasını sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kohlear_implant)
+>
+> *Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0244_CochlearImplant_01.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

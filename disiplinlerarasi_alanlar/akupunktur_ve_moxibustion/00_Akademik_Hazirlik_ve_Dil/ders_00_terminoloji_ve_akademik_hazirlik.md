@@ -26,6 +26,14 @@ Bu modül, **Akupunktur ve Moxibustion** (Klinik Sağlık, Tanı, Tedavi ve Bak�
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Akupunktur](../../../assets/lessons/acupuncture.webp)
+
+> **🔎 Kavram Odağı · Akupunktur** — Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalları üzerinde yer alan özel gözelerin yine GÇT kuramları doğrultusunda iğne, moksa veya masaj yöntemleriyle uyarılarak ilgili organlardaki rahatsızlıkların giderilmesi için kullanılan bir yöntemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Akupunktur)
+>
+> *Görsel: Kyle Hunter (= original uploader Kphunter at en.wikipedia) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acupuncture1-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

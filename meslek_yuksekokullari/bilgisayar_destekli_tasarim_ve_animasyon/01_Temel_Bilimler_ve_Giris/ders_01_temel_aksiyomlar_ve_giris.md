@@ -15,6 +15,14 @@ Bu modül, **Bilgisayar Destekli Tasarım ve Animasyon** disiplinini ayakta tuta
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Üç boyutlu modelleme](../../../assets/lessons/3d_modeling.webp)
+
+> **🔎 Kavram Odağı · Üç boyutlu modelleme** — Üç boyutlu modelleme, bir nesnenin herhangi bir yüzeyinin özel bir yazılım aracılığıyla üç boyutlu matematiksel temsili oluşturma sürecidir. Sürecin sonunda el edilen ürün üç boyutlu model, bu işi yapan kişi ise üç boyut sanatçısı olarak adlandırılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_modelleme)
+>
+> *Görsel: Drummyfish · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hand-painted_house_3D_model_stages.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

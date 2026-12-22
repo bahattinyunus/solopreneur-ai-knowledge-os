@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Reasürans](../../../assets/lessons/reinsurance.webp)
+
+> **🔎 Kavram Odağı · Reasürans** — Reasürans, sigorta şirketlerinin üstlerindeki riskleri tekrar sigortalatarak kendilerini güvence altına alması. Reasürans işinde uzmanlaşan şirketlere ve bu şirketlerde çalışan reasürans konusunda uzman kişilere reasürör denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Reas%C3%BCrans)
+>
+> *Görsel: Rufus46 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koeniginstr._107_Muenchen-8.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Veterinary acupuncture](../../assets/lessons/veterinary_acupuncture.webp)](https://en.wikipedia.org/wiki/Veterinary_acupuncture) | [![At](../../assets/lessons/horse.webp)](https://tr.wikipedia.org/wiki/At) | [![Çin bitki bilimi](../../assets/lessons/chinese_herbology.webp)](https://tr.wikipedia.org/wiki/%C3%87in_bitki_bilimi) | [![Veteriner tıp](../../assets/lessons/veterinary_medicine.webp)](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p) |
+| :---: | :---: | :---: | :---: |
+| **Veterinary acupuncture** | **At** | **Çin bitki bilimi** | **Veteriner tıp** |
+<!-- /uaos:atlas -->

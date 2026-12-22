@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Fulleren](../../../assets/lessons/fullerene.webp)
+
+> **🔎 Kavram Odağı · Fulleren** — Fulleren veya Buckminster fulleren (diğer ismiyle "Buckyballs"), tamamen 60 Karbon atomuyla meydana gelmiş bir tür moleküldür. Küre, silindir veya elipsoit şekillerinde bulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fulleren_%28molek%C3%BCl%29)
+>
+> *Görsel: The original uploader was Mstroeck at English Wikipedia. Later… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C60a.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

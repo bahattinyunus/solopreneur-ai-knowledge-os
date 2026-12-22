@@ -15,6 +15,14 @@ Bu modül, **Seracılık** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Hidroponik](../../../assets/lessons/hydroponics.webp)
+
+> **🔎 Kavram Odağı · Hidroponik** — Hidroponik, toprak kullanmadan su içinde mineral besin çözümleri kullanarak bitki yetiştirme yöntemidir. Hidrokültürün bir alt kümesidir. Kara bitkileri mineral besin solüsyonunda veya perlit, çakıl, mineral yünü, genişletilmiş kil ve hindistan cevizi kabuğu gibi nötr bir ortamda kendi kökleri ile yetiştirilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hidroponik)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hydroponic_onions,_NASA_--_17_June_2004.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

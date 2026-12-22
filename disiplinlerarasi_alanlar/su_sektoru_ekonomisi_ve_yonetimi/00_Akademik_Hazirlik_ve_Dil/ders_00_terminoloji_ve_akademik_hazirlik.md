@@ -26,6 +26,14 @@ Bu modül, **Su Sektörü Ekonomisi ve Yönetimi** (İktisat, Finans, Muhasebe, 
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Su kaynağı](../../../assets/lessons/water_resource_management.webp)
+
+> **🔎 Kavram Odağı · Su kaynağı** — Su kaynağı, örneğin içme suyu veya sulama suyu kaynağı olarak insanlar için yararlı olabilecek doğal su kaynaklarıdır. Yeryüzündeki suyun %97'si tuzlu su ve sadece %3'ü tatlı sudur; tatlı suların da üçte ikisinden biraz fazlası buzullarda ve kutuplardaki buz tabakalarında donmuş hâldedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Su_kayna%C4%9F%C4%B1)
+>
+> *Görsel: Spotter2 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sluis_van_Ooigem_-_2020-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

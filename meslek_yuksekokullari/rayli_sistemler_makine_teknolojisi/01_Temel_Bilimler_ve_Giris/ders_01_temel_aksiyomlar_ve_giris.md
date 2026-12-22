@@ -15,6 +15,14 @@ Bu modül, **Raylı Sistemler Makine Teknolojisi** disiplinini ayakta tutan teme
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Boji](../../../assets/lessons/bogie.webp)
+
+> **🔎 Kavram Odağı · Boji** — Boji, Demiryolu taşıtlarının bir bileşenidir. Görevi tekerleklerin hareketini sağlamak ve taşıtın geri kalan kısmını taşımaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Boji)
+>
+> *Görsel: Ketamin at German Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seitenkipper-Ua4201-Drehgestell.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

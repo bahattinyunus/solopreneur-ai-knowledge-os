@@ -15,6 +15,14 @@ Bu modül, **Yurtdışı Çıkarların Güvenliği ve Korunması** disiplinini a
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Peacekeeping](../../../assets/lessons/peacekeeping.webp)
+
+> **🔎 Kavram Odağı · Peacekeeping** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Peacekeeping)
+>
+> *Görsel: Italian Army Photographer · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Italian_Soldier_UNIFIL_2_Lebanon_2007.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

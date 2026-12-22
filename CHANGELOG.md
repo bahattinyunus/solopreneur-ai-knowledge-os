@@ -3,6 +3,30 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-22 — Görsel atlas: derslerin içinde 1.386 görsel ve kavram notu
+
+### İçerik
+
+- **Ders görselleri**: 360 bölümün her birinin 00–03 kademe derslerine birer kavram görseli
+  ve “🔎 Kavram Odağı” notu yerleştirildi (toplam 1.386 yerleşim, 1.295 ayrı görsel).
+  Görseller Wikimedia Commons'tan, kısa tanımlar Türkçe Vikipedi'den alındı; eser sahibi ve
+  lisans her görselin altında ve `assets/lessons/CREDITS.md` dosyasında yazar.
+- **Bölüm rehberleri**: her bölümün `README.md` dosyasının sonuna “🖼️ Görsel Atlas” eklendi.
+- **Bölüm kapakları**: sitedeki bölüm kapakları konuyla doğrudan ilgili yeni görsellerle değişti.
+
+### Site (`web/`)
+
+- **Görsel atlas** (`/atlas`): bütün ders görselleri fakülte fakülte; arama, büyütme, künye.
+- Bölüm sayfasında “Bu bölümün kavramları”, ana sayfada atlas vitrini, A–Z listesinde küçük kapaklar.
+- Ders okuyucuda görseller çerçeveli şekil olarak, kavram notları kart olarak gösterilir.
+
+### Depo
+
+- `scripts/data/lesson_visual_topics.txt`: her bölüm için dört kavram (konu haritası).
+- `scripts/fetch_lesson_visuals.py`: görselleri ve künyeleri indirir (`assets/lessons/`).
+- `scripts/weave_lesson_visuals.py`: görselleri derslere yerleştirir; `--check` CI'da çalışır.
+- `tests/test_lesson_visuals.py`; yayın akışı görselleri siteyle birlikte `gorsel/` altında yayımlar.
+
 ## 2026-12-22 — Ders notları, haftalık hedef, yazdırma ve bağlantı denetimi
 
 ### Site (`web/`)

@@ -20,6 +20,14 @@
 | **11–12** | OSINT & Doğrulama Laboratuvarı | Tersine görsel arama, uydu kronolojisi, bot/koordineli ağ tespiti | Çok kaynaklı olay doğrulama raporu |
 | **13–14** | Medya Etiği & Hukuku | Kişisel veriler (KVKK/GDPR), telif, algoritmik şeffaflık | Haber odası AI kullanım politikası |
 
+<!-- uaos:gorsel -->
+![Podcast](../../../assets/lessons/podcast.webp)
+
+> **🔎 Kavram Odağı · Podcast** — Podcasting, çoğunlukla dizi hâlindeki sayısal ses ve dijital medya ürünlerinin (radyo programları, videolar vs.) internet üzerinden -genellikle bildirim yoluyla- bilgisayar ve taşınabilir cihazlara (cep telefonu, akıllı telefon, tablet vs.) indirilebilecek şekilde yayınlanması. Bu şekilde indirilmiş dosyalara ise podcast denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Podcast)
+>
+> *Görsel: Casey Fiesler from Atlanta · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Serial_Podcast.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Ağ Kutuplaşması ve Hawkes Nokta Süreçleri

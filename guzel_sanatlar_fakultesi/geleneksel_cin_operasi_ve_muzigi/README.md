@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Pekin operası](../../assets/lessons/peking_opera.webp)](https://tr.wikipedia.org/wiki/Pekin_operas%C4%B1) | [![Çin operası](../../assets/lessons/chinese_opera.webp)](https://tr.wikipedia.org/wiki/%C3%87in_operas%C4%B1) | [![Erhu](../../assets/lessons/erhu.webp)](https://tr.wikipedia.org/wiki/Erhu) | [![Guzheng](../../assets/lessons/guzheng.webp)](https://tr.wikipedia.org/wiki/Guzheng) |
+| :---: | :---: | :---: | :---: |
+| **Pekin operası** | **Çin operası** | **Erhu** | **Guzheng** |
+<!-- /uaos:atlas -->

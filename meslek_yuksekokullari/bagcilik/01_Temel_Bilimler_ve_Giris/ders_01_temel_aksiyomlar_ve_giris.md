@@ -15,6 +15,14 @@ Bu modül, **Bağcılık** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Bağ](../../../assets/lessons/vineyard.webp)
+
+> **🔎 Kavram Odağı · Bağ** — Bağ, sofralık üzüm, kuru üzüm,alkolsüz üzüm suyu ve şarapçılık için üzerinde salkımlar halinde üzüm toplanan üzüm bitkisi asmanın yetiştirildiği yerdir. Bağ üretimi, bilimi, uygulaması ve çalışmasına bağcılık denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ba%C4%9F_%28tar%C4%B1m%29)
+>
+> *Görsel: FrogsLegs71 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vineyards_in_Burgundy_France.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

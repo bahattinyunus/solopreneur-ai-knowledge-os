@@ -15,6 +15,14 @@ Bu modül, **Makine Resim ve Konstrüksiyon** disiplinini ayakta tutan temel aks
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Engineering drawing](../../../assets/lessons/engineering_drawing.webp)
+
+> **🔎 Kavram Odağı · Engineering drawing** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Engineering_drawing)
+>
+> *Görsel: Sven Gleich · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DIN_69893_hsk_63a_drawing.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

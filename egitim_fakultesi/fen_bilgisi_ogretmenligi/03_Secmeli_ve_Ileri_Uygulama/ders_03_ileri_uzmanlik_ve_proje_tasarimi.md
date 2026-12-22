@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Güneş Sistemi](../../../assets/lessons/solar_system.webp)
+
+> **🔎 Kavram Odağı · Güneş Sistemi** — Güneş Sistemi, Güneş'in kütleçekim kuvvetiyle yörüngede tutulan ve çeşitli gök cisimlerinden oluşmuş bir sistemdir. Güneş ve 8 gezegen ile onların doğruluğu onaylanmış 150 uydusu, 5 cüce gezegen (Ceres, Plüton, Eris, Haumea, Makemake) ile onların bilinen toplam 8 uydusu ve çok sayıda küçük Güneş Sistemi cisminden oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi)
+>
+> *Görsel: Omarius257 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Solar_System_True_Color_EN.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

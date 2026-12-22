@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Vitamin](../../../assets/lessons/vitamin.webp)
+
+> **🔎 Kavram Odağı · Vitamin** — Vitamin, bir canlının metabolizmasının düzgün çalışması için küçük miktarlarda ihtiyaç duyduğu temel bir mikro besin olan organik bir moleküldür (veya kimyasal olarak yakından ilişkili bir molekül grubudur, yani vitamerlerdir). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Vitamin)
+>
+> *Görsel: Ragesoss · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

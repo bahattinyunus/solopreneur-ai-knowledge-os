@@ -26,6 +26,14 @@ Bu modül, **Makine Mühendisliği** (Makine, Mekanik, Termodinamik ve İmalat S
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Makine mühendisliği](../../../assets/lessons/mechanical_engineering.webp)
+
+> **🔎 Kavram Odağı · Makine mühendisliği** — Makine mühendisliği, mekanik sistemlerin tasarım, analiz, imalat ve bakımı için mühendislik fiziği ve mühendislik matematiği ilkelerini malzeme bilimi ile birleştiren bir mühendislik dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Simiprof · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mechanical_components.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

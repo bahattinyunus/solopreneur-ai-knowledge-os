@@ -26,6 +26,14 @@ Bu modül, **Dış Ticaret** (İşletme, Yönetim, Strateji, Ticaret ve Lojistik
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Uluslararası ticaret](../../../assets/lessons/international_trade.webp)
+
+> **🔎 Kavram Odağı · Uluslararası ticaret** — Uluslararası ticaret; sermaye, mal ve hizmetlerin uluslararası sınırlar veya bölgeler arasında değişimidir çünkü bu mallara veya hizmetlere ihtiyaç veya istek vardır. Çoğu ülkelerde bu tür ticaret, gayri safi yurtiçi hasılanın (GSYİH) önemli bir kısmıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret)
+>
+> *Görsel: Roylee · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silkroutes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

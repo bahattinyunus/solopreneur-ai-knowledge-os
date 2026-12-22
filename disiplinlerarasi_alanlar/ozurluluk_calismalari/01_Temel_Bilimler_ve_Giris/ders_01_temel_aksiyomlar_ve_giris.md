@@ -15,6 +15,14 @@ Bu modül, **Özürlülük Çalışmaları** disiplinini ayakta tutan temel aksi
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Tekerlekli sandalye](../../../assets/lessons/wheelchair.webp)
+
+> **🔎 Kavram Odağı · Tekerlekli sandalye** — Tekerlekli sandalye; fiziksel bir rahatsızlık ya da engel nedeniyle yürüyemeyen veya kolayca hareket edemeyen kişilerin mobilizasyonu için kullanılan bir araçtır. Çeşitli ölçülerde tekerleklere sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye)
+>
+> *Görsel: File:Man in wheelchair with AFO braces and crutches.jpg: Pagemaker787… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

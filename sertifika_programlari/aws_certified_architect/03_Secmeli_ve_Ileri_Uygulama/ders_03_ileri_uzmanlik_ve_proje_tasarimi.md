@@ -17,6 +17,14 @@
 | **FinOps & Maliyet Mimarisi** | Savings Plans, Spot orkestrasyonu, S3 Intelligent-Tiering ve Graviton (ARM64) | `AWS Cost Explorer`, `Compute Optimizer`, `Karpenter` | %35+ maliyet düşüşlü optimizasyon planı |
 | **Yüksek Ölçekli Serverless & EDA** | Step Functions orkestrasyonu, Idempotency ve EventBridge Pipes | `Lambda`, `Step Functions`, `DynamoDB` | Hata toleranslı Saga işlem akışı |
 
+<!-- uaos:gorsel -->
+![Yük dengeleme](../../../assets/lessons/load_balancing_computing.webp)
+
+> **🔎 Kavram Odağı · Yük dengeleme** — Yük dengeleme; işi, iki ya da daha fazla bilgisayar, işlemci, sabit disk ya da diğer kaynaklar arasında paylaştırma teknolojisidir. Bu teknolojiyi kullanarak en iyi kaynak kullanımı, en yüksek işlem hacmi, en düşük cevap süresi sağlanabilir; oluşabilecek aşırı yüklemeden (overload) kurtulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%BCk_dengeleme)
+>
+> *Görsel: ^demon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elasticsearch_Cluster_August_2014.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak ve Bulut Araç Yığını

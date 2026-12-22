@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Dijital Beşeri Bilimler & Miras** | 3B belgeleme, metin/ağ analizi ve dijital kürasyon | Etkileşimli dijital arşiv |
 | **Kamu & Toplumsal Uygulama** | Sosyal politika, toplumsal müdahale ve eğitim tasarımı | Uygulamalı değerlendirme dosyası |
 
+<!-- uaos:gorsel -->
+![İskenderiye Kütüphanesi](../../../assets/lessons/library_of_alexandria.webp)
+
+> **🔎 Kavram Odağı · İskenderiye Kütüphanesi** — Büyük İskenderiye Kütüphanesi, Antik Dünya'nın en büyük ve en önemli kütüphanelerinden biri. Kütüphane, Müzler'e, sanatın dokuz tanrıçasına adanmış daha geniş bir araştırma enstitüsü olan İskenderiye Müzesi'nin bir parçasıydı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0skenderiye_K%C3%BCt%C3%BCphanesi)
+>
+> *Görsel: O. Von Corven · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

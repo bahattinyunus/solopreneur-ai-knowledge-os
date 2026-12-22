@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Dijital fotoğraf makinesi](../../../assets/lessons/digital_camera.webp)
+
+> **🔎 Kavram Odağı · Dijital fotoğraf makinesi** — Dijital fotoğraf makinesi, fotoğrafları elektronik olarak çeken ve saklayan elektronik bir cihazdır. Geleneksel fotoğraf makinelerinde olduğu gibi fotoğraf filmleri kullanılmaz. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dijital_foto%C4%9Fraf_makinesi)
+>
+> *Görsel: Fir0002 (composite version by Matt57) · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Canon_PowerShot_A95_-_front_and_back.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

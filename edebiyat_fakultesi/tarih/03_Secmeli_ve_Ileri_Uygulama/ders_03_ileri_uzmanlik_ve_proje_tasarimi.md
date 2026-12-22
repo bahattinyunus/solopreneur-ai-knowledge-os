@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Dijital Beşeri Bilimler & Miras** | 3B belgeleme, metin/ağ analizi ve dijital kürasyon | Etkileşimli dijital arşiv |
 | **Kamu & Toplumsal Uygulama** | Sosyal politika, toplumsal müdahale ve eğitim tasarımı | Uygulamalı değerlendirme dosyası |
 
+<!-- uaos:gorsel -->
+![İstanbul'un Fethi](../../../assets/lessons/fall_of_constantinople.webp)
+
+> **🔎 Kavram Odağı · İstanbul'un Fethi** — İstanbul'un Fethi, Kostantiniyye'nin Fethi veya Konstantinopolis'in Düşüşü (Yunanca: Άλωση της Κωνσταντινούπολης), 6 Nisan - 29 Mayıs 1453 tarihleri arasında, 53 gün süren yoğun bir kuşatmanın sonucunda Osmanlı padişahı II. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0stanbul%27un_Fethi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

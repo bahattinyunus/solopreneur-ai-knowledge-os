@@ -20,6 +20,14 @@
 | **11–12** | Güvenlik & Denetim | KMS Envelope Encryption, WAF, GuardDuty, CloudTrail, Config | Çok katmanlı savunma derinliği |
 | **13–14** | Felaket Kurtarma & Çok Bölge | Backup & Restore, Pilot Light, Warm Standby, Active-Active (Route 53) | RPO/RTO Markov dayanıklılık analizi |
 
+<!-- uaos:gorsel -->
+![Veri merkezi](../../../assets/lessons/data_center.webp)
+
+> **🔎 Kavram Odağı · Veri merkezi** — Veri merkezi (İngilizce: data center), bilgisayar sistemleri ile telekomünikasyon ve veri ambarı sistemleri gibi ek sistemleri barındıran bir tesistir. Sunucu odası veya sistem odası olarak da adlandırılan bu tesisler işletmelere ait sunucu ve veri ambarlarının bulunduğu alanlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veri_merkezi)
+>
+> *Görsel: Swilsonmc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Dayanıklılık, DynamoDB Bölümleme ve Felaket Kurtarma

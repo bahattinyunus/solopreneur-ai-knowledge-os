@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Mikroskop](../../../assets/lessons/microscope.webp)
+
+> **🔎 Kavram Odağı · Mikroskop** — Mikroskop (Yunanca: μικρός mikrós, "küçük"; σκοπεῖν skopeîn, "görüntü"), çıplak gözle görülemeyecek kadar küçük cisimlerin birkaç çeşit mercek yardımıyla büyütülerek görüntüsünün incelenmesini sağlayan bir alettir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mikroskop)
+>
+> *Görsel: Ann 2000 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

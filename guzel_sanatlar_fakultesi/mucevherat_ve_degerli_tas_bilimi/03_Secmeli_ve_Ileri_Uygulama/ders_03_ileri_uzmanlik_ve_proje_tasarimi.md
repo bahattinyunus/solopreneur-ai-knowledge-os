@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Değerli taş](../../../assets/lessons/gemstone.webp)
+
+> **🔎 Kavram Odağı · Değerli taş** — Değerli taş (mücevher, kıymetli taş, yarı kıymetli taş veya sadece mücevher de denir), kesildiğinde veya parlatıldığında mücevher veya diğer süs eşyaları yapmak için kullanılan mineral kristal parçasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F)
+>
+> *Görsel: Robert M. Lavinsky / Robert M. Lavinsky · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardinal_gems.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

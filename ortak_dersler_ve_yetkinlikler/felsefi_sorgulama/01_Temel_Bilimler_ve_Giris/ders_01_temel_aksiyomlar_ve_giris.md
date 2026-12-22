@@ -15,6 +15,14 @@ Bu modül, **Felsefi Sorgulama** disiplinini ayakta tutan temel aksiyomları, ka
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Sokrates'in Ölümü](../../../assets/lessons/the_death_of_socrates.webp)
+
+> **🔎 Kavram Odağı · Sokrates'in Ölümü** — Sokrates'in Ölümü, Fransız ressam Jacques-Louis David'in 1787 yılında yaptığı bir yağlı boya tablodur. Bazı Atinalılara karşı düşüncelerini ifade etmesi ve gençlerin ahlakını bozma suçlamaları sonucunda baldıran zehri içirilerek ölüme mahkûm edilen Yunan filozof Sokrates'in ölüm sahnesini temsil eder. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sokrates%27in_%C3%96l%C3%BCm%C3%BC)
+>
+> *Görsel: Jacques-Louis David · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

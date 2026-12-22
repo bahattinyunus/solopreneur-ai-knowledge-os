@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Generative design](../../../assets/lessons/generative_design.webp)
+
+> **🔎 Kavram Odağı · Generative design** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Generative_design)
+>
+> *Görsel: Hartmut Bohnacker · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Generative_Design_Process.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

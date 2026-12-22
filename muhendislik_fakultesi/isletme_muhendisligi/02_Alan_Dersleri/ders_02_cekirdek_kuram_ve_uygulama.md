@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Proje yönetimi](../../../assets/lessons/project_management.webp)
+
+> **🔎 Kavram Odağı · Proje yönetimi** — Proje yönetimi, belirli bir projenin hedef ve amaçlarına ulaşıp bitirilmesi için kaynakların planlanması, organize edilmesi, tedarik edilmesi ve yönetilmesi disiplinidir. Projeler belirli özgün hedef ve amaçlara ulaşmak, faydalı bir değişim getirmek ya da değer katmak için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi)
+>
+> *Görsel: Ninamorrison · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cogs-Baravs-6-Steps-Project-Management_.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

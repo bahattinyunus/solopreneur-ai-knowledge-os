@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sulak alan](../../assets/lessons/wetland.webp)](https://tr.wikipedia.org/wiki/Sulak_alan) | [![Bataklık](../../assets/lessons/marsh.webp)](https://en.wikipedia.org/wiki/Marsh) | [![Ramsar Sözleşmesi](../../assets/lessons/ramsar_convention.webp)](https://tr.wikipedia.org/wiki/Ramsar_S%C3%B6zle%C5%9Fmesi) | [![Mangrov](../../assets/lessons/mangrove.webp)](https://tr.wikipedia.org/wiki/Mangrov) |
+| :---: | :---: | :---: | :---: |
+| **Sulak alan** | **Bataklık** | **Ramsar Sözleşmesi** | **Mangrov** |
+<!-- /uaos:atlas -->

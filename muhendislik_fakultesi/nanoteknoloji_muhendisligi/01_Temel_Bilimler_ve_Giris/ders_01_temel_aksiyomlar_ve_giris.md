@@ -15,6 +15,14 @@ Bu modül, **Nanoteknoloji Mühendisliği** disiplinini ayakta tutan temel aksiy
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Karbon nanotüp](../../../assets/lessons/carbon_nanotube.webp)
+
+> **🔎 Kavram Odağı · Karbon nanotüp** — Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu. Bu oran başka herhangi bir malzemenin sahip olabileceğinden daha büyüktür. Tek katmanlı (tek duvarlı) ya da çok katmanlı (çoklu duvarlı) karbon nanotüpler mevcuttur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp)
+>
+> *Görsel: User Mstroeck on en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Types_of_Carbon_Nanotubes.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Tatil köyü](../../../assets/lessons/resort.webp)
+
+> **🔎 Kavram Odağı · Tatil köyü** — Tatil köyü, genellikle yazın tatil yapmak amacı ile konaklanan çok geniş alan üzerine kurulmuş bir oteldir. Tüm aktivitelerin temiz şehir sınırları içerisinde yapılabilecek özelliklere sahip olması gereklidir. Tatil köyleri içerisinde oteller ve villalar yer alabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tatil_k%C3%B6y%C3%BC)
+>
+> *Görsel: No machine-readable author provided. Chensiyuan assumed (based on… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pyramid_resort_jasper.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

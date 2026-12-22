@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Cerrahi maske](../../assets/lessons/surgical_mask.webp)](https://tr.wikipedia.org/wiki/Cerrahi_maske) | [![Biosafety level](../../assets/lessons/biosafety_level.webp)](https://en.wikipedia.org/wiki/Biosafety_level) | [![Pandemi](../../assets/lessons/pandemic.webp)](https://tr.wikipedia.org/wiki/Pandemi) |
+| :---: | :---: | :---: |
+| **Cerrahi maske** | **Biosafety level** | **Pandemi** |
+<!-- /uaos:atlas -->

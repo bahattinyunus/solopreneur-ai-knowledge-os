@@ -44,3 +44,6 @@ use the editor.
 ## GitHub Pages build
 - The same code is also deployed as a static site from the content repo's `web/` folder: building with `GITHUB_PAGES_BASE=/<repo>/` (see `vite.config.ts`) skips nitro, prerenders every catalogue page and every lesson (read from disk via `UAOS_CONTENT_DIR`, default the folder above `web/`) into `dist/client`, and writes the app shell to `404.html` for other repo files under `/oku/*`. Why: GitHub Pages has no server and serves the site from a sub-path.
 - Never hard-code root-absolute URLs (`href="/…"`, `/favicon.svg`); use `<Link>` or `import.meta.env.BASE_URL`. Read URL search values that change what a prerendered page shows through `useUrlFilter` (`src/lib/static-site.ts`). Why: otherwise links break under the sub-path and filtered URLs fail hydration.
+
+## Lesson illustrations
+- Lesson pictures live in the content repo under `assets/lessons/` (fetched by `scripts/fetch_lesson_visuals.py`, woven into lessons by `scripts/weave_lesson_visuals.py`); the site only reads their manifest through `scripts/generate-catalog.py` into `src/data/atlas/` and builds every address with `lessonImageUrl`. Why: the Pages build serves them from `gorsel/` next to the site, every other build from the repo, and pictures never enter this project's bundle.

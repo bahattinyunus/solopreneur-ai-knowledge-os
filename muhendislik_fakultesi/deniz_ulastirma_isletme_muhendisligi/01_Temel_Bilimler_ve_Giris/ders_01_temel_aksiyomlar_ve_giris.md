@@ -15,6 +15,14 @@ Bu modül, **Deniz Ulaştırma İşletme Mühendisliği** disiplinini ayakta tut
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Köprü üstü](../../../assets/lessons/bridge_nautical.webp)
+
+> **🔎 Kavram Odağı · Köprü üstü** — Köprü üstü, geminin sevk ve idaresinin yapıldığı mahaldir. Seyir, haberleşme ekipmanlarının bulunduğu, üst yapının en üst kısmında bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BC_%C3%BCst%C3%BC)
+>
+> *Görsel: Yanjipy · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bridge_of_Cargo_Ship_in_Port_Everglades.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

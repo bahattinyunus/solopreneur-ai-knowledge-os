@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Bayeux İşlemesi](../../../assets/lessons/bayeux_tapestry.webp)
+
+> **🔎 Kavram Odağı · Bayeux İşlemesi** — Bayeux İşlemesi, (Fransızca: Tapisserie de Bayeux, Eski İngilizce: Baius tæpped) 1066 yılındaki Hastings Muharebesi sonucu Normanlar tarafından ele geçirilen İngiltere'nin tarihini Norman bakış açısıyla anlatan işleme kilim. Asıl ölçüleri 0,5 metreye 70 metre ölçüsündedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bayeux_%C4%B0%C5%9Flemesi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

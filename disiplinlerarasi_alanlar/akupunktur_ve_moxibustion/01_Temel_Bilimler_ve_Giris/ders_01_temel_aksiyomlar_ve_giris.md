@@ -15,6 +15,14 @@ Bu modül, **Akupunktur ve Moxibustion** disiplinini ayakta tutan temel aksiyoml
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Moksibüsyon](../../../assets/lessons/moxibustion.webp)
+
+> **🔎 Kavram Odağı · Moksibüsyon** — Yakı/Moksibüsyon (Çince: 灸; pinyin: jiǔ), kurutulmuş pelin otundan hazırlanan ve uygulamaya uygun akupunktur yuvalarına farklı yöntemlerle ısı vererek sağlığın kazanılmasını sağlayan çok eski bir tedavi yöntemidir. Çin, Tibet, Japonya, Kore, Vietnam ve Moğolistan'ın geleneksel tıbbi sistemlerinde önemli bir rol oynamaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Moksib%C3%BCsyon)
+>
+> *Görsel: Li Tang 李唐 b. ca. 1070 - d. after 1150 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moxibustion_by_Li_Tang.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

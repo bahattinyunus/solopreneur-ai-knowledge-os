@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İtfaiyeci](../../assets/lessons/firefighter.webp)](https://tr.wikipedia.org/wiki/%C4%B0tfaiyeci) | [![İtfaiye aracı](../../assets/lessons/fire_engine.webp)](https://tr.wikipedia.org/wiki/%C4%B0tfaiye_arac%C4%B1) | [![Sivil savunma](../../assets/lessons/civil_defense.webp)](https://tr.wikipedia.org/wiki/Sivil_savunma) | [![Yangın söndürücü](../../assets/lessons/fire_extinguisher.webp)](https://tr.wikipedia.org/wiki/Yang%C4%B1n_s%C3%B6nd%C3%BCr%C3%BCc%C3%BC) |
+| :---: | :---: | :---: | :---: |
+| **İtfaiyeci** | **İtfaiye aracı** | **Sivil savunma** | **Yangın söndürücü** |
+<!-- /uaos:atlas -->

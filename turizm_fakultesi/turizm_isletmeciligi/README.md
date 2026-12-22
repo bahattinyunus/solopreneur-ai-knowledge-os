@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Turizm](../../assets/lessons/tourism.webp)](https://tr.wikipedia.org/wiki/Turizm) | [![Seyahat acentesi](../../assets/lessons/travel_agency.webp)](https://tr.wikipedia.org/wiki/Seyahat_acentesi) | [![Kapadokya](../../assets/lessons/cappadocia.webp)](https://tr.wikipedia.org/wiki/Kapadokya) | [![Ekoturizm](../../assets/lessons/ecotourism.webp)](https://tr.wikipedia.org/wiki/Ekoturizm) |
+| :---: | :---: | :---: | :---: |
+| **Turizm** | **Seyahat acentesi** | **Kapadokya** | **Ekoturizm** |
+<!-- /uaos:atlas -->

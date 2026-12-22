@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Siber fiziksel sistem](../../assets/lessons/cyber_physical_system.webp)](https://tr.wikipedia.org/wiki/Siber_fiziksel_sistem) | [![Nesnelerin interneti](../../assets/lessons/internet_of_things.webp)](https://tr.wikipedia.org/wiki/Nesnelerin_interneti) | [![Fourth Industrial Revolution](../../assets/lessons/industry_4_0.webp)](https://en.wikipedia.org/wiki/Fourth_Industrial_Revolution) | [![Dijital ikiz](../../assets/lessons/digital_twin.webp)](https://tr.wikipedia.org/wiki/Dijital_ikiz) |
+| :---: | :---: | :---: | :---: |
+| **Siber fiziksel sistem** | **Nesnelerin interneti** | **Fourth Industrial Revolution** | **Dijital ikiz** |
+<!-- /uaos:atlas -->

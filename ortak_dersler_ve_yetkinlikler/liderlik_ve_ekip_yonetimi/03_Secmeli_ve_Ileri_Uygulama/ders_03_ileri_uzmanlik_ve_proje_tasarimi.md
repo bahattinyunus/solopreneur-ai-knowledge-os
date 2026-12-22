@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Conducting](../../../assets/lessons/conducting.webp)
+
+> **🔎 Kavram Odağı · Conducting** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Conducting)
+>
+> *Görsel: Unknown photographer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_-_1950s.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

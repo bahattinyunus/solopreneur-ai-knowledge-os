@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nuclear pharmacy](../../assets/lessons/nuclear_pharmacy.webp)](https://en.wikipedia.org/wiki/Nuclear_pharmacy) | [![Pozitron emisyon tomografisi](../../assets/lessons/positron_emission_tomography.webp)](https://tr.wikipedia.org/wiki/Pozitron_emisyon_tomografisi) | [![Technetium-99m](../../assets/lessons/technetium_99m.webp)](https://en.wikipedia.org/wiki/Technetium-99m) | [![Radyofarmasötik](../../assets/lessons/radiopharmaceutical.webp)](https://tr.wikipedia.org/wiki/Radyofarmas%C3%B6tik) |
+| :---: | :---: | :---: | :---: |
+| **Nuclear pharmacy** | **Pozitron emisyon tomografisi** | **Technetium-99m** | **Radyofarmasötik** |
+<!-- /uaos:atlas -->

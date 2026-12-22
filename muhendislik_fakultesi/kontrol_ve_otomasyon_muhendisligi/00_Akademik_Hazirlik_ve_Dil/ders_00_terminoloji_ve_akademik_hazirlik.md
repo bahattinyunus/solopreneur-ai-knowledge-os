@@ -26,6 +26,14 @@ Bu modül, **Kontrol ve Otomasyon Mühendisliği** (Elektrik, Elektronik, Sinyal
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Kontrol teorisi](../../../assets/lessons/control_theory.webp)
+
+> **🔎 Kavram Odağı · Kontrol teorisi** — Kontrol teorisi, kontrol sistemleri mühendisliğinde mühendislik süreçlerinde ve makinelerde sürekli çalışan dinamik sistemlerin kontrolü ile ilgilenen bir matematik alt alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kontrol_teorisi)
+>
+> *Görsel: Dougsim · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Industrial_control_loop.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

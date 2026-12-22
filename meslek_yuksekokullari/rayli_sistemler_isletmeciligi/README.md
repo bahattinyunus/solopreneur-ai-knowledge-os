@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Demiryolu taşımacılığı operasyonları](../../assets/lessons/rail_transport_operations.webp)](https://tr.wikipedia.org/wiki/Demiryolu_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1_operasyonlar%C4%B1) | [![Tren istasyonu](../../assets/lessons/train_station.webp)](https://tr.wikipedia.org/wiki/Tren_istasyonu) | [![Train dispatcher](../../assets/lessons/train_dispatcher.webp)](https://en.wikipedia.org/wiki/Train_dispatcher) | [![Metro](../../assets/lessons/rapid_transit.webp)](https://tr.wikipedia.org/wiki/Metro) |
+| :---: | :---: | :---: | :---: |
+| **Demiryolu taşımacılığı operasyonları** | **Tren istasyonu** | **Train dispatcher** | **Metro** |
+<!-- /uaos:atlas -->

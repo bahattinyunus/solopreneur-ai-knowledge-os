@@ -26,6 +26,14 @@ Bu modül, **Resim** (Mimarlık, Tasarım, Güzel Sanatlar ve Görsel Kültür) 
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Resim](../../../assets/lessons/painting.webp)
+
+> **🔎 Kavram Odağı · Resim** — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir. Resim yapma sanatıyla meşgul kişiler, ressam olarak adlandırılırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Resim)
+>
+> *Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bulut bilişim](../../assets/lessons/cloud_computing.webp)](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim) | [![Amazon Web Services](../../assets/lessons/amazon_web_services.webp)](https://tr.wikipedia.org/wiki/Amazon_Web_Services) | [![Veri merkezi](../../assets/lessons/data_center.webp)](https://tr.wikipedia.org/wiki/Veri_merkezi) | [![Yük dengeleme](../../assets/lessons/load_balancing_computing.webp)](https://tr.wikipedia.org/wiki/Y%C3%BCk_dengeleme) |
+| :---: | :---: | :---: | :---: |
+| **Bulut bilişim** | **Amazon Web Services** | **Veri merkezi** | **Yük dengeleme** |
+<!-- /uaos:atlas -->

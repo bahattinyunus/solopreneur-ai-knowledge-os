@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yer bilimleri](../../assets/lessons/earth_science.webp)](https://tr.wikipedia.org/wiki/Yer_bilimleri) | [![Dünya'nın yapısı](../../assets/lessons/structure_of_earth.webp)](https://tr.wikipedia.org/wiki/D%C3%BCnya%27n%C4%B1n_yap%C4%B1s%C4%B1) | [![Deprem](../../assets/lessons/earthquake.webp)](https://tr.wikipedia.org/wiki/Deprem) | [![Kayaç döngüsü](../../assets/lessons/rock_cycle.webp)](https://tr.wikipedia.org/wiki/Kaya%C3%A7_d%C3%B6ng%C3%BCs%C3%BC) |
+| :---: | :---: | :---: | :---: |
+| **Yer bilimleri** | **Dünya'nın yapısı** | **Deprem** | **Kayaç döngüsü** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Konaklama İşletmeciliği** (Spor Bilimleri, Turizm, Konaklama ve 
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Otel](../../../assets/lessons/hotel.webp)
+
+> **🔎 Kavram Odağı · Otel** — Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir tesistir. Otel odalarında sunulan olanaklar, küçük bir odadaki sıradan bir yataktan; büyük süitlerde daha geniş ve kaliteli yataklar, şifonyer, buzdolabı ve mutfak olanakları, koltuklar, televizyon ve özel banyolar gibi lüks donanımlara kadar değişebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Otel)
+>
+> *Görsel: Terragio67 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

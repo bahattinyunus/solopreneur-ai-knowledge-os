@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Toprak bilimi](../../assets/lessons/soil_science.webp)](https://tr.wikipedia.org/wiki/Toprak_bilimi) | [![Toprak horizonları](../../assets/lessons/soil_horizon.webp)](https://tr.wikipedia.org/wiki/Toprak_horizonlar%C4%B1) | [![Gübre](../../assets/lessons/fertilizer.webp)](https://tr.wikipedia.org/wiki/G%C3%BCbre) | [![Kompost](../../assets/lessons/compost.webp)](https://tr.wikipedia.org/wiki/Kompost) |
+| :---: | :---: | :---: | :---: |
+| **Toprak bilimi** | **Toprak horizonları** | **Gübre** | **Kompost** |
+<!-- /uaos:atlas -->

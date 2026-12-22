@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Akıllı şebeke](../../assets/lessons/smart_grid.webp)](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_%C5%9Febeke) | [![Akıllı sayaç](../../assets/lessons/smart_meter.webp)](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7) | [![Şalt sahası](../../assets/lessons/electrical_substation.webp)](https://tr.wikipedia.org/wiki/%C5%9Ealt_sahas%C4%B1) | [![Elektrik iletim hattı](../../assets/lessons/electric_power_transmission.webp)](https://en.wikipedia.org/wiki/Electric_power_transmission) |
+| :---: | :---: | :---: | :---: |
+| **Akıllı şebeke** | **Akıllı sayaç** | **Şalt sahası** | **Elektrik iletim hattı** |
+<!-- /uaos:atlas -->

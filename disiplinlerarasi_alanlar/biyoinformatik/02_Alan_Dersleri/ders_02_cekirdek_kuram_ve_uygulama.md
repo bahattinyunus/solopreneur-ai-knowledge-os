@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Filogenetik ağacı](../../../assets/lessons/phylogenetic_tree.webp)
+
+> **🔎 Kavram Odağı · Filogenetik ağacı** — Bir filogenetik ağaç veya evrim ağacı, farklı biyolojik türler veya ortak bir atası olan diğer varlıkların arasındaki evrimsel ilişkileri gösteren bir grafik ağaçtır. Bir filogenetik ağaçta, iki dalın ayrıldığı her bir düğüm noktası altsoyların ortak atasını temsil etmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Filogenetik_a%C4%9Fac%C4%B1)
+>
+> *Görsel: Charles Darwin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Darwin_tree.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

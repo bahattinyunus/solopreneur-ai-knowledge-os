@@ -15,6 +15,14 @@ Bu modül, **Metaverse** disiplinini ayakta tutan temel aksiyomları, kavramsal 
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Sanal gerçeklik](../../../assets/lessons/virtual_reality.webp)
+
+> **🔎 Kavram Odağı · Sanal gerçeklik** — Sanal gerçeklik (İngilizce: virtual reality; VR), teknoloji kullanılarak oluşturulan kurgular ile gerçek ve hayalin birleştirilmesidir. Sanal öğrenme ortamları, gelişen teknolojinin eğitim-öğretim ortamlarına dahil edilmesiyle birlikte öğrencilerin öğrenme deneyimlerini zenginleştirmek için tasarlanmış platformlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik)
+>
+> *Görsel: European Space Agency · CC BY-SA 3.0 igo · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reality_check_ESA384313.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

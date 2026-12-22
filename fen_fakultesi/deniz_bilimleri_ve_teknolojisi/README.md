@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Okyanus bilimi](../../assets/lessons/oceanography.webp)](https://tr.wikipedia.org/wiki/Okyanus_bilimi) | [![Mercan resifi](../../assets/lessons/coral_reef.webp)](https://tr.wikipedia.org/wiki/Mercan_resifi) | [![Araştırma gemisi](../../assets/lessons/research_vessel.webp)](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_gemisi) | [![Okyanus akıntısı](../../assets/lessons/ocean_current.webp)](https://tr.wikipedia.org/wiki/Okyanus_ak%C4%B1nt%C4%B1s%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Okyanus bilimi** | **Mercan resifi** | **Araştırma gemisi** | **Okyanus akıntısı** |
+<!-- /uaos:atlas -->

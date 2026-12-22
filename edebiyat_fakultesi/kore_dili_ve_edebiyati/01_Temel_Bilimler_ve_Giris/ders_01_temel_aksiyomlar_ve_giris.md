@@ -15,6 +15,14 @@ Bu modül, **Kore Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomlar
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Sejong](../../../assets/lessons/sejong_the_great.webp)
+
+> **🔎 Kavram Odağı · Sejong** — Sejong (Korece: 세종; Hanja: 世宗; 15 Mayıs 1397 – 30 Mart 1450), kişisel adıyla Yi To (이도; 李祹), yaygın olarak Büyük Sejong (세종대왕; 世宗大王), Kore'nin Joseon Hanedanı'nın dördüncü hükümdarıdır ve Kore tarihinin en önemli hükümdarlarından biri olarak kabul edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sejong)
+>
+> *Görsel: Bank of Korea · South Korean currency · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10000_won_banknote_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

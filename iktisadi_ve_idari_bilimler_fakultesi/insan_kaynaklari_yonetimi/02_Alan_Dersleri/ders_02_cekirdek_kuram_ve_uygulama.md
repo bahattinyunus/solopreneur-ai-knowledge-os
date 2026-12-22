@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Organizational chart](../../../assets/lessons/organizational_chart.webp)
+
+> **🔎 Kavram Odağı · Organizational chart** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Organizational_chart)
+>
+> *Görsel: S.s.kulkarni9090 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Departments_in_advertising_agencies.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **TOEFL & IELTS İngilizce** (TOEFL iBT & IELTS Academic İngilizce Y
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![İngilizce](../../../assets/lessons/english_language.webp)
+
+> **🔎 Kavram Odağı · İngilizce** — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır. İngilizce iletişim, bilim, ticaret, havacılık, eğlence, radyo ve diplomasi alanlarında egemen uluslararası yardımcı dildir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+>
+> *Görsel: Source file: Canuckguy This file: Svenskbygderna (talk) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_language_distribution.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

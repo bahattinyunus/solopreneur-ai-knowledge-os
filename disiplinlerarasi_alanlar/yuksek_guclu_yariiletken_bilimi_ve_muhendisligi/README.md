@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Power semiconductor device](../../assets/lessons/power_semiconductor_device.webp)](https://en.wikipedia.org/wiki/Power_semiconductor_device) | [![Silisyum karbür](../../assets/lessons/silicon_carbide.webp)](https://tr.wikipedia.org/wiki/Silisyum_karb%C3%BCr) | [![IGBT](../../assets/lessons/insulated_gate_bipolar_transistor.webp)](https://tr.wikipedia.org/wiki/IGBT) | [![Gallium nitride](../../assets/lessons/gallium_nitride.webp)](https://en.wikipedia.org/wiki/Gallium_nitride) |
+| :---: | :---: | :---: | :---: |
+| **Power semiconductor device** | **Silisyum karbür** | **IGBT** | **Gallium nitride** |
+<!-- /uaos:atlas -->

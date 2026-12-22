@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bilgisayar destekli tasarım](../../assets/lessons/computer_aided_design.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_destekli_tasar%C4%B1m) | [![Üç boyutlu modelleme](../../assets/lessons/3d_modeling.webp)](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_modelleme) | [![Bilgisayar animasyonu](../../assets/lessons/computer_animation.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_animasyonu) | [![Blender](../../assets/lessons/blender_software.webp)](https://tr.wikipedia.org/wiki/Blender_%28yaz%C4%B1l%C4%B1m%29) |
+| :---: | :---: | :---: | :---: |
+| **Bilgisayar destekli tasarım** | **Üç boyutlu modelleme** | **Bilgisayar animasyonu** | **Blender** |
+<!-- /uaos:atlas -->

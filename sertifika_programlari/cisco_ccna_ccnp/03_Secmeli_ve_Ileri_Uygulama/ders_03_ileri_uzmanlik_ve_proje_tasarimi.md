@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İleri / Profesyonel Seviye** | Associate/Foundation sonrası mimari/uzman seviye geçiş | Gerçek dünya vaka dokümanı |
 | **Sürekli Eğitim & Yenileme** | PDU/CPE kredileri ve güncel sürüm takibi | Yıllık güncelleme notları |
 
+<!-- uaos:gorsel -->
+![Ethernet](../../../assets/lessons/ethernet.webp)
+
+> **🔎 Kavram Odağı · Ethernet** — Ethernet, kablolu veri ağları için yazılım (protokoller, vb.) ve donanım (kablolar, dağıtıcılar, ağ kartları, vb.) belirleyen, başlangıçta yerel alan ağları (LAN'lar) için tasarlanmış olan ve bu nedenle LAN teknolojisi olarak da adlandırılan bir teknolojidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ethernet)
+>
+> *Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ethernet_connector.webp)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

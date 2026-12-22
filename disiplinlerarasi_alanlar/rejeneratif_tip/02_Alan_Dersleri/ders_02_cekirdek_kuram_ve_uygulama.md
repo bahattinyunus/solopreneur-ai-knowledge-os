@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Doku mühendisliği](../../../assets/lessons/tissue_engineering.webp)
+
+> **🔎 Kavram Odağı · Doku mühendisliği** — Doku mühendisliği, hücreler, mühendislik, malzeme yöntemlerinin bir bileşimini ve farklı tipteki biyolojik dokuları onarmak, sürdürmek, iyileştirmek veya değiştirmek için uygun biyokimyasal ve fizikokimyasal faktörlerlerle birlikte kullanan bir biyomedikal mühendisliği dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Doku_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Annaisasp · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tissue_Engineering.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

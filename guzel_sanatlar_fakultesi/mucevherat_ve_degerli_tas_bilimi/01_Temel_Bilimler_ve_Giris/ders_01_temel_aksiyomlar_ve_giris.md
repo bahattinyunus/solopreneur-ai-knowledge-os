@@ -15,6 +15,14 @@ Bu modül, **Mücevherat ve Değerli Taş Bilimi** disiplinini ayakta tutan teme
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Elmas](../../../assets/lessons/diamond.webp)
+
+> **🔎 Kavram Odağı · Elmas** — Elmas, bilinen en sert maddelerden biridir ve değerli bir taştır. Karbon elementinin bir modifikasyonu grafit, diğeri ise elmastır. Elmasın saf karbon olduğu ilk olarak Fransız kimyacı Lavoisier tarafından keşfedilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elmas)
+>
+> *Görsel: Aurelienreys · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diamant_gisements.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

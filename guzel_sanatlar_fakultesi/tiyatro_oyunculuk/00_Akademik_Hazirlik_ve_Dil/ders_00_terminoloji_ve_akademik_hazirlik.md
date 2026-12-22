@@ -26,6 +26,14 @@ Bu modül, **Tiyatro ve Oyunculuk** (Mimarlık, Tasarım, Güzel Sanatlar ve Gö
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Oyunculuk](../../../assets/lessons/acting.webp)
+
+> **🔎 Kavram Odağı · Oyunculuk** — Oyunculuk ve acting bir hikayenin bir aktör tarafından canlandırılması ve anlatılmasıdır. Oyuncu tiyatroda, televizyonda, filmde, radyoda veya herhangi bir başka ortamda bir karakteri benimser, mimesis modunu kullanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Oyunculuk)
+>
+> *Görsel: Geert Van Handenhove · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Contios_en_de_Nachtvorst_-_GVH_(81).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

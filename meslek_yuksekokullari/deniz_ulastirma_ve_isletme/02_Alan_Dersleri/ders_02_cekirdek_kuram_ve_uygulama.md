@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Liman](../../../assets/lessons/port.webp)
+
+> **🔎 Kavram Odağı · Liman** — Liman; gemi, tekne gibi deniz araçlarının park yeri, gemilerin konteyner ve kargolarını boşaltıp yüklediği ticaret merkezi, vinç barındıran ve genellikle gümrük de bulunduran mekanlardır. Özellikle Demiryolu ve kara yolu çıkış yerleriyle kesişir. Ekonomik olarak gelişmiş yerlerde kuruludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Liman)
+>
+> *Görsel: Maureen from Buffalo, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

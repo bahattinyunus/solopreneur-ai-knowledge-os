@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Gıda işleme](../../../assets/lessons/food_processing.webp)
+
+> **🔎 Kavram Odağı · Gıda işleme** — Gıda işleme, tarımsal veya hayvani besin hammaddelerinin gıdaya ya da daha evvel tüketilebilir gıda haline getirilmiş maddelerin başka bir gıda maddesine dönüştürülmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C4%B1da_i%C5%9Fleme)
+>
+> *Görsel: No machine-readable author provided. MatthiasKabel assumed (based on… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Production_of_cheese_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

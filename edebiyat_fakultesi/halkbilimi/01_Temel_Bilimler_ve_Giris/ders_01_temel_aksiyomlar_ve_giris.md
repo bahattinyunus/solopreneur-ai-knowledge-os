@@ -15,6 +15,14 @@ Bu modül, **Halkbilimi** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Karagöz ve Hacivat](../../../assets/lessons/karagoz_and_hacivat.webp)
+
+> **🔎 Kavram Odağı · Karagöz ve Hacivat** — Karagöz ve Hacivat, taklide ve karşılıklı konuşmaya dayanan, iki boyutlu tasvirlerle bir perdede oynatılan gölge oyunudur. Karagöz oynatıcısına kurgusal, hayali denir. Yardımcıları çırak, yardak, dayrezen, sandıkkardır. Oyunda konuşmaların değişmesi baş hareketleriyle yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Karag%C3%B6z_ve_Hacivat)
+>
+> *Görsel: Francesco Bini · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_karag%C3%B6z_e_hacivat_(protagonista_e_antagonista)_02.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

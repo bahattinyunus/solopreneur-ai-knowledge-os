@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Deniz harbi](../../assets/lessons/naval_warfare.webp)](https://tr.wikipedia.org/wiki/Deniz_harbi) | [![Denizaltı](../../assets/lessons/submarine.webp)](https://tr.wikipedia.org/wiki/Denizalt%C4%B1) | [![Uçak gemisi](../../assets/lessons/aircraft_carrier.webp)](https://tr.wikipedia.org/wiki/U%C3%A7ak_gemisi) | [![Sonar](../../assets/lessons/sonar.webp)](https://tr.wikipedia.org/wiki/Sonar) |
+| :---: | :---: | :---: | :---: |
+| **Deniz harbi** | **Denizaltı** | **Uçak gemisi** | **Sonar** |
+<!-- /uaos:atlas -->

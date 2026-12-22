@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İpek](../../assets/lessons/silk.webp)](https://tr.wikipedia.org/wiki/%C4%B0pek) | [![İpek böcekçiliği](../../assets/lessons/sericulture.webp)](https://tr.wikipedia.org/wiki/%C4%B0pek_b%C3%B6cek%C3%A7ili%C4%9Fi) | [![İpek böceği](../../assets/lessons/bombyx_mori.webp)](https://tr.wikipedia.org/wiki/%C4%B0pek_b%C3%B6ce%C4%9Fi) | [![Dut](../../assets/lessons/morus_plant.webp)](https://tr.wikipedia.org/wiki/Dut) |
+| :---: | :---: | :---: | :---: |
+| **İpek** | **İpek böcekçiliği** | **İpek böceği** | **Dut** |
+<!-- /uaos:atlas -->

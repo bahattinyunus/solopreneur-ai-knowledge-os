@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Yelkencilik](../../../assets/lessons/sailing.webp)
+
+> **🔎 Kavram Odağı · Yelkencilik** — Yelken veya yelkencilik, yelken kullanarak, su üzerinde tekne ile yol alma yöntemi. Spor ve gezi amaçlı olarak yapılabilir. Uluslararası çaptaki en üst düzey yönetim organı Uluslararası Yelken Federasyonu (kısaca ISAF)'tır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yelkencilik)
+>
+> *Görsel: RThiele · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Regattafeld_vor_Laboe.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

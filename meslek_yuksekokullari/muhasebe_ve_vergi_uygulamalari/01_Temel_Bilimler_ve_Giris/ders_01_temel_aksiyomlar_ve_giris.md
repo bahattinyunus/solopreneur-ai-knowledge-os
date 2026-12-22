@@ -15,6 +15,14 @@ Bu modül, **Muhasebe ve Vergi Uygulamaları** disiplinini ayakta tutan temel ak
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Fatura](../../../assets/lessons/invoice.webp)
+
+> **🔎 Kavram Odağı · Fatura** — Fatura, satıcı firma tarafından alıcı firma adına tanzim edilen, mal veya hizmetin satıldığını gösteren bir belgedir. Genel olarak fatura içeriği aşağıdaki hususları içerir: Düzenlendiği dilde fatura başlığı, Satıcı ve alıcı firmanın ticari ismi/unvanı, adresi, kaşesi, imzası ve fatura miktarının, örneğin katma değer vergisi… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fatura)
+>
+> *Görsel: G. Courveille 1925 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G._Courveille_Facture_de_1925.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

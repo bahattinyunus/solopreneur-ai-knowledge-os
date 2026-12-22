@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sağlık yönetimi](../../assets/lessons/health_administration.webp)](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_y%C3%B6netimi) | [![Hastane](../../assets/lessons/hospital.webp)](https://tr.wikipedia.org/wiki/Hastane) | [![Sağlık hizmeti sistemi](../../assets/lessons/health_system.webp)](https://en.wikipedia.org/wiki/Health_system) | [![Electronic health record](../../assets/lessons/electronic_health_record.webp)](https://en.wikipedia.org/wiki/Electronic_health_record) |
+| :---: | :---: | :---: | :---: |
+| **Sağlık yönetimi** | **Hastane** | **Sağlık hizmeti sistemi** | **Electronic health record** |
+<!-- /uaos:atlas -->

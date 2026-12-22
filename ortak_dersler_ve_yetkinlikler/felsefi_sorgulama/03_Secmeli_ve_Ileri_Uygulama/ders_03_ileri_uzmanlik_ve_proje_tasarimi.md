@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Düşünen Adam](../../../assets/lessons/the_thinker.webp)
+
+> **🔎 Kavram Odağı · Düşünen Adam** — Düşünen Adam (Fransızca: Le Penseur), Fransız heykeltıraş Auguste Rodin tarafından üretilmiş sanat eseri. Dünyanın en ünlü heykellerinden birisi olan eser, genellikle felsefi düşünceyi anlatan bir simge olarak kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnen_Adam)
+>
+> *Görsel: Kaisching · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

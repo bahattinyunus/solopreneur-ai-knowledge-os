@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tıp](../../assets/lessons/medicine.webp)](https://tr.wikipedia.org/wiki/T%C4%B1p) | [![Kalp](../../assets/lessons/human_heart.webp)](https://tr.wikipedia.org/wiki/Kalp) | [![Cerrahi](../../assets/lessons/surgery.webp)](https://tr.wikipedia.org/wiki/Cerrahi) | [![Stetoskop](../../assets/lessons/stethoscope.webp)](https://tr.wikipedia.org/wiki/Stetoskop) |
+| :---: | :---: | :---: | :---: |
+| **Tıp** | **Kalp** | **Cerrahi** | **Stetoskop** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Din Kültürü ve Ahlak Bilgisi Öğretmenliği** (Eğitim Bilimler
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Kur'an](../../../assets/lessons/quran.webp)
+
+> **🔎 Kavram Odağı · Kur'an** — Kur'an (Arapça: القرآن) veya Müslümanlarca kullanılan adıyla Kur'an-ı Kerim (Arapça: قُرْآنِ کَرٖیمْ), Müslüman inancına göre, yaklaşık 23 yıllık bir süreçte âyetleri Allah tarafından Cebrâil adındaki melek aracılığıyla Muhammed'e parça parça vahiyler hâlinde indirilen bir kutsal kitaptır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kur%27an)
+>
+> *Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

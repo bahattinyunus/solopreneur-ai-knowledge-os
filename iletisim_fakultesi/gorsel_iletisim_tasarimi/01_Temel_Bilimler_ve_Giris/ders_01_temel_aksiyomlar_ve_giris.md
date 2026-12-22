@@ -15,6 +15,14 @@ Bu modül, **Görsel İletişim Tasarımı** disiplinini ayakta tutan temel aksi
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![İnfografik](../../../assets/lessons/infographic.webp)
+
+> **🔎 Kavram Odağı · İnfografik** — Bilgilendirme grafikleri ya da infografikler; bilgi, veri ve bilgi birikimlerini görsel olarak sergileyen grafiklerdir. Bu grafikler çok karışık konuları işaretler, haritalar ve teknik yazarlık ile çok kolay ve açıklayıcı bir şekilde sergiler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nfografik)
+>
+> *Görsel: Sameboat · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Washington_Metro_diagram_sb.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

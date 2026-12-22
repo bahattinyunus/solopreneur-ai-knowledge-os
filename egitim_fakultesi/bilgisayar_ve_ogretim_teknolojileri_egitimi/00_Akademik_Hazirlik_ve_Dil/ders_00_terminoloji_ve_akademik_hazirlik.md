@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; **Öğretim Tasarımı (Instructional Design)**, **Bilişsel Psikoloji**, **Öğrenme Analitiği (Learning Analytics)** ve **Eğitim Teknolojileri Standartları**nın ortak iki dilli (TR/EN) sözlüğünü kazandırır. Amaç, öğrenciyi yalnızca yazılım bilen bir teknisyenden, **insan öğrenmesini mühendislik ve pedagojiyle tasarlayan eğitim teknolojisi mimarına** dönüştürmektir.
 
+<!-- uaos:gorsel -->
+![Eğitim teknolojisi](../../../assets/lessons/educational_technology.webp)
+
+> **🔎 Kavram Odağı · Eğitim teknolojisi** — Eğitim teknolojisi "eğitim bilimleri" ailesinde yer almakla birlikte bilgisayar bilimleri, dizge kuramı, bilişsel bilimler, psikoloji, toplumbilim ve diğer bazı bilim dallarından beslenen, kendine has özellikleri olan, çoklu disiplin bir bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/E%C4%9Fitim_teknolojisi)
+>
+> *Görsel: svonog · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interactive_whiteboard_at_CeBIT_2007.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek BÖTE ve Öğretim Tasarımı Terminolojisi (TR / EN Sözlük)

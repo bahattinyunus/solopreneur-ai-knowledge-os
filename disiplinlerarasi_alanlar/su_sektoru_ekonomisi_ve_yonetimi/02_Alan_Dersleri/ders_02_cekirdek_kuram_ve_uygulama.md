@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Su arıtma](../../../assets/lessons/water_treatment.webp)
+
+> **🔎 Kavram Odağı · Su arıtma** — Su arıtması, belirli bir son kullanım için daha kabul edilebilir hale getirmek için su kalitesini artıran herhangi bir işlemdir. Son kullanım içme suyu, endüstriyel su temini, sulama, nehir akışı bakımı, su rekreasyonu veya güvenli bir şekilde çevreye iade edilmesi dahil olmak üzere diğer birçok kullanım olabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Su_ar%C4%B1tma)
+>
+> *Görsel: AgnosticPreachersKid · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dalecarlia_Water_Treatment_Plant.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

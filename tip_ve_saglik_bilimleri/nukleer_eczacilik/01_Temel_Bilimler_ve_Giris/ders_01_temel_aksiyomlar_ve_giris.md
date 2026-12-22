@@ -15,6 +15,14 @@ Bu modül, **Nükleer Eczacılık** disiplinini ayakta tutan temel aksiyomları,
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Pozitron emisyon tomografisi](../../../assets/lessons/positron_emission_tomography.webp)
+
+> **🔎 Kavram Odağı · Pozitron emisyon tomografisi** — Pozitron emisyon tomografisi (İngilizce: positron emission tomography, kısaca PET) adı verilen ve damar yolu ile enjekte edilen metabolik radyoaktif ajanların biriktiği normal veya patolojik dokuları görüntüleyen bir sintigrafi ve tomografi tekniği. Genel anlamda metabolik veya fonksiyonel görüntüleme için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pozitron_emisyon_tomografisi)
+>
+> *Görsel: Spacecoastcreative · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Positron_emission_tomography.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

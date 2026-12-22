@@ -28,7 +28,7 @@ function staticPages(): { path: string }[] {
   // Stay well below hosting file limits even if the catalogue grows unexpectedly.
   const maxPages = 10_000;
   const dir = new URL("./src/data/faculties/", import.meta.url);
-  const paths = ["/", "/bolumler", "/fakulteler", "/monograflar", "/panteon", "/metodoloji", "/rotalar", "/masam"];
+  const paths = ["/", "/bolumler", "/fakulteler", "/monograflar", "/panteon", "/metodoloji", "/rotalar", "/masam", "/atlas"];
   for (const file of readdirSync(dir)) {
     if (!file.endsWith(".json")) continue;
     const faculty = file.slice(0, -".json".length);

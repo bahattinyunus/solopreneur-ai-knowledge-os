@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Polis](../../assets/lessons/police.webp)](https://tr.wikipedia.org/wiki/Polis) | [![Parmak izi](../../assets/lessons/fingerprint.webp)](https://tr.wikipedia.org/wiki/Parmak_izi) | [![Adli bilimler](../../assets/lessons/forensic_science.webp)](https://tr.wikipedia.org/wiki/Adli_bilimler) | [![Polis arabası](../../assets/lessons/police_car.webp)](https://tr.wikipedia.org/wiki/Polis_arabas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Polis** | **Parmak izi** | **Adli bilimler** | **Polis arabası** |
+<!-- /uaos:atlas -->

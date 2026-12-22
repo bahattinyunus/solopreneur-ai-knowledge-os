@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Ağaç dikimi](../../../assets/lessons/tree_planting.webp)
+
+> **🔎 Kavram Odağı · Ağaç dikimi** — Ağaç dikimi, genellikle arborikültür, odun üretimi, toprak ıslahı veya peyzaj amacıyla ağaç fidelerinin dikilmesi işlemidir. Ağaçlar, hava kalitesini, iklimi iyileştirerek, suyu muhafaza ederek, toprağı koruyarak ve yaban hayatını destekleyerek uzun süreler boyunca çevrelerine katkıda bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7_dikimi)
+>
+> *Görsel: Dewi · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tree_planting_-_geograph.org.uk_-_389349.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

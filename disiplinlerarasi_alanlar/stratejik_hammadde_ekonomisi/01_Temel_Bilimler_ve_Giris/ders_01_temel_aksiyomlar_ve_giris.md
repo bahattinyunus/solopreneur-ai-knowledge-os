@@ -15,6 +15,14 @@ Bu modül, **Stratejik Hammadde Ekonomisi** disiplinini ayakta tutan temel aksiy
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Lityum](../../../assets/lessons/lithium.webp)
+
+> **🔎 Kavram Odağı · Lityum** — Lityum, sembolü Li atom numarası 3 olan kimyasal elementtir. Periyodik tabloda 1. grupta alkali metal olarak bulunur ve yoğunluğu en düşük olan metaldir. Lityum, yüksek reaktifliğinden dolayı doğada saf hâlde bulunmaz. Yumuşak ve gümüşümsü beyaz metaldir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lityum)
+>
+> *Görsel: AdvancedTinkering · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon,_dark_background.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

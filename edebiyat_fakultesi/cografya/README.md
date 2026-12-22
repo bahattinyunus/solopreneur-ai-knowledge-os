@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Coğrafya](../../assets/lessons/geography.webp)](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) | [![Yer küresi](../../assets/lessons/globe.webp)](https://tr.wikipedia.org/wiki/Yer_k%C3%BCresi) | [![Topoğrafik harita](../../assets/lessons/topographic_map.webp)](https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita) | [![Köppen iklim sınıflandırması](../../assets/lessons/koppen_climate_classification.webp)](https://tr.wikipedia.org/wiki/K%C3%B6ppen_iklim_s%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Coğrafya** | **Yer küresi** | **Topoğrafik harita** | **Köppen iklim sınıflandırması** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Radyoterapi** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Doğrusal parçacık hızlandırıcı](../../../assets/lessons/linear_particle_accelerator.webp)
+
+> **🔎 Kavram Odağı · Doğrusal parçacık hızlandırıcı** — Doğrusal parçacık hızlandırıcı, yüklü atomaltı parçacıkları ya da iyonları, doğrusal bir ışın hattı boyunca uygulanan birtakım salınımlı elektrik potansiyelleriyle hızlandıran bir tür parçacık hızlandırıcıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Do%C4%9Frusal_par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1)
+>
+> *Görsel: jjron · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aust.-Synchrotron,-Linac,-14.06.2007.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

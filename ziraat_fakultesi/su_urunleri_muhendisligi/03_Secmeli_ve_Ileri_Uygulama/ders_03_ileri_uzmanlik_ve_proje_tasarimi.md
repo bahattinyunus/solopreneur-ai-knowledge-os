@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Somon](../../../assets/lessons/salmon.webp)
+
+> **🔎 Kavram Odağı · Somon** — Somon, Salmonidae familyasının Salmo ve Oncorhynchus cinslerinden gelen, örihalin ışın yüzgeçli balık türünün ortak adıdır. Bu balıklar, Kuzey Atlantik (Salmo) ve Kuzey Pasifik (Oncorhynchus) havzalarının kollarına özgüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Somon)
+>
+> *Görsel: Knepp, Timothy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

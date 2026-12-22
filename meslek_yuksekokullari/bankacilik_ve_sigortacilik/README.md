@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Banka](../../assets/lessons/bank.webp)](https://tr.wikipedia.org/wiki/Banka) | [![ATM](../../assets/lessons/automated_teller_machine.webp)](https://tr.wikipedia.org/wiki/ATM_%28makine%29) | [![Banknot](../../assets/lessons/banknote.webp)](https://tr.wikipedia.org/wiki/Banknot) | [![Sigorta](../../assets/lessons/insurance.webp)](https://tr.wikipedia.org/wiki/Sigorta) |
+| :---: | :---: | :---: | :---: |
+| **Banka** | **ATM** | **Banknot** | **Sigorta** |
+<!-- /uaos:atlas -->

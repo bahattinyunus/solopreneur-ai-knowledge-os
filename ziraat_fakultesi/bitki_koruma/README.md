@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fitopatoloji](../../assets/lessons/plant_pathology.webp)](https://tr.wikipedia.org/wiki/Fitopatoloji) | [![Yaprak biti](../../assets/lessons/aphid.webp)](https://tr.wikipedia.org/wiki/Yaprak_biti) | [![Biyolojik tarımsal mücadele](../../assets/lessons/biological_pest_control.webp)](https://tr.wikipedia.org/wiki/Biyolojik_tar%C4%B1msal_m%C3%BCcadele) |
+| :---: | :---: | :---: |
+| **Fitopatoloji** | **Yaprak biti** | **Biyolojik tarımsal mücadele** |
+<!-- /uaos:atlas -->

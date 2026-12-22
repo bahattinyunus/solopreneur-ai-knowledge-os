@@ -15,6 +15,14 @@ Bu modül, **Elektrik-Elektronik Mühendisliği** disiplinini ayakta tutan temel
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Transformatör](../../../assets/lessons/transformer.webp)
+
+> **🔎 Kavram Odağı · Transformatör** — Transformatör ya da kısa adıyla trafo iki veya daha fazla elektrik devresini elektromanyetik indüksiyonla birbirine bağlayan bir elektrik aletidir. Bir elektrik devresinden diğer elektrik devresine, enerjiyi elektromanyetik alan aracılığıyla nakletmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Transformat%C3%B6r)
+>
+> *Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philips_N4422_without_background.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

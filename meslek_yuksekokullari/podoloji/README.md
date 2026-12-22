@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Podiatry](../../assets/lessons/podiatry.webp)](https://en.wikipedia.org/wiki/Podiatry) | [![Ayak](../../assets/lessons/foot.webp)](https://tr.wikipedia.org/wiki/Ayak) | [![Insan yürüyüşü](../../assets/lessons/human_gait.webp)](https://en.wikipedia.org/wiki/Gait_%28human%29) | [![Arches of the foot](../../assets/lessons/arches_of_the_foot.webp)](https://en.wikipedia.org/wiki/Arches_of_the_foot) |
+| :---: | :---: | :---: | :---: |
+| **Podiatry** | **Ayak** | **Insan yürüyüşü** | **Arches of the foot** |
+<!-- /uaos:atlas -->

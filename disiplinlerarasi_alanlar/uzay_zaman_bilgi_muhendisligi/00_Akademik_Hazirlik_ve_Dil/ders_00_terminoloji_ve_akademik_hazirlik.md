@@ -26,6 +26,14 @@ Bu modül, **Uzay Zaman Bilgi Mühendisliği** (Bilişim ve Hesaplamalı Sisteml
 | **Önbellek Yerelliği** | Cache Locality | Zamansal ve uzamsal erişim yakınlığından yararlanarak bellek gecikmesini düşürme. |
 | **Sıfır Güven Mimarisi** | Zero Trust Architecture | Ağ konumundan bağımsız olarak her istekte sürekli kimlik doğrulama ve yetkilendirme ilkesi. |
 
+<!-- uaos:gorsel -->
+![GPS](../../../assets/lessons/global_positioning_system.webp)
+
+> **🔎 Kavram Odağı · GPS** — Global Positioning System (kısaca GPS veya Türkçe karşılığıyla Küresel Konumlama Sistemi), ABD hükümetine ait ve ABD Uzay Kuvvetleri tarafından yönetilen uydu tabanlı radyonavigasyon sistemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/GPS)
+>
+> *Görsel: U.S. Air Force · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

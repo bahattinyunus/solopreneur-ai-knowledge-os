@@ -15,6 +15,14 @@ Bu modül, **Arap Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomlar
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Arap kaligrafisi](../../../assets/lessons/arabic_calligraphy.webp)
+
+> **🔎 Kavram Odağı · Arap kaligrafisi** — Arap kaligrafisi, Arap alfabesine dayalı el yazısı ve hat sanatının sanatsal uygulamasıdır. 'Çizgi', 'tasarım' veya 'yapı' anlamına gelen Arapça hat (Arapça: خَطّ) kelimelerinden türetilmiştir. Kufi, Arap yazısının en eski biçimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arap_kaligrafisi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ibn_al-Bawwab_-_Qur%CA%BEan_f._278v-279r.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

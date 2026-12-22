@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tıbbi cihaz](../../assets/lessons/medical_device.webp)](https://tr.wikipedia.org/wiki/T%C4%B1bbi_cihaz) | [![Solunum cihazı](../../assets/lessons/medical_ventilator.webp)](https://tr.wikipedia.org/wiki/Solunum_cihaz%C4%B1) | [![Infusion pump](../../assets/lessons/infusion_pump.webp)](https://en.wikipedia.org/wiki/Infusion_pump) | [![Defibrilasyon](../../assets/lessons/defibrillation.webp)](https://tr.wikipedia.org/wiki/Defibrilasyon) |
+| :---: | :---: | :---: | :---: |
+| **Tıbbi cihaz** | **Solunum cihazı** | **Infusion pump** | **Defibrilasyon** |
+<!-- /uaos:atlas -->

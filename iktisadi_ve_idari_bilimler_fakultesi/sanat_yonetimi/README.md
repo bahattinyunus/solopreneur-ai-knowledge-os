@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sanat müzesi](../../assets/lessons/art_museum.webp)](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzesi) | [![Sanat müzayedesi](../../assets/lessons/art_auction.webp)](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzayedesi) | [![Sanat sergisi](../../assets/lessons/art_exhibition.webp)](https://tr.wikipedia.org/wiki/Sanat_sergisi) |
+| :---: | :---: | :---: |
+| **Sanat müzesi** | **Sanat müzayedesi** | **Sanat sergisi** |
+<!-- /uaos:atlas -->

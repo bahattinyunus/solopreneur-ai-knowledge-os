@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Lunar resources](../../../assets/lessons/lunar_resources.webp)
+
+> **🔎 Kavram Odağı · Lunar resources** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Lunar_resources)
+>
+> *Görsel: NASA/JPL · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moon_Crescent_-_False_Color_Mosaic.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

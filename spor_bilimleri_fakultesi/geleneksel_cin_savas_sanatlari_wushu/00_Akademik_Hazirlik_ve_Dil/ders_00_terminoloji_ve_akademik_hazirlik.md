@@ -26,6 +26,14 @@ Bu modül, **Geleneksel Çin Savaş Sanatları (Wushu)** (Spor Bilimleri, Turizm
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Wushu](../../../assets/lessons/wushu_sport.webp)
+
+> **🔎 Kavram Odağı · Wushu** — Wushu (Wuşu), Çin savunma sanatlarına verilen genel addır. Kelime olarak, güç iş, zor teknik ve sanat anlamına gelir. Wushu'da saldırı ve savunmanın yanında akrobasi ve baleye benzer koreografik hareketler sergilenir. Bununla beden ve ruhun uyumu sağlanılması amaçlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Wushu)
+>
+> *Görsel: Photo from Wushu One Family, · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10th_all_china_games_floor.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

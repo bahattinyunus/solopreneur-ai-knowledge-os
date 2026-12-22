@@ -15,6 +15,14 @@ Bu modül, **Sümeroloji** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Çivi yazısı](../../../assets/lessons/cuneiform.webp)
+
+> **🔎 Kavram Odağı · Çivi yazısı** — Çivi yazısı, kilden yapılma tabletlerin üzerine resimler ya da harf görevi gören ve sesleri temsil eden semboller ile özel bir teknikle yazılan; papirüsün bulunması ile son bulan tarihteki ilk yazı sistemidir. Maden çağlarının sonunda, yaklaşık MÖ 3500'lerde Sümerler tarafından icat edilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1)
+>
+> *Görsel: Bjørn Christian Tørrissen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Kapalı devre televizyon](../../../assets/lessons/closed_circuit_television.webp)
+
+> **🔎 Kavram Odağı · Kapalı devre televizyon** — Kapalı devre televizyon (İngilizce: Closed-Circuit Television, CCTV), kameraların görüntü sinyallerini belirli bir konuma ilettikleri sistemdir. Televizyondan en önemli farkı sinyalin herkese açık bir biçimde taşınmamasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kapal%C4%B1_devre_televizyon)
+>
+> *Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

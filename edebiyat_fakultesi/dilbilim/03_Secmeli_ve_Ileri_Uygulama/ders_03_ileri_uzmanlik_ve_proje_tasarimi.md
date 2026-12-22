@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Dil ailesi](../../../assets/lessons/language_family.webp)
+
+> **🔎 Kavram Odağı · Dil ailesi** — Dil ailesi, birbiriyle aynı kökten gelen ve soysal açıdan akraba dil topluluğuna verilen ad. Aynı dil ailesine mensup dillerin, ortak bir proto dilden türediği kabul edilir. Ethnologue'a göre dünyada 7.000'i aşkın yaşayan dili kapsayan 142 farklı dil ailesi bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dil_ailesi)
+>
+> *Görsel: Alumnum · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Primary_Human_Languages_Improved_Version.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

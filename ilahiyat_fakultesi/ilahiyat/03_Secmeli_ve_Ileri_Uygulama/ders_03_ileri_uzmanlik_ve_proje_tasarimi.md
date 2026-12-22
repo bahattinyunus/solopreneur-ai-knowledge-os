@@ -17,6 +17,14 @@
 | **İslam İktisadı ve Fıkıh** | Katılım finansı akitleri (Murâbaha, Mudârebe, Sukuk) ve etik denetim | `AAOIFI Standartları`, `Klasik Fıkıh` | Finansal ürün fıkhî uygunluk incelemesi |
 | **Karşılaştırmalı Mistisizm & Sanat** | Tasavvuf estetiği, hat/mimarî sembolizmi ve Doğu-Batı mistik metinleri | `Metin Karşılaştırma`, `TEI` | Tematik şerh ve karşılaştırma dosyası |
 
+<!-- uaos:gorsel -->
+![Gazzâlî](../../../assets/lessons/al_ghazali.webp)
+
+> **🔎 Kavram Odağı · Gazzâlî** — Gazzâlî, İranlı Sünni İslam âlimi, mutasavvıfı ve müderrisidir. İslam düşünce tarihindeki en önemli ve en etkili fakih, müftü, filozof, teolog, mantıkçı ve mistiklerden biri olarak kabul edilmektedir. XI. yüzyılın müceddidi olarak nitelendirilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Al-Ghaz%C4%81l%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Dijital İlahiyat Araç Yığını

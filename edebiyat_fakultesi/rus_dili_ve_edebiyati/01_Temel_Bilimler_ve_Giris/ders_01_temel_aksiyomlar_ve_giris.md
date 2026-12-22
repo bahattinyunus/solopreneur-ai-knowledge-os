@@ -15,6 +15,14 @@ Bu modül, **Rus Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomlar�
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Fyodor Dostoyevski](../../../assets/lessons/fyodor_dostoevsky.webp)
+
+> **🔎 Kavram Odağı · Fyodor Dostoyevski** — Fyodor Mihayloviç Dostoyevski (Rusça: Фёдор Миха́йлович Достое́вский, Çocukluğunu sarhoş bir baba ve hasta bir anne arasında geçiren Dostoyevski, annesinin ölümünden sonra Sankt-Peterburg'daki Mühendis Okulu'na girdi. Babasının ölüm haberini de burada aldı. Okulu başarıyla bitirdikten sonra istihkâm bölüğüne girdi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fyodor_Dostoyevski)
+>
+> *Görsel: Vasily Perov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

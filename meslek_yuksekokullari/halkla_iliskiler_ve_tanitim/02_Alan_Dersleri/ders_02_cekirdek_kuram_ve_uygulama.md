@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Basın toplantısı](../../../assets/lessons/news_conference.webp)
+
+> **🔎 Kavram Odağı · Basın toplantısı** — Basın toplantısı, herhangi bir konu hakkında bilgi veren kişilerin belli bir konu hakkında açıklamada bulunmak için gazetecileri davet ettiği ve çoğunlukla soru-cevap şeklinde düzenlenen medya etkinliğidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1)
+>
+> *Görsel: Valter Campanato · CC BY 3.0 br · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coletiva_de_Impresa_voo_447.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

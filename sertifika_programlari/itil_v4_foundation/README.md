@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bilgi Teknolojisi Altyapı Kütüphanesi](../../assets/lessons/itil.webp)](https://tr.wikipedia.org/wiki/Bilgi_Teknolojisi_Altyap%C4%B1_K%C3%BCt%C3%BCphanesi) | [![Yardım masası](../../assets/lessons/help_desk.webp)](https://tr.wikipedia.org/wiki/Yard%C4%B1m_masas%C4%B1) | [![Network operations center](../../assets/lessons/network_operations_center.webp)](https://en.wikipedia.org/wiki/Network_operations_center) |
+| :---: | :---: | :---: |
+| **Bilgi Teknolojisi Altyapı Kütüphanesi** | **Yardım masası** | **Network operations center** |
+<!-- /uaos:atlas -->

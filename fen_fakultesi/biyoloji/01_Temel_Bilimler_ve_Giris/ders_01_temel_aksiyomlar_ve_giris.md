@@ -15,6 +15,14 @@ Bu modül, **Biyoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal y
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Hücre](../../../assets/lessons/cell_biology.webp)
+
+> **🔎 Kavram Odağı · Hücre** — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir. Hücre kelimesi, (İng. Cell); Latince küçük odacık anlamına gelen "cellula" kelimesinden Robert Hooke tarafından türetilmiştir. Hücrenin içerisinde "Solunum, Boşaltım, Beslenme, Sindirim" gibi yaşamsal faaliyetler gerçekleşir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/H%C3%BCcre)
+>
+> *Görsel: Unknown authorUnknown author · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Typical_human_cell.tif)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

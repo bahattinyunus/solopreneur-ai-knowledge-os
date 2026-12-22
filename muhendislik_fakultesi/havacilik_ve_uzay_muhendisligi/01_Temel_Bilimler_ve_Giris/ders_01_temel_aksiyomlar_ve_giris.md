@@ -15,6 +15,14 @@ Bu modül, **Havacılık ve Uzay Mühendisliği** disiplinini ayakta tutan temel
 - **Uçuş Güvenliği ve Yedeklilik:** Kritik aviyonik, eyleyici ve yapısal bileşenlerde tek nokta arızasına karşı çoklu yedeklilik kurmak.
 - **Sertifikasyon ve Doğrulama:** Her alt sistemi gereksinimden yer/uçuş testine izlenebilir V-model doğrulama zinciriyle onaylamak.
 
+<!-- uaos:gorsel -->
+![Rüzgâr tüneli](../../../assets/lessons/wind_tunnel.webp)
+
+> **🔎 Kavram Odağı · Rüzgâr tüneli** — Rüzgâr tüneli, hava, sıvı ve plazma gibi hareketli bir akış içinde bulunan katı cisimlere akışın uyguladığı etkinin ve cisimlerin akış üzerindeki etkisinin incelenmesi, araştırılması ve yorumlanması için tasarlanarak üretilen ve içindeki akışkanla yapay olarak üretilen akışın hızının kontrol edilebildiğitünellere denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCneli)
+>
+> *Görsel: NASA on The Commons · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:8-Foot_Transonic_Pressure_Tunnel_(9443013405).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

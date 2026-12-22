@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Korece](../../../assets/lessons/korean_language.webp)
+
+> **🔎 Kavram Odağı · Korece** — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili. Hem Kuzey Kore hem de Güney Kore'nin resmî dilidir. Dil, hece alfabesi olan Hangıl veya Çince karakterler olan Hanja ile yazılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Korece)
+>
+> *Görsel: Great Brightstar · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hangugeo-Chosono.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

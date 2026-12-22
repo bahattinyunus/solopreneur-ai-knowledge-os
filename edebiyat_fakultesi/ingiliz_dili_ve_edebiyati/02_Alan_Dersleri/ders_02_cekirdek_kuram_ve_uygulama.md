@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![İlk Folyo](../../../assets/lessons/first_folio.webp)
+
+> **🔎 Kavram Odağı · İlk Folyo** — İlk Folyo ya da Birinci Folyo, William Shakespeare'in oyunlarının toplanmış ilk baskısıdır ve ölümünden yedi yıl sonra 1623'te derlenmiş ve yayınlanmıştır. Folio basımları, prestij öğeleri olarak görülen büyük ve pahalı kitaplardı. Shakespeare, 36'sı Birinci Folyo'da yer alan yaklaşık 37 oyun yazdı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0lk_Folyo)
+>
+> *Görsel: William Shakespeare · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_Shakespeare_-_First_Folio_1623.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

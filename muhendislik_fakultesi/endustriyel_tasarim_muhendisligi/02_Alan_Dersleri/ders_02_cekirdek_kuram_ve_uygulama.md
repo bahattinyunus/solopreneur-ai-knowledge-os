@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Prototip](../../../assets/lessons/prototype.webp)
+
+> **🔎 Kavram Odağı · Prototip** — Prototip (Yunanca πρωτότυπον (prototipon, orijinal) ve τύπος (tipos, gösterim, sunum)), genel terminoloji ve semantikte belirli bir kategoride ele alınabilecek herhangi bir somut nesne, varlık veya olgunun geri kalanlar için örnek teşkil edebilme vasfına sahip ilk ve en ilkel türevidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Prototip)
+>
+> *Görsel: Watty62 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prototype_circuit.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

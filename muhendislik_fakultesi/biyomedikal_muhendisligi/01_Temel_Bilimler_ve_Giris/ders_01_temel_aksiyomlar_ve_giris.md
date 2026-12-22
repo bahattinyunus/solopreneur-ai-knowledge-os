@@ -15,6 +15,14 @@ Bu modül, **Biyomedikal Mühendisliği** disiplinini ayakta tutan temel aksiyom
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Manyetik rezonans görüntüleme](../../../assets/lessons/magnetic_resonance_imaging.webp)
+
+> **🔎 Kavram Odağı · Manyetik rezonans görüntüleme** — Manyetik rezonans görüntüleme (İngilizce: Magnetic resonance imaging, MRI), nükleer manyetik rezonans görüntüleme veya manyetik rezonans tomografi, canlıların iç yapısını görüntüleme amacıyla daha çok tıpta kullanılan bir yöntemdir. Yüksek düzeyde manyetizmayla canlı doku, yansıtma yöntemiyle görüntülenir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Manyetik_rezonans_g%C3%B6r%C3%BCnt%C3%BCleme)
+>
+> *Görsel: Tomáš Vendiš · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Petmr.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

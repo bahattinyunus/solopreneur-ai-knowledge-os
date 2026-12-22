@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yüksek hızlı demiryolu](../../assets/lessons/high_speed_rail.webp)](https://tr.wikipedia.org/wiki/Y%C3%BCksek_h%C4%B1zl%C4%B1_demiryolu) | [![Demiryolu ulaşımı](../../assets/lessons/rail_transport.webp)](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1) | [![Demiryolu hattı](../../assets/lessons/railway_track.webp)](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1) | [![Demiryolu sinyalizasyon sistemi](../../assets/lessons/railway_signalling.webp)](https://en.wikipedia.org/wiki/Railway_signalling) |
+| :---: | :---: | :---: | :---: |
+| **Yüksek hızlı demiryolu** | **Demiryolu ulaşımı** | **Demiryolu hattı** | **Demiryolu sinyalizasyon sistemi** |
+<!-- /uaos:atlas -->

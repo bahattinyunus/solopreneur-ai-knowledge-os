@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![IGBT](../../../assets/lessons/insulated_gate_bipolar_transistor.webp)
+
+> **🔎 Kavram Odağı · IGBT** — IGBT(Açılımı: insulated-gate bipolar transistor), elektronik devre elemanını sürerken mosfet gibi, (voltaj kontrollü) iş yaparken bipolar transistör (yüksek akım) gibi davranır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/IGBT)
+>
+> *Görsel: User:ArséniureDeGallium (2005) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IGBT_3300V_1200A_Mitsubishi.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

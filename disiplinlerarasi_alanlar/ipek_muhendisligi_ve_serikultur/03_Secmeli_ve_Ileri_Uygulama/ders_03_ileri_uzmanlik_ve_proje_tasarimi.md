@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Dut](../../../assets/lessons/morus_plant.webp)
+
+> **🔎 Kavram Odağı · Dut** — Dut (Morus spp.), Asya kökenli olup, dünya genelinde geniş bir iklim yelpazesinde yetiştirilen meyvedir Dut olarak yaygın olarak bilinen Moraceae familyasındaki çiçekli bitki'lerin bir cinsi olan Morus çeşitli yaprak döken ağaç türlerinden oluşur ve dünyanın birçok ılıman bölgesinde yabani olarak yetişir ve ekimi yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dut)
+>
+> *Görsel: malenki · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mulberries_on_tree_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

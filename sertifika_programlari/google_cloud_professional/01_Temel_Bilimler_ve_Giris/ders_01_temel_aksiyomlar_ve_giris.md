@@ -15,6 +15,14 @@ Bu modül, **Google Cloud Professional** disiplinini ayakta tutan temel aksiyoml
 - **Ezber Yerine Hands-On Laboratuvar:** Her kavramı sanal laboratuvar, yapılandırma dosyası veya vaka senaryosuyla bizzat doğrulamak.
 - **Gerçek Dünya Mimari Muhakemesi:** Soruları en ucuz, en güvenli, en dayanıklı ve standarda en uygun çözüm mantığıyla okumak.
 
+<!-- uaos:gorsel -->
+![Kubernetes](../../../assets/lessons/kubernetes.webp)
+
+> **🔎 Kavram Odağı · Kubernetes** — Kubernetes (/ˌk(j)uːbərˈnɛtɪs, -ˈneɪtɪs, -ˈneɪtiːz, -ˈnɛtiːz/, genellikle K8s olarak yazılır) yazılım dağıtımını, ölçeklendirmeyi ve yönetimini otomatikleştirmek için açık kaynaklı bir yerleştirme düzenleme sistemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kubernetes)
+>
+> *Görsel: Khtan66 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kubernetes.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

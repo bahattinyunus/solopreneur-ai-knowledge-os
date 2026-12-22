@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nanoteknoloji](../../assets/lessons/nanotechnology.webp)](https://tr.wikipedia.org/wiki/Nanoteknoloji) | [![Karbon nanotüp](../../assets/lessons/carbon_nanotube.webp)](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp) | [![Taramalı tünelleme mikroskobu](../../assets/lessons/scanning_tunneling_microscope.webp)](https://tr.wikipedia.org/wiki/Taramal%C4%B1_t%C3%BCnelleme_mikroskobu) | [![Grafen](../../assets/lessons/graphene.webp)](https://tr.wikipedia.org/wiki/Grafen) |
+| :---: | :---: | :---: | :---: |
+| **Nanoteknoloji** | **Karbon nanotüp** | **Taramalı tünelleme mikroskobu** | **Grafen** |
+<!-- /uaos:atlas -->

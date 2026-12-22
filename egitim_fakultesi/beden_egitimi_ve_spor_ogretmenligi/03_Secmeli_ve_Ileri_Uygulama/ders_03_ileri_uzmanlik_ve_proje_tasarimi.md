@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Pist ve saha](../../../assets/lessons/track_and_field.webp)
+
+> **🔎 Kavram Odağı · Pist ve saha** — Pist ve saha, koşu, atlama ve atma becerilerine dayalı bir spordur. Yol koşusu, kros koşusu ve yarış yürüyüşünü de içeren atletizm sporu altında sınıflandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pist_ve_saha)
+>
+> *Görsel: Eija · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Track_and_field_stadium.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

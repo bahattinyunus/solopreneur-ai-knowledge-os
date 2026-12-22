@@ -15,6 +15,14 @@ Bu modül, **Yerel Yönetimler** disiplinini ayakta tutan temel aksiyomları, ka
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Belediye binası](../../../assets/lessons/city_hall.webp)
+
+> **🔎 Kavram Odağı · Belediye binası** — Belediye binası, bir şehrin, kasabanın veya diğer belediyenin baş idari binasıdır. Genellikle şehir veya kasaba konseyini, ilişkili departmanlarını ve çalışanlarını barındırır. Ayrıca genellikle bir şehir, kasaba, ilçe, kontluk veya belde belediye başkanının ve belediyenin yürütme organının merkezi olarak da işlev görür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Belediye_binas%C4%B1)
+>
+> *Görsel: Suicasmo · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Musei_Capitolini_20150812.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

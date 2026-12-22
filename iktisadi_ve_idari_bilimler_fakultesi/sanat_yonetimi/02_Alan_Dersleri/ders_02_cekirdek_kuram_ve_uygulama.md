@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Sanat sergisi](../../../assets/lessons/art_exhibition.webp)
+
+> **🔎 Kavram Odağı · Sanat sergisi** — Sanat sergisi, geleneksel olarak sanat objelerinin bir kitleyle buluştuğu alandır. Bu tür sergiler resimler, çizimler, heykeller, video, ses, performans, interaktif sanat, yeni medya sanatı, ayrıca bireysel sanatçıların, sanatçı gruplarının veya belirli bir sanat türünün koleksiyonlarını sunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanat_sergisi)
+>
+> *Görsel: HonysTorresArt · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gallery_view_during_United_ART_Z%C3%BCrich_DELUXE_2024_14.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

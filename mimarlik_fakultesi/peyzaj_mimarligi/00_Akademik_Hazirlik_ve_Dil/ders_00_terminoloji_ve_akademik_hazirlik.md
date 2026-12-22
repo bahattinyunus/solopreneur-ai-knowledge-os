@@ -26,6 +26,14 @@ Bu modül, **Peyzaj Mimarlığı** (Mimarlık, Tasarım, Güzel Sanatlar ve Gör
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Peyzaj mimarlığı](../../../assets/lessons/landscape_architecture.webp)
+
+> **🔎 Kavram Odağı · Peyzaj mimarlığı** — Peyzaj mimarlığı, doğal ve kültürel kaynakları ve fiziksel çevreyi insan yararı, mutluluğu, güvenliği, sağlığı ve konforu için estetik ve bilimsel ilkeler çerçevesinde ele alan, mekan ve yaşam ortamı oluşturan, biyoçeşitliliği destekleyen arazi planlaması, tasarımı, yönetimi, korunması, onarılması ve denetlenmesi konularını… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Peyzaj_mimarl%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Hamburg103a · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stourhead_Bridge_A.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

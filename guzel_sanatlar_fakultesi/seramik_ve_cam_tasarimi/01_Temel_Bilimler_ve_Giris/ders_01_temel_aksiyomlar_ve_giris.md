@@ -15,6 +15,14 @@ Bu modül, **Seramik ve Cam Tasarımı** disiplinini ayakta tutan temel aksiyoml
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Cam üfleme](../../../assets/lessons/glassblowing.webp)
+
+> **🔎 Kavram Odağı · Cam üfleme** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Glassblowing)
+>
+> *Görsel: KamauxKamau · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glass_bubble.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Nautical chart](../../../assets/lessons/nautical_chart.webp)
+
+> **🔎 Kavram Odağı · Nautical chart** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Nautical_chart)
+>
+> *Görsel: National Oceanic and Atmospheric Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NOAA_chart_25664_1976.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

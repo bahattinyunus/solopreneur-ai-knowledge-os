@@ -26,6 +26,14 @@ Bu modül, **Diş Hekimliği** (Diş Hekimliği, Oral Biyoloji ve Restoratif/Cer
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Diş hekimliği](../../../assets/lessons/dentistry.webp)
+
+> **🔎 Kavram Odağı · Diş hekimliği** — Diş hekimliği ağız boşluğunun dentisyonu ve oral mukozasının yanı sıra başta maksillofasiyal (çene ve yüze ait) bölge olmak üzere çevresindeki ve ilişkili dokuların ve yapıların hastalıklarını, rahatsızlıklarını ve bozukluklarını çalışan, teşhis eden, önleyen ve tedavi eden tıp dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi)
+>
+> *Görsel: 2009-05 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GI_at_Guantanamo_visits_the_dentist.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

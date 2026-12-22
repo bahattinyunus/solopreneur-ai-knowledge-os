@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Marka](../../../assets/lessons/brand.webp)
+
+> **🔎 Kavram Odağı · Marka** — Marka, bir işletmenin mal veya hizmetlerini bir başka işletmenin mal veya hizmetlerinden ayırt etmeyi sağlaması koşuluyla kişi adları dahil, özellikle sözcükler, şekiller, harfler, sayılar, malların biçimi veya ambalajları gibi çizimle görüntülenebilen veya benzer biçimde ifade edilebilen, baskı yoluyla yayınlanabilen ve… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Marka)
+>
+> *Görsel: Kestrel · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apple_Store_Omotesando_P9230569.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

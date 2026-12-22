@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Hititçe](../../../assets/lessons/hittite_language.webp)
+
+> **🔎 Kavram Odağı · Hititçe** — Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tunç Çağı'nda Anadolu'da yaşamış Hititlerin veya dillerinde kendilerine verdikleri isimleri ile Neşalıların konuşmuş olduğu, Hint-Avrupa dillerinin Anadolu alt grubuna ait bir ölü dil. Dil, diğer Anadolu dilleri olan Luvice ve Palaca ile yakından ilişkilidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hitit%C3%A7e)
+>
+> *Görsel: Mx. Granger · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hittite_Cuneiform_Tablet-_Legal_Deposition(%3F).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Dericilik](../../../assets/lessons/leather_crafting.webp)
+
+> **🔎 Kavram Odağı · Dericilik** — Dericilik, derinin fiziksel ve kimyasal işlemlere tabi tutulup kullanılacak hale getirilmesidir. Dericilik çok eski bir sanat dalıdır. Tarihin en eski çağlarından beri insanlar dericilikle uğraşmış, üstünde durup geliştirerek ayakkabı, terlik, elbise, yelken gibi türlü eşyalar yapmışlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dericilik)
+>
+> *Görsel: Trougnouf (Benoit Brummer), Les cuirs d'Agathe · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leather_working_tools_(DSC08329).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

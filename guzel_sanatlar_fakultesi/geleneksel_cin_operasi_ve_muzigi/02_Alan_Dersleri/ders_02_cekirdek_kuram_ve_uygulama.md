@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Erhu](../../../assets/lessons/erhu.webp)
+
+> **🔎 Kavram Odağı · Erhu** — Erhu, geleneksel bir yaylı müzik enstrümanı. İki telli bir kemana benzer. Modern Çin'de her yerde bu alet bilinmesine karşılık yerli bir Çin müzik aleti değildir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Erhu)
+>
+> *Görsel: Unknown authorUnknown author · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erhu_in_the_Mets.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

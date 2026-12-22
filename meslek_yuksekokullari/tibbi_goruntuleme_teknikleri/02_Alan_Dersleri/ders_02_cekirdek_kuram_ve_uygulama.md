@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Bilgisayarlı tomografi](../../../assets/lessons/ct_scan.webp)
+
+> **🔎 Kavram Odağı · Bilgisayarlı tomografi** — Bilgisayarlı tomografi (BT, İngilizce: computed tomography (CT)), 1963 yılında Allan McLeod Cormack ve Godfrey Hounsfield tarafından teorize edilmiş ve radyolojide yeni bir çığır açmış kesitsel görüntüleme yöntemidir. Temeli Röntgen aygıtına dayanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_tomografi)
+>
+> *Görsel: Tomáš Vendiš · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Modern%C3%AD_v%C3%BDpo%C4%8Detn%C3%AD_tomografie_s_p%C5%99%C3%ADmo_digit%C3%A1ln%C3%AD_detekc%C3%AD_rentgenov%C3%A9ho_z%C3%A1%C5%99en%C3%AD.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

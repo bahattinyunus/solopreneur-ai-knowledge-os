@@ -16,6 +16,14 @@ Bu modül, çekirdek yazılım mühendisliği temellerini ileri düzey dağıtı
 3. **DevSecOps, Platform Mühendisliği ve Kaos Testi:** GitOps (ArgoCD), yazılım tedarik zinciri güvenliği (SLSA/SBOM), aşamalı teslimat (canary/blue-green), kaos enjeksiyonu ve hata bütçesi yönetimi.
 4. **Program Analizi ve Otomatik Kalite Mühendisliği:** Soyut sözdizimi ağacı (AST) tabanlı özel statik analiz kuralları (Semgrep/CodeQL), mutasyon testi (mutation testing) ve kapsam güdümlü fuzzing.
 
+<!-- uaos:gorsel -->
+![Git](../../../assets/lessons/git.webp)
+
+> **🔎 Kavram Odağı · Git** — Git, yazılım geliştirme süreçlerinde kullanılan, hız odaklı, dağıtık çalışan bir sürüm kontrol ve kaynak kod yönetim sistemidir. İlk sürümü Linux çekirdeğinin geliştirilmesinde kullanılmak üzere 2005 yılında bizzat Linus Torvalds tarafından tasarlanıp geliştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Git_%28yaz%C4%B1l%C4%B1m%29)
+>
+> *Görsel: Git Open Source · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Git_gui.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Mimari Ödünleşim (Trade-Off) Karşılaştırma Matrisi

@@ -15,6 +15,14 @@ Bu modül, **Geleneksel Türk Sanatları** disiplinini ayakta tutan temel aksiyo
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Osmanlı minyatürü](../../../assets/lessons/ottoman_miniature.webp)
+
+> **🔎 Kavram Odağı · Osmanlı minyatürü** — Osmanlı minyatür sanatı, Osmanlı saray kültürünü yansıtan, el yazmaları gibi lüks öğeleri süsleyen genelde Padişah ve diğer yüksek mertebelilere sunulmuş bir resim sanatıdır. Minyatür sanatı İslam dünyasında özellikle yer bulmuş bir saray sanatıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_minyat%C3%BCr%C3%BC)
+>
+> *Görsel: Ottoman miniature painter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ottoman_miniature_painters.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

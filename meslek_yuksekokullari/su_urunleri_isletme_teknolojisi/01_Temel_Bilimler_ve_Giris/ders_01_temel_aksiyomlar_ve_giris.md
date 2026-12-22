@@ -15,6 +15,14 @@ Bu modül, **Su Ürünleri İşletme Teknolojisi** disiplinini ayakta tutan teme
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Balık pazarı](../../../assets/lessons/fish_market.webp)
+
+> **🔎 Kavram Odağı · Balık pazarı** — Balık pazarı veya balık hali, balık ve su ürünlerinin satıldığı bir pazar yeridir. Balıkçılar ve balık tüccarları arasında toptan ticarete, bireysel tüketicilere deniz ürünleri satışına veya her ikisine birden hizmet verebilir. Bir tür yaş pazar olan perakende balık pazarları, genellikle sokak yemekleri de satar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal%C4%B1k_pazar%C4%B1)
+>
+> *Görsel: Chris 73 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsukiji.FrozenTuna.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

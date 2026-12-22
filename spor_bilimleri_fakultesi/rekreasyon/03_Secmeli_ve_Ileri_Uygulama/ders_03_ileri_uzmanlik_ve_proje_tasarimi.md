@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Millî park](../../../assets/lessons/national_park.webp)
+
+> **🔎 Kavram Odağı · Millî park** — Millî park veya ulusal park, doğal alanların ve ekosistemlerin korunmasına yönelik bir korunan alan türüdür. Millî parkların belirlenmesi ve yönetilmesine ilişkin düzenlemeler ülkeden ülkeye değişebilir. Uluslararası Doğayı Koruma Birliğinin (IUCN) korunan alan sınıflandırmasında “millî park” başlığını taşıyan II. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mill%C3%AE_park)
+>
+> *Görsel: yeowatzup · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bogdkhan_Uul_Strictly_Protected_Area,_Mongolia_(149199747).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

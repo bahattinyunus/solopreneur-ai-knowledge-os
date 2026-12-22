@@ -26,6 +26,14 @@ Bu modül, **Aşçılık** (Spor Bilimleri, Turizm, Konaklama ve Gastronomi) mü
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Aşçılık](../../../assets/lessons/cooking.webp)
+
+> **🔎 Kavram Odağı · Aşçılık** — Aşçılık, besinlerin çeşitli yöntemlerle yemeye hazır duruma getirilmesine denir. Aşçılık olarak da bilinir. Ev ekonomisi'nin temel bileşenlerinden biridir. Şef, aşçı, yardımcı şef, pasta şefi, mutfak şefi, fırıncı, gastronomcu, çikolatacı gibi mesleklerle sıkı ilgilidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1l%C4%B1k)
+>
+> *Görsel: Rosino · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agdz-rosino-05.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

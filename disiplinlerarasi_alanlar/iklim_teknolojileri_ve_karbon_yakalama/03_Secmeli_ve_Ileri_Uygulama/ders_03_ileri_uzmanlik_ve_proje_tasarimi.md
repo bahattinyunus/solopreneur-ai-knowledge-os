@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![İklim değişikliğini hafifletme](../../../assets/lessons/climate_change_mitigation.webp)
+
+> **🔎 Kavram Odağı · İklim değişikliğini hafifletme** — İklim değişikliğinin hafifletilmesi, uzun vadeli küresel ısınmanın ve ilgili etkilerinin büyüklüğünü veya oranını sınırlayan eylemlerden oluşur. İklim değişikliğinin hafifletilmesi genel olarak insan (antropojenik) sera gazı emisyonlarındaki azalmayı içerir. Karbon yutaklarının kapasitesini artırarak da hafifletme sağlanabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0klim_de%C4%9Fi%C5%9Fikli%C4%9Fini_hafifletme)
+>
+> *Görsel: MrRenewables Westmill Solar Co-operative Neil Maw · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Westmill_Solar_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

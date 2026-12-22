@@ -15,6 +15,14 @@ Bu modül, **Elektronik ve Haberleşme Mühendisliği** disiplinini ayakta tutan
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Anten](../../../assets/lessons/antenna_radio.webp)
+
+> **🔎 Kavram Odağı · Anten** — Elektronikte antenler, boşluktaki elektromanyetik dalgaları toplayarak bu dalgaların iletim hatları içerisinde yayılmasını sağlayan ("alıcı anten") veya iletim hatlarından gelen sinyalleri boşluğa dalga olarak yayan ("verici anten") cihazlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Anten_%28elektronik%29)
+>
+> *Görsel: Adityamadhav83 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

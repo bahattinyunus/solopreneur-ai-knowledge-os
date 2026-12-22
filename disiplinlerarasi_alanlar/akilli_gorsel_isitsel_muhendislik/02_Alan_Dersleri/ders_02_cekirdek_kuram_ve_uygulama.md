@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![Spektrogram](../../../assets/lessons/spectrogram.webp)
+
+> **🔎 Kavram Odağı · Spektrogram** — Spektrogram, zamana göre değiştiği için bir sinyalin frekans spektrumunun görsel bir gösterimidir. Bir ses sinyaline uygulandığında, spektrogram'lara bazen sonograflar, ses baskıları veya ses birimleri denir. Veriler bir 3D çizimde temsil edildiğinde şelaleler olarak adlandırılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Spektrogram)
+>
+> *Görsel: Aquegg · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spectrogram-19thC.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

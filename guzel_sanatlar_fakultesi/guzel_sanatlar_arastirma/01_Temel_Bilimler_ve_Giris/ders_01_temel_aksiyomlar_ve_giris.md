@@ -15,6 +15,14 @@ Bu modül, **Güzel Sanatlar Araştırma** disiplinini ayakta tutan temel aksiyo
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Sanat müzesi](../../../assets/lessons/art_museum.webp)
+
+> **🔎 Kavram Odağı · Sanat müzesi** — Sanat müzesi veya sanat galerisi, başta görsel sanatlar olmak üzere, her türlü sanat sergisinin gerçekleştirildiği binaya veya mekâna verilen isimdir. Sanat müzeleri kamu kuruluşları olabildikleri gibi özel kuruluşlar veya vakıflar da olabilirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzesi)
+>
+> *Görsel: User:Gloumouth1 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Louvre_-_Aile_Richelieu.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

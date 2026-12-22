@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Biyoloji](../../assets/lessons/biology.webp)](https://tr.wikipedia.org/wiki/Biyoloji) | [![Hücre](../../assets/lessons/cell_biology.webp)](https://tr.wikipedia.org/wiki/H%C3%BCcre) | [![DNA](../../assets/lessons/dna.webp)](https://tr.wikipedia.org/wiki/DNA) | [![Evrim](../../assets/lessons/evolution.webp)](https://tr.wikipedia.org/wiki/Evrim) |
+| :---: | :---: | :---: | :---: |
+| **Biyoloji** | **Hücre** | **DNA** | **Evrim** |
+<!-- /uaos:atlas -->

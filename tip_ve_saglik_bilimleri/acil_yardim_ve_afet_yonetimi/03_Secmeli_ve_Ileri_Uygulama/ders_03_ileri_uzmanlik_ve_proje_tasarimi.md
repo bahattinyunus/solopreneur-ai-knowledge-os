@@ -17,6 +17,14 @@
 | **Stokastik Rotalama & CVaR** | Belirsiz yol ağı altında kuyruk riski minimize edilmiş yardım dağıtımı | `Python`, `OR-Tools`, `PuLP / Pyomo` | Çok senaryolu lojistik optimizasyon motoru |
 | **Altyapısız Mesh Haberleşme** | Baz istasyonu yokluğunda düşük enerjili acil mesajlaşma | `LoRaWAN`, `Meshtastic`, `DTN`, `CAP` | Sahada çalışır acil durum röle ağı |
 
+<!-- uaos:gorsel -->
+![Arama-kurtarma](../../../assets/lessons/search_and_rescue.webp)
+
+> **🔎 Kavram Odağı · Arama-kurtarma** — Arama-kurtarma, herhangi bir doğal ya da insan kaynaklı acil durum veya afet esnasında, acil yardıma ihtiyacı olan kimselerin yerini tespit etme, gerekirse ilk yardım uygulama ve daha kapsamlı yardım alabilecekleri güvenli bir yere nakletme faaliyetleri. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arama-kurtarma)
+>
+> *Görsel: Bmpower at English Wikipedia · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Canada_Search_and_Rescue.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Araç Yığını

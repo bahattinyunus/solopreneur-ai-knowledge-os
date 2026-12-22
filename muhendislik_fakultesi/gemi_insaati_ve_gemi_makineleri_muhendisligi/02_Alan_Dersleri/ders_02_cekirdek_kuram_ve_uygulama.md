@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Gövde](../../../assets/lessons/hull_watercraft.webp)
+
+> **🔎 Kavram Odağı · Gövde** — Gövde, bir gemi veya teknenin alt bölümünü oluşturan su geçirmez kısımdır. Gövde yapısı gemi tipine göre değişmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%B6vde_%28su_ta%C5%9F%C4%B1t%C4%B1%29)
+>
+> *Görsel: SpantenundWasserlinienriss.svg: Seebeer. The original uploader was… · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plano_formas.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

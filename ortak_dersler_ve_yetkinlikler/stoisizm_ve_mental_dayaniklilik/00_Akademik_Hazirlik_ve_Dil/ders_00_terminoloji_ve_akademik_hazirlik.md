@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; Antik Yunan ve Roma Stoacılığının (Zenon, Epiktetos, Seneca, Marcus Aurelius) özgün Yunanca/Latince kavramsal sözlüğünü, modern **Bilişsel Davranışçı Terapi (BDT/REBT)** ve **stres fizyolojisi** terimleriyle birleştirir. Amaç, Stoacılığı yüzeysel bir "duygusuzluk" klişesinden çıkarıp **disiplinli bir karar ve öz-düzenleme işletim sistemine** dönüştürmektir.
 
+<!-- uaos:gorsel -->
+![Stoacılık](../../../assets/lessons/stoicism.webp)
+
+> **🔎 Kavram Odağı · Stoacılık** — Stoacılık, MÖ 3. yüzyılın başlarında Atina Agorası'nda Kıbrıslı Zenon tarafından kurulan bir Helenistik felsefe ekolüdür. Mantık sistemi ve doğal dünya hakkındaki görüşleriyle beslenen bir kişisel erdem etiği felsefesidir ve erdem pratiğinin eudaimonia'ya ulaşmak için hem gerekli hem de yeterli olduğunu savunur: Kişi etik bir… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Stoac%C4%B1l%C4%B1k)
+>
+> *Görsel: Paolo Monti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Stoacı ve Bilişsel Dayanıklılık Terminolojisi (TR / GR-LA / EN Sözlük)

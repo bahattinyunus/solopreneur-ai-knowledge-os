@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Science education](../../assets/lessons/science_education.webp)](https://en.wikipedia.org/wiki/Science_education) | [![Mikroskop](../../assets/lessons/microscope.webp)](https://tr.wikipedia.org/wiki/Mikroskop) | [![Laboratuvar](../../assets/lessons/laboratory.webp)](https://tr.wikipedia.org/wiki/Laboratuvar) | [![Güneş Sistemi](../../assets/lessons/solar_system.webp)](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi) |
+| :---: | :---: | :---: | :---: |
+| **Science education** | **Mikroskop** | **Laboratuvar** | **Güneş Sistemi** |
+<!-- /uaos:atlas -->

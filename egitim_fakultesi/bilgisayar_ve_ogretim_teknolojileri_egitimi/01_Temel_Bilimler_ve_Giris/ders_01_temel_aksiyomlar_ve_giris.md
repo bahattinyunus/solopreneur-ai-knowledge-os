@@ -12,6 +12,14 @@
 
 Kademe 01; insan bilişsel mimarisinin sınırlarını (çalışma belleği vs. uzun süreli bellek), Mayer'in Çift Kanallı Çoklu Ortam Kuramını ve ölçme-değerlendirmenin matematiksel temeli olan Madde Tepki Kuramını (IRT) kurar.
 
+<!-- uaos:gorsel -->
+![Etkileşimli tahta](../../../assets/lessons/interactive_whiteboard.webp)
+
+> **🔎 Kavram Odağı · Etkileşimli tahta** — Akıllı Sınıflar (İngilizce: Smart Classrooms), öğretilen müfredatın daha iyi uygulanabilmesi, derslerin işitsel ve görsel olarak daha zengin bir biçimde öğretilebilmesi ve öğrencilerin daha donanımlı eğitilebilmesi için hazırlanmış sınıflardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Etkile%C5%9Fimli_tahta)
+>
+> *Görsel: svonog · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interactive_whiteboard_at_CeBIT_2007.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Öğrenme Biliminin Temel Aksiyomları

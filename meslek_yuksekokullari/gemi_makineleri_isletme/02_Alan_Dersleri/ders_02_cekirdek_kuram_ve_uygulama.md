@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Pervane](../../../assets/lessons/propeller.webp)
+
+> **🔎 Kavram Odağı · Pervane** — Pervane ya da uskur, döner bir milin üzerine yerleştirilmiş, uygun bir aerodinamik ya da hidrodinamik biçim verilmiş palalardan oluşan; itme veya çekme gücü sağlayan alet. Pervaneler hava ve su taşıtlarında kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pervane)
+>
+> *Görsel: US gov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ship-propeller_2000.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

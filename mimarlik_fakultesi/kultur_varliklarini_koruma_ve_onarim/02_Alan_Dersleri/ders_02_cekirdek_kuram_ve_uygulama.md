@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Mozaik](../../../assets/lessons/mosaic.webp)
+
+> **🔎 Kavram Odağı · Mozaik** — Sanatta mozaik; bir yüzeyin, farklı renklerdeki küçük parçacıkların yan yana getirilmesi yöntemiyle süslenmesi ve bu şekilde üretilmiş eserdir. Taş, cam, tuğla, metal veya deniz kabuğu gibi çok çeşitli malzemelerden mozaik yapılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mozaik)
+>
+> *Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MosaicEpiphany-of-Dionysus.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

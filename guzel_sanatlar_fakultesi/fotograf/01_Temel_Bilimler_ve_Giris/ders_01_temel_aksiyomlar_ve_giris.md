@@ -12,6 +12,14 @@
 
 Kademe 01; mercek oluşumunun geometrik optik denklemlerini, alan derinliği ve kırınım (*diffraction*) sınırlarını, foton gürültüsü istatistiğini ve insan görme sisteminin renk algısı modellerini kurar.
 
+<!-- uaos:gorsel -->
+![Fotoğraf makinesi](../../../assets/lessons/camera.webp)
+
+> **🔎 Kavram Odağı · Fotoğraf makinesi** — Fotoğraf makinesi ışık ile resim çizmeye yarayan cihazdır. Tek veya temel amacı hareketsiz görüntülerin (fotoğrafların) kaydedilmesidir. Temel düzeyde, fotoğraf makineleri kapalı kutulardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi)
+>
+> *Görsel: Kameraprojekt Graz 2015 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LEI0440_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_Blitzsynchron_front_view-6531_hf-.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Fotoğraf Biliminin Temel Aksiyomları

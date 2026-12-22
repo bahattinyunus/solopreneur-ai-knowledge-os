@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tarih](../../assets/lessons/history.webp)](https://tr.wikipedia.org/wiki/Tarih) | [![Herodot](../../assets/lessons/herodotus.webp)](https://tr.wikipedia.org/wiki/Herodot) | [![Bayeux İşlemesi](../../assets/lessons/bayeux_tapestry.webp)](https://tr.wikipedia.org/wiki/Bayeux_%C4%B0%C5%9Flemesi) | [![İstanbul'un Fethi](../../assets/lessons/fall_of_constantinople.webp)](https://tr.wikipedia.org/wiki/%C4%B0stanbul%27un_Fethi) |
+| :---: | :---: | :---: | :---: |
+| **Tarih** | **Herodot** | **Bayeux İşlemesi** | **İstanbul'un Fethi** |
+<!-- /uaos:atlas -->

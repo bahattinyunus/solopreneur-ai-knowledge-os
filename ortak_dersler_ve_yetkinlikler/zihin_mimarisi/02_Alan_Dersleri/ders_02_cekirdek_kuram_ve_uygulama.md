@@ -19,6 +19,14 @@
 | **9–10** | Aralıklı Tekrar ve FSRS Algoritması | DSR modeli (Difficulty, Stability, Retrievability) | FSRS parametre optimizasyonu |
 | **11–12** | Çizge Analizi ve MOC Mimarisi | Derece dağılımı, arasındalık merkezîliği (betweenness), köprü notlar | NetworkX kasa topoloji raporu |
 
+<!-- uaos:gorsel -->
+![Bilişsel bilim](../../../assets/lessons/cognitive_science.webp)
+
+> **🔎 Kavram Odağı · Bilişsel bilim** — Bilişsel bilim, zihin ve zekânın işleyişini ele alan, zeki sistemlerin dinamiklerini ve yapılarını araştıran disiplinler arası bir yaklaşımdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_bilim)
+>
+> *Görsel: Hexagonwithdiagonals.svg: Charles Lowe Human.svg: created by NASA… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cognitive_Science_Hexagon.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📐 Biçimsel Modeller

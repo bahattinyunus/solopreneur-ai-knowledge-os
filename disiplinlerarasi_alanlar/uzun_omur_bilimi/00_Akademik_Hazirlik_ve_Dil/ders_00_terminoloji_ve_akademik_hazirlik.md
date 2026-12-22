@@ -26,6 +26,14 @@ Bu modül, **Uzun Ömür Bilimi (Longevity)** (Moleküler Bilimler, Eczacılık 
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Hayatın uzatılması](../../../assets/lessons/life_extension.webp)
+
+> **🔎 Kavram Odağı · Hayatın uzatılması** — Hayatın uzatılması bilimi, ayrıca yaşlanma karşıtı tıp, süresiz hayat uzatması, deneysel yaşlılık bilimi ve biyomedikal gerontoloji, hem azami hem de ortalama ömrü uzatmak için yaşlanma surecini yavaşlatma veya tersine çevirme çalışmasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hayat%C4%B1n_uzat%C4%B1lmas%C4%B1)
+>
+> *Görsel: LBM1948 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_51.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

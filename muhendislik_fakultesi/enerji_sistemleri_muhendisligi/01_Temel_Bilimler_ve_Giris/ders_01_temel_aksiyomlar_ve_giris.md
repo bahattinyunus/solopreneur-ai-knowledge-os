@@ -15,6 +15,14 @@ Bu modül, **Enerji Sistemleri Mühendisliği** disiplinini ayakta tutan temel a
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Güneş paneli](../../../assets/lessons/solar_panel.webp)
+
+> **🔎 Kavram Odağı · Güneş paneli** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Solar_panel)
+>
+> *Görsel: Wikipedeon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

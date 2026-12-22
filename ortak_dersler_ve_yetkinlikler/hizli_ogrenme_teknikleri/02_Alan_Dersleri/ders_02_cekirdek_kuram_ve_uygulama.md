@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Aralıklı tekrarlama](../../../assets/lessons/spaced_repetition.webp)
+
+> **🔎 Kavram Odağı · Aralıklı tekrarlama** — Aralıklı tekrarlama bir öğrenme yöntemidir. Önceden öğrenilen malzemenin artan aralıklarla müteakip şekilde tekrar görülmesi ve psikolojik ara verme etkisinden faydalanılması üzerine kuruludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Aral%C4%B1kl%C4%B1_tekrarlama)
+>
+> *Görsel: Ali00ABC · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anki_2.1.6_screenshot.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

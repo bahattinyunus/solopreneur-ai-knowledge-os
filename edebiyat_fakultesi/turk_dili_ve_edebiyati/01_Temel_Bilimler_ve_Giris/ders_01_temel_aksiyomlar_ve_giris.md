@@ -12,6 +12,14 @@
 
 Kademe 01; Türk dilinin fonolojik ve morfolojik yapı yasalarını, cümle dizimi ilkelerini ve edebiyat biliminin temel kuramsal yaklaşımlarını (biçimcilik, yapısalcılık, hermeneutik) sistemli bir zemine oturtur.
 
+<!-- uaos:gorsel -->
+![Yunus Emre](../../../assets/lessons/yunus_emre.webp)
+
+> **🔎 Kavram Odağı · Yunus Emre** — Yunus Emre (Osmanlıca: يونس امره ya da Kul Yunus, Âşık Yunus veya Yunus) (1240?-1320), Anadolu sahasında yetişmiş Türk şair ve mutasavvıf. 13. yüzyılın son yarısı ve 14. yüzyılın başlarında yaşamış Türkmen bir derviş olan Yunus Emre, Anadolu'da Türkçe şiirin öncüsüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yunus_Emre)
+>
+> *Görsel: Dosseman · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karaman_Yunus_Emre_monument_4725.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Dilbilim ve Edebiyat Kuramının Temel İlkeleri

@@ -15,6 +15,14 @@ Bu modül, **Müzakere ve İkna Sanatı** disiplinini ayakta tutan temel aksiyom
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Retorik](../../../assets/lessons/rhetoric.webp)
+
+> **🔎 Kavram Odağı · Retorik** — Retorik ya da eski ismiyle Belagat, etkileyici ve ikna edici konuşma sanatıdır. Sözcük güncel kullanımda "etkileyici ve ikna edici olmakla beraber içtenlikten veya anlamlı içerikten yoksun lisan" anlamında da kullanılır. Kavram Yunanca rhētorikos (ῥητορικός) "hitabet" kavramından türemiştir. Antik Yunanistan'da MÖ 5. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Retorik)
+>
+> *Görsel: Cesare Maccari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

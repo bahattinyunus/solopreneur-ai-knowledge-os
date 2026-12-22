@@ -15,6 +15,14 @@ Bu modül, **Doğu Kültürleri ve Bölge Araştırmaları** disiplinini ayakta 
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Oryantalizm](../../../assets/lessons/orientalism.webp)
+
+> **🔎 Kavram Odağı · Oryantalizm** — Oryantalizm veya Şarkiyatçılık, Yakın Doğu ve Uzak Doğu toplumlarının, kültürlerinin, dillerinin ve halklarının incelendiği Batı kökenli araştırma alanlarının tümüne verilen isimdir. Sanat tarihi, edebiyatı ve kültürel çalışmalarda, Oryantalizm, Doğu dünyasındaki yönlerin taklitleri veya tasvirleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Oryantalizm)
+>
+> *Görsel: Follower of Gentile Bellini · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anonymous_Venetian_orientalist_painting,_The_Reception_of_the_Ambassadors_in_Damascus%27,_1511,_the_Louvre.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

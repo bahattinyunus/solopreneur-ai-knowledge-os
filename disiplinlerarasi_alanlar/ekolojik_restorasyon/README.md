@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Restorasyon ekolojisi](../../assets/lessons/ecological_restoration.webp)](https://en.wikipedia.org/wiki/Ecological_restoration) | [![Yeniden ağaçlandırma](../../assets/lessons/reforestation.webp)](https://tr.wikipedia.org/wiki/Yeniden_a%C4%9Fa%C3%A7land%C4%B1rma) | [![Sulak alan](../../assets/lessons/wetland.webp)](https://tr.wikipedia.org/wiki/Sulak_alan) | [![Yeniden yabanileştirme](../../assets/lessons/rewilding.webp)](https://en.wikipedia.org/wiki/Rewilding) |
+| :---: | :---: | :---: | :---: |
+| **Restorasyon ekolojisi** | **Yeniden ağaçlandırma** | **Sulak alan** | **Yeniden yabanileştirme** |
+<!-- /uaos:atlas -->

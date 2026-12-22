@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hostes](../../assets/lessons/flight_attendant.webp)](https://tr.wikipedia.org/wiki/Hostes) | [![Kabin](../../assets/lessons/aircraft_cabin.webp)](https://tr.wikipedia.org/wiki/Kabin) | [![Yolcu uçağı](../../assets/lessons/airliner.webp)](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1) | [![Evacuation slide](../../assets/lessons/evacuation_slide.webp)](https://en.wikipedia.org/wiki/Evacuation_slide) |
+| :---: | :---: | :---: | :---: |
+| **Hostes** | **Kabin** | **Yolcu uçağı** | **Evacuation slide** |
+<!-- /uaos:atlas -->

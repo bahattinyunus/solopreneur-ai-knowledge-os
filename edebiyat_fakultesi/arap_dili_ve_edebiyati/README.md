@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Arapça](../../assets/lessons/arabic.webp)](https://tr.wikipedia.org/wiki/Arap%C3%A7a) | [![Arap kaligrafisi](../../assets/lessons/arabic_calligraphy.webp)](https://tr.wikipedia.org/wiki/Arap_kaligrafisi) | [![Binbir Gece Masalları](../../assets/lessons/one_thousand_and_one_nights.webp)](https://tr.wikipedia.org/wiki/Binbir_Gece_Masallar%C4%B1) | [![Arap alfabesi](../../assets/lessons/arabic_alphabet.webp)](https://tr.wikipedia.org/wiki/Arap_alfabesi) |
+| :---: | :---: | :---: | :---: |
+| **Arapça** | **Arap kaligrafisi** | **Binbir Gece Masalları** | **Arap alfabesi** |
+<!-- /uaos:atlas -->

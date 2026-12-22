@@ -15,6 +15,14 @@ Bu modül, **Odyoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal y
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Kulak](../../../assets/lessons/ear.webp)
+
+> **🔎 Kavram Odağı · Kulak** — Kulak (auris), işitme işlevini gören ve denge organını içinde bulunduran anatomik yapıdır. Vestibüler sistemi kullanarak işitmeyi ve vücut dengesini sağlar. Kulak; dış kulak, orta kulak ve iç kulak olacak şekilde üç kısımda incelenir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kulak)
+>
+> *Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_right_ear_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

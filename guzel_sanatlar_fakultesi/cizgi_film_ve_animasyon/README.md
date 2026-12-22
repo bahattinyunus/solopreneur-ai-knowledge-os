@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Animasyon](../../assets/lessons/animation.webp)](https://tr.wikipedia.org/wiki/Animasyon) | [![Hikâye çizimi](../../assets/lessons/storyboard.webp)](https://tr.wikipedia.org/wiki/Hik%C3%A2ye_%C3%A7izimi) | [![Stop motion](../../assets/lessons/stop_motion.webp)](https://tr.wikipedia.org/wiki/Stop_motion) | [![Zoetrop](../../assets/lessons/zoetrope.webp)](https://tr.wikipedia.org/wiki/Zoetrop) |
+| :---: | :---: | :---: | :---: |
+| **Animasyon** | **Hikâye çizimi** | **Stop motion** | **Zoetrop** |
+<!-- /uaos:atlas -->

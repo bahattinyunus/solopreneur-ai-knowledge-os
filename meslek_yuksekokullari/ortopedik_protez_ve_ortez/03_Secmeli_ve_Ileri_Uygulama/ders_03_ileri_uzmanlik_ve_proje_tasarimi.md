@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![İnsan bacağı](../../../assets/lessons/human_leg.webp)
+
+> **🔎 Kavram Odağı · İnsan bacağı** — İnsan bacağı İnsan vücudunun alt uzuvlarına verilen isimdir. Bacaklar duruş, yürüme, zıplama, koşma ve buna benzer aktivitelerin yapımında kullanılır ve insan vücudunun kütlesinin büyük bir kısmını oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nsan_baca%C4%9F%C4%B1)
+>
+> *Görsel: Matthew Bowden www.digitallyrefreshing.com · Attribution · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legs.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

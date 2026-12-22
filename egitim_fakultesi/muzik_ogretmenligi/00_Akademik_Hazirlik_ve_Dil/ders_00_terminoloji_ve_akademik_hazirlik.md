@@ -26,6 +26,14 @@ Bu modül, **Müzik Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknolojiler
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Music education](../../../assets/lessons/music_education.webp)
+
+> **🔎 Kavram Odağı · Music education** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Music_education)
+>
+> *Görsel: Hubert Link · CC BY-SA 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0902-0020,_Oppburg,_Blick_in_den_Kindergarten.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

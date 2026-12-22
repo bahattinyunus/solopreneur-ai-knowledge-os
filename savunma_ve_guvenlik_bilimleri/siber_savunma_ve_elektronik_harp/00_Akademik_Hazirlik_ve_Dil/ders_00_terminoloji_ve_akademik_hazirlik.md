@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; **Elektronik Harp (EW)**, **Siber Operasyonlar (Cyber Ops)** ve **Sinyal İstihbaratı (SIGINT)** disiplinlerinin ortak teknik dilini, NATO standart kısaltmalarını, RF/mikrodalga fiziksel birimlerini ve uluslararası savunma doktrini literatürünü akıcı biçimde okuyabilme yetkinliği kazandırır. Amaç, öğrenciyi klasik BT güvenliği kavramlarından **spektrum-temelli siber-fiziksel muharebe** diline geçirmektir.
 
+<!-- uaos:gorsel -->
+![Elektronik harp](../../../assets/lessons/electronic_warfare.webp)
+
+> **🔎 Kavram Odağı · Elektronik harp** — Elektronik savaş veya elektronik harp, askerî terminolojiye radyo dalgalarının kullanımı ve bir ordunun taktik teknolojik üstünlüğünün savaşın sonucunda belirleyici rol oynamaya başlaması ile girmiş bir harp terimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektronik_harp)
+>
+> *Görsel: U.S. Space Force photo by Tech. Sgt. Luke Kitterman · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_(7426228).jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Savunma ve Spektrum Terminolojisi (TR / EN Sözlük)

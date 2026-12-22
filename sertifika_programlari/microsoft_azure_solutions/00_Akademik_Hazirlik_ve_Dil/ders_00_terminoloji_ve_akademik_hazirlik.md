@@ -26,6 +26,14 @@ Bu modül, **Microsoft Azure Solutions** (Microsoft Azure Solutions Architect (A
 | **Uyumluluk Denetimi** | Compliance Audit | Sistemlerin politika ve düzenleyici kurallarla doğrulanması. |
 | **Performans Tabanlı Soru** | PBQ / Lab | Teorik şık yerine canlı senaryo yapılandırması isteyen sınav bölümü. |
 
+<!-- uaos:gorsel -->
+![Bulut bilişim](../../../assets/lessons/cloud_computing.webp)
+
+> **🔎 Kavram Odağı · Bulut bilişim** — Bulut bilişim (İngilizce: cloud computing), bilgisayarlar ve diğer cihazlar için, istendiği zaman kullanılabilen ve kullanıcılar arasında paylaşılan bilgisayar kaynakları sağlayan, internet tabanlı bilişim hizmetlerinin genel adıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim)
+>
+> *Görsel: Sam Johnston · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cloud_computing.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

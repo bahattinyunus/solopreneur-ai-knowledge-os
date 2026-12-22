@@ -26,6 +26,14 @@ Bu modül, **Heykel** (Mimarlık, Tasarım, Güzel Sanatlar ve Görsel Kültür)
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Heykel](../../../assets/lessons/sculpture.webp)
+
+> **🔎 Kavram Odağı · Heykel** — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir. Heykel temelde mekânın kapsanması, kavranması ve mekân ile ilişki kurulması ile ilgilenir. Genellikle insan, hayvan ya da nesnelerin heykelleri yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Heykel)
+>
+> *Görsel: antmoose · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dying_gaul.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

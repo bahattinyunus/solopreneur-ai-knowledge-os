@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Gümrük](../../../assets/lessons/customs.webp)
+
+> **🔎 Kavram Odağı · Gümrük** — Gümrük, eşya ve malların ülke sınırlarından giriş ve çıkışlarında denetimlerinin yapıldığı ve vergilerin ödendiği kamu kurumudur. Gümrük vergisi'nin toplanması, bir ülkeye giren ve çıkan kişiler ve hayvanlar, nakliye araçları, kişisel eşyalar ve tehlikeli maddeler dahil olmak üzere malların akışını kontrol eder. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%BCmr%C3%BCk)
+>
+> *Görsel: Amin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Netherlands_Customs_Douane_Schiphol_Airport.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

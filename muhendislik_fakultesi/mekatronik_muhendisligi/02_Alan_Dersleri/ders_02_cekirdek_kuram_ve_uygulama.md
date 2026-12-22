@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Servo motor](../../../assets/lessons/servomotor.webp)
+
+> **🔎 Kavram Odağı · Servo motor** — Servo, herhangi bir mekanizmanın işleyişini hatayı algılayarak yan bir geri besleme düzeneğinin yardımıyla denetleyen ve hatayı gideren otomatik aygıttır. Robot teknolojisinde en çok kullanılan motor çeşididir. Bu sistemler mekanik olabileceği gibi elektronik, hidrolik, pnömatik veya başka alanlarda da kullanılabilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Servo_motor)
+>
+> *Görsel: SEW-EURODRIVE GmbH & Co KG · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3417_09_Servogetriebe.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

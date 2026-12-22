@@ -15,6 +15,14 @@ Bu modül, **Sualtı Teknolojisi** disiplinini ayakta tutan temel aksiyomları, 
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Aletli dalış](../../../assets/lessons/scuba_diving.webp)
+
+> **🔎 Kavram Odağı · Aletli dalış** — Donanımlı (aletli) dalış, sualtında nefes almak için özel donanımların kullanıldığı dalış türüdür. Scuba diving, sualtında bağımsız ve taşınabilen bir tüpte taşıdığımız basınçlı hava ve/ veya gazların ortam basıncına regüle edilerek solunmasını sağlayan sistemi tarif eder. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Aletli_dal%C4%B1%C5%9F)
+>
+> *Görsel: Soljaguar · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

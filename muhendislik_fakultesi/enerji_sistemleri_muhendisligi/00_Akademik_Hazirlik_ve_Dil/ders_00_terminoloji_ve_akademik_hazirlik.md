@@ -26,6 +26,14 @@ Bu modül, **Enerji Sistemleri Mühendisliği** (Elektrik, Elektronik, Sinyal ve
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Rüzgâr türbini](../../../assets/lessons/wind_turbine.webp)
+
+> **🔎 Kavram Odağı · Rüzgâr türbini** — Rüzgâr türbini, rüzgârdaki kinetik enerjiyi elektrik enerjisine dönüştüren sistemdir. Rüzgar türbinleri, aralıklı yenilenebilir enerjinin giderek daha önemli bir kaynağı haline gelmekte ve birçok ülkede enerji maliyetlerini düşürmek ve fosil yakıtlara bağımlılığı azaltmak için kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCrbini)
+>
+> *Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Windmills_D1-D4_(Thornton_Bank).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

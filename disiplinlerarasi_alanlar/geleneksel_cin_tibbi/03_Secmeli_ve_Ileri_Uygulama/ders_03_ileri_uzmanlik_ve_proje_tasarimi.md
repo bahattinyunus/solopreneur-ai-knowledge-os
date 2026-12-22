@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Yin ile yang](../../../assets/lessons/yin_and_yang.webp)
+
+> **🔎 Kavram Odağı · Yin ile yang** — Yin ile yang, yin ve yang ya da yin-yang (Basitleştirilmiş Çince'de: 阴阳, Klasik Çince'de 陰陽) kuramı ve ilkeleri, bütün evrenin işleyişini ve hareketini açıklar. Çin'de ortaya çıkmış olan kuramın tarihi, tarım öncesi avcı-toplayıcı döneme kadar uzanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yin_ile_yang)
+>
+> *Görsel: Klem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yin_and_Yang_symbol.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

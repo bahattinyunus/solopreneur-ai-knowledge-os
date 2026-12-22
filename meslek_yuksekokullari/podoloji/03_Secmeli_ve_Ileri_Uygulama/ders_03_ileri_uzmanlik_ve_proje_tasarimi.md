@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Arches of the foot](../../../assets/lessons/arches_of_the_foot.webp)
+
+> **🔎 Kavram Odağı · Arches of the foot** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Arches_of_the_foot)
+>
+> *Görsel: Mann, William Leake; Folsom, Spencer Augustus (both of the US Navy) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foot_care_and_shoe_fitting-Fig5_Cross_section_of_feet_showing_metatarsal_bones_forming_anterior_arch.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

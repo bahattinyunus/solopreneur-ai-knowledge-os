@@ -26,6 +26,14 @@ Bu modül, **Geleneksel Çin Operası ve Müziği** (Mimarlık, Tasarım, Güzel
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Pekin operası](../../../assets/lessons/peking_opera.webp)
+
+> **🔎 Kavram Odağı · Pekin operası** — Peking operası (Çince: 京劇, Pinyin: Jīngjù) 18. yüzyılda ortaya çıkmış, 19. yüzyıl ortalarında bugünkü halini almış bir Çin operası formudur. Qing Hanedanı yöneticileri ve halk tarafından büyük bir beğeniyle karşılanmıştır. Önemli topluluklar ülkenin kuzeyinde Pekin ve Tianjin'de, güneydeyse Şanghay'da bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pekin_operas%C4%B1)
+>
+> *Görsel: 陈文 from 上海 · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMGP0739_(19415725842).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

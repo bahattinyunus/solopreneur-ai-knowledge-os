@@ -26,6 +26,14 @@ Bu modül, **Tütün Bilimi** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Tek
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Tütün](../../../assets/lessons/tobacco.webp)
+
+> **🔎 Kavram Odağı · Tütün** — Tütün, Solanaceae familyasının Nicotiana cinsindeki birçok bitkinin adıdır. Başta Nicotiana tabacum ve Nicotiana rustica türleri olmak üzere, dünya genelinde bilinen 70'ten fazla tütün türü bulunmaktadır. Tütün endüstrisi birçok ülkelerin ekonomisinin esasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C3%BCt%C3%BCn)
+>
+> *Görsel: Pollinator · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ripe_tobacco_leaf_3037.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -26,6 +26,14 @@ Bu modül, **Jeoloji** (Doğa Bilimleri, Fizik, Kimya, Biyoloji ve Yer/Deniz Sis
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Jeoloji](../../../assets/lessons/geology.webp)
+
+> **🔎 Kavram Odağı · Jeoloji** — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı zenginliklerinin bulunması, doğal afetlerle savaşımda katkı sunulması gibi amaçları olan bir bilimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jeoloji)
+>
+> *Görsel: Tomascastelazo · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand_canyon_march_2013.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

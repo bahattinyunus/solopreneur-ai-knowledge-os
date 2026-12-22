@@ -15,6 +15,14 @@ Bu modül, **Optisyenlik** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Optisyen](../../../assets/lessons/optician.webp)
+
+> **🔎 Kavram Odağı · Optisyen** — Optisyen, göz doktoru tarafından refraksiyon (kırma) kusuru tespit edilen hastaların reçetelerini inceleyen, hastanın yüz hatlarına uygun çerçeve modelini seçmesine yardımcı olan, kullanması gerekli olan optik camların seçilen çerçeveye montajını sağlayan ve satışını gerçekleştiren sağlık personelidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Optisyen)
+>
+> *Görsel: U.S. Navy photo by Photographer's Mate 1st Class William R. Goodwin. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_021029-N-3228G-001_Adjusting_a_customer%27s_eyeglasses.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

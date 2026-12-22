@@ -26,6 +26,14 @@ Bu modül, **Zootekni** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknoloji
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Hayvancılık](../../../assets/lessons/animal_husbandry.webp)
+
+> **🔎 Kavram Odağı · Hayvancılık** — Hayvansal üretim ya da yaygın adı ile hayvancılık; ürünleri ve güçleri ile insanlara yararlı evcil hayvanların bakımı, beslenmesi, üretimi ve yetiştirilmesini kapsayan çiftlik ve tarım koludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k)
+>
+> *Görsel: CattleFeedlotnearRockyFord,COIMG5651.JPG: Billy Hathorn derivative… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cattle_Feedlot_near_Rocky_Ford,_CO_IMG_5651-2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

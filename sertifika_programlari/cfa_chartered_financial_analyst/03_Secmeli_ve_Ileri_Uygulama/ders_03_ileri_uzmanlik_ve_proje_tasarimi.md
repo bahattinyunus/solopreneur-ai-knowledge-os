@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Mum grafiği](../../../assets/lessons/candlestick_chart.webp)
+
+> **🔎 Kavram Odağı · Mum grafiği** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Candlestick_chart)
+>
+> *Görsel: Probe-meteo.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Candlestick_chart_scheme_01-en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

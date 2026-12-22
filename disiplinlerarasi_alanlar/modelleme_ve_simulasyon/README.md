@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bilgisayar simülasyonu](../../assets/lessons/computer_simulation.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_sim%C3%BClasyonu) | [![Hesaplamalı akışkanlar dinamiği](../../assets/lessons/computational_fluid_dynamics.webp)](https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_ak%C4%B1%C5%9Fkanlar_dinami%C4%9Fi) | [![Uçuş simülatörü](../../assets/lessons/flight_simulator.webp)](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F_sim%C3%BClat%C3%B6r%C3%BC) | [![Ajan tabanlı modelleme](../../assets/lessons/agent_based_model.webp)](https://tr.wikipedia.org/wiki/Ajan_tabanl%C4%B1_modelleme) |
+| :---: | :---: | :---: | :---: |
+| **Bilgisayar simülasyonu** | **Hesaplamalı akışkanlar dinamiği** | **Uçuş simülatörü** | **Ajan tabanlı modelleme** |
+<!-- /uaos:atlas -->

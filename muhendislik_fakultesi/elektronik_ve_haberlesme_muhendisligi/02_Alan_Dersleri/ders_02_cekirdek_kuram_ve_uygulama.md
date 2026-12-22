@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![Optik fiber](../../../assets/lessons/optical_fiber.webp)
+
+> **🔎 Kavram Odağı · Optik fiber** — Fiberoptik ya da optik fiber, kendi boyunca içinden ışığın yönlendirebildiği plastik veya cam fiberlerden oluşmuş bir optik liftir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Optik_fiber)
+>
+> *Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

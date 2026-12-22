@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hukuk](../../assets/lessons/law.webp)](https://tr.wikipedia.org/wiki/Hukuk) | [![Justitia](../../assets/lessons/lady_justice.webp)](https://tr.wikipedia.org/wiki/Justitia) | [![Hammurabi Kanunları](../../assets/lessons/code_of_hammurabi.webp)](https://tr.wikipedia.org/wiki/Hammurabi_Kanunlar%C4%B1) | [![Courtroom](../../assets/lessons/courtroom.webp)](https://en.wikipedia.org/wiki/Courtroom) |
+| :---: | :---: | :---: | :---: |
+| **Hukuk** | **Justitia** | **Hammurabi Kanunları** | **Courtroom** |
+<!-- /uaos:atlas -->

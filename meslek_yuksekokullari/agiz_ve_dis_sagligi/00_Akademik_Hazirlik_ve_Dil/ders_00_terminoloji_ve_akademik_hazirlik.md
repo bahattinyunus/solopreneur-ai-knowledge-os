@@ -26,6 +26,14 @@ Bu modül, **Ağız ve Diş Sağlığı** (Uygulamalı Sağlık Hizmetleri ve Kl
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Oral hygiene](../../../assets/lessons/oral_hygiene.webp)
+
+> **🔎 Kavram Odağı · Oral hygiene** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Oral_hygiene)
+>
+> *Görsel: Thegreenj · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

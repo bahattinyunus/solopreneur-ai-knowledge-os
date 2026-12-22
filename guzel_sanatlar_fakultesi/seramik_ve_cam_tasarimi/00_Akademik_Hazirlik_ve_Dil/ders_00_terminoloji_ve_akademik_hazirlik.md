@@ -26,6 +26,14 @@ Bu modül, **Seramik ve Cam Tasarımı** (Mimarlık, Tasarım, Güzel Sanatlar v
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Çömlekçilik](../../../assets/lessons/pottery.webp)
+
+> **🔎 Kavram Odağı · Çömlekçilik** — Çömlekçilik, toprağın ya da asıl olarak killi toprağın çeşitli aşamalardan geçirildikten sonra şekillendirilip kullanılmak üzere çeşitli eşyalar üretilmesine verilen addır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik)
+>
+> *Görsel: Chukwukajustice · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_(Ikpu_ite)_19.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

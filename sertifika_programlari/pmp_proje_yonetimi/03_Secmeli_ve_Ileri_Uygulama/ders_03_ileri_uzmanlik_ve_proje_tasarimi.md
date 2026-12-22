@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İleri / Profesyonel Seviye** | Associate/Foundation sonrası mimari/uzman seviye geçiş | Gerçek dünya vaka dokümanı |
 | **Sürekli Eğitim & Yenileme** | PDU/CPE kredileri ve güncel sürüm takibi | Yıllık güncelleme notları |
 
+<!-- uaos:gorsel -->
+![Kritik yol metodu](../../../assets/lessons/critical_path_method.webp)
+
+> **🔎 Kavram Odağı · Kritik yol metodu** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Critical_path_method)
+>
+> *Görsel: Pertchartcolored.gif: Original uploader was Jeremykemp at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pert_chart_colored.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Çizim sehpası](../../../assets/lessons/easel.webp)
+
+> **🔎 Kavram Odağı · Çizim sehpası** — Çizim sehpası ya da şövale genelde tahta ya da metalden yapılan, çalışma sırasında çizerin desenini oturtarak sabitleyebileceği bir eşya. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87izim_sehpas%C4%B1)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:StateLibQld_1_102016_Interior_of_Brisbane_Technical_College_Signwriting_class,_ca._1900.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

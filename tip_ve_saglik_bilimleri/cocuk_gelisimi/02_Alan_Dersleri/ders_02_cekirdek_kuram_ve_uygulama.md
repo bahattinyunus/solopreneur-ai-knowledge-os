@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Oyun](../../../assets/lessons/play_activity.webp)
+
+> **🔎 Kavram Odağı · Oyun** — Oyun, genellikle, eğlence amaçlı yapılan bir dizi motivasyonlu aktivitedir. Oyun yaşamın herhangi bir aşamasında ve özellikle insanlar, memeliler, kuşlar ve diğer hayvanlar arasında da oynanabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Oyun_%28aktivite%29)
+>
+> *Görsel: Paul Manship, sculptor. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Playfulness_by_Paul_Manship,_1912-1914_-_DSC03107.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

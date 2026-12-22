@@ -26,6 +26,14 @@ Bu modül, **Beden Eğitimi ve Spor Öğretmenliği** (Eğitim Bilimleri, Öğre
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Beden eğitimi](../../../assets/lessons/physical_education.webp)
+
+> **🔎 Kavram Odağı · Beden eğitimi** — Beden eğitimi, eğitimin, insanın beden sağlığını ve becerilerini geliştirmeye yönelik dalına denir. Beden eğitimi, insanın zihinsel eğitim kadar bedensel eğitime gereksinmesi olduğu düşüncesine dayanır. Beden eğitiminin geçmişi, uygarlıklar tarihi kadar eskidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Beden_e%C4%9Fitimi)
+>
+> *Görsel: David Shankbone · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

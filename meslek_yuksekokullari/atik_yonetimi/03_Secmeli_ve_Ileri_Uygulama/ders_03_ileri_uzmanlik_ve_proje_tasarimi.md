@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Kompost](../../../assets/lessons/compost.webp)
+
+> **🔎 Kavram Odağı · Kompost** — Kompost, bitkisel ve hayvansal atıkların nemli-oksijenli ortamda bozunarak dönüştüğü organik gübredir. Kompost değişik şekillerde ve değişik araçlar kullanarak elde edilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kompost)
+>
+> *Görsel: Crystalclear · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

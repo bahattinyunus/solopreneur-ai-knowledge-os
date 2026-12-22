@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bitki ıslahı](../../assets/lessons/plant_breeding.webp)](https://tr.wikipedia.org/wiki/Bitki_%C4%B1slah%C4%B1) | [![Gregor Mendel](../../assets/lessons/gregor_mendel.webp)](https://tr.wikipedia.org/wiki/Gregor_Mendel) | [![Yapay seçilim](../../assets/lessons/selective_breeding.webp)](https://tr.wikipedia.org/wiki/Yapay_se%C3%A7ilim) | [![Melez](../../assets/lessons/hybrid_biology.webp)](https://tr.wikipedia.org/wiki/Melez_%28biyoloji%29) |
+| :---: | :---: | :---: | :---: |
+| **Bitki ıslahı** | **Gregor Mendel** | **Yapay seçilim** | **Melez** |
+<!-- /uaos:atlas -->

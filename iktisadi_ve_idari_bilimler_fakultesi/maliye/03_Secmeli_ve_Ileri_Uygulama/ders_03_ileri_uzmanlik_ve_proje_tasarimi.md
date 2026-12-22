@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Merkez bankası](../../../assets/lessons/central_bank.webp)
+
+> **🔎 Kavram Odağı · Merkez bankası** — Merkez bankası (rezerv bankası, para otoritesi), bir ülkenin ya da ülkeler grubunun para politikasından sorumlu kurumdur. Merkez bankasının temel amacı para biriminin ve para arzının istikrarının sürdürülmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1)
+>
+> *Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

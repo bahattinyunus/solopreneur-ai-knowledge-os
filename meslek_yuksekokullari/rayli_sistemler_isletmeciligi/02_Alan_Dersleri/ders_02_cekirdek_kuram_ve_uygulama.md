@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Train dispatcher](../../../assets/lessons/train_dispatcher.webp)
+
+> **🔎 Kavram Odağı · Train dispatcher** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Train_dispatcher)
+>
+> *Görsel: Petr Štefek · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bohumin_US_20080803.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

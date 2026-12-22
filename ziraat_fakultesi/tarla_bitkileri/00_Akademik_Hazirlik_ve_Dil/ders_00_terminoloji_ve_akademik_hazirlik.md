@@ -26,6 +26,14 @@ Bu modül, **Tarla Bitkileri** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Te
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Buğday](../../../assets/lessons/wheat.webp)
+
+> **🔎 Kavram Odağı · Buğday** — Buğday (Triticum aestivum), Triticum cinsine bağlı bütün dünyada ıslahı yapılmış tek yıllık otsu bitki türüdür. Tahıl olarak yetiştirilen buğdayın taneleri, dünya genelinde temel gıda maddelerindendir. Bilinen buğday türleri ve melezleri arasında en yaygın olarak yetiştirilen ekmeklik buğday (T. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bu%C4%9Fday)
+>
+> *Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

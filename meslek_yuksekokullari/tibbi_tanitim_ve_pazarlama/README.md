@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İlaç endüstrisi](../../assets/lessons/pharmaceutical_industry.webp)](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi) | [![İlaç tedavisi](../../assets/lessons/medication.webp)](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_tedavisi) | [![Tıbbi cihaz](../../assets/lessons/medical_device.webp)](https://tr.wikipedia.org/wiki/T%C4%B1bbi_cihaz) |
+| :---: | :---: | :---: |
+| **İlaç endüstrisi** | **İlaç tedavisi** | **Tıbbi cihaz** |
+<!-- /uaos:atlas -->

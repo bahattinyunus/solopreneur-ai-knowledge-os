@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, **Zihin Mimarisi** disiplininde kullanılacak bilişsel bilim, kişisel bilgi yönetimi (PKM) ve üstbiliş (metacognition) terminolojisini standartlaştırmak, akademik notasyon ve okuma protokollerini kurmak ve dikkat ekonomisinde bilişsel hijyen temellerini oluşturmak için tasarlanmıştır. İlerleyen kademelerde kurulacak olan Zettelkasten bilgi çizgeleri, FSRS bellek takvimleri ve hibrit İkinci Beyin sistemleri, bu aşamada edinilen kavramsal berraklık üzerine inşa edilir.
 
+<!-- uaos:gorsel -->
+![Loci Metodu](../../../assets/lessons/method_of_loci.webp)
+
+> **🔎 Kavram Odağı · Loci Metodu** — Loci Yöntemi (Latince locusun yani yerin çoğulu), hafıza sarayı veya zihin sarayı tekniği diye de geçer, Kadim Roma ve Yunan belâgat anlaşmalarında benimsenmiş bir nimonik cihazdır (anonim Rhetorica ad Herennium, Cicero'nun De Oratore ve Quintilian'ın Institutio Oratoriasında). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Loci_Metodu)
+>
+> *Görsel: Cesare Maccari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📖 Çekirdek Terminoloji Sözlüğü (TR / EN)

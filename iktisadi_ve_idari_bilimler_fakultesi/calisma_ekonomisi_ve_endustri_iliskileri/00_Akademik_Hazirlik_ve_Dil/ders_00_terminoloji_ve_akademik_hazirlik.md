@@ -26,6 +26,14 @@ Bu modül, **Çalışma Ekonomisi ve Endüstri İlişkileri** (İktisat, Finans,
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Çalışma ekonomisi](../../../assets/lessons/labour_economics.webp)
+
+> **🔎 Kavram Odağı · Çalışma ekonomisi** — Çalışma ekonomisi, ücretli işçi pazarının etkinliğiyle dinamiğini anlamaya çalışan iktisat dalıdır. Emek pazarları işçilerle işverenlerin karşılıklı etkinliğiyle çalışır. Emek pazarının talep yanını işverenler, arz yanını işçiler oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1%C5%9Fma_ekonomisi)
+>
+> *Görsel: Unknown authorUnknown author or not provided · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%22Emergency_-_Your_help_is_Needed_to_Can_the_Crops%22_-_NARA_-_513835.tif)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Çin bitki bilimi](../../../assets/lessons/chinese_herbology.webp)
+
+> **🔎 Kavram Odağı · Çin bitki bilimi** — Çin bitki bilimi (Çince: 中药学; pinyin: zhōngyào xué), geleneksel Çin tıbbındaki tedavilerin çoğunu açıklayan geleneksel bir Çin bitkisel tedavisi teorisidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_bitki_bilimi)
+>
+> *Görsel: Vberger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_traditionnal_medecine_market_(20).JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

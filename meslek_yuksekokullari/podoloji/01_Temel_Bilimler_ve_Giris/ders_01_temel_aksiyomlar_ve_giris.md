@@ -15,6 +15,14 @@ Bu modül, **Podoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal y
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Ayak](../../../assets/lessons/foot.webp)
+
+> **🔎 Kavram Odağı · Ayak** — Ayak, birçok omurgalıda bulunan anatomik bir yapıdır. Ağırlık taşıyan ve hareket etmeye olanak sağlayan bir uzvun terminal kısmıdır. Ayakları olan birçok hayvanda, ayak, bacağın terminal kısmında, genellikle pençeler veya tırnaklar da dahil olmak üzere bir veya daha fazla segment veya kemikten oluşan ayrı bir organdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ayak)
+>
+> *Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foot_on_white_background.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -26,6 +26,14 @@ Bu modül, **Rus Dili ve Edebiyatı** (Rus Filolojisi, Slav Dilbilimi ve Edebiya
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Lev Tolstoy](../../../assets/lessons/leo_tolstoy.webp)
+
+> **🔎 Kavram Odağı · Lev Tolstoy** — Lev Nikolayeviç Tolstoyɪvʲɪtɕ tɐlˈstoj; 9 Eylül 1828 - 20 Kasım 1910), Rus yazar ve askerdir. Tüm zamanların en büyük ve en etkili yazarlarından biri olarak kabul edilir. 1902'den 1906'ya kadar her yıl Nobel Edebiyat Ödülü'ne ve 1901, 1902 ve 1909 yıllarında Nobel Barış Ödülü'ne aday gösterildi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lev_Tolstoy)
+>
+> *Görsel: Sergei Prokudin-Gorskii · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

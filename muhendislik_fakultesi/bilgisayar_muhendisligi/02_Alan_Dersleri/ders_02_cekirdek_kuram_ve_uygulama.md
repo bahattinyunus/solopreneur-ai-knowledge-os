@@ -21,6 +21,14 @@ Bu modül, bilgisayar mühendisliğinin dört ana çekirdek sütununu — **Algo
 | 11–12 | Sanal Bellek ve Dosya Sistemleri | Çok seviyeli sayfa tablosu, TLB, sayfa değişimi (LRU/Clock), inode | Sayfa değişim politikası kıyaslama aracı |
 | 13–14 | Ağ Protokol Yığını ve Veri Depolama | TCP tıkanıklık kontrolü (AIMD/CUBIC), ACID, WAL, MVCC | Soket tabanlı güvenilir aktarım mini protokolü |
 
+<!-- uaos:gorsel -->
+![Anakart](../../../assets/lessons/motherboard.webp)
+
+> **🔎 Kavram Odağı · Anakart** — Anakart (İngilizce: mainboard, motherboard, baseboard, system board veya planar board), çağdaş bir bilgisayar gibi karmaşık bir elektronik sistemin birincil ve en merkezî baskılı devre kartıdır. Apple bilgisayarlarda aynı karta logic board (mantık kartı) denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Anakart)
+>
+> *Görsel: jnftech · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xbox_360E_Winchester_Top_View.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Sistem Mimarisi Diyagramı

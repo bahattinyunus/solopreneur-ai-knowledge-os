@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Gemi inşaatı ve gemi makineleri mühendisliği](../../assets/lessons/naval_architecture.webp)](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_gemi_makineleri_m%C3%BChendisli%C4%9Fi) | [![Gemi inşaatı ve deniz mühendisliği](../../assets/lessons/shipbuilding.webp)](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_deniz_m%C3%BChendisli%C4%9Fi) | [![Gövde](../../assets/lessons/hull_watercraft.webp)](https://tr.wikipedia.org/wiki/G%C3%B6vde_%28su_ta%C5%9F%C4%B1t%C4%B1%29) | [![Gemi makineleri](../../assets/lessons/marine_propulsion.webp)](https://tr.wikipedia.org/wiki/Gemi_makineleri) |
+| :---: | :---: | :---: | :---: |
+| **Gemi inşaatı ve gemi makineleri mühendisliği** | **Gemi inşaatı ve deniz mühendisliği** | **Gövde** | **Gemi makineleri** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İletişim tasarımı](../../assets/lessons/communication_design.webp)](https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_tasar%C4%B1m%C4%B1) | [![İnfografik](../../assets/lessons/infographic.webp)](https://tr.wikipedia.org/wiki/%C4%B0nfografik) | [![Kullanıcı arayüzü tasarımı](../../assets/lessons/user_interface_design.webp)](https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1_aray%C3%BCz%C3%BC_tasar%C4%B1m%C4%B1) |
+| :---: | :---: | :---: |
+| **İletişim tasarımı** | **İnfografik** | **Kullanıcı arayüzü tasarımı** |
+<!-- /uaos:atlas -->

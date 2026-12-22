@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![Girişim sermayesi](../../../assets/lessons/venture_capital.webp)
+
+> **🔎 Kavram Odağı · Girişim sermayesi** — Girişim sermayesi veya risk sermayesi (İngilizce venture capital kökenli yaygın kısaltmasıyla VC); bu amaçla kurulan şirketler veya fonlar tarafından yüksek büyüme potansiyeline sahip olduğu düşünülen veya çalışan sayısı, yıllık gelir, faaliyet ölçeği gibi ölçütlerle yüksek büyüme sergileyen, yeni kurulan, erken aşamadaki ve… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_sermayesi)
+>
+> *Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Capital_Raised_by_the_Venture_Capital_Industry_in_Israel_in_the_1990%E2%80%99s.webp)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

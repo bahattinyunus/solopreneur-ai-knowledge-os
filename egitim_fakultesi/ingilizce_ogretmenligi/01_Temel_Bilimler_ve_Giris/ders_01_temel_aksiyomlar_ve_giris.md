@@ -15,6 +15,14 @@ Bu modül, **İngilizce Öğretmenliği** disiplinini ayakta tutan temel aksiyom
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![İngilizce](../../../assets/lessons/english_language.webp)
+
+> **🔎 Kavram Odağı · İngilizce** — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır. İngilizce iletişim, bilim, ticaret, havacılık, eğlence, radyo ve diplomasi alanlarında egemen uluslararası yardımcı dildir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+>
+> *Görsel: Source file: Canuckguy This file: Svenskbygderna (talk) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_language_distribution.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

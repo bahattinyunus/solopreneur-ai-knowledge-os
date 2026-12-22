@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Uçak gemisi](../../../assets/lessons/aircraft_carrier.webp)
+
+> **🔎 Kavram Odağı · Uçak gemisi** — Uçak gemisi, tam uzunlukta bir uçuş güvertesi ve uçakları taşıma, silahlandırma, konuşlandırma ve kurtarma tesisleri gibi olanaklarla donatılmış, açık deniz hava üssü olarak hizmet veren bir savaş gemisidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/U%C3%A7ak_gemisi)
+>
+> *Görsel: U.S. Navy/PH3 Alta I. Cutler · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fleet_5_nations.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

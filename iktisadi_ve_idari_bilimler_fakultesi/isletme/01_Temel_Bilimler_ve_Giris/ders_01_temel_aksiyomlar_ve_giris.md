@@ -15,6 +15,14 @@ Bu modül, **İşletme** disiplinini ayakta tutan temel aksiyomları, kavramsal 
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![İdarecilik](../../../assets/lessons/management.webp)
+
+> **🔎 Kavram Odağı · İdarecilik** — İdarecilik, bir şirketin, organizasyonun yönetimidir. Yönetim, bir kuruluşun stratejisini belirleme ve çalışanlarının (veya gönüllülerin) çabalarını koordine etme faaliyetlerini içerir. Bu süreç finansal, doğal kaynak, teknolojik ve insan kaynakları gibi mevcut kaynakların uygulanması yoluyla hedeflerine ulaşır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0darecilik)
+>
+> *Görsel: Metropolitan Transportation Authority of the State of New York · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_Board_Room_at_2_Broadway_(16458634290).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -26,6 +26,14 @@ Bu modül, **Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği** (Elektrik,
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Power semiconductor device](../../../assets/lessons/power_semiconductor_device.webp)
+
+> **🔎 Kavram Odağı · Power semiconductor device** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Power_semiconductor_device)
+>
+> *Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dell_PowerEdge_2800_-_system_board_-_Lattice_ispMACH_LC4128V-8712.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

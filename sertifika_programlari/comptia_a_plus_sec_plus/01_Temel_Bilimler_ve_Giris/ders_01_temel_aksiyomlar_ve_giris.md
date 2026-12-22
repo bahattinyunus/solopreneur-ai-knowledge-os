@@ -15,6 +15,14 @@ Bu modül, **CompTIA A+ & Security+** disiplinini ayakta tutan temel aksiyomlar�
 - **Ezber Yerine Hands-On Laboratuvar:** Her kavramı sanal laboratuvar, yapılandırma dosyası veya vaka senaryosuyla bizzat doğrulamak.
 - **Gerçek Dünya Mimari Muhakemesi:** Soruları en ucuz, en güvenli, en dayanıklı ve standarda en uygun çözüm mantığıyla okumak.
 
+<!-- uaos:gorsel -->
+![Bilgisayar donanımı](../../../assets/lessons/computer_hardware.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar donanımı** — Bilgisayar donanımı, bir bilgisayar sistemini oluşturan, elle tutulabilen fiziksel parçaların tümüne verilen addır. Anakart, merkezî işlem birimi (CPU), bellek, depolama aygıtları, grafik kartı, güç kaynağı, giriş ile çıkış aygıtları ve bunları içine alan kasa başlıca donanım bileşenleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_donan%C4%B1m%C4%B1)
+>
+> *Görsel: Retro-Computing Society of Rhode Island · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PDP-11-M7270.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

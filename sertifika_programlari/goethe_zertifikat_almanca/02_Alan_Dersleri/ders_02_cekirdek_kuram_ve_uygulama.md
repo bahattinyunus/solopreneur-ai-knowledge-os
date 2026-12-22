@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Brandenburg Kapısı](../../../assets/lessons/brandenburg_gate.webp)
+
+> **🔎 Kavram Odağı · Brandenburg Kapısı** — Brandenburg Kapısı (Almanca: Brandenburger Tor), Almanya'nın Berlin şehrinde bulunan Brandenburg Kapısı, 18. yüzyıldan kalma neoklasik bir anıttır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Brandenburg_Kap%C4%B1s%C4%B1)
+>
+> *Görsel: Thomas Wolf, www.foto-tw.de · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

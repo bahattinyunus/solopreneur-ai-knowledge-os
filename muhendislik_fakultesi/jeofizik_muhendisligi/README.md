@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Jeofizik](../../assets/lessons/geophysics.webp)](https://tr.wikipedia.org/wiki/Jeofizik) | [![Sismometre](../../assets/lessons/seismometer.webp)](https://tr.wikipedia.org/wiki/Sismometre) | [![Dünya'nın manyetik alanı](../../assets/lessons/earth_s_magnetic_field.webp)](https://tr.wikipedia.org/wiki/D%C3%BCnya%27n%C4%B1n_manyetik_alan%C4%B1) |
+| :---: | :---: | :---: |
+| **Jeofizik** | **Sismometre** | **Dünya'nın manyetik alanı** |
+<!-- /uaos:atlas -->

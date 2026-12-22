@@ -4,6 +4,15 @@ export const REPO = "bahattinyunus/solopreneur-ai-knowledge-os";
 export const GITHUB_URL = `https://github.com/${REPO}`;
 export const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/main/`;
 
+/**
+ * Address of a lesson illustration (a file of assets/lessons in the content repo). The GitHub Pages
+ * build ships them next to the site under gorsel/; everywhere else they are read from the repo.
+ */
+export function lessonImageUrl(file: string): string {
+  if (import.meta.env["VITE_STATIC_SITE"] === "1") return `${import.meta.env.BASE_URL}gorsel/${file}`;
+  return `${RAW_BASE}assets/lessons/${file}`;
+}
+
 export type Tier = { code: string; label: string; summary: string };
 
 /** The 00–06 protocol every discipline follows. */
@@ -111,6 +120,7 @@ export function facultyTotals(f: Faculty) {
 /** Image candidates for a department, smallest first; the next one is tried when one fails. */
 export function deptImageSources(d: Dept): string[] {
   const out: string[] = [];
+  if (d.cover) out.push(lessonImageUrl(d.cover));
   if (d.wm) {
     const [dir, file] = d.wm.split("|");
     if (dir && file) {

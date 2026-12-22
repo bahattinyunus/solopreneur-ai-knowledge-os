@@ -15,6 +15,14 @@ Bu modül, **Nöro Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Derin beyin stimülasyonu](../../../assets/lessons/deep_brain_stimulation.webp)
+
+> **🔎 Kavram Odağı · Derin beyin stimülasyonu** — Derin beyin stimülasyonu (DBS) (İngilizce: deep brain stimulation), beynin spesifik bölümlerini elektriksel uyaran bir beyin pacemaker (uyarıcı) implantasyonunu da içeren bir grup tedavi çeşidinden biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Derin_beyin_stim%C3%BClasyonu)
+>
+> *Görsel: Hellerhoff · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_ap.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

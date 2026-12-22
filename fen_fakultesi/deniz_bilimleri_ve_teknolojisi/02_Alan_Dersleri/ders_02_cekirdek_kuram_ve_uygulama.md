@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Araştırma gemisi](../../../assets/lessons/research_vessel.webp)
+
+> **🔎 Kavram Odağı · Araştırma gemisi** — Araştırma gemisi, denizde araştırma yapmak için özel olarak dizayn edilmiş ve donatılmış gemi türüdür. Araştırma gemileri, bilimsel araştırmalar, balıkçılık araştırmaları, petrol - gaz araştırmaları, deprem araştırmaları gibi çeşitli görevler yapabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_gemisi)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deployment_of_oceanographic_research_vessels.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

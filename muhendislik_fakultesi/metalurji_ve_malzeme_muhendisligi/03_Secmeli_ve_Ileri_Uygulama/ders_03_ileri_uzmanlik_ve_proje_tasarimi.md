@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Kristal yapı](../../../assets/lessons/crystal_structure.webp)
+
+> **🔎 Kavram Odağı · Kristal yapı** — Kristal yapı, malzeme biliminde makroskopik olarak kristalli minerallerin yüzeyleri arasında, mikroskobik olarak ise çoğu katının atomları arasında görülen tekrarlı düzeni ifade eder. Mineraloji ve kristalografide kristaller, yüzey düzlemlerinin birbirlerine göre yerleşimi esas alınarak sınıflandırılırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kristal_yap%C4%B1)
+>
+> *Görsel: Benjah-bmm27 (talk · contribs) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodium-chloride-3D-ionic.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

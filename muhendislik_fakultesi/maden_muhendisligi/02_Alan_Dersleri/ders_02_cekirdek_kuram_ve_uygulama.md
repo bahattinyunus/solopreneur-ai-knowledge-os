@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Underground hard-rock mining](../../../assets/lessons/underground_mining_hard_rock.webp)
+
+> **🔎 Kavram Odağı · Underground hard-rock mining** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Underground_hard-rock_mining)
+>
+> *Görsel: Kelapstick · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Underground_3D_model.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -15,6 +15,14 @@ Bu modül, **Ambalaj Mühendisliği** disiplinini ayakta tutan temel aksiyomlar�
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Oluklu mukavva](../../../assets/lessons/corrugated_fiberboard.webp)
+
+> **🔎 Kavram Odağı · Oluklu mukavva** — Oluklu mukavva iki düz kâğıt kökenli plaka arasına yivle dalga verilmiş kâğıt kökenli malzeme konulması ile oluşturulan malzemedir. Genellikle kutu üretiminde kullanılmaktadır. Oluklu mukavva, genellikle 0.25 mm kalınlığın üzerindeki kâğıt levhalardan oluşmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Oluklu_mukavva)
+>
+> *Görsel: Richard Wheeler (Zephyris) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

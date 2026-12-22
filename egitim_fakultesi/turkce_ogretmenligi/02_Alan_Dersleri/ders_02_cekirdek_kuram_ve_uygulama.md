@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Okumak](../../../assets/lessons/reading.webp)
+
+> **🔎 Kavram Odağı · Okumak** — Okuma, harflerin, sembollerin vb. anlamlarını görerek veya dokunarak anlama sürecidir. Eğitimciler ve araştırmacılar için okuma; kelime tanıma, yazım (yazım), alfabetik, ses bilgisi, fonemik farkındalık, kelime bilgisi, anlama, akıcılık ve motivasyon gibi alanları içeren çok yönlü bir süreçten oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Okumak)
+>
+> *Görsel: Klügmann Painter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Muse_reading_Louvre_CA2220_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

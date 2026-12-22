@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yamaç paraşütü](../../assets/lessons/paragliding.webp)](https://tr.wikipedia.org/wiki/Yama%C3%A7_para%C5%9F%C3%BCt%C3%BC) | [![Planörcülük](../../assets/lessons/gliding.webp)](https://en.wikipedia.org/wiki/Gliding) | [![Paraşütle atlama](../../assets/lessons/parachuting.webp)](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCtle_atlama) | [![Hot air ballooning](../../assets/lessons/hot_air_ballooning.webp)](https://en.wikipedia.org/wiki/Hot_air_ballooning) |
+| :---: | :---: | :---: | :---: |
+| **Yamaç paraşütü** | **Planörcülük** | **Paraşütle atlama** | **Hot air ballooning** |
+<!-- /uaos:atlas -->

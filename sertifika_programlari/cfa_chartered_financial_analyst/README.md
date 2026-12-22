@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Chartered Financial Analyst](../../assets/lessons/chartered_financial_analyst.webp)](https://en.wikipedia.org/wiki/Chartered_Financial_Analyst) | [![Wall Street](../../assets/lessons/wall_street.webp)](https://tr.wikipedia.org/wiki/Wall_Street) | [![Tahvil](../../assets/lessons/bond_finance.webp)](https://tr.wikipedia.org/wiki/Tahvil) | [![Mum grafiği](../../assets/lessons/candlestick_chart.webp)](https://en.wikipedia.org/wiki/Candlestick_chart) |
+| :---: | :---: | :---: | :---: |
+| **Chartered Financial Analyst** | **Wall Street** | **Tahvil** | **Mum grafiği** |
+<!-- /uaos:atlas -->

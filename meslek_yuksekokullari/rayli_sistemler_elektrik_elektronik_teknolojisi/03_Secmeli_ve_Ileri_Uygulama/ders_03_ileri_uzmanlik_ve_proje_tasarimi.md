@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Demiryolu sinyalizasyonu](../../../assets/lessons/railway_signal.webp)
+
+> **🔎 Kavram Odağı · Demiryolu sinyalizasyonu** — Demiryolu sinyalizasyonu, demiryolu hattının yanında, makinistlere ilerideki hattın durumuyla ilgili bilgi vermek amacıyla kurulan mekanik veya elektrikli cihazlardan oluşan sistemdir. Genellikle, makiniste trenin güvenli bir şekilde ilerleyebileceği hızı veya makiniste durmasını bildirebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Demiryolu_sinyalizasyonu)
+>
+> *Görsel: Schermuuser · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BhfEpfenhofen_Ausfahrsignale_Talaufwaerts_II.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

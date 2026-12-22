@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Finans mühendisliği](../../assets/lessons/financial_engineering.webp)](https://tr.wikipedia.org/wiki/Finans_m%C3%BChendisli%C4%9Fi) | [![Black-Scholes modeli](../../assets/lessons/blackscholes_model.webp)](https://tr.wikipedia.org/wiki/Black-Scholes_modeli) | [![Menkul kıymetler borsası](../../assets/lessons/stock_exchange.webp)](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1) | [![Monte Carlo yöntemi](../../assets/lessons/monte_carlo_method.webp)](https://tr.wikipedia.org/wiki/Monte_Carlo_y%C3%B6ntemi) |
+| :---: | :---: | :---: | :---: |
+| **Finans mühendisliği** | **Black-Scholes modeli** | **Menkul kıymetler borsası** | **Monte Carlo yöntemi** |
+<!-- /uaos:atlas -->

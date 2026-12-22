@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![İspanyol edebiyatı](../../../assets/lessons/spanish_literature.webp)
+
+> **🔎 Kavram Odağı · İspanyol edebiyatı** — İspanyol edebiyatı, İspanya'da yazılan edebiyat yapıtlarını kapsar. İspanya'nın ulusal dili olan Kastilya lehçesinde kaleme alınan yapıtlar İspanyol edebiyatının ana bölümünü oluşturmakla birlikte, Katalan dili ve Galicia lehçesinde yazılmış yapıtlar da bu kapsamda sayılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0spanyol_edebiyat%C4%B1)
+>
+> *Görsel: Miguel de Cervantes · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Miguel_de_Cervantes_(1605)_El_ingenioso_hidalgo_Don_Quixote_de_la_Mancha.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

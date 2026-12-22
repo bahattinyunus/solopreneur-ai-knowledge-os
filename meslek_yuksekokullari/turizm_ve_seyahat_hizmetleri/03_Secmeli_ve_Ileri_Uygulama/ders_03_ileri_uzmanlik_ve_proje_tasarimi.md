@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Pasaport](../../../assets/lessons/passport.webp)
+
+> **🔎 Kavram Odağı · Pasaport** — Pasaport, yabancı ülkelere gidecek olanlara yetkili kuruluşça verilen, yabancı ülke yetkililerinin kimlik incelemesinde geçerli olan belgedir. Türkiye'de bordo, pasaportlar İl ve İlçe Nüfus Müdürlükleri, yeşil ve gri pasaportlar yalnızca İl Nüfus Müdürlükleri tarafından yurt dışında ise dış temsilciliklerce (örn. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pasaport)
+>
+> *Görsel: Normadic at English Wikipedia, User:Quistnix, बिजय पोख्रेल, and the… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

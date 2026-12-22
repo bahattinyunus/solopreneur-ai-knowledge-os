@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, öğrencinin lisans fizik derslerine (Klasik Mekanik, Elektromanyetizma, Kuantum Mekaniği, İstatistiksel Fizik) geçmeden önce **uluslararası fizik terminolojisine**, **2019 sonrası güncellenmiş SI temel birim sistemine**, **boyut analizine** ve **deneysel belirsizlik (hata) yayılımına** tam hakimiyet kazanmasını sağlar. Fiziksel bir problemin yalnızca formül ezberiyle değil, ölçek, simetri ve boyut tutarlılığıyla çözümlenmesi hedeflenir.
 
+<!-- uaos:gorsel -->
+![Fizik](../../../assets/lessons/physics.webp)
+
+> **🔎 Kavram Odağı · Fizik** — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi. Fizik, temel bilimlerden biridir. Temel amacı evrenin işleyişini araştırmaktır. Fizik en eski bilim dallarından biridir. 16. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fizik)
+>
+> *Görsel: Daniele Pugliesi · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CollageFisica.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Fizik Terminolojisi (TR / EN Sözlük)

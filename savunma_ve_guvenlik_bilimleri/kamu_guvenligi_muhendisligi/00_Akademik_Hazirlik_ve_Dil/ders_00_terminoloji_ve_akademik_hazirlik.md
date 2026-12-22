@@ -26,6 +26,14 @@ Bu modül, **Kamu Güvenliği Mühendisliği** (Hukuk, Siyaset, Uluslararası İ
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Kamu güvenliği](../../../assets/lessons/public_security.webp)
+
+> **🔎 Kavram Odağı · Kamu güvenliği** — Kamu güvenliği, vatandaşların, örgütlerin ve kurumların refahını tehditlere karşı korunmasını sağlayan bir hükûmet işlevidir. Kamu güvenliğini sağlayan başlıca kurumlar arasında polis, itfaiye ve acil servis bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi)
+>
+> *Görsel: Ex13 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Republican_Guard_%C3%89lys%C3%A9e_Palace_1.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

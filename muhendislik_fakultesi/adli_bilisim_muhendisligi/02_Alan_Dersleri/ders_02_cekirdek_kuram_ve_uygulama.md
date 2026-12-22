@@ -21,6 +21,14 @@ Hesaplamalı kuram, sistem mimarisi, veri mühendisliği ve güvenli uygulama ge
 | 11–12 | Ölçeklenebilir ve Dağıtık Sistemler | Replikasyon, önbellekleme, mesaj kuyrukları ve hata toleransı | Yük testi ve arıza senaryosu |
 | 13–14 | Gözlemlenebilirlik ve Siber Dayanıklılık | Telemetri, tehdit analizi, SLO/SLI hata bütçeleri | Bütünleşik sistem teslimi |
 
+<!-- uaos:gorsel -->
+![Forensic disk controller](../../../assets/lessons/write_blocker.webp)
+
+> **🔎 Kavram Odağı · Forensic disk controller** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Forensic_disk_controller)
+>
+> *Görsel: ErrantX · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portable_forensic_tableau.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

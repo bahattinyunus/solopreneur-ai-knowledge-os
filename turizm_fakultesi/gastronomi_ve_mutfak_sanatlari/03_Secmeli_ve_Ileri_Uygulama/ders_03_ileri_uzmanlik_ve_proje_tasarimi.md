@@ -17,6 +17,14 @@
 | **Sürdürülebilir Mutfak** | Gıda israfını azaltma, sıfır atık, yerel tedarik | Atık izleme, karbon ayak izi hesabı | Sıfır atık menü ve etki raporu |
 | **Gastronomi Turizmi & Miras** | Coğrafi işaretli ürünler ve yöresel lezzet rotaları | Saha araştırması, sözlü tarih | Gastronomi rotası ve ürün kataloğu |
 
+<!-- uaos:gorsel -->
+![Türk mutfağı](../../../assets/lessons/turkish_cuisine.webp)
+
+> **🔎 Kavram Odağı · Türk mutfağı** — Türk mutfağı, Türkiye'nin ulusal mutfağıdır. Orta Asya, Selçuklu ve Beylikler ile Osmanlı kültürünün mirasçısı olan Cumhuriyet Dönemi Türk Mutfağı hem Balkan ve Orta Doğu mutfaklarını etkilemiş hem de bu mutfaklardan etkilenmiştir. Ayrıca Türk mutfağı yörelere göre de farklılıklar gösterir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C3%BCrk_mutfa%C4%9F%C4%B1)
+>
+> *Görsel: Garrett Ziegler · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sigara_B%C3%B6rek.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Profesyonel Araç Yığını

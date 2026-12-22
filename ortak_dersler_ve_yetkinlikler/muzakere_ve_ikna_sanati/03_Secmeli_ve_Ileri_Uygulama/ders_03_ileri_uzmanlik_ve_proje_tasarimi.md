@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Cicero](../../../assets/lessons/cicero.webp)
+
+> **🔎 Kavram Odağı · Cicero** — Marcus Tullius Cicero, Romalı bir devlet adamı, avukat, bilgin, filozof, hatip, yazar ve Akademik şüpheciydi. Roma İmparatorluğu'nun kurulmasına yol açan siyasi krizler sırasında optimat ilkelerini savunmaya çalıştı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Cicero)
+>
+> *Görsel: José Luiz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

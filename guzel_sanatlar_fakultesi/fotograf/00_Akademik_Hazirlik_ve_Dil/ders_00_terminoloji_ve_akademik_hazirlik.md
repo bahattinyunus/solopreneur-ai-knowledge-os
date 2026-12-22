@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; klasik analog karanlık odadan modern sayısal sensörlere ve **hesaplamalı fotoğrafçılığa** uzanan temel optik, fotometrik ve estetik terminolojiyi kazandırır. Amaç, öğrenciyi otomatik çekim alışkanlığından çıkarıp **ışığı ve geometriyi bilinçli biçimde yöneten görsel müellifliğe** hazırlamaktır.
 
+<!-- uaos:gorsel -->
+![Fotoğrafçılık](../../../assets/lessons/photography.webp)
+
+> **🔎 Kavram Odağı · Fotoğrafçılık** — Fotoğrafçılık, Kullanılacak düzene göre farklı sistemleri içermekle beraber, görüntü sensörü (fotoğraf makinesi, video kamera vs), film, karanlık oda, lens ve ışık kullanarak, gözle görebildiğimiz cisim ve şekilleri, film ya da dijital ortam üzerine kaydederek görüntü oluşturma işidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1k)
+>
+> *Görsel: Noah Wulf · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photographer_Photographing_Nevada_Mountains.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Fotoğraf ve Optik Terminolojisi (TR / EN Sözlük)

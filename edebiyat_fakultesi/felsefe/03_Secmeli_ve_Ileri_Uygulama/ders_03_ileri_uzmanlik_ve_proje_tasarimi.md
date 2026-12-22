@@ -12,6 +12,14 @@
 
 Bu ileri düzey seçmeli ve uygulama modülü, klasik felsefi araçları çağdaş disiplinlerarası sorunlara uyarlar. Öğrenciler; **Yapay Zekâ ve Algoritmik Etik**, **Biçimsel (Bayesçi) Epistemoloji**, **Politik Felsefe ve Dağıtıcı Adalet** veya **Biyoetik** uzmanlık hatlarından birini seçerek orijinal bir kavramsal/normatif bitirme projesi (makale veya politika etik çerçevesi) tasarlar.
 
+<!-- uaos:gorsel -->
+![Immanuel Kant](../../../assets/lessons/immanuel_kant.webp)
+
+> **🔎 Kavram Odağı · Immanuel Kant** — Immanuel Kant (22 Nisan 1724 - 12 Şubat 1804), Prusya kökenli Alman filozof. Alman felsefesinin kurucu isimlerinden biri olmuş, Aydınlanma Çağı ve felsefe tarihinin kendisinden sonraki dönemini belirgin olarak etkilemiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Immanuel_Kant)
+>
+> *Görsel: Johann Gottlieb Becker (1720-1782) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 🧭 İleri Uzmanlık Hatları ve Karşılaştırmalı Matris

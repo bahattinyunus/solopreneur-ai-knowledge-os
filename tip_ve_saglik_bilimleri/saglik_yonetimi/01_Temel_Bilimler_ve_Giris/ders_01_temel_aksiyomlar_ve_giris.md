@@ -15,6 +15,14 @@ Bu modül, **Sağlık Yönetimi** disiplinini ayakta tutan temel aksiyomları, k
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Hastane](../../../assets/lessons/hospital.webp)
+
+> **🔎 Kavram Odağı · Hastane** — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu. Devlet hastaneleri, özel sağlık kuruluşları, vakıf hastaneleri ve üniversite hastaneleri gibi çok çeşitli sağlık kuruluşu işletme türleri vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hastane)
+>
+> *Görsel: H501zalc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

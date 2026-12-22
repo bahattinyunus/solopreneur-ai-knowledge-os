@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Diş hekimliği](../../assets/lessons/dentistry.webp)](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi) | [![İnsan dişi](../../assets/lessons/human_tooth.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsan_di%C5%9Fi) | [![Dental radiography](../../assets/lessons/dental_radiography.webp)](https://en.wikipedia.org/wiki/Dental_radiography) | [![Diş teli](../../assets/lessons/dental_braces.webp)](https://tr.wikipedia.org/wiki/Di%C5%9F_teli) |
+| :---: | :---: | :---: | :---: |
+| **Diş hekimliği** | **İnsan dişi** | **Dental radiography** | **Diş teli** |
+<!-- /uaos:atlas -->

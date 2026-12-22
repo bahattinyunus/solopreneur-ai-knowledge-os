@@ -26,6 +26,14 @@ Bu modül, **Odyoloji** (Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri) mü
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Odyoloji](../../../assets/lessons/audiology.webp)
+
+> **🔎 Kavram Odağı · Odyoloji** — Odyoloji terimi Latince işitme anlamına gelen “audire” ve tanımlama anlamına gelen Yunanca son ek olan “logos” kelimesinden türemiştir. Odyoloji, işitme ve denge bozukluklarının araştırıldığı bir bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Odyoloji)
+>
+> *Görsel: HMatos (FOB) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fone_supra-aural.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

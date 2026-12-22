@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Müze](../../assets/lessons/museum.webp)](https://tr.wikipedia.org/wiki/M%C3%BCze) | [![Louvre Müzesi](../../assets/lessons/louvre.webp)](https://tr.wikipedia.org/wiki/Louvre_M%C3%BCzesi) | [![Müzeoloji](../../assets/lessons/museology.webp)](https://tr.wikipedia.org/wiki/M%C3%BCzeoloji) | [![British Museum](../../assets/lessons/british_museum.webp)](https://tr.wikipedia.org/wiki/British_Museum) |
+| :---: | :---: | :---: | :---: |
+| **Müze** | **Louvre Müzesi** | **Müzeoloji** | **British Museum** |
+<!-- /uaos:atlas -->

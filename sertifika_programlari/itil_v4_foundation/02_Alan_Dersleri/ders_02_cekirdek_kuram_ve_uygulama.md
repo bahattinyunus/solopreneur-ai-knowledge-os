@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![Network operations center](../../../assets/lessons/network_operations_center.webp)
+
+> **🔎 Kavram Odağı · Network operations center** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Network_operations_center)
+>
+> *Görsel: Alan Levine from United States · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NOC-IUPUI.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

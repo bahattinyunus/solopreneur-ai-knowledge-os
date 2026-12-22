@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Protez](../../../assets/lessons/prosthesis.webp)
+
+> **🔎 Kavram Odağı · Protez** — Protez, eksik olan vücut uzuvlarını taklit edecek şekilde yapılmış aygıtların genel adıdır. Son zamanlarda nöroprostetikler de yaygındır. Yaralanmalar, tümör cerrahileri, kangren, iltihap ve benzeri organ hasarları sonucu vücudun geri kalanının sağlığını korumak amacıyla hasar gören organ çıkartılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Protez)
+>
+> *Görsel: The U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

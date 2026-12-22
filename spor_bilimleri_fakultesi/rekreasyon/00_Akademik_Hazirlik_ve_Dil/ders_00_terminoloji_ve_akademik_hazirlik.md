@@ -26,6 +26,14 @@ Bu modül, **Rekreasyon** (Spor Bilimleri, Turizm, Konaklama ve Gastronomi) müf
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Rekreasyon](../../../assets/lessons/recreation.webp)
+
+> **🔎 Kavram Odağı · Rekreasyon** — Rekreasyon; kişinin iş ve ihtiyaçlarından arta kalan zamanda gönüllü olarak yaptığı aktif veya pasif aktiviteler tümüdür. Yapay kurallar olmaksızın yapılan, fiziksel etkinliğe dayalı bir eğlencedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Rekreasyon)
+>
+> *Görsel: Marcos AndréCropped by uploader to remove watermark. · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Two_surfers.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Teras](../../../assets/lessons/terrace_earthworks.webp)
+
+> **🔎 Kavram Odağı · Teras** — Tarım terası, yüksek eğimli alanların tarım yapmak amacıyla basamak biçiminde düzeltilerek ve duvarlarla desteklenerek düzenlenmesine verilen isimdir. Bu sistemin en iyi uygıulayıcılarından biri İnkalardır. İnkalar bu konunun mimarisinde çok gelişmişlerdi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Teras_%28tar%C4%B1m%29)
+>
+> *Görsel: Roberto Faccenda from Canale CN, Italy · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jatiluwih_paddy_fields,_Bali;_August_2014.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

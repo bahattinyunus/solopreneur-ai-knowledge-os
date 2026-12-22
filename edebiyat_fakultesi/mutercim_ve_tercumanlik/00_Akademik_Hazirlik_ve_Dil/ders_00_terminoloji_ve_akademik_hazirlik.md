@@ -26,6 +26,14 @@ Bu modül, **Mütercim ve Tercümanlık** (Yazılı/Sözlü Çeviribilim, Termin
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Çeviri](../../../assets/lessons/translation.webp)
+
+> **🔎 Kavram Odağı · Çeviri** — Çeviri ya da tercüme, bir dildeki bir metnin başka bir dile aktarılması işlemini ve bu süreç sonucunda elde edilen ürünü anlatmak amacıyla kullanılır. Çevrilecek metin ve dil kaynak metin ya da kaynak dil, çeviri yapılacak metin ya da dil ise erek metin (hedef metin) ya da erek dil olarak adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87eviri)
+>
+> *Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

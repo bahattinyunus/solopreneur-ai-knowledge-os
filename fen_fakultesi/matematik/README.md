@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Matematik](../../assets/lessons/mathematics.webp)](https://tr.wikipedia.org/wiki/Matematik) | [![Mandelbrot kümesi](../../assets/lessons/mandelbrot_set.webp)](https://tr.wikipedia.org/wiki/Mandelbrot_k%C3%BCmesi) | [![Pisagor teoremi](../../assets/lessons/pythagorean_theorem.webp)](https://tr.wikipedia.org/wiki/Pisagor_teoremi) | [![Öklid'in Elementleri](../../assets/lessons/euclid_s_elements.webp)](https://tr.wikipedia.org/wiki/%C3%96klid%27in_Elementleri) |
+| :---: | :---: | :---: | :---: |
+| **Matematik** | **Mandelbrot kümesi** | **Pisagor teoremi** | **Öklid'in Elementleri** |
+<!-- /uaos:atlas -->

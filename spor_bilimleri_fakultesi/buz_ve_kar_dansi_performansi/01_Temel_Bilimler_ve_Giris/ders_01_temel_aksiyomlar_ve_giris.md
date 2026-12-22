@@ -15,6 +15,14 @@ Bu modül, **Buz ve Kar Dansı Performansı** disiplinini ayakta tutan temel aks
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Artistik buz pateni](../../../assets/lessons/figure_skating.webp)
+
+> **🔎 Kavram Odağı · Artistik buz pateni** — Artistik buz pateni bireysel, çift ya da grup olarak buz üstünde dönüş, atlayış, kaldırış, adım dizisi gibi hareketlerin yapıldığı bir buz pateni sporudur. Yarışmalarda müzik eşliğinde, yapılacak dansın ya da gösterinin konusuna uygun kostümlerle gerçekleştirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Artistik_buz_pateni)
+>
+> *Görsel: Caroline Paré · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabelle_Delobel_%26_Olivier_Schoenfelder_EX_Lift_-_2007_Europeans.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Beden eğitimi](../../assets/lessons/physical_education.webp)](https://tr.wikipedia.org/wiki/Beden_e%C4%9Fitimi) | [![Jimnastik](../../assets/lessons/gymnastics.webp)](https://tr.wikipedia.org/wiki/Jimnastik) | [![Spor salonu](../../assets/lessons/gym.webp)](https://tr.wikipedia.org/wiki/Spor_salonu) | [![Pist ve saha](../../assets/lessons/track_and_field.webp)](https://tr.wikipedia.org/wiki/Pist_ve_saha) |
+| :---: | :---: | :---: | :---: |
+| **Beden eğitimi** | **Jimnastik** | **Spor salonu** | **Pist ve saha** |
+<!-- /uaos:atlas -->

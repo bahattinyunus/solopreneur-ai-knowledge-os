@@ -26,6 +26,14 @@ Bu modül, **Turizm ve Seyahat Hizmetleri** (Spor Bilimleri, Turizm, Konaklama v
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Seyahat acentesi](../../../assets/lessons/travel_agency.webp)
+
+> **🔎 Kavram Odağı · Seyahat acentesi** — Seyahat acentesi, özel bir satıcı veya kamu hizmetidir. Seyahat ve turizmle ilgili hizmetler, açık hava etkinlikleri, vize, hava yolu, oto kiralama, seyahat hattı, oteller, demiryolları, seyahat sigortası ve tur paketler sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Seyahat_acentesi)
+>
+> *Görsel: Jean-François Gornet from Paris, France · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allamanda_Voyages,_3_Impasse_de_la_Gait%C3%A9,_75014_Paris_2014.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

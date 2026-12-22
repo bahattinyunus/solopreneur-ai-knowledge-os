@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Gözlük](../../assets/lessons/glasses.webp)](https://tr.wikipedia.org/wiki/G%C3%B6zl%C3%BCk) | [![Optisyen](../../assets/lessons/optician.webp)](https://tr.wikipedia.org/wiki/Optisyen) | [![Mercek](../../assets/lessons/lens.webp)](https://tr.wikipedia.org/wiki/Mercek) | [![İnsan gözü](../../assets/lessons/human_eye.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsan_g%C3%B6z%C3%BC) |
+| :---: | :---: | :---: | :---: |
+| **Gözlük** | **Optisyen** | **Mercek** | **İnsan gözü** |
+<!-- /uaos:atlas -->

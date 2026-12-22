@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İnovasyon](../../assets/lessons/innovation.webp)](https://tr.wikipedia.org/wiki/%C4%B0novasyon) | [![Diffusion of innovations](../../assets/lessons/diffusion_of_innovations.webp)](https://en.wikipedia.org/wiki/Diffusion_of_innovations) | [![Araştırma ve geliştirme](../../assets/lessons/research_and_development.webp)](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_ve_geli%C5%9Ftirme) | [![Technology adoption life cycle](../../assets/lessons/technology_adoption_life_cycle.webp)](https://en.wikipedia.org/wiki/Technology_adoption_life_cycle) |
+| :---: | :---: | :---: | :---: |
+| **İnovasyon** | **Diffusion of innovations** | **Araştırma ve geliştirme** | **Technology adoption life cycle** |
+<!-- /uaos:atlas -->

@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; İlahiyat ve İslami İlimler araştırmalarına giriş öncesinde **klasik Arapça sarf/nahiv kavramlarını**, **Tefsir–Hadis–Fıkıh–Kelâm usûlü terimlerini** ve **karşılaştırmalı din felsefesi sözlüğünü** sistematik biçimde sunar.
 
+<!-- uaos:gorsel -->
+![İlahiyat](../../../assets/lessons/theology.webp)
+
+> **🔎 Kavram Odağı · İlahiyat** — İlahiyat, teoloji (Yunanca: θεος, theos, "Tanrı" + λογος, logos, "bilim") veya tanrı bilimi, "tanrı" kavramı ve din olgusunun sistematik olarak ele alan disiplindir. Temel konusu doğaüstü güçlerdir ancak dini epistemoloji ve vahiy ile ilgilenir. Vahiy üzerinden tanrı ya da tanrıların varlığının kabulüne ulaşır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0lahiyat)
+>
+> *Görsel: Sandro Botticelli · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_050.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek İlahiyat ve Usûl Terminolojisi (TR / EN / AR Sözlük)

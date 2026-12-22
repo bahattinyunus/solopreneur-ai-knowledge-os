@@ -15,6 +15,14 @@ Bu modül, **Spor Yöneticiliği** disiplinini ayakta tutan temel aksiyomları, 
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Uluslararası Olimpiyat Komitesi](../../../assets/lessons/international_olympic_committee.webp)
+
+> **🔎 Kavram Odağı · Uluslararası Olimpiyat Komitesi** — Uluslararası Olimpiyat Komitesi (İngilizceː International Olympic Committee, IOC, Fransızca: Comité international olympique, CIO), 23 Haziran 1894 günü Pierre de Coubertin'in önderliğinde kurulmuş olan ve Olimpiyat Oyunları'nı düzenleyen organizasyondur. Komitenin merkezi İsviçre'nin Lozan kentindedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Olimpiyat_Komitesi)
+>
+> *Görsel: Gzzz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_CIO_2020_(1).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

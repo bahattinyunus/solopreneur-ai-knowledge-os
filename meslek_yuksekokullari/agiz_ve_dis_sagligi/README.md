@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Oral hygiene](../../assets/lessons/oral_hygiene.webp)](https://en.wikipedia.org/wiki/Oral_hygiene) | [![Dental hygienist](../../assets/lessons/dental_hygienist.webp)](https://en.wikipedia.org/wiki/Dental_hygienist) | [![Diş fırçası](../../assets/lessons/toothbrush.webp)](https://tr.wikipedia.org/wiki/Di%C5%9F_f%C4%B1r%C3%A7as%C4%B1) | [![Dental plaque](../../assets/lessons/dental_plaque.webp)](https://en.wikipedia.org/wiki/Dental_plaque) |
+| :---: | :---: | :---: | :---: |
+| **Oral hygiene** | **Dental hygienist** | **Diş fırçası** | **Dental plaque** |
+<!-- /uaos:atlas -->

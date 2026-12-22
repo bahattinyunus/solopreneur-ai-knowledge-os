@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Atık yönetimi](../../assets/lessons/waste_management.webp)](https://tr.wikipedia.org/wiki/At%C4%B1k_y%C3%B6netimi) | [![Geri dönüşüm](../../assets/lessons/recycling.webp)](https://tr.wikipedia.org/wiki/Geri_d%C3%B6n%C3%BC%C5%9F%C3%BCm) | [![İnsinerasyon](../../assets/lessons/incineration.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsinerasyon) | [![Kompost](../../assets/lessons/compost.webp)](https://tr.wikipedia.org/wiki/Kompost) |
+| :---: | :---: | :---: | :---: |
+| **Atık yönetimi** | **Geri dönüşüm** | **İnsinerasyon** | **Kompost** |
+<!-- /uaos:atlas -->

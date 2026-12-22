@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Aşçılık](../../assets/lessons/cooking.webp)](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1l%C4%B1k) | [![Şef](../../assets/lessons/chef.webp)](https://tr.wikipedia.org/wiki/%C5%9Eef_%28a%C5%9F%C3%A7%C4%B1%29) | [![Mutfak bıçağı](../../assets/lessons/kitchen_knife.webp)](https://tr.wikipedia.org/wiki/Mutfak_b%C4%B1%C3%A7a%C4%9F%C4%B1) | [![Mutfak](../../assets/lessons/kitchen.webp)](https://tr.wikipedia.org/wiki/Mutfak) |
+| :---: | :---: | :---: | :---: |
+| **Aşçılık** | **Şef** | **Mutfak bıçağı** | **Mutfak** |
+<!-- /uaos:atlas -->

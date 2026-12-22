@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Oxygenator](../../../assets/lessons/oxygenator.webp)
+
+> **🔎 Kavram Odağı · Oxygenator** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Oxygenator)
+>
+> *Görsel: Van Meurs, K, Lally, KP, Peek, G, Zwischenberger, Extracorporeal Life… · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schematic_of_silicone_membrane_oxygenator.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Dijital Beşeri Bilimler & Miras** | 3B belgeleme, metin/ağ analizi ve dijital kürasyon | Etkileşimli dijital arşiv |
 | **Kamu & Toplumsal Uygulama** | Sosyal politika, toplumsal müdahale ve eğitim tasarımı | Uygulamalı değerlendirme dosyası |
 
+<!-- uaos:gorsel -->
+![British Museum](../../../assets/lessons/british_museum.webp)
+
+> **🔎 Kavram Odağı · British Museum** — British Museum, İngiltere'nin Londra şehrinde bulunan bir insanlık tarihi, sanat ve kültür müzesidir. Sekiz milyon eserden oluşan kalıcı koleksiyonu, dünyanın en büyük ve en kapsamlı koleksiyonlarından biridir. Müze, başlangıcından günümüze kadar insan kültürünün öyküsünü kayıt altına almaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/British_Museum)
+>
+> *Görsel: Ham · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

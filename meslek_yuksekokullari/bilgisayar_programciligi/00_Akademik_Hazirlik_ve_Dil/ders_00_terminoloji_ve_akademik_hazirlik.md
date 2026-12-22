@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; ön lisans programcılık eğitimine başlamadan önce **bilgisayar mimarisi**, **komut satırı (Linux/Bash)**, **sürüm kontrolü (Git)** ve **yazılım geliştirme terminolojisini** iki dilli olarak kazandırır. Amaç, öğrenciyi "kopyala-yapıştır" alışkanlığından, hata mesajını okuyup kök nedeni bulabilen **sistematik geliştirici disiplinine** taşımaktır.
 
+<!-- uaos:gorsel -->
+![Programlama](../../../assets/lessons/computer_programming.webp)
+
+> **🔎 Kavram Odağı · Programlama** — Programlama ya da diğer adı ile yazılımlama (İngilizce: programming), bilgisayarın donanıma nasıl davranacağını anlatan, bilgisayara yön veren komutlar, kelimeler, aritmetik işlemlerdir. Diğer bir tanımla programlama, bilgisayar programlarının yazılması, test edilmesi ve bakımının yapılması sürecine verilen isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Programlama)
+>
+> *Görsel: Joonspoon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Programlama Terminolojisi (TR / EN Sözlük)

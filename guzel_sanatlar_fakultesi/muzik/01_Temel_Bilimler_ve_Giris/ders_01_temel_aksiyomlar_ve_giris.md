@@ -15,6 +15,14 @@ Bu modül, **Müzik** disiplinini ayakta tutan temel aksiyomları, kavramsal yas
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Orkestra](../../../assets/lessons/orchestra.webp)
+
+> **🔎 Kavram Odağı · Orkestra** — Orkestra, dört ana enstrüman grubundan çeşitli elemanların birlikte müzik yaptığı, büyüklüğü esere göre değişebilen çalgılar topluluğudur. Sözcük, Antik Yunan tiyatrosunda koraya ayrılan yer anlamına gelen Grekçe ὀρχήστρα sözünden türemiştir. Orkestra elemanları 18. ve 19. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Orkestra)
+>
+> *Görsel: Սէրուժ Ուրիշեան (Serouj Ourishian) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

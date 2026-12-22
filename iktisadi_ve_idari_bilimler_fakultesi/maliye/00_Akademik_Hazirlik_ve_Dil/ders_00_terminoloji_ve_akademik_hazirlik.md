@@ -26,6 +26,14 @@ Bu modül, **Maliye** (İktisat, Finans, Muhasebe, Ekonometri ve Risk Yönetimi)
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Maliye](../../../assets/lessons/public_finance.webp)
+
+> **🔎 Kavram Odağı · Maliye** — Maliye, kamu maliyesi veya kamu ekonomisi, devletin mali faaliyetlerini inceleyen ve bu faaliyetlerin neden ve sonuçlarını araştıran bilim dalıdır. Kamu maliyesi, devletin gelirlerinin ve harcamalarının ekonomik faaliyetler üzerindeki etkilerini incelemektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Maliye)
+>
+> *Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

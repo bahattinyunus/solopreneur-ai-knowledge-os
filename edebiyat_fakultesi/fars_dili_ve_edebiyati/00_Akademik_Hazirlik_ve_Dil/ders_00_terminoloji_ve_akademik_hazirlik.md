@@ -26,6 +26,14 @@ Bu modül, **Fars Dili ve Edebiyatı** (Fars Dili, Klasik Şiir Geleneği ve İr
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Şehnâme](../../../assets/lessons/shahnameh.webp)
+
+> **🔎 Kavram Odağı · Şehnâme** — Şehnâme veya Şahnâme (Farsça: شاهنامه), Firdevsî'nin eski İran efsaneleri üzerine kurulu manzum destanıdır. İran edebiyatının en büyük eserlerinden biri olarak kabul edilir. 977 ila 1010 arasında yazılmıştır. 60.000 beyit civarında hacme sahiptir. Tek şair tarafından yazılan en uzun epik şiirlerdendir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eehn%C3%A2me)
+>
+> *Görsel: Attributed to Sultan Muhammad · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Court_of_Gayumars_(Cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

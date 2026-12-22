@@ -26,6 +26,14 @@ Bu modül, **Veterinerlik** (Veteriner Hekimliği, Tek Sağlık ve Hayvan Sağl�
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Veteriner tıp](../../../assets/lessons/veterinary_medicine.webp)
+
+> **🔎 Kavram Odağı · Veteriner tıp** — Veteriner tıp; hayvan hastalıkları, bozuklukları ve yaralanmalarının önlenmesi, teşhisi ve tedavisi uygulamalarının yanı sıra hayvan besleme, genetik ıslah, hijyen ve gıda güvenliği, salgın hastalıkların önlenmesi, insan ve çevre sağlığı konularıyla ilgilenen bir tıp alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p)
+>
+> *Görsel: US Army Africa · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Veterinary_Outreach_Hawaye_Kebele_Ethiopia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

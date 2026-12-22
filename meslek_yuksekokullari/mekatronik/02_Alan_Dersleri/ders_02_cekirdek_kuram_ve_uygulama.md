@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Sensör](../../../assets/lessons/sensor.webp)
+
+> **🔎 Kavram Odağı · Sensör** — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır. Sensör, ısı, ışık, nem, ses, basınç, kuvvet, elektrik, uzaklık, ivme gibi fiziksel ya da pH gibi kimyasal büyüklükleri elektrik sinyallerine çeviren düzeneklerin genel adıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sens%C3%B6r)
+>
+> *Görsel: www.robotplatform.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Infrared_Transceiver_Circuit.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

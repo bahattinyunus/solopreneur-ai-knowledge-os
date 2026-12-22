@@ -26,6 +26,14 @@ Bu modül, **Okul Öncesi Öğretmenliği** (Eğitim Bilimleri, Öğretim Teknol
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![Okul öncesi eğitim](../../../assets/lessons/preschool.webp)
+
+> **🔎 Kavram Odağı · Okul öncesi eğitim** — Okul öncesi eğitim veya kreş, çocuğun doğumundan başlayarak ilköğretim'e başladığı döneme kadar geçirdiği süreç olarak tanımlanabilir. İlköğretime başlama yaşı da ülkeden ülkeye değişiklik gösterir. Türkiye'de yuva, anaokulu ve kreş gibi adlarla anılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim)
+>
+> *Görsel: CEphoto, Uwe Aranas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tawau_Sabah_Tadika-Holy-Trinity-22.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

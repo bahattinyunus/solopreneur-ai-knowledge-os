@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Alan çalışmaları](../../assets/lessons/area_studies.webp)](https://tr.wikipedia.org/wiki/Alan_%C3%A7al%C4%B1%C5%9Fmalar%C4%B1) | [![Dünya haritası](../../assets/lessons/world_map.webp)](https://tr.wikipedia.org/wiki/D%C3%BCnya_haritas%C4%B1) | [![İpek Yolu](../../assets/lessons/silk_road.webp)](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) | [![Avrupa Birliği](../../assets/lessons/european_union.webp)](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) |
+| :---: | :---: | :---: | :---: |
+| **Alan çalışmaları** | **Dünya haritası** | **İpek Yolu** | **Avrupa Birliği** |
+<!-- /uaos:atlas -->

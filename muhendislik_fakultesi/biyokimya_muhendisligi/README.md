@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bioreactor](../../assets/lessons/bioreactor.webp)](https://en.wikipedia.org/wiki/Bioreactor) | [![Enzim](../../assets/lessons/enzyme.webp)](https://tr.wikipedia.org/wiki/Enzim) | [![Fermantasyon](../../assets/lessons/fermentation.webp)](https://tr.wikipedia.org/wiki/Fermantasyon) | [![Kromatografi](../../assets/lessons/chromatography.webp)](https://tr.wikipedia.org/wiki/Kromatografi) |
+| :---: | :---: | :---: | :---: |
+| **Bioreactor** | **Enzim** | **Fermantasyon** | **Kromatografi** |
+<!-- /uaos:atlas -->

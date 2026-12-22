@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Anesteziyoloji](../../../assets/lessons/anesthesiology.webp)
+
+> **🔎 Kavram Odağı · Anesteziyoloji** — Anestezi bilimi ya da Anesteziyoloji (Fransızca: anesthésiologie), herhangi bir cerrahi girişim öncesinde, esnasında ve sonrasında, hastanın güvenliğini gözeten; ağrı duyusunun giderilmesi dâhil olmak üzere tüm bakımına yoğunlaşan tıp ile alakalı bir bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Anesteziyoloji)
+>
+> *Görsel: Lt.Cmdr. Jesse Ehrenfeld · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physician_anesthesiologist.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

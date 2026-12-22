@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Kum saati](../../../assets/lessons/hourglass.webp)
+
+> **🔎 Kavram Odağı · Kum saati** — Kum saatleri içinde kum olan, altı üstü geniş, beli ince, bir sıvının ya da çok ince taneli bir katının bir delikten geçerken daima aynı zamana ihtiyaç göstereceği ilkesine dayanarak çalışan zaman ölçme aracıdır. Akış hızının sabit olmayıp, işlemin toplam süresinin sabit oluşu bu saatlerin dezavantajıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kum_saati)
+>
+> *Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

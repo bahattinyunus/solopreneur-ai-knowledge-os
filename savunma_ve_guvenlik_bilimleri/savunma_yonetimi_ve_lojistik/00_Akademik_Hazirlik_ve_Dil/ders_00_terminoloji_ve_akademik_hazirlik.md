@@ -26,6 +26,14 @@ Bu modül, **Savunma Yönetimi ve Lojistik** (Hukuk, Siyaset, Uluslararası İli
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Ulaştırma](../../../assets/lessons/military_logistics.webp)
+
+> **🔎 Kavram Odağı · Ulaştırma** — Ulaştırma ya da nakliye, muharebe hizmet destek grubunda bir sınıftır. Amacı her türlü taşımacılığı (personel, mühimmat, ikmal, akaryakıt vb.) tabur, tugay vb. ağırlıklar bölgesinden alarak cephe gerisinde lojistik merkezine götürmektir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ula%C5%9Ft%C4%B1rma_%28asker%C3%AE%29)
+>
+> *Görsel: Sgt. Anthony Ortiz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U.S._Marines_from_Combat_Logistics_Battalion_8,_Transportation_Support_Company,_work_together_with_Navy_personnel_from_Beach_Master_Unit_2_off-loading_ISO_containers_off_a_Landing_Craft_Utility_during_120615-M-KS710-039.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Şaolin Manastırı](../../../assets/lessons/shaolin_monastery.webp)
+
+> **🔎 Kavram Odağı · Şaolin Manastırı** — Shaolin, Çin kökenli Kung Fu'nun ana dallarından biridir ve bu sanatın birçok versiyonu ve kendine özgü özellikleri bulunmaktadır. Bu sanat, vücut geliştirme ve kişinin kendisini savunması açısından da son derece etkilidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eaolin_Manast%C4%B1r%C4%B1)
+>
+> *Görsel: Gary Todd from Xinzheng, China · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

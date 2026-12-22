@@ -26,6 +26,14 @@ Bu modül, **Gemi İnşaatı** (Uygulamalı Teknik Bilimler, Otomasyon ve Endüs
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Tersane](../../../assets/lessons/shipyard.webp)
+
+> **🔎 Kavram Odağı · Tersane** — Tersane veya gemilik, gemilerin inşa ve tamir edildiği tesise verilen addır. Tersane kelimesinin kökeni İtalyancada tersanà kelimesinden gelmektedir. Ürünleri yatlar, ticaret gemileri, endüstriyel gemiler ve savaş gemileri olabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tersane)
+>
+> *Görsel: Acaro · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constanta_shipyard.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

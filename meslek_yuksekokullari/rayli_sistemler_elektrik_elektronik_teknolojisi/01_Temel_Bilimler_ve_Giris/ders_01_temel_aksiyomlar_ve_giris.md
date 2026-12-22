@@ -15,6 +15,14 @@ Bu modül, **Raylı Sistemler Elektrik Elektronik Teknolojisi** disiplinini ayak
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Demiryolu elektrifikasyon sistemi](../../../assets/lessons/railway_electrification.webp)
+
+> **🔎 Kavram Odağı · Demiryolu elektrifikasyon sistemi** — Demiryolu elektrifikasyonu, trenlerin hareketini sağlamak için elektrik enerjisinin kullanılmasıdır. Elektrikli demiryollarında genellikle iki tür tren kullanılır: yolcu veya yük vagonlarını çeken elektrikli lokomotifler ve her vagonunda kendi motoru bulunan elektrikli çoklu üniteler (EMU). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Demiryolu_elektrifikasyon_sistemi)
+>
+> *Görsel: Bras Cyril, · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catenaire_25_kv_Caen_Paris.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

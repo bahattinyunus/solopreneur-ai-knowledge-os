@@ -15,6 +15,14 @@ Bu modül, **Beden Eğitimi ve Spor Bilimleri** disiplinini ayakta tutan temel a
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Egzersiz fizyolojisi](../../../assets/lessons/exercise_physiology.webp)
+
+> **🔎 Kavram Odağı · Egzersiz fizyolojisi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Exercise_physiology)
+>
+> *Görsel: DarkSideX · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MatteoTosatto2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

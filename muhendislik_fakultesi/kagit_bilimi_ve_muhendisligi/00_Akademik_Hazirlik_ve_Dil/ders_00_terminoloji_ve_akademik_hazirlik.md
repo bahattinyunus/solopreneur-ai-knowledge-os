@@ -26,6 +26,14 @@ Bu modül, **Kağıt Bilimi ve Mühendisliği** (Kimya, Malzeme, Süreç ve Poli
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Kâğıt makinesi](../../../assets/lessons/paper_machine.webp)
+
+> **🔎 Kavram Odağı · Kâğıt makinesi** — Kâğıt makinesi, kâğıt hamuru ve kâğıt endüstrisinde yüksek hızda büyük miktarlarda kâğıt üretmek için kullanılan endüstriyel bir makinedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_makinesi)
+>
+> *Görsel: Chris Allen · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fourdrinier_paper_machine,_Frogmore_Mills_-_geograph.org.uk_-_1544694.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

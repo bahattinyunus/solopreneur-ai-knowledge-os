@@ -26,6 +26,14 @@ Bu modül, **Artırılmış Gerçeklik Mühendisliği** (Sınır Teknolojiler, D
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Artırılmış gerçeklik](../../../assets/lessons/augmented_reality.webp)
+
+> **🔎 Kavram Odağı · Artırılmış gerçeklik** — Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen; ses, görüntü, grafik ve GPS verileriyle zenginleştirilerek meydana getirilen canlı veya dolaylı fiziksel görünümüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik)
+>
+> *Görsel: ChristinaC. · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augmented_Reality_for_eCommerce.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

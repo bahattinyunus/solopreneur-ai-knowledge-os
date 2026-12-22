@@ -15,6 +15,14 @@ Bu modül, **Jeofizik Mühendisliği** disiplinini ayakta tutan temel aksiyomlar
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Sismometre](../../../assets/lessons/seismometer.webp)
+
+> **🔎 Kavram Odağı · Sismometre** — Sismometre; depremler, volkanik patlamalar ve patlamaların neden olduğu yer değiştirmelerine ve sarsıntılara tepki veren bir ölçüm cihazıdır. Genellikle bir zamanlama ve kayıt cihazıyla birlikte kullanılarak sismograf oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sismometre)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kinemetrics_seismograph.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

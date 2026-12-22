@@ -26,6 +26,14 @@ Bu modül, **Deniz Harp ve Su Altı Stratejileri** (Hukuk, Siyaset, Uluslararas�
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Deniz harbi](../../../assets/lessons/naval_warfare.webp)
+
+> **🔎 Kavram Odağı · Deniz harbi** — Deniz savaşı, denizlerde en az iki devletin mevcut donanmaları arasında gerçekleşen savaşlara verilen isim. Deniz savaşları, eski çağlardan günümüze bilimsel ve teknolojik gelişmelere paralel olarak yapılış şekli bakımından çok büyük değişiklikler geçirmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Deniz_harbi)
+>
+> *Görsel: U.S. Navy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zuikaku_at_Cape_Engano.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

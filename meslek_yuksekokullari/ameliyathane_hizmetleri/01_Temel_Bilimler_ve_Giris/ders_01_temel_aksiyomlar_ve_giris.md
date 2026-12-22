@@ -15,6 +15,14 @@ Bu modül, **Ameliyathane Hizmetleri** disiplinini ayakta tutan temel aksiyomlar
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Surgical instrument](../../../assets/lessons/surgical_instrument.webp)
+
+> **🔎 Kavram Odağı · Surgical instrument** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Surgical_instrument)
+>
+> *Görsel: Dan Bollinger · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Circumcision_instruments_on_green_cloth_in_tray_2_-_centered.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

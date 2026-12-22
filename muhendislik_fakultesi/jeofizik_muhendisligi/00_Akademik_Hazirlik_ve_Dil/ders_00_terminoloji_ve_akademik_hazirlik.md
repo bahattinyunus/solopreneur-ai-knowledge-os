@@ -26,6 +26,14 @@ Bu modül, **Jeofizik Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çe
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Jeofizik](../../../assets/lessons/geophysics.webp)
+
+> **🔎 Kavram Odağı · Jeofizik** — Jeofizik, yerfiziği olarak da bilinir, fiziğin temel ilkelerinden yararlanılarak, hidrosferi ve atmosferi de içerecek biçimde Dünya'nın araştırılmasını konu edinen yer bilimleri dalı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jeofizik)
+>
+> *Görsel: CharlesC · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Earth_cutaway.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

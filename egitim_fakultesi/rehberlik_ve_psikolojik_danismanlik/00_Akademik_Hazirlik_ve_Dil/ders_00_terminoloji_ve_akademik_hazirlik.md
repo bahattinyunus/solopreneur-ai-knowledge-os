@@ -26,6 +26,14 @@ Bu modül, **Rehberlik ve Psikolojik Danışmanlık** (Eğitim Bilimleri, Öğre
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![School counselor](../../../assets/lessons/school_counselor.webp)
+
+> **🔎 Kavram Odağı · School counselor** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/School_counselor)
+>
+> *Görsel: Published by Screven-Jenkins Regional Library System, Sylvania,… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photograph_of_a_group_of_high_school_students_meeting_with_a_guidance_counselor,_Sylvania,_Georgia,_1951_-_DPLA_-_fee04b6291e73d07edf175ee45fe6582.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Kapadokya](../../../assets/lessons/cappadocia.webp)
+
+> **🔎 Kavram Odağı · Kapadokya** — Kapadokya, Türkiye'nin İç Anadolu Bölgesi'nde yer alan tarihî bölgedir. Nevşehir, Kayseri, Aksaray, Kırşehir, Sivas ve Niğde illeri sınırlarında bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kapadokya)
+>
+> *Görsel: Arian Zwegers from Brussels, Belgium · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

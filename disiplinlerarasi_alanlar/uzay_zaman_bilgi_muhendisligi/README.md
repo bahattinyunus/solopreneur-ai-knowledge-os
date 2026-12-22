@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![GPS](../../assets/lessons/global_positioning_system.webp)](https://tr.wikipedia.org/wiki/GPS) | [![Coğrafi bilgi sistemi](../../assets/lessons/geographic_information_system.webp)](https://tr.wikipedia.org/wiki/Co%C4%9Frafi_bilgi_sistemi) | [![Küresel uydu seyrüsefer sistemi](../../assets/lessons/satellite_navigation.webp)](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi) | [![Uzaktan algılama](../../assets/lessons/remote_sensing.webp)](https://tr.wikipedia.org/wiki/Uzaktan_alg%C4%B1lama) |
+| :---: | :---: | :---: | :---: |
+| **GPS** | **Coğrafi bilgi sistemi** | **Küresel uydu seyrüsefer sistemi** | **Uzaktan algılama** |
+<!-- /uaos:atlas -->

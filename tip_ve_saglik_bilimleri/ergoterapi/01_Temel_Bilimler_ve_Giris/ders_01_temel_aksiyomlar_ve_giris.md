@@ -15,6 +15,14 @@ Bu modül, **Ergoterapi** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Yardımcı teknoloji](../../../assets/lessons/assistive_technology.webp)
+
+> **🔎 Kavram Odağı · Yardımcı teknoloji** — Yardımcı teknoloji (AT), engelli insanlar ve yaşlılar için kullanılan bir terimdir. Bu teknoloji, günlük yaşam aktivitelerini (GYA'lar) bağımsız olarak gerçekleştirmekte zorluk çeken bireylerin yaşam kalitesini artırmayı amaçlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yard%C4%B1mc%C4%B1_teknoloji)
+>
+> *Görsel: photo taken by Udo Schröter · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hoergeraet_analog_050609.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

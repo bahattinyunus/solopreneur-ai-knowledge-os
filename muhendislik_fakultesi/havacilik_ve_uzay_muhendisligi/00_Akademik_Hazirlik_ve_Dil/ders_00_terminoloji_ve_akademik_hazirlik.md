@@ -26,6 +26,14 @@ Bu modül, **Havacılık ve Uzay Mühendisliği** (Havacılık, Uzay ve Otonom U
 | **Kalman Filtresi** | Sensor Fusion | IMU, GPS ve barometre verilerini optimal birleştiren durum kestiricisi. |
 | **Tsiolkovsky Denklemi** | Rocket Equation | Yakıt kütlesi oranı ve egzoz hızından elde edilen $\Delta v$ sınırı. |
 
+<!-- uaos:gorsel -->
+![Havacılık ve uzay mühendisliği](../../../assets/lessons/aerospace_engineering.webp)
+
+> **🔎 Kavram Odağı · Havacılık ve uzay mühendisliği** — Havacılık ve uzay mühendisliği, insanlı ve insansız hava ve uzay araçlarının geliştirilmesiyle ilgili bir mühendislik dalıdır. Havacılık mühendisliği ve uzay mühendisliği olarak örtüşen iki dalı bulunur. Aviyonik mühendisliği benzerdir, ancak havacılık mühendisliğinin elektronik sistemleri kısmını kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_13_Mailbox_at_Mission_Control.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

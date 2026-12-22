@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Tunç heykel](../../../assets/lessons/bronze_sculpture.webp)
+
+> **🔎 Kavram Odağı · Tunç heykel** — Tunç, heykel sanatının en sık kullanılan yapıtaşlarından biridir. Tunç alaşımları katılaşmadan hemen önce genişleme ve böylece yapıdaki küçük boşlukları kapatma özelliğine sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tun%C3%A7_heykel)
+>
+> *Görsel: J. Paul Getty Museum · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Statue_of_a_Victorious_Youth,_front_-_Getty_Museum_(77.AB.30).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

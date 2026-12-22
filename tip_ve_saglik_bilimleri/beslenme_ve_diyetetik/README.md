@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Beslenme](../../assets/lessons/nutrition.webp)](https://tr.wikipedia.org/wiki/Beslenme) | [![Diyetisyen](../../assets/lessons/dietitian.webp)](https://tr.wikipedia.org/wiki/Diyetisyen) | [![Vitamin](../../assets/lessons/vitamin.webp)](https://tr.wikipedia.org/wiki/Vitamin) | [![Akdeniz diyeti](../../assets/lessons/mediterranean_diet.webp)](https://tr.wikipedia.org/wiki/Akdeniz_diyeti) |
+| :---: | :---: | :---: | :---: |
+| **Beslenme** | **Diyetisyen** | **Vitamin** | **Akdeniz diyeti** |
+<!-- /uaos:atlas -->

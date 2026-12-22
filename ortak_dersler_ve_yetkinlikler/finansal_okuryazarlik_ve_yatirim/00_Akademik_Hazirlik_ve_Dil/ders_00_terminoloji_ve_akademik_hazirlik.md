@@ -26,6 +26,14 @@ Bu modül, **Finansal Okuryazarlık ve Yatırım** (Meta-Yetkinlikler, Bilişsel
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Finansal okuryazarlık](../../../assets/lessons/financial_literacy.webp)
+
+> **🔎 Kavram Odağı · Finansal okuryazarlık** — Finansal okuryazarlık, dünyada paranın nasıl kullanıldığını anlayabilme yeteneği ya da kişinin finansı anlayabilme becerisi olarak tanımlanabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Finansal_okuryazarl%C4%B1k)
+>
+> *Görsel: Consumer Financial Protection Bureau from United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geraldine_Walsh-_CFPB_Financial_Education_Project_Launch_(13739433415).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

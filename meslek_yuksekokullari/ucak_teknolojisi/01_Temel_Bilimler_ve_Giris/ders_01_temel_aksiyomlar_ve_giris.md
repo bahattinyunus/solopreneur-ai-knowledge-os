@@ -15,6 +15,14 @@ Bu modül, **Uçak Teknolojisi** disiplinini ayakta tutan temel aksiyomları, ka
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Hangar](../../../assets/lessons/hangar.webp)
+
+> **🔎 Kavram Odağı · Hangar** — Hangar, uçak veya uzay araçlarını barındırmak için kullanılan kapalı bir yapıdır. Hangarlar, metal, ahşap ve betondan yapılmakta olup hava taşıtlarını hava ve doğrudan güneş ışığından korumak ile onarım, imalat, montaj ve barındırmak için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hangar)
+>
+> *Görsel: Hangar.jpeg: created by NASA / derivative work: Malyszkz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hangar.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

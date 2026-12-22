@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Stratejik İletişim & Marka** | PR, kampanya yönetimi ve itibar/kriz iletişimi | Bütünleşik iletişim stratejisi |
 | **Dijital Platform & Podcast** | Çok kanallı anlatı, izleyici büyüme ve sesli yayıncılık | Pilot seri ve analitik raporu |
 
+<!-- uaos:gorsel -->
+![Basın toplantısı](../../../assets/lessons/press_conference.webp)
+
+> **🔎 Kavram Odağı · Basın toplantısı** — Basın toplantısı, herhangi bir konu hakkında bilgi veren kişilerin belli bir konu hakkında açıklamada bulunmak için gazetecileri davet ettiği ve çoğunlukla soru-cevap şeklinde düzenlenen medya etkinliğidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1)
+>
+> *Görsel: Valter Campanato · CC BY 3.0 br · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coletiva_de_Impresa_voo_447.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

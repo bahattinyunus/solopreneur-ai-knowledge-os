@@ -15,6 +15,14 @@ Bu modül, **İlköğretim Matematik Öğretmenliği** disiplinini ayakta tutan 
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Abaküs](../../../assets/lessons/abacus.webp)
+
+> **🔎 Kavram Odağı · Abaküs** — Abaküs, sayı boncuğu, çörkü veya eski adıyla mihsap, basit toplama ve çarpma işlemleri için kullanılan, aritmetik hesaplamaları yapmaya yardımcı bir alet. Boncukların sayılması şeklinde çalışır. İlköğretim sınıflarında matematik dersine yardımcı olması amacıyla da kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Abak%C3%BCs)
+>
+> *Görsel: Pearson Scott Foresman · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abacus_(PSF).png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

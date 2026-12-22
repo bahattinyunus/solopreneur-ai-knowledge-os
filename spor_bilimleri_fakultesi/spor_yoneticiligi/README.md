@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Stadyum](../../assets/lessons/stadium.webp)](https://tr.wikipedia.org/wiki/Stadyum) | [![Uluslararası Olimpiyat Komitesi](../../assets/lessons/international_olympic_committee.webp)](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Olimpiyat_Komitesi) | [![Spor pazarlaması](../../assets/lessons/sports_marketing.webp)](https://tr.wikipedia.org/wiki/Spor_pazarlamas%C4%B1) |
+| :---: | :---: | :---: |
+| **Stadyum** | **Uluslararası Olimpiyat Komitesi** | **Spor pazarlaması** |
+<!-- /uaos:atlas -->

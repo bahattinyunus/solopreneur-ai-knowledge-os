@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Yüz tanıma sistemi](../../../assets/lessons/facial_recognition_system.webp)
+
+> **🔎 Kavram Odağı · Yüz tanıma sistemi** — Yüz tanıma, Biyometri kişilerin fiziksel ve davranışsal özelliklerini göz önüne alarak yürütülen kimlik belirleme çalışmaları olarak tanımlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%BCz_tan%C4%B1ma_sistemi)
+>
+> *Görsel: Delta News Hub · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Customer_cleared_to_board_flight_(46092017161).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

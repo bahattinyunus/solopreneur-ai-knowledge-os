@@ -12,6 +12,14 @@
 
 Kademe 01, insan organizmasını organ sistemleri düzeyinde ezberlemek yerine **ilk ilkelerden (first principles)** yola çıkarak anlamayı hedefler. Fizikokimya yasalarının (difüzyon, ozmoz, hidrostatik basınç, asit-baz dengesi ve membran potansiyelleri) hücresel fizyolojiyi nasıl yönettiğini ve bu dengelerin bozulmasının klinik patofizyolojiye nasıl dönüştüğünü matematiksel ve kavramsal modellerle ele alır.
 
+<!-- uaos:gorsel -->
+![Kalp](../../../assets/lessons/human_heart.webp)
+
+> **🔎 Kavram Odağı · Kalp** — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır. Bu organ dolaşım sisteminin kan damarları yoluyla kan pompalar. Pompalanan kan besin ve oksijeni vücudun gerekli yerlerine taşırken, karbondioksit gibi metabolik atıkları da gaz alışverişinin gerçekleştiği organlara (örneğin akciğerlere veya solungaçlara) taşır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kalp)
+>
+> *Görsel: Jerm · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Biyomedikal Fizyolojinin Temel Aksiyomları

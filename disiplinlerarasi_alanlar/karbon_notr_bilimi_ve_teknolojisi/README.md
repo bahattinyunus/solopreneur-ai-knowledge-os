@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Net sıfır emisyon](../../assets/lessons/carbon_neutrality.webp)](https://tr.wikipedia.org/wiki/Net_s%C4%B1f%C4%B1r_emisyon) | [![Karbon döngüsü](../../assets/lessons/carbon_cycle.webp)](https://tr.wikipedia.org/wiki/Karbon_d%C3%B6ng%C3%BCs%C3%BC) | [![Yenilenebilir enerji](../../assets/lessons/renewable_energy.webp)](https://tr.wikipedia.org/wiki/Yenilenebilir_enerji) | [![Sera etkisi](../../assets/lessons/greenhouse_effect.webp)](https://tr.wikipedia.org/wiki/Sera_etkisi) |
+| :---: | :---: | :---: | :---: |
+| **Net sıfır emisyon** | **Karbon döngüsü** | **Yenilenebilir enerji** | **Sera etkisi** |
+<!-- /uaos:atlas -->

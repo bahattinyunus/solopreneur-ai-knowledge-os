@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Lockheed C-130 Hercules](../../../assets/lessons/lockheed_c_130_hercules.webp)
+
+> **🔎 Kavram Odağı · Lockheed C-130 Hercules** — Lockheed C-130 Hercules, Lockheed (günümüzde Lockheed Martin) tarafından tasarlanan ve üretilen dört motorlu turboprop askerî nakliye uçağıdır. Hazırlanmamış pistlere inip kalkabilen uçak, başlangıçta asker, kargo ve tıbbi tahliye için tasarlandı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lockheed_C-130_Hercules)
+>
+> *Görsel: U.S. Air Force photo by Tech. Sgt. Howard Blair · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Lokomotif](../../assets/lessons/locomotive.webp)](https://tr.wikipedia.org/wiki/Lokomotif) | [![Boji](../../assets/lessons/bogie.webp)](https://tr.wikipedia.org/wiki/Boji) | [![Railway brake](../../assets/lessons/railway_brake.webp)](https://en.wikipedia.org/wiki/Railway_brake) | [![Dizel lokomotif](../../assets/lessons/diesel_locomotive.webp)](https://tr.wikipedia.org/wiki/Dizel_lokomotif) |
+| :---: | :---: | :---: | :---: |
+| **Lokomotif** | **Boji** | **Railway brake** | **Dizel lokomotif** |
+<!-- /uaos:atlas -->

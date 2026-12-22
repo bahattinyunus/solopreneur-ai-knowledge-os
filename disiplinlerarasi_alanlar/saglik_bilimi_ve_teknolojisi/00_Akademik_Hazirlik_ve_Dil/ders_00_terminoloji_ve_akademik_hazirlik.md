@@ -26,6 +26,14 @@ Bu modül, **Sağlık Bilimi ve Teknolojisi** (Klinik Sağlık, Tanı, Tedavi ve
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Sağlık teknolojisi](../../../assets/lessons/health_technology.webp)
+
+> **🔎 Kavram Odağı · Sağlık teknolojisi** — Sağlık teknolojisi, Dünya Sağlık Örgütü tarafından "bir sağlık sorununu çözmek ve yaşam kalitesini iyileştirmek için geliştirilen cihazlar, ilaçlar, aşılar, prosedürler ve sistemler şeklinde organize bilgi ve becerilerin uygulanması" olarak tanımlanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_teknolojisi)
+>
+> *Görsel: Max Roser · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scientists-who-saved-lives.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

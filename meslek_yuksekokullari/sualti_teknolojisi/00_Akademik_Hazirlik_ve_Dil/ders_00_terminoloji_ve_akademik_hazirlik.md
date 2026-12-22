@@ -26,6 +26,14 @@ Bu modül, **Sualtı Teknolojisi** (Uygulamalı Teknik Bilimler, Otomasyon ve En
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Dalgıçlık](../../../assets/lessons/underwater_diving.webp)
+
+> **🔎 Kavram Odağı · Dalgıçlık** — Dalgıçlık veya dalıcılık, su altında kalmak üzere suya dalma sporu. Bu sporda nefes alma aygıtları kullanıldığı gibi, bu aygıtlar olmadan da bu spor yapılabilmektedir. Dalgıçlık zamanı farklı dalgıç elbisesi, dalış ekipmanı ve dalış destek ekipmanı kullanılır. Dalış yapan kişiye dalgıç da denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k)
+>
+> *Görsel: U.S. Navy photo by Senior Chief Mass Communication Specialist Andrew… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diving_stage.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

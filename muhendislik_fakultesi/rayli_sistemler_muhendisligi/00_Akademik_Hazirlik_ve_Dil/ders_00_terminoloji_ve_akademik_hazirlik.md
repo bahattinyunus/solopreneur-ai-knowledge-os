@@ -26,6 +26,14 @@ Bu modül, **Raylı Sistemler Mühendisliği** (Makine, Mekanik, Termodinamik ve
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Yüksek hızlı demiryolu](../../../assets/lessons/high_speed_rail.webp)
+
+> **🔎 Kavram Odağı · Yüksek hızlı demiryolu** — Yüksek hızlı demiryolu (YHD) (İngilizce: High-speed rail (HSR)), kendine özgü ray sistemi ve bu sisteme entegre özel raylı taşıtları ile geleneksel demiryolu trafiğinden önemli ölçüde daha hızlı ulaşıma imkân tanıyan demiryolu taşımacılığı türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%BCksek_h%C4%B1zl%C4%B1_demiryolu)
+>
+> *Görsel: MaedaAkihiko · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:N700a-Mt.Fuji.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

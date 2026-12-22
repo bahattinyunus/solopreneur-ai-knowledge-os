@@ -26,6 +26,14 @@ Bu modül, **Raylı Sistemler İşletmeciliği** (Uygulamalı Teknik Bilimler, O
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Demiryolu taşımacılığı operasyonları](../../../assets/lessons/rail_transport_operations.webp)
+
+> **🔎 Kavram Odağı · Demiryolu taşımacılığı operasyonları** — Demiryolu taşımacılığı operasyonları, demiryolunun günlük operasyonlarıdır. Bir demiryolunun iki ana bileşeni vardır: altyapı (hat, raylar, istasyonlar, yük tesisleri, viyadükler, tüneller) ve demiryolu araçları (yolcu vagonları, lokomotifler, yük vagonları). Bu iki bileşenin mülkiyeti ve işletimi yere göre değişmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Demiryolu_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1_operasyonlar%C4%B1)
+>
+> *Görsel: Andrewrabbott · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:37800_of_Rail_Operations_Group_at_Derby_02.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

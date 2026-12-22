@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Paternoster](../../../assets/lessons/paternoster_lift.webp)
+
+> **🔎 Kavram Odağı · Paternoster** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Paternoster_lift)
+>
+> *Görsel: Helfmann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paternoster.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

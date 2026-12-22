@@ -26,6 +26,14 @@ Bu modül, **CompTIA A+ & Security+** (CompTIA A+ & Security+ Donanım, Sistem v
 | **Uyumluluk Denetimi** | Compliance Audit | Sistemlerin politika ve düzenleyici kurallarla doğrulanması. |
 | **Performans Tabanlı Soru** | PBQ / Lab | Teorik şık yerine canlı senaryo yapılandırması isteyen sınav bölümü. |
 
+<!-- uaos:gorsel -->
+![Kişisel bilgisayar](../../../assets/lessons/personal_computer.webp)
+
+> **🔎 Kavram Odağı · Kişisel bilgisayar** — Kişisel bilgisayar veya PC (İngilizce: personal computer), şahsi kullanıma yönelik özel olarak tasarlanmış, herhangi bir uzman veya operatörün yardımı olmadan kişilerin kendi başlarına kullanabileceği bilgisayar türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

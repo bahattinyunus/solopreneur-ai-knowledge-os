@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Kuvvetler ayrılığı](../../../assets/lessons/separation_of_powers.webp)
+
+> **🔎 Kavram Odağı · Kuvvetler ayrılığı** — Kuvvetler ayrılığı veya güçler ayrılığı, devlet organları olan yasama, yürütme ve yargı güçlerinin birbirinden ayrılmış oldukları bir devlet yönetim modelidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kuvvetler_ayr%C4%B1l%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Judkessler · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Separation_of_powers_(EN).png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

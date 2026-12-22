@@ -26,6 +26,14 @@ Bu modül, **Stratejik Hammadde Ekonomisi** (İktisat, Finans, Muhasebe, Ekonome
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Nadir toprak elementi](../../../assets/lessons/rare_earth_element.webp)
+
+> **🔎 Kavram Odağı · Nadir toprak elementi** — Nadir toprak elementleri ya da kısaca NTE, lantanitlerle birlikte itriyum ve skandiyum elementlerinin oluşturduğu bir grubu kapsamaktadır. Lantanitler atom numaraları 57'den 71'e kadar olan ve kimyasal olarak benzer elementlerin oluşturduğu bir gruptur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nadir_toprak_elementi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RareEarthOreUSGOV.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

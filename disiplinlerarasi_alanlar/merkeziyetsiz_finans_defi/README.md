@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Merkeziyetsiz finans](../../assets/lessons/decentralized_finance.webp)](https://tr.wikipedia.org/wiki/Merkeziyetsiz_finans) | [![Akıllı sözleşme](../../assets/lessons/smart_contract.webp)](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_s%C3%B6zle%C5%9Fme) | [![Ethereum](../../assets/lessons/ethereum.webp)](https://tr.wikipedia.org/wiki/Ethereum) | [![Kripto para](../../assets/lessons/cryptocurrency.webp)](https://tr.wikipedia.org/wiki/Kripto_para) |
+| :---: | :---: | :---: | :---: |
+| **Merkeziyetsiz finans** | **Akıllı sözleşme** | **Ethereum** | **Kripto para** |
+<!-- /uaos:atlas -->

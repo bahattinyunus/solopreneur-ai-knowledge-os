@@ -15,6 +15,14 @@ Bu modül, **İş ve Uğraşı Terapisi** disiplinini ayakta tutan temel aksiyom
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![El](../../../assets/lessons/hand.webp)
+
+> **🔎 Kavram Odağı · El** — El, şempanze, maki ve insan gibi primatlarda birden fazla parmağı barındıran, kolun bilekten parmak uçlarına kadar olan bölümünü tanımlar. Pek çok primat elleri sayesinde tutunma ve tırmanma gibi özelliklere sahiptir. Başparmağın diğer parmaklarla karşılıklı iş görmesi, ufak nesneleri ele alabilme yeteneğini sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/El)
+>
+> *Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hand,_fingers_-_back.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

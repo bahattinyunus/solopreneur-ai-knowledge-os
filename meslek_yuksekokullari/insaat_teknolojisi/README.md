@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İnşaat](../../assets/lessons/construction.webp)](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat) | [![İskele](../../assets/lessons/scaffolding.webp)](https://tr.wikipedia.org/wiki/%C4%B0skele_%28in%C5%9Faat%29) | [![Vinç](../../assets/lessons/crane_machine.webp)](https://tr.wikipedia.org/wiki/Vin%C3%A7) | [![Kalıp](../../assets/lessons/formwork.webp)](https://tr.wikipedia.org/wiki/Kal%C4%B1p_%28in%C5%9Faat%29) |
+| :---: | :---: | :---: | :---: |
+| **İnşaat** | **İskele** | **Vinç** | **Kalıp** |
+<!-- /uaos:atlas -->

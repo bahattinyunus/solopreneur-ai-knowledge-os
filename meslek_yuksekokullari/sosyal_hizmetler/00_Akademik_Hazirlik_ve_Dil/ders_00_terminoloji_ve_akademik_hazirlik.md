@@ -26,6 +26,14 @@ Bu modül, **Sosyal Hizmetler** (Uygulamalı Sosyal, İdari, Adalet, Güvenlik v
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Sosyal hizmet](../../../assets/lessons/social_work.webp)
+
+> **🔎 Kavram Odağı · Sosyal hizmet** — Sosyal hizmet, belirli bir disiplin içerisinde birey, aile, grup ve toplum için genel refah düzeyini ve sosyal işlevselliği artırma çabalarına denir. Sosyal işlevsellik, insanların sosyal ilişkilerini sürdürebilmesi için sağlanan olanaklar anlamında kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sosyal_hizmet)
+>
+> *Görsel: Lovelyn Obiakor · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benue_mission_field.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

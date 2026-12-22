@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Otel](../../assets/lessons/hotel.webp)](https://tr.wikipedia.org/wiki/Otel) | [![Hospitality industry](../../assets/lessons/hospitality_industry.webp)](https://en.wikipedia.org/wiki/Hospitality_industry) | [![Hotel manager](../../assets/lessons/hotel_manager.webp)](https://en.wikipedia.org/wiki/Hotel_manager) | [![Tatil köyü](../../assets/lessons/resort.webp)](https://tr.wikipedia.org/wiki/Tatil_k%C3%B6y%C3%BC) |
+| :---: | :---: | :---: | :---: |
+| **Otel** | **Hospitality industry** | **Hotel manager** | **Tatil köyü** |
+<!-- /uaos:atlas -->

@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Hasta yatağı](../../../assets/lessons/hospital_bed.webp)
+
+> **🔎 Kavram Odağı · Hasta yatağı** — Hasta yatağı veya hastane karyolası, hastanede yatan hastalar veya bir tür sağlık hizmetine ihtiyaç duyan kişiler için özel olarak tasarlanmış bir yataktır. Bu yataklar hem hastanın rahatı ve iyiliği için hem de sağlık çalışanlarının rahatlığı için özel özelliklere sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hasta_yata%C4%9F%C4%B1)
+>
+> *Görsel: Infographic: Our World in DataData: World Health Organization (WHO)… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-beds-per-1000-people.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

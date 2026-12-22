@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hidroponik](../../assets/lessons/hydroponics.webp)](https://tr.wikipedia.org/wiki/Hidroponik) | [![Dikey tarım](../../assets/lessons/vertical_farming.webp)](https://en.wikipedia.org/wiki/Vertical_farming) | [![Aeroponik](../../assets/lessons/aeroponics.webp)](https://en.wikipedia.org/wiki/Aeroponics) | [![Tarımsal drone](../../assets/lessons/agricultural_drone.webp)](https://tr.wikipedia.org/wiki/Tar%C4%B1msal_drone) |
+| :---: | :---: | :---: | :---: |
+| **Hidroponik** | **Dikey tarım** | **Aeroponik** | **Tarımsal drone** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Arıcılık](../../assets/lessons/beekeeping.webp)](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k) | [![Bal arısı](../../assets/lessons/western_honey_bee.webp)](https://tr.wikipedia.org/wiki/Bal_ar%C4%B1s%C4%B1) | [![Arı kovanı](../../assets/lessons/beehive.webp)](https://tr.wikipedia.org/wiki/Ar%C4%B1_kovan%C4%B1) | [![Bal](../../assets/lessons/honey.webp)](https://tr.wikipedia.org/wiki/Bal) |
+| :---: | :---: | :---: | :---: |
+| **Arıcılık** | **Bal arısı** | **Arı kovanı** | **Bal** |
+<!-- /uaos:atlas -->

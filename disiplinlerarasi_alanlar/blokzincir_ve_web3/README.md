@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Blok zinciri](../../assets/lessons/blockchain.webp)](https://tr.wikipedia.org/wiki/Blok_zinciri) | [![Bitcoin](../../assets/lessons/bitcoin.webp)](https://tr.wikipedia.org/wiki/Bitcoin) | [![Ethereum](../../assets/lessons/ethereum.webp)](https://tr.wikipedia.org/wiki/Ethereum) | [![Merkle ağacı](../../assets/lessons/merkle_tree.webp)](https://tr.wikipedia.org/wiki/Merkle_a%C4%9Fac%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Blok zinciri** | **Bitcoin** | **Ethereum** | **Merkle ağacı** |
+<!-- /uaos:atlas -->

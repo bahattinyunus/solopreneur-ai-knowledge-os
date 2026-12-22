@@ -21,6 +21,14 @@ Aksiyomatik ispat, lineer cebir, olasılık, istatistiksel çıkarım, stokastik
 | 11–12 | Stokastik Süreçler ve Zaman Serileri | Markov zincirleri, Poisson, ARIMA ve sağkalım analizi | Zaman serisi / risk modeli |
 | 13–14 | Optimizasyon ve Sayısal Yöntemler | Dışbükey analiz, Newton-Raphson, gradyan inişi ve hesaplama | Tekrarlanabilir R/Python raporu |
 
+<!-- uaos:gorsel -->
+![Serpilme diyagramı](../../../assets/lessons/scatter_plot.webp)
+
+> **🔎 Kavram Odağı · Serpilme diyagramı** — Serpilme diyagramı, bir tür kalite diyagramı. Serpilme diyagramı, iki farklı değişkenin arasındaki ilişkiyi belirlemek için kullanılır. Aralarındaki ilişkinin sebebi görülemese de, ilgili iki değişkenin arasında direkt olarak bir ilişki bulunup bulunmadığı ve bu ilişkinin ne derece güçlü olduğu görülebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Serpilme_diyagram%C4%B1)
+>
+> *Görsel: DanielPenfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scatter_diagram_for_quality_characteristic_XXX.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

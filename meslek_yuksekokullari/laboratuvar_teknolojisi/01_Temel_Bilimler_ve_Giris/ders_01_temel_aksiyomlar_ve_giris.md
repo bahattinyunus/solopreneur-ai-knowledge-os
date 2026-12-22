@@ -15,6 +15,14 @@ Bu modül, **Laboratuvar Teknolojisi** disiplinini ayakta tutan temel aksiyomlar
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Santrifüj](../../../assets/lessons/centrifuge.webp)
+
+> **🔎 Kavram Odağı · Santrifüj** — Santrifüj, genellikle elektrikli bir motor yardımıyla sabit eksenli, dairesel dönme hareketi gerçekleştiren bir laboratuvar aletidir. Santrifüj aletinin yüksek devir sayısı, içerisine yerleştirilen karışımların çökelme prensibine göre ayrılmasını sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Santrif%C3%BCj)
+>
+> *Görsel: Magnus Manske · CC BY 1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tabletop_centrifuge.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

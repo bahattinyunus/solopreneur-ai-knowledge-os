@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Maliye](../../assets/lessons/public_finance.webp)](https://tr.wikipedia.org/wiki/Maliye) | [![Vergi](../../assets/lessons/tax.webp)](https://tr.wikipedia.org/wiki/Vergi) | [![Devlet bütçesi](../../assets/lessons/government_budget.webp)](https://tr.wikipedia.org/wiki/Devlet_b%C3%BCt%C3%A7esi) | [![Merkez bankası](../../assets/lessons/central_bank.webp)](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Maliye** | **Vergi** | **Devlet bütçesi** | **Merkez bankası** |
+<!-- /uaos:atlas -->

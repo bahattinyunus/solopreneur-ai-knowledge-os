@@ -12,6 +12,14 @@
 
 Kademe 01; AWS ağ topolojisinin temel taşlarını (`VPC`, alt ağlar, yönlendirme tabloları, Security Group vs NACL), IAM politika değerlendirme cebirini ve çoklu AZ yüksek erişilebilirlik ilkelerini aksiyomatik olarak kurar.
 
+<!-- uaos:gorsel -->
+![Amazon Web Services](../../../assets/lessons/amazon_web_services.webp)
+
+> **🔎 Kavram Odağı · Amazon Web Services** — Amazon Web Services (AWS), Amazon'un isteğe bağlı bulut bilişim platformları ve uygulama programlama arayüzleri sağlayan bir yan kuruluşudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Amazon_Web_Services)
+>
+> *Görsel: Amazon.com, Inc. and Koto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Bulut Mimarisi Aksiyomları

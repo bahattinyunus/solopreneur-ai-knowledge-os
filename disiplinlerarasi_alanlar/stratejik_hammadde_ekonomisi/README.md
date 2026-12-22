@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nadir toprak elementi](../../assets/lessons/rare_earth_element.webp)](https://tr.wikipedia.org/wiki/Nadir_toprak_elementi) | [![Lityum](../../assets/lessons/lithium.webp)](https://tr.wikipedia.org/wiki/Lityum) | [![Kobalt](../../assets/lessons/cobalt.webp)](https://tr.wikipedia.org/wiki/Kobalt) | [![Critical raw materials](../../assets/lessons/critical_raw_materials.webp)](https://en.wikipedia.org/wiki/Critical_raw_materials) |
+| :---: | :---: | :---: | :---: |
+| **Nadir toprak elementi** | **Lityum** | **Kobalt** | **Critical raw materials** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Savunma Sanayii Stratejileri** (Hukuk, Siyaset, Uluslararası İli�
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Silah ihracatına göre ülkeler listesi](../../../assets/lessons/arms_industry.webp)
+
+> **🔎 Kavram Odağı · Silah ihracatına göre ülkeler listesi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Arms_industry)
+>
+> *Görsel: 대한민국 국방부 - Ministry of National Defense of the Republic of Korea · KOGL Type 1 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KF-21_Boramae_First_Production.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

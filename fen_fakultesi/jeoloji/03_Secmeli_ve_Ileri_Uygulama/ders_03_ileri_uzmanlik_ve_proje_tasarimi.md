@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kuramsal & Hesaplamalı Modelleme** | Sayısal simülasyon, diferansiyel modeller ve veri bilimi | Açık kaynak simülasyon paketi |
 | **Bilim İletişimi & Politika** | Bilimsel veri sentezi, raporlama ve doğa politikası | Kanıt temelli politika özeti |
 
+<!-- uaos:gorsel -->
+![Yanardağ](../../../assets/lessons/volcano.webp)
+
+> **🔎 Kavram Odağı · Yanardağ** — Yanardağ ya da volkanik dağ, magmanın (Dünya'nın iç tabakalarında bulunan, yüksek basınç ve yüksek sıcaklıkla erimiş kayalar) yeryüzünden dışarı püskürerek çıktığı coğrafi yer şekilleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yanarda%C4%9F)
+>
+> *Görsel: Cyrus Read Geophysicist USGS, Alaska Volcano Observatory… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augustine_volcano_Jan_24_2006_-_Cyrus_Read.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

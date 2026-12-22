@@ -26,6 +26,14 @@ Bu modül, **Açık Kaynak İstihbaratı (OSINT)** (Hukuk, Siyaset, Uluslararas�
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Uydu görüntüleri](../../../assets/lessons/satellite_imagery.webp)
+
+> **🔎 Kavram Odağı · Uydu görüntüleri** — Uydu görüntüleri (Dünya gözlem görüntüleri, uzaydan fotoğraf ya da kısaca uydu fotoğrafı), dünyada devletler ve işletmeler tarafından işletilen görüntüleme uyduları tarafından toplanan Dünya'nın görüntüleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uydu_g%C3%B6r%C3%BCnt%C3%BCleri)
+>
+> *Görsel: U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

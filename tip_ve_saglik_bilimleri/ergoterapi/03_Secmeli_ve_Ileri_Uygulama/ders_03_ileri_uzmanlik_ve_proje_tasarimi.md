@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Günlük yaşam aktiviteleri](../../../assets/lessons/activities_of_daily_living.webp)
+
+> **🔎 Kavram Odağı · Günlük yaşam aktiviteleri** — Günlük yaşam aktiviteleri(GYA), sağlık hizmetlerinde insanların günlük öz bakım aktivitelerini ifade etmek için kullanılan bir terimdir. Sağlık çalışanları, bir ölçüm olarak genellikle bir bireyin günlük yaşam becerilerini gerçekleştirme yeterliliğine veya yetersizliğine bakarlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam_aktiviteleri)
+>
+> *Görsel: Shinshines1110 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daily_activities_at_the_Assisted_Living_Center_include_family_visits,_holiday_parties,_and_a_commitment_by_a_dedicated_staff_to_the_highest_levels_of_attention_and_care.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

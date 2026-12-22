@@ -15,6 +15,14 @@ Bu modül, **Deniz Hukuku ve Stratejisi** disiplinini ayakta tutan temel aksiyom
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Münhasır ekonomik bölge](../../../assets/lessons/exclusive_economic_zone.webp)
+
+> **🔎 Kavram Odağı · Münhasır ekonomik bölge** — Münhasır ekonomik bölge (MEB) (İngilizce: Exclusive economic zone (EEZ)), Birleşmiş Milletler Deniz Hukuku Sözleşmesi uyarınca bir devletin deniz kaynaklarının araştırılması ve kullanılmasında su ve rüzgâr enerjisi de dâhil olmak üzere özel haklara sahip olduğu deniz bölgeleridir. Türkiye, 121. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCnhas%C4%B1r_ekonomik_b%C3%B6lge)
+>
+> *Görsel: Dr. Jean-Paul Rodrigue · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Exclusive_Economic_Zones_by_boundary_type.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

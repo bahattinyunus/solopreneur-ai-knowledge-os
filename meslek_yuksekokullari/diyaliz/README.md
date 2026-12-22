@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Dialysis](../../assets/lessons/dialysis_chemistry.webp)](https://en.wikipedia.org/wiki/Dialysis_%28chemistry%29) | [![Hemodiyaliz](../../assets/lessons/hemodialysis.webp)](https://tr.wikipedia.org/wiki/Hemodiyaliz) | [![Kidney](../../assets/lessons/kidney.webp)](https://en.wikipedia.org/wiki/Kidney) | [![Diyaliz](../../assets/lessons/kidney_dialysis.webp)](https://tr.wikipedia.org/wiki/Diyaliz) |
+| :---: | :---: | :---: | :---: |
+| **Dialysis** | **Hemodiyaliz** | **Kidney** | **Diyaliz** |
+<!-- /uaos:atlas -->

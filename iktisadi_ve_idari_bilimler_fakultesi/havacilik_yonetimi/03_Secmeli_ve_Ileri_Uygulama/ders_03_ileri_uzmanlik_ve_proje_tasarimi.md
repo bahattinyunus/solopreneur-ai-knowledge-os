@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![Hava trafik kontrol](../../../assets/lessons/control_tower.webp)
+
+> **🔎 Kavram Odağı · Hava trafik kontrol** — Hava trafik kontrol hizmeti (ATC), hava araçlarının manevra sahasında, apronda veya uçuşun herhangi bir safhasında birbirleriyle ve manialarla çarpışmalarını önlemek; emniyetli, verimli ve düzenli hava trafik akışını sağlamak amacıyla verilen hava trafik hizmeti (ATS) türü. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hava_trafik_kontrol)
+>
+> *Görsel: Yatrik Sheth · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New-MIAL-ATC-Tower.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

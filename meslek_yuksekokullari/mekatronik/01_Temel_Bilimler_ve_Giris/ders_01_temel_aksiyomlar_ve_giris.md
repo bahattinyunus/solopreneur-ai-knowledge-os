@@ -15,6 +15,14 @@ Bu modül, **Mekatronik** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Stepper motor](../../../assets/lessons/stepper_motor.webp)
+
+> **🔎 Kavram Odağı · Stepper motor** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Stepper_motor)
+>
+> *Görsel: Nicolas Kruse · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schrittmotorfoto.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

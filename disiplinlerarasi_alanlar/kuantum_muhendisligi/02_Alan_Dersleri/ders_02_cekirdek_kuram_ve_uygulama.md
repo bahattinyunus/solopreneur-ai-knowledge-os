@@ -19,6 +19,14 @@
 | **9–10** | Kuantum Fourier Dönüşümü (QFT) | Faz kestirimi (QPE), kontrollü $R_k$ dönüşleri | QFT ve ters QFT modülü |
 | **11–12** | Shor Çarpanlara Ayırma ve Donanım | Periyot bulma, modüler üs alma, Transmon Hamiltonyeni | Küçük $N$ için periyot bulma demosu |
 
+<!-- uaos:gorsel -->
+![Bloch sphere](../../../assets/lessons/bloch_sphere.webp)
+
+> **🔎 Kavram Odağı · Bloch sphere** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Bloch_sphere)
+>
+> *Görsel: Kilohn limahn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagramme_sph%C3%A8re_de_Poincar%C3%A9_avec_exemples.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📐 Biçimsel Algoritmik Modeller

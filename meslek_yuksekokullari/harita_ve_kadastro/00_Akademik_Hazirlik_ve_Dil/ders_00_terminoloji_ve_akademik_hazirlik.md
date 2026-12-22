@@ -26,6 +26,14 @@ Bu modül, **Harita ve Kadastro** (Uygulamalı Teknik Bilimler, Otomasyon ve End
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Kadastro](../../../assets/lessons/cadastre.webp)
+
+> **🔎 Kavram Odağı · Kadastro** — Kadastro, bir bölgedeki özel arsaların kaydıdır; bu arsalar sistematik şekilde numaralandırılır, her birinin çevresi ve parsel tanımlayıcısı büyük ölçekli haritalarda gösterilir, hem haritada hem de kayıt defterinde bu arsanın niteliği, büyüklüğü, değeri ve onunla ilgili hukukî haklar belirtilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kadastro)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FR_schloss_kinsky.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

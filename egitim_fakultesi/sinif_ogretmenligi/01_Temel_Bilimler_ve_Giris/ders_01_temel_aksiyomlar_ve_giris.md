@@ -15,6 +15,14 @@ Bu modül, **Sınıf Öğretmenliği** disiplinini ayakta tutan temel aksiyomlar
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Sınıf](../../../assets/lessons/classroom.webp)
+
+> **🔎 Kavram Odağı · Sınıf** — Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinlerin öğrendiği bir öğrenme alanıdır. Sınıflar, anaokullarından üniversitelere kadar her türlü eğitim kurumunda bulunabileceği gibi, şirketler, dini ve insani kuruluşlar gibi eğitim veya öğretimin verildiği diğer yerlerde de bulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_%28e%C4%9Fitim%29)
+>
+> *Görsel: Liz · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

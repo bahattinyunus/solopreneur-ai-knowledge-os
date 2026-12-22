@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Şehnâme](../../assets/lessons/shahnameh.webp)](https://tr.wikipedia.org/wiki/%C5%9Eehn%C3%A2me) | [![Fars edebiyatı](../../assets/lessons/persian_literature.webp)](https://tr.wikipedia.org/wiki/Fars_edebiyat%C4%B1) | [![Hâfız-ı Şirâzî](../../assets/lessons/hafez.webp)](https://tr.wikipedia.org/wiki/H%C3%A2f%C4%B1z-%C4%B1_%C5%9Eir%C3%A2z%C3%AE) | [![İran minyatürü](../../assets/lessons/persian_miniature.webp)](https://tr.wikipedia.org/wiki/%C4%B0ran_minyat%C3%BCr%C3%BC) |
+| :---: | :---: | :---: | :---: |
+| **Şehnâme** | **Fars edebiyatı** | **Hâfız-ı Şirâzî** | **İran minyatürü** |
+<!-- /uaos:atlas -->

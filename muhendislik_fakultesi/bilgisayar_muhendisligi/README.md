@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bilgisayar mühendisliği](../../assets/lessons/computer_engineering.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_m%C3%BChendisli%C4%9Fi) | [![Mikroişlemci](../../assets/lessons/microprocessor.webp)](https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci) | [![Anakart](../../assets/lessons/motherboard.webp)](https://tr.wikipedia.org/wiki/Anakart) | [![Mantık kapısı](../../assets/lessons/logic_gate.webp)](https://tr.wikipedia.org/wiki/Mant%C4%B1k_kap%C4%B1s%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Bilgisayar mühendisliği** | **Mikroişlemci** | **Anakart** | **Mantık kapısı** |
+<!-- /uaos:atlas -->

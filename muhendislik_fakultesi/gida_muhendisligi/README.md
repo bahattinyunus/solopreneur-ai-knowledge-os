@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Gıda mühendisliği](../../assets/lessons/food_engineering.webp)](https://tr.wikipedia.org/wiki/G%C4%B1da_m%C3%BChendisli%C4%9Fi) | [![Pastörizasyon](../../assets/lessons/pasteurization.webp)](https://tr.wikipedia.org/wiki/Past%C3%B6rizasyon) | [![Gıda işleme](../../assets/lessons/food_processing.webp)](https://tr.wikipedia.org/wiki/G%C4%B1da_i%C5%9Fleme) | [![Gıda ambalajı](../../assets/lessons/food_packaging.webp)](https://tr.wikipedia.org/wiki/G%C4%B1da_ambalaj%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Gıda mühendisliği** | **Pastörizasyon** | **Gıda işleme** | **Gıda ambalajı** |
+<!-- /uaos:atlas -->

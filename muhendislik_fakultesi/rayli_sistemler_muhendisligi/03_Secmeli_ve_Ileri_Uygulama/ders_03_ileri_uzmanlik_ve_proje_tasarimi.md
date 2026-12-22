@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![Demiryolu sinyalizasyon sistemi](../../../assets/lessons/railway_signalling.webp)
+
+> **🔎 Kavram Odağı · Demiryolu sinyalizasyon sistemi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Railway_signalling)
+>
+> *Görsel: Chris McKenna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Freightliner_66549_gives_way_to_a_FGW_HST.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

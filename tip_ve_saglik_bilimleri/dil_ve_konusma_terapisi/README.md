@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Dil ve konuşma patolojisi](../../assets/lessons/speechlanguage_pathology.webp)](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) | [![Ses teli](../../assets/lessons/vocal_cords.webp)](https://tr.wikipedia.org/wiki/Ses_teli) | [![Kekemelik](../../assets/lessons/stuttering.webp)](https://tr.wikipedia.org/wiki/Kekemelik) | [![Gırtlak](../../assets/lessons/larynx.webp)](https://tr.wikipedia.org/wiki/G%C4%B1rtlak) |
+| :---: | :---: | :---: | :---: |
+| **Dil ve konuşma patolojisi** | **Ses teli** | **Kekemelik** | **Gırtlak** |
+<!-- /uaos:atlas -->

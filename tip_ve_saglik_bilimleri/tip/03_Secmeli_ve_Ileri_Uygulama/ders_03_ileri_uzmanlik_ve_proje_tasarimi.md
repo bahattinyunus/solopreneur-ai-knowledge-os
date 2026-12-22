@@ -12,6 +12,14 @@
 
 Kademe 03, temel hekimlik yetkinliklerinin ötesine geçerek çağdaş tıbbın dönüşüm alanlarına odaklanır. Öğrenciler; **Hassas (Kişiselleştirilmiş) Onkoloji**, **Klinik Yapay Zekâ ve Karar Destek Sistemleri**, **Translasyonel Biyomedikal Araştırma** ve **Küresel Halk Sağlığı** kulvarlarında derinleşerek gerçek bir klinik araştırma veya dijital sağlık prototipi tasarlar.
 
+<!-- uaos:gorsel -->
+![Stetoskop](../../../assets/lessons/stethoscope.webp)
+
+> **🔎 Kavram Odağı · Stetoskop** — Stetoskop, vücut içinde oluşan sesleri dinlemek için kullanılan tıbbi bir cihazdır. Stetoskop genelde üç ana kısımdan meydana gelir: Diyafram, Tüp (elastik boru şeklinde) Kulaklık Bazı stetoskoplarda ayrıca çan denilen ve alçak perdeden sesleri yükseltmeye yarayan bir kısım da bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Stetoskop)
+>
+> *Görsel: this version: Sonarpulse. origenal:Huji · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stethoscope-2.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 🧭 İleri Uzmanlık Kulvarları Karşılaştırma Matrisi

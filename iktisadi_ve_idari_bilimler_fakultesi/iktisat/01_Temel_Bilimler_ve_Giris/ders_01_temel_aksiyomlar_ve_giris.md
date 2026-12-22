@@ -12,6 +12,14 @@
 
 Bu modül, modern iktisat teorisinin mikro temellerini ilk ilkelerden (*first principles*) türetir. Rasyonel tercih aksiyomları, bütçe kısıtı altında fayda maksimizasyonu, firma kâr maksimizasyonu ve rekabetçi piyasa dengesi (arz-talep) analitik ve geometrik olarak inşa edilir.
 
+<!-- uaos:gorsel -->
+![Arz ve talep](../../../assets/lessons/supply_and_demand.webp)
+
+> **🔎 Kavram Odağı · Arz ve talep** — Mikroekonomi teorisinde, arz ve talep arasındaki karşılıklı dengeye dayanan ekonomi modeli, rekabet içindeki piyasalardaki ürünlerin fiyatlarını ve satışlarını tanımlamak, açıklamak ve tahmin etmek için, Alfred Marshall ve Leon Walras tarafından geliştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arz_ve_talep)
+>
+> *Görsel: The Editors of Encyclopaedia Britannica · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supply_and_Demand_curve.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📐 Rasyonel Tercih Aksiyomları ve Tüketici Optimizasyonu

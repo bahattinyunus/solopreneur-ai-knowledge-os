@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Parçacık hızlandırıcı](../../../assets/lessons/particle_accelerator.webp)
+
+> **🔎 Kavram Odağı · Parçacık hızlandırıcı** — Parçacık hızlandırıcı, yüklü parçacıkları yüksek hızlara çıkarmak ve demet halinde bir arada tutmak için elektromanyetik alanları kullanan araçların genel adıdır. Büyük hızlandırıcılar parçacık fiziğinde çarpıştırıcılar olarak bilinirler (örn. CERN'deki LHC, Brookhaven Ulusal Laboratuvarı’ndaki RHIC ve Fermilab’daki Tevatron). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1)
+>
+> *Görsel: Fermilab, Reidar Hahn · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fermilab.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

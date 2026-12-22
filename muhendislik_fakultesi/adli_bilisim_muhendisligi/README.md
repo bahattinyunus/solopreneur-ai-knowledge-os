@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Adli bilişim](../../assets/lessons/digital_forensics.webp)](https://tr.wikipedia.org/wiki/Adli_bili%C5%9Fim) | [![Sabit disk sürücüsü](../../assets/lessons/hard_disk_drive.webp)](https://tr.wikipedia.org/wiki/Sabit_disk_s%C3%BCr%C3%BCc%C3%BCs%C3%BC) | [![Forensic disk controller](../../assets/lessons/write_blocker.webp)](https://en.wikipedia.org/wiki/Forensic_disk_controller) | [![Hex editörü](../../assets/lessons/hex_editor.webp)](https://tr.wikipedia.org/wiki/Hex_edit%C3%B6r%C3%BC) |
+| :---: | :---: | :---: | :---: |
+| **Adli bilişim** | **Sabit disk sürücüsü** | **Forensic disk controller** | **Hex editörü** |
+<!-- /uaos:atlas -->

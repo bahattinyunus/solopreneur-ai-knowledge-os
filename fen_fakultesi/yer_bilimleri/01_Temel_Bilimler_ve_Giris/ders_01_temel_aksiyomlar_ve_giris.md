@@ -15,6 +15,14 @@ Bu modül, **Yer Bilimleri** disiplinini ayakta tutan temel aksiyomları, kavram
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Dünya'nın yapısı](../../../assets/lessons/structure_of_earth.webp)
+
+> **🔎 Kavram Odağı · Dünya'nın yapısı** — Dünya'nın iç yapısı: bir dış silikat katı kabuk, oldukça viskoz bir astenosfer ve manto, mantodan çok daha az viskoz olan sıvı bir dış çekirdek ve katı bir iç çekirdek olmak üzere küresel kabuklarda katmanlıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%BCnya%27n%C4%B1n_yap%C4%B1s%C4%B1)
+>
+> *Görsel: CharlesC · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Earth_cutaway.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

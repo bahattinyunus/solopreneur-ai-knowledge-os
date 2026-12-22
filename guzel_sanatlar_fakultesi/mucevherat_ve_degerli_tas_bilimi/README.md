@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Gemoloji](../../assets/lessons/gemology.webp)](https://tr.wikipedia.org/wiki/Gemoloji) | [![Elmas](../../assets/lessons/diamond.webp)](https://tr.wikipedia.org/wiki/Elmas) | [![Zümrüt](../../assets/lessons/emerald.webp)](https://tr.wikipedia.org/wiki/Z%C3%BCmr%C3%BCt) | [![Değerli taş](../../assets/lessons/gemstone.webp)](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F) |
+| :---: | :---: | :---: | :---: |
+| **Gemoloji** | **Elmas** | **Zümrüt** | **Değerli taş** |
+<!-- /uaos:atlas -->

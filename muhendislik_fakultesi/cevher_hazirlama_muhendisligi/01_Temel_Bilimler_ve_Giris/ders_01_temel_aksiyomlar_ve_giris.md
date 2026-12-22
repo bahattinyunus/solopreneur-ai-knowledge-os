@@ -15,6 +15,14 @@ Bu modül, **Cevher Hazırlama Mühendisliği** disiplinini ayakta tutan temel a
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Flotasyon](../../../assets/lessons/froth_flotation.webp)
+
+> **🔎 Kavram Odağı · Flotasyon** — Flotasyon veya yüzdürme yöntemi, üretilecek cevherin suya yatkınlığı (hidrofilik) ve suya karşıtlığı (hidrofobik) özelliklerini kullanarak sıvı içerisinde kabarcık oluşturarak suda yüzmesi veya batması ile diğer malzemelerden ayrılmasını sağlayan bir zenginleştirme yöntemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Flotasyon)
+>
+> *Görsel: Dhatfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flotation_cell.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

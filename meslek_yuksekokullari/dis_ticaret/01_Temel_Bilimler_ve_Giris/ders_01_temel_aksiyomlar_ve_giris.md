@@ -15,6 +15,14 @@ Bu modül, **Dış Ticaret** disiplinini ayakta tutan temel aksiyomları, kavram
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Konşimento](../../../assets/lessons/bill_of_lading.webp)
+
+> **🔎 Kavram Odağı · Konşimento** — Konşimento (İtalyanca: conoscimento) ya da taşıma senedi, üzerinde yükleyici, alıcı, ihbar merciiden başlayarak her türlü bilginin yer aldığı kıymetli evraktır. Gemiye yüklenilen bir malın teslim alındığını gösteren, gönderenin ve alıcının adlarının yazılı olduğu hukuki belgedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kon%C5%9Fimento)
+>
+> *Görsel: Jibi44 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Connaissement_conteneur.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

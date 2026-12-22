@@ -26,6 +26,14 @@ Bu modül, **Doğu Kültürleri ve Bölge Araştırmaları** (Filoloji, Dilbilim
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![İpek Yolu](../../../assets/lessons/silk_road.webp)
+
+> **🔎 Kavram Odağı · İpek Yolu** — İpek Yolu (Arapça: طريق الحرير: Çince: 丝绸之路; Farsça: جاده ابریشم; Rusça: Великий Шёлковый Путь; Kırgızca: Cibek Colu), Çin'den başlayarak Anadolu ve Akdeniz aracılığıyla Avrupa'ya kadar uzanan ve dünyaca ünlü ticaret yoludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu)
+>
+> *Görsel: User:Kelvin Case User:Turkish Flame User:SmallJarsWithGreenLabels · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silk_road_Kazakhstan.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

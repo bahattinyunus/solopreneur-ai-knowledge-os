@@ -15,6 +15,14 @@ Bu modül, **Din Kültürü ve Ahlak Bilgisi Öğretmenliği** disiplinini ayakt
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Etik](../../../assets/lessons/ethics.webp)
+
+> **🔎 Kavram Odağı · Etik** — Etik veya ahlak felsefesi, doğru davranışlarda bulunmak, iyi bir insan olmak ve insani değerler hakkında düşünme pratiğidir. Etik sözcüğü Yunanca "kişilik, karakter" anlamına gelen "ethos" sözcüğünden türemiştir. Her ne kadar birbirlerinin yerine kullanılsalar da ahlak ve etik farklı kavramlar olarak değerlendirilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Etik)
+>
+> *Görsel: Edal Anton Lefterov · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rage-and-anger-fresco.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

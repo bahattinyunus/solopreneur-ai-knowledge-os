@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Figür pateni](../../../assets/lessons/figure_skate.webp)
+
+> **🔎 Kavram Odağı · Figür pateni** — Figür pateni, artistik patenciler tarafından kullanılan bir buz pateni türüdür. Patenler, bir bot ve botun tabanına vidalarla tutturulmuş bir bıçaktan oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fig%C3%BCr_pateni)
+>
+> *Görsel: en:User:Dr.frog · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Figure-skates-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

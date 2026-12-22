@@ -15,6 +15,14 @@ Bu modül, **Fransız Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyo
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Victor Hugo](../../../assets/lessons/victor_hugo.webp)
+
+> **🔎 Kavram Odağı · Victor Hugo** — Victor Marie Hugo, Romantizm akımına bağlı Fransız şair, romancı ve oyun yazarıdır. En büyük ve ünlü Fransız yazarlardan biri kabul edilir. Hugo'nun Fransa'daki edebi ünü ilk olarak şiirlerinden sonra da romanlarından ve tiyatro oyunlarından gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Victor_Hugo)
+>
+> *Görsel: Étienne Carjat · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

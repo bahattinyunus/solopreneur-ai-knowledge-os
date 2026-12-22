@@ -15,6 +15,14 @@ Bu modül, **Avcılık ve Yaban Hayatı** disiplinini ayakta tutan temel aksiyom
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Vahşi yaşam](../../../assets/lessons/wildlife.webp)
+
+> **🔎 Kavram Odağı · Vahşi yaşam** — Vahşi yaşam veya yaban hayatı evcilleştirilmemiş hayvan türlerini ifade eder; insanlar tarafından tanınmadan yetişen veya vahşi bölgelerde yaşayan tüm bitkiler, mantarlar ve diğer organizmalar da buna dahildir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Vah%C5%9Fi_ya%C5%9Fam)
+>
+> *Görsel: Superbsic · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wildlife_at_Maasai_Mara_(Lion).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

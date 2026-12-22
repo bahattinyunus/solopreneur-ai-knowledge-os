@@ -26,6 +26,14 @@ Bu modül, **Müzakere ve İkna Sanatı** (Meta-Yetkinlikler, Bilişsel Disiplin
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Müzakere](../../../assets/lessons/negotiation.webp)
+
+> **🔎 Kavram Odağı · Müzakere** — Müzakere, birbirinden birtakım şeyler elde etmek isteyen kişilerin, kurumların, devletlerin, diğer tarafı ikna etmek ve etkilemek suretiyle, kendi istekleri gibi düşünmelerini ve taleplerini kabul etmelerini sağlamaya odaklanan bilgi ve hüner sergiledikleri bir iletişim ve karar verme sürecidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCzakere)
+>
+> *Görsel: United States Department of State · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

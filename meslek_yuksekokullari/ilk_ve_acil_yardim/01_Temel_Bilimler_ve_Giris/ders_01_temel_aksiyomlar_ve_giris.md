@@ -15,6 +15,14 @@ Bu modül, **İlk ve Acil Yardım** disiplinini ayakta tutan temel aksiyomları,
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Kalp masajı](../../../assets/lessons/cardiopulmonary_resuscitation.webp)
+
+> **🔎 Kavram Odağı · Kalp masajı** — Kalp masajı, resusitasyon, kardiyopulmoner resusitasyon, kalp-akciğer canlandırması veya kısa adıyla CPR (İng: cardiopulmonary resuscitation), kalbi duran bir kişide kan dolaşımını ve solunum sistemini tekrar çalışır hâle getirmek amacıyla uygulanan acil yöntemler bütünüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kalp_masaj%C4%B1)
+>
+> *Görsel: Rama · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

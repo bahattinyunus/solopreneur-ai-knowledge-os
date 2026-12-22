@@ -15,6 +15,14 @@ Bu modül, **Ekolojik Restorasyon** disiplinini ayakta tutan temel aksiyomları,
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Yeniden ağaçlandırma](../../../assets/lessons/reforestation.webp)
+
+> **🔎 Kavram Odağı · Yeniden ağaçlandırma** — Yeniden ağaçlandırma (zaman zaman yeniden ağaçlandırma), genellikle ormansızlaşma yoluyla tükenen mevcut ormanların ve ormanlık alanların (ağaçlandırma) doğal veya kasıtlı olarak yeniden stoklanmasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yeniden_a%C4%9Fa%C3%A7land%C4%B1rma)
+>
+> *Görsel: Arnofk · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reforestation_6_year.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

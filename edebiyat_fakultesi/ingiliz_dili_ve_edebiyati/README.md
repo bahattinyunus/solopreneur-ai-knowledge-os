@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![William Shakespeare](../../assets/lessons/william_shakespeare.webp)](https://tr.wikipedia.org/wiki/William_Shakespeare) | [![İngilizce edebiyat](../../assets/lessons/english_literature.webp)](https://tr.wikipedia.org/wiki/%C4%B0ngilizce_edebiyat) | [![İlk Folyo](../../assets/lessons/first_folio.webp)](https://tr.wikipedia.org/wiki/%C4%B0lk_Folyo) | [![Globe Tiyatrosu](../../assets/lessons/globe_theatre.webp)](https://tr.wikipedia.org/wiki/Globe_Tiyatrosu) |
+| :---: | :---: | :---: | :---: |
+| **William Shakespeare** | **İngilizce edebiyat** | **İlk Folyo** | **Globe Tiyatrosu** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yabancı dil olarak İngilizce eğitimi](../../assets/lessons/english_as_a_second_or_foreign_language.webp)](https://tr.wikipedia.org/wiki/Yabanc%C4%B1_dil_olarak_%C4%B0ngilizce_e%C4%9Fitimi) | [![İngilizce](../../assets/lessons/english_language.webp)](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) | [![Oxford English Dictionary](../../assets/lessons/oxford_english_dictionary.webp)](https://tr.wikipedia.org/wiki/Oxford_English_Dictionary) | [![Yabancı diller eğitimi](../../assets/lessons/language_education.webp)](https://tr.wikipedia.org/wiki/Yabanc%C4%B1_diller_e%C4%9Fitimi) |
+| :---: | :---: | :---: | :---: |
+| **Yabancı dil olarak İngilizce eğitimi** | **İngilizce** | **Oxford English Dictionary** | **Yabancı diller eğitimi** |
+<!-- /uaos:atlas -->

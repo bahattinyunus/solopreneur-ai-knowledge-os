@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Psikolojik savaş](../../assets/lessons/psychological_warfare.webp)](https://tr.wikipedia.org/wiki/Psikolojik_sava%C5%9F) | [![Propaganda](../../assets/lessons/propaganda.webp)](https://tr.wikipedia.org/wiki/Propaganda) | [![Airborne leaflet propaganda](../../assets/lessons/airborne_leaflet_propaganda.webp)](https://en.wikipedia.org/wiki/Airborne_leaflet_propaganda) | [![Sosyal mühendislik](../../assets/lessons/social_engineering_security.webp)](https://tr.wikipedia.org/wiki/Sosyal_m%C3%BChendislik) |
+| :---: | :---: | :---: | :---: |
+| **Psikolojik savaş** | **Propaganda** | **Airborne leaflet propaganda** | **Sosyal mühendislik** |
+<!-- /uaos:atlas -->

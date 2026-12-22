@@ -12,6 +12,14 @@
 
 Kademe 01; bitki ıslahının matematiksel temelini oluşturan kantitatif genetik modellerini, Hardy-Weinberg dengesini ve seleksiyona yanıtı tahmin eden ıslahçı denklemini kurar.
 
+<!-- uaos:gorsel -->
+![Gregor Mendel](../../../assets/lessons/gregor_mendel.webp)
+
+> **🔎 Kavram Odağı · Gregor Mendel** — Gregor Johann Mendel OSA 20 Temmuz 1822 – 6 Ocak 1884) Avusturyalı-Çek, biyolog, meteorolog, matematikçi, Agustinyen rahibi ve Brno, Moravya Margravlığı'nda (Brünn) St. Thomas Manastırı'nın başrahibiydi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gregor_Mendel)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Islah Biliminin Temel Aksiyomları

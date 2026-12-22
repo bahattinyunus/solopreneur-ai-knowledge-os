@@ -26,6 +26,14 @@ Bu modül, **Biyoinformatik** (Moleküler Bilimler, Eczacılık ve Biyoteknoloji
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Biyoenformatik](../../../assets/lessons/bioinformatics.webp)
+
+> **🔎 Kavram Odağı · Biyoenformatik** — Biyobilişim veya Biyoenformatik, biyolojinin çeşitli dalları, ancak özellikle moleküler biyoloji ile bilgisayar teknolojisini ve bununla ilişkili veri işleme aygıtlarını bünyesinde barındıran disiplinlerarası bir bilim alanıdır. Bir diğer tanımla, karmaşık biyolojik verilerin derlenmesi ve analiz edilmesi bilimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Biyoenformatik)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Genome_viewer_screenshot_small.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

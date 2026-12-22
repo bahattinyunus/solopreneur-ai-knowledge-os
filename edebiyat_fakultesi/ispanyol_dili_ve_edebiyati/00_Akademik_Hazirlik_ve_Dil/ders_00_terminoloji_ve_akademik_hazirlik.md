@@ -26,6 +26,14 @@ Bu modül, **İspanyol Dili ve Edebiyatı** (Hispanik Filoloji, İspanyol ve Lat
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Don Kişot](../../../assets/lessons/don_quixote.webp)
+
+> **🔎 Kavram Odağı · Don Kişot** — Don Kişot veya Don Kihote, İspanyol yazar Miguel de Cervantes tarafından yazılan klasik bir romandır. İlk olarak 1605 ve 1615 yıllarında iki bölüm halinde yayımlanan roman, Batı edebiyatının kurucu eserlerinden biri olarak kabul edilir ve genellikle ilk modern roman olarak değerlendirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Don_Ki%C5%9Fot)
+>
+> *Görsel: Juan de la Cuesta · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

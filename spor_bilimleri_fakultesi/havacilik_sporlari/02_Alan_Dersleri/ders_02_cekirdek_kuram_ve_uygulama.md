@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Paraşütle atlama](../../../assets/lessons/parachuting.webp)
+
+> **🔎 Kavram Odağı · Paraşütle atlama** — Paraşütle atlama, yeterli bir yükseklikten atlanılması sonucu paraşüt adı verilen kumaşın güvenli bir hızda yere inmek amacıyla açılması olarak gerçekleşen eğlence sporudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCtle_atlama)
+>
+> *Görsel: SkydivePhoto · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parachute_Descent.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sanat eğitimi](../../assets/lessons/visual_arts_education.webp)](https://en.wikipedia.org/wiki/Visual_arts_education) | [![Çizim](../../assets/lessons/drawing.webp)](https://tr.wikipedia.org/wiki/%C3%87izim) | [![Color wheel](../../assets/lessons/color_wheel.webp)](https://en.wikipedia.org/wiki/Color_wheel) | [![Suluboya](../../assets/lessons/watercolor_painting.webp)](https://tr.wikipedia.org/wiki/Suluboya) |
+| :---: | :---: | :---: | :---: |
+| **Sanat eğitimi** | **Çizim** | **Color wheel** | **Suluboya** |
+<!-- /uaos:atlas -->

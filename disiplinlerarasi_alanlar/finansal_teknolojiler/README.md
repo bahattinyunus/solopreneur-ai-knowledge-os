@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Finans teknolojisi](../../assets/lessons/financial_technology.webp)](https://tr.wikipedia.org/wiki/Finans_teknolojisi) | [![Mobil ödeme](../../assets/lessons/mobile_payment.webp)](https://tr.wikipedia.org/wiki/Mobil_%C3%B6deme) | [![Temassız ödeme](../../assets/lessons/contactless_payment.webp)](https://tr.wikipedia.org/wiki/Temass%C4%B1z_%C3%B6deme) | [![Dijital bankacılık](../../assets/lessons/digital_banking.webp)](https://tr.wikipedia.org/wiki/Dijital_bankac%C4%B1l%C4%B1k) |
+| :---: | :---: | :---: | :---: |
+| **Finans teknolojisi** | **Mobil ödeme** | **Temassız ödeme** | **Dijital bankacılık** |
+<!-- /uaos:atlas -->

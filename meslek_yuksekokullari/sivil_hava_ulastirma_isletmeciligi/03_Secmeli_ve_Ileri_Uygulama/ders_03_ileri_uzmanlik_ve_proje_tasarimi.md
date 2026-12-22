@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Ground support equipment](../../../assets/lessons/ground_support_equipment.webp)
+
+> **🔎 Kavram Odağı · Ground support equipment** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Ground_support_equipment)
+>
+> *Görsel: darwinfish105 · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Time-lapse_and_tilt-shift_views_of_Osaka_International_Airport,_Osaka,_Japan.webm)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

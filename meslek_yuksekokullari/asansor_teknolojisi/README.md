@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Asansör](../../assets/lessons/elevator.webp)](https://tr.wikipedia.org/wiki/Asans%C3%B6r) | [![Elisha Otis](../../assets/lessons/elisha_otis.webp)](https://tr.wikipedia.org/wiki/Elisha_Otis) | [![Yürüyen merdiven](../../assets/lessons/escalator.webp)](https://tr.wikipedia.org/wiki/Y%C3%BCr%C3%BCyen_merdiven) | [![Paternoster](../../assets/lessons/paternoster_lift.webp)](https://en.wikipedia.org/wiki/Paternoster_lift) |
+| :---: | :---: | :---: | :---: |
+| **Asansör** | **Elisha Otis** | **Yürüyen merdiven** | **Paternoster** |
+<!-- /uaos:atlas -->

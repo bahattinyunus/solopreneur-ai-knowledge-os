@@ -26,6 +26,14 @@ Bu modül, **Yiyecek İçecek İşletmeciliği** (Spor Bilimleri, Turizm, Konakl
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Restoran](../../../assets/lessons/restaurant.webp)
+
+> **🔎 Kavram Odağı · Restoran** — Restoran veya lokanta, ücret karşılığında müşterilere yemek ve içecek hazırlanıp servis edilen yer. Çoğunlukla büyük bir yemek salonu ve mutfaktan meydana gelir. Sözcük, Fransızca restaurer ('restore etmek', 'canlandırmak') kelimesinden türemiştir. Lokantalar çoğunlukla özel mülktür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Restoran)
+>
+> *Görsel: Mcg2132 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

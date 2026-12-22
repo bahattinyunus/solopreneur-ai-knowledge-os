@@ -15,6 +15,14 @@ Bu modül, **İtalyan Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyo
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![İlahi Komedya](../../../assets/lessons/divine_comedy.webp)
+
+> **🔎 Kavram Odağı · İlahi Komedya** — İlahi Komedya (İtalyanca: Divina Commedia), Dante Alighieri tarafından yazılan, yaklaşık 1308'de başlanıp yazarın ölümünden kısa süre önce, yaklaşık 1321'de tamamlanan İtalyanca bir anlatı şiiridir. İtalyan edebiyatının en önemli eseri ve Batı edebiyatının en büyük yapıtlarından biri olarak kabul edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0lahi_Komedya)
+>
+> *Görsel: Domenico di Michelino / After Alesso Baldovinetti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dante_Domenico_di_Michelino.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

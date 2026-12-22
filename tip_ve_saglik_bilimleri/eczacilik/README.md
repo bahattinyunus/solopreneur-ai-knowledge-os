@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Eczacılık](../../assets/lessons/pharmacy.webp)](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k) | [![Havan tokmağı](../../assets/lessons/mortar_and_pestle.webp)](https://tr.wikipedia.org/wiki/Havan_tokma%C4%9F%C4%B1) | [![Tablet](../../assets/lessons/tablet_pharmacy.webp)](https://tr.wikipedia.org/wiki/Tablet_%28ila%C3%A7%29) | [![Farmakoloji](../../assets/lessons/pharmacology.webp)](https://tr.wikipedia.org/wiki/Farmakoloji) |
+| :---: | :---: | :---: | :---: |
+| **Eczacılık** | **Havan tokmağı** | **Tablet** | **Farmakoloji** |
+<!-- /uaos:atlas -->

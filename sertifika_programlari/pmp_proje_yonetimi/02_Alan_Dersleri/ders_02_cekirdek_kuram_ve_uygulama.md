@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![Work breakdown structure](../../../assets/lessons/work_breakdown_structure.webp)
+
+> **🔎 Kavram Odağı · Work breakdown structure** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Work_breakdown_structure)
+>
+> *Görsel: US gov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Work_Breakdown_Structure_of_Aircraft_System.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

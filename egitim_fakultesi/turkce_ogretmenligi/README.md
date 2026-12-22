@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Türkçe](../../assets/lessons/turkish_language.webp)](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) | [![Türk alfabesi](../../assets/lessons/turkish_alphabet.webp)](https://tr.wikipedia.org/wiki/T%C3%BCrk_alfabesi) | [![Okumak](../../assets/lessons/reading.webp)](https://tr.wikipedia.org/wiki/Okumak) | [![Türk Dil Kurumu](../../assets/lessons/turkish_language_association.webp)](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) |
+| :---: | :---: | :---: | :---: |
+| **Türkçe** | **Türk alfabesi** | **Okumak** | **Türk Dil Kurumu** |
+<!-- /uaos:atlas -->

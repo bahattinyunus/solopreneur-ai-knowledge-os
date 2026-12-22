@@ -15,6 +15,14 @@ Bu modül, **Su Sektörü Ekonomisi ve Yönetimi** disiplinini ayakta tutan teme
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Desalinasyon](../../../assets/lessons/desalination.webp)
+
+> **🔎 Kavram Odağı · Desalinasyon** — Desalinasyon, tuzlu sudaki mineral bileşenleri uzaklaştıran bir işlemdir. Daha genel olarak, tuzdan arındırma, tarım için bir sorun olan toprağın tuzdan arındırılmasında olduğu gibi, hedef bir maddeden tuzların ve minerallerin uzaklaştırılması anlamına gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Desalinasyon)
+>
+> *Görsel: James Grellier · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reverse_osmosis_desalination_plant.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

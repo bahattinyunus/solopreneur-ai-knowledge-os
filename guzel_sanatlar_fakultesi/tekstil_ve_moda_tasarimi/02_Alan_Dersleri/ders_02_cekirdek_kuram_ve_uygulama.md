@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Haute Couture](../../../assets/lessons/haute_couture.webp)
+
+> **🔎 Kavram Odağı · Haute Couture** — Haute couture, kişinin özel siparişi üzerine hazırlanmış, özel dikim giysi anlamına gelen ve Fransızcadan gelen bir moda terimidir. Tam karşılığı ise "yüksek dikiş"tir. Özel olarak tasarlanmış, kişiye özel yüksek kaliteli moda tasarımlarının üretilmesidir. Haute couture terimi genellikle 16. yüzyıldan 18. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Haute_Couture)
+>
+> *Görsel: Carl Van Vechten · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Balmain_and_Ruth_Ford,_photographed_by_Carl_Van_Vechten,_November_9,_1947.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

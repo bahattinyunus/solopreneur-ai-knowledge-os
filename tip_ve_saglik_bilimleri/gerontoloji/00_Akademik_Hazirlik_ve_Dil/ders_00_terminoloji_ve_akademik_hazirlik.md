@@ -26,6 +26,14 @@ Bu modül, **Gerontoloji** (Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri) 
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Gerontoloji](../../../assets/lessons/gerontology.webp)
+
+> **🔎 Kavram Odağı · Gerontoloji** — Gerontoloji veya jerontoloji (Antik Yunanca γέρων (géron), “ihtiyar” + λόγος (lógos), “ilim”) yaşlanmanın ve yaşlılığın bilimi anlamına gelmektedir. Bu terimi ilk defa 1903'te tıp dalında Nobel Ödülü alan Rus bilim insanı İlya Meçnikov kullanmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gerontoloji)
+>
+> *Görsel: Mericaktar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FIDELITY.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

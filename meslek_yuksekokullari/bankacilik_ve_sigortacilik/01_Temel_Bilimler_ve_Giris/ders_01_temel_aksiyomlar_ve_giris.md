@@ -15,6 +15,14 @@ Bu modül, **Bankacılık ve Sigortacılık** disiplinini ayakta tutan temel aks
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![ATM](../../../assets/lessons/automated_teller_machine.webp)
+
+> **🔎 Kavram Odağı · ATM** — ATM (İngilizce automated teller machine sözcüklerinin kısaltması), ticari bankalar tarafından kullanılmakta olan bir dağıtım kanalıdır. Önceleri sadece para ödeme ve ekstre basma gibi hizmetler sunabilirken; günümüzde para yatırma, EFT, havale, fatura ödeme ve yatırım gibi birçok konuda müşterilere hizmet vermektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/ATM_%28makine%29)
+>
+> *Görsel: photo taken by: de:User:Stahlkocher · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fr%C3%BCher_Bankautomat_von_Nixdorf.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

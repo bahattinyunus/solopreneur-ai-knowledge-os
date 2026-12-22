@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İngilizce](../../assets/lessons/english_language.webp)](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) | [![Cambridge Üniversitesi](../../assets/lessons/university_of_cambridge.webp)](https://tr.wikipedia.org/wiki/Cambridge_%C3%9Cniversitesi) | [![Standart test](../../assets/lessons/standardized_test.webp)](https://tr.wikipedia.org/wiki/Standart_test) | [![Oxford English Dictionary](../../assets/lessons/oxford_english_dictionary.webp)](https://tr.wikipedia.org/wiki/Oxford_English_Dictionary) |
+| :---: | :---: | :---: | :---: |
+| **İngilizce** | **Cambridge Üniversitesi** | **Standart test** | **Oxford English Dictionary** |
+<!-- /uaos:atlas -->

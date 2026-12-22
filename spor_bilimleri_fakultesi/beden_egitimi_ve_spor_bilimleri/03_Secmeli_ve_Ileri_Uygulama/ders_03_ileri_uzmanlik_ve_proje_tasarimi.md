@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Olimpiyat Oyunları](../../../assets/lessons/olympic_games.webp)
+
+> **🔎 Kavram Odağı · Olimpiyat Oyunları** — Olimpiyat Oyunları veya kısaca Olimpiyatlar, Yaz ve Kış Olimpiyat Oyunları olmak üzere iki ayrı kategoride, dört yılda bir düzenlenen uluslararası çok sporlu etkinlik. 200'ün üzerinde ülkeyi temsil eden sporcuların katıldığı etkinlikler, dünyanın en kapsamlı spor etkinliği konumundadır. Temelleri MÖ 8. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1)
+>
+> *Görsel: Original author: Pierre de Coubertin (1863-1937) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

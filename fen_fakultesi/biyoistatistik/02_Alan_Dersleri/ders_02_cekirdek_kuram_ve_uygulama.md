@@ -21,6 +21,14 @@ Aksiyomatik ispat, lineer cebir, olasılık, istatistiksel çıkarım, stokastik
 | 11–12 | Stokastik Süreçler ve Zaman Serileri | Markov zincirleri, Poisson, ARIMA ve sağkalım analizi | Zaman serisi / risk modeli |
 | 13–14 | Optimizasyon ve Sayısal Yöntemler | Dışbükey analiz, Newton-Raphson, gradyan inişi ve hesaplama | Tekrarlanabilir R/Python raporu |
 
+<!-- uaos:gorsel -->
+![Kaplan–Meier estimator](../../../assets/lessons/kaplanmeier_estimator.webp)
+
+> **🔎 Kavram Odağı · Kaplan–Meier estimator** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Kaplan%E2%80%93Meier_estimator)
+>
+> *Görsel: Bpmcneilly · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaplan-Meier_Plot.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

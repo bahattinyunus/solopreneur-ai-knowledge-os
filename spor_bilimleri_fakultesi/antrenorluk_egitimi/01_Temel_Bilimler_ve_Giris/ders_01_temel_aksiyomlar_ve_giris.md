@@ -15,6 +15,14 @@ Bu modül, **Antrenörlük Eğitimi** disiplinini ayakta tutan temel aksiyomlar�
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Kas sporu](../../../assets/lessons/strength_training.webp)
+
+> **🔎 Kavram Odağı · Kas sporu** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Strength_training)
+>
+> *Görsel: Getmotivatedfitnes · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

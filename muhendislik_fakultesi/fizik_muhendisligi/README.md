@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fizik mühendisliği](../../assets/lessons/engineering_physics.webp)](https://tr.wikipedia.org/wiki/Fizik_m%C3%BChendisli%C4%9Fi) | [![Lazer](../../assets/lessons/laser.webp)](https://tr.wikipedia.org/wiki/Lazer) | [![Parçacık hızlandırıcı](../../assets/lessons/particle_accelerator.webp)](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1) | [![Süperiletkenlik](../../assets/lessons/superconductivity.webp)](https://tr.wikipedia.org/wiki/S%C3%BCperiletkenlik) |
+| :---: | :---: | :---: | :---: |
+| **Fizik mühendisliği** | **Lazer** | **Parçacık hızlandırıcı** | **Süperiletkenlik** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Komuta Kontrol ve Strateji** disiplinini ayakta tutan temel aksiyom
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Komuta merkezi](../../../assets/lessons/war_room.webp)
+
+> **🔎 Kavram Odağı · Komuta merkezi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Command_center)
+>
+> *Görsel: Niels Elgaard Larsen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:StevnsfortetWarRoom.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

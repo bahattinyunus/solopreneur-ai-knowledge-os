@@ -26,6 +26,14 @@ Bu modül, **Cevher Hazırlama Mühendisliği** (Makine, Mekanik, Termodinamik v
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Cevher hazırlama](../../../assets/lessons/mineral_processing.webp)
+
+> **🔎 Kavram Odağı · Cevher hazırlama** — Cevher hazırlama, temel olarak, kıymetli mineralleri cevherden ayırma işlemidir. Endüstriyel ölçekli cevher hazırlama işlemleri birçok aşamadan oluşur. Cevher temelde fiziksel, kimyasal ve fizikokimyasal özelliklerinden oluşan farklara göre ayrılmaktadır. Cevher hazırlama genel olarak dört aşamadan oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Cevher_haz%C4%B1rlama)
+>
+> *Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EB1911_-_Ore-dressing_Fig_10.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

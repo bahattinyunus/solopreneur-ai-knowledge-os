@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![Nükleer fisyon](../../../assets/lessons/nuclear_fission.webp)
+
+> **🔎 Kavram Odağı · Nükleer fisyon** — Fisyon, kütle numarası çok büyük bir atom çekirdeğinin parçalanarak kütle numarası küçük iki veya daha fazla çekirdeğe dönüşmesi olayıdır. Fisyon reaksiyonlarında radyoaktif elementler kullanılır ve tepkimeler için bir ilk enerjiye (aktiflenme enerjisi) ihtiyaç vardır. Reaksiyon sonucunda kararsız çekirdekler ve nötron oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%BCkleer_fisyon)
+>
+> *Görsel: Created by Fastfission in Illustrator. The SVG code is valid. This… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nuclear_fission.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

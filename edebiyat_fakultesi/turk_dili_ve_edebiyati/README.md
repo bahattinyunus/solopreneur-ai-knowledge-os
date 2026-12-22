@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Orhun Yazıtları](../../assets/lessons/orkhon_inscriptions.webp)](https://tr.wikipedia.org/wiki/Orhun_Yaz%C4%B1tlar%C4%B1) | [![Yunus Emre](../../assets/lessons/yunus_emre.webp)](https://tr.wikipedia.org/wiki/Yunus_Emre) | [![Türk edebiyatı](../../assets/lessons/turkish_literature.webp)](https://tr.wikipedia.org/wiki/T%C3%BCrk_edebiyat%C4%B1) | [![Dede Korkut Kitabı](../../assets/lessons/book_of_dede_korkut.webp)](https://tr.wikipedia.org/wiki/Dede_Korkut_Kitab%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Orhun Yazıtları** | **Yunus Emre** | **Türk edebiyatı** | **Dede Korkut Kitabı** |
+<!-- /uaos:atlas -->

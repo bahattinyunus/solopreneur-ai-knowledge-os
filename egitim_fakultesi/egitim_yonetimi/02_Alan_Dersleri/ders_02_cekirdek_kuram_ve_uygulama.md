@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Sınıf](../../../assets/lessons/classroom.webp)
+
+> **🔎 Kavram Odağı · Sınıf** — Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinlerin öğrendiği bir öğrenme alanıdır. Sınıflar, anaokullarından üniversitelere kadar her türlü eğitim kurumunda bulunabileceği gibi, şirketler, dini ve insani kuruluşlar gibi eğitim veya öğretimin verildiği diğer yerlerde de bulunabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_%28e%C4%9Fitim%29)
+>
+> *Görsel: Liz · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

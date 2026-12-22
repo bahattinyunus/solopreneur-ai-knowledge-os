@@ -26,6 +26,14 @@ Bu modül, **Havacılık Yönetimi** (İşletme, Yönetim, Strateji, Ticaret ve 
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Havaalanı](../../../assets/lessons/airport.webp)
+
+> **🔎 Kavram Odağı · Havaalanı** — Havaalanı, hava meydanı veya havalimanı; hava araçlarının kalkması ve inmesi için özel olarak hazırlanmış, hava araçlarının bakım ve diğer ihtiyaçlarının karşılanmasına, yolcu ve yük alınmasına ve verilmesine ilişkin tesisleri bünyesinde bulunduran yerlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Havaalan%C4%B1)
+>
+> *Görsel: CellarDoor85 (Robert Aehnelt). · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Airport_infrastructure.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

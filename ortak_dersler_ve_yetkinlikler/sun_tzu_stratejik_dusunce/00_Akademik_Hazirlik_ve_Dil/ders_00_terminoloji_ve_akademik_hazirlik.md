@@ -26,6 +26,14 @@ Bu modül, **Sun Tzu Stratejik Düşünce** (Meta-Yetkinlikler, Bilişsel Disipl
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Sun Tzu](../../../assets/lessons/sun_tzu.webp)
+
+> **🔎 Kavram Odağı · Sun Tzu** — Sun Tzu (Çince: 孫子; Pinyin: Sūn Zǐ; diğer yazımlarıyla Sun Zi veya Sun Tse), MÖ 500’lü yıllarda Doğu Zhou Hanedanı döneminde yaşamış ünlü Çinli komutan, filozof ve askeri stratejisttir.Savaşan beylikler döneminde savaş stratejesi üzerine yazılmış Savaş Sanati eserinin yazarı olarak bilinir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sun_Tzu)
+>
+> *Görsel: 663highland · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enchoen27n3200.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

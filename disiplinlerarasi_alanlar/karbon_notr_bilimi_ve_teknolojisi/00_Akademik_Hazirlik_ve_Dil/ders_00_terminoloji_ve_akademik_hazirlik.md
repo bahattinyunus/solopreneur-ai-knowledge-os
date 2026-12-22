@@ -26,6 +26,14 @@ Bu modül, **Karbon Nötr Bilimi ve Teknolojisi** (İnşaat, Yapı, Altyapı, Ha
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Net sıfır emisyon](../../../assets/lessons/carbon_neutrality.webp)
+
+> **🔎 Kavram Odağı · Net sıfır emisyon** — Küresel net sıfır emisyon, insan faaliyetlerinden kaynaklanan sera gazı emisyonları ile bu gazların uzaklaştırılmasının belirli bir süre boyunca dengede olduğu durumu tanımlamaktadır. Genellikle basitçe net sıfır olarak ifade edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Net_s%C4%B1f%C4%B1r_emisyon)
+>
+> *Görsel: Global Carbon Project · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Global_CO2_Pathways_Using_Remaining_Carbon_Budgets.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

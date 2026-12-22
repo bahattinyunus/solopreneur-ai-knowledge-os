@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Color wheel](../../../assets/lessons/color_wheel.webp)
+
+> **🔎 Kavram Odağı · Color wheel** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Color_wheel)
+>
+> *Görsel: 8-leaf clover · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linear_RGB_color_wheel.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

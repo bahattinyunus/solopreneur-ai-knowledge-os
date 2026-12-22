@@ -51,10 +51,18 @@ jobs:
           GITHUB_PAGES_BASE: /${{ github.event.repository.name }}/
         run: bun run build
 
+      - name: Ship lesson illustrations with the site
+        run: |
+          mkdir -p web/dist/client/gorsel
+          cp assets/lessons/*.webp web/dist/client/gorsel/
+          echo "Lesson illustrations: $(ls web/dist/client/gorsel | wc -l)"
+
       - name: Verify build output
         working-directory: web/dist/client
         run: |
           test -f index.html
+          test -f atlas/index.html
+          test "$(ls gorsel | wc -l)" -ge 1000
           test -f 404.html
           test -f fakulteler/index.html
           test -f bolumler/index.html

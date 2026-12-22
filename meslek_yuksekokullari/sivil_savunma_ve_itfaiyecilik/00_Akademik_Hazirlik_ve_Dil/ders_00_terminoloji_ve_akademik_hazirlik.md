@@ -26,6 +26,14 @@ Bu modül, **Sivil Savunma ve İtfaiyecilik** (Uygulamalı Teknik Bilimler, Otom
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![İtfaiyeci](../../../assets/lessons/firefighter.webp)
+
+> **🔎 Kavram Odağı · İtfaiyeci** — İtfaiyeciler, can ve malları tehdit eden yangınlar başta olmak üzere tüm yangınları kontrol etmek ve söndürmenin yanı sıra insanları tehlikeli ve acil durumlardan kurtarmak, bölgeden uzaklaştırmak için yangınla mücadele konusunda eğitim almış olay yerine müdahale eden profesyonel kişilerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0tfaiyeci)
+>
+> *Görsel: DallasPenner · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FiremenFightBurningBarn.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

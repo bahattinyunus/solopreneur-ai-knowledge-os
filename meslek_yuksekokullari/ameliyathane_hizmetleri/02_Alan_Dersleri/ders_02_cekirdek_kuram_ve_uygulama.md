@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Asepsi](../../../assets/lessons/asepsis.webp)
+
+> **🔎 Kavram Odağı · Asepsi** — Asepsi; bakteri, virüs, mantar, parazit gibi hastalık yapıcı maddelerin bulunmaması veya bu maddelerle temas edilmemesi durumuna verilen addır. Ameliyathanelerde veya özel ilaçların üretiminin gerçekleştirildiği tesislerde ortamda bakteri veya mantar bulunmaması istendiğinden bu tür ortamlarda aseptik malzemeler kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asepsi)
+>
+> *Görsel: Staff Sgt. Kevin Iinuma · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_day_in_the_life_of_an_OR_technician_160920-F-AE629-070.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

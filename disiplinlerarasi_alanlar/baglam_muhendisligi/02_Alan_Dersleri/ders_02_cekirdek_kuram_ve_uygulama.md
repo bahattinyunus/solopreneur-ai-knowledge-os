@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Knowledge graph](../../../assets/lessons/knowledge_graph.webp)
+
+> **🔎 Kavram Odağı · Knowledge graph** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Knowledge_graph)
+>
+> *Görsel: Jayarathina · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conceptual_Diagram_-_Example.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

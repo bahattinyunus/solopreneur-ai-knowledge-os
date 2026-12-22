@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kuantum hesaplama](../../assets/lessons/quantum_computing.webp)](https://tr.wikipedia.org/wiki/Kuantum_hesaplama) | [![Kübit](../../assets/lessons/qubit.webp)](https://tr.wikipedia.org/wiki/K%C3%BCbit) | [![Bloch sphere](../../assets/lessons/bloch_sphere.webp)](https://en.wikipedia.org/wiki/Bloch_sphere) | [![Dilution refrigerator](../../assets/lessons/dilution_refrigerator.webp)](https://en.wikipedia.org/wiki/Dilution_refrigerator) |
+| :---: | :---: | :---: | :---: |
+| **Kuantum hesaplama** | **Kübit** | **Bloch sphere** | **Dilution refrigerator** |
+<!-- /uaos:atlas -->

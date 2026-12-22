@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Maden mühendisliği](../../assets/lessons/mining_engineering.webp)](https://tr.wikipedia.org/wiki/Maden_m%C3%BChendisli%C4%9Fi) | [![Açık ocak madenciliği](../../assets/lessons/open_pit_mining.webp)](https://en.wikipedia.org/wiki/Open-pit_mining) | [![Underground hard-rock mining](../../assets/lessons/underground_mining_hard_rock.webp)](https://en.wikipedia.org/wiki/Underground_hard-rock_mining) | [![Döner kepçeli ekskavatör](../../assets/lessons/bucket_wheel_excavator.webp)](https://tr.wikipedia.org/wiki/D%C3%B6ner_kep%C3%A7eli_ekskavat%C3%B6r) |
+| :---: | :---: | :---: | :---: |
+| **Maden mühendisliği** | **Açık ocak madenciliği** | **Underground hard-rock mining** | **Döner kepçeli ekskavatör** |
+<!-- /uaos:atlas -->

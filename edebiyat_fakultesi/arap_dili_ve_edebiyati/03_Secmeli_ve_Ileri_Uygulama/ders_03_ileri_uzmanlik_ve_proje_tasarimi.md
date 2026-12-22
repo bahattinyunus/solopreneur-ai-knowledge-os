@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Arap alfabesi](../../../assets/lessons/arabic_alphabet.webp)
+
+> **🔎 Kavram Odağı · Arap alfabesi** — Arap alfabesi (Arapça: الأبجدية العربية), Arapçayı yazmak için kullanılan alfabedir. 28 harfli, sağdan sola yazılan bir ünsüz alfabesi olan Arap alfabesi, dünyada Latin harflerinin ardından en yaygın kullanılan yazı sistemi olan Arap harflerinin temelini oluşturmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arap_alfabesi)
+>
+> *Görsel: AnonMoos (earlier versions by Indolences) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arabic_Language.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Biyoistatistik](../../assets/lessons/biostatistics.webp)](https://tr.wikipedia.org/wiki/Biyoistatistik) | [![Normal dağılım](../../assets/lessons/normal_distribution.webp)](https://tr.wikipedia.org/wiki/Normal_da%C4%9F%C4%B1l%C4%B1m) | [![Kaplan–Meier estimator](../../assets/lessons/kaplanmeier_estimator.webp)](https://en.wikipedia.org/wiki/Kaplan%E2%80%93Meier_estimator) | [![Klinik çalışma](../../assets/lessons/clinical_trial.webp)](https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma) |
+| :---: | :---: | :---: | :---: |
+| **Biyoistatistik** | **Normal dağılım** | **Kaplan–Meier estimator** | **Klinik çalışma** |
+<!-- /uaos:atlas -->

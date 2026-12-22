@@ -26,6 +26,14 @@ Bu modül, **Fizyoterapi ve Rehabilitasyon** (Fizyoterapi, Kineziyoloji ve Nöro
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Fizik tedavi](../../../assets/lessons/physical_therapy.webp)
+
+> **🔎 Kavram Odağı · Fizik tedavi** — Fizik tedavi veya fizyoterapi, yaralanma, hastalık, travma ya da yaşlılık gibi nedenlerle eksilme gösteren fonksiyonel hareketleri geri kazandırma amaçlı yapılan; elektrik akımı, sıcak ya da soğuk uygulaması, egzersizler ya da çeşitli uygulamalarla hastaların tedavisine verilen isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fizik_tedavi)
+>
+> *Görsel: USNavy100723-N-7214P-020Machinist'sMateFiremanGeorgeF.Avingerpractices… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physical_Therapists_at_work.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

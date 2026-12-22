@@ -26,6 +26,14 @@ Bu modül, **Fransız Dili ve Edebiyatı** (Fransız Filolojisi, Edebiyat ve Kü
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Fransız edebiyatı](../../../assets/lessons/french_literature.webp)
+
+> **🔎 Kavram Odağı · Fransız edebiyatı** — Fransız edebiyatı, Fransızca kullanılarak ortaya çıkan edebiyat ürünlerini kapsar. Dünyanın en zengin ve en etkileyici edebiyatlarından biridir. Fransız yazarlar başta epik şiir, lirik şiir, drama ve kurgu olmak üzere edebi yazınların tümüne katkıda bulunmuşlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Frans%C4%B1z_edebiyat%C4%B1)
+>
+> *Görsel: FrogsLegs71 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_book_in_France.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

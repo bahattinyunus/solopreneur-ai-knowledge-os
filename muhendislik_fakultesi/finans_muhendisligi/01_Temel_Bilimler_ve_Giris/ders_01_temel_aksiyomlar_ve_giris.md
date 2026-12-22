@@ -15,6 +15,14 @@ Bu modül, **Finans Mühendisliği** disiplinini ayakta tutan temel aksiyomları
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Black-Scholes modeli](../../../assets/lessons/blackscholes_model.webp)
+
+> **🔎 Kavram Odağı · Black-Scholes modeli** — Black-Scholes modeli, finansal matematikte bir opsiyon fiyatlama modelidir. İsmini, bu modeli 1973 yılında yayınlayan Fischer Black ve Myron Scholes'tan almıştır. Bu opsiyon modelinin sonucunda, halen opsiyon fiyatlamada piyasa katılımcılarınca yoğun olarak kullanılmakta olan Black-Scholes formülü elde edilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Black-Scholes_modeli)
+>
+> *Görsel: Roberto Croce · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stockpricesimulation.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

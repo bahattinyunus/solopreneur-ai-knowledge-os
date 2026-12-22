@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Organik tarım](../../assets/lessons/organic_farming.webp)](https://tr.wikipedia.org/wiki/Organik_tar%C4%B1m) | [![Kompost](../../assets/lessons/compost.webp)](https://tr.wikipedia.org/wiki/Kompost) | [![Cover crop](../../assets/lessons/cover_crop.webp)](https://en.wikipedia.org/wiki/Cover_crop) | [![Çiftçi pazarı](../../assets/lessons/farmers_market.webp)](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i_pazar%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Organik tarım** | **Kompost** | **Cover crop** | **Çiftçi pazarı** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Radyoterapi](../../assets/lessons/radiation_therapy.webp)](https://tr.wikipedia.org/wiki/Radyoterapi) | [![Doğrusal parçacık hızlandırıcı](../../assets/lessons/linear_particle_accelerator.webp)](https://tr.wikipedia.org/wiki/Do%C4%9Frusal_par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1) | [![Brakiterapi](../../assets/lessons/brachytherapy.webp)](https://tr.wikipedia.org/wiki/Brakiterapi) | [![Medikal fizik](../../assets/lessons/medical_physics.webp)](https://tr.wikipedia.org/wiki/Medikal_fizik) |
+| :---: | :---: | :---: | :---: |
+| **Radyoterapi** | **Doğrusal parçacık hızlandırıcı** | **Brakiterapi** | **Medikal fizik** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Wushu](../../assets/lessons/wushu_sport.webp)](https://tr.wikipedia.org/wiki/Wushu) | [![Çin dövüş sanatları](../../assets/lessons/chinese_martial_arts.webp)](https://tr.wikipedia.org/wiki/%C3%87in_d%C3%B6v%C3%BC%C5%9F_sanatlar%C4%B1) | [![Taiciçüen](../../assets/lessons/tai_chi.webp)](https://tr.wikipedia.org/wiki/Taici%C3%A7%C3%BCen) | [![Şaolin Manastırı](../../assets/lessons/shaolin_monastery.webp)](https://tr.wikipedia.org/wiki/%C5%9Eaolin_Manast%C4%B1r%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Wushu** | **Çin dövüş sanatları** | **Taiciçüen** | **Şaolin Manastırı** |
+<!-- /uaos:atlas -->

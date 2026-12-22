@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Deri](../../assets/lessons/leather.webp)](https://tr.wikipedia.org/wiki/Deri_%28malzeme%29) | [![Tabaklama](../../assets/lessons/tanning_leather.webp)](https://tr.wikipedia.org/wiki/Tabaklama) | [![Tabaklama](../../assets/lessons/tannery.webp)](https://tr.wikipedia.org/wiki/Tabaklama) | [![Dericilik](../../assets/lessons/leather_crafting.webp)](https://tr.wikipedia.org/wiki/Dericilik) |
+| :---: | :---: | :---: | :---: |
+| **Deri** | **Tabaklama** | **Tabaklama** | **Dericilik** |
+<!-- /uaos:atlas -->

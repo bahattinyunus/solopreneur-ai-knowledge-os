@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Kara tahta](../../../assets/lessons/blackboard.webp)
+
+> **🔎 Kavram Odağı · Kara tahta** — Aynı zamanda yazı tahtası olarak da bilinen kara tahta, bu amaçla kullanıldıklarında tebeşir olarak isimlendirilen kalsiyum sülfat ve kalsiyum karbonat çubuklarla üzerlerinde yazı yazılan ve çizim yapılan yeniden kullanılabilir yazım yüzeyleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kara_tahta)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homer_E_Newell_NASA.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

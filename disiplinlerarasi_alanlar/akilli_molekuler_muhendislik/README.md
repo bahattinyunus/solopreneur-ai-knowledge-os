@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Molecular engineering](../../assets/lessons/molecular_engineering.webp)](https://en.wikipedia.org/wiki/Molecular_engineering) | [![Protein yapısı](../../assets/lessons/protein_structure.webp)](https://tr.wikipedia.org/wiki/Protein_yap%C4%B1s%C4%B1) | [![Moleküler makine](../../assets/lessons/molecular_machine.webp)](https://tr.wikipedia.org/wiki/Molek%C3%BCler_makine) | [![Drug design](../../assets/lessons/drug_design.webp)](https://en.wikipedia.org/wiki/Drug_design) |
+| :---: | :---: | :---: | :---: |
+| **Molecular engineering** | **Protein yapısı** | **Moleküler makine** | **Drug design** |
+<!-- /uaos:atlas -->

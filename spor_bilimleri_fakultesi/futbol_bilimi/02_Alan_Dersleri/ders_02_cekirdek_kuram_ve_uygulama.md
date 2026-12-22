@@ -20,6 +20,14 @@
 | **11–12** | Takip Verisi Analitiği | Pitch control, savunma blok kompaktlığı, EPV | Mekânsal kontrol görselleştirmesi |
 | **13–14** | Sakatlık Önleme & Dönüş | Hamstring/ACL risk faktörleri, sahaya dönüş (RTP) protokolü | RTP karar algoritması |
 
+<!-- uaos:gorsel -->
+![Diziliş](../../../assets/lessons/formation_association_football.webp)
+
+> **🔎 Kavram Odağı · Diziliş** — Futbolda diziliş, oyuncuların sahadaki pozisyonlarının ne şekilde olduğunu tanımlayan terim. Takımlar, oyun tarzlarına göre çeşitli dizilişler gerçekleştirmektedirler. Futboldaki dizilişleri tanımlamak için, oyuncuların sahanın boylamasına yer aldıkları pozisyonlar göz önünde bulundurulur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dizili%C5%9F)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leaflet_advert_for_blackburn_rovers_match-1887.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: xG Lojistik Modeli ve Pitch Control

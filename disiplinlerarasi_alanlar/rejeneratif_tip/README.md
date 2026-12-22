@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Rejeneratif tıp](../../assets/lessons/regenerative_medicine.webp)](https://tr.wikipedia.org/wiki/Rejeneratif_t%C4%B1p) | [![Kök hücre](../../assets/lessons/stem_cell.webp)](https://tr.wikipedia.org/wiki/K%C3%B6k_h%C3%BCcre) | [![Doku mühendisliği](../../assets/lessons/tissue_engineering.webp)](https://tr.wikipedia.org/wiki/Doku_m%C3%BChendisli%C4%9Fi) | [![Organoid](../../assets/lessons/organoid.webp)](https://en.wikipedia.org/wiki/Organoid) |
+| :---: | :---: | :---: | :---: |
+| **Rejeneratif tıp** | **Kök hücre** | **Doku mühendisliği** | **Organoid** |
+<!-- /uaos:atlas -->

@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Sokratik yöntem](../../../assets/lessons/socratic_method.webp)
+
+> **🔎 Kavram Odağı · Sokratik yöntem** — Sokratik yöntem, antik dönem Yunan filozofu Sokrates'in (MÖ 470 Alopeke, Attika - MÖ 399 Atina) felsefi düşünüşü ve bilgiyi sınayarak öğretme yöntemidir. İlk olarak Menon diyaloğunda Sokrates'in bir köleye bir geometri teoremini çözdürmesi ile Sokratik yöntem ortaya çıkmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sokratik_y%C3%B6ntem)
+>
+> *Görsel: Marcello Bacciarelli · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

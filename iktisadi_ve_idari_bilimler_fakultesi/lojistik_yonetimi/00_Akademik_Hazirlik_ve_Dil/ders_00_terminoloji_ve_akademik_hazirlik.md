@@ -26,6 +26,14 @@ Bu modül, **Lojistik Yönetimi** (İşletme, Yönetim, Strateji, Ticaret ve Loj
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Lojistik](../../../assets/lessons/logistics.webp)
+
+> **🔎 Kavram Odağı · Lojistik** — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir. Herhangi bir pazarlama veya üretim organizasyonunun lojistik destek olmadan başarılması çok zordur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lojistik)
+>
+> *Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

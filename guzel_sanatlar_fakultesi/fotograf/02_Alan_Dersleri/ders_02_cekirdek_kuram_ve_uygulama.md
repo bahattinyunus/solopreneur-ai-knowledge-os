@@ -20,6 +20,14 @@
 | **11–12** | Hesaplamalı Fotoğrafçılık I | HDR ton eşleme, Focus Stacking, Panoramik homografi birleştirme | Çoklu pozlama derinlik/DR sentezi |
 | **13–14** | Hesaplamalı Fotoğrafçılık II | Gürültü azaltma, ışık alanı (*light field*) ve fotogrametriye giriş | Çok açılı 3B nokta bulutu modeli |
 
+<!-- uaos:gorsel -->
+![Le Gras'daki Pencereden Manzara](../../../assets/lessons/view_from_the_window_at_le_gras.webp)
+
+> **🔎 Kavram Odağı · Le Gras'daki Pencereden Manzara** — Le Gras'daki Pencereden Manzara (Fransızca: Point de vue du Gras) günümüze ulaşan en eski fotoğraftır. Bu fotoğraf, Fransız mucit Nicéphore Niépce tarafından 4 Haziran ile 18 Temmuz 1827 tarihleri arasında Fransa’nın Saint-Loup-de-Varennes kasabasında çekilmiştir ve yüksek bir pencereden görülen, Niépce’nin Le Gras adlı… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Le_Gras%27daki_Pencereden_Manzara)
+>
+> *Görsel: Nicéphore Niépce · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Untitled_(point_de_vue),_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal İlişkiler: Ters Kare Yasası ve Algısal Renk Farkı

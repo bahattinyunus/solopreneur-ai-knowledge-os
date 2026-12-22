@@ -15,6 +15,14 @@ Bu modül, **Deri Mühendisliği** disiplinini ayakta tutan temel aksiyomları, 
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Tabaklama](../../../assets/lessons/tanning_leather.webp)
+
+> **🔎 Kavram Odağı · Tabaklama** — Sepileme olarak da bilinen tabaklama (bazı yörelerde dabaklama), deri liflerinin yani deri kolajeninin; bozunmalara, mikroorganizmalara ve parçalanmalara karşı dayanıklılığını arttıran bir işlemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tabaklama)
+>
+> *Görsel: Alexarosatti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JBS_Tannery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

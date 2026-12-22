@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Artırılmış gerçeklik](../../assets/lessons/augmented_reality.webp)](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) | [![Başa takılı ekran](../../assets/lessons/head_mounted_display.webp)](https://tr.wikipedia.org/wiki/Ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran) | [![Microsoft HoloLens](../../assets/lessons/microsoft_hololens.webp)](https://tr.wikipedia.org/wiki/Microsoft_HoloLens) | [![Artırılmış gerçeklik](../../assets/lessons/mixed_reality.webp)](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) |
+| :---: | :---: | :---: | :---: |
+| **Artırılmış gerçeklik** | **Başa takılı ekran** | **Microsoft HoloLens** | **Artırılmış gerçeklik** |
+<!-- /uaos:atlas -->

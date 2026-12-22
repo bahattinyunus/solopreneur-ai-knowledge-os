@@ -19,6 +19,14 @@ Bu modül, **Bilgisayar Mühendisliği** disiplininin ilk ilkelerini (first prin
 5. **Amdahl Yasası (Paralelleştirme Sınırı):** Bir programın paralelleştirilebilir oranı $p \in [0,1]$ ve işlemci sayısı $N$ iken ulaşılabilecek azami hızlanma:
    $$S(N) = \frac{1}{(1 - p) + \frac{p}{N}}, \qquad \lim_{N \to \infty} S(N) = \frac{1}{1 - p}$$
 
+<!-- uaos:gorsel -->
+![Mikroişlemci](../../../assets/lessons/microprocessor.webp)
+
+> **🔎 Kavram Odağı · Mikroişlemci** — Mikroişlemci (genellikle kısaltma olarak µP kullanılır), bir merkezî işlem biriminin (CPU) tüm mantıksal ve aritmetik işlevlerini tek bir yarı iletken tümleşik devrede (entegre devre / IC) toplayan programlanabilir sayısal bir elektronik bileşendir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci)
+>
+> *Görsel: Peter1912 at German Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Soyutlama Hiyerarşisi Kavram Diyagramı

@@ -15,6 +15,14 @@ Bu modül, **Kuantum İletişim ve Kriptografi** disiplinini ayakta tutan temel 
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Kuantum anahtar dağıtımı](../../../assets/lessons/quantum_key_distribution.webp)
+
+> **🔎 Kavram Odağı · Kuantum anahtar dağıtımı** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Quantum_key_distribution)
+>
+> *Görsel: Gpkp · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Engellilik](../../assets/lessons/disability.webp)](https://tr.wikipedia.org/wiki/Engellilik) | [![Tekerlekli sandalye](../../assets/lessons/wheelchair.webp)](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye) | [![Evrensel tasarım](../../assets/lessons/universal_design.webp)](https://tr.wikipedia.org/wiki/Evrensel_tasar%C4%B1m) | [![Braille alfabesi](../../assets/lessons/braille.webp)](https://tr.wikipedia.org/wiki/Braille_alfabesi) |
+| :---: | :---: | :---: | :---: |
+| **Engellilik** | **Tekerlekli sandalye** | **Evrensel tasarım** | **Braille alfabesi** |
+<!-- /uaos:atlas -->

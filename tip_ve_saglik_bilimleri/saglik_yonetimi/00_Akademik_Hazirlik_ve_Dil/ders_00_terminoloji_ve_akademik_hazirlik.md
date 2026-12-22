@@ -26,6 +26,14 @@ Bu modül, **Sağlık Yönetimi** (Klinik Sağlık, Tanı, Tedavi ve Bakım Bili
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Sağlık yönetimi](../../../assets/lessons/health_administration.webp)
+
+> **🔎 Kavram Odağı · Sağlık yönetimi** — Sağlık yönetimi, tıp ve sağlık hizmetlerinin tüm boyutlarına işletmecilik perspektifiyle inceleyen, uzmanlaşmış bir yönetsel disiplindir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_y%C3%B6netimi)
+>
+> *Görsel: William Simpson (artist, 1823–1899) E. Walker (lithographer, lifespan… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration,_cropped.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

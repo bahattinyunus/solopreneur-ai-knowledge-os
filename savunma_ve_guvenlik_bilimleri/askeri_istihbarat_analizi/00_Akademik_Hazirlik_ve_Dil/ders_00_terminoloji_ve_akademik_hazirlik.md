@@ -26,6 +26,14 @@ Bu modül, **Askeri İstihbarat Analizi** (Hukuk, Siyaset, Uluslararası İlişk
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Askerî istihbarat](../../../assets/lessons/military_intelligence.webp)
+
+> **🔎 Kavram Odağı · Askerî istihbarat** — Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî disiplindir. Askerî istihbarat, komutanların görev gereksinimlerine yönelik veya bir takım harekât planlamada sorulara yanıt veren bir dizi kaynaktan gelen verilerin değerlendirilmesini sağlayarak sağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat)
+>
+> *Görsel: Marines from Arlington, VA, United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marines_gather_intelligence_from_Afghans_(4618090367)_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

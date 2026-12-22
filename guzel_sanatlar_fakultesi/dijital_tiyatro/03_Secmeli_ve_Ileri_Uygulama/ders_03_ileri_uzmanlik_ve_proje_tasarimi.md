@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Video haritalama](../../../assets/lessons/projection_mapping.webp)
+
+> **🔎 Kavram Odağı · Video haritalama** — Video haritalama, projeksiyon haritalama, video projeksiyon haritalama ya da uzamsal arttırılmış gerçeklik; genelde düzensiz bir şekle sahip olan nesnelerin, yansıtılan video için bir yüzey olarak kullanıldığı bir video projeksiyonu tekniğidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Video_haritalama)
+>
+> *Görsel: j bizzie from MINNEAPOLIS, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Had_to_wait_for_5ENSES_to_close_to_avoid_spoilers_but_nice_projection_mapping_by_@DoloresJoya_@CODA_ME_codame_(photo_by_j_bizzie).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

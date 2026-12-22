@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Osiloskop](../../../assets/lessons/oscilloscope.webp)
+
+> **🔎 Kavram Odağı · Osiloskop** — Osiloskop, elektriksel işaretlerin ölçülmesi ve değerlendirilmesi amacıyla kullanılan, en geniş ölçüm olanaklarına sahip cihazlardan biridir. Bir elektriksel işaretin dalga şekli, frekansı ve genliği gibi özelliklerinin aynı anda belirlenebilmesini sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Osiloskop)
+>
+> *Görsel: Pittigrilli · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tektronix_Oscilloscope_475A.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

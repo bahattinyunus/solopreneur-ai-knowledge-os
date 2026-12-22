@@ -26,6 +26,14 @@ Bu modül, **Nöro-Tasarım** (Sınır Teknolojiler, Derin Hesaplama ve İleri A
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Göz takibi](../../../assets/lessons/eye_tracking.webp)
+
+> **🔎 Kavram Odağı · Göz takibi** — Göz takibi bakış açısını ölçme sürecidir ve gözün kafaya göre hareketidir. Bir göz izleyici cihazı, göz konumlarını ve göz hareketini ölçmek için bir cihazdır. Göz takibi, görme sisteminde, görsel sistem araştırmasında, psikolojide, psikodilbilimde, pazarlamada, insan-bilgisayar etkileşimi ve ürün tasarımında kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%B6z_takibi)
+>
+> *Görsel: Z22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EYE-SYNC_eye-tracking_analyzer.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Sahne ışıklandırması](../../../assets/lessons/stage_lighting.webp)
+
+> **🔎 Kavram Odağı · Sahne ışıklandırması** — Sahne ışığı, tiyatro, dans, opera gibi sahne sanatlarında kullanılan bir aydınlatma sistemidir. Farklı türde sahne aydınlatma aygıtları ve teknik ilkeler doğrultusunda uygulanır. Sahne ışığı; görünürlüğü sağlama, atmosfer yaratma, dramatik etkiyi artırma ve sahne öğelerini vurgulama gibi amaçlarla kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sahne_%C4%B1%C5%9F%C4%B1kland%C4%B1rmas%C4%B1)
+>
+> *Görsel: fir0002 flagstaffotos at gmail.com Canon 20D + Tamron 28-75mm f/2.8 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classical_spectacular10.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

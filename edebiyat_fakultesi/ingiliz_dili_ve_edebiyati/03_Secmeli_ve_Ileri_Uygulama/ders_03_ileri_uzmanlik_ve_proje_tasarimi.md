@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Globe Tiyatrosu](../../../assets/lessons/globe_theatre.webp)
+
+> **🔎 Kavram Odağı · Globe Tiyatrosu** — Globe Tiyatrosu (İngilizce: Globe Theatre) 1599 yılında Shakespeare'in oyuncular topluluğu tarafından Thames nehrinin güney kıyısına yakın Southwark'ta inşa edilmiştir. 29 Haziran 1613'te çıkan yangınla tahrip edildi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Globe_Tiyatrosu)
+>
+> *Görsel: en:Wenceslaus Hollar · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

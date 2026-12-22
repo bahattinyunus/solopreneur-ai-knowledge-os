@@ -26,6 +26,14 @@ Bu modül, **Makine Resim ve Konstrüksiyon** (Uygulamalı Teknik Bilimler, Otom
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Teknik resim](../../../assets/lessons/technical_drawing.webp)
+
+> **🔎 Kavram Odağı · Teknik resim** — Teknik resim, bir şeyin nasıl çalıştığını veya üretildiğini anlamak üzere yapılan çizim. Mühendisler ve mimarlar arasındaki iletişimi en kolay ve en doğru şekilde sağlaması açısından büyük öneme sahip teknik bir alfabedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Teknik_resim)
+>
+> *Görsel: Wedrey · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AcotacionTecnico.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

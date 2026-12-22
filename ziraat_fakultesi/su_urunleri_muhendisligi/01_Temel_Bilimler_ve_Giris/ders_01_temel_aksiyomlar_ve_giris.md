@@ -15,6 +15,14 @@ Bu modül, **Su Ürünleri Mühendisliği** disiplinini ayakta tutan temel aksiy
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Balık yetiştiriciliği](../../../assets/lessons/fish_farming.webp)
+
+> **🔎 Kavram Odağı · Balık yetiştiriciliği** — Balık yetiştiriciliği, binlerce yıldan beri bilinen, bir tarım koludur. Dünyada en çok sazan ve alabalık yetiştiriciliği yapılmaktadır. Türkiye'de son 10 yılda Balık yetiştiriciliği 2 kat artmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal%C4%B1k_yeti%C5%9Ftiricili%C4%9Fi)
+>
+> *Görsel: Jebulon, edited by Bammesk · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fish_farm_Amarynthos_Euboea_Greece_-_edit1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

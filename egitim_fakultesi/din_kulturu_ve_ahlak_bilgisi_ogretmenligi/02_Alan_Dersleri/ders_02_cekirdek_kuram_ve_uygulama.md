@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Cami](../../../assets/lessons/mosque.webp)
+
+> **🔎 Kavram Odağı · Cami** — Cami, İslam dininin ibadet mekânıdır. Genellikle minaresiz küçük camilere veya bazı kurum ve kuruluşlarda ibadet için ayrılmış ufak mekânlara ise mescit denir. Kur'an'da ibadethane adı olarak cami terimi geçmez, ancak "secde yapılan yer" anlamındaki mescit kavramı kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Cami)
+>
+> *Görsel: King Eliot · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Masjid_e_Nabawi_Interior_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Buğday](../../assets/lessons/wheat.webp)](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) | [![Mısır](../../assets/lessons/maize.webp)](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29) | [![Ekim nöbeti](../../assets/lessons/crop_rotation.webp)](https://tr.wikipedia.org/wiki/Ekim_n%C3%B6beti) | [![Tarla tarımı](../../assets/lessons/agronomy.webp)](https://tr.wikipedia.org/wiki/Tarla_tar%C4%B1m%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Buğday** | **Mısır** | **Ekim nöbeti** | **Tarla tarımı** |
+<!-- /uaos:atlas -->

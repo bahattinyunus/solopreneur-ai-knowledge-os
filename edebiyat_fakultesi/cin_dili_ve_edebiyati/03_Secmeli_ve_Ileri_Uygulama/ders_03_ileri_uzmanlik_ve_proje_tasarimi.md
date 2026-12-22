@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Çin edebiyatı](../../../assets/lessons/chinese_literature.webp)
+
+> **🔎 Kavram Odağı · Çin edebiyatı** — Çin edebiyatı, hem geçmişte hem de günümüzde toplumun ve yaşamın yansıması olmanın yanı sıra tek başına bir siyasi meseledir. Mükemmel okuma ve yazma beceri ve belagat sahipleri sıklıkla yüksek seviyede memurluk statüsünü kazanırlardı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LiBai-Kalligraphie.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

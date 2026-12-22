@@ -26,6 +26,14 @@ Bu modül, **Kahve Bilimi ve Mühendisliği** (Spor Bilimleri, Turizm, Konaklama
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Kahve](../../../assets/lessons/coffee.webp)
+
+> **🔎 Kavram Odağı · Kahve** — Kahve, kökboyasıgiller (Rubiaceae) familyasının Coffea cinsinde yer alan bir ağaç ve bu ağacın meyve çekirdeklerinin kavrulup öğütülmesi ile elde edilen tozun su ya da süt ile karıştırılmasıyla yapılan içecektir. Günlük tüketimi 2024'te 2 milyar fincan olarak tahmin edilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kahve)
+>
+> *Görsel: Bex Walton · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

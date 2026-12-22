@@ -15,6 +15,14 @@ Bu modül, **Nükleer Enerji Mühendisliği** disiplinini ayakta tutan temel aks
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Nükleer enerji santrali](../../../assets/lessons/nuclear_power_plant.webp)
+
+> **🔎 Kavram Odağı · Nükleer enerji santrali** — Nükleer enerji santrali, ayrıca nükleer santral veya atom santrali olarak da bilinir, ısı kaynağı olarak bir nükleer reaktörün kullanıldığı bir tür termik santraldir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji_santrali)
+>
+> *Görsel: Pilat.Oueb · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

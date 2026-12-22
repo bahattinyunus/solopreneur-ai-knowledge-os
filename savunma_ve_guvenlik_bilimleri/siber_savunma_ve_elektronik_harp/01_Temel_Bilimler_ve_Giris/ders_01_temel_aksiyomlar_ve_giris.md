@@ -12,6 +12,14 @@
 
 Kademe 01, siber savunma ve elektronik harbin arkasındaki temel fiziksel ve enformasyonel aksiyomları kurar. Radar menzil denklemi, gürültü tabanı, Shannon kanal kapasitesi ve siber-fiziksel saldırı yüzeyi teorisi matematiksel olarak bütünleştirilir.
 
+<!-- uaos:gorsel -->
+![Radar](../../../assets/lessons/radar.webp)
+
+> **🔎 Kavram Odağı · Radar** — Radar, radyo dalgalarının yansıması yardımıyla uzaktaki nesneleri ve bu nesnelerin hız, kerteriz ve mesafesini tespit eden cihazdır. Radar, RAdio Detection And Ranging (radyo ile tespit etme ve menzil tayini) sözcüklerinin akronimidir. Radarlar; kullanım alanlarına göre hava ve deniz radarları olmak üzere ikiye ayrılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Radar)
+>
+> *Görsel: US Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radar_antenna.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Çekirdek Aksiyomlar ve Kuramsal Çerçeve

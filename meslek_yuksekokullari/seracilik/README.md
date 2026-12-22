@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sera](../../assets/lessons/greenhouse.webp)](https://tr.wikipedia.org/wiki/Sera) | [![Hidroponik](../../assets/lessons/hydroponics.webp)](https://tr.wikipedia.org/wiki/Hidroponik) | [![Domates](../../assets/lessons/tomato.webp)](https://tr.wikipedia.org/wiki/Domates) | [![Tünel sera](../../assets/lessons/polytunnel.webp)](https://en.wikipedia.org/wiki/Polytunnel) |
+| :---: | :---: | :---: | :---: |
+| **Sera** | **Hidroponik** | **Domates** | **Tünel sera** |
+<!-- /uaos:atlas -->

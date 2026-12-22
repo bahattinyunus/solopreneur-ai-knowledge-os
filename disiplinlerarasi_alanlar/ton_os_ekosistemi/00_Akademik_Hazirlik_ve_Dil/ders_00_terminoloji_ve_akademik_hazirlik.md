@@ -26,6 +26,14 @@ Bu modül, **TON OS Ekosistemi** (Sınır Teknolojiler, Derin Hesaplama ve İler
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Kripto para cüzdanı](../../../assets/lessons/cryptocurrency_wallet.webp)
+
+> **🔎 Kavram Odağı · Kripto para cüzdanı** — Kripto para cüzdanı, internet üzerinde bir dijital para olarak kabul edilen Bitcoin ile hayatımızda yerini almıştır. Kripto para cüzdanları, halka açık ve özel anahtarları depolayan, kripto para transferine izin veren fiziksel, yazılım veya donanım araçlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kripto_para_c%C3%BCzdan%C4%B1)
+>
+> *Görsel: FlippyFlink · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

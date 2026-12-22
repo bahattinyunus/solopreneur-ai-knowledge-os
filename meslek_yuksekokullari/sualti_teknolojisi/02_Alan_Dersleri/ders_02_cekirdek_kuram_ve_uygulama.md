@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Uzaktan kumandalı sualtı aracı](../../../assets/lessons/remotely_operated_underwater_vehicle.webp)
+
+> **🔎 Kavram Odağı · Uzaktan kumandalı sualtı aracı** — Uzaktan kumandalı sualtı aracı (ROV), sualtı gözlemi, incelemesi ve valf işlemleri, hidrolik işlevler ve deniz altı petrol ve doğalgaz endüstrisi, askeri, bilimsel ve diğer uygulamalar diğer genel görevler gibi fiziksel görevleri gerçekleştirmek için kullanılan, serbest yüzen bir dalgıç aracıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uzaktan_kumandal%C4%B1_sualt%C4%B1_arac%C4%B1)
+>
+> *Görsel: Mountains in the Sea Research Team; the IFE Crew; and NOAA/OAR/OER. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Expl1196_-_Flickr_-_NOAA_Photo_Library.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

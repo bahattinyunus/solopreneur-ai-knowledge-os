@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Müzakere](../../assets/lessons/negotiation.webp)](https://tr.wikipedia.org/wiki/M%C3%BCzakere) | [![Retorik](../../assets/lessons/rhetoric.webp)](https://tr.wikipedia.org/wiki/Retorik) | [![Handshake](../../assets/lessons/handshake.webp)](https://en.wikipedia.org/wiki/Handshake) | [![Cicero](../../assets/lessons/cicero.webp)](https://tr.wikipedia.org/wiki/Cicero) |
+| :---: | :---: | :---: | :---: |
+| **Müzakere** | **Retorik** | **Handshake** | **Cicero** |
+<!-- /uaos:atlas -->

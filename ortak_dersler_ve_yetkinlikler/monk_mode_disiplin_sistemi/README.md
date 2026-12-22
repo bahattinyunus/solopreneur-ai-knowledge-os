@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Manastır](../../assets/lessons/monastery.webp)](https://tr.wikipedia.org/wiki/Manast%C4%B1r) | [![Meditasyon](../../assets/lessons/meditation.webp)](https://tr.wikipedia.org/wiki/Meditasyon) | [![Zen](../../assets/lessons/zen.webp)](https://tr.wikipedia.org/wiki/Zen) | [![Scriptorium](../../assets/lessons/scriptorium.webp)](https://tr.wikipedia.org/wiki/Scriptorium) |
+| :---: | :---: | :---: | :---: |
+| **Manastır** | **Meditasyon** | **Zen** | **Scriptorium** |
+<!-- /uaos:atlas -->

@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Şehir planlaması](../../assets/lessons/urban_planning.webp)](https://tr.wikipedia.org/wiki/%C5%9Eehir_planlamas%C4%B1) | [![Şehir](../../assets/lessons/city.webp)](https://tr.wikipedia.org/wiki/%C5%9Eehir) | [![Zoning](../../assets/lessons/zoning.webp)](https://en.wikipedia.org/wiki/Zoning) | [![Bahçeşehir](../../assets/lessons/garden_city_movement.webp)](https://tr.wikipedia.org/wiki/Bah%C3%A7e%C5%9Fehir) |
+| :---: | :---: | :---: | :---: |
+| **Şehir planlaması** | **Şehir** | **Zoning** | **Bahçeşehir** |
+<!-- /uaos:atlas -->

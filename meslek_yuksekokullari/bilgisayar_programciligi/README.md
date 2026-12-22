@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Programlama](../../assets/lessons/computer_programming.webp)](https://tr.wikipedia.org/wiki/Programlama) | [![Kaynak kodu](../../assets/lessons/source_code.webp)](https://tr.wikipedia.org/wiki/Kaynak_kodu) | [![Programlama dili](../../assets/lessons/programming_language.webp)](https://tr.wikipedia.org/wiki/Programlama_dili) | [![Ada Lovelace](../../assets/lessons/ada_lovelace.webp)](https://tr.wikipedia.org/wiki/Ada_Lovelace) |
+| :---: | :---: | :---: | :---: |
+| **Programlama** | **Kaynak kodu** | **Programlama dili** | **Ada Lovelace** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Sağlık ve Tıbbi Güvenlik** (Klinik Sağlık, Tanı, Tedavi ve B
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Cerrahi maske](../../../assets/lessons/surgical_mask.webp)
+
+> **🔎 Kavram Odağı · Cerrahi maske** — Cerrahi maske, aynı zamanda prosedür maskesi, tıbbi maske veya basitçe yüz maskesi olarak da bilinen, sağlık profesyonelleri tarafından ameliyat ve hasta bakımı sırasında, kullanıcının ağzındaki ve burnundaki aerosol ve sıvı damlacıkları tarafından bulaşan bakterileri önlemek için kullanılması amaçlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Cerrahi_maske)
+>
+> *Görsel: NurseTogether · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surgical_face_mask.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![At](../../../assets/lessons/horse.webp)
+
+> **🔎 Kavram Odağı · At** — At (Equus ferus caballus), atgiller (Equidae) ailesine (familya) ait otobur bir toynaklı memeli. Evcil olan bu at alt türü (caballus alt türüne mensup atlar), Altay dağlarının her iki yanındaki açık arazilerde yaşayan ve “Prezewalski” denen yaban atlarıyla ve Amerikan bozkırlarında yaşayan, esasen evcil atların sonradan… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/At)
+>
+> *Görsel: NokotaHorses.jpg: François Marchal derivative work: Dana boomer (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

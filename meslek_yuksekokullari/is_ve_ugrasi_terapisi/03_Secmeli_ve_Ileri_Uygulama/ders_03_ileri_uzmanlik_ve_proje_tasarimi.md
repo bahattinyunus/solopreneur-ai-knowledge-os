@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Sanat terapisi](../../../assets/lessons/art_therapy.webp)
+
+> **🔎 Kavram Odağı · Sanat terapisi** — Sanat terapisi, bir sanat eğitmeni ile terapistin ortak çalışmasını gerektiren, tedavi sürecinin sanatla sürdürülmesine dayanan bir terapi çeşididir. 20. yüzyılın ortalarından itibaren ABD ve Avrupa'da hızla yayılmıştır. 1940'tan itibaren ABD'de ayrı bir meslek dalı olarak tanımlanmaya başlanmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanat_terapisi)
+>
+> *Görsel: Tariq Babur - en:User:Tariq babur · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Correctional_Activities_at_Central_Jail_Faisalabad,_Pakistan_in_2010_-_Convict_artists_busy_in_drawing_designs_of_carpets_on_graph_papers.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

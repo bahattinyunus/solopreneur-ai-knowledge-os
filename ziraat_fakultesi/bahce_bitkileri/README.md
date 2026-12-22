@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hortikültür](../../assets/lessons/horticulture.webp)](https://tr.wikipedia.org/wiki/Hortik%C3%BClt%C3%BCr) | [![Bostan](../../assets/lessons/orchard.webp)](https://tr.wikipedia.org/wiki/Bostan) | [![Aşı](../../assets/lessons/grafting.webp)](https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_%28botanik%29) | [![Sera](../../assets/lessons/greenhouse.webp)](https://tr.wikipedia.org/wiki/Sera) |
+| :---: | :---: | :---: | :---: |
+| **Hortikültür** | **Bostan** | **Aşı** | **Sera** |
+<!-- /uaos:atlas -->

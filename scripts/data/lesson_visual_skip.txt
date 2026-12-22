@@ -1,0 +1,31 @@
+# Kapak görseli olmayan ve aramada konuyla ilgisiz görsel dönen maddeler (İngilizce Vikipedi başlığı).
+# fetch_lesson_visuals.py bunlar için yedek arama yapmaz.
+Arts administration
+ChatGPT
+Ebru
+Eiffel Tower
+Ethics of artificial intelligence
+Ethnography
+First aid
+Gestalt psychology
+Google Cloud Platform
+Health education
+Health informatics
+IT service management
+Integrated pest management
+Interval training
+Ledger
+Logo
+Marine engineering
+Memory
+Microsoft Azure
+Military strategy
+New media
+Patient safety
+Pharmaceutical marketing
+Proof of stake
+Psychology
+Reflection seismology
+Social services
+Sports periodization
+Telegram (software)

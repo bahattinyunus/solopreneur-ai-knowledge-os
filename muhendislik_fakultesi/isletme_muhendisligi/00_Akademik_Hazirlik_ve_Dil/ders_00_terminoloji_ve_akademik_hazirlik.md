@@ -26,6 +26,14 @@ Bu modül, **İşletme Mühendisliği** (Endüstri, Yöneylem, Sistem ve Operasy
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Mühendislik yönetimi](../../../assets/lessons/engineering_management.webp)
+
+> **🔎 Kavram Odağı · Mühendislik yönetimi** — Mühendislik Yönetimi, mühendislik ilkelerinin iş dünyasına ve örgütsel pratiklere uygulanmasıyla ilgili çok disiplinli bir alandır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BChendislik_y%C3%B6netimi)
+>
+> *Görsel: Robert Markowitz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robonaut_2%27s_back.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

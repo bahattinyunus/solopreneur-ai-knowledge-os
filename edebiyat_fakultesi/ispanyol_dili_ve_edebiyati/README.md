@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Don Kişot](../../assets/lessons/don_quixote.webp)](https://tr.wikipedia.org/wiki/Don_Ki%C5%9Fot) | [![Miguel de Cervantes](../../assets/lessons/miguel_de_cervantes.webp)](https://tr.wikipedia.org/wiki/Miguel_de_Cervantes) | [![İspanyol edebiyatı](../../assets/lessons/spanish_literature.webp)](https://tr.wikipedia.org/wiki/%C4%B0spanyol_edebiyat%C4%B1) | [![İspanyolca](../../assets/lessons/spanish_language.webp)](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) |
+| :---: | :---: | :---: | :---: |
+| **Don Kişot** | **Miguel de Cervantes** | **İspanyol edebiyatı** | **İspanyolca** |
+<!-- /uaos:atlas -->

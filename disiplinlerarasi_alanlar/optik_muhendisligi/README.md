@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Optik](../../assets/lessons/optics.webp)](https://tr.wikipedia.org/wiki/Optik) | [![Mercek](../../assets/lessons/lens.webp)](https://tr.wikipedia.org/wiki/Mercek) | [![Prizma](../../assets/lessons/prism_optics.webp)](https://tr.wikipedia.org/wiki/Prizma) | [![Optik fiber](../../assets/lessons/optical_fiber.webp)](https://tr.wikipedia.org/wiki/Optik_fiber) |
+| :---: | :---: | :---: | :---: |
+| **Optik** | **Mercek** | **Prizma** | **Optik fiber** |
+<!-- /uaos:atlas -->

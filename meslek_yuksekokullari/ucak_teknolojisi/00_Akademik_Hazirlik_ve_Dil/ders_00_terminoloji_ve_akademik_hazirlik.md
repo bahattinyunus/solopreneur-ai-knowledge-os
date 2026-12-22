@@ -26,6 +26,14 @@ Bu modül, **Uçak Teknolojisi** (Uygulamalı Teknik Bilimler, Otomasyon ve End�
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Aircraft maintenance](../../../assets/lessons/aircraft_maintenance.webp)
+
+> **🔎 Kavram Odağı · Aircraft maintenance** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Aircraft_maintenance)
+>
+> *Görsel: Curimedia · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Airbus_A321-211Iberia_EC-IGK_(5567789129).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

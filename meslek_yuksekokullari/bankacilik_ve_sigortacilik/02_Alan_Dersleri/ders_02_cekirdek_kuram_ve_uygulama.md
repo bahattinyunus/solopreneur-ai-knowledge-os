@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Banknot](../../../assets/lessons/banknote.webp)
+
+> **🔎 Kavram Odağı · Banknot** — Banknot ya da kâğıt para; taşıyana üzerinde yazan miktarın ödenmesi basan kurum tarafından garanti edilen, faiz taşımayan, yasal bir ödeme aracı. İngilizcedeki bank ve note yani banka ve not kavramlarının birleşiminden gelir. Banknotun, altın, gümüş, döviz gibi menkul kıymetlerden teşekkül eden bir karşılığı bulunmayabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Banknot)
+>
+> *Görsel: Jacob Cornelisz. van Neck (Necq) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

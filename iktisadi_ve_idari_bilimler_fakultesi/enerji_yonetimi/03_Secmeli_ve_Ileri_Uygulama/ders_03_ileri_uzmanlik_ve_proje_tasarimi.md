@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![Elektrik santrali](../../../assets/lessons/power_station.webp)
+
+> **🔎 Kavram Odağı · Elektrik santrali** — Elektrik santralı, elektrik üretecek bir fabrikayı meydana getiren tesislerin tümü. Bir elektrik santralı, jeotermik, hidrolik, nükleer, termik, rüzgâr ve gelgit enerjileri gibi değişik doğal enerjiler kullanan motorların çalıştırdığı alternatörlerle elektrik üretir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektrik_santrali)
+>
+> *Görsel: Dirk Jansen · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kraftwerk_Niederau%C3%9Fem_2006.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

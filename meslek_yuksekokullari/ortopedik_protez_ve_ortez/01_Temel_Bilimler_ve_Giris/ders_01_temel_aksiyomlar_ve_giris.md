@@ -15,6 +15,14 @@ Bu modül, **Ortopedik Protez ve Ortez** disiplinini ayakta tutan temel aksiyoml
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Orthotics](../../../assets/lessons/orthotics.webp)
+
+> **🔎 Kavram Odağı · Orthotics** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Orthotics)
+>
+> *Görsel: Pagemaker787 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pair_of_custom_made_AFO_braces_in_zebra_print.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

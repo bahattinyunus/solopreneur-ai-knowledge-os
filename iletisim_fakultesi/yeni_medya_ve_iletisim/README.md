@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sosyal medya](../../assets/lessons/social_media.webp)](https://tr.wikipedia.org/wiki/Sosyal_medya) | [![Akıllı telefon](../../assets/lessons/smartphone.webp)](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) | [![Podcast](../../assets/lessons/podcast.webp)](https://tr.wikipedia.org/wiki/Podcast) |
+| :---: | :---: | :---: |
+| **Sosyal medya** | **Akıllı telefon** | **Podcast** |
+<!-- /uaos:atlas -->

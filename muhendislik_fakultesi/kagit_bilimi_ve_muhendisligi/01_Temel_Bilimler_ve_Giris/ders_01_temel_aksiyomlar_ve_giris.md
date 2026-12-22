@@ -15,6 +15,14 @@ Bu modül, **Kağıt Bilimi ve Mühendisliği** disiplinini ayakta tutan temel a
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Kâğıt hamuru](../../../assets/lessons/pulp_paper.webp)
+
+> **🔎 Kavram Odağı · Kâğıt hamuru** — Kâğıt hamuru, kâğıt yapımında kullanılan ve tahtadan kimyasal ya da mekanik olarak ayrılmış selüloz elyafları, lif bitkilerinin veya atık kâğıt ile hazırlanan bir lignoselülozik elyaflı malzemedir. Kâğıt hamuru dünyada en bol bulunan hammaddelerden biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_hamuru)
+>
+> *Görsel: Jan Homann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zellstoff_200_fach_Polfilter.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

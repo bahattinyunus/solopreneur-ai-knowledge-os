@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Konstantin Stanislavski](../../../assets/lessons/konstantin_stanislavski.webp)
+
+> **🔎 Kavram Odağı · Konstantin Stanislavski** — Konstantin Sergeyevic Alekseyev Stanislavski Rus tiyatro oyuncusu, yönetmen. Metot olarak da bilinen oyunculuk yöntemi, modern oyunculuk anlayışına yön vermiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konstantin_Stanislavski)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constantin_Stanislavski.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

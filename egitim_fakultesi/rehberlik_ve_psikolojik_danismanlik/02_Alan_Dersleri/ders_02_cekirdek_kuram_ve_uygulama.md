@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Psikoterapi](../../../assets/lessons/psychotherapy.webp)
+
+> **🔎 Kavram Odağı · Psikoterapi** — Psikoterapi, bireylerin duygusal ve davranışsal sorunlarının çözümünü, ruh sağlıklarının geliştirilmesi ve korunmasını amaçlayan tekniklerin genel adı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Psikoterapi)
+>
+> *Görsel: U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180927-RD-LSC-0048_(44259432605).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

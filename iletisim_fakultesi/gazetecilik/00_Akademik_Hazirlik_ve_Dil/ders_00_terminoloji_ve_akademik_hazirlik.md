@@ -26,6 +26,14 @@ Bu modül, **Gazetecilik** (İletişim, Gazetecilik, Sinema ve Dijital Medya) m�
 | **Telif ve Adil Kullanım** | Copyright | Eser kullanımında izin, atıf ve kaynak hakları. |
 | **Çoklu Mecra Anlatısı** | Transmedia | Bir hikayenin farklı platformlarda birbirini tamamlayarak yayılması. |
 
+<!-- uaos:gorsel -->
+![Gazetecilik](../../../assets/lessons/journalism.webp)
+
+> **🔎 Kavram Odağı · Gazetecilik** — Gazetecilik, olayların, olguların, fikirlerin ve insanların etkileşimi üzerine toplumu en azından bir dereceye kadar doğru bilgilendiren raporların araştırılması, yayınlanması ve dağıtımıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gazetecilik)
+>
+> *Görsel: Conrad Poirier · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CBC_journalists_in_Montreal.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

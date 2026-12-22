@@ -26,6 +26,14 @@ Bu modül, **Elektronörofizyoloji** (Uygulamalı Sağlık Hizmetleri ve Klinik 
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Elektroensefalografi](../../../assets/lessons/electroencephalography.webp)
+
+> **🔎 Kavram Odağı · Elektroensefalografi** — Elektroensefalografi (EEG) veya beyin çizgesi yöntemi, beyin dalgaları aktivitesinin elektriksel yöntemle izlenmesini ölçen yöntemdir. Hastaya elektrik akımı verilmediğinden ağrı ya da acı hissedilmez. Elektroensefalografla elde edilen kayda elektroensefalogram (EEG) denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektroensefalografi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spike-waves.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

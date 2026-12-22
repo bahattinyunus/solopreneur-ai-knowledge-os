@@ -26,6 +26,14 @@ Bu modül, **Gemi İnşaatı ve Gemi Makineleri Mühendisliği** (İnşaat, Yap�
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Gemi inşaatı ve gemi makineleri mühendisliği](../../../assets/lessons/naval_architecture.webp)
+
+> **🔎 Kavram Odağı · Gemi inşaatı ve gemi makineleri mühendisliği** — Gemi inşaatı ve gemi makineleri mühendisliği (İngilizce: Naval Architecture and Marine Engineering), her türlü sivil veya askeri deniz aracının (gemi, yat, denizaltı, açık deniz yapıları, platformlar), bu araçların makinelerinin ve diğer donanımlarının tasarımı, üretimi ve planlamasından sorumlu mühendislik dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_gemi_makineleri_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Wappen-Reederei GmbH & Co. KG; Johannisbollwerk 20; 20459 Hamburg · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scot8000_Querschnitt.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

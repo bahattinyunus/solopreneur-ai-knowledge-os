@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Sağlık sigortası](../../../assets/lessons/health_insurance.webp)
+
+> **🔎 Kavram Odağı · Sağlık sigortası** — Sağlık sigortası bir sigorta türüdür. Bir kişinin tıbbi masraflara maruz kalma riskinin tamamını veya bir kısmını kapsar. Son yıllarda halk sağlığı ve sağlık ekonomisi'ne önemli katkı sağlamıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_sigortas%C4%B1)
+>
+> *Görsel: Infographic: Our World in DataData: Council of Economic Advisers and… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Percentage-of-persons-without-health-insurance-coverage-us.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

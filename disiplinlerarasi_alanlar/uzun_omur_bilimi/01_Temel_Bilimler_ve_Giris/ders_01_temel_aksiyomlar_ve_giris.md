@@ -15,6 +15,14 @@ Bu modül, **Uzun Ömür Bilimi (Longevity)** disiplinini ayakta tutan temel aks
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Telomer](../../../assets/lessons/telomere.webp)
+
+> **🔎 Kavram Odağı · Telomer** — Telomer, ökaryotik doğrusal kromozomların uçlarında bulunan, herhangi bir gen kodlamayan, özelleşmiş heterokromatin yapılarıdır. Telomerlerin varlığı, kromozomların uçlarının rastgele çift zincir DNA kırılmalarından koruyarak istenmeyen kromozom uçlarının birleşmesinden ya da kromozomu nükleolitik parçalanmadan korur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Telomer)
+>
+> *Görsel: Courtesy: National Human Genome Research Institute. This version: San… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chromosom_und_DNA.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

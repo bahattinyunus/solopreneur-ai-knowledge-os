@@ -15,6 +15,14 @@ Bu modül, **DELF / DALF Fransızca** disiplinini ayakta tutan temel aksiyomlar�
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Frankofon](../../../assets/lessons/francophonie.webp)
+
+> **🔎 Kavram Odağı · Frankofon** — Frankofon (Fransızca: la francophonie), Fransızca konuşan kimse için veya çoğunluk olarak Fransızca konuşanlara verilen isimdir. Ayrıca Uluslararası Frankofoni Örgütü (Fransızca: Organisation internationale de la francophonie) adında Fransızca konuşan ülkelerin oluşturduğu uluslararası bir birlik vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Frankofon)
+>
+> *Görsel: aaker (original PNG file:… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map-Francophone_World.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

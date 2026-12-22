@@ -26,6 +26,14 @@ Bu modül, **CFA (Chartered Financial Analyst)** (CFA (Chartered Financial Analy
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Chartered Financial Analyst](../../../assets/lessons/chartered_financial_analyst.webp)
+
+> **🔎 Kavram Odağı · Chartered Financial Analyst** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Chartered_Financial_Analyst)
+>
+> *Görsel: Yeo123 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012_CFA_Level_3_curriculum.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

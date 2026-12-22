@@ -15,6 +15,14 @@ Bu modül, **Sulak Alan Bilimi ve Yönetimi** disiplinini ayakta tutan temel aks
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Bataklık](../../../assets/lessons/marsh.webp)
+
+> **🔎 Kavram Odağı · Bataklık** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Marsh)
+>
+> *Görsel: Photograph by Eric Koppel. User:EKoppel · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meadowlands_Lyndhurst.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

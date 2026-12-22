@@ -12,6 +12,14 @@
 
 Kademe 01; pişirmenin arkasındaki fiziksel ve kimyasal yasaları — ısı iletimi, protein denatürasyonu, esmerleşme reaksiyonları ve tat algısı — aksiyomatik olarak kurar.
 
+<!-- uaos:gorsel -->
+![Gastronomi ve mutfak sanatları](../../../assets/lessons/culinary_arts.webp)
+
+> **🔎 Kavram Odağı · Gastronomi ve mutfak sanatları** — Yükseköğretim kurumlarında lisans düzeyinde eğitim verilen bölümün adı. Bu bölümde gastronomi bilimi ile ilgili konularda teorik ve mutfak ile ilgili konularda da uygulamalı ve sanatsal dersler verilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gastronomi_ve_mutfak_sanatlar%C4%B1)
+>
+> *Görsel: U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20150319-OC-LSC-0194_(16682627630).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Gastronomi Biliminin Temel Aksiyomları

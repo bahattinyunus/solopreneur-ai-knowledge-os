@@ -26,6 +26,14 @@ Bu modül, **Eczacılık** (Moleküler Bilimler, Eczacılık ve Biyoteknoloji) m
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Eczacılık](../../../assets/lessons/pharmacy.webp)
+
+> **🔎 Kavram Odağı · Eczacılık** — Eczacılık; hastalık teşhisi, önlenmesi, tedavi edilmesi ve semptomların azaltılmasında kullanılan her türlü madde ve ilacın; keşfi, üretimi, geliştirilmesi, imha edilmesi, güvenli ve etkin kullanımı ve kontrolü ile ilgilenen, tıp bilimini kimya ile ilişkilendiren klinik sağlık bilimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PharmacistsMortar.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

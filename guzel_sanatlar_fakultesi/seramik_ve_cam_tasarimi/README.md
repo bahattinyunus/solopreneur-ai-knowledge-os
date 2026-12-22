@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Çömlekçilik](../../assets/lessons/pottery.webp)](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik) | [![Cam üfleme](../../assets/lessons/glassblowing.webp)](https://en.wikipedia.org/wiki/Glassblowing) | [![Vitray](../../assets/lessons/stained_glass.webp)](https://tr.wikipedia.org/wiki/Vitray) | [![Çömlekçi çarkı](../../assets/lessons/potter_s_wheel.webp)](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i_%C3%A7ark%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Çömlekçilik** | **Cam üfleme** | **Vitray** | **Çömlekçi çarkı** |
+<!-- /uaos:atlas -->

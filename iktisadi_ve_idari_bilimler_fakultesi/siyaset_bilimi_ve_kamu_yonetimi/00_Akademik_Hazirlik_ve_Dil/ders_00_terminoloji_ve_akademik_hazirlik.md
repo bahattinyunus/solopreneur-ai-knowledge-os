@@ -26,6 +26,14 @@ Bu modül, **Siyaset Bilimi ve Kamu Yönetimi** (Hukuk, Siyaset, Uluslararası �
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Siyaset bilimi](../../../assets/lessons/political_science.webp)
+
+> **🔎 Kavram Odağı · Siyaset bilimi** — Siyaset bilimi, politika bilimi ya da politoloji, siyasi teorileri ve siyasi teorilerin pratiklerini inceleyen, siyasi sistemler ve siyasi davranışlar alanıyla ilgilenen bir sosyal bilim alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Siyaset_bilimi)
+>
+> *Görsel: Robert Viñas (Presidential Communications Operations Office, Office… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2011_Philippine_State_of_the_Nation_Address.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

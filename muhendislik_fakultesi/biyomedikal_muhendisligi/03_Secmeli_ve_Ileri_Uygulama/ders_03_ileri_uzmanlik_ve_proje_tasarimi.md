@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![Kalp pili](../../../assets/lessons/artificial_cardiac_pacemaker.webp)
+
+> **🔎 Kavram Odağı · Kalp pili** — Kalp pili, kalbin yeterli elektriksel uyarıyı oluşturamaması ve/veya tüm kalp dokusuna yeterli şekilde ulaştıramaması durumunda yeterli elektriksel uyarıyı oluşturmak için kullanılan cihazlara verilen isimdir. Kalp pilinin amacı yeterli kalp atış hızını sağlamaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kalp_pili)
+>
+> *Görsel: Steven Fruitsmaak · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St_Jude_Medical_pacemaker_with_ruler.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

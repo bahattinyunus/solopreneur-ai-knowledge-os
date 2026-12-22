@@ -12,6 +12,14 @@
 
 Bu modül, zihinsel işletim sistemini keyfi verimlilik ipuçlarından ayırıp **ilk ilkeler (first principles)** düzeyinde bilişsel bilim ve olasılık kuramına oturtur. Çalışma belleğinin biyolojik sınırları, Çift Süreç Kuramı (Dual-Process Theory), Bilişsel Yük Teorisi (Sweller), bellek sönümleme dinamikleri ve Bayesci inanç güncellemesi matematiksel biçimsellikleriyle incelenir.
 
+<!-- uaos:gorsel -->
+![Hipokampus](../../../assets/lessons/hippocampus.webp)
+
+> **🔎 Kavram Odağı · Hipokampus** — Hipokampus, beynin medial temporal lobunda yer alan, hafıza ve yön bulmada önemli rolü olan bölge. Bir gri cevher tabakası olup, lateral ventrikülün alt boynuz tabanı boyunca uzanır. Filogenetik olarak en eski beyin kısımlarındandır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hipokampus)
+>
+> *Görsel: Henry Vandyke Carter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 🏛️ Birinci İlkeler ve Biçimsel Aksiyomlar

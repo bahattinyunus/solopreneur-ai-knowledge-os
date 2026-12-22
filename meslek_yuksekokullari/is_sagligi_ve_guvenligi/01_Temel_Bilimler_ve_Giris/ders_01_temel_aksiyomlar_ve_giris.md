@@ -15,6 +15,14 @@ Bu modül, **İş Sağlığı ve Güvenliği** disiplinini ayakta tutan temel ak
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Kişisel koruyucu ekipman](../../../assets/lessons/personal_protective_equipment.webp)
+
+> **🔎 Kavram Odağı · Kişisel koruyucu ekipman** — Kişisel koruyucu ekipman, koruyucu giysi, kask, koruma gözlüğü veya kullanıcının vücudunu yaralanma ve enfeksiyon gibi dış tehlikelere karşı koruyacak şekilde tasarlanmış diğer giysi veya ekipmandır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_koruyucu_ekipman)
+>
+> *Görsel: Mstyslav Chernov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:COVID-19_patient_wearing_scuba_mask_in_absence_of_available_artificial_lung_ventilation._Chernivtsi,_Ukraine.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

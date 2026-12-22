@@ -26,6 +26,14 @@ Bu modül, **Tıbbi ve Aromatik Bitkiler** (Tarım, Ziraat, Hayvancılık, Gıda
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Şifalı bitki](../../../assets/lessons/medicinal_plants.webp)
+
+> **🔎 Kavram Odağı · Şifalı bitki** — Şifalı bitkiler içerdiği çeşitli moleküller ve vitaminler ile insanlar için oldukça faydalı bitkilerdir. Şifalı bitkiler birçok hastalığa iyi geldiği bilinmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eifal%C4%B1_bitki)
+>
+> *Görsel: Willow · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salix_alba_004.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Grafen](../../../assets/lessons/graphene.webp)
+
+> **🔎 Kavram Odağı · Grafen** — Grafen, karbon atomunun bal peteği örgülü yapılarından bir tanesine verilen isimdir. Karbonun grafit (kurşun kalem, katı yağlayıcılar vb.) ve elmas gibi gündelik hayattan çok iyi bilinen allotroplarının yanında nanotüp ve fulleren gibi yeni sentezlenen formları da mevcuttur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grafen)
+>
+> *Görsel: AlexanderAlUS · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graphen.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

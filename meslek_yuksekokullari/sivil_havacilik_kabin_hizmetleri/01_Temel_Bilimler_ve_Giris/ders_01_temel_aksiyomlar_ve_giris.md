@@ -15,6 +15,14 @@ Bu modül, **Sivil Havacılık Kabin Hizmetleri** disiplinini ayakta tutan temel
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Kabin](../../../assets/lessons/aircraft_cabin.webp)
+
+> **🔎 Kavram Odağı · Kabin** — Kabin, uçaklarda yolcuların seyahat ettiği, kokpit ve kargo dışında kalan bölüme verilen addır. Uçağın düz uçuşta seyrettiği yükseklikte atmosfer basıncı çok düşük olduğundan yolcuların dışarıdan oksijen desteği olmaksızın yolculuk etmesi olanaksızdır. Bu nedenle kabinler yapay olarak basınçlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kabin)
+>
+> *Görsel: FLY! · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lufthansa_737_interior.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

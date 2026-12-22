@@ -26,6 +26,14 @@ Bu modül, **Polis Meslek Yüksekokulu Dersleri** (Uygulamalı Sosyal, İdari, A
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Polis](../../../assets/lessons/police.webp)
+
+> **🔎 Kavram Odağı · Polis** — Polis, halkın emniyetini sağlamak, ülkenin ve milletin bölünmez bütünlüğüne, Anayasal düzenine ve genel güvenliğine dair önleyici ve koruyucu tedbirler almak üzere görev yapan kamusal hizmet birimi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Polis)
+>
+> *Görsel: Daniel Schwen · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HH_Polizeihauptmeister_MZ.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

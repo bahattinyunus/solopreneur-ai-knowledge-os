@@ -26,6 +26,14 @@ Bu modül, **İpek Mühendisliği ve Serikültür** (Kimya, Malzeme, Süreç ve 
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![İpek](../../../assets/lessons/silk.webp)
+
+> **🔎 Kavram Odağı · İpek** — İpek, ipekböceğinin ürettiği yumuşak, parlak bir liftir. İpekböceği bir tırtıldır ve bu lifi kendine koza örmek için üretir. İnsanlar bu liften iplik yapar ve kumaş dokurlar. İpek çok sağlamdır. Boyanınca da çok gösterişli olur. Bazen ipeğe başka lifler karıştırılarak döşemelik ve perdelik kumaşlar yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0pek)
+>
+> *Görsel: Kuebi = Armin Kübelbeck · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silk_raw_01a.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

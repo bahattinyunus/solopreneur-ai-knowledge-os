@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Havuz](../../../assets/lessons/dry_dock.webp)
+
+> **🔎 Kavram Odağı · Havuz** — Havuz, tersanelerde gemilerin inşa edildiği veya bakımlarının yapıldığı kuru ya da yüzen yapılardır. Kuru havuz, önünde bulunan kapakları ile denizden ayrılan yapılardır. Kapaklar kapatılarak pompalar yardımı ile su dışarı basılır. Gemi tekrar yüzdürülmek istendiğinde kapaklar açılarak havuza su dolması sağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Havuz_%28Tersane%29)
+>
+> *Görsel: Unknown; DoD photo (according to its source) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USS_Greeneville_(SSN_772)_-_dry_dock_Pearl_Harbor_(1).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -22,6 +22,14 @@ Kademe 02, modern fiziğin üç temel direğini (**Elektrodinamik**, **Kuantum M
 | **11–12** | Kuantum Mekaniği | Zamandan bağımsız pertürbasyon kuramı, WKB, saçılma kuramı | Fermi Altın Kuralı & Stark/Zeeman Etkisi |
 | **13–14** | İstatistiksel Mekanik | Mikrokanonik, kanonik ve büyük kanonik topluluklar; kuantum gazları | Boltzmann, Fermi–Dirac & Bose–Einstein Dağılımları |
 
+<!-- uaos:gorsel -->
+![Büyük Hadron Çarpıştırıcısı](../../../assets/lessons/large_hadron_collider.webp)
+
+> **🔎 Kavram Odağı · Büyük Hadron Çarpıştırıcısı** — Büyük Hadron Çarpıştırıcısı (LHC, İngilizce: Large Hadron Collider) dünyanın en büyük ve en güçlü parçacık çarpıştırıcısı ve dünyanın en büyük makinesi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Hadron_%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1s%C4%B1)
+>
+> *Görsel: Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CERN_LHC_map_en_AB.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Denklemler ve Kuramlar Arası Bağlantı

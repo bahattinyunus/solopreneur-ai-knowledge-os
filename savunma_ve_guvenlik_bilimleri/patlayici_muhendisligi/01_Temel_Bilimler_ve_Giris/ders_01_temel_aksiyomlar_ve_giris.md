@@ -15,6 +15,14 @@ Bu modül, **Patlayıcı Mühendisliği** disiplinini ayakta tutan temel aksiyom
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Dinamit](../../../assets/lessons/dynamite.webp)
+
+> **🔎 Kavram Odağı · Dinamit** — Dinamit, nitrogliserinin diatomite soğurulmasıyla üretilen bir patlayıcı türüdür. İsveçli kimyager Alfred Nobel tarafından 1866'da keşfedilmiş ve 1867 yılında patenti alınmıştır. Genellikle 20 cm uzunluğunda ve 2,5 cm çapında çomaklar halinde satılır ancak başka boyları da mevcuttur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dinamit)
+>
+> *Görsel: Alfred T. Palmer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inserting_dynamite_into_hole.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

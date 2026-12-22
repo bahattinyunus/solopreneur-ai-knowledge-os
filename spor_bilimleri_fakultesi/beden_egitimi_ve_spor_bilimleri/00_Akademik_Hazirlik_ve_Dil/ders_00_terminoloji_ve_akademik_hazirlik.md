@@ -26,6 +26,14 @@ Bu modül, **Beden Eğitimi ve Spor Bilimleri** (Spor Bilimleri, Turizm, Konakla
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Spor bilimi](../../../assets/lessons/sports_science.webp)
+
+> **🔎 Kavram Odağı · Spor bilimi** — Spor bilimi, spor türleri ile ilgili bir bilim'dir. Spor bilimi çalışmaları geleneksel olarak fizyoloji, psikoloji, anatomi, biyomekanik, biyokimya ve kinesiyoloji alanlarını içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Spor_bilimi)
+>
+> *Görsel: Abasaa · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Japan_Institute_of_Sports_Sciences.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Taramalı tünelleme mikroskobu](../../../assets/lessons/scanning_tunneling_microscope.webp)
+
+> **🔎 Kavram Odağı · Taramalı tünelleme mikroskobu** — Taramalı tünelleme mikroskobu, yüzeyleri atomik düzeyde görüntülemek için kullanılan alettir. 1981'de, Gerd Binnig ve Heinrich Rohrer tarafından icat edilmiş olup, kendileri 1986 yılında bu icatla Nobel Fizik Ödülü'nü kazanmışlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Taramal%C4%B1_t%C3%BCnelleme_mikroskobu)
+>
+> *Görsel: Erwinrossen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atomic_resolution_Au100.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

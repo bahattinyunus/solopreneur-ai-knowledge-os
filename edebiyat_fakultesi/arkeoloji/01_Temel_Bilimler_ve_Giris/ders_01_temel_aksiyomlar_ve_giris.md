@@ -15,6 +15,14 @@ Bu modül, **Arkeoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal 
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Göbeklitepe](../../../assets/lessons/gobekli_tepe.webp)
+
+> **🔎 Kavram Odağı · Göbeklitepe** — Göbeklitepe veya Göbekli Tepe, Türkiye'nin Güneydoğu Anadolu Bölgesi'ndeki Şanlıurfa ilinin 18 km kuzeydoğusunda, Haliliye ilçesine bağlı Örencik köyü yakınlarında yer alan Neolitik bir arkeolojik sit alanıdır. MÖ 9600-9500 civarına tarihlenen Göbeklitepe, dünyanın şu ana kadar bilinen en eski tarihî yapısıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%B6beklitepe)
+>
+> *Görsel: Teomancimit · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Adalet** disiplinini ayakta tutan temel aksiyomları, kavramsal yas
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Courtroom](../../../assets/lessons/courtroom.webp)
+
+> **🔎 Kavram Odağı · Courtroom** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Courtroom)
+>
+> *Görsel: Adrian Grycuk · CC BY-SA 3.0 pl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

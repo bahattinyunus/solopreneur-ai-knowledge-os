@@ -21,6 +21,14 @@ Aerodinamik, yapısal dayanım, itki, uçuş kontrolü ve sertifikasyon disiplin
 | 11–12 | Yörünge Mekaniği ve Uzay Sistemleri | Kepler kanunları, Hohmann transferi, ADCS ve güç bütçesi | Görev bütçesi (mission budget) |
 | 13–14 | Aviyonik, Görev Bilgisayarı ve Sertifikasyon | MAVLink/ARINC, emniyet analizi (FHA/FMEA), uçuş testi | Ön tasarım incelemesi (PDR) |
 
+<!-- uaos:gorsel -->
+![Teslimat dronu](../../../assets/lessons/delivery_drone.webp)
+
+> **🔎 Kavram Odağı · Teslimat dronu** — Teslimat dronu, teslimat amacıyla kullanılan insansız hava aracıdır. Teslimat dronları tipik olarak otonom ve elektriklidir. COVID-19 pandemisi zamanında teslimat dronları yaygın olarak posta, yemek teslimi ve paket teslimi'nde, ayrıca kan ürünleri, aşılar, ilaçlar, tıbbi numuneler ve tıbbi ürünleri taşımak için kullanıldı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Teslimat_dronu)
+>
+> *Görsel: Roksenhorn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zipline-package-drop.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -15,6 +15,14 @@ Bu modül, **Diş Hekimliği** disiplinini ayakta tutan temel aksiyomları, kavr
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![İnsan dişi](../../../assets/lessons/human_tooth.webp)
+
+> **🔎 Kavram Odağı · İnsan dişi** — İnsan dişi, besinleri yutmaya ve sindirmeye hazırlık aşamasında keserek ve ezerek besinlerin mekanik olarak yıkımında görev yapar. İnsanlarda, her birinin belirli bir işlevinin olduğu kesici diş, köpek dişi, küçük azı dişi ve azı dişi olmak üzere dört tip diş vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nsan_di%C5%9Fi)
+>
+> *Görsel: dozenist · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:06-10-06smile.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

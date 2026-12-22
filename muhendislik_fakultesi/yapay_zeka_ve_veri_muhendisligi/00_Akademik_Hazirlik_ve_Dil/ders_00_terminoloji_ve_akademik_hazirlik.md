@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, Yapay Zeka ve Veri Mühendisliği müfredatına başlamadan önce uluslararası literatürle (İngilizce) Türkçe akademik kavramsal çerçeve arasında tam eşleşme kurmayı amaçlar. Öğrencinin istatistiksel öğrenme, doğrusal cebir, veri boru hatları ve derin öğrenme makalelerini birincil kaynaklardan okuyabilmesi için temel sözlükçeyi, matematiksel notasyon standartlarını ve bilimsel okuma stratejilerini sistemli biçimde kazandırır.
 
+<!-- uaos:gorsel -->
+![Yapay sinir ağları](../../../assets/lessons/artificial_neural_network.webp)
+
+> **🔎 Kavram Odağı · Yapay sinir ağları** — Yapay sinir ağları (YSA), insan beyninin bilgi işleme tekniğinden esinlenerek geliştirilmiş bir sinir ağı ve bilgi işlem teknolojisidir. YSA ile basit biyolojik sinir sisteminin çalışma şekli taklit edilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1)
+>
+> *Görsel: Glosser.ca · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Terminoloji Sözlüğü (TR / EN)

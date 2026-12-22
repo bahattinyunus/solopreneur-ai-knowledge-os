@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Çerenkov radyasyonu](../../../assets/lessons/cherenkov_radiation.webp)
+
+> **🔎 Kavram Odağı · Çerenkov radyasyonu** — Çerenkov ışıması ya da Çerenkov radyasyonu elektrik yüklü bir parçacığın (elektron gibi) bir yalıtkan içerisinden bulunduğu ortamdaki ışık hızından daha büyük bir sabit hızda geçerken ortaya çıkan bir elektromanyetik ışımadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87erenkov_radyasyonu)
+>
+> *Görsel: Argonne National Laboratory · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Advanced_Test_Reactor.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

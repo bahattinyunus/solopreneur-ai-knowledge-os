@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hastane](../../assets/lessons/hospital.webp)](https://tr.wikipedia.org/wiki/Hastane) | [![Sağlık hizmetleri](../../assets/lessons/health_care.webp)](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) | [![Klinik](../../assets/lessons/clinic.webp)](https://tr.wikipedia.org/wiki/Klinik) | [![Sağlık sigortası](../../assets/lessons/health_insurance.webp)](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_sigortas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Hastane** | **Sağlık hizmetleri** | **Klinik** | **Sağlık sigortası** |
+<!-- /uaos:atlas -->

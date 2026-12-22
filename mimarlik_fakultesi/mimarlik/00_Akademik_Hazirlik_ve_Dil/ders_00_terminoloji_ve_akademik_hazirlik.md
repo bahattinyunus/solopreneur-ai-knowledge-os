@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; mimarlık stüdyosuna girmeden önce **ortografik ve aksonometrik çizim dilini**, **taşıyıcı sistem ve yapı fiziği temel terimlerini**, **tarihi/çağdaş mimarlık sözlüğünü** ve **BIM/CAD hazırlık konvansiyonlarını** iki dilli (TR/EN) olarak kazandırır.
 
+<!-- uaos:gorsel -->
+![Mimarlık](../../../assets/lessons/architecture.webp)
+
+> **🔎 Kavram Odağı · Mimarlık** — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir. İnsanların yaşamasını kolaylaştırmak ve barınma, dinlenme, çalışma, eğlenme gibi eylemlerini sürdürebilmelerini sağlamak üzere gerekli mekânları, işlevsel gereksinmeleri ekonomik ve teknik olanaklarla bağdaştırarak… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k)
+>
+> *Görsel: Bruce Stokes on Flickr · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_Santa_Maria_del_Fiore_in_Florence.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Mimarlık ve Tektonik Terminolojisi (TR / EN Sözlük)

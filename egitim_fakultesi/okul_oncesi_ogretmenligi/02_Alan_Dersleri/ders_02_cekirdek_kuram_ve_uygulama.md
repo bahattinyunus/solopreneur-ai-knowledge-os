@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Montessori eğitim yöntemi](../../../assets/lessons/montessori_education.webp)
+
+> **🔎 Kavram Odağı · Montessori eğitim yöntemi** — Montessori metodu, İtalyan doktor Maria Montessori tarafından geliştirilmiş bir eğitim yöntemidir. Çocukların bağımsız olmasına büyük önem veren bu yöntem, çocukların doğası gereği öğrenmeye istekli; ayrıca yeterince destekleyici ve iyi hazırlanmış bir öğrenme ortamı sağlandığında kendi kendine öğrenmeye başlama becerisine… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Montessori_e%C4%9Fitim_y%C3%B6ntemi)
+>
+> *Görsel: Nixdorf · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Traditional_Montessori_educational_materials.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

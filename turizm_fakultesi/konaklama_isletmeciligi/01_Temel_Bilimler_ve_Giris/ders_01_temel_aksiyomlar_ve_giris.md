@@ -15,6 +15,14 @@ Bu modül, **Konaklama İşletmeciliği** disiplinini ayakta tutan temel aksiyom
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Hospitality industry](../../../assets/lessons/hospitality_industry.webp)
+
+> **🔎 Kavram Odağı · Hospitality industry** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Hospitality_industry)
+>
+> *Görsel: Palickap · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Praha,_hotel_Panorama,_interi%C3%A9r_03.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

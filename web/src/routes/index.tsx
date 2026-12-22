@@ -1,9 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
+import { ATLAS_HIGHLIGHTS, ATLAS_TOTAL, FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
 import { BIBTEX, DATASETS, FAQ, LEARNING_ROUTES, MENTAL_MODELS, QUOTES } from "@/data/content";
-import { GITHUB_URL, KIND_ORDER, KINDS, STATS, TIERS, formatNumber, kindCount } from "@/lib/catalog";
+import { GITHUB_URL, KIND_ORDER, KINDS, STATS, TIERS, formatNumber, kindCount, lessonImageUrl } from "@/lib/catalog";
 import { routeVisualName } from "@/lib/visuals";
 import { GithubIcon } from "@/components/site/brand";
 import { FacultyCard } from "@/components/site/faculty-card";
@@ -360,6 +360,44 @@ function Index() {
           </div>
         </Container>
       </section>
+
+      {/* Visual atlas */}
+      {ATLAS_HIGHLIGHTS.length > 0 && (
+        <section className="border-b border-border py-24 sm:py-32">
+          <Container>
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <SectionHeading
+                eyebrow="Görsel atlas"
+                title={`${formatNumber(ATLAS_TOTAL)} görselle anlatılan dersler.`}
+                lead="Her bölümün derslerine kavram görselleri ve kısa ansiklopedik notlar serpiştirildi: teleskoplardan el yazmalarına, laboratuvarlardan şantiyelere."
+              />
+              <Link to="/atlas" className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+                Atlası gez <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <ul className="mt-14 grid auto-rows-[9.5rem] grid-cols-2 gap-3 sm:auto-rows-[12rem] sm:grid-cols-4 lg:grid-cols-6">
+              {ATLAS_HIGHLIGHTS.map(([file, title], i) => (
+                <li
+                  key={file}
+                  className={i % 5 === 0 ? "col-span-2 row-span-2" : i % 5 === 3 ? "col-span-2" : ""}
+                >
+                  <Link to="/atlas" className="group relative block size-full overflow-hidden rounded-lg border border-border">
+                    <img
+                      src={lessonImageUrl(file)}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      className="size-full bg-muted object-cover transition duration-700 group-hover:scale-105"
+                    />
+                    <span className="absolute inset-0 bg-linear-to-t from-ink/90 via-ink/10 to-transparent" aria-hidden="true" />
+                    <span className="absolute inset-x-0 bottom-0 p-3 font-display text-base leading-snug sm:p-4 sm:text-lg">{title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
 
       {/* Open data */}
       <section className="border-b border-border bg-ink py-24 sm:py-32">

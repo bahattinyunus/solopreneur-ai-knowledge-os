@@ -26,6 +26,14 @@ Bu modül, **Çin Klasik Çalışmaları** (Klasik Çince (Wenyanwen) ve Kadim F
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Konfüçyüs](../../../assets/lessons/confucius.webp)
+
+> **🔎 Kavram Odağı · Konfüçyüs** — Konfüçyüs (Çince: 孔夫子; pinyin: Kǒng Fūzǐ yani "Üstad Kong"; Latince: Confucius) ya da Kongzi (Çince: 孔子; pinyin: Kǒng Zǐ; Wade–Giles: K’ung-tzǔ), (MÖ 28 Eylül 551 - MÖ 479), Çinli filozof, eğitimci ve yazardır. MÖ 551 - MÖ 479 tarihleri arasında, Doğu Zhou Hanedanlığı döneminde yaşadığı sanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs)
+>
+> *Görsel: Anonymous Chinese painter of the Western Han period · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

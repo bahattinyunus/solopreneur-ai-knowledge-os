@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![İş görüşmesi](../../../assets/lessons/job_interview.webp)
+
+> **🔎 Kavram Odağı · İş görüşmesi** — İş görüşmesi veya mülâkat; işveren ile potansiyel çalışan arasında gerçekleşen, iş başvurusu yapan kişinin o işe uygun olup olmadığının değerlendirildiği ciddî görüşme. Görüşmeler yakından veya videotelefon ile yapılabilir. Görüşmeden sonra işe alım gerçekleşebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi)
+>
+> *Görsel: Alan Cleaver from Whitehaven, United Kingdom · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Job_interview.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

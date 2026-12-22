@@ -26,6 +26,14 @@ Bu modül, **Fizik Mühendisliği** (Makine, Mekanik, Termodinamik ve İmalat Si
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Fizik mühendisliği](../../../assets/lessons/engineering_physics.webp)
+
+> **🔎 Kavram Odağı · Fizik mühendisliği** — Fizik mühendisliğinin konusu, doğadaki maddelerin yapısını ve aralarındaki etkileşimi inceleyen fizik bilimi bulgularının uygulama alanına dönüştürülmesi ile ilgilidir. Burada etkileşimi söz konusu olan iki temel unsur; 1 - Materyal ortam (malzeme) 2 - Enerji'dir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fizik_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Jpbowen · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Departments_of_Engineering_Science_and_Physics,_University_of_Oxford_-_DSC02773.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

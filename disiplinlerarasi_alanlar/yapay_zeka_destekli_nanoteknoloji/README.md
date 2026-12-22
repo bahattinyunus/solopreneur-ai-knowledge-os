@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nanoteknoloji](../../assets/lessons/nanotechnology.webp)](https://tr.wikipedia.org/wiki/Nanoteknoloji) | [![Atomic force microscopy](../../assets/lessons/atomic_force_microscopy.webp)](https://en.wikipedia.org/wiki/Atomic_force_microscopy) | [![Moleküler dinamik](../../assets/lessons/molecular_dynamics.webp)](https://tr.wikipedia.org/wiki/Molek%C3%BCler_dinamik) | [![Fulleren](../../assets/lessons/fullerene.webp)](https://tr.wikipedia.org/wiki/Fulleren_%28molek%C3%BCl%29) |
+| :---: | :---: | :---: | :---: |
+| **Nanoteknoloji** | **Atomic force microscopy** | **Moleküler dinamik** | **Fulleren** |
+<!-- /uaos:atlas -->

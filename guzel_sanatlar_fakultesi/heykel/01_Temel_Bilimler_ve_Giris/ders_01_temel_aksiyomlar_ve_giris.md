@@ -15,6 +15,14 @@ Bu modül, **Heykel** disiplinini ayakta tutan temel aksiyomları, kavramsal yas
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Davut](../../../assets/lessons/david_michelangelo.webp)
+
+> **🔎 Kavram Odağı · Davut** — Davut, 1501 ile 1504 yılları arasında Michelangelo tarafından yapılan, İtalyan Rönesans mimar sanatının mermerden bir şaheseridir. Davut, 5,17 metre (17 ft 0 in) yüksekliğiyle Yüksek Rönesans döneminde yapılan ilk devasa mermer heykeldir ve klasik antik çağdan bu yana 16. yüzyıl ve sonrası için bir emsal teşkil etmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Davut_%28Michelangelo%29)
+>
+> *Görsel: Jörg Bittner Unna · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

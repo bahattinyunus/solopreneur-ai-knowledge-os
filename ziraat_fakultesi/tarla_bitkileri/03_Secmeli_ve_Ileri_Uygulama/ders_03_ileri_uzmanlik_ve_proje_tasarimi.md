@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Tarla tarımı](../../../assets/lessons/agronomy.webp)
+
+> **🔎 Kavram Odağı · Tarla tarımı** — Tarla tarımı, gıda, yakıt, elyaf ve arazi ıslahı için bitkiler üreten ve kullanan bilim ve teknolojidir. Tarımsal araştırma, bitki genetiği, bitki fizyolojisi, meteoroloji ve toprak bilimleri alanlarındaki çalışmaları kapsıyor. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tarla_tar%C4%B1m%C4%B1)
+>
+> *Görsel: Michael Gäbler · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Unload_wheat_by_the_combine_Claas_Lexion_584.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

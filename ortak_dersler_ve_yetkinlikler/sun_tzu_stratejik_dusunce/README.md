@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sun Tzu](../../assets/lessons/sun_tzu.webp)](https://tr.wikipedia.org/wiki/Sun_Tzu) | [![Savaş Sanatı](../../assets/lessons/the_art_of_war.webp)](https://tr.wikipedia.org/wiki/Sava%C5%9F_Sanat%C4%B1) | [![Go](../../assets/lessons/go_game.webp)](https://tr.wikipedia.org/wiki/Go) | [![Toprak Askerler](../../assets/lessons/terracotta_army.webp)](https://tr.wikipedia.org/wiki/Toprak_Askerler) |
+| :---: | :---: | :---: | :---: |
+| **Sun Tzu** | **Savaş Sanatı** | **Go** | **Toprak Askerler** |
+<!-- /uaos:atlas -->

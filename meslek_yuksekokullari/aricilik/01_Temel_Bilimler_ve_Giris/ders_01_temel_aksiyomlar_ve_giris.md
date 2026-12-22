@@ -15,6 +15,14 @@ Bu modül, **Arıcılık** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Bal arısı](../../../assets/lessons/western_honey_bee.webp)
+
+> **🔎 Kavram Odağı · Bal arısı** — Apis mellifera veya bal arısı, Apis cinsine bağlı bir arı türüdür. Dünya çapında 7-12 bal arısı türü arasında en yaygın olanıdır. Apis cins adı Latince "arı" anlamına gelir ve mellifera Latince "bal taşıyan" anlamına gelir ve türün bal üretimine atıfta bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal_ar%C4%B1s%C4%B1)
+>
+> *Görsel: Andreas Trepte · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

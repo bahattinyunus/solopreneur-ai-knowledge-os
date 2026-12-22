@@ -342,6 +342,65 @@
   border-radius: var(--radius);
   margin: 1.5rem 0;
 }
+.prose-uaos figure {
+  margin: 2rem 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--ink);
+}
+.prose-uaos figure img {
+  display: block;
+  width: 100%;
+  max-height: 30rem;
+  margin: 0;
+  border-radius: 0;
+  object-fit: contain;
+  background: var(--ink);
+}
+.prose-uaos figcaption {
+  padding: 0.65rem 1rem;
+  border-top: 1px solid var(--border);
+  background: var(--card);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+/* The note that explains a lesson picture sits flush under it, as one card. */
+.prose-uaos blockquote.focus-note {
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-left: 2px solid var(--primary);
+  border-radius: var(--radius);
+  background: var(--card);
+  font-family: var(--font-sans);
+  font-size: 0.95em;
+  line-height: 1.7;
+  color: oklch(0.88 0.016 85);
+}
+.prose-uaos blockquote.focus-note p:last-child em {
+  font-size: 0.8em;
+  color: var(--muted-foreground);
+}
+.prose-uaos figure:has(+ blockquote.focus-note) {
+  margin-bottom: 0;
+  border-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.prose-uaos figure + blockquote.focus-note {
+  margin-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+.prose-uaos td img {
+  margin: 0;
+  max-height: 9rem;
+  object-fit: cover;
+}
 .prose-uaos .katex-display {
   margin: 1.5rem 0;
   padding: 0.5rem 0;
@@ -424,8 +483,14 @@
     font-size: 11pt;
     line-height: 1.55;
   }
+  .prose-uaos figure,
+  .prose-uaos blockquote.focus-note {
+    background: white;
+    color: black;
+  }
   .prose-uaos pre,
   .prose-uaos table,
+  .prose-uaos figure,
   .prose-uaos blockquote {
     break-inside: avoid;
   }

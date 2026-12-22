@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Dewey Onlu Sınıflama Sistemi](../../../assets/lessons/dewey_decimal_classification.webp)
+
+> **🔎 Kavram Odağı · Dewey Onlu Sınıflama Sistemi** — Dewey Ondalık Sistemi, kitapları konularına göre sıralamanın bir yoludur. Genellikle Amerika Birleşik Devletleri ve diğer ülkelerdeki halk kütüphanelerinde ve okullarda kullanılır. Kitapları, 000'dan 999'a kadar sayılar kullanarak konuya göre rafa yerleştirir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dewey_Onlu_S%C4%B1n%C4%B1flama_Sistemi)
+>
+> *Görsel: Skwanem · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Library_Inside_Bookcase_a.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

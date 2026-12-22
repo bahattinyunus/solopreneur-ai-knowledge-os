@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Batı'ya Yolculuk](../../../assets/lessons/journey_to_the_west.webp)
+
+> **🔎 Kavram Odağı · Batı'ya Yolculuk** — Batı'ya Yolculuk (Geleneksel Çince: 西遊記; Basitleştirilmiş Çince: 西游记; Hanyu Pinyin: Xīyóu-jì) Çin edebiyatının Dört Büyük Klasik Romanından biridir. Aslı 1590'larda, Ming Hanedanlığı döneminde, anonim bir şekilde yayımlanmıştır. Her ne kadar yazarının kimliğine dair doğrudan bir kanıt bulunmasa da 20. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bat%C4%B1%27ya_Yolculuk)
+>
+> *Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xiyou.PNG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

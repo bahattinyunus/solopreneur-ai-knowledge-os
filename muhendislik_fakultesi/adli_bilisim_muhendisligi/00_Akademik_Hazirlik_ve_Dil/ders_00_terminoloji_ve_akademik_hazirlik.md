@@ -26,6 +26,14 @@ Bu modül, **Adli Bilişim Mühendisliği** (Bilişim ve Hesaplamalı Sistemler)
 | **Önbellek Yerelliği** | Cache Locality | Zamansal ve uzamsal erişim yakınlığından yararlanarak bellek gecikmesini düşürme. |
 | **Sıfır Güven Mimarisi** | Zero Trust Architecture | Ağ konumundan bağımsız olarak her istekte sürekli kimlik doğrulama ve yetkilendirme ilkesi. |
 
+<!-- uaos:gorsel -->
+![Adli bilişim](../../../assets/lessons/digital_forensics.webp)
+
+> **🔎 Kavram Odağı · Adli bilişim** — Adli bilişim, elektromanyetik ve elektrooptik ortamlarda muhafaza edilen veya bu ortamlarca iletilen ses, görüntü, veri, bilgi veya bunların birleşiminden oluşan her türlü bilişim nesnesinin, mahkemede sayısal delil niteliği taşıyacak şekilde tanımlanması, elde edilmesi, saklanması, incelenmesi ve mahkemeye sunulması… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Adli_bili%C5%9Fim)
+>
+> *Görsel: Privateinvestigatorgreensboro · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deleted_data_recovery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

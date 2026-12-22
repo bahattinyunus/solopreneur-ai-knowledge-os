@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İstatistik](../../assets/lessons/statistics.webp)](https://tr.wikipedia.org/wiki/%C4%B0statistik) | [![Normal dağılım](../../assets/lessons/normal_distribution.webp)](https://tr.wikipedia.org/wiki/Normal_da%C4%9F%C4%B1l%C4%B1m) | [![Serpilme diyagramı](../../assets/lessons/scatter_plot.webp)](https://tr.wikipedia.org/wiki/Serpilme_diyagram%C4%B1) | [![Histogram](../../assets/lessons/histogram.webp)](https://tr.wikipedia.org/wiki/Histogram) |
+| :---: | :---: | :---: | :---: |
+| **İstatistik** | **Normal dağılım** | **Serpilme diyagramı** | **Histogram** |
+<!-- /uaos:atlas -->

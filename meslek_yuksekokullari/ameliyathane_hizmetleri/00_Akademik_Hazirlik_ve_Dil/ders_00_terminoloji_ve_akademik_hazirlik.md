@@ -26,6 +26,14 @@ Bu modül, **Ameliyathane Hizmetleri** (Klinik Sağlık, Tanı, Tedavi ve Bakım
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Ameliyathane](../../../assets/lessons/operating_theater.webp)
+
+> **🔎 Kavram Odağı · Ameliyathane** — Ameliyathane, hastane içinde cerrahi işlemlerin aseptik bir ortamda gerçekleştirildiği bir odadır. Ameliyathaneler, geniş ve temizlenmesi kolay odalar olup genellikle tepegöz cerrahi ışıklarla iyi aydınlatılmıştır ve izleme ekranları ve monitörlere sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ameliyathane)
+>
+> *Görsel: Chainwit. · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thailand_Nonthaburi_%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A0%E0%B8%B4%E0%B8%81%E0%B8%82%E0%B8%B8_%E0%B8%8A%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B2%E0%B8%99_(%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_2022)_operating_room.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

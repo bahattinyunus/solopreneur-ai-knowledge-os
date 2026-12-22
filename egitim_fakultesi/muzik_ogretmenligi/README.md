@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Music education](../../assets/lessons/music_education.webp)](https://en.wikipedia.org/wiki/Music_education) | [![Müzik notasyonu](../../assets/lessons/musical_notation.webp)](https://tr.wikipedia.org/wiki/M%C3%BCzik_notasyonu) | [![Piyano](../../assets/lessons/piano.webp)](https://tr.wikipedia.org/wiki/Piyano) | [![Orff Schulwerk](../../assets/lessons/orff_schulwerk.webp)](https://tr.wikipedia.org/wiki/Orff_Schulwerk) |
+| :---: | :---: | :---: | :---: |
+| **Music education** | **Müzik notasyonu** | **Piyano** | **Orff Schulwerk** |
+<!-- /uaos:atlas -->

@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Kuantum dolanıklığı](../../../assets/lessons/quantum_entanglement.webp)
+
+> **🔎 Kavram Odağı · Kuantum dolanıklığı** — Kuantum dolanıklığı, bir parçacık grubu oluşturulduğunda, etkileşime girdiğinde veya uzamsal yakınlığı paylaştığında, grubun her bir parçacığının kuantum durumunun, parçacıkların büyük bir mesafe ile ayrıldığı durumlar da dahil olmak üzere, diğerlerinin durumundan bağımsız olarak tanımlanamayacak şekilde meydana gelen olgudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kuantum_dolan%C4%B1kl%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: J-Wiki at English Wikipedia · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SPDC_figure.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

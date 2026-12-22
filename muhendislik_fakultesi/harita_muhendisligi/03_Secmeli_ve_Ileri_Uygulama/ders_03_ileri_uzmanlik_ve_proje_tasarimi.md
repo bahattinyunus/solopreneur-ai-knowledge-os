@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Geomatik, CBS ve Uzaktan Algılama** | LiDAR, uydu fotogrametrisi ve afet risk haritalama | Otomatik CBS risk portalı |
 | **Su ve Çevre Teknolojileri** | Döngüsel su ekonomisi, katı atık, hava kalitesi ve arıtma | Entegre havza/arıtma modeli |
 
+<!-- uaos:gorsel -->
+![Fotogrametri](../../../assets/lessons/photogrammetry.webp)
+
+> **🔎 Kavram Odağı · Fotogrametri** — Fotogrametri, fotoğrafik görüntüleri ve elektromanyetik radyant görüntü ve diğer fenomenlerin desenlerini kaydetme, ölçme ve yorumlama sürecinde fiziksel nesneler ve çevre hakkında güvenilir bilgi edinme bilim ve teknolojisidir. Fotogrametri 19. yüzyılın ortalarında, neredeyse aynı zamanda fotoğrafın kendisiyle ortaya çıktı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fotogrametri)
+>
+> *Görsel: Don Ramey Logan · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Arch_Bay_Photo_Taken_by_pilot_Don_Ramey_Logan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

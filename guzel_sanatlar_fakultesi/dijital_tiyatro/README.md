@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tiyatro](../../assets/lessons/theatre.webp)](https://tr.wikipedia.org/wiki/Tiyatro) | [![Hareket yakalama](../../assets/lessons/motion_capture.webp)](https://tr.wikipedia.org/wiki/Hareket_yakalama) | [![Sahne ışıklandırması](../../assets/lessons/stage_lighting.webp)](https://tr.wikipedia.org/wiki/Sahne_%C4%B1%C5%9F%C4%B1kland%C4%B1rmas%C4%B1) | [![Video haritalama](../../assets/lessons/projection_mapping.webp)](https://tr.wikipedia.org/wiki/Video_haritalama) |
+| :---: | :---: | :---: | :---: |
+| **Tiyatro** | **Hareket yakalama** | **Sahne ışıklandırması** | **Video haritalama** |
+<!-- /uaos:atlas -->

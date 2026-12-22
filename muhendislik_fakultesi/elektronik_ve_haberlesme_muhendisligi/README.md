@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Telekomünikasyon mühendisliği](../../assets/lessons/telecommunications_engineering.webp)](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon_m%C3%BChendisli%C4%9Fi) | [![Anten](../../assets/lessons/antenna_radio.webp)](https://tr.wikipedia.org/wiki/Anten_%28elektronik%29) | [![Optik fiber](../../assets/lessons/optical_fiber.webp)](https://tr.wikipedia.org/wiki/Optik_fiber) | [![Haberleşme uydusu](../../assets/lessons/communications_satellite.webp)](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme_uydusu) |
+| :---: | :---: | :---: | :---: |
+| **Telekomünikasyon mühendisliği** | **Anten** | **Optik fiber** | **Haberleşme uydusu** |
+<!-- /uaos:atlas -->

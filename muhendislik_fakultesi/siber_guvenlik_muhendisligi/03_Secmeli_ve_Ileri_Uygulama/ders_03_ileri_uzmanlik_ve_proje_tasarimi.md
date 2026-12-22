@@ -16,6 +16,14 @@ Kademe 03 öğrencisi, çağdaş tehdit ortamına yanıt verebilmek için aşağ
 2. **Sıfır Güven Mimarisi (Zero Trust) ve Bulut Güvenliği:** SPIFFE/SPIRE ile iş yükü kimliği, hizmet ağı düzeyinde mTLS, politika-olarak-kod (OPA/Rego), yazılım tedarik zinciri güvenliği (SBOM, SLSA, Sigstore) ve Kubernetes sertleştirme.
 3. **Çekirdek Gözlemlenebilirliği ve eBPF Tabanlı Çalışma Zamanı Güvenliği:** Linux çekirdeğinde sistem çağrısı (syscall) izleme, eBPF/LSM ile düşük gecikmeli çalışma zamanı politikaları (Cilium/Tetragon), konteyner kaçış tespiti.
 
+<!-- uaos:gorsel -->
+![Açık anahtarlı şifreleme](../../../assets/lessons/public_key_cryptography.webp)
+
+> **🔎 Kavram Odağı · Açık anahtarlı şifreleme** — Açık anahtarlı şifreleme, şifre ve deşifre işlemleri için farklı anahtarların kullanıldığı bir şifreleme sistemidir. Haberleşen taraflardan her birinde birer çift anahtar bulunur. Bu anahtar çiftlerini oluşturan anahtarlardan biri gizli anahtar diğeri açık (gizli olmayan) anahtardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_anahtarl%C4%B1_%C5%9Fifreleme)
+>
+> *Görsel: Chggr · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Public_Key_Cryptography_-_Confodentiality.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Güvenlik Mimarisi Ödünleşim (Trade-off) Matrisi

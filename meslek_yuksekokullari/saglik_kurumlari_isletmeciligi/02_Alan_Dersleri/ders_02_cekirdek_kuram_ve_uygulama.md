@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Klinik](../../../assets/lessons/clinic.webp)
+
+> **🔎 Kavram Odağı · Klinik** — Klinik (İngilizce: Clinic), sağlık için kurulan küçük hastanedir. Daha uzmanlaşmış tedaviler sunan ve yatılı hastaları geceleme için kabul eden daha büyük hastanelerin aksine, bunlar genellikle yerel topluluklardaki nüfusun temel bakım ihtiyaçlarını karşılar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Klinik)
+>
+> *Görsel: Wiesław Z. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legionowo,_Poliklinika_Wojskowa_-_fotopolska.eu_(343207).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

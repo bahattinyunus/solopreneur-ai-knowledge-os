@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Konfüçyüs](../../assets/lessons/confucius.webp)](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs) | [![Seçmeler](../../assets/lessons/analects.webp)](https://tr.wikipedia.org/wiki/Se%C3%A7meler) | [![Dört Kitap ve Beş Klasik](../../assets/lessons/four_books_and_five_classics.webp)](https://tr.wikipedia.org/wiki/D%C3%B6rt_Kitap_ve_Be%C5%9F_Klasik) | [![Kehanet kemiği yazısı](../../assets/lessons/oracle_bone_script.webp)](https://tr.wikipedia.org/wiki/Kehanet_kemi%C4%9Fi_yaz%C4%B1s%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Konfüçyüs** | **Seçmeler** | **Dört Kitap ve Beş Klasik** | **Kehanet kemiği yazısı** |
+<!-- /uaos:atlas -->

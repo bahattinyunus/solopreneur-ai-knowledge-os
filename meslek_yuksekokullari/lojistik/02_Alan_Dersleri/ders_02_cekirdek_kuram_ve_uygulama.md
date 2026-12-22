@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Yarı römork kamyon](../../../assets/lessons/semi_trailer_truck.webp)
+
+> **🔎 Kavram Odağı · Yarı römork kamyon** — Yarı römork kamyon bir kamyon türüdür. Bir ya da daha fazla yük taşıma amaçlı bir yarı römorkun birleşimidir. Treyler veya yarı treyler, araca çeki demiri ve beşinci teker bağlantısı ile bağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yar%C4%B1_r%C3%B6mork_kamyon)
+>
+> *Görsel: AlfvanBeem · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peterbilt_359_Classic_(1977)_pic2.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

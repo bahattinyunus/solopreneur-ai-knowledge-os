@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Zümrüt](../../../assets/lessons/emerald.webp)
+
+> **🔎 Kavram Odağı · Zümrüt** — Zümrüt (Be3Al2SiO6), beril mineralinin bir türü. Yeşil renkli, saydam değerli bir taş.Berilin Mohs skalasında sertliği yedi veya yedi buçuktur. Işığı kırma ve saçılıma uğratma gücü çok yüksek olmayan zümrüt, yakın değerdeki diğer değerli taşlara oranla fazla parıldamaz. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Z%C3%BCmr%C3%BCt)
+>
+> *Görsel: Géry PARENT · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%C3%A9ryl_var._%C3%A9meraude_sur_gangue_(Muzo_Mine_Boyaca_-_Colombie)_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

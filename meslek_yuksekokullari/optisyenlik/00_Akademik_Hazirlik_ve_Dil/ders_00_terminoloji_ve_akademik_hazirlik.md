@@ -26,6 +26,14 @@ Bu modül, **Optisyenlik** (Uygulamalı Sağlık Hizmetleri ve Klinik Teknikerli
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Gözlük](../../../assets/lessons/glasses.webp)
+
+> **🔎 Kavram Odağı · Gözlük** — Gözlük, çerçeveli mercek ya da lenslerden oluşan bir aksesuar, bir araçtır. Türk Dil Kurumu, gözlüğü şu şekilde tanımlar: "Görme bozukluğu olan bir kimsenin gözlerinin daha iyi görmesine veya gözleri korumaya yarayan, bir çerçeveye yerleştirilmiş çift camdan oluşan araç". [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%B6zl%C3%BCk)
+>
+> *Görsel: Jacek Halicki · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Kromatografi](../../../assets/lessons/chromatography.webp)
+
+> **🔎 Kavram Odağı · Kromatografi** — Kromatografi, bir karışımın bileşenlerini, bunlara seçimsel ilgi gösteren iki ya da daha çok evreden sistemler arasında farklı göçlerine bakarak tanımak, gerektiğinde niceliklerini belirlemek amacıyla yapılan ve ayırma işlemine dayanan analitik yöntemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kromatografi)
+>
+> *Görsel: The original uploader was Natrij at English Wikipedia. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TLC_black_ink.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

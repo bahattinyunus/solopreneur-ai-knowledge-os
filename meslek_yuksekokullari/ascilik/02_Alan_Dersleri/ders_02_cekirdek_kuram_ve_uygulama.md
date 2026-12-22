@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Mutfak bıçağı](../../../assets/lessons/kitchen_knife.webp)
+
+> **🔎 Kavram Odağı · Mutfak bıçağı** — Mutfak bıçağı, yiyecek hazırlamada kullanılmak üzere tasarlanmış herhangi bir bıçaktır. Bu işin çoğu birkaç genel amaçlı bıçakla gerçekleştirilebilirken, özellikle büyük bir şef bıçağı, sert bir satır, küçük bir soyma bıçağı ve bir çeşit tırtıklı bıçak, belirli görevler için tasarlanmış birçok özel bıçak da bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mutfak_b%C4%B1%C3%A7a%C4%9F%C4%B1)
+>
+> *Görsel: Kagor · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cucina_012.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

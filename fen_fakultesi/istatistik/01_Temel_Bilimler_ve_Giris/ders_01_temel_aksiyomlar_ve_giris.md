@@ -15,6 +15,14 @@ Bu modül, **İstatistik** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Soyutlama ve Yapısal Genelleme:** Somut problemleri vektör uzayları, gruplar veya olasılık uzayları olarak modellemek.
 - **Belirsizliğin Nicel Yönetimi:** Rastgeleliği dağılımlar, asimptotik teoremler ve güvenilir kestiricilerle ölçmek.
 
+<!-- uaos:gorsel -->
+![Normal dağılım](../../../assets/lessons/normal_distribution.webp)
+
+> **🔎 Kavram Odağı · Normal dağılım** — Normal dağılım, aynı zamanda Gauss dağılımı veya Gauss tipi dağılım olarak isimlendirilen, birçok alanda pratik uygulaması olan, çok önemli bir sürekli olasılık dağılım ailesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Normal_da%C4%9F%C4%B1l%C4%B1m)
+>
+> *Görsel: Inductiveload · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

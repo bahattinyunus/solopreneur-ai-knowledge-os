@@ -15,6 +15,14 @@ Bu modül, **Astronomi ve Uzay Bilimleri** disiplinini ayakta tutan temel aksiyo
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Hubble Uzay Teleskobu](../../../assets/lessons/hubble_space_telescope.webp)
+
+> **🔎 Kavram Odağı · Hubble Uzay Teleskobu** — Hubble Uzay Teleskobu (kısaca Hubble, kısaltılmışı HUT, İngilizce kısaltılmışı HST), ismi Amerikalı astronom Edwin Hubble'ın anısına verilmiş; Nisan 1990'da STS-31 Görevi esnasında Discovery Uzay Mekiği tarafından Dünya etrafındaki yörüngesine taşınmış bir uzay teleskobudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hubble_Uzay_Teleskobu)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

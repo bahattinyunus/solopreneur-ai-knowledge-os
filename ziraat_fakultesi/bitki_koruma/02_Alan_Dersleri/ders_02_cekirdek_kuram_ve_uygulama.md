@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Biyolojik tarımsal mücadele](../../../assets/lessons/biological_pest_control.webp)
+
+> **🔎 Kavram Odağı · Biyolojik tarımsal mücadele** — Biyolojik mücadele, zararlıların popülasyonlarını düşürmek için kimyasal maddeler yerine popülasyonlarını düşürecek diğer canlıların kullanılması. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Biyolojik_tar%C4%B1msal_m%C3%BCcadele)
+>
+> *Görsel: Beatriz Moisset · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Syrphid.maggot3554.5.13.08cw.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

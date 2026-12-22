@@ -26,6 +26,14 @@ Bu modül, **Otomotiv Mühendisliği** (Makine, Mekanik, Termodinamik ve İmalat
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Otomotiv mühendisliği](../../../assets/lessons/automotive_engineering.webp)
+
+> **🔎 Kavram Odağı · Otomotiv mühendisliği** — Otomotiv mühendisliği, taşıt mühendisliğinin bir koludur, makine mühendisliği, elektrik mühendisliği, elektronik mühendisliği, yazılım mühendisliği ve güvenlik mühendisliği dallarının tasarımda ve üretimde ortak olarak çalışmasıyla yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Otomotiv_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Brady Holt · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IIHS_Hyundai_Tucson_crash_test.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

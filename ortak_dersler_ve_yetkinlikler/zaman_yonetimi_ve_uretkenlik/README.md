@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Zaman yönetimi](../../assets/lessons/time_management.webp)](https://tr.wikipedia.org/wiki/Zaman_y%C3%B6netimi) | [![Pomodoro Tekniği](../../assets/lessons/pomodoro_technique.webp)](https://tr.wikipedia.org/wiki/Pomodoro_Tekni%C4%9Fi) | [![Kum saati](../../assets/lessons/hourglass.webp)](https://tr.wikipedia.org/wiki/Kum_saati) |
+| :---: | :---: | :---: |
+| **Zaman yönetimi** | **Pomodoro Tekniği** | **Kum saati** |
+<!-- /uaos:atlas -->

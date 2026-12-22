@@ -15,6 +15,14 @@ Bu modül, **Fars Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomlar
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Fars edebiyatı](../../../assets/lessons/persian_literature.webp)
+
+> **🔎 Kavram Odağı · Fars edebiyatı** — Fars edebiyatı, Farsça sözlü kompozisyonlardan ve yazılı metinlerden oluşan dünyanın en eski edebiyatlarından biridir. 2500 yıldan uzun bir dönemi kapsayan Fars edebiyatına ait kaynaklar bugünkü İran sınırlarının ötelerine, Orta Asya, Batı Asya, Anadolu, Hint alt kıtası, Mısır ve Balkanlar'a yayılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fars_edebiyat%C4%B1)
+>
+> *Görsel: User Zereshk on en.wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kelileh_va_Demneh.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

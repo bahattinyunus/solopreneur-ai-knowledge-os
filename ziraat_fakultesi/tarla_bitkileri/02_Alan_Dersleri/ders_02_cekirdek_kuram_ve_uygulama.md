@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Ekim nöbeti](../../../assets/lessons/crop_rotation.webp)
+
+> **🔎 Kavram Odağı · Ekim nöbeti** — Ekim nöbeti (münavebe), bir tarlaya aynı ürünleri arka arkaya ekilmemesi, farklı bitkilerin bir düzen içinde birbirinin peşi sıra ekilmesini ifade eden tarım yöntemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekim_n%C3%B6beti)
+>
+> *Görsel: Lesław Zimny · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plodozmian.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

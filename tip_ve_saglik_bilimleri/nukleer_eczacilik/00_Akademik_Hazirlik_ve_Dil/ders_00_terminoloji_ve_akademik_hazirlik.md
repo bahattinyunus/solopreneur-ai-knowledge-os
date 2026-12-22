@@ -26,6 +26,14 @@ Bu modül, **Nükleer Eczacılık** (Moleküler Bilimler, Eczacılık ve Biyotek
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Nuclear pharmacy](../../../assets/lessons/nuclear_pharmacy.webp)
+
+> **🔎 Kavram Odağı · Nuclear pharmacy** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Nuclear_pharmacy)
+>
+> *Görsel: Sahehco · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiopharmaceutical.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ergoterapi](../../assets/lessons/occupational_therapy.webp)](https://tr.wikipedia.org/wiki/Ergoterapi) | [![Yardımcı teknoloji](../../assets/lessons/assistive_technology.webp)](https://tr.wikipedia.org/wiki/Yard%C4%B1mc%C4%B1_teknoloji) | [![Tekerlekli sandalye](../../assets/lessons/wheelchair.webp)](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye) | [![Günlük yaşam aktiviteleri](../../assets/lessons/activities_of_daily_living.webp)](https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam_aktiviteleri) |
+| :---: | :---: | :---: | :---: |
+| **Ergoterapi** | **Yardımcı teknoloji** | **Tekerlekli sandalye** | **Günlük yaşam aktiviteleri** |
+<!-- /uaos:atlas -->

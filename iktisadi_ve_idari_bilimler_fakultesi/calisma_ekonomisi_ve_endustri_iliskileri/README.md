@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Çalışma ekonomisi](../../assets/lessons/labour_economics.webp)](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1%C5%9Fma_ekonomisi) | [![İşçi sendikası](../../assets/lessons/trade_union.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_sendikas%C4%B1) | [![Grev](../../assets/lessons/strike_action.webp)](https://tr.wikipedia.org/wiki/Grev) | [![Sanayi Devrimi](../../assets/lessons/industrial_revolution.webp)](https://tr.wikipedia.org/wiki/Sanayi_Devrimi) |
+| :---: | :---: | :---: | :---: |
+| **Çalışma ekonomisi** | **İşçi sendikası** | **Grev** | **Sanayi Devrimi** |
+<!-- /uaos:atlas -->

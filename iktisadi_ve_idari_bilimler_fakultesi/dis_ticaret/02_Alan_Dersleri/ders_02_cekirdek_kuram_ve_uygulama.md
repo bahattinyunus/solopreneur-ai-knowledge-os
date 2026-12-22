@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Konteyner](../../../assets/lessons/intermodal_container.webp)
+
+> **🔎 Kavram Odağı · Konteyner** — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır. Konteyner, içindeki malzeme boşaltılmaksızın farklı taşımacılık şekilleriyle taşınabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konteyner)
+>
+> *Görsel: KMJ at German Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

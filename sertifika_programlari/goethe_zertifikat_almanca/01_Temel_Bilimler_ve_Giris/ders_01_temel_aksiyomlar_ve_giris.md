@@ -15,6 +15,14 @@ Bu modül, **Goethe-Zertifikat Almanca** disiplinini ayakta tutan temel aksiyoml
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Goethe Enstitüsü](../../../assets/lessons/goethe_institut.webp)
+
+> **🔎 Kavram Odağı · Goethe Enstitüsü** — Goethe Enstitüsü (Almanca: Goethe-Institut), Almanya'nın dünya çapında etkinlik gösteren kültür enstitüsüdür. Almancanın yurt dışında öğrenilmesini teşvik ediyor ve uluslararası kültürel iş birliği çalışmalarına katkıda bulunuyor. Kültürel, toplumsal ve politik yaşama ilişkin bilgilerle Almanya'yı tüm yönleriyle tanıtıyor. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Goethe_Enstit%C3%BCs%C3%BC)
+>
+> *Görsel: Henning Schlottmann (User:H-stt) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oskar-von-Miller-Ring_18_9632.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

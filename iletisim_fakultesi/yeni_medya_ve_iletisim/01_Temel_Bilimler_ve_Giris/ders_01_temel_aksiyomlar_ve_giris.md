@@ -12,6 +12,14 @@
 
 Kademe 01; iletişim biliminin kurucu paradigmalarını (enformasyon kuramı, kodlama–kodaçımı, kamuoyu/gündem kuramları) dijital sosyal ağ topolojisinin matematiksel yasalarıyla birleştirir.
 
+<!-- uaos:gorsel -->
+![Akıllı telefon](../../../assets/lessons/smartphone.webp)
+
+> **🔎 Kavram Odağı · Akıllı telefon** — Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik özelliklere, bilgisayar dünyasının bir ürünü olan PDA'lerin özelliklerinin de eklenmesiyle tasarlanan gelişmiş mobil iletişim cihazıdır. Akıllı telefonlarda mobil işletim sistemleri bulunur (örn. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon)
+>
+> *Görsel: Sage Ross · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Yeni Medya ve İletişim Aksiyomları

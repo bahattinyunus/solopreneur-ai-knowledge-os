@@ -12,6 +12,14 @@
 
 Kademe 01, hukuku yalnızca yürürlükteki maddelerin ezberi olarak değil; tutarlı bir **normatif sistem**, felsefi bir meşruiyet zemini ve biçimsel bir **akıl yürütme disiplini** olarak temellendirir. Hans Kelsen'in Saf Hukuk Kuramı, H. L. A. Hart'ın birincil-ikincil kurallar ayrımı, normlar hiyerarşisi ve tümdengelimli hukuki tasım (*syllogism*) bu modülün çekirdeğini oluşturur.
 
+<!-- uaos:gorsel -->
+![Justitia](../../../assets/lessons/lady_justice.webp)
+
+> **🔎 Kavram Odağı · Justitia** — Justitia, Roma mitolojisinde adalet tanrıçasıdır. Yunan mitolojisinde Themis ve Mısır mitolojisinde Ma'at'a denk gelmektedir. Daha çok ahlaki değerlerle güçlendirilmiş bir adalet anlayışını betimlemektedir. Rönesans'tan beri Justitia, bir elinde kılıç diğer elinde terazi bulunan bir kadın olarak tasvir edilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Justitia)
+>
+> *Görsel: www.Gernot-Keller.com (User: Gernot Keller), London · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2007-09-01_Germany_Heidelberg_AlteBruecke_Justitia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Hukuk Biliminin Temel Aksiyomları

@@ -15,6 +15,14 @@ Bu modül, **Açık Kaynak İstihbaratı (OSINT)** disiplinini ayakta tutan teme
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Geopositioning](../../../assets/lessons/geolocation.webp)
+
+> **🔎 Kavram Odağı · Geopositioning** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Geopositioning)
+>
+> *Görsel: Éric Chassaing · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geolocation.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

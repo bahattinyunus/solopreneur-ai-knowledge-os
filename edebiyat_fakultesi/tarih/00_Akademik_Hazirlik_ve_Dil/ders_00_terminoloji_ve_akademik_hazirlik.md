@@ -26,6 +26,14 @@ Bu modül, **Tarih** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri) m�
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Tarih](../../../assets/lessons/history.webp)
+
+> **🔎 Kavram Odağı · Tarih** — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen disiplindir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tarih)
+>
+> *Görsel: Carstian Luyckx · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carstian_Luyckx_-_Still_life_with_a_globe,_books,_shells_and_corals_resting_on_a_stone_ledge.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

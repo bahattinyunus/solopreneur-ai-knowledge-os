@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Rehber](../../assets/lessons/tour_guide.webp)](https://tr.wikipedia.org/wiki/Rehber) | [![Efes](../../assets/lessons/ephesus.webp)](https://tr.wikipedia.org/wiki/Efes) | [![Kültür turizmi](../../assets/lessons/cultural_tourism.webp)](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_turizmi) | [![Topkapı Sarayı](../../assets/lessons/topkap_palace.webp)](https://tr.wikipedia.org/wiki/Topkap%C4%B1_Saray%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Rehber** | **Efes** | **Kültür turizmi** | **Topkapı Sarayı** |
+<!-- /uaos:atlas -->

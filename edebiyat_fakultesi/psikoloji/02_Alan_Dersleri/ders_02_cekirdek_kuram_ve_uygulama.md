@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Klasik koşullanma](../../../assets/lessons/classical_conditioning.webp)
+
+> **🔎 Kavram Odağı · Klasik koşullanma** — Klasik koşullanma ya da tepkisel koşullanma, organizmaların doğal uyarıcılara verdiği doğal tepkileri, yapay uyarıcılara da verip vermediğini denemek için yapılmış deneyler bütünüdür. Psikoloji tarihinde birçok yaklaşım vardır, bunlardan biri olan davranışçılar bu koşullanma türüyle ilgili ilk deneyleri yapmışlardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Klasik_ko%C5%9Fullanma)
+>
+> *Görsel: Elf (Ellen Levy Finch) at en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dog_clicker_training.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -15,6 +15,14 @@ Bu modül, **Fizyoterapi ve Rehabilitasyon** disiplinini ayakta tutan temel aksi
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![İskelet kası](../../../assets/lessons/skeletal_muscle.webp)
+
+> **🔎 Kavram Odağı · İskelet kası** — İskelet kası, üç kas dokusu türünden biri. Çizgili kasın bir türü olan iskelet kasları, somatik sinir sistemi tarafından uyarılır. Böylece isteğe bağlı hareketi sağlar. Çoğu iskelet kası, kemiklere kolajen demetlerinden oluşan tendonlarla bağlanır. Kas hücresi "sarkolemma" adı verilen hücre zarı ile çevrilidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0skelet_kas%C4%B1)
+>
+> *Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0801_SkeletalMuscle.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

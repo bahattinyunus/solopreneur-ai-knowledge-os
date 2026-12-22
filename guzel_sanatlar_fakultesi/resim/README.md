@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Resim](../../assets/lessons/painting.webp)](https://tr.wikipedia.org/wiki/Resim) | [![Yağlıboya](../../assets/lessons/oil_painting.webp)](https://tr.wikipedia.org/wiki/Ya%C4%9Fl%C4%B1boya) | [![Çizim sehpası](../../assets/lessons/easel.webp)](https://tr.wikipedia.org/wiki/%C3%87izim_sehpas%C4%B1) | [![İzlenim: Gün Doğumu](../../assets/lessons/impression_sunrise.webp)](https://tr.wikipedia.org/wiki/%C4%B0zlenim%3A_G%C3%BCn_Do%C4%9Fumu) |
+| :---: | :---: | :---: | :---: |
+| **Resim** | **Yağlıboya** | **Çizim sehpası** | **İzlenim: Gün Doğumu** |
+<!-- /uaos:atlas -->

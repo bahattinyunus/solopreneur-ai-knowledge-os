@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Sonlu elemanlar yöntemi](../../../assets/lessons/finite_element_method.webp)
+
+> **🔎 Kavram Odağı · Sonlu elemanlar yöntemi** — Sonlu elemanlar yöntemi ya da sonlu elemanlar metodu (FEM), mühendislik ve matematiksel modellerde sıklıkla kullanılan bir sayısal analiz yöntemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sonlu_elemanlar_y%C3%B6ntemi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FAE_visualization.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

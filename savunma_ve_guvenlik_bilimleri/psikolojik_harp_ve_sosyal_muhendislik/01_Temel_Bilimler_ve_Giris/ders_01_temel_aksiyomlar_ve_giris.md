@@ -15,6 +15,14 @@ Bu modül, **Psikolojik Harp ve Sosyal Mühendislik** disiplinini ayakta tutan t
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Propaganda](../../../assets/lessons/propaganda.webp)
+
+> **🔎 Kavram Odağı · Propaganda** — Propaganda ya da yaymaca, çok sayıda insanın düşünce ve davranışlarını etkilemek amacını taşıyan önceden planlanmış bir mesajlar bütünüdür. Propaganda tarafsız bilgi sağlamak yerine, en temelde kendi kitlesini etkileyecek bilgiyi sunar. Mesaj doğru olsa da yönlü olabilir ve olayın tümünü dengeli bir şekilde sunmayabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Propaganda)
+>
+> *Görsel: A. Erhardt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

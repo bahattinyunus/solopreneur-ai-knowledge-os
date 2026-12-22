@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Askerî istihbarat](../../assets/lessons/military_intelligence.webp)](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) | [![Havadan keşif](../../assets/lessons/aerial_reconnaissance.webp)](https://tr.wikipedia.org/wiki/Havadan_ke%C5%9Fif) | [![Sinyal istihbaratı](../../assets/lessons/signals_intelligence.webp)](https://tr.wikipedia.org/wiki/Sinyal_istihbarat%C4%B1) | [![Bletchley Park](../../assets/lessons/bletchley_park.webp)](https://tr.wikipedia.org/wiki/Bletchley_Park) |
+| :---: | :---: | :---: | :---: |
+| **Askerî istihbarat** | **Havadan keşif** | **Sinyal istihbaratı** | **Bletchley Park** |
+<!-- /uaos:atlas -->

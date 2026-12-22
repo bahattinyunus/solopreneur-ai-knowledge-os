@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fransızca](../../assets/lessons/french_language.webp)](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) | [![Frankofon](../../assets/lessons/francophonie.webp)](https://tr.wikipedia.org/wiki/Frankofon) | [![Sorbonne Üniversitesi](../../assets/lessons/sorbonne_university.webp)](https://tr.wikipedia.org/wiki/Sorbonne_%C3%9Cniversitesi) |
+| :---: | :---: | :---: |
+| **Fransızca** | **Frankofon** | **Sorbonne Üniversitesi** |
+<!-- /uaos:atlas -->

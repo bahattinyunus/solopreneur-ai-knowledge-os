@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![İtalyan edebiyatı](../../../assets/lessons/italian_literature.webp)
+
+> **🔎 Kavram Odağı · İtalyan edebiyatı** — İtalyan Edebiyatı, İtalyan yazarlarca İtalyanca yazılmış edebiyat yapıtlarını kapsar. İtalya'nın siyasal birliğini 19. yüzyıla kadar kuramaması ve Katolik Kilisesi'nin etkisiyle, yazılı metinlerde uzun süre Latince kullanılmış ve yerel bir dilin yaygınlaşması öbür Avrupa ülkelerine göre daha geç başlamıştır. 12. ve 14. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0talyan_edebiyat%C4%B1)
+>
+> *Görsel: Giorgio Vasari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giorgio_Vasari_-_Six_Tuscan_Poets_-_Google_Art_Project.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

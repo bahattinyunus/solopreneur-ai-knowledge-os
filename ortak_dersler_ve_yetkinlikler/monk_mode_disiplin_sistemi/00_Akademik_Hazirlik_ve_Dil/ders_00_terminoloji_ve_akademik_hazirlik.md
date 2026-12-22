@@ -26,6 +26,14 @@ Bu modül, **Monk Mode Disiplin Sistemi** (Meta-Yetkinlikler, Bilişsel Disiplin
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Manastır](../../../assets/lessons/monastery.webp)
+
+> **🔎 Kavram Odağı · Manastır** — Manastır, din görevlilerinin ve kendini dine adayan kimselerin bir arada yaşadığı dinî yapıdır. Hristiyanlıkta, Budizm'de ve Hinduizm'de önemli bir yer tutar. Genelde şehirden ve uygarlıktan uzakta, ulaşılması zor alanlara kurulurlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Manast%C4%B1r)
+>
+> *Görsel: Rajani Gairshail · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dechen_Choekhor_Mahavihara_,_Sarabai,_Kullu_(_Himachal_Pradesh).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

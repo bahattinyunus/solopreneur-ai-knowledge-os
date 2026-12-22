@@ -15,6 +15,14 @@ Bu modül, **Yapay Zeka Destekli Nanoteknoloji** disiplinini ayakta tutan temel 
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Atomic force microscopy](../../../assets/lessons/atomic_force_microscopy.webp)
+
+> **🔎 Kavram Odağı · Atomic force microscopy** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Atomic_force_microscopy)
+>
+> *Görsel: Gannu03 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope_01.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

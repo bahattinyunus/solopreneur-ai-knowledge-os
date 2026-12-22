@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sosyal hizmet](../../assets/lessons/social_work.webp)](https://tr.wikipedia.org/wiki/Sosyal_hizmet) | [![Jane Addams](../../assets/lessons/jane_addams.webp)](https://tr.wikipedia.org/wiki/Jane_Addams) | [![Topluluk](../../assets/lessons/community.webp)](https://tr.wikipedia.org/wiki/Topluluk) |
+| :---: | :---: | :---: |
+| **Sosyal hizmet** | **Jane Addams** | **Topluluk** |
+<!-- /uaos:atlas -->

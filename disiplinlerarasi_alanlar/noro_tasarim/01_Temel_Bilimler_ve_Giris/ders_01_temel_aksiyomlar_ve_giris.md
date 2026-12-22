@@ -15,6 +15,14 @@ Bu modül, **Nöro-Tasarım** disiplinini ayakta tutan temel aksiyomları, kavra
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Nöropazarlama](../../../assets/lessons/neuromarketing.webp)
+
+> **🔎 Kavram Odağı · Nöropazarlama** — Nöropazarlama, nörobilim ve pazarlama ana bilim dallarındaki yöntem ve uygulamaların disiplinlerarası bir yaklaşımla pazarlama alanında kullanılmasını ifade etmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%B6ropazarlama)
+>
+> *Görsel: Alanmkg · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Outil_Eye_tracking_fixe.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

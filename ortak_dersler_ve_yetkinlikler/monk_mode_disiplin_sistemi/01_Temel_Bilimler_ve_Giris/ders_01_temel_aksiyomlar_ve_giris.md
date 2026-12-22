@@ -15,6 +15,14 @@ Bu modül, **Monk Mode Disiplin Sistemi** disiplinini ayakta tutan temel aksiyom
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Meditasyon](../../../assets/lessons/meditation.webp)
+
+> **🔎 Kavram Odağı · Meditasyon** — Meditasyon ya da dalınç, Latince meditatio kelimesinden türetilmiş, sözcük anlamıyla birçok Batı dilinde "derin düşünme" anlamına gelmekte olan bir terim olup, sözlüklerde, "kişinin iç huzuru, sükûnet, değişik şuur halleri elde etmesine ve öz varlığına ulaşmasına olanak veren, zihnini denetleme teknikleri ve deneyimlerine… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Meditasyon)
+>
+> *Görsel: 尹真人 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%80%A7%E5%91%BD%E5%9C%AD%E6%97%A8_%E4%B8%AD%E5%BF%83%E5%9C%96.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

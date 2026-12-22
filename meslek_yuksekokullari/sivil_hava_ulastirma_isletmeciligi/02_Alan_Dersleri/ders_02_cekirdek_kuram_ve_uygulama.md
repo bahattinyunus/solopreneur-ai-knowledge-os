@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Pist](../../../assets/lessons/runway.webp)
+
+> **🔎 Kavram Odağı · Pist** — Pist, hava araçlarının iniş ve kalkış yapması için kullanılan dikdörtgen şeklindeki alan. Türkçeye Fransızca piste sözcüğünden geçmiştir. Asfalt, toprak veya çim gibi farklı yüzeylere sahip olabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pist_%28havac%C4%B1l%C4%B1k%29)
+>
+> *Görsel: Don Ramey Logan · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

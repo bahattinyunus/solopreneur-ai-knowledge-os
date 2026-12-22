@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Tarım makineleri](../../../assets/lessons/agricultural_machinery.webp)
+
+> **🔎 Kavram Odağı · Tarım makineleri** — Tarım makineleri tarım ve çiftlik faaliyetlerinde kullanılan makinelerdir. Tarım makinelerine traktör, biçerdöver, patoz, saban, diskaro ve çim biçme makinesi örnek verilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tar%C4%B1m_makineleri)
+>
+> *Görsel: Bob Nichols · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agricultural_machinery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

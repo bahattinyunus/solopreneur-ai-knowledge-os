@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Casus uydu](../../../assets/lessons/reconnaissance_satellite.webp)
+
+> **🔎 Kavram Odağı · Casus uydu** — Casus uydu veya diğer adıyla keşif uydusu, yer gözlem uydusu veya iletişim uydusu gibi geliştirilmiş ve askerî ve/veya istihbarat donanım ve uygulamaları içeren bir yapay uydu türüdür. Esasen uzay teleskopları gibi fakat farklı bir görüntü mekanizmasıyla uzaya doğru değil yeryüzüne doğru görüş alanına sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Casus_uydu)
+>
+> *Görsel: Giuseppe De Chiara 1968 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U.S._RecSat_Big_Picture.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

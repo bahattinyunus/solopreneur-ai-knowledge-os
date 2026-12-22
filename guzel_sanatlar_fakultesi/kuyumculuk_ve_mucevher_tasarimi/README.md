@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mücevher](../../assets/lessons/jewellery.webp)](https://tr.wikipedia.org/wiki/M%C3%BCcevher) | [![Kuyumculuk](../../assets/lessons/goldsmith.webp)](https://tr.wikipedia.org/wiki/Kuyumculuk) | [![Yüzük](../../assets/lessons/ring_jewellery.webp)](https://tr.wikipedia.org/wiki/Y%C3%BCz%C3%BCk) | [![Balmumu döküm tekniği](../../assets/lessons/lost_wax_casting.webp)](https://tr.wikipedia.org/wiki/Balmumu_d%C3%B6k%C3%BCm_tekni%C4%9Fi) |
+| :---: | :---: | :---: | :---: |
+| **Mücevher** | **Kuyumculuk** | **Yüzük** | **Balmumu döküm tekniği** |
+<!-- /uaos:atlas -->

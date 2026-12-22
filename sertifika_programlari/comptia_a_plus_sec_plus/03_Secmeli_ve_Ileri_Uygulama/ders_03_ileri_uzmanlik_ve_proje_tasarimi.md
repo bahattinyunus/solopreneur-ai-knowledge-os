@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İleri / Profesyonel Seviye** | Associate/Foundation sonrası mimari/uzman seviye geçiş | Gerçek dünya vaka dokümanı |
 | **Sürekli Eğitim & Yenileme** | PDU/CPE kredileri ve güncel sürüm takibi | Yıllık güncelleme notları |
 
+<!-- uaos:gorsel -->
+![Bilgisayar güvenliği](../../../assets/lessons/computer_security.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar güvenliği** — Bilgisayar güvenliği, bilgisayar sistemlerinin ve bu sistemlerde işlenen bilgilerin yetkisiz erişim, kullanım, değiştirme, ifşa, kesinti ve yok edilmeye karşı korunmasıyla ilgili önlem ve süreçleri kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi)
+>
+> *Görsel: Golftheman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Makine mühendisliği](../../assets/lessons/mechanical_engineering.webp)](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi) | [![Dişli çark](../../assets/lessons/gear.webp)](https://tr.wikipedia.org/wiki/Di%C5%9Fli_%C3%A7ark) | [![Buhar makinesi](../../assets/lessons/steam_engine.webp)](https://tr.wikipedia.org/wiki/Buhar_makinesi) | [![İçten yanmalı motor](../../assets/lessons/internal_combustion_engine.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7ten_yanmal%C4%B1_motor) |
+| :---: | :---: | :---: | :---: |
+| **Makine mühendisliği** | **Dişli çark** | **Buhar makinesi** | **İçten yanmalı motor** |
+<!-- /uaos:atlas -->

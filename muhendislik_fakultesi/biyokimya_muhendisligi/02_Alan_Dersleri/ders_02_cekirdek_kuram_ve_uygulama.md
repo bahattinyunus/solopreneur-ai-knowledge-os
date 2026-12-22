@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Fermantasyon](../../../assets/lessons/fermentation.webp)
+
+> **🔎 Kavram Odağı · Fermantasyon** — Fermantasyon, hücre içinde oksijen yokluğunda meydana gelen metabolik bir faaliyet olarak ‘NAD+'yi yeniden oluşturmak için glikozun glikoliz yoluyla kısmi oksidasyonunu takip eden metabolik adımlar’ şeklinde tanımlanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fermantasyon)
+>
+> *Görsel: Tjhackmann · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phylogenetic_tree_of_bacteria_and_archaea,_highlighting_those_that_carry_out_fermentation.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

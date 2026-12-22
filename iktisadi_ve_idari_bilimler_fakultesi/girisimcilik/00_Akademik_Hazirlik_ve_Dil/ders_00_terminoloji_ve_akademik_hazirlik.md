@@ -26,6 +26,14 @@ Bu modül, **Girişimcilik** (İşletme, Yönetim, Strateji, Ticaret ve Lojistik
 | **Tedarik Esnekliği** | Supply Resilience | Kesintilerde operasyonu sürdürebilme ve hızlı toparlanma kapasitesi. |
 | **Marka Konumlandırma** | Positioning | Hedef kitle zihninde ayırt edici değer önerisi inşa etme. |
 
+<!-- uaos:gorsel -->
+![Girişimcilik](../../../assets/lessons/entrepreneurship.webp)
+
+> **🔎 Kavram Odağı · Girişimcilik** — Girişimcilik, ekonomik değerin ortaya çıkarılması veya elde edilmesidir. Bu tanımla girişimcilik, genellikle bir iş kurarken normalde karşılaşılanın ötesinde risk içeren ve sadece ekonomik olanlardan başka değerleri de içerebilen bir değişim olarak görülür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Giri%C5%9Fimcilik)
+>
+> *Görsel: Joi Ito from Inbamura, Japan · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schmidt-Brin-Page-20080520.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

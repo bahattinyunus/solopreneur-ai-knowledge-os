@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Porselen](../../../assets/lessons/porcelain.webp)
+
+> **🔎 Kavram Odağı · Porselen** — Porselen, sadece doğal kaynaklı ham maddelerden üretilen bir maddedir. Beyazlığını kullanılan boyalardan değil, kullanılan ham maddelerden alır; 1400 °C civarında pişirilerek pekişir; ışık geçirgenliğine sahiptir ve sağlıklı bir üründür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Porselen)
+>
+> *Görsel: anonymous · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B1%9D%E7%AA%AF_%E9%9D%92%E7%93%B7%E8%86%BD%E7%93%B6.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

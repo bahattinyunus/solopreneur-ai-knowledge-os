@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tıbbi görüntüleme](../../assets/lessons/medical_imaging.webp)](https://tr.wikipedia.org/wiki/T%C4%B1bbi_g%C3%B6r%C3%BCnt%C3%BCleme) | [![X ışını](../../assets/lessons/x_ray.webp)](https://tr.wikipedia.org/wiki/X_%C4%B1%C5%9F%C4%B1n%C4%B1) | [![Bilgisayarlı tomografi](../../assets/lessons/ct_scan.webp)](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_tomografi) | [![Ultrasonografi](../../assets/lessons/medical_ultrasound.webp)](https://tr.wikipedia.org/wiki/Ultrasonografi) |
+| :---: | :---: | :---: | :---: |
+| **Tıbbi görüntüleme** | **X ışını** | **Bilgisayarlı tomografi** | **Ultrasonografi** |
+<!-- /uaos:atlas -->

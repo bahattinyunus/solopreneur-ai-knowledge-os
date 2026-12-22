@@ -26,6 +26,14 @@ Bu modül, **Beslenme ve Diyetetik** (Beslenme, Klinik Diyetetik ve Metabolik Sa
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Beslenme](../../../assets/lessons/nutrition.webp)
+
+> **🔎 Kavram Odağı · Beslenme** — Beslenme, canlılığın gereklerini yerine getirmek için gerekli olan maddeleri, canlı dışı ortamdan edinme faaliyetine verilen isimdir. Canlılar beslenme şekillerine göre 2'ye ayrılırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Beslenme)
+>
+> *Görsel: Anitava Roy · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Close_wing_posture_of_Amblypodia_anita_(Hewitson,_1862)_-_Purple_Leaf_Blue_(Male)_gathering_nutrients_from_bird_dropping_WLB.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

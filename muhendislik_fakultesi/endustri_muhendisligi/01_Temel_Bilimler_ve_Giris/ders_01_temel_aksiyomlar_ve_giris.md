@@ -15,6 +15,14 @@ Bu modül, **Endüstri Mühendisliği** disiplinini ayakta tutan temel aksiyomla
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Montaj hattı](../../../assets/lessons/assembly_line.webp)
+
+> **🔎 Kavram Odağı · Montaj hattı** — Montaj hattı, fiziksel ürün üreten işletmelerde, parçaların birleştirilerek nihai ürüne dönüştürüldüğü, genellikle hareketli bir bant veya konveyör sistem ile birbirine bağlı iş istasyonları ve bunun için gerekli ekipmanlardan oluşan sisteme verilen isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Montaj_hatt%C4%B1)
+>
+> *Görsel: DearEdward from New York, NY, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A321_final_assembly_(9351765668).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

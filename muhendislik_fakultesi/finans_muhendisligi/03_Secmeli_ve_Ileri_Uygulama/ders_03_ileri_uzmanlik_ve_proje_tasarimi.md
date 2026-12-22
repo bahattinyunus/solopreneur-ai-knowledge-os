@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kalite & Yalın Dönüşüm** | Six Sigma, OEE artırma, TPM ve fabrika tasarımı | Doğrulanmış DMAIC projesi |
 | **Veri Bilimi & İş Zekası** | Talep tahmini, süreç madenciliği ve karar destek panoları | Otomatik KPI/tahmin hattı |
 
+<!-- uaos:gorsel -->
+![Monte Carlo yöntemi](../../../assets/lessons/monte_carlo_method.webp)
+
+> **🔎 Kavram Odağı · Monte Carlo yöntemi** — Monte Carlo benzetimi; çok sayıda tekrarlanan rastgele örneklemelerle, bir takım nümerik sonuçlar elde etmeye yarayan ve bilimin birçok alanında yaygın olarak kullanılan bir sayısal hesaplama algoritmaları sınıfıdır. Stokastik olayların yer aldığı fiziksel süreçlerin sonuçlarının tahmin edilmesinde çok kullanışlıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Monte_Carlo_y%C3%B6ntemi)
+>
+> *Görsel: Zureks · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monte-Carlo_method_(errors).png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

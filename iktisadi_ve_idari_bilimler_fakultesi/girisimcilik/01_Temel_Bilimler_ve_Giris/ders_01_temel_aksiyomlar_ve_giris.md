@@ -15,6 +15,14 @@ Bu modül, **Girişimcilik** disiplinini ayakta tutan temel aksiyomları, kavram
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Girişim şirketi](../../../assets/lessons/startup_company.webp)
+
+> **🔎 Kavram Odağı · Girişim şirketi** — Girişim (startup veya girişim şirketi) bir pazar ihtiyacını giderme amacı taşıyan yenilikçi bir ürün, süreç veya servis sunan, genel olarak yeni kurulmuş ve hızlı büyüme gösteren bir müessesedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi)
+>
+> *Görsel: AN kabushiki · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nick_Barua_at_Rwanda_Startup_Company_Pitch_Event_in_KOBE.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

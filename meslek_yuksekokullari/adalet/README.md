@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mahkeme](../../assets/lessons/court.webp)](https://tr.wikipedia.org/wiki/Mahkeme) | [![Courtroom](../../assets/lessons/courtroom.webp)](https://en.wikipedia.org/wiki/Courtroom) | [![Hâkim](../../assets/lessons/judge.webp)](https://tr.wikipedia.org/wiki/H%C3%A2kim) | [![Gavel](../../assets/lessons/gavel.webp)](https://en.wikipedia.org/wiki/Gavel) |
+| :---: | :---: | :---: | :---: |
+| **Mahkeme** | **Courtroom** | **Hâkim** | **Gavel** |
+<!-- /uaos:atlas -->

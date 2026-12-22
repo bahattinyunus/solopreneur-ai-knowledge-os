@@ -26,6 +26,14 @@ Bu modül, **Ulusal Güvenlik Araştırmaları** (Hukuk, Siyaset, Uluslararası 
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Millî güvenlik](../../../assets/lessons/national_security.webp)
+
+> **🔎 Kavram Odağı · Millî güvenlik** — Millî güvenlik, ulus milletin, vatan topraklarının, deniz kıta sahanlığının, millî kurumlar, değerler ve çıkarların tüm askeri, siyasi, diplomatik ve ekonomik imkânlar kullanılarak iç ve dış tehditlerden korunumunu ifade eden genel bir topyekûn savunma ve tehdit önleme kavramıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik)
+>
+> *Görsel: President (1981-1989 : Reagan). White House Photographic Office.… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Being_Briefed_By_The_National_Security_Council_Staff_on_The_Libya_Air_Strike_in_The_White_House_Situation_Room_(Left_to_Right)_President_Ronald_Reagan_George_-_DPLA_-_7c6d3dcca4052608e60cd03cc2b61404.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

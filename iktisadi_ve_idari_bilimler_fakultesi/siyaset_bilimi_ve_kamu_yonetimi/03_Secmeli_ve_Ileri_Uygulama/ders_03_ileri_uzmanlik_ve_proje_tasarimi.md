@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Seçim](../../../assets/lessons/election.webp)
+
+> **🔎 Kavram Odağı · Seçim** — Seçim, birinin kamu görevini yerine getirmesi için bir veya birden fazla birey seçtiği resmi bir grup karar alma sürecidir. Toplu bir iradenin birden fazla aday arasında tercihte bulunması. Tayin etme, atama işleminin zıddı. Milletvekili, herhangi bir meclis veya encümen üyelerinin, dernek yöneticilerinin vs. seçimi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Se%C3%A7im)
+>
+> *Görsel: Rama · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

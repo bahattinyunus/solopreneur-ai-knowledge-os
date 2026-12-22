@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Home care](../../assets/lessons/home_care.webp)](https://en.wikipedia.org/wiki/Home_care) | [![Hastabakıcı](../../assets/lessons/caregiver.webp)](https://tr.wikipedia.org/wiki/Hastabak%C4%B1c%C4%B1) | [![Hasta yatağı](../../assets/lessons/hospital_bed.webp)](https://tr.wikipedia.org/wiki/Hasta_yata%C4%9F%C4%B1) | [![Palyatif bakım](../../assets/lessons/palliative_care.webp)](https://tr.wikipedia.org/wiki/Palyatif_bak%C4%B1m) |
+| :---: | :---: | :---: | :---: |
+| **Home care** | **Hastabakıcı** | **Hasta yatağı** | **Palyatif bakım** |
+<!-- /uaos:atlas -->

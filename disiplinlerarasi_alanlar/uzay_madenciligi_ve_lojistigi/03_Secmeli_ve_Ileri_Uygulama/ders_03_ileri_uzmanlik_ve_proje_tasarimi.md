@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![OSIRIS-REx](../../../assets/lessons/osiris_rex.webp)
+
+> **🔎 Kavram Odağı · OSIRIS-REx** — OSIRIS-REx, Dünya'ya yakın karbonlu bir asteroit olan 101955 Bennu'yu ziyaret eden ve ondan örnekler toplayan bir NASA asteroit çalışması ve örnek getirme göreviydi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/OSIRIS-REx)
+>
+> *Görsel: National Aeronautics and Space Administration (NASA) / Goddard Space… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSIRIS-REx_spacecraft_model.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

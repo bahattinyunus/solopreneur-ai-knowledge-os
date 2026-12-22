@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Restoran](../../assets/lessons/restaurant.webp)](https://tr.wikipedia.org/wiki/Restoran) | [![Food service](../../assets/lessons/foodservice.webp)](https://en.wikipedia.org/wiki/Food_service) | [![Menü](../../assets/lessons/menu.webp)](https://tr.wikipedia.org/wiki/Men%C3%BC) | [![Mutfak yönetimi](../../assets/lessons/kitchen_brigade.webp)](https://tr.wikipedia.org/wiki/Mutfak_y%C3%B6netimi) |
+| :---: | :---: | :---: | :---: |
+| **Restoran** | **Food service** | **Menü** | **Mutfak yönetimi** |
+<!-- /uaos:atlas -->

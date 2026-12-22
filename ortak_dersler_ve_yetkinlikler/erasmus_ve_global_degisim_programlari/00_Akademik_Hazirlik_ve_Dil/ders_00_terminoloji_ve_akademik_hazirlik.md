@@ -26,6 +26,14 @@ Bu modül, **Erasmus ve Global Değişim Programları** (Meta-Yetkinlikler, Bili
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Erasmus Programı](../../../assets/lessons/erasmus_programme.webp)
+
+> **🔎 Kavram Odağı · Erasmus Programı** — Erasmus+ Programı, Erasmus+ Öğrenci Değişim Programı veya Erasmus+ Projesi (EuRopean Action Scheme for the Mobility of University Students; Üniversite Öğrencilerinin Hareketliliği için Avrupa Topluluğu Eylem Programı), yükseköğretim kurumlarının iş birliğini, öğrenci ve akademisyenlerin kısa süreli olarak bu iş birliği… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Erasmus_Program%C4%B1)
+>
+> *Görsel: Fobos92 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Programa_Erasmus.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

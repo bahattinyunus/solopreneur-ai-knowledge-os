@@ -26,6 +26,14 @@ Bu modül, **Tıbbi Tanıtım ve Pazarlama** (Uygulamalı Sağlık Hizmetleri ve
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![İlaç endüstrisi](../../../assets/lessons/pharmaceutical_industry.webp)
+
+> **🔎 Kavram Odağı · İlaç endüstrisi** — İlaç endüstrisi, hastalıkları iyileştirmek, önlemek veya semptomları hafifletmek amacıyla hastalara uygulanacak ilaç olarak kullanılmak üzere farmasötik ilaçları keşfeden, geliştiren, üreten ve pazarlayan bir tıp endüstrisidir. İlaç şirketleri jenerik veya markalı ilaçlar ve tıbbi cihazlarla uğraşabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi)
+>
+> *Görsel: The U.S. Food and Drug Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inspecting_a_Drug_Manufacturer_(FDA034)_(6982162417).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

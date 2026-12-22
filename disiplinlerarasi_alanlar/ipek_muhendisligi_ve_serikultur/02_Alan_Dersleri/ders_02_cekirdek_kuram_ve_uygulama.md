@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![İpek böceği](../../../assets/lessons/bombyx_mori.webp)
+
+> **🔎 Kavram Odağı · İpek böceği** — İpek böceği (Bombyx mori). Kelebek yumurtalarını dut yaprakları üzerine bırakır, yumurtladıktan üç dört gün sonra ölür. Baharda taze dut yaprakları üzerindeki yumurtalardan larva halinde çıkan tırtıllar sık tüylü ve siyahtır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0pek_b%C3%B6ce%C4%9Fi)
+>
+> *Görsel: Oakenking at en.wikipedia · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pairedmoths.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

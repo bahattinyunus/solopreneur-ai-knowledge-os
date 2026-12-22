@@ -15,6 +15,14 @@ Bu modül, **Kahve Bilimi ve Mühendisliği** disiplinini ayakta tutan temel aks
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Kahve kavurmak](../../../assets/lessons/coffee_roasting.webp)
+
+> **🔎 Kavram Odağı · Kahve kavurmak** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Coffee_roasting)
+>
+> *Görsel: Matti Blume · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Miele,_IFA_2018,_Berlin_(P1070083).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

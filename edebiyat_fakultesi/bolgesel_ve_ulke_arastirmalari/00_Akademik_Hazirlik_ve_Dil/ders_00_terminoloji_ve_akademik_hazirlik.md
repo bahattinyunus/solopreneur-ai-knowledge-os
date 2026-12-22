@@ -26,6 +26,14 @@ Bu modül, **Bölgesel ve Ülke Araştırmaları** (Hukuk, Siyaset, Uluslararas�
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Alan çalışmaları](../../../assets/lessons/area_studies.webp)
+
+> **🔎 Kavram Odağı · Alan çalışmaları** — Alan çalışmaları (bölgesel çalışmalar olarak da bilinir), belirli coğrafi, ulusal/federal veya kültürel bölgelere ilişkin disiplinlerarası araştırma ve öğrenim alanlarıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Alan_%C3%A7al%C4%B1%C5%9Fmalar%C4%B1)
+>
+> *Görsel: NASA Goddard Space Flight Center Image by Reto Stöckli (land surface,… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Land_ocean_ice_2048.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

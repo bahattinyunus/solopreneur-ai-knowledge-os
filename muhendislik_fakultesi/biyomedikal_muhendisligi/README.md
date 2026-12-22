@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Biyomedikal mühendisliği](../../assets/lessons/biomedical_engineering.webp)](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi) | [![Manyetik rezonans görüntüleme](../../assets/lessons/magnetic_resonance_imaging.webp)](https://tr.wikipedia.org/wiki/Manyetik_rezonans_g%C3%B6r%C3%BCnt%C3%BCleme) | [![Protez](../../assets/lessons/prosthesis.webp)](https://tr.wikipedia.org/wiki/Protez) | [![Kalp pili](../../assets/lessons/artificial_cardiac_pacemaker.webp)](https://tr.wikipedia.org/wiki/Kalp_pili) |
+| :---: | :---: | :---: | :---: |
+| **Biyomedikal mühendisliği** | **Manyetik rezonans görüntüleme** | **Protez** | **Kalp pili** |
+<!-- /uaos:atlas -->

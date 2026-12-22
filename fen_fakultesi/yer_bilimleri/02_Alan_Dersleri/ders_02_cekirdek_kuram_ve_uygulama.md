@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Deprem](../../../assets/lessons/earthquake.webp)
+
+> **🔎 Kavram Odağı · Deprem** — Deprem, yer sarsıntısı, seizma veya zelzele, yer kabuğunda beklenmedik bir anda ortaya çıkan enerji sonucunda meydana gelen sismik dalgalanmalar ve bu dalgaların yeryüzünü sarsması olayıdır. Sismik aktivite ile kastedilen, meydana geldiği alandaki depremin frekansı, türü ve büyüklüğüdür. Depremler sismograf ile ölçülür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Deprem)
+>
+> *Görsel: NASA, DTAM project team · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

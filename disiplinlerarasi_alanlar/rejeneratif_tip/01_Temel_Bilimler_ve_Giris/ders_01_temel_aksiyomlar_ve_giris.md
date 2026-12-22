@@ -15,6 +15,14 @@ Bu modül, **Rejeneratif Tıp** disiplinini ayakta tutan temel aksiyomları, kav
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Kök hücre](../../../assets/lessons/stem_cell.webp)
+
+> **🔎 Kavram Odağı · Kök hücre** — Kök hücre, mitoz bölünmeyle özelleşmiş hücre tiplerine farklılaşabilen ve daha fazla kök hücre üretmek için kendini yenileme yeteneğine sahip olan, bütün çok hücreli canlıların doku ve organlarını oluşturan ana hücre türleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%B6k_h%C3%BCcre)
+>
+> *Görsel: Robert M. Hunt · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MSC_high_magnification.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

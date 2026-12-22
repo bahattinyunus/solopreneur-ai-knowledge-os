@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Protez](../../assets/lessons/prosthesis.webp)](https://tr.wikipedia.org/wiki/Protez) | [![Orthotics](../../assets/lessons/orthotics.webp)](https://en.wikipedia.org/wiki/Orthotics) | [![Protez](../../assets/lessons/artificial_limb.webp)](https://tr.wikipedia.org/wiki/Protez) | [![İnsan bacağı](../../assets/lessons/human_leg.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsan_baca%C4%9F%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Protez** | **Orthotics** | **Protez** | **İnsan bacağı** |
+<!-- /uaos:atlas -->

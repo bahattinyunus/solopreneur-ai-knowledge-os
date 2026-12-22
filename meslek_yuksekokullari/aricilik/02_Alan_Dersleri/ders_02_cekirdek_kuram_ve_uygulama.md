@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Arı kovanı](../../../assets/lessons/beehive.webp)
+
+> **🔎 Kavram Odağı · Arı kovanı** — Arı kovanı, arıcılıkta balarısı kolonilerinin beslenmesi ve bakımı için kullanılan arı yuvasıdır. Eskiden örme sepet ya da oyma kütük gibi malzemeden yapılmış kara kovan denilen kovanlar kullanılmaktaydı. Bu kara kovanlar, daha çok kestane ya da ıhlamur ağacından yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ar%C4%B1_kovan%C4%B1)
+>
+> *Görsel: Frank Schulenburg · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beehives_in_Butte_County_(2025)-104A8312.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

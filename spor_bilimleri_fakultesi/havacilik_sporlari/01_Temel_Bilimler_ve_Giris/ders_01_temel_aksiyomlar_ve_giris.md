@@ -15,6 +15,14 @@ Bu modül, **Havacılık Sporları** disiplinini ayakta tutan temel aksiyomları
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Planörcülük](../../../assets/lessons/gliding.webp)
+
+> **🔎 Kavram Odağı · Planörcülük** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Gliding)
+>
+> *Görsel: Sandy Hawkyard · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glider_finishing.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

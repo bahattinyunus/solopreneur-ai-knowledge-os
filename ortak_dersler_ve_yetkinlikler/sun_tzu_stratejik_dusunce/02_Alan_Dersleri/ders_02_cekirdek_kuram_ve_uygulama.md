@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Go](../../../assets/lessons/go_game.webp)
+
+> **🔎 Kavram Odağı · Go** — Go (Japonca: 囲碁, igo; Çince: 圍棋 / 围棋, wéiqí; Korece: 바둑, baduk), tahta üzerinde oynanan iki kişilik eski bir strateji oyunudur. Çin kökenli bir oyun olmakla birlikte Doğu Asya'da tanınır ve yaygın bir şekilde oynanır. Oyunda siyah ve beyaz renklerdeki küçük ve yuvarlak taşlar kullanılır. Oyuna siyah taşlar başlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Go)
+>
+> *Görsel: Goban1 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FloorGoban.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

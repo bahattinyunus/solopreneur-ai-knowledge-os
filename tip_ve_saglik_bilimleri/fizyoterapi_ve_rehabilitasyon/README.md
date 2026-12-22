@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fizik tedavi](../../assets/lessons/physical_therapy.webp)](https://tr.wikipedia.org/wiki/Fizik_tedavi) | [![İskelet kası](../../assets/lessons/skeletal_muscle.webp)](https://tr.wikipedia.org/wiki/%C4%B0skelet_kas%C4%B1) | [![Diz](../../assets/lessons/knee.webp)](https://tr.wikipedia.org/wiki/Diz) | [![Fiziksel egzersiz](../../assets/lessons/exercise.webp)](https://tr.wikipedia.org/wiki/Fiziksel_egzersiz) |
+| :---: | :---: | :---: | :---: |
+| **Fizik tedavi** | **İskelet kası** | **Diz** | **Fiziksel egzersiz** |
+<!-- /uaos:atlas -->

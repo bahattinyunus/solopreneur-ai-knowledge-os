@@ -15,6 +15,14 @@ Bu modül, **Sağlık ve Tıbbi Güvenlik** disiplinini ayakta tutan temel aksiy
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Biosafety level](../../../assets/lessons/biosafety_level.webp)
+
+> **🔎 Kavram Odağı · Biosafety level** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Biosafety_level)
+>
+> *Görsel: National Institute of Allergy and Infectious Diseases · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Structure_of_NIAID_Integrated_Research_Facility.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

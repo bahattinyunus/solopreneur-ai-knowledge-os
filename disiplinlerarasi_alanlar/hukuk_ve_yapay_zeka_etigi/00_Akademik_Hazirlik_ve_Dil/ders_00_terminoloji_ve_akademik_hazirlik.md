@@ -26,6 +26,14 @@ Bu modül, **Hukuk ve Yapay Zeka Etiği** (Hukuk, Siyaset, Uluslararası İlişk
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Tramvay problemi](../../../assets/lessons/trolley_problem.webp)
+
+> **🔎 Kavram Odağı · Tramvay problemi** — Tramvay problemi, ahlâk bilimi ve psikolojide yer alan bir dizi düşünce deneyidir. Philippa Foot tarafından 1967'de yayınlanan bir felsefe makalesinde gündeme getirilmiş bu çeşit ikilem problemleri kürtaj üzerine olan tartışmalarla alâkalı bir çeşit araştırma içindi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tramvay_problemi)
+>
+> *Görsel: Original: McGeddon Vector: Zapyon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

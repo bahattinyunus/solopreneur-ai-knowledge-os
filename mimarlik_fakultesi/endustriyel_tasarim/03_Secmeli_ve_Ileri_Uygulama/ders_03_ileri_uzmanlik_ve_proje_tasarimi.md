@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Sandalye](../../../assets/lessons/chair.webp)
+
+> **🔎 Kavram Odağı · Sandalye** — Sandalye, üzerine oturmak için kullanılan bir eşyadır. Genellikle bir kişinin oturabileceği ebatta olup, çeşitli şekillerde ve malzemelerle imal edilebilmektedir. Masa ile uyumlu olabilir veya olmayabilir. Asıl olarak dört ayağı, oturma kısmı ve sırt bölümü bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sandalye)
+>
+> *Görsel: Thomas Chippendale · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

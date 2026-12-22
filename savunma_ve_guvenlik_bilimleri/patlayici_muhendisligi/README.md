@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Patlayıcı madde](../../assets/lessons/explosive.webp)](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1_madde) | [![Dinamit](../../assets/lessons/dynamite.webp)](https://tr.wikipedia.org/wiki/Dinamit) | [![Alfred Nobel](../../assets/lessons/alfred_nobel.webp)](https://tr.wikipedia.org/wiki/Alfred_Nobel) | [![Delme ve patlatma](../../assets/lessons/drilling_and_blasting.webp)](https://tr.wikipedia.org/wiki/Delme_ve_patlatma) |
+| :---: | :---: | :---: | :---: |
+| **Patlayıcı madde** | **Dinamit** | **Alfred Nobel** | **Delme ve patlatma** |
+<!-- /uaos:atlas -->

@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hayatın uzatılması](../../assets/lessons/life_extension.webp)](https://tr.wikipedia.org/wiki/Hayat%C4%B1n_uzat%C4%B1lmas%C4%B1) | [![Telomer](../../assets/lessons/telomere.webp)](https://tr.wikipedia.org/wiki/Telomer) |
+| :---: | :---: |
+| **Hayatın uzatılması** | **Telomer** |
+<!-- /uaos:atlas -->

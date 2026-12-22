@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Almanca](../../assets/lessons/german_language.webp)](https://tr.wikipedia.org/wiki/Almanca) | [![Goethe Enstitüsü](../../assets/lessons/goethe_institut.webp)](https://tr.wikipedia.org/wiki/Goethe_Enstit%C3%BCs%C3%BC) | [![Brandenburg Kapısı](../../assets/lessons/brandenburg_gate.webp)](https://tr.wikipedia.org/wiki/Brandenburg_Kap%C4%B1s%C4%B1) | [![Duden](../../assets/lessons/duden.webp)](https://en.wikipedia.org/wiki/Duden) |
+| :---: | :---: | :---: | :---: |
+| **Almanca** | **Goethe Enstitüsü** | **Brandenburg Kapısı** | **Duden** |
+<!-- /uaos:atlas -->

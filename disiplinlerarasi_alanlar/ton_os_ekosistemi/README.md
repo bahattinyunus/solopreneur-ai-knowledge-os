@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kripto para cüzdanı](../../assets/lessons/cryptocurrency_wallet.webp)](https://tr.wikipedia.org/wiki/Kripto_para_c%C3%BCzdan%C4%B1) |
+| :---: |
+| **Kripto para cüzdanı** |
+<!-- /uaos:atlas -->

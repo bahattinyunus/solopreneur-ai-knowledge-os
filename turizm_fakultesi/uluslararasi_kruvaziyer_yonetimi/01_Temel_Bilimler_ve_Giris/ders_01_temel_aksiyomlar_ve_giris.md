@@ -15,6 +15,14 @@ Bu modül, **Uluslararası Kruvaziyer Yönetimi** disiplinini ayakta tutan temel
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Cruise industry](../../../assets/lessons/cruise_line.webp)
+
+> **🔎 Kavram Odağı · Cruise industry** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Cruise_industry)
+>
+> *Görsel: RCraig09 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990-_Cruise_ship_passenger_count_-_annually.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

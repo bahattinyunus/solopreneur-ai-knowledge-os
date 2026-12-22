@@ -15,6 +15,14 @@ Bu modül, **Adli Bilişim Mühendisliği** disiplinini ayakta tutan temel aksiy
 - **Algoritmik ve Kaynak Verimliliği:** Zaman-bellek karmaşıklığını ($\mathcal{O}$-notasyonu) gecikme, bant genişliği ve enerji bütçesiyle birlikte optimize etmek.
 - **Doğrulanabilirlik ve Güvenlik:** Biçimsel yöntemler, otomatik test piramidi ve tehdit modellemesiyle sistem değişmezlerini güvenceye almak.
 
+<!-- uaos:gorsel -->
+![Sabit disk sürücüsü](../../../assets/lessons/hard_disk_drive.webp)
+
+> **🔎 Kavram Odağı · Sabit disk sürücüsü** — Sabit disk sürücüsü ya da hard disk kısaca HDD veri depolanması amacı ile kullanılan manyetik kayıt ortamı. Sabit disklerin en yoğun kullanım yeri bilgisayarlardır. Ses, görüntü, yazılımlar, veritabanları gibi büyük miktarlarda bilgi, gerektiğinde kullanılmak üzere sabit disklerde saklanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sabit_disk_s%C3%BCr%C3%BCc%C3%BCs%C3%BC)
+>
+> *Görsel: User5515 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

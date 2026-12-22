@@ -15,6 +15,14 @@ Bu modül, **Geleneksel Çin Operası ve Müziği** disiplinini ayakta tutan tem
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Çin operası](../../../assets/lessons/chinese_opera.webp)
+
+> **🔎 Kavram Odağı · Çin operası** — Çin Operası (Çince: 戏曲/戲曲; Pinyin: xìqǔ) Çin'de popüler bir drama ve müzikal tiyatro formudur. Çin'de değişik bölgelerde, kimileri kökeni yüzlerce yıl öncesine dayanan operalar bulunmaktadır. Bunlar arasında Pekin Operası ve Kunqu sayılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_operas%C4%B1)
+>
+> *Görsel: https://www.flickr.com/photos/univers-finder/ · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Limestone_Rhyme_Shao_opera_5.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

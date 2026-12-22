@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Karbondioksitin jeolojik depolanması](../../assets/lessons/carbon_capture_and_storage.webp)](https://tr.wikipedia.org/wiki/Karbondioksitin_jeolojik_depolanmas%C4%B1) | [![Direct air capture](../../assets/lessons/direct_air_capture.webp)](https://en.wikipedia.org/wiki/Direct_air_capture) | [![Keeling Curve](../../assets/lessons/keeling_curve.webp)](https://en.wikipedia.org/wiki/Keeling_Curve) | [![İklim değişikliğini hafifletme](../../assets/lessons/climate_change_mitigation.webp)](https://tr.wikipedia.org/wiki/%C4%B0klim_de%C4%9Fi%C5%9Fikli%C4%9Fini_hafifletme) |
+| :---: | :---: | :---: | :---: |
+| **Karbondioksitin jeolojik depolanması** | **Direct air capture** | **Keeling Curve** | **İklim değişikliğini hafifletme** |
+<!-- /uaos:atlas -->

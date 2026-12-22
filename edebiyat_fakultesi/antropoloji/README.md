@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Antropoloji](../../assets/lessons/anthropology.webp)](https://tr.wikipedia.org/wiki/Antropoloji) | [![Lucy](../../assets/lessons/lucy_australopithecus.webp)](https://tr.wikipedia.org/wiki/Lucy_%28fosil%29) | [![Mağara ressamlığı](../../assets/lessons/cave_painting.webp)](https://tr.wikipedia.org/wiki/Ma%C4%9Fara_ressaml%C4%B1%C4%9F%C4%B1) |
+| :---: | :---: | :---: |
+| **Antropoloji** | **Lucy** | **Mağara ressamlığı** |
+<!-- /uaos:atlas -->

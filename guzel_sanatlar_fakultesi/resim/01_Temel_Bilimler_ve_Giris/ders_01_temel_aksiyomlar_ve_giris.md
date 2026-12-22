@@ -15,6 +15,14 @@ Bu modül, **Resim** disiplinini ayakta tutan temel aksiyomları, kavramsal yasa
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Yağlıboya](../../../assets/lessons/oil_painting.webp)
+
+> **🔎 Kavram Odağı · Yağlıboya** — Yağlıboya, resim sanatında yaygın olarak kullanılan boyama tekniği. Bağlayıcı madde olarak bitki yağıyla pigmentlerin karışımından elde edilen yağlıboya, kalitesi nedeniyle en çok tercih edilen resim malzemelerinden biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ya%C4%9Fl%C4%B1boya)
+>
+> *Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

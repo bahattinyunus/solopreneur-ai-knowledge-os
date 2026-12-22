@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![Elektrikli araç](../../../assets/lessons/electric_vehicle.webp)
+
+> **🔎 Kavram Odağı · Elektrikli araç** — Elektrikli araç veya elektronik taşıt tahrik için bir veya daha fazla elektrik motoru kullanan bir araçtır. Araç dışı kaynaklardan elektrikle bir toplayıcı sistemle çalıştırılabilir veya bir pille bağımsız olarak çalıştırılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7)
+>
+> *Görsel: Model S charging at a Tesla station.jpg: Jakob Härter derivative… · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model_S_charging_at_a_Tesla_station_cropped.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -12,6 +12,14 @@
 
 Bu modül, felsefi akıl yürütmenin omurgasını oluşturan klasik önermeler mantığı, birinci dereceden yüklem mantığı, Aristotelesçi tasım (kıyas) teorisi ve temel doğruluk fonksiyonlarını ilk ilkelerden (*first principles*) başlayarak inşa eder. Öğrenci, doğal dildeki argümanları biçimsel dile çevirebilmeli, doğruluk tabloları ve doğal tümdengelim kurallarıyla geçerlilik denetimi yapabilmelidir.
 
+<!-- uaos:gorsel -->
+![Atina Okulu](../../../assets/lessons/the_school_of_athens.webp)
+
+> **🔎 Kavram Odağı · Atina Okulu** — Atina Okulu (ya da İtalyanca: Scuola di Atene), İtalyan ressam Raffaello Sanzio tarafından 1509-1511 yılları arasında yapılmış fresk. Atina Okulunda ana konu felsefe ve astrolojiyi ilahiyat ile bağdaştırmaktır. Fresk Vatikan'da Stanza della Segnatura'da bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Atina_Okulu)
+>
+> *Görsel: Raphael · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📐 Klasik Mantığın İlk İlkeleri ve Biçimsel Aksiyomlar

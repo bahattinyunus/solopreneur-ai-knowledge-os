@@ -26,6 +26,14 @@ Bu modül, **Dijital Tiyatro** (Mimarlık, Tasarım, Güzel Sanatlar ve Görsel 
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Tiyatro](../../../assets/lessons/theatre.webp)
+
+> **🔎 Kavram Odağı · Tiyatro** — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir. Farklı bir şekilde duyguların ve olayların hareket (jest) ve konuşmalarla anlatılmasıdır. Genel olarak temsil edilen eser anlamında da kullanılır. Tiyatro eseri, olayları oluş yoluyla gösterir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tiyatro)
+>
+> *Görsel: Lafayette Photo, London · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

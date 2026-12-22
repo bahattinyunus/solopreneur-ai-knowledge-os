@@ -21,6 +21,14 @@ Kütle-enerji denklikleri, taşınım olayları, malzeme karakterizasyonu ve gü
 | 11–12 | Otomasyon, Reoloji ve Ölçek Büyütme | PID proses kontrolü, akışkan davranışları, pilot tesis | Proses akış şeması (PFD) |
 | 13–14 | Proses Güvenliği ve Sürdürülebilirlik | HAZOP, yeşil çözücüler, atık geri kazanımı ve maliyet | Ekonomik/güvenli tesis projesi |
 
+<!-- uaos:gorsel -->
+![Moleküler makine](../../../assets/lessons/molecular_machine.webp)
+
+> **🔎 Kavram Odağı · Moleküler makine** — Moleküler makine veya nano makine, belirli uyaranlara (input/girdi) yanıt olarak yarı-mekanik hareketler (output/çıktı) üreten moleküler bileşenlerinin herhangi ayrık bir sayısıdır. Moleküler makine ifadesi çoğunlukla, daha genel olarak sadece makroskobik seviyede meydana gelen işlevleri taklit eden moleküller için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Molek%C3%BCler_makine)
+>
+> *Görsel: PKS615 · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flagellar_Motor_Assembly.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

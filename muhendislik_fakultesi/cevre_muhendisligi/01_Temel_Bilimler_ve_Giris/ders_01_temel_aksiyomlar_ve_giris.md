@@ -15,6 +15,14 @@ Bu modül, **Çevre Mühendisliği** disiplinini ayakta tutan temel aksiyomları
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Çevre mühendisliği](../../../assets/lessons/environmental_engineering.webp)
+
+> **🔎 Kavram Odağı · Çevre mühendisliği** — Çevre mühendisliği, Türkiye'de resmi olarak tanınan bir mühendislik disiplini olarak 1970'li yıllarda ortaya çıkmıştır. İşte Türkiye'de çevre mühendisliğinin kısa tarihçesi: 1970 öncesi: Doğal kaynakları koruyucu ve çevreye zarar verici eylemleri kısıtlayan yasalar binlerce yıldır çeşitli toplumlar tarafından geliştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87evre_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Dietmar Rabich · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1271.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

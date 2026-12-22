@@ -26,6 +26,14 @@ Bu modül, **Alman Dili ve Edebiyatı** (Alman Filolojisi, Dilbilim ve Edebiyat�
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Johann Wolfgang von Goethe](../../../assets/lessons/johann_wolfgang_von_goethe.webp)
+
+> **🔎 Kavram Odağı · Johann Wolfgang von Goethe** — Johann Wolfgang von Goethe (28 Ağustos 1749, Frankfurt – 22 Mart 1832, Weimar); Alman hezarfen, edebiyatçı, siyasetçi, ressam ve doğa bilimcidir. 1776 yılından itibaren Weimar dukalığının bakanı olarak çeşitli idari ve siyasi görevlerde bulunmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe)
+>
+> *Görsel: Joseph Karl Stieler · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

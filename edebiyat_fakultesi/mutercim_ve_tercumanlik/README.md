@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Çeviri](../../assets/lessons/translation.webp)](https://tr.wikipedia.org/wiki/%C3%87eviri) | [![Sözlü çeviri](../../assets/lessons/language_interpretation.webp)](https://en.wikipedia.org/wiki/Language_interpretation) | [![Rosetta Taşı](../../assets/lessons/rosetta_stone.webp)](https://tr.wikipedia.org/wiki/Rosetta_Ta%C5%9F%C4%B1) | [![Sözlük](../../assets/lessons/dictionary.webp)](https://tr.wikipedia.org/wiki/S%C3%B6zl%C3%BCk) |
+| :---: | :---: | :---: | :---: |
+| **Çeviri** | **Sözlü çeviri** | **Rosetta Taşı** | **Sözlük** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Şehir ve Bölge Planlama** disiplinini ayakta tutan temel aksiyoml
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Şehir](../../../assets/lessons/city.webp)
+
+> **🔎 Kavram Odağı · Şehir** — Şehir veya kent, en büyük yerleşim birimidir. Şehirler genellikle barınma, emlak, sanitasyon, kamu hizmeti, temel kamu hizmetleri, arazi kullanımı, imalat, hizmet, toplu ulaşım, kavşak ve iletişim için kapsamlı altyapı ve sistemlere sahiptir. Şehirler eski ve modern mimariye sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eehir)
+>
+> *Görsel: Camille Pissarro · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_Spring_-_Google_Art_Project.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

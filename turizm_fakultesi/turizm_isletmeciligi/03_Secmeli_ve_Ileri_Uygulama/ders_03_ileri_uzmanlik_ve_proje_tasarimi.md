@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Ekoturizm](../../../assets/lessons/ecotourism.webp)
+
+> **🔎 Kavram Odağı · Ekoturizm** — Ekoturizm çevreyi koruyan ve yerel halkın refahını gözeten, doğal alanlara karşı duyarlı bir seyahattir. Ekoturizm tipik olarak flora, fauna ve kültürel mirasın başlıca cazibe merkezleri olduğu yerlere seyahat etmeyi içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekoturizm)
+>
+> *Görsel: Woodwalker · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ecotourism_Svalbard.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

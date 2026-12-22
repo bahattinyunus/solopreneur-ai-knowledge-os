@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nükleer tıp](../../assets/lessons/nuclear_medicine.webp)](https://tr.wikipedia.org/wiki/N%C3%BCkleer_t%C4%B1p) | [![Gamma camera](../../assets/lessons/gamma_camera.webp)](https://en.wikipedia.org/wiki/Gamma_camera) | [![Tek foton emisyonlu bilgisayarlı tomografi](../../assets/lessons/single_photon_emission_computed_tomography.webp)](https://en.wikipedia.org/wiki/Single-photon_emission_computed_tomography) | [![PET–CT](../../assets/lessons/pet_ct.webp)](https://en.wikipedia.org/wiki/PET%E2%80%93CT) |
+| :---: | :---: | :---: | :---: |
+| **Nükleer tıp** | **Gamma camera** | **Tek foton emisyonlu bilgisayarlı tomografi** | **PET–CT** |
+<!-- /uaos:atlas -->

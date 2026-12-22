@@ -26,6 +26,14 @@ Bu modül, **İklim Teknolojileri ve Karbon Yakalama** (Tarım, Ziraat, Hayvanc�
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Karbondioksitin jeolojik depolanması](../../../assets/lessons/carbon_capture_and_storage.webp)
+
+> **🔎 Kavram Odağı · Karbondioksitin jeolojik depolanması** — CO2 emisyonunun temel kaynakları arasında fosil yakıt kullanılan termik santraller, demir-çelik, şeker ve çimento fabrikaları ve rafineriler gibi endüstriyel tesisler yer almaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Karbondioksitin_jeolojik_depolanmas%C4%B1)
+>
+> *Görsel: Congressional Budget Office, U.S. Federal Government · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CBO-how-carbon-capture-works.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Nükleer Tıp Teknikleri** disiplinini ayakta tutan temel aksiyomla
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Gamma camera](../../../assets/lessons/gamma_camera.webp)
+
+> **🔎 Kavram Odağı · Gamma camera** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Gamma_camera)
+>
+> *Görsel: Mco44 (talk) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lung_scintigraphy_keosys.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

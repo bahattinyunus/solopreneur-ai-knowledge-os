@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İlahiyat](../../assets/lessons/theology.webp)](https://tr.wikipedia.org/wiki/%C4%B0lahiyat) | [![Kur'an](../../assets/lessons/quran.webp)](https://tr.wikipedia.org/wiki/Kur%27an) | [![Süleymaniye Camii](../../assets/lessons/suleymaniye_mosque.webp)](https://tr.wikipedia.org/wiki/S%C3%BCleymaniye_Camii) | [![Gazzâlî](../../assets/lessons/al_ghazali.webp)](https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE) |
+| :---: | :---: | :---: | :---: |
+| **İlahiyat** | **Kur'an** | **Süleymaniye Camii** | **Gazzâlî** |
+<!-- /uaos:atlas -->

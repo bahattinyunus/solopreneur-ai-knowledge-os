@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Guzheng](../../../assets/lessons/guzheng.webp)
+
+> **🔎 Kavram Odağı · Guzheng** — Guzheng (Çince: 古箏; pinyin: gǔzhēng), koparılmış bir Çin zitheridir. Modern guzheng genellikle 21, 25 veya 26 telden oluşur, 1,6 m uzunluğundadır ve majör pentatonik gamda akort edilir. Paulownia ağacından yapılmış büyük, rezonanslı bir ses tablasına sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Guzheng)
+>
+> *Görsel: Toglenn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guzheng_2020_by_Glenn_Francis.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

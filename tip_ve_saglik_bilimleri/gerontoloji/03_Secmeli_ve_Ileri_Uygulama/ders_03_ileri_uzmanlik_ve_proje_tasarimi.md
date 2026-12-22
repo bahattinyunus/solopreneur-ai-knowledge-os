@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Alzheimer hastalığı](../../../assets/lessons/alzheimer_s_disease.webp)
+
+> **🔎 Kavram Odağı · Alzheimer hastalığı** — Alzheimer hastalığı (AH), genellikle yavaş yavaş başlayan ve giderek kötüleşen nörodejeneratif bir hastalıktır ve demans vakalarının %60-70'inin nedenidir. En sık görülen erken belirti yakın zamanda yaşanan olayları hatırlamada zorluktur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Alzheimer_hastal%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Vertenflow · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain-ALZH.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

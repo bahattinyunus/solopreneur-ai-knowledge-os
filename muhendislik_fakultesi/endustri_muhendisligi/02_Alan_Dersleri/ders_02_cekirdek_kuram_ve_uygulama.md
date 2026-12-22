@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Kanban](../../../assets/lessons/kanban.webp)
+
+> **🔎 Kavram Odağı · Kanban** — Kanban, tam zamanında Üretim ortamında malzeme hareketlerinin kontrolü amacıyla kullanılan bir çizelgeleme yaklaşımıdır. Toyota'nın üretim verimliliğini artırmak amacıyla Taiichi Ohno tarafından geliştirilmiştir. Yöntem 1953'ten bu yana kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kanban)
+>
+> *Görsel: Kanbanprinciples.jpg: Jean-Baptiste Waldner derivative work: Jbarta · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanban_principles.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

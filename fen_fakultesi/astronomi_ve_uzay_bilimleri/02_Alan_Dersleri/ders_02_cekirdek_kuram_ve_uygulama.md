@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Samanyolu](../../../assets/lessons/milky_way.webp)
+
+> **🔎 Kavram Odağı · Samanyolu** — Samanyolu (Samanyolu Galaksisi ya da eski adıyla Kehkeşan), Güneş Sistemi'ni de içeren bir galaksidir. Galaksinin adı, Dünya'dan bakıldığında sergilediği görünümü tanımlar ve gece gökyüzünde beliren bu puslu ışık kuşağı, galaksinin diğer kollarında yer alan ve çıplak gözle tek tek ayırt edilemeyecek kadar uzakta bulunan… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Samanyolu)
+>
+> *Görsel: ESO/Y. Beletsky · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

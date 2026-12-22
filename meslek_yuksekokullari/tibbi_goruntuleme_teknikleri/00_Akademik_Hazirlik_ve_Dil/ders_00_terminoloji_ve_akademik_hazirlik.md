@@ -26,6 +26,14 @@ Bu modül, **Tıbbi Görüntüleme Teknikleri** (Klinik Sağlık, Tanı, Tedavi 
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Tıbbi görüntüleme](../../../assets/lessons/medical_imaging.webp)
+
+> **🔎 Kavram Odağı · Tıbbi görüntüleme** — Tıbbi görüntüleme, tıbbi analiz ve müdahale için vücudun iç kısımlarının görsel temsillerini oluşturmak veya bazı organ veya dokuların işlevinin (fizyoloji) görsel tasvirlerini yaratmak için kullanılan teknikler ve işlemlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C4%B1bbi_g%C3%B6r%C3%BCnt%C3%BCleme)
+>
+> *Görsel: Ptrump16 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CT_Scan_General_Illustration.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

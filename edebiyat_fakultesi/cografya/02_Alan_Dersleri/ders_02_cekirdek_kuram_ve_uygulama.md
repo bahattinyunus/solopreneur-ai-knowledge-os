@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Topoğrafik harita](../../../assets/lessons/topographic_map.webp)
+
+> **🔎 Kavram Odağı · Topoğrafik harita** — Topoğrafik harita, yeryüzünün veya bir parçasının morfolojik yapısının belli bir ölçekte eşyükselti eğrileri yardımıyla yatay düzlem üzerinde gösterilmesiyle elde edilen harita türüdür. Haritalar üzerinde yeryüzündeki unsurlar değişik simgeler ile işaretlenmektedirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita)
+>
+> *Görsel: USGS · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topographic_map_example.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Prompt Mühendisliği** (Sınır Teknolojiler, Derin Hesaplama ve �
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![İstem mühendisliği](../../../assets/lessons/prompt_engineering.webp)
+
+> **🔎 Kavram Odağı · İstem mühendisliği** — İstem mühendisliği (İngilizce: prompt engineering); yapay zekâda, özellikle de doğal dil işlemede kullanılan bir kavramdır. İstem mühendisliğinde görevin tanımı, girdiye gömülüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0stem_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: YiVal · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Animal_Story_Generation_Example.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

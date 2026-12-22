@@ -26,6 +26,14 @@ Bu modül, **Geleneksel Çin Veteriner Hekimliği** (Klinik Sağlık, Tanı, Ted
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Veterinary acupuncture](../../../assets/lessons/veterinary_acupuncture.webp)
+
+> **🔎 Kavram Odağı · Veterinary acupuncture** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Veterinary_acupuncture)
+>
+> *Görsel: Hindawi Publishing Corporation · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acupuncture_animals.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

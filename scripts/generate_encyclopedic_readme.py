@@ -242,6 +242,7 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 | Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
 | Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
 | Çalışma Masam | [Masam →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/) | Tamamlanan dersler, devam eden bölümler, kaydedilenler, günlük seri ve ilerleme yedeği |
+| Görsel Atlas | [Atlas →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/atlas/) | Derslere yerleştirilen 1.386 kavram görseli ve kısa notlar, fakülte fakülte |
 
 `Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları, okuma süresi, yazı boyutu ayarı, **Kaydet** ve **Tamamlandı** düğmeleri vardır. İlerleme yalnızca kendi cihazınızda saklanır; **Çalışma Masam** sayfasından yedeğini indirip başka bir cihaza taşıyabilirsiniz. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
@@ -282,6 +283,7 @@ UAOS yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite 
 | **🗂️ Çalışma masam** | [Kişisel pano](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/): tamamlanan dersler, devam eden bölümler, kaydedilen dersler ve günlük seri. İlerleme hesap gerektirmez; yedek dosyasıyla cihazlar arasında taşınır. |
 | **📖 Gelişmiş ders okuyucu** | Okuma süresi ve kelime sayısı, üç kademeli yazı boyutu, kaydırma ilerleme çubuğu ve içindekilerde bulunduğunuz bölümün vurgusu. |
 | **📝 Ders notları ve haftalık hedef** | Her derse kendi notunu yaz; haftalık ders hedefi koy, 16 haftalık çalışma takvimini ve rotalardaki ilerlemeni [masada](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/) izle. Notlar ve hedef de yedeğe dahildir. |
+| **🖼️ Görsel atlas** | Her bölümün ilk dört kademesinde bir kavram görseli ve “Kavram Odağı” notu; tamamı [atlasta](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/atlas/). Künyeler: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
 | **🖨️ Yazdırma ve kısayollar** | Dersler açık zeminli, sade bir düzenle yazdırılır ya da PDF olarak kaydedilir; ← ve → tuşları kademeler arasında geçer; ana sayfada her gün başka bir **Günün bölümü** önerilir. |
 | **🔗 Bağlantı denetimi ve site haritası** | [`check_links.py`](./scripts/check_links.py) depodaki bütün Markdown dosyalarının göreli bağlantılarını doğrular; yayın akışı arama motorları için `sitemap.xml` üretir. |
 | **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |

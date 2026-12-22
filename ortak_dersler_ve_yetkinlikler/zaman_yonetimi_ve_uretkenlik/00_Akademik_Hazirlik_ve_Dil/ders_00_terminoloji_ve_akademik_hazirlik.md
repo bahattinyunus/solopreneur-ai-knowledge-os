@@ -26,6 +26,14 @@ Bu modül, **Zaman Yönetimi ve Üretkenlik** (Meta-Yetkinlikler, Bilişsel Disi
 | **Haftalık Gözden Geçirme** | Weekly Review | Tamamlananlar, sapmalar ve gelecek hafta önceliklerinin rutin denetimi. |
 | **Yetkinlik Çemberi** | Circle of Competence | Gerçekten bilinen ile tahmin edilen arasındaki sınırı dürüstçe çizme. |
 
+<!-- uaos:gorsel -->
+![Zaman yönetimi](../../../assets/lessons/time_management.webp)
+
+> **🔎 Kavram Odağı · Zaman yönetimi** — Zaman yönetimi; üreticiliği ve verimliliği artırmak amaçlı olarak, belirli aktiviteler üzerinde harcanan zamanı bilinçli bir şekilde kontrol etme yöntemidir. Zaman yönetimi, belirli görevleri, projeleri bitirirken kullanılan çeşitli beceriler, araçlar ve teknikler ile desteklenebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Zaman_y%C3%B6netimi)
+>
+> *Görsel: The Atlantic · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

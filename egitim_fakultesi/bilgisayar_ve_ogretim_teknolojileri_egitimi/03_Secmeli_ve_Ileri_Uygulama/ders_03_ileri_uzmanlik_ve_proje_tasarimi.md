@@ -17,6 +17,14 @@
 | **Eğitim Veri Madenciliği (EDM)** | LMS loglarından erken dönem bırakma (*dropout*) risk tahmini | `pandas`, `scikit-learn`, `SHAP` | Açıklanabilir erken uyarı panosu |
 | **Erişilebilir Mobil Öğrenme** | Düşük bant genişliğinde çalışan, ekran okuyucu uyumlu çevrimdışı PWA | `PWA`, `IndexedDB`, `WCAG 2.2 AA` | Çevrimdışı erişilebilir öğrenme modülü |
 
+<!-- uaos:gorsel -->
+![Bilgisayar laboratuvarı](../../../assets/lessons/computer_lab.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar laboratuvarı** — Bilgisayar laboratuvarı, kütüphaneler, okullar, hükümet binaları, fen laboratuvarları, toplum merkezleri gibi kamuya açık alanlarda yer alan bir odanın internete bağlı bilgisayarlarla dekore edilerek, kişilerin bilgisayar üzerinden çalışma ve işlem yapmalarını sağlayan odalardır. Bu odalar İnternet kafelerden farklıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_laboratuvar%C4%B1)
+>
+> *Görsel: PurchY0 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Contemporary_Computer_Lab.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Eğitim Teknolojisi Araç Yığını

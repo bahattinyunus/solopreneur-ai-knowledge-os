@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Gübre](../../../assets/lessons/fertilizer.webp)
+
+> **🔎 Kavram Odağı · Gübre** — Gübre, bitkinin beslenmesinde gerekli olan kimyasal elementleri sağlamak için toprağa ilave edilen herhangi bir madde. Organik gübre, kümes gübresi, hayvan gübresi, solucan gübresi, kompost, torf, üre, guano gibi türleri bulunuyor. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%BCbre)
+>
+> *Görsel: Alandmanson · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manure_spreading_Hlokozi_2007_11_29.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

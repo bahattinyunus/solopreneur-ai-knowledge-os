@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yönlendirici](../../assets/lessons/router_computing.webp)](https://tr.wikipedia.org/wiki/Y%C3%B6nlendirici) | [![Ağ anahtarı](../../assets/lessons/network_switch.webp)](https://tr.wikipedia.org/wiki/A%C4%9F_anahtar%C4%B1) | [![OSI modeli](../../assets/lessons/osi_model.webp)](https://tr.wikipedia.org/wiki/OSI_modeli) | [![Ethernet](../../assets/lessons/ethernet.webp)](https://tr.wikipedia.org/wiki/Ethernet) |
+| :---: | :---: | :---: | :---: |
+| **Yönlendirici** | **Ağ anahtarı** | **OSI modeli** | **Ethernet** |
+<!-- /uaos:atlas -->

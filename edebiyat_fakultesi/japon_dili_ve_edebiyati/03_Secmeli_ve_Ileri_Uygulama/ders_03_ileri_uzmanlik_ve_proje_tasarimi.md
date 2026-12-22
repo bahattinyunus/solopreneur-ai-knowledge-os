@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Matsuo Bashō](../../../assets/lessons/matsuo_basho.webp)
+
+> **🔎 Kavram Odağı · Matsuo Bashō** — Matsuo Bashō ba.ɕoː, 1644 – 28 Kasım 1694), doğum adıyla Matsuo Kinsaku (松尾 金作), daha sonra Matsuo Chūemon Munefusa (松尾 忠右衛門 宗房) olarak bilinen Japonya'nın Edo dönemininndeki en ünlü Japon şairlerinden biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Matsuo_Bash%C5%8D)
+>
+> *Görsel: Morikawa Kyoriku (1656-1715) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basho_by_Morikawa_Kyoriku_(1656-1715).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

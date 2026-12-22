@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Demiryolu hattı](../../../assets/lessons/railway_track.webp)
+
+> **🔎 Kavram Odağı · Demiryolu hattı** — Demiryolu hattı, raylar, bağlantı elemanları, traversler ve balast ile alttaki alt kattan oluşan bir yapıdır. Demiryolu hattı, raylı taşıtların tekerlekleri üzerinde dönebilecekleri güvenilir bir yüzey sağlayarak hareket etmesini sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1)
+>
+> *Görsel: Australian National Railways Commission employee · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Australian_National_Railways_track_with_concrete_sleepers.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

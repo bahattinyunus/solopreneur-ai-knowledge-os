@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Energy management](../../assets/lessons/energy_management.webp)](https://en.wikipedia.org/wiki/Energy_management) | [![Elektrik şebekesi](../../assets/lessons/electrical_grid.webp)](https://tr.wikipedia.org/wiki/Elektrik_%C5%9Febekesi) | [![Akıllı sayaç](../../assets/lessons/smart_meter.webp)](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7) | [![Elektrik santrali](../../assets/lessons/power_station.webp)](https://tr.wikipedia.org/wiki/Elektrik_santrali) |
+| :---: | :---: | :---: | :---: |
+| **Energy management** | **Elektrik şebekesi** | **Akıllı sayaç** | **Elektrik santrali** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Asansör Teknolojisi** (Uygulamalı Teknik Bilimler, Otomasyon ve E
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Asansör](../../../assets/lessons/elevator.webp)
+
+> **🔎 Kavram Odağı · Asansör** — Asansör, dikey olarak yük ve insan taşımada kullanılan bir araçtır. Daha yüksek ve derin yapıların yapılmasıyla, insanların ve yüklerin üst ve alt katlara ulaşabilmesi ihtiyacı asansörleri zorunlu kılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asans%C3%B6r)
+>
+> *Görsel: Another Believer · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

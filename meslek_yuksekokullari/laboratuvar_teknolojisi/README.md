@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Laboratuvar](../../assets/lessons/laboratory.webp)](https://tr.wikipedia.org/wiki/Laboratuvar) | [![Santrifüj](../../assets/lessons/centrifuge.webp)](https://tr.wikipedia.org/wiki/Santrif%C3%BCj) | [![Pipette](../../assets/lessons/pipette.webp)](https://en.wikipedia.org/wiki/Pipette) | [![Spektrofotometri](../../assets/lessons/spectrophotometry.webp)](https://tr.wikipedia.org/wiki/Spektrofotometri) |
+| :---: | :---: | :---: | :---: |
+| **Laboratuvar** | **Santrifüj** | **Pipette** | **Spektrofotometri** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Aşçılık** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Şef](../../../assets/lessons/chef.webp)
+
+> **🔎 Kavram Odağı · Şef** — Şef, genellikle belirli bir mutfağa odaklanan, yemek hazırlamanın tüm yönlerinde uzman, eğitimli, profesyonel bir aşçı ve esnaftır. "Şef" kelimesi, bir mutfağın yöneticisi olan chef de cuisine, teriminden türetilmiştir. Şefler, bir kurumdan resmi eğitim almanın yanı sıra deneyimli bir şefle çıraklık yaparak da şef olabilirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eef_%28a%C5%9F%C3%A7%C4%B1%29)
+>
+> *Görsel: Augustin Théodule Ribot · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ribot_Theodule_The_Cook_And_The_Cat-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

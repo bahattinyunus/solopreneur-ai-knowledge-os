@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Pantograf](../../../assets/lessons/pantograph_transport.webp)
+
+> **🔎 Kavram Odağı · Pantograf** — Pantograf, bir elektrikli tren, tramvay veya troleybüs çatısına monte edilen, üst katener telle temas yoluyla elektrik enerjisi toplamak için kullanılan bir cihazdır. Genellikle tek bir tel kullanılır ve geri dönüş akımı parça boyunca akmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pantograf_%28ula%C5%9F%C4%B1m%29)
+>
+> *Görsel: Audrius Meskauskas (Audriusa) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schynige_Platte_diamond_pantograph.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

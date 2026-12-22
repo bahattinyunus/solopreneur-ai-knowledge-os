@@ -26,6 +26,14 @@ Bu modül, **Bitki Koruma** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Tekno
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Fitopatoloji](../../../assets/lessons/plant_pathology.webp)
+
+> **🔎 Kavram Odağı · Fitopatoloji** — Fitopatoloji (İngilizce: phytopathology) bitki hastalıkları ile ilgilenen bilim dalı. Phytos (bitki) ve Pathology (hastalık bilimi) kelimelerinden oluşmaktadır. Bitkilerde hastalığa neden olan faktörleri, oluşumunu, etmenlerini, bitkilerin birbirleri ile ilişkilerini, koruma ve tedavi yöntemlerini araştırır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fitopatoloji)
+>
+> *Görsel: USDAgov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8411846933).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

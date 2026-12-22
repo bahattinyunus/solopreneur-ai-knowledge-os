@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Betonarme](../../../assets/lessons/reinforced_concrete.webp)
+
+> **🔎 Kavram Odağı · Betonarme** — Betonarme, betonun çelik (donatı) kullanılarak güçlendirilmesiyle imal edilen yapı malzemesinin ismidir. Türkçeye Fransızcadan geçmiş bir mühendislik terimidir. Kelimenin Fransızca orijinali olan 'béton armé' kelimesi güçlendirilmiş beton anlamındadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Betonarme)
+>
+> *Görsel: Photos: Benutzer:Störfix. Combination: Florian.Arnd · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Talbruecke-Bruenn_2005-08-04.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

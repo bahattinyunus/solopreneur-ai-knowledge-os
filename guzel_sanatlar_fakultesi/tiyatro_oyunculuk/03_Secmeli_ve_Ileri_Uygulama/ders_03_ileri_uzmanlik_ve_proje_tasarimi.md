@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Antik Yunan tiyatrosu](../../../assets/lessons/theatre_of_ancient_greece.webp)
+
+> **🔎 Kavram Odağı · Antik Yunan tiyatrosu** — Yunan tiyatrosu veya Yunan draması MÖ 550 ile MÖ 220 arasında antik Yunanistan'da gelişen bir tiyatro geleneğidir. Bu çağ esnasında Yunanistan'ın siyasal ve askerî gücü olan Atina, antik Yunan tiyatrosunun da merkeziydi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Antik_Yunan_tiyatrosu)
+>
+> *Görsel: Anonymous (Greece)Unknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Greek_-_Actor_-_Walters_541067.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

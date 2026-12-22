@@ -26,6 +26,14 @@ Bu modül, **Antrenörlük Eğitimi** (Spor Bilimleri, Turizm, Konaklama ve Gast
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Antrenör](../../../assets/lessons/coach_sport.webp)
+
+> **🔎 Kavram Odağı · Antrenör** — Antrenör (Fransızca; entraîneur kelimesinden gelir), sporcunun başarısı için spor becerileri ve strateji ile gelişimini sağlayan kişidir. Boks, futbol, basketbol, atletizm gibi branşlarda oyuncuları yapılacak müsabakalara ve turnuvalara hazırlayan kimsedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Antren%C3%B6r)
+>
+> *Görsel: keithallison · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torre_and_coaches.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sümerler](../../assets/lessons/sumer.webp)](https://tr.wikipedia.org/wiki/S%C3%BCmerler) | [![Çivi yazısı](../../assets/lessons/cuneiform.webp)](https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1) | [![Ur Zigguratı](../../assets/lessons/ziggurat_of_ur.webp)](https://tr.wikipedia.org/wiki/Ur_Ziggurat%C4%B1) | [![Gılgamış Destanı](../../assets/lessons/epic_of_gilgamesh.webp)](https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F_Destan%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Sümerler** | **Çivi yazısı** | **Ur Zigguratı** | **Gılgamış Destanı** |
+<!-- /uaos:atlas -->

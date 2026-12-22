@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Trafik ışığı](../../../assets/lessons/traffic_light.webp)
+
+> **🔎 Kavram Odağı · Trafik ışığı** — Trafik ışığı ya da trafik lambası, yol bağlantılarında, kavşaklarda, yaya geçitlerinde ve trafiğin kontrol edilmesi gereken diğer yerlerde bulunan trafik düzenleme aracı. İlk trafik ışığı 1868'de Londra'ya konmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Trafik_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Unisouth · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

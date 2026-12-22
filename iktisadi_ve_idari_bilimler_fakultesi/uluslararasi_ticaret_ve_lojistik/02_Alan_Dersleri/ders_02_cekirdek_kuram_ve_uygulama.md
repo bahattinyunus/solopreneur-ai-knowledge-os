@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Kargo gemisi](../../../assets/lessons/cargo_ship.webp)
+
+> **🔎 Kavram Odağı · Kargo gemisi** — Kargo gemisi veya şilep, bir limandan başka bir limana kargo, mal veya malzeme taşıyan herhangi bir gemi veya tekne türüdür. Binlerce kargo taşıyıcısı her yıl dünyanın deniz ve okyanuslarında sefer yapmaktadır; Uluslararası ticaret hacmini genişletmektedirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kargo_gemisi)
+>
+> *Görsel: Luis Alfredo Romero · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cargo_Ship_Puerto_Cortes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

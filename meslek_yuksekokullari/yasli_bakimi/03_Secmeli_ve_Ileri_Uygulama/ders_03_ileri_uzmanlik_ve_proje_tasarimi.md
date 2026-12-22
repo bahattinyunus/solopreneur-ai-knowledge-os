@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Yaşlılık hekimliği](../../../assets/lessons/geriatrics.webp)
+
+> **🔎 Kavram Odağı · Yaşlılık hekimliği** — Yaşlılık hekimliği ya da geriatri hekimliği, yaşlılık dönemindeki sağlık sorunları ve bu sorunların tedavileriyle ilgilenen tıp dalıdır. Yaşlanma, canlı molekül, hücre, doku, organ ve sistemlerinde zamanın ilerlemesinde ortaya çıkan, geriye dönüşü olmayan yapısal ve işlevsel değişikliklerin tümüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ya%C5%9Fl%C4%B1l%C4%B1k_hekimli%C4%9Fi)
+>
+> *Görsel: I Craig from Glasgow, Scotland · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nurse_in_geriatry.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

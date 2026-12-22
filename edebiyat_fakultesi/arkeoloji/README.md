@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Arkeoloji](../../assets/lessons/archaeology.webp)](https://tr.wikipedia.org/wiki/Arkeoloji) | [![Göbeklitepe](../../assets/lessons/gobekli_tepe.webp)](https://tr.wikipedia.org/wiki/G%C3%B6beklitepe) | [![Arkeolojik kazı](../../assets/lessons/excavation_archaeology.webp)](https://tr.wikipedia.org/wiki/Arkeolojik_kaz%C4%B1) | [![Troya](../../assets/lessons/troy.webp)](https://tr.wikipedia.org/wiki/Troya) |
+| :---: | :---: | :---: | :---: |
+| **Arkeoloji** | **Göbeklitepe** | **Arkeolojik kazı** | **Troya** |
+<!-- /uaos:atlas -->

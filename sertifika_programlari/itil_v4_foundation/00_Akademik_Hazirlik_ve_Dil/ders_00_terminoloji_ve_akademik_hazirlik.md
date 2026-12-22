@@ -26,6 +26,14 @@ Bu modül, **ITIL v4 Foundation** (ITIL v4 Foundation — BT Hizmet Yönetimi ve
 | **Uyumluluk Denetimi** | Compliance Audit | Sistemlerin politika ve düzenleyici kurallarla doğrulanması. |
 | **Performans Tabanlı Soru** | PBQ / Lab | Teorik şık yerine canlı senaryo yapılandırması isteyen sınav bölümü. |
 
+<!-- uaos:gorsel -->
+![Bilgi Teknolojisi Altyapı Kütüphanesi](../../../assets/lessons/itil.webp)
+
+> **🔎 Kavram Odağı · Bilgi Teknolojisi Altyapı Kütüphanesi** — ITIL, Information Technology Infrastructure Library sözcüklerinin ilk harflerinde oluşmuş bir kısaltmadır ve Bilgi Teknolojisi Altyapı Kütüphanesi olarak adlandırılır. ITIL, BT servislerini eksiksiz ve en iyi kalitede yönetmek üzere geliştirilmiş servis yönetim metodolojisidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgi_Teknolojisi_Altyap%C4%B1_K%C3%BCt%C3%BCphanesi)
+>
+> *Görsel: HBEL · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Management_du_cycle_de_vie_d%27ITIL.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

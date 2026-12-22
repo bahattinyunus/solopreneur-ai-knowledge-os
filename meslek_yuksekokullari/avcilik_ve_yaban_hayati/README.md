@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Wildlife management](../../assets/lessons/wildlife_management.webp)](https://en.wikipedia.org/wiki/Wildlife_management) | [![Vahşi yaşam](../../assets/lessons/wildlife.webp)](https://tr.wikipedia.org/wiki/Vah%C5%9Fi_ya%C5%9Fam) | [![Fotokapan](../../assets/lessons/camera_trap.webp)](https://tr.wikipedia.org/wiki/Fotokapan) | [![Kızıl geyik](../../assets/lessons/red_deer.webp)](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l_geyik) |
+| :---: | :---: | :---: | :---: |
+| **Wildlife management** | **Vahşi yaşam** | **Fotokapan** | **Kızıl geyik** |
+<!-- /uaos:atlas -->

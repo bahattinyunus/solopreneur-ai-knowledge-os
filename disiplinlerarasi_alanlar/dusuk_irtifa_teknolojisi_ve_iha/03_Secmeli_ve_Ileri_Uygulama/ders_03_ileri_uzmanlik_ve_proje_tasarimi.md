@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Yapısal & Kompozit** | Karbon fiber kabuklar, aeroelastik kuyruk ve hasar toleransı | Hafifletilmiş yapı testi |
 | **Uzay Görev & İtki** | Küçük uydu (CubeSat), elektrikli itki ve yörünge planlama | Tam sistem bütçeli görev dosyası |
 
+<!-- uaos:gorsel -->
+![EVTOL](../../../assets/lessons/evtol.webp)
+
+> **🔎 Kavram Odağı · EVTOL** — eVTOL, çeşitli VTOL (dikey kalkış ve iniş) uçaklarıdır. İlk eVTOL uçağı konsepti, 2009 yılında NASA Puffin konseptinin videosunun yayınlanmasıyla ortaya çıktı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/EVTOL)
+>
+> *Görsel: Harlan Huntington · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emerging_Technologies_Integrated_Test_Force_Takes_Delivery_of_First_eVTOL_Aircraft_(2003314784).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

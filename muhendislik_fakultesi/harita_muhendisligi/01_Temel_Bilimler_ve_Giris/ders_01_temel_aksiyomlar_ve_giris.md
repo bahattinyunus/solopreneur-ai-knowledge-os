@@ -15,6 +15,14 @@ Bu modül, **Harita Mühendisliği** disiplinini ayakta tutan temel aksiyomları
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Takeometre](../../../assets/lessons/total_station.webp)
+
+> **🔎 Kavram Odağı · Takeometre** — Takeometre (Fransızca: tachéomètre), bir arazinin yüzölçümünü bulup planını yapmaya yarayan, saniye hassasiyetinde, yatay veya dikey açı ölçümleri yapan ve mesafe ölçer sistemi sayesinde xyz koordinat ölçümü yapabilen ölçü aleti. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Takeometre)
+>
+> *Görsel: Harri Blomberg · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS-m%C3%A4tning_p%C3%A5_j%C3%A4rn%C3%A5ldersboplats_i_Ytterby_sn,_Bohusl%C3%A4n,_den_28_april_2006._Bild_1.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

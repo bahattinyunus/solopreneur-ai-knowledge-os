@@ -19,6 +19,14 @@ Kademe 03, çekirdek lisans altyapısını tamamlayan öğrenciyi modern araşt�
 | **Diferansiyel Geometri ve Riemann Manifoldları** | Tensör alanları, Levi-Civita bağlantısı, eğrilik tensörleri | Çok Değişkenli Analiz, Topoloji, Lineer Cebir | Genel Görelilik, Ricci Akışı, Geometrik Derin Öğrenme |
 | **Biçimsel Doğrulama ve Kategori Kuramı** | Bağımlı tip kuramı (Martin-Löf), funktorlar, topoi | Soyut Cebir, Matematiksel Mantık | Lean 4 / Coq ile Teorem İspatı, Güvenli Yazılım Doğrulama |
 
+<!-- uaos:gorsel -->
+![Öklid'in Elementleri](../../../assets/lessons/euclid_s_elements.webp)
+
+> **🔎 Kavram Odağı · Öklid'in Elementleri** — Öklid'in Elementleri (bazen: Elementler, Yunanca: Stoicheia) İskenderiyeli Antik Yunan Öklid'e (MÖ. 325–MÖ. 265) atfedilmiş 13 geometri kitabı bütünüdür. Öklid'in Elementler'i, tanımlar, aksiyomlar, önermeler ve bu önermelerin ispatlarından oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%96klid%27in_Elementleri)
+>
+> *Görsel: University of Pennsylvania Museum of Archaeology and Anthropology · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P.Penn._Museum_inv._E02748_Euclid%27s_Elements_2.5.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Örnek İleri Kuramsal Yapı: Itô Lemması ve Sobolev Uzayları

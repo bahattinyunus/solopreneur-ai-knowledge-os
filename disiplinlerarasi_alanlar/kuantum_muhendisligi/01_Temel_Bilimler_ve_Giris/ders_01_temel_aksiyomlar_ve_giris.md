@@ -12,6 +12,14 @@
 
 Bu modül, kuantum mühendisliğinin dört temel fiziksel postulatını eksiksiz matematiksel biçimselliğiyle sunar. Saf durum vektörleri, Bloch küresi geometrisi, üniter zaman evrimi (Schrödinger denklemi), Born ölçüm kuralı ve açık/karışık sistemler için yoğunluk matrisi formalizmi bu kademenin çekirdeğini oluşturur.
 
+<!-- uaos:gorsel -->
+![Kübit](../../../assets/lessons/qubit.webp)
+
+> **🔎 Kavram Odağı · Kübit** — Kübit (kuantum biti), kuantum hesaplamada kuantum bilgisinin temel birimidir. Klasik bilgisayarlardaki ikili bitin (0 veya 1), kuantum bilgisayarlarındaki karşılığıdır. Bir kübit, iki durumlu (veya iki seviyeli) bir kuantum mekanik sistemdir ve kuantum mekaniğinin özelliklerini gösteren en basit kuantum sistemlerinden biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BCbit)
+>
+> *Görsel: Clemens Adolphs · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simple_qubits.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 🏛️ Kuantum Mekaniğinin Dört Çekirdek Postulatı

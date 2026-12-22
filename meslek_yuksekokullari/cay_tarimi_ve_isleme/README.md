@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Çay](../../assets/lessons/tea_plantation.webp)](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29) | [![Tea processing](../../assets/lessons/tea_processing.webp)](https://en.wikipedia.org/wiki/Tea_processing) | [![Çay](../../assets/lessons/tea.webp)](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29) | [![Siyah çay](../../assets/lessons/black_tea.webp)](https://tr.wikipedia.org/wiki/Siyah_%C3%A7ay) |
+| :---: | :---: | :---: | :---: |
+| **Çay** | **Tea processing** | **Çay** | **Siyah çay** |
+<!-- /uaos:atlas -->

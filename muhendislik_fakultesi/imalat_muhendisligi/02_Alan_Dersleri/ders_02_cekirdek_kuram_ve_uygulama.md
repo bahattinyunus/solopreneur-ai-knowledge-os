@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Torna tezgâhı](../../../assets/lessons/lathe.webp)
+
+> **🔎 Kavram Odağı · Torna tezgâhı** — Torna, (en. lathe) kendi ekseni etrafında dönmekte olan metal bir iş parçası üzerinden doğrusal hareket eden bir kesici takım yardımıyla talaş kaldırma işlemine tornalama, bu işin yapıldığı tezgâha ise torna tezgâhı veya kısaca torna denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Torna_tezg%C3%A2h%C4%B1)
+>
+> *Görsel: Glenn McKechnie · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HwacheonCentreLathe_460x1000.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Dijital ikiz](../../../assets/lessons/digital_twin.webp)
+
+> **🔎 Kavram Odağı · Dijital ikiz** — Dijital ikiz, gerçek dünya nesnelerinin, süreçlerinin veya sistemlerinin sanal bir simülasyonunu temsil eden bir dijital modeldir. İkizler, fiziksel nesnenin özelliklerini, performansını ve davranışını taklit ederek, gerçek zamanlı olarak analiz, tahmin ve optimizasyon sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dijital_ikiz)
+>
+> *Görsel: SumitAwinash · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oil_rig_Jan_23.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

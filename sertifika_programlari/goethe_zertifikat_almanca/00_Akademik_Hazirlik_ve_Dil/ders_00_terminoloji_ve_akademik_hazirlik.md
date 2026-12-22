@@ -26,6 +26,14 @@ Bu modül, **Goethe-Zertifikat Almanca** (Goethe-Zertifikat Almanca (A1–C2) Ye
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Almanca](../../../assets/lessons/german_language.webp)
+
+> **🔎 Kavram Odağı · Almanca** — Almanca, Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir. Avrupa Birliği'nin resmî dillerinden biri ve en çok konuşulanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Almanca)
+>
+> *Görsel: 37ophiuchi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legal_status_of_German_in_the_world.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

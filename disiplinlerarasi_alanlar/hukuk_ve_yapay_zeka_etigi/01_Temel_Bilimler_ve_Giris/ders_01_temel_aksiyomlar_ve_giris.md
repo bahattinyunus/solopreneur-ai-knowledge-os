@@ -15,6 +15,14 @@ Bu modül, **Hukuk ve Yapay Zeka Etiği** disiplinini ayakta tutan temel aksiyom
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Otonom araba](../../../assets/lessons/self_driving_car.webp)
+
+> **🔎 Kavram Odağı · Otonom araba** — Otonom araba bilinen diğer adlarıyla robot araba, sürücüsüz araba, çevresini algılayabilen ve çok az insan girdisi veya hiç girdi olmadan hareket edebilen bir otomobil türüdür. Otomotiv ve bilgi teknolojisi şirketlerinin birge çabaları ve ortak girişimleri ile geliştirildi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Otonom_araba)
+>
+> *Görsel: Phillip Pessar · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

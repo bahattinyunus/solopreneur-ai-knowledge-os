@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sığır](../../assets/lessons/cattle.webp)](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) | [![Süt çiftliği](../../assets/lessons/dairy_farming.webp)](https://tr.wikipedia.org/wiki/S%C3%BCt_%C3%A7iftli%C4%9Fi) | [![Siyah alaca](../../assets/lessons/holstein_friesian.webp)](https://tr.wikipedia.org/wiki/Siyah_alaca) | [![Etçi sığır](../../assets/lessons/beef_cattle.webp)](https://tr.wikipedia.org/wiki/Et%C3%A7i_s%C4%B1%C4%9F%C4%B1r) |
+| :---: | :---: | :---: | :---: |
+| **Sığır** | **Süt çiftliği** | **Siyah alaca** | **Etçi sığır** |
+<!-- /uaos:atlas -->

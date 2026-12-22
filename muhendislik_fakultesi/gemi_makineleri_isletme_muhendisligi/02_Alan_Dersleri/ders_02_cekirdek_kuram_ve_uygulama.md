@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Dizel motor](../../../assets/lessons/diesel_engine.webp)
+
+> **🔎 Kavram Odağı · Dizel motor** — Dizel motor, içten yanmalı bir motor tipidir. Daha özel bir tanımla, dizel motor oksijen içeren bir gazın (genellikle bu atmosferik havadır) sıkıştırılarak yüksek basınç ve sıcaklığa ulaşması ve silindir içine püskürtülen yakıtın bu sayede alev alması ve patlaması prensibi ile çalışan bir motordur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dizel_motor)
+>
+> *Görsel: High Contrast · CC BY 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAN_TGX_V8_engine.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Diz](../../../assets/lessons/knee.webp)
+
+> **🔎 Kavram Odağı · Diz** — Diz, uyluk kemiği (femur) ile kaval kemiği (tibia) arasındaki menteşe biçimli bir eklemdir. Eklem iç ve dış olmak üzere iki bölümlüdür. Eklem ön taraftan diz kapağı ile korunur. Eklem içindeki tüm kemik yüzeyler eklem kıkırdağı ile örtülmüştür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Diz)
+>
+> *Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_knees.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

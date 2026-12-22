@@ -21,6 +21,14 @@ Katı mekaniği, termodinamik, akışkanlar mekaniği, malzeme seçimi ve imalat
 | 11–12 | Makine Elemanları ve İmalat | Dişliler, rulmanlar, cıvata bağlantıları, talaşlı/eklemeli imalat | Güç aktarım kutusu tasarımı |
 | 13–14 | Titreşim, Kontrol ve FEA/CFD | Modal analiz, sönüm, yakınsama testi ve tasarım doğrulama | Doğrulanmış bitirme simülasyonu |
 
+<!-- uaos:gorsel -->
+![Çarpışma testi](../../../assets/lessons/crash_test.webp)
+
+> **🔎 Kavram Odağı · Çarpışma testi** — Çarpışma testi, yıkıcı bir test biçimi ve ürün testi türüdür. Otomobil güvenliği için önemli testtir. Genellikle çeşitli nakliye modları için çarpışmaya dayanıklılık ve çarpışma uyumluluğunda güvenli tasarım standartlarını sağlamak için gerçekleştirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Fma_testi)
+>
+> *Görsel: NASA photo (ID: EC84-31805) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CID_Array.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Mutfak](../../../assets/lessons/kitchen.webp)
+
+> **🔎 Kavram Odağı · Mutfak** — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır. Modern mutfak tipik olarak; set üstü ocak, fırın, mikrodalga fırın gibi pişirme aletlerine sahiptir. Bulaşık yıkamak gibi işleri yapabilmek için bir evyesi vardır. Modern mutfaklarda genellikle bulaşık makinesi de bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mutfak)
+>
+> *Görsel: RadioFan (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

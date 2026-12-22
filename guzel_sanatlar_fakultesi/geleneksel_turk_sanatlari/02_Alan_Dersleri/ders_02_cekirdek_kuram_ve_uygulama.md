@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Hüsn-i hat](../../../assets/lessons/islamic_calligraphy.webp)
+
+> **🔎 Kavram Odağı · Hüsn-i hat** — Hüsn-i hat, Arap harfleri çevresinde oluşmuş güzel yazı sanatıdır. "İnce, uzun, doğru yol, birçok noktanın birbirine bitişerek sıralanmasından meydana gelen çizgi, çizgiye benzeyen şeyler ve yazı" anlamlarına gelen hat; İslam kültüründe "yazı" ve "güzel yazı" (hüsn-i hat, hüsnü'l hat, el-hattu'l hasen) manalarında… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/H%C3%BCsn-i_hat)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Folios_1b-2a_from_Part_15_of_a_30-part_Qur%E2%80%99an_copied_by_Ya%27qut_al-Musta%27simi_in_Baghdad_1282-1283_AD_(681_AH)_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

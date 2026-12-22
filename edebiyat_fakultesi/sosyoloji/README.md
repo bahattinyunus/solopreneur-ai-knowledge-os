@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sosyoloji](../../assets/lessons/sociology.webp)](https://tr.wikipedia.org/wiki/Sosyoloji) | [![Émile Durkheim](../../assets/lessons/emile_durkheim.webp)](https://tr.wikipedia.org/wiki/%C3%89mile_Durkheim) | [![Max Weber](../../assets/lessons/max_weber.webp)](https://tr.wikipedia.org/wiki/Max_Weber) | [![Sosyal ağ](../../assets/lessons/social_network.webp)](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) |
+| :---: | :---: | :---: | :---: |
+| **Sosyoloji** | **Émile Durkheim** | **Max Weber** | **Sosyal ağ** |
+<!-- /uaos:atlas -->

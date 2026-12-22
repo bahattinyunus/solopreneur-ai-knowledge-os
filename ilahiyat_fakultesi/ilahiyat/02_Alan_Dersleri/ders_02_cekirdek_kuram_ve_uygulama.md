@@ -20,6 +20,14 @@
 | **11–12** | Tasavvuf & Ahlak | Zühd dönemi, vahdet-i vücûd (İbnü’l-Arabî), nefs mertebeleri, fütüvvet | Kavram haritası ve metin şerhi |
 | **13–14** | Dinler Tarihi & Mantık | Semavî ve Doğu dinleri; Müteahhirîn zamansal-kiplik (modal) mantık | Biçimsel kiplik mantığı deneyi |
 
+<!-- uaos:gorsel -->
+![Süleymaniye Camii](../../../assets/lessons/suleymaniye_mosque.webp)
+
+> **🔎 Kavram Odağı · Süleymaniye Camii** — Süleymaniye Camii, İstanbul'un üçüncü tepesi üzerinde yer alan ve Osmanlı döneminden kalan bir camidir. Kanûnî Sultan Süleyman'ın (h. 1520-1566) emriyle inşa edilen cami, imparatorluğun baş mimarı Mimar Sinan tarafından tasarlanmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/S%C3%BCleymaniye_Camii)
+>
+> *Görsel: Hunanuk · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Çerçeve: Kiplik Mantığı ve Fıkhî Delâlet Hiyerarşisi

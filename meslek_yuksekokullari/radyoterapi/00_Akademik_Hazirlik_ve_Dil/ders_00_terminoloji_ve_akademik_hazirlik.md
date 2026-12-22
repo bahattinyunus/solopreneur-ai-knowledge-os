@@ -26,6 +26,14 @@ Bu modül, **Radyoterapi** (Uygulamalı Sağlık Hizmetleri ve Klinik Teknikerli
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Radyoterapi](../../../assets/lessons/radiation_therapy.webp)
+
+> **🔎 Kavram Odağı · Radyoterapi** — Radyoterapi, iyonlaştırıcı ışın kullanarak kanser hastalığının tedavisidir. Hedef, tümör dokusunu komşu sağlıklı dokuları koruyarak yok edilmesidir. Bu konu ile ilgili anabilim dalına Radyasyon Onkolojisi adı verilir. İyonlaştırıcı ışınların biyolojik etkilerini Radyobiyoloji bilim dalı inceler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Radyoterapi)
+>
+> *Görsel: Dina Wakulchik from Indianapolis, Indiana, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiation_therapy.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

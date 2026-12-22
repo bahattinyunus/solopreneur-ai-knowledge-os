@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Odyoloji](../../assets/lessons/audiology.webp)](https://tr.wikipedia.org/wiki/Odyoloji) | [![Kulak](../../assets/lessons/ear.webp)](https://tr.wikipedia.org/wiki/Kulak) | [![Audiogram](../../assets/lessons/audiogram.webp)](https://en.wikipedia.org/wiki/Audiogram) | [![Kohlear implant](../../assets/lessons/cochlear_implant.webp)](https://tr.wikipedia.org/wiki/Kohlear_implant) |
+| :---: | :---: | :---: | :---: |
+| **Odyoloji** | **Kulak** | **Audiogram** | **Kohlear implant** |
+<!-- /uaos:atlas -->

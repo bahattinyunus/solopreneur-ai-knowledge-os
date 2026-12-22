@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Dolaşım sistemi](../../../assets/lessons/circulatory_system.webp)
+
+> **🔎 Kavram Odağı · Dolaşım sistemi** — Dolaşım sistemi veya kardiyovasküler sistem maddelerin vücuttaki dolaşımını sağlayan organ sistemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi)
+>
+> *Görsel: LadyofHats, Mariana Ruiz Villarreal · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Circulatory_System_en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

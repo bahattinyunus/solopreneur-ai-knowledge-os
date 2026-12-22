@@ -26,6 +26,14 @@ Bu modül, **Komuta Kontrol ve Strateji** (Hukuk, Siyaset, Uluslararası İlişk
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Komuta ve kontrol](../../../assets/lessons/command_and_control.webp)
+
+> **🔎 Kavram Odağı · Komuta ve kontrol** — Komuta ve kontrol, askerî bir örgütte görevlerin yerine getirilmesi için görevlendirilen kuvvetlerin bir komutan tarafından emir ve talimatların verilmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Komuta_ve_kontrol)
+>
+> *Görsel: U.S. Navy Photo by Photographer's Mate Airman Inez Lawson. (RELEASED) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CIC-USS-CarlVinson-2001.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

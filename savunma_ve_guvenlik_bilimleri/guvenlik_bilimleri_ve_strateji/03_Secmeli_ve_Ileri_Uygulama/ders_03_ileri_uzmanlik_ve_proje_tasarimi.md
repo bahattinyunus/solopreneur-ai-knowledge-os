@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![NATO](../../../assets/lessons/nato.webp)
+
+> **🔎 Kavram Odağı · NATO** — Kuzey Atlantik Antlaşması Örgütü veya NATO (İngilizce: North Atlantic Treaty Organization, Fransızca: Organisation du traité de l'Atlantique nord, OTAN), 4 Nisan 1949'da 12 ülke (Belçika, Kanada, Danimarka, Fransa, İzlanda, İtalya, Lüksemburg, Hollanda, Norveç, Portekiz, Birleşik Krallık ve Amerika Birleşik Devletleri)… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/NATO)
+>
+> *Görsel: Влада на Република Северна Македонија · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

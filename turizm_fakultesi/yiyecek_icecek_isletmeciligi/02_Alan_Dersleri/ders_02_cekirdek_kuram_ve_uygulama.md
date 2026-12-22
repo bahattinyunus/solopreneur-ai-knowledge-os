@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Menü](../../../assets/lessons/menu.webp)
+
+> **🔎 Kavram Odağı · Menü** — Menü; bir restoran, kafe ya da diğer yemek servisi yapılan yerlerde sunulan yemek ve içecek seçeneklerinin listesidir. Menüler, müşterilere sunulan çeşitli yemeklerin, içeceklerin ve bunların fiyatlarının yer aldığı, genellikle yazılı bir dokümandır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Men%C3%BC)
+>
+> *Görsel: Andy Li · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menu_of_Fatto_a_Mano_Pizzeria,_North_Laine_(desserts).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

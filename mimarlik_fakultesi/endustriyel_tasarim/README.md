@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Endüstriyel tasarım](../../assets/lessons/industrial_design.webp)](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m) | [![Bauhaus](../../assets/lessons/bauhaus.webp)](https://tr.wikipedia.org/wiki/Bauhaus) | [![Dieter Rams](../../assets/lessons/dieter_rams.webp)](https://tr.wikipedia.org/wiki/Dieter_Rams) | [![Sandalye](../../assets/lessons/chair.webp)](https://tr.wikipedia.org/wiki/Sandalye) |
+| :---: | :---: | :---: | :---: |
+| **Endüstriyel tasarım** | **Bauhaus** | **Dieter Rams** | **Sandalye** |
+<!-- /uaos:atlas -->

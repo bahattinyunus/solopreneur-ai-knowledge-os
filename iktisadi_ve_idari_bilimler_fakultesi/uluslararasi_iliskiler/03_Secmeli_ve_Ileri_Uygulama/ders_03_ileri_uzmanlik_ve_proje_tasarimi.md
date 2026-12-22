@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Vestfalya Antlaşması](../../../assets/lessons/peace_of_westphalia.webp)
+
+> **🔎 Kavram Odağı · Vestfalya Antlaşması** — Vestfalya Barışı iki Vestfalya şehri olan Osnabrück ve Münster şehirlerinde Ekim 1648'de imzalanan iki barış antlaşması için kullanılan genel addır. İki antlaşmanın metni de hemen hemen aynıdır ve Kutsal Roma Cermen İmparatorluğu'nun iç meselelerinden bahsetmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Vestfalya_Antla%C5%9Fmas%C4%B1)
+>
+> *Görsel: Dietmar Rabich · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Historisches_Rathaus_--_2014_--_6855.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Katener](../../assets/lessons/overhead_line.webp)](https://tr.wikipedia.org/wiki/Katener) | [![Demiryolu elektrifikasyon sistemi](../../assets/lessons/railway_electrification.webp)](https://tr.wikipedia.org/wiki/Demiryolu_elektrifikasyon_sistemi) | [![Pantograf](../../assets/lessons/pantograph_transport.webp)](https://tr.wikipedia.org/wiki/Pantograf_%28ula%C5%9F%C4%B1m%29) | [![Demiryolu sinyalizasyonu](../../assets/lessons/railway_signal.webp)](https://tr.wikipedia.org/wiki/Demiryolu_sinyalizasyonu) |
+| :---: | :---: | :---: | :---: |
+| **Katener** | **Demiryolu elektrifikasyon sistemi** | **Pantograf** | **Demiryolu sinyalizasyonu** |
+<!-- /uaos:atlas -->

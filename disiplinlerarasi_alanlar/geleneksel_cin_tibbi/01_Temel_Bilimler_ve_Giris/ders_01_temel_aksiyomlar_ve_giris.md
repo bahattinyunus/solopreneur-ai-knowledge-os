@@ -15,6 +15,14 @@ Bu modül, **Geleneksel Çin Tıbbi** disiplinini ayakta tutan temel aksiyomlar�
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Çin bitki bilimi](../../../assets/lessons/chinese_herbology.webp)
+
+> **🔎 Kavram Odağı · Çin bitki bilimi** — Çin bitki bilimi (Çince: 中药学; pinyin: zhōngyào xué), geleneksel Çin tıbbındaki tedavilerin çoğunu açıklayan geleneksel bir Çin bitkisel tedavisi teorisidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_bitki_bilimi)
+>
+> *Görsel: Vberger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_traditionnal_medecine_market_(20).JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

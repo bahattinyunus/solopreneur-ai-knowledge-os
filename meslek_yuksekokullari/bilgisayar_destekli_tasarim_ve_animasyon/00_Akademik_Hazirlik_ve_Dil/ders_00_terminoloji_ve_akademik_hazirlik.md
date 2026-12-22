@@ -26,6 +26,14 @@ Bu modül, **Bilgisayar Destekli Tasarım ve Animasyon** (Uygulamalı Teknik Bil
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Bilgisayar destekli tasarım](../../../assets/lessons/computer_aided_design.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar destekli tasarım** — Bilgisayar destekli grafik-tasarım (İngilizce: Computer-aided design, CAD), bir tasarımın oluşturulmasına, değiştirilmesine, analizine veya optimizasyonuna yardımcı olmak için kullanılan bir yazılım programı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_destekli_tasar%C4%B1m)
+>
+> *Görsel: Thorsten Hartmann · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schneckengetriebe.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

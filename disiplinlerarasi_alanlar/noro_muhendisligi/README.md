@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nöromühendislik](../../assets/lessons/neural_engineering.webp)](https://tr.wikipedia.org/wiki/N%C3%B6rom%C3%BChendislik) | [![Derin beyin stimülasyonu](../../assets/lessons/deep_brain_stimulation.webp)](https://tr.wikipedia.org/wiki/Derin_beyin_stim%C3%BClasyonu) | [![Nöroprotez](../../assets/lessons/neuroprosthetics.webp)](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) | [![İnsan beyni](../../assets/lessons/human_brain.webp)](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) |
+| :---: | :---: | :---: | :---: |
+| **Nöromühendislik** | **Derin beyin stimülasyonu** | **Nöroprotez** | **İnsan beyni** |
+<!-- /uaos:atlas -->

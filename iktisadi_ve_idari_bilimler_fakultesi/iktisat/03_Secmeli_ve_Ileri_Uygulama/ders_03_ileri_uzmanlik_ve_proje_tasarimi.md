@@ -12,6 +12,14 @@
 
 Bu ileri düzey seçmeli ve proje modülü, öğrencileri iktisadın çağdaş sınır alanlarında uzmanlaştırmayı ve gerçek veriyle ampirik bir politika modeli veya kurumsal mekanizma tasarımı geliştirmeyi amaçlar. Öğrenciler; **Davranışsal İktisat**, **Merkez Bankacılığı ve Para Politikası**, **Mekanizma Tasarımı ve Piyasa Mühendisliği** veya **Kalkınma ve Kurumsal İktisat** hatlarından birinde bitirme projesi yürütür.
 
+<!-- uaos:gorsel -->
+![New York Menkul Kıymetler Borsası](../../../assets/lessons/new_york_stock_exchange.webp)
+
+> **🔎 Kavram Odağı · New York Menkul Kıymetler Borsası** — New York Menkul Kıymetler Borsası (İngilizce: New York Stock Exchange; NYSE), Amerika Birleşik Devletleri, New York City, Aşağı Manhattan, 11 Wall Street'te bulunan menkul kıymet borsasıdır. Kasım 2010'da Dünyanın en büyük borsalarının Market capları \$13.39 trilyon değeri bulan hisseye sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/New_York_Menkul_K%C4%B1ymetler_Borsas%C4%B1)
+>
+> *Görsel: Jeffrey Zeldman from Manhattan, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 🧭 İleri Uzmanlık Hatları ve Karşılaştırmalı Matris

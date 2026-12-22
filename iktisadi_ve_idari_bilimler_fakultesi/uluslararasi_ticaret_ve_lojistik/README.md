@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Konteyner terminali](../../assets/lessons/container_port.webp)](https://tr.wikipedia.org/wiki/Konteyner_terminali) | [![Dünya Ticaret Örgütü](../../assets/lessons/world_trade_organization.webp)](https://tr.wikipedia.org/wiki/D%C3%BCnya_Ticaret_%C3%96rg%C3%BCt%C3%BC) | [![Kargo gemisi](../../assets/lessons/cargo_ship.webp)](https://tr.wikipedia.org/wiki/Kargo_gemisi) | [![Havayolu kargosu](../../assets/lessons/air_cargo.webp)](https://en.wikipedia.org/wiki/Air_cargo) |
+| :---: | :---: | :---: | :---: |
+| **Konteyner terminali** | **Dünya Ticaret Örgütü** | **Kargo gemisi** | **Havayolu kargosu** |
+<!-- /uaos:atlas -->

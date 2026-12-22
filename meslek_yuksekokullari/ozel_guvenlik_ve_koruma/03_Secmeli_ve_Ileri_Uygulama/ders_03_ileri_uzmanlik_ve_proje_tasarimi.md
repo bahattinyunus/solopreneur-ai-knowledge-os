@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Geçiş Kontrol Sistemi](../../../assets/lessons/access_control.webp)
+
+> **🔎 Kavram Odağı · Geçiş Kontrol Sistemi** — Geçiş kontrol sistemi, kişilerin belirli alanlara giriş ve çıkışlarını kontrol ve takip etmeye yarayan sistemlerdir. Fiziksel güvenlik ve bilgi güvenliği alanlarında geçiş kontrolü, güvenlik sebebiyle korunan alana erişimin geçici süre engellenmesi durumudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ge%C3%A7i%C5%9F_Kontrol_Sistemi)
+>
+> *Görsel: Park taeho · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:-32_Security_system.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

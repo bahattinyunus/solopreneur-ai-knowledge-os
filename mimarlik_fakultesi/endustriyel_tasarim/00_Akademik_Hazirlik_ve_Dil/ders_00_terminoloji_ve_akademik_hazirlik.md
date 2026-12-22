@@ -26,6 +26,14 @@ Bu modül, **Endüstriyel Tasarım** (Mimarlık, Tasarım, Güzel Sanatlar ve G�
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Endüstriyel tasarım](../../../assets/lessons/industrial_design.webp)
+
+> **🔎 Kavram Odağı · Endüstriyel tasarım** — Endüstri ürünleri tasarımı veya endüstriyel tasarım seri üretim için tüketici ihtiyaç ve sorunlarına yönelik, estetik, yaratıcılık, teknik avantaj, işlevsellik, ergonomi, malzeme bilgisi, pazarlanabilirlik, üretim yöntemleri ve olanakları gibi çeşitli kriterleri gözeterek, yenilikçi ve güncel ürünler tasarlamaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m)
+>
+> *Görsel: Lurelle Guild · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lurelle_Guild._Vacuum_Cleaner,_ca._1937..jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

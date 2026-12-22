@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Süt çiftliği](../../assets/lessons/dairy_farming.webp)](https://tr.wikipedia.org/wiki/S%C3%BCt_%C3%A7iftli%C4%9Fi) | [![Sağım](../../assets/lessons/milking.webp)](https://tr.wikipedia.org/wiki/Sa%C4%9F%C4%B1m) | [![Mandıracılık](../../assets/lessons/dairy.webp)](https://tr.wikipedia.org/wiki/Mand%C4%B1rac%C4%B1l%C4%B1k) | [![Beslenme yeri](../../assets/lessons/feedlot.webp)](https://tr.wikipedia.org/wiki/Beslenme_yeri) |
+| :---: | :---: | :---: | :---: |
+| **Süt çiftliği** | **Sağım** | **Mandıracılık** | **Beslenme yeri** |
+<!-- /uaos:atlas -->

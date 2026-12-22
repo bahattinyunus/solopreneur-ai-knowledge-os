@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Veteriner cerrahi](../../../assets/lessons/veterinary_surgery.webp)
+
+> **🔎 Kavram Odağı · Veteriner cerrahi** — Veteriner cerrahisi, hayvanlar üzerinde veteriner hekimler tarafından gerçekleştirilen cerrahidir ve prosedürler üç geniş kategoriye ayrılır: ortopedi (kemikler, eklemler, kaslar), yumuşak doku cerrahisi (cilt, vücut boşlukları, kardiyovasküler sistem, GI/ürogenital/solunum yolları) ve beyin cerrahisi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veteriner_cerrahi)
+>
+> *Görsel: Joel Mills · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spay_1.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mimarlık](../../assets/lessons/architecture.webp)](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) | [![Mimar Sinan](../../assets/lessons/mimar_sinan.webp)](https://tr.wikipedia.org/wiki/Mimar_Sinan) | [![Şelale Evi](../../assets/lessons/fallingwater.webp)](https://tr.wikipedia.org/wiki/%C5%9Eelale_Evi) |
+| :---: | :---: | :---: |
+| **Mimarlık** | **Mimar Sinan** | **Şelale Evi** |
+<!-- /uaos:atlas -->

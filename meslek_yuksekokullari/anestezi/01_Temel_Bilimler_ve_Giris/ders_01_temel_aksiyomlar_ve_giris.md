@@ -15,6 +15,14 @@ Bu modül, **Anestezi** disiplinini ayakta tutan temel aksiyomları, kavramsal y
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Anestezi makinesi](../../../assets/lessons/anaesthetic_machine.webp)
+
+> **🔎 Kavram Odağı · Anestezi makinesi** — Bir anestezi makinesi, anesteziyi başlatmak ve sürdürmek amacıyla tıbbi gazların ve inhalasyon anestezik maddelerinin taze gaz akışını oluşturmak ve karıştırmak için kullanılan tıbbi bir cihazdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Anestezi_makinesi)
+>
+> *Görsel: DiverDave · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maquet_Flow-I_anesthesia_machine.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

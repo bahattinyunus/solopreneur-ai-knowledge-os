@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![Kaynak](../../../assets/lessons/welding.webp)
+
+> **🔎 Kavram Odağı · Kaynak** — Kaynak, malzemeleri, genellikle metalleri veya termoplastikleri, esas olarak parçaları birbirine eritmek ve soğumalarını sağlamak için yüksek sıcaklık kullanarak birleştiren bir üretim sürecidir ve füzyona neden olur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kaynak_%28imalat%29)
+>
+> *Görsel: Weldscientist · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G502_Overhead.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

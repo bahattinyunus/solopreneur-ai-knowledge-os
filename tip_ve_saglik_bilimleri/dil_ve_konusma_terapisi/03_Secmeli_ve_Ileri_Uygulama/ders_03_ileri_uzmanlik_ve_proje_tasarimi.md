@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Gırtlak](../../../assets/lessons/larynx.webp)
+
+> **🔎 Kavram Odağı · Gırtlak** — Gırtlak (larinks veya larenks), boynun ön soluk borusunun üst kısmında yer alan bir solunum ve ses organıdır. Boynun ön tarafında; yetişkinlerde 3. ve 6., bebeklerde ise 2. ve 4. boyun omurları hizasında bulunur. Basit bir kutu görünüşünde olan gırtlak; kıkırdak, zar ve bağlardan yapılmış önemli vazifeleri bulunan bir organdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C4%B1rtlak)
+>
+> *Görsel: Olek Remesz (wiki-pl: Orem, commons: Orem) · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Larynx_external_en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

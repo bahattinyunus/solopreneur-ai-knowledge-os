@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Madenî para](../../../assets/lessons/coin.webp)
+
+> **🔎 Kavram Odağı · Madenî para** — Madenî para veya eski dilde sikke; altın, gümüş, bakır, bronz, alüminyum vb. madenlerin alaşımından yapılan para. İlkel çağlardan beri ticarette geçerli olan değiş-tokuş yöntemleri yerine, daha kullanışlı bir değişim aracı olarak ortaya çıkmıştır. Sikke kavramı daha çok tarihî madenî paraları tanımlamak için kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Maden%C3%AE_para)
+>
+> *Görsel: Michael Sander · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiloware.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

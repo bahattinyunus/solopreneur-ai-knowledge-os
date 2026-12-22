@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Sanal dünya](../../../assets/lessons/virtual_world.webp)
+
+> **🔎 Kavram Odağı · Sanal dünya** — Sanal yaşam ortamı kullanıcıların çevrimiçi olarak 3 boyutlu modellenmiş bir dünyada işlerini yapabilmelerini sağlayan sistemlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanal_d%C3%BCnya)
+>
+> *Görsel: Walt Faulds · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SL_Motorbike.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

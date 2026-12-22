@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Diplomasi](../../../assets/lessons/diplomacy.webp)
+
+> **🔎 Kavram Odağı · Diplomasi** — Diplomasi, uluslararası siyasî ve hukukî iletişim demektir. Sorunların çözümü için karşılıklı (iki veya daha fazla ülkenin bir araya gelmesiyle) anlaşma/antlaşma imzalanır. Devletlerin temsilcilerinin sözlü veya yazılı konuşma eylemlerini ifade eder. Diplomatlar dış temsilcilik ve diplomatik görevler yoluyla faaliyet gösterir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Diplomasi)
+>
+> *Görsel: You may select the license of your choice. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UN_Headquarters_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

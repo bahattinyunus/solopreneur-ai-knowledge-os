@@ -15,6 +15,14 @@ Bu modül, **Tarih** disiplinini ayakta tutan temel aksiyomları, kavramsal yasa
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Herodot](../../../assets/lessons/herodotus.webp)
+
+> **🔎 Kavram Odağı · Herodot** — Herodotos veya Herodot (Grekçe: Ἡρόδοτος, romanizasyon: Hēródotos; MÖ 484– 425), MÖ 5. yüzyılda Pers kontrolü altındaki, Halikarnas (günümüzde Bodrum, Türkiye) adlı Yunan şehrinden bir Yunan tarihçi ve coğrafyacı. Sonradan, (günümüzde Calabria) Magna Graecia (Güney İtalya)'daki Thurii vatandaşlığına geçmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Herodot)
+>
+> *Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

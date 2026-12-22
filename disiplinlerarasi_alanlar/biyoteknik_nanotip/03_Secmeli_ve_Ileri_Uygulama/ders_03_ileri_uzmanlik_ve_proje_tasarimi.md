@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![Drug delivery](../../../assets/lessons/drug_delivery.webp)
+
+> **🔎 Kavram Odağı · Drug delivery** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Drug_delivery)
+>
+> *Görsel: robin24 · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Action_photo_of_nasal_spray_on_a_black_background.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

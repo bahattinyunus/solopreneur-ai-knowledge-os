@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Afiş](../../../assets/lessons/poster.webp)
+
+> **🔎 Kavram Odağı · Afiş** — Afiş (Fransızca: affiche) veya poster, Türk Dil Kurumu'nun tanımına göre; "bir şeyi duyurmak veya tanıtmak için hazırlanan, kalabalığın görebileceği yere asılmış, genellikle resimli duvar ilanı, ası" şeklinde tanımlanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Afi%C5%9F)
+>
+> *Görsel: Louis Tauzin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vichy-Louis_Tauzin.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

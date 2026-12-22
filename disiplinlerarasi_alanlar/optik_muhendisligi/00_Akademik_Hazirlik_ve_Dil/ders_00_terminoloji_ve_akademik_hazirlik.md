@@ -26,6 +26,14 @@ Bu modül, **Optik Mühendisliği** (Sınır Teknolojiler, Derin Hesaplama ve İ
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Optik](../../../assets/lessons/optics.webp)
+
+> **🔎 Kavram Odağı · Optik** — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı. Optik, genellikle gözle görülebilen ışık dalgalarının ve gözle görülemeyen morötesi ve kızılötesi ışık dalgalarının hareketini inceler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Optik)
+>
+> *Görsel: D-Kuru · CC BY-SA 3.0 at · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

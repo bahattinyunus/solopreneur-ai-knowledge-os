@@ -15,6 +15,14 @@ Bu modül, **Akıllı Görsel İşitsel Mühendislik** disiplinini ayakta tutan 
 - **Sinyal, Gürültü ve Bant Genişliği:** Bilgi iletimini zaman ve frekans domenlerinde SNR ve distorsiyon sınırları içinde optimize etmek.
 - **Güç Kalitesi ve Elektromanyetik Uyumluluk:** Enerji dönüşüm verimliliği, harmonik bastırma ve EMC/EMI standartlarına tam uyum.
 
+<!-- uaos:gorsel -->
+![Mikrofon](../../../assets/lessons/microphone.webp)
+
+> **🔎 Kavram Odağı · Mikrofon** — Mikrofon, ses dalgalarını elektriksel titreşimlere çeviren, elektroakustik bir cihazdır. Mikrofon ses dalgalarına göre sinyal gerilimi verdiğinden hoparlörü tamamlayan bir unsurdur. Bir ses dalgasındaki titreşimlerin elektriksel benzeri olan sinyali üretmeye yarayan birçok fiziksel prensip vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mikrofon)
+>
+> *Görsel: Holger.Ellgaard · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

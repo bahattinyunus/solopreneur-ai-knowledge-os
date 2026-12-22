@@ -15,6 +15,14 @@ Bu modül, **Diyaliz** disiplinini ayakta tutan temel aksiyomları, kavramsal ya
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Hemodiyaliz](../../../assets/lessons/hemodialysis.webp)
+
+> **🔎 Kavram Odağı · Hemodiyaliz** — Tıpta, hemodiyaliz, fistül, greft ya da kateter adı verilen uygun bir vasküler giriş yolu kullanılarak hastadan alınan kanın, bir makine ve pompa yardımıyla diyalizör adı verilen bir süzgeçten (yapay böbrek) geçirilirken sıvı ve solüt içeriğini düzenleyerek hastaya geri verilmesine verilen addır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hemodiyaliz)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemodialysismachine.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -21,6 +21,14 @@ Hesaplamalı kuram, sistem mimarisi, veri mühendisliği ve güvenli uygulama ge
 | 11–12 | Ölçeklenebilir ve Dağıtık Sistemler | Replikasyon, önbellekleme, mesaj kuyrukları ve hata toleransı | Yük testi ve arıza senaryosu |
 | 13–14 | Gözlemlenebilirlik ve Siber Dayanıklılık | Telemetri, tehdit analizi, SLO/SLI hata bütçeleri | Bütünleşik sistem teslimi |
 
+<!-- uaos:gorsel -->
+![Sunucu](../../../assets/lessons/server_computing.webp)
+
+> **🔎 Kavram Odağı · Sunucu** — Sunucu (İngilizce: server), bilişim alanında "istemci" denilen diğer program ve cihazlara çeşitli işlevler sunan bilgisayar donanımları veya yazılımlarıdır. Bu mimariye istemci-sunucu modeli denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sunucu_%28bili%C5%9Fim%29)
+>
+> *Görsel: Gnome-fs-client.svg: David Vignoni Gnome-fs-server.svg: David Vignoni… · LGPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Client-server-model.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

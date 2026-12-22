@@ -15,6 +15,14 @@ Bu modül, **Bitki Koruma** disiplinini ayakta tutan temel aksiyomları, kavrams
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Yaprak biti](../../../assets/lessons/aphid.webp)
+
+> **🔎 Kavram Odağı · Yaprak biti** — Yaprak bitleri, bitkilerle beslenen böceklerdir. Yaklaşık olarak 10 familyada 4000 çeşit yaprak biti bilinmekte; ve bunların yaklaşık 250 çeşidi bahçeler olduğu kadar tarım alanları ve orman sahaları için de zararlıdır. 1-10 mm arasında farklı boyutlardadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yaprak_biti)
+>
+> *Görsel: Alvesgaspar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aphids_September_2008-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Ağız ve Diş Sağlığı** disiplinini ayakta tutan temel aksiyom
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Dental hygienist](../../../assets/lessons/dental_hygienist.webp)
+
+> **🔎 Kavram Odağı · Dental hygienist** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Dental_hygienist)
+>
+> *Görsel: Jeff Crawley · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dental_Hygienist.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

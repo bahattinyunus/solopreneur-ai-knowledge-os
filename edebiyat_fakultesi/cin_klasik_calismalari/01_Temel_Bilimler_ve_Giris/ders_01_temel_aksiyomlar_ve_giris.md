@@ -15,6 +15,14 @@ Bu modül, **Çin Klasik Çalışmaları** disiplinini ayakta tutan temel aksiyo
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Seçmeler](../../../assets/lessons/analects.webp)
+
+> **🔎 Kavram Odağı · Seçmeler** — Seçmeler (Çince: 論語; pinyin: Lúnyǔ), Çinli filozof Konfüçyüs ve çağdaşlarına atfedilen, geleneksel olarak Konfüçyüs'ün takipçileri tarafından derlendiğine ve yazıldığına inanılan geniş bir söz ve fikir koleksiyonundan oluşan eski bir Çin kitabıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Se%C3%A7meler)
+>
+> *Görsel: Confucius and his disciples, · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rongo_Analects_02.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

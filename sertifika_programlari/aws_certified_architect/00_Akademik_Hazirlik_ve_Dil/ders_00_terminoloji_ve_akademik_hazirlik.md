@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; Amazon Web Services (AWS) bulut ekosistemine ve kurumsal dağıtık sistem mimarisine geçmeden önce **AWS çekirdek servis terminolojisini**, **Paylaşımlı Sorumluluk Modelini**, **Global Altyapı hiyerarşisini** (Region, Availability Zone, Edge Location) ve **AWS Well-Architected Framework** sözlüğünü kazandırır.
 
+<!-- uaos:gorsel -->
+![Bulut bilişim](../../../assets/lessons/cloud_computing.webp)
+
+> **🔎 Kavram Odağı · Bulut bilişim** — Bulut bilişim (İngilizce: cloud computing), bilgisayarlar ve diğer cihazlar için, istendiği zaman kullanılabilen ve kullanıcılar arasında paylaşılan bilgisayar kaynakları sağlayan, internet tabanlı bilişim hizmetlerinin genel adıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim)
+>
+> *Görsel: Sam Johnston · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cloud_computing.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek AWS ve Bulut Mimarisi Terminolojisi (TR / EN Sözlük)

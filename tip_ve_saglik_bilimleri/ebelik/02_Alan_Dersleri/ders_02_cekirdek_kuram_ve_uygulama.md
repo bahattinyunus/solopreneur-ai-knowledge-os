@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Obstetric ultrasonography](../../../assets/lessons/obstetric_ultrasonography.webp)
+
+> **🔎 Kavram Odağı · Obstetric ultrasonography** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Obstetric_ultrasonography)
+>
+> *Görsel: Doctor · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Obsteric_ultrasonograph.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

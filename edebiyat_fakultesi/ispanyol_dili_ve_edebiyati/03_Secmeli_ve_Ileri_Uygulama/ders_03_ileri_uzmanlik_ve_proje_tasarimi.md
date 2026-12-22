@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![İspanyolca](../../../assets/lessons/spanish_language.webp)
+
+> **🔎 Kavram Odağı · İspanyolca** — İspanyolca (español) veya Kastilyaca (castellano), Latin dillerinden biri. Kökeni İspanya'nın Kastilya bölgesine dayanır. 480 milyona yakın kişinin ana dili olarak konuştuğu İspanyolca, ana dil olarak Çinceden sonra en çok konuşulan ikinci dildir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0spanyolca)
+>
+> *Görsel: Salvabl · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map-Hispanophone_World.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

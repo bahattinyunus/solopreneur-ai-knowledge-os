@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Elektroensefalografi](../../assets/lessons/electroencephalography.webp)](https://tr.wikipedia.org/wiki/Elektroensefalografi) | [![Elektromiyografi](../../assets/lessons/electromyography.webp)](https://tr.wikipedia.org/wiki/Elektromiyografi) | [![Sinir hücresi](../../assets/lessons/neuron.webp)](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi) | [![Aksiyon potansiyeli](../../assets/lessons/action_potential.webp)](https://tr.wikipedia.org/wiki/Aksiyon_potansiyeli) |
+| :---: | :---: | :---: | :---: |
+| **Elektroensefalografi** | **Elektromiyografi** | **Sinir hücresi** | **Aksiyon potansiyeli** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Jet motoru](../../assets/lessons/jet_engine.webp)](https://tr.wikipedia.org/wiki/Jet_motoru) | [![Yolcu uçağı](../../assets/lessons/airliner.webp)](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1) | [![Kanat](../../assets/lessons/wing.webp)](https://tr.wikipedia.org/wiki/Kanat) | [![Kokpit](../../assets/lessons/cockpit.webp)](https://tr.wikipedia.org/wiki/Kokpit) |
+| :---: | :---: | :---: | :---: |
+| **Jet motoru** | **Yolcu uçağı** | **Kanat** | **Kokpit** |
+<!-- /uaos:atlas -->

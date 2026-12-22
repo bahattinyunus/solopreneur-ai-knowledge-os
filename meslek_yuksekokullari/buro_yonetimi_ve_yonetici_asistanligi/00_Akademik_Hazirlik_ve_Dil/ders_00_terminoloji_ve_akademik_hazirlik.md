@@ -26,6 +26,14 @@ Bu modül, **Büro Yönetimi ve Yönetici Asistanlığı** (Uygulamalı Sosyal, 
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Ofis](../../../assets/lessons/office.webp)
+
+> **🔎 Kavram Odağı · Ofis** — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır. Bir kuruluşun çalışanları, kuruluşun amaçlarını ve hedeflerini desteklemek ve gerçekleştirmek için idari işler yapar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ofis)
+>
+> *Görsel: Rhododendrites · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

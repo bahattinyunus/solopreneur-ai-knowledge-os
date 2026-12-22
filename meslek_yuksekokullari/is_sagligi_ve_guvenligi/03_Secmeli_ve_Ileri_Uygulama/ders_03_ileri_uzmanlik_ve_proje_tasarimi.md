@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Safety sign](../../../assets/lessons/safety_sign.webp)
+
+> **🔎 Kavram Odağı · Safety sign** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Safety_sign)
+>
+> *Görsel: iyoupapa · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FOD%E7%82%B9%E6%A4%9C_%E7%A2%BA%E5%AE%9F%E3%81%AB%E5%AE%9F%E6%96%BD%E3%81%9B%E3%82%88%EF%BC%81_(9456300297).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

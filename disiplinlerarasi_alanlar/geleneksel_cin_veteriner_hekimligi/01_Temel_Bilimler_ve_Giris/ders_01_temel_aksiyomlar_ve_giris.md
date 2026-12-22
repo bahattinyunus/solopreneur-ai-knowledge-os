@@ -15,6 +15,14 @@ Bu modül, **Geleneksel Çin Veteriner Hekimliği** disiplinini ayakta tutan tem
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![At](../../../assets/lessons/horse.webp)
+
+> **🔎 Kavram Odağı · At** — At (Equus ferus caballus), atgiller (Equidae) ailesine (familya) ait otobur bir toynaklı memeli. Evcil olan bu at alt türü (caballus alt türüne mensup atlar), Altay dağlarının her iki yanındaki açık arazilerde yaşayan ve “Prezewalski” denen yaban atlarıyla ve Amerikan bozkırlarında yaşayan, esasen evcil atların sonradan… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/At)
+>
+> *Görsel: NokotaHorses.jpg: François Marchal derivative work: Dana boomer (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

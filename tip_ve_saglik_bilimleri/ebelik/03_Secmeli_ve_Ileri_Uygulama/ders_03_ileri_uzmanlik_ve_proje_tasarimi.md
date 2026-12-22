@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Ebe](../../../assets/lessons/midwife.webp)
+
+> **🔎 Kavram Odağı · Ebe** — Ebe, gebelik, doğum ve doğum sonrası dönemde bakım, destek ve danışmanlık sunan; yenidoğan'ın bakımında da görev alan bir sağlık mesleği mensubudur. Mesleğin uygulama alanı ebelik olarak adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ebe)
+>
+> *Görsel: Ricmart 01 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Midwife_check-up.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

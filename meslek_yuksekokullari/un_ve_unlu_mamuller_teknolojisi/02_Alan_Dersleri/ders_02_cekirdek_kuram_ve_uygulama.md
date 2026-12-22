@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Ekmek fırını](../../../assets/lessons/bakery.webp)
+
+> **🔎 Kavram Odağı · Ekmek fırını** — Ekmek fırını, (İngilizce: bakery,Fransızca: boulangerie, Portekizce: padaria) esas olarak ekmek, pide, simit ve çörek üretilen ve satılan işyerleridir. Bazıları aynı zamanda kafe olup ekmek dışında tart, pasta, top kek, bisküvi, kurabiye, galeta ve krikkırak gibi diğer unlu mamulleri de üretmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekmek_f%C4%B1r%C4%B1n%C4%B1)
+>
+> *Görsel: Bryan Ledgard · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

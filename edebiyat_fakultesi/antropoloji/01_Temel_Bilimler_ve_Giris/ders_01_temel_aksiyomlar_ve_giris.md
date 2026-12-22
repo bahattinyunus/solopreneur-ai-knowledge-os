@@ -15,6 +15,14 @@ Bu modül, **Antropoloji** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Lucy](../../../assets/lessons/lucy_australopithecus.webp)
+
+> **🔎 Kavram Odağı · Lucy** — Lucy (katalog numarası: AL 288-1), 1974 yılında Fransız Maurice Taieb ile Amerikalı paleontolog Donald Johanson’un ekibinin Doğu Afrika’da Etiyopya’nın Hadar (en) bölgesinde bulduğu, yaklaşık 3,2 milyon yıl yaşında, 105 cm boyundaki Australopithecus afarensis fosili. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lucy_%28fosil%29)
+>
+> *Görsel: 120 · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

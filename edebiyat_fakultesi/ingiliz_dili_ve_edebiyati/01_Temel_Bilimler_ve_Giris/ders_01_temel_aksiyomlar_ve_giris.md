@@ -15,6 +15,14 @@ Bu modül, **İngiliz Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyo
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![İngilizce edebiyat](../../../assets/lessons/english_literature.webp)
+
+> **🔎 Kavram Odağı · İngilizce edebiyat** — İngilizce edebiyat, İngilizce olarak icra edilen edebiyat türüdür. Bu alanda eser veren sanatçıların ille de İngiliz olması gerekmez. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0ngilizce_edebiyat)
+>
+> *Görsel: Mike Gifford · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ottawa_Public_Library.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

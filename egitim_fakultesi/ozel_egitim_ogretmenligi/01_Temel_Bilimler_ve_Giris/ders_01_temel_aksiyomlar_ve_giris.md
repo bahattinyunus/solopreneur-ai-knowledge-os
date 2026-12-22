@@ -15,6 +15,14 @@ Bu modül, **Özel Eğitim Öğretmenliği** disiplinini ayakta tutan temel aksi
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Braille alfabesi](../../../assets/lessons/braille.webp)
+
+> **🔎 Kavram Odağı · Braille alfabesi** — Braille alfabesi veya Körler alfabesi; 1821 yılında Louis Braille tarafından geliştirilmiş görme engelli insanların okuyup yazması için kullanılan bir alfabe yöntemidir. İki kolon taşıyan dikdörtgen düzen üzerine dizilmiş altı kabartılmış noktadan oluşur. Her iki kolonda üçer nokta bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Braille_alfabesi)
+>
+> *Görsel: Stefan Malmesjö · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

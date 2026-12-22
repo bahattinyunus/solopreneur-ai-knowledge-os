@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Futbol](../../assets/lessons/association_football.webp)](https://tr.wikipedia.org/wiki/Futbol) | [![Futbol sahası](../../assets/lessons/football_pitch.webp)](https://tr.wikipedia.org/wiki/Futbol_sahas%C4%B1) | [![Diziliş](../../assets/lessons/formation_association_football.webp)](https://tr.wikipedia.org/wiki/Dizili%C5%9F) | [![FIFA Dünya Kupası](../../assets/lessons/fifa_world_cup.webp)](https://tr.wikipedia.org/wiki/FIFA_D%C3%BCnya_Kupas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Futbol** | **Futbol sahası** | **Diziliş** | **FIFA Dünya Kupası** |
+<!-- /uaos:atlas -->

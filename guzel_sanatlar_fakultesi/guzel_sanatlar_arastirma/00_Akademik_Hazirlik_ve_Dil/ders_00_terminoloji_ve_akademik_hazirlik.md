@@ -26,6 +26,14 @@ Bu modül, **Güzel Sanatlar Araştırma** (Mimarlık, Tasarım, Güzel Sanatlar
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Güzel sanatlar](../../../assets/lessons/fine_art.webp)
+
+> **🔎 Kavram Odağı · Güzel sanatlar** — Güzel sanatlar, güzellik ve zevkle ilgilenen sanatlar için kullanılan bir ifadedir. Resim, heykel, mimarlık, müzik ve şiirden oluşan beş başlıca sanat alanını kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%BCzel_sanatlar)
+>
+> *Görsel: Rembrandt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Kenwood).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

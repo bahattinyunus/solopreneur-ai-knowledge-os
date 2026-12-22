@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; Türk Dili ve Edebiyatı lisans eğitimine başlamadan önce **Osmanlı Türkçesi paleografyasını**, **Göktürk ve Uygur metinlerinin transkripsiyon alfabesini**, **klasik edebiyat ve dilbilim terimlerini** tek bir standart sözlükte birleştirir. Öğrenciyi günlük okuryazarlıktan **tarihsel ve metin-eleştirel filoloji** seviyesine hazırlar.
 
+<!-- uaos:gorsel -->
+![Orhun Yazıtları](../../../assets/lessons/orkhon_inscriptions.webp)
+
+> **🔎 Kavram Odağı · Orhun Yazıtları** — Orhun Yazıtları, Göktürk Yazıtları ya da Köktürk Yazıtları, Eski Türkçe (𐰆𐰺𐰴𐰣∶𐰖𐰔𐱃𐰞𐰺𐰃) olan, Türklerin bilinen ilk alfabesi olan Orhun alfabesi ile II. Köktürk Kağanlığı döneminde Göktürkler tarafından yazılmış yapıtlardır. Birçok kişi ilk Türkçe yapıt olarak bilse de ilk Türkçe yapıt Çoyr Yazıtıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Orhun_Yaz%C4%B1tlar%C4%B1)
+>
+> *Görsel: Vezirtonyukuk · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kultigin_Monument_of_Orkhon_Inscriptions.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Türkoloji ve Filoloji Terminolojisi (TR / EN Sözlük)

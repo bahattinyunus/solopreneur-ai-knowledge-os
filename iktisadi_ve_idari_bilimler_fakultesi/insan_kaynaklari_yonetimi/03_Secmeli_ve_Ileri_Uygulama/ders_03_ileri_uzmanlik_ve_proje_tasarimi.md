@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![İşe alım](../../../assets/lessons/recruitment.webp)
+
+> **🔎 Kavram Odağı · İşe alım** — İşe alım, bir organizasyondaki işler için (kalıcı veya geçici) uygun adayların belirlenmesi, cezbedilmesi, taranması, kısa listeye alınması ve mülakata alınmasına ilişkin genel süreci ifade eder. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m)
+>
+> *Görsel: A. Erhardt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

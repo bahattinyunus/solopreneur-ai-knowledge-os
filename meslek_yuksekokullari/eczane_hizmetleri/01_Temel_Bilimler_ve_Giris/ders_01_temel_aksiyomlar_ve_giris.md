@@ -15,6 +15,14 @@ Bu modül, **Eczane Hizmetleri** disiplinini ayakta tutan temel aksiyomları, ka
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Eczane teknisyeni](../../../assets/lessons/pharmacy_technician.webp)
+
+> **🔎 Kavram Odağı · Eczane teknisyeni** — Eczane teknisyeni veya yaygın Türkçe adıyla eczacı kalfası, eczanelerde çalışan meslek grubudur. Eczanelerde reçete karşılama, kurum reçetelerini faturalandırma gibi işlevleri yerine getirirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Eczane_teknisyeni)
+>
+> *Görsel: Tech. Sgt. Rose Reynolds · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Airman_first_Class_(A1C)_George_Brown,_left,_and_A1C_Kevin_Johnson,_pharmacy_technicians,_fill_prescriptions_using_the_Composite_Health_Care_System_(CHCS),_a_computer_network_that_links_various_medical_F-3006-SPT-93-000001-XX-0049.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Stilistlik](../../assets/lessons/fashion_design.webp)](https://en.wikipedia.org/wiki/Fashion_design) | [![Dikiş makinesi](../../assets/lessons/sewing_machine.webp)](https://tr.wikipedia.org/wiki/Diki%C5%9F_makinesi) | [![Haute Couture](../../assets/lessons/haute_couture.webp)](https://tr.wikipedia.org/wiki/Haute_Couture) | [![Defile](../../assets/lessons/fashion_show.webp)](https://tr.wikipedia.org/wiki/Defile) |
+| :---: | :---: | :---: | :---: |
+| **Stilistlik** | **Dikiş makinesi** | **Haute Couture** | **Defile** |
+<!-- /uaos:atlas -->

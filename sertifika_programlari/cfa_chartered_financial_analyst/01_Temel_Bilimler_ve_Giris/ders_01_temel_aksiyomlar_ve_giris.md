@@ -15,6 +15,14 @@ Bu modül, **CFA (Chartered Financial Analyst)** disiplinini ayakta tutan temel 
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Wall Street](../../../assets/lessons/wall_street.webp)
+
+> **🔎 Kavram Odağı · Wall Street** — Wall Street, New York şehrinin Aşağı Manhattan bölgesindeki Finans Bölgesi'nde yer alan bir caddedir. Batıda Broadway ile doğuda South Street ve East River arasında sekiz şehir bloğu boyunca uzanır ve uzunluğu yaklaşık 600 metredir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Wall_Street)
+>
+> *Görsel: Ajay Suresh · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

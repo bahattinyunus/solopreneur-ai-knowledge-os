@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Akdeniz diyeti](../../../assets/lessons/mediterranean_diet.webp)
+
+> **🔎 Kavram Odağı · Akdeniz diyeti** — Akdeniz diyeti, Güney İspanya, Güney İtalya ve Girit'e özgü beslenme alışkanlıklarından ve geleneksel yemeklerden esinlenerek 1960'ların başında formüle edilen bir diyettir. Akdeniz ülkelerinin mutfaklarını kapsayan Akdeniz mutfağından ve kuzeybatı İspanya ve Portekiz'in Atlantik diyetinden farklıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Akdeniz_diyeti)
+>
+> *Görsel: G.steph.rocket · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DIETA_MEDITERRANEA_ITALIA.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

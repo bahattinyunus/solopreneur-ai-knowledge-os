@@ -15,6 +15,14 @@ Bu modül, **Gazetecilik** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Anlatı Mimarisi ve Hedef Kitle:** Görsel, işitsel ve metinsel dili mecranın ritmine ve izleyici ihtiyacına göre tasarlamak.
 - **Medya Etiği ve Toplumsal Sorumluluk:** Özel hayatın gizliliği, nefret söylemi yasağı ve telif/alıntı dürüstlüğüne uymak.
 
+<!-- uaos:gorsel -->
+![Gazete](../../../assets/lessons/newspaper.webp)
+
+> **🔎 Kavram Odağı · Gazete** — Gazete, haber, bilgi, bulmaca ve reklam içeren, genellikle düşük maliyetli kâğıt kullanılarak basılan ve dağıtımı yapılan bir yayım olup, halka güncel olaylara ilişkin bilgi verme amacı gütmektedir. Genel olarak yayınlandığı gibi, özel bir konu üzerine de yayınlanabilir ve genellikle günlük ya da haftalık olarak yayınlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Gazete)
+>
+> *Görsel: Charles Ransom Miller · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

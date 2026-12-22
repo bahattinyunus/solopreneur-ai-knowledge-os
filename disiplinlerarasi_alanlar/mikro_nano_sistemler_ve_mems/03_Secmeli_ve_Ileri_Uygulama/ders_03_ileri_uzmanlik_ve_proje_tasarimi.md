@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Haberleşme ve Sinyal İşleme** | 5G/6G, MIMO, radar sinyal işleme ve gömülü DSP | SDR tabanlı alıcı-verici prototipi |
 | **Kontrol ve Gömülü Otomasyon** | Gerçek zamanlı denetleyiciler, servo sürücüler ve endüstriyel IoT | Kapalı çevrim motor/sistem kontrolü |
 
+<!-- uaos:gorsel -->
+![Wafer](../../../assets/lessons/wafer_electronics.webp)
+
+> **🔎 Kavram Odağı · Wafer** — Wafer, bir hammaddenin, disk(yuvarlak) bir plaka şeklinde hazırlanmış halidir. Silikon temelli waferlar başlangıçta saflaştırılmış bir substrattan çekilmiş bir silindirdir. Saflaştırılmış silikon substratın içine daldırılan bir çubuğun etrafında oluşan silindir daha sonra çok ince diskler halinde kesilir; bir nevi dilimlenir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Wafer)
+>
+> *Görsel: FxJ · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; futbolda **egzersiz fizyolojisi**, **antrenman bilimi**, **taktik analiz** ve **veri analitiği** alanlarının ortak terminolojisini kazandırır. Amaç, öğrenciyi sezgisel futbol yorumundan **ölçülebilir performans bilimine** taşımaktır.
 
+<!-- uaos:gorsel -->
+![Futbol](../../../assets/lessons/association_football.webp)
+
+> **🔎 Kavram Odağı · Futbol** — Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topla oynanan takım sporudur. 21. yüzyıl itibarıyla 200'ün üzerinde ülkede 250 milyonu aşkın oyuncu tarafından oynanmakta olup dünyadaki en popüler spordur. Her iki kısa kenarında birer kalenin yer aldığı, dikdörtgen şeklindeki bir sahada oynanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Futbol)
+>
+> *Görsel: Rick Dikeman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Futbol Bilimi Terminolojisi (TR / EN Sözlük)

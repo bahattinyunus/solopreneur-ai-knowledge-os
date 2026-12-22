@@ -15,6 +15,14 @@ Bu modül, **Tıbbi Laboratuvar Teknikleri** disiplinini ayakta tutan temel aksi
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Kan tahlili](../../../assets/lessons/blood_test.webp)
+
+> **🔎 Kavram Odağı · Kan tahlili** — Kan testi, genellikle bir enjektör kullanılarak koldaki bir toplardamardan alınan kan örneği üzerinde yapılan laboratuvar analizidir. Bazı durumlarda parmak ucundan veya bir arterden de kan örneği alınabilmektedir. Kan testi hastalıkları tespit etmek için; mineral içeriği, ilaç etkinliği, organ fonksiyonu vb. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kan_tahlili)
+>
+> *Görsel: Mahmood Jawdat · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hematology_.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

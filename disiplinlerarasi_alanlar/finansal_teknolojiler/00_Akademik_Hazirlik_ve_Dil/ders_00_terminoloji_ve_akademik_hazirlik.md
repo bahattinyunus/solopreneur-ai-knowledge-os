@@ -26,6 +26,14 @@ Bu modül, **Finansal Teknolojiler (FinTech)** (İktisat, Finans, Muhasebe, Ekon
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Finans teknolojisi](../../../assets/lessons/financial_technology.webp)
+
+> **🔎 Kavram Odağı · Finans teknolojisi** — Finans teknolojisi, fintech veya fintek, finansal hizmetlerin sunumunda geleneksel finansal yöntemlerle rekabet etmeyi amaçlayan bir teknoloji ve yeniliktir. Finans teknolojisi, finans alanındaki faaliyetleri iyileştirmek için teknolojiyi kullanan gelişmekte olan bir sektördür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Finans_teknolojisi)
+>
+> *Görsel: Daniele Pieroni · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luchtfoto_van_Lower_Manhattan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

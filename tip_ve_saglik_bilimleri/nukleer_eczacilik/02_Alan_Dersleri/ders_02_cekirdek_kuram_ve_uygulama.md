@@ -21,6 +21,14 @@ Moleküler genetik, analitik kimya, farmakokinetik, biyoinformatik ve kalite-dü
 | 11–12 | Formülasyon, Biyoproses ve Nanotaşıyıcılar | Salım sistemleri, stabilite testi, steril üretim | Preformülasyon tasarım dosyası |
 | 13–14 | Düzenleyici Bilim, GLP/GMP ve Biyoetik | Klinik fazlar (I–IV), ruhsatlandırma ve patent | Kalite ve ruhsat yol haritası |
 
+<!-- uaos:gorsel -->
+![Technetium-99m](../../../assets/lessons/technetium_99m.webp)
+
+> **🔎 Kavram Odağı · Technetium-99m** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Technetium-99m)
+>
+> *Görsel: Brookhaven National Laboratory. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_technetium-99m_generator_-_1958.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

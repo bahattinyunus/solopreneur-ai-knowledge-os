@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Standart test](../../../assets/lessons/standardized_test.webp)
+
+> **🔎 Kavram Odağı · Standart test** — Standart test, test türüdür. Standart bir biçimde yönetilir ve puanlanır. Standartlaştırılmış testlerin zaman sınırlı testler, çoktan seçmeli testler, akademik testler veya çok sayıda sınav katılımcısına verilen testler olması gerekmez. Birçok ülkelerin eğitim sistemlerinde uygulanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Standart_test)
+>
+> *Görsel: The original uploader was Marcin Otorowski at Polish Wikipedia. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Matura2005_ILOSzczecin.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

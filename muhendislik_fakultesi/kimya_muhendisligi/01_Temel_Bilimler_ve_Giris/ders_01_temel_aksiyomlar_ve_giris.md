@@ -15,6 +15,14 @@ Bu modül, **Kimya Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Petrol rafinerisi](../../../assets/lessons/oil_refinery.webp)
+
+> **🔎 Kavram Odağı · Petrol rafinerisi** — Petrol rafinerisi (kısaca rafineri olarak da adlandırılır), petrol endüstrisi'nde ham petrolün arıtılarak ve çeşitli işlemlerden geçirilerek nafta, benzin, dizel yakıtı, sıvılaştırılmış petrol gazı, asfalt, kerosen, bitüm, gudron, mazut, petrol koku ve fuel oil gibi kullanışlı ürünlere dönüştürüldüğü bir endüstriyel işlem… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Petrol_rafinerisi)
+>
+> *Görsel: Hans Peters for Anefo · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gulf_raffinaderij,_Rozenburg,_Bestanddeelnr_924-8259.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

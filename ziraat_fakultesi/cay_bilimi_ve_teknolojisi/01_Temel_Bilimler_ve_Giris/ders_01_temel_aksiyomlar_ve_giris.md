@@ -15,6 +15,14 @@ Bu modül, **Çay Bilimi ve Teknolojisi** disiplinini ayakta tutan temel aksiyom
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Çay](../../../assets/lessons/camellia_sinensis.webp)
+
+> **🔎 Kavram Odağı · Çay** — Çay (Camellia sinensis), çaygiller (Theaceae) familyasından nemli iklimlerde yetişen, yaprak ve tomurcukları içecek maddesi üretmekte kullanılan bir tarım bitkisi. Yeşil çay, siyah çay, fermente çay, beyaz çay, sarı çay, bitki çayı ve oolong farklı oksidasyon seviyelerinden geçirilerek üretilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ay_%28bitki%29)
+>
+> *Görsel: AxelBoldt at en.wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Csinensis.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Mikro elektro-mekanik sistemler](../../assets/lessons/mems.webp)](https://tr.wikipedia.org/wiki/Mikro_elektro-mekanik_sistemler) | [![Fotolitografi](../../assets/lessons/photolithography.webp)](https://tr.wikipedia.org/wiki/Fotolitografi) | [![Cleanroom](../../assets/lessons/cleanroom.webp)](https://en.wikipedia.org/wiki/Cleanroom) | [![Wafer](../../assets/lessons/wafer_electronics.webp)](https://tr.wikipedia.org/wiki/Wafer) |
+| :---: | :---: | :---: | :---: |
+| **Mikro elektro-mekanik sistemler** | **Fotolitografi** | **Cleanroom** | **Wafer** |
+<!-- /uaos:atlas -->

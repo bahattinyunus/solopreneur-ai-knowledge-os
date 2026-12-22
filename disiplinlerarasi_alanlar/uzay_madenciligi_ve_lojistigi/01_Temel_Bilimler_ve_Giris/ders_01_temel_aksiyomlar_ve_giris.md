@@ -15,6 +15,14 @@ Bu modül, **Uzay Madenciliği ve Lojistiği** disiplinini ayakta tutan temel ak
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![433 Eros](../../../assets/lessons/433_eros.webp)
+
+> **🔎 Kavram Odağı · 433 Eros** — Eros (küçük gezegen belirtmesi: (433) Eros), geçici belirtmesi 1898 DQ, Amor grubunun silikatlardan oluşmuş bir asteroitidir. Uzun bir şekle ve yaklaşık 16,8 kilometre ortalama çapa sahip ilk keşfedilen ve ikinci en büyük Dünya'ya yakın cisimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/433_Eros)
+>
+> *Görsel: NASA/JPL/JHUAPL (color version published at Planetary Society) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eros_-_PIA02923_(color).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

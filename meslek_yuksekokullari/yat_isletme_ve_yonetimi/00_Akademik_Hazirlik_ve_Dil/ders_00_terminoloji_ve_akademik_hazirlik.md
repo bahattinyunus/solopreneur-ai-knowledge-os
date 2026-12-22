@@ -26,6 +26,14 @@ Bu modül, **Yat İşletme ve Yönetimi** (Uygulamalı Teknik Bilimler, Otomasyo
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Yat](../../../assets/lessons/yacht.webp)
+
+> **🔎 Kavram Odağı · Yat** — Yat, deniz seyahatlerinde genelde gezi ve iş amaçlı kullanılan lüks teknelerdır. Motor veya yelken gücüyle sayahat etme yeteneğıne sahip olur. Geleneksel yapı malzemesi lifli polimer, fiberglas, kompozit, ahşap, çelik, alüminyumdur. İlk yatlar Hollanda Kraliyet ailesi tarafından kullanılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yat)
+>
+> *Görsel: Justin Leighton · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bavaria_Cruiser_45.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

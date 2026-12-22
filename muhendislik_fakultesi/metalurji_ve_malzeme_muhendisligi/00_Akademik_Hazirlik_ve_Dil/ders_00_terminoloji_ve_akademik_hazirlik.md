@@ -26,6 +26,14 @@ Bu modül, **Metalurji ve Malzeme Mühendisliği** (Kimya, Malzeme, Süreç ve P
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Metalurji](../../../assets/lessons/metallurgy.webp)
+
+> **🔎 Kavram Odağı · Metalurji** — Metalurji veya diğer adıyla metal bilimi, metal ve alaşımların, cevher veya metal içeren ham maddelerden; kullanım sürecine uygun kalitede üretilmesini, saflaştırılmasını, alaşımlaştırılmasını, şekillendirilmesini, korunmasını ve "üretim-kullanım" ömrü içindeki çevresel kaygı ve sorumlulukları da dikkate alarak insanların… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Metalurji)
+>
+> *Görsel: Allen Drebert · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Processing_gold.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

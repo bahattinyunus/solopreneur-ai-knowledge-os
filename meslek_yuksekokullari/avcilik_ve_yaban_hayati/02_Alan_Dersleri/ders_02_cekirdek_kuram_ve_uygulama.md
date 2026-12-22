@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Fotokapan](../../../assets/lessons/camera_trap.webp)
+
+> **🔎 Kavram Odağı · Fotokapan** — Fotokapan, hareket sensörü veya kızılötesi sensör ile donatılmış veya tetikleyici olarak bir ışık demeti kullanan, uzaktan etkinleştirilmiş bir kameradır. Kamera yakalama, araştırmacılar yoksa vahşi hayvanları film üzerinde yakalamak için kullanılan bir yöntemdir ve onlarca yıldır ekolojik araştırmalarda kullanılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fotokapan)
+>
+> *Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camera_trap.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

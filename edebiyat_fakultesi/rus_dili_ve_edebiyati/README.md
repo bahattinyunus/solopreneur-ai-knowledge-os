@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Lev Tolstoy](../../assets/lessons/leo_tolstoy.webp)](https://tr.wikipedia.org/wiki/Lev_Tolstoy) | [![Fyodor Dostoyevski](../../assets/lessons/fyodor_dostoevsky.webp)](https://tr.wikipedia.org/wiki/Fyodor_Dostoyevski) | [![Rus edebiyatı](../../assets/lessons/russian_literature.webp)](https://tr.wikipedia.org/wiki/Rus_edebiyat%C4%B1) | [![Aleksandr Puşkin](../../assets/lessons/alexander_pushkin.webp)](https://tr.wikipedia.org/wiki/Aleksandr_Pu%C5%9Fkin) |
+| :---: | :---: | :---: | :---: |
+| **Lev Tolstoy** | **Fyodor Dostoyevski** | **Rus edebiyatı** | **Aleksandr Puşkin** |
+<!-- /uaos:atlas -->

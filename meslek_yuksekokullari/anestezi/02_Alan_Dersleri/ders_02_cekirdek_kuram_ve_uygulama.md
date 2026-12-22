@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Trakeal entübasyon](../../../assets/lessons/tracheal_intubation.webp)
+
+> **🔎 Kavram Odağı · Trakeal entübasyon** — Trakeal entübasyon (veya yaygın adıyla endotrakeal entübasyon), hava yolunu güvenli ve açık tutmak, akciğerlerin ventilasyonunu (havalanmasını) sağlamak veya inhalasyon anestezikleri ile ilaçları uygulamak amacıyla esnek bir plastik tüpün (endotrakeal tüp) ağız veya burun yoluyla soluk borusuna (trakea) yerleştirilmesi… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Trakeal_ent%C3%BCbasyon)
+>
+> *Görsel: Own work by DiverDave (talk) (Transfered by PhilippN/Original… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glidescope_02.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

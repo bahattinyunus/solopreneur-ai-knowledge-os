@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İş sağlığı ve güvenliği](../../assets/lessons/occupational_safety_and_health.webp)](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_sa%C4%9Fl%C4%B1%C4%9F%C4%B1_ve_g%C3%BCvenli%C4%9Fi) | [![Kişisel koruyucu ekipman](../../assets/lessons/personal_protective_equipment.webp)](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_koruyucu_ekipman) | [![Baret](../../assets/lessons/hard_hat.webp)](https://tr.wikipedia.org/wiki/Baret) | [![Safety sign](../../assets/lessons/safety_sign.webp)](https://en.wikipedia.org/wiki/Safety_sign) |
+| :---: | :---: | :---: | :---: |
+| **İş sağlığı ve güvenliği** | **Kişisel koruyucu ekipman** | **Baret** | **Safety sign** |
+<!-- /uaos:atlas -->

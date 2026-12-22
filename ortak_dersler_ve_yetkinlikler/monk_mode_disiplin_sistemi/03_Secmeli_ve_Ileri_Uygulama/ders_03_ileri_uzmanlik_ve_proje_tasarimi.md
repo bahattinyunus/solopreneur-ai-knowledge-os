@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Scriptorium](../../../assets/lessons/scriptorium.webp)
+
+> **🔎 Kavram Odağı · Scriptorium** — Scriptorium, Orta Çağda el yazması kitapların üretildiği ve kopyalandığı atölyelerdir. Bu atölyeler genellikle manastır içinde bulunur ve kopyalama işi keşişler tarafından yapılırdı. Manastırlarda en çok çoğaltılan eserler dinsel metinlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Scriptorium)
+>
+> *Görsel: Medieval scribe and illuminator · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BL_Royal_Vincent_of_Beauvais.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

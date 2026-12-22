@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Otomotiv mühendisliği](../../assets/lessons/automotive_engineering.webp)](https://tr.wikipedia.org/wiki/Otomotiv_m%C3%BChendisli%C4%9Fi) | [![Otomobil](../../assets/lessons/car.webp)](https://tr.wikipedia.org/wiki/Otomobil) | [![Çarpışma testi](../../assets/lessons/crash_test.webp)](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Fma_testi) | [![Elektrikli araç](../../assets/lessons/electric_vehicle.webp)](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7) |
+| :---: | :---: | :---: | :---: |
+| **Otomotiv mühendisliği** | **Otomobil** | **Çarpışma testi** | **Elektrikli araç** |
+<!-- /uaos:atlas -->

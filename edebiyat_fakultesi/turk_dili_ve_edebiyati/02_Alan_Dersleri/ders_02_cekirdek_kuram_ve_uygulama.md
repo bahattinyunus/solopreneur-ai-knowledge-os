@@ -20,6 +20,14 @@
 | **11–12** | Anlambilim & Sözdizimi | Türkçede fiil çatısı, kiplik, görünüş, deyimleşme ve metafor | Sentaktik ağaç çözümlemesi |
 | **13–14** | Hesaplamalı Filoloji | Dijital derlem hazırlama, TF-IDF, hece/vezin ve Burrows Delta analizi | Python ile üslup ölçüm deneyi |
 
+<!-- uaos:gorsel -->
+![Türk edebiyatı](../../../assets/lessons/turkish_literature.webp)
+
+> **🔎 Kavram Odağı · Türk edebiyatı** — Türk edebiyatı, Türk yazını veya Türk literatürü; Türkçe olarak üretilmiş sözlü ve yazılı metinlerdir. Türk dilinin, Türkiye topraklarında gelişen ilk ürünleri 13. yüzyılın sonu ile 14. yüzyılın başlarına aittir. 19. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C3%BCrk_edebiyat%C4%B1)
+>
+> *Görsel: Unknown artistUnknown artist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Horse_Archer_Miniature_with_Ottoman_Turkish_Poetry.webp)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Anlatı Katmanları ve İstatistiksel Stilometri

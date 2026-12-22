@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Ovis aries](../../../assets/lessons/sheep.webp)
+
+> **🔎 Kavram Odağı · Ovis aries** — Ovis aries, Ovis cinsine bağlı bir memeli türüdür. Kuzey Amerika, Avrupa, Asya ve özellikle Afrika'da yayılmışlardır. Güney Amerika'ya ve Avustralya'ya insan eliyle ulaşmışlardır. Farklı biyotoplarda, özellikle steplerde, dağlık kesimlerde, az da olsa ormanlarda bulunurlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ovis_aries)
+>
+> *Görsel: Keith Weller · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

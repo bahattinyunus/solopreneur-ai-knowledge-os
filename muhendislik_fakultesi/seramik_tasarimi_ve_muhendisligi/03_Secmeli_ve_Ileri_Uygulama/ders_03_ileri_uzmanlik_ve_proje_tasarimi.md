@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Seramik mühendisliği](../../../assets/lessons/ceramic_engineering.webp)
+
+> **🔎 Kavram Odağı · Seramik mühendisliği** — Seramik mühendisliği inorganik, metalik olmayan malzemelerden nesneleri oluşturma bilim ve teknolojisidir. Bu, ya ısıl hareketle ya da yüksek saflıktaki kimyasal çözeltilerinden çökelme reaksiyonları kullanılarak düşük sıcaklıklarda sağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Seramik_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: User:Astrowikizhang at en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stsheat.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

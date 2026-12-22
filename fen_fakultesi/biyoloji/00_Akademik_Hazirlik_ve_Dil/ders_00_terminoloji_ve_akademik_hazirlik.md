@@ -26,6 +26,14 @@ Bu modül, **Biyoloji** (Doğa Bilimleri, Fizik, Kimya, Biyoloji ve Yer/Deniz Si
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Biyoloji](../../../assets/lessons/biology.webp)
+
+> **🔎 Kavram Odağı · Biyoloji** — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir. Geniş bir kapsama sahip bir doğa bilimidir ancak onu tek ve tutarlı bir alan olarak birbirine bağlayan birkaç birleştirici teması vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Biyoloji)
+>
+> *Görsel: Alvesgaspar · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spider_and_fly_July_2008-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

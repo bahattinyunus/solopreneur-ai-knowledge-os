@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Jeoloji](../../assets/lessons/geology.webp)](https://tr.wikipedia.org/wiki/Jeoloji) | [![Stratigrafi](../../assets/lessons/stratigraphy.webp)](https://tr.wikipedia.org/wiki/Stratigrafi) | [![Levha tektoniği](../../assets/lessons/plate_tectonics.webp)](https://tr.wikipedia.org/wiki/Levha_tektoni%C4%9Fi) | [![Yanardağ](../../assets/lessons/volcano.webp)](https://tr.wikipedia.org/wiki/Yanarda%C4%9F) |
+| :---: | :---: | :---: | :---: |
+| **Jeoloji** | **Stratigrafi** | **Levha tektoniği** | **Yanardağ** |
+<!-- /uaos:atlas -->

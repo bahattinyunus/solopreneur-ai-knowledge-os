@@ -15,6 +15,14 @@ Bu modül, **Coğrafya** disiplinini ayakta tutan temel aksiyomları, kavramsal 
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Yer küresi](../../../assets/lessons/globe.webp)
+
+> **🔎 Kavram Odağı · Yer küresi** — Yer küresi veya dünya küresi; Dünya'nın, başka bir gök cisminin ya da gök küresinin küresel bir modelidir. Küreler haritalara benzer amaçlara hizmet eder; ancak haritaların aksine, yalnızca ölçeğini küçültmek dışında gösterdikleri yüzeyi çarpıtmazlar. Dünya'nın model küresine yer küresi denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yer_k%C3%BCresi)
+>
+> *Görsel: David Keddie · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Globe,_Guyot_Hall,_Princeton_University.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

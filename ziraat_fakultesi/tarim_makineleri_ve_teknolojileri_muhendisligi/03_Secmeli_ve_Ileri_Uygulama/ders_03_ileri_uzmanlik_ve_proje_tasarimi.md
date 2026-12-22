@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Saban](../../../assets/lessons/plough.webp)
+
+> **🔎 Kavram Odağı · Saban** — Saban, tarımda yararlanılan tarlayı ekme öncesi toprağı havalandırmakta kullanılan bir alettir. Büyük sabanlara köten ya da kotan adı verilir ve bu adlandırma aynı anlamdaki Gürcüce "gutani" (გუთანი) kelimesinden gelir. Çok dişli ve genellikle motorlu araçlarla çekilen sabanlara pulluk denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Saban)
+>
+> *Görsel: Ralf Roletschek · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:04-09-12-Schaupfl%C3%BCgen-Fahrenwalde-RalfR-IMG_1232.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

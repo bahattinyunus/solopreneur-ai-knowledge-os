@@ -26,6 +26,14 @@ Bu modül, **Bankacılık ve Sigortacılık** (Uygulamalı Sosyal, İdari, Adale
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Banka](../../../assets/lessons/bank.webp)
+
+> **🔎 Kavram Odağı · Banka** — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara denir. En yaygın üçüncül sektörlerden biridir. Banka sözcüğü İtalyanca banca sözcüğünden Türkçeye geçmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Banka)
+>
+> *Görsel: Adrian Pingstone · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

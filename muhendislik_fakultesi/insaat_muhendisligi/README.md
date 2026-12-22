@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sivil mühendislik](../../assets/lessons/civil_engineering.webp)](https://tr.wikipedia.org/wiki/Sivil_m%C3%BChendislik) | [![Asma köprü](../../assets/lessons/suspension_bridge.webp)](https://tr.wikipedia.org/wiki/Asma_k%C3%B6pr%C3%BC) | [![Betonarme](../../assets/lessons/reinforced_concrete.webp)](https://tr.wikipedia.org/wiki/Betonarme) | [![Baraj](../../assets/lessons/dam.webp)](https://tr.wikipedia.org/wiki/Baraj) |
+| :---: | :---: | :---: | :---: |
+| **Sivil mühendislik** | **Asma köprü** | **Betonarme** | **Baraj** |
+<!-- /uaos:atlas -->

@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Silahlı insansız hava aracı](../../../assets/lessons/unmanned_combat_aerial_vehicle.webp)
+
+> **🔎 Kavram Odağı · Silahlı insansız hava aracı** — SİHA olarak da bilinen silahlı insansız hava aracı, genellikle bomba, füze ve/veya ATGM gibi uçak mühimmatlarını taşıyan ve drone saldırıları için kullanılan bir insansız hava aracı (İHA) türüdür. Bu araçlar genellikle gerçek zamanlı insan kontrolü altındadırlar ve farklı özerklik seviyeleri vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Silahl%C4%B1_insans%C4%B1z_hava_arac%C4%B1)
+>
+> *Görsel: POA(Phot) Tam McDonald · OGL v1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reaper_UAV_Takes_to_the_Skies_of_Southern_Afghanistan_MOD_45151418.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

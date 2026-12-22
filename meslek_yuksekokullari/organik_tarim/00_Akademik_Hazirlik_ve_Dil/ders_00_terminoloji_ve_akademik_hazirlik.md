@@ -26,6 +26,14 @@ Bu modül, **Organik Tarım** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Tek
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Organik tarım](../../../assets/lessons/organic_farming.webp)
+
+> **🔎 Kavram Odağı · Organik tarım** — Organik tarım, bitki nöbetleşmesi, yeşil gübre, kompost, "biyolojik zararlı kontrolü"nü içeren ve toprak üretkenliğini sağlamada mekanik işlemeye dayanan; sentetik gübre, pestisit, hormon, hayvan yem katkıları ve genetiği değiştirilmiş organizmaların kullanımını reddeden veya sınırlayan tarım yöntemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Organik_tar%C4%B1m)
+>
+> *Görsel: Hajhouse · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -26,6 +26,14 @@ Bu modül, **Müzik** (Mimarlık, Tasarım, Güzel Sanatlar ve Görsel Kültür)
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Müzik](../../../assets/lessons/music.webp)
+
+> **🔎 Kavram Odağı · Müzik** — Müzik, insanın doğaya eklediği uyumlu seslerdir. Ses, bir doğa olayıdır. Müzik, bu doğal ve etkin olaydan bilinçli bir çalışma ve emek ile bir sanat yapıtı yaratmak, sesi bilimsel ve estetik bir temele oturtmaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCzik)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

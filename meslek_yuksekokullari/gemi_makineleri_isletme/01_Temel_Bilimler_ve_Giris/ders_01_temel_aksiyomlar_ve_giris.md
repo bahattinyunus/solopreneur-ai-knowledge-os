@@ -15,6 +15,14 @@ Bu modül, **Gemi Makineleri İşletme** disiplinini ayakta tutan temel aksiyoml
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Engine room](../../../assets/lessons/engine_room.webp)
+
+> **🔎 Kavram Odağı · Engine room** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Engine_room)
+>
+> *Görsel: No machine-readable author provided. Clipper assumed (based on… · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSCF0443.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

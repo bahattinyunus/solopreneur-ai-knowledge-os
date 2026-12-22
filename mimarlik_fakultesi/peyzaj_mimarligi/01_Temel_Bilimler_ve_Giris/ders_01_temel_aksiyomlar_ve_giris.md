@@ -15,6 +15,14 @@ Bu modül, **Peyzaj Mimarlığı** disiplinini ayakta tutan temel aksiyomları, 
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Bahçe](../../../assets/lessons/garden.webp)
+
+> **🔎 Kavram Odağı · Bahçe** — Bahçe, çeşitli çim ve çimen türleri, yerörtücü bitkiler, saksı çiçekler, çalılar, ağaççıklar, yaprak döken veya dökmeyen ağaçlar, süs bitkileri veya doğal bitki örtüsüyle oluşturulmuş, insanların doğa ve temel ihtiyaçlarını karşılayan, aile yapısına, isteklerine, kullanım alışkanlıklarına göre estetik tasarlanırken doğanın… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
+>
+> *Görsel: King of Hearts · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brooklyn_Botanic_Garden_New_York_May_2015_010.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

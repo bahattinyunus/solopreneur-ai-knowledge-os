@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Mandıracılık](../../../assets/lessons/dairy.webp)
+
+> **🔎 Kavram Odağı · Mandıracılık** — Mandıracılık, süt üreten sığırların beslenmesine dayanan bir tür hayvancılık alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mand%C4%B1rac%C4%B1l%C4%B1k)
+>
+> *Görsel: Feel free to use my photos, but please mention me as the author and… · CC BY-SA 3.0 at · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alte_Batzenalpe_2014_Interior_06.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

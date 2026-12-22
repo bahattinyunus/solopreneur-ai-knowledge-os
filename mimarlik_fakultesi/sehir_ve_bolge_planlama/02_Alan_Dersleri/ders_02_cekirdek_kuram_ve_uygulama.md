@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Zoning](../../../assets/lessons/zoning.webp)
+
+> **🔎 Kavram Odağı · Zoning** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Zoning)
+>
+> *Görsel: City of Skopje · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GUP_Skopje_2002_mal.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

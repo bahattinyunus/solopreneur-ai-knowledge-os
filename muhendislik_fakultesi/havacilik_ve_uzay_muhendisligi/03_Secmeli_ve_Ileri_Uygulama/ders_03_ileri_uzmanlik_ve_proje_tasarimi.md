@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Yapısal & Kompozit** | Karbon fiber kabuklar, aeroelastik kuyruk ve hasar toleransı | Hafifletilmiş yapı testi |
 | **Uzay Görev & İtki** | Küçük uydu (CubeSat), elektrikli itki ve yörünge planlama | Tam sistem bütçeli görev dosyası |
 
+<!-- uaos:gorsel -->
+![Uluslararası Uzay İstasyonu](../../../assets/lessons/international_space_station.webp)
+
+> **🔎 Kavram Odağı · Uluslararası Uzay İstasyonu** — Uluslararası Uzay İstasyonu (İngilizce: International Space Station ya da kısaca ISS, Rusça: Междунаро́дная косми́ческая ста́нция (МКС), Mejdunarodnaya kosmiçeskaya stantsiya (MKS)), insanlığın bugüne kadarki en büyük ve en uzun ömürlü uzay istasyonudur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Uzay_%C4%B0stasyonu)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

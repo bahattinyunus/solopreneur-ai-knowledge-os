@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Reçete](../../../assets/lessons/medical_prescription.webp)
+
+> **🔎 Kavram Odağı · Reçete** — Reçete, doktor, diş hekimi veya veteriner hekim tarafından tedavi amaçlı yazılan ve üzerinde hastaya tavsiye edilen ya da uygun görülen ilaç isimleri yazılı olduğu belgedir. El yazısı, bilgisayar çıktısı ve günümüzde elektronik olarak düzenlenebilir. Eczacı tarafından işleme alınır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Re%C3%A7ete)
+>
+> *Görsel: Psiĥedelisto · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

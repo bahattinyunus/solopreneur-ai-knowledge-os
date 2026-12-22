@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Beyin-bilgisayar arayüzü](../../assets/lessons/braincomputer_interface.webp)](https://tr.wikipedia.org/wiki/Beyin-bilgisayar_aray%C3%BCz%C3%BC) | [![Elektroensefalografi](../../assets/lessons/electroencephalography.webp)](https://tr.wikipedia.org/wiki/Elektroensefalografi) | [![Sinir hücresi](../../assets/lessons/neuron.webp)](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi) | [![Electrocorticography](../../assets/lessons/electrocorticography.webp)](https://en.wikipedia.org/wiki/Electrocorticography) |
+| :---: | :---: | :---: | :---: |
+| **Beyin-bilgisayar arayüzü** | **Elektroensefalografi** | **Sinir hücresi** | **Electrocorticography** |
+<!-- /uaos:atlas -->

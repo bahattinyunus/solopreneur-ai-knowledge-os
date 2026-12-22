@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Conservation and restoration of cultural property](../../assets/lessons/conservation_and_restoration_of_cultural_property.webp)](https://en.wikipedia.org/wiki/Conservation_and_restoration_of_cultural_property) | [![Fresk](../../assets/lessons/fresco.webp)](https://tr.wikipedia.org/wiki/Fresk) | [![Mozaik](../../assets/lessons/mosaic.webp)](https://tr.wikipedia.org/wiki/Mozaik) | [![Efes](../../assets/lessons/ephesus.webp)](https://tr.wikipedia.org/wiki/Efes) |
+| :---: | :---: | :---: | :---: |
+| **Conservation and restoration of cultural property** | **Fresk** | **Mozaik** | **Efes** |
+<!-- /uaos:atlas -->

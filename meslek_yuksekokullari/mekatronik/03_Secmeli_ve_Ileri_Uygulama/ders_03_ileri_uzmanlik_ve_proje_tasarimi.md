@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Pnömatik](../../../assets/lessons/pneumatics.webp)
+
+> **🔎 Kavram Odağı · Pnömatik** — Pnömatik, gaz basıncını mekanik harekete çevirme amaçlı eğitim ve uygulamaları içeren endüstriyel bir bilim dalıdır. Pratik olarak vakum ve pozitif hava basıncı ile çalışan sistemler ve kullanılan devre elemanları pnömatiğin kapsamı içerisinde değerlendirilir. Pnömatik sistemlerin en yaygın kullanım alanı imalat endüstrisidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pn%C3%B6matik)
+>
+> *Görsel: User:Wikibofh · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0-4-0-engine.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

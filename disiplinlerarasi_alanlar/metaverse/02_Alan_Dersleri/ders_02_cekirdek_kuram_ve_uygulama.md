@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Second Life](../../../assets/lessons/second_life.webp)
+
+> **🔎 Kavram Odağı · Second Life** — Second Life, Linden Research firması tarafından 2003 yılında hizmete sokulmuş, internet tabanlı sanal dünyadır. Second Life kurulurken kurucuları sınırsız ve özgür bir dünyayı anlatan Neal Stephenson'ın 'Snow Crahs'adlı bilimkurgu romanından esinlendiler. Oyun kullanıcılarına ikinci bir hayatı vadetmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Second_Life)
+>
+> *Görsel: HyacintheLuynes · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Second_Life_11th_Birthday_Live_Drax_Files_Radio_Hour.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

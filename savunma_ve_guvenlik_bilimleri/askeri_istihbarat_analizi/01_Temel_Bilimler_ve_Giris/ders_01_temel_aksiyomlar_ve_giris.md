@@ -15,6 +15,14 @@ Bu modül, **Askeri İstihbarat Analizi** disiplinini ayakta tutan temel aksiyom
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Havadan keşif](../../../assets/lessons/aerial_reconnaissance.webp)
+
+> **🔎 Kavram Odağı · Havadan keşif** — Havadan keşif, stratejik amaçlı bir askerî keşiftir. Keşif uçakları ile yapılmaktadır. Keşif rolü, topçu gözlemcisi, görüntü istihbaratı toplama ve düşman manevralarının gözlemlenmesi dahil olmak üzere çeşitli gereksinimleri karşılayabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Havadan_ke%C5%9Fif)
+>
+> *Görsel: Unknown authorUnknown authorThe original uploader was Signaleer at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lockheed_F-5_Lightning.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

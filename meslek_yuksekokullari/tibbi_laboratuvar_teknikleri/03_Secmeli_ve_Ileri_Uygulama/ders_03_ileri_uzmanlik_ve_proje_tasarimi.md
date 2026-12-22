@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![Petri kabı](../../../assets/lessons/petri_dish.webp)
+
+> **🔎 Kavram Odağı · Petri kabı** — Petri kabı veya kültür kabı, biyologların kültür hücreleri ya da küçük yosun bitkiler için kullandığı basit bir cam veya plastik silindir şeklinde, kapağı olan bir kaptır. Petri kabı, Alman bakteriyolog Julius Richard Petri tarafından Robert Koch'un asistanı olarak çalıştığı dönemde icat edilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Petri_kab%C4%B1)
+>
+> *Görsel: Ufficio Comunicazione, Azienda Ospedaliera SS. Antonio e Biagio e… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antonio_e_Biagio_e_Cesare_Arrigo_Petri_dish.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

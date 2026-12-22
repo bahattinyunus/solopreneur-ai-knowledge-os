@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Siyah alaca](../../../assets/lessons/holstein_friesian.webp)
+
+> **🔎 Kavram Odağı · Siyah alaca** — Holstein olarak da bilinen siyah alaca, Hollanda kökenli bir süt ineği ırkı. Bu sığır ırkı Bos taurus typicus Primigenius yabani alt türünden geliştirilmiştir. Canlı ağırlığı, bakım ve besleme şartlarına bağlı olarak değişmekle birlikte ineklerde 500-700, boğalarda ise 800–1000 kg'dır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Siyah_alaca)
+>
+> *Görsel: Hayden Soloviev · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee,_Quebec.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

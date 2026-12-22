@@ -26,6 +26,14 @@ Bu modül, **Grafik Tasarımı** (Mimarlık, Tasarım, Güzel Sanatlar ve Görse
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Grafik tasarım](../../../assets/lessons/graphic_design.webp)
+
+> **🔎 Kavram Odağı · Grafik tasarım** — Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşünceyi görselleştirmek için metnin ve görsellerin algılanabilir ve görülebilir bir düzlemde, iki boyutlu, üç boyut ve dört boyut olarak organize edilmesini içeren yaratıcı bir süreçtir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m)
+>
+> *Görsel: Dintrex · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graphic-designer-application-projects-collage-2.0.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

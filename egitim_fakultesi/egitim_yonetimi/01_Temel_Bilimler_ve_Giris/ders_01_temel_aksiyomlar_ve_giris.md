@@ -15,6 +15,14 @@ Bu modül, **Eğitim Yönetimi** disiplinini ayakta tutan temel aksiyomları, ka
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Üniversite](../../../assets/lessons/university.webp)
+
+> **🔎 Kavram Odağı · Üniversite** — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır. Araştırma alanları çoğunlukla (doğa bilimleri, sosyal bilimleri gibi) çeşitli disiplinlere ayrılan üniversiteler genellikle yüksek okul, lisans ve lisansüstü okullarından oluşurlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%9Cniversite)
+>
+> *Görsel: Another Believer · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Columbia_University,_NYC_(June_2014)_-_09.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

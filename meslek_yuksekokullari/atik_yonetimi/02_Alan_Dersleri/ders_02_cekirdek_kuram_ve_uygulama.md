@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![İnsinerasyon](../../../assets/lessons/incineration.webp)
+
+> **🔎 Kavram Odağı · İnsinerasyon** — İnsinerasyon (atık yakma), atığın içerisindeki organik materyalin, yüksek sıcaklık ve fazla oksijen eşliğinde yakılma işlemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0nsinerasyon)
+>
+> *Görsel: Croped by Gralo from a self-taken image by Contributor · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:District_heating_plant_spittelau_ssw_crop1.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

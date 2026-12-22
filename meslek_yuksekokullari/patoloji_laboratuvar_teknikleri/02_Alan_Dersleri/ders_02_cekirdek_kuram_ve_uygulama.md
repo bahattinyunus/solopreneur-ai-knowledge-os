@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Hematoksilen-Eozin Boyası](../../../assets/lessons/h_e_stain.webp)
+
+> **🔎 Kavram Odağı · Hematoksilen-Eozin Boyası** — Hematoksilen - Eozin Boyası (Kısaca H&E veya HE), rutin incelemelerde ve patoloji laboratuvarlarında vazgeçilmez bir histolojik boyama tekniğidir. Temel prensibi, mavi-mor renk veren hematoksilen ile, pembemsi kırmızı renk veren eozin'in hücreleri boyamasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hematoksilen-Eozin_Boyas%C4%B1)
+>
+> *Görsel: Mikael Häggström, M.D. Author info - Reusing images- Conflicts of… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eosinophilic,_basophilic,_chromophobic_and_amphophilic_staining.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

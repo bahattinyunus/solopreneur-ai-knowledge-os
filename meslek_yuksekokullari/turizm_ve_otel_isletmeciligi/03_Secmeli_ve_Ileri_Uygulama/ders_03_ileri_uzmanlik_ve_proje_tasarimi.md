@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kültürel Deneyim & Rehberlik** | Sürdürülebilir rota, miras anlatısı ve etkinlik yönetimi | Çok günlük deneyim programı |
 | **Hijyen, Güvenlik & Sağlık** | HACCP, alerjen kontrolü, spor beslenmesi ve ilk yardım | Kapsamlı güvenlik/SOP dosyası |
 
+<!-- uaos:gorsel -->
+![Kat hizmetleri](../../../assets/lessons/housekeeping.webp)
+
+> **🔎 Kavram Odağı · Kat hizmetleri** — Kat hizmetleri bölümü, konaklama işletmelerindeki kat hizmetleri (İngilizce: housekeeping) departmanına kaliteli dil bilir eleman yetiştiren bir bölümdür. Kat hizmetleri, otelin departmanlarından biridir. Otelin ve odalarının temizliği, düzeni ve dekorasyonu kat hizmetlerinin çalışma alanıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kat_hizmetleri)
+>
+> *Görsel: Lewis, George P. (Photographer) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -21,6 +21,14 @@ Aerodinamik, yapısal dayanım, itki, uçuş kontrolü ve sertifikasyon disiplin
 | 11–12 | Yörünge Mekaniği ve Uzay Sistemleri | Kepler kanunları, Hohmann transferi, ADCS ve güç bütçesi | Görev bütçesi (mission budget) |
 | 13–14 | Aviyonik, Görev Bilgisayarı ve Sertifikasyon | MAVLink/ARINC, emniyet analizi (FHA/FMEA), uçuş testi | Ön tasarım incelemesi (PDR) |
 
+<!-- uaos:gorsel -->
+![Roket motoru](../../../assets/lessons/rocket_engine.webp)
+
+> **🔎 Kavram Odağı · Roket motoru** — Roket motoru, genellikle yüksek sıcaklıktaki gaz olan yüksek hızlı itici bir sıvı jeti oluşturmak için tepkime kütlesi olarak depolanmış roket itici gazlarını kullanır. Roket motorları, Newton'un üçüncü yasasına göre kütleyi geriye doğru fırlatarak itme üreten tepki motorlarıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Roket_motoru)
+>
+> *Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RS-68_rocket_engine_test.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

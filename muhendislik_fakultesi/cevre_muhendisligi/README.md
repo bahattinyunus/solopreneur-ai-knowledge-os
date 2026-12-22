@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Atık su arıtımı](../../assets/lessons/sewage_treatment.webp)](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1t%C4%B1m%C4%B1) | [![Çevre mühendisliği](../../assets/lessons/environmental_engineering.webp)](https://tr.wikipedia.org/wiki/%C3%87evre_m%C3%BChendisli%C4%9Fi) | [![Hava kirliliği](../../assets/lessons/air_pollution.webp)](https://tr.wikipedia.org/wiki/Hava_kirlili%C4%9Fi) | [![Çöplük](../../assets/lessons/landfill.webp)](https://tr.wikipedia.org/wiki/%C3%87%C3%B6pl%C3%BCk) |
+| :---: | :---: | :---: | :---: |
+| **Atık su arıtımı** | **Çevre mühendisliği** | **Hava kirliliği** | **Çöplük** |
+<!-- /uaos:atlas -->

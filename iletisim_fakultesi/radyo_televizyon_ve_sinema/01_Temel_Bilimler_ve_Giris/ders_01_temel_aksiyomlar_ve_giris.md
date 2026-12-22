@@ -15,6 +15,14 @@ Bu modül, **Radyo Televizyon ve Sinema** disiplinini ayakta tutan temel aksiyom
 - **Anlatı Mimarisi ve Hedef Kitle:** Görsel, işitsel ve metinsel dili mecranın ritmine ve izleyici ihtiyacına göre tasarlamak.
 - **Medya Etiği ve Toplumsal Sorumluluk:** Özel hayatın gizliliği, nefret söylemi yasağı ve telif/alıntı dürüstlüğüne uymak.
 
+<!-- uaos:gorsel -->
+![Televizyon stüdyosu](../../../assets/lessons/television_studio.webp)
+
+> **🔎 Kavram Odağı · Televizyon stüdyosu** — Televizyon yapım stüdyosu olarak da adlandırılan televizyon stüdyosu bir kurulum odasıdır. Canlı yayınların video kasete kaydedilmesi veya yapım sonrası ham görüntülerin alınması için video prodüksiyonları gerçekleşir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Televizyon_st%C3%BCdyosu)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MDR_Kripo_live.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

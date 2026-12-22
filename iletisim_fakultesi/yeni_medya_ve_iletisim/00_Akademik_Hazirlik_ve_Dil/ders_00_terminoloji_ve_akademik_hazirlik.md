@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; klasik kitle iletişim kuramlarından **algoritmik kamusal alana**, **veri gazeteciliğine** ve **dijital doğrulamaya (OSINT)** uzanan temel kavram setini iki dilli (TR/EN) sözlükle kazandırır. Öğrenciyi pasif medya tüketicisinden, iletişim akışlarını ve ağ etkilerini ölçebilen **medya mimarına** hazırlar.
 
+<!-- uaos:gorsel -->
+![Sosyal medya](../../../assets/lessons/social_media.webp)
+
+> **🔎 Kavram Odağı · Sosyal medya** — Sosyal medya, kullanıcıların internette aradığı, kullandığı ve içerik ürettiği interaktif iletişim platformlarıdır. Geleneksel medyadan Web 2.0'ın kullanılmaya başlamasıyla, tek yönlü içerik paylaşımından, çift taraflı içerik alışverişine erişim sağlanılan medya iletişimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sosyal_medya)
+>
+> *Görsel: Gemdation · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Social_media_platter.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Yeni Medya ve İletişim Terminolojisi (TR / EN Sözlük)

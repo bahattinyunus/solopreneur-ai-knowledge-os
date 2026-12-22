@@ -15,6 +15,14 @@ Bu modül, **Bilgi ve Belge Yönetimi** disiplinini ayakta tutan temel aksiyomla
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Arşiv](../../../assets/lessons/archive.webp)
+
+> **🔎 Kavram Odağı · Arşiv** — Arşiv ya da belgelik, bütün dünyada kurumların gerçek ve tüzel kişilerin faaliyetleri sonucunda meydana gelen, idari, hukuksal, tanıklık, kurumsal değeri olan ya da tekrar kullanılmak üzere üretilen her türlü görsel, yazılı ve data bilgilerinin tutulduğu ve saklandığı yerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ar%C5%9Fiv)
+>
+> *Görsel: Archivo-FSP · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fondos_archivo.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Brakiterapi](../../../assets/lessons/brachytherapy.webp)
+
+> **🔎 Kavram Odağı · Brakiterapi** — Brakiterapi, radyoterapinin bir tipi olup; radyoaktif kaynak, tedavi gerektiren bölgenin içine ya da yanına yerleştirilir. Brakiterapi kelimesi; "kısa" anlamına gelen, Yunancadaki "brachy" kelimesinden türetilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Brakiterapi)
+>
+> *Görsel: James Heilman, MD · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brachytherapybeads.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

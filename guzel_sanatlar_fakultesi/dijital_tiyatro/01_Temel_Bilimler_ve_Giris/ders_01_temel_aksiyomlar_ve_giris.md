@@ -15,6 +15,14 @@ Bu modül, **Dijital Tiyatro** disiplinini ayakta tutan temel aksiyomları, kavr
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Hareket yakalama](../../../assets/lessons/motion_capture.webp)
+
+> **🔎 Kavram Odağı · Hareket yakalama** — Motion capture, motion tracking, mocap veya Türkçesiyle Hareket Yakalama, daha gerçekçi bir 3 boyutlu modelleme için insan, hayvan veya bitkilerin üzerine hareketi sırasında kayıt yapabilme özelliğine sahip cihazların yaptıkları kaydı dijital ortama aktarması işi olarak tanımlanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hareket_yakalama)
+>
+> *Görsel: Raíssa Ruschel · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

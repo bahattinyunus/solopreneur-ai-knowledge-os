@@ -12,6 +12,14 @@
 
 Kademe 01; mimari biçimin arkasındaki fiziksel yasaları — kuvvet dengesi, eğilme momenti, ısı transferi ve akustik sönümleme ilkelerini — tasarı geometri ve strüktürel sezgiyle bütünleştirir.
 
+<!-- uaos:gorsel -->
+![Mimar Sinan](../../../assets/lessons/mimar_sinan.webp)
+
+> **🔎 Kavram Odağı · Mimar Sinan** — Mimar Sinan (Osmanlıca: معمار سنان; y. 1488/1490 – 17 Temmuz 1588) veya Koca Mi'mâr Sinân Ağa ya da doğum adıyla Sinaneddin Yusuf (Osmanlıca: قوجه معمار سنان آغا), Osmanlı İmparatorluğu'nda Kanunî Sultan Süleyman, II. Selim ve III. Murad dönemlerinde baş mimar, mühendis ve matematikçiydi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mimar_Sinan)
+>
+> *Görsel: Sitomon · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mimar_Sinan5.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Mimarlık ve Yapı Biliminin Temel Aksiyomları

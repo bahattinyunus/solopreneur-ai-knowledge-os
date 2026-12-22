@@ -26,6 +26,14 @@ Bu modül, **Orman Mühendisliği** (Tarım, Ziraat, Hayvancılık, Gıda ve Do�
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Ormancılık](../../../assets/lessons/forestry.webp)
+
+> **🔎 Kavram Odağı · Ormancılık** — Ormancılık, ormanların ve ormanla ilişkili doğal kaynakların idaresi ağaçlandırma faaliyetleri ve bu faaliyetlerin yapılabilmesi için gerekli olan altyapı hizmetlerinin gerçekleştirildiği bir bilim dalı ve yönetim sanatıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ormanc%C4%B1l%C4%B1k)
+>
+> *Görsel: Heikki Valve (user 16valve) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TJ_harvesteri.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

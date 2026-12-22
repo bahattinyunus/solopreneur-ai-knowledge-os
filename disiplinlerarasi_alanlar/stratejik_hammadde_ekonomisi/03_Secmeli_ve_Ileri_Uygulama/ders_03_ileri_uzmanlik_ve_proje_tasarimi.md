@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Critical raw materials](../../../assets/lessons/critical_raw_materials.webp)
+
+> **🔎 Kavram Odağı · Critical raw materials** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Critical_raw_materials)
+>
+> *Görsel: International Energy Agency · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Price-developments-of-minerals-and-metals-by-category-january-2020-april-2024_with-legend.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

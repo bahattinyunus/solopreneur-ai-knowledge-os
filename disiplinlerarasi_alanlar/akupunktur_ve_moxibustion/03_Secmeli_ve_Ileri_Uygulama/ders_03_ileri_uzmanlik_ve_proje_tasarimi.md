@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Kupa tedavisi](../../../assets/lessons/cupping_therapy.webp)
+
+> **🔎 Kavram Odağı · Kupa tedavisi** — Kupa tedavisi, bardak çekme ya da kupa çekme, ısıtılmış kapların uygulanmasıyla ciltte lokal bir emme oluşturulduğu bir alternatif tıp şeklidir. Uygulaması esas olarak Asya'da, aynı zamanda Doğu Avrupa, Orta Doğu ve Latin Amerika'da da görülür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kupa_tedavisi)
+>
+> *Görsel: Wikimedia Commons · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cupping_set,_London,_England_Wellcome_L0057395.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

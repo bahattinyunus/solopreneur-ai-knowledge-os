@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Havalimanı terminali](../../assets/lessons/airport_terminal.webp)](https://tr.wikipedia.org/wiki/Havaliman%C4%B1_terminali) | [![Havayolu şirketi](../../assets/lessons/airline.webp)](https://tr.wikipedia.org/wiki/Havayolu_%C5%9Firketi) | [![Pist](../../assets/lessons/runway.webp)](https://tr.wikipedia.org/wiki/Pist_%28havac%C4%B1l%C4%B1k%29) | [![Ground support equipment](../../assets/lessons/ground_support_equipment.webp)](https://en.wikipedia.org/wiki/Ground_support_equipment) |
+| :---: | :---: | :---: | :---: |
+| **Havalimanı terminali** | **Havayolu şirketi** | **Pist** | **Ground support equipment** |
+<!-- /uaos:atlas -->

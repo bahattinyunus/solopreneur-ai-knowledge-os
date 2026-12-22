@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Deniz ticareti hukuku](../../../assets/lessons/admiralty_law.webp)
+
+> **🔎 Kavram Odağı · Deniz ticareti hukuku** — Deniz ticareti hukuku, deniz üzerinde yürütülen ticari ilişkileri düzenleyen hukuk dalıdır. 29/06/1956 tarihli ve 6762 sayılı Türk Ticaret Kanunu'nda deniz ticaretini konu alan bazı başlıklar şunlardır: [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Deniz_ticareti_hukuku)
+>
+> *Görsel: Authors of the study: Marcus Eriksen, Win Cowger, Lisa M. Erdle,… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:International_policy_interventions_and_maritime_law_against_marine_plastic_pollution.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

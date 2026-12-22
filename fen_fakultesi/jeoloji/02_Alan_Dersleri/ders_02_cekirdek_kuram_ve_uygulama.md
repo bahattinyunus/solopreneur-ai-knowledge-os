@@ -21,6 +21,14 @@ Gözlem, kontrollü deney, ölçüm belirsizliği, istatistiksel çözümleme ve
 | 11–12 | Veri Analizi ve Sayısal Modelleme | İstatistiksel testler, görselleştirme ve simülasyon | Python/R veri analizi defteri |
 | 13–14 | Sentez, Sürdürülebilirlik ve Bilim Etiği | Çevresel etki, restorasyon ve bilimsel yayın hazırlığı | Bilimsel poster ve makale taslağı |
 
+<!-- uaos:gorsel -->
+![Levha tektoniği](../../../assets/lessons/plate_tectonics.webp)
+
+> **🔎 Kavram Odağı · Levha tektoniği** — Levha tektoniği (Yunanca: Tekton, τεκτονικός, binayla ilgili anlamında), Dünya'nın litosferinin yaklaşık 3,4 milyar yıl öncesinden beri yavaş hareket eden birçok büyük tektonik levha içerdiği düşünülen genel kabul görmüş bilimsel bir teoridir. Model, 20. yüzyılın ilk on yıllarında geliştirilen kıta kayması kavramına dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Levha_tektoni%C4%9Fi)
+>
+> *Görsel: M.Bitton · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tectonic_plates_(2022).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

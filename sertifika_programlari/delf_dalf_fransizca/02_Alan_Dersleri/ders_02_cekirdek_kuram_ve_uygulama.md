@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Sorbonne Üniversitesi](../../../assets/lessons/sorbonne_university.webp)
+
+> **🔎 Kavram Odağı · Sorbonne Üniversitesi** — Sorbonne Üniversitesi (Fransızca: Sorbonne Université), Paris'de bulunan bir devlet ve araştırma üniversitesidir. Kurumun mirası, 1257 yılında Fransız papaz Robert de Sorbon (1201-1274) tarafından Avrupa'daki ilk üniversitelerden biri sayılan Paris Üniversitesinin temelini oluşturacak olan Sorbonne Kolejinin kurulduğu Orta… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sorbonne_%C3%9Cniversitesi)
+>
+> *Görsel: Moonik · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapelle_Sainte-Ursule_de_la_Sorbonne,_Paris_001.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

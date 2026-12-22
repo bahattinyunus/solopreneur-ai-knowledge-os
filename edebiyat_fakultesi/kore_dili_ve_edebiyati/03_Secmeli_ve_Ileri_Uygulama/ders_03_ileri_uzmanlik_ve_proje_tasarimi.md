@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![Hunmin Congım](../../../assets/lessons/hunminjeongeum.webp)
+
+> **🔎 Kavram Odağı · Hunmin Congım** — Hunmin Congım, Kore yazı sistemi Hangıl'ın Coson Hanedanlığı zamanında Kral Secong tarafından halka tanıtılması için yazılan kitap. Anlamı "halka doğruları öğreten ses"tir. Kitap ay takviminin dokuzuncu ya da onuncu ayında 1444 yılında halka sunulmuştur. Halen 9 Ekim Güney Kore'de Hangıl Günü olarak kutlanmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hunmin_Cong%C4%B1m)
+>
+> *Görsel: Sejong the Great of Joseon · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hunminjeongum.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

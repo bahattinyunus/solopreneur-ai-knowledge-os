@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Braille alfabesi](../../../assets/lessons/braille.webp)
+
+> **🔎 Kavram Odağı · Braille alfabesi** — Braille alfabesi veya Körler alfabesi; 1821 yılında Louis Braille tarafından geliştirilmiş görme engelli insanların okuyup yazması için kullanılan bir alfabe yöntemidir. İki kolon taşıyan dikdörtgen düzen üzerine dizilmiş altı kabartılmış noktadan oluşur. Her iki kolonda üçer nokta bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Braille_alfabesi)
+>
+> *Görsel: Stefan Malmesjö · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

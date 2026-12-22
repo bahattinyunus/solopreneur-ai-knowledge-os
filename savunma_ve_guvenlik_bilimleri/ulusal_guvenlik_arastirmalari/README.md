@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Millî güvenlik](../../assets/lessons/national_security.webp)](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik) | [![Jeopolitik](../../assets/lessons/geopolitics.webp)](https://tr.wikipedia.org/wiki/Jeopolitik) | [![Birleşmiş Milletler Güvenlik Konseyi](../../assets/lessons/united_nations_security_council.webp)](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_G%C3%BCvenlik_Konseyi) | [![İstihbarat teşkilatı](../../assets/lessons/intelligence_agency.webp)](https://tr.wikipedia.org/wiki/%C4%B0stihbarat_te%C5%9Fkilat%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Millî güvenlik** | **Jeopolitik** | **Birleşmiş Milletler Güvenlik Konseyi** | **İstihbarat teşkilatı** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Sanat Tarihi** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Biliml
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Sanat tarihi](../../../assets/lessons/art_history.webp)
+
+> **🔎 Kavram Odağı · Sanat tarihi** — Sanat tarihi, en yalın haliyle görsel sanatların tarihsel evrimini inceleyen bilim dalıdır. Bir başka tanım vermek gerekirse tarih koşullarından doğan maddi kültür eşyasını inceleyen bilimdir denebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanat_tarihi_%28bilim%29)
+>
+> *Görsel: Edward Hopper · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soir_Bleu,_by_Edward_Hopper.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

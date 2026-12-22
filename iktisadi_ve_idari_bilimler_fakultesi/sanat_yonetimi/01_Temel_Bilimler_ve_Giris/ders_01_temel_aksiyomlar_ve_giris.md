@@ -15,6 +15,14 @@ Bu modül, **Sanat Yönetimi** disiplinini ayakta tutan temel aksiyomları, kavr
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Sanat müzayedesi](../../../assets/lessons/art_auction.webp)
+
+> **🔎 Kavram Odağı · Sanat müzayedesi** — Sanat müzayedesi veya güzel sanat müzayedesi, müzayede evinde sanat eserlerinin satışıdır. İngiltere'de bu, çoğu durumda müzayedecilerin adlarının bilindiği 17. yüzyıldan gelmektedir. Haziran 1693 yılında John Evelyn, "Banqueting House, Whitehall'da büyük resimler müzayedesinden (Lord Melfort's) bahsetmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzayedesi)
+>
+> *Görsel: Jim.henderson · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sotheby_York_Av_jeh.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -15,6 +15,14 @@ Bu modül, **Çocuk Gelişimi** disiplinini ayakta tutan temel aksiyomları, kav
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Jean Piaget](../../../assets/lessons/jean_piaget.webp)
+
+> **🔎 Kavram Odağı · Jean Piaget** — Jean Piaget (9 Ağustos 1896 – 16 Eylül 1980), çocuk gelişimi alanında yaptığı çalışmalarla bilinen İsviçreli psikolog. Uluslararası Eğitim Bürosu Direktörü olarak, 1934'te "yalnızca eğitim, toplumlarımızı olası bir çöküşten kurtarabilir" diyen Piaget çocukların eğitimine büyük önem veriyordu. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jean_Piaget)
+>
+> *Görsel: Unknown authorUnknown author · PDM-owner · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Standard_Jean_Piaget.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

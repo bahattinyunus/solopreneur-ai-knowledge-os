@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Beslenme yeri](../../../assets/lessons/feedlot.webp)
+
+> **🔎 Kavram Odağı · Beslenme yeri** — Beslenme yeri, yem alanı veya yem avlusu, et endüstrisi için hayvancılık, özellikle sığır, aynı zamanda domuz, atlar, koyunlar, hindiler, tavuklar veya ördeklerin kesimden önce etkili bir şekilde yetiştirilmesi ve bitirilmesi için kullanılan bir tür hayvan besleme işlemidir (AFO). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Beslenme_yeri)
+>
+> *Görsel: H20 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Feedlot-1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

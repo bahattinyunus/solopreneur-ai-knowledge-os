@@ -15,6 +15,14 @@ Bu modül, **Zaman Yönetimi ve Üretkenlik** disiplinini ayakta tutan temel aks
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Pomodoro Tekniği](../../../assets/lessons/pomodoro_technique.webp)
+
+> **🔎 Kavram Odağı · Pomodoro Tekniği** — Pomodoro Tekniği, 1980'lerin sonunda Francesco Cirillo tarafından geliştirilen bir zaman yönetimi yöntemidir. Teknikte, iş geleneksel olarak 25 dakika uzunluğunda kısa molalara ayrılır. Bunun içinse zamanlayıcı kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Pomodoro_Tekni%C4%9Fi)
+>
+> *Görsel: The original uploader was Erato at Italian Wikinews. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

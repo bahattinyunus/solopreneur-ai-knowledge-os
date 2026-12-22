@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İnsan Kaynakları & Liderlik** | Yetenek mimarisi, ücretlendirme ve örgütsel gelişim | İK politika ve OKR çerçevesi |
 | **Girişimcilik & Yenilik Yönetimi** | Ürün-pazar uyumu, yatırım hazırlığı ve büyüme | Yatırımcı sunumu (pitch deck) |
 
+<!-- uaos:gorsel -->
+![Rotterdam Limanı](../../../assets/lessons/port_of_rotterdam.webp)
+
+> **🔎 Kavram Odağı · Rotterdam Limanı** — Rotterdam Limanı Avrupa'da en geniş liman'dır. Hollanda'nın Rotterdam kentindedir. 1962'den 2004'e kadar dünyanın en işlek deniz limanı olma özelliğini elinde bulundurdu. Bu unvan ilk önce Singapur'a ve ardından Şangay'a kaptırdı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Rotterdam_Liman%C4%B1)
+>
+> *Görsel: NASA Earth Observatory images by Joshua Stevens, using Landsat data… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Port_of_Rotterdam_Landsat_8_Photo_8_May_2016.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

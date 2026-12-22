@@ -15,6 +15,14 @@ Bu modül, **Çalışma Ekonomisi ve Endüstri İlişkileri** disiplinini ayakta
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![İşçi sendikası](../../../assets/lessons/trade_union.webp)
+
+> **🔎 Kavram Odağı · İşçi sendikası** — İşçi sendikası, çalışanların sosyal, ekonomik hak ve çıkarlarını korumak, sorunlarını çözme amacı ile kurulmuş ekonomik öğeler taşıyan, devlet, siyasi parti ve iktidar örgütlenmelerinden bağımsız örgütlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_sendikas%C4%B1)
+>
+> *Görsel: Ralph Chaplin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_hand_that_will_rule_the_world.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

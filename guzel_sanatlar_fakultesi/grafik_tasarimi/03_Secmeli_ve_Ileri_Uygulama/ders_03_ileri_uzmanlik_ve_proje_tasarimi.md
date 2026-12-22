@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Renk teorisi](../../../assets/lessons/color_theory.webp)
+
+> **🔎 Kavram Odağı · Renk teorisi** — Renk teorisi, hangi renklerin birlikte iyi göründüğünü belirlemek için kullanılan sanat ve bilimin pratik bir kombinasyonudur. Renk çarkı, 1666'da renk spektrumunu bir daireye eşleyen Isaac Newton tarafından icat edildi. Renk tekerleği renk teorisinin temelidir, çünkü renkler arasındaki ilişkiyi göstermektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Renk_teorisi)
+>
+> *Görsel: Zena O'Connor, PhD · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albers_color_model.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

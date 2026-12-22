@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Saha Güvenliği & Acil Durum** | Müdahale planı, risk analizi ve koordinasyon | Tesis güvenlik ve tatbikat dosyası |
 | **DGS & Lisans Tamamlama** | İlgili lisans programına dikey geçiş hazırlığı | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Polis arabası](../../../assets/lessons/police_car.webp)
+
+> **🔎 Kavram Odağı · Polis arabası** — Polis arabası, polisler tarafından resmî görevlerini yerine getirmek amacıyla kullanılan acil durum taşıtı'dır. Polis arabaları genellikle belli bölgelerde devriye gezmek, polis memurlarını olay yerine hızlı bir şekilde ulaştırmak, şüpheli araçların takibi ve gözaltındaki şüphelileri taşımak amacıyla kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Polis_arabas%C4%B1)
+>
+> *Görsel: Raymond Wambsgans · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Washington_DC_Metropolitan_Police_Department_Dodge_Charger_No._1605.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

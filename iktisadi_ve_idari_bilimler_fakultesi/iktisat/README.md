@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ekonomi](../../assets/lessons/economics.webp)](https://tr.wikipedia.org/wiki/Ekonomi_%28bilim_dal%C4%B1%29) | [![Arz ve talep](../../assets/lessons/supply_and_demand.webp)](https://tr.wikipedia.org/wiki/Arz_ve_talep) | [![Adam Smith](../../assets/lessons/adam_smith.webp)](https://tr.wikipedia.org/wiki/Adam_Smith) | [![New York Menkul Kıymetler Borsası](../../assets/lessons/new_york_stock_exchange.webp)](https://tr.wikipedia.org/wiki/New_York_Menkul_K%C4%B1ymetler_Borsas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Ekonomi** | **Arz ve talep** | **Adam Smith** | **New York Menkul Kıymetler Borsası** |
+<!-- /uaos:atlas -->

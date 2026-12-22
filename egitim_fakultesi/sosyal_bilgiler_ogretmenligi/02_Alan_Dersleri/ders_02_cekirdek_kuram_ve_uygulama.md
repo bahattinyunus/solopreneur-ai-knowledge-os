@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Harita](../../../assets/lessons/map.webp)
+
+> **🔎 Kavram Odağı · Harita** — Harita, yeryüzünün tümünün ya da bir parçasının belirli oranlarda küçültülmüş bir şekilde bir düzlem üzerinde gösterimidir. Yeryüzü düzleme açılamayan kapalı bir şekil olduğundan küçültme ile birlikte harita projeksiyonları kullanılarak düzleme izdüşüm işlemi de yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Harita)
+>
+> *Görsel: Gerard van Schagen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

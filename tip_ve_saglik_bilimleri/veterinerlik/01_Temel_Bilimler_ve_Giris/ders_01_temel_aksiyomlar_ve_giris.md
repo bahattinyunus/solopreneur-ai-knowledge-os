@@ -15,6 +15,14 @@ Bu modül, **Veterinerlik** disiplinini ayakta tutan temel aksiyomları, kavrams
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Veteriner hekim](../../../assets/lessons/veterinarian.webp)
+
+> **🔎 Kavram Odağı · Veteriner hekim** — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve yaralanmalarına uzmanlıkla müdahale eden, koruyucu hekimlik uygulamalarıyla hastalıkları ve bozuklukları daha… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veteriner_hekim)
+>
+> *Görsel: rawpixel.com · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surgery_performed_on_a_domestic_cat.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

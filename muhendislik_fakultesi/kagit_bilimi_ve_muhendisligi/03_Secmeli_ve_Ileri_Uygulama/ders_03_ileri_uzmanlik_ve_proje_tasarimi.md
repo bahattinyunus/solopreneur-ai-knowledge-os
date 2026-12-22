@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Kâğıt fabrikası](../../../assets/lessons/paper_mill.webp)
+
+> **🔎 Kavram Odağı · Kâğıt fabrikası** — Kâğıt fabrikası veya kâğıthane, odun hamuru, eski paçavralar ve diğer bileşenler gibi bitkisel liflerden kağıt yapmaya adanmış bir fabrikadır. Ahşap ve diğer ham maddeler küçük talaşlara kesilir ve büyük kaplarda kimyasallarla pişirilir. Kimyasallar, selüloz adı verilen bir maddeyi ahşap liflerinden ayırır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_fabrikas%C4%B1)
+>
+> *Görsel: Quintin Soloviev · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thunder_Bay_Pulp_and_Paper.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

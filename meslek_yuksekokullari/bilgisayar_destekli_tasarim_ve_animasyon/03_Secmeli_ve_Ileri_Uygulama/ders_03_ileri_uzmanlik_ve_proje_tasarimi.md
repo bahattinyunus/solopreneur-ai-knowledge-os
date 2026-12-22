@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Blender](../../../assets/lessons/blender_software.webp)
+
+> **🔎 Kavram Odağı · Blender** — Blender, özgür ve açık kaynak kodlu bir üç boyutlu modelleme ve canlandırma uygulamasıdır. Blender ile animasyon, görsel efekt, üç boyutlu model, Sanal gerçeklik modelleri üretiminde kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Blender_%28yaz%C4%B1l%C4%B1m%29)
+>
+> *Görsel: EnDeeDoubleYou (Screenshot)Blender Foundation (Blender software) · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blender_4.5.1_startup_screen.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

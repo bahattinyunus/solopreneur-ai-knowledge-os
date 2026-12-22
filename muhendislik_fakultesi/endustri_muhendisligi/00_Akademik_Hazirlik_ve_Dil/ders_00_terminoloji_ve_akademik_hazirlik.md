@@ -26,6 +26,14 @@ Bu modül, **Endüstri Mühendisliği** (Endüstri, Yöneylem, Sistem ve Operasy
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Endüstri mühendisliği](../../../assets/lessons/industrial_engineering.webp)
+
+> **🔎 Kavram Odağı · Endüstri mühendisliği** — Endüstri mühendisliği ya da sanayi mühendisliği (İngilizce: Industrial engineering), insan, malzeme ve makineden oluşan bütünleşik sistemlerin kuruluş ve devamlılığının yönetimi ile ilgilenen mühendislik dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: vicwag · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Industrial_Engineer_Working.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

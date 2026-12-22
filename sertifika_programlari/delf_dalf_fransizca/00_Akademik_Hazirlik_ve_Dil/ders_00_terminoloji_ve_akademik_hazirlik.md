@@ -26,6 +26,14 @@ Bu modül, **DELF / DALF Fransızca** (DELF / DALF Fransızca (A1–C2) Yeterlil
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Fransızca](../../../assets/lessons/french_language.webp)
+
+> **🔎 Kavram Odağı · Fransızca** — Fransızca (français fʁɑ̃sɛ veya langue française lɑ̃ɡ fʁɑ̃sɛ:z), Hint-Avrupa dil ailesinin bir Romen dilidir. Tüm Romen dillerinde olduğu gibi, Roma İmparatorluğu'nun Halk Latincesinden türemiştir. Fransızca, Gallo-Romen dillerinden, Galya'da konuşulan Latinceden ve özellikle Kuzey Galya'da gelişmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Frans%C4%B1zca)
+>
+> *Görsel: aaker (original PNG file:… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map-Francophone_World.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

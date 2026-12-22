@@ -15,6 +15,14 @@ Bu modül, **Jeoloji Mühendisliği** disiplinini ayakta tutan temel aksiyomlar�
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Çekirdek numunesi](../../../assets/lessons/core_sample.webp)
+
+> **🔎 Kavram Odağı · Çekirdek numunesi** — Çekirdek numunesi, belirli makinelerin yardımıyla yer kabuğunun delinmesi ile alınan bir numunedir. Jeolojik araştırmalarda kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ekirdek_numunesi)
+>
+> *Görsel: Blastcube · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diamond_Core.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

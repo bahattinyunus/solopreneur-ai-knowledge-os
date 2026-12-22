@@ -26,6 +26,14 @@ Bu modül, **Muhasebe ve Vergi Uygulamaları** (Uygulamalı Sosyal, İdari, Adal
 | **Dijital Kurumsal Sistem** | ERP / UYAP / E-Belge | Kuruma özgü resmi elektronik işlem ve takip yazılımları. |
 | **İtiraz ve Başvuru** | Appeal Procedure | Karara karşı yetkili merciye süresinde yazılı başvuru. |
 
+<!-- uaos:gorsel -->
+![Kayıt tutma](../../../assets/lessons/bookkeeping.webp)
+
+> **🔎 Kavram Odağı · Kayıt tutma** — Kayıt tutma finansal işlemlerin kaydıdır ve işletmede muhasebe sürecinin bir parçasıdır. İşlemler, satın alma, satış, makbuz ve bireysel bir kişi veya kuruluş / kurum tarafından yapılan ödemeleri içerir. Tek girişli ve çift girişli defter tutma sistemleri dahil olmak üzere çeşitli standart kayıt tutma yöntemleri vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kay%C4%B1t_tutma)
+>
+> *Görsel: Narziss Renner · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuggerkontor.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

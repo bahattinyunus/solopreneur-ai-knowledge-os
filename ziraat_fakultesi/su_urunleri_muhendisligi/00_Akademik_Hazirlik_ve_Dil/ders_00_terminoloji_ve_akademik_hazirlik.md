@@ -26,6 +26,14 @@ Bu modül, **Su Ürünleri Mühendisliği** (Tarım, Ziraat, Hayvancılık, Gıd
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Kültür balıkçılığı](../../../assets/lessons/aquaculture.webp)
+
+> **🔎 Kavram Odağı · Kültür balıkçılığı** — Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvakültür), okyanus ve deniz sularında gıda veya diğer amaçlar için balıklar, kabuklular, yumuşakçalar, algler, su bitkileri gibi sucul organizmalarının yetiştirilmesi, okyanusların kapalı bölümlerinde, deniz suyunun doldurulduğu tanklar ve göletlerde yapılan özel… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1)
+>
+> *Görsel: Food and Agriculture Organization of the United Nations (FAO), via… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aquaculture_farmed_fish_production,_World,_2023_(cropped).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

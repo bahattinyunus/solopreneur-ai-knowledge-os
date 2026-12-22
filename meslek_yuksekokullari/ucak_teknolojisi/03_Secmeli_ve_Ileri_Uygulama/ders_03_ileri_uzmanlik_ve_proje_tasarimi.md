@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![İniş takımı](../../../assets/lessons/landing_gear.webp)
+
+> **🔎 Kavram Odağı · İniş takımı** — İniş takımı, havacılıkta uçağın yere inişini kolaylaştıran yapıya (genelde bu tekerlek olur) denir. İniş takımları uçak kalktıktan inene kadar geçen süre içinde kapalı tutulur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0ni%C5%9F_tak%C4%B1m%C4%B1)
+>
+> *Görsel: Olivier Cleynen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Main_landing_gear_of_747-8F.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -15,6 +15,14 @@ Bu modül, **Endüstriyel Tasarım Mühendisliği** disiplinini ayakta tutan tem
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Bilgisayar destekli tasarım](../../../assets/lessons/computer_aided_design.webp)
+
+> **🔎 Kavram Odağı · Bilgisayar destekli tasarım** — Bilgisayar destekli grafik-tasarım (İngilizce: Computer-aided design, CAD), bir tasarımın oluşturulmasına, değiştirilmesine, analizine veya optimizasyonuna yardımcı olmak için kullanılan bir yazılım programı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgisayar_destekli_tasar%C4%B1m)
+>
+> *Görsel: Thorsten Hartmann · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schneckengetriebe.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

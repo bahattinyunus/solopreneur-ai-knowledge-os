@@ -21,6 +21,14 @@ Yapısal dayanım, zemin davranışı, su/çevre mühendisliği, jeodezik doğru
 | 11–12 | Ulaştırma, CBS ve Uzaktan Algılama | Geometrik yol tasarımı, trafik akışı, uydu görüntü işleme | QGIS mekansal analiz haritası |
 | 13–14 | BIM, Proje Yönetimi ve Sürdürülebilirlik | Maliyet/süre optimizasyonu, LCA, yeşil altyapı ve mevzuat | Bütünleşik altyapı projesi |
 
+<!-- uaos:gorsel -->
+![Fay](../../../assets/lessons/fault_geology.webp)
+
+> **🔎 Kavram Odağı · Fay** — Fay ya da kırık, iki kıta sahanlığının birbirlerine sürtünerek zıt yönlerde hareketleri sonucu oluşan yapıya verilen isimdir. Kırıkların uzunlukları boyunca jeolojik tabakalar iki ayrı blok halinde yer değiştirir. Buradaki "kırık" terimi çatlaklarla karıştırılmamalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fay)
+>
+> *Görsel: NASA Earth Observatory images by Robert Simmon and Jesse Allen, using… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piqiang_Fault,_China_detail.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Sulak Alan Bilimi ve Yönetimi** (Doğa Bilimleri, Fizik, Kimya, Bi
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Sulak alan](../../../assets/lessons/wetland.webp)
+
+> **🔎 Kavram Odağı · Sulak alan** — Sulak alanlar, yeryüzünün en zengin ve en üretken ekosistemlerini oluşturmaktadır. Bu alanlar yöre insanlarına ve ülkenin geneline geniş yelpazede hizmet veren oldukça karmaşık doğal sistemlerdir ve yeryüzündeki başka hiçbir ekosistemle karşılaştırılmayacak ölçüde işlev ve değerlere sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sulak_alan)
+>
+> *Görsel: Douglas A. Wilcox, Todd A. Thompson, Robert K. Booth, and J.R.… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coastal_marsh_profile.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

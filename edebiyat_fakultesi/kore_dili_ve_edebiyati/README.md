@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hangıl](../../assets/lessons/hangul.webp)](https://tr.wikipedia.org/wiki/Hang%C4%B1l) | [![Sejong](../../assets/lessons/sejong_the_great.webp)](https://tr.wikipedia.org/wiki/Sejong) | [![Korece](../../assets/lessons/korean_language.webp)](https://tr.wikipedia.org/wiki/Korece) | [![Hunmin Congım](../../assets/lessons/hunminjeongeum.webp)](https://tr.wikipedia.org/wiki/Hunmin_Cong%C4%B1m) |
+| :---: | :---: | :---: | :---: |
+| **Hangıl** | **Sejong** | **Korece** | **Hunmin Congım** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Cevher hazırlama](../../assets/lessons/mineral_processing.webp)](https://tr.wikipedia.org/wiki/Cevher_haz%C4%B1rlama) | [![Flotasyon](../../assets/lessons/froth_flotation.webp)](https://tr.wikipedia.org/wiki/Flotasyon) | [![Ball mill](../../assets/lessons/ball_mill.webp)](https://en.wikipedia.org/wiki/Ball_mill) | [![Kırıcı](../../assets/lessons/crusher.webp)](https://tr.wikipedia.org/wiki/K%C4%B1r%C4%B1c%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Cevher hazırlama** | **Flotasyon** | **Ball mill** | **Kırıcı** |
+<!-- /uaos:atlas -->

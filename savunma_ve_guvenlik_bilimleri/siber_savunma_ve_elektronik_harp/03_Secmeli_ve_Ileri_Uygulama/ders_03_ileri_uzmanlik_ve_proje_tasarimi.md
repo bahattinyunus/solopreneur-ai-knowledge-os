@@ -17,6 +17,14 @@
 | **Avionik & Taktik Veri Yolu Güvenliği** | `MIL-STD-1553B`, `ARINC 429`, `CAN` hatlarında enjeksiyon tespiti | `Scapy`, `Zeek`, `YARA`, Donanım TAP | Gerçek zamanlı bus anomali IDS motoru |
 | **RF Parmak İzi & Siber-RF Köprüsü** | Cihaz donanım kusurlarından (CFO, I/Q dengesizliği) kimlik doğrulama | `SciPy`, `SoapySDR`, Spektrum Analizörü | Donanım tabanlı RF kimlik doğrulama sınıflandırıcısı |
 
+<!-- uaos:gorsel -->
+![Radar jamming and deception](../../../assets/lessons/radar_jamming_and_deception.webp)
+
+> **🔎 Kavram Odağı · Radar jamming and deception** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Radar_jamming_and_deception)
+>
+> *Görsel: U.S. Air Force · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AGM-88_and_AIM-9_on_Tornado.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Araç Yığını

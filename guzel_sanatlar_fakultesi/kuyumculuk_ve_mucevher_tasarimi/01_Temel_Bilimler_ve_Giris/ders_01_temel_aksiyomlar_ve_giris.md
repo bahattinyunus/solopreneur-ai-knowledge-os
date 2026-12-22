@@ -15,6 +15,14 @@ Bu modül, **Kuyumculuk ve Mücevher Tasarımı** disiplinini ayakta tutan temel
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Kuyumculuk](../../../assets/lessons/goldsmith.webp)
+
+> **🔎 Kavram Odağı · Kuyumculuk** — Kuyumculuk, altın başta olmak üzere değerli metal ve taşların işlenerek takı ve yatırım aracı olarak kullanılan (devlet altınları gibi) eserlere (kuyum) dönüştürülmesi sanatıdır. Bu eserlerin ticareti de kuyumculuk olarak adlandırılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kuyumculuk)
+>
+> *Görsel: Kamal-ol-molk · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goldworker_in_Baghdad.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

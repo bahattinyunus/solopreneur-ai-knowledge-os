@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Bal](../../../assets/lessons/honey.webp)
+
+> **🔎 Kavram Odağı · Bal** — Bal, arılar tarafından çiçeklerden ve meyve tomurcuklarından alınarak yutulan nektarın arıların bal midesi denilen organlarında invertaz enzimi sayesinde kimyasal değişime uğramasıyla oluşan ve kovandaki petek hücrelerine yerleştirilen çok faydalı bir besindir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal)
+>
+> *Görsel: Scott Bauer, USDA ARS · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

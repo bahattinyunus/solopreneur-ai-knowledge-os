@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Kızıl geyik](../../../assets/lessons/red_deer.webp)
+
+> **🔎 Kavram Odağı · Kızıl geyik** — Kızıl geyik (Cervus elaphus), dünya üstündeki en büyük geyik türlerinden biridir. Kızıl geyik Avrupa'nın çoğu kısmında, Kafkas Dağları bölgesinde ve Hazar Denizi'nin batısında Anadolu'da yaşar. Ayrıca Afrika'da da bulunan tek geyik türüdür ve kuzeybatı Afrika'da Cezayir ile Tunus arasında Atlas Dağları'nda bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l_geyik)
+>
+> *Görsel: Lviatour · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

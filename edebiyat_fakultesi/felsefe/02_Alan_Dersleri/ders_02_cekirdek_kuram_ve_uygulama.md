@@ -12,6 +12,14 @@
 
 Bu çekirdek alan dersi, felsefenin dört ana sistematik sütununu —Epistemoloji, Normatif Etik, Zihin Felsefesi ve Bilim Felsefesi— derinlemesine inceler. Öğrenci, rakip kuramları kavramsal tutarlılık, açıklayıcı güç ve karşı-örnek dayanıklılığı ölçütleriyle karşılaştırabilmeli ve klasik metinlerden biçimsel argüman yeniden inşası (*argument reconstruction*) gerçekleştirebilmelidir.
 
+<!-- uaos:gorsel -->
+![Platon](../../../assets/lessons/plato.webp)
+
+> **🔎 Kavram Odağı · Platon** — Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 – 348/347), Antik Yunan filozofu ve bilgesi. Dünyada üniversite düzeyindeki ilk kurumlardan biri olan (ve bu kurumlara günümüzdeki adını veren) Akademi'nin kurucusu olan ve düşünce tarihinde bir dönüm noktası teşkil eden Platon, felsefe ve bilim tarihindeki… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Platon)
+>
+> *Görsel: Marie-Lan Nguyen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📅 14 Haftalık Çekirdek Ders Planı

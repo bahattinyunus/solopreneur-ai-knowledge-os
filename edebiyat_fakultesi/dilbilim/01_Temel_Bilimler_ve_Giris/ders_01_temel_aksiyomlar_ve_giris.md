@@ -15,6 +15,14 @@ Bu modül, **Dilbilim** disiplinini ayakta tutan temel aksiyomları, kavramsal y
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Uluslararası Fonetik Alfabe](../../../assets/lessons/international_phonetic_alphabet.webp)
+
+> **🔎 Kavram Odağı · Uluslararası Fonetik Alfabe** — Uluslararası Fonetik Alfabe, seslerin kâğıt üzerinde gösterilebilmesi için oluşturulmuş standart alfabedir. Tüm dillerdeki konuşma seslerini bir örnek biçimde kodlayabilmek için oluşturulmuş işaretler ve simgeler sistemidir. Bu sistemden en çok dilbilimde ve sözlüklerin hazırlanmasında yararlanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Fonetik_Alfabe)
+>
+> *Görsel: International Phonetic Association · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IPA_Kiel_2019_full_tur_Turkish_T%C3%BCrk%C3%A7e.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

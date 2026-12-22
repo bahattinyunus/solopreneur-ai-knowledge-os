@@ -26,6 +26,14 @@ Bu modül, **Buz ve Kar Dansı Performansı** (Spor Bilimleri, Turizm, Konaklama
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Buz dansı](../../../assets/lessons/ice_dance.webp)
+
+> **🔎 Kavram Odağı · Buz dansı** — Buz dansı, müzik eşliğinde buz zeminde yapılan figüratif buz pateni türü. 1952 yılında Dünya Artistik Patinaj Şampiyonaları kapsamına alınmış; fakat Kış Olimpiyat Oyunları içinde 1976 yılından beri yer almaktadır. Çiftlerde olduğu gibi bir kadın ve bir erkek sporcu ile yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Buz_dans%C4%B1)
+>
+> *Görsel: Hans Peters for Anefo · CC BY-SA 3.0 nl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minenkov_and_Moiseeva_1976.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

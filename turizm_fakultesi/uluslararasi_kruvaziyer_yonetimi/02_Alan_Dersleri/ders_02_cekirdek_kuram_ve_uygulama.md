@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Okyanus gemisi](../../../assets/lessons/ocean_liner.webp)
+
+> **🔎 Kavram Odağı · Okyanus gemisi** — Okyanus gemisi, Atlas Okyanusu'nu aşarak Avrupa ve Amerika arasında sefer yapan yolcu gemisi türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Okyanus_gemisi)
+>
+> *Görsel: Thcipriani · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

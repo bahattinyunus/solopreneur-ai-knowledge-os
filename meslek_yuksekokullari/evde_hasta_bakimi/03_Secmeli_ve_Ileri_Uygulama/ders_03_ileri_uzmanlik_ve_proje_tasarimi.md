@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Palyatif bakım](../../../assets/lessons/palliative_care.webp)
+
+> **🔎 Kavram Odağı · Palyatif bakım** — Palyatif bakım (Latince: palliare "örtmek" kökünden türemiştir), ciddi, karmaşık ve genellikle ölümcül hastalıkları olan kişilerde yaşam kalitesini en üst düzeye çıkarmayı ve acıyı hafifletmeyi veya azaltmayı amaçlayan disiplinlerarası bir tıbbi bakım yaklaşımıdır. Palyatif bakımın birçok tanımı bulunmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Palyatif_bak%C4%B1m)
+>
+> *Görsel: truthseeker08 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospice-1794418_1920.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

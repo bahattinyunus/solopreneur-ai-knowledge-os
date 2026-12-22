@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Defile](../../../assets/lessons/fashion_show.webp)
+
+> **🔎 Kavram Odağı · Defile** — Moda gösterisi veya defile, moda tasarımcıları tarafından moda haftası'nda giyim veya aksesuar serisini sergilemek için düzenlenen bir etkinliktir. Bunları mankenler sahnede gösterir. Defileler her mevsim, özellikle ilkbahar/yaz ve sonbahar/kış dönemlerinde düzenlenir. Bu zaman en son moda trendleri yapılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Defile)
+>
+> *Görsel: CHRISTOPHER MACSURAK · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diane_von_F%C3%BCrstenberg_Spring-Summer_2014_06.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

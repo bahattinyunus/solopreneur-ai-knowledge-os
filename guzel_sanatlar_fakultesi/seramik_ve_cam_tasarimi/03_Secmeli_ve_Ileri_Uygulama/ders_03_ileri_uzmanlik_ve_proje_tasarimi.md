@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Çömlekçi çarkı](../../../assets/lessons/potter_s_wheel.webp)
+
+> **🔎 Kavram Odağı · Çömlekçi çarkı** — Çanak çömlekçilikte çömlekçi çarkı, kilin yuvarlak seramik eşyaya şekillendirilmesinde kullanılan bir çeşit makinedir. Çark aynı zamanda, sert fakat işlenebilir olan deri-sertliğinde kurutulmuş eşyadalarki fazla kilin kırpılmasında ve oyulmuş süsleme veya renkli halkaların uygulanması için de kullanılabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i_%C3%A7ark%C4%B1)
+>
+> *Görsel: Oliver Kurmis · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T%C3%B6pferscheibe.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -26,6 +26,14 @@ Bu modül, **Uluslararası İlişkiler** (Hukuk, Siyaset, Uluslararası İlişki
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Uluslararası ilişkiler](../../../assets/lessons/international_relations.webp)
+
+> **🔎 Kavram Odağı · Uluslararası ilişkiler** — Uluslararası ilişkiler, siyaset biliminin bir dalıdır ve "uluslararası sistem" içindeki aktörlerin, özellikle de uluslararası ilişkilerin temel aktörü olarak kabul edilen devletlerin, diğer devletlerle, uluslararası/bölgesel/hükûmetler arası örgütler, çok uluslu şirketler, uluslararası normlar ve uluslararası toplumla olan… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler)
+>
+> *Görsel: Tom Page · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Flags_-_cropped.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

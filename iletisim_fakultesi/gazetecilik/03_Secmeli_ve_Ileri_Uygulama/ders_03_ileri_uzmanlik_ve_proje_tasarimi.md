@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Stratejik İletişim & Marka** | PR, kampanya yönetimi ve itibar/kriz iletişimi | Bütünleşik iletişim stratejisi |
 | **Dijital Platform & Podcast** | Çok kanallı anlatı, izleyici büyüme ve sesli yayıncılık | Pilot seri ve analitik raporu |
 
+<!-- uaos:gorsel -->
+![Newsroom](../../../assets/lessons/newsroom.webp)
+
+> **🔎 Kavram Odağı · Newsroom** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Newsroom)
+>
+> *Görsel: שי אפשטיין (Shai Epstein) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D7%93%D7%A1%D7%A7_%D7%9B%D7%90%D7%9F_%D7%97%D7%93%D7%A9%D7%95%D7%AA_I.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

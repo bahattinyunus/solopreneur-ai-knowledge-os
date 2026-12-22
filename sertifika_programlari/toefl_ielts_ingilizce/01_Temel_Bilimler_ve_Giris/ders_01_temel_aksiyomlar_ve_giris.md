@@ -15,6 +15,14 @@ Bu modül, **TOEFL & IELTS İngilizce** disiplinini ayakta tutan temel aksiyomla
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Cambridge Üniversitesi](../../../assets/lessons/university_of_cambridge.webp)
+
+> **🔎 Kavram Odağı · Cambridge Üniversitesi** — Cambridge Üniversitesi (İngilizce: University of Cambridge veya resmî adıyla The Chancellor, Masters, and Scholars of the University of Cambridge), Birleşik Krallık'a bağlı Cambridge kentinde bulunan, devlete bağlı bir araştırma üniversitesi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Cambridge_%C3%9Cniversitesi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_University_of_Cambridge.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

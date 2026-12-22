@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Liderlik](../../assets/lessons/leadership.webp)](https://tr.wikipedia.org/wiki/Liderlik) | [![Teamwork](../../assets/lessons/teamwork.webp)](https://en.wikipedia.org/wiki/Teamwork) | [![Kürek](../../assets/lessons/rowing_sport.webp)](https://tr.wikipedia.org/wiki/K%C3%BCrek_%28spor%29) | [![Conducting](../../assets/lessons/conducting.webp)](https://en.wikipedia.org/wiki/Conducting) |
+| :---: | :---: | :---: | :---: |
+| **Liderlik** | **Teamwork** | **Kürek** | **Conducting** |
+<!-- /uaos:atlas -->

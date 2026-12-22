@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Insan yürüyüşü](../../../assets/lessons/human_gait.webp)
+
+> **🔎 Kavram Odağı · Insan yürüyüşü** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Gait_%28human%29)
+>
+> *Görsel: Melburnian · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Commgames_2006_Mens_Marathon.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

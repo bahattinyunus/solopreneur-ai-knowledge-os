@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ameliyathane](../../assets/lessons/operating_theater.webp)](https://tr.wikipedia.org/wiki/Ameliyathane) | [![Surgical instrument](../../assets/lessons/surgical_instrument.webp)](https://en.wikipedia.org/wiki/Surgical_instrument) | [![Asepsi](../../assets/lessons/asepsis.webp)](https://tr.wikipedia.org/wiki/Asepsi) | [![Surgical technologist](../../assets/lessons/surgical_technologist.webp)](https://en.wikipedia.org/wiki/Surgical_technologist) |
+| :---: | :---: | :---: | :---: |
+| **Ameliyathane** | **Surgical instrument** | **Asepsi** | **Surgical technologist** |
+<!-- /uaos:atlas -->

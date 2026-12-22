@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Eğitim teknolojisi](../../assets/lessons/educational_technology.webp)](https://tr.wikipedia.org/wiki/E%C4%9Fitim_teknolojisi) | [![Etkileşimli tahta](../../assets/lessons/interactive_whiteboard.webp)](https://tr.wikipedia.org/wiki/Etkile%C5%9Fimli_tahta) | [![Scratch](../../assets/lessons/scratch_programming_language.webp)](https://tr.wikipedia.org/wiki/Scratch_%28programlama_dili%29) | [![Bilgisayar laboratuvarı](../../assets/lessons/computer_lab.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_laboratuvar%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Eğitim teknolojisi** | **Etkileşimli tahta** | **Scratch** | **Bilgisayar laboratuvarı** |
+<!-- /uaos:atlas -->

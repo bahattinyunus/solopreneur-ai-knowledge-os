@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Mobilya](../../../assets/lessons/furniture.webp)
+
+> **🔎 Kavram Odağı · Mobilya** — Mobilya, oturulan yerlerin süslenmesine ve türlü amaçlarla donatılmasına yarayan eşya. Mobilya denilince ilk akla gelen ahşap mobilyadır. Özellikle, masa, sandalye, koltuk, dolap, karyola, komodin, kitaplık gibi konut donatılarında, çeşitli büro donatılarında, okul sıra ve masalarında çoğunlukla ahşap malzeme kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mobilya)
+>
+> *Görsel: Artist Unknown · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:8th_Century_BCE_Assyrian_Plaque_from_Fort_Shalmaneser._in_Nimrud.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

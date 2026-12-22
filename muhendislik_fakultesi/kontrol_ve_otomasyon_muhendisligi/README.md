@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kontrol teorisi](../../assets/lessons/control_theory.webp)](https://tr.wikipedia.org/wiki/Kontrol_teorisi) | [![PLC](../../assets/lessons/programmable_logic_controller.webp)](https://tr.wikipedia.org/wiki/PLC) | [![Endüstriyel robot](../../assets/lessons/industrial_robot.webp)](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_robot) | [![PID](../../assets/lessons/pid_controller.webp)](https://tr.wikipedia.org/wiki/PID) |
+| :---: | :---: | :---: | :---: |
+| **Kontrol teorisi** | **PLC** | **Endüstriyel robot** | **PID** |
+<!-- /uaos:atlas -->

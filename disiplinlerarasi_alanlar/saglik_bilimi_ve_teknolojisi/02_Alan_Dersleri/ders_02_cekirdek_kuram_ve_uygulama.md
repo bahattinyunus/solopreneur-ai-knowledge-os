@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Giyilebilir teknoloji](../../../assets/lessons/wearable_technology.webp)
+
+> **🔎 Kavram Odağı · Giyilebilir teknoloji** — Giyilebilir teknoloji, insanlar tarafından giyilebilen teknolojik aletlerin genel adıdır ve vücut hareketlerini izleyen akıllı sensörlerle yüklüdür. Akıllı saat, akıllı gözlük, vücut sensörleri, elektronik giyim eşyaları, mücevher ve kişisel video kayıt cihazları giyilebilir teknoloji ürünleri arasında yer alır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Giyilebilir_teknoloji)
+>
+> *Görsel: Ka Kit Pang · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Smartwatches.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

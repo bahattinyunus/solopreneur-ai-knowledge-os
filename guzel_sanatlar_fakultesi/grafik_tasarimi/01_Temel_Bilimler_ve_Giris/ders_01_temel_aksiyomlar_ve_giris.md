@@ -15,6 +15,14 @@ Bu modül, **Grafik Tasarımı** disiplinini ayakta tutan temel aksiyomları, ka
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Tipografi](../../../assets/lessons/typography.webp)
+
+> **🔎 Kavram Odağı · Tipografi** — Tipografi, (Eski Yunanca: τύπος, týpos, "etki, baskı, şekil, tip" ve -graphy veya -grafie, "yazmak, çizmek") birden fazla anlamı olan bir terimdir: geleneksel anlamıyla yazılı ve basılı malzemenin tasarımını ifade eder. Basın ve yayın literatüründe tipografi, el yazısının aksine, elektronik ve basılı yazı anlamına gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tipografi)
+>
+> *Görsel: Willi Heidelbach · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

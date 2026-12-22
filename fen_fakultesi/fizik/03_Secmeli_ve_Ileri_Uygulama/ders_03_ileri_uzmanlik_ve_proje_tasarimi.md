@@ -19,6 +19,14 @@ Kademe 03, çekirdek fizik eğitimini tamamlayan öğrenciyi güncel kuramsal, d
 | **Genel Görelilik ve Kozmoloji (GR)** | Riemann eğriliği, Einstein alan denklemleri, FLRW metriği, kara delikler | Diferansiyel Geometri, Klasik Alanlar | Kütleçekim dalgaları (LIGO/Virgo), karanlık enerji, erken evren |
 | **Kuantum Enformasyon ve Optik** | Yoğunluk matrisi, dolanıklık ölçütleri, açık kuantum sistemleri (Lindblad) | Kuantum Mekaniği, Lineer Cebir | Kuantum hata düzeltme (QEC), kuantum kriptografi, soğuk atomlar |
 
+<!-- uaos:gorsel -->
+![Genel görelilik](../../../assets/lessons/general_relativity.webp)
+
+> **🔎 Kavram Odağı · Genel görelilik** — Genel görelilik teorisi (kısaca genel görelilik), 1915'te Albert Einstein tarafından yayımlanan, kütleçekimin geometrik teorisidir ve modern fizikte kütle çekiminin güncel açıklamasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Genel_g%C3%B6relilik)
+>
+> *Görsel: Simulating eXtreme Spacetimes Lensing (SXS) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BBH_gravitational_lensing_of_gw150914.webm)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Örnek İleri Denklemler: Einstein Alan Denklemleri ve Dirac Lagranjiyeni

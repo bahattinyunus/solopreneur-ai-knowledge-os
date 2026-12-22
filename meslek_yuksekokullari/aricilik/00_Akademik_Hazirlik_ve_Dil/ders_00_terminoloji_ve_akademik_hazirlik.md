@@ -26,6 +26,14 @@ Bu modül, **Arıcılık** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa Teknol
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Arıcılık](../../../assets/lessons/beekeeping.webp)
+
+> **🔎 Kavram Odağı · Arıcılık** — Arıcılık, bal arısı kolonilerinin beslenmesi ve bakımı ile arı ürünleri elde edilerek zirai kazanç sağlanan meslektir. Bu işi yapanlara arıcı denir. Arıcılıkta en çok bal üretimi hedeflenir. Bunun yanında balmumu, polen, arı sütü, arı zehiri ve propolis gibi arı ürünleri de arıcılık ile elde edilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k)
+>
+> *Görsel: COD Newsroom · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beekeeper_2017_Honeybee_Conservancy,_College_of_DuPage.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

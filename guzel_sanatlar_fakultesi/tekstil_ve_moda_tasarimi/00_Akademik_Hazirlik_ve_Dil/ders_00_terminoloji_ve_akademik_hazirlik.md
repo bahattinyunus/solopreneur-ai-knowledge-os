@@ -26,6 +26,14 @@ Bu modül, **Tekstil ve Moda Tasarımı** (Mimarlık, Tasarım, Güzel Sanatlar 
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Stilistlik](../../../assets/lessons/fashion_design.webp)
+
+> **🔎 Kavram Odağı · Stilistlik** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Fashion_design)
+>
+> *Görsel: Ulrich Haessler · CC BY-SA 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0409-0320,_VEB_Bekleidungswerk_%22Steppke%22_G%C3%B6rlitz,_Gestaltung_Kinderkonfektion_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

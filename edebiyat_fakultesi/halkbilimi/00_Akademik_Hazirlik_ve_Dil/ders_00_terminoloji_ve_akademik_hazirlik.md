@@ -26,6 +26,14 @@ Bu modül, **Halkbilimi** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimler
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Folklor](../../../assets/lessons/folklore.webp)
+
+> **🔎 Kavram Odağı · Folklor** — Halk bilimi veya folklor, bir ülkede veya bölgede yaşayan halkın kültür ürünlerini, sözlü edebiyatını, geleneklerini, törelerini, inançlarını, mutfağını, müziğini, oyunlarını, halk hekimliğini inceleyerek bunların birbirleriyle ilişkilerini belirten, kaynak, evrim, yayılım, değişim, etkileşim vb. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Folklor)
+>
+> *Görsel: Arthur Rackham · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

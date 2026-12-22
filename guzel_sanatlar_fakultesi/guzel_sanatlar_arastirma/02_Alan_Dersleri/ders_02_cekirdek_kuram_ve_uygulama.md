@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Art criticism](../../../assets/lessons/art_criticism.webp)
+
+> **🔎 Kavram Odağı · Art criticism** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Art_criticism)
+>
+> *Görsel: Gabriel von Max · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gabriel_Cornelius_von_Max,_1840-1915,_Monkeys_as_Judges_of_Art,_1889.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

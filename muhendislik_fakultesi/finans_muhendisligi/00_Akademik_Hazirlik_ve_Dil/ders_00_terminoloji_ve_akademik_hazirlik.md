@@ -26,6 +26,14 @@ Bu modül, **Finans Mühendisliği** (Finans Mühendisliği, Stokastik Kalkülü
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Finans mühendisliği](../../../assets/lessons/financial_engineering.webp)
+
+> **🔎 Kavram Odağı · Finans mühendisliği** — Finans mühendisliği veya mali mühendislik, finansal teori, mühendislik yöntemleri, matematik araçları ve programlama pratiğini içeren çok disiplinli bir alandır. Finans pratiğinde, özellikle finansal matematik ve hesaplamalı finanstan teknik yöntemlerin uygulanması olarak da tanımlanmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Finans_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Amazingloong · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shenzhen_School_of_Financial_Engineering,_Nankai_University.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

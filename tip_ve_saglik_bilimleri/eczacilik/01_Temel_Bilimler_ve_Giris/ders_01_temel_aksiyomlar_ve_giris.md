@@ -15,6 +15,14 @@ Bu modül, **Eczacılık** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Havan tokmağı](../../../assets/lessons/mortar_and_pestle.webp)
+
+> **🔎 Kavram Odağı · Havan tokmağı** — Havan ve tokmağı, Taş Devri'nden günümüze mutfakta, laboratuvarda ve eczanede malzemeleri veya maddeleri ezip ince bir macun veya toz halinde öğüterek hazırlamak için kullanılan iki basit araçtan oluşan bir settir. Havan genellikle sert ahşap, metal, seramik veya granit gibi sert taştan yapılmış bir kasedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Havan_tokma%C4%9F%C4%B1)
+>
+> *Görsel: Evan-Amos · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White-Mortar-and-Pestle.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

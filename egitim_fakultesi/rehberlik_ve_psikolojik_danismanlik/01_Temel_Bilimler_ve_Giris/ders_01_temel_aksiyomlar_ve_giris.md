@@ -15,6 +15,14 @@ Bu modül, **Rehberlik ve Psikolojik Danışmanlık** disiplinini ayakta tutan t
 - **Yapıcı Hizalama (Constructive Alignment):** Öğrenme kazanımları, etkinlikler ve ölçme-değerlendirme araçlarını birbirine sıkı biçimde bağlamak.
 - **Kapsayıcılık ve Farklılaştırma:** Her öğrencinin hız, gereksinim ve arka planına duyarlı evrensel tasarım (UDL) sunmak.
 
+<!-- uaos:gorsel -->
+![Maslow teorisi](../../../assets/lessons/maslow_s_hierarchy_of_needs.webp)
+
+> **🔎 Kavram Odağı · Maslow teorisi** — Maslow teorisi veya Maslow'un ihtiyaçlar hiyerarşisi, Amerikalı psikolog Abraham Maslow tarafından 1943 yılında yayınlanmış bir çalışmada ortaya atılmış ve sonrasında geliştirilmiş bir insan psikolojisi teorisidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Maslow_teorisi)
+>
+> *Görsel: Hamish.croker · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maslow%27s_Hierarchy_of_Needs_Diagram.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

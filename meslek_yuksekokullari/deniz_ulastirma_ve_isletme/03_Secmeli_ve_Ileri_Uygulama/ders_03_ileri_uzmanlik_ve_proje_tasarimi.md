@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Otomasyon & Devreye Alma** | Sensör, PLC, sürücü ve saha montaj koordinasyonu | Devreye alma test formu |
 | **DGS & Lisans Tamamlama** | İlgili mühendislik lisansına geçiş hazırlığı | Matematik/fizik/DGS planı |
 
+<!-- uaos:gorsel -->
+![Ship's wheel](../../../assets/lessons/ship_s_wheel.webp)
+
+> **🔎 Kavram Odağı · Ship's wheel** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Ship%27s_wheel)
+>
+> *Görsel: Paul Keleher from Mass, US · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gloucester_MA_-_Fisherman%27s_Memorial.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

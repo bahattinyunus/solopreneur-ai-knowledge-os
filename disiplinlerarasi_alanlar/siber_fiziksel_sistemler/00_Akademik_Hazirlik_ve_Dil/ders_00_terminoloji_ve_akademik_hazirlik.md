@@ -26,6 +26,14 @@ Bu modül, **Siber-Fiziksel Sistemler** (Sınır Teknolojiler, Derin Hesaplama v
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Siber fiziksel sistem](../../../assets/lessons/cyber_physical_system.webp)
+
+> **🔎 Kavram Odağı · Siber fiziksel sistem** — Siber-fiziksel sistemler (SFS), fiziksel bir mekanizmanın bilgisayar tabanlı algoritmalar tarafından kontrol edildiği veya izlendiği sistemlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Siber_fiziksel_sistem)
+>
+> *Görsel: The British Library · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:11_of_%27Notes_on_the_Geography_of_North_America,_physical_and_political_..._With_coloured_physical_map%27_(11102170686).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

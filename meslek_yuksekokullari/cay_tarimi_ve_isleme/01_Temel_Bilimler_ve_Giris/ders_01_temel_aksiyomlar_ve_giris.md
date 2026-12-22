@@ -15,6 +15,14 @@ Bu modül, **Çay Tarımı ve İşleme** disiplinini ayakta tutan temel aksiyoml
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Tea processing](../../../assets/lessons/tea_processing.webp)
+
+> **🔎 Kavram Odağı · Tea processing** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Tea_processing)
+>
+> *Görsel: Sjschen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teaprocessing.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

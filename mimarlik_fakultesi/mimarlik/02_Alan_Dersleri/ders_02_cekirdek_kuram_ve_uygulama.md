@@ -20,6 +20,14 @@
 | **11–12** | Hesaplamalı Tasarım | Çekici noktalar, güneş açısına duyarlı kinetik cephe, Voronoi kafesleri | Grasshopper / Python parametrik kabuk |
 | **13–14** | Stüdyo Final Jürisi | Tüm pafta, fiziksel maket, enerji/karbon özeti ve jüri savunması | Final jüri sunumu & portfolyo |
 
+<!-- uaos:gorsel -->
+![Şelale Evi](../../../assets/lessons/fallingwater.webp)
+
+> **🔎 Kavram Odağı · Şelale Evi** — Şelale Evi veya Kaufmann Evi olarak bilinen ve ABD'nin en ünlü konutlarından biri olan ev ismini sahibi ve müşterisi olan Edgar J. Kaufmann adında Amerikalı bir mağaza sahibinden almıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C5%9Eelale_Evi)
+>
+> *Görsel: lachrimae72 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Modeller: Akustik Çınlama ve Parametrik Cephe Rasyonalizasyonu

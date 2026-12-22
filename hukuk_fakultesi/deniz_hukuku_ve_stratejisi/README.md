@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Birleşmiş Milletler Deniz Hukuku Sözleşmesi](../../assets/lessons/united_nations_convention_on_the_law_of_the_sea.webp)](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi) | [![Münhasır ekonomik bölge](../../assets/lessons/exclusive_economic_zone.webp)](https://tr.wikipedia.org/wiki/M%C3%BCnhas%C4%B1r_ekonomik_b%C3%B6lge) | [![Karasuları](../../assets/lessons/territorial_waters.webp)](https://tr.wikipedia.org/wiki/Karasular%C4%B1) | [![Deniz ticareti hukuku](../../assets/lessons/admiralty_law.webp)](https://tr.wikipedia.org/wiki/Deniz_ticareti_hukuku) |
+| :---: | :---: | :---: | :---: |
+| **Birleşmiş Milletler Deniz Hukuku Sözleşmesi** | **Münhasır ekonomik bölge** | **Karasuları** | **Deniz ticareti hukuku** |
+<!-- /uaos:atlas -->

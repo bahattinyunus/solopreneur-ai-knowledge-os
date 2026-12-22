@@ -26,6 +26,14 @@ Bu modül, **Maden Mühendisliği** (Makine, Mekanik, Termodinamik ve İmalat Si
 | **Termik Verim** | Thermal Efficiency | Isıl makinede elde edilen net işin harcanan ısı girdisine oranı. |
 | **DFMA** | Design for Mfg & Assembly | Parça sayısını ve montaj maliyetini azaltmaya yönelik tasarım metodolojisi. |
 
+<!-- uaos:gorsel -->
+![Maden mühendisliği](../../../assets/lessons/mining_engineering.webp)
+
+> **🔎 Kavram Odağı · Maden mühendisliği** — Maden mühendisliği, madenlerin bulunması, çıkarılması ve zenginleştirilmesi konularında eğitim ve araştırma yapan mühendislik dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Maden_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Stephen Codrington · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kalgoorlie_open_cast_mine.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Çeviri, Redaksiyon & Yerelleştirme** | Edebi/teknik çeviri, yazılım yerelleştirme ve CAT araçları | Açıklamalı çeviri & terimce |
 | **Dijital Filoloji & Metin Madenciliği** | El yazması sayısallaştırma, NLP ve üslup ölçümü | Derlem analiz defteri |
 
+<!-- uaos:gorsel -->
+![İran minyatürü](../../../assets/lessons/persian_miniature.webp)
+
+> **🔎 Kavram Odağı · İran minyatürü** — İran minyatürü (Farsça: نگارگری ایرانی, negârgari Irâni), kağıt üzerinde süsleme yapılan küçük bir İran resmidir, ister kitap illüstrasyonu isterse ayrı bir sanat eseri olsun, murakka adı verilen bu tür çalışmalardan oluşan bir albümde tutulması amaçlanan ayrı bir sanat eseridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0ran_minyat%C3%BCr%C3%BC)
+>
+> *Görsel: Kamāl ud-Dīn Behzād · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

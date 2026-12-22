@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İmalat & Endüstri 4.0** | CNC, eklemeli imalat, kalite kontrol ve dijital ikiz | Üretim hücresi simülasyonu |
 | **Mobilite & Güç Aktarma** | Elektrikli aktarma organları, süspansiyon ve raylı/kara araçları | Alt sistem dinamiği modeli |
 
+<!-- uaos:gorsel -->
+![Döner kepçeli ekskavatör](../../../assets/lessons/bucket_wheel_excavator.webp)
+
+> **🔎 Kavram Odağı · Döner kepçeli ekskavatör** — Döner kepçeli ekskavatörler madencilikte ve inşaatlarda kullanılan ağır araçlardır. Günümüze kadar yapılmış olan en büyük araçlar döner kepçeli ekskavatörlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/D%C3%B6ner_kep%C3%A7eli_ekskavat%C3%B6r)
+>
+> *Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garzweiler_Tagebau-1230.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

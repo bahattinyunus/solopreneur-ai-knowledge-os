@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![İşaret dili](../../../assets/lessons/sign_language.webp)
+
+> **🔎 Kavram Odağı · İşaret dili** — İşaret dilleri anlamı karşı tarafa iletmek için görsel kanalı kullanan dillere verilen addır. El işaretlerinin (manual) yanında el dışı işaretler (non-manual) ile ifade edilirler. İşaret dilleri kendilerine ait kelime dağarcığı ve dilbilgisel yapısı olan doğal dillerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Faret_dili)
+>
+> *Görsel: Atleett · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%C3%B6gm%C3%A4ssa_teckenspr%C3%A5k,_Sankt_Jakobs_kyrka,_Stockholm_2026_4.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

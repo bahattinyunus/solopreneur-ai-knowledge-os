@@ -15,6 +15,14 @@ Bu modül, **Microsoft Azure Solutions** disiplinini ayakta tutan temel aksiyoml
 - **Ezber Yerine Hands-On Laboratuvar:** Her kavramı sanal laboratuvar, yapılandırma dosyası veya vaka senaryosuyla bizzat doğrulamak.
 - **Gerçek Dünya Mimari Muhakemesi:** Soruları en ucuz, en güvenli, en dayanıklı ve standarda en uygun çözüm mantığıyla okumak.
 
+<!-- uaos:gorsel -->
+![Sanallaştırma](../../../assets/lessons/virtualization.webp)
+
+> **🔎 Kavram Odağı · Sanallaştırma** — Sanallaştırma (İngilizce: Virtualization) bilgisayar kaynaklarının (İngilizce: resource) kullanıcılardan soyutlanması işlemine verilen isimdir. Bunu yapmak için kullanılan metodlar bilgisayar kaynaklarının paylaştırılmasını veya birleştirilmesini sağlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sanalla%C5%9Ft%C4%B1rma_%28bili%C5%9Fim%29)
+>
+> *Görsel: Software: The OpenIndiana Project, KDE developers, MATE developers,… · CDDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:QEMU_6.2_screenshot.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

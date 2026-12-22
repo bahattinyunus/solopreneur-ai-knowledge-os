@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Ekstrakorporeal membran oksijenizasyonu](../../../assets/lessons/extracorporeal_membrane_oxygenation.webp)
+
+> **🔎 Kavram Odağı · Ekstrakorporeal membran oksijenizasyonu** — Ekstrakorporeal membran oksijenasyonu veya kısaca ECMO, kalp ve akciğerleri yeterli oksijen, gaz değişimi veya kan akışı (perfüzyon) sağlayamayan kişilere uzun süreli kalp ve solunum desteği sunan bir ekstrakorporeal yaşam desteği biçimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekstrakorporeal_membran_oksijenizasyonu)
+>
+> *Görsel: Jürgen Schaub. de:User:Mr.Flintstone · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ecmo_schema-1-.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

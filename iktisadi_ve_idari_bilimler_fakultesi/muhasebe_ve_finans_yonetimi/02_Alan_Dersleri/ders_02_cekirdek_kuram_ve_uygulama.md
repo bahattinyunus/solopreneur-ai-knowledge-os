@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Bilanço](../../../assets/lessons/balance_sheet.webp)
+
+> **🔎 Kavram Odağı · Bilanço** — Bilanço (İtalyanca'dan bilancia, terazi; Latince bilanx); bir şirketin dönemsel faaliyetleri sonucu, dönem sonunda hazırladıkları ve yayımladıkları tablolardır. Dönem kârı ya da zararı bu tablodan anlaşılır. Bilanço ile gelir tablosu, yıl sonu finansal tablolarını oluşturur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilan%C3%A7o)
+>
+> *Görsel: Минфин РФ · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81_%D0%BB%D0%B8%D1%81%D1%82_1.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -26,6 +26,14 @@ Bu modül, **Turizm İşletmeciliği** (Spor Bilimleri, Turizm, Konaklama ve Gas
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Turizm](../../../assets/lessons/tourism.webp)
+
+> **🔎 Kavram Odağı · Turizm** — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Turizm)
+>
+> *Görsel: Terabass · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

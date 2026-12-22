@@ -26,6 +26,14 @@ Bu modül, **Kore Dili ve Edebiyatı** (Koreoloji, Hangul Dilbilimi ve Kore Edeb
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Hangıl](../../../assets/lessons/hangul.webp)
+
+> **🔎 Kavram Odağı · Hangıl** — Hangıl, Kore alfabesidir. Hangıl, Korecede "h-a-n-g-ı-l" 한글 harflerine tekabül eden Kore harfleriyle yazılır. 1443 yılında Cosôn Hanedanlığı'ndan () Kral Sejong tarafından oluşturulmuştur. Koreliler, 15. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hang%C4%B1l)
+>
+> *Görsel: metalslick · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hangul_chosongul_fontembed.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tramvay problemi](../../assets/lessons/trolley_problem.webp)](https://tr.wikipedia.org/wiki/Tramvay_problemi) | [![Otonom araba](../../assets/lessons/self_driving_car.webp)](https://tr.wikipedia.org/wiki/Otonom_araba) | [![Yüz tanıma sistemi](../../assets/lessons/facial_recognition_system.webp)](https://tr.wikipedia.org/wiki/Y%C3%BCz_tan%C4%B1ma_sistemi) |
+| :---: | :---: | :---: |
+| **Tramvay problemi** | **Otonom araba** | **Yüz tanıma sistemi** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Ulusal Güvenlik Araştırmaları** disiplinini ayakta tutan temel 
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Jeopolitik](../../../assets/lessons/geopolitics.webp)
+
+> **🔎 Kavram Odağı · Jeopolitik** — Jeopolitik, siyasi coğrafyadan doğan bir bilim dalıdır. Bu bilim siyasi coğrafyanın devletlere sağladığı avantaj ve dezavantajları inceler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jeopolitik)
+>
+> *Görsel: Abraham Ortelius · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

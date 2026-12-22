@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Sosyal mühendislik](../../../assets/lessons/social_engineering_security.webp)
+
+> **🔎 Kavram Odağı · Sosyal mühendislik** — Sosyal mühendislik, bilgi güvenliği bağlamında eylemler gerçekleştirmeye veya gizli bilgileri ifşa etmeye yönelik psikolojik manipülasyondurudur. Bu, gizli bilgilerin ifşa edilmesiyle ilgili olmayan sosyal bilimlerdeki toplum mühendisliğinden farklıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sosyal_m%C3%BChendislik)
+>
+> *Görsel: JTF-GTMO · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OPSEC_alert_--_What_is_social_engineering....jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

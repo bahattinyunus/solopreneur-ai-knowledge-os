@@ -26,6 +26,14 @@ Bu modül, **İş ve Uğraşı Terapisi** (Uygulamalı Sağlık Hizmetleri ve Kl
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Ergoterapi](../../../assets/lessons/occupational_therapy.webp)
+
+> **🔎 Kavram Odağı · Ergoterapi** — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ergoterapi)
+>
+> *Görsel: derivative work: Grazioso2; photographs by Joseph A. Boomhower and… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_Occupational_therapists_working_with_outpatients.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

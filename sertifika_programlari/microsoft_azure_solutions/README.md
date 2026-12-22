@@ -77,3 +77,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bulut bilişim](../../assets/lessons/cloud_computing.webp)](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim) | [![Sanallaştırma](../../assets/lessons/virtualization.webp)](https://tr.wikipedia.org/wiki/Sanalla%C5%9Ft%C4%B1rma_%28bili%C5%9Fim%29) | [![Sunucu çiftliği](../../assets/lessons/server_farm.webp)](https://tr.wikipedia.org/wiki/Sunucu_%C3%A7iftli%C4%9Fi) |
+| :---: | :---: | :---: |
+| **Bulut bilişim** | **Sanallaştırma** | **Sunucu çiftliği** |
+<!-- /uaos:atlas -->

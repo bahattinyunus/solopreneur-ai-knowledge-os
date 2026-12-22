@@ -26,6 +26,14 @@ Bu modül, **İngiliz Dili ve Edebiyatı** (İngiliz Edebiyatı, Eleştirel Kura
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![William Shakespeare](../../../assets/lessons/william_shakespeare.webp)
+
+> **🔎 Kavram Odağı · William Shakespeare** — William Shakespeare (26 Nisan 1564 (vaftiz) – 23 Nisan 1616), İngiliz şair, oyun yazarı ve oyuncudur. Genellikle İngilizce dilinin en büyük yazarı ve dünyanın en iyi dram oyunu yazarı olarak anılır. İngiltere'nin ulusal şairi ve "Avon'un Ozanı" olarak da bilinir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/William_Shakespeare)
+>
+> *Görsel: Attributed to John Taylor · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

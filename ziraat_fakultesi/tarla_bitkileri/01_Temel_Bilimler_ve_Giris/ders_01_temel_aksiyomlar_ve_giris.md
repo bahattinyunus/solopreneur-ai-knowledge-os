@@ -15,6 +15,14 @@ Bu modül, **Tarla Bitkileri** disiplinini ayakta tutan temel aksiyomları, kavr
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Mısır](../../../assets/lessons/maize.webp)
+
+> **🔎 Kavram Odağı · Mısır** — Mısır (Zea mays), genellikle çok nemli iklim bölgelerinde yetiştirilebilen bir tarım bitkisi. Meksika ve Orta Amerika kökenlidir. Mısırda lisin ve triptofan proteinin biyolojik değeri de aminoasitlerin limite edici etkisi altındadır. Tanesindeki ham yağ yulaftan sonra en yüksek değer veren besin maddesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29)
+>
+> *Görsel: Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

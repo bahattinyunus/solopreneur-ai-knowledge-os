@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sigorta](../../assets/lessons/insurance.webp)](https://tr.wikipedia.org/wiki/Sigorta) | [![Lloyd's of London](../../assets/lessons/lloyd_s_of_london.webp)](https://tr.wikipedia.org/wiki/Lloyd%27s_of_London) | [![Risk yönetimi](../../assets/lessons/risk_management.webp)](https://tr.wikipedia.org/wiki/Risk_y%C3%B6netimi) | [![Reasürans](../../assets/lessons/reinsurance.webp)](https://tr.wikipedia.org/wiki/Reas%C3%BCrans) |
+| :---: | :---: | :---: | :---: |
+| **Sigorta** | **Lloyd's of London** | **Risk yönetimi** | **Reasürans** |
+<!-- /uaos:atlas -->

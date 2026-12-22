@@ -15,6 +15,14 @@ Bu modül, **Deniz Harp ve Su Altı Stratejileri** disiplinini ayakta tutan teme
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Denizaltı](../../../assets/lessons/submarine.webp)
+
+> **🔎 Kavram Odağı · Denizaltı** — Denizaltı, su altında ve su yüzeyinde hareket edebilen bir deniz aracıdır. Deniz Kuvvetlerinde görev yapan diğer tüm gemiler gibi denizaltılar da ön ada sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Denizalt%C4%B1)
+>
+> *Görsel: U.S. Navy photo by General Dynamics Electric Boat · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![İlkokul](../../../assets/lessons/primary_school.webp)
+
+> **🔎 Kavram Odağı · İlkokul** — İlkokul, çocukların okul öncesi eğitiminden sonra başlayacağı ilk öğretimi ifade eder. Erken çocukluk eğitimi ve çocuk bakımı'nda önemli yer tutar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0lkokul)
+>
+> *Görsel: Angie from Sawara, Chiba-ken, Japan · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head,_Shoulders,_Knees_and_Toes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

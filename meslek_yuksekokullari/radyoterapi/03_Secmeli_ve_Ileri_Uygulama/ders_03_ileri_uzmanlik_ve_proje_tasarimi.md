@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Medikal fizik](../../../assets/lessons/medical_physics.webp)
+
+> **🔎 Kavram Odağı · Medikal fizik** — Medikal fizik ya da tıbbi fizik, genellikle fizik konu, teori ve yöntemlerinin, sağlık ve ilaç endüstrisinde kullanılmasına dayanır. Hastanelerde çalışan fizikçilere medikal fizikçi denmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Medikal_fizik)
+>
+> *Görsel: Nightryder84 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2015_Medical_Physicist_salaries_in_US_(Persian).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

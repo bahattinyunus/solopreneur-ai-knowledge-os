@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Havaalanı](../../assets/lessons/airport.webp)](https://tr.wikipedia.org/wiki/Havaalan%C4%B1) | [![Hava trafik kontrol](../../assets/lessons/air_traffic_control.webp)](https://tr.wikipedia.org/wiki/Hava_trafik_kontrol) | [![Havayolu şirketi](../../assets/lessons/airline.webp)](https://tr.wikipedia.org/wiki/Havayolu_%C5%9Firketi) | [![Hava trafik kontrol](../../assets/lessons/control_tower.webp)](https://tr.wikipedia.org/wiki/Hava_trafik_kontrol) |
+| :---: | :---: | :---: | :---: |
+| **Havaalanı** | **Hava trafik kontrol** | **Havayolu şirketi** | **Hava trafik kontrol** |
+<!-- /uaos:atlas -->

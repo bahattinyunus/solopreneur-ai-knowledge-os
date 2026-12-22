@@ -15,6 +15,14 @@ Bu modül, **Beslenme ve Diyetetik** disiplinini ayakta tutan temel aksiyomları
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Diyetisyen](../../../assets/lessons/dietitian.webp)
+
+> **🔎 Kavram Odağı · Diyetisyen** — Diyetisyen, sağlık bilimleri beslenme ve diyetetik eğitim ve öğretim programını en az dört yılda (bir yıl hazırlık ile 5 yılda) tamamlayarak Beslenme ve Diyetetik Lisans Diploması alarak diyetisyen unvanını kazanıp; diyetisyenlik mesleğini yapmaya ve uygulamaya hak kazanan profesyonel sağlık personelidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Diyetisyen)
+>
+> *Görsel: USDAgov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8423828231).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

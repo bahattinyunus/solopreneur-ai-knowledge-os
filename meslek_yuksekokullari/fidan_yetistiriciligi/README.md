@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fidanlık](../../assets/lessons/plant_nursery.webp)](https://tr.wikipedia.org/wiki/Fidanl%C4%B1k) | [![Fide](../../assets/lessons/seedling.webp)](https://tr.wikipedia.org/wiki/Fide) | [![Aşı](../../assets/lessons/grafting.webp)](https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_%28botanik%29) | [![Ağaç dikimi](../../assets/lessons/tree_planting.webp)](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7_dikimi) |
+| :---: | :---: | :---: | :---: |
+| **Fidanlık** | **Fide** | **Aşı** | **Ağaç dikimi** |
+<!-- /uaos:atlas -->

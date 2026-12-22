@@ -26,6 +26,14 @@ Bu modül, **Havacılık Sporları** (Spor Bilimleri, Turizm, Konaklama ve Gastr
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Yamaç paraşütü](../../../assets/lessons/paragliding.webp)
+
+> **🔎 Kavram Odağı · Yamaç paraşütü** — Yamaç paraşütü, hava sporlarıyla ilgilenen birkaç kişi tarafından 1980'li yılların başlarında bulunan, aerofoil yapıya sahip olan paraşütlerle yamaçlardan koşarak kalkmaya olanak sağlayan bir ekstrem spor türüdür. Sivil havacılık mevzuatlarına göre çok hafif hava aracı (ÇHHA) sınıfına girer. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yama%C3%A7_para%C5%9F%C3%BCt%C3%BC)
+>
+> *Görsel: Nevit Dilmen (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paragliding_1350361.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

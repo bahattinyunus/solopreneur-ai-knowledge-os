@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, **Kuantum Mühendisliği** öğrencisini karmaşık değerli Hilbert uzayları, Dirac bra-ket notasyonu, temel kuantum bilgi terminolojisi ve açık kaynak simülasyon araçlarıyla (Python, Qiskit, QuTiP) tanıştırır. Klasik bit/mantık sezgisinden kuantum genlik ve girişim (interference) sezgisine sağlıklı bir geçiş yapabilmek için kavramsal ve notasyonel zemin bu aşamada kurulur.
 
+<!-- uaos:gorsel -->
+![Kuantum hesaplama](../../../assets/lessons/quantum_computing.webp)
+
+> **🔎 Kavram Odağı · Kuantum hesaplama** — Kuantum bilgisayarı, süperpozisyon ve kuantum dolanıklığı durumlarını kullanan (gerçek ya da teorik) bir bilgisayardır. Kuantum bilgisayarları, kuantum sistemlerinden örnekleme yapan sistemler olarak da görülebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kuantum_hesaplama)
+>
+> *Görsel: Dev Jadiya · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📖 Çekirdek Terminoloji Sözlüğü (TR / EN)

@@ -26,6 +26,14 @@ Bu modül, **Biyoteknik Nanotıp** (Moleküler Bilimler, Eczacılık ve Biyotekn
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Nanotıp](../../../assets/lessons/nanomedicine.webp)
+
+> **🔎 Kavram Odağı · Nanotıp** — Nanotıp ya da nanaomedikal, nanoteknolojinin tıbbi uygulamada kullanan, tarihi nanobilim anlayışlarını ve buluşları pratik uygulamaya dönüştüren tıp dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nanot%C4%B1p)
+>
+> *Görsel: Yesint · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cylindrical_squalenoyl-doxorubicin_nanoparticle.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Uzay Zaman Bilgi Mühendisliği** disiplinini ayakta tutan temel ak
 - **Algoritmik ve Kaynak Verimliliği:** Zaman-bellek karmaşıklığını ($\mathcal{O}$-notasyonu) gecikme, bant genişliği ve enerji bütçesiyle birlikte optimize etmek.
 - **Doğrulanabilirlik ve Güvenlik:** Biçimsel yöntemler, otomatik test piramidi ve tehdit modellemesiyle sistem değişmezlerini güvenceye almak.
 
+<!-- uaos:gorsel -->
+![Coğrafi bilgi sistemi](../../../assets/lessons/geographic_information_system.webp)
+
+> **🔎 Kavram Odağı · Coğrafi bilgi sistemi** — Coğrafi bilgi sistemi (CBS); Dünya üzerindeki karmaşık sosyal, ekonomik, çevresel vb. sorunların çözümüne yönelik mekana/konuma dayalı karar verme süreçlerinde kullanıcılara yardımcı olmak üzere, büyük hacimli coğrafi verilerin toplanması, depolanması, işlenmesi, yönetimi, mekansal analizi, sorgulaması ve sunulması… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Co%C4%9Frafi_bilgi_sistemi)
+>
+> *Görsel: original image: Geo arbo vectorization: Own work · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fig_4.4.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

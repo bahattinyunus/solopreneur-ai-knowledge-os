@@ -12,6 +12,14 @@
 
 Kademe 01; futbol performansının fizyolojik ve mekanik temellerini — enerji sistemleri, süperkompanzasyon, sprint kinematiği ve şut biyomekaniği — aksiyomatik olarak kurar.
 
+<!-- uaos:gorsel -->
+![Futbol sahası](../../../assets/lessons/football_pitch.webp)
+
+> **🔎 Kavram Odağı · Futbol sahası** — Futbol sahası, doğal veya yapay çimle kaplı, futbol maçlarının oynandığı dikdörtgen şeklindeki alandır. Boyutları ve standartları, futbol kurallarının birinci kuralında belirtilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Futbol_sahas%C4%B1)
+>
+> *Görsel: snater.com · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Association_Football_field_diagram_-en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Futbol Biliminin Temel Aksiyomları

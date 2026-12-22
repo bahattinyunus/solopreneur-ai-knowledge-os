@@ -15,6 +15,14 @@ Bu modül, **Sağlık Bilimi ve Teknolojisi** disiplinini ayakta tutan temel aks
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Telehealth](../../../assets/lessons/telehealth.webp)
+
+> **🔎 Kavram Odağı · Telehealth** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Telehealth)
+>
+> *Görsel: Ceibos · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Doctor_attending_by_teleconsultation.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

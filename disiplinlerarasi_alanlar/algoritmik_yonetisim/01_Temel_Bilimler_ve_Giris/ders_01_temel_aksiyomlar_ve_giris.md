@@ -15,6 +15,14 @@ Bu modül, **Algoritmik Yönetişim** disiplinini ayakta tutan temel aksiyomlar�
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Algokrasi](../../../assets/lessons/government_by_algorithm.webp)
+
+> **🔎 Kavram Odağı · Algokrasi** — Algokrasi (Algoritma ile yönetim), özellikle yapay zeka ve blok zinciri gibi teknolojiler başta olmak üzere, bilgisayar algoritmalarının yasal düzenlemelerde, kanun yapımında ve genellikle ulaşım veya tapu kaydı gibi günlük yaşamın herhangi bir yerinde kullanıldığı alternatif bir hükûmet veya sosyal düzen biçimidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Algokrasi)
+>
+> *Görsel: Geysirhead · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AlgorithmicGovernance.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

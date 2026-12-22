@@ -21,6 +21,14 @@ Temel tasarım ilkeleri, malzeme/teknik ustalık, tarih-eleştiri, dijital üret
 | 11–12 | Stüdyo II: Uygulama ve Detay | İleri teknik detay, sürdürülebilirlik, akustik/erişilebilirlik | Detay ve uygulama dosyası |
 | 13–14 | Kürasyon, Telif ve Portfolyo | Sergileme, sanat/tasarım hukuku ve profesyonel sunum | Bütünleşik bitirme portfolyosu |
 
+<!-- uaos:gorsel -->
+![Halı](../../../assets/lessons/carpet.webp)
+
+> **🔎 Kavram Odağı · Halı** — Halı; atkılarının atılmasından sonra (arka iplikleri) üzerine desene göre istenilen hav yüksekliğinde iplerin geçirilerek düğümlenmesi ile yapılan ev içinde ve genellikle yer örtüsü olarak kullanılan eşyadır. Bazı evlerde de duvarda görülür. Halının kökü Anadolu Selçuklu Devletinden gelmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hal%C4%B1)
+>
+> *Görsel: Ryj · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wollteppich_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Kütüphane kataloğu](../../../assets/lessons/library_catalog.webp)
+
+> **🔎 Kavram Odağı · Kütüphane kataloğu** — Kütüphane kataloğu, bir kütüphane veya kütüphane grubunda bulunan tüm bibliyografik öğelerin kataloğudur. Bir grup kütüphanenin kataloğuna aynı zamanda birleşik katalog da denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane_katalo%C4%9Fu)
+>
+> *Görsel: No machine-readable author provided. Ragesoss assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yale_card_catalog.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

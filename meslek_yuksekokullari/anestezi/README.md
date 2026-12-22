@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Anestezi](../../assets/lessons/anesthesia.webp)](https://tr.wikipedia.org/wiki/Anestezi) | [![Anestezi makinesi](../../assets/lessons/anaesthetic_machine.webp)](https://tr.wikipedia.org/wiki/Anestezi_makinesi) | [![Trakeal entübasyon](../../assets/lessons/tracheal_intubation.webp)](https://tr.wikipedia.org/wiki/Trakeal_ent%C3%BCbasyon) | [![Anesteziyoloji](../../assets/lessons/anesthesiology.webp)](https://tr.wikipedia.org/wiki/Anesteziyoloji) |
+| :---: | :---: | :---: | :---: |
+| **Anestezi** | **Anestezi makinesi** | **Trakeal entübasyon** | **Anesteziyoloji** |
+<!-- /uaos:atlas -->

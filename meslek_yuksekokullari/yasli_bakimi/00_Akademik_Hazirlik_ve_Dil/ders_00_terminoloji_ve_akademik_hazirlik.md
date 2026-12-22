@@ -26,6 +26,14 @@ Bu modül, **Yaşlı Bakımı** (Uygulamalı Sağlık Hizmetleri ve Klinik Tekni
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Elderly care](../../../assets/lessons/elderly_care.webp)
+
+> **🔎 Kavram Odağı · Elderly care** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Elderly_care)
+>
+> *Görsel: Thomas Bjørkan · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nursing_home.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

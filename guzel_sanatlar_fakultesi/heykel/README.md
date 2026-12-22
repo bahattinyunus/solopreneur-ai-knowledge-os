@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Heykel](../../assets/lessons/sculpture.webp)](https://tr.wikipedia.org/wiki/Heykel) | [![Davut](../../assets/lessons/david_michelangelo.webp)](https://tr.wikipedia.org/wiki/Davut_%28Michelangelo%29) | [![Düşünen Adam](../../assets/lessons/the_thinker.webp)](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnen_Adam) | [![Tunç heykel](../../assets/lessons/bronze_sculpture.webp)](https://tr.wikipedia.org/wiki/Tun%C3%A7_heykel) |
+| :---: | :---: | :---: | :---: |
+| **Heykel** | **Davut** | **Düşünen Adam** | **Tunç heykel** |
+<!-- /uaos:atlas -->

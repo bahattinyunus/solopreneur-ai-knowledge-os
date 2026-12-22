@@ -15,6 +15,14 @@ Bu modül, **İnsan Kaynakları Yönetimi** disiplinini ayakta tutan temel aksiy
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![İş görüşmesi](../../../assets/lessons/job_interview.webp)
+
+> **🔎 Kavram Odağı · İş görüşmesi** — İş görüşmesi veya mülâkat; işveren ile potansiyel çalışan arasında gerçekleşen, iş başvurusu yapan kişinin o işe uygun olup olmadığının değerlendirildiği ciddî görüşme. Görüşmeler yakından veya videotelefon ile yapılabilir. Görüşmeden sonra işe alım gerçekleşebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi)
+>
+> *Görsel: Alan Cleaver from Whitehaven, United Kingdom · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Job_interview.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

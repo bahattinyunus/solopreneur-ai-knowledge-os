@@ -26,6 +26,14 @@ Bu modül, **Astronomi ve Uzay Bilimleri** (Doğa Bilimleri, Fizik, Kimya, Biyol
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Astronomi](../../../assets/lessons/astronomy.webp)
+
+> **🔎 Kavram Odağı · Astronomi** — Astronomi veya gök bilimi, gök cisimlerini ve evrende meydana gelen fiziksel olguları inceleyen bir doğa bilimidir. Bu cisimlerin kökenini ve genel evrimini açıklamak için matematik, fizik ve kimyadan yararlanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Astronomi)
+>
+> *Görsel: Produced By: Cassini Imaging Team, Image Credit:… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Titan_in_front_of_the_ring_and_Saturn.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

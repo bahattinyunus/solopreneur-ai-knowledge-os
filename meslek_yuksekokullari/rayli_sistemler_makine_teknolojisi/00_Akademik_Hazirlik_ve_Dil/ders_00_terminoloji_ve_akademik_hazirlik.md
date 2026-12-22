@@ -26,6 +26,14 @@ Bu modül, **Raylı Sistemler Makine Teknolojisi** (Uygulamalı Teknik Bilimler,
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Lokomotif](../../../assets/lessons/locomotive.webp)
+
+> **🔎 Kavram Odağı · Lokomotif** — Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya da bir motorla çalışan makinedir. Fransızcadaki locomotive sözünden alınmıştır. Demir yolu sistemleri, 16. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lokomotif)
+>
+> *Görsel: Richard Law · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Flying_Scotsman_waits_to_run_the_last_service_of_the_day_-_geograph.org.uk_-_5133732.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Bağlam Mühendisliği (Context Engineering)** disiplinini ayakta t
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Transformer](../../../assets/lessons/transformer_deep_learning_architecture.webp)
+
+> **🔎 Kavram Odağı · Transformer** — Derin öğrenme alanında Transformer mimarisi, Google araştırmacıları tarafından geliştirilen ve çok başlı dikkat (multi-head attention) mekanizmasına dayanan bir derin öğrenme mimarisidir. İlk kez 2017 tarihli "Attention Is All You Need" başlıklı makale ile önerilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Transformer_%28derin_%C3%B6%C4%9Frenme_mimarisi%29)
+>
+> *Görsel: dvgodoy · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Stetoskop](../../../assets/lessons/stethoscope.webp)
+
+> **🔎 Kavram Odağı · Stetoskop** — Stetoskop, vücut içinde oluşan sesleri dinlemek için kullanılan tıbbi bir cihazdır. Stetoskop genelde üç ana kısımdan meydana gelir: Diyafram, Tüp (elastik boru şeklinde) Kulaklık Bazı stetoskoplarda ayrıca çan denilen ve alçak perdeden sesleri yükseltmeye yarayan bir kısım da bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Stetoskop)
+>
+> *Görsel: this version: Sonarpulse. origenal:Huji · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stethoscope-2.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

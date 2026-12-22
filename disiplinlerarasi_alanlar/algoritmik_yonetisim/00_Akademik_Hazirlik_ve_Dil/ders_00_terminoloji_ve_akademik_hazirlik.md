@@ -26,6 +26,14 @@ Bu modül, **Algoritmik Yönetişim** (Hukuk, Siyaset, Uluslararası İlişkiler
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Algoritma](../../../assets/lessons/algorithm.webp)
+
+> **🔎 Kavram Odağı · Algoritma** — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol. Matematikte ve bilgisayar biliminde bir işi yapmak için tanımlanan, bir başlangıç durumundan başladığında, açıkça belirlenmiş bir son durumunda sonlanan, sonlu işlemler kümesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Algoritma)
+>
+> *Görsel: Arthur Baelde · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GCD_through_successive_subtractions.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

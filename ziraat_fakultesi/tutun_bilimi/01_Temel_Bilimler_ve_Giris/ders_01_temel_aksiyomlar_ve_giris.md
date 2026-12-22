@@ -15,6 +15,14 @@ Bu modül, **Tütün Bilimi** disiplinini ayakta tutan temel aksiyomları, kavra
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Nicotiana tabacum](../../../assets/lessons/nicotiana_tabacum.webp)
+
+> **🔎 Kavram Odağı · Nicotiana tabacum** — Nicotiana tabacum, Nicotiana cinsine bağlı bir bitki türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Nicotiana_tabacum)
+>
+> *Görsel: Jom / Joachim Müllerchen · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tabak_P9290021.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

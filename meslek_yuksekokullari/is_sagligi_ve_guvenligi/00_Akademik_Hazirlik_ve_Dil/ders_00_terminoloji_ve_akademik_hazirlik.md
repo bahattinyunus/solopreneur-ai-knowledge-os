@@ -26,6 +26,14 @@ Bu modül, **İş Sağlığı ve Güvenliği** (Uygulamalı Teknik Bilimler, Oto
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![İş sağlığı ve güvenliği](../../../assets/lessons/occupational_safety_and_health.webp)
+
+> **🔎 Kavram Odağı · İş sağlığı ve güvenliği** — İş sağlığı ve güvenliği, insanların iş yerinde güvenliği, sağlığı ve refahı ile ilgilenen bir alandır. Bir iş sağlığı ve güvenliği programının hedefi, güvenli ve sağlıklı bir iş ortamının oluşturulmasıdır. İSG aynı zamanda iş ortamından etkilenebilecek tüm genel halkı da korur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_sa%C4%9Fl%C4%B1%C4%9F%C4%B1_ve_g%C3%BCvenli%C4%9Fi)
+>
+> *Görsel: Frobles · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prevencionderiesgoslaborales.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Uluslararası ilişkiler](../../assets/lessons/international_relations.webp)](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) | [![Birleşmiş Milletler](../../assets/lessons/united_nations.webp)](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) | [![Diplomasi](../../assets/lessons/diplomacy.webp)](https://tr.wikipedia.org/wiki/Diplomasi) | [![Vestfalya Antlaşması](../../assets/lessons/peace_of_westphalia.webp)](https://tr.wikipedia.org/wiki/Vestfalya_Antla%C5%9Fmas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Uluslararası ilişkiler** | **Birleşmiş Milletler** | **Diplomasi** | **Vestfalya Antlaşması** |
+<!-- /uaos:atlas -->

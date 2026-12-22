@@ -26,6 +26,14 @@ Bu modül, **Basım ve Yayın Teknolojileri** (Kimya, Malzeme, Süreç ve Polime
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Matbaacılık](../../../assets/lessons/printing.webp)
+
+> **🔎 Kavram Odağı · Matbaacılık** — Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt gibi yüzeyler üzerine basılarak çoğaltılma işidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k)
+>
+> *Görsel: Esquivalience · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Collage_of_printing.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

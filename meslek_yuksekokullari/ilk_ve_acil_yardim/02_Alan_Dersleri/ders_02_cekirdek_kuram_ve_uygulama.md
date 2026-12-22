@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![Automated external defibrillator](../../../assets/lessons/automated_external_defibrillator.webp)
+
+> **🔎 Kavram Odağı · Automated external defibrillator** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Automated_external_defibrillator)
+>
+> *Görsel: Chercher1105 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AED_machine_medisource.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

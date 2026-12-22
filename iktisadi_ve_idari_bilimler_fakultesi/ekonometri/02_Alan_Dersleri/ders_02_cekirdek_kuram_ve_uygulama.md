@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Zaman serisi](../../../assets/lessons/time_series.webp)
+
+> **🔎 Kavram Odağı · Zaman serisi** — Zaman serisi, istatistik, sinyal işleme, ekonometri ve finansal matematikte belli bir sıklıkla toplanmış veri dizisidir ve düzenli zaman aralıklarında, ardışık zaman alanlarında tipik olarak ölçülür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Zaman_serisi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Random-data-plus-trend-r2.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

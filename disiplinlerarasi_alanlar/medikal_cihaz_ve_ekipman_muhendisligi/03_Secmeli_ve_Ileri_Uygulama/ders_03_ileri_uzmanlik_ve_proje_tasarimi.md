@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![Defibrilasyon](../../../assets/lessons/defibrillation.webp)
+
+> **🔎 Kavram Odağı · Defibrilasyon** — Defibrilasyon ventriküler fibrilasyon (VF) ve nabızsız ventriküler taşikardi (nVT) gibi kardiyak disritmilerin, tedavisinde kullanılan bir tedavi yöntemidir. Defibrilasyon defibrilatör denilen bir cihazla kalbe terapötik dozlarda elektrik enerjisi verilmesi ile sağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Defibrilasyon)
+>
+> *Görsel: PhilippN · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Defibrillation_Electrode_Position.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

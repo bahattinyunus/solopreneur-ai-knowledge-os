@@ -26,6 +26,14 @@ Bu modül, **Hemşirelik** (Hemşirelik, Klinik Bakım ve Hasta Güvenliği Bili
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Hemşirelik](../../../assets/lessons/nursing.webp)
+
+> **🔎 Kavram Odağı · Hemşirelik** — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik)
+>
+> *Görsel: Linda Bartlett (Photographer) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

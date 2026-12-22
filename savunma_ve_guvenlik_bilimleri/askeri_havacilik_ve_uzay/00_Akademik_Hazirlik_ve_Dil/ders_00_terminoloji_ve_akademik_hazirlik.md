@@ -26,6 +26,14 @@ Bu modül, **Askeri Havacılık ve Uzay** (Hukuk, Siyaset, Uluslararası İlişk
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Askerî havacılık](../../../assets/lessons/military_aviation.webp)
+
+> **🔎 Kavram Odağı · Askerî havacılık** — Askerî havacılık, bir alanda veya cephede konuşlu kuvvetlere lojistik tedarik sağlamak için ulusal hava ikmal (hava kargosu) kapasitesi de dahil olmak üzere hava savaşının yürütülmesi veya etkinleştirilmesi amacıyla askerî uçak ve diğer uçan makinelerin kullanılmasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asker%C3%AE_havac%C4%B1l%C4%B1k)
+>
+> *Görsel: U.S. Air Force photo taken by Master Sgt. Andy Dunaway · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aviation_Military_aircraft_flock_aircraft_012524_.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Deniz Ulaştırma ve İşletme** disiplinini ayakta tutan temel aks
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Kargo gemisi](../../../assets/lessons/cargo_ship.webp)
+
+> **🔎 Kavram Odağı · Kargo gemisi** — Kargo gemisi veya şilep, bir limandan başka bir limana kargo, mal veya malzeme taşıyan herhangi bir gemi veya tekne türüdür. Binlerce kargo taşıyıcısı her yıl dünyanın deniz ve okyanuslarında sefer yapmaktadır; Uluslararası ticaret hacmini genişletmektedirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kargo_gemisi)
+>
+> *Görsel: Luis Alfredo Romero · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cargo_Ship_Puerto_Cortes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

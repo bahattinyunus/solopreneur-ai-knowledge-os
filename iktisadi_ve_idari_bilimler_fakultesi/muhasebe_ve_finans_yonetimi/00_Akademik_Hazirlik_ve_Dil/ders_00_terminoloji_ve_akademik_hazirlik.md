@@ -26,6 +26,14 @@ Bu modül, **Muhasebe ve Finans Yönetimi** (İktisat, Finans, Muhasebe, Ekonome
 | **VaR / Beklenen Kayıp** | Risk Metrics | Belirli güven düzeyinde potansiyel portföy/kurum kaybı tahmini. |
 | **Dışsallık** | Externality | Piyasa fiyatına yansımayan üçüncü taraf yarar veya maliyetleri. |
 
+<!-- uaos:gorsel -->
+![Muhasebe](../../../assets/lessons/accounting.webp)
+
+> **🔎 Kavram Odağı · Muhasebe** — Muhasebe, bir işletmenin varlıkları ve kaynakları üzerindeki mali nitelikteki bilgileri kayıt, sınıflandırma, özetleme, analiz etme ve yorumlama gibi fonksiyonlar ile takip eden bilimsel bir sistemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Muhasebe)
+>
+> *Görsel: Jacopo de' Barbari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacopo_de_Barbari_(attributed)_-_Portrait_of_Fra_Luca_Pacioli.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

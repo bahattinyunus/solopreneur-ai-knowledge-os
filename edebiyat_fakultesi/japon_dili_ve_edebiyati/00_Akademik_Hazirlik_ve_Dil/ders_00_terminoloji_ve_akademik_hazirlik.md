@@ -26,6 +26,14 @@ Bu modül, **Japon Dili ve Edebiyatı** (Japonoloji, Japon Dilbilimi (Nihongogak
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Genji'nin Hikâyesi](../../../assets/lessons/the_tale_of_genji.webp)
+
+> **🔎 Kavram Odağı · Genji'nin Hikâyesi** — Genji'nin Hikâyesi (Genji Monogatari 源氏物語), 11. yüzyılın başlarında Murasaki Şikibu tarafından yazılmış, Japon edebiyatının başyapıtlarından biri. Dünyanın ilk romanı kabul edilir. Şikibu Genji'nin Hikâyesi'ni, 1010 yılı civarında, Japon sarayındaki nedimelerden biriyken tamamladı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Genji%27nin_Hik%C3%A2yesi)
+>
+> *Görsel: Imperial Palace Kyoto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Genji_emaki_01003_002.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

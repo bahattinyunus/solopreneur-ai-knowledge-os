@@ -12,6 +12,14 @@
 
 Kademe 01; programlamanın matematiksel ve donanımsal temellerini kurar: asimptotik karmaşıklık analizi, bellek hiyerarşisi (önbellek → RAM → disk), değer/referans semantiği ve bellek güvenliği ilkeleri.
 
+<!-- uaos:gorsel -->
+![Kaynak kodu](../../../assets/lessons/source_code.webp)
+
+> **🔎 Kavram Odağı · Kaynak kodu** — Kaynak kodu (İngilizce: source code), yazılımı oluşturan yazıdır. Kaynak kod, herhangi bir yazılımın işlenip makine diline çevrilmeden önce insanların okuyup üzerinde çalışabildiği programlama diliyle yazılmış halidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kaynak_kodu)
+>
+> *Görsel: No machine-readable author provided. Tysto assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Html-source-code.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## ⚖️ Programlamanın Temel Aksiyomları

@@ -20,6 +20,14 @@
 | **11–12** | Biyo-Geribildirim & Uyku | HRV takibi, kutu nefesi (4-4-4-4), fizyolojik iç çekiş, sirkadiyen ritim | 30 günlük HRV ve odak raporu |
 | **13–14** | Kozmopolis & Liderlik | Stoacı adalet, ego kontrolü, *Amor Fati* ve uzun vadeli miras | Kişisel Yaşam Anayasası (*Enchiridion*) |
 
+<!-- uaos:gorsel -->
+![Lucius Annaeus Seneca](../../../assets/lessons/seneca_the_younger.webp)
+
+> **🔎 Kavram Odağı · Lucius Annaeus Seneca** — Lucius Annaeus Seneca veya Genç Seneca (MÖ 4, Córdoba - MS 65, Roma), Romalı düşünür, devlet adamı, oyun yazarı. Roma Stoası (Yeni Stoa) döneminin kurucu filozofları arasındadır. Sokrates’in bilgi görüşü ve Kinikler’in doğaya uygun yaşama ideali Seneca'nın üzerinde oldukça büyük bir etki yaratmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca)
+>
+> *Görsel: Calidius · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Sınırlı Rasyonellik, Kuyruk Riski (CVaR) ve Yukarıdan Bakış

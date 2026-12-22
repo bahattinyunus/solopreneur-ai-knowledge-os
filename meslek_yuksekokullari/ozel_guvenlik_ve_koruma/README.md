@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Özel güvenlik görevlisi](../../assets/lessons/security_guard.webp)](https://tr.wikipedia.org/wiki/%C3%96zel_g%C3%BCvenlik_g%C3%B6revlisi) | [![Kapalı devre televizyon](../../assets/lessons/closed_circuit_television.webp)](https://tr.wikipedia.org/wiki/Kapal%C4%B1_devre_televizyon) | [![Metal dedektörü](../../assets/lessons/metal_detector.webp)](https://tr.wikipedia.org/wiki/Metal_dedekt%C3%B6r%C3%BC) | [![Geçiş Kontrol Sistemi](../../assets/lessons/access_control.webp)](https://tr.wikipedia.org/wiki/Ge%C3%A7i%C5%9F_Kontrol_Sistemi) |
+| :---: | :---: | :---: | :---: |
+| **Özel güvenlik görevlisi** | **Kapalı devre televizyon** | **Metal dedektörü** | **Geçiş Kontrol Sistemi** |
+<!-- /uaos:atlas -->

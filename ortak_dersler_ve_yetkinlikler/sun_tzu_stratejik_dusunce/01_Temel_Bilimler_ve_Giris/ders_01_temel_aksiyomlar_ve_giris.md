@@ -15,6 +15,14 @@ Bu modül, **Sun Tzu Stratejik Düşünce** disiplinini ayakta tutan temel aksiy
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Savaş Sanatı](../../../assets/lessons/the_art_of_war.webp)
+
+> **🔎 Kavram Odağı · Savaş Sanatı** — Savaş Sanatı veya Bingfa (Çince: 孙子兵法, Pinyin: Sūnzĭ Bīngfǎ) Sun Zi tarafından MÖ 6. yüzyılda yazılmış, silahlı kuvvetlerin temel ilkelerini ortaya koyan antik Çince bir kitaptır. Kitap 13 bölümden oluşur. Her bölüm farklı askerî strateji ve taktiği içerir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sava%C5%9F_Sanat%C4%B1)
+>
+> *Görsel: vlasta2, bluefootedbooby on flickr.com · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bamboo_book_-_unfolded_-_UCR.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

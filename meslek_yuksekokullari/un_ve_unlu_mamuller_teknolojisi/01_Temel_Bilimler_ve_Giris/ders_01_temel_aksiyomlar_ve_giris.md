@@ -15,6 +15,14 @@ Bu modül, **Un ve Unlu Mamuller Teknolojisi** disiplinini ayakta tutan temel ak
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Un](../../../assets/lessons/flour.webp)
+
+> **🔎 Kavram Odağı · Un** — Un, tahılların öğütülmesiyle elde edilen ince toza verilen addır. Başta ekmek ve hamur işleri olmak üzere pek çok gıdanın temel bileşenidir. Genellikle buğdaydan elde edilen toza sadece un denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Un)
+>
+> *Görsel: Tiia Monto · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soy_powder.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -26,6 +26,14 @@ Bu modül, **Yer Bilimleri** (Doğa Bilimleri, Fizik, Kimya, Biyoloji ve Yer/Den
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Yer bilimleri](../../../assets/lessons/earth_science.webp)
+
+> **🔎 Kavram Odağı · Yer bilimleri** — Yer bilimleri, Dünya'nın ve atmosferinin fiziksel ve kimyasal yapısıyla uğraşan bir bilim dalı olup, Dünya gezegenine ait bütün doğa bilimi alanlarını kapsar. Yer bilimleri gezegen biliminin bir dalı olarak düşünülebilir ancak tarihi daha eskiye dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yer_bilimleri)
+>
+> *Görsel: DirkvdM · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DirkvdM_rocks.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

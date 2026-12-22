@@ -15,6 +15,14 @@ Bu modül, **Uçak Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Uçuş Güvenliği ve Yedeklilik:** Kritik aviyonik, eyleyici ve yapısal bileşenlerde tek nokta arızasına karşı çoklu yedeklilik kurmak.
 - **Sertifikasyon ve Doğrulama:** Her alt sistemi gereksinimden yer/uçuş testine izlenebilir V-model doğrulama zinciriyle onaylamak.
 
+<!-- uaos:gorsel -->
+![Yolcu uçağı](../../../assets/lessons/airliner.webp)
+
+> **🔎 Kavram Odağı · Yolcu uçağı** — Yolcu uçağı, genel anlamda sadece yolcu taşıma amacına yönelik olarak üretilmiş uçak. Yolcuların yanı sıra yolculara ait bagajların ve kısmen diğer malzemelerin nakliyesinde de kullanılırlar. Yolcu uçağı tabiriyle daha çok havayolları tarafından kullanılan yüksek kapasiteli ve performanslı uçaklar kastedilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1)
+>
+> *Görsel: G BNZ · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

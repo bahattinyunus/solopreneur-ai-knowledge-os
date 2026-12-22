@@ -17,6 +17,14 @@
 | **Kuvvet & Kondisyon** | Hamstring ve ACL sakatlık önleme programları | `Force plate`, `NordBord`, `VALD` | Önleme protokolü ve izlem verisi |
 | **Video Analiz** | Maç kodlama, klip montajı ve oyuncu geri bildirimi | `Hudl Sportscode`, `LongoMatch`, `Kinovea` | Rakip analiz sunumu |
 
+<!-- uaos:gorsel -->
+![FIFA Dünya Kupası](../../../assets/lessons/fifa_world_cup.webp)
+
+> **🔎 Kavram Odağı · FIFA Dünya Kupası** — FIFA Dünya Kupası, uluslararası alanda futboldan sorumlu en üst düzey yönetim organı olan Uluslararası Futbol Federasyonları Birliği (FIFA) üyesi ülkelerin erkek millî takımlarının katılabildiği uluslararası futbol turnuvasıdır. İlk kez düzenlendiği 1930'daki turnuvadan beri, II. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/FIFA_D%C3%BCnya_Kupas%C4%B1)
+>
+> *Görsel: Djuradj Vujcic · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak Araç Yığını

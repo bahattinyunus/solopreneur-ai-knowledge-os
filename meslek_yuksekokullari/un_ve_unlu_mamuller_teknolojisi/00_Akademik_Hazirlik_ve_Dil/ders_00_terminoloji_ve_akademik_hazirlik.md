@@ -26,6 +26,14 @@ Bu modül, **Un ve Unlu Mamuller Teknolojisi** (Tarım, Ziraat, Hayvancılık, G
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Ekmek](../../../assets/lessons/bread.webp)
+
+> **🔎 Kavram Odağı · Ekmek** — Ekmek, genellikle buğday, un ve su ile hazırlanan hamurun pişirilmesiyle elde edilen temel bir besindir. Tarih boyunca ve dünya genelinde birçok kültürün beslenme düzeninde önemli bir yere sahip olmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ekmek)
+>
+> *Görsel: 3268zauber · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

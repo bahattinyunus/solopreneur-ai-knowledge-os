@@ -15,6 +15,14 @@ Bu modül, **Biyokimya Mühendisliği** disiplinini ayakta tutan temel aksiyomla
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Enzim](../../../assets/lessons/enzyme.webp)
+
+> **🔎 Kavram Odağı · Enzim** — Enzimler, kataliz yapan (yani kimyasal tepkimelerin hızını artıran) biyomoleküllerdir. Neredeyse tüm enzimler protein yapılıdır. Enzim tepkimelerinde, bu sürece giren moleküllere substrat denir ve enzim bunları farklı moleküllere, ürünlere dönüştürür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Enzim)
+>
+> *Görsel: Thomas Shafee · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glucosidase_enzyme.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

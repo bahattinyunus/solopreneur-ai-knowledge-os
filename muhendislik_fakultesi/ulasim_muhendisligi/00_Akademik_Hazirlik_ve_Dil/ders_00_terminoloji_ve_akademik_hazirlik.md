@@ -26,6 +26,14 @@ Bu modül, **Ulaşım Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çe
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Transportation engineering](../../../assets/lessons/transportation_engineering.webp)
+
+> **🔎 Kavram Odağı · Transportation engineering** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Transportation_engineering)
+>
+> *Görsel: United States Federal Highway Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_25E_right-of-way_engineering_drawing.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

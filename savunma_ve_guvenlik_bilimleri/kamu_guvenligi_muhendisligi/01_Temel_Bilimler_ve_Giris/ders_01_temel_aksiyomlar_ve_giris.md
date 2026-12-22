@@ -15,6 +15,14 @@ Bu modül, **Kamu Güvenliği Mühendisliği** disiplinini ayakta tutan temel ak
 - **Çok Aktörlü Güç ve Teşvik Analizi:** Devlet, kurum ve uluslararası aktörlerin çıkar, kısıt ve etkileşimlerini gerçekçi biçimde okumak.
 - **Kaynak Doğrulama ve Nesnellik:** Birincil metinleri (mevzuat, mahkeme kararı, diplomatik belge) ikincil yorumlardan titizlikle ayırmak.
 
+<!-- uaos:gorsel -->
+![Acil telefon numarası](../../../assets/lessons/emergency_telephone_number.webp)
+
+> **🔎 Kavram Odağı · Acil telefon numarası** — Acil telefon numarası ani gelişen ciddi bir durumda çabuk yardım gerektiğinde telefonla aranması gereken, bu amaçla cevap verebilecek birilerinin başında bulunduğu telefon numarasıdır. Acil telefon numarası birçok ülkede yerel acil servislere ulaşmak için bulunan numaralardır. Acil telefon numarası ülkeden ülkeye değişir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Acil_telefon_numaras%C4%B1)
+>
+> *Görsel: The RedBurn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emergency_telephone_numbers_in_the_world.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

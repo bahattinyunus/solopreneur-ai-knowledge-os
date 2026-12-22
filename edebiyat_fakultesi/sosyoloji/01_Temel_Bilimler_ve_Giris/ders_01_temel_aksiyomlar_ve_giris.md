@@ -15,6 +15,14 @@ Bu modül, **Sosyoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal 
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Émile Durkheim](../../../assets/lessons/emile_durkheim.webp)
+
+> **🔎 Kavram Odağı · Émile Durkheim** — Émile Durkheim (15 Nisan 1858, Épinal - 15 Kasım 1917, Paris), sosyolojiyi bağımsız bir bilim dalı haline getiren ve toplumsal olguları inceleyen çalışmalarıyla tanınan Fransız sosyolog. Sosyoloji adı her ne kadar August Comte tarafından verilmiş olsa da Fransız sosyolojisi 19. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%89mile_Durkheim)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

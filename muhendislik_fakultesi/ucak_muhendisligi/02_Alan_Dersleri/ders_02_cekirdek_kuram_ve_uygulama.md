@@ -21,6 +21,14 @@ Aerodinamik, yapısal dayanım, itki, uçuş kontrolü ve sertifikasyon disiplin
 | 11–12 | Yörünge Mekaniği ve Uzay Sistemleri | Kepler kanunları, Hohmann transferi, ADCS ve güç bütçesi | Görev bütçesi (mission budget) |
 | 13–14 | Aviyonik, Görev Bilgisayarı ve Sertifikasyon | MAVLink/ARINC, emniyet analizi (FHA/FMEA), uçuş testi | Ön tasarım incelemesi (PDR) |
 
+<!-- uaos:gorsel -->
+![Kanat](../../../assets/lessons/wing.webp)
+
+> **🔎 Kavram Odağı · Kanat** — Kanat, uçma veya hareket etme amacıyla kullanılan ve genellikle kuşlar, böcekler veya uçaklar gibi hayvanlar veya araçlar tarafından kullanılan bir yapıdır. Kanatlar, aerodinamik prensiplere dayalı olarak tasarlanmış ve şekillendirilmiştir, böylece hava akışını kontrol ederek uçuş veya hareket sağlayabilirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kanat)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wing.two.arp.600pix.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

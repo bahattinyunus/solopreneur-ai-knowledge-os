@@ -15,6 +15,14 @@ Bu modül, **Müzecilik** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Yöntemsel Çoğulculuk:** Nitel derinlik (etnografi, arşiv, mülakat) ile nicel kanıtı (anket, istatistik, CBS) dengeli birleştirmek.
 - **Etik ve Refleksivite:** Araştırmacının kendi varsayımlarını ve katılımcı haklarını şeffaf biçimde gözetmek.
 
+<!-- uaos:gorsel -->
+![Louvre Müzesi](../../../assets/lessons/louvre.webp)
+
+> **🔎 Kavram Odağı · Louvre Müzesi** — Louvre Müzesi (Fransızca: Musée du Louvre), dünyanın en büyük sanat müzesidir. Fransa'nın başkenti Paris'te, Louvre Sarayı'na kurulmuştur. Şehrin içinden geçen Sen Nehri'nin kıyısında yer alır. Tarih öncesi çağlardan, 21. yüzyıla kadar uzanan, oldukça geniş bir koleksiyon yelpazesi vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Louvre_M%C3%BCzesi)
+>
+> *Görsel: Benh LIEU SONG (Flickr) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

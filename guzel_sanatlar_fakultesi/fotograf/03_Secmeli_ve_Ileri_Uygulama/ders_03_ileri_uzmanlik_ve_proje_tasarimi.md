@@ -17,6 +17,14 @@
 | **Bilimsel & Makro Görüntüleme** | Fotogrametri, UV/IR multispektral belgeleme, odak yığınlama | `Helicon / Enfuse`, `Metashape / Meshroom` | Kültürel miras yüksek çözünürlüklü arşivi |
 | **Moda & Ticari Prodüksiyon** | Karmaşık stüdyo seti, tethered çekim ve renk tutarlılığı | `Capture One / Darktable`, `X-Rite ColorChecker` | Ticari kampanya prodüksiyon dosyası |
 
+<!-- uaos:gorsel -->
+![Karanlık oda](../../../assets/lessons/darkroom.webp)
+
+> **🔎 Kavram Odağı · Karanlık oda** — Karanlık oda, fotoğraf filmini işlemek, baskı yapmak ve diğer ilgili işlemleri yapmak için kullanılan odadır. Film ve fotoğraf kağıdı dâhil ışığa duyarlı fotoğraf malzemelerinin işlenmesine olanak sağlamak için tamamen karanlık bir odadır. Karanlık odada büyütücü, kimyasal banyolar ve su musluğu gibi çeşitli ekipmanlar bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Karanl%C4%B1k_oda)
+>
+> *Görsel: Nightscream · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UCHSPhotoDarkRoom9.10.09ByLuigiNovi1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Açık Kaynak ve Profesyonel Araç Yığını

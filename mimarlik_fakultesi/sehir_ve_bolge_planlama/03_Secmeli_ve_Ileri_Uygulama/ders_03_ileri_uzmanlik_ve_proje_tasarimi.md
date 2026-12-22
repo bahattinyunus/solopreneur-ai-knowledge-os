@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Bahçeşehir](../../../assets/lessons/garden_city_movement.webp)
+
+> **🔎 Kavram Odağı · Bahçeşehir** — Bahçeşehir (İngilizce: Garden city), ilk olarak 1898 yılında Birleşik Krallık'ta Ebenezer Howard tarafından başlatılan bir kentsel planlama yöntemidir. Bahçeşehirler, orantılı alanlarda konut, endüstri ve tarım alanlarını içeren yeşil kuşak ile çevrili, kendi kendine yeten topluluklar için planlanmaktaydı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bah%C3%A7e%C5%9Fehir)
+>
+> *Görsel: The original uploader was Marnanel at English Wikipedia. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Howard-three-magnets.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

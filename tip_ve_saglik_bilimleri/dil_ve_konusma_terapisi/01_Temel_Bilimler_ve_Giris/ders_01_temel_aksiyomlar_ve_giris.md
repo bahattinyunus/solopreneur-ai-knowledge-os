@@ -15,6 +15,14 @@ Bu modül, **Dil ve Konuşma Terapisi** disiplinini ayakta tutan temel aksiyomla
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Ses teli](../../../assets/lessons/vocal_cords.webp)
+
+> **🔎 Kavram Odağı · Ses teli** — Ses telleri (plica vocalis), gırtlak boşluğunda bulunan, mukoza salgılayan iki zar katmanı. Ses oluşumundan sorumlu ana organlardır. Sesler, nefes alıp-verme esnasında akciğerlerden gelen havanın, ses tellerini, aralarından geçerken titreştirmesi sonucu oluşur. Bu titreşimlerin frekansı, sesin perdesini belirler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ses_teli)
+>
+> *Görsel: Henry Vandyke Carter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray956.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

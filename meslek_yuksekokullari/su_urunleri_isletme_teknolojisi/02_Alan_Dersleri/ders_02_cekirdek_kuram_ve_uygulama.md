@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Trawling](../../../assets/lessons/trawling.webp)
+
+> **🔎 Kavram Odağı · Trawling** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Trawling)
+>
+> *Görsel: David Csepp, NOAA/NMFS/AKFSC/Auke Bay Lab · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Setting_a_trawl_in_Stephens_Passage_,_Alaska.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

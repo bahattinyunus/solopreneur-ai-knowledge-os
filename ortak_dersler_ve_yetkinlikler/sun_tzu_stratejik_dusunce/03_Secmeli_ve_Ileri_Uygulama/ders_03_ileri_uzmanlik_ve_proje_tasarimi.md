@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Toprak Askerler](../../../assets/lessons/terracotta_army.webp)
+
+> **🔎 Kavram Odağı · Toprak Askerler** — Toprak Askerler ya da Terrakotta Ordusu (Çince (basitleştirilmiş): 兵马俑; Çince (geleneksel): 兵馬俑; pinyin: bīngmǎ yǒng; lit. 'asker ve at cenaze heykelleri'), ilk Çin imparatoru Qin Shi Huang'ın mezarında bulunan terrakotta heykeller. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Toprak_Askerler)
+>
+> *Görsel: xiquinhosilva · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

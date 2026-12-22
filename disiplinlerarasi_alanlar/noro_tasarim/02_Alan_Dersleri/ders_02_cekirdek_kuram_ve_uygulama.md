@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Functional magnetic resonance imaging](../../../assets/lessons/functional_magnetic_resonance_imaging.webp)
+
+> **🔎 Kavram Odağı · Functional magnetic resonance imaging** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging)
+>
+> *Görsel: OpenStax · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1206_FMRI.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -15,6 +15,14 @@ Bu modül, **Yönetim Bilişim Sistemleri** disiplinini ayakta tutan temel aksiy
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Veritabanı](../../../assets/lessons/database.webp)
+
+> **🔎 Kavram Odağı · Veritabanı** — Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlardır. Bilgi artışıyla birlikte bilgisayarda bilgi depolama ve bilgiye erişim konularında yeni yöntemlere ihtiyaç duyulmuştur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Veritaban%C4%B1)
+>
+> *Görsel: BernardoSulzbach · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

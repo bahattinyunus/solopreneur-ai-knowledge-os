@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Endüstriyel tasarım](../../assets/lessons/industrial_design.webp)](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m) | [![Bilgisayar destekli tasarım](../../assets/lessons/computer_aided_design.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_destekli_tasar%C4%B1m) | [![Prototip](../../assets/lessons/prototype.webp)](https://tr.wikipedia.org/wiki/Prototip) | [![Üç boyutlu baskı](../../assets/lessons/3d_printing.webp)](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Endüstriyel tasarım** | **Bilgisayar destekli tasarım** | **Prototip** | **Üç boyutlu baskı** |
+<!-- /uaos:atlas -->

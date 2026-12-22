@@ -26,6 +26,14 @@ Bu modül, **Çocuk Gelişimi** (Klinik Sağlık, Tanı, Tedavi ve Bakım Biliml
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Çocuk gelişimi](../../../assets/lessons/child_development.webp)
+
+> **🔎 Kavram Odağı · Çocuk gelişimi** — Çocuk gelişimi, doğumdan ergenliğin sona ermesine kadar insanlarda meydana gelen biyolojik, psikolojik ve duygusal değişiklikleri içerir. Çocukluk, yaşamın erken çocukluk, orta çocukluk ve geç çocukluk (preadolesans) olmak üzere 3 aşamasına ayrılır. Erken çocukluk tipik olarak bebeklikten 6 yaşına kadar uzanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ocuk_geli%C5%9Fimi)
+>
+> *Görsel: No machine-readable author provided. Kucharek assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Walter_de_Maria_Vertikaler_Erdkilometer.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

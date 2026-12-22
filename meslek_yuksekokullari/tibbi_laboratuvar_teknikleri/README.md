@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Tıbbi laboratuvar](../../assets/lessons/medical_laboratory.webp)](https://tr.wikipedia.org/wiki/T%C4%B1bbi_laboratuvar) | [![Kan tahlili](../../assets/lessons/blood_test.webp)](https://tr.wikipedia.org/wiki/Kan_tahlili) | [![Mikroskop](../../assets/lessons/microscope.webp)](https://tr.wikipedia.org/wiki/Mikroskop) | [![Petri kabı](../../assets/lessons/petri_dish.webp)](https://tr.wikipedia.org/wiki/Petri_kab%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Tıbbi laboratuvar** | **Kan tahlili** | **Mikroskop** | **Petri kabı** |
+<!-- /uaos:atlas -->

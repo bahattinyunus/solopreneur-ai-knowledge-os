@@ -15,6 +15,14 @@ Bu modül, **İç Mimarlık ve Çevre Tasarımı** disiplinini ayakta tutan teme
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![İç mimarlık](../../../assets/lessons/interior_architecture.webp)
+
+> **🔎 Kavram Odağı · İç mimarlık** — İç mimarlık, bir mimari mekânın içinde, kullanıcılara işlevsel, yapısal ve estetik ölçütlere göre en uygun tasarımı sunmak için çözümler üreten teknik bir meslek dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_mimarl%C4%B1k)
+>
+> *Görsel: Charles Rennie Mackintosh · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_Rennie_Mackintosh_-_Music_Room_1901.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

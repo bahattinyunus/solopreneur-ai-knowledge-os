@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Balmumu döküm tekniği](../../../assets/lessons/lost_wax_casting.webp)
+
+> **🔎 Kavram Odağı · Balmumu döküm tekniği** — Balmumu döküm tekniği veya hassas döküm tekniği olarak da bilinir. Genellikle gümüş, altın, pirinç veya bronz gibi bir metalden üretilmiş bir heykelin kopyalanarak döküldüğü ve çoğaltıldığı bir işlemdir. Bu kopyalama yöntemiyle karmaşık eserler elde edilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Balmumu_d%C3%B6k%C3%BCm_tekni%C4%9Fi)
+>
+> *Görsel: originally User:Jonkerr, redone by User:H Padleckas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bronze_casting_by_the_Lost_Wax_Method.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

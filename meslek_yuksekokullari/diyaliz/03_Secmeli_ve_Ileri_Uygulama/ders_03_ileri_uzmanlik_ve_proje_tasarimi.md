@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Enfeksiyon & İş Güvenliği** | Sterilizasyon denetimi, KKD ve radyasyon/biyolojik emniyet | Biyogüvenlik denetim raporu |
 | **DGS & Lisans Geçiş Hazırlığı** | İlgili lisans programına dikey geçiş akademik temeli | DGS çalışma ve ders planı |
 
+<!-- uaos:gorsel -->
+![Diyaliz](../../../assets/lessons/kidney_dialysis.webp)
+
+> **🔎 Kavram Odağı · Diyaliz** — Böbrek diyalizi (Grekçe: διάλυσις, Grekçe: diyaliz, 'çözünme'; Grekçe: διά, Grekçe: dia, 'içinden' ve Yunanca: λύσις, Yunanca: lizis, 'gevşetme veya bölme') böbrekleri artık bu işlevleri doğal olarak yapamayan kişilerde fazla su, çözünen maddeler ve toksinlerin kandan uzaklaştırılması işlemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Diyaliz)
+>
+> *Görsel: Anna Frodesiak · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patient_receiving_dialysis_03.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

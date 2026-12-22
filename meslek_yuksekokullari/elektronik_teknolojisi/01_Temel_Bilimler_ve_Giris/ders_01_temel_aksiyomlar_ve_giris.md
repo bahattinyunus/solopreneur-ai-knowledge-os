@@ -15,6 +15,14 @@ Bu modül, **Elektronik Teknolojisi** disiplinini ayakta tutan temel aksiyomlar�
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Lehimleme](../../../assets/lessons/soldering.webp)
+
+> **🔎 Kavram Odağı · Lehimleme** — Lehimleme iki ya da daha fazla sayıda metal parçanın, görece düşük erime sıcaklığına sahip bir dolgu metali eritilip bağlantı yerine akıtılarak, tutturulması işlemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lehimleme)
+>
+> *Görsel: U.S. Air Force photo by Airman Jessica Struble · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Desoldering.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

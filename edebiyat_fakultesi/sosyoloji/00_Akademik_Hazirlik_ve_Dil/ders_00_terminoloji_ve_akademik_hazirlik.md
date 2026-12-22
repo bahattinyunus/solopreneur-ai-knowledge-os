@@ -26,6 +26,14 @@ Bu modül, **Sosyoloji** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Sosyoloji](../../../assets/lessons/sociology.webp)
+
+> **🔎 Kavram Odağı · Sosyoloji** — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır. Toplumsal (sosyolojik) araştırmalar sokakta karşılaşan farklı bireyler arasındaki ilişkilerden küresel sosyal işleyişlere kadar geniş bir alana yayılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sosyoloji)
+>
+> *Görsel: Original: DarwinPeacock SVG-Conversation: Maklaan · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Social_Network_Diagram_(segment).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

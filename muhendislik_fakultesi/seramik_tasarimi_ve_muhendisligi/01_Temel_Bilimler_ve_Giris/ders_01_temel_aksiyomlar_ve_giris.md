@@ -15,6 +15,14 @@ Bu modül, **Seramik Tasarımı ve Mühendisliği** disiplinini ayakta tutan tem
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Kireç ocağı](../../../assets/lessons/kiln.webp)
+
+> **🔎 Kavram Odağı · Kireç ocağı** — Kireç ocağı, sertleştirme, kurutma veya kimyasal değişiklikler gibi bazı işlemleri tamamlamak için yeterli sıcaklıklar üreten, ısı yalıtımlı bir tür ocaktır. Kireç ocakları binlerce yıldır kilden yapılmış nesneleri çömlek, fayans ve tuğlaya dönüştürmek için kullanılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kire%C3%A7_oca%C4%9F%C4%B1)
+>
+> *Görsel: Mav at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charcoal_Kilns,_California.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

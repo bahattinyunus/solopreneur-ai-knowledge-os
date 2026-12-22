@@ -26,6 +26,14 @@ Bu modül, **Ebelik** (Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri) müfr
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Ebelik](../../../assets/lessons/midwifery.webp)
+
+> **🔎 Kavram Odağı · Ebelik** — Ebelik, gebelik döneminde gebeliğin teşhisi ve gözetimi ile normal doğum yaptırmakla görevli kişilerin oluşturduğu tıbbi bir meslektir. Bu mesleği icra eden kişiler "ebe" olarak isimlendirilir. Ebeler genellikle kadın olmakla birlikte, bazı batı ülkelerinde erkeklere de ebelik hakkı tanınmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ebelik)
+>
+> *Görsel: Ricmart 01 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Midwife_check-up.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

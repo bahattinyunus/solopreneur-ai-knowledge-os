@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Su kaynağı](../../assets/lessons/water_resource_management.webp)](https://tr.wikipedia.org/wiki/Su_kayna%C4%9F%C4%B1) | [![Desalinasyon](../../assets/lessons/desalination.webp)](https://tr.wikipedia.org/wiki/Desalinasyon) | [![Su arıtma](../../assets/lessons/water_treatment.webp)](https://tr.wikipedia.org/wiki/Su_ar%C4%B1tma) | [![Su kemeri](../../assets/lessons/aqueduct_water_supply.webp)](https://tr.wikipedia.org/wiki/Su_kemeri) |
+| :---: | :---: | :---: | :---: |
+| **Su kaynağı** | **Desalinasyon** | **Su arıtma** | **Su kemeri** |
+<!-- /uaos:atlas -->

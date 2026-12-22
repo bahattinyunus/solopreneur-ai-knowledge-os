@@ -26,3 +26,13 @@ Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için öneril
 
 > [!TIP]
 > Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sokrates](../../assets/lessons/socrates.webp)](https://tr.wikipedia.org/wiki/Sokrates) | [![Sokrates'in Ölümü](../../assets/lessons/the_death_of_socrates.webp)](https://tr.wikipedia.org/wiki/Sokrates%27in_%C3%96l%C3%BCm%C3%BC) | [![Sokratik yöntem](../../assets/lessons/socratic_method.webp)](https://tr.wikipedia.org/wiki/Sokratik_y%C3%B6ntem) | [![Düşünen Adam](../../assets/lessons/the_thinker.webp)](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnen_Adam) |
+| :---: | :---: | :---: | :---: |
+| **Sokrates** | **Sokrates'in Ölümü** | **Sokratik yöntem** | **Düşünen Adam** |
+<!-- /uaos:atlas -->

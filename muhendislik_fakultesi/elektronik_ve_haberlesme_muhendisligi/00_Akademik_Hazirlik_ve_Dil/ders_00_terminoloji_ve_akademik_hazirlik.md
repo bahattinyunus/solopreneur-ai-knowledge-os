@@ -26,6 +26,14 @@ Bu modül, **Elektronik ve Haberleşme Mühendisliği** (Elektrik, Elektronik, S
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Telekomünikasyon mühendisliği](../../../assets/lessons/telecommunications_engineering.webp)
+
+> **🔎 Kavram Odağı · Telekomünikasyon mühendisliği** — Telekomünikasyon ya da haberleşme mühendisliği, her türlü haberleşme sisteminin tasarım, üretim ve geliştirilmesi üzerine çalışan mühendislik dalıdır. Temelde telekomünikasyon, işaret işleme ve elektromanyetik uygulamalarıyla ilgili bir mühendislik disiplinidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Ministry of Information Photo Division Photographer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Telephone_Service_Carries_On,_London,_January_1942_D6437.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

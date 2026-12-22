@@ -15,6 +15,14 @@ Bu modül, **Biyoteknik Nanotıp** disiplinini ayakta tutan temel aksiyomları, 
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Lipozom](../../../assets/lessons/liposome.webp)
+
+> **🔎 Kavram Odağı · Lipozom** — Bir lipozom, en az bir çift katlı lipit katmanına sahip, küre şeklinde küçük ve yapay bir veziküldür. Lipozomlar, hidrofobiklikleri ve/veya hidrofiliklikleri, biyouyumlulukları, partikül büyüklükleri ve diğer birçok özelliklerinden dolayı, mRNA aşılarındaki lipit nanopartiküller ve DNA aşıları gibi farmasötik ilaçların ve besin… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lipozom)
+>
+> *Görsel: SuperManu · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Liposome_scheme-en.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -26,6 +26,14 @@ Bu modül, **Nükleer Enerji Mühendisliği** (Nükleer Enerji, Reaktör Fiziği
 | **PLC / SCADA** | Control & Automation | Endüstriyel tesislerde gerçek zamanlı izleme, mantık denetim ve veri toplama. |
 | **EMC / EMI** | Electromagnetic Compatibility | Cihazların çevresine bozucu yayım yapmadan ve etkilenmeden çalışma yeteneği. |
 
+<!-- uaos:gorsel -->
+![Nükleer reaktör](../../../assets/lessons/nuclear_reactor.webp)
+
+> **🔎 Kavram Odağı · Nükleer reaktör** — Nükleer reaktör, zincirleme çekirdek tepkimesinin başlatılıp sürekli ve denetimli bir biçimde sürdürüldüğü aygıtlardır. Nükleer reaktörler bazen nükleer enerjiyi başka bir tür enerjiye (genelde elektrik enerjisine) çeviren santraller olarak kullanılırlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%BCkleer_reakt%C3%B6r)
+>
+> *Görsel: Unknown authorUnknown author or not provided · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Time,_3-22_p.m,_December_2,_1942._Place,_Racquets_Court_under_West_Stands_of_Stagg_Field,_University_of_Chicago...._-_NARA_-_542144.tif)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

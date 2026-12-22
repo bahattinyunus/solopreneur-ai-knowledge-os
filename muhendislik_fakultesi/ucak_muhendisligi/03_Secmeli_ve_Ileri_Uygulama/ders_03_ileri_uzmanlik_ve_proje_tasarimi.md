@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Yapısal & Kompozit** | Karbon fiber kabuklar, aeroelastik kuyruk ve hasar toleransı | Hafifletilmiş yapı testi |
 | **Uzay Görev & İtki** | Küçük uydu (CubeSat), elektrikli itki ve yörünge planlama | Tam sistem bütçeli görev dosyası |
 
+<!-- uaos:gorsel -->
+![Kokpit](../../../assets/lessons/cockpit.webp)
+
+> **🔎 Kavram Odağı · Kokpit** — Kokpit, genellikle uçaklar için kullanılan herhangi bir aracın kontrol edildiği yerdir. Bir uçağın kokpitinde gösterge paneli, uçuş aletleri ve pilotun uçağı uçurabilmesini sağlayan kontroller bulunur. Çoğu uçakta bir kapı, kokpiti uçak kabininden ayırır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kokpit)
+>
+> *Görsel: Dmitry Petrov · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Polet_Antonov_An-124-100_cockpit_Petrov.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

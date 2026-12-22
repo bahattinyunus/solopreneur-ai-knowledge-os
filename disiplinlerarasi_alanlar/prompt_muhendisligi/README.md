@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![İstem mühendisliği](../../assets/lessons/prompt_engineering.webp)](https://tr.wikipedia.org/wiki/%C4%B0stem_m%C3%BChendisli%C4%9Fi) | [![Büyük dil modeli](../../assets/lessons/large_language_model.webp)](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_dil_modeli) | [![Doğal dil işleme](../../assets/lessons/natural_language_processing.webp)](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme) |
+| :---: | :---: | :---: |
+| **İstem mühendisliği** | **Büyük dil modeli** | **Doğal dil işleme** |
+<!-- /uaos:atlas -->

@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Endüstri mühendisliği](../../assets/lessons/industrial_engineering.webp)](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi) | [![Montaj hattı](../../assets/lessons/assembly_line.webp)](https://tr.wikipedia.org/wiki/Montaj_hatt%C4%B1) | [![Kanban](../../assets/lessons/kanban.webp)](https://tr.wikipedia.org/wiki/Kanban) | [![Gantt çizelgesi](../../assets/lessons/gantt_chart.webp)](https://tr.wikipedia.org/wiki/Gantt_%C3%A7izelgesi) |
+| :---: | :---: | :---: | :---: |
+| **Endüstri mühendisliği** | **Montaj hattı** | **Kanban** | **Gantt çizelgesi** |
+<!-- /uaos:atlas -->

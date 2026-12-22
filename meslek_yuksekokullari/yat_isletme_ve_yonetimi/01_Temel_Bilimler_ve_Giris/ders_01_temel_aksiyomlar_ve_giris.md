@@ -15,6 +15,14 @@ Bu modül, **Yat İşletme ve Yönetimi** disiplinini ayakta tutan temel aksiyom
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Marina](../../../assets/lessons/marina.webp)
+
+> **🔎 Kavram Odağı · Marina** — Marina, küçük teknelerin ve yatların barınabilmeleri için özel bir mendirekle çevrilen veya bir liman içinde ayrılan deniz alanı, yat limanı. Limanlardan farkları modern bir hizmet anlayışı ile burada sunulan imkanların büyük kısmının teknelerin yanına kadar getirmesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Marina)
+>
+> *Görsel: Donatas Dabravolskas · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guarda-corpo_da_Avenida_Portugal_-_Rio_de_Janeiro_-_20220923024517.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

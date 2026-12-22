@@ -15,6 +15,14 @@ Bu modül, **Grafik Tasarımı** disiplinini ayakta tutan temel aksiyomları, ka
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Yazı yüzü](../../../assets/lessons/typeface.webp)
+
+> **🔎 Kavram Odağı · Yazı yüzü** — Tipografide, yazı yüzü (yazı tipi ailesi olarak da bilinir), her biri ortak tasarım özelliklerini paylaşan gliflerden oluşan bir veya daha fazla yazı tipidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yaz%C4%B1_y%C3%BCz%C3%BC)
+>
+> *Görsel: William Caslon · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Specimen_by_William_Caslon.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

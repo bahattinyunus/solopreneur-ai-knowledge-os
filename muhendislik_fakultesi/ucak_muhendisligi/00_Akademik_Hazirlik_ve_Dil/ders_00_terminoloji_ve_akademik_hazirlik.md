@@ -26,6 +26,14 @@ Bu modül, **Uçak Mühendisliği** (Havacılık, Uzay ve Otonom Uçuş Sistemle
 | **Kalman Filtresi** | Sensor Fusion | IMU, GPS ve barometre verilerini optimal birleştiren durum kestiricisi. |
 | **Tsiolkovsky Denklemi** | Rocket Equation | Yakıt kütlesi oranı ve egzoz hızından elde edilen $\Delta v$ sınırı. |
 
+<!-- uaos:gorsel -->
+![Jet motoru](../../../assets/lessons/jet_engine.webp)
+
+> **🔎 Kavram Odağı · Jet motoru** — Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sıkıştırıp jet yakıtıyla yakarak ısıtan havacılık motorudur. Bu ısıtma sonucunda ortaya çıkan gazları, hızla dışarı püskürterek, ters yönde bir itiş gücü oluşturur ve bu güçle, motorun bağlı olduğu aracın hareket etmesi sağlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Jet_motoru)
+>
+> *Görsel: Shelley Gill · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:F100_F-15_engine.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

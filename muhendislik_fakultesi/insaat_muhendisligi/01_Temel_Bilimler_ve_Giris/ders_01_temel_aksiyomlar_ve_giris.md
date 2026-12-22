@@ -15,6 +15,14 @@ Bu modül, **İnşaat Mühendisliği** disiplinini ayakta tutan temel aksiyomlar
 - **Sürdürülebilir Altyapı ve Yaşam Döngüsü:** Karbon ayak izi, su dengesi ve işletme maliyetlerini tasarım anında optimize etmek.
 - **Saha Doğruluğu ve Jeodezik Hassasiyet:** Zemin etüdü, konumsal veri ve ölçüm belirsizliğini mühendislik kararlarına entegre etmek.
 
+<!-- uaos:gorsel -->
+![Asma köprü](../../../assets/lessons/suspension_bridge.webp)
+
+> **🔎 Kavram Odağı · Asma köprü** — Asma köprü, geniş açıklıkların aşılmasında en çok tercih edilen köprü tipi. Asma köprüler geniş açıklıkların aşılmasını sağlayabilirler; ama ciddi bir sakıncaları vardır. Çok esnektirler ve trafik yükü (özellikle yükün açıklığı bir uçtan dörtte bir uzaklığa etkilediği durumlarda) büyük bir çökmeye yol açabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Asma_k%C3%B6pr%C3%BC)
+>
+> *Görsel: Glabb · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge1.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

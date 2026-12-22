@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Turbofan](../../../assets/lessons/turbofan.webp)
+
+> **🔎 Kavram Odağı · Turbofan** — Turbofan, itişi egzoz gazıyla beraber, ön kısımdaki geniş fanla da sağlanan güvenilir ve bakımı kolay jet motoru tipidir. Ön kısmı büyük, arka kısmı koni şeklinde ve daha küçüktür. Genelde yolcu uçaklarında kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Turbofan)
+>
+> *Görsel: K. Aainsqatsi · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turbofan_operation.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

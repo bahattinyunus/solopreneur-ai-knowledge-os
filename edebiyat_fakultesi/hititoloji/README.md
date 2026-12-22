@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Hititler](../../assets/lessons/hittites.webp)](https://tr.wikipedia.org/wiki/Hititler) | [![Hattuşa](../../assets/lessons/hattusa.webp)](https://tr.wikipedia.org/wiki/Hattu%C5%9Fa) | [![Hititçe](../../assets/lessons/hittite_language.webp)](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) | [![Kadeş Antlaşması](../../assets/lessons/treaty_of_kadesh.webp)](https://tr.wikipedia.org/wiki/Kade%C5%9F_Antla%C5%9Fmas%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Hititler** | **Hattuşa** | **Hititçe** | **Kadeş Antlaşması** |
+<!-- /uaos:atlas -->

@@ -16,6 +16,14 @@ Bu modül, çekirdek dersleri tamamlayan bilgisayar mühendisliği adaylarını 
 3. **Paralel Hesaplama ve GPU Mimarisi:** SIMT yürütme modeli, CUDA/OpenCL çekirdek optimizasyonu, paylaşılan bellek banka çatışmaları, kilit-siz (lock-free) atomik veri yapıları ve bellek bariyerleri.
 4. **Çekirdek Programlama ve Donanım-Yazılım Eş Tasarımı:** Linux eBPF ile sıfır ek yüklü gözlemlenebilirlik, `io_uring` asenkron I/O, RISC-V özel hızlandırıcı tasarımı ve Verilator/FPGA doğrulaması.
 
+<!-- uaos:gorsel -->
+![Mantık kapısı](../../../assets/lessons/logic_gate.webp)
+
+> **🔎 Kavram Odağı · Mantık kapısı** — Mantık kapısı (İngilizce: logic gate), girişlerindeki mantık değerlerine bir Boole işlemi uygulayıp sonucu çıkışında veren devredir; sayısal devrelerin temel yapı taşıdır. Kapının girişleri de çıkışı da iki değer alır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mant%C4%B1k_kap%C4%B1s%C4%B1)
+>
+> *Görsel: Trex4321 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Four_bit_adder_with_carry_lookahead.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Mimari Ödünleşim (Trade-Off) Karşılaştırma Matrisi

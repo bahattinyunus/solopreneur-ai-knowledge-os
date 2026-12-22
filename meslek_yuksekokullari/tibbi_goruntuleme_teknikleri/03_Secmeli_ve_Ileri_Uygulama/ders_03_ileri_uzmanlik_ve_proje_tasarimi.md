@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Ultrasonografi](../../../assets/lessons/medical_ultrasound.webp)
+
+> **🔎 Kavram Odağı · Ultrasonografi** — Ultrasonografi veya ekografi, ultrason kullanımına dayanan tıbbi görüntüleme ve tıbbi prosedür yöntemidir. Perfloropentan ve kükürt hekzaflorür gibi kontrast maddeler kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ultrasonografi)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonographer_doing_pediatric_echocardiography.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

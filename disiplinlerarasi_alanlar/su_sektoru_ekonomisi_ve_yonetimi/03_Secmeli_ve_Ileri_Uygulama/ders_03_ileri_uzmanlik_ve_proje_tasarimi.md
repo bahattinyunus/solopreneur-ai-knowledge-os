@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Denetim, Vergi & Raporlama** | IFRS/TFRS uyumu, iç denetim ve vergi planlaması | Tam mali tablo denetim dosyası |
 | **Risk, Bankacılık & Sigorta** | Kredi/piyasa riski, Basel III ve aktüeryal fiyatlama | Stres testi ve risk raporu |
 
+<!-- uaos:gorsel -->
+![Su kemeri](../../../assets/lessons/aqueduct_water_supply.webp)
+
+> **🔎 Kavram Odağı · Su kemeri** — Su kemeri, üzerinde su yolu bulunan kemerli köprüdür. Başka bir tanımla; su kemerleri su taşımak amacıyla insanlarca inşa edilen kanallardır. Modern mühendislik ve mimarlıkta ise; suyu kaynağından istenilen noktaya götürmekte kullanılan, boru, ark, kanal, tünel ve bunları destekleyen her türlü yapıdan oluşan bir sistemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Su_kemeri)
+>
+> *Görsel: Benh LIEU SONG (Flickr) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

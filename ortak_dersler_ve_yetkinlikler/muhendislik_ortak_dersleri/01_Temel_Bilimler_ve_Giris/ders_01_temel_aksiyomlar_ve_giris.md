@@ -15,6 +15,14 @@ Bu modül, **Mühendislik Ortak Dersleri** disiplinini ayakta tutan temel aksiyo
 - **Tekrarlanabilir Prototipleme:** Her kuramsal iddiayı açık kod, sabit veri seti ve ölçülebilir metriklerle sınamak.
 - **Güvenlik, Hizalama ve Yönetişim:** Yüksek kaldıraçlı teknolojilerin toplumsal risk, güvenlik ve etik boyutlarını baştan tasarlamak.
 
+<!-- uaos:gorsel -->
+![Kalkülüs](../../../assets/lessons/calculus.webp)
+
+> **🔎 Kavram Odağı · Kalkülüs** — Başlangıçta sonsuz küçük hesap veya "sonsuz küçüklerin hesabı" olarak adlandırılan kalkülüs, geometrinin şekillerle çalışması ve cebrin aritmetik işlemlerin genellemelerinin incelenmesi gibi, kalkülüs sürekli değişimin matematiksel çalışmasıdır. Kalkülüsün diferansiyel kalkülüs ve integral olmak üzere iki ana dalı vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kalk%C3%BCl%C3%BCs)
+>
+> *Görsel: Leonid 2 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Riemann_sqrt.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

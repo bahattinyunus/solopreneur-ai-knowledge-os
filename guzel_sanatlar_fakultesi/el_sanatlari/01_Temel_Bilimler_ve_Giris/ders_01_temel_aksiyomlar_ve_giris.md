@@ -15,6 +15,14 @@ Bu modül, **El Sanatları** disiplinini ayakta tutan temel aksiyomları, kavram
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Dokuma](../../../assets/lessons/weaving.webp)
+
+> **🔎 Kavram Odağı · Dokuma** — Dokuma, atkı ve çözgü ipliklerinin dikey açı yapacak şekilde, birbirinin altından, üstünden geçirilmesiyle ortaya çıkan düz yüzeyli üründür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Dokuma)
+>
+> *Görsel: Infrogmation · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GuatemalaWeavings79.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

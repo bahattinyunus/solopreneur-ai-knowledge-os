@@ -26,6 +26,14 @@ Bu modül, **Podoloji** (Uygulamalı Sağlık Hizmetleri ve Klinik Teknikerlik (
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Podiatry](../../../assets/lessons/podiatry.webp)
+
+> **🔎 Kavram Odağı · Podiatry** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Podiatry)
+>
+> *Görsel: BestInPlastics · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dr_Kamran_Jamshidinia_Performing_Bunion_Surgery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

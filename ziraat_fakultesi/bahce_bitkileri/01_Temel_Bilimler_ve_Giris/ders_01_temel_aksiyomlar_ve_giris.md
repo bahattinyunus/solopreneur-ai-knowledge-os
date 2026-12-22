@@ -15,6 +15,14 @@ Bu modül, **Bahçe Bitkileri** disiplinini ayakta tutan temel aksiyomları, kav
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Bostan](../../../assets/lessons/orchard.webp)
+
+> **🔎 Kavram Odağı · Bostan** — Bostan (Farsça: بوستان Būstān), sebze, meyve, meyve ağacı, çalı ya da çiçek bitkileri yetiştirilen yerlere verilen isimdir. Bahçe ya da bostan, sulanabilir veya sulanmayan arazilere kurulabilir. Bahçe kurulurken, içine dikileceği bitkilerin zamanında gelişip büyüyebilmeleri için, önce toprak işlenir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bostan)
+>
+> *Görsel: Evansella · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orchard_Lanes.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

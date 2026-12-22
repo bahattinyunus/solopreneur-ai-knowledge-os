@@ -26,6 +26,14 @@ Bu modül, **Perfüzyon Teknikleri** (Uygulamalı Sağlık Hizmetleri ve Klinik 
 | **Düzeltici Faaliyet (DÖF)** | CAPA | Uygunsuzluk veya arızanın kök nedenini bulup tekrarını önleme. |
 | **KVKK Mahremiyeti** | Patient Privacy | Tıbbi bilgi ve görsellerin yetkisiz erişime karşı korunması. |
 
+<!-- uaos:gorsel -->
+![Cardiopulmonary bypass](../../../assets/lessons/cardiopulmonary_bypass.webp)
+
+> **🔎 Kavram Odağı · Cardiopulmonary bypass** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass)
+>
+> *Görsel: Jerry Hecht · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657C-PH.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

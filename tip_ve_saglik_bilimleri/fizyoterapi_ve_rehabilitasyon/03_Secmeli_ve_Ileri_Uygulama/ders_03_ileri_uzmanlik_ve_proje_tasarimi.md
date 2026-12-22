@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Fiziksel egzersiz](../../../assets/lessons/exercise.webp)
+
+> **🔎 Kavram Odağı · Fiziksel egzersiz** — Fiziksel egzersiz fiziksel durumu geliştirmek veya sürdürmek ve sağlık amacıyla yapılan bazı aktivitelerin icrasıdır. Düzenli fiziksel egzersiz kalp krizi, kalp ve damar rahatsızlıkları, tip 2 diyabet, bazı kanser türleri ve şişmanlığın önlenmesinde önemli bir etkendir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fiziksel_egzersiz)
+>
+> *Görsel: Marc van Woudenberg · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cycling_in_Amsterdam_(893).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -38,6 +38,9 @@ jobs:
       - name: Check relative links in every Markdown file
         run: python scripts/check_links.py --strict
 
+      - name: Check that lesson illustrations are woven into the lessons
+        run: python scripts/weave_lesson_visuals.py --check
+
       - name: Verify Indexing & README Build
         run: |
           python scripts/manage_repo.py --build-all

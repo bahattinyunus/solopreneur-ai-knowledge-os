@@ -26,6 +26,14 @@ Bu modül, **Görsel İletişim Tasarımı** (Mimarlık, Tasarım, Güzel Sanatl
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![İletişim tasarımı](../../../assets/lessons/communication_design.webp)
+
+> **🔎 Kavram Odağı · İletişim tasarımı** — İletişim tasarımı yazılı, zanaat ürünü, elektronik medya ya da sunumların insanlarla nasıl iletişim kuracağı ile ilgilenen bilgi geliştirmenin ve tasarımın bir arada olduğu multi disiplinler bir alandır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_tasar%C4%B1m%C4%B1)
+>
+> *Görsel: Photographer: Basile Morin Product designer: Annie Tribel · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Table-banquette_by_Annie_Tribel_1968_-_Design_Museum_Brussels_Belgium.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Gerontoloji** disiplinini ayakta tutan temel aksiyomları, kavramsa
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Yaşlanma](../../../assets/lessons/ageing.webp)
+
+> **🔎 Kavram Odağı · Yaşlanma** — Her canlının belirli bir yaşam süresi vardır. Döllenen hücre, gelişimi tamamlayıp yeni döller verdikten sonra yaşlanmaya başlar. Yaşlanma sonucu ölüm meydana gelir. Yaşam uzunluğu türlere göre değişkenlik gösterir. Ömür ile vücut büyüklüğü arasında herhangi bir bağlantı bulunamamıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma)
+>
+> *Görsel: Pompeo Batoni · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pompeo_Girolamo_Batoni_-_Time_orders_Old_Age_to_destroy_Beauty.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

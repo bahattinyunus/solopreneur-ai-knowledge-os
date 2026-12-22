@@ -21,6 +21,14 @@ Optimizasyon, istatistiksel kalite, simülasyon, üretim planlama ve tedarik zin
 | 11–12 | Tedarik Zinciri ve Simülasyon | Ağ tasarımı, kamçı etkisi, SimPy kesikli olay simülasyonu | Tedarik ağı stres testi |
 | 13–14 | Kalite (Six Sigma) ve Karar Destek | SPC, Cp/Cpk, çok kriterli karar verme (AHP/TOPSIS) | DMAIC iyileştirme dosyası |
 
+<!-- uaos:gorsel -->
+![Menkul kıymetler borsası](../../../assets/lessons/stock_exchange.webp)
+
+> **🔎 Kavram Odağı · Menkul kıymetler borsası** — Menkul kıymetler borsası, hisse senedi komisyoncuları ve tüccarların hisse senedi, tahvil ve diğer menkul kıymetleri satın alıp satabildiği borsalardır. Bir menkul kıymetin belirli bir borsada alınıp satılabilmesi için menkul kıymetin orada listelenmiş olması gerekir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1)
+>
+> *Görsel: TomasEE · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_(2).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

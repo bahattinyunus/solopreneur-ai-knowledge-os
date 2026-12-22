@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Biyoproses & Sürdürülebilir Üretim** | Fermantasyon, karbon yakalama ve döngüsel ekonomi | Yeşil proses yaşam döngüsü dosyası |
 | **Proses Güvenliği & Kalite** | HAZOP, LOPA, istatistiksel proses kontrolü (SPC) | Risk ve güvenlik denetim paketi |
 
+<!-- uaos:gorsel -->
+![Gıda ambalajı](../../../assets/lessons/food_packaging.webp)
+
+> **🔎 Kavram Odağı · Gıda ambalajı** — Gıda ambalajı gıda ve içecek türleri için özel olarak tasarlanmış bir ambalaj sistemidir. Gıda ambalajının temel amacı, gıda ürünlerinin taşınması, korunması ve kullanılmasını sağlamaktır. En yaygın gıda ambalajları paket, torba, kutu, teneke, poşet, çuval, kova, sepet, şişe, kavanoz, tub ve diğerleridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C4%B1da_ambalaj%C4%B1)
+>
+> *Görsel: Photo by Peggy Greb. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Testing_MAP_for_carrots.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -15,6 +15,14 @@ Bu modül, **Deniz Bilimleri ve Teknolojisi** disiplinini ayakta tutan temel aks
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Mercan resifi](../../../assets/lessons/coral_reef.webp)
+
+> **🔎 Kavram Odağı · Mercan resifi** — Mercan resifleri canlı organizmaların ürettiği aragonit yapılardır. Az miktar besin içeren deniz sularında bulunur. Çoğu resifte, baskın organizmalar kalsiyum karbonattan oluşan bir dış iskelete sahip taş mercanları, kolonyal sölenterlerdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Mercan_resifi)
+>
+> *Görsel: Richard Ling wikipedia@rling.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

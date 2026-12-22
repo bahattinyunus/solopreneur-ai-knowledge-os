@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Nanotıp](../../assets/lessons/nanomedicine.webp)](https://tr.wikipedia.org/wiki/Nanot%C4%B1p) | [![Lipozom](../../assets/lessons/liposome.webp)](https://tr.wikipedia.org/wiki/Lipozom) | [![Nanopartikül](../../assets/lessons/nanoparticle.webp)](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl) | [![Drug delivery](../../assets/lessons/drug_delivery.webp)](https://en.wikipedia.org/wiki/Drug_delivery) |
+| :---: | :---: | :---: | :---: |
+| **Nanotıp** | **Lipozom** | **Nanopartikül** | **Drug delivery** |
+<!-- /uaos:atlas -->

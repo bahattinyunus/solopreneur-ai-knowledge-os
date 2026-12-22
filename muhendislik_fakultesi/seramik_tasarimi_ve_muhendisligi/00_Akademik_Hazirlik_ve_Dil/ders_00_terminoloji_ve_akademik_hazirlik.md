@@ -26,6 +26,14 @@ Bu modül, **Seramik Tasarımı ve Mühendisliği** (Kimya, Malzeme, Süreç ve 
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Seramik](../../../assets/lessons/ceramic.webp)
+
+> **🔎 Kavram Odağı · Seramik** — Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin, çömlekçilik", κέραμος – kéramos, "çömlekçi kili") iyonik veya kovalent bağlara sahip metal (veya metaloid) ve metal olmayan inorganik bileşik içeren katı bir malzemedir. Yaygın kullanım örnekleri çanak-çömlek, porselen ve tuğladır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Seramik)
+>
+> *Görsel: Rictor Norton · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ishtar_Gate_at_Berlin_Museum.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Sağlık teknolojisi](../../assets/lessons/health_technology.webp)](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_teknolojisi) | [![Telehealth](../../assets/lessons/telehealth.webp)](https://en.wikipedia.org/wiki/Telehealth) | [![Giyilebilir teknoloji](../../assets/lessons/wearable_technology.webp)](https://tr.wikipedia.org/wiki/Giyilebilir_teknoloji) |
+| :---: | :---: | :---: |
+| **Sağlık teknolojisi** | **Telehealth** | **Giyilebilir teknoloji** |
+<!-- /uaos:atlas -->

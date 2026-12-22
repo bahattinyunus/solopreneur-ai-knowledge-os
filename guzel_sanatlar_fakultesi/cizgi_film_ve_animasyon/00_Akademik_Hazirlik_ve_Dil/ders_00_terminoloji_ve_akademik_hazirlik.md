@@ -26,6 +26,14 @@ Bu modül, **Çizgi Film ve Animasyon** (Mimarlık, Tasarım, Güzel Sanatlar ve
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Animasyon](../../../assets/lessons/animation.webp)
+
+> **🔎 Kavram Odağı · Animasyon** — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür. İlk animasyonlar birkaç kâğıda istenen resimlerin çizilmesi, kâğıtların hızlıca geçirilmesi veya bir çemberin içine konup döndürülmesi ile yapılıyordu. Animasyon yapan kişilere animatör denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Animasyon)
+>
+> *Görsel: Stansberry from Cali · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:World_of_Color_overview.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -15,6 +15,14 @@ Bu modül, **Tekstil ve Moda Tasarımı** disiplinini ayakta tutan temel aksiyom
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Dikiş makinesi](../../../assets/lessons/sewing_machine.webp)
+
+> **🔎 Kavram Odağı · Dikiş makinesi** — Dikiş makinesi, çeşitli kumaş ve tekstil ürünlerini dikmek için kullanılan bir makinedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Diki%C5%9F_makinesi)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sewingmachine1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

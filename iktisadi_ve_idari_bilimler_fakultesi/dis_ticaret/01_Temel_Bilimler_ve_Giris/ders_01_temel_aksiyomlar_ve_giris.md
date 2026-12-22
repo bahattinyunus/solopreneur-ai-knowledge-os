@@ -15,6 +15,14 @@ Bu modül, **Dış Ticaret** disiplinini ayakta tutan temel aksiyomları, kavram
 - **Stratejik Uyum ve Rekabet Avantajı:** Dış çevre fırsatlarıyla iç yetkinlikleri sürdürülebilir farklılaşma için eşleştirmek.
 - **Etik Liderlik ve Şeffaf Yönetişim:** Hesap verebilirlik, sürdürülebilirlik ve insan odaklı örgüt kültürünü tesis etmek.
 
+<!-- uaos:gorsel -->
+![Konteyner gemisi](../../../assets/lessons/container_ship.webp)
+
+> **🔎 Kavram Odağı · Konteyner gemisi** — Konteyner gemisi, konteyner taşımacılığı denilen teknikle tüm yükünü kamyon boyutundaki konteynerlerde taşıyan kargo gemisidir. Konteyner gemileri, ticari intermodal yük taşımacılığının yaygın bir yoludur ve artık çoğu denizde taşınan dökme olmayan kargoyu taşır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Konteyner_gemisi)
+>
+> *Görsel: kees torn · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

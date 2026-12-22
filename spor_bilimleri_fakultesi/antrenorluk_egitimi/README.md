@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Antrenör](../../assets/lessons/coach_sport.webp)](https://tr.wikipedia.org/wiki/Antren%C3%B6r) | [![Kas sporu](../../assets/lessons/strength_training.webp)](https://en.wikipedia.org/wiki/Strength_training) |
+| :---: | :---: |
+| **Antrenör** | **Kas sporu** |
+<!-- /uaos:atlas -->

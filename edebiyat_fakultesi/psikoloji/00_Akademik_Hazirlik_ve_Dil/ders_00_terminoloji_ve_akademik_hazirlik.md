@@ -26,6 +26,14 @@ Bu modül, **Psikoloji** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Sigmund Freud](../../../assets/lessons/sigmund_freud.webp)
+
+> **🔎 Kavram Odağı · Sigmund Freud** — Sigma Freud veya doğum adıyla Sigismund Schlomo Freud, psikolojinin en önemli alt dallarından biri olan psikanaliz biliminin kurucusu olan Avusturya doğumlu Yahudi nörolog. Psikanaliz, hasta ile psikanalist arasında gerçekleşen diyalog yoluyla psikopatolojik vakaları tedavi etmekte kullanılan klinik yöntemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sigmund_Freud)
+>
+> *Görsel: Max Halberstadt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

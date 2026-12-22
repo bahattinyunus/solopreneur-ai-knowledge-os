@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Formülasyon ve Biyofarmasötikler** | Lipid nanopartikül, biyobenzerler ve stabilite | Steril/hedefli taşıyıcı tasarımı |
 | **Ruhsatlandırma ve Kalite Güvence** | GLP/GMP denetimi, ICH kılavuzları ve farmakovijilans | CTD modül özeti |
 
+<!-- uaos:gorsel -->
+![Farmakoloji](../../../assets/lessons/pharmacology.webp)
+
+> **🔎 Kavram Odağı · Farmakoloji** — Farmakoloji ya da eczabilim (Antik Yunancada: farmakon (φάρμακον) ilaç; logos (λόγος) bilim demektir) günümüzdeki anlamıyla canlı organizmadaki (deney hayvanı ve insan) ilaç etkilerini ve canlı organizmaya alınan ilaçların yapısını inceleyen bir bilim dalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Farmakoloji)
+>
+> *Görsel: Wikimedia Commons · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constant_tempertature_bath_for_isolated_organs_Wellcome_M0013241.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

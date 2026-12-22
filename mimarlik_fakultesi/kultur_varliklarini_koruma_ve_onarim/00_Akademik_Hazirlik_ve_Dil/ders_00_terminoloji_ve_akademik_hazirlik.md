@@ -26,6 +26,14 @@ Bu modül, **Kültür Varlıklarını Koruma ve Onarım** (Mimarlık, Tasarım, 
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![Conservation and restoration of cultural property](../../../assets/lessons/conservation_and_restoration_of_cultural_property.webp)
+
+> **🔎 Kavram Odağı · Conservation and restoration of cultural property** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Conservation_and_restoration_of_cultural_property)
+>
+> *Görsel: Sven 1919 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Craquel%C3%A9_3.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

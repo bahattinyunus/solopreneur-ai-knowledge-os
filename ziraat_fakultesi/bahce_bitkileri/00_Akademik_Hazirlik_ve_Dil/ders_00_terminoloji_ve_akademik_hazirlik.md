@@ -26,6 +26,14 @@ Bu modül, **Bahçe Bitkileri** (Tarım, Ziraat, Hayvancılık, Gıda ve Doğa T
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Hortikültür](../../../assets/lessons/horticulture.webp)
+
+> **🔎 Kavram Odağı · Hortikültür** — Hortikültür, bahçecilik, bahçıvanlık ve çiçekçiliği içine alan, besin ve görünüş için veya boş zaman aktivitesi olarak bitki yetiştirme bilimi veya sanatı olarak tanımlanır. Meyve, kuruyemiş, sebze, süs bitkisi ve çiçeklerin yetiştiriciliği, işlenmesi ve satışını kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hortik%C3%BClt%C3%BCr)
+>
+> *Görsel: MBart0525 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Young_S._lycopersicum.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

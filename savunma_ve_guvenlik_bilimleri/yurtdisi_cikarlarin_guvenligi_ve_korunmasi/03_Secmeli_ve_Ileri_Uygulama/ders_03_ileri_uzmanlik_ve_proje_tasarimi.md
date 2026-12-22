@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İstihbarat & Açık Kaynak Analizi** | OSINT doğrulama, dezenformasyon tespiti ve tahmin | Kaynak dereceli brifing dosyası |
 | **Kamu Politikası & Diplomasi** | Düzenleyici etki analizi, müzakere ve kurumsal reform | Bakanlık/kurum politika notu |
 
+<!-- uaos:gorsel -->
+![Somali'de korsanlık](../../../assets/lessons/piracy_off_the_coast_of_somalia.webp)
+
+> **🔎 Kavram Odağı · Somali'de korsanlık** — Somali'de korsanlık, Somali kıyılarında gerçekleşen ve Somali İç Savaşı'nın 21. yüzyılın başındaki ikinci aşamasından beri uluslararası gemi ticaretini tehdit eden etkinlikler. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Somali%27de_korsanl%C4%B1k)
+>
+> *Görsel: Mass communication Specialist 2nd Class Jason R. Zalasky · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Somali_Pirates.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

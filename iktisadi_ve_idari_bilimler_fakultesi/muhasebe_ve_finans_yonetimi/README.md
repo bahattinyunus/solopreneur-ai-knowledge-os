@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Muhasebe](../../assets/lessons/accounting.webp)](https://tr.wikipedia.org/wiki/Muhasebe) | [![Luca Pacioli](../../assets/lessons/luca_pacioli.webp)](https://tr.wikipedia.org/wiki/Luca_Pacioli) | [![Bilanço](../../assets/lessons/balance_sheet.webp)](https://tr.wikipedia.org/wiki/Bilan%C3%A7o) |
+| :---: | :---: | :---: |
+| **Muhasebe** | **Luca Pacioli** | **Bilanço** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Raylı Sistemler Elektrik Elektronik Teknolojisi** (Uygulamalı Tek
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Katener](../../../assets/lessons/overhead_line.webp)
+
+> **🔎 Kavram Odağı · Katener** — Katener, elektrikli demiryolu, metro ve tramvay araçlarına elektrik enerjisinin hareket hâlindeyken aktarılmasını sağlayan havai temas hattı sistemidir. Sistem; temas teli, taşıyıcı tel, askı elemanları, izolatörler ve destek direklerinden oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Katener)
+>
+> *Görsel: XoMEoX · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electricity_(12308463104).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

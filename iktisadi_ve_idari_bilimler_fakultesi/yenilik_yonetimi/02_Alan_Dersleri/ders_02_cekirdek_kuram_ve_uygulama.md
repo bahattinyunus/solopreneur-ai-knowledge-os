@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Araştırma ve geliştirme](../../../assets/lessons/research_and_development.webp)
+
+> **🔎 Kavram Odağı · Araştırma ve geliştirme** — Araştırma ve geliştirme (veya kısaca Ar-Ge) OECD tarafından, "bilgi dağarcığını artırmak amacıyla sistematik olarak sürdürülen yaratıcı çalışma ve bu bilginin yeni uygulamalar yaratmak için kullanılması" olarak tanımlanmıştır. Araştırma ve geliştirmenin üç bölümü vardır: Temel araştırma Uygulamalı araştırma Deneysel geliştirme. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_ve_geli%C5%9Ftirme)
+>
+> *Görsel: Gorantek-en · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cycle_of_Research_and_Development.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

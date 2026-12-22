@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Metaverse](../../assets/lessons/metaverse.webp)](https://tr.wikipedia.org/wiki/Metaverse) | [![Sanal gerçeklik](../../assets/lessons/virtual_reality.webp)](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik) | [![Second Life](../../assets/lessons/second_life.webp)](https://tr.wikipedia.org/wiki/Second_Life) | [![Sanal dünya](../../assets/lessons/virtual_world.webp)](https://tr.wikipedia.org/wiki/Sanal_d%C3%BCnya) |
+| :---: | :---: | :---: | :---: |
+| **Metaverse** | **Sanal gerçeklik** | **Second Life** | **Sanal dünya** |
+<!-- /uaos:atlas -->

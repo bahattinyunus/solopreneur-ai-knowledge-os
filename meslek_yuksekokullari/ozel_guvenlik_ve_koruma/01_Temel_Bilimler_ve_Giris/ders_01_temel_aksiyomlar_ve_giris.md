@@ -15,6 +15,14 @@ Bu modül, **Özel Güvenlik ve Koruma** disiplinini ayakta tutan temel aksiyoml
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Kapalı devre televizyon](../../../assets/lessons/closed_circuit_television.webp)
+
+> **🔎 Kavram Odağı · Kapalı devre televizyon** — Kapalı devre televizyon (İngilizce: Closed-Circuit Television, CCTV), kameraların görüntü sinyallerini belirli bir konuma ilettikleri sistemdir. Televizyondan en önemli farkı sinyalin herkese açık bir biçimde taşınmamasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kapal%C4%B1_devre_televizyon)
+>
+> *Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

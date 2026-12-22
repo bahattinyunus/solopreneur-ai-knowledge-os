@@ -26,6 +26,14 @@ Bu modül, **Arap Dili ve Edebiyatı** (Arap Dili, Belağat, Klasik ve Modern Ed
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Arapça](../../../assets/lessons/arabic.webp)
+
+> **🔎 Kavram Odağı · Arapça** — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir. Batıda Atlantik Okyanusu'ndan doğuda Umman Denizi'ne, kuzeyde Akdeniz'den güneydoğuda Afrika Boynuzu ve Hint Okyanusuna uzanan geniş bir coğrafyada konuşulmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arap%C3%A7a)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arabic_speaking_world.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

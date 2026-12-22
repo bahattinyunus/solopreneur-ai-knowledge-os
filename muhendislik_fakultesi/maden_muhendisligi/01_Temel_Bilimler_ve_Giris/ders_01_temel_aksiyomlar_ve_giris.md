@@ -15,6 +15,14 @@ Bu modül, **Maden Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Tasarım–Malzeme–İmalat Üçgeni:** Mekanik dayanımı, ağırlık, yorulma ömrü ve üretilebilirlik kısıtlarıyla birlikte optimize etmek.
 - **Deneysel Doğrulama ve Tolerans:** CAD/FEA/CFD tahminlerini fiziksel test verisi ve GD&T boyutsal toleranslarla eşleştirmek.
 
+<!-- uaos:gorsel -->
+![Açık ocak madenciliği](../../../assets/lessons/open_pit_mining.webp)
+
+> **🔎 Kavram Odağı · Açık ocak madenciliği** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Open-pit_mining)
+>
+> *Görsel: Geomartin · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Twincreeksblast.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

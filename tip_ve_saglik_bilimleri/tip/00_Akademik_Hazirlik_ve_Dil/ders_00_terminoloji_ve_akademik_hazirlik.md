@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü, tıp eğitimine adım atan öğrencilerin klinik ve preklinik literatürü hatasız okuyabilmesi için **Greko-Latin tıbbi terminolojiyi**, *Terminologia Anatomica* (TA2) adlandırma standartlarını ve kanıta dayalı tıp (KDT) okuryazarlığının temel kurallarını kazandırır. Tıp dili yalnızca ezberlenecek kelimeler bütünü değil; kök, ön ek (*prefix*) ve son ek (*suffix*) bileşenlerinden oluşan sistematik bir anlambilim mimarisidir.
 
+<!-- uaos:gorsel -->
+![Tıp](../../../assets/lessons/medicine.webp)
+
+> **🔎 Kavram Odağı · Tıp** — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır. Tıp, hastalıkların önlenmesi ve tedavisi yoluyla sağlığı korumak ve iyileştirmek için geliştirilen çeşitli sağlık uygulamalarını kapsar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C4%B1p)
+>
+> *Görsel: Luke Fildes · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📖 Çekirdek Tıbbi Terminoloji Sözlüğü (TR / EN / Latince-Grekçe)

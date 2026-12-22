@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Eczane](../../assets/lessons/pharmacy_shop.webp)](https://tr.wikipedia.org/wiki/Eczane) | [![Eczane teknisyeni](../../assets/lessons/pharmacy_technician.webp)](https://tr.wikipedia.org/wiki/Eczane_teknisyeni) | [![İlaç tedavisi](../../assets/lessons/medication.webp)](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_tedavisi) | [![Reçete](../../assets/lessons/medical_prescription.webp)](https://tr.wikipedia.org/wiki/Re%C3%A7ete) |
+| :---: | :---: | :---: | :---: |
+| **Eczane** | **Eczane teknisyeni** | **İlaç tedavisi** | **Reçete** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Turizm ve Seyahat Hizmetleri** disiplinini ayakta tutan temel aksiy
 - **Deneyim Tasarımı ve Hizmet Kalitesi:** Misafir memnuniyetini hijyen, kültürel özgünlük ve standart operasyonlarla (SOP) güvenceye almak.
 - **Güvenlik, Etik ve Sürdürülebilirlik:** Sakatlık önleme, gıda/tesis güvenliği ve yerel ekosisteme saygılı operasyon kurmak.
 
+<!-- uaos:gorsel -->
+![Uçak bileti](../../../assets/lessons/airline_ticket.webp)
+
+> **🔎 Kavram Odağı · Uçak bileti** — Bir uçak bileti, bir kişinin uçakta uçuşta koltuk hakkına sahip olduğunu doğrulayan bir havayolu şirketi veya seyahat acentası tarafından verilen belge veya elektronik kayıttır. Uçak bileti iki tipten biri olabilir: makbuz veya kupon içeren bir kağıt bilet; ve bir elektronik bilet (genellikle e-bilet olarak anılır). [Vikipedi'de oku](https://tr.wikipedia.org/wiki/U%C3%A7ak_bileti)
+>
+> *Görsel: Austrian Airlines · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Austrian_Airlines_air_ticket_cover.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Elektronik harp](../../assets/lessons/electronic_warfare.webp)](https://tr.wikipedia.org/wiki/Elektronik_harp) | [![Radar](../../assets/lessons/radar.webp)](https://tr.wikipedia.org/wiki/Radar) | [![Siber savaş](../../assets/lessons/cyberwarfare.webp)](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F) | [![Radar jamming and deception](../../assets/lessons/radar_jamming_and_deception.webp)](https://en.wikipedia.org/wiki/Radar_jamming_and_deception) |
+| :---: | :---: | :---: | :---: |
+| **Elektronik harp** | **Radar** | **Siber savaş** | **Radar jamming and deception** |
+<!-- /uaos:atlas -->

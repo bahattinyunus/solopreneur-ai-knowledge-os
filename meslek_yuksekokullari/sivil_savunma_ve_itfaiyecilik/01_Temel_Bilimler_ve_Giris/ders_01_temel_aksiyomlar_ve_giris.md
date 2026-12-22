@@ -15,6 +15,14 @@ Bu modül, **Sivil Savunma ve İtfaiyecilik** disiplinini ayakta tutan temel aks
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![İtfaiye aracı](../../../assets/lessons/fire_engine.webp)
+
+> **🔎 Kavram Odağı · İtfaiye aracı** — İtfaiye aracı, itfaiye aracı olarak işlev gören bir acil durum taşıtı ve kamyon türüdür. Bir itfaiyenin birincil amaçları arasında itfaiyecilerin taşınmasının yanı sıra, itfaiye ve teknik kurtarma operasyonları için ekipman taşıma yer alır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0tfaiye_arac%C4%B1)
+>
+> *Görsel: William Murphy · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

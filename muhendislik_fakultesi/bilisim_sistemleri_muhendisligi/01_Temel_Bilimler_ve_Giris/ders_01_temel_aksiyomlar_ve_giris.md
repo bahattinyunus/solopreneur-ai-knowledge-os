@@ -15,6 +15,14 @@ Bu modül, **Bilişim Sistemleri Mühendisliği** disiplinini ayakta tutan temel
 - **Algoritmik ve Kaynak Verimliliği:** Zaman-bellek karmaşıklığını ($\mathcal{O}$-notasyonu) gecikme, bant genişliği ve enerji bütçesiyle birlikte optimize etmek.
 - **Doğrulanabilirlik ve Güvenlik:** Biçimsel yöntemler, otomatik test piramidi ve tehdit modellemesiyle sistem değişmezlerini güvenceye almak.
 
+<!-- uaos:gorsel -->
+![Bilgi sistemi](../../../assets/lessons/information_system.webp)
+
+> **🔎 Kavram Odağı · Bilgi sistemi** — Bilgi sistemi; bilgiyi toplamak, işlemek, depolamak ve dağıtmak için tasarlanmış biçimsel, sosyoteknik ve örgütsel bir sistemdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bilgi_sistemi)
+>
+> *Görsel: Dbmesser · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IS-Relationships-Chart.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

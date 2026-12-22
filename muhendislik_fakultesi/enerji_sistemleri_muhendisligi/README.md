@@ -85,3 +85,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Rüzgâr türbini](../../assets/lessons/wind_turbine.webp)](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCrbini) | [![Güneş paneli](../../assets/lessons/solar_panel.webp)](https://en.wikipedia.org/wiki/Solar_panel) | [![Hidroelektrik](../../assets/lessons/hydroelectricity.webp)](https://tr.wikipedia.org/wiki/Hidroelektrik) | [![Elektrik şebekesi](../../assets/lessons/electrical_grid.webp)](https://tr.wikipedia.org/wiki/Elektrik_%C5%9Febekesi) |
+| :---: | :---: | :---: | :---: |
+| **Rüzgâr türbini** | **Güneş paneli** | **Hidroelektrik** | **Elektrik şebekesi** |
+<!-- /uaos:atlas -->

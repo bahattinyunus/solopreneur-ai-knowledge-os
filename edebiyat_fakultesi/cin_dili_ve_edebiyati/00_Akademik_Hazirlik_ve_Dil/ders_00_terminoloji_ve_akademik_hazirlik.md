@@ -26,6 +26,14 @@ Bu modül, **Çin Dili ve Edebiyatı** (Sinoloji, Mandarin Çincesi ve Çin Edeb
 | **Yerelleştirme** | Localization | Metnin hedef kültürün beklenti, biçim ve teknik kurallarına uyarlanması. |
 | **CEFR Düzeyi** | Common European Framework | A1–C2 arası uluslararası dil yeterlilik ölçeği. |
 
+<!-- uaos:gorsel -->
+![Çin karakterleri](../../../assets/lessons/chinese_characters.webp)
+
+> **🔎 Kavram Odağı · Çin karakterleri** — Çin karakterleri veya Çin harfleri (Çince: 汉字 b / 漢字 g, romanize: hànzì), günümüzde Çince, Japonca ve nadiren Korecenin yazılmasında kullanılan simgesel grafikler ya da logogramlardır. Bunlara Mandarin Çincesinde hànzì, Japoncada kanji, Korecede hanja ya da hanmun, Vietnamcada ise hán tự ya da chữ nho adı verilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_karakterleri)
+>
+> *Görsel: User:Kjoonlee, User:Tomchen1989 · APL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanzi.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

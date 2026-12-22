@@ -15,6 +15,14 @@ Bu modül, **Ekonometri** disiplinini ayakta tutan temel aksiyomları, kavramsal
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Regresyon analizi](../../../assets/lessons/regression_analysis.webp)
+
+> **🔎 Kavram Odağı · Regresyon analizi** — Regresyon analizi, iki ya da daha çok nicel değişken arasındaki ilişkiyi ölçmek için kullanılan analiz metodudur. Eğer tek bir değişken kullanılarak analiz yapılıyorsa buna tek değişkenli regresyon, birden çok değişken kullanılıyorsa çok değişkenli regresyon analizi olarak isimlendirilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Regresyon_analizi)
+>
+> *Görsel: Amatulic at English Wikipedia (same as Anachronist on Wikimedia) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Normdist_regression.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

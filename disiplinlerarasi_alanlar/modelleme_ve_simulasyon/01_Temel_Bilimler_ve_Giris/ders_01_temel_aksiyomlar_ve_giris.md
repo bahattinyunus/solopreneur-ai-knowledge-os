@@ -15,6 +15,14 @@ Bu modül, **Modelleme ve Simülasyon** disiplinini ayakta tutan temel aksiyomla
 - **Algoritmik ve Kaynak Verimliliği:** Zaman-bellek karmaşıklığını ($\mathcal{O}$-notasyonu) gecikme, bant genişliği ve enerji bütçesiyle birlikte optimize etmek.
 - **Doğrulanabilirlik ve Güvenlik:** Biçimsel yöntemler, otomatik test piramidi ve tehdit modellemesiyle sistem değişmezlerini güvenceye almak.
 
+<!-- uaos:gorsel -->
+![Hesaplamalı akışkanlar dinamiği](../../../assets/lessons/computational_fluid_dynamics.webp)
+
+> **🔎 Kavram Odağı · Hesaplamalı akışkanlar dinamiği** — Hesaplamalı akışkanlar dinamiği (HAD), nümerik analiz ve veri yapıları kullanarak akışkan akışı problemlerini analiz eden ve çözmeye çalışan akışkanlar mekaniğinin bir dalıdır. Akışkanın akışını ve sınır değerlerince tanımlanmış yüzey ile olan etkileşimlerini hesaplamak için bilgisayarları kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_ak%C4%B1%C5%9Fkanlar_dinami%C4%9Fi)
+>
+> *Görsel: Lawrence Livermore National Laboratory · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rayleigh-Taylor_instability.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

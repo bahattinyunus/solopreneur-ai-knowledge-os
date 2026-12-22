@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Airborne leaflet propaganda](../../../assets/lessons/airborne_leaflet_propaganda.webp)
+
+> **🔎 Kavram Odağı · Airborne leaflet propaganda** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Airborne_leaflet_propaganda)
+>
+> *Görsel: User Taak on en.wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korean-leaflet-bomb.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

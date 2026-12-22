@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Tavukçuluk](../../../assets/lessons/poultry_farming.webp)
+
+> **🔎 Kavram Odağı · Tavukçuluk** — Tavukçuluk; et endüstrisi'nde tavukların, et, yumurta ve diğer yan ürünlerinin elde edilmesi amacı ile yetiştiriciliğinin yapıldığı hayvancılık kolu. Aynı zamanda kaz, ördek, hindi ve diğer kümes hayvanları da yetişdirilebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tavuk%C3%A7uluk)
+>
+> *Görsel: Our World In Data · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_meat_production,_World,_2023_(cropped).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

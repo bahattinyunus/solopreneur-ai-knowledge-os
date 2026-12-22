@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Bilgisayar güvenliği](../../assets/lessons/computer_security.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) | [![Güvenlik duvarı](../../assets/lessons/firewall_computing.webp)](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) | [![Enigma makinesi](../../assets/lessons/enigma_machine.webp)](https://tr.wikipedia.org/wiki/Enigma_makinesi) | [![Açık anahtarlı şifreleme](../../assets/lessons/public_key_cryptography.webp)](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_anahtarl%C4%B1_%C5%9Fifreleme) |
+| :---: | :---: | :---: | :---: |
+| **Bilgisayar güvenliği** | **Güvenlik duvarı** | **Enigma makinesi** | **Açık anahtarlı şifreleme** |
+<!-- /uaos:atlas -->

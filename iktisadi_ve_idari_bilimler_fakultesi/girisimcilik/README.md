@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Girişimcilik](../../assets/lessons/entrepreneurship.webp)](https://tr.wikipedia.org/wiki/Giri%C5%9Fimcilik) | [![Girişim şirketi](../../assets/lessons/startup_company.webp)](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi) | [![Kanvas iş modeli](../../assets/lessons/business_model_canvas.webp)](https://en.wikipedia.org/wiki/Business_model_canvas) | [![Girişim sermayesi](../../assets/lessons/venture_capital.webp)](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_sermayesi) |
+| :---: | :---: | :---: | :---: |
+| **Girişimcilik** | **Girişim şirketi** | **Kanvas iş modeli** | **Girişim sermayesi** |
+<!-- /uaos:atlas -->

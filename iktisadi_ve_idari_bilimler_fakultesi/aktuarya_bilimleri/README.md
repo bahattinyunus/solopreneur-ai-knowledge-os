@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Actuarial science](../../assets/lessons/actuarial_science.webp)](https://en.wikipedia.org/wiki/Actuarial_science) | [![Sigorta](../../assets/lessons/insurance.webp)](https://tr.wikipedia.org/wiki/Sigorta) | [![Risk](../../assets/lessons/risk.webp)](https://tr.wikipedia.org/wiki/Risk) |
+| :---: | :---: | :---: |
+| **Actuarial science** | **Sigorta** | **Risk** |
+<!-- /uaos:atlas -->

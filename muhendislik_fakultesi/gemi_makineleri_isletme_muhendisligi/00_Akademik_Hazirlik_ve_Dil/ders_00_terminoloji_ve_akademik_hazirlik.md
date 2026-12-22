@@ -26,6 +26,14 @@ Bu modül, **Gemi Makineleri İşletme Mühendisliği** (Endüstri, Yöneylem, S
 | **MRP / ERP** | Enterprise Planning | Malzeme ihtiyaç ve kurumsal kaynak planlama yazılım omurgası. |
 | **Tamsayılı Optimizasyon** | MILP | Atama, çizelgeleme ve ağ tasarımında karar değişkenlerinin tam sayı kısıtı. |
 
+<!-- uaos:gorsel -->
+![Engine room](../../../assets/lessons/engine_room.webp)
+
+> **🔎 Kavram Odağı · Engine room** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Engine_room)
+>
+> *Görsel: No machine-readable author provided. Clipper assumed (based on… · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSCF0443.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

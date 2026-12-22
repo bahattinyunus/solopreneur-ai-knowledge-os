@@ -26,6 +26,14 @@ Bu modül, **İnşaat Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çe
 | **Kararlı Akım** | Steady Flow | Zamanla hız ve debi özelliklerinin sabit kaldığı hidrolik rejim. |
 | **Kentsel Isı Adası** | Urban Heat Island | Yapılı çevrenin doğal çevreye göre daha yüksek sıcaklık göstermesi. |
 
+<!-- uaos:gorsel -->
+![Sivil mühendislik](../../../assets/lessons/civil_engineering.webp)
+
+> **🔎 Kavram Odağı · Sivil mühendislik** — Sivil mühendislik, bir mühendislik dalıdır. Yollar, köprüler, kanallar, barajlar, havaalanları, kanalizasyon sistemleri, boru hatları, binalar, demiryolları, kamu işleri de dahil olmak üzere tasarım, inşaat ve bakım ile ilgilenir. Sivil mühendislik geleneksel olarak bir dizi alt disipline ayrılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sivil_m%C3%BChendislik)
+>
+> *Görsel: Tennessee Valley Authority · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TVA_engineers_monitoring_Tellico_Dam_model.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

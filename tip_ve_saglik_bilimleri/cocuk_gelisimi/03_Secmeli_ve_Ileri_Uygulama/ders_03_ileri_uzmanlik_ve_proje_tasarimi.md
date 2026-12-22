@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Koruyucu ve Toplum Sağlığı** | Tarama programları, sağlık okuryazarlığı ve epidemiyoloji | Toplum müdahale planı |
 | **Klinik Kalite ve Sağlık Bilişimi** | Hasta güvenliği göstergeleri, elektronik kayıt ve karar destek | Kalite iyileştirme denetimi |
 
+<!-- uaos:gorsel -->
+![Bebek](../../../assets/lessons/infant.webp)
+
+> **🔎 Kavram Odağı · Bebek** — Bebek, bir insanın en küçük hali olan doğum anından itibaren yürüme dönemine kadar olan zaman diliminde aldığı isimdir. Yeni doğmuş olan bir bebek her açıdan anne ve babasına muhtaçtır. Sağlıklı bir bebeğin ağırlığı ortalama 3.2 kg boyu ise 35–50 cm arası olabilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bebek)
+>
+> *Görsel: Kimberly Vardeman · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_newborn_baby_in_men.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

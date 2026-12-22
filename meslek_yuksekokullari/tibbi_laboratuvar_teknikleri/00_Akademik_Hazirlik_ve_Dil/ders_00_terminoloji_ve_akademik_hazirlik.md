@@ -26,6 +26,14 @@ Bu modül, **Tıbbi Laboratuvar Teknikleri** (Moleküler Bilimler, Eczacılık v
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Tıbbi laboratuvar](../../../assets/lessons/medical_laboratory.webp)
+
+> **🔎 Kavram Odağı · Tıbbi laboratuvar** — Tıbbi laboratuvar ve klinik laboratuvar, bir laboratuvar türüdür. Bir hastanın sağlığı hakkında bilgi edinmek için klinik örnekler üzerinde tıbbi testler yapılır. Klinik tıp laboratuvarlarında, uygulamalı bilimler ve tıbbi araştırmalar uygulanır. Mobil laboratuvar türü de bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/T%C4%B1bbi_laboratuvar)
+>
+> *Görsel: Bobjgalindo · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LabMachines.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

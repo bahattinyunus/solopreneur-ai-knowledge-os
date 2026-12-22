@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Veri merkezi](../../assets/lessons/data_center.webp)](https://tr.wikipedia.org/wiki/Veri_merkezi) | [![Bilgi sistemi](../../assets/lessons/information_system.webp)](https://tr.wikipedia.org/wiki/Bilgi_sistemi) | [![Sunucu](../../assets/lessons/server_computing.webp)](https://tr.wikipedia.org/wiki/Sunucu_%28bili%C5%9Fim%29) | [![Bilgisayar ağı](../../assets/lessons/computer_network.webp)](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Veri merkezi** | **Bilgi sistemi** | **Sunucu** | **Bilgisayar ağı** |
+<!-- /uaos:atlas -->

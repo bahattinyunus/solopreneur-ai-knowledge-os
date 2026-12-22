@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Çocuk gelişimi](../../assets/lessons/child_development.webp)](https://tr.wikipedia.org/wiki/%C3%87ocuk_geli%C5%9Fimi) | [![Jean Piaget](../../assets/lessons/jean_piaget.webp)](https://tr.wikipedia.org/wiki/Jean_Piaget) | [![Oyun](../../assets/lessons/play_activity.webp)](https://tr.wikipedia.org/wiki/Oyun_%28aktivite%29) | [![Bebek](../../assets/lessons/infant.webp)](https://tr.wikipedia.org/wiki/Bebek) |
+| :---: | :---: | :---: | :---: |
+| **Çocuk gelişimi** | **Jean Piaget** | **Oyun** | **Bebek** |
+<!-- /uaos:atlas -->

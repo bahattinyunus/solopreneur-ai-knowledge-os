@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ziraat mühendisliği](../../assets/lessons/agricultural_engineering.webp)](https://tr.wikipedia.org/wiki/Ziraat_m%C3%BChendisli%C4%9Fi) | [![Sulama](../../assets/lessons/irrigation.webp)](https://tr.wikipedia.org/wiki/Sulama) | [![Hassas tarım](../../assets/lessons/precision_agriculture.webp)](https://tr.wikipedia.org/wiki/Hassas_tar%C4%B1m) | [![Drip irrigation](../../assets/lessons/drip_irrigation.webp)](https://en.wikipedia.org/wiki/Drip_irrigation) |
+| :---: | :---: | :---: | :---: |
+| **Ziraat mühendisliği** | **Sulama** | **Hassas tarım** | **Drip irrigation** |
+<!-- /uaos:atlas -->

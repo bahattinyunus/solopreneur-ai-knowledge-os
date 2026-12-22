@@ -21,6 +21,14 @@ Toprak/ekoloji temeli, yetiştirme-besleme teknikleri, entegre mücadele, gıda 
 | 11–12 | Hassas Tarım, Sensörler ve CBS | Damla sulama otomasyonu, NDVI ve verim haritalama | QGIS NDVI analiz haritası |
 | 13–14 | Mevzuat, Sertifikasyon ve İşletme | İyi Tarım, organik belgelendirme, maliyet ve pazarlama | Sürdürülebilir işletme planı |
 
+<!-- uaos:gorsel -->
+![Uçucu yağ](../../../assets/lessons/essential_oil.webp)
+
+> **🔎 Kavram Odağı · Uçucu yağ** — Uçucu yağ ya da organik hidrosol, çiçek veya bitki özsuları, distile özsuları veya bitki suları olup damıtma işleminin su içeren bir yan ürünüdür. Organik hidrosoller organik tarım uygulanarak yetiştirilen ve toplanan bitkilerden, yani organik sertifikalı bitkilerden elde edilen distile özsulardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/U%C3%A7ucu_ya%C4%9F)
+>
+> *Görsel: Itineranttrader · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SandalwoodEssOil.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

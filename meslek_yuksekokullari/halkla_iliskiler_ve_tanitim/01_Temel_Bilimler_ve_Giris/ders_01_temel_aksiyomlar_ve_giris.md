@@ -15,6 +15,14 @@ Bu modül, **Halkla İlişkiler ve Tanıtım** disiplinini ayakta tutan temel ak
 - **Kayıt Düzeni ve Veri Gizliliği:** Fiziksel/dijital evrak akışını izlenebilir arşiv ve KVKK ilkeleriyle korumak.
 - **Etkin İletişim ve Kriz Sakinliği:** Vatandaş, müşteri veya olay anındaki paydaşlarla ölçülü, çözüm odaklı etkileşim kurmak.
 
+<!-- uaos:gorsel -->
+![Basın açıklaması](../../../assets/lessons/press_release.webp)
+
+> **🔎 Kavram Odağı · Basın açıklaması** — Basın açıklaması, basın bildirisi ya da basın bülteni, haber medyası için bir duyurudur. Bilgi vermek, resmi açıklama yapmak veya duyuru yapmak amacıyla haber medyası üyelerine teslim edilir. Bültenden sonra genellikle basın toplantısı düzenlenir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bas%C4%B1n_a%C3%A7%C4%B1klamas%C4%B1)
+>
+> *Görsel: U.S. National Archives & Records Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U.S._National_Archives_Press_Release,_September_22,_2004,_regarding_the_2004_NPRC_records_hoax.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

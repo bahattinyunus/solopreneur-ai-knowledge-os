@@ -12,6 +12,14 @@
 
 Bu çekirdek alan dersi, iktisat disiplininin dört temel sütununu —İleri Mikroiktisat, Makroiktisat, Ekonometri ve Oyun Kuramı— analitik bütünlük içinde işler. Öğrenci, genel denge ve stratejik etkileşim modellerini çözebilmeli, IS-LM / Solow büyüme modellerinde politika şoklarını analiz edebilmeli ve En Küçük Kareler (OLS) tahmincisini Python ile uygulayıp teşhis testlerini yorumlayabilmelidir.
 
+<!-- uaos:gorsel -->
+![Adam Smith](../../../assets/lessons/adam_smith.webp)
+
+> **🔎 Kavram Odağı · Adam Smith** — Adam Smith FRSA (/ˈædəm smɪθ/; y. 16 Haziran E.U. 5 Haziran 1723 – 17 Temmuz 1790), "Ekonominin Babası" ve "Kapitalizmin Babası" olarak anılan İskoç ekonomist, ahlak filozofu, politik ekonominin öncüsü ve İskoç Aydınlanması sırasındaki önemli bir figürdü. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Adam_Smith)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 📅 14 Haftalık Çekirdek Ders Planı

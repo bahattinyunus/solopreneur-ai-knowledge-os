@@ -15,6 +15,14 @@ Bu modül, **Asansör Teknolojisi** disiplinini ayakta tutan temel aksiyomları,
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Elisha Otis](../../../assets/lessons/elisha_otis.webp)
+
+> **🔎 Kavram Odağı · Elisha Otis** — Elisha Graves Otis (3 Ağustos 1811, Halifax-Vermont – 7 Nisan 1861), asansör güvenlik cihazının mucididir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Elisha_Otis)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

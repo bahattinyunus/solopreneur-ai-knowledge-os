@@ -26,6 +26,14 @@ Bu modül, **Metaverse** (Sınır Teknolojiler, Derin Hesaplama ve İleri Araşt
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Metaverse](../../../assets/lessons/metaverse.webp)
+
+> **🔎 Kavram Odağı · Metaverse** — Metaverse veya Türkçe tabiriyle sanal evren, geleneksel kişisel bilgisayarların yanı sıra sanal ve artırılmış gerçeklik cihazları aracılığıyla kalıcı çevrimiçi 3 boyutlu sanal ortamları destekleyen, İnternet'in varsayımsal bir yinelemesidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Metaverse)
+>
+> *Görsel: HyacintheLuynes · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Second_Life_11th_Birthday_Live_Drax_Files_Radio_Hour.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

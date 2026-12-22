@@ -26,6 +26,14 @@ Bu modül, **Deniz Bilimleri ve Teknolojisi** (Doğa Bilimleri, Fizik, Kimya, Bi
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Okyanus bilimi](../../../assets/lessons/oceanography.webp)
+
+> **🔎 Kavram Odağı · Okyanus bilimi** — Oseonografya, oşinografi ya da okyanus bilimi; okyanusları ve denizleri inceleyen bilim dalıdır. Okyanuslar ve onlarla ilişkili ekosistemleri, kimyasal ve fiziksel süreçleri inceler. Deniz kaynaklarının geliştirilmesine, kullanılmasına ve denizlerin doğal özelliklerinin korunmasına katkıda bulunur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Okyanus_bilimi)
+>
+> *Görsel: Robert Simmon, NASA. Minor modifications by Robert A. Rohde also… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thermohaline_Circulation_2.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Flashcard](../../../assets/lessons/flashcard.webp)
+
+> **🔎 Kavram Odağı · Flashcard** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Flashcard)
+>
+> *Görsel: bfishadow · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flash_cards_for_language_learning.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

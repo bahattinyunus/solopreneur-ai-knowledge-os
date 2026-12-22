@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ergoterapi](../../assets/lessons/occupational_therapy.webp)](https://tr.wikipedia.org/wiki/Ergoterapi) | [![El](../../assets/lessons/hand.webp)](https://tr.wikipedia.org/wiki/El) | [![Splint](../../assets/lessons/splint_medicine.webp)](https://en.wikipedia.org/wiki/Splint_%28medicine%29) | [![Sanat terapisi](../../assets/lessons/art_therapy.webp)](https://tr.wikipedia.org/wiki/Sanat_terapisi) |
+| :---: | :---: | :---: | :---: |
+| **Ergoterapi** | **El** | **Splint** | **Sanat terapisi** |
+<!-- /uaos:atlas -->

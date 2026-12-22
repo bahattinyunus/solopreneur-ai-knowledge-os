@@ -20,6 +20,14 @@
 | **11–12** | Genomik Seleksiyon | GBLUP, rrBLUP, Bayes-B, tahmin doğruluğu | Python ile GBLUP modeli |
 | **13–14** | G×E ve Stabilite | AMMI, GGE biplot, Eberhart-Russell stabilite analizi | Çok lokasyon stabilite raporu |
 
+<!-- uaos:gorsel -->
+![Yapay seçilim](../../../assets/lessons/selective_breeding.webp)
+
+> **🔎 Kavram Odağı · Yapay seçilim** — Yapay seçilim, insanların bilinçli ve amaçlı olarak bir organizmanın belli özelliklerini seçmesi ve kontrollü olarak yetiştirmesi sürecini anlatan tanım. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Yapay_se%C3%A7ilim)
+>
+> *Görsel: Elembis · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mutation_and_selection_diagram_(2).svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Yapı: Karma Model ve GBLUP

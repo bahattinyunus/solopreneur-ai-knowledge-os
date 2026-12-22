@@ -26,6 +26,14 @@ Bu modül, **Deri Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Tekstil M
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Deri](../../../assets/lessons/leather.webp)
+
+> **🔎 Kavram Odağı · Deri** — Deri, hayvan derisinin çürümesini önlemek için tabaklanarak veya kimyasal işlemden geçirilerek elde edilen güçlü, esnek ve dayanıklı bir malzemedir. En yaygın kullanılan deriler karada yaşayan sığır, koyun, keçi, at, manda, domuz, vahşi hayvanlar, ayrıca fok ve timsah gibi suda yaşayan hayvanlardan alınır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Deri_%28malzeme%29)
+>
+> *Görsel: Scott Bauer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leathertools.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -26,6 +26,14 @@ Bu modül, **Akıllı Moleküler Mühendislik** (Kimya, Malzeme, Süreç ve Poli
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Molecular engineering](../../../assets/lessons/molecular_engineering.webp)
+
+> **🔎 Kavram Odağı · Molecular engineering** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Molecular_engineering)
+>
+> *Görsel: Reneegas1 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Environmental_Transmission_Electron_Microscope.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

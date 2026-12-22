@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Su ulaşımı](../../assets/lessons/maritime_transport.webp)](https://en.wikipedia.org/wiki/Maritime_transport) | [![Kargo gemisi](../../assets/lessons/cargo_ship.webp)](https://tr.wikipedia.org/wiki/Kargo_gemisi) | [![Liman](../../assets/lessons/port.webp)](https://tr.wikipedia.org/wiki/Liman) | [![Ship's wheel](../../assets/lessons/ship_s_wheel.webp)](https://en.wikipedia.org/wiki/Ship%27s_wheel) |
+| :---: | :---: | :---: | :---: |
+| **Su ulaşımı** | **Kargo gemisi** | **Liman** | **Ship's wheel** |
+<!-- /uaos:atlas -->

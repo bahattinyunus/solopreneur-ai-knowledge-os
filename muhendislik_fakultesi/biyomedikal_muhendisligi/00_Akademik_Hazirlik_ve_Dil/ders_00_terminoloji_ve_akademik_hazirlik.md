@@ -26,6 +26,14 @@ Bu modül, **Biyomedikal Mühendisliği** (Biyomedikal Mühendisliği, Medikal C
 | **Biyobelirteç** | Biomarker | Hastalık varlığı, seyri veya tedavi yanıtını yansıtan ölçülebilir gösterge. |
 | **GLP / GMP** | Quality Standards | İyi laboratuvar ve iyi üretim uygulamaları düzenlemeleri. |
 
+<!-- uaos:gorsel -->
+![Biyomedikal mühendisliği](../../../assets/lessons/biomedical_engineering.webp)
+
+> **🔎 Kavram Odağı · Biyomedikal mühendisliği** — Biyomedikal mühendisliği, geleneksel mühendisliğin analitik deneyimlerinden yararlanarak, biyoloji ve tıpta karşılaşılan problemlerin çözümü için çalışan ve teşhis, izleme ve tedavi dahil olmak üzere sağlık bakımı konusunda genel anlamda ilerlemeler sağlamayı hedefleyen, mühendisliğin tasarım ve problem çözme becerilerini tıbbi… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi)
+>
+> *Görsel: Дмитрий Кошелев · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F._%D0%A4%D0%A6%D0%9D_(%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C)_01.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Reklam](../../assets/lessons/advertising.webp)](https://tr.wikipedia.org/wiki/Reklam) | [![Halkla ilişkiler](../../assets/lessons/public_relations.webp)](https://tr.wikipedia.org/wiki/Halkla_ili%C5%9Fkiler) | [![Reklam panosu](../../assets/lessons/billboard.webp)](https://tr.wikipedia.org/wiki/Reklam_panosu) | [![Basın toplantısı](../../assets/lessons/press_conference.webp)](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Reklam** | **Halkla ilişkiler** | **Reklam panosu** | **Basın toplantısı** |
+<!-- /uaos:atlas -->

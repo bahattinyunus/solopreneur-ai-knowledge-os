@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Delme ve patlatma](../../../assets/lessons/drilling_and_blasting.webp)
+
+> **🔎 Kavram Odağı · Delme ve patlatma** — Delme ve patlatma kayayı parçalayıp kazmak için delinen deliklerin patlayıcı maddeler ile doldurulup patlatılması sürecine verilen addır. En sık açık ocak ve yeraltı madenciliği ve baraj, tünel veya yol yapımı gibi inşaat uygulamalarında kullanılmaktadır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Delme_ve_patlatma)
+>
+> *Görsel: Halen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blasting_honkanummi_4-6.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Aircraft maintenance](../../assets/lessons/aircraft_maintenance.webp)](https://en.wikipedia.org/wiki/Aircraft_maintenance) | [![Hangar](../../assets/lessons/hangar.webp)](https://tr.wikipedia.org/wiki/Hangar) | [![Turbofan](../../assets/lessons/turbofan.webp)](https://tr.wikipedia.org/wiki/Turbofan) | [![İniş takımı](../../assets/lessons/landing_gear.webp)](https://tr.wikipedia.org/wiki/%C4%B0ni%C5%9F_tak%C4%B1m%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Aircraft maintenance** | **Hangar** | **Turbofan** | **İniş takımı** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **Halkla İlişkiler ve Reklamcılık** (İletişim, Gazetecilik, Sin
 | **Telif ve Adil Kullanım** | Copyright | Eser kullanımında izin, atıf ve kaynak hakları. |
 | **Çoklu Mecra Anlatısı** | Transmedia | Bir hikayenin farklı platformlarda birbirini tamamlayarak yayılması. |
 
+<!-- uaos:gorsel -->
+![Reklam](../../../assets/lessons/advertising.webp)
+
+> **🔎 Kavram Odağı · Reklam** — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin görüş ve tutumlarını değiştirmelerini veya belirli bir görüşü ya da tutumu benimsemelerini sağlamak amacıyla… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Reklam)
+>
+> *Görsel: DanielMichaelPerry · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

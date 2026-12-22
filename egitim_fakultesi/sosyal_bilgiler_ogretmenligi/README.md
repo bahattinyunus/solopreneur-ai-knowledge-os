@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Atlas](../../assets/lessons/atlas.webp)](https://tr.wikipedia.org/wiki/Atlas_%28harita%29) | [![Vatandaşlık](../../assets/lessons/citizenship.webp)](https://tr.wikipedia.org/wiki/Vatanda%C5%9Fl%C4%B1k) | [![Harita](../../assets/lessons/map.webp)](https://tr.wikipedia.org/wiki/Harita) |
+| :---: | :---: | :---: |
+| **Atlas** | **Vatandaşlık** | **Harita** |
+<!-- /uaos:atlas -->

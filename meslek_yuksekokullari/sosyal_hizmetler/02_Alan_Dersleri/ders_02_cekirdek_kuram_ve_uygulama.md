@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Gönüllü](../../../assets/lessons/volunteering.webp)
+
+> **🔎 Kavram Odağı · Gönüllü** — Gönüllü, içinde bulunduğu toplulukta herhangi bir karşılık ya da çıkar beklemeksizin bir işi yapmayı kendiliğinden üstlenen kişidir. Gönüllülük, zorlama ya da baskı sonucu yapılana karşıt olarak, bir kişinin özgür irade ile yaptığı aktiviteyi tanımlar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%B6n%C3%BCll%C3%BC)
+>
+> *Görsel: Augustas Didžgalvis · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vilnius_Marathon_2015_volunteers_by_Augustas_Didzgalvis.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

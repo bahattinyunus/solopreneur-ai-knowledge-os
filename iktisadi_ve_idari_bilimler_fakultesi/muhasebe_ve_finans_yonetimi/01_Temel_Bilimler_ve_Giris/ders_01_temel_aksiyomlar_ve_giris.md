@@ -15,6 +15,14 @@ Bu modül, **Muhasebe ve Finans Yönetimi** disiplinini ayakta tutan temel aksiy
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Luca Pacioli](../../../assets/lessons/luca_pacioli.webp)
+
+> **🔎 Kavram Odağı · Luca Pacioli** — Fra Luca Bartolomeo de Pacioli, İtalyan matematikçi ve Fransisken rahip. Pacioli, çocukluğundan beri her şeyi merak ediyor, özellikle sayılar ve şekiller dünyası matematikle büyüleniyordu. Karar verme yaşına gelince, geçim derdine düşmeden matematiği öğreneceği yerin manastırlar olduğunu görerek din adamlığını seçiyordu. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Luca_Pacioli)
+>
+> *Görsel: Attributed to Jacopo de' Barbari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pacioli.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

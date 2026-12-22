@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ulaştırma](../../assets/lessons/military_logistics.webp)](https://tr.wikipedia.org/wiki/Ula%C5%9Ft%C4%B1rma_%28asker%C3%AE%29) | [![Askerî tedarik zinciri yönetimi](../../assets/lessons/military_supply_chain_management.webp)](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) | [![Lockheed C-130 Hercules](../../assets/lessons/lockheed_c_130_hercules.webp)](https://tr.wikipedia.org/wiki/Lockheed_C-130_Hercules) | [![Konvoy](../../assets/lessons/convoy.webp)](https://tr.wikipedia.org/wiki/Konvoy_%28ta%C5%9F%C4%B1t%29) |
+| :---: | :---: | :---: | :---: |
+| **Ulaştırma** | **Askerî tedarik zinciri yönetimi** | **Lockheed C-130 Hercules** | **Konvoy** |
+<!-- /uaos:atlas -->

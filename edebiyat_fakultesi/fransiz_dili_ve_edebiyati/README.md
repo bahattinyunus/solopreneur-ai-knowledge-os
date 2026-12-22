@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Fransız edebiyatı](../../assets/lessons/french_literature.webp)](https://tr.wikipedia.org/wiki/Frans%C4%B1z_edebiyat%C4%B1) | [![Victor Hugo](../../assets/lessons/victor_hugo.webp)](https://tr.wikipedia.org/wiki/Victor_Hugo) | [![Molière](../../assets/lessons/moliere.webp)](https://tr.wikipedia.org/wiki/Moli%C3%A8re) | [![Fransız Akademisi](../../assets/lessons/academie_francaise.webp)](https://tr.wikipedia.org/wiki/Frans%C4%B1z_Akademisi) |
+| :---: | :---: | :---: | :---: |
+| **Fransız edebiyatı** | **Victor Hugo** | **Molière** | **Fransız Akademisi** |
+<!-- /uaos:atlas -->

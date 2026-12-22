@@ -26,6 +26,14 @@ Bu modül, **Fidan Yetiştiriciliği** (Tarım, Ziraat, Hayvancılık, Gıda ve 
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Fidanlık](../../../assets/lessons/plant_nursery.webp)
+
+> **🔎 Kavram Odağı · Fidanlık** — Fidanlık, fidan, fide, bitkilerin çoğaltıldığı ve yetiştirildiği bir yerdir. Fidanlıklar güneş ışığı ve su kaynağına, besin maddeleri ile zengin topraklara sahip ve rüzgardan korunmuş alanlarda kurulmalıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Fidanl%C4%B1k)
+>
+> *Görsel: C. G. P. Grey · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cutchogue_-_Oregon_Road_-_Plant_Nursery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

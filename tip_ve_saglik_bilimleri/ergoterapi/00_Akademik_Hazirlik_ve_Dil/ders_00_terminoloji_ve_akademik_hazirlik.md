@@ -26,6 +26,14 @@ Bu modül, **Ergoterapi** (Klinik Sağlık, Tanı, Tedavi ve Bakım Bilimleri) m
 | **Duyarlılık / Özgüllük** | Sensitivity / Specificity | Tanı testinin gerçek hastaları ve gerçek sağlamları ayırt etme başarımı. |
 | **Multidisipliner Bakım** | Integrated Care | Farklı sağlık mesleklerinin ortak bakım planıyla koordinasyonu. |
 
+<!-- uaos:gorsel -->
+![Ergoterapi](../../../assets/lessons/occupational_therapy.webp)
+
+> **🔎 Kavram Odağı · Ergoterapi** — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ergoterapi)
+>
+> *Görsel: derivative work: Grazioso2; photographs by Joseph A. Boomhower and… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_Occupational_therapists_working_with_outpatients.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

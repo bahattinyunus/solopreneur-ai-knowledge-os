@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Seramik](../../assets/lessons/ceramic.webp)](https://tr.wikipedia.org/wiki/Seramik) | [![Kireç ocağı](../../assets/lessons/kiln.webp)](https://tr.wikipedia.org/wiki/Kire%C3%A7_oca%C4%9F%C4%B1) | [![Porselen](../../assets/lessons/porcelain.webp)](https://tr.wikipedia.org/wiki/Porselen) | [![Seramik mühendisliği](../../assets/lessons/ceramic_engineering.webp)](https://tr.wikipedia.org/wiki/Seramik_m%C3%BChendisli%C4%9Fi) |
+| :---: | :---: | :---: | :---: |
+| **Seramik** | **Kireç ocağı** | **Porselen** | **Seramik mühendisliği** |
+<!-- /uaos:atlas -->

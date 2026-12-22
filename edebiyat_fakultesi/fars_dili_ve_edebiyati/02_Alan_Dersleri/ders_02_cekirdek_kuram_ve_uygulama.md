@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Hâfız-ı Şirâzî](../../../assets/lessons/hafez.webp)
+
+> **🔎 Kavram Odağı · Hâfız-ı Şirâzî** — Hâfız-ı Şirâzî, gerçek adıyla Hoca Şemseddin Muhammed (Farsça: حافظ شیرازی; ö. 1390, Şiraz), on dördüncü yüzyılda yaşamış İranlı şair. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/H%C3%A2f%C4%B1z-%C4%B1_%C5%9Eir%C3%A2z%C3%AE)
+>
+> *Görsel: 1570 author, Shiraz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hafiz_at_a_party_(detail)._Divan_of_Hafez,_1570,_Shiraz_(BNF_Suppl._persan_1477).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

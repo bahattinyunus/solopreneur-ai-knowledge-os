@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Afet ve acil durum yönetimi](../../assets/lessons/emergency_management.webp)](https://tr.wikipedia.org/wiki/Afet_ve_acil_durum_y%C3%B6netimi) | [![Ambulans](../../assets/lessons/ambulance.webp)](https://tr.wikipedia.org/wiki/Ambulans) | [![Triyaj](../../assets/lessons/triage.webp)](https://tr.wikipedia.org/wiki/Triyaj) | [![Arama-kurtarma](../../assets/lessons/search_and_rescue.webp)](https://tr.wikipedia.org/wiki/Arama-kurtarma) |
+| :---: | :---: | :---: | :---: |
+| **Afet ve acil durum yönetimi** | **Ambulans** | **Triyaj** | **Arama-kurtarma** |
+<!-- /uaos:atlas -->

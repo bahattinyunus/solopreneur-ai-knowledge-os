@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Alfred Nobel](../../../assets/lessons/alfred_nobel.webp)
+
+> **🔎 Kavram Odağı · Alfred Nobel** — Alfred Bernhard Nobel (21 Ekim 1833; Stokholm, İsveç – 10 Aralık 1896; San Remo, İtalya), İsveçli kimyager ve mühendistir. Dinamitin mucididir. Vasiyetiyle Nobel Ödülleri'ni başlatmıştır. Sentetik element nobelyuma onun adı verilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Alfred_Nobel)
+>
+> *Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![Balık kılçığı diyagramı](../../../assets/lessons/ishikawa_diagram.webp)
+
+> **🔎 Kavram Odağı · Balık kılçığı diyagramı** — Balık kılçığı diyagramı veya Ishikawa diyagramı, bir tür kalite diyagramı. Yedi kalite aracından biridir. İlk defa 1943 yılında Kaoru Ishikawa tarafından kullanılmıştır. İlk zamanlarda Japonya'da büyük kullanım alanlarına yayılmıştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bal%C4%B1k_k%C4%B1l%C3%A7%C4%B1%C4%9F%C4%B1_diyagram%C4%B1)
+>
+> *Görsel: DanielPenfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cause_and_effect_diagram_for_defect_XXX.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

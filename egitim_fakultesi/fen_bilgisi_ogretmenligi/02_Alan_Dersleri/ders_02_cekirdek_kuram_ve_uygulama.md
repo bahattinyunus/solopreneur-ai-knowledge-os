@@ -21,6 +21,14 @@
 | 11–12 | Eğitim Teknolojileri ve Dijital Pedagoji | ÖYS (LMS), etkileşimli içerik, AI okuryazarlığı | Dijital öğrenme nesnesi |
 | 13–14 | Öğretmenlik Uygulaması ve Eylem Araştırması | Ders gözlemi, yansıtıcı günlük ve iyileştirme döngüsü | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Laboratuvar](../../../assets/lessons/laboratory.webp)
+
+> **🔎 Kavram Odağı · Laboratuvar** — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir. Laboratuvarlarda buluş ve keşifler, analizler, testler, adli araştırmalar, hammadde ve mamul malların kalite kontrolü yapılır. Laboratuvar çalışanına laborant denir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Laboratuvar)
+>
+> *Görsel: Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

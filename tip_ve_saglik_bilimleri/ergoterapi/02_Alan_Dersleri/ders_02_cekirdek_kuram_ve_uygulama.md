@@ -21,6 +21,14 @@ Temel sağlık bilimleri, enfeksiyon kontrolü, klinik muhakeme, farmakolojik g�
 | 11–12 | Rehabilitasyon ve Koruyucu Sağlık | Fonksiyonel değerlendirme, hasta eğitimi ve toplum sağlığı | Bireyselleştirilmiş bakım planı |
 | 13–14 | Acil Yaklaşım, Kalite ve Dokümantasyon | Triyaj, temel yaşam desteği, hasta güvenliği ve kayıt | OSCE klinik beceri değerlendirmesi |
 
+<!-- uaos:gorsel -->
+![Tekerlekli sandalye](../../../assets/lessons/wheelchair.webp)
+
+> **🔎 Kavram Odağı · Tekerlekli sandalye** — Tekerlekli sandalye; fiziksel bir rahatsızlık ya da engel nedeniyle yürüyemeyen veya kolayca hareket edemeyen kişilerin mobilizasyonu için kullanılan bir araçtır. Çeşitli ölçülerde tekerleklere sahiptir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye)
+>
+> *Görsel: File:Man in wheelchair with AFO braces and crutches.jpg: Pagemaker787… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

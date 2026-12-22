@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![School counselor](../../assets/lessons/school_counselor.webp)](https://en.wikipedia.org/wiki/School_counselor) | [![Maslow teorisi](../../assets/lessons/maslow_s_hierarchy_of_needs.webp)](https://tr.wikipedia.org/wiki/Maslow_teorisi) | [![Psikoterapi](../../assets/lessons/psychotherapy.webp)](https://tr.wikipedia.org/wiki/Psikoterapi) | [![Career counseling](../../assets/lessons/career_counseling.webp)](https://en.wikipedia.org/wiki/Career_counseling) |
+| :---: | :---: | :---: | :---: |
+| **School counselor** | **Maslow teorisi** | **Psikoterapi** | **Career counseling** |
+<!-- /uaos:atlas -->

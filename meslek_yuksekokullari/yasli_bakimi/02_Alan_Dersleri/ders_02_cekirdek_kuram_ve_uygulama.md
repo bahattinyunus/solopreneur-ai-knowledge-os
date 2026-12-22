@@ -21,6 +21,14 @@ Cihaz hazırlığı, asepsi, protokol sadakati, kalite kontrol, HBYS kaydı ve h
 | 11–12 | İlk Yardım, Acil Durum ve HBYS | Temel yaşam desteği, kod sistemleri ve dijital kayıt | BLS & HBYS kayıt uygulaması |
 | 13–14 | Klinik Staj, Etik ve Kalite Akreditasyonu | Hasta hakları, KVKK, ekip çalışması ve denetim | Staj yeterlilik dosyası |
 
+<!-- uaos:gorsel -->
+![İleri yaş](../../../assets/lessons/old_age.webp)
+
+> **🔎 Kavram Odağı · İleri yaş** — İleri yaş, insanın yaşam beklentisine yaklaşan veya aşan yaşları ifade eder ve bu nedenle insan yaşam döngüsünün sonudur. "İleri yaş" olarak belirtilen kronolojik yaş, kültürel ve tarihsel olarak farklılık gösterdiğinden, yaşlılık kesin bir biyolojik evre değildir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0leri_ya%C5%9F)
+>
+> *Görsel: Diego Grez · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:My_Grandfather_Photo_from_January_17.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

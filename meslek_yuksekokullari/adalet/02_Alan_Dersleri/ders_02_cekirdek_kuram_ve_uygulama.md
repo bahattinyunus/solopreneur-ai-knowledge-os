@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Hâkim](../../../assets/lessons/judge.webp)
+
+> **🔎 Kavram Odağı · Hâkim** — Hâkim veya yargıç, adaleti sağlamak üzere bağlı bulunduğu topluluğun hukuk kural ve prensiplerine dayanarak bağımsız ve tarafsız olarak karar veren kimsedir. Bazı hukuk sistemleri tek hâkimli, bazı sistemler ise hâkimler heyetinden oluşan yargılama biçimlerini benimsemiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/H%C3%A2kim)
+>
+> *Görsel: Jeroen Bouman · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICJ-CJI_hearing_1.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

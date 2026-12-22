@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Kültür turizmi](../../../assets/lessons/cultural_tourism.webp)
+
+> **🔎 Kavram Odağı · Kültür turizmi** — Kültür turizmi ziyaretçilerin kültürel cazibe merkezlerini öğrendiği, keşfettiği, deneyimlediği bir turizm türüdür. Kültürel turizm deneyimleri arasında mimari ve arkeolojik yapılar, tarihi mekanlar, mutfak aktiviteleri, festivaller veya etkinlikler, miras alanları, anıtlar, müze, tiyatro, galeri ve sergiler, eğlence alanları,… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_turizmi)
+>
+> *Görsel: Nationaal Archief · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Touristen_in_Egypte_-_Tourists_in_Egypt.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

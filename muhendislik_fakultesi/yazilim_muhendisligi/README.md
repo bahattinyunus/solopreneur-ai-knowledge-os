@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yazılım mühendisliği](../../assets/lessons/software_engineering.webp)](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_m%C3%BChendisli%C4%9Fi) | [![Kaynak kodu](../../assets/lessons/source_code.webp)](https://tr.wikipedia.org/wiki/Kaynak_kodu) | [![UML](../../assets/lessons/unified_modeling_language.webp)](https://tr.wikipedia.org/wiki/UML) | [![Git](../../assets/lessons/git.webp)](https://tr.wikipedia.org/wiki/Git_%28yaz%C4%B1l%C4%B1m%29) |
+| :---: | :---: | :---: | :---: |
+| **Yazılım mühendisliği** | **Kaynak kodu** | **UML** | **Git** |
+<!-- /uaos:atlas -->

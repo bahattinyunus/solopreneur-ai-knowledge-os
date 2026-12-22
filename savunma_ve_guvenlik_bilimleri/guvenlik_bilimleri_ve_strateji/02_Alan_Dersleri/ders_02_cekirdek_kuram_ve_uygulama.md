@@ -21,6 +21,14 @@ Normatif hukuk çerçevesi, çok aktörlü strateji, yapılandırılmış istihb
 | 11–12 | Ekonomi Politik ve Teknoloji Yönetişimi | Yaptırımlar, enerji/hammadde güvenliği, AI/siber egemenlik | Politika etki raporu |
 | 13–14 | Müzakere, Kriz Simülasyonu ve Etik | Diplomasi, çok aktörlü masa başı tatbikatı ve insan hakları | Karar verici politika belgesi |
 
+<!-- uaos:gorsel -->
+![Nükleer caydırıcılık](../../../assets/lessons/deterrence_theory.webp)
+
+> **🔎 Kavram Odağı · Nükleer caydırıcılık** — Nükleer caydırıcılık, Soğuk Savaş döneminde nükleer silahların kullanımı ile ilgili bir askerî stratejidir. Nükleer silahların yüksek yıkıcı gücünden dolayı bu nükleer silaha sahip bir güç sürpriz bir saldırıyla yok olmasına karşı korunması koşuluyla daha güçlü bir düşmanı caydırabilmektedir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%BCkleer_cayd%C4%B1r%C4%B1c%C4%B1l%C4%B1k)
+>
+> *Görsel: Frank Trevino; Department of Defense. American Forces Information… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pershing_II_missiles_(single_stage_versions)_at_McGregor_Range.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

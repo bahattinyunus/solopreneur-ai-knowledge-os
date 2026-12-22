@@ -26,6 +26,14 @@ Bu modül, **Nöro Mühendisliği** (Sınır Teknolojiler, Derin Hesaplama ve İ
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Nöromühendislik](../../../assets/lessons/neural_engineering.webp)
+
+> **🔎 Kavram Odağı · Nöromühendislik** — Nöromühendislik, biyomedikal mühendislik alanı içinde bir alt disiplindir ve nöral sistemlerin anlaşılması, onarımı, yenilenmesi ve geliştirilmesi için mühendislik tekniklerini kullanmaya dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/N%C3%B6rom%C3%BChendislik)
+>
+> *Görsel: Sailko · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electric_catfish_in_Mastaba_of_Ti_bas-relief_colour.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

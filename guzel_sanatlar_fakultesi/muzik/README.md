@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Müzik](../../assets/lessons/music.webp)](https://tr.wikipedia.org/wiki/M%C3%BCzik) | [![Orkestra](../../assets/lessons/orchestra.webp)](https://tr.wikipedia.org/wiki/Orkestra) | [![Keman](../../assets/lessons/violin.webp)](https://tr.wikipedia.org/wiki/Keman) | [![Partisyon](../../assets/lessons/sheet_music.webp)](https://tr.wikipedia.org/wiki/Partisyon) |
+| :---: | :---: | :---: | :---: |
+| **Müzik** | **Orkestra** | **Keman** | **Partisyon** |
+<!-- /uaos:atlas -->

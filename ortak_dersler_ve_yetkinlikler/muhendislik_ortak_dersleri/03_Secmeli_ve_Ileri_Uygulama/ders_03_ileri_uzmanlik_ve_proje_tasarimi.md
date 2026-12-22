@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Ölçüm, Eval & Güvenilirlik** | Otomatik değerlendirme ve sağlamlık kıyaslaması | Açık benchmark paketi |
 | **Yönetişim, Politika & Strateji** | Standart, düzenleme ve toplumsal etki analizi | Politika ve risk çerçevesi |
 
+<!-- uaos:gorsel -->
+![Sürgülü hesap cetveli](../../../assets/lessons/slide_rule.webp)
+
+> **🔎 Kavram Odağı · Sürgülü hesap cetveli** — Sürgülü hesap cetveli, bilimsel hesap makinesinin yaygınlaşması ile 1976'da üretimi sonlanan, logaritma temeline dayanarak üretilmiş bir çeşit elle hesap yapma aracıdır.log⁡(x×y)=log⁡(x)+log⁡(y) log⁡(x/y)=log⁡(x)−log⁡(y)Bu iki temel logaritma formülünden hareketle icat edilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/S%C3%BCrg%C3%BCl%C3%BC_hesap_cetveli)
+>
+> *Görsel: ArnoldReinhold · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

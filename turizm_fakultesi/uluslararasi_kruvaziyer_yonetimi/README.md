@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kruvaziyer](../../assets/lessons/cruise_ship.webp)](https://tr.wikipedia.org/wiki/Kruvaziyer) | [![Cruise industry](../../assets/lessons/cruise_line.webp)](https://en.wikipedia.org/wiki/Cruise_industry) | [![Okyanus gemisi](../../assets/lessons/ocean_liner.webp)](https://tr.wikipedia.org/wiki/Okyanus_gemisi) |
+| :---: | :---: | :---: |
+| **Kruvaziyer** | **Cruise industry** | **Okyanus gemisi** |
+<!-- /uaos:atlas -->

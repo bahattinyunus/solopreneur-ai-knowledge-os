@@ -15,6 +15,14 @@ Bu modül, **Çin Dili ve Edebiyatı** disiplinini ayakta tutan temel aksiyomlar
 - **Eşzamanlı ve Artzamanlı Bakış:** Dilin güncel yapısını (senkronik) tarihsel evrimiyle (diyakronik) birlikte okumak.
 - **Kültürel Aktarım ve Çeviri Etiği:** Kelime eşleştirmesinin ötesinde üslup, pragmatik etki ve kültürel nüansı korumak.
 
+<!-- uaos:gorsel -->
+![Çin kaligrafisi](../../../assets/lessons/chinese_calligraphy.webp)
+
+> **🔎 Kavram Odağı · Çin kaligrafisi** — Çin kaligrafisi (Çince: 書法; pinyin: shūfǎ), Çince karakterlerin tamamen görsel sanatı ve edebi anlamın yorumunu birleştiren bir sanat formu olarak yazılmasıdır. Çin kaligrafisi, Çin'de yaygın olarak uygulandı ve genellikle Doğu Asya'da yüksek itibar gördü. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87in_kaligrafisi)
+>
+> *Görsel: Wang Xianzhi（344–386） · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wang_Xianzhi_Imitation_by_Tang_Dynasty.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

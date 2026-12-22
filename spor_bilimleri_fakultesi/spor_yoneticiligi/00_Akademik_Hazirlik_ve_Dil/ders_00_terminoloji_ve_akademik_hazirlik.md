@@ -26,6 +26,14 @@ Bu modül, **Spor Yöneticiliği** (Spor Bilimleri, Turizm, Konaklama ve Gastron
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Stadyum](../../../assets/lessons/stadium.webp)
+
+> **🔎 Kavram Odağı · Stadyum** — Stadyum veya stat, çeşitli spor müsabakalarının yapılabilmesi için özel olarak yapılmış spor tesisleri. Eski Yunan'da koşu için yapılan stadyumlar ilk zamanlarda dar ve fazla uzun olmayan pistten oluşuyordu. Bu pistin kenarlarında seyircilerin oturduğu basamaklar bulunuyordu. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Stadyum)
+>
+> *Görsel: A Cricket Premi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Elderly care](../../assets/lessons/elderly_care.webp)](https://en.wikipedia.org/wiki/Elderly_care) | [![Huzurevi](../../assets/lessons/nursing_home.webp)](https://tr.wikipedia.org/wiki/Huzurevi) | [![İleri yaş](../../assets/lessons/old_age.webp)](https://tr.wikipedia.org/wiki/%C4%B0leri_ya%C5%9F) | [![Yaşlılık hekimliği](../../assets/lessons/geriatrics.webp)](https://tr.wikipedia.org/wiki/Ya%C5%9Fl%C4%B1l%C4%B1k_hekimli%C4%9Fi) |
+| :---: | :---: | :---: | :---: |
+| **Elderly care** | **Huzurevi** | **İleri yaş** | **Yaşlılık hekimliği** |
+<!-- /uaos:atlas -->

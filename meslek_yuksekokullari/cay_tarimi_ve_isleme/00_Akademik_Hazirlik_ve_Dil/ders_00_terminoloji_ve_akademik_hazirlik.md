@@ -26,6 +26,14 @@ Bu modül, **Çay Tarımı ve İşleme** (Tarım, Ziraat, Hayvancılık, Gıda v
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Çay](../../../assets/lessons/tea_plantation.webp)
+
+> **🔎 Kavram Odağı · Çay** — Çay, çeşitli bitkilerin yapraklarının, çiçeklerinin, köklerinin, gövdelerinin, kabuklarının, tohumlarının kaynatılmasıyla veya haşlanmasıyla elde edilen bir içecek türüdür. Çay, çalının yapraklarının fermantasyonu, ısıtılması, kurutulması ve bazen diğer meyve veya bitkilerle karıştırılması sonucu hazırlanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29)
+>
+> *Görsel: Difference engine · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

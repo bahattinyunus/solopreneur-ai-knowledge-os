@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Yürüyen merdiven](../../../assets/lessons/escalator.webp)
+
+> **🔎 Kavram Odağı · Yürüyen merdiven** — Yürüyen merdiven, basamakları sürekli olarak dönen bir düzenek üzerine yerleştirilmiş, elektrikle çalışan merdivendir. İnsanları yukarı ya da aşağı taşımaya yararlar. Asansörlere göre daha fazla insan taşıyabilirler. Başlıca kullanım alanları oteller, alışveriş merkezleri, tren ve metro istasyonları ile havaalanlarıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Y%C3%BCr%C3%BCyen_merdiven)
+>
+> *Görsel: Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

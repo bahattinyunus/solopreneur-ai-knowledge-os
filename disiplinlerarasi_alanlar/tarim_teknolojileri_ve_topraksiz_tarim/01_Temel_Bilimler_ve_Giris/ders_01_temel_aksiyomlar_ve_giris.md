@@ -15,6 +15,14 @@ Bu modül, **Tarım Teknolojileri ve Topraksız Tarım** disiplinini ayakta tuta
 - **Entegre Zararlı ve Besin Yönetimi:** Kimyasal girdiyi en aza indiren biyolojik, kültürel ve hassas tarım yaklaşımları.
 - **Tarladan Sofraya İzlenebilirlik:** Gıda güvenliği, hijyen (HACCP) ve soğuk zincir standartlarını her halkada korumak.
 
+<!-- uaos:gorsel -->
+![Dikey tarım](../../../assets/lessons/vertical_farming.webp)
+
+> **🔎 Kavram Odağı · Dikey tarım** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Vertical_farming)
+>
+> *Görsel: Valcenteu · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VertiCrop.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Büyük dil modeli](../../assets/lessons/large_language_model.webp)](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_dil_modeli) | [![Transformer](../../assets/lessons/transformer_deep_learning_architecture.webp)](https://tr.wikipedia.org/wiki/Transformer_%28derin_%C3%B6%C4%9Frenme_mimarisi%29) | [![Knowledge graph](../../assets/lessons/knowledge_graph.webp)](https://en.wikipedia.org/wiki/Knowledge_graph) | [![Attention](../../assets/lessons/attention_machine_learning.webp)](https://en.wikipedia.org/wiki/Attention_%28machine_learning%29) |
+| :---: | :---: | :---: | :---: |
+| **Büyük dil modeli** | **Transformer** | **Knowledge graph** | **Attention** |
+<!-- /uaos:atlas -->

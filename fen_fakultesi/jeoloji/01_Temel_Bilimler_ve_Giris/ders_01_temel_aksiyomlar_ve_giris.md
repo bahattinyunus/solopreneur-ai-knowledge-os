@@ -15,6 +15,14 @@ Bu modül, **Jeoloji** disiplinini ayakta tutan temel aksiyomları, kavramsal ya
 - **Ölçekler Arası Bağlantı:** Atomik/moleküler etkileşimleri makroskobik sistem ve ekosistem davranışına bağlamak.
 - **Ölçüm Belirsizliği ve Hata Yayılımı:** Her sayısal bulguyu sistematik/rastgele hata payı ve anlamlı basamak disipliniyle sunmak.
 
+<!-- uaos:gorsel -->
+![Stratigrafi](../../../assets/lessons/stratigraphy.webp)
+
+> **🔎 Kavram Odağı · Stratigrafi** — Stratigrafi, katmanbilim ya da tabakabilim. Yerkabuğunun kısımları olarak ele alınan tabakalı kayaların formasyonlardan, bileşimlerden, istiflenmelerden ve korelasyonlarından söz açan jeoloji koludur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Stratigrafi)
+>
+> *Görsel: Matt Affolter (QFL247) (talk) (Transferred by Citypeek/Original… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEUtahStrat.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

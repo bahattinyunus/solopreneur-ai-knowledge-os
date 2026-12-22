@@ -15,6 +15,14 @@ Bu modül, **Basım ve Yayın Teknolojileri** disiplinini ayakta tutan temel aks
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Ofset baskı](../../../assets/lessons/offset_printing.webp)
+
+> **🔎 Kavram Odağı · Ofset baskı** — Ofset baskı, dolaylı bir düz baskı işlemi olup kitap, gazete, reklam ve ambalaj baskısında en yaygın kullanılan baskı tekniğidir. Endirekt baskı işlemlerinde baskı kalıbı ve baskı altı malzemesi birbiriyle temas etmez. Mürekkep önce bir blanket silindirine, ardından da baskı altı malzemesine aktarılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1)
+>
+> *Görsel: Sven Teschke · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DE-Zeitungsrollenoffsetdruck_by_Steschke.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

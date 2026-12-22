@@ -15,6 +15,14 @@ Bu modül, **Moleküler Biyoloji ve Genetik** disiplinini ayakta tutan temel aks
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Polimeraz zincir reaksiyonu](../../../assets/lessons/polymerase_chain_reaction.webp)
+
+> **🔎 Kavram Odağı · Polimeraz zincir reaksiyonu** — Polimeraz zincirleme tepkimesi (polymerase chain reaction - PCR), DNA içerisinde yer alan, dizisi bilinen iki segment arasındaki özgün bir bölgeyi enzimatik olarak çoğaltmak için uygulanan tepkimelere verilen ortak bir isimdir. Metot basitçe tüp içerisinde nükleik asitlerin uygun koşullarda çoğaltılması esasına dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Polimeraz_zincir_reaksiyonu)
+>
+> *Görsel: explorebiology · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Polymerase_Chain_Reaction.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

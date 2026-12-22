@@ -75,3 +75,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Paramedik](../../assets/lessons/paramedic.webp)](https://tr.wikipedia.org/wiki/Paramedik) | [![Kalp masajı](../../assets/lessons/cardiopulmonary_resuscitation.webp)](https://tr.wikipedia.org/wiki/Kalp_masaj%C4%B1) | [![Automated external defibrillator](../../assets/lessons/automated_external_defibrillator.webp)](https://en.wikipedia.org/wiki/Automated_external_defibrillator) |
+| :---: | :---: | :---: |
+| **Paramedik** | **Kalp masajı** | **Automated external defibrillator** |
+<!-- /uaos:atlas -->

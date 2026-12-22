@@ -15,6 +15,14 @@ Bu modül, **Ebelik** disiplinini ayakta tutan temel aksiyomları, kavramsal yas
 - **Hasta Güvenliği ve Biyoetik:** Önce zarar verme (primum non nocere), aydınlatılmış onam, mahremiyet ve enfeksiyon kontrolünü mutlak kılmak.
 - **Multidisipliner Ekip Bakımı:** Tanı, tedavi, rehabilitasyon ve takip süreçlerinde hekim, hemşire, eczacı ve terapist eşgüdümü sağlamak.
 
+<!-- uaos:gorsel -->
+![Çocuk doğurma](../../../assets/lessons/childbirth.webp)
+
+> **🔎 Kavram Odağı · Çocuk doğurma** — Çocuk doğurma, bir veya birden fazla bebeğin gebeliğin sonunda anne rahminden vajinal yoldan veya sezaryen ile dışarıya çıkmasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%87ocuk_do%C4%9Furma)
+>
+> *Görsel: Tom Adriaenssen · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Postpartum_baby2.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

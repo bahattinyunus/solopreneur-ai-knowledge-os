@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Kumpas](../../../assets/lessons/vernier_caliper.webp)
+
+> **🔎 Kavram Odağı · Kumpas** — Kumpas, hassas ölçüm aletidir. Nesnelerin genişlik, uzunluk ve derinliğini ölçmek için kullanılır. Ölçüm hassasiyetine, ölçüm şekline göre çeşitleri bulunur. Derinlik kumpası, delik kumpası gibi çeşitleri vardır ama tümünün ölçüm sistemleri aynıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kumpas)
+>
+> *Görsel: Simon A. Eugster · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Caliper_detail_view.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

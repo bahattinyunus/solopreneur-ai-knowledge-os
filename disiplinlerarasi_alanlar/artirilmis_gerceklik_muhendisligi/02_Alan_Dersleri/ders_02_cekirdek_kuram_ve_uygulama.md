@@ -21,6 +21,14 @@
 | 11–12 | Güvenlik, Etik ve Mevzuat | Risk modellemesi, yönetişim ve kötüye kullanım önleme | Güvenlik/etik kartı |
 | 13–14 | Sentez ve Açık Araştırma Önerisi | Gelecek yönelimler, teknik rapor ve açık kaynak yayın | Ön baskı (preprint) taslağı |
 
+<!-- uaos:gorsel -->
+![Microsoft HoloLens](../../../assets/lessons/microsoft_hololens.webp)
+
+> **🔎 Kavram Odağı · Microsoft HoloLens** — Microsoft HoloLens, Microsoft şirketi tarafından tanıtılan birinci nesil Sanal gerçeklik başa takılı akıllı gözlüktür. Geliştirme aşamasında Proje Baraboo olarak bilinen HoloLens, Windows 10 işletim sistemi altında, Windows Holographic veya Windows Karma Gerçeklik platformunu çalıştıran ilk bilgisayarlardan biri olarak… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Microsoft_HoloLens)
+>
+> *Görsel: Kai Kowalewski · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MicrosoftHoloLensBloomGesture.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

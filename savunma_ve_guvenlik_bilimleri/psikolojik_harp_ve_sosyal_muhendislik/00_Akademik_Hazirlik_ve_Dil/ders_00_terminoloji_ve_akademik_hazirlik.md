@@ -26,6 +26,14 @@ Bu modül, **Psikolojik Harp ve Sosyal Mühendislik** (Hukuk, Siyaset, Uluslarar
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Psikolojik savaş](../../../assets/lessons/psychological_warfare.webp)
+
+> **🔎 Kavram Odağı · Psikolojik savaş** — Psikolojik savaş, açıklanan bir olağanüstü durum veya savaşta, iletişim araçları ve diğer psikolojik vasıtaların düşman üzerinde psikolojik baskı yaratmak ve düşman kontrolü altındaki bölgelerdeki düşman gruplarının ve diğer hedef alınan toplulukların tutum ve davranışlarını olumlu yönde etkilemek amacıyla kullanılması… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Psikolojik_sava%C5%9F)
+>
+> *Görsel: NATO · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nato_flyer.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

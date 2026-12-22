@@ -12,6 +12,14 @@
 
 Siber güvenlik araç ezberlemek değil; **bilgi güvenliği aksiyomları (CIA + AAA)**, **Kerckhoffs İlkesi**, **sayılar kuramı** ve **hesaplamalı karmaşıklık** üzerine kurulu matematiksel bir mühendislik disiplinidir. Bir savunma mekanizmasının güvenliği, saldırganın algoritmayı bilmediği varsayımına (*security through obscurity*) değil, iyi tanımlanmış zor problemlere dayanmalıdır.
 
+<!-- uaos:gorsel -->
+![Güvenlik duvarı](../../../assets/lessons/firewall_computing.webp)
+
+> **🔎 Kavram Odağı · Güvenlik duvarı** — Güvenlik duvarı veya ateş duvarı, (İngilizce: Firewall), güvenlik duvarı yazılımı, bir kural kümesi temelinde ağa gelen giden paket trafiğini kontrol eden donanım tabanlı ağ güvenliği sistemidir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1)
+>
+> *Görsel: Bruno Pedrozo · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Firewall.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kurucu Matematiksel ve Kriptografik Sütunlar

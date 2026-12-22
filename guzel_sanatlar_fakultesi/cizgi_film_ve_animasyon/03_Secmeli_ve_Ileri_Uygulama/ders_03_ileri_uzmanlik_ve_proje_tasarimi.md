@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Görsel Kültür, Medya ve Dijital Sanat** | Tipografi, animasyon, etkileşimli sahne ve kürasyon | Küratörlü dijital eser/film |
 | **Koruma, Tarih ve Araştırma** | Kültürel miras belgeleme, eleştiri ve sergi tasarımı | Araştırma ve sergi kataloğu |
 
+<!-- uaos:gorsel -->
+![Zoetrop](../../../assets/lessons/zoetrope.webp)
+
+> **🔎 Kavram Odağı · Zoetrop** — Zoetrop, durağan resimleri deviniyormuş gibi gösteren bir aygıttır. Zoetrop terimi Yunanca ζωή (canlı, etkin) ve τροπή (dönüş) sözcüklerinin birleşiminden meydana gelmektedir. Yanlarında küçük delikler bulunan bir silindirden oluşur. İç kısmı resimlerle kaplı olan bu silindir döndürüldüğünde hareketli bir görüntü meydana gelir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Zoetrop)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zoetrope.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

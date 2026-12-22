@@ -21,6 +21,14 @@ Fizyolojik/operasyonel planlama, hijyen-güvenlik (HACCP), maliyet/KPI yönetimi
 | 11–12 | Dijital Teknolojiler ve Deneyim | Giyilebilir sensörler, rezervasyon/CRM ve anlatı | Deneyim iyileştirme prototipi |
 | 13–14 | Liderlik, Sürdürülebilirlik ve Saha | Kriz yönetimi, yerel kalkınma ve bitirme projesi | Bütünleşik operasyon portfolyosu |
 
+<!-- uaos:gorsel -->
+![Hotel manager](../../../assets/lessons/hotel_manager.webp)
+
+> **🔎 Kavram Odağı · Hotel manager** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Hotel_manager)
+>
+> *Görsel: Foto: Bernd Schwabe in Hannover · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercure_Hotel_HANNOVER_CITY,_Ulrich_Heim,_Hoteldirektor,_General_Manager_des_Hotels_mit_dem_denkmalgesch%C3%BCtzten_Salle_Nollet,_Willy-Brandt-Allee_3_in_30169_Hannover.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

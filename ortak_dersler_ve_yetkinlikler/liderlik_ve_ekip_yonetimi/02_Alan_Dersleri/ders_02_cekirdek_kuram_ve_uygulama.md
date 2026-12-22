@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Kürek](../../../assets/lessons/rowing_sport.webp)
+
+> **🔎 Kavram Odağı · Kürek** — Amerika Birleşik Devletleri'nde bazen Crew, (Türkçe: Mürettebat) olarak anılan Kürek sporu kökenleri Eski Mısır zamanlarına kadar uzanan bir spordur. Kürek sporu kürek kullanarak su üzerinde teknenin (yarış teknesi) ileri doğru sevkedilerek itilmesi ile yapılır. Kürek iki disipline ayrılır: kürek çekme ve tarama kürek. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/K%C3%BCrek_%28spor%29)
+>
+> *Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

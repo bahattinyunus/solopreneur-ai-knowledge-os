@@ -15,6 +15,14 @@ Bu modül, **Medikal Cihaz ve Ekipman Mühendisliği** disiplinini ayakta tutan 
 - **Doz, Hedef ve Seçicilik:** Terapötik pencereyi farmakokinetik (ADME) ve hedef özgüllüğüyle en üst düzeye çıkarmak.
 - **Biyoetik ve Tekrarlanabilirlik:** Veri bütünlüğü, biyogüvenlik düzeyi (BSL) ve iyi laboratuvar uygulamalarına (GLP) tam uyum.
 
+<!-- uaos:gorsel -->
+![Solunum cihazı](../../../assets/lessons/medical_ventilator.webp)
+
+> **🔎 Kavram Odağı · Solunum cihazı** — Solunum cihazı veya ventilatör, tıbbi cihaz türüdür. Bu cihazla gaz karışımı (oksijen ve sıkıştırılmış, kurutulmuş hava) kanı oksijenle doyurmak ve karbondioksiti akciğerlerden çıkarmak için akciğerlere zorla verilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Solunum_cihaz%C4%B1)
+>
+> *Görsel: BreathDriver · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hamilton_C6.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

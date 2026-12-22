@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Akustik](../../assets/lessons/acoustics.webp)](https://tr.wikipedia.org/wiki/Akustik) | [![Anechoic chamber](../../assets/lessons/anechoic_chamber.webp)](https://en.wikipedia.org/wiki/Anechoic_chamber) | [![Ses](../../assets/lessons/sound.webp)](https://tr.wikipedia.org/wiki/Ses) | [![Konser salonları listesi](../../assets/lessons/concert_hall.webp)](https://tr.wikipedia.org/wiki/Konser_salonlar%C4%B1_listesi) |
+| :---: | :---: | :---: | :---: |
+| **Akustik** | **Anechoic chamber** | **Ses** | **Konser salonları listesi** |
+<!-- /uaos:atlas -->

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Dijital Beşeri Bilimler & Miras** | 3B belgeleme, metin/ağ analizi ve dijital kürasyon | Etkileşimli dijital arşiv |
 | **Kamu & Toplumsal Uygulama** | Sosyal politika, toplumsal müdahale ve eğitim tasarımı | Uygulamalı değerlendirme dosyası |
 
+<!-- uaos:gorsel -->
+![Halk dansı](../../../assets/lessons/folk_dance.webp)
+
+> **🔎 Kavram Odağı · Halk dansı** — Halk dansı veya folk dansı, belirli bir ülke veya bölge halkının yaşamını yansıtan, insanlar tarafından geliştirilen bir danstır. Halk dansları her bir ülkenin en önemli kültürel servetlerinden biridir. Tüm etnik danslar halk dansı değildir. Örneğin tören dansı veya ritüel kökenli danslar halk oyunları olarak kabul edilmez. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Halk_dans%C4%B1)
+>
+> *Görsel: Andrés Marín Jarque · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dansa_tradicional_valenciana_-_Museu_Valenci%C3%A0_d%27Etnologia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

@@ -15,6 +15,14 @@ Bu modül, **Endüstriyel Tasarım** disiplinini ayakta tutan temel aksiyomları
 - **İteratif Eskiz ve Eleştiri Döngüsü:** Fikirleri hızlı prototip, maket ve stüdyo kritiği (jury) yoluyla olgunlaştırmak.
 - **Sürdürülebilirlik ve İnsan Ölçeği:** Işık, akustik, erişilebilirlik ve ekolojik ayak izini tasarımın başlangıcına yerleştirmek.
 
+<!-- uaos:gorsel -->
+![Bauhaus](../../../assets/lessons/bauhaus.webp)
+
+> **🔎 Kavram Odağı · Bauhaus** — Bauhaus; 20. yüzyılda mimari, tasarım, sanat alanlarında yeni akımlar yaratmış bir okuldur. Kurulduğu zaman dünyanın en seçkin ve çağdaş mimarlarını, sanatçılarını, bir araya getirerek, yalnızca bir eğitim kurumu yaratmamış, aynı zamanda bir üretim merkezi ve tüm bunların konuşulup tartışıldığı bir yer haline gelmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Bauhaus)
+>
+> *Görsel: Spyrosdrakopoulos · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:6265_Dessau.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

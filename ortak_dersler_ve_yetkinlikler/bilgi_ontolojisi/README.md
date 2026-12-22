@@ -27,3 +27,13 @@ Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için öneril
 
 > [!TIP]
 > Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ontoloji](../../assets/lessons/ontology_information_science.webp)](https://tr.wikipedia.org/wiki/Ontoloji_%28bilgi_bilimi%29) | [![Semantic network](../../assets/lessons/semantic_network.webp)](https://en.wikipedia.org/wiki/Semantic_network) | [![Porphyrian tree](../../assets/lessons/tree_of_porphyry.webp)](https://en.wikipedia.org/wiki/Porphyrian_tree) | [![Dewey Onlu Sınıflama Sistemi](../../assets/lessons/dewey_decimal_classification.webp)](https://tr.wikipedia.org/wiki/Dewey_Onlu_S%C4%B1n%C4%B1flama_Sistemi) |
+| :---: | :---: | :---: | :---: |
+| **Ontoloji** | **Semantic network** | **Porphyrian tree** | **Dewey Onlu Sınıflama Sistemi** |
+<!-- /uaos:atlas -->

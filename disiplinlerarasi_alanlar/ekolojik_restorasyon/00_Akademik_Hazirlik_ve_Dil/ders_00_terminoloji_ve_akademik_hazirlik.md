@@ -26,6 +26,14 @@ Bu modül, **Ekolojik Restorasyon** (Doğa Bilimleri, Fizik, Kimya, Biyoloji ve 
 | **İzotop Analizi** | Isotope Dating | Radyoaktif/kararlı izotop oranlarıyla yaş ve köken belirleme. |
 | **Biyogeo-Kimyasal Döngü** | Biogeochemical Cycle | Karbon, azot ve suyun atmosfer, hidrosfer ve biyosfer arasındaki akışı. |
 
+<!-- uaos:gorsel -->
+![Restorasyon ekolojisi](../../../assets/lessons/ecological_restoration.webp)
+
+> **🔎 Kavram Odağı · Restorasyon ekolojisi** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Ecological_restoration)
+>
+> *Görsel: Nick carson at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wetland_restoration_in_Australia.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -26,6 +26,14 @@ Bu modül, **Güvenlik Bilimleri ve Strateji** (Hukuk, Siyaset, Uluslararası İ
 | **İstihbarat Çevrimi** | Intelligence Cycle | Yönlendirme, toplama, işleme, analiz ve dağıtım döngüsü. |
 | **Hesap Verebilirlik** | Accountability | Kamu gücünün şeffaflık ve yargısal/demokratik denetime tabi olması. |
 
+<!-- uaos:gorsel -->
+![Security studies](../../../assets/lessons/security_studies.webp)
+
+> **🔎 Kavram Odağı · Security studies** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Security_studies)
+>
+> *Görsel: Jdforrester · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

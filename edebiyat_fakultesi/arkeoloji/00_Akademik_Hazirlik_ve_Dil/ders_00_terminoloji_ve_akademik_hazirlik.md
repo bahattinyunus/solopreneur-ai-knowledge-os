@@ -26,6 +26,14 @@ Bu modül, **Arkeoloji** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimleri
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Arkeoloji](../../../assets/lessons/archaeology.webp)
+
+> **🔎 Kavram Odağı · Arkeoloji** — Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını (eser, alet, yapı, anıt, bitki ve hayvan kalıntıları, insan iskeleti vb.) bilimsel yöntemlerle ortaya çıkararak; tarih, sosyoloji, coğrafya, etnoloji, antropoloji, nümismatik, filoloji, paleobotanik gibi birçok bilim dalından yararlanıp kültür ve uygarlık… [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Arkeoloji)
+>
+> *Görsel: Mario Modesto Mata · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolina-Pano-3_(cropped).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

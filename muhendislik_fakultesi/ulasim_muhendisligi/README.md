@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Transportation engineering](../../assets/lessons/transportation_engineering.webp)](https://en.wikipedia.org/wiki/Transportation_engineering) | [![Köprülü kavşak](../../assets/lessons/interchange_road.webp)](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BCl%C3%BC_kav%C5%9Fak) | [![Trafik ışığı](../../assets/lessons/traffic_light.webp)](https://tr.wikipedia.org/wiki/Trafik_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1) | [![Toplu ulaşım](../../assets/lessons/public_transport.webp)](https://tr.wikipedia.org/wiki/Toplu_ula%C5%9F%C4%B1m) |
+| :---: | :---: | :---: | :---: |
+| **Transportation engineering** | **Köprülü kavşak** | **Trafik ışığı** | **Toplu ulaşım** |
+<!-- /uaos:atlas -->

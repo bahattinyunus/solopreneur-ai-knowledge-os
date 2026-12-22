@@ -15,6 +15,14 @@ Bu modül, **Harita ve Kadastro** disiplinini ayakta tutan temel aksiyomları, k
 - **Ölçüm, Arıza Teşhisi ve Bakım:** Multimetre, kumpas, osiloskop veya teknik çizimle sistematik kök neden bulma.
 - **Standartlara Uygun Üretim:** TS/EN/ISO teknik resim, tolerans ve kalite kontrol formlarına bağlı çalışma.
 
+<!-- uaos:gorsel -->
+![Teodolit](../../../assets/lessons/theodolite.webp)
+
+> **🔎 Kavram Odağı · Teodolit** — Teodolit, hassas bir ölçüm aletidir. Mesafe ölçme teodoliteleri; sine-teodolit ve foto teodolit olmak üzere iki tip halinde geliştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Teodolit)
+>
+> *Görsel: en:User:Rolypolyman - Photo taken and uploaded by contributor. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SovietTheodolite.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

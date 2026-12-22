@@ -15,6 +15,14 @@ Bu modül, **Tıbbi Dokümantasyon ve Sekreterlik** disiplinini ayakta tutan tem
 - **Asepsi, Sterilizasyon ve Biyogüvenlik:** Enfeksiyon zincirini kırmak için KKD, atık ayrıştırma ve steril alan disiplini.
 - **Hekim ve Ekiple Eşgüdüm:** Hızlı, doğru kayıt ve klinik iletişimle kesintisiz hasta akışını desteklemek.
 
+<!-- uaos:gorsel -->
+![Hastane](../../../assets/lessons/hospital.webp)
+
+> **🔎 Kavram Odağı · Hastane** — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu. Devlet hastaneleri, özel sağlık kuruluşları, vakıf hastaneleri ve üniversite hastaneleri gibi çok çeşitli sağlık kuruluşu işletme türleri vardır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hastane)
+>
+> *Görsel: H501zalc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

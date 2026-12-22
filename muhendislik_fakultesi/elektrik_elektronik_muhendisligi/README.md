@@ -84,3 +84,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Elektrik mühendisliği](../../assets/lessons/electrical_engineering.webp)](https://tr.wikipedia.org/wiki/Elektrik_m%C3%BChendisli%C4%9Fi) | [![Transformatör](../../assets/lessons/transformer.webp)](https://tr.wikipedia.org/wiki/Transformat%C3%B6r) | [![Baskılı devre kartı](../../assets/lessons/printed_circuit_board.webp)](https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1) | [![Elektrik motoru](../../assets/lessons/electric_motor.webp)](https://tr.wikipedia.org/wiki/Elektrik_motoru) |
+| :---: | :---: | :---: | :---: |
+| **Elektrik mühendisliği** | **Transformatör** | **Baskılı devre kartı** | **Elektrik motoru** |
+<!-- /uaos:atlas -->

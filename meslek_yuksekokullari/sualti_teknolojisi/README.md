@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Dalgıçlık](../../assets/lessons/underwater_diving.webp)](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k) | [![Aletli dalış](../../assets/lessons/scuba_diving.webp)](https://tr.wikipedia.org/wiki/Aletli_dal%C4%B1%C5%9F) | [![Uzaktan kumandalı sualtı aracı](../../assets/lessons/remotely_operated_underwater_vehicle.webp)](https://tr.wikipedia.org/wiki/Uzaktan_kumandal%C4%B1_sualt%C4%B1_arac%C4%B1) | [![Dalgıç çanı](../../assets/lessons/diving_bell.webp)](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_%C3%A7an%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Dalgıçlık** | **Aletli dalış** | **Uzaktan kumandalı sualtı aracı** | **Dalgıç çanı** |
+<!-- /uaos:atlas -->

@@ -21,6 +21,14 @@ Birincil kaynak eleştirisi, nitel/nicel karma yöntemler, mekansal/dijital ara�
 | 11–12 | Dijital Beşeri Bilimler ve CBS | Metin madenciliği, ağ analizi, dijital arşiv ve haritalama | Dijital sergi/harita prototipi |
 | 13–14 | Etik, Koruma ve Akademik Yazım | Etik kurul ilkeleri, sunum ve araştırma raporu sentezi | Hakem standartlarında makale taslağı |
 
+<!-- uaos:gorsel -->
+![Masal](../../../assets/lessons/fairy_tale.webp)
+
+> **🔎 Kavram Odağı · Masal** — Masal ya da erteği, esas itibarıyla sözlü anonim halk edebiyatı ürünü, kahramanları arasında olağanüstü kişi veya yaratıkların bulunabildiği, anlatılan olayların tamamen gerçek dışı olduğu, yer ve zaman ögesinin ise daima belirsiz olduğu bir anlatı türüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Masal)
+>
+> *Görsel: Carl Larsson · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carl_Larsson_-_Little_Red_Riding_Hood_1881.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

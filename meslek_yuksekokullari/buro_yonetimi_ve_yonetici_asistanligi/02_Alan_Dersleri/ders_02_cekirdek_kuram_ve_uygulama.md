@@ -21,6 +21,14 @@ Mevzuata uyum, resmi yazışma, kayıt/arşiv disiplini, kriz/güvenlik prosedü
 | 11–12 | Dijital Sistemler ve Veri Takibi | Elektronik belge (EBYS), e-fatura veya sektör yazılımları | Dijital süreç simülasyonu |
 | 13–14 | Staj, Denetim ve Kariyer Hazırlığı | Kalite kontrol, dosya kapatma ve mülakat/DGS hazırlığı | Uygulama portfolyosu |
 
+<!-- uaos:gorsel -->
+![Daktilo](../../../assets/lessons/typewriter.webp)
+
+> **🔎 Kavram Odağı · Daktilo** — Daktilo ya da yazı makinesi, bir klavye aracılığıyla harekete getirilen harfleri mürekkepli bir sistem yardımıyla kağıda basarak yazı yazan makine. 1829'da ABD'de William Austin Burt(William Austin Burt) tarafından ilk kez patenti almıştır. Tipograf adı verilen bu makine elle yazmaktan daha yavaş yazıyordu. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Daktilo)
+>
+> *Görsel: GodeNehler · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Sürdürülebilir & Organik Üretim** | Onarıcı tarım, karbon tutulumu ve sertifikalı üretim | Organik/İyi Tarım geçiş planı |
 | **Gıda Güvenliği & Soğuk Zincir** | HACCP, raf ömrü, işleme teknolojisi ve kalite | HACCP planı ve izlenebilirlik dosyası |
 
+<!-- uaos:gorsel -->
+![Siyah çay](../../../assets/lessons/black_tea.webp)
+
+> **🔎 Kavram Odağı · Siyah çay** — Siyah çay ya da Türkçedeki sade kullanımıyla çay, oolong, yeşil ve beyaz çaylardan daha fazla oksitlenmiş bir çay türüdür. Bu üç çay gibi Camellia sinensis kolunun yapraklarından hazırlanır. Genel olarak, siyah çay tat açısından az oksitlenmiş çaylardan daha fazla güçlüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Siyah_%C3%A7ay)
+>
+> *Görsel: AntanO · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

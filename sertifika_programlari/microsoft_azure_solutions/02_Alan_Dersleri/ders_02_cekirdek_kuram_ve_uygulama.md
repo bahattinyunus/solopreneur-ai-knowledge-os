@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![Sunucu çiftliği](../../../assets/lessons/server_farm.webp)
+
+> **🔎 Kavram Odağı · Sunucu çiftliği** — Sunucu çiftliği, genellikle tek bir makinenin kapasitesinin çok ötesinde sunucu işlevselliği sağlamak için bir kuruluş tarafından tutulan bir bilgisayar sunucuları koleksiyonudur. Sunucu çiftlikleri genellikle çalıştırmak ve serin tutmak için büyük miktarda güç gerektiren binlerce bilgisayardan oluşur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Sunucu_%C3%A7iftli%C4%9Fi)
+>
+> *Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikimedia-servers-Sept04.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

@@ -21,6 +21,14 @@
 | 11–12 | Dayanıklılık, Stres ve Kriz Yönetimi | Negatif görselleştirme, pre-mortem ve toparlanma | Kişisel dayanıklılık protokolü |
 | 13–14 | Sentez, Ölçüm ve Uzun Vadeli Sistem | 90 günlük döngü, haftalık review ve iyileştirme | Kişisel işletim sistemi (POS) |
 
+<!-- uaos:gorsel -->
+![Öğrenci değişim programı](../../../assets/lessons/student_exchange_program.webp)
+
+> **🔎 Kavram Odağı · Öğrenci değişim programı** — Öğrenci değişim programı, okullar arasındaki uluslararası eğitim yardımlaşma anlaşması gereği isteyen öğrencilerin, eğitimlerinin bir kısmını yurt dışında yapmasına olanak tanıyan öğrenci alıp-verme eğitim prosedürüdür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci_de%C4%9Fi%C5%9Fim_program%C4%B1)
+>
+> *Görsel: Rajsingam · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AGSEP(J).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

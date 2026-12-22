@@ -26,6 +26,14 @@ Bu modül, **Deniz Ulaştırma ve İşletme** (Uygulamalı Teknik Bilimler, Otom
 | **5S Düzeni** | Workplace Organization | Ayıkla, düzenle, temizle, standartlaştır, sürdür atölye disiplini. |
 | **İş Emri** | Work Order | Bakım/üretim görevini, süreyi ve kullanılan malzemeyi izleyen belge. |
 
+<!-- uaos:gorsel -->
+![Su ulaşımı](../../../assets/lessons/maritime_transport.webp)
+
+> **🔎 Kavram Odağı · Su ulaşımı** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Maritime_transport)
+>
+> *Görsel: AlfvanBeem · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nyk_Aphrodite_p2_approaching_Port_of_Rotterdam,_Holland_09-Apr-2007.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kadastro](../../assets/lessons/cadastre.webp)](https://tr.wikipedia.org/wiki/Kadastro) | [![Teodolit](../../assets/lessons/theodolite.webp)](https://tr.wikipedia.org/wiki/Teodolit) | [![Yerölçüm](../../assets/lessons/surveying.webp)](https://tr.wikipedia.org/wiki/Yer%C3%B6l%C3%A7%C3%BCm) | [![Coğrafi bilgi sistemi](../../assets/lessons/geographic_information_system.webp)](https://tr.wikipedia.org/wiki/Co%C4%9Frafi_bilgi_sistemi) |
+| :---: | :---: | :---: | :---: |
+| **Kadastro** | **Teodolit** | **Yerölçüm** | **Coğrafi bilgi sistemi** |
+<!-- /uaos:atlas -->

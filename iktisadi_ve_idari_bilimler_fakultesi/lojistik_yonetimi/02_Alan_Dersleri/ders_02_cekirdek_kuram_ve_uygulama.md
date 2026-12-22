@@ -21,6 +21,14 @@ Stratejik yönetim, pazarlama, finansal okuryazarlık, insan kaynakları, ticare
 | 11–12 | Dijital Dönüşüm ve Girişimcilik | İş modeli kanvası, veri analitiği, platform ekonomisi | MVP doğrulama dosyası |
 | 13–14 | Stratejik Yönetim, Etik ve ESG | Porter 5 Güç, kurumsal yönetişim ve sürdürülebilirlik | Kapsamlı strateji raporu |
 
+<!-- uaos:gorsel -->
+![Forklift](../../../assets/lessons/forklift.webp)
+
+> **🔎 Kavram Odağı · Forklift** — Forklift, kısa mesafelerde malzeme kaldırmak ve taşımak için kullanılan motorlu bir endüstriyel araçtır. 20. yüzyılın başlarında, şanzıman üreten Clark ve vinç üreten Yale & Towne Manufacturing gibi çeşitli şirketler tarafından geliştirilmiştir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Forklift)
+>
+> *Görsel: ForkliftTruck-blank.svg: Ewan ar Born derivative work: //Sertiontc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forklift_Truck-no_lines.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

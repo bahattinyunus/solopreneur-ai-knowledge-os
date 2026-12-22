@@ -86,3 +86,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Felsefe](../../assets/lessons/philosophy.webp)](https://tr.wikipedia.org/wiki/Felsefe) | [![Atina Okulu](../../assets/lessons/the_school_of_athens.webp)](https://tr.wikipedia.org/wiki/Atina_Okulu) | [![Platon](../../assets/lessons/plato.webp)](https://tr.wikipedia.org/wiki/Platon) | [![Immanuel Kant](../../assets/lessons/immanuel_kant.webp)](https://tr.wikipedia.org/wiki/Immanuel_Kant) |
+| :---: | :---: | :---: | :---: |
+| **Felsefe** | **Atina Okulu** | **Platon** | **Immanuel Kant** |
+<!-- /uaos:atlas -->

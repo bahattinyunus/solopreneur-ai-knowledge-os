@@ -12,6 +12,14 @@
 
 Bu hazırlık modülü; **Bütünleşik Afet Yönetimi Döngüsü**nü, **Türkiye Afet Müdahale Planı (TAMP)** ile uluslararası **Olay Komuta Sistemi (ICS)** terminolojisini, sismoloji/hidrometeoroloji metriklerini ve acil durum teknolojileri sözlüğünü kazandırır.
 
+<!-- uaos:gorsel -->
+![Afet ve acil durum yönetimi](../../../assets/lessons/emergency_management.webp)
+
+> **🔎 Kavram Odağı · Afet ve acil durum yönetimi** — Afet ve acil durum yönetimi, afet yönetimi veya acil durum yönetimi, meydana gelen bir afet veya acil durumun etkilerini azaltmak için yapılan çalışmaların tümü. Afet ve acil durum yönetiminin odaklandığı konu, meydana gelen olayları önlemek veya ortadan kaldırmak değil, etkilerini azaltmak için çalışmalar yapmaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Afet_ve_acil_durum_y%C3%B6netimi)
+>
+> *Görsel: The National Guard Master Sgt. Nathan Clark/145th Airlift Wing,… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:North_Carolina_National_Guard_(48677621826).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Afet Yönetimi Terminolojisi (TR / EN Sözlük)

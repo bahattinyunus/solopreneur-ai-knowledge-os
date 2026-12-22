@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Vitikültür](../../assets/lessons/viticulture.webp)](https://en.wikipedia.org/wiki/Viticulture) | [![Bağ](../../assets/lessons/vineyard.webp)](https://tr.wikipedia.org/wiki/Ba%C4%9F_%28tar%C4%B1m%29) | [![Üzüm](../../assets/lessons/grape.webp)](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm) | [![Vitis vinifera üzüm asması](../../assets/lessons/vitis_vinifera.webp)](https://en.wikipedia.org/wiki/Vitis_vinifera) |
+| :---: | :---: | :---: | :---: |
+| **Vitikültür** | **Bağ** | **Üzüm** | **Vitis vinifera üzüm asması** |
+<!-- /uaos:atlas -->

@@ -15,6 +15,14 @@ Bu modül, **Gıda Mühendisliği** disiplinini ayakta tutan temel aksiyomları,
 - **Yapı–İşlem–Özellik İlişkisi:** Mikroyapı ve moleküler düzenin makroskobik dayanım, geçirgenlik ve reaktiviteyi belirlemesi.
 - **Proses Güvenliği ve Yeşil Kimya:** Toksik atık ve kaza riskini tasarımda azaltmak (HAZOP ve atom ekonomisi).
 
+<!-- uaos:gorsel -->
+![Pastörizasyon](../../../assets/lessons/pasteurization.webp)
+
+> **🔎 Kavram Odağı · Pastörizasyon** — Pastörizasyon, gıda sanayide, besin maddelerini hastalık yapıcı mikroorganizmalardan arındırmak amacıyla uygulanan ısıtma yöntemi. İlk kez 1860'larda Fransız bilim insanı Louis Pasteur tarafından geliştirilen ve onun adıyla anılan bu yöntem, mikroorganizmaların ısı yardımıyla tahrip edilmesi esasına dayanır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Past%C3%B6rizasyon)
+>
+> *Görsel: Chicago Department of Health artist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Give_The_Bottle-Fed_Baby_a_Chance_For_It%27s_Life_poster.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

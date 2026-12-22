@@ -26,6 +26,14 @@ Bu modül, **Müzecilik** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimler
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Müze](../../../assets/lessons/museum.webp)
+
+> **🔎 Kavram Odağı · Müze** — Müze, somut ve somut olmayan kültürel mirası araştıran, ilgili nesneleri toplayan, muhafaza edip sergileyen kurumlar ve sergileme mekanlarıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BCze)
+>
+> *Görsel: LuisCG11 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

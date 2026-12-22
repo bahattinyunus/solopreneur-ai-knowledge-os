@@ -21,6 +21,14 @@ Mikro/makro iktisat, finansal raporlama, değerleme, ekonometrik analiz ve kurum
 | 11–12 | Risk, Sigorta ve Uluslararası Ticaret | Döviz/faiz riski, türevler, ödemeler dengesi ve gümrük | Riskten korunma (hedging) notu |
 | 13–14 | Kamu Politikası, Vergi ve Denetim | Bütçe, vergi analizi, iç kontrol ve etik yönetişim | Bütünleşik finans/politika raporu |
 
+<!-- uaos:gorsel -->
+![Risk yönetimi](../../../assets/lessons/risk_management.webp)
+
+> **🔎 Kavram Odağı · Risk yönetimi** — Risk yönetimi, işletmelerin işlevleri sırasında ortaya çıkabilecek risklerin önceden dikkatli bir biçimde ve ayrıntıları ile tanımlanıp değerlendirilmesi ve bu riskleri minimize edecek veya tam olarak ortadan kaldıracak önlemlerin alınması. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Risk_y%C3%B6netimi)
+>
+> *Görsel: National Aeronautics and Space Administration (NASA): NASA Johnson… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ISS_impact_risk.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

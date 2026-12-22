@@ -15,6 +15,14 @@ Bu modül, **Sigortacılık ve Risk Yönetimi** disiplinini ayakta tutan temel a
 - **Denge ve Nakit Akışı Gerçekçiliği:** Defter kârından ziyade risk-ayarlı serbest nakit akışı ve bilanço dayanıklılığını esas almak.
 - **Nedensel Çıkarım Disiplini:** Korelasyonu nedensellikten ayırmak için ekonometrik tanımlama stratejileri kullanmak.
 
+<!-- uaos:gorsel -->
+![Lloyd's of London](../../../assets/lessons/lloyd_s_of_london.webp)
+
+> **🔎 Kavram Odağı · Lloyd's of London** — Lloyd of London, genellikle kısaca Lloyd olarak bilinen bir Londra merkezli sigorta ve reasürans şirketi. Sektördeki çoğu rakiplerinin aksine bir sigorta şirketi değildir; Lloyd's, Lloyd's Act 1871 ve müteakip Parlamento Kararları ile yönetilen kurumsal bir organdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Lloyd%27s_of_London)
+>
+> *Görsel: Lloyd's of London · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lloyd%27s_insurance_exterior_at_night.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

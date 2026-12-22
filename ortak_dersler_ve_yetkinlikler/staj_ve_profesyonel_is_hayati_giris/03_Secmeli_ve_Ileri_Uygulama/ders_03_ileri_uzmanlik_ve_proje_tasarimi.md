@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **İrade, Disiplin & Dayanıklılık** | Stoik pratik, alışkanlık döngüsü ve enerji yönetimi | Kişisel protokol el kitabı |
 | **Bilgi Yönetimi & Üretkenlik** | Zettelkasten/PKM, otomasyon ve yayın akışı | Kişisel bilgi ağı (vault) |
 
+<!-- uaos:gorsel -->
+![Ofis](../../../assets/lessons/office.webp)
+
+> **🔎 Kavram Odağı · Ofis** — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır. Bir kuruluşun çalışanları, kuruluşun amaçlarını ve hedeflerini desteklemek ve gerçekleştirmek için idari işler yapar. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Ofis)
+>
+> *Görsel: Rhododendrites · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

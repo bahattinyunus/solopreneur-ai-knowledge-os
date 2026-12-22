@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Yat](../../assets/lessons/yacht.webp)](https://tr.wikipedia.org/wiki/Yat) | [![Marina](../../assets/lessons/marina.webp)](https://tr.wikipedia.org/wiki/Marina) | [![Yelkencilik](../../assets/lessons/sailing.webp)](https://tr.wikipedia.org/wiki/Yelkencilik) | [![Yacht charter](../../assets/lessons/yacht_charter.webp)](https://en.wikipedia.org/wiki/Yacht_charter) |
+| :---: | :---: | :---: | :---: |
+| **Yat** | **Marina** | **Yelkencilik** | **Yacht charter** |
+<!-- /uaos:atlas -->

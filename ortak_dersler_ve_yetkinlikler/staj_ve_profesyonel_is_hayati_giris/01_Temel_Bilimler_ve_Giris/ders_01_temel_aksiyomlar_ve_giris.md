@@ -15,6 +15,14 @@ Bu modül, **Staj ve Profesyonel İş Hayatı Giriş** disiplinini ayakta tutan 
 - **Ölçülebilir Uygulama ve Geri Bildirim:** Teoriyi günlük rutin, zaman bloğu, metrik ve haftalık değerlendirmeyle hayata geçirmek.
 - **Bileşik Etki ve Sürdürülebilirlik:** Kısa süreli aşırılık yerine yıllarca sürdürülebilen yüksek kaldıraçlı alışkanlıklar inşa etmek.
 
+<!-- uaos:gorsel -->
+![Öz geçmiş](../../../assets/lessons/resume.webp)
+
+> **🔎 Kavram Odağı · Öz geçmiş** — Öz geçmiş (Latince: curriculum vitæ (CV)), beceriler, deneyimler, eğitim durumu, iş tecrübesi vb. ile ilgili konularda hazırlanan kişiye ait özet anlamını taşır. Genelde İş görüşmesine girmek için adaylar tarafından yazılır ve bazen ön mektupla (ön yazı) işverene sunulur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C3%96z_ge%C3%A7mi%C5%9F)
+>
+> *Görsel: Ayzit23 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%96rnek_%C3%96z_ge%C3%A7mi%C5%9F.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

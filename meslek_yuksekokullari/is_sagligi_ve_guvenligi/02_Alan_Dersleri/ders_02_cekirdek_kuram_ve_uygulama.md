@@ -21,6 +21,14 @@ Teknik resim, ölçme, atölye güvenliği (İSG/LOTO), arıza teşhisi, önleyi
 | 11–12 | Arıza Teşhisi ve Önleyici Bakım | Kök neden analizi, bakım planı, yedek parça ve test | Bakım ve arıza giderme raporu |
 | 13–14 | Kalite, Mevzuat ve Saha Uygulaması | TS/EN/ISO uyumu, iş emri ve mesleki yeterlilik | Uygulamalı staj portfolyosu |
 
+<!-- uaos:gorsel -->
+![Baret](../../../assets/lessons/hard_hat.webp)
+
+> **🔎 Kavram Odağı · Baret** — Baret bir tür kasktır. Ağırlıklı olarak endüstriyel veya inşaat alanları gibi işyeri ortamlarında kullanılır. Kafaya düşen nesneler, diğer nesnelerle çarpma, döküntü, yağmur ve elektrik çarpması nedeniyle yaralanmalardan korumak için mevcuttur. İnşaatta esas OHS ve EHS ekipmanlarından biridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Baret)
+>
+> *Görsel: CEphoto, Uwe Aranas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

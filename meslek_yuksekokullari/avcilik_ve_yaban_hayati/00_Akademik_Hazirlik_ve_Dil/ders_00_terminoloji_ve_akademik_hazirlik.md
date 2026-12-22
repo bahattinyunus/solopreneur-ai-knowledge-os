@@ -26,6 +26,14 @@ Bu modül, **Avcılık ve Yaban Hayatı** (Tarım, Ziraat, Hayvancılık, Gıda 
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Wildlife management](../../../assets/lessons/wildlife_management.webp)
+
+> **🔎 Kavram Odağı · Wildlife management** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Wildlife_management)
+>
+> *Görsel: Daniel J. Decker, Shawn J. Riley, William F. Siemer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wildlife_management_triad_-_management_environment,_wildlife,_habitat,_humans_-_%22Human_Dimensions_of_Wildlife_Management%22_(2012)_ISBN_9781421406541_p._4.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

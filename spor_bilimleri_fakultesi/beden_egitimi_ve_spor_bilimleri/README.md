@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Spor bilimi](../../assets/lessons/sports_science.webp)](https://tr.wikipedia.org/wiki/Spor_bilimi) | [![Egzersiz fizyolojisi](../../assets/lessons/exercise_physiology.webp)](https://en.wikipedia.org/wiki/Exercise_physiology) | [![Biyomekanik](../../assets/lessons/biomechanics.webp)](https://tr.wikipedia.org/wiki/Biyomekanik) | [![Olimpiyat Oyunları](../../assets/lessons/olympic_games.webp)](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Spor bilimi** | **Egzersiz fizyolojisi** | **Biyomekanik** | **Olimpiyat Oyunları** |
+<!-- /uaos:atlas -->

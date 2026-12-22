@@ -26,6 +26,14 @@ Bu modül, **Sivil Havacılık Kabin Hizmetleri** (Spor Bilimleri, Turizm, Konak
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Hostes](../../../assets/lessons/flight_attendant.webp)
+
+> **🔎 Kavram Odağı · Hostes** — Hostes veya kabin görevlisi, uçuşlarda yolcuların rahatlığını ve güvenliğini sağlamak amacıyla istihdam edilen görevli. Özel iş jetlerinde de hostes kullanılır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Hostes)
+>
+> *Görsel: Austrian Airlines · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Austrian_Crew_-_8961564592.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

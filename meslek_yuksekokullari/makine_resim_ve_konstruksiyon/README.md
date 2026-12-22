@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Teknik resim](../../assets/lessons/technical_drawing.webp)](https://tr.wikipedia.org/wiki/Teknik_resim) | [![Engineering drawing](../../assets/lessons/engineering_drawing.webp)](https://en.wikipedia.org/wiki/Engineering_drawing) | [![Kumpas](../../assets/lessons/vernier_caliper.webp)](https://tr.wikipedia.org/wiki/Kumpas) | [![Screw thread](../../assets/lessons/screw_thread.webp)](https://en.wikipedia.org/wiki/Screw_thread) |
+| :---: | :---: | :---: | :---: |
+| **Teknik resim** | **Engineering drawing** | **Kumpas** | **Screw thread** |
+<!-- /uaos:atlas -->

@@ -26,6 +26,14 @@ Bu modül, **İç Mimarlık ve Çevre Tasarımı** (Mimarlık, Tasarım, Güzel 
 | **İkonografi / Göstergebilim** | Semiotics | Görsel işaretlerin kültürel ve simgesel anlam katmanları. |
 | **Stüdyo Kritiği** | Design Critique | Tasarımın kavramsal ve teknik tutarlılığını sınayan açık değerlendirme. |
 
+<!-- uaos:gorsel -->
+![İç tasarım](../../../assets/lessons/interior_design.webp)
+
+> **🔎 Kavram Odağı · İç tasarım** — İç tasarım bir binanın, mekânın içini güzelleştirme ve tasarım yapma sanatıdır. Mimari, otomotiv endüstrisi ve birçok alanlarla ilişkilidir. Dış tasarımda olduğu gibi iç tasarımda da pek çok farklı tarz bulunuyor. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_tasar%C4%B1m)
+>
+> *Görsel: Dough4872 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

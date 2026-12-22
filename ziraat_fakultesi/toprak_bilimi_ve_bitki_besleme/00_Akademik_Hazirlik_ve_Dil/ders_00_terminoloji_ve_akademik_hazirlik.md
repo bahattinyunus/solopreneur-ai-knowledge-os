@@ -26,6 +26,14 @@ Bu modül, **Toprak Bilimi ve Bitki Besleme** (Tarım, Ziraat, Hayvancılık, G�
 | **Biyogüvenlik** | Biosecurity | Sürü veya seraya hastalık girişini önleyen yalıtım protokolleri. |
 | **Sürdürülebilir Verim** | Sustainable Yield | Doğal kaynağın yenilenme kapasitesini aşmayan hasat düzeyi. |
 
+<!-- uaos:gorsel -->
+![Toprak bilimi](../../../assets/lessons/soil_science.webp)
+
+> **🔎 Kavram Odağı · Toprak bilimi** — Toprak bilimi veya agroloji; (Yunanca "agros" (tarla, kara) ve "logos" çalışma); toprağın yeryüzündeki sınıflandırılması, cinsleri, doğal kaynak alanları gibi konularla ilgilenir. Toprak Dünya yüzeyinde doğal bir kaynaktır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Toprak_bilimi)
+>
+> *Görsel: Serhey0211994 · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A3%D1%80%D0%B5%D0%B0%D0%B7%D0%B0.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

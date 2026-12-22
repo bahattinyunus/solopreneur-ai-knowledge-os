@@ -15,6 +15,14 @@ Bu modül, **İşletme Mühendisliği** disiplinini ayakta tutan temel aksiyomla
 - **Veriye Dayalı Karar Verme:** Belirsizliği olasılık dağılımları, simülasyon ve istatistiksel hipotez testleriyle nicelleştirmek.
 - **Yalın ve Dayanıklı Akış:** İsrafı (Muda) azaltırken şoklara karşı tedarik ve kapasite esnekliğini korumak.
 
+<!-- uaos:gorsel -->
+![Tedarik zinciri](../../../assets/lessons/supply_chain.webp)
+
+> **🔎 Kavram Odağı · Tedarik zinciri** — Tedarik zinciri ya da lojistik ağı, ürün(ler) ya da hizmet(ler)in tedarikçiden müşteriye doğru hareket(ler)ini kapsayan ve bu süreç içerisindeki örgütler, insanlar, teknoloji, faaliyetler ve kaynaklar sistemlerinin bütününe verilen isimdir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Tedarik_zinciri)
+>
+> *Görsel: FlippyFlink · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supply_and_demand-stacked4.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

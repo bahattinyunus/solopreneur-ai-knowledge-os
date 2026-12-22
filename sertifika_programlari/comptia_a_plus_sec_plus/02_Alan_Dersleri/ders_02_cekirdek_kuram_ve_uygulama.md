@@ -21,6 +21,14 @@ Güncel sınav blueprint'ine dayalı sistematik tekrar, hands-on laboratuvar, s�
 | 11–12 | Tam Süreli Denemeler ve Hata Analizi | Zaman yönetimi, PBQ pratikleri ve zayıf alan kapatma | Hata analizi ve skor grafiği |
 | 13–14 | Son Tekrar ve Sertifika Sonrası Portföy | Hızlı referans notları, sınav günü ve proje kanıtı | Doğrulanmış portfolyo projesi |
 
+<!-- uaos:gorsel -->
+![RAM](../../../assets/lessons/random_access_memory.webp)
+
+> **🔎 Kavram Odağı · RAM** — Rastgele erişimli bellek (İngilizce: random-access memory, RAM), adres konumlarından herhangi birine istenen sırayla ve her konum için benzer bir erişim süresiyle ulaşılabilen bellektir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/RAM)
+>
+> *Görsel: An-d · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

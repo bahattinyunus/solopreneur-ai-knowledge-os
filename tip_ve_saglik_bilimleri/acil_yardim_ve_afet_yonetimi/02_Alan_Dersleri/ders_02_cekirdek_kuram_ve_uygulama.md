@@ -20,6 +20,14 @@
 | **11–12** | Kentsel Arama-Kurtarma Tek. | Akustik/sismik dinleme, UWB duvar arkası radar, termal İHA tarama | USAR sensör füzyonu senaryosu |
 | **13–14** | Kritik Altyapı Dayanıklılığı | Enerji, su ve hastane şebekelerinin kademeli çökme (cascading failure) analizi | Şebeke dayanıklılık simülasyonu |
 
+<!-- uaos:gorsel -->
+![Triyaj](../../../assets/lessons/triage.webp)
+
+> **🔎 Kavram Odağı · Triyaj** — Triyaj, savaşta ve acil servislerde tıbbî müdahale önceliklerini belirleme sistemi. Bu öncelikler, hastanın yaşama şansı, durumunun aciliyeti gibi unsurlara dayanarak belirlenir ve olan yoğun bakım üniteleri gibi sıkıntı olan yerlere kimin girebileceğine karar verilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Triyaj)
+>
+> *Görsel: Vogler · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%B6lndals_sjukhus_provtagningst%C3%A4lt_2020.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Kuramsal Modeller ve Teknoloji Mimarisi

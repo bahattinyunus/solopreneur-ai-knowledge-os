@@ -21,6 +21,14 @@ Ses/biçim/sözdizim çözümlemesi, kanonik edebiyat incelemesi, çeviribilim v
 | 11–12 | Derlem Dilbilimi ve Dijital Filoloji | Metin arama, frekans, kolokasyon ve terimce (glossary) yönetimi | Küçük derlem ve terimce çalışması |
 | 13–14 | Akademik Yazım, Araştırma ve Sözlü Sunum | Tez cümlesi, eleştirel argüman ve kültürel arabuluculuk | Bitirme makalesi veya çeviri projesi |
 
+<!-- uaos:gorsel -->
+![Rosetta Taşı](../../../assets/lessons/rosetta_stone.webp)
+
+> **🔎 Kavram Odağı · Rosetta Taşı** — Rosetta Taşı ya da Reşid Taşı, MÖ 196 yılında Mısır'daki Ptolemaios Hanedanı döneminde Kral V. Ptolemaios adına çıkarılan bir kararnamenin üç dilde yazılı olduğu granodiyoritten yapılmış bir dikilitaştır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Rosetta_Ta%C5%9F%C4%B1)
+>
+> *Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

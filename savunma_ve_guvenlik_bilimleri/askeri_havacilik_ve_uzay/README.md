@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Askerî havacılık](../../assets/lessons/military_aviation.webp)](https://tr.wikipedia.org/wiki/Asker%C3%AE_havac%C4%B1l%C4%B1k) | [![Avcı uçağı](../../assets/lessons/fighter_aircraft.webp)](https://tr.wikipedia.org/wiki/Avc%C4%B1_u%C3%A7a%C4%9F%C4%B1) | [![Silahlı insansız hava aracı](../../assets/lessons/unmanned_combat_aerial_vehicle.webp)](https://tr.wikipedia.org/wiki/Silahl%C4%B1_insans%C4%B1z_hava_arac%C4%B1) | [![Casus uydu](../../assets/lessons/reconnaissance_satellite.webp)](https://tr.wikipedia.org/wiki/Casus_uydu) |
+| :---: | :---: | :---: | :---: |
+| **Askerî havacılık** | **Avcı uçağı** | **Silahlı insansız hava aracı** | **Casus uydu** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Finansal okuryazarlık](../../assets/lessons/financial_literacy.webp)](https://tr.wikipedia.org/wiki/Finansal_okuryazarl%C4%B1k) | [![Bileşik faiz](../../assets/lessons/compound_interest.webp)](https://tr.wikipedia.org/wiki/Bile%C5%9Fik_faiz) | [![Hisse senedi piyasası](../../assets/lessons/stock_market.webp)](https://tr.wikipedia.org/wiki/Hisse_senedi_piyasas%C4%B1) | [![Madenî para](../../assets/lessons/coin.webp)](https://tr.wikipedia.org/wiki/Maden%C3%AE_para) |
+| :---: | :---: | :---: | :---: |
+| **Finansal okuryazarlık** | **Bileşik faiz** | **Hisse senedi piyasası** | **Madenî para** |
+<!-- /uaos:atlas -->

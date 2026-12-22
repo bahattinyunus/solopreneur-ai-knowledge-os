@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ofis](../../assets/lessons/office.webp)](https://tr.wikipedia.org/wiki/Ofis) | [![Sekreter](../../assets/lessons/secretary.webp)](https://tr.wikipedia.org/wiki/Sekreter) | [![Daktilo](../../assets/lessons/typewriter.webp)](https://tr.wikipedia.org/wiki/Daktilo) |
+| :---: | :---: | :---: |
+| **Ofis** | **Sekreter** | **Daktilo** |
+<!-- /uaos:atlas -->

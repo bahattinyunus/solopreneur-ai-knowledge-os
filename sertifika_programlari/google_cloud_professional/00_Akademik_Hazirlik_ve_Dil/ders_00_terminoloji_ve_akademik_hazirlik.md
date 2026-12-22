@@ -26,6 +26,14 @@ Bu modül, **Google Cloud Professional** (Google Cloud Professional Cloud Archit
 | **Uyumluluk Denetimi** | Compliance Audit | Sistemlerin politika ve düzenleyici kurallarla doğrulanması. |
 | **Performans Tabanlı Soru** | PBQ / Lab | Teorik şık yerine canlı senaryo yapılandırması isteyen sınav bölümü. |
 
+<!-- uaos:gorsel -->
+![Google data centers](../../../assets/lessons/google_data_centers.webp)
+
+> **🔎 Kavram Odağı · Google data centers** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Google_data_centers)
+>
+> *Görsel: erwinboogert · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Google_datacenter_(2007)_-_panoramio_-_erwinboogert_(2).jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

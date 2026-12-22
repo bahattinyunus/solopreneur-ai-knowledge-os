@@ -26,6 +26,14 @@ Bu modül, **Uluslararası Kruvaziyer Yönetimi** (Spor Bilimleri, Turizm, Konak
 | **Alerjen Yönetimi** | Allergen Control | 14 temel gıda alerjeninin izlenmesi ve misafir bilgilendirmesi. |
 | **Rehabilitatif Egzersiz** | Return to Play | Sakatlık sonrası kademeli ve güvenli spora dönüş protokolü. |
 
+<!-- uaos:gorsel -->
+![Kruvaziyer](../../../assets/lessons/cruise_ship.webp)
+
+> **🔎 Kavram Odağı · Kruvaziyer** — Kruvaziyer gemi, üzerinde birçok konaklama, yemek, eğlence seçenekleri bulunan; yüksek hizmet standartlarına sahip; programlanmış belirli rotalarda turistik amaçlı olarak çalışan yolcu gemileridir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kruvaziyer)
+>
+> *Görsel: W. Bulach · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0_7842_Oslo_-_F%C3%A4hrhafen.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

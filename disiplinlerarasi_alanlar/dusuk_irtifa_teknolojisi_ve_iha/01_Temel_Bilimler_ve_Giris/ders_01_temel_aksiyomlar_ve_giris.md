@@ -15,6 +15,14 @@ Bu modül, **Düşük İrtifa Teknolojisi ve İHA** disiplinini ayakta tutan tem
 - **Uçuş Güvenliği ve Yedeklilik:** Kritik aviyonik, eyleyici ve yapısal bileşenlerde tek nokta arızasına karşı çoklu yedeklilik kurmak.
 - **Sertifikasyon ve Doğrulama:** Her alt sistemi gereksinimden yer/uçuş testine izlenebilir V-model doğrulama zinciriyle onaylamak.
 
+<!-- uaos:gorsel -->
+![Kuadkopter](../../../assets/lessons/quadcopter.webp)
+
+> **🔎 Kavram Odağı · Kuadkopter** — Kuadkopter veya kuadrotor, dört pervaneye sahip bir helikopter veya multicopterdir. Her ne kadar dört rotorlu helikopterler ve dönebilir kanatlı uçaklar uzun süredir deneysel olarak uçurulsa da, konfigürasyonu, modern insansız hava aracı veya insansız hava aracının gelişine kadar bir merak konusu olarak kaldı. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Kuadkopter)
+>
+> *Görsel: Josh Sorenson · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar

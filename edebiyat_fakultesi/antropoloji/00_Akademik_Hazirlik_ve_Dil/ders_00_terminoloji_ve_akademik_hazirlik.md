@@ -26,6 +26,14 @@ Bu modül, **Antropoloji** (İnsan, Toplum, Tarih, Arkeoloji ve Kültür Bilimle
 | **Hermeneutik** | Hermeneutics | Metin ve kültürel eserlerin bağlam odaklı yorumlama yöntemi. |
 | **Etik Onam** | Informed Consent | İnsan katılımcılı araştırmalarda gönüllülük ve gizlilik güvencesi. |
 
+<!-- uaos:gorsel -->
+![Antropoloji](../../../assets/lessons/anthropology.webp)
+
+> **🔎 Kavram Odağı · Antropoloji** — Antropoloji ya da insan bilimi, geçmiş ve günümüz topluluklarında yaşayan insanların çeşitli yönlerini inceleyen bilim dalı. İnsanın kültürel ve fiziki yapısını araştıran antropoloji, insanlık tarihinin en eski dönemlerinin aydınlatılmasına yardımcı olur. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Antropoloji)
+>
+> *Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portale_Leonardo_da_Vinci.png)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

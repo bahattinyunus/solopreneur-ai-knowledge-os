@@ -21,6 +21,14 @@ Devre teorisi, yarıiletken elektroniği, sinyal işleme, elektromanyetik ve gü
 | 11–12 | Güç Sistemleri ve Güç Elektroniği | Dönüştürücüler (DC-DC, inverter), yük akışı ve koruma röleleri | PWM inverter analizi |
 | 13–14 | Kontrol, Haberleşme ve EMC Uyumu | PID/durum-uzayı kontrolü, OFDM/QAM modülasyonu, PCB EMC | Bütünleşik sistem doğrulaması |
 
+<!-- uaos:gorsel -->
+![Endüstriyel robot](../../../assets/lessons/industrial_robot.webp)
+
+> **🔎 Kavram Odağı · Endüstriyel robot** — Endüstriyel robot, ISO 8373 standardına göre üretim için kullanılan robot sistemidir. Endüstriyel robotlar otomatiktir, programlanabilir ve üç veya daha fazla eksende hareket edebilir. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_robot)
+>
+> *Görsel: Phasmatisnox · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FANUC_6-axis_welding_robots.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

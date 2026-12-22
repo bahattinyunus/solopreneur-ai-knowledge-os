@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Komuta ve kontrol](../../assets/lessons/command_and_control.webp)](https://tr.wikipedia.org/wiki/Komuta_ve_kontrol) | [![Komuta merkezi](../../assets/lessons/war_room.webp)](https://en.wikipedia.org/wiki/Command_center) | [![OODA loop](../../assets/lessons/ooda_loop.webp)](https://en.wikipedia.org/wiki/OODA_loop) |
+| :---: | :---: | :---: |
+| **Komuta ve kontrol** | **Komuta merkezi** | **OODA loop** |
+<!-- /uaos:atlas -->

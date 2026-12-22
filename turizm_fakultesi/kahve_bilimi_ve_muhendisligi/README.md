@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kahve](../../assets/lessons/coffee.webp)](https://tr.wikipedia.org/wiki/Kahve) | [![Kahve kavurmak](../../assets/lessons/coffee_roasting.webp)](https://en.wikipedia.org/wiki/Coffee_roasting) | [![Espresso](../../assets/lessons/espresso.webp)](https://tr.wikipedia.org/wiki/Espresso) | [![Kahve çekirdeği](../../assets/lessons/coffee_bean.webp)](https://tr.wikipedia.org/wiki/Kahve_%C3%A7ekirde%C4%9Fi) |
+| :---: | :---: | :---: | :---: |
+| **Kahve** | **Kahve kavurmak** | **Espresso** | **Kahve çekirdeği** |
+<!-- /uaos:atlas -->

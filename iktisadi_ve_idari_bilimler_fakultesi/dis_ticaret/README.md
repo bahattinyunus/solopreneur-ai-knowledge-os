@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Uluslararası ticaret](../../assets/lessons/international_trade.webp)](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret) | [![Konteyner gemisi](../../assets/lessons/container_ship.webp)](https://tr.wikipedia.org/wiki/Konteyner_gemisi) | [![Konteyner](../../assets/lessons/intermodal_container.webp)](https://tr.wikipedia.org/wiki/Konteyner) | [![Rotterdam Limanı](../../assets/lessons/port_of_rotterdam.webp)](https://tr.wikipedia.org/wiki/Rotterdam_Liman%C4%B1) |
+| :---: | :---: | :---: | :---: |
+| **Uluslararası ticaret** | **Konteyner gemisi** | **Konteyner** | **Rotterdam Limanı** |
+<!-- /uaos:atlas -->

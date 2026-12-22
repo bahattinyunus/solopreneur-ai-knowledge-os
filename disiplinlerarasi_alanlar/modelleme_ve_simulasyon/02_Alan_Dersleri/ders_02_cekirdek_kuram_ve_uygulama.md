@@ -21,6 +21,14 @@ Hesaplamalı kuram, sistem mimarisi, veri mühendisliği ve güvenli uygulama ge
 | 11–12 | Ölçeklenebilir ve Dağıtık Sistemler | Replikasyon, önbellekleme, mesaj kuyrukları ve hata toleransı | Yük testi ve arıza senaryosu |
 | 13–14 | Gözlemlenebilirlik ve Siber Dayanıklılık | Telemetri, tehdit analizi, SLO/SLI hata bütçeleri | Bütünleşik sistem teslimi |
 
+<!-- uaos:gorsel -->
+![Uçuş simülatörü](../../../assets/lessons/flight_simulator.webp)
+
+> **🔎 Kavram Odağı · Uçuş simülatörü** — Uçuş simülatörü, pilot eğitimi, tasarımı veya diğer amaçlar için uçak uçuşunu ve uçtuğu ortamı yapay olarak yeniden yaratan bir simülatördür. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F_sim%C3%BClat%C3%B6r%C3%BC)
+>
+> *Görsel: U.S. Navy photo by Photographer's Mates Airman Chris Howell. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:980310-N-7355H-003_Simulator_Training.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Çekirdek Süreç ve Sistem Mimarisi

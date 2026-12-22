@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Kütüphane](../../assets/lessons/library.webp)](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) | [![Arşiv](../../assets/lessons/archive.webp)](https://tr.wikipedia.org/wiki/Ar%C5%9Fiv) | [![Kütüphane kataloğu](../../assets/lessons/library_catalog.webp)](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane_katalo%C4%9Fu) | [![İskenderiye Kütüphanesi](../../assets/lessons/library_of_alexandria.webp)](https://tr.wikipedia.org/wiki/%C4%B0skenderiye_K%C3%BCt%C3%BCphanesi) |
+| :---: | :---: | :---: | :---: |
+| **Kütüphane** | **Arşiv** | **Kütüphane kataloğu** | **İskenderiye Kütüphanesi** |
+<!-- /uaos:atlas -->

@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Ambalaj](../../assets/lessons/packaging.webp)](https://tr.wikipedia.org/wiki/Ambalaj) | [![Oluklu mukavva](../../assets/lessons/corrugated_fiberboard.webp)](https://tr.wikipedia.org/wiki/Oluklu_mukavva) | [![Blister paketi](../../assets/lessons/blister_pack.webp)](https://tr.wikipedia.org/wiki/Blister_paketi) | [![Alüminyum kutu](../../assets/lessons/aluminium_can.webp)](https://tr.wikipedia.org/wiki/Al%C3%BCminyum_kutu) |
+| :---: | :---: | :---: | :---: |
+| **Ambalaj** | **Oluklu mukavva** | **Blister paketi** | **Alüminyum kutu** |
+<!-- /uaos:atlas -->

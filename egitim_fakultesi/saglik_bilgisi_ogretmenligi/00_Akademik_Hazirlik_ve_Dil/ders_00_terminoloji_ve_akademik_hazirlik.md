@@ -26,6 +26,14 @@ Bu modül, **Sağlık Bilgisi Öğretmenliği** (Eğitim Bilimleri, Öğretim Te
 | **Öz-Yeterlik** | Self-Efficacy | Öğrenenin belirli bir görevi başarabileceğine dair inancı. |
 | **Öğrenme Analitiği** | Learning Analytics | Eğitim verilerinin süreç iyileştirmek için çözümlenmesi. |
 
+<!-- uaos:gorsel -->
+![El yıkama](../../../assets/lessons/hand_washing.webp)
+
+> **🔎 Kavram Odağı · El yıkama** — El yıkama ya da el hijyeni, sabun ile birlikte su veya başka bir sıvı kullanarak ya da sıvı kullanmadan; ellerden toprağın, kirin ve mikroorganizmaların temizlenmesi işlemi. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/El_y%C4%B1kama)
+>
+> *Görsel: Lars Klintwall Malmqvist (Larsklintwallmalmqvist) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

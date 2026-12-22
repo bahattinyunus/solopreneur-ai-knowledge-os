@@ -26,6 +26,14 @@ Bu modül, **Mühendislik Ortak Dersleri** (Sınır Teknolojiler, Derin Hesaplam
 | **Ablasyon Çalışması** | Ablation | Her bileşenin toplam başarıma gerçek katkısını ölçen deney. |
 | **Çoklu Ajan Koordinasyonu** | Multi-Agent | Uzmanlaşmış otonom bileşenlerin ortak hedefe yönlendirilmesi. |
 
+<!-- uaos:gorsel -->
+![Mühendislik](../../../assets/lessons/engineering.webp)
+
+> **🔎 Kavram Odağı · Mühendislik** — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/M%C3%BChendislik)
+>
+> *Görsel: Nicolás Pérez · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

@@ -18,6 +18,14 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 | **Kapsayıcı Eğitim & Rehberlik** | UDL, bireyselleştirilmiş eğitim planı (BEP) ve destek | Kapsayıcı müdahale dosyası |
 | **Program Geliştirme & Liderlik** | Kurumsal müfredat değerlendirme ve öğretmen eğitimi | Kurum gelişim yol haritası |
 
+<!-- uaos:gorsel -->
+![Orff Schulwerk](../../../assets/lessons/orff_schulwerk.webp)
+
+> **🔎 Kavram Odağı · Orff Schulwerk** — Orff-Schulwerk, Alman besteci Carl Orff ile dansçı ve pedagog Gunild Keetman tarafından geliştirilen, müzik, hareket, dans ve konuşma öğelerini bütünleştirerek çocukların doğal öğrenme yollarını temel alan yenilikçi bir eğitim yaklaşımıdır. [Vikipedi'de oku](https://tr.wikipedia.org/wiki/Orff_Schulwerk)
+>
+> *Görsel: Heinz Traimer · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heinz_Traimer_Design_Orff_Schulwerk.JPG)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Ödünleşim (Trade-Off) ve Tasarım Doğrulama Çerçevesi

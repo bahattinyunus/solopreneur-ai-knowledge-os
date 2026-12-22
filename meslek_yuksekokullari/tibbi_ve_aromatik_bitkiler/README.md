@@ -76,3 +76,13 @@
 
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Şifalı bitki](../../assets/lessons/medicinal_plants.webp)](https://tr.wikipedia.org/wiki/%C5%9Eifal%C4%B1_bitki) | [![Lavanta](../../assets/lessons/lavandula.webp)](https://tr.wikipedia.org/wiki/Lavanta) | [![Uçucu yağ](../../assets/lessons/essential_oil.webp)](https://tr.wikipedia.org/wiki/U%C3%A7ucu_ya%C4%9F) | [![Fitoterapi](../../assets/lessons/herbal_medicine.webp)](https://tr.wikipedia.org/wiki/Fitoterapi) |
+| :---: | :---: | :---: | :---: |
+| **Şifalı bitki** | **Lavanta** | **Uçucu yağ** | **Fitoterapi** |
+<!-- /uaos:atlas -->

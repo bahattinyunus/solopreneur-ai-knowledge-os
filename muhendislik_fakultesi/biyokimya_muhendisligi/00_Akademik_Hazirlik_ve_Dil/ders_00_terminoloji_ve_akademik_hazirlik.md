@@ -26,6 +26,14 @@ Bu modül, **Biyokimya Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Teks
 | **Ölçek Büyütme** | Scale-Up | Laboratuvar bulgusunun pilot ve endüstriyel tesise güvenli aktarımı. |
 | **Kompozit Malzeme** | Composite | Matris ve takviye fazlarının sinerjik özellik üreten birleşimi. |
 
+<!-- uaos:gorsel -->
+![Bioreactor](../../../assets/lessons/bioreactor.webp)
+
+> **🔎 Kavram Odağı · Bioreactor** — [Vikipedi'de oku](https://en.wikipedia.org/wiki/Bioreactor)
+>
+> *Görsel: GYassineMrabetTalk✉ · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bioreactor_principle.svg)*
+<!-- /uaos:gorsel -->
+
 ---
 
 ## 2. Notasyonel, Biçimsel ve Kaynakça Konvansiyonları

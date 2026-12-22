@@ -86,3 +86,13 @@
 
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
+
+<!-- uaos:atlas -->
+## 🖼️ Görsel Atlas
+
+Bu bölümün derslerine yerleştirilen kavram görselleri. Künyeler: [assets/lessons/CREDITS.md](../../assets/lessons/CREDITS.md)
+
+| [![Stoacılık](../../assets/lessons/stoicism.webp)](https://tr.wikipedia.org/wiki/Stoac%C4%B1l%C4%B1k) | [![Marcus Aurelius](../../assets/lessons/marcus_aurelius.webp)](https://tr.wikipedia.org/wiki/Marcus_Aurelius) | [![Lucius Annaeus Seneca](../../assets/lessons/seneca_the_younger.webp)](https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca) | [![Epiktetos](../../assets/lessons/epictetus.webp)](https://tr.wikipedia.org/wiki/Epiktetos) |
+| :---: | :---: | :---: | :---: |
+| **Stoacılık** | **Marcus Aurelius** | **Lucius Annaeus Seneca** | **Epiktetos** |
+<!-- /uaos:atlas -->
