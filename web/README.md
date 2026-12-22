@@ -1,29 +1,50 @@
-# Welcome to your Lovable project
+# UAOS web sitesi
 
-This project was built with [Lovable](https://lovable.dev).
+[`bahattinyunus/solopreneur-ai-knowledge-os`](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os) deposunun sitesi: 21 fakülte, 374 bölüm, tüm dersler ve araştırma monografları.
 
-## Build with Lovable
+- Canlı: <https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/>
+- Yansı: <https://bahattinyunus.github.io/university-courses/>
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Neler var
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- Fakülte ve bölüm sayfaları, bölüm içinde arama
+- Ders okuyucu: formül (KaTeX), diyagram (Mermaid), kod renklendirme, ders içi içindekiler
+- `Ctrl K` ile bölüm, ders, monograf ve fakülte araması
+- İlerleme takibi: tamamlanan dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
+- Monograflar, Panteon ve Metodoloji sayfaları
 
-## Development
+## Geliştirme
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```bash
+cd web
+bun install
+bun run dev          # http://localhost:8080
+bunx vitest run      # testler
 ```
 
-## Built with
+Geliştirme sırasında ders metinleri GitHub'dan (`raw.githubusercontent.com`) okunur.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Katalog
+
+`src/data/` altındaki fakülte, bölüm ve ders listesi elle düzenlenmez; deponun `assets/curriculum_index.json` dosyasından üretilir:
+
+```bash
+python scripts/manage_repo.py --build-all      # depo kökünde: indeksi güncelle
+python web/scripts/generate-catalog.py         # siteye aktar
+```
+
+Yayın akışı bunu her gönderimde kendisi çalıştırır.
+
+## Yayın (GitHub Pages)
+
+`.github/workflows/deploy-pages.yml`, `main` dalına yapılan her gönderimde siteyi statik olarak kurar:
+
+```bash
+GITHUB_PAGES_BASE=/solopreneur-ai-knowledge-os/ bun run build   # çıktı: dist/client
+```
+
+Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak üretilir; ders metinleri depodaki dosyalardan okunur (`UAOS_CONTENT_DIR`, varsayılan `web/` klasörünün üstü). Site bir alt adreste yayınlandığı için kodda `/` ile başlayan sabit adres yazılmaz; `<Link>` ya da `import.meta.env.BASE_URL` kullanılır.
+
+## Teknoloji
+
+TanStack Start (React 19, TanStack Router ve Query), Vite, Tailwind CSS v4, shadcn/ui, react-markdown.

@@ -34,6 +34,10 @@ use the editor.
 - Lesson text is not copied into the project: `/oku/$` fetches each Markdown file from raw.githubusercontent.com at request time. Why: ~2,600 files would bloat the bundle and go stale.
 - UI copy is Turkish; one dark theme only, tokens in `src/styles.css`.
 
+## Reader state
+- Reading progress (finished lessons, last lesson) lives only in the visitor's browser storage through `src/lib/progress.ts`; read it with `useProgress`, never during render from `localStorage`. Why: the site is static on GitHub Pages and has no accounts, and prerendered pages must hydrate without the stored state.
+- Lesson section ids come from `src/lib/outline.ts` (the n-th `##` heading is `bolum-n`), shared by the table of contents and the Markdown renderer. Why: both must agree without parsing the lesson twice.
+
 ## GitHub Pages build
 - The same code is also deployed as a static site from the content repo's `web/` folder: building with `GITHUB_PAGES_BASE=/<repo>/` (see `vite.config.ts`) skips nitro, prerenders every catalogue page and every lesson (read from disk via `UAOS_CONTENT_DIR`, default the folder above `web/`) into `dist/client`, and writes the app shell to `404.html` for other repo files under `/oku/*`. Why: GitHub Pages has no server and serves the site from a sub-path.
 - Never hard-code root-absolute URLs (`href="/…"`, `/favicon.svg`); use `<Link>` or `import.meta.env.BASE_URL`. Read URL search values that change what a prerendered page shows through `useUrlFilter` (`src/lib/static-site.ts`). Why: otherwise links break under the sub-path and filtered URLs fail hydration.

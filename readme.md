@@ -5,12 +5,12 @@
 # 🌌 UNIVERSITY COURSES (UC)
 ### *Evrensel Akademik İşletim Sistemi & Solopreneur Bilgi Mimarisi* 🌐🧬🏗️
 
-🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Astro Starlight Portalı](https://bahattinyunus.github.io/university-courses/) ([Yedek Giriş](./docs/index.html))
+🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/university-courses/) ([Yedek Giriş](./docs/index.html))
 
-[![Canlı Portal](https://img.shields.io/badge/CANLI_PORTAL-Astro_Starlight-12b8c4?style=for-the-badge&logo=astro&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
 [![Versiyon](https://img.shields.io/badge/%C3%87EK%C4%B0RDEK-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
 [![Mimar](https://img.shields.io/badge/M%C4%B0MAR-Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/arch-yunus)
-[![Repo](https://img.shields.io/badge/REPO-university--courses-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/university-courses)
+[![Repo](https://img.shields.io/badge/REPO-solopreneur--ai--knowledge--os-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os)
 [![Kapsam](https://img.shields.io/badge/KAPSAM-374_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Kademeler](https://img.shields.io/badge/KADEMELER-2618_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
 [![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-2558_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
@@ -41,6 +41,8 @@
 > *“Evren her an gözlemimize açıktır; fakat onun dilini ve yazıldığı harfleri öğrenmeden anlaşılamaz. O dil matematiktir.”*  
 > — **Galileo Galilei**
 
+</div>
+
 ---
 
 ## 🧭 HIZLI ERİŞİM HARİTASI (İÇİNDEKİLER)
@@ -53,35 +55,34 @@
 | 🌟 [Polimat İlkeleri](#-tarihin-büyük-polimatlarinin-zihinsel-ilkeleri) | 6 tarihsel sentez ve düşünce modeli | 🛤️ [Öğrenme Rotaları](#%EF%B8%8F-disiplinlerarasi-polimatik-öğrenme-rotalari) | 6 yüksek kaldıraçlı sentez yolu |
 | 📖 [Evrensel Disiplin Matrisi](#-the-universal-discipline-matrix-374-bölüm--2618-kademe) | 3 sütunlu açık erişim arşivi | 🔬 [60 Master Monograf](#-uaos-ileri-akademik-ve-teknolojik-araştirma-monograflari-60-master-eser) | İleri düzey bilimsel araştırmalar |
 | ⏱️ [Çalışma Metodolojisi](#-sistematik-öğrenme--bilişsel-kaldiraç-metodolojileri) | Deep Work, PKM, Feynman & haftalık ritim | 🗺️ [Yol Haritası & SSS](#%EF%B8%8F-proje-yol-haritasi-roadmap) | Fazlar, atıf (BibTeX) & katkı |
-| 🌐 [Canlı Web Portalı](#-canli-web-portali-astro-starlight) | Astro Starlight, Pagefind & KaTeX | — | — |
+| 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram | — | — |
 
 ---
 
-## 🌐 CANLI WEB PORTALI (ASTRO STARLIGHT)
+## 🌐 CANLI WEB PORTALI
 
 <div align="center">
-  <a href="https://bahattinyunus.github.io/university-courses/">
-    <img src="assets/uaos_portal_hero_v6.png" alt="UAOS v5.5 Canlı Astro Starlight Portalı" width="100%" />
+  <a href="https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/">
+    <img src="assets/uaos_portal_hero_v7.png" alt="UAOS canlı web sitesi" width="100%" />
   </a>
-  <sub><i>Resmi Astro Starlight altyapısı ile yayında: 268+ senkronize akademik sayfa, Pagefind anlık arama ve KaTeX matematik motoru.</i></sub>
+  <sub><i>Tüm fakülteler, bölümler, dersler ve monograflar; tek arayüzde.</i></sub>
 </div>
 
 > [!TIP]
-> **Canlı Akademik Portal:** **[https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)**
-> GitHub Actions (`.github/workflows/deploy-pages.yml`) her `main` güncellemesinde tüm müfredatı otomatik olarak **Astro 7 + Starlight** ile derleyip GitHub Pages üzerinde yayınlar.
+> **Canlı site:** [https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
+> Her `main` gönderiminde GitHub Actions siteyi `web/` klasöründen yeniden kurar. Dersler bu depodaki Markdown dosyalarından hazır HTML sayfaları olarak üretilir.
 
-| Portal Bölümü | Canlı Bağlantı | İçerik Kapsamı |
+| Sayfa | Bağlantı | İçerik |
 | :--- | :--- | :--- |
-| 🏠 **Ana Vitrin & Gözlemevi** | [Portalı Aç →](https://bahattinyunus.github.io/university-courses/) | Etkileşimli başlangıç kartları & genel mimari |
-| ⚙️ **UAOS Mimarisi & 7 Kademe** | [Genel Bakış →](https://bahattinyunus.github.io/university-courses/genel-bakis/) | `00–06` protokolü, canlı istatistikler & CLI |
-| 🏛️ **21 Tematik Fakülte** | [Fakülteler →](https://bahattinyunus.github.io/university-courses/fakulteler/) | Tüm fakülte portalları & bağlı bölümler |
-| 📚 **374 Disiplin Kataloğu** | [Disiplinler →](https://bahattinyunus.github.io/university-courses/disiplinler/) | Tüm akademik disiplinler & amiral işaretleri |
-| 📘 **2558 Ders Modülü** | [Modüller →](https://bahattinyunus.github.io/university-courses/moduller/) | KaTeX formüllü & Expressive Code'lu dersler |
-| 🔬 **60 Araştırma Monografı** | [Monograflar →](https://bahattinyunus.github.io/university-courses/monograflar/) | 21/21 fakülteden ileri araştırma raporları |
-| 🛤️ **6 Polimatik Rota** | [Rotalar →](https://bahattinyunus.github.io/university-courses/rotalar/) | Fakülteler arası sentez & uzmanlaşma yolları |
-| 🧠 **16 Zihinsel Model & Panteon** | [Modeller →](https://bahattinyunus.github.io/university-courses/zihinsel-modeller/) | Epistemik düşünce araçları & düşünür özdeyişleri |
+| Ana sayfa | [Aç →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) | Manifesto, kademeler, öğrenme rotaları, SSS |
+| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) | 21 fakülte, 374 bölüm ve bölüm içi arama |
+| Monograflar | [Monograflar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/) | Fakültelere göre araştırma raporları |
+| Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
+| Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
 
-*Yerel geliştirme için: `python scripts/sync_starlight_site.py` sonrasında `site/` klasöründe `npm install && npm run dev`.*
+`Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları ve **Tamamlandı** işareti vardır. İlerleme yalnızca kendi cihazınızda saklanır.
+
+Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/README.md`](./web/README.md).
 
 ---
 
@@ -330,40 +331,32 @@ Tek bir fakülteye sıkışmadan, yüksek kaldıraçlı sentez becerisi kazanmak
   <sub><i>Evrensel Disiplin Matrisi: 21 tematik konteyneri ve 374 disiplini tek merkezde birleştiren göksel kütüphane.</i></sub>
 </div>
 
-Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yapılandırılmış 3-sütunlu ızgarada listelenmiştir.
+Her fakülte başlığına tıklayarak bölümlerini açın. Tam liste [SUMMARY.md](./SUMMARY.md) dosyasında.
 
-</div>
-
-### ⚔️ Savunma Sanayii, Harp Doktrini & Askeri Strateji (6 Alan)
+<details>
+<summary><b>⚔️ Savunma Sanayii, Harp Doktrini & Askeri Strateji</b> · 6 bölüm</summary>
+<br/>
 
 > *“En büyük zafer, savaşmadan kazanılan zaferdir; strateji kuvvetten, akıl silahtan üstündür.” — **Sun Tzu***
 
 > *“Savaş, siyasetin başka araçlarla devamıdır; hazırlıklı olan milletler barışın teminatıdır.” — **Carl von Clausewitz***
-
-> *“Cesaret tehlike karşısında aklın sükunetini korumasıdır.” — **Plutarkhos***
-
-> *“Kılıç kınındayken de caydırıcı olmalıdır; stratejist savaşı başlamadan zihninde bitirir.” — **Miyamoto Musashi***
-
-> *“Hatt-ı müdafaa yoktur, sath-ı müdafaa vardır. O satıh bütün vatandır.” — **Mustafa Kemal Atatürk***
 
 |   |   |   |
 | :--- | :--- | :--- |
 | [Askeri Havacılık ve Uzay](./askeri_bilimler_ve_savunma_teknolojileri/askeri_havacilik_ve_uzay/) | [Askeri İstihbarat Analizi](./askeri_bilimler_ve_savunma_teknolojileri/askeri_istihbarat_analizi/) | [Deniz Harp ve Su Altı Stratejileri](./askeri_bilimler_ve_savunma_teknolojileri/deniz_harp_ve_su_alti_stratejileri/) |
 | [Komuta Kontrol ve Strateji](./askeri_bilimler_ve_savunma_teknolojileri/komuta_kontrol_ve_strateji/) | [Savunma Yönetimi ve Lojistik](./askeri_bilimler_ve_savunma_teknolojileri/savunma_yonetimi_ve_lojistik/) | [Siber Savunma ve Elektronik Harp](./askeri_bilimler_ve_savunma_teknolojileri/siber_savunma_ve_elektronik_harp/) |
 
----
+[Fakülte ana sayfası →](./askeri_bilimler_ve_savunma_teknolojileri/README.md)
 
-### 📚 Filoloji, Dilbilim & Dünya Edebiyatı (17 Alan)
+</details>
+
+<details>
+<summary><b>📚 Filoloji, Dilbilim & Dünya Edebiyatı</b> · 17 bölüm</summary>
+<br/>
 
 > *“Dilimin sınırları, dünyamın sınırlarıdır; kelimeler düşüncenin yaşayan heykelleridir.” — **Ludwig Wittgenstein***
 
 > *“Bir dili bilmek bir insan olmaktır, iki dil bilmek iki insan olmaktır.” — **Johann Wolfgang von Goethe***
-
-> *“Kitaplar, zamanın dalgaları üzerinde yüzen ve nesilden nesle değer taşıyan düşünce gemileridir.” — **Francis Bacon***
-
-> *“Dil, insan zihninin sonsuz sayıda düşünceyi sınırlı sayıda sesle ifade etme mucizesidir.” — **Noam Chomsky***
-
-> *“Okumak, geçmiş yüzyılların en erdemli insanlarıyla sohbet etmektir.” — **René Descartes***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -374,55 +367,49 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Kore Dili ve Edebiyatı](./edebiyat_ve_diller/kore_dili_ve_edebiyati/) | [Mütercim ve Tercümanlık](./edebiyat_ve_diller/mutercim_ve_tercumanlik/) | [Rus Dili ve Edebiyatı](./edebiyat_ve_diller/rus_dili_ve_edebiyati/) |
 | [Sümeroloji](./edebiyat_ve_diller/sumeroloji/) | [Türk Dili ve Edebiyatı](./edebiyat_ve_diller/turk_dili_ve_edebiyati/) |   |
 
----
+[Fakülte ana sayfası →](./edebiyat_ve_diller/README.md)
 
-### 👁️ Epistemik Vizyon & Bilgi Felsefesi (3 Alan)
+</details>
+
+<details>
+<summary><b>👁️ Epistemik Vizyon & Bilgi Felsefesi</b> · 3 bölüm</summary>
+<br/>
 
 > *“Bilgi bir ışıktır; onu samimiyetle arayan zihin karanlıkta kalmaz. Hakikatin peşinde olmak en yüce insanlık görevidir.” — **El-Bîrûnî***
 
 > *“Bütün insanlar doğal olarak bilmek isterler. Bilgelik, ilk ilkelerin ve nedenlerin bilimidir.” — **Aristoteles***
 
-> *“Kendini bilmek, tüm bilgeliğin başlangıcıdır.” — **Sokrates***
-
-> *“Hakikat akılla keşfedilir; mantık ise o hakikatin yol gösterici feneridir.” — **İbn Rüşd (Averroes)***
-
-> *“Düşünceler kavramlar olmaksızın boş, sezgiler kavramlar olmaksızın kördür.” — **Immanuel Kant***
-
 |   |   |   |
 | :--- | :--- | :--- |
 | [Bilgi Ontolojisi](./epistemik/bilgi_ontolojisi/) | [Felsefi Sorgulama](./epistemik/felsefi_sorgulama/) | [Zihin Mimarisi](./epistemik/zihin_mimarisi/) |
 
----
+[Fakülte ana sayfası →](./epistemik/README.md)
 
-### 📂 Genel Metodoloji, Arşiv & Ortak Alanlar (3 Alan)
+</details>
+
+<details>
+<summary><b>📂 Genel Metodoloji, Arşiv & Ortak Alanlar</b> · 3 bölüm</summary>
+<br/>
 
 > *“Bütün büyük işler, küçük ve disiplinli adımların kararlılıkla bir araya gelmesiyle gerçekleşir.” — **Vincent van Gogh***
 
 > *“Damlayan su taşı deler; gücünden değil, sürekliliğinden.” — **Ovidius***
 
-> *“Yolculuğun kendisi varış noktasından daha öğreticidir.” — **Konfüçyüs***
-
-> *“Kendi başına düşünmeyi öğrenmemiş insan, başkalarının fikirlerinin hamalı olur.” — **Arthur Schopenhauer***
-
-> *“Dünyada en güç şey, insanın kendini bilmesi ve tanımasıdır.” — **Thales***
-
 |   |   |   |
 | :--- | :--- | :--- |
 | [Afet Yönetimi ve Acil Durum Teknolojileri](./genel/afet_yonetimi_ve_acil_durum_teknolojileri/) | [Erasmus ve Global Değişim Programları](./genel/erasmus_ve_global_degisim_programlari/) | [Staj ve Profesyonel İş Hayatı Giriş](./genel/staj_ve_profesyonel_is_hayati_giris/) |
 
----
+[Fakülte ana sayfası →](./genel/README.md)
 
-### 🖼️ Güzel Sanatlar, Estetik & Görsel Kültür (8 Alan)
+</details>
+
+<details>
+<summary><b>🖼️ Güzel Sanatlar, Estetik & Görsel Kültür</b> · 8 bölüm</summary>
+<br/>
 
 > *“Sanat, doğanın gizemlerini keşfetme ve görünmeyeni görünür kılma çabasıdır.” — **Leonardo da Vinci***
 
 > *“Sanat, ruhlarımızdaki günlük hayatın tozunu silip süpürür.” — **Pablo Picasso***
-
-> *“Güzellik, hakikatin parıltısıdır.” — **Platon***
-
-> *“Sanatçı olmak, kendi gözleriyle görmek ve kalbiyle hissetmektir.” — **Auguste Rodin***
-
-> *“Sanat, insanın doğayla kurduğu en derin ve en kutsal diyalogdur.” — **John Ruskin***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -430,74 +417,66 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Geleneksel Çin Operası ve Müziği](./guzel_sanatlar/geleneksel_cin_operasi_ve_muzigi/) | [Geleneksel Türk Sanatları](./guzel_sanatlar/geleneksel_turk_sanatlari/) | [Güzel Sanatlar Araştırma](./guzel_sanatlar/guzel_sanatlar_arastirma/) |
 | [Heykel](./guzel_sanatlar/heykel/) | [Resim](./guzel_sanatlar/resim/) |   |
 
----
+[Fakülte ana sayfası →](./guzel_sanatlar/README.md)
 
-### ⚖️ Adalet, Hukuk Kuramı & Yasal Düzen (2 Alan)
+</details>
+
+<details>
+<summary><b>⚖️ Adalet, Hukuk Kuramı & Yasal Düzen</b> · 2 bölüm</summary>
+<br/>
 
 > *“Adalet mülkün temelidir; hukukun bittiği yerde tiranlık, karmaşa ve haksızlık başlar.” — **John Locke***
 
 > *“Devletin nihai amacı özgürlüktür; adalet ise o özgürlüğün koruyucu kalkanıdır.” — **Baruch Spinoza***
 
-> *“Hukuk, aklın tutkulardan arınmış sesidir.” — **Aristoteles***
-
-> *“Bir tek kişiye yapılan haksızlık, bütün topluma yöneltilmiş bir tehdittir.” — **Montesquieu***
-
-> *“Kanunların kuvveti, halkın vicdanında bulduğu yankı kadardır.” — **Cicero***
-
 |   |   |   |
 | :--- | :--- | :--- |
 | [Deniz Hukuku ve Stratejisi](./hukuk_bilimi/deniz_hukuku_ve_stratejisi/) | [Hukuk](./hukuk_bilimi/hukuk/) |   |
 
----
+[Fakülte ana sayfası →](./hukuk_bilimi/README.md)
 
-### 📚 İlahiyat, Dinler Tarihi & Karşılaştırmalı Felsefe (1 Alan)
+</details>
+
+<details>
+<summary><b>📚 İlahiyat, Dinler Tarihi & Karşılaştırmalı Felsefe</b> · 1 bölüm</summary>
+<br/>
 
 > *“İlim ilim bilmektir, ilim kendin bilmektir; sen kendini bilmezsin, ya nice okumaktır.” — **Yunus Emre***
 
 > *“Aklını kullanmayanların üzerine pislik yağar.” — **Yunus Suresi, 100***
 
-> *“Hakikat nereden gelirse gelsin onu kabul etmek gerekir; hakikatten daha değerli bir şey yoktur.” — **El-Kindî***
-
-> *“Dünle beraber gitti cancağızım, ne kadar söz varsa düne ait; şimdi yeni şeyler söylemek lazım.” — **Mevlana Celaleddin-i Rumi***
-
-> *“Kalp gözüyle görmeyen akıl, hakikatin derinliğini kavrayamaz.” — **İmam Gazali***
-
 |   |   |   |
 | :--- | :--- | :--- |
 | [İlahiyat](./ilahiyat_ve_din/ilahiyat/) |   |   |
 
----
+[Fakülte ana sayfası →](./ilahiyat_ve_din/README.md)
 
-### 📡 İletişim, Medya Ekolojisi & Dijital Anlatı (4 Alan)
+</details>
+
+<details>
+<summary><b>📡 İletişim, Medya Ekolojisi & Dijital Anlatı</b> · 4 bölüm</summary>
+<br/>
 
 > *“Ortam, mesajın ta kendisidir; insan iletişim kurduğu ve anlam ürettiği ölçüde var olur.” — **Marshall McLuhan***
 
 > *“İletişimdeki en büyük sorun, anlaşıldığı yanılsamasıdır.” — **George Bernard Shaw***
-
-> *“Doğru söz etkileyicidir, ama yerinde bir sükût hiçbir söze değişilmez.” — **Mark Twain***
-
-> *“Haber basıldığında gerçeğin yerini alır; medyanın mimarisi kamusal zihni inşa eder.” — **Walter Lippmann***
-
-> *“Televizyon ve dijital ekranlar bizi bilgilendirmez, eğlendirerek uyuşturur; hakiki bilgi derin tefekkür ister.” — **Neil Postman***
 
 |   |   |   |
 | :--- | :--- | :--- |
 | [Gazetecilik](./iletisim/gazetecilik/) | [Halkla İlişkiler ve Reklamcılık](./iletisim/halkla_iliskiler_ve_reklamcilik/) | [Radyo Televizyon ve Sinema](./iletisim/radyo_televizyon_ve_sinema/) |
 | [Yeni Medya ve İletişim](./iletisim/yeni_medya_ve_iletisim/) |   |   |
 
----
+[Fakülte ana sayfası →](./iletisim/README.md)
 
-### 🚀 Kariyer, Portfolyo, Standartlar & Sertifikasyon (12 Alan)
+</details>
+
+<details>
+<summary><b>🚀 Kariyer, Portfolyo, Standartlar & Sertifikasyon</b> · 12 bölüm</summary>
+<br/>
 
 > *“Şans, yalnızca hazırlıklı ve yetkin zihinlere güler; profesyonel ustalık kesintisiz inşa edilir.” — **Louis Pasteur***
 
 > *“Kalite bir eylem değil, bir alışkanlıktır.” — **Will Durant (Aristoteles yorumu)***
-
-> *“Yaptığınız işi mükemmel yapın; öyle ki insanlar sizi görmezden gelemesin.” — **Steve Martin***
-
-> *“Geleceği tahmin etmenin en iyi yolu onu inşa etmektir; verimli çalışan bir kariyer sistemli alışkanlıkların eseridir.” — **Peter Drucker***
-
-> *“Bilgiye yapılan yatırım her zaman en yüksek faizi öder.” — **Benjamin Franklin***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -506,19 +485,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Google Cloud Professional](./kariyer_ve_sertifikasyonlar/google_cloud_professional/) | [ITIL v4 Foundation](./kariyer_ve_sertifikasyonlar/itil_v4_foundation/) | [Microsoft Azure Solutions](./kariyer_ve_sertifikasyonlar/microsoft_azure_solutions/) |
 | [PMP Proje Yönetimi](./kariyer_ve_sertifikasyonlar/pmp_proje_yonetimi/) | [Six Sigma (Green / Black Belt)](./kariyer_ve_sertifikasyonlar/six_sigma_green_black_belt/) | [TOEFL & IELTS İngilizce](./kariyer_ve_sertifikasyonlar/toefl_ielts_ingilizce/) |
 
----
+[Fakülte ana sayfası →](./kariyer_ve_sertifikasyonlar/README.md)
 
-### 🛠️ Mühendislik & İleri Teknoloji Bilimleri (64 Alan)
+</details>
+
+<details>
+<summary><b>🛠️ Mühendislik & İleri Teknoloji Bilimleri</b> · 64 bölüm</summary>
+<br/>
 
 > *“Bilim insanları var olan dünyayı inceler; mühendisler ise daha önce hiç var olmamış dünyaları yaratır.” — **Theodore von Kármán***
 
 > *“Bir makine insan emeğini hafifletmiyorsa ve zihni özgürleştirmiyorsa, sadece karmaşık bir demir yığınıdır.” — **Nikola Tesla***
-
-> *“Mühendislik, bilimi insanlığın refahı için gerçeğe dönüştürme sanatıdır.” — **Neil Armstrong***
-
-> *“Uygulamaya dökülmeyen tasarım zihinde bir hayalden ibarettir; hakiki mühendislik çalışan mekanizmadır.” — **El-Cezerî***
-
-> *“Bir araya gelmek bir başlangıçtır, beraberliği sürdürmek bir ilerlemedir, birlikte çalışmak ise gerçek başarıdır.” — **Henry Ford***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -545,19 +522,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Yapay Zeka ve Veri Mühendisliği](./meta_muhendislik/yapay_zeka_ve_veri_muhendisligi/) | [Yazılım Mühendisliği](./meta_muhendislik/yazilim_muhendisligi/) | [Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği](./meta_muhendislik/yuksek_guclu_yariiletken_bilimi_ve_muhendisligi/) |
 | [Ziraat Mühendisliği](./meta_muhendislik/ziraat_muhendisligi/) |   |   |
 
----
+[Fakülte ana sayfası →](./meta_muhendislik/README.md)
 
-### 🧠 Meta-Zihin, Otonom İrade & Bilişsel Disiplin (8 Alan)
+</details>
+
+<details>
+<summary><b>🧠 Meta-Zihin, Otonom İrade & Bilişsel Disiplin</b> · 8 bölüm</summary>
+<br/>
 
 > *“Düşünceleriniz ne ise hayatınız da odur; kendi zihnini yöneten, tüm dünyaya yön verir.” — **Marcus Aurelius***
 
 > *“İnsanın en büyük zaferi, kendi nefsine ve zaaflarına karşı kazandığı zaferdir.” — **Platon***
-
-> *“Rüzgarın yönünü değiştiremezsiniz, ancak yelkenlerinizi hedefinize göre ayarlayabilirsiniz.” — **Epiktetos***
-
-> *“Yaşamak için bir 'neden'i olan insan, her türlü 'nasıl'a katlanabilir.” — **Friedrich Nietzsche / Viktor Frankl***
-
-> *“Disiplin, neyi en çok istediğin ile şu anda neyi istediğin arasındaki seçimdir.” — **Abraham Lincoln***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -565,19 +540,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Monk Mode Disiplin Sistemi](./meta_yetkinlikler_ve_gelisim/monk_mode_disiplin_sistemi/) | [Müzakere ve İkna Sanatı](./meta_yetkinlikler_ve_gelisim/muzakere_ve_ikna_sanati/) | [Stoisizm ve Mental Dayanıklılık](./meta_yetkinlikler_ve_gelisim/stoisizm_ve_mental_dayaniklilik/) |
 | [Sun Tzu Stratejik Düşünce](./meta_yetkinlikler_ve_gelisim/sun_tzu_stratejik_dusunce/) | [Zaman Yönetimi ve Üretkenlik Uygulamaları](./meta_yetkinlikler_ve_gelisim/zaman_yonetimi_ve_u_u/) |   |
 
----
+[Fakülte ana sayfası →](./meta_yetkinlikler_ve_gelisim/README.md)
 
-### 🏛️ Mimarlık, Tasarım & Mekânsal Şehircilik (15 Alan)
+</details>
+
+<details>
+<summary><b>🏛️ Mimarlık, Tasarım & Mekânsal Şehircilik</b> · 15 bölüm</summary>
+<br/>
 
 > *“Mimarlık, taşın ve ışığın sessiz şiiridir; mekân ise insan ruhunun biçim bulmuş halidir.” — **Mimar Sinan***
 
 > *“Biçim daima işlevi takip eder; bu doğanın en temel yasasıdır.” — **Louis Sullivan***
-
-> *“Bir binayı tasarlarken, geleceğin hatıralarını inşa edersiniz.” — **Juhani Pallasmaa***
-
-> *“İyi mimarlık sağlamlık, işlevsellik ve güzellik üçlüsünün kusursuz dengesidir.” — **Vitruvius***
-
-> *“Mimarlık, ışık altında bir araya getirilmiş kütlelerin ustaca, doğru ve görkemli oyunudur.” — **Le Corbusier***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -587,19 +560,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Müzik](./mimarlik_ve_tasarim/muzik/) | [Peyzaj Mimarlığı](./mimarlik_ve_tasarim/peyzaj_mimarligi/) | [Şehir ve Bölge Planlama](./mimarlik_ve_tasarim/sehir_ve_bolge_planlama/) |
 | [Seramik ve Cam Tasarımı](./mimarlik_ve_tasarim/seramik_ve_cam_tasarimi/) | [Tekstil ve Moda Tasarımı](./mimarlik_ve_tasarim/tekstil_ve_moda_tasarimi/) | [Tiyatro ve Oyunculuk](./mimarlik_ve_tasarim/tiyatro_oyunculuk/) |
 
----
+[Fakülte ana sayfası →](./mimarlik_ve_tasarim/README.md)
 
-### 🎓 Eğitim Fakültesi, Pedagoji & Didaktik (16 Alan)
+</details>
+
+<details>
+<summary><b>🎓 Eğitim Fakültesi, Pedagoji & Didaktik</b> · 16 bölüm</summary>
+<br/>
 
 > *“Bana bir harf öğretenin kırk yıl kölesi olurum; zira akılları inşa edenler medeniyetin hakiki mimarlarıdır.” — **Hz. Ali***
 
 > *“Eğitim, dünyayı değiştirmek için kullanabileceğiniz en güçlü silahtır.” — **Nelson Mandela***
-
-> *“Öğretmek, iki kez öğrenmektir.” — **Joseph Joubert***
-
-> *“Eğitim hayata hazırlık değildir; eğitimin kendisi doğrudan hayatın ta kendisidir.” — **John Dewey***
-
-> *“Çocuğa gösterilen hürmet, insanlığın geleceğine duyulan saygıdır.” — **Maria Montessori***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -610,19 +581,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Sağlık Bilgisi Öğretmenliği](./ogretmenlik/saglik_bilgisi_ogretmenligi/) | [Sınıf Öğretmenliği](./ogretmenlik/sinif_ogretmenligi/) | [Sosyal Bilgiler Öğretmenliği](./ogretmenlik/sosyal_bilgiler_ogretmenligi/) |
 | [Türkçe Öğretmenliği](./ogretmenlik/turkce_ogretmenligi/) |   |   |
 
----
+[Fakülte ana sayfası →](./ogretmenlik/README.md)
 
-### 📋 Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler (72 Alan)
+</details>
+
+<details>
+<summary><b>📋 Mesleki Yüksekokul & Uygulamalı Teknik Disiplinler</b> · 72 bölüm</summary>
+<br/>
 
 > *“Uygulamaya dökülmeyen bilgi bir yüktür; maharet ve teknik ustalık teorinin can damarıdır.” — **El-Cezerî***
 
 > *“Bir işi iyi yapmak, ona ruhunu ve emeğini katmak demektir; hak ile sabır dileyip usta olan pirdir.” — **Ahi Evran***
-
-> *“Bana anlatırsan unuturum, gösterirsen hatırlarım, yaptırırsan anlarım.” — **Konfüçyüs***
-
-> *“Kalite, kimse bakmadığı zaman bile işi doğru yapmaktır.” — **Henry Ford***
-
-> *“Ölçemediğiniz şeyi yönetemez ve geliştiremezsiniz.” — **W. Edwards Deming***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -651,19 +620,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Turizm ve Seyahat Hizmetleri](./on_lisans_programlari/turizm_ve_seyahat_hizmetleri/) | [Uçak Teknolojisi](./on_lisans_programlari/ucak_teknolojisi/) | [Un ve Unlu Mamuller Teknolojisi](./on_lisans_programlari/un_ve_unlu_mamuller_teknolojisi/) |
 | [Yaşlı Bakımı](./on_lisans_programlari/yasli_bakimi/) | [Yat İşletme ve Yönetimi](./on_lisans_programlari/yat_isletme_ve_yonetimi/) | [Yerel Yönetimler](./on_lisans_programlari/yerel_yonetimler/) |
 
----
+[Fakülte ana sayfası →](./on_lisans_programlari/README.md)
 
-### 🔬 Özel Araştırma, Füzyon & Sınır Disiplinler (39 Alan)
+</details>
+
+<details>
+<summary><b>🔬 Özel Araştırma, Füzyon & Sınır Disiplinler</b> · 39 bölüm</summary>
+<br/>
 
 > *“Geleceği tahmin etmenin en emin yolu, onu bizzat icat etmektir.” — **Alan Kay***
 
 > *“Hayal gücü bilgiden daha önemlidir; çünkü bilgi sınırlıyken hayal gücü tüm dünyayı kucaklar.” — **Albert Einstein***
-
-> *“Sadece sınırları aşmayı göze alanlar, ne kadar ileri gidebileceklerini keşfedebilirler.” — **T. S. Eliot***
-
-> *“Yeterince gelişmiş bir teknoloji büyüden ayırt edilemez.” — **Arthur C. Clarke***
-
-> *“Gelecek çoktan geldi, sadece homojen bir biçimde dağıtılmadı.” — **William Gibson***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -681,19 +648,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Regenerative Medicine](./ozel_arastirma_alanlari/regenerative_medicine/) | [Savunma Sanayii Stratejileri](./ozel_arastirma_alanlari/savunma_sanayii_stratejileri/) | [TON OS Ekosistemi](./ozel_arastirma_alanlari/ton_os_ekosistemi/) |
 | [Ulusal Güvenlik Araştırmaları İleri](./ozel_arastirma_alanlari/ulusal_guvenlik_arastirmalari_ileri/) | [Uzay Madenciliği ve Lojistiği](./ozel_arastirma_alanlari/uzay_madenciligi_ve_lojistigi/) | [Yurtdışı Çıkarların Güvenliği ve Korunması](./ozel_arastirma_alanlari/yurtdisi_cikarlarin_guvenligi_ve_korunmasi/) |
 
----
+[Fakülte ana sayfası →](./ozel_arastirma_alanlari/README.md)
 
-### 🩺 Sağlık Bilimleri, Klinik Tıp & Yaşam (30 Alan)
+</details>
+
+<details>
+<summary><b>🩺 Sağlık Bilimleri, Klinik Tıp & Yaşam</b> · 30 bölüm</summary>
+<br/>
 
 > *“Şifanın esası bedenin ve ruhun ahengini kavramaktır; tıp, insanın doğayla uyum sanatıdır.” — **İbn-i Sînâ (Avicenna)***
 
 > *“Hastalık yoktur, hasta vardır; doğanın iyileştirici gücü hekimin en büyük yardımcısıdır.” — **Hipokrat***
-
-> *“Bedeninize iyi bakın; yaşamak zorunda olduğunuz yegâne eviniz orasıdır.” — **Jim Rohn***
-
-> *“Tıbbın gayesi acıyı dindirmek ve yaşamı korumaktır; mikrop değil zemin her şeydir.” — **Louis Pasteur***
-
-> *“Bütün maddeler zehirdir; zehir ile ilacı birbirinden ayıran tek şey dozdur.” — **Paracelsus***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -708,19 +673,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Sağlık ve Tıbbi Güvenlik](./saglik/saglik_ve_tibbi_guvenlik/) | [Sağlık Yönetimi](./saglik/saglik_yonetimi/) | [Tıbbi Görüntüleme Teknikleri](./saglik/tibbi_goruntuleme_teknikleri/) |
 | [Tıbbi Laboratuvar Teknikleri](./saglik/tibbi_laboratuvar_teknikleri/) | [Tıp](./saglik/tip/) | [Veterinerlik](./saglik/veterinerlik/) |
 
----
+[Fakülte ana sayfası →](./saglik/README.md)
 
-### ⚖️ Sosyal, Beşeri, İdari & Davranışsal Bilimler (39 Alan)
+</details>
+
+<details>
+<summary><b>⚖️ Sosyal, Beşeri, İdari & Davranışsal Bilimler</b> · 39 bölüm</summary>
+<br/>
 
 > *“Coğrafya kaderdir; lakin toplumların yükselişi ve çöküşü adalet, asabiyet ve üretim dengesine bağlıdır.” — **İbn-i Haldun***
 
 > *“Düşünüyorum, öyleyse varım.” — **René Descartes***
-
-> *“İncelenmemiş bir hayat, yaşanmaya değer değildir.” — **Sokrates***
-
-> *“İnsan kendi ördüğü anlam ağlarında asılı duran bir varlıktır.” — **Max Weber***
-
-> *“Bütün zenginliklerin kaynağı emektir ve o emeğin akılla yönlendirilmesidir.” — **Adam Smith***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -738,19 +701,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Su Sektörü Ekonomisi ve Yönetimi](./sosyal_ve_beseri_bilimler/su_sektoru_ekonomisi_ve_yonetimi/) | [Tarih](./sosyal_ve_beseri_bilimler/tarih/) | [Uluslararası İlişkiler](./sosyal_ve_beseri_bilimler/uluslararasi_iliskiler/) |
 | [Uluslararası Ticaret ve Lojistik](./sosyal_ve_beseri_bilimler/uluslararasi_ticaret_ve_lojistik/) | [Yenilik Yönetimi](./sosyal_ve_beseri_bilimler/yenilik_yonetimi/) | [Yönetim Bilişim Sistemleri](./sosyal_ve_beseri_bilimler/yonetim_bilisim_sistemleri/) |
 
----
+[Fakülte ana sayfası →](./sosyal_ve_beseri_bilimler/README.md)
 
-### 🏅 Spor Bilimleri, Kinetik & Fiziksel Performans (8 Alan)
+</details>
+
+<details>
+<summary><b>🏅 Spor Bilimleri, Kinetik & Fiziksel Performans</b> · 8 bölüm</summary>
+<br/>
 
 > *“Bedenin terbiyesi zihnin keskinliğidir; disiplin, arzu ile başarı arasındaki köprüdür.” — **Platon***
 
 > *“Hiç kimse bedeninin ulaşabileceği potansiyeli görmeden yaşlanma hakkına sahip değildir.” — **Sokrates***
-
-> *“Zorluklar bedeni güçlendirir, tıpkı çalışma ve tefekkürün zihni güçlendirdiği gibi.” — **Seneca***
-
-> *“Sağlam kafa sağlam vücutta bulunur.” — **Mustafa Kemal Atatürk / Juvenalis***
-
-> *“Suyun şeklini al; su gibi ak veya kaya gibi çarp. Sınırları aşan irade esnek olandır.” — **Bruce Lee***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -758,19 +719,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Futbol Bilimi](./spor_bilimleri/futbol_bilimi/) | [Geleneksel Çin Savaş Sanatları (Wushu)](./spor_bilimleri/geleneksel_cin_savas_sanatlari_wushu/) | [Havacılık Sporları](./spor_bilimleri/havacilik_sporlari/) |
 | [Rekreasyon](./spor_bilimleri/rekreasyon/) | [Spor Yöneticiliği](./spor_bilimleri/spor_yoneticiligi/) |   |
 
----
+[Fakülte ana sayfası →](./spor_bilimleri/README.md)
 
-### 🌱 Tarım, Ziraat, Biyosistem & Doğa Bilimleri (8 Alan)
+</details>
+
+<details>
+<summary><b>🌱 Tarım, Ziraat, Biyosistem & Doğa Bilimleri</b> · 8 bölüm</summary>
+<br/>
 
 > *“Toprak berekettir; tohumu sabır, emek ve ilimle işleyen milletin hakiki efendisidir.” — **Mustafa Kemal Atatürk***
 
 > *“Toprak işlenmedikçe zenginlik vermez; doğanın yasalarına uymayan hiçbir sistem ayakta kalamaz.” — **Ksenophon***
-
-> *“Ektiğini biçmek sadece tarımın değil, evrensel adaletin de kanunudur.” — **Cicero***
-
-> *“Tarım insanlığın en temel direğidir; toprak verimli oldukça medeniyet yükselir.” — **Norman Borlaug***
-
-> *“Bitkiler doğanın kimyagerleridir; toprağın inorganik minerallerini canlı hayata dönüştürürler.” — **Justus von Liebig***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -778,19 +737,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Çay Bilimi ve Teknolojisi](./tarim_ve_ziraat_bilimleri/cay_bilimi_ve_teknolojisi/) | [Tarla Bitkileri](./tarim_ve_ziraat_bilimleri/tarla_bitkileri/) | [Toprak Bilimi ve Bitki Besleme](./tarim_ve_ziraat_bilimleri/toprak_bilimi_ve_bitki_besleme/) |
 | [Tütün Bilimi](./tarim_ve_ziraat_bilimleri/tutun_bilimi/) | [Zootekni](./tarim_ve_ziraat_bilimleri/zootekni/) |   |
 
----
+[Fakülte ana sayfası →](./tarim_ve_ziraat_bilimleri/README.md)
 
-### 🧪 Temel Fen Bilimleri (Fizik, Kimya, Matematik) (12 Alan)
+</details>
+
+<details>
+<summary><b>🧪 Temel Fen Bilimleri (Fizik, Kimya, Matematik)</b> · 12 bölüm</summary>
+<br/>
 
 > *“Evrenin kitabı matematik dilinde yazılmıştır; onun harfleri üçgenler, daireler ve geometrik formlardır.” — **Galileo Galilei***
 
 > *“Doğanın sırlarını çözmek istiyorsanız; enerji, frekans ve titreşim cinsinden düşünün.” — **Nikola Tesla***
-
-> *“Matematik, bilimlerin kraliçesidir; sayı teorisi ise matematiğin kraliçesidir.” — **Carl Friedrich Gauss***
-
-> *“Tabiat hiçbir şeyi boşuna yapmaz; en az vasıtayla en çok neticeyi elde eder.” — **Sir Isaac Newton***
-
-> *“Bilim adamı laboratuvarda sadece bir teknisyen değil, doğa masallarını dinleyen bir çocuktur.” — **Marie Curie***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -799,19 +756,17 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [İstatistik](./temel_bilimler/istatistik/) | [Jeoloji](./temel_bilimler/jeoloji/) | [Kimya](./temel_bilimler/kimya/) |
 | [Matematik](./temel_bilimler/matematik/) | [Sulak Alan Bilimi ve Yönetimi](./temel_bilimler/sulak_alan_bilimi_ve_yonetimi/) | [Yer Bilimleri](./temel_bilimler/yer_bilimleri/) |
 
----
+[Fakülte ana sayfası →](./temel_bilimler/README.md)
 
-### 🏨 Turizm, Ağırlama & Gastronomi Sanatı (7 Alan)
+</details>
+
+<details>
+<summary><b>🏨 Turizm, Ağırlama & Gastronomi Sanatı</b> · 7 bölüm</summary>
+<br/>
 
 > *“Dünyayı gezmek zihindeki önyargıları kaldırır; lezzet ve misafirperverlik ise insanlığın ortak lisanıdır.” — **Evliya Çelebi***
 
 > *“Yemek yemek bir zorunluluktur, ancak akıllıca ve zevkle yemek bir sanattır.” — **François de La Rochefoucauld***
-
-> *“Yolculuk, sadece yeni manzaralar görmek değil; dünyaya yeni gözlerle bakabilmektir.” — **Marcel Proust***
-
-> *“Bana ne yediğini söyle, sana kim olduğunu söyleyeyim.” — **Jean Anthelme Brillat-Savarin***
-
-> *“Yemek kültürü, bir milletin toprağıyla, tarihiyle ve ruhuyla kurduğu en samimi bağdır.” — **Anthony Bourdain***
 
 |   |   |   |
 | :--- | :--- | :--- |
@@ -819,7 +774,9 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
 | [Turizm İşletmeciliği](./turizm_ve_gastronomi/turizm_isletmeciligi/) | [Turizm Rehberliği](./turizm_ve_gastronomi/turizm_rehberligi/) | [Uluslararası Kruvaziyer Yönetimi](./turizm_ve_gastronomi/uluslararasi_kruvaziyer_yonetimi/) |
 | [Yiyecek İçecek İşletmeciliği](./turizm_ve_gastronomi/yiyecek_icecek_isletmeciligi/) |   |   |
 
----
+[Fakülte ana sayfası →](./turizm_ve_gastronomi/README.md)
+
+</details>
 
 ## 🔬 UAOS İLERİ AKADEMİK VE TEKNOLOJİK ARAŞTIRMA MONOGRAFLARI (60 MASTER ESER)
 
@@ -895,8 +852,6 @@ Her biri alanın en ileri matematiksel, algoritmik ve kuramsal sınırlarını e
 
 ---
 
-<div align="center">
-
 ## 🧠 SİSTEMATİK ÖĞRENME & BİLİŞSEL KALDIRAÇ METODOLOJİLERİ
 
 <div align="center">
@@ -943,16 +898,18 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 3:** CI/CD otomatik repo bütünlüğü ve indeks doğrulama test hattı (`.github/workflows/validate.yml`).
 - [x] **Faz 4:** Polimatik zihinsel modeller, düşünürler panteonu ve felsefi aksiyomların mimariye kazandırılması.
 - [x] **Faz 5:** İnteraktif CLI arama ve ağaç görselleştirme motoru (`scripts/search_curriculum.py`) ve 60 derin akademik araştırma monografı (`assets/curriculum_index.json`).
-- [x] **Faz 6:** Resmi **Astro Starlight** (`site/`) portal mimarisi, Pagefind tam metin arama, KaTeX formül işleme, 21/21 fakülte kapsayan 60 Master Araştırma Monografı ve otomatik konteyner portalları.
+- [x] **Faz 6:** Tüm fakülteler için monograflar ve fakülte portalları.
 - [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) 374 amiral portal, 2558 ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
-- [ ] **Faz 8:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
+- [x] **Faz 8:** Yeni site (`web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
+- [ ] **Faz 9:** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; mühendislik öncelikli.
+- [ ] **Faz 10:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 
 
 ---
 
 ## 📦 AÇIK AKADEMİK VERİ & GÖRSEL KORPUSU (`datasets/` & `assets/`)
 
-UAOS, yerel olarak indirilen **`16,686` açık lisanslı akademik kayıt (`39.53 MB`)** ve **`899` doğrulanmış görsel (`151.82 MB`)** ile zenginleştirilmiştir. Tüm veriler web portalında **`/corpus`** rotası altında etkileşimli olarak aranabilir ve bölüm sayfalarında canlı bağlam olarak sunulur.
+UAOS, yerel olarak indirilen **`16,686` açık lisanslı akademik kayıt (`39.53 MB`)** ve **`899` doğrulanmış görsel (`151.82 MB`)** ile zenginleştirilmiştir. Veri setleri `datasets/`, görseller `assets/` altında erişilebilir.
 
 ### Yapılandırılmış Müfredat & Araştırma Veri Setleri
 
@@ -1039,7 +996,7 @@ Bu akademik işletim sistemini, müfredat mimarisini veya araştırma monografla
   year         = {2026},
   version      = {5.5.0},
   publisher    = {GitHub},
-  url          = {https://github.com/bahattinyunus/university-courses},
+  url          = {https://github.com/bahattinyunus/solopreneur-ai-knowledge-os},
   license      = {MIT}
 }
 ```
@@ -1053,6 +1010,8 @@ Bu kütüphane kolektif aklın ve açık bilimin bir tezahürü olarak büyümek
 
 ## ⚖️ YASAL YÖNETİŞİM VE LİSANS
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Bilgi insanlığın ortak mirasıdır. Detaylar için [LICENSE](./LICENSE) dosyasına göz atabilirsiniz.
+
+<div align="center">
 
 **Mimari ve Tasarım**  
 ### Bahattin Yunus Çetin  

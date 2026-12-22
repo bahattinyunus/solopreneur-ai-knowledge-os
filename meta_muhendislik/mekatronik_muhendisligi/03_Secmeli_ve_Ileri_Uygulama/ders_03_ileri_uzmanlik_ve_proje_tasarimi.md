@@ -47,3 +47,26 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **CAD & Teknik Resim:** `FreeCAD`, `SolidWorks`, `Siemens NX`, `Fusion 360`
 - **FEA & CFD:** `OpenFOAM`, `CalculiX`, `Code_Aster`, `ANSYS`, `ParaView`
 - **Hesap & Test:** `Python (NumPy/SciPy)`, `MATLAB`, `Arduino/DAQ`, `Gmsh`
+
+---
+
+## 6. İki Eklemli Robot ve Kalman Süzgeci
+
+Düzlemsel iki eklemli kolun ileri kinematiği:
+
+$$x=l_1\cos q_1+l_2\cos(q_1+q_2),\quad y=l_1\sin q_1+l_2\sin(q_1+q_2)$$
+
+l1=0,30 m, l2=0,20 m, q1=30°, q2=60° için uç nokta x≈0,260 m, y=0,350 m'dir. Jakobiyen determinantı l1·l2·sin(q2)≈0,052; q2=0 veya π'de kol tekildir.
+
+**Algılayıcı birleştirme:** tek boyutlu Kalman düzeltmesinde öngörü kovaryansı P⁻=4, ölçüm gürültüsü R=1 ise K=4/(4+1)=0,8. Öngörü 10, ölçüm 12 olduğunda yeni kestirim 10+0,8(12−10)=11,6; yeni kovaryans (1−0,8)4=0,8.
+
+```mermaid
+flowchart LR
+ A["Öngörü: model"] --> B["Düzeltme: ölçüm"]
+ B --> C["Yeni durum ve kovaryans"]
+ C --> A
+```
+
+**Proje:** diferansiyel sürüşlü robotta kodlayıcı ve IMU'yu birleştirerek 2×2 m kareyi izleyin. Yalnız kodlayıcı ile birleştirilmiş kestirimi aynı yörüngede karşılaştırın; başlangıca dönüş hatası, zaman grafikleri ve tekrarlar teslim edilir.
+
+**Kaynak:** Lynch & Park, *Modern Robotics*; Thrun, Burgard & Fox, *Probabilistic Robotics*.

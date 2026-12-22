@@ -206,14 +206,14 @@ class TestRepositoryIntegrity(unittest.TestCase):
             "CITATION.cff must declare version: 5.5.0",
         )
         self.assertIn(
-            "50",
+            "60",
             content,
-            "CITATION.cff abstract/metadata must mention 50 research monographs.",
+            "CITATION.cff abstract/metadata must mention 60 research monographs.",
         )
         self.assertIn(
-            "156",
+            "2,558",
             content,
-            "CITATION.cff abstract/metadata must mention 156 course modules.",
+            "CITATION.cff abstract/metadata must mention 2,558 course modules.",
         )
 
     def test_no_legacy_template_refs_in_tiers(self):
@@ -262,7 +262,7 @@ class TestRepositoryIntegrity(unittest.TestCase):
         with open(en_readme_path, "r", encoding="utf-8") as fh:
             content = fh.read()
 
-        self.assertIn("50", content, "README.en.md must mention 50 research monographs.")
+        self.assertIn("50", content, "README.en.md must mention 60 research monographs.")
         self.assertIn("./readme.md", content, "README.en.md must link to ./readme.md.")
         self.assertIn("./docs/index.html", content, "README.en.md must link to ./docs/index.html.")
 

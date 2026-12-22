@@ -1,12 +1,29 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { useNavigate } from "@tanstack/react-router";
-import { BookMarked, Building2, FlaskConical } from "lucide-react";
+import { BookMarked, Building2, FileText, FlaskConical } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import {
   Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList,
 } from "@/components/ui/command";
 import { FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
-import { fold } from "@/lib/catalog";
+import { fold, isMonographFile, loadFacultyModules, modulePath } from "@/lib/catalog";
+
+type LessonHit = { path: string; title: string; dept: string; key: string };
+
+/** Every lesson title of the catalogue; the per-faculty files are fetched once, when search first opens. */
+async function loadLessons(): Promise<LessonHit[]> {
+  const all = await Promise.all(
+    FACULTIES.map(async (f) => {
+      const modules = await loadFacultyModules(f.slug);
+      return f.depts.flatMap((d) =>
+        (modules?.[d.slug] ?? [])
+          .filter((m) => !isMonographFile(m[1]))
+          .map((m) => ({ path: modulePath(f.slug, d.slug, m), title: m[2], dept: d.name, key: fold(`${m[2]} ${d.name}`) })),
+      );
+    }),
+  );
+  return all.flat();
+}
 
 const SearchContext = createContext<{ open: () => void }>({ open: () => {} });
 
@@ -20,7 +37,19 @@ export function SearchProvider({ children }: { children: ReactNode }) {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const navigate = useNavigate();
+  const [lessonIndex, setLessonIndex] = useState<LessonHit[]>([]);
   const open = useCallback(() => setIsOpen(true), []);
+
+  useEffect(() => {
+    if (!isOpen || lessonIndex.length > 0) return;
+    let cancelled = false;
+    void loadLessons().then((items) => {
+      if (!cancelled) setLessonIndex(items);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, lessonIndex.length]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -47,7 +76,8 @@ export function SearchProvider({ children }: { children: ReactNode }) {
   const faculties = terms.length ? index.faculties.filter((x) => matches(x.key)) : index.faculties;
   const depts = terms.length ? index.depts.filter((x) => matches(x.key)).slice(0, MAX_RESULTS) : [];
   const monographs = terms.length ? index.monographs.filter((x) => matches(x.key)).slice(0, 12) : [];
-  const empty = faculties.length + depts.length + monographs.length === 0;
+  const lessons = terms.length ? lessonIndex.filter((x) => matches(x.key)).slice(0, 10) : [];
+  const empty = faculties.length + depts.length + monographs.length + lessons.length === 0;
 
   const close = () => {
     setIsOpen(false);
@@ -61,13 +91,13 @@ export function SearchProvider({ children }: { children: ReactNode }) {
         <DialogContent className="top-[12%] max-w-2xl translate-y-0 gap-0 overflow-hidden border-border bg-popover p-0 shadow-lift [&>button]:hidden">
           <DialogTitle className="sr-only">Müfredatta ara</DialogTitle>
           <DialogDescription className="sr-only">
-            Fakülte, bölüm veya araştırma monografı adını yazın.
+            Fakülte, bölüm, ders veya araştırma monografı adını yazın.
           </DialogDescription>
           <Command shouldFilter={false} className="bg-transparent">
             <CommandInput
               value={query}
               onValueChange={setQuery}
-              placeholder="Bölüm, fakülte veya monograf ara…"
+              placeholder="Bölüm, ders, fakülte veya monograf ara…"
               className="h-14 text-base"
             />
             <CommandList className="max-h-[60vh]">
@@ -92,6 +122,25 @@ export function SearchProvider({ children }: { children: ReactNode }) {
                       <span className="hidden max-w-[45%] truncate text-xs text-muted-foreground sm:block">
                         {f.title}
                       </span>
+                    </CommandItem>
+                  ))}
+                </CommandGroup>
+              )}
+              {lessons.length > 0 && (
+                <CommandGroup heading="Dersler">
+                  {lessons.map((l) => (
+                    <CommandItem
+                      key={l.path}
+                      value={l.path}
+                      onSelect={() => {
+                        close();
+                        void navigate({ to: "/oku/$", params: { _splat: l.path } });
+                      }}
+                      className="gap-3 py-2.5"
+                    >
+                      <FileText className="h-4 w-4 text-muted-foreground" />
+                      <span className="min-w-0 flex-1 truncate">{l.title}</span>
+                      <span className="hidden max-w-[40%] truncate text-xs text-muted-foreground sm:block">{l.dept}</span>
                     </CommandItem>
                   ))}
                 </CommandGroup>

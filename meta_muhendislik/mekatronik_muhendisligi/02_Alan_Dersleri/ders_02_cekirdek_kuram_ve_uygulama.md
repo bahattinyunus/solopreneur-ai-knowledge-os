@@ -72,3 +72,31 @@ if __name__ == "__main__":
 - **Yunus A. Çengel & Michael A. Boles** — *Thermodynamics: An Engineering Approach*: Termodinamik ve enerji çevrimleri.
 - **Frank M. White** — *Fluid Mechanics*: Akışkanlar mekaniği ve boyutsuz analiz.
 - **Richard G. Budynas & J. Keith Nisbett** — *Shigley's Mechanical Engineering Design*: Makine elemanları ve yorulma tasarımı.
+
+---
+
+## 6. Uygulama: PI Hız Kontrolü
+
+Birinci mertebe G=Kdc/(τs+1) için Ti=τ seçilirse ideal kutup-sıfır götürmesi kapalı çevrimi birinci mertebeye indirger:
+
+$$K_p=\frac{\tau}{K_{dc}\tau_{cl}},\qquad K_i=K_p/\tau$$
+
+Kdc=18,52, τ=0,0741 s ve τcl=0,02 s için Kp=0,20, Ki=2,70. 100 rad/s referansta ilk istek 20 V'tur; ±12 V sürücü doyar.
+
+```python
+Kdc, tau, Ts = 18.5185185185, 0.0740740741, 0.001
+Kp, Ki, w, integ = 0.20, 2.70, 0.0, 0.0
+for k in range(300):
+    e = 100-w
+    raw = Kp*e+Ki*integ
+    u = max(-12,min(12,raw))
+    if u == raw: integ += e*Ts  # basit integral sarma önlemi
+    w += Ts*(Kdc*u-w)/tau
+print(round(w,1))  # 99.7
+```
+
+**Gerçekleme kontrolü:** çevrim zamanlayıcı kesmesinde sabit periyotta çalışır; türev ölçüm gürültüsünü büyüttüğü için süzülür; kodlayıcı kopması, aşırı akım ve haberleşme zaman aşımında güvenli duruş gerekir.
+
+**Görev:** sarma önlemini kaldırıp doyum sonrası yanıtı karşılaştırın. Aynı deneyi yük torku ile yapın ve yerleşme süresi/RMSE raporlayın.
+
+**Kaynak:** Åström & Hägglund, *Advanced PID Control*; Franklin, Powell & Emami-Naeini, *Feedback Control of Dynamic Systems*.

@@ -2,7 +2,7 @@
 """
 UAOS v5.5 — Web Portal Synchronization & Docs Entry Entrypoint.
 
-Delegates full Quartz 4 knowledge vault generation to `sync_quartz_site.py`
+Produces only the lightweight fallback entry for the web/ site
 and writes a lightweight Semerkant Observatory fallback entrypoint under `docs/index.html`.
 """
 
@@ -19,9 +19,10 @@ SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-from common_metadata import ROOT_DIR
-from sync_starlight_site import PAGES_URL, REPO_URL
-from sync_web_app import sync_web_app
+from common_metadata import ROOT_DIR, discover_all_monographs
+from search_curriculum import load_index
+PAGES_URL = "https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/"
+REPO_URL = "https://github.com/bahattinyunus/solopreneur-ai-knowledge-os"
 
 DOCS_DIR = os.path.join(ROOT_DIR, "docs")
 OUTPUT_PATH = os.path.join(DOCS_DIR, "index.html")
@@ -113,7 +114,7 @@ def _build_fallback_index_html(stats: dict) -> str:
   <main>
     <span class="badge">UAOS v5.5 · SEMERKANT RASATHANESİ</span>
     <h1>ULUĞ — Açık Bilim Gözlemevi</h1>
-    <p>Bu portal modern <strong>Vite + React</strong> altyapısı ile <code>site/</code> altından yayınlanmaktadır.</p>
+    <p>Bu portal modern <strong>Vite + React</strong> altyapısı ile <code>web/</code> altından yayınlanmaktadır.</p>
     <p class="meta">{stats['containers']} Fakülte · {stats['disciplines']} Disiplin · {stats['modules']} Kademe · {stats['course_modules']} Ders Modülü · {stats['monographs']} Araştırma Monografı</p>
     <div class="actions">
       <a class="primary" href="{PAGES_URL}">ULUĞ Portalına Git →</a>
@@ -129,8 +130,8 @@ def generate_knowledge_explorer() -> str:
     """Sync Vite + React portal content and write deterministic docs/ fallback."""
     os.makedirs(DOCS_DIR, exist_ok=True)
     _cleanup_legacy_mashup()
-    sync_result = sync_web_app()
-    stats = sync_result["stats"]
+    index = load_index()
+    stats = {"containers": len({x["container"] for x in index}), "disciplines": len(index), "modules": sum(len(x["tiers"]) for x in index), "course_modules": sum(x["course_module_count"] for x in index), "monographs": len(discover_all_monographs())}
 
     nojekyll_path = os.path.join(DOCS_DIR, ".nojekyll")
     if not os.path.isfile(nojekyll_path):

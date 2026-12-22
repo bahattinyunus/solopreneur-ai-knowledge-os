@@ -73,3 +73,30 @@ if __name__ == "__main__":
 - **Braja M. Das** — *Principles of Geotechnical Engineering*: Zemin mekaniği ve temel mühendisliği.
 - **Metcalf & Eddy** — *Wastewater Engineering: Treatment and Resource Recovery*: Su ve atıksu mühendisliği kanonu.
 - **Paul R. Wolf & Charles D. Ghilani** — *Elementary Surveying*: Geomatik ve ölçme temelleri.
+
+---
+
+## 6. Çözümlü Tasarım: Betonarme Kiriş Donatısı
+
+b=300 mm, d=450 mm, C30 beton ve B420 donatı için tasarım momenti 180 kNm olsun. TS 500 yaklaşımında fcd=30/1,5=20 MPa ve fyd=420/1,15≈365,2 MPa. Tek donatılı kesitte eşdeğer dikdörtgen basınç bloğu:
+
+$$0{,}85f_{cd}ba=A_sf_{yd},\qquad M_d=0{,}85f_{cd}ba(d-a/2)$$
+
+Buradan a≈86,8 mm ve As≈1212 mm² bulunur. 4Ø20=1257 mm² seçilir. Bu yalnızca eğilme hesabıdır; kesme, sehim, donatı oranları, aralık ve ankraj ayrıca kontrol edilmelidir.
+
+```python
+import math
+b, d, fck, fyk, Md = 300, 450, 30, 420, 180e6
+fcd, fyd = fck/1.5, fyk/1.15
+k = 0.85*fcd*b
+a = d-math.sqrt(d*d-2*Md/k)
+As = k*a/fyd
+print(round(a,1), round(As), math.ceil(As/(math.pi*20**2/4)))
+# 86.8 1212 4
+```
+
+**Kontrol listesi:** moment tasarım birleşiminden mi geliyor? d, toplam yükseklik değil faydalı yükseklik mi? Basınç bölgesi denge altı davranışı sağlıyor mu? Seçilen donatı kesite sığıyor mu? Etriye hesabı yapıldı mı?
+
+**Görev:** 180 kNm'yi 240 kNm'ye artırıp aynı kesitle çözün; artan momentin donatı alanına etkisi neden doğrusal değildir?
+
+**Kaynak:** Ersoy, Özcebe & Tankut, *Betonarme*; TS 500 eğilme tasarımı hükümleri.

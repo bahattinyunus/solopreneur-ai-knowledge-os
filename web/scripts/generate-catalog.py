@@ -39,7 +39,9 @@ for k,v in detail.items():
 # pantheon
 lines=open(os.path.join(ROOT,'readme.md'),encoding='utf8').read().split('\n')
 pan=[];cur=None
-for l in lines[100:207]:
+start=next(i for i,l in enumerate(lines) if l.startswith('## ') and 'PANTEONU' in l)
+end=next(i for i in range(start+1,len(lines)) if lines[i].startswith('## '))
+for l in lines[start:end]:
     m=re.match(r'^### \d+\. (.+)$',l)
     if m:
         cur={'title':strip_emoji(m.group(1)),'quotes':[]};pan.append(cur);continue

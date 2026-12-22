@@ -64,3 +64,21 @@ flowchart LR
 - **Yunus A. Çengel & Michael A. Boles** — *Thermodynamics: An Engineering Approach*: Termodinamik ve enerji çevrimleri.
 - **Frank M. White** — *Fluid Mechanics*: Akışkanlar mekaniği ve boyutsuz analiz.
 - **Richard G. Budynas & J. Keith Nisbett** — *Shigley's Mechanical Engineering Design*: Makine elemanları ve yorulma tasarımı.
+
+---
+
+## 6. Çözümlü Örnek: DC Motor Modeli
+
+$$V=Ri+L\dot i+K_e\omega,\qquad J\dot\omega=K_ti-b\omega-\tau_L$$
+
+SI birimlerinde Kt=Ke=K. L ihmal edildiğinde hız modeli birinci mertebedir:
+
+$$G(s)=\frac{K_{dc}}{\tau s+1},\quad K_{dc}=\frac{K}{Rb+K^2},\quad\tau=\frac{JR}{Rb+K^2}$$
+
+V=12 V, R=2 Ω, K=0,05, J=10⁻⁴ kgm², b=10⁻⁴ Nms/rad ve yük yoksa Kdc≈18,52 (rad/s)/V, kalıcı hız≈222,2 rad/s (2122 dev/dk), τ≈0,074 s. İlk anda zıt EMK sıfırdır; kalkış akımı 6 A, kalıcı akım yaklaşık 0,444 A'dır.
+
+**Yorum:** çalışma akımına göre seçilen sürücü ilk kalkışta arızalanabilir. Akım limiti, motor modelinin dışına eklenmiş bir ayrıntı değil sistem tasarımının parçasıdır.
+
+**Görev:** yük torkunu 0,01 Nm yapıp kalıcı hızı bulun (214,8 rad/s). L'yi yeniden ekleyerek iki kutuplu modeli kurun; hangi zaman ölçeğinde L ihmal edilebilir?
+
+**Kaynak:** Ogata, *Modern Control Engineering*; Hughes & Drury, *Electric Motors and Drives*.

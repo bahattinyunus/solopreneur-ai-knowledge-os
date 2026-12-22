@@ -5,6 +5,7 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import rehypeHighlight from "rehype-highlight";
 import { Link } from "@tanstack/react-router";
+import { rehypeSectionIds } from "@/lib/outline";
 import { cleanMarkdown, resolveImageSrc, resolveMarkdownLink } from "@/lib/repo-links";
 import { Mermaid } from "./mermaid";
 
@@ -22,7 +23,7 @@ export function Markdown({ source, path }: { source: string; path: string }) {
       <ReactMarkdown
         skipHtml
         remarkPlugins={[remarkGfm, remarkMath]}
-        rehypePlugins={[rehypeKatex, [rehypeHighlight, { plainText: ["mermaid"], detect: false }]]}
+        rehypePlugins={[rehypeKatex, [rehypeHighlight, { plainText: ["mermaid"], detect: false }], rehypeSectionIds]}
         components={{
           a({ href, children }) {
             const link = resolveMarkdownLink(path, href ?? "");

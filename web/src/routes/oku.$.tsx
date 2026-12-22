@@ -1,8 +1,12 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, FlaskConical } from "lucide-react";
+import { useEffect } from "react";
+import { ArrowLeft, ArrowRight, Check, FlaskConical } from "lucide-react";
 import { GITHUB_URL, TIERS, getDept, getFaculty, isMonographFile, modulePath } from "@/lib/catalog";
+import { outline } from "@/lib/outline";
+import { recordVisit, toggleLessonDone, useProgress } from "@/lib/progress";
 import { docQuery, facultyModulesQuery } from "@/lib/queries";
+import { cleanMarkdown } from "@/lib/repo-links";
 import { GithubIcon } from "@/components/site/brand";
 import { Markdown } from "@/components/site/markdown";
 import { Container, Crumbs, RouteMessage } from "@/components/site/page";
@@ -73,6 +77,16 @@ function ReaderPage() {
   const index = paths.indexOf(path);
   const prev = index > 0 ? list[index - 1] : undefined;
   const next = index >= 0 ? list[index + 1] : undefined;
+  const current = index >= 0 ? list[index] : undefined;
+  const sections = outline(cleanMarkdown(source));
+  const progress = useProgress();
+  const done = progress.done[path] !== undefined;
+  const title = current?.[2];
+  const context = dept?.name;
+
+  useEffect(() => {
+    if (title && context) recordVisit({ path, title, context });
+  }, [path, title, context]);
 
   return (
     <Container className="py-10 lg:py-14">
@@ -109,7 +123,7 @@ function ReaderPage() {
 
       <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[260px_minmax(0,1fr)]">
         {dept && (
-          <aside className="min-w-0 lg:sticky lg:top-24 lg:self-start">
+          <aside className="min-w-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:pr-2">
             <p className="eyebrow">{dept.name}</p>
             <ol className="mt-4 flex gap-2 overflow-x-auto pb-2 lg:block lg:space-y-1 lg:overflow-visible lg:pb-0">
               {list.map((m, i) => {
@@ -131,12 +145,33 @@ function ReaderPage() {
                         {TIERS[i]?.code}
                       </span>
                       <span className="whitespace-nowrap lg:whitespace-normal">{TIERS[i]?.label}</span>
-                      {isMonographFile(m[1]) && <FlaskConical className="ml-auto h-3.5 w-3.5 shrink-0 text-verdigris" />}
+                      {progress.done[paths[i] ?? ""] !== undefined ? (
+                        <Check className="ml-auto h-3.5 w-3.5 shrink-0 text-primary" aria-label="Tamamlandı" />
+                      ) : (
+                        isMonographFile(m[1]) && <FlaskConical className="ml-auto h-3.5 w-3.5 shrink-0 text-verdigris" />
+                      )}
                     </Link>
                   </li>
                 );
               })}
             </ol>
+            {sections.length > 1 && (
+              <nav aria-label="Bu derste" className="mt-8 hidden lg:block">
+                <p className="eyebrow">Bu derste</p>
+                <ul className="mt-3 space-y-1 border-l border-border">
+                  {sections.map((s) => (
+                    <li key={s.id}>
+                      <a
+                        href={`#${s.id}`}
+                        className="-ml-px block border-l border-transparent py-1 pl-4 text-sm leading-snug text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
+                      >
+                        {s.text}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
             <a
               href={`${GITHUB_URL}/blob/main/${path}`}
               target="_blank"
@@ -150,6 +185,30 @@ function ReaderPage() {
 
         <article className={cn("min-w-0", dept ? "max-w-3xl" : "mx-auto max-w-3xl lg:col-span-2")}>
           <Markdown source={source} path={path} />
+
+          {current && (
+            <div className="mt-14 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-card p-5">
+              <p className="min-w-0 text-sm text-muted-foreground">
+                {done
+                  ? "Bu dersi tamamladın. İlerlemen bu cihazda saklanır."
+                  : "Dersi bitirdiysen işaretle; bölüm sayfasında ilerlemeni görürsün."}
+              </p>
+              <button
+                type="button"
+                onClick={() => toggleLessonDone(path)}
+                aria-pressed={done}
+                className={cn(
+                  "inline-flex h-11 shrink-0 items-center gap-2 rounded-md px-5 text-sm font-medium transition-colors",
+                  done
+                    ? "border border-primary/50 text-primary hover:bg-background"
+                    : "bg-primary text-primary-foreground hover:opacity-90",
+                )}
+              >
+                <Check className="h-4 w-4" />
+                {done ? "Tamamlandı" : "Tamamlandı olarak işaretle"}
+              </button>
+            </div>
+          )}
 
           {dept && (prev || next) && (
             <nav aria-label="Kademeler arası geçiş" className="mt-16 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">

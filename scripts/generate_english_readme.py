@@ -272,9 +272,9 @@ UAOS bundles **`{corpus_records:,}` locally harvested open-license academic reco
 # 🌌 UNIVERSITY COURSES (UC)
 ### *Universal Academic Operating System & Solopreneur Knowledge Architecture* 🌐🧬🏗️
 
-🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [🚀 Live Astro Starlight Portal](https://bahattinyunus.github.io/university-courses/) ([Fallback](./docs/index.html))
+🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [🚀 Live Site](https://bahattinyunus.github.io/university-courses/) ([Fallback](./docs/index.html))
 
-[![Live Portal](https://img.shields.io/badge/LIVE_PORTAL-Astro_Starlight-12b8c4?style=for-the-badge&logo=astro&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Live Portal](https://img.shields.io/badge/LIVE_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
 [![Version](https://img.shields.io/badge/CORE-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
 [![Architect](https://img.shields.io/badge/ARCHITECT-Bahattin_Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/bahattinyunus)
 [![Scope](https://img.shields.io/badge/SCOPE-{total_depts}_Disciplines-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
@@ -323,19 +323,19 @@ Conventional higher education locks learners into narrow vertical silos. UAOS un
 
 ---
 
-## 🌐 Live Astro Starlight Portal & CLI Quickstart
+## 🌐 Live Site & CLI Quickstart
 
 <div align="center">
   <a href="https://bahattinyunus.github.io/university-courses/">
-    <img src="assets/uaos_portal_hero_v6.png" alt="UAOS v5.5 Live Astro Starlight Portal" width="100%" />
+    <img src="assets/uaos_portal_hero_v7.png" alt="UAOS v5.5 Live Site" width="100%" />
   </a>
-  <sub><i>Live on GitHub Pages via official Astro 7 + Starlight, Pagefind instant search, Expressive Code, and KaTeX math rendering.</i></sub>
+  <sub><i>Live on GitHub Pages: ready lesson pages, instant search, KaTeX math and Mermaid diagrams.</i></sub>
 </div>
 
 Explore all **{total_containers} containers**, **{total_depts} disciplines**, **{total_tiers} modules**, and **{total_monographs} research monographs** online or directly from your terminal:
 
-* **Live Portal:** **[https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)** ([21 Faculties](https://bahattinyunus.github.io/university-courses/fakulteler/) · [374 Disciplines](https://bahattinyunus.github.io/university-courses/disiplinler/) · [156 Course Modules](https://bahattinyunus.github.io/university-courses/moduller/) · [50 Monographs](https://bahattinyunus.github.io/university-courses/monograflar/) · [6 Polymath Tracks](https://bahattinyunus.github.io/university-courses/rotalar/))
-* **Official Astro Starlight Workspace (`site/`):** Synced automatically via [`scripts/sync_starlight_site.py`](./scripts/sync_starlight_site.py) and deployed by [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml), with static fallback at [`docs/index.html`](./docs/index.html) and [`docs/.nojekyll`](./docs/.nojekyll).
+* **Live Site:** [https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/), [Monographs](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/), [Pantheon](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) and [Methodology](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/).
+* **Web App (`web/`):** TanStack Start + React; rebuilt by [deploy-pages.yml](./.github/workflows/deploy-pages.yml) on every push to `main`. Lessons come from the repository Markdown. `Ctrl K` searches lesson titles; progress is kept on the visitor's device. See [web/README.md](./web/README.md) and the [fallback entry](./docs/index.html).
 * **Master Navigation Index:** Browse [`SUMMARY.md`](./SUMMARY.md) or query [`assets/curriculum_index.json`](./assets/curriculum_index.json).
 * **Full Turkish Encyclopedia:** Read the primary Turkish edition at [`readme.md`](./readme.md).
 
@@ -403,7 +403,7 @@ If you reference this academic operating system, curriculum architecture, or res
   year         = {{2026}},
   version      = {{5.5.0}},
   publisher    = {{GitHub}},
-  url          = {{https://github.com/bahattinyunus/university-courses}},
+  url          = {{https://github.com/bahattinyunus/solopreneur-ai-knowledge-os}},
   license      = {{MIT}}
 }}
 ```

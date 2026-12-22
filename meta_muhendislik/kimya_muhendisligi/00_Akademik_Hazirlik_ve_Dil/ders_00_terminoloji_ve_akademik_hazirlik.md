@@ -59,3 +59,25 @@ Bu modül, **Kimya Mühendisliği** (Kimya, Malzeme, Süreç ve Polimer/Tekstil 
 - **Proses Simülasyonu:** `DWSIM`, `Cantera`, `Python (thermo, CoolProp)`
 - **Karakterizasyon & Görüntü:** `ImageJ/Fiji`, `VESTA`, `GSAS-II`, `Origin/SciPy`
 - **Moleküler & Veri:** `RDKit`, `ASE`, `Jupyter`, `LibreOffice Calc`
+
+---
+
+## 6. Birim ve Bileşim Atölyesi
+
+Gaz yasalarında **mutlak basınç ve kelvin** kullanılır: Pmutlak=Pgösterge+Patm; T(K)=T(°C)+273,15. 1 bar=10⁵ Pa, 1 cP=10⁻³ Pas. PFD ekipman ve ana akımları; P&ID boruları, vanaları ve enstrümanları gösterir. TIC sıcaklık gösterge-kontrol, FT debi vericisi etiketidir.
+
+**Örnek 1:** 25 °C ve 1 atm'de 1 kmol ideal gaz:
+
+$$V=nRT/P\approx24{,}46\ \text{m}^3$$
+
+**Örnek 2:** kütlece %40 etanol (46 g/mol), %60 su (18 g/mol):
+
+$$x_{etanol}=\frac{40/46}{40/46+60/18}\approx0{,}207$$
+
+Kütlece %40 etanol, molce yalnızca %21'dir. Buhar–sıvı dengesinde bu fark doğrudan sonuçları değiştirir.
+
+**Görev:** akımları numaralanmış bir PFD çizin; her akım için debi, bileşim, sıcaklık, basınç ve fazı tabloya yazın. Bilinmeyenleri işaretleyin ve hesap temeli seçin.
+
+**Araçlar:** DWSIM (proses benzetimi), CoolProp (özellikler), Python/NumPy (denklikler).
+
+**Kaynak:** Felder, Rousseau & Bullard, *Elementary Principles of Chemical Processes*; *Perry's Chemical Engineers' Handbook*.

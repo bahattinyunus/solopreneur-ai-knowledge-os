@@ -55,3 +55,27 @@ Bu modül, **Kimya Mühendisliği** alanında lisans bitirme projesi veya uygula
 - **R. B. Bird, W. E. Stewart, E. N. Lightfoot** — *Transport Phenomena*: Taşınım olayları klasiği.
 - **H. Scott Fogler** — *Elements of Chemical Reaction Engineering*: Kinetik ve reaktör tasarımı.
 - **Araçlar:** `Zotero`, `LaTeX / Markdown`, `Git`, `Python / R / Jamovi`
+
+---
+
+## 6. Faktöriyel Deney ve Kinetik Parametre Çıkarma
+
+A sıcaklık (60/80 °C), B katalizör (%1/%3) olsun. Dönüşüm sonuçları (A−B−)=52, (A+B−)=68, (A−B+)=60, (A+B+)=88 yüzde puan.
+
+A etkisi [(68+88)−(52+60)]/2=22; B etkisi 14; AB etkileşimi [(52+88)−(68+60)]/2=6. Katalizör etkisi düşük sıcaklıkta 8, yüksekte 20 puandır; tek değişkenli denemeler bu etkileşimi kaçırır. Tekrarlar olmadan anlamlılık kararı verilmez.
+
+Arrhenius doğrusu ln k = ln A−Ea/(RT):
+
+```python
+import numpy as np
+T=np.array([313.15,323.15,333.15,343.15])
+k=np.array([0.011,0.021,0.038,0.066])
+slope,intercept=np.polyfit(1/T,np.log(k),1)
+print(round(-slope*8.314/1000,1)) # 53.3 kJ/mol
+```
+
+**Ölçek büyütme:** benzer geometrilerde alan/hacim∝1/D. Çap 20 kat büyürse birim hacim başına soğutma alanı 20 kat azalır. Laboratuvarda güvenli tepkime üretimde termal kaçak riski yaratabilir; ısı üretimi ve uzaklaştırılması birlikte incelenir.
+
+**Görev:** veri aralığının dışına yapılan sıcaklık tahminini ayrı işaretleyin; kinetiğin değişmesi veya kütle transferi sınırının sonucu neden bozabileceğini tartışın.
+
+**Kaynak:** Montgomery, *Design and Analysis of Experiments*; Zlokarnik, *Scale-up in Chemical Engineering*.

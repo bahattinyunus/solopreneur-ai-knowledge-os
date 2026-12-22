@@ -72,3 +72,30 @@ if __name__ == "__main__":
 - **R. B. Bird, W. E. Stewart, E. N. Lightfoot** — *Transport Phenomena*: Taşınım olayları klasiği.
 - **H. Scott Fogler** — *Elements of Chemical Reaction Engineering*: Kinetik ve reaktör tasarımı.
 - **R. Sinnott & G. Towler** — *Chemical Engineering Design*: Proses ve tesis tasarımı.
+
+---
+
+## 6. Çözümlü Tasarım: CSTR ile PFR Karşılaştırması
+
+Sabit yoğunlukta birinci mertebe A→B, k=0,20 dk⁻¹, v0=100 L/dk, hedef X=0,80:
+
+$$V_{CSTR}=\frac{v_0X}{k(1-X)}=2000\ \text{L}$$
+
+$$V_{PFR}=\frac{v_0}{k}\ln\frac1{1-X}\approx805\ \text{L}$$
+
+CSTR tüm hacminde düşük çıkış derişiminde çalışır; bu yüzden aynı dönüşümde PFR'den büyüktür. %99 dönüşümde hacimler 49 500 ve 2303 L olur; oran 21,5'e çıkar.
+
+```python
+import math
+k,v0=0.20,100
+for X in (0.5,0.8,0.9,0.99):
+    c=v0*X/(k*(1-X));p=v0/k*math.log(1/(1-X))
+    print(X,round(c),round(p))
+# 0.8 2000 805
+```
+
+Seri N eşit CSTR için toplam alıkonma süresi N[(1/(1−X))^(1/N)−1]/k. N=2,4,8 için toplam hacim yaklaşık 1236,991,891 L; N arttıkça PFR'ye yaklaşır.
+
+**Görev:** aynı kıyası ikinci mertebe tepkime için yapın. Ekzotermik durumda sıcaklık sabit değilse izotermal hacim hesabının neden yeterli olmadığını enerji denkliğiyle gösterin.
+
+**Kaynak:** Fogler, *Elements of Chemical Reaction Engineering*; Levenspiel, *Chemical Reaction Engineering*.

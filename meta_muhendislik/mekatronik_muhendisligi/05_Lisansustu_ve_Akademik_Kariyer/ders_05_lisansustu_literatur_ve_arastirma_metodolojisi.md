@@ -52,3 +52,21 @@ Bu modül, **Mekatronik Mühendisliği** alanında yüksek lisans, doktora veya 
 - [ ] **Referans ve Niyet Mektubu (SoP):** Belirli bir laboratuvar/danışman hattıyla eşleşen somut araştırma hedefi.
 - [ ] **Dil ve Standart Sınavlar:** Hedef program için güncel yabancı dil ve akademik yeterlilik belgeleri.
 - [ ] **Haftalık Literatür Rutini:** Her hafta en az 1 güncel makalenin yapılandırılmış özet kartının (Zotero/Obsidian) oluşturulması.
+
+---
+
+## 6. Araştırma Kanıtı ve Lisansüstü Yol
+
+Alan dergileri: *IEEE/ASME Transactions on Mechatronics*, *IEEE Transactions on Robotics*, *Mechatronics*, *Automatica*. Konferanslar: ICRA, IROS, AIM, CDC ve IFAC World Congress.
+
+**Kurucu metinler:** Kalman (1960), *A New Approach to Linear Filtering and Prediction Problems*; Hogan (1985), *Impedance Control: An Approach to Manipulation*; Brooks (1986), *A Robust Layered Control System for a Mobile Robot*.
+
+Yeni denetleyici, iyi ayarlanmış PID/LQR gibi bir tabanla **aynı donanım ve aynı senaryoda** karşılaştırılır. Modelin parametrelerini bilip karşılaştırma yöntemini kötü ayarlamak adil deney değildir.
+
+$$RMSE=\sqrt{\frac{1}{N}\sum_{k=1}^N(y_k-r_k)^2}$$
+
+Örneğin hatalar [1,−1,2,−2] rad/s ise RMSE=√2,5≈1,581 rad/s. Ortalama hata sıfır olsa bile takip kalitesi kusursuz değildir.
+
+**Tez kontrolü:** tekrarlar ve yayılım, yük/parametre belirsizliği, enerji tüketimi, örnekleme süresi, işlemci yükü, kalibrasyon kaydı ve kod sürümü raporda bulunmalıdır. Benzetim sonucu, donanım deneyi yerine sunulmaz.
+
+**Kaynak:** Siciliano & Khatib, *Springer Handbook of Robotics*; Rawlings, Mayne & Diehl, *Model Predictive Control*.

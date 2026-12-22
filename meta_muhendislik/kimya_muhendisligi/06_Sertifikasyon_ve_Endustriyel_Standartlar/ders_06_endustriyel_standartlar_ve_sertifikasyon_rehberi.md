@@ -48,3 +48,23 @@ Bu modül, **Kimya Mühendisliği** akademik birikimini küresel ölçekte geçe
 | **Kıdemli (L5)** | Senior Process / Materials Engineer | Tesis tasarımı, ölçek büyütme ve tedarikçi malzeme onayı. |
 | **Kurmay (L6)** | Lead / Plant Technical Manager | Üretim hattı verimliliği, HAZOP liderliği ve yatırım planı. |
 | **Başmimar (L7+)** | R&D Director / Principal Scientist | Yeni ürün platformları ve sürdürülebilirlik dönüşümü. |
+
+---
+
+## 6. HAZOP, Koruma Katmanları ve Standartlar
+
+| Belge | Kapsam |
+| :--- | :--- |
+| ASME BPVC VIII | Basınçlı kaplar |
+| API 520/521 | Tahliye cihazları ve sistemleri |
+| IEC 61511 | Proses emniyet enstrümanlı sistemleri |
+| IEC 61882 | HAZOP uygulama kılavuzu |
+| Seveso III / BEKRA | Büyük endüstriyel kazalar |
+
+**HAZOP örneği:** soğutma ceketli ekzotermik reaktörde "soğutma yok" sapması; pompa arızası → sıcaklık artışı → termal kaçak. Önlemler: alarm, bağımsız besleme kesme, uygun tahliye. Emniyet vanası her senaryoda doğru koruma değildir; iki fazlı boşalma ve tepkime hızı ayrıca değerlendirilir.
+
+**LOPA öğretici hesabı:** başlatıcı sıklığı 0,1/yıl, iki bağımsız katmanın PFD değerleri 0,1 ve 0,01 ise sonuç sıklığı 10⁻⁴/yıl. Hedef 10⁻⁵/yıl ise en az 10 kat ek risk azaltma gerekir. Katmanlar bağımsız ve ilgili senaryoda etkili değilse çarpım kullanılamaz.
+
+**Portfolyo:** PFD ve denklikler, ekipman raporu, bir düğümün HAZOP tablosu, senaryo bazlı LOPA, deney tasarımı, ham veri ve kod. Proses güvenliği mesleki belgeleri için AIChE/CCPS ve TÜV programlarının güncel koşulları incelenir.
+
+**Kaynak:** Crowl & Louvar, *Chemical Process Safety*; CCPS, *Layer of Protection Analysis*; Kletz, *What Went Wrong?*.

@@ -1,8 +1,8 @@
-# 🤝 University Courses (UAOS v5.0) Katkı Rehberi
+# 🤝 University Courses (UAOS v5.5) Katkı Rehberi
 
 > *“Eğer daha uzağı görebildiysem, bu benden önceki devlerin omuzlarında durduğum içindir.”* — **Sir Isaac Newton**
 
-Bu proje, akademik bilgi birikimini organize etmeyi, evrensel standartlara kavuşturmayı ve herkesin özgürce erişimine sunmayı amaçlayan **Evrensel Akademik İşletim Sistemi (UAOS v5.0)** deposudur. Katkılarınızla değer kazanır ve büyür! 🌟
+Bu proje, akademik bilgi birikimini organize etmeyi, evrensel standartlara kavuşturmayı ve herkesin özgürce erişimine sunmayı amaçlayan **Evrensel Akademik İşletim Sistemi (UAOS v5.5)** deposudur. Katkılarınızla değer kazanır ve büyür! 🌟
 
 ---
 
@@ -21,8 +21,8 @@ Proje genelinde **rijit standartlaşma** esastır:
 ### 2. 7-Kademeli Standart Protokol (`00-06`)
 Her akademik disiplin aşağıdaki 7 standart kademe dizininden oluşur:
 - **`00_Akademik_Hazirlik_ve_Dil`**: Terminoloji, oryantasyon ve hazırlık dökümanları.
-- **`01_Temel_Bilimler_ve_Seminerler`**: Aksiyomatik prensipler, ilkeler ve temel bilimsel kanunlar.
-- **`02_Alan_Dersleri_ve_Pratik`**: Çekirdek alan dersleri, problem çözümleri ve laboratuvar çalışmaları.
+- **`01_Temel_Bilimler_ve_Giris`**: Aksiyomatik prensipler, ilkeler ve temel bilimsel kanunlar.
+- **`02_Alan_Dersleri`**: Çekirdek alan dersleri, problem çözümleri ve laboratuvar çalışmaları.
 - **`03_Secmeli_ve_Ileri_Uygulama`**: Niş alanlar ve derin uzmanlaşma notları.
 - **`04_Arastirma_ve_Bitirme`**: İleri araştırma monografları (`arastirma_*.md`), özgün projeler ve sentez çalışmaları.
 - **`05_Lisansustu_ve_Akademik_Kariyer`**: Tez hazırlık, literatür taraması ve akademik makale analizleri.
@@ -30,7 +30,7 @@ Her akademik disiplin aşağıdaki 7 standart kademe dizininden oluşur:
 
 ---
 
-## 🚀 UAOS v5.0 Katkı İş Akışı (Workflow)
+## 🚀 UAOS v5.5 Katkı İş Akışı (Workflow)
 
 > *“Paylaşılan bilgi çoğalan tek hazinedir.”* — **Farabi**
 
@@ -38,6 +38,14 @@ Her akademik disiplin aşağıdaki 7 standart kademe dizininden oluşur:
 1. İlgili konteyner, bölüm ve kademe (`00-06`) dizinine gidin.
 2. Kök dizindeki [`templates/COURSE_TEMPLATE.md`](templates/COURSE_TEMPLATE.md) şablonunu temel alın (eski `DERS_SABLONU.md` referanslarını kullanmayın).
 3. Şablondaki UAOS üstbilgi (metadata) alanlarını, göreli bağlantıları, kuramsal temelleri (LaTeX formülleri ve Mermaid diyagramları dahil), pratik kod örneklerini ve kaynakçayı doldurun.
+
+### 1.1 Mevcut Dersleri Derinleştirme
+
+En değerli katkı, ortak şablonlardan üretilmiş dersleri alana özgü içerikle geliştirmektir:
+- Verileri, birimleri ve adımları açık bir çözümlü örnek ekleyin.
+- Kod örneklerini çalıştırın; beklenen çıktıyla karşılaştırın.
+- Kaynakları yazar ve eser adıyla verin; doğrulanmamış özdeyişler eklemeyin.
+- Üstteki gezinme satırını, dosya adını ve tek `#` başlığı koruyun.
 
 ### 2. 🔬 İleri Araştırma Monografı Yazımı (`arastirma_*.md`)
 1. Monografı ilgili disiplinin `04_Arastirma_ve_Bitirme/` kademesi altında `arastirma_<konu_slug>.md` adıyla oluşturun.
@@ -66,7 +74,11 @@ python -m unittest discover -s tests -v
 git status --porcelain
 ```
 
-### 4. 🐛 Hata Düzeltme & Pull Request Standartları
+### 4. Web Sitesi
+
+Site `web/` klasöründedir. Ders değişiklikleri yayın sırasında otomatik yansır; içerik katkısında arayüzü ayrıca değiştirmeniz gerekmez. Arayüz üzerinde çalışmak için [web/README.md](web/README.md) dosyasını okuyun.
+
+### 5. 🐛 Hata Düzeltme & Pull Request Standartları
 - Yazım hataları, kırık bağlantılar veya güncellenmesi gereken konular için **Issue** açabilir veya yeni bir dal (branch) üzerinden **Pull Request** gönderebilirsiniz.
 - Anlamlı ve konvansiyonel commit mesajları kullanın:
   - `fix: meta_muhendislik/yazilim_muhendisligi link duzeltmesi`

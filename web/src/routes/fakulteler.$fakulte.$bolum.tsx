@@ -1,9 +1,10 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, FlaskConical } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, FlaskConical } from "lucide-react";
 import {
   GITHUB_URL, TIERS, getDept, getFaculty, isMonographFile, modulePath,
 } from "@/lib/catalog";
+import { countDone, nextUnfinished, useProgress } from "@/lib/progress";
 import { facultyModulesQuery } from "@/lib/queries";
 import { GithubIcon } from "@/components/site/brand";
 import { DeptImage } from "@/components/site/dept-image";
@@ -51,7 +52,11 @@ function DeptPage() {
   const list = modules?.[dept.slug] ?? [];
   const index = faculty.depts.findIndex((d) => d.slug === dept.slug);
   const siblings = [faculty.depts[index - 1], faculty.depts[index + 1]].filter((d) => d !== undefined);
-  const first = list[0];
+  const paths = list.map((m) => modulePath(faculty.slug, dept.slug, m));
+  const progress = useProgress();
+  const finished = countDone(progress, paths);
+  const resume = finished > 0 ? nextUnfinished(progress, paths) : undefined;
+  const start = resume ?? paths[0];
 
   return (
     <>
@@ -79,13 +84,13 @@ function DeptPage() {
               sertifikasyona.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              {first && (
+              {start && (
                 <Link
                   to="/oku/$"
-                  params={{ _splat: modulePath(faculty.slug, dept.slug, first) }}
+                  params={{ _splat: start }}
                   className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
                 >
-                  Kademe 00'dan başla <ArrowRight className="h-4 w-4" />
+                  {resume ? "Kaldığın yerden devam et" : "Kademe 00'dan başla"} <ArrowRight className="h-4 w-4" />
                 </Link>
               )}
               <Link
@@ -117,8 +122,22 @@ function DeptPage() {
             <p className="eyebrow">Müfredat</p>
             <h2 className="mt-3 font-display text-3xl font-medium sm:text-4xl">Yedi kademe</h2>
           </div>
-          <p className="font-mono text-xs text-muted-foreground">{list.length} modül</p>
+          <p className="font-mono text-xs text-muted-foreground">
+            {finished > 0 ? `${finished}/${list.length} tamamlandı` : `${list.length} modül`}
+          </p>
         </div>
+        {finished > 0 && (
+          <div
+            role="progressbar"
+            aria-label="Bölüm ilerlemesi"
+            aria-valuemin={0}
+            aria-valuemax={list.length}
+            aria-valuenow={finished}
+            className="mt-6 h-1.5 overflow-hidden rounded-full bg-border"
+          >
+            <div className="h-full rounded-full bg-primary transition-all" style={{ width: `${(finished / Math.max(list.length, 1)) * 100}%` }} />
+          </div>
+        )}
 
         <ol className="mt-10 space-y-px overflow-hidden rounded-lg border border-border bg-border">
           {list.map((m, i) => {
@@ -145,7 +164,13 @@ function DeptPage() {
                     </p>
                     <h3 className="mt-2 font-display text-xl font-medium leading-snug group-hover:text-primary">{m[2]}</h3>
                   </div>
-                  <ArrowUpRight className="hidden h-5 w-5 text-muted-foreground transition-colors group-hover:text-primary sm:block" />
+                  {progress.done[paths[i] ?? ""] !== undefined ? (
+                    <span className="hidden items-center gap-1.5 font-mono text-xs text-primary sm:inline-flex">
+                      <Check className="h-4 w-4" /> Tamamlandı
+                    </span>
+                  ) : (
+                    <ArrowUpRight className="hidden h-5 w-5 text-muted-foreground transition-colors group-hover:text-primary sm:block" />
+                  )}
                 </Link>
               </li>
             );

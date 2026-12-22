@@ -59,3 +59,24 @@ Bu modül, **İnşaat Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çe
 - **CBS & Uzaktan Algılama:** `QGIS`, `GDAL`, `PostGIS`, `GRASS GIS`, `SNAP (ESA)`
 - **Yapı & Hidrolik:** `OpenSees`, `HEC-RAS`, `EPANET`, `SWMM`, `SAP2000/ETABS`
 - **BIM & CAD:** `BlenderBIM/IfcOpenShell`, `FreeCAD`, `Revit`, `Civil 3D`
+
+---
+
+## 6. Birim ve Çizim Okuma Atölyesi
+
+Bir projede ilk kontrol **birim tutarlılığıdır**: MPa = N/mm² = 1000 kN/m²; 1 kNm = 10⁶ Nmm. Donatı gösteriminde `4Ø20` dört 20 mm çubuk, `Ø8/15` 15 cm aralıklı 8 mm etriye demektir. C30/37 silindir/küp basınç dayanımını, B420C çeliğin karakteristik akma dayanımını ve süneklik sınıfını belirtir.
+
+| Büyüklük | Elle hesap | Kesit hesabı |
+| :--- | :--- | :--- |
+| Kuvvet | kN | N |
+| Uzunluk | m | mm |
+| Moment | kNm | Nmm |
+| Gerilme | kPa | MPa |
+
+**Çözümlü örnek:** 12 cm kalınlığında, 5×6 m betonarme döşeme için beton birim hacim ağırlığı 25 kN/m³ alınsın. Alan 30 m², hacim 3,6 m³, toplam öz ağırlık 90 kN ve yayılı yük 3,0 kN/m²'dir. Son iki sonuç çarpılarak birbirini doğrular.
+
+**Proje okuma sırası:** genel notlar → temel planı → kalıp planları → kolon aplikasyonu → donatı açılımları → hesap raporu. Her aşamada malzeme sınıfı, kot, paspayı ve zemin kabulleri karşılaştırılır. Plan ile rapordaki kesit boyutu farklıysa hesap geçerli sayılmaz.
+
+**Görev:** Bir kalıp planındaki bir kirişin genişliğini, yüksekliğini, açıklığını, mesnetlerini ve taşıdığı döşemeleri tek sayfalık hesap föyüne aktarın. Her girdinin hangi paftadan geldiğini yazın.
+
+**Kaynak:** Uğur Ersoy & Güney Özcebe, *Betonarme*; TS 500, simgeler ve tanımlar bölümü.

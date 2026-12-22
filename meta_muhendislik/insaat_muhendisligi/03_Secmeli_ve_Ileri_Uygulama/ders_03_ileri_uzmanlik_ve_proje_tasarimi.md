@@ -47,3 +47,29 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **CBS & Uzaktan Algılama:** `QGIS`, `GDAL`, `PostGIS`, `GRASS GIS`, `SNAP (ESA)`
 - **Yapı & Hidrolik:** `OpenSees`, `HEC-RAS`, `EPANET`, `SWMM`, `SAP2000/ETABS`
 - **BIM & CAD:** `BlenderBIM/IfcOpenShell`, `FreeCAD`, `Revit`, `Civil 3D`
+
+---
+
+## 6. Çözümlü Örnek: Eşdeğer Deprem Yükü
+
+Süneklik düzeyi yüksek betonarme çerçeve için R=8, önem katsayısı I=1, SDS=1, SD1=0,35, hâkim periyot T=0,60 s, sismik ağırlık W=20 000 kN alınsın. TBDY 2018 spektrumunda:
+
+$$T_A=0{,}2S_{D1}/S_{DS}=0{,}07\ \text{s},\quad T_B=S_{D1}/S_{DS}=0{,}35\ \text{s}$$
+
+T>TB olduğundan Sae=SD1/T=0,583. Ra=R/I=8 ve taban kesme kuvveti:
+
+$$V_t=W\,S_{ae}/R_a\approx1458\ \text{kN}$$
+
+Alt sınır 0,04 W I SDS=800 kN olduğundan hesap belirleyicidir. Elastik kuvvetin R ile azaltılması, sünek detaylandırma yapılacağı varsayımına dayanır; bir hesap seçeneği değil **tasarım taahhüdüdür**.
+
+```mermaid
+flowchart LR
+ A["Tehlike ve zemin"] --> B["Spektrum"]
+ B --> C["R ve I ile azaltma"]
+ C --> D["Kat kuvvetleri ve ötelemeler"]
+ D --> E["Kapasite tasarımı ve detay"]
+```
+
+**Proje:** aynı 5 katlı çerçeveyi eşdeğer deprem yükü ve mod birleştirme ile çözün. Taban kesme, kat ötelemesi ve düzensizlikleri karşılaştırın. Teslim: kabuller, elle sağlama, model, yönetmelik kontrolleri, bir düğümün detayı.
+
+**Kaynak:** Anil K. Chopra, *Dynamics of Structures*; TBDY 2018; Paulay & Priestley, *Seismic Design of Reinforced Concrete and Masonry Buildings*.

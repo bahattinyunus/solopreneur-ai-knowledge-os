@@ -59,3 +59,26 @@ Bu modül, **Mekatronik Mühendisliği** (Mekatronik, Robotik, Sensör Füzyonu 
 - **CAD & Teknik Resim:** `FreeCAD`, `SolidWorks`, `Siemens NX`, `Fusion 360`
 - **FEA & CFD:** `OpenFOAM`, `CalculiX`, `Code_Aster`, `ANSYS`, `ParaView`
 - **Hesap & Test:** `Python (NumPy/SciPy)`, `MATLAB`, `Arduino/DAQ`, `Gmsh`
+
+---
+
+## 6. Tezgâh Hazırlığı ve Ölçüm Çözünürlüğü
+
+Mekatronik sistemlerde rad/s ve dev/dk, 3,3 V ve 5 V, bit ve volt aynı anda kullanılır. Bu dönüşümleri ilk deneyden önce netleştirin.
+
+$$\omega=n\,2\pi/60,\qquad P_{mekanik}=\tau\omega$$
+
+3000 dev/dk ve 0,5 Nm üreten motor yaklaşık 157 W mekanik güç verir. 12 bit ADC, 3,3 V aralığında 3,3/4096=0,806 mV'lik basamaklar üretir. 1024 darbe/devir kodlayıcı dört kat sayımla 4096 sayım/devir, yaklaşık 0,088° çözünürlük sağlar.
+
+| Donanım | İlk uygulama |
+| :--- | :--- |
+| STM32 Nucleo / Arduino / ESP32 | Sabit periyotlu ölçüm |
+| Kodlayıcılı DC motor + H köprüsü | Hız ve yön kontrolü |
+| Multimetre ve lojik analizör | Gerilim, zamanlama ve haberleşme |
+| Akım sınırlamalı kaynak | Güvenli ilk devreye alma |
+
+**Güvenlik:** motor sabitlenir, mil boşta denenir; sürücü akım sınırı kalkış ve sıkışma akımını dikkate alır. Mikrodenetleyici pinine motor doğrudan bağlanmaz. Datasheet'teki mutlak azami değer, normal çalışma değeri değildir.
+
+**Görev:** veri sayfasından nominal gerilim, boşta hız, stall akımı ve encoder çözünürlüğünü çıkarın; motor–sürücü–besleme seçim tablosu oluşturun.
+
+**Kaynak:** W. Bolton, *Mechatronics*; Alciatore & Histand, *Introduction to Mechatronics and Measurement Systems*.

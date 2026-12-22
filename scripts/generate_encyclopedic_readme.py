@@ -126,7 +126,7 @@ def generate_encyclopedic_readme():
 
 ## 📦 AÇIK AKADEMİK VERİ & GÖRSEL KORPUSU (`datasets/` & `assets/`)
 
-UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik kayıt (`{corpus_mb} MB`)** ve **`{visual_images:,}` doğrulanmış görsel (`{visual_mb} MB`)** ile zenginleştirilmiştir. Tüm veriler web portalında **`/corpus`** rotası altında etkileşimli olarak aranabilir ve bölüm sayfalarında canlı bağlam olarak sunulur.
+UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik kayıt (`{corpus_mb} MB`)** ve **`{visual_images:,}` doğrulanmış görsel (`{visual_mb} MB`)** ile zenginleştirilmiştir. Veri setleri `datasets/`, görseller `assets/` altında erişilebilir.
 
 ### Yapılandırılmış Müfredat & Araştırma Veri Setleri
 
@@ -157,12 +157,12 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 # 🌌 UNIVERSITY COURSES (UC)
 ### *Evrensel Akademik İşletim Sistemi & Solopreneur Bilgi Mimarisi* 🌐🧬🏗️
 
-🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Astro Starlight Portalı](https://bahattinyunus.github.io/university-courses/) ([Yedek Giriş](./docs/index.html))
+🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/university-courses/) ([Yedek Giriş](./docs/index.html))
 
-[![Canlı Portal](https://img.shields.io/badge/CANLI_PORTAL-Astro_Starlight-12b8c4?style=for-the-badge&logo=astro&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
 [![Versiyon](https://img.shields.io/badge/%C3%87EK%C4%B0RDEK-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
 [![Mimar](https://img.shields.io/badge/M%C4%B0MAR-Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/arch-yunus)
-[![Repo](https://img.shields.io/badge/REPO-university--courses-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/university-courses)
+[![Repo](https://img.shields.io/badge/REPO-solopreneur--ai--knowledge--os-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os)
 [![Kapsam](https://img.shields.io/badge/KAPSAM-{total_depts}_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Kademeler](https://img.shields.io/badge/KADEMELER-{total_tiers}_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
 [![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-{total_course_modules}_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
@@ -192,6 +192,8 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 > *“Evren her an gözlemimize açıktır; fakat onun dilini ve yazıldığı harfleri öğrenmeden anlaşılamaz. O dil matematiktir.”*  
 > — **Galileo Galilei**
 
+</div>
+
 ---
 
 ## 🧭 HIZLI ERİŞİM HARİTASI (İÇİNDEKİLER)
@@ -204,35 +206,34 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 | 🌟 [Polimat İlkeleri](#-tarihin-büyük-polimatlarinin-zihinsel-ilkeleri) | 6 tarihsel sentez ve düşünce modeli | 🛤️ [Öğrenme Rotaları](#%EF%B8%8F-disiplinlerarasi-polimatik-öğrenme-rotalari) | 6 yüksek kaldıraçlı sentez yolu |
 | 📖 [Evrensel Disiplin Matrisi](#-the-universal-discipline-matrix-{total_depts}-bölüm--{total_tiers}-kademe) | 3 sütunlu açık erişim arşivi | 🔬 [{total_monographs} Master Monograf](#-uaos-ileri-akademik-ve-teknolojik-araştirma-monograflari-{total_monographs}-master-eser) | İleri düzey bilimsel araştırmalar |
 | ⏱️ [Çalışma Metodolojisi](#-sistematik-öğrenme--bilişsel-kaldiraç-metodolojileri) | Deep Work, PKM, Feynman & haftalık ritim | 🗺️ [Yol Haritası & SSS](#%EF%B8%8F-proje-yol-haritasi-roadmap) | Fazlar, atıf (BibTeX) & katkı |
-| 🌐 [Canlı Web Portalı](#-canli-web-portali-astro-starlight) | Astro Starlight, Pagefind & KaTeX | — | — |
+| 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram | — | — |
 
 ---
 
-## 🌐 CANLI WEB PORTALI (ASTRO STARLIGHT)
+## 🌐 CANLI WEB PORTALI
 
 <div align="center">
-  <a href="https://bahattinyunus.github.io/university-courses/">
-    <img src="assets/uaos_portal_hero_v6.png" alt="UAOS v5.5 Canlı Astro Starlight Portalı" width="100%" />
+  <a href="https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/">
+    <img src="assets/uaos_portal_hero_v7.png" alt="UAOS canlı web sitesi" width="100%" />
   </a>
-  <sub><i>Resmi Astro Starlight altyapısı ile yayında: 268+ senkronize akademik sayfa, Pagefind anlık arama ve KaTeX matematik motoru.</i></sub>
+  <sub><i>Tüm fakülteler, bölümler, dersler ve monograflar; tek arayüzde.</i></sub>
 </div>
 
 > [!TIP]
-> **Canlı Akademik Portal:** **[https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)**
-> GitHub Actions (`.github/workflows/deploy-pages.yml`) her `main` güncellemesinde tüm müfredatı otomatik olarak **Astro 7 + Starlight** ile derleyip GitHub Pages üzerinde yayınlar.
+> **Canlı site:** [https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
+> Her `main` gönderiminde GitHub Actions siteyi `web/` klasöründen yeniden kurar. Dersler bu depodaki Markdown dosyalarından hazır HTML sayfaları olarak üretilir.
 
-| Portal Bölümü | Canlı Bağlantı | İçerik Kapsamı |
+| Sayfa | Bağlantı | İçerik |
 | :--- | :--- | :--- |
-| 🏠 **Ana Vitrin & Gözlemevi** | [Portalı Aç →](https://bahattinyunus.github.io/university-courses/) | Etkileşimli başlangıç kartları & genel mimari |
-| ⚙️ **UAOS Mimarisi & 7 Kademe** | [Genel Bakış →](https://bahattinyunus.github.io/university-courses/genel-bakis/) | `00–06` protokolü, canlı istatistikler & CLI |
-| 🏛️ **21 Tematik Fakülte** | [Fakülteler →](https://bahattinyunus.github.io/university-courses/fakulteler/) | Tüm fakülte portalları & bağlı bölümler |
-| 📚 **374 Disiplin Kataloğu** | [Disiplinler →](https://bahattinyunus.github.io/university-courses/disiplinler/) | Tüm akademik disiplinler & amiral işaretleri |
-| 📘 **{total_course_modules} Ders Modülü** | [Modüller →](https://bahattinyunus.github.io/university-courses/moduller/) | KaTeX formüllü & Expressive Code'lu dersler |
-| 🔬 **{total_monographs} Araştırma Monografı** | [Monograflar →](https://bahattinyunus.github.io/university-courses/monograflar/) | 21/21 fakülteden ileri araştırma raporları |
-| 🛤️ **6 Polimatik Rota** | [Rotalar →](https://bahattinyunus.github.io/university-courses/rotalar/) | Fakülteler arası sentez & uzmanlaşma yolları |
-| 🧠 **16 Zihinsel Model & Panteon** | [Modeller →](https://bahattinyunus.github.io/university-courses/zihinsel-modeller/) | Epistemik düşünce araçları & düşünür özdeyişleri |
+| Ana sayfa | [Aç →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) | Manifesto, kademeler, öğrenme rotaları, SSS |
+| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) | 21 fakülte, 374 bölüm ve bölüm içi arama |
+| Monograflar | [Monograflar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/) | Fakültelere göre araştırma raporları |
+| Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
+| Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
 
-*Yerel geliştirme için: `python scripts/sync_starlight_site.py` sonrasında `site/` klasöründe `npm install && npm run dev`.*
+`Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları ve **Tamamlandı** işareti vardır. İlerleme yalnızca kendi cihazınızda saklanır.
+
+Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/README.md`](./web/README.md).
 
 ---
 
@@ -481,9 +482,7 @@ Tek bir fakülteye sıkışmadan, yüksek kaldıraçlı sentez becerisi kazanmak
   <sub><i>Evrensel Disiplin Matrisi: {total_containers} tematik konteyneri ve {total_depts} disiplini tek merkezde birleştiren göksel kütüphane.</i></sub>
 </div>
 
-Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yapılandırılmış 3-sütunlu ızgarada listelenmiştir.
-
-</div>
+Her fakülte başlığına tıklayarak bölümlerini açın. Tam liste [SUMMARY.md](./SUMMARY.md) dosyasında.
 
 """
 
@@ -501,8 +500,8 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
         if not depts:
             continue
 
-        section = f"### {title} ({len(depts)} Alan)\n\n"
-        for q in quotes:
+        section = f"<details>\n<summary><b>{title}</b> · {len(depts)} bölüm</summary>\n<br/>\n\n"
+        for q in quotes[:2]:
             section += f"> *{q}*\n\n"
 
         section += "|   |   |   |\n"
@@ -520,7 +519,7 @@ Tüm akademik ve profesyonel disiplinler açık, doğrudan erişilebilir ve yap�
                 row_cells.append(" ")
             section += f"| {' | '.join(row_cells)} |\n"
 
-        section += "\n---\n\n"
+        section += f"\n[Fakülte ana sayfası →](./{folder}/README.md)\n\n</details>\n\n"
         body += section
 
     footer = f"""## 🔬 UAOS İLERİ AKADEMİK VE TEKNOLOJİK ARAŞTIRMA MONOGRAFLARI ({total_monographs} MASTER ESER)
@@ -537,8 +536,6 @@ Her biri alanın en ileri matematiksel, algoritmik ve kuramsal sınırlarını e
 {monographs_table}
 
 ---
-
-<div align="center">
 
 ## 🧠 SİSTEMATİK ÖĞRENME & BİLİŞSEL KALDIRAÇ METODOLOJİLERİ
 
@@ -586,9 +583,11 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 3:** CI/CD otomatik repo bütünlüğü ve indeks doğrulama test hattı (`.github/workflows/validate.yml`).
 - [x] **Faz 4:** Polimatik zihinsel modeller, düşünürler panteonu ve felsefi aksiyomların mimariye kazandırılması.
 - [x] **Faz 5:** İnteraktif CLI arama ve ağaç görselleştirme motoru (`scripts/search_curriculum.py`) ve {total_monographs} derin akademik araştırma monografı (`assets/curriculum_index.json`).
-- [x] **Faz 6:** Resmi **Astro Starlight** (`site/`) portal mimarisi, Pagefind tam metin arama, KaTeX formül işleme, 21/21 fakülte kapsayan {total_monographs} Master Araştırma Monografı ve otomatik konteyner portalları.
+- [x] **Faz 6:** Tüm fakülteler için monograflar ve fakülte portalları.
 - [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) {full_tier_depts} amiral portal, {total_course_modules} ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
-- [ ] **Faz 8:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
+- [x] **Faz 8:** Yeni site (`web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
+- [ ] **Faz 9:** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; mühendislik öncelikli.
+- [ ] **Faz 10:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 
 {corpus_section}
 ---
@@ -650,7 +649,7 @@ Bu akademik işletim sistemini, müfredat mimarisini veya araştırma monografla
   year         = {{2026}},
   version      = {{5.5.0}},
   publisher    = {{GitHub}},
-  url          = {{https://github.com/bahattinyunus/university-courses}},
+  url          = {{https://github.com/bahattinyunus/solopreneur-ai-knowledge-os}},
   license      = {{MIT}}
 }}
 ```
@@ -664,6 +663,8 @@ Bu kütüphane kolektif aklın ve açık bilimin bir tezahürü olarak büyümek
 
 ## ⚖️ YASAL YÖNETİŞİM VE LİSANS
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Bilgi insanlığın ortak mirasıdır. Detaylar için [LICENSE](./LICENSE) dosyasına göz atabilirsiniz.
+
+<div align="center">
 
 **Mimari ve Tasarım**  
 ### Bahattin Yunus Çetin  

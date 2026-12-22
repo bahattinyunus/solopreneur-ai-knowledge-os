@@ -52,3 +52,21 @@ Bu modül, **İnşaat Mühendisliği** alanında yüksek lisans, doktora veya ba
 - [ ] **Referans ve Niyet Mektubu (SoP):** Belirli bir laboratuvar/danışman hattıyla eşleşen somut araştırma hedefi.
 - [ ] **Dil ve Standart Sınavlar:** Hedef program için güncel yabancı dil ve akademik yeterlilik belgeleri.
 - [ ] **Haftalık Literatür Rutini:** Her hafta en az 1 güncel makalenin yapılandırılmış özet kartının (Zotero/Obsidian) oluşturulması.
+
+---
+
+## 6. Lisansüstü Okuma ve Güvenilirlik Hesabı
+
+Alan dergileri: *Journal of Structural Engineering* (ASCE), *Engineering Structures*, *Earthquake Engineering & Structural Dynamics*, *Géotechnique*, *Cement and Concrete Research*, *Teknik Dergi*. Dergi seçiminde konu uyumu, veri gereksinimi ve yöntem düzeyi önemlidir; yalnızca etki faktörüne göre seçim yapılmaz.
+
+**Kurucu okumalar:** Terzaghi (1943), *Theoretical Soil Mechanics*; Newmark (1959), *A Method of Computation for Structural Dynamics*; Vamvatsikos & Cornell (2002), *Incremental Dynamic Analysis*.
+
+Dayanım R ve yük etkisi S bağımsız normal değişkenlerse:
+
+$$\beta=\frac{\mu_R-\mu_S}{\sqrt{\sigma_R^2+\sigma_S^2}},\qquad P_f=\Phi(-\beta)$$
+
+μR=300, σR=30, μS=180, σS=27 kNm için β≈2,97 ve Pf≈0,00147 bulunur. Bu sonuç dağılım ve bağımsızlık varsayımına duyarlıdır; korelasyon varsa paydada kovaryans terimi gerekir.
+
+**Makaleyi okurken:** önce iddia ve şekiller; sonra veri ve sınır koşulları; ardından doğrulama; son olarak sizin sorunuz. Ham veri ve analiz betikleri olmadan yeniden üretilebilirlik iddiası kurulmaz.
+
+**Kaynak:** Melchers & Beck, *Structural Reliability Analysis and Prediction*; Chopra, *Dynamics of Structures*.

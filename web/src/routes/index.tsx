@@ -7,6 +7,7 @@ import { GITHUB_URL, STATS, TIERS, facultyTotals, formatNumber } from "@/lib/cat
 import { GithubIcon } from "@/components/site/brand";
 import { FacultyIcon } from "@/components/site/faculty-icon";
 import { Orbit } from "@/components/site/orbit";
+import { ContinueReading } from "@/components/site/continue-reading";
 import { Container, SectionHeading } from "@/components/site/page";
 import { useSearch } from "@/components/site/search";
 
@@ -103,6 +104,8 @@ function Index() {
           </dl>
         </Container>
       </section>
+
+      <ContinueReading />
 
       {/* Manifesto */}
       <section className="border-b border-border py-24 sm:py-32">

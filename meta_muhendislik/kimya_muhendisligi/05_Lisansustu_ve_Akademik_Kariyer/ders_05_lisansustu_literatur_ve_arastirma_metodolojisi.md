@@ -52,3 +52,19 @@ Bu modül, **Kimya Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - [ ] **Referans ve Niyet Mektubu (SoP):** Belirli bir laboratuvar/danışman hattıyla eşleşen somut araştırma hedefi.
 - [ ] **Dil ve Standart Sınavlar:** Hedef program için güncel yabancı dil ve akademik yeterlilik belgeleri.
 - [ ] **Haftalık Literatür Rutini:** Her hafta en az 1 güncel makalenin yapılandırılmış özet kartının (Zotero/Obsidian) oluşturulması.
+
+---
+
+## 6. Katalizörde Yayınım–Tepkime ve Lisansüstü Okuma
+
+Alan dergileri: *AIChE Journal*, *Chemical Engineering Science*, *Industrial & Engineering Chemistry Research*, *Computers & Chemical Engineering*, *Journal of Catalysis*. Kurucu okumalar: Thiele (1939), katalitik etkinlik–tanecik boyutu; Danckwerts (1953), alıkonma süresi dağılımı; Peng & Robinson (1976), iki sabitli hal denklemi.
+
+Birinci mertebe tepkime, izotermal küresel tanecik için:
+
+$$\phi=R\sqrt{k/D_e},\qquad\eta=\frac3{\phi^2}(\phi\coth\phi-1)$$
+
+R=2 mm, k=5 s⁻¹, De=2×10⁻⁶ m²/s için φ≈3,162 ve η≈0,652. Yarıçap yarılanırsa φ≈1,581, η≈0,865. Daha küçük tanecik etkinliği artırırken yatak basınç düşüşünü de artırır.
+
+**Makaleyi sorgulama:** karbon denkliği kapanıyor mu? Katalizör uzun süre kararlı mı? Referans aynı koşullarda mı? Model parametreleri güven aralığıyla mı veriliyor? Laboratuvar sonucunun ölçeklenebilirliği tartışılıyor mu?
+
+**Kaynak:** Froment, Bischoff & De Wilde, *Chemical Reactor Analysis and Design*; Deen, *Analysis of Transport Phenomena*.

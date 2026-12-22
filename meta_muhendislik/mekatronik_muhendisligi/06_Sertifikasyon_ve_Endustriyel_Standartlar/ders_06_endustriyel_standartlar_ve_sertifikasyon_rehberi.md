@@ -48,3 +48,24 @@ Bu modül, **Mekatronik Mühendisliği** akademik birikimini küresel ölçekte 
 | **Kıdemli (L5)** | Senior Mechanical / CAE Engineer | Alt sistem tasarımı, FEA/CFD doğrulaması ve tedarikçi teknik onayı. |
 | **Kurmay (L6)** | Lead / Staff Systems Engineer | Ürün platform mimarisi, DfMA stratejisi ve güvenilirlik mühendisliği. |
 | **Başmimar (L7+)** | Chief Mechanical Engineer | Çok disiplinli araç/makine geliştirme liderliği. |
+
+---
+
+## 6. Makine Güvenliği ve Standart Haritası
+
+| Standart | İşlev |
+| :--- | :--- |
+| ISO 12100 | Risk değerlendirme ve risk azaltma |
+| ISO 13849-1 | Güvenlikle ilgili kumanda sistemleri, PL |
+| IEC 62061 | Makine kumandasında işlevsel güvenlik |
+| IEC 61508 | Elektronik/programlanabilir güvenlik sistemlerinin çatı standardı |
+| IEC 60204-1 | Makinelerin elektrik donanımı |
+| IEC 61131-3 | PLC programlama dilleri |
+
+Risk azaltma sırası: doğası gereği güvenli tasarım → koruyucular ve güvenlik işlevleri → kullanıcı bilgisi. Bir uyarı etiketi, tehlikeyi ortadan kaldıran tasarımın yerine geçmez.
+
+**Örnek:** operatör her çevrimde prese erişiyor; kalıcı yaralanma S2, sık maruziyet F2, kaçınma zor P2. Risk grafiği yüksek performans seviyesi gerektirir. Gerçek PL; mimari, bileşen güvenilirliği, teşhis kapsamı ve ortak nedenli arızalar birlikte değerlendirilerek doğrulanır; yalnız röle seçimiyle ilan edilemez.
+
+**Portfolyo:** ISO 12100 risk dosyası; gereksinim–test izlenebilirliği; kontrollü motor prototipi; PLC durum makinesi; belgeli gömülü yazılım. TÜV işlevsel güvenlik eğitimleri ve üretici otomasyon eğitimleri mesleki gelişim yollarıdır; koşullar kurumdan kontrol edilir.
+
+**Kaynak:** ISO 12100, ISO 13849-1; IFA SISTEMA kılavuzları; Smith & Simpson, *The Safety Critical Systems Handbook*.

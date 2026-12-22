@@ -48,3 +48,23 @@ Bu modül, **İnşaat Mühendisliği** akademik birikimini küresel ölçekte ge
 | **Kıdemli (L5)** | Kıdemli Statik / Geoteknik / Çevre Müh. | Onaylı tasarım sorumluluğu, şantiye şefliği ve raporlama. |
 | **Kurmay (L6)** | Proje Müdürü / BIM Direktörü | Çok paydaşlı sözleşme, bütçe ve risk yönetimi. |
 | **Başmimar (L7+)** | Teknik Direktör / Başdanışman | Mega altyapı ve bölgesel sürdürülebilirlik stratejisi. |
+
+---
+
+## 6. Yönetmelik Haritası ve Portfolyo
+
+| Konu | Türkiye | Uluslararası karşılık |
+| :--- | :--- | :--- |
+| Deprem | TBDY 2018 | EN 1998, ASCE 7 |
+| Betonarme | TS 500 | EN 1992, ACI 318 |
+| Çelik | ÇYTHYE | EN 1993, AISC 360 |
+| Beton üretimi | TS EN 206 | EN 206 |
+| BIM bilgi yönetimi | ISO 19650 | ISO 19650 |
+
+**Şantiye kontrolü:** donatı çapı/adedi, etriye aralığı, ankraj ve paspayı dökümden önce kayıt altına alınır; taze beton deneyleri ve dayanım numuneleri döküm numarasına bağlanır. Deney raporu ile pafta arasında izlenebilirlik kurulmalıdır.
+
+**Mesleki yollar:** İMO oda kaydı ve serbest mühendislik belgeleri; ABD için FE/PE Civil (NCEES); uluslararası mesleki tanınırlık için CEng (ICE); proje yönetimi için PMP. Başvuru koşulları güncellenebileceğinden kurumun güncel yönergesi okunur.
+
+**Portfolyo:** elle sağlamalı statik rapor, kendi çizdiğiniz kalıp/donatı paftası, bir geoteknik tasarım, BIM modeli ve çakışma raporu, CPM iş programı, stajdan kalite kayıtları. Sadece yazılım ekran görüntüsü yetkinlik kanıtı değildir.
+
+**Kaynak:** TS 500, TBDY 2018; İMO meslek içi eğitim yayınları; Eurocode için JRC çözümlü örnekleri.
