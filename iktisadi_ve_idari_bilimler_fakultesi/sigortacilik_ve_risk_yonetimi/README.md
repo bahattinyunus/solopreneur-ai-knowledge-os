@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sigorta** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The impact of artificial intelligence along the insurance value chain and on the insurability of risks](https://doi.org/10.1057/s41288-020-00201-7) — Martin Eling, Davide Nuessle, Julian Staubli. *The Geneva Papers on Risk and Insurance Issues and Practice*, 2021 · 372 atıf
+- [A bibliometric review of takaful literature](https://doi.org/10.1016/j.iref.2020.05.013) — Ashraf Ali Khan, Mohammad Kabir Hassan, Andrea Paltrinieri ve 2 diğer. *International Review of Economics & Finance*, 2020 · 262 atıf
+- [Artificial intelligence adoption in the insurance industry: Evidence using the technology–organization–environment framework](https://doi.org/10.1016/j.ribaf.2022.101757) — Somya Gupta, Wafa Ghardallou, Dharen Kumar Pandey ve 1 diğer. *Research in International Business and Finance*, 2022 · 237 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

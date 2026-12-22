@@ -27,6 +27,20 @@ Bu modül, **Sulak Alan Bilimi ve Yönetimi** alanında yüksek lisans, doktora 
 - **Arazi Örneklemesi ve İzleme:** Tranşekt, quadrat, sondaj veya astronomik/okyanografik gözlem.
 - **Sayısal Modelleme:** Fiziksel/ekolojik süreçlerin Python/R üzerinde simülasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sulak alan** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Extensive global wetland loss over the past three centuries](https://doi.org/10.1038/s41586-022-05572-6) — Etienne Fluet‐Chouinard, Benjamin David Stocker, Zhen Zhang ve 18 diğer. *Nature*, 2023 · 1.285 atıf
+2. [Scientists’ warning to humanity on the freshwater biodiversity crisis](https://doi.org/10.1007/s13280-020-01318-8) — James S. Albert, Georgia Destouni, Scott M. Duke‐Sylvester ve 5 diğer. *Ambio*, 2020 · 1.209 atıf
+3. [The land-to-ocean loops of the global carbon cycle](https://doi.org/10.1038/s41586-021-04339-9) — Pierre A. G. Regnier, Laure Resplandy, Raymond G. Najjar ve 1 diğer. *Nature*, 2022 · 873 atıf
+4. [Impact of climate change on wetland ecosystems: A critical review of experimental wetlands](https://doi.org/10.1016/j.jenvman.2021.112160) — Shokoufeh Salimi, Suhad A. A. A. N. Almuktar, Miklas Scholz. *Journal of Environmental Management*, 2021 · 735 atıf
+5. [Constructed wetlands for pollution control](https://doi.org/10.1038/s43017-023-00395-z) — Haiming Wu, Ruigang Wang, Peihao Yan ve 9 diğer. *Nature Reviews Earth & Environment*, 2023 · 625 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

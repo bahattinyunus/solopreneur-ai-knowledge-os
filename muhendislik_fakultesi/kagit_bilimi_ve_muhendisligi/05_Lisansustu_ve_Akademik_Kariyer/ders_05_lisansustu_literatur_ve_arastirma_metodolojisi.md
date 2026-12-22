@@ -27,6 +27,20 @@ Bu modül, **Kağıt Bilimi ve Mühendisliği** alanında yüksek lisans, doktor
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kâğıt makinesi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Rate-limiting mechanisms of water removal during the formation, vacuum dewatering, and wet-pressing of paper webs: A review](https://doi.org/10.15376/biores.15.4.hubbe) — Martin Allen Hubbe, Björn Sjöstrand, Lars S. Nilsson ve 2 diğer. *BioResources*, 2020 · 55 atıf
+2. [Vibration Research on Centrifugal Loop Dryer Machines Used in Plastic Recycling Processes](https://doi.org/10.3390/machines12010029) — Mykola Karpenko, Pavel Ževžikov, Michał Stosiak ve 3 diğer. *Machines*, 2024 · 36 atıf
+3. [RLGBS: Reinforcement Learning-Guided Beam Search for process optimization in a paper machine dryer section](https://doi.org/10.1016/j.compind.2025.104351) — Siyuan Chen, Munevver Elif Asar, Jamal Seyed Yagoobi ve 1 diğer. *Computers in Industry*, 2025 · 10 atıf
+4. [Cost‐Saving Opportunities in the Energy Management of Papermaking Processes](https://doi.org/10.1002/ceat.201900483) — Ján Janošovský, Miroslav Variny, Otto Mierka. *Chemical Engineering & Technology*, 2020 · 10 atıf
+5. [Model-based framework for the evaluation of energy-efficiency measures in multi-cylinder paper drying](https://doi.org/10.1080/07373937.2021.1958338) — Hélène Godin, Peter Radgen. *Drying Technology*, 2021 · 6 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

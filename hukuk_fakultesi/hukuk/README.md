@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hukuk** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A survey on LLM-as-a-judge](https://doi.org/10.1016/j.xinn.2025.101253) — Jiawei Gu, Xuhui Jiang, Zhichao Shi ve 15 diğer. *The Innovation*, 2026 · 2.524 atıf
+- [World Development Report 2021: Data for Better Lives](https://doi.org/10.1596/978-1-4648-1600-0) — World Bank. *World Bank, Washington, DC eBooks*, 2021 · 2.271 atıf
+- [Demystifying the Draft EU Artificial Intelligence Act — Analysing the good, the bad, and the unclear elements of the proposed approach](https://doi.org/10.9785/cri-2021-220402) — Michael Veale, Frederik Zuiderveen Borgesius. *Computer Law Review International*, 2021 · 1.923 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Raylı Sistemler İşletmeciliği** alanında yüksek lisans, dokto
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Metro** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Interrelationships among service quality factors of Metro Rail Transit System: An integrated Bayesian networks and PLS-SEM approach](https://doi.org/10.1016/j.tra.2020.08.014) — Jyoti Mandhani, Jogendra Kumar Nayak, Manoranjan Parida. *Transportation Research Part A: Policy and Practice*, 2020 · 139 atıf
+2. [Nonlinear public transit accessibility effects on housing prices: Heterogeneity across price segments](https://doi.org/10.1016/j.tranpol.2022.01.004) — Tanhua Jin, Long Cheng, Zhicheng Liu ve 3 diğer. *Transport Policy*, 2022 · 74 atıf
+3. [Review of the AC Overhead Wires, the DC Third Rail and the DC Fourth Rail Transit Lines: Issues and Challenges](https://doi.org/10.1109/access.2020.3040018) — Farah Asyikin Abd Rahman, Mohd Zainal Abidin Ab Kadir, Miszaina Osman ve 1 diğer. *IEEE Access*, 2020 · 45 atıf
+4. [Impact of transit stations on house prices across entire price spectrum: A quantile regression approach](https://doi.org/10.1016/j.landusepol.2020.104828) — Shishir Mathur. *Land Use Policy*, 2020 · 37 atıf
+5. [Transit network design problem: a half century of methodological research](https://doi.org/10.1007/s41062-025-02356-5) — Mahmoud Owais. *Innovative Infrastructure Solutions*, 2025 · 26 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

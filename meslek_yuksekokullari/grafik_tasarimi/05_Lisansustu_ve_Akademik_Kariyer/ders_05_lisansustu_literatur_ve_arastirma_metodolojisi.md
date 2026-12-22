@@ -27,6 +27,20 @@ Bu modül, **Grafik Tasarımı** alanında yüksek lisans, doktora veya bağıms
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Grafik tasarım** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Promoting Sustainable Creativity: An Empirical Study on the Application of Mind Mapping Tools in Graphic Design Education](https://doi.org/10.3390/su13105373) — Yenan Dong, Shangshang Zhu, Wenjie Li. *Sustainability*, 2021 · 102 atıf
+2. [Design in Visual Communication](https://doi.org/10.4236/adr.2021.92010) — Mustafa Günay. *Art and Design Review*, 2021 · 94 atıf
+3. [Destroy All Humans: The Dematerialisation of the Designer in an Age of Automation and its Impact on Graphic Design—A Literature Review](https://doi.org/10.1111/jade.12460) — Benjamin Matthews, Barrie Shannon, Mark Roxburgh. *International Journal of Art & Design Education*, 2023 · 83 atıf
+4. [The Impact of Artificial Intelligence on the Graphic Design Industry](https://doi.org/10.7176/ads/104-01) — Bahaa Mustafa. *Arts and design studies*, 2023 · 67 atıf
+5. [Teaching the Designer of Now: A New Basis for Graphic and Communication Design Education](https://doi.org/10.1016/j.sheji.2020.05.002) — Juliette Cezzar. *She ji*, 2020 · 66 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

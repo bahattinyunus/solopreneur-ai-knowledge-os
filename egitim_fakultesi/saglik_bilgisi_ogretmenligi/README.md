@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Health education** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Understanding and Responding to Health Literacy as a Social Determinant of Health](https://doi.org/10.1146/annurev-publhealth-090419-102529) — Don Nutbeam, Jane E. Lloyd. *Annual Review of Public Health*, 2020 · 1.908 atıf
+- [A meta-analysis of self-determination theory-informed intervention studies in the health domain: effects on motivation, health behavior, physical, and psychological health](https://doi.org/10.1080/17437199.2020.1718529) — Nikos Ntoumanis, Johan Y. Y. Ng, Andrew Prestwich ve 7 diğer. *Health Psychology Review*, 2020 · 1.624 atıf
+- [The influence of education on health: an empirical assessment of OECD countries for the period 1995–2015](https://doi.org/10.1186/s13690-020-00402-5) — Viju Raghupathi, Wullianallur Raghupathi. *Archives of Public Health*, 2020 · 1.425 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

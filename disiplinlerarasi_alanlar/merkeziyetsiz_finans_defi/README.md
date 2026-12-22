@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Akıllı sözleşme** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets](https://doi.org/10.20955/r.103.153-74) — Fabian Schär. 2021 · 1.465 atıf
+- [Blockchain smart contracts: Applications, challenges, and future trends](https://doi.org/10.1007/s12083-021-01127-0) — Shafaq Naheed Khan, Faiza Loukil, Chirine Ghedira-Guegan ve 2 diğer. *Peer-to-Peer Networking and Applications*, 2021 · 1.233 atıf
+- [Blockchain for Industry 4.0: A Comprehensive Review](https://doi.org/10.1109/access.2020.2988579) — Umesh Bodkhe, Sudeep Tanwar, Karan Parekh ve 4 diğer. *IEEE Access*, 2020 · 954 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

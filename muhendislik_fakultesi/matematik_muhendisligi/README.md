@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Uygulamalı matematik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators](https://doi.org/10.1038/s42256-021-00302-5) — Lu Lu, Pengzhan Jin, Guofei Pang ve 2 diğer. *Nature Machine Intelligence*, 2021 · 7.595 atıf
+- [Scientific Machine Learning Through Physics–Informed Neural Networks: Where we are and What’s Next](https://doi.org/10.1007/s10915-022-01939-z) — Salvatore Cuomo, Vincenzo Schiano Di Cola, Fabio Giampaolo ve 3 diğer. *Journal of Scientific Computing*, 2022 · 4.420 atıf
+- [Understanding and Mitigating Gradient Flow Pathologies in Physics-Informed Neural Networks](https://doi.org/10.1137/20m1318043) — Sifan Wang, Yujun Teng, Paris G. Perdikaris. *SIAM Journal on Scientific Computing*, 2021 · 3.866 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

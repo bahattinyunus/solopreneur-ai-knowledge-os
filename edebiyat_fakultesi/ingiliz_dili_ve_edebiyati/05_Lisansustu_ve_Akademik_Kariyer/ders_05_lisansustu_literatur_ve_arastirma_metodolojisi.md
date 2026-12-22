@@ -27,6 +27,20 @@ Bu modül, **İngiliz Dili ve Edebiyatı** alanında yüksek lisans, doktora vey
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İngilizce edebiyat** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Challenges and Solutions in Teaching English through Poetry to EFL Students at Hajjah University: A Case Study of William Wordsworth’s Lucy and John Donne’s Death Poems](https://doi.org/10.61508/refl.v27i2.248043) — Akbar Joseph A. Syed, Yazid Meftah Ali Wahas. *rEFLections*, 2020 · 50 atıf
+2. [THE CHALLENGES IN THE TEACHING OF ENGLISH LITERATURE: A SYSTEMATIC REVIEW](https://doi.org/10.33503/journey.v6i1.619) — Nur Syafiqa Mohd Nawi, Nurul Asma' Amani Muhmad Nor. *Journey: Journal of English Language and Pedagogy*, 2023 · 43 atıf
+3. [A Systematic Literature Review on the Use of Grammarly in Improving the Writing Skills of ESL/EFL Students](https://doi.org/10.11594/ijmaber.05.09.10) — Shaina May Llausas, Eddielyne Ruiz, Syndrell Mae Ayucan ve 1 diğer. *International Journal of Multidisciplinary: Applied Business and Education Research*, 2024 · 36 atıf
+4. [The use of artificial intelligence in English language teaching and learning in higher education: a systematic literature review](https://doi.org/10.1080/2331186x.2026.2696619) — Yanping Wang, Zuwati Hasim, Wu Ling ve 1 diğer. *Cogent Education*, 2026 · 20 atıf
+5. [Popular Approaches to the Teaching of English Literature among Students in Selected Malaysian Secondary Schools](https://doi.org/10.18488/journal.23.2020.94.339.348) — Engku Suhaimi Engku Atek, Isyaku Hassan, Mohd Nazri Latiff Azmi ve 2 diğer. *International Journal of English Language and Literature Studies*, 2020 · 19 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

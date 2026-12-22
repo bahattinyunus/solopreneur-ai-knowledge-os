@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Arapça** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Comparative Study of Deep Learning Approaches for Arabic Language Processing](https://doi.org/10.5455/jjee.204-1711016538) — Mahmoud Elshabrawy Mohamed, Khaled Alosman. *Jordan Journal of Electrical Engineering*, 2024 · 1.039 atıf
+- [Comparing the Performance of Deep Denoising Sparse Autoencoder with Other Defense Methods Against Adversarial Attacks for Arabic letters](https://doi.org/10.5455/jjee.204-1687363297) — Mahmoud Elshabrawy Mohamed, Mohamed Bilal. *Jordan Journal of Electrical Engineering*, 2024 · 1.033 atıf
+- [Pembelajaran Keterampilan Menulis (Maharah al-Kitabah) dalam Bahasa Arab](https://doi.org/10.36915/la.v1i2.15) — Munawarah Munawarah, Zulkiflih Zulkiflih. *Loghat Arabi: Jurnal Bahasa Arab dan Pendidikan Bahasa Arab*, 2021 · 356 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

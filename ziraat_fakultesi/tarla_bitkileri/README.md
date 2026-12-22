@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Buğday** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Effects of high temperature stress during anthesis and grain filling periods on photosynthesis, lipids and grain yield in wheat](https://doi.org/10.1186/s12870-020-02479-0) — M. Djanaguiraman, Sruthi Narayanan, Eva Erdayani ve 1 diğer. *BMC Plant Biology*, 2020 · 348 atıf
+- [Assessing the evolution of wheat grain traits during the last 166 years using archived samples](https://doi.org/10.1038/s41598-020-78504-x) — Sinda Ben Mariem, Angie L. Gámez, Luis M. Larraya ve 15 diğer. *Scientific Reports*, 2020 · 211 atıf
+- [The endosperm-specific transcription factor TaNAC019 regulates glutenin and starch accumulation and its elite allele improves wheat grain quality](https://doi.org/10.1093/plcell/koaa040) — Yujiao Gao, Kexin An, Weiwei Guo ve 15 diğer. *The Plant Cell*, 2021 · 207 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

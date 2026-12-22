@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Liderlik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Evolution of leadership theory](https://doi.org/10.1136/leader-2020-000296) — Sihame Benmira, Moyosolu Agboola. *BMJ Leader*, 2021 · 734 atıf
+- [Engaging Leadership: How to Promote Work Engagement?](https://doi.org/10.3389/fpsyg.2021.754556) — Wilmar B. Schaufeli. *Frontiers in Psychology*, 2021 · 562 atıf
+- [Participative Leadership: A Literature Review and Prospects for Future Research](https://doi.org/10.3389/fpsyg.2022.924357) — Qiang Wang, Hong Hou, Zhibin Li. *Frontiers in Psychology*, 2022 · 458 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

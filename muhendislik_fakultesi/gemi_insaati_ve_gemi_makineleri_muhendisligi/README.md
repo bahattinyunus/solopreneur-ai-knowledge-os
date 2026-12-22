@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Gemi inşaatı ve gemi makineleri mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A CFD–FEA two-way coupling method for predicting ship wave loads and hydroelastic responses](https://doi.org/10.1016/j.apor.2021.102919) — Jialong Jiao, Songxing Huang, Shan Wang ve 1 diğer. *Applied Ocean Research*, 2021 · 91 atıf
+- [Effective ship domain – Impact of ship size and speed](https://doi.org/10.1016/j.oceaneng.2020.108423) — Zbigniew Pietrzykowski, Miroslaw Wielgosz. *Ocean Engineering*, 2020 · 79 atıf
+- [An artificial intelligence-aided design (AIAD) of ship hull structures](https://doi.org/10.1016/j.joes.2021.11.003) — Yu Ao, Yunbo Li, Jiaye Gong ve 1 diğer. *Journal of Ocean Engineering and Science*, 2021 · 75 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

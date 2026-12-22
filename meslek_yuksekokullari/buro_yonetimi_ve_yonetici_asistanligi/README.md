@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Office management** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Analisis Lingkungan Kerja Dalam Meningkatkan Produktivitas Kerja Pegawai Kantor Kecamatan Botomuzoi Kabupaten Nias](https://doi.org/10.35794/emba.v10i4.43971) — Darmawan Hulu, Arianto Lahagu, Eliagus Telaumbanua. *JURNAL RISET EKONOMI, MANAJEMEN, BISNIS DAN AKUNTANSI*, 2022 · 165 atıf
+- [Pengaruh Sistem Informasi Sumber Daya Manusia (HRIS) dan Kecerdasan Buatan Terhadap Kinerja Industri Pertahanan](https://doi.org/10.7777/jiemar.v3i6.346) — Novi Manunggal, Imam Teguh Santoso, Sigit Wicaksana. *Journal of Industrial Engineering & Management Research*, 2022 · 32 atıf
+- [Aplikasi Srikandi dalam Meningkatkan Komunikasi Tertulis di Kantor Perwakilan BKKBN Jawa Barat](https://doi.org/10.17509/manajerial.v22i2.57947) — Anastacia Sherren Syah Putri Noor, Fenny Damayanti, Agus Garnida. *Jurnal MANAJERIAL*, 2023 · 17 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

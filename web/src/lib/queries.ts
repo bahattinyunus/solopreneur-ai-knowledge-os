@@ -2,6 +2,7 @@ import { queryOptions } from "@tanstack/react-query";
 import { notFound } from "@tanstack/react-router";
 import { RAW_BASE, loadFacultyModules } from "@/lib/catalog";
 import { loadFacultyAtlas } from "@/lib/atlas";
+import { loadFacultyResearch } from "@/lib/research";
 
 export const facultyModulesQuery = (faculty: string) =>
   queryOptions({
@@ -15,6 +16,14 @@ export const facultyAtlasQuery = (faculty: string) =>
   queryOptions({
     queryKey: ["faculty-atlas", faculty],
     queryFn: () => loadFacultyAtlas(faculty),
+    staleTime: Infinity,
+  });
+
+/** The research digest of every department of one faculty. */
+export const facultyResearchQuery = (faculty: string) =>
+  queryOptions({
+    queryKey: ["faculty-research", faculty],
+    queryFn: () => loadFacultyResearch(faculty),
     staleTime: Infinity,
   });
 

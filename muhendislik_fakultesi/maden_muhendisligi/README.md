@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Maden mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A comprehensive review of deep coalbed methane and recent developments in China](https://doi.org/10.1016/j.coal.2023.104369) — Song Li, Yong Zhou Qin, Dazhen Tang ve 3 diğer. *International Journal of Coal Geology*, 2023 · 455 atıf
+- [Mechanical behaviors of coal measures and ground control technologies for China's deep coal mines – A review](https://doi.org/10.1016/j.jrmge.2022.11.004) — Hongpu Kang, Fuqiang Gao, Gang Xu ve 1 diğer. *Journal of Rock Mechanics and Geotechnical Engineering*, 2022 · 401 atıf
+- [Global methane emissions from coal mining to continue growing even with declining coal production](https://doi.org/10.1016/j.jclepro.2020.120489) — Nazar Kholod, Meredydd Evans, Raymond C. Pilcher ve 4 diğer. *Journal of Cleaner Production*, 2020 · 333 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

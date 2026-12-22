@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Coğrafya** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Third Mission of the university: A systematic literature review on potentials and constraints](https://doi.org/10.1016/j.techfore.2020.120284) — Lorenzo Compagnucci, Francesca Spigarelli. *Technological Forecasting and Social Change*, 2020 · 1.472 atıf
+- [Street view imagery in urban analytics and GIS: A review](https://doi.org/10.1016/j.landurbplan.2021.104217) — Filip Biljecki, Koichi Ito. *Landscape and Urban Planning*, 2021 · 1.215 atıf
+- [Department of economic and social affairs](https://doi.org/10.18356/9789211069280c001) — United Nations Department of Economic and Social Affairs. *Energy statistics pocketbook*, 2025 · 629 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

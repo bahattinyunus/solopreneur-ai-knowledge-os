@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kadastro** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Developing an Urban Resource Cadaster for Circular Economy: A Case of Odense, Denmark](https://doi.org/10.1021/acs.est.9b07749) — Maud Lanau, Gang Liu. *Environmental Science & Technology*, 2020 · 194 atıf
+- [High-Resolution Maps of Material Stocks in Buildings and Infrastructures in Austria and Germany](https://doi.org/10.1021/acs.est.0c05642) — Helmut Haberl, Dominik Wiedenhofer, Franz Schug ve 14 diğer. *Environmental Science & Technology*, 2021 · 180 atıf
+- [A mass appraisal assessment study using machine learning based on multiple regression and random forest](https://doi.org/10.1016/j.landusepol.2020.104889) — Seckin Yilmazer, Sultan Kocaman. *Land Use Policy*, 2020 · 152 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ağ anahtarı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [P4xos: Consensus as a Network Service](https://doi.org/10.1109/tnet.2020.2992106) — Huynh Tu Dang, Pietro Bressana, Han Wang ve 6 diğer. *IEEE/ACM Transactions on Networking*, 2020 · 124 atıf
+- [Optical switching will innovate intra data center networks [Invited Tutorial]](https://doi.org/10.1364/jocn.495006) — Ken-ichi Sato. *Journal of Optical Communications and Networking*, 2023 · 102 atıf
+- [Designing Heavy-Hitter Detection Algorithms for Programmable Switches](https://doi.org/10.1109/tnet.2020.2982739) — Ran Ben Basat, Xiaoqi Chen, Gil Einziger ve 1 diğer. *IEEE/ACM Transactions on Networking*, 2020 · 95 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

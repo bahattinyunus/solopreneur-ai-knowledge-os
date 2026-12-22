@@ -27,6 +27,20 @@ Bu modül, **Müzik** alanında yüksek lisans, doktora veya bağımsız ileri a
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Müzik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Hungry Listening: Resonant Theory for Indigenous Sound Studies](https://doi.org/10.5749/j.ctvzpv6bb) — Dylan Robinson. *University of Minnesota Press eBooks*, 2020 · 897 atıf
+2. [Cognitive and academic benefits of music training with children: A multilevel meta-analysis](https://doi.org/10.3758/s13421-020-01060-2) — Giovanni Sala, Fernand R. Gobet. *Memory & Cognition*, 2020 · 383 atıf
+3. [Playing to the Crowd: Musicians, Audiences, and the Intimate Work of Connection](https://doi.org/10.18574/nyu/9781479896165.001.0001) — Nancy K. Baym. *New York University Press eBooks*, 2020 · 368 atıf
+4. [A Review of the Literature on the Relationship of Music Education to the Development of Socio-Emotional Learning](https://doi.org/10.1177/21582440211068501) — Judit Váradi. *SAGE Open*, 2022 · 325 atıf
+5. [A systematic review of artificial intelligence-based music generation: Scope, applications, and future trends](https://doi.org/10.1016/j.eswa.2022.118190) — Miguel Civit, Javier Civit-Masot, Francisco Cuadrado ve 1 diğer. *Expert Systems with Applications*, 2022 · 319 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

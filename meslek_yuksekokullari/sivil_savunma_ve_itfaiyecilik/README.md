@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İtfaiyeci** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A wearable self-powered fire warning e-textile enabled by aramid nanofibers/MXene/silver nanowires aerogel fiber for fire protection used in firefighting clothing](https://doi.org/10.1016/j.cej.2023.141661) — Hualing He, Yi Qin, Jinru Liu ve 8 diğer. *Chemical Engineering Journal*, 2023 · 211 atıf
+- [Temperature-Arousing Self-Powered Fire Warning E-Textile Based on p–n Segment Coaxial Aerogel Fibers for Active Fire Protection in Firefighting Clothing](https://doi.org/10.1007/s40820-023-01200-8) — Hualing He, Yi Qin, Zhenyu Zhu ve 6 diğer. *Nano-Micro Letters*, 2023 · 157 atıf
+- [Development of a machine-learning approach for identifying the stages of fire development in residential room fires](https://doi.org/10.1016/j.firesaf.2021.103469) — Hongqiang Fang, Siuming Lo, Yunjie Zhang ve 1 diğer. *Fire Safety Journal*, 2021 · 60 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Hititoloji** alanında yüksek lisans, doktora veya bağımsız ile
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hititçe** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Severe multi-year drought coincident with Hittite collapse around 1198–1196 bc](https://doi.org/10.1038/s41586-022-05693-y) — Sturt W. Manning, Cindy Kocik, Brita Lorentzen ve 1 diğer. *Nature*, 2023 · 114 atıf
+2. [Hittite Texts and Greek Religion: Contact, Interaction, and Comparison](https://doi.org/10.1093/oso/9780199593279.001.0001) — Ian Rutherford. 2020 · 105 atıf
+3. [A History of Hittite Literacy: Writing and Reading in Late Bronze-Age Anatolia (1650–1200 BC)](https://doi.org/10.1017/9781108860161) — Theo van den Hout. *Cambridge University Press eBooks*, 2020 · 75 atıf
+4. [Rapid radiation of the inner Indo-European languages: an advanced approach to Indo-European lexicostatistics](https://doi.org/10.1515/ling-2020-0060) — Alexei S. Kassian, Mikhail A. Zhivlov, George Starostin ve 4 diğer. *Linguistics*, 2021 · 73 atıf
+5. [Anatolian Verbal Stem Formation: Luwian, Lycian and Lydian](https://doi.org/10.1163/9789004436299) — David Sasseville. *BRILL eBooks*, 2020 · 65 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

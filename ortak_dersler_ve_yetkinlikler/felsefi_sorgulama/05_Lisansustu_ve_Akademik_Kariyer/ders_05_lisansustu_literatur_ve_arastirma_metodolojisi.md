@@ -27,6 +27,20 @@ Bu modül, **Felsefi Sorgulama** alanında yüksek lisans, doktora veya bağıms
 - **Karar Günlüğü Analizi:** Tahmin edilen ve gerçekleşen sonuçların kalibrasyon kıyası.
 - **Klasik ve Modern Literatür Sentezi:** Felsefi birincil metinlerle güncel bilişsel bilimi eşleştirme.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sokratik yöntem** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Thinking more wisely: using the Socratic method to develop critical thinking skills amongst healthcare students](https://doi.org/10.1186/s12909-023-04134-2) — Yueh‐Ren Ho, Bao-Yu Chen, Chien‐Ming Li. *BMC Medical Education*, 2023 · 274 atıf
+2. [ChatGPT and the frustrated Socrates](https://doi.org/10.1088/1361-6552/acc299) — Bor Gregorcic, Ann-Marie Pendrill. *Physics Education*, 2023 · 190 atıf
+3. [Questioning Techniques and Teachers’ Role in the Classroom](https://doi.org/10.34293/education.v8i4.3260) — Ganesan Shanmugavelu, Khairi Ariffin, Manimaran Vadivelu ve 2 diğer. *Shanlax International Journal of Education*, 2020 · 152 atıf
+4. [Effect of Socratic Reflection Prompts via video-based learning system on elementary school students’ critical thinking skills](https://doi.org/10.1016/j.compedu.2022.104497) — Fu-Hui Hsu, I-Hsiu Lin, Hui‐Chin Yeh ve 1 diğer. *Computers & Education*, 2022 · 149 atıf
+5. [Socratic wisdom in the age of AI: a comparative study of ChatGPT and human tutors in enhancing critical thinking skills](https://doi.org/10.3389/feduc.2025.1528603) — Hoda Fakour, Moslem Imani. *Frontiers in Education*, 2025 · 144 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

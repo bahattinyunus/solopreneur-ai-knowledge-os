@@ -27,6 +27,20 @@ Bu modül, **Ebelik** alanında yüksek lisans, doktora veya bağımsız ileri a
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ebelik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Transforming intrapartum care: Respectful maternity care](https://doi.org/10.1016/j.bpobgyn.2020.02.005) — Meghan A. Bohren, Özge Tunçalp, Suellen Miller. *Best Practice & Research Clinical Obstetrics & Gynaecology*, 2020 · 279 atıf
+2. [Prenatal care redesign: creating flexible maternity care models through virtual care](https://doi.org/10.1016/j.ajog.2020.05.029) — Alex Friedman Peahl, Roger Douglas Smith, Michelle H. Moniz. *American Journal of Obstetrics and Gynecology*, 2020 · 255 atıf
+3. [Systematic Review and Meta-Analysis of the Prevalence of the Maternity Blues in the Postpartum Period](https://doi.org/10.1016/j.jogn.2020.01.001) — Khadije Rezaie Keikhaie, Mohammad Edris Arbabshastan, Hosein Rafiemanesh ve 3 diğer. *Journal of Obstetric, Gynecologic & Neonatal Nursing*, 2020 · 244 atıf
+4. [Pregnancy, Birth and the COVID-19 Pandemic in the United States](https://doi.org/10.1080/01459740.2020.1761804) — Robbie Elizabeth Davis-Floyd, Kim Gutschow, David Asa Schwartz. *Medical Anthropology*, 2020 · 236 atıf
+5. [Global changes in maternity care provision during the COVID-19 pandemic: A systematic review and meta-analysis](https://doi.org/10.1016/j.eclinm.2021.100947) — Rosemary C. Townsend, Basia Chmielewska, Imogen Barratt ve 12 diğer. *EClinicalMedicine*, 2021 · 233 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

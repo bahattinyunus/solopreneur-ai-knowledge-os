@@ -27,6 +27,20 @@ Bu modül, **Özel Eğitim Öğretmenliği** alanında yüksek lisans, doktora v
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Özel eğitim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Promoting inclusion and equity in education: lessons from international experiences](https://doi.org/10.1080/20020317.2020.1729587) — Mel Ainscow. *Nordic Journal of Studies in Educational Policy*, 2020 · 3.821 atıf
+2. [2023 Global Status Report for Buildings and Construction: Beyond foundations - Mainstreaming sustainable solutions to cut emissions from the buildings sector](https://doi.org/10.59117/20.500.11822/45095) — United Nations Environment Programme. *United Nations Environment Programme eBooks*, 2024 · 755 atıf
+3. [Inclusion and equity in education: Making sense of global challenges](https://doi.org/10.1007/s11125-020-09506-w) — Mel Ainscow. *Prospects*, 2020 · 728 atıf
+4. [Differentiation and individualisation in inclusive education: a systematic review and narrative synthesis](https://doi.org/10.1080/13603116.2020.1813450) — Katharina‐Theresa Lindner, Susanne Schwab. *International Journal of Inclusive Education*, 2020 · 700 atıf
+5. [Assistive technology for the inclusion of students with disabilities: a systematic review](https://doi.org/10.1007/s11423-022-10127-7) — José María Fernández‐Batanero, Marta Montenegro Rueda, José Fernández Cerero ve 1 diğer. *Educational Technology Research and Development*, 2022 · 622 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Fars Dili ve Edebiyatı** alanında yüksek lisans, doktora veya ba
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fars edebiyatı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [THE THEORETICAL ORIGIN OF FIRDAUSI'S PHILOSOPHICAL WORLD VIEWS. (ANALYSIS OF PART 1)](https://doi.org/10.37547/supsci-jsru-02-04-06) — Choriyeva Madina Aliyevna. *Journal of Social Research in Uzbekistan*, 2022 · 30 atıf
+2. [THE THEORETICAL ORIGIN OF FIRDAUSI'S PHILOSOPHICAL WORLD VIEWS. (ANALYSIS OF PART 3)](https://doi.org/10.37547/builders-v2-i3-2) — Choriyeva Madina Aliyevna. *Builders of the future*, 2022 · 29 atıf
+3. [SYMBIOSIS OF ARTISTIC TRENDS IN CONTEMPORARY LITERATURE OF THE ARAB COUNTRIES OF THE PERSIAN GULF](https://doi.org/10.37547/philological-crjps-02-09-23) — Shakhlo Irgashbaevna Akhmedova. *CURRENT RESEARCH JOURNAL OF PHILOLOGICAL SCIENCES*, 2021 · 24 atıf
+4. [THE LIFE OF THE AUTHOR OF THE GREAT POEM "SHAHNAMEH"](https://doi.org/10.37547/ajsshr/volume02issue03-02) — Choriyeva Madina Aliyevna. *American Journal Of Social Sciences And Humanity Research*, 2022 · 21 atıf
+5. [STATE OF STUDY OF THE PROBLEM AND THE METHODOLOGICAL BASIS OF THE RESEARCH](https://doi.org/10.37547/tajpslc/volume05issue04-14) — Choriyeva Madina Aliyevna. *The American Journal of Political Science Law and Criminology*, 2023 · 18 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

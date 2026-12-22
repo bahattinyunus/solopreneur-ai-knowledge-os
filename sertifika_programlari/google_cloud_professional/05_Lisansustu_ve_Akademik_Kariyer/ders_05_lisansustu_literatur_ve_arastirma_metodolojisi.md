@@ -27,6 +27,20 @@ Bu modül, **Google Cloud Professional** alanında yüksek lisans, doktora veya 
 - **Arıza Enjeksiyonu ve Kurtarma:** Planlı kesintiyle yedeklilik ve sorun giderme süresini ölçme.
 - **Resmi Sürüm Takibi:** Değişiklik günlükleri (changelog) ve yeni hedef güncellemeleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sanal makine** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Q-learning based dynamic task scheduling for energy-efficient cloud computing](https://doi.org/10.1016/j.future.2020.02.018) — Ding Ding, Xiaocong Fan, Yihuan Zhao ve 3 diğer. *Future Generation Computer Systems*, 2020 · 286 atıf
+2. [Hybridization of meta-heuristic algorithm for load balancing in cloud computing environment](https://doi.org/10.1016/j.jksuci.2020.01.012) — U.K. Jena, Pradipta Kumar Das, Manas Ranjan Kabat. *Journal of King Saud University - Computer and Information Sciences*, 2020 · 267 atıf
+3. [AFED-EF: An Energy-Efficient VM Allocation Algorithm for IoT Applications in a Cloud Data Center](https://doi.org/10.1109/tgcn.2021.3067309) — Zhou Zhou, Mohammad Shojafar, Mamoun Alazab ve 2 diğer. *IEEE Transactions on Green Communications and Networking*, 2021 · 260 atıf
+4. [A Load Balancing Algorithm for the Data Centres to Optimize Cloud Computing Applications](https://doi.org/10.1109/access.2021.3065308) — Dalia Abdulkareem Shafiq, Noor Zaman Jhanjhi, Azween B. Abdullah ve 1 diğer. *IEEE Access*, 2021 · 250 atıf
+5. [OpenStackDP: a scalable network security framework for SDN-based OpenStack cloud infrastructure](https://doi.org/10.1186/s13677-023-00406-w) — Prabhakar Krishnan, Kurunandan Jain, Amjad Yousef Aldweesh ve 2 diğer. *Journal of Cloud Computing Advances Systems and Applications*, 2023 · 218 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

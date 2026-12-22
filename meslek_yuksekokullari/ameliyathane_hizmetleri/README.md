@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ameliyathane** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Emergency surgery during the COVID-19 pandemic: what you need to know for practice](https://doi.org/10.1308/rcsann.2020.0097) — Belinda D de Simone, Elie K. Chouillard, Salomone Di Saverio ve 10 diğer. *Annals of The Royal College of Surgeons of England*, 2020 · 287 atıf
+- [Coronavirus pandemic and colorectal surgery: practical advice based on the Italian experience](https://doi.org/10.1111/codi.15056) — Salomone Di Saverio, Francesco Pata, Gaetano Gallo ve 6 diğer. *Colorectal Disease*, 2020 · 206 atıf
+- [Neuraxial anaesthesia and peripheral nerve blocks during the COVID‐19 pandemic: a literature review and practice recommendations](https://doi.org/10.1111/anae.15105) — Vishal Uppal, Rakesh Vijayashankar Sondekoppam, Ruth Landau ve 3 diğer. *Anaesthesia*, 2020 · 191 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

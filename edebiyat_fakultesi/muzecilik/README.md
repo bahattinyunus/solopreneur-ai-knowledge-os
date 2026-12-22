@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Müzeoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Innovating the cultural heritage museum service model through virtual reality and augmented reality: the effects on the overall visitor experience and satisfaction](https://doi.org/10.1080/1743873x.2020.1850742) — Mariapina Trunfio, Maria Della Lucia, Salvatore Campana ve 1 diğer. *Journal of Heritage Tourism*, 2021 · 460 atıf
+- [Virtual Reality in Museums: Exploring the Experiences of Museum Professionals](https://doi.org/10.3390/app10114031) — Maria Shehade, Theopisti Stylianou-Lambert. *Applied Sciences*, 2020 · 421 atıf
+- [Research on the development strategy of science museums in the context of ICOM's new museum definition](https://doi.org/10.3724/j.issn.1671-4342.20250090) — Min Li. *Modern Science*, 2025 · 373 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

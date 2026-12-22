@@ -27,6 +27,20 @@ Bu modül, **Girişimcilik** alanında yüksek lisans, doktora veya bağımsız 
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Girişimcilik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The art of crafting a systematic literature review in entrepreneurship research](https://doi.org/10.1007/s11365-020-00635-4) — Sascha Kraus, Matthias Breier, Sonia Dasí Rodríguez. *International Entrepreneurship and Management Journal*, 2020 · 2.001 atıf
+2. [Digital Sustainability and Entrepreneurship: How Digital Innovations Are Helping Tackle Climate Change and Sustainable Development](https://doi.org/10.1177/1042258719899425) — Gerard George, Ryan Knowles Merrill, Simon J. D. Schillebeeckx. *Entrepreneurship Theory and Practice*, 2020 · 1.704 atıf
+3. [Startups in times of crisis – A rapid response to the COVID-19 pandemic](https://doi.org/10.1016/j.jbvi.2020.e00169) — Andreas Kuckertz, Leif Brändle, Anja Gaudig ve 5 diğer. *Journal of Business Venturing Insights*, 2020 · 1.668 atıf
+4. [Toward an Entrepreneurial Ecosystem Research Program](https://doi.org/10.1177/1042258721998948) — Bernd Wurth, Erik Stam, Ben Spigel. *Entrepreneurship Theory and Practice*, 2021 · 1.219 atıf
+5. [Entrepreneurship Education through Successful Entrepreneurial Models in Higher Education Institutions](https://doi.org/10.3390/su12031267) — Gabriela Boldureanu, Alina Măriuca Ionescu, Ana‐Maria Bercu ve 2 diğer. *Sustainability*, 2020 · 1.111 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

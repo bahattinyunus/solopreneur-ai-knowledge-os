@@ -27,6 +27,20 @@ Bu modül, **Un ve Unlu Mamuller Teknolojisi** alanında yüksek lisans, doktora
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ekmek** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Interactions between Phenolic Acids, Proteins, and Carbohydrates—Influence on Dough and Bread Properties](https://doi.org/10.3390/foods10112798) — Simone Schefer, Marie Oest, Sascha Rohn. *Foods*, 2021 · 187 atıf
+2. [Sustainable plant-based ingredients as wheat flour substitutes in bread making](https://doi.org/10.1038/s41538-022-00163-1) — Yaqin Wang, Ching Jian. *npj Science of Food*, 2022 · 169 atıf
+3. [Effect of wheat grain protein composition on end-use quality](https://doi.org/10.1007/s13197-019-04222-6) — Ambika Sharma, Sheenu Garg, Imran Ataurrahman Sheikh ve 2 diğer. *Journal of Food Science and Technology*, 2020 · 131 atıf
+4. [Techniques and technologies for the breadmaking process with unrefined wheat flours](https://doi.org/10.1016/j.tifs.2020.02.034) — Ottavia Parenti, Lorenzo Guerrini, Bruno Zanoni. *Trends in Food Science & Technology*, 2020 · 128 atıf
+5. [Physicochemical Properties and Consumer Acceptance of Bread Enriched with Alternative Proteins](https://doi.org/10.3390/foods9070933) — Purificación García‐Segovia, Marta Igual, Javier Martínez-Monzó. *Foods*, 2020 · 117 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

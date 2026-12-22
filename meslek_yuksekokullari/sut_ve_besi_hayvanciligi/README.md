@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Süt çiftliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A review on dairy cattle farming: Is precision livestock farming the compromise for an environmental, economic and social sustainable production?](https://doi.org/10.1016/j.jclepro.2020.121409) — Daniela Lovarelli, Jacopo Bacenetti, Marcella Guarino. *Journal of Cleaner Production*, 2020 · 444 atıf
+- [Review: Precision livestock farming, automats and new technologies: possible applications in extensive dairy sheep farming](https://doi.org/10.1016/j.animal.2020.100143) — Michael Odintsov Vaintrub, Harel Levit, Matteo Chincarini ve 3 diğer. *animal*, 2020 · 258 atıf
+- [Keeping Dairy Cows for Longer: A Critical Literature Review on Dairy Cow Longevity in High Milk-Producing Countries](https://doi.org/10.3390/ani11030808) — Gabriel Machado Dallago, Kevin M. Wade, R.I. Cue ve 4 diğer. *Animals*, 2021 · 237 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

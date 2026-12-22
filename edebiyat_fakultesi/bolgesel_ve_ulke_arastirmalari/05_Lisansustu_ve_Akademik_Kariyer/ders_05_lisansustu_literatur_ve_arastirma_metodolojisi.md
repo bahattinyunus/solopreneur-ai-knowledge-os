@@ -27,6 +27,20 @@ Bu modül, **Bölgesel ve Ülke Araştırmaları** alanında yüksek lisans, dok
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Alan çalışmaları** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [‘Left behind places’: a geographical etymology](https://doi.org/10.1080/00343404.2023.2167972) — Andy Pike, Vincent Béal, Nicolas Cauchi-Duval ve 10 diğer. *Regional Studies*, 2023 · 442 atıf
+2. [Towards an entrepreneurial ecosystem typology for regional economic development: the role of creative class and entrepreneurship](https://doi.org/10.1080/00343404.2020.1854711) — David Bruce Audretsch, Maksim Belitski. *Regional Studies*, 2021 · 392 atıf
+3. [Complementary interregional linkages and Smart Specialisation: an empirical study on European regions](https://doi.org/10.1080/00343404.2020.1861240) — Pierre‐Alexandre Balland, Ron A. Boschma. *Regional Studies*, 2021 · 352 atıf
+4. [Regional economic resilience in China: measurement and determinants](https://doi.org/10.1080/00343404.2021.1872779) — Zanxin Wang, Wei Wei. *Regional Studies*, 2021 · 218 atıf
+5. [Regional worlds: from related variety in regional diversification to strategic coupling in global production networks](https://doi.org/10.1080/00343404.2020.1857719) — Henry Wai‐chung Yeung. *Regional Studies*, 2020 · 212 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

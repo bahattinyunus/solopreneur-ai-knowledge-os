@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İlahiyat** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Digital Religion: Understanding Religious Practice in Digital Media](https://doi.org/10.4324/9780429295683) — Heidi A. Campbell, Ruth Tsuria. *Routledge eBooks*, 2021 · 802 atıf
+- [Digital Islam and Muslim Millennials: How Social Media Influencers Reimagine Religious Authority and Islamic Practices](https://doi.org/10.3390/rel13040335) — Bouziane Zaid, Jana Fedtke, Donghee Shin ve 2 diğer. *Religions*, 2022 · 614 atıf
+- [Trine Anker: Analyse i praksis - En håndbok for masterstudenter](https://doi.org/10.48626/tpt.v37i2.5340) — Tone Stangeland Kaufman. *Tidsskrift for Praktisk Teologi*, 2020 · 454 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

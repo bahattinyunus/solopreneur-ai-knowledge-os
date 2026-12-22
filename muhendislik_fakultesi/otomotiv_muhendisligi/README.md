@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Otomotiv mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [New roads and challenges for fuel cells in heavy-duty transportation](https://doi.org/10.1038/s41560-021-00775-z) — David A. Cullen, Kenneth Charles Neyerlin, Rajesh Ahluwalia ve 6 diğer. *Nature Energy*, 2021 · 1.486 atıf
+- [Advanced lightweight materials for Automobiles: A review](https://doi.org/10.1016/j.matdes.2022.110994) — Wen Zhang, Jun Rui Xu. *Materials & Design*, 2022 · 1.407 atıf
+- [Development and applications of aluminum alloys for aerospace industry](https://doi.org/10.1016/j.jmrt.2023.09.274) — Shuangshuang Li, Xin Yan Yue, Q. Li ve 8 diğer. *Journal of Materials Research and Technology*, 2023 · 1.255 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

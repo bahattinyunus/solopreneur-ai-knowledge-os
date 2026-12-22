@@ -27,6 +27,20 @@ Bu modül, **Dilbilim** alanında yüksek lisans, doktora veya bağımsız ileri
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Dilbilim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Extended Conceptual Metaphor Theory](https://doi.org/10.1017/9781108859127) — Zoltán Kövecses. *Cambridge University Press eBooks*, 2020 · 1.015 atıf
+2. [Foundations of Bilingual Education and Bilingualism](https://doi.org/10.21832/baker9899) — Colin Baker, Wayne E. Wright. *Multilingual Matters eBooks*, 2021 · 1.006 atıf
+3. [Pedagogical Translanguaging](https://doi.org/10.1017/9781009029384) — Jasone Cenoz, Durk Gorter. *Cambridge University Press eBooks*, 2021 · 991 atıf
+4. [How to Do Critical Discourse Analysis: A Multimodal Introduction](https://doi.org/10.4135/9781036212933) — David Machín, Andrea Mayr. *Sage eBooks*, 2023 · 837 atıf
+5. [Not a First Language but One Repertoire: Translanguaging as a Decolonizing Project](https://doi.org/10.1177/00336882221092841) — Li Wei, Ofelia García. *RELC Journal*, 2022 · 751 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

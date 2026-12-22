@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İlaç endüstrisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Natural products in drug discovery: advances and opportunities](https://doi.org/10.1038/s41573-020-00114-z) — Atanas G. Atanasov, Sergey B. Zotchev, Verena Maria Dirsch ve 71 diğer. *Nature Reviews Drug Discovery*, 2021 · 7.042 atıf
+- [Artificial Intelligence in Pharmaceutical Technology and Drug Delivery Design](https://doi.org/10.3390/pharmaceutics15071916) — Lalitkumar K. Vora, Amol Dilip Gholap, Keshava L. Jetha ve 3 diğer. *Pharmaceutics*, 2023 · 1.577 atıf
+- [Artificial Intelligence (AI) Applications in Drug Discovery and Drug Delivery: Revolutionizing Personalized Medicine](https://doi.org/10.3390/pharmaceutics16101328) — Dolores R. Serrano, Francis C. Luciano, Brayan J. Anaya ve 12 diğer. *Pharmaceutics*, 2024 · 820 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

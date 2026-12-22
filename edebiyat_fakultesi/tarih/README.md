@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tarih** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Climate of History in a Planetary Age](https://doi.org/10.7208/chicago/9780226733050.001.0001) — Dipesh Chakrabarty. *University of Chicago Press eBooks*, 2020 · 1.066 atıf
+- [TROPICAL MEDICINE AND INTERNATIONAL HEALTH](https://doi.org/10.1111/tmi.13602) — —. *Tropical Medicine & International Health*, 2022 · 546 atıf
+- [History in a Crisis — Lessons for Covid-19](https://doi.org/10.1056/nejmp2004361) — David Shumway Jones. *New England Journal of Medicine*, 2020 · 450 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

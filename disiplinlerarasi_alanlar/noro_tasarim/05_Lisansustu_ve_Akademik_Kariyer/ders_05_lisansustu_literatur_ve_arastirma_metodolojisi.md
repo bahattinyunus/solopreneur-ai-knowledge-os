@@ -27,6 +27,20 @@ Bu modül, **Nöro-Tasarım** alanında yüksek lisans, doktora veya bağımsız
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Göz takibi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Best practices in eye tracking research](https://doi.org/10.1016/j.ijpsycho.2020.05.010) — Benjamin T. Carter, Steven G. Luke. *International Journal of Psychophysiology*, 2020 · 911 atıf
+2. [The Impact of Online Reviews on Consumers’ Purchasing Decisions: Evidence From an Eye-Tracking Study](https://doi.org/10.3389/fpsyg.2022.865702) — Tao Chen, Premaratne Samaranayake, XiongYing Cen ve 2 diğer. *Frontiers in Psychology*, 2022 · 638 atıf
+3. [Review of Eye Tracking Metrics Involved in Emotional and Cognitive Processes](https://doi.org/10.1109/rbme.2021.3066072) — Vasileios Skaramagkas, Giorgos A. Giannakakis, Emmanouil Ktistakis ve 7 diğer. *IEEE Reviews in Biomedical Engineering*, 2021 · 580 atıf
+4. [LaSOT: A High-quality Large-scale Single Object Tracking Benchmark](https://doi.org/10.1007/s11263-020-01387-y) — Heng Fan, Hexin Bai, Liting Lin ve 11 diğer. *International Journal of Computer Vision*, 2020 · 504 atıf
+5. [Deep Learning for Visual Tracking: A Comprehensive Survey](https://doi.org/10.1109/tits.2020.3046478) — Seyed Mojtaba Marvasti-Zadeh, Li Cheng, Hossein Ghanei-Yakhdan ve 1 diğer. *IEEE Transactions on Intelligent Transportation Systems*, 2021 · 484 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

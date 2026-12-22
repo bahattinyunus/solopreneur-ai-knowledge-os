@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Dil ve konuşma patolojisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Can Dynamic Assessment Identify Language Disorder in Multilingual Children? Clinical Applications From a Systematic Review](https://doi.org/10.1044/2021_lshss-21-00094) — Emily Frances Hunt, Charn Nang, Suzanne Meldrum ve 1 diğer. *Language, Speech, and Hearing Services in Schools*, 2022 · 92 atıf
+- [AI-based automated speech therapy tools for persons with speech sound disorder: a systematic literature review](https://doi.org/10.1080/2050571x.2024.2359274) — Chinmoy Deka, Abhishek Shrivastava, Ajish K. Abraham ve 2 diğer. *Speech, Language and Hearing*, 2024 · 84 atıf
+- [Consensus Guidelines for the Assessments of Individuals Who Stutter Across the Lifespan](https://doi.org/10.1044/2021_ajslp-21-00107) — Shelley B. Brundage, Nan Bernstein Ratner, Michael P. Boyle ve 9 diğer. *American Journal of Speech-Language Pathology*, 2021 · 81 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

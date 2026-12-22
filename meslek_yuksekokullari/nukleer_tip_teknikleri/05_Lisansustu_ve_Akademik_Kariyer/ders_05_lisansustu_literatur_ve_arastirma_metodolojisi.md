@@ -27,6 +27,20 @@ Bu modül, **Nükleer Tıp Teknikleri** alanında yüksek lisans, doktora veya b
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Nükleer tıp** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping](https://doi.org/10.1148/radiol.2020191145) — Alex Zwanenburg, Martin Vallières, Mahmoud A. Abdalah ve 60 diğer. *Radiology*, 2020 · 4.953 atıf
+2. [2024 ESC Guidelines for the management of chronic coronary syndromes](https://doi.org/10.1093/eurheartj/ehae177) — Christiaan J. Vrints, Felicita Andreotti, Konstantinos C. Koskinas ve 97 diğer. *European Heart Journal*, 2024 · 4.449 atıf
+3. [COVID-Net: a tailored deep convolutional neural network design for detection of COVID-19 cases from chest X-ray images](https://doi.org/10.1038/s41598-020-76550-z) — Linda Wang, Zhong Qiu Lin, Alexander M. Wong. *Scientific Reports*, 2020 · 3.664 atıf
+4. [Lutetium-177–PSMA-617 for Metastatic Castration-Resistant Prostate Cancer](https://doi.org/10.1056/nejmoa2107322) — Oliver A. Sartor, Johann Sebastian De Bono, Kim N. Chi ve 17 diğer. *New England Journal of Medicine*, 2021 · 3.400 atıf
+5. [Automated detection of COVID-19 cases using deep neural networks with X-ray images](https://doi.org/10.1016/j.compbiomed.2020.103792) — Tulin Kilicaslan Ozturk, Muhammed Talo, Eylul Azra Yildirim ve 3 diğer. *Computers in Biology and Medicine*, 2020 · 2.869 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

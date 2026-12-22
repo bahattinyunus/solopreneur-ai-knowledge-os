@@ -27,6 +27,20 @@ Bu modül, **Sanat Yönetimi** alanında yüksek lisans, doktora veya bağımsı
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Arts administration** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [From Artist to Manager—Working Conditions, Career Satisfaction, and Professional Identity among Graduated Arts Management Students](https://doi.org/10.1080/10632921.2020.1746717) — Beate Elstad, Dag Jansson. *The Journal of Arts Management Law and Society*, 2020 · 33 atıf
+2. [Conceptualising arts entrepreneurship education: bridging the arts and entrepreneurship within higher education settings](https://doi.org/10.1007/s41959-024-00111-y) — Hannah Y. H. Wong, Cecilia Ka Yuk Chan. *Entrepreneurship Education*, 2024 · 23 atıf
+3. [School culture change through the arts: a case study of the turnaround arts program](https://doi.org/10.1080/10632913.2021.2023059) — Ryan D. Shaw, Cara Faith Bernard. *Arts Education Policy Review*, 2022 · 13 atıf
+4. [Improving arts access through multisector collaborations](https://doi.org/10.1080/10632913.2023.2212187) — Daniel H. Bowen, Brian Kisida. *Arts Education Policy Review*, 2023 · 10 atıf
+5. [Generating societal impact from collaborations between universities and arts and culture organisations (ACOs): Evidence from a survey of arts and culture professionals in the UK](https://doi.org/10.1016/j.technovation.2024.103158) — Federica Rossi, Ning Baines, Evelyn Wilson. *Technovation*, 2024 · 9 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

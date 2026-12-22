@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ArastirmaRouteImport } from './routes/arastirma'
 import { Route as AtlasRouteImport } from './routes/atlas'
 import { Route as BolumlerRouteImport } from './routes/bolumler'
 import { Route as MasamRouteImport } from './routes/masam'
@@ -25,6 +26,11 @@ import { Route as FakultelerFakulteBolumRouteImport } from './routes/fakulteler.
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArastirmaRoute = ArastirmaRouteImport.update({
+  id: '/arastirma',
+  path: '/arastirma',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AtlasRoute = AtlasRouteImport.update({
@@ -85,6 +91,7 @@ const FakultelerFakulteBolumRoute = FakultelerFakulteBolumRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/arastirma': typeof ArastirmaRoute
   '/atlas': typeof AtlasRoute
   '/bolumler': typeof BolumlerRoute
   '/masam': typeof MasamRoute
@@ -99,6 +106,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/arastirma': typeof ArastirmaRoute
   '/atlas': typeof AtlasRoute
   '/bolumler': typeof BolumlerRoute
   '/masam': typeof MasamRoute
@@ -114,6 +122,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/arastirma': typeof ArastirmaRoute
   '/atlas': typeof AtlasRoute
   '/bolumler': typeof BolumlerRoute
   '/masam': typeof MasamRoute
@@ -130,6 +139,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/arastirma'
     | '/atlas'
     | '/bolumler'
     | '/masam'
@@ -144,6 +154,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/arastirma'
     | '/atlas'
     | '/bolumler'
     | '/masam'
@@ -158,6 +169,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/arastirma'
     | '/atlas'
     | '/bolumler'
     | '/masam'
@@ -173,6 +185,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ArastirmaRoute: typeof ArastirmaRoute
   AtlasRoute: typeof AtlasRoute
   BolumlerRoute: typeof BolumlerRoute
   MasamRoute: typeof MasamRoute
@@ -193,6 +206,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arastirma': {
+      id: '/arastirma'
+      path: '/arastirma'
+      fullPath: '/arastirma'
+      preLoaderRoute: typeof ArastirmaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/atlas': {
@@ -277,6 +297,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ArastirmaRoute: ArastirmaRoute,
   AtlasRoute: AtlasRoute,
   BolumlerRoute: BolumlerRoute,
   MasamRoute: MasamRoute,

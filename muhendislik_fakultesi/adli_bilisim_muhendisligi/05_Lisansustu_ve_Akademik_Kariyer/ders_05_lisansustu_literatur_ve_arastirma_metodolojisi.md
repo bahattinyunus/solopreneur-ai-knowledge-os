@@ -27,6 +27,20 @@ Bu modül, **Adli Bilişim Mühendisliği** alanında yüksek lisans, doktora ve
 - **Ablasyon ve Duyarlılık Analizi:** Mimari bileşenlerin tek tek çıkarılmasıyla başarım katkısının nicel ayrıştırılması.
 - **Biçimsel Doğrulama ve Model Kontrolü:** TLA+, Alloy veya statik analizle kritik durum makinesi değişmezlerinin sınanması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Adli bilişim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Survey on the Internet of Things (IoT) Forensics: Challenges, Approaches, and Open Issues](https://doi.org/10.1109/comst.2019.2962586) — Maria Stoyanova, Yannis Nikoloudakis, Spyros Panagiotakis ve 2 diğer. *IEEE Communications Surveys & Tutorials*, 2020 · 1.068 atıf
+2. [Digital Transformation and Cybersecurity Challenges for Businesses Resilience: Issues and Recommendations](https://doi.org/10.3390/s23156666) — Saqib Saeed, Salha A. Altamimi, Norah A. Alkayyal ve 2 diğer. *Sensors*, 2023 · 770 atıf
+3. [Internet of Things: Evolution, Concerns and Security Challenges](https://doi.org/10.3390/s21051809) — Parushi Malhotra, Yashwant Prasad Singh, Pooja Anand ve 3 diğer. *Sensors*, 2021 · 363 atıf
+4. [A comprehensive analysis of the role of artificial intelligence and machine learning in modern digital forensics and incident response](https://doi.org/10.1016/j.fsidi.2023.301675) — Dipo Dunsin, Mohamed Chahine Ghanem, Karim Ouazzane ve 1 diğer. *Forensic Science International: Digital Investigation*, 2024 · 357 atıf
+5. [A review of digital twins and their application in cybersecurity based on artificial intelligence](https://doi.org/10.1007/s10462-024-10805-3) — Mohammadhossein Homaei, Óscar Mogollón Gutiérrez, José Carlos Sancho Núñez ve 2 diğer. *Artificial Intelligence Review*, 2024 · 274 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

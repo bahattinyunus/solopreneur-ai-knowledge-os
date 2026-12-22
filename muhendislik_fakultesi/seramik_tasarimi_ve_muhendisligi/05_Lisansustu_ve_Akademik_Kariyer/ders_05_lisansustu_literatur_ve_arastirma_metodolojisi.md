@@ -27,6 +27,20 @@ Bu modül, **Seramik Tasarımı ve Mühendisliği** alanında yüksek lisans, do
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Seramik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [High-entropy ceramics](https://doi.org/10.1038/s41578-019-0170-8) — Corey Oses, Cormac Toher, Stefano Curtarolo. *Nature Reviews Materials*, 2020 · 2.299 atıf
+2. [Design of robust superhydrophobic surfaces](https://doi.org/10.1038/s41586-020-2331-8) — Dehui Wang, Qiangqiang Sun, Matti J. Hokkanen ve 12 diğer. *Nature*, 2020 · 2.211 atıf
+3. [Anomalous absorption of electromagnetic waves by 2D transition metal carbonitride Ti 3 CNT x (MXene)](https://doi.org/10.1126/science.aba7977) — Aamir Iqbal, Faisal Shahzad, Kanit Hantanasirisakul ve 7 diğer. *Science*, 2020 · 1.580 atıf
+4. [Direct Ink Writing: A 3D Printing Technology for Diverse Materials](https://doi.org/10.1002/adma.202108855) — M. A. S. R. Saadi, Alianna Maguire, Neethu T. Pottackal ve 5 diğer. *Advanced Materials*, 2022 · 1.559 atıf
+5. [Development and applications of aluminum alloys for aerospace industry](https://doi.org/10.1016/j.jmrt.2023.09.274) — Shuangshuang Li, Xin Yan Yue, Q. Li ve 8 diğer. *Journal of Materials Research and Technology*, 2023 · 1.255 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

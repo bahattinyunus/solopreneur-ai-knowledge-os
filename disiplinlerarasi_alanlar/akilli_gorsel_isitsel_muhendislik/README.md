@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bilgisayarlı görü** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Generative adversarial networks](https://doi.org/10.1145/3422622) — Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza ve 5 diğer. *Communications of the ACM*, 2020 · 23.290 atıf
+- [nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation](https://doi.org/10.1038/s41592-020-01008-z) — Fabian Isensee, Paul F. Jaeger, Simon Köhl ve 2 diğer. *Nature Methods*, 2020 · 15.074 atıf
+- [Review of deep learning: concepts, CNN architectures, challenges, applications, future directions](https://doi.org/10.1186/s40537-021-00444-8) — Laith Alzubaidi, Jinglan Zhang, Amjad J. Humaidi ve 7 diğer. *Journal Of Big Data*, 2021 · 10.767 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

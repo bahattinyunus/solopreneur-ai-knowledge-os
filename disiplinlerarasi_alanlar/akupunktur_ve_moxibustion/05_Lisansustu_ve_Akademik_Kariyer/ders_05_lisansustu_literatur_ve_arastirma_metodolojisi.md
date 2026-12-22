@@ -27,6 +27,20 @@ Bu modül, **Akupunktur ve Moxibustion** alanında yüksek lisans, doktora veya 
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Akupunktur** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A neuroanatomical basis for electroacupuncture to drive the vagal–adrenal axis](https://doi.org/10.1038/s41586-021-04001-4) — Shenbin Liu, Zhifu Wang, Yang‐Shuai Su ve 6 diğer. *Nature*, 2021 · 1.023 atıf
+2. [Understanding Traditional Chinese Medicine Therapeutics: An Overview of the Basics and Clinical Applications](https://doi.org/10.3390/healthcare9030257) — Luís Carlos Matos, Jorge Pereira Machado, Fernando Jorge Monteiro ve 1 diğer. *Healthcare*, 2021 · 488 atıf
+3. [The positive role of traditional Chinese medicine as an adjunctive therapy for cancer](https://doi.org/10.5582/bst.2021.01318) — Xiaoyi Zhang, Hua Qiu, Chensheng Li ve 2 diğer. *BioScience Trends*, 2021 · 476 atıf
+4. [Somatotopic Organization and Intensity Dependence in Driving Distinct NPY-Expressing Sympathetic Pathways by Electroacupuncture](https://doi.org/10.1016/j.neuron.2020.07.015) — Shenbin Liu, Zhifu Wang, Yang‐Shuai Su ve 4 diğer. *Neuron*, 2020 · 458 atıf
+5. [Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology–ASCO Guideline](https://doi.org/10.1200/jco.22.01357) — Jun J. J. Mao, Nofisat Ismaila, Ting Bao ve 17 diğer. *Journal of Clinical Oncology*, 2022 · 449 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

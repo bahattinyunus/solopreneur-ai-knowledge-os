@@ -27,6 +27,20 @@ Bu modül, **Beden Eğitimi ve Spor Öğretmenliği** alanında yüksek lisans, 
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Beden eğitimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Self-determination theory applied to physical education: A systematic review and meta-analysis.](https://doi.org/10.1037/edu0000420) — Diego Vasconcellos, Philip David Parker, Toni Adele Hilland ve 8 diğer. *Journal of Educational Psychology*, 2020 · 1.369 atıf
+2. [The role of gamified learning strategies in student's motivation in high school and higher education: A systematic review](https://doi.org/10.1016/j.heliyon.2023.e19033) — Elias Ratinho, Cátia Sofia Martins. *Heliyon*, 2023 · 594 atıf
+3. [Self-determination theory in physical education: A systematic review of qualitative studies](https://doi.org/10.1016/j.tate.2020.103247) — Rhiannon Lee White, Andrew Bennie, Diego Vasconcellos ve 4 diğer. *Teaching and Teacher Education*, 2020 · 557 atıf
+4. [Research on Cooperative Learning in Physical Education: Systematic Review of the Last Five Years](https://doi.org/10.1080/02701367.2020.1719276) — Daniel Bores‐García, David Hortigüela Alcalá, Javier Fernández‐Río ve 2 diğer. *Research Quarterly for Exercise and Sport*, 2020 · 397 atıf
+5. [Applying Artificial Intelligence in Physical Education and Future Perspectives](https://doi.org/10.3390/su13010351) — Hyun Suk Lee, Junga Lee. *Sustainability*, 2021 · 392 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

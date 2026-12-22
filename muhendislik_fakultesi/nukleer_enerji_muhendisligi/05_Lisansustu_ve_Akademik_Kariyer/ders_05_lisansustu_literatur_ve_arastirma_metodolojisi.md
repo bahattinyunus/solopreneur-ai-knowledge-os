@@ -27,6 +27,20 @@ Bu modül, **Nükleer Enerji Mühendisliği** alanında yüksek lisans, doktora 
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Nükleer reaktör** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [IRDFF-II: A New Neutron Metrology Library](https://doi.org/10.1016/j.nds.2019.12.001) — Andrej Trkov, Patrick Griffin, S.P. Simakov ve 21 diğer. *Nuclear Data Sheets*, 2020 · 293 atıf
+2. [Recent progress of CFD applications in PWR thermal hydraulics study and future directions](https://doi.org/10.1016/j.anucene.2020.107836) — Mingjun Wang, Yingjie Wang, Wenxi Tian ve 2 diğer. *Annals of Nuclear Energy*, 2020 · 275 atıf
+3. [Generation-IV reactors and nuclear hydrogen production](https://doi.org/10.1016/j.ijhydene.2020.12.182) — Sümer Şahın, Hacı Mehmet Şahin. *International Journal of Hydrogen Energy*, 2021 · 138 atıf
+4. [ENDF/B-VIII.1: Updated Nuclear Reaction Data Library for Science and Applications](https://doi.org/10.1016/j.nds.2026.04.001) — Gustavo P. A. Nobre, Roberto Capote, Marco Pigni ve 97 diğer. *Nuclear Data Sheets*, 2026 · 136 atıf
+5. [Dynamic modeling and validation of the 5 MW small modular supercritical CO2 Brayton-Cycle reactor system](https://doi.org/10.1016/j.enconman.2021.115184) — Yang Ming, Kai Liu, Fulong Zhao ve 3 diğer. *Energy Conversion and Management*, 2022 · 134 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

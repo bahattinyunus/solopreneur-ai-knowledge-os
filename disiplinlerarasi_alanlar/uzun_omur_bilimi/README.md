@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hayatın uzatılması** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Implausibility of radical life extension in humans in the twenty-first century](https://doi.org/10.1038/s43587-024-00702-3) — S. Jay Olshansky, Bradley J. Willcox, Lloyd Demetrius ve 1 diğer. *Nature Aging*, 2024 · 176 atıf
+- [Novel Technologies for Shelf-Life Extension of Food Products as a Competitive Advantage: A Review](https://doi.org/10.1007/978-3-031-51647-4_24) — Beesetti Lohita, Mupparapu Srijaya. *Advances in Science, Technology & Innovation*, 2024 · 130 atıf
+- [Antiaging agents: safe interventions to slow aging and healthy life span extension](https://doi.org/10.1007/s13659-022-00339-y) — Ji‐Kai Liu. *Natural Products and Bioprospecting*, 2022 · 121 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

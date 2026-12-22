@@ -27,6 +27,20 @@ Bu modül, **İpek Mühendisliği ve Serikültür** alanında yüksek lisans, do
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İpek böcekçiliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Mulberry (Morus spp.): An ideal plant for sustainable development](https://doi.org/10.1016/j.tfp.2020.100011) — Gulab Khan Rohela, Pawan Shukla, Muttanna ve 2 diğer. *Trees, Forests and People*, 2020 · 225 atıf
+2. [AI-Driven Framework for Recognition of Guava Plant Diseases through Machine Learning from DSLR Camera Sensor Based High Resolution Imagery](https://doi.org/10.3390/s21113830) — Ahmad S. Almadhor, Hafiz Tayyab Rauf, M. Ikram Ullah Lali ve 3 diğer. *Sensors*, 2021 · 197 atıf
+3. [Silk Sericin Protein Materials: Characteristics and Applications in Food-Sector Industries](https://doi.org/10.3390/ijms24054951) — Su-Jin Seo, Gitishree Das, Han-Seung Shin ve 1 diğer. *International Journal of Molecular Sciences*, 2023 · 155 atıf
+4. [Nutritional, functional, and allergenic properties of silkworm pupae](https://doi.org/10.1002/fsn3.2428) — Xuli Wu, Kan He, Tanja Ćirković Veličković ve 1 diğer. *Food Science & Nutrition*, 2021 · 140 atıf
+5. [Silk sericin as a biomaterial for tissue engineering: a review](https://doi.org/10.1080/00914037.2020.1785454) — Maria C. Arango, Yuliet Montoya, María Soledad Peresin ve 2 diğer. *International Journal of Polymeric Materials*, 2020 · 114 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

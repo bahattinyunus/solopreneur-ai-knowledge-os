@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Proje yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Artificial Intelligence Enabled Project Management: A Systematic Literature Review](https://doi.org/10.3390/app13085014) — Ianire Taboada, Abouzar Daneshpajouh, Nerea Toledo ve 1 diğer. *Applied Sciences*, 2023 · 532 atıf
+- [Addressing Collaboration Challenges in Project-Based Learning: The Student’s Perspective](https://doi.org/10.3390/educsci11080434) — Bassam Hussein. *Education Sciences*, 2021 · 365 atıf
+- [Integrating sustainability indicators into project management: The case of construction industry](https://doi.org/10.1016/j.jclepro.2020.123774) — Marios Stanitsas, Konstantinos A. Kirytopoulos, Vrassidas Leopoulos. *Journal of Cleaner Production*, 2020 · 339 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

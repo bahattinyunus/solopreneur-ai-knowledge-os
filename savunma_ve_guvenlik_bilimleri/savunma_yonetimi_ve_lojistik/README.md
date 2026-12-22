@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ulaştırma** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Additive manufacturing in military and humanitarian missions: Advantages and challenges in the spare parts supply chain](https://doi.org/10.1016/j.jclepro.2020.120301) — Jelmar den Boer, Wim Lambrechts, Harold R. Krikke. *Journal of Cleaner Production*, 2020 · 160 atıf
+- [Evolution of Military Logistics](https://doi.org/10.3390/logistics7020022) — Aldemar Serrano Cuervo, Dusko Kalenatic, Cesar López ve 1 diğer. *Logistics*, 2023 · 65 atıf
+- [Russian Logistics in the Ukrainian War: Can Operational Failures be Attributed to logistics?](https://doi.org/10.31374/sjms.158) — Per Skoglund, Tore Listou, Thomas Ekström. *Scandinavian Journal of Military Studies*, 2022 · 58 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

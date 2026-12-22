@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Millî güvenlik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The role of national cybersecurity strategies on the improvement of cybersecurity education](https://doi.org/10.1016/j.cose.2022.102754) — Saleh H. AlDaajeh, Heba Saleous, Saed Alrabaee ve 3 diğer. *Computers & Security*, 2022 · 296 atıf
+- [Back to the future? Nordic total defence concepts](https://doi.org/10.1080/14702436.2020.1718498) — James Kenneth Wither. *Defence Studies*, 2020 · 217 atıf
+- [Illusions of Autonomy: Why Europe Cannot Provide for Its Security If the United States Pulls Back](https://doi.org/10.1162/isec_a_00405) — Hugo Meijer, Stephen G. Brooks. *International Security*, 2021 · 208 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

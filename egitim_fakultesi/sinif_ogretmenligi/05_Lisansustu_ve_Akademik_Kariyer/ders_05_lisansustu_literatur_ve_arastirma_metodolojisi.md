@@ -27,6 +27,20 @@ Bu modül, **Sınıf Öğretmenliği** alanında yüksek lisans, doktora veya ba
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İlköğretim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The urgency of Sasak local wisdom-based character education for elementary school in East Lombok, Indonesia](https://doi.org/10.11591/ijere.v11i1.21869) — Ahmad Tohri, Abdul Rasyad, Muhammad Sururuddin ve 1 diğer. *International Journal of Evaluation and Research in Education (IJERE)*, 2022 · 334 atıf
+2. [Artificial intelligence literacy education in primary schools: a review](https://doi.org/10.1007/s10798-025-09979-w) — Iris Heung Yue Yim, Jiahong Su. *International Journal of Technology and Design Education*, 2025 · 242 atıf
+3. [Integrating Artificial Intelligence in Primary Mathematics Education: Investigating Internal and External Influences on Teacher Adoption](https://doi.org/10.1007/s10763-024-10515-w) — Mao Li. *International Journal of Science and Mathematics Education*, 2024 · 150 atıf
+4. [Digital competence in the training of pre-service teachers: Perceptions of students in the degrees of early childhood education and primary education](https://doi.org/10.1080/21532974.2021.1934757) — Héctor Galindo‐Domínguez, María José Bezanilla. *Journal of Digital Learning in Teacher Education*, 2021 · 145 atıf
+5. [How primary teachers use games to support their teaching of mathematics](https://doi.org/10.26822/iejee.2021.200) — James Russo, Leicha A. Bragg, Toby Russo. *lnternational Electronic Journal of Elementary Education*, 2021 · 140 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

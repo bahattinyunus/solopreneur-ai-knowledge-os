@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Vinç** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Digital twin: Stability analysis for tower crane hoisting safety with a scale model](https://doi.org/10.1016/j.autcon.2022.104257) — Weiguang Jiang, Lieyun Ding, Cheng Zhou. *Automation in Construction*, 2022 · 106 atıf
+- [Swing suppression control in tower cranes with time-varying rope length using real-time modified trajectory planning](https://doi.org/10.1016/j.autcon.2021.103954) — Zheng Tian, Lili Yu, Huimin Ouyang ve 1 diğer. *Automation in Construction*, 2021 · 84 atıf
+- [Identification of Critical Causes of Tower-Crane Accidents through System Thinking and Case Analysis](https://doi.org/10.1061/(asce)co.1943-7862.0001860) — Xiao Zhang, Wei Zhang, Ling Yun Jiang ve 1 diğer. *Journal of Construction Engineering and Management*, 2020 · 84 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

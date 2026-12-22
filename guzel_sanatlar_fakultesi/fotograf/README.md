@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fotoğrafçılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [What Makes a Good Image? Airbnb Demand Analytics Leveraging Interpretable Image Features](https://doi.org/10.1287/mnsc.2021.4175) — Shunyuan Zhang, Dokyun Lee, Param Vir Singh ve 1 diğer. *Management Science*, 2021 · 257 atıf
+- [Early detection of diabetic retinopathy based on deep learning and ultra-wide-field fundus images](https://doi.org/10.1038/s41598-021-81539-3) — Kangrok Oh, Hae Min Kang, Dawoon Leem ve 3 diğer. *Scientific Reports*, 2021 · 235 atıf
+- [Artificial Neural Networks and Deep Learning in the Visual Arts: a review](https://doi.org/10.1007/s00521-020-05565-4) — Iria Santos, Luz Castro, Nereida Rodríguez-Fernández ve 2 diğer. *Neural Computing and Applications*, 2021 · 183 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

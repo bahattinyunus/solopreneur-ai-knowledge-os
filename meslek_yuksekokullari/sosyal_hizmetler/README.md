@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sosyal hizmet** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Practising ethically during COVID-19: Social work challenges and responses](https://doi.org/10.1177/0020872820949614) — Sarah Banks, Tian Cai, Ed de Jonge ve 7 diğer. *International Social Work*, 2020 · 454 atıf
+- [Making the “C-ACE” for a Culturally-Informed Adverse Childhood Experiences Framework to Understand the Pervasive Mental Health Impact of Racism on Black Youth](https://doi.org/10.1007/s40653-020-00319-9) — Donte L. Bernard, Casey D. Calhoun, Devin E. Banks ve 3 diğer. *Journal of Child & Adolescent Trauma*, 2020 · 398 atıf
+- [Social support and recovery from mental health problems: a scoping review](https://doi.org/10.1080/2156857x.2020.1868553) — Knut Ivar Bjørlykhaug, Bengt Karlsson, Hesook Suzie Kim ve 1 diğer. *Nordic Social Work Research*, 2021 · 306 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

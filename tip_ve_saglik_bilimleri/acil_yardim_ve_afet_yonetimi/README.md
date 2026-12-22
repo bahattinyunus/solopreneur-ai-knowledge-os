@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Afet ve acil durum yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [COVID-19 and China’s Hotel Industry: Impacts, a Disaster Management Framework, and Post-Pandemic Agenda](https://doi.org/10.1016/j.ijhm.2020.102636) — Fei Hao, Qu Xiao, Kaye Chon. *International Journal of Hospitality Management*, 2020 · 879 atıf
+- [2019 Novel coronavirus: where we are and what we know](https://doi.org/10.1007/s15010-020-01401-y) — Zhangkai Jason Cheng, Jing Shan. *Infection*, 2020 · 730 atıf
+- [The challenge of unprecedented floods and droughts in risk management](https://doi.org/10.1038/s41586-022-04917-5) — Heidi Kreibich, Anne F. Van Loon, Kai Schröter ve 89 diğer. *Nature*, 2022 · 706 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

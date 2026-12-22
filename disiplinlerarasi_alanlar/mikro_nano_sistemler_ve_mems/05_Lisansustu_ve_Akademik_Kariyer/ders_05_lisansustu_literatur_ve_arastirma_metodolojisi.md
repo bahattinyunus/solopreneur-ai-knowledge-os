@@ -27,6 +27,20 @@ Bu modül, **Mikro-Nano Sistemler ve MEMS** alanında yüksek lisans, doktora ve
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Mikro elektro-mekanik sistemler** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Recent advances in energy-saving chemiresistive gas sensors: A review](https://doi.org/10.1016/j.nanoen.2020.105369) — Sanjit Manohar Majhi, Ali Mirzaei, Hyoun Woo Kim ve 2 diğer. *Nano Energy*, 2020 · 678 atıf
+2. [Fabrication Methods for Microfluidic Devices: An Overview](https://doi.org/10.3390/mi12030319) — Simon M. Scott, Zulfiqur Ali. *Micromachines*, 2021 · 592 atıf
+3. [A Survey on LiDAR Scanning Mechanisms](https://doi.org/10.3390/electronics9050741) — Thinal Raj, Fazida Hanim Hashim, Aqilah Baseri Huddin ve 2 diğer. *Electronics*, 2020 · 575 atıf
+4. [A Review of Actuation and Sensing Mechanisms in MEMS-Based Sensor Devices](https://doi.org/10.1186/s11671-021-03481-7) — Abdullah Saleh Algamili, Mohd Haris Md Khir, John Ojur Dennis ve 4 diğer. *Nanoscale Research Letters*, 2021 · 553 atıf
+5. [A large-scale microelectromechanical-systems-based silicon photonics LiDAR](https://doi.org/10.1038/s41586-022-04415-8) — Xiaosheng Zhang, Kyungmok Kwon, Johannes Henriksson ve 2 diğer. *Nature*, 2022 · 538 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

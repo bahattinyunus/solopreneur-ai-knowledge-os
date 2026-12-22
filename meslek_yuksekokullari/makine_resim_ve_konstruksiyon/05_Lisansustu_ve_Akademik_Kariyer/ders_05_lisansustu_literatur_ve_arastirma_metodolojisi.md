@@ -27,6 +27,20 @@ Bu modül, **Makine Resim ve Konstrüksiyon** alanında yüksek lisans, doktora 
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Teknik resim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Deep learning for symbols detection and classification in engineering drawings](https://doi.org/10.1016/j.neunet.2020.05.025) — Eyad Elyan, Laura Jamieson, Adamu Ali-Gombe. *Neural Networks*, 2020 · 183 atıf
+2. [Integration of Deep Learning for Automatic Recognition of 2D Engineering Drawings](https://doi.org/10.3390/machines11080802) — Yi-Hsin Lin, Yu-Hung Ting, Yi-Cyun Huang ve 2 diğer. *Machines*, 2023 · 86 atıf
+3. [Parallel developmental changes in children’s production and recognition of line drawings of visual concepts](https://doi.org/10.1038/s41467-023-44529-9) — Bria Lorelle Long, Judith E. Fan, Holly Huey ve 2 diğer. *Nature Communications*, 2024 · 69 atıf
+4. [Graph neural network-enabled manufacturing method classification from engineering drawings](https://doi.org/10.1016/j.compind.2022.103697) — Liuyue Xie, Yao Lu, Tomotake Furuhata ve 5 diğer. *Computers in Industry*, 2022 · 68 atıf
+5. [CAD using preference compared to hand drafting in architectural working drawings coursework](https://doi.org/10.1016/j.asej.2021.01.016) — Mohamed Fakhry, Islam Kamel, Ahmed Abdelaal. *Ain Shams Engineering Journal*, 2021 · 63 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

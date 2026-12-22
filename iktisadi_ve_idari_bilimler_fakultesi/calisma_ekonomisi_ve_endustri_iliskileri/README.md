@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çalışma ekonomisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Fall of the Labor Share and the Rise of Superstar Firms](https://doi.org/10.1093/qje/qjaa004) — David H. Autor, David Dorn, Lawrence F. Katz ve 2 diğer. *The Quarterly Journal of Economics*, 2020 · 2.999 atıf
+- [The Rise of Market Power and the Macroeconomic Implications](https://doi.org/10.1093/qje/qjz041) — Jan De Loecker, Jan Eeckhout, Gabriel Unger. *The Quarterly Journal of Economics*, 2020 · 2.439 atıf
+- [How many jobs can be done at home?](https://doi.org/10.1016/j.jpubeco.2020.104235) — Jonathan I. Dingel, Brent Neiman. *Journal of Public Economics*, 2020 · 2.384 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

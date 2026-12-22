@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Metalurji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Role of Critical Minerals in Clean Energy Transitions](https://doi.org/10.1787/f262b91c-en) — International Energy Agency. *OECD eBooks*, 2021 · 2.649 atıf
+- [Sustainable Recycling Technology for Li-Ion Batteries and Beyond: Challenges and Future Prospects](https://doi.org/10.1021/acs.chemrev.9b00535) — Ersha Fan, Li Li, Zhenpo Wang ve 5 diğer. *Chemical Reviews*, 2020 · 2.217 atıf
+- [Heterostructured materials](https://doi.org/10.1016/j.pmatsci.2022.101019) — Yuntian Theodore Zhu, Xiaolei Wu. *Progress in Materials Science*, 2022 · 1.715 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

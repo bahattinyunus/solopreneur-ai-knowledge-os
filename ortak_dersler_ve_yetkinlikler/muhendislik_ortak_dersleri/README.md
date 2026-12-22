@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Mühendislik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Application of machine learning, deep learning and optimization algorithms in geoengineering and geoscience: Comprehensive review and future challenge](https://doi.org/10.1016/j.gr.2022.03.015) — Wengang Zhang, Xin Gu, Libin Tang ve 3 diğer. *Gondwana Research*, 2022 · 468 atıf
+- [A Positioning Pad for the P Lane: L1–L5 Geometry and Tokens-Only Tests under G–Sigma–P–L](https://doi.org/10.5281/zenodo.17832163) — Richardson, William J.. *Zenodo (CERN European Organization for Nuclear Research)*, 2025 · 80 atıf
+- [Scientific foundations of solving engineering tasks and problems](https://doi.org/10.46299/isg.2021.mono.tech.ii) — International Science Group, Denis Vladlenov. *Іnternational Science Group eBooks*, 2021 · 79 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

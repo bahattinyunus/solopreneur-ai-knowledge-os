@@ -27,6 +27,20 @@ Bu modül, **Mütercim ve Tercümanlık** alanında yüksek lisans, doktora veya
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çeviri** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Machine translation, ethics and the literary translator’s voice](https://doi.org/10.1075/ts.00024.ken) — Dorothy Kenny, Marion Winters. *Translation Spaces*, 2020 · 120 atıf
+2. [Artificial intelligence tools and literary translation: a comparative investigation of ChatGPT and Google Translate from novice and advanced EFL student translators’ perspectives](https://doi.org/10.1080/23311983.2025.2508031) — Safaa Mahmoud Abdelhalim, Asma Alsahil, Zainab Alsuhaibani. *Cogent Arts and Humanities*, 2025 · 105 atıf
+3. [Post-Editese in Literary Translations](https://doi.org/10.3390/info13020066) — Sheila Castilho, Natália Resende. *Information*, 2022 · 73 atıf
+4. [Literary Translation in Periodicals: Methodological challenges for a transnational approach](https://doi.org/10.1075/btl.155) — Laura Fólica, Diana Roig-Sanz, Stefania Caristia. *Benjamins translation library*, 2020 · 68 atıf
+5. [Gutenberg Goes Neural: Comparing Features of Dutch Human Translations with Raw Neural Machine Translation Outputs in a Corpus of English Literary Classics](https://doi.org/10.3390/informatics7030032) — Rebecca Webster, Margot Fonteyne, Arda Tezcan ve 2 diğer. *Informatics*, 2020 · 65 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Zihin haritası** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Increasing Students Critical Thinking Skills and Learning Motivation Using Inquiry Mind Map](https://doi.org/10.3991/ijet.v16i03.16515) — Rima Meilita Sari, Sumarmi Sumarmi, I Komang Astina ve 2 diğer. *International Journal of Emerging Technologies in Learning (iJET)*, 2021 · 225 atıf
+- [The effect of mind mapping on young children’s critical thinking skills](https://doi.org/10.1016/j.tsc.2020.100743) — Özgül Polat, Ebru Aydın. *Thinking Skills and Creativity*, 2020 · 225 atıf
+- [Mind Mapping in Learning Models: A Tool to Improve Student Metacognitive Skills](https://doi.org/10.3991/ijet.v15i06.12657) — Dyah Astriani, Herawati Susilo, Hadi Suwono ve 2 diğer. *International Journal of Emerging Technologies in Learning (iJET)*, 2020 · 175 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Mimarlık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Computational design in architecture: Defining parametric, generative, and algorithmic design](https://doi.org/10.1016/j.foar.2019.12.008) — Inês Caetano, Luís Santos, António Leitão. *Frontiers of Architectural Research*, 2020 · 640 atıf
+- [Ten questions concerning well-being in the built environment](https://doi.org/10.1016/j.buildenv.2020.106949) — Sergio Altomonte, Joseph G. Allen, Philomena M. Bluyssen ve 7 diğer. *Building and Environment*, 2020 · 429 atıf
+- [Artificial intelligence applied to conceptual design. A review of its use in architecture](https://doi.org/10.1016/j.autcon.2021.103550) — M. Luz Castro Pena, Adrián Carballal, Nereida Rodríguez-Fernández ve 2 diğer. *Automation in Construction*, 2021 · 390 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

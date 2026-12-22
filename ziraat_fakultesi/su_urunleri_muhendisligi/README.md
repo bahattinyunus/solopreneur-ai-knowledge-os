@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kültür balıkçılığı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The State of World Fisheries and Aquaculture 2022](https://doi.org/10.4060/cc0461en) — —. *FAO eBooks*, 2022 · 8.591 atıf
+- [The State of World Fisheries and Aquaculture 2020](https://doi.org/10.4060/ca9229en) — —. *FAO eBooks*, 2020 · 5.424 atıf
+- [The State of World Fisheries and Aquaculture 2024](https://doi.org/10.4060/cd0683en) — Oğuzhan Kuzucu, Özcan, Mikail. *FAO eBooks*, 2024 · 3.543 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

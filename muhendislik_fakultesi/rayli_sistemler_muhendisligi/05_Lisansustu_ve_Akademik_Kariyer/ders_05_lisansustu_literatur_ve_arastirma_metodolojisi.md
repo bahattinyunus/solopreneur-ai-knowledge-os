@@ -27,6 +27,20 @@ Bu modül, **Raylı Sistemler Mühendisliği** alanında yüksek lisans, doktora
 - **Deney Tasarımı (DoE / Taguchi):** Parametrik varyasyonların minimum deneyle en yüksek bilgi kazancıyla incelenmesi.
 - **Tahribatsız Muayene ve Test:** Ultrasonik, termografik ve gerinim ölçer (strain gauge) doğrulaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Yüksek hızlı demiryolu** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Influence of high-speed maglev train speed on tunnel aerodynamic effects](https://doi.org/10.1016/j.buildenv.2022.109460) — Shuai Han, Jie Zhang, Xiaohui Xiong ve 4 diğer. *Building and Environment*, 2022 · 104 atıf
+2. [Passenger overall comfort in high-speed railway environments based on EEG: Assessment and degradation mechanism](https://doi.org/10.1016/j.buildenv.2021.108711) — Yong Long Peng, Yating Lin, Chaojie Fan ve 5 diğer. *Building and Environment*, 2021 · 86 atıf
+3. [Impact of the train-track-bridge system characteristics in the runnability of high-speed trains against crosswinds - Part I: Running safety](https://doi.org/10.1016/j.jweia.2022.104974) — Pedro Aires Montenegro, Hermes Carvalho, Miguel Ortega ve 4 diğer. *Journal of Wind Engineering and Industrial Aerodynamics*, 2022 · 73 atıf
+4. [Dynamic response limit of high-speed railway bridge under earthquake considering running safety performance of train](https://doi.org/10.1007/s11771-021-4657-2) — Xiang Liu, Lizhong Jiang, Ping Xiang ve 3 diğer. *Journal of Central South University*, 2021 · 73 atıf
+5. [Vibration-based bearing fault diagnosis of high-speed trains: A literature review](https://doi.org/10.1016/j.hspr.2023.11.001) — Wanchun Hu, Ge Xin, Jiayi Wu ve 4 diğer. *High-speed Railway*, 2023 · 70 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

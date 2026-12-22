@@ -27,6 +27,20 @@ Bu modül, **Staj ve Profesyonel İş Hayatı Giriş** alanında yüksek lisans,
 - **Karar Günlüğü Analizi:** Tahmin edilen ve gerçekleşen sonuçların kalibrasyon kıyası.
 - **Klasik ve Modern Literatür Sentezi:** Felsefi birincil metinlerle güncel bilişsel bilimi eşleştirme.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Staj** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The impact of COVID-19 on student experiences and expectations: Evidence from a survey](https://doi.org/10.1016/j.jpubeco.2020.104271) — Esteban M. Aucejo, Jacob French, Maria Paola Ugalde Araya ve 1 diğer. *Journal of Public Economics*, 2020 · 1.190 atıf
+2. [What actually works to enhance graduate employability? The relative value of curricular, co-curricular, and extra-curricular learning and paid work](https://doi.org/10.1007/s10734-020-00570-x) — Denise A Jackson, Ruth Bridgstock. *Higher Education*, 2020 · 578 atıf
+3. [Chat-GPT; validating Technology Acceptance Model (TAM) in education sector via ubiquitous learning mechanism](https://doi.org/10.1016/j.chb.2023.108097) — Naveed Saif, Sajid Ullah Khan, Imrab Shaheen ve 3 diğer. *Computers in Human Behavior*, 2023 · 463 atıf
+4. [Impact of internship programs on professional and personal development of business students: a case study from Pakistan](https://doi.org/10.1186/s43093-019-0007-3) — Sadia Anjum. *Future Business Journal*, 2020 · 435 atıf
+5. [An artificial intelligence educational strategy for the digital transformation](https://doi.org/10.1007/s12008-020-00702-8) — Francisco J. Cantú-Ortiz, Nathalíe Galeano, Leonardo Garrido ve 2 diğer. *International Journal on Interactive Design and Manufacturing (IJIDeM)*, 2020 · 341 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

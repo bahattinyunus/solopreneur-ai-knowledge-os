@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Alan çalışmaları** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [‘Left behind places’: a geographical etymology](https://doi.org/10.1080/00343404.2023.2167972) — Andy Pike, Vincent Béal, Nicolas Cauchi-Duval ve 10 diğer. *Regional Studies*, 2023 · 442 atıf
+- [Towards an entrepreneurial ecosystem typology for regional economic development: the role of creative class and entrepreneurship](https://doi.org/10.1080/00343404.2020.1854711) — David Bruce Audretsch, Maksim Belitski. *Regional Studies*, 2021 · 392 atıf
+- [Complementary interregional linkages and Smart Specialisation: an empirical study on European regions](https://doi.org/10.1080/00343404.2020.1861240) — Pierre‐Alexandre Balland, Ron A. Boschma. *Regional Studies*, 2021 · 352 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

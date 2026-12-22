@@ -27,6 +27,20 @@ Bu modül, **Bilişim Sistemleri Mühendisliği** alanında yüksek lisans, dokt
 - **Ablasyon ve Duyarlılık Analizi:** Mimari bileşenlerin tek tek çıkarılmasıyla başarım katkısının nicel ayrıştırılması.
 - **Biçimsel Doğrulama ve Model Kontrolü:** TLA+, Alloy veya statik analizle kritik durum makinesi değişmezlerinin sınanması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Veri merkezi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Recalibrating global data center energy-use estimates](https://doi.org/10.1126/science.aba3758) — Eric R. Masanet, Arman Shehabi, Nuoa Lei ve 2 diğer. *Science*, 2020 · 2.562 atıf
+2. [Database Resources of the National Genomics Data Center, China National Center for Bioinformation in 2022](https://doi.org/10.1093/nar/gkab951) — CNCB-NGDC Members and Partners, Yongbiao Xue, Yīmíng Bào ve 97 diğer. *Nucleic Acids Research*, 2021 · 1.084 atıf
+3. [The Johns Hopkins University Center for Systems Science and Engineering COVID-19 Dashboard: data collection process, challenges faced, and lessons learned](https://doi.org/10.1016/s1473-3099(22)00434-0) — Ensheng Dong, Jeremy D. Ratcliff, Tamara D Goyea ve 15 diğer. *The Lancet Infectious Diseases*, 2022 · 802 atıf
+4. [Energy efficiency in cloud computing data centers: a survey on software technologies](https://doi.org/10.1007/s10586-022-03713-0) — Avita Katal, Susheela Dahiya, Tanupriya Choudhury. *Cluster Computing*, 2022 · 730 atıf
+5. [Database Resources of the National Genomics Data Center, China National Center for Bioinformation in 2025](https://doi.org/10.1093/nar/gkae978) — CNCB-NGDC Members and Partners, Yīmíng Bào, Xue Lian Bai ve 97 diğer. *Nucleic Acids Research*, 2024 · 629 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

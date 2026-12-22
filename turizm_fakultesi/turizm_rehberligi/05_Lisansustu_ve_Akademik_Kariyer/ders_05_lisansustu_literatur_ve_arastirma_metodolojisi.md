@@ -27,6 +27,20 @@ Bu modül, **Turizm Rehberliği** alanında yüksek lisans, doktora veya bağım
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kültür turizmi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Influence of Cultural Identity on Tourists’ Authenticity Perception, Tourist Satisfaction, and Traveler Loyalty](https://doi.org/10.3390/su12166344) — Di Tian, Qiongyao Wang, Rob Law ve 1 diğer. *Sustainability*, 2020 · 215 atıf
+2. [Analyzing cultural tourism promotion on Instagram: a cross-cultural perspective](https://doi.org/10.1080/10548408.2021.1906382) — Emanuele Mele, Peter Kerkhof, Lorenzo Cantoni. *Journal of Travel & Tourism Marketing*, 2021 · 190 atıf
+3. [The effect of perceived authenticity in cultural heritage sites on tourist satisfaction: the moderating role of aesthetic experience](https://doi.org/10.1108/jhti-08-2021-0218) — Volkan Genç, Seray Gülertekın Genc. *Journal of Hospitality and Tourism Insights*, 2022 · 187 atıf
+4. [Innovative or Not? The Effects of Consumer Perceived Value on Purchase Intentions for the Palace Museum’s Cultural and Creative Products](https://doi.org/10.3390/su13042412) — Li Zhao, Shujin Shu, Jun Shao ve 2 diğer. *Sustainability*, 2021 · 180 atıf
+5. [Digital business models in cultural tourism](https://doi.org/10.1108/ijebr-01-2021-0070) — Salvatore Ammirato, Alberto Michele Felicetti, Roberto Linzalone ve 1 diğer. *International Journal of Entrepreneurial Behaviour & Research*, 2021 · 172 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

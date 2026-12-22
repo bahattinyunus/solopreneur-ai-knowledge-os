@@ -62,6 +62,7 @@ jobs:
         run: |
           test -f index.html
           test -f atlas/index.html
+          test -f arastirma/index.html
           test "$(ls gorsel | wc -l)" -ge 1000
           test -f 404.html
           test -f fakulteler/index.html

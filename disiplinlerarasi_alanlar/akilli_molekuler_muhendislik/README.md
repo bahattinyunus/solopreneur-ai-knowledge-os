@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Molecular engineering** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Molecular Engineering of NIR‐II Fluorophores for Improved Biomedical Detection](https://doi.org/10.1002/anie.202007040) — Zuhai Lei, Fan Zhang. *Angewandte Chemie International Edition*, 2021 · 715 atıf
+- [Constructing Charge‐Transfer Excited States Based on Frontier Molecular Orbital Engineering: Narrowband Green Electroluminescence with High Color Purity and Efficiency](https://doi.org/10.1002/anie.202007210) — Yincai Xu, Chenglong Li, Zhiqiang Li ve 4 diğer. *Angewandte Chemie International Edition*, 2020 · 446 atıf
+- [Molecular Engineering to Boost AIE‐Active Free Radical Photogenerators and Enable High‐Performance Photodynamic Therapy under Hypoxia](https://doi.org/10.1002/adfm.202002057) — Qing Wan, Rongyuan Zhang, Zeyan Zhuang ve 6 diğer. *Advanced Functional Materials*, 2020 · 376 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

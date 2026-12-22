@@ -27,6 +27,20 @@ Bu modül, **Fidan Yetiştiriciliği** alanında yüksek lisans, doktora veya ba
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fide** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Seed germination and vigor: ensuring crop sustainability in a changing climate](https://doi.org/10.1038/s41437-022-00497-2) — Reagan C. Reed, Kent J. Bradford, Imtiyaz Khanday. *Heredity*, 2022 · 744 atıf
+2. [Cadmium stress in plants: A critical review of the effects, mechanisms, and tolerance strategies](https://doi.org/10.1080/10643389.2020.1835435) — Taoufik El Rasafi, Abdallah Oukarroum, Abdelmajid Haddioui ve 7 diğer. *Critical Reviews in Environmental Science and Technology*, 2020 · 667 atıf
+3. [Drought and crop yield](https://doi.org/10.1111/plb.13304) — Karl‐Josef Dietz, Christian Zörb, Christoph‐Martin Geilfus. *Plant Biology*, 2021 · 579 atıf
+4. [Copper: uptake, toxicity and tolerance in plants and management of Cu-contaminated soil](https://doi.org/10.1007/s10534-021-00306-z) — Anayat Rasool Mir, John Pichtel, Shamsul Hayat. *BioMetals*, 2021 · 532 atıf
+5. [Plant growth promoting rhizobacteria alleviates drought stress in potato in response to suppressive oxidative stress and antioxidant enzymes activities](https://doi.org/10.1038/s41598-020-73489-z) — Tahira Batool, Shafaqat Ali, Mahmoud Fathy Seleiman ve 9 diğer. *Scientific Reports*, 2020 · 500 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kişisel bilgisayar** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Study of Personal Recognition Method Based on EMG Signal](https://doi.org/10.1109/tbcas.2020.3005148) — Lijing Lu, Jingna Mao, Wuqi Wang ve 2 diğer. *IEEE Transactions on Biomedical Circuits and Systems*, 2020 · 100 atıf
+- [Different but Equal? A Field Experiment on the Impact of Recommendation Systems on Mobile and Personal Computer Channels in Retail](https://doi.org/10.1287/isre.2020.0922) — Dongwon Lee, Anandasivam Gopal, Sung-Hyuk Park. *Information Systems Research*, 2020 · 84 atıf
+- [ChainFaaS: An Open Blockchain-Based Serverless Platform](https://doi.org/10.1109/access.2020.3010119) — Sara Ghaemi, Hamzeh Khazaei, Petr Musílek. *IEEE Access*, 2020 · 38 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Savunma Sanayii Stratejileri** alanında yüksek lisans, doktora ve
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Silah ihracatına göre ülkeler listesi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Fog of War: Russia’s War on Ukraine, European Defence Spending and Military Capabilities](https://doi.org/10.1007/s10272-022-1051-8) — Daniel Fiott. *Intereconomics*, 2022 · 84 atıf
+2. [The Guns of Europe: Defence-industrial Challenges in a Time of War](https://doi.org/10.1080/00396338.2023.2218716) — Hannah Aries, Bastian Giegerich, Tim Lawrenson. *Survival*, 2023 · 57 atıf
+3. [A ‘Europe of defence’? The establishment of binding commitments and supranational governance in European security and defence](https://doi.org/10.1080/07036337.2024.2379421) — Tine Elisabeth Brøgger. *Journal of European Integration*, 2024 · 52 atıf
+4. [Technology transfer and defence sector dynamics: the case of the Netherlands](https://doi.org/10.1080/09662839.2022.2028277) — Mustafa Ali Sezal, Francesco Giumelli. *European Security*, 2022 · 49 atıf
+5. [Carbon nanomaterials to combat virus: A perspective in view of COVID-19](https://doi.org/10.1016/j.cartre.2020.100019) — Joydip Sengupta, Chaudhery Mustansar Hussain. *Carbon Trends*, 2020 · 45 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

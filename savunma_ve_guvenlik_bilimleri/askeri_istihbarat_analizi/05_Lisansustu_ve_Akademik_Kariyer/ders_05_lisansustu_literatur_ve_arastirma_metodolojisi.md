@@ -27,6 +27,20 @@ Bu modül, **Askeri İstihbarat Analizi** alanında yüksek lisans, doktora veya
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Askerî istihbarat** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Artificial Intelligence in the Military: An Overview of the Capabilities, Applications, and Challenges](https://doi.org/10.1155/2023/8676366) — Adib Bin Rashid, Ashfakul Karim Kausik, Ahamed Al Hassan Sunny ve 1 diğer. *International Journal of Intelligent Systems*, 2023 · 283 atıf
+2. [Artificial Intelligence in Military Application – Opportunities and Challenges](https://doi.org/10.2478/raft-2021-0022) — István Szabadföldi. *Land Forces Academy Review*, 2021 · 119 atıf
+3. [Trusting machine intelligence: artificial intelligence and human-autonomy teaming in military operations](https://doi.org/10.1080/14751798.2023.2264070) — Michael S. Mayer. *Defense and Security Analysis*, 2023 · 80 atıf
+4. [Artificial intelligence and information warfare in major power states: how the US, China, and Russia are using artificial intelligence in their information warfare and influence operations](https://doi.org/10.1080/14751798.2024.2321736) — Lance Y. Hunter, Craig Douglas Albert, Josh Rutland ve 2 diğer. *Defense and Security Analysis*, 2024 · 76 atıf
+5. [Cyber conflict vs. Cyber Command: hidden dangers in the American military solution to a large-scale intelligence problem](https://doi.org/10.1080/02684527.2020.1840746) — Jon R. Lindsay. *Intelligence & National Security*, 2020 · 72 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

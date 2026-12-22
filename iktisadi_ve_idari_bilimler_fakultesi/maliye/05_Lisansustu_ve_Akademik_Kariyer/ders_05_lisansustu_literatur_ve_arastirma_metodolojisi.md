@@ -27,6 +27,20 @@ Bu modül, **Maliye** alanında yüksek lisans, doktora veya bağımsız ileri a
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Maliye** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [How does green finance affect green total factor productivity? Evidence from China](https://doi.org/10.1016/j.eneco.2022.105863) — Chi‐Chuan Lee, Chien‐Chiang Lee. *Energy Economics*, 2022 · 1.379 atıf
+2. [Is artificial intelligence improving the audit process?](https://doi.org/10.1007/s11142-022-09697-x) — Anastassia Fedyk, James Hodson, Natalya V. Khimich ve 1 diğer. *Review of Accounting Studies*, 2022 · 983 atıf
+3. [Stock price reactions to ESG news: the role of ESG ratings and disagreement](https://doi.org/10.1007/s11142-022-09675-3) — George Serafeim, Aaron S. Yoon. *Review of Accounting Studies*, 2022 · 949 atıf
+4. [Who is financing corporate green innovation?](https://doi.org/10.1016/j.iref.2021.12.011) — Xiaojian Xiang, Chuanjiang Liu, Mian Yang. *International Review of Economics & Finance*, 2021 · 693 atıf
+5. [The global sanctions data base](https://doi.org/10.1016/j.euroecorev.2020.103561) — Gabriel J Felbermayr, Aleksandra Kirilakha, Constantinos A. Syropoulos ve 2 diğer. *European Economic Review*, 2020 · 646 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

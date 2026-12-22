@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çeviri** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Machine translation, ethics and the literary translator’s voice](https://doi.org/10.1075/ts.00024.ken) — Dorothy Kenny, Marion Winters. *Translation Spaces*, 2020 · 120 atıf
+- [Artificial intelligence tools and literary translation: a comparative investigation of ChatGPT and Google Translate from novice and advanced EFL student translators’ perspectives](https://doi.org/10.1080/23311983.2025.2508031) — Safaa Mahmoud Abdelhalim, Asma Alsahil, Zainab Alsuhaibani. *Cogent Arts and Humanities*, 2025 · 105 atıf
+- [Post-Editese in Literary Translations](https://doi.org/10.3390/info13020066) — Sheila Castilho, Natália Resende. *Information*, 2022 · 73 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

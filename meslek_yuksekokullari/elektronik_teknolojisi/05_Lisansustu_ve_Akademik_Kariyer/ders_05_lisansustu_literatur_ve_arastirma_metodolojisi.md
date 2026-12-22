@@ -27,6 +27,20 @@ Bu modül, **Elektronik Teknolojisi** alanında yüksek lisans, doktora veya ba�
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Elektronik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Perspectives for electrochemical capacitors and related devices](https://doi.org/10.1038/s41563-020-0747-z) — Patrice Simon, Yury G. Gogotsi. *Nature Materials*, 2020 · 2.410 atıf
+2. [A comprehensive review on the state-of-the-art of piezoelectric energy harvesting](https://doi.org/10.1016/j.nanoen.2020.105567) — Nurettin Sezer, Muammer Koç. *Nano Energy*, 2020 · 1.695 atıf
+3. [Fundamentals of Power Electronics](https://doi.org/10.1007/978-3-030-43881-4) — Robert W. Erickson, Dragan Maksimović. *Springer eBooks*, 2020 · 1.591 atıf
+4. [High‐Energy Lithium‐Ion Batteries: Recent Progress and a Promising Future in Applications](https://doi.org/10.1002/eem2.12450) — Jingjing Xu, Xingyun Cai, Songming Cai ve 4 diğer. *Energy & environment materials*, 2023 · 1.464 atıf
+5. [Self-powered soft robot in the Mariana Trench](https://doi.org/10.1038/s41586-020-03153-z) — Guorui Li, Xiangping Chen, Fanghao Zhou ve 29 diğer. *Nature*, 2021 · 1.340 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

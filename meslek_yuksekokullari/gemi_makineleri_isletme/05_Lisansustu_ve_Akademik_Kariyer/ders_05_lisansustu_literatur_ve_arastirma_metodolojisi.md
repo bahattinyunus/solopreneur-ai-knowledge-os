@@ -27,6 +27,20 @@ Bu modül, **Gemi Makineleri İşletme** alanında yüksek lisans, doktora veya 
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Engine room** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Physical influences on seafarers are different during their voyage episodes of port stay, river passage and sea passage: A maritime field study](https://doi.org/10.1371/journal.pone.0231309) — Marcus Oldenburg, Christian Felten, Jörg Hedtmann ve 1 diğer. *PLoS ONE*, 2020 · 52 atıf
+2. [Phenomenological characteristics and flame radiation of dynamically evolving oil spill fires in a sealed ship engine room](https://doi.org/10.1016/j.oceaneng.2022.113298) — Jiahao Liu, Zhe Wang, Kaifei Lu ve 4 diğer. *Ocean Engineering*, 2022 · 41 atıf
+3. [Fire Detection in Ship Engine Rooms Based on Deep Learning](https://doi.org/10.3390/s23146552) — Jinting Zhu, Jundong Zhang, Yongkang Wang ve 3 diğer. *Sensors*, 2023 · 33 atıf
+4. [A machine learning based predictive maintenance algorithm for ship generator engines using engine simulations and collected ship data](https://doi.org/10.1016/j.energy.2023.129269) — Jinkyu Park, Jungmo Oh. *Energy*, 2023 · 32 atıf
+5. [Condition Monitoring and Fault Diagnosis of a Marine Diesel Engine with Machine Learning Techniques](https://doi.org/10.31217/p.37.1.4) — Gazi Koçak, Veysel GÖKÇEK, Yakup Genç. *Pomorstvo*, 2023 · 29 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

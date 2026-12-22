@@ -27,6 +27,20 @@ Bu modül, **Anestezi** alanında yüksek lisans, doktora veya bağımsız ileri
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Anestezi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) — Jeffrey L. Apfelbaum, Carin A. Hagberg, Richard T. Connis ve 12 diğer. *Anesthesiology*, 2021 · 2.059 atıf
+2. [Consensus guidelines for managing the airway in patients with COVID ‐19: Guidelines from the Difficult Airway Society, the Association of Anaesthetists the Intensive Care Society, the Faculty of Intensive Care Medicine and the Royal College of Anaesthetists](https://doi.org/10.1111/anae.15054) — Tim M. Cook, Kariem El‐Boghdadly, Barry E. McGuire ve 3 diğer. *Anaesthesia*, 2020 · 1.083 atıf
+3. [Intubation Practices and Adverse Peri-intubation Events in Critically Ill Patients From 29 Countries](https://doi.org/10.1001/jama.2021.1727) — Vincenzo Russotto, Sheila Nainan Myatra, John Gerard Laffey ve 97 diğer. *JAMA*, 2021 · 774 atıf
+4. [Neuromodulation for chronic pain](https://doi.org/10.1016/s0140-6736(21)00794-7) — Helena Knotková, Clement Hamani, Eellan Sivanesan ve 4 diğer. *The Lancet*, 2021 · 670 atıf
+5. [Intubation and Ventilation amid the COVID-19 Outbreak: Wuhan’s Experience](https://doi.org/10.1097/aln.0000000000003296) — Lingzhong Meng, Haibo Qiu, Li Wan ve 9 diğer. *Anesthesiology*, 2020 · 661 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

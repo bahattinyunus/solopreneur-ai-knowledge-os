@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nuclear pharmacy** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Factors Hindering the Implementation of Clinical Pharmacy Practice in Egyptian Hospitals](https://doi.org/10.18549/pharmpract.2022.1.2607) — Mohamed Kamal Eldin, Marwan Mohyeldin, Gehad Amgad Zaytoun ve 6 diğer. *Pharmacy Practice*, 2022 · 23 atıf
+- [Expert opinion on extrusion-based pharmaceutical 3D printing from the European Society of Hospital Pharmaceutical Technology (GERPAC)](https://doi.org/10.1016/j.ijpharm.2025.126321) — Aisha Arkan Ahmed, Kirsten J. M. Schimmel, Marija Tubić-Grozdanis ve 11 diğer. *International Journal of Pharmaceutics*, 2025 · 18 atıf
+- [Course design, delivery, and assessment strategies for pharmaceutical calculations course in a doctor of pharmacy program: A review](https://doi.org/10.1016/j.cptl.2022.03.003) — Medha D. Joshi, Eytan A. Klausner. *Currents in Pharmacy Teaching and Learning*, 2022 · 13 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

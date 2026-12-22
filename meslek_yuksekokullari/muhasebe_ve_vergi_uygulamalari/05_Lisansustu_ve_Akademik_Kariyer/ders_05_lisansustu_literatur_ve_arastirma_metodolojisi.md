@@ -27,6 +27,20 @@ Bu modül, **Muhasebe ve Vergi Uygulamaları** alanında yüksek lisans, doktora
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kayıt tutma** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Detecting Anomalies in Financial Data Using Machine Learning Algorithms](https://doi.org/10.3390/systems10050130) — Alexander Bakumenko, Ahmed A. Elragal. *Systems*, 2022 · 233 atıf
+2. [Understanding the Intention to Adopt Cloud-based Accounting Information System in Jordanian SMEs](https://doi.org/10.4192/1577-8517-v22_2) — Abdalwali Lutfi. *The International Journal of Digital Accounting Research*, 2022 · 139 atıf
+3. [Pembukuan Sederhana Bagi UMKM](https://doi.org/10.47679/ib.2022287) — Fauzan Muttaqien, Retno Cahyaningati, Via Lailatur Rizki ve 1 diğer. *Indonesia Berdaya*, 2022 · 105 atıf
+4. [Modelled land use and land cover change emissions – a spatio-temporal comparison of different approaches](https://doi.org/10.5194/esd-12-635-2021) — Wolfgang A. Obermeier, Julia E. M. S. Nabel, Tammas Loughran ve 19 diğer. *Earth System Dynamics*, 2021 · 105 atıf
+5. [Financial literacy and business performance among female micro-entrepreneurs](https://doi.org/10.21511/imfi.19(1).2022.12) — Julius T. Ndaghu, Vincent Aghaegbunam Onodugo, Ekom Etim Akpan ve 1 diğer. *Investment Management and Financial Innovations*, 2022 · 98 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

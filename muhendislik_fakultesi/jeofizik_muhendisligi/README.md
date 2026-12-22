@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Jeofizik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Global water resources and the role of groundwater in a resilient water future](https://doi.org/10.1038/s43017-022-00378-6) — Bridget R. Scanlon, Sarah Fakhreddine, Ashraf Rateb ve 21 diğer. *Nature Reviews Earth & Environment*, 2023 · 1.509 atıf
+- [International Geomagnetic Reference Field: the thirteenth generation](https://doi.org/10.1186/s40623-020-01288-x) — Patrick Alken, Erwan Thébault, Ciarán Beggan ve 62 diğer. *Earth, Planets and Space*, 2021 · 1.440 atıf
+- [Present‐Day Crustal Deformation of Continental China Derived From GPS and Its Tectonic Implications](https://doi.org/10.1029/2019jb018774) — Min Wang, Zheng‐Kang Shen. *Journal of Geophysical Research: Solid Earth*, 2020 · 1.255 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

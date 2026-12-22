@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Meditasyon** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Mindfulness-based interventions: an overall review](https://doi.org/10.1093/bmb/ldab005) — Dexing Zhang, Eric Kam Pui Lee, Eva C W Mak ve 2 diğer. *British Medical Bulletin*, 2021 · 910 atıf
+- [Effectiveness of Progressive Muscle Relaxation, Deep Breathing, and Guided Imagery in Promoting Psychological and Physiological States of Relaxation](https://doi.org/10.1155/2021/5924040) — Loren L. Toussaint, Quang Anh Nguyen, Claire Roettger ve 5 diğer. *Evidence-based Complementary and Alternative Medicine*, 2021 · 635 atıf
+- ["What Is an Apparatus?" and Other Essays](https://doi.org/10.1515/9781503600041) — Giorgio Agamben. *Stanford University Press eBooks*, 2020 · 558 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

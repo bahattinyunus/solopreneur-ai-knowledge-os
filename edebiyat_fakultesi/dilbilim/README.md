@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Dilbilim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Extended Conceptual Metaphor Theory](https://doi.org/10.1017/9781108859127) — Zoltán Kövecses. *Cambridge University Press eBooks*, 2020 · 1.015 atıf
+- [Foundations of Bilingual Education and Bilingualism](https://doi.org/10.21832/baker9899) — Colin Baker, Wayne E. Wright. *Multilingual Matters eBooks*, 2021 · 1.006 atıf
+- [Pedagogical Translanguaging](https://doi.org/10.1017/9781009029384) — Jasone Cenoz, Durk Gorter. *Cambridge University Press eBooks*, 2021 · 991 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

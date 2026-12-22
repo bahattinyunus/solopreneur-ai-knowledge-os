@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Marine engineering** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Handbook of Marine Craft Hydrodynamics and Motion Control](https://doi.org/10.1002/9781119575016) — Thor Inge Fossen. *Wiley eBooks*, 2021 · 871 atıf
+- [Recent Developments and Practical Feasibility of Polymer‐Based Antifouling Coatings](https://doi.org/10.1002/adfm.202000936) — Anna M. C. Maan, Anton H. Hofman, Wiebe M. de Vos ve 1 diğer. *Advanced Functional Materials*, 2020 · 800 atıf
+- [Bioinspired marine antifouling coatings: Status, prospects, and future](https://doi.org/10.1016/j.pmatsci.2021.100889) — Huichao Jin, Limei Tian, Wei Bing ve 2 diğer. *Progress in Materials Science*, 2021 · 645 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

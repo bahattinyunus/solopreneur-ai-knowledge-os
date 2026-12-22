@@ -27,6 +27,20 @@ Bu modül, **Su Ürünleri İşletme Teknolojisi** alanında yüksek lisans, dok
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Balık işleme** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Fish and fish waste-based fertilizers in organic farming – With status in Norway: A review](https://doi.org/10.1016/j.wasman.2020.07.025) — Ishita Ahuja, Egidijus Daukšas, Jannicke Fugledal Remme ve 2 diğer. *Waste Management*, 2020 · 314 atıf
+2. [Enzymatic fish protein hydrolysates in finfish aquaculture: a review](https://doi.org/10.1111/raq.12481) — Muhammad A.B. Siddik, Janet Howieson, Ravi K. Fotedar ve 1 diğer. *Reviews in Aquaculture*, 2020 · 279 atıf
+3. [Valorization of Seafood Processing Discards: Bioconversion and Bio-Refinery Approaches](https://doi.org/10.3389/fsufs.2021.611835) — Vazhiyil Venugopal. *Frontiers in Sustainable Food Systems*, 2021 · 253 atıf
+4. [Quality Assessment of Chilled and Frozen Fish—Mini Review](https://doi.org/10.3390/foods9121739) — Ana Marta Duarte, Frederica Gil Silva, Filipa R. Pinto ve 2 diğer. *Foods*, 2020 · 233 atıf
+5. [Valorization of fish byproducts: Sources to end‐product applications of bioactive protein hydrolysate](https://doi.org/10.1111/1541-4337.12917) — Nilesh Prakash Nirmal, Chalat Santivarangkna, Mithun Singh Rajput ve 2 diğer. *Comprehensive Reviews in Food Science and Food Safety*, 2022 · 180 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

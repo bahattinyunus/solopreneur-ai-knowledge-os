@@ -27,6 +27,20 @@ Bu modül, **Antropoloji** alanında yüksek lisans, doktora veya bağımsız il
 - **Arşiv ve Belge İncelemesi:** Birincil metinlerin paleografik/tarihsel eleştirisi.
 - **İlişkisel ve Deneysel Analiz:** SPSS/R/Jamovi ile korelasyon, regresyon ve faktör analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Antropoloji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [8 Decolonizing Methodologies: Research and Indigenous Peoples](https://doi.org/10.21832/9781800418868-012) — Linda Tuhiwai Smith. *Multilingual Matters eBooks*, 2024 · 4.638 atıf
+2. [Decolonizing Methodologies: Research and Indigenous Peoples](https://doi.org/10.5040/9781350225282) — Linda Tuhiwai Smith. *Zed Books*, 2021 · 3.630 atıf
+3. [Pollution Is Colonialism](https://doi.org/10.1215/9781478021445) — Max Liboiron. *Duke University Press eBooks*, 2021 · 2.544 atıf
+4. [Updated Guidance on the Reporting of Race and Ethnicity in Medical and Science Journals](https://doi.org/10.1001/jama.2021.13304) — Annette Flanagin, Tracy Frey, Stacy L. Christiansen. *JAMA*, 2021 · 1.760 atıf
+5. [Black Skin, White Masks](https://doi.org/10.4324/9781003320609-46) — Frantz Fanon. *Routledge eBooks*, 2023 · 1.726 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

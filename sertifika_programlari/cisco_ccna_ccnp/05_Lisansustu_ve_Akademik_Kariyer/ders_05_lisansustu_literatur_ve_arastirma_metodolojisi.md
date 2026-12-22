@@ -27,6 +27,20 @@ Bu modül, **Cisco CCNA / CCNP** alanında yüksek lisans, doktora veya bağıms
 - **Arıza Enjeksiyonu ve Kurtarma:** Planlı kesintiyle yedeklilik ve sorun giderme süresini ölçme.
 - **Resmi Sürüm Takibi:** Değişiklik günlükleri (changelog) ve yeni hedef güncellemeleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ağ anahtarı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [P4xos: Consensus as a Network Service](https://doi.org/10.1109/tnet.2020.2992106) — Huynh Tu Dang, Pietro Bressana, Han Wang ve 6 diğer. *IEEE/ACM Transactions on Networking*, 2020 · 124 atıf
+2. [Optical switching will innovate intra data center networks [Invited Tutorial]](https://doi.org/10.1364/jocn.495006) — Ken-ichi Sato. *Journal of Optical Communications and Networking*, 2023 · 102 atıf
+3. [Designing Heavy-Hitter Detection Algorithms for Programmable Switches](https://doi.org/10.1109/tnet.2020.2982739) — Ran Ben Basat, Xiaoqi Chen, Gil Einziger ve 1 diğer. *IEEE/ACM Transactions on Networking*, 2020 · 95 atıf
+4. [High-port-count optical circuit switches for intra-datacenter networks [Invited Tutorial]](https://doi.org/10.1364/jocn.425929) — Yojiro Mori, Ken-ichi Sato. *Journal of Optical Communications and Networking*, 2021 · 46 atıf
+5. [Prospects and challenges of optical switching technologies for intra data center networks](https://doi.org/10.1364/jocn.467726) — Ken-ichi Sato, Hiroyuki Matsuura, Ryotaro Konoike ve 3 diğer. *Journal of Optical Communications and Networking*, 2022 · 33 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

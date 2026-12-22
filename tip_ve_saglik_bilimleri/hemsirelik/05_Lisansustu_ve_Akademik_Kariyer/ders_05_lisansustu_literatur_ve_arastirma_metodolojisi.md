@@ -27,6 +27,20 @@ Bu modül, **Hemşirelik** alanında yüksek lisans, doktora veya bağımsız il
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hemşirelik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Caregiver burden: A concept analysis](https://doi.org/10.1016/j.ijnss.2020.07.012) — Zhu Liu, Catrina Heffernan, Jie Tan. *International Journal of Nursing Sciences*, 2020 · 1.184 atıf
+2. [Sampling Methods](https://doi.org/10.1177/0890334420906850) — Andrea E. Berndt. *Journal of Human Lactation*, 2020 · 1.149 atıf
+3. [Family Caregiving for Older Adults](https://doi.org/10.1146/annurev-psych-010419-050754) — Richard Schulz, Scott R. Beach, Sara J. Czaja ve 2 diğer. *Annual Review of Psychology*, 2020 · 1.002 atıf
+4. [Leadership Styles and Nurses’ Job Satisfaction. Results of a Systematic Review](https://doi.org/10.3390/ijerph18041552) — Maria Lucia Specchia, Maria Rosaria Cozzolino, Elettra Carini ve 4 diğer. *International Journal of Environmental Research and Public Health*, 2021 · 837 atıf
+5. [Translation, Cross-Cultural Adaptation, and Validation of Measurement Instruments: A Practical Guideline for Novice Researchers](https://doi.org/10.2147/jmdh.s419714) — Paulo Jorge Marcos Cruchinho, María Dolores López-Franco, Manuel Luís Capelas ve 7 diğer. *Journal of Multidisciplinary Healthcare*, 2024 · 771 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

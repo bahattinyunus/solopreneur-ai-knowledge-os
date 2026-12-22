@@ -27,6 +27,20 @@ Bu modül, **İnşaat Mühendisliği** alanında yüksek lisans, doktora veya ba
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sivil mühendislik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Environmental impacts and decarbonization strategies in the cement and concrete industries](https://doi.org/10.1038/s43017-020-0093-3) — Guillaume Habert, Sabbie A. Miller, Vanderley Moacyr John ve 4 diğer. *Nature Reviews Earth & Environment*, 2020 · 2.160 atıf
+2. [A review of vibration-based damage detection in civil structures: From traditional methods to Machine Learning and Deep Learning applications](https://doi.org/10.1016/j.ymssp.2020.107077) — Onur Avcı, Osama Abdeljaber, Serkan Kiranyaz ve 3 diğer. *Mechanical Systems and Signal Processing*, 2020 · 1.761 atıf
+3. [New development of ultra-high-performance concrete (UHPC)](https://doi.org/10.1016/j.compositesb.2021.109220) — Jiang Hua Du, Weina Meng, Kamal Henri Khayat ve 6 diğer. *Composites Part B: Engineering*, 2021 · 1.180 atıf
+4. [A review of topology optimization for additive manufacturing: Status and challenges](https://doi.org/10.1016/j.cja.2020.09.020) — Jihong Zhu, Han Zhou, Chuang Wang ve 3 diğer. *Chinese Journal of Aeronautics*, 2020 · 1.088 atıf
+5. [Data-Driven Structural Health Monitoring and Damage Detection through Deep Learning: State-of-the-Art Review](https://doi.org/10.3390/s20102778) — Mohsen Azimi, Armin Dadras Eslamlou, Gökhan Pekcan. *Sensors*, 2020 · 1.003 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

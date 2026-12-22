@@ -27,6 +27,20 @@ Bu modül, **Finans Mühendisliği** alanında yüksek lisans, doktora veya bağ
 - **Simülasyon–Optimizasyon Hibritleri:** Belirsizlik altında dayanıklı (robust) politika arama.
 - **Süreç Madenciliği ve Saha Gözlemi:** ERP/MES olay günlüklerinden darboğaz ve sapma keşfi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Finans mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [AI in Finance: Challenges, Techniques, and Opportunities](https://doi.org/10.1145/3502289) — Longbing Cao. *ACM Computing Surveys*, 2022 · 970 atıf
+2. [Recent advances in reinforcement learning in finance](https://doi.org/10.1111/mafi.12382) — Ben M. Hambly, Renyuan Xu, Huining Yang. *Mathematical Finance*, 2023 · 508 atıf
+3. [Behavioural finance in an era of artificial intelligence: Longitudinal case study of robo-advisors in investment decisions](https://doi.org/10.1016/j.jbef.2020.100297) — Manchuna Shanmuganathan. *Journal of Behavioral and Experimental Finance*, 2020 · 352 atıf
+4. [Big Data in Finance](https://doi.org/10.1093/rfs/hhab038) — Itay Goldstein, Chester S. Spatt, Mao Ye. *Review of Financial Studies*, 2021 · 257 atıf
+5. [Machine learning solutions to challenges in finance: An application to the pricing of financial products](https://doi.org/10.1016/j.techfore.2020.119928) — Lirong Gan, Huamao Wang, Zhaojun Yang. *Technological Forecasting and Social Change*, 2020 · 132 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

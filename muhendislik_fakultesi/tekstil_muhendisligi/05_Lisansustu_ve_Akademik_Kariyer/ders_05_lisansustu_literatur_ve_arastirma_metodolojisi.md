@@ -27,6 +27,20 @@ Bu modül, **Tekstil Mühendisliği** alanında yüksek lisans, doktora veya ba�
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tekstil** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A critical review on the treatment of dye-containing wastewater: Ecotoxicological and health concerns of textile dyes and possible remediation approaches for environmental safety](https://doi.org/10.1016/j.ecoenv.2021.113160) — Rania Al-Tohamy, Sameh Samir Ali, Fanghua Li ve 6 diğer. *Ecotoxicology and Environmental Safety*, 2022 · 4.040 atıf
+2. [22nd AUTEX World Textile Conference: Selected peer-reviewed full text papers from the 22nd AUTEX World Textile Conference (AUTEX 2023)](https://doi.org/10.4028/b-wjqrp6) — Lijing Wang. *Trans Tech Publications Ltd. eBooks*, 2024 · 1.889 atıf
+3. [Photocatalytic degradation of dyes using semiconductor photocatalysts to clean industrial water pollution](https://doi.org/10.1016/j.jiec.2021.02.017) — Asma Rafiq, Muhammad Ikram, Salamat Ali ve 4 diğer. *Journal of Industrial and Engineering Chemistry*, 2021 · 1.264 atıf
+4. [Large-area display textiles integrated with functional systems](https://doi.org/10.1038/s41586-021-03295-8) — Xiang Shi, Yong Zuo, Peng Zhai ve 16 diğer. *Nature*, 2021 · 1.188 atıf
+5. [A review on classifications, recent synthesis and applications of textile dyes](https://doi.org/10.1016/j.inoche.2020.107891) — Said Benkhaya, Souad M. Rabet, Ahmed El Harfi. *Inorganic Chemistry Communications*, 2020 · 1.186 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

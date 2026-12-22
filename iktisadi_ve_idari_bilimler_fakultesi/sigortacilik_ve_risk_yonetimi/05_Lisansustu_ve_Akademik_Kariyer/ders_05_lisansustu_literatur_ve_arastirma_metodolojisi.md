@@ -27,6 +27,20 @@ Bu modül, **Sigortacılık ve Risk Yönetimi** alanında yüksek lisans, doktor
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sigorta** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The impact of artificial intelligence along the insurance value chain and on the insurability of risks](https://doi.org/10.1057/s41288-020-00201-7) — Martin Eling, Davide Nuessle, Julian Staubli. *The Geneva Papers on Risk and Insurance Issues and Practice*, 2021 · 372 atıf
+2. [A bibliometric review of takaful literature](https://doi.org/10.1016/j.iref.2020.05.013) — Ashraf Ali Khan, Mohammad Kabir Hassan, Andrea Paltrinieri ve 2 diğer. *International Review of Economics & Finance*, 2020 · 262 atıf
+3. [Artificial intelligence adoption in the insurance industry: Evidence using the technology–organization–environment framework](https://doi.org/10.1016/j.ribaf.2022.101757) — Somya Gupta, Wafa Ghardallou, Dharen Kumar Pandey ve 1 diğer. *Research in International Business and Finance*, 2022 · 237 atıf
+4. [Managing customer satisfaction: digital applications for insurance companies](https://doi.org/10.1057/s41288-021-00257-z) — Christian Eckert, Christof Neunsinger, Katrin Osterrieder. *The Geneva Papers on Risk and Insurance Issues and Practice*, 2022 · 234 atıf
+5. [How digitalization affects insurance companies: overview and use cases of digital technologies](https://doi.org/10.1007/s12297-020-00475-9) — Christian Eckert, Katrin Osterrieder. *Zeitschrift für die gesamte Versicherungswissenschaft*, 2020 · 203 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

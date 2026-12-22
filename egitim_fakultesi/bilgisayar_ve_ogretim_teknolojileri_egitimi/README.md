@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Eğitim teknolojisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Online Learning: A Panacea in the Time of COVID-19 Crisis](https://doi.org/10.1177/0047239520934018) — Shivangi Dhawan. *Journal of Educational Technology Systems*, 2020 · 8.092 atıf
+- [Covid-19 pandemic and online learning: the challenges and opportunities](https://doi.org/10.1080/10494820.2020.1813180) — Olasile Babatunde Adedoyın, Emrah Soykan. *Interactive Learning Environments*, 2020 · 3.940 atıf
+- [From digital literacy to digital competence: the teacher digital competency (TDC) framework](https://doi.org/10.1007/s11423-020-09767-4) — Garry Falloon. *Educational Technology Research and Development*, 2020 · 3.499 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

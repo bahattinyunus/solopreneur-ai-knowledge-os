@@ -27,6 +27,20 @@ Bu modül, **Optisyenlik** alanında yüksek lisans, doktora veya bağımsız il
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İnsan gözü** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A biomimetic eye with a hemispherical perovskite nanowire array retina](https://doi.org/10.1038/s41586-020-2285-x) — Leilei Gu, Swapnadeep Poddar, Yuanjing Lin ve 8 diğer. *Nature*, 2020 · 839 atıf
+2. [Toward the next-generation VR/AR optics: a review of holographic near-eye displays from a human-centric perspective](https://doi.org/10.1364/optica.406004) — Chenliang Chang, Kiseung Bang, Gordon Wetzstein ve 2 diğer. *Optica*, 2020 · 549 atıf
+3. [Dynamic full-field optical coherence tomography: 3D live-imaging of retinal organoids](https://doi.org/10.1038/s41377-020-00375-8) — Jules Scholler, Kassandra Groux, Olivier Goureau ve 5 diğer. *Light: Science & Applications*, 2020 · 237 atıf
+4. [A neuromorphic bionic eye with filter-free color vision using hemispherical perovskite nanowire array retina](https://doi.org/10.1038/s41467-023-37581-y) — Zhenghao Long, Xiao Qiu, Chak Lam Jonathan Chan ve 13 diğer. *Nature Communications*, 2023 · 226 atıf
+5. [Patterning and Development of Photoreceptors in the Human Retina](https://doi.org/10.3389/fcell.2022.878350) — Katarzyna A. Hussey, Sarah E. Hadyniak, Robert J. Johnston. *Frontiers in Cell and Developmental Biology*, 2022 · 130 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

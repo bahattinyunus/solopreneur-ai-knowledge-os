@@ -27,6 +27,20 @@ Bu modül, **Çevre Mühendisliği** alanında yüksek lisans, doktora veya bağ
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Atık su arıtımı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A critical review on the treatment of dye-containing wastewater: Ecotoxicological and health concerns of textile dyes and possible remediation approaches for environmental safety](https://doi.org/10.1016/j.ecoenv.2021.113160) — Rania Al-Tohamy, Sameh Samir Ali, Fanghua Li ve 6 diğer. *Ecotoxicology and Environmental Safety*, 2022 · 4.040 atıf
+2. [Removal of heavy metal ions from wastewater: a comprehensive and critical review](https://doi.org/10.1038/s41545-021-00127-0) — Naef A.A. Qasem, Ramy H. Mohammed, Dahiru Umar Lawal. *npj Clean Water*, 2021 · 2.910 atıf
+3. [First confirmed detection of SARS-CoV-2 in untreated wastewater in Australia: A proof of concept for the wastewater surveillance of COVID-19 in the community](https://doi.org/10.1016/j.scitotenv.2020.138764) — Warish Ahmed, Nicola Z. Angel, Janette Edson ve 15 diğer. *The Science of The Total Environment*, 2020 · 1.935 atıf
+4. [Photocatalytic degradation of organic pollutants using TiO2-based photocatalysts: A review](https://doi.org/10.1016/j.jclepro.2020.121725) — Dongjie Chen, Yanling Cheng, Nan Zhou ve 11 diğer. *Journal of Cleaner Production*, 2020 · 1.872 atıf
+5. [Membrane Technologies in Wastewater Treatment: A Review](https://doi.org/10.3390/membranes10050089) — Elorm Obotey Ezugbe, Sudesh Rathilal. *Membranes*, 2020 · 1.770 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yer bilimleri** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Earth beyond six of nine planetary boundaries](https://doi.org/10.1126/sciadv.adh2458) — Katherine Richardson, Will Steffen, Wolfgang Lucht ve 26 diğer. *Science Advances*, 2023 · 5.613 atıf
+- [The Community Earth System Model Version 2 (CESM2)](https://doi.org/10.1029/2019ms001916) — Gökhan Danabasoglu, Jean‐François Lamarque, Julio T. Bacmeister ve 40 diğer. *Journal of Advances in Modeling Earth Systems*, 2020 · 3.715 atıf
+- [The Role of Critical Minerals in Clean Energy Transitions](https://doi.org/10.1787/f262b91c-en) — International Energy Agency. *OECD eBooks*, 2021 · 2.649 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **İç Mimarlık ve Çevre Tasarımı** alanında yüksek lisans, dok
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İç tasarım** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The relationship between interior office space and employee health and well-being – a literature review](https://doi.org/10.1080/09613218.2019.1710098) — Susanne Colenberg, Tuuli Jylhä, Monique H. Arkesteijn. *Building Research & Information*, 2020 · 360 atıf
+2. [Generating Interior Design from Text: A New Diffusion Model-Based Method for Efficient Creative Design](https://doi.org/10.3390/buildings13071861) — Junming Chen, Zichun Shao, Bin Hu. *Buildings*, 2023 · 141 atıf
+3. [Sustainable interior design: A new approach to intelligent design and automated manufacturing based on Grasshopper](https://doi.org/10.1016/j.cie.2023.109509) — Junming Chen, Zichun Shao, Han Zhu ve 6 diğer. *Computers & Industrial Engineering*, 2023 · 123 atıf
+4. [The Interior Experience of Architecture: An Emotional Connection between Space and the Body](https://doi.org/10.3390/buildings12030326) — Keunhye Lee. *Buildings*, 2022 · 109 atıf
+5. [Integrating aesthetics and efficiency: AI-driven diffusion models for visually pleasing interior design generation](https://doi.org/10.1038/s41598-024-53318-3) — Junming Chen, Zichun Shao, Xiaodong Zheng ve 2 diğer. *Scientific Reports*, 2024 · 105 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

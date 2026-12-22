@@ -24,6 +24,20 @@ Kademe 05; gastronomi bilimi, gıda kimyası, mutfak tarihi ve gastronomi turizm
 | **Claude Lévi-Strauss** | *Çiğ ve Pişmiş* (1964) | Yemeği kültürel bir anlam sistemi olarak yapısalcı yöntemle çözümledi |
 | **Sidney Mintz** | *Sweetness and Power* (1985) | Şekerin tarihi üzerinden gıda, ekonomi ve iktidar ilişkisini inceledi |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Gastronomi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [3D food printing of fresh vegetables using food hydrocolloids for dysphagic patients](https://doi.org/10.1016/j.foodhyd.2020.106546) — Aakanksha Pant, Amelia Yilin Lee, Rahul Bapusaheb Karyappa ve 7 diğer. *Food Hydrocolloids*, 2020 · 425 atıf
+2. [Evolving research perspectives on food and gastronomic experiences in tourism](https://doi.org/10.1108/ijchm-10-2020-1217) — Greg Richards. *International Journal of Contemporary Hospitality Management*, 2021 · 300 atıf
+3. [A Contemporary systematic literature review of gastronomy tourism and destination image](https://doi.org/10.1080/02508281.2021.1997491) — Sio Ka Pou, Barry Fraser, Liz Fredline. *Tourism Recreation Research*, 2021 · 246 atıf
+4. [Color and engagement in touristic Instagram pictures: A machine learning approach](https://doi.org/10.1016/j.annals.2021.103204) — Joanne Yu, Roman Egger. *Annals of Tourism Research*, 2021 · 242 atıf
+5. [Gastronomic Experience and Consumer Behavior: Analyzing the Influence on Destination Image](https://doi.org/10.3390/foods12020315) — Alina Kovalenko, Álvaro Dias, Leandro Pereira ve 1 diğer. *Foods*, 2023 · 235 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Araştırma Metodolojileri

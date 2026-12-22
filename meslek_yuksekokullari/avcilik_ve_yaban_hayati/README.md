@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Wildlife management** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Population genomics for wildlife conservation and management](https://doi.org/10.1111/mec.15720) — Paul A. Hohenlohe, W. Chris Funk, Om P. Rajora. *Molecular Ecology*, 2020 · 856 atıf
+- [Human–wildlife coexistence in a changing world](https://doi.org/10.1111/cobi.13513) — Hannes Jochen König, Christian Kiffner, Stephanie Kramer‐Schadt ve 3 diğer. *Conservation Biology*, 2020 · 653 atıf
+- [A Comprehensive Overview of Technologies for Species and Habitat Monitoring and Conservation](https://doi.org/10.1093/biosci/biab073) — José Joaquín Lahoz‐Monfort, Michael J. L. Magrath. *BioScience*, 2021 · 438 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

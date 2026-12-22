@@ -27,6 +27,20 @@ Bu modül, **İnsan Kaynakları Yönetimi** alanında yüksek lisans, doktora ve
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İnsan kaynakları yönetimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Artificial Intelligence and Management: The Automation-Augmentation Paradox](https://doi.org/10.5465/amr.2018.0072) — Sebastian Raisch, Sebastian Maximillian Krakowski. *Academy of Management Review*, 2020 · 6.018 atıf
+2. [Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality](https://doi.org/10.1287/orsc.2025.21838) — Fabrizio Dell’Acqua, Edward McFowland, Ethan Mollick ve 6 diğer. *Organization Science*, 2026 · 2.151 atıf
+3. [Artificial intelligence, robotics, advanced technologies and human resource management: a systematic review](https://doi.org/10.1080/09585192.2020.1871398) — Demetris Vrontis, Michael Christofi, Vijay Edward Pereira ve 3 diğer. *The International Journal of Human Resource Management*, 2021 · 2.065 atıf
+4. [Employee adjustment and well-being in the era of COVID-19: Implications for human resource management](https://doi.org/10.1016/j.jbusres.2020.05.037) — Joel B. Carnevale, Isabella Hatak. *Journal of Business Research*, 2020 · 1.978 atıf
+5. [Unlocking the value of artificial intelligence in human resource management through AI capability framework](https://doi.org/10.1016/j.hrmr.2022.100899) — Soumyadeb Chowdhury, Prasanta Kumar Dey, Sian Joel-Edgar ve 4 diğer. *Human Resource Management Review*, 2022 · 1.672 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

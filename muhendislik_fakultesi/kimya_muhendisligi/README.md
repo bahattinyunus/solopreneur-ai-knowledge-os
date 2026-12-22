@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kimya mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A sustainable wood biorefinery for low–carbon footprint chemicals production](https://doi.org/10.1126/science.aau1567) — Yuhe Liao, S.-F. Koelewijn, Gil Van den Bossche ve 13 diğer. *Science*, 2020 · 1.192 atıf
+- [Statistical evaluation of DPPH, ABTS, FRAP, and Folin-Ciocalteu assays to assess the antioxidant capacity of lignins](https://doi.org/10.1016/j.ijbiomac.2023.123470) — Jessica Rumpf, René Burger, Margit Schulze. *International Journal of Biological Macromolecules*, 2023 · 1.072 atıf
+- [Guidelines for performing lignin-first biorefining](https://doi.org/10.1039/d0ee02870c) — Mahdi M. Abu‐Omar, Katalin Barta, Gregg Tyler Beckham ve 7 diğer. *Energy & Environmental Science*, 2021 · 983 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

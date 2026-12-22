@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çin karakterleri** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Radical analysis network for learning hierarchies of Chinese characters](https://doi.org/10.1016/j.patcog.2020.107305) — Jianshu Zhang, Jun Du, Li-Rong Dai. *Pattern Recognition*, 2020 · 91 atıf
+- [Deep Matching Network for Handwritten Chinese Character Recognition](https://doi.org/10.1016/j.patcog.2020.107471) — Zhiyuan Li, Qi Wu, Yi Xiao ve 2 diğer. *Pattern Recognition*, 2020 · 82 atıf
+- [Multi-Lingual Optical Character Recognition System Using the Reinforcement Learning of Character Segmenter](https://doi.org/10.1109/access.2020.3025769) — Jaewoo Park, Eunji Lee, Yoonsik Kim ve 3 diğer. *IEEE Access*, 2020 · 71 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

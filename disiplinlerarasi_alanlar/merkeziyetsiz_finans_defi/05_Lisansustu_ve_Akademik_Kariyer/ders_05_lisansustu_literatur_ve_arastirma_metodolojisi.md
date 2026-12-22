@@ -27,6 +27,20 @@ Bu modül, **Merkeziyetsiz Finans (DeFi)** alanında yüksek lisans, doktora vey
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Akıllı sözleşme** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets](https://doi.org/10.20955/r.103.153-74) — Fabian Schär. 2021 · 1.465 atıf
+2. [Blockchain smart contracts: Applications, challenges, and future trends](https://doi.org/10.1007/s12083-021-01127-0) — Shafaq Naheed Khan, Faiza Loukil, Chirine Ghedira-Guegan ve 2 diğer. *Peer-to-Peer Networking and Applications*, 2021 · 1.233 atıf
+3. [Blockchain for Industry 4.0: A Comprehensive Review](https://doi.org/10.1109/access.2020.2988579) — Umesh Bodkhe, Sudeep Tanwar, Karan Parekh ve 4 diğer. *IEEE Access*, 2020 · 954 atıf
+4. [A Survey on Blockchain for Information Systems Management and Security](https://doi.org/10.1016/j.ipm.2020.102397) — David Berdik, Safa Otoum, Nikolas Schmidt ve 2 diğer. *Information Processing & Management*, 2020 · 702 atıf
+5. [A Blockchain-Based Smart Contract System for Healthcare Management](https://doi.org/10.3390/electronics9010094) — Asma Khatoon. *Electronics*, 2020 · 624 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**First aid** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [European Resuscitation Council Guidelines 2025 Adult Basic Life Support](https://doi.org/10.1016/j.resuscitation.2025.110771) — Michael A. Smyth, Sander van Goor, Carolina Malta Hansen ve 10 diğer. *Resuscitation*, 2025 · 215 atıf
+- [2020 International Consensus on First Aid Science With Treatment Recommendations](https://doi.org/10.1161/cir.0000000000000897) — Eunice M. Singletary, David Anthony Zideman, Jason Bendall ve 34 diğer. *Circulation*, 2020 · 134 atıf
+- [2024 American Heart Association and American Red Cross Guidelines for First Aid](https://doi.org/10.1161/cir.0000000000001281) — Elizabeth K. Hewett, Matthew John Douma, Kostas Alibertis ve 12 diğer. *Circulation*, 2024 · 120 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

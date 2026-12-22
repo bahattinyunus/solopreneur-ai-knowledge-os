@@ -27,6 +27,20 @@ Bu modül, **Sivil Savunma ve İtfaiyecilik** alanında yüksek lisans, doktora 
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İtfaiyeci** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A wearable self-powered fire warning e-textile enabled by aramid nanofibers/MXene/silver nanowires aerogel fiber for fire protection used in firefighting clothing](https://doi.org/10.1016/j.cej.2023.141661) — Hualing He, Yi Qin, Jinru Liu ve 8 diğer. *Chemical Engineering Journal*, 2023 · 211 atıf
+2. [Temperature-Arousing Self-Powered Fire Warning E-Textile Based on p–n Segment Coaxial Aerogel Fibers for Active Fire Protection in Firefighting Clothing](https://doi.org/10.1007/s40820-023-01200-8) — Hualing He, Yi Qin, Zhenyu Zhu ve 6 diğer. *Nano-Micro Letters*, 2023 · 157 atıf
+3. [Development of a machine-learning approach for identifying the stages of fire development in residential room fires](https://doi.org/10.1016/j.firesaf.2021.103469) — Hongqiang Fang, Siuming Lo, Yunjie Zhang ve 1 diğer. *Fire Safety Journal*, 2021 · 60 atıf
+4. [Australian firefighters perceptions of heat stress, fatigue and recovery practices during fire-fighting tasks in extreme environments](https://doi.org/10.1016/j.apergo.2021.103449) — Hugh H.K. Fullagar, Edgar Schwarz, Andrew Richardson ve 3 diğer. *Applied Ergonomics*, 2021 · 60 atıf
+5. [Smart coating in protective clothing for firefighters: An overview and recent improvements](https://doi.org/10.1177/15280837221101213) — Farshad Shakeriaski, Maryam Ghodrat, Maria Rashidi ve 1 diğer. *Journal of Industrial Textiles*, 2022 · 38 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

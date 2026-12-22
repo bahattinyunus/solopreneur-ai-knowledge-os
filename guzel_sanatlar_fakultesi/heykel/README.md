@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Heykel** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Imperial Women of Rome: Power, Gender, Context](https://doi.org/10.1093/oso/9780190455897.001.0001) — Mary Taliaferro Boatwright. 2021 · 125 atıf
+- [Mystery and history: when did Catherine the Great purchase the Lyde Browne collection?](https://doi.org/10.1093/jhc/fhaa041) — Alexander V Kruglov. *Journal of the History of Collections*, 2020 · 92 atıf
+- [Use of 3D Laser Scanning and Additive Technologies for Reconstruction of Damaged and Destroyed Cultural Heritage Objects](https://doi.org/10.3390/qubs6010011) — Vadim A. Parfenov, Sergei Igoshin, Dmitriy V. Masaylo ve 2 diğer. *Quantum Beam Science*, 2022 · 76 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

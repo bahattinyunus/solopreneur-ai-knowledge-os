@@ -27,6 +27,20 @@ Bu modül, **Mekatronik** alanında yüksek lisans, doktora veya bağımsız ile
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Mekatronik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Review on Design of Upper Limb Exoskeletons](https://doi.org/10.3390/robotics9010016) — Muhammad Ahsan Gull, Shaoping Bai, Thomas Bak. *Robotics*, 2020 · 549 atıf
+2. [PID control of quadrotor UAVs: A survey](https://doi.org/10.1016/j.arcontrol.2023.100900) — Iván López-Sánchez, Javier Moreno–Valenzuela. *Annual Reviews in Control*, 2023 · 377 atıf
+3. [4D printing of shape memory polymer composites: A review on fabrication techniques, applications, and future perspectives](https://doi.org/10.1016/j.jmapro.2022.07.035) — Muhammad Yasir Khalid, Zia Ullah Arif, Reza Noroozi ve 2 diğer. *Journal of Manufacturing Processes*, 2022 · 362 atıf
+4. [The new V-Model of VDI 2206 and its validation](https://doi.org/10.1515/auto-2020-0015) — Iris Gräßler, Julian Hentze. *at - Automatisierungstechnik*, 2020 · 208 atıf
+5. [Advanced model predictive control framework for autonomous intelligent mechatronic systems: A tutorial overview and perspectives](https://doi.org/10.1016/j.arcontrol.2021.10.008) — Yang Shi, Kunwu Zhang. *Annual Reviews in Control*, 2021 · 192 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

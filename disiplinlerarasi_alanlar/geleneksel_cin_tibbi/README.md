@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Geleneksel Çin tıbbı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Network pharmacology, a promising approach to reveal the pharmacology mechanism of Chinese medicine formula](https://doi.org/10.1016/j.jep.2023.116306) — Li Zhao, Hong Zhang, Ning Li ve 4 diğer. *Journal of Ethnopharmacology*, 2023 · 1.139 atıf
+- [Traditional Chinese Medicine in the Treatment of Patients Infected with 2019-New Coronavirus (SARS-CoV-2): A Review and Perspective](https://doi.org/10.7150/ijbs.45538) — Yang Yang, Md Sahidul Islam, Jin Wang ve 2 diğer. *International Journal of Biological Sciences*, 2020 · 1.026 atıf
+- [Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine](https://doi.org/10.1093/bib/bbad518) — Peng Zhang, Dingfan Zhang, Wuai Zhou ve 4 diğer. *Briefings in Bioinformatics*, 2023 · 871 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Tütün Bilimi** alanında yüksek lisans, doktora veya bağımsız
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tütün** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Simple Technique for Purification of Tobacco Mosaic Virus in Large Quantities](https://doi.org/10.1094/phyto-57-1285) — G. V. Gooding, T. T. Hebert. *Phytopathology*, 2025 · 381 atıf
+2. [Determination of optimum humidity for air-curing of cigar tobacco leaves during the browning period](https://doi.org/10.1016/j.indcrop.2022.114939) — Songchao Zhao, Zhi‐Yong Wu, Miao Lai ve 2 diğer. *Industrial Crops and Products*, 2022 · 65 atıf
+3. [Metabolomics and proteomics revealed the synthesis difference of aroma precursors in tobacco leaves at various growth stages](https://doi.org/10.1016/j.plaphy.2022.10.016) — Amin Liu, Kailong Yuan, Qi Li ve 7 diğer. *Plant Physiology and Biochemistry*, 2022 · 64 atıf
+4. [Use of synthetic biology tools to optimize the production of active nitrogenase Fe protein in chloroplasts of tobacco leaf cells](https://doi.org/10.1111/pbi.13347) — Álvaro Eseverri, Gema López‐Torrejón, Xi Jiang ve 3 diğer. *Plant Biotechnology Journal*, 2020 · 52 atıf
+5. [Tree tobacco (Nicotiana glauca) cuticular wax composition is essential for leaf retention during drought, facilitating a speedy recovery following rewatering](https://doi.org/10.1111/nph.18615) — Boaz Negin, Shelly Hen‐Avivi, Efrat Almekias‐Siegl ve 3 diğer. *New Phytologist*, 2022 · 44 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

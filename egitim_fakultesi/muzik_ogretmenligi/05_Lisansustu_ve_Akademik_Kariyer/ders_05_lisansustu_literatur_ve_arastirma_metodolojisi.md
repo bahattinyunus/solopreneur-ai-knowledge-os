@@ -27,6 +27,20 @@ Bu modül, **Müzik Öğretmenliği** alanında yüksek lisans, doktora veya ba�
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Music education** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Review of the Literature on the Relationship of Music Education to the Development of Socio-Emotional Learning](https://doi.org/10.1177/21582440211068501) — Judit Váradi. *SAGE Open*, 2022 · 325 atıf
+2. [What music makes us feel: At least 13 dimensions organize subjective experiences associated with music across different cultures](https://doi.org/10.1073/pnas.1910704117) — Alan S. Cowen, Xia Fang, Disa Anna Sauter ve 1 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 314 atıf
+3. [Developments and Applications of Artificial Intelligence in Music Education](https://doi.org/10.3390/technologies11020042) — Xiaofei Yu, Ning Ma, Lei Zheng ve 2 diğer. *Technologies*, 2023 · 261 atıf
+4. [Engaging students in creative music making with musical instrument application in an online flipped classroom](https://doi.org/10.1007/s10639-021-10568-2) — Davy Tsz Kit Ng, Ellen H. L. NG, Samuel Kai Wah Chu. *Education and Information Technologies*, 2021 · 261 atıf
+5. [Is music streaming bad for musicians? Problems of evidence and argument](https://doi.org/10.1177/1461444820953541) — David Hesmondhalgh. *New Media & Society*, 2020 · 257 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Uluslararası Ticaret ve Lojistik** alanında yüksek lisans, dokto
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Havayolu kargosu** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Analysis of the air cargo transport network using a complex network theory perspective](https://doi.org/10.1016/j.tre.2020.101959) — Alessandro Bombelli, Bruno Filipe Santos, Lóránt Antal Tavasszy. *Transportation Research Part E: Logistics and Transportation Review*, 2020 · 202 atıf
+2. [A SWOT analysis of China's air cargo sector in the context of COVID-19 pandemic](https://doi.org/10.1016/j.jairtraman.2020.101875) — Tao Li. *Journal of Air Transport Management*, 2020 · 130 atıf
+3. [An Extended AROMAN Method for Cargo Bike Delivery Concept Selection](https://doi.org/10.31181/v120231) — Sara Bošković, Libor Švadlenka, Momčilo Đobrodolac ve 2 diğer. *Decision Making Advances*, 2023 · 115 atıf
+4. [Sustainability and Air Freight Transportation: Lessons from the Global Pandemic](https://doi.org/10.3390/su13073738) — John R. Bartle, Rebecca K. Lutte, Deniz Zeynep Leuenberger. *Sustainability*, 2021 · 97 atıf
+5. [Passenger, airline, and policy responses to the COVID-19 crisis: The case of South Korea](https://doi.org/10.1016/j.jairtraman.2021.102144) — Myeonghyeon Kim, Jeongwoong Sohn. *Journal of Air Transport Management*, 2021 · 88 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

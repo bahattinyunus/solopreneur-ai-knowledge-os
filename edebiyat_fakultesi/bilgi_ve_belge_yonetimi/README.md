@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kütüphane kataloğu** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [From ChatGPT to CatGPT: The Implications of Artificial Intelligence on Library Cataloging](https://doi.org/10.5860/ital.v42i3.16295) — Richard Brzustowicz. *Information Technology and Libraries*, 2023 · 130 atıf
+- [AI in automating library cataloging and classification](https://doi.org/10.1108/lhtn-07-2024-0114) — Md. Rifat Mahmud. *Library Hi Tech News*, 2024 · 57 atıf
+- [Strategies for successful implementation of mobile phone library services](https://doi.org/10.1016/j.acalib.2020.102174) — Theophilus Kwamena Ocran, Emeritus Peter Graham Underwood, Paulina Afful-Arthur. *The Journal of Academic Librarianship*, 2020 · 42 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

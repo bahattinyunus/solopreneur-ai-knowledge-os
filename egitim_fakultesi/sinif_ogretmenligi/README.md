@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İlköğretim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The urgency of Sasak local wisdom-based character education for elementary school in East Lombok, Indonesia](https://doi.org/10.11591/ijere.v11i1.21869) — Ahmad Tohri, Abdul Rasyad, Muhammad Sururuddin ve 1 diğer. *International Journal of Evaluation and Research in Education (IJERE)*, 2022 · 334 atıf
+- [Artificial intelligence literacy education in primary schools: a review](https://doi.org/10.1007/s10798-025-09979-w) — Iris Heung Yue Yim, Jiahong Su. *International Journal of Technology and Design Education*, 2025 · 242 atıf
+- [Integrating Artificial Intelligence in Primary Mathematics Education: Investigating Internal and External Influences on Teacher Adoption](https://doi.org/10.1007/s10763-024-10515-w) — Mao Li. *International Journal of Science and Mathematics Education*, 2024 · 150 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

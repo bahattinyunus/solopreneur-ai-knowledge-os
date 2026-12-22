@@ -27,6 +27,20 @@ Bu modül, **Tarım Makineleri ve Teknolojileri Mühendisliği** alanında yüks
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Traktör** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Model predictive control system based on direct yaw moment control for 4WID self-steering agriculture vehicle](https://doi.org/10.25165/j.ijabe.20211402.5283) — Hui Liu, Shicheng Yan, Yue Shen ve 3 diğer. *International journal of agricultural and biological engineering*, 2021 · 192 atıf
+2. [Uber for tractors? Opportunities and challenges of digital tools for tractor hire in India and Nigeria](https://doi.org/10.1016/j.worlddev.2021.105480) — Thomas Daum, Roberto Villalba, Oluwakayode Anidi ve 3 diğer. *World Development*, 2021 · 154 atıf
+3. [Swarm robots in mechanized agricultural operations: A review about challenges for research](https://doi.org/10.1016/j.compag.2021.106608) — Daniel Albiero, Angel Pontin García, Claudio Kiyoshi Umezu ve 1 diğer. *Computers and Electronics in Agriculture*, 2022 · 148 atıf
+4. [Fuzzy Adaptive Energy Management Strategy for a Hybrid Agricultural Tractor Equipped with HMCVT](https://doi.org/10.3390/agriculture12121986) — Zhen Zhu, Lingxin Zeng, Long Chen ve 2 diğer. *Agriculture*, 2022 · 136 atıf
+5. [Robust Trajectory Tracking Control of an Autonomous Tractor-Trailer Considering Model Parameter Uncertainties and Disturbances](https://doi.org/10.3390/agriculture13040869) — En Lu, Jialin Xue, Tiaotiao Chen ve 1 diğer. *Agriculture*, 2023 · 132 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

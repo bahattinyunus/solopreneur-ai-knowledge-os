@@ -27,6 +27,20 @@ Bu modül, **Ağız ve Diş Sağlığı** alanında yüksek lisans, doktora veya
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Oral hygiene** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The oral microbiome: Role of key organisms and complex networks in oral health and disease](https://doi.org/10.1111/prd.12393) — Lea M. Sedghi, Vincent DiMassa, Anthony Harrington ve 2 diğer. *Periodontology 2000*, 2021 · 996 atıf
+2. [Chlorhexidine in Dentistry: Pharmacology, Uses, and Adverse Effects](https://doi.org/10.1016/j.identj.2022.01.005) — Frank Poppolo Deus, Aviv Ouanounou. *International Dental Journal*, 2022 · 675 atıf
+3. [Oral Microbiome: A Review of Its Impact on Oral and Systemic Health](https://doi.org/10.3390/microorganisms12091797) — John J. Rajasekaran, Hari Krishnan Krishnamurthy, Jophi Bosco ve 4 diğer. *Microorganisms*, 2024 · 553 atıf
+4. [Men and Oral Health: A Review of Sex and Gender Differences](https://doi.org/10.1177/15579883211016361) — Martin Stephen Lipsky, Sharon Su, Carlos J. Crespo ve 1 diğer. *American Journal of Men's Health*, 2021 · 532 atıf
+5. [Sarcopenic Dysphagia, Malnutrition, and Oral Frailty in Elderly: A Comprehensive Review](https://doi.org/10.3390/nu14050982) — Alessandro de SIRE, Martina Ferrillo, Lorenzo Lippi ve 9 diğer. *Nutrients*, 2022 · 425 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

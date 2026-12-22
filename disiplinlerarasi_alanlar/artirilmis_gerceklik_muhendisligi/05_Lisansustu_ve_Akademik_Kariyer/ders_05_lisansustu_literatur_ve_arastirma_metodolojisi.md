@@ -27,6 +27,20 @@ Bu modül, **Artırılmış Gerçeklik Mühendisliği** alanında yüksek lisans
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Artırılmış gerçeklik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Augmented reality and virtual reality displays: emerging technologies and future perspectives](https://doi.org/10.1038/s41377-021-00658-8) — Jianghao Xiong, En‐Lin Hsiang, Ziqian He ve 2 diğer. *Light: Science & Applications*, 2021 · 1.619 atıf
+2. [Educational applications of metaverse: possibilities and limitations](https://doi.org/10.3352/jeehp.2021.18.32) — Bokyung Kye, Nara Han, Eunji Kim ve 2 diğer. *Journal of Educational Evaluation for Health Professions*, 2021 · 1.494 atıf
+3. [Digital Twins: A Survey on Enabling Technologies, Challenges, Trends and Future Prospects](https://doi.org/10.1109/comst.2022.3208773) — Stefan Mihai, Mahnoor Yaqoob, Đặng Việt Hưng ve 10 diğer. *IEEE Communications Surveys & Tutorials*, 2022 · 1.475 atıf
+4. [What is XR? Towards a Framework for Augmented and Virtual Reality](https://doi.org/10.1016/j.chb.2022.107289) — Philipp A. Rauschnabel, Reto Felix, Chris Hinsch ve 2 diğer. *Computers in Human Behavior*, 2022 · 1.376 atıf
+5. [Analyzing augmented reality (AR) and virtual reality (VR) recent development in education](https://doi.org/10.1016/j.ssaho.2023.100532) — Abdullah M. Al‐Ansi, Mohammed Said Jaboob, Askar Garad ve 1 diğer. *Social Sciences & Humanities Open*, 2023 · 1.324 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

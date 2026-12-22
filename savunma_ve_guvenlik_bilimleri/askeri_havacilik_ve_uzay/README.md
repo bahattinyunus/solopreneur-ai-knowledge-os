@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Askerî havacılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Fatigue in aviation: A systematic review of the literature](https://doi.org/10.1016/j.ergon.2020.102928) — Salaheddine Bendak, Hamad Sulaiman Rashid. *International Journal of Industrial Ergonomics*, 2020 · 250 atıf
+- [Fatigue in Aviation: Safety Risks, Preventive Strategies and Pharmacological Interventions](https://doi.org/10.3389/fphys.2021.712628) — Yara Q. Wingelaar-Jagt, Thijs T. Wingelaar, Wim J. Riedel ve 1 diğer. *Frontiers in Physiology*, 2021 · 156 atıf
+- [Implementing Mitigations for Improving Societal Acceptance of Urban Air Mobility](https://doi.org/10.3390/drones6020028) — Ender Çetin, Alicia Cano, Robin Deransy ve 2 diğer. *Drones*, 2022 · 90 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

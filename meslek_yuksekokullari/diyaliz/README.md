@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hemodiyaliz** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) — Charmaine E. Lok, Thomas S. Huber, Timmy C. Lee ve 13 diğer. *American Journal of Kidney Diseases*, 2020 · 3.214 atıf
+- [Epidemiology of haemodialysis outcomes](https://doi.org/10.1038/s41581-022-00542-7) — Aminu K. Bello, Ikechi Gareth Okpechi, Mohamed A. Osman ve 5 diğer. *Nature Reviews Nephrology*, 2022 · 957 atıf
+- [Chronic Kidney Disease](https://doi.org/10.1590/1806-9282.66.s1.3) — Adriano Luiz Ammirati. *Revista da Associação Médica Brasileira*, 2020 · 846 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Mühendislik yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Partial Least Squares Structural Equation Modeling (PLS-SEM) Using R: A Workbook](https://doi.org/10.1007/978-3-030-80519-7) — Joseph F. Hair, G. Tomas M. Hult, Christian Marc Ringle ve 3 diğer. *Classroom companion: business*, 2021 · 21.421 atıf
+- [Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example](https://doi.org/10.1016/j.rmal.2022.100027) — Joseph F. Hair, Abdullah Alamer. *Research Methods in Applied Linguistics*, 2022 · 6.372 atıf
+- [Artificial Intelligence and Management: The Automation-Augmentation Paradox](https://doi.org/10.5465/amr.2018.0072) — Sebastian Raisch, Sebastian Maximillian Krakowski. *Academy of Management Review*, 2020 · 6.018 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

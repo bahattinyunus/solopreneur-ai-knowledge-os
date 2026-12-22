@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Turistik cazibe merkezi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Virtual reality and mixed reality for second chance tourism](https://doi.org/10.1016/j.tourman.2020.104256) — Alexandra Bec, Brent Moyle, Vikki Schaffer ve 1 diğer. *Tourism Management*, 2020 · 406 atıf
+- [Food tourism experience and changing destination foodscape: An exploratory study of an emerging food destination](https://doi.org/10.1016/j.tmp.2022.100964) — Eerang Park, Andy Widyanta. *Tourism Management Perspectives*, 2022 · 270 atıf
+- [Integrating Generative AI and IoT for Sustainable Smart Tourism Destinations](https://doi.org/10.3390/su16177435) — Pannee Suanpang, Pattanaphong Pothipassa. *Sustainability*, 2024 · 252 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

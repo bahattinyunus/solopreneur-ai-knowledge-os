@@ -27,6 +27,20 @@ Bu modül, **Arap Dili ve Edebiyatı** alanında yüksek lisans, doktora veya ba
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Arapça** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Comparative Study of Deep Learning Approaches for Arabic Language Processing](https://doi.org/10.5455/jjee.204-1711016538) — Mahmoud Elshabrawy Mohamed, Khaled Alosman. *Jordan Journal of Electrical Engineering*, 2024 · 1.039 atıf
+2. [Comparing the Performance of Deep Denoising Sparse Autoencoder with Other Defense Methods Against Adversarial Attacks for Arabic letters](https://doi.org/10.5455/jjee.204-1687363297) — Mahmoud Elshabrawy Mohamed, Mohamed Bilal. *Jordan Journal of Electrical Engineering*, 2024 · 1.033 atıf
+3. [Pembelajaran Keterampilan Menulis (Maharah al-Kitabah) dalam Bahasa Arab](https://doi.org/10.36915/la.v1i2.15) — Munawarah Munawarah, Zulkiflih Zulkiflih. *Loghat Arabi: Jurnal Bahasa Arab dan Pendidikan Bahasa Arab*, 2021 · 356 atıf
+4. [Psychometric Evaluation of the Arabic Version of the Fear of COVID-19 Scale](https://doi.org/10.1007/s11469-020-00316-x) — Mohsen Mohammed Alyami, Marcus Alexander Henning, Christian U. Krägeloh ve 1 diğer. *International Journal of Mental Health and Addiction*, 2020 · 348 atıf
+5. [Metode-Metode Dalam Pembelajaran Keterampilan Bahasa Arab Reseptif](https://doi.org/10.54437/urwatulwutsqo.v9i2.181) — R. Umi Baroroh, Fauziyah Nur Rahmawati. *Urwatul Wutsqo: Jurnal Studi Kependidikan dan Keislaman*, 2020 · 296 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

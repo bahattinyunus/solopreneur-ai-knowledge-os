@@ -27,6 +27,20 @@ Bu modül, **Astronomi ve Uzay Bilimleri** alanında yüksek lisans, doktora vey
 - **Arazi Örneklemesi ve İzleme:** Tranşekt, quadrat, sondaj veya astronomik/okyanografik gözlem.
 - **Sayısal Modelleme:** Fiziksel/ekolojik süreçlerin Python/R üzerinde simülasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Astronomi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Planck 2018 results: VI. Cosmological parameters](https://doi.org/10.1051/0004-6361/201833910) — Nabila Aghanim, Yashar Akrami, M. Ashdown ve 97 diğer. *Astronomy and Astrophysics*, 2020 · 36.935 atıf
+2. [Gaia Data Release 3: Summary of the content and survey properties](https://doi.org/10.1051/0004-6361/202243940) — Antonella Vallenari, A. G. A. Brown, Timo Prusti ve 97 diğer. *Astronomy and Astrophysics*, 2023 · 7.086 atıf
+3. [A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s −1 Mpc −1 Uncertainty from the Hubble Space Telescope and the SH0ES Team](https://doi.org/10.3847/2041-8213/ac5c5b) — Adam G. Riess, Wenlong Yuan, Lucas M. Macri ve 15 diğer. *The Astrophysical Journal Letters*, 2022 · 5.997 atıf
+4. [Planck 2018 results: X. Constraints on inflation](https://doi.org/10.1051/0004-6361/201833887) — Yashar Akrami, Frederico M. A. Arroja, M. Ashdown ve 97 diğer. *Astronomy and Astrophysics*, 2020 · 5.009 atıf
+5. [Gaia Early Data Release 3: Summary of the contents and survey properties](https://doi.org/10.1051/0004-6361/202039657) — A. G. A. Brown, Antonella Vallenari, Timo Prusti ve 97 diğer. *Astronomy and Astrophysics*, 2021 · 4.925 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Deniz harbi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Naval Blockade and the Russia–Ukraine Conflict](https://doi.org/10.1007/s40802-022-00228-8) — Martin Fink. *Netherlands International Law Review*, 2022 · 29 atıf
+- [Between the devil and the deep blue sea: A review of 25 modern naval mass casualty incidents with implications for future Distributed Maritime Operations](https://doi.org/10.1097/ta.0000000000003199) — Matthew D. Tadlock, Jennifer Margaret Gurney, Michael S. Tripp ve 7 diğer. *The Journal of Trauma: Injury, Infection, and Critical Care*, 2021 · 28 atıf
+- [Disruptive Technology and the Law of Naval Warfare](https://doi.org/10.1093/oso/9780197630181.001.0001) — James Kraska, Raul “Pete” Pedrozo. 2022 · 25 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

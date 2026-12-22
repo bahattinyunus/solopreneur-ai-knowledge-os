@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Diyetisyen** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Food systems are responsible for a third of global anthropogenic GHG emissions](https://doi.org/10.1038/s43016-021-00225-9) — Monica Crippa, Efisio Solazzo, Diego Guizzardi ve 3 diğer. *Nature Food*, 2021 · 4.342 atıf
+- [Eating habits and lifestyle changes during COVID-19 lockdown: an Italian survey](https://doi.org/10.1186/s12967-020-02399-5) — Laura Di Renzo, Paola Gualtieri, Francesca Pivari ve 9 diğer. *Journal of Translational Medicine*, 2020 · 2.624 atıf
+- [ESPEN practical guideline: Clinical Nutrition in cancer](https://doi.org/10.1016/j.clnu.2021.02.005) — Maurizio Muscaritoli, Jann Arends, Patrick Bachmann ve 19 diğer. *Clinical Nutrition*, 2021 · 2.310 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

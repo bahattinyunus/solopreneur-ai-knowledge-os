@@ -27,6 +27,20 @@ Bu modül, **Cevher Hazırlama Mühendisliği** alanında yüksek lisans, doktor
 - **Deney Tasarımı (DoE / Taguchi):** Parametrik varyasyonların minimum deneyle en yüksek bilgi kazancıyla incelenmesi.
 - **Tahribatsız Muayene ve Test:** Ultrasonik, termografik ve gerinim ölçer (strain gauge) doğrulaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Cevher hazırlama** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Geometallurgy of cobalt ores: A review](https://doi.org/10.1016/j.mineng.2020.106656) — Quentin Dehaine, Laurens T. Tijsseling, Hylke Jan Glass ve 2 diğer. *Minerals Engineering*, 2020 · 328 atıf
+2. [Near-zero-waste processing of low-grade, complex primary ores and secondary raw materials in Europe: technology development trends](https://doi.org/10.1016/j.resconrec.2020.104919) — Jeroen Spooren, Koen Binnemans, Johanna Björkmalm ve 20 diğer. *Resources, Conservation and Recycling*, 2020 · 252 atıf
+3. [Flotation of copper oxide minerals: A review](https://doi.org/10.1016/j.ijmst.2022.09.011) — Qicheng Feng, Wenhang Yang, Shuming Wen ve 3 diğer. *International Journal of Mining Science and Technology*, 2022 · 224 atıf
+4. [Towards mine tailings valorization: Recovery of critical materials from Chilean mine tailings](https://doi.org/10.1016/j.jclepro.2020.121555) — Natalia Araya, Andrzej Krasławski, Luís A. Cisternas. *Journal of Cleaner Production*, 2020 · 209 atıf
+5. [A review of reagents applied to rare-earth mineral flotation](https://doi.org/10.1016/j.cis.2020.102142) — Chris Marion, Ronghao Li, Kristian Edmund Waters. *Advances in Colloid and Interface Science*, 2020 · 191 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

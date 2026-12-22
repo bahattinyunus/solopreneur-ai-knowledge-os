@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Grafik tasarım** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Promoting Sustainable Creativity: An Empirical Study on the Application of Mind Mapping Tools in Graphic Design Education](https://doi.org/10.3390/su13105373) — Yenan Dong, Shangshang Zhu, Wenjie Li. *Sustainability*, 2021 · 102 atıf
+- [Design in Visual Communication](https://doi.org/10.4236/adr.2021.92010) — Mustafa Günay. *Art and Design Review*, 2021 · 94 atıf
+- [Destroy All Humans: The Dematerialisation of the Designer in an Age of Automation and its Impact on Graphic Design—A Literature Review](https://doi.org/10.1111/jade.12460) — Benjamin Matthews, Barrie Shannon, Mark Roxburgh. *International Journal of Art & Design Education*, 2023 · 83 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

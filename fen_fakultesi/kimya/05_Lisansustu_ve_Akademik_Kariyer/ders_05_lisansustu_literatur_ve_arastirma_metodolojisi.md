@@ -27,6 +27,20 @@ Bu modül, **Kimya** alanında yüksek lisans, doktora veya bağımsız ileri ar
 - **Arazi Örneklemesi ve İzleme:** Tranşekt, quadrat, sondaj veya astronomik/okyanografik gözlem.
 - **Sayısal Modelleme:** Fiziksel/ekolojik süreçlerin Python/R üzerinde simülasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kimya** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Deep Eutectic Solvents: A Review of Fundamentals and Applications](https://doi.org/10.1021/acs.chemrev.0c00385) — Benworth Bryce Hansen, Stephanie Spittle, Brian Chen ve 16 diğer. *Chemical Reviews*, 2020 · 3.813 atıf
+2. [Martini 3: a general purpose force field for coarse-grained molecular dynamics](https://doi.org/10.1038/s41592-021-01098-3) — Paulo C. T. Souza, Riccardo Alessandri, Jonathan Barnoud ve 23 diğer. *Nature Methods*, 2021 · 1.823 atıf
+3. [Pressure control using stochastic cell rescaling](https://doi.org/10.1063/5.0020514) — Mattia Bernetti, Giovanni Bussi. *The Journal of Chemical Physics*, 2020 · 1.391 atıf
+4. [Basics and properties of deep eutectic solvents: a review](https://doi.org/10.1007/s10311-021-01225-8) — Tracy El Achkar, Hélène Greige‐Gerges, Sophie Fourmentin. *Environmental Chemistry Letters*, 2021 · 1.264 atıf
+5. [Biphenylene network: A nonbenzenoid carbon allotrope](https://doi.org/10.1126/science.abg4509) — Qitang Fan, Linghao Yan, Matthias W. Tripp ve 8 diğer. *Science*, 2021 · 896 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

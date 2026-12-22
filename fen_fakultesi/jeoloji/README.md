@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Jeoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Timing and mechanisms of Tibetan Plateau uplift](https://doi.org/10.1038/s43017-022-00318-4) — Lin Ding, Paul Kapp, Fulong Cai ve 4 diğer. *Nature Reviews Earth & Environment*, 2022 · 930 atıf
+- [An Atlas of Phanerozoic Paleogeographic Maps: The Seas Come In and the Seas Go Out](https://doi.org/10.1146/annurev-earth-081320-064052) — Christopher R. Scotese. *Annual Review of Earth and Planetary Sciences*, 2021 · 812 atıf
+- [The occurrence and geoscience of natural hydrogen: A comprehensive review](https://doi.org/10.1016/j.earscirev.2020.103140) — Viacheslav Zgonnik. *Earth-Science Reviews*, 2020 · 785 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

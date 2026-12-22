@@ -27,6 +27,20 @@ Bu modül, **Finansal Teknolojiler (FinTech)** alanında yüksek lisans, doktora
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Finans teknolojisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The impact of the FinTech revolution on the future of banking: Opportunities and risks](https://doi.org/10.1016/j.irfa.2022.102103) — Victor Murinde, Efthymios Rizopoulos, Markos Zachariadis. *International Review of Financial Analysis*, 2022 · 1.083 atıf
+2. [Green technology innovation and financial development: Do environmental regulation and innovation output matter?](https://doi.org/10.1016/j.eneco.2021.105237) — Chengchao Lv, Changhua Shao, Chien‐Chiang Lee. *Energy Economics*, 2021 · 854 atıf
+3. [How Blockchain can impact financial services – The overview, challenges and recommendations from expert interviewees](https://doi.org/10.1016/j.techfore.2020.120166) — Victor I. C. Chang, Patricia Baudier, Hui Zhang ve 3 diğer. *Technological Forecasting and Social Change*, 2020 · 852 atıf
+4. [FinTech Cybersecurity Challenges and Regulations: Bahrain Case Study](https://doi.org/10.1080/08874417.2023.2251455) — Salah AlBenJasim, Tooska Dargahi, Haifa Takruri ve 1 diğer. *Journal of Computer Information Systems*, 2023 · 775 atıf
+5. [Fintech and access to finance](https://doi.org/10.1016/j.jcorpfin.2021.101941) — Helen Bollaert, Florencio López‐de‐Silanes, Armin Schwienbacher. *Journal of Corporate Finance*, 2021 · 720 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

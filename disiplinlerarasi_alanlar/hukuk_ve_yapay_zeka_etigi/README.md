@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Otonom araba** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Self-driving cars: A survey](https://doi.org/10.1016/j.eswa.2020.113816) — Claudine Santos Badue, Rânik Guidolini, Raphael Vivacqua Carneiro ve 10 diğer. *Expert Systems with Applications*, 2020 · 1.690 atıf
+- [Deep learning for object detection and scene perception in self-driving cars: Survey, challenges, and open issues](https://doi.org/10.1016/j.array.2021.100057) — Abhishek Gupta, Alagan Anpalagan, Ling Guan ve 1 diğer. *Array*, 2021 · 745 atıf
+- [Autonomous Vehicles on the Edge: A Survey on Autonomous Vehicle Racing](https://doi.org/10.1109/ojits.2022.3181510) — Johannes Betz, Hongrui Zheng, Alexander Liniger ve 5 diğer. *IEEE Open Journal of Intelligent Transportation Systems*, 2022 · 497 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

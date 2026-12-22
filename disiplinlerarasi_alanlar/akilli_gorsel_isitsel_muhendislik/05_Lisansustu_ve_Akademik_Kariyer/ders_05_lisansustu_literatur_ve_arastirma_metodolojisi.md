@@ -27,6 +27,20 @@ Bu modül, **Akıllı Görsel İşitsel Mühendislik** alanında yüksek lisans,
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bilgisayarlı görü** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Generative adversarial networks](https://doi.org/10.1145/3422622) — Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza ve 5 diğer. *Communications of the ACM*, 2020 · 23.290 atıf
+2. [nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation](https://doi.org/10.1038/s41592-020-01008-z) — Fabian Isensee, Paul F. Jaeger, Simon Köhl ve 2 diğer. *Nature Methods*, 2020 · 15.074 atıf
+3. [Review of deep learning: concepts, CNN architectures, challenges, applications, future directions](https://doi.org/10.1186/s40537-021-00444-8) — Laith Alzubaidi, Jinglan Zhang, Amjad J. Humaidi ve 7 diğer. *Journal Of Big Data*, 2021 · 10.767 atıf
+4. [A Survey of Convolutional Neural Networks: Analysis, Applications, and Prospects](https://doi.org/10.1109/tnnls.2021.3084827) — Zewen Li, Fan Liu, Wenjie Yang ve 2 diğer. *IEEE Transactions on Neural Networks and Learning Systems*, 2021 · 7.174 atıf
+5. [ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual–Inertial, and Multimap SLAM](https://doi.org/10.1109/tro.2021.3075644) — Carlos Campos, Richard Elvira, Juan J. Gómez Rodríguez ve 2 diğer. *IEEE Transactions on Robotics*, 2021 · 6.350 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

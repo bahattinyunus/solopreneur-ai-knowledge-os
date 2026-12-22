@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Conservation and restoration of cultural property** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Microbial deterioration and sustainable conservation of stone monuments and buildings](https://doi.org/10.1038/s41893-020-00602-5) — Xiaobo Liu, Robert J. Koestler, Thomas Warscheid ve 2 diğer. *Nature Sustainability*, 2020 · 340 atıf
+- [Advanced Materials in Cultural Heritage Conservation](https://doi.org/10.3390/molecules26133967) — Michele Baglioni, Giovanna Poggi, David Chelazzi ve 1 diğer. *Molecules*, 2021 · 211 atıf
+- [Conservation of Waterlogged Wood—Past, Present and Future Perspectives](https://doi.org/10.3390/f12091193) — Magdalena Broda, Callum A. S. Hill. *Forests*, 2021 · 181 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

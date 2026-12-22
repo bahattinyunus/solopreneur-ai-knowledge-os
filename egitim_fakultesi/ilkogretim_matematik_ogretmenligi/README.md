@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Matematik eğitimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Pentingnya Media Pembelajaran dalam Proses Belajar Mengajar](https://doi.org/10.31004/joe.v5i2.1074) — Amelia Putri Wulandari, Annisa Anastasia Salsabila, Karina Cahyani ve 2 diğer. *Journal on Education*, 2023 · 2.709 atıf
+- [Adapting to online teaching during COVID-19 school closure: teacher education and teacher competence effects among early career teachers in Germany](https://doi.org/10.1080/02619768.2020.1809650) — Johannes König, Daniela J. Jäger-Biela, Nina Glutsch. *European Journal of Teacher Education*, 2020 · 2.467 atıf
+- [Active learning narrows achievement gaps for underrepresented students in undergraduate science, technology, engineering, and math](https://doi.org/10.1073/pnas.1916903117) — Elli J. Theobald, Mariah J. Hill, Elisa T. Tran ve 30 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 2.074 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

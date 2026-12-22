@@ -27,6 +27,20 @@ Bu modül, **Kontrol ve Otomasyon Mühendisliği** alanında yüksek lisans, dok
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kontrol teorisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Synchronization of Coupled Neural Networks via an Event-Dependent Intermittent Pinning Control](https://doi.org/10.1109/tsmc.2020.3035173) — Sanbo Ding, Zhanshan Wang. *IEEE Transactions on Systems, Man, and Cybernetics: Systems*, 2020 · 110 atıf
+2. [Rotational dynamics in motor cortex are consistent with a feedback controller](https://doi.org/10.7554/elife.67256) — Hari Teja Kalidindi, Kevin P. Cross, Timothy P Lillicrap ve 4 diğer. *eLife*, 2021 · 89 atıf
+3. [Thermodynamics of continuous non-Markovian feedback control](https://doi.org/10.1038/s41467-020-15148-5) — Maxime Debiossac, David Grass, Jose Joaquin Alonso ve 2 diğer. *Nature Communications*, 2020 · 78 atıf
+4. [Uncertainty relation under information measurement and feedback control](https://doi.org/10.1088/1751-8121/ab64a4) — Tan Van Vu, Yoshihiko Hasegawa. *Journal of Physics A: Mathematical and Theoretical*, 2020 · 54 atıf
+5. [Secure event-triggered control of discrete-time markovian jump systems under deception attacks: a case study on DC motor devices](https://doi.org/10.1016/j.neunet.2025.108367) — M. Mubeen Tajudeen, K. Asmiya Banu, K. Manoj ve 5 diğer. *Neural Networks*, 2025 · 45 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

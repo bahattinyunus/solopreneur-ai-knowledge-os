@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fide** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Seed germination and vigor: ensuring crop sustainability in a changing climate](https://doi.org/10.1038/s41437-022-00497-2) — Reagan C. Reed, Kent J. Bradford, Imtiyaz Khanday. *Heredity*, 2022 · 744 atıf
+- [Cadmium stress in plants: A critical review of the effects, mechanisms, and tolerance strategies](https://doi.org/10.1080/10643389.2020.1835435) — Taoufik El Rasafi, Abdallah Oukarroum, Abdelmajid Haddioui ve 7 diğer. *Critical Reviews in Environmental Science and Technology*, 2020 · 667 atıf
+- [Drought and crop yield](https://doi.org/10.1111/plb.13304) — Karl‐Josef Dietz, Christian Zörb, Christoph‐Martin Geilfus. *Plant Biology*, 2021 · 579 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

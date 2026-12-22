@@ -24,6 +24,20 @@ Kademe 05; görsel sanatlar, fotoğraf kuramı ve hesaplamalı görüntüleme ar
 | **John Berger** | *Görme Biçimleri (Ways of Seeing)* | İmgenin mülkiyet, iktidar ve izleyici bakışıyla ilişkisini çözümledi |
 | **Mildenhall vd.** | *NeRF: Representing Scenes as Neural Radiance Fields* (ECCV 2020) | Işınım alanı öğrenmesiyle fotoğrafik temsili hacimsel geometriye taşıdı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fotoğrafçılık** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [What Makes a Good Image? Airbnb Demand Analytics Leveraging Interpretable Image Features](https://doi.org/10.1287/mnsc.2021.4175) — Shunyuan Zhang, Dokyun Lee, Param Vir Singh ve 1 diğer. *Management Science*, 2021 · 257 atıf
+2. [Early detection of diabetic retinopathy based on deep learning and ultra-wide-field fundus images](https://doi.org/10.1038/s41598-021-81539-3) — Kangrok Oh, Hae Min Kang, Dawoon Leem ve 3 diğer. *Scientific Reports*, 2021 · 235 atıf
+3. [Artificial Neural Networks and Deep Learning in the Visual Arts: a review](https://doi.org/10.1007/s00521-020-05565-4) — Iria Santos, Luz Castro, Nereida Rodríguez-Fernández ve 2 diğer. *Neural Computing and Applications*, 2021 · 183 atıf
+4. [Mobile Computational Photography: A Tour](https://doi.org/10.1146/annurev-vision-093019-115521) — Mauricio Delbracio, Damien Kelly, Michael S. Brown ve 1 diğer. *Annual Review of Vision Science*, 2021 · 171 atıf
+5. [A systematic review of photovoice as participatory action research strategies](https://doi.org/10.11591/ijere.v9i3.20581) — Nadi Suprapto, Titin Sunarti, Suliyanah Suliyanah ve 4 diğer. *International Journal of Evaluation and Research in Education (IJERE)*, 2020 · 152 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Araştırma Metodolojileri

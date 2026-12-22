@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İç tasarım** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The relationship between interior office space and employee health and well-being – a literature review](https://doi.org/10.1080/09613218.2019.1710098) — Susanne Colenberg, Tuuli Jylhä, Monique H. Arkesteijn. *Building Research & Information*, 2020 · 360 atıf
+- [Generating Interior Design from Text: A New Diffusion Model-Based Method for Efficient Creative Design](https://doi.org/10.3390/buildings13071861) — Junming Chen, Zichun Shao, Bin Hu. *Buildings*, 2023 · 141 atıf
+- [Sustainable interior design: A new approach to intelligent design and automated manufacturing based on Grasshopper](https://doi.org/10.1016/j.cie.2023.109509) — Junming Chen, Zichun Shao, Han Zhu ve 6 diğer. *Computers & Industrial Engineering*, 2023 · 123 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

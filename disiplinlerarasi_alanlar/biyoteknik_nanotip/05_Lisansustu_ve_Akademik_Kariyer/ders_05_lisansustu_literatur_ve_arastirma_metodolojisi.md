@@ -27,6 +27,20 @@ Bu modül, **Biyoteknik Nanotıp** alanında yüksek lisans, doktora veya bağı
 - **Hesaplamalı Moleküler Modelleme:** Protein yapı tahmini (AlphaFold) ve moleküler dinamik/docking.
 - **Fonksiyonel Doğrulama Deneyleri:** Gen baskılama/aşırı ekspresyon ve sitotoksisite (MTT) testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Nanotıp** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Lipid Nanoparticles–From Liposomes to mRNA Vaccine Delivery, a Landscape of Research Diversity and Advancement](https://doi.org/10.1021/acsnano.1c04996) — Rumiana Tenchov, Robert E. Bird, Allison E. Curtze ve 1 diğer. *ACS Nano*, 2021 · 2.557 atıf
+2. [The entry of nanoparticles into solid tumours](https://doi.org/10.1038/s41563-019-0566-2) — Shrey Sindhwani, Abdullah Muhammad Syed, Jessica Ngai ve 17 diğer. *Nature Materials*, 2020 · 2.014 atıf
+3. [Nanoparticle-Based Drug Delivery in Cancer Therapy and Its Role in Overcoming Drug Resistance](https://doi.org/10.3389/fmolb.2020.00193) — Yihan Yao, Yunxiang Zhou, Lihong Liu ve 7 diğer. *Frontiers in Molecular Biosciences*, 2020 · 1.857 atıf
+4. [Key principles and methods for studying the endocytosis of biological and nanoparticle therapeutics](https://doi.org/10.1038/s41565-021-00858-8) — Joshua J. Rennick, Angus P. R. Johnston, Robert G. Parton. *Nature Nanotechnology*, 2021 · 1.678 atıf
+5. [Polymeric Nanoparticles for Drug Delivery](https://doi.org/10.1021/acs.chemrev.3c00705) — Maximilian A. Beach, Umeka Nayanathara, Yanting Gao ve 4 diğer. *Chemical Reviews*, 2024 · 1.506 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

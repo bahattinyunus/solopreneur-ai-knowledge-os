@@ -35,6 +35,20 @@ Yazılım mühendisliği araştırmaları, insan/örgüt faktörleriyle matemati
    - **Model Kontrolü ve Teorem İspatı:** TLA+/TLC, SPIN, Coq ve Lean 4 kullanılarak protokol veya derleyici/algoritma değişmezlerinin makine tarafından doğrulanması.
    - **Statik ve Dinamik Analiz:** Soyut yorumlama (abstract interpretation), sembolik yürütme ve fuzzer karşılaştırmalarında standart kıyaslama kümelerinin (ör. Defects4J, SWE-bench, Magma) kullanılması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Yazılım mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [SciPy 1.0: fundamental algorithms for scientific computing in Python](https://doi.org/10.1038/s41592-019-0686-2) — Pauli Virtanen, Ralf Gommers, Travis E. Oliphant ve 97 diğer. *Nature Methods*, 2020 · 59.021 atıf
+2. [Array programming with NumPy](https://doi.org/10.1038/s41586-020-2649-2) — Charles R. Harris, KJ Millman, Stefan Johann Van Walt ve 23 diğer. *Nature*, 2020 · 38.570 atıf
+3. [seaborn: statistical data visualization](https://doi.org/10.21105/joss.03021) — Michael Waskom. *The Journal of Open Source Software*, 2021 · 9.468 atıf
+4. [The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package](https://doi.org/10.3847/1538-4357/ac7c74) — Adrian M. Price-Whelan, Pey Lian Lim, N. Earl ve 97 diğer. *The Astrophysical Journal*, 2022 · 7.467 atıf
+5. [Machine Learning Testing: Survey, Landscapes and Horizons](https://doi.org/10.1109/tse.2019.2962027) — Jie M. Zhang, Mark Harman, Lei Ma ve 1 diğer. *IEEE Transactions on Software Engineering*, 2020 · 1.332 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. A* Düzeyi Konferanslar ve Hakemli Dergiler

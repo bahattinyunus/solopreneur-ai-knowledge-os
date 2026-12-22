@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Psychology** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Past, Present, and Future of the Cognitive Theory of Multimedia Learning](https://doi.org/10.1007/s10648-023-09842-1) — Richard E. Mayer. *Educational Psychology Review*, 2024 · 2.427 atıf
+- [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290) — Anil Rajnikant Doshi, Oliver P. Hauser. *Science Advances*, 2024 · 2.389 atıf
+- [Comparing network structures on three aspects: A permutation test.](https://doi.org/10.1037/met0000476) — Claudia D. van Borkulo, Riet van Bork, Lynn Boschloo ve 5 diğer. *Psychological Methods*, 2023 · 2.087 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

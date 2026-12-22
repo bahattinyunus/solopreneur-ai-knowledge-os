@@ -27,6 +27,20 @@ Bu modül, **Bitki Koruma** alanında yüksek lisans, doktora veya bağımsız i
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fitopatoloji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Climate change impacts on plant pathogens, food security and paths forward](https://doi.org/10.1038/s41579-023-00900-7) — Brajesh Kumar Singh, Manuel Delgado‐Baquerizo, Eleonora Egidi ve 4 diğer. *Nature Reviews Microbiology*, 2023 · 1.724 atıf
+2. [Plant Disease Detection and Classification by Deep Learning—A Review](https://doi.org/10.1109/access.2021.3069646) — Lili Li, Shujuan Zhang, Bin Wang. *IEEE Access*, 2021 · 1.342 atıf
+3. [Using deep transfer learning for image-based plant disease identification](https://doi.org/10.1016/j.compag.2020.105393) — Junde Chen, Jinxiu Chen, Defu Zhang ve 2 diğer. *Computers and Electronics in Agriculture*, 2020 · 1.330 atıf
+4. [Plant leaf disease classification using EfficientNet deep learning model](https://doi.org/10.1016/j.ecoinf.2020.101182) — Ümit Atila, Murat Uçar, Kemal Akyol ve 1 diğer. *Ecological Informatics*, 2020 · 1.242 atıf
+5. [Deep learning and computer vision in plant disease detection: a comprehensive review of techniques, models, and trends in precision agriculture](https://doi.org/10.1007/s10462-024-11100-x) — Abhishek Upadhyay, Narendra Singh Chandel, Krishna Pratap Singh ve 7 diğer. *Artificial Intelligence Review*, 2025 · 912 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

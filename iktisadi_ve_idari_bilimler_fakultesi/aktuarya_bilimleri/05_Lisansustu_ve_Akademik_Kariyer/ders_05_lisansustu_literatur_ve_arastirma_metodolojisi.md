@@ -27,6 +27,20 @@ Bu modül, **Aktüerya Bilimleri** alanında yüksek lisans, doktora veya bağı
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Actuarial science** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Why are expanded audit reports not informative to investors? Evidence from the United Kingdom](https://doi.org/10.1007/s11142-021-09650-4) — Clive S. Lennox, Jaime J. Schmidt, Anne M. Thompson. *Review of Accounting Studies*, 2022 · 380 atıf
+2. [The impact of artificial intelligence along the insurance value chain and on the insurability of risks](https://doi.org/10.1057/s41288-020-00201-7) — Martin Eling, Davide Nuessle, Julian Staubli. *The Geneva Papers on Risk and Insurance Issues and Practice*, 2021 · 372 atıf
+3. [Machine learning improves accounting estimates: evidence from insurance payments](https://doi.org/10.1007/s11142-020-09546-9) — Kexing Ding, Baruch Itamar Lev, Xuan Peng ve 2 diğer. *Review of Accounting Studies*, 2020 · 282 atıf
+4. [Evidence-Based Community Health Worker Program Addresses Unmet Social Needs And Generates Positive Return On Investment](https://doi.org/10.1377/hlthaff.2019.00981) — Shreya Kangovi, Nandita Mitra, David Grande ve 2 diğer. *Health Affairs*, 2020 · 275 atıf
+5. [MARCOS technique under intuitionistic fuzzy environment for determining the COVID-19 pandemic performance of insurance companies in terms of healthcare services](https://doi.org/10.1016/j.asoc.2021.107199) — Fatih Ecer, Dragan Stevan Pamucar. *Applied Soft Computing*, 2021 · 240 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

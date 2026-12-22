@@ -24,6 +24,20 @@ Kademe 05; ön lisans mezunlarının **Dikey Geçiş Sınavı (DGS)** ile Bilgis
 | **Gamma, Helm, Johnson, Vlissides** | *Design Patterns* (1994) | Yeniden kullanılabilir nesne yönelimli tasarım kalıplarını kataloglaştırdı |
 | **Kent Beck** | *Extreme Programming / TDD* | Test güdümlü geliştirme ve çevik yazılım pratiklerini yaydı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Programlama** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The effect of generative artificial intelligence (AI)-based tool use on students' computational thinking skills, programming self-efficacy and motivation](https://doi.org/10.1016/j.caeai.2023.100147) — Ramazan Yılmaz, Fatma Gizem Karaoğlan Yılmaz. *Computers and Education: Artificial Intelligence*, 2023 · 1.298 atıf
+2. [Augmented intelligence in programming learning: Examining student views on the use of ChatGPT for programming learning](https://doi.org/10.1016/j.chbah.2023.100005) — Ramazan Yılmaz, Fatma Gizem Karaoğlan Yılmaz. *Computers in Human Behavior: Artificial Humans*, 2023 · 546 atıf
+3. [Factors Contributing to the Difficulties in Teaching and Learning of Computer Programming: A Literature Review](https://doi.org/10.30935/cedtech/8247) — Chin Soon Cheah. *Contemporary Educational Technology*, 2020 · 338 atıf
+4. [Role of ChatGPT in Computer Programming.](https://doi.org/10.58496/mjcsc/2023/002) — Som Subhro Biswas. *Mesopotamian Journal of Computer Science*, 2023 · 254 atıf
+5. [AI chatbots in programming education: Students’ use in a scientific computing course and consequences for learning](https://doi.org/10.1016/j.caeai.2024.100290) — S.E.A. Groothuijsen, Antoine van den Beemt, Joris J. C. Remmers ve 1 diğer. *Computers and Education: Artificial Intelligence*, 2024 · 228 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Akademik Geçiş ve Araştırma Metodolojileri

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bilgisayar simülasyonu** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Quantum simulation of 2D antiferromagnets with hundreds of Rydberg atoms](https://doi.org/10.1038/s41586-021-03585-1) — Pascal Scholl, Michael Schuler, Hannah Williams ve 9 diğer. *Nature*, 2021 · 1.041 atıf
+- [Dedalus: A flexible framework for numerical simulations with spectral methods](https://doi.org/10.1103/physrevresearch.2.023068) — Keaton J. Burns, Geoffrey M. Vasil, Jeffrey S. Oishi ve 2 diğer. *Physical Review Research*, 2020 · 780 atıf
+- [Qulacs: a fast and versatile quantum circuit simulator for research purpose](https://doi.org/10.22331/q-2021-10-06-559) — Yasunari Suzuki, Yoshiaki Kawase, Yuya Masumura ve 17 diğer. *Quantum*, 2021 · 501 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

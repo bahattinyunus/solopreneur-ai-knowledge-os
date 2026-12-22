@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Oral hygiene** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The oral microbiome: Role of key organisms and complex networks in oral health and disease](https://doi.org/10.1111/prd.12393) — Lea M. Sedghi, Vincent DiMassa, Anthony Harrington ve 2 diğer. *Periodontology 2000*, 2021 · 996 atıf
+- [Chlorhexidine in Dentistry: Pharmacology, Uses, and Adverse Effects](https://doi.org/10.1016/j.identj.2022.01.005) — Frank Poppolo Deus, Aviv Ouanounou. *International Dental Journal*, 2022 · 675 atıf
+- [Oral Microbiome: A Review of Its Impact on Oral and Systemic Health](https://doi.org/10.3390/microorganisms12091797) — John J. Rajasekaran, Hari Krishnan Krishnamurthy, Jophi Bosco ve 4 diğer. *Microorganisms*, 2024 · 553 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

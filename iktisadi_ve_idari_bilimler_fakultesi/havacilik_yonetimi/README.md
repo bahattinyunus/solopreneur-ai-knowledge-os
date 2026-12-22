@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hava trafik kontrol** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Designing airspace for urban air mobility: A review of concepts and approaches](https://doi.org/10.1016/j.paerosci.2021.100726) — Aleksandar Bauranov, Jasenka Rakas. *Progress in Aerospace Sciences*, 2021 · 581 atıf
+- [Machine Learning Aided Air Traffic Flow Analysis Based on Aviation Big Data](https://doi.org/10.1109/tvt.2020.2981959) — Guan Gui, Ziqi Zhou, Juan Wang ve 2 diğer. *IEEE Transactions on Vehicular Technology*, 2020 · 158 atıf
+- [Automated flight planning of high-density urban air mobility](https://doi.org/10.1016/j.trc.2021.103324) — Hualong Tang, Yu Zhang, Vahid Mohmoodian ve 1 diğer. *Transportation Research Part C: Emerging Technologies*, 2021 · 140 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

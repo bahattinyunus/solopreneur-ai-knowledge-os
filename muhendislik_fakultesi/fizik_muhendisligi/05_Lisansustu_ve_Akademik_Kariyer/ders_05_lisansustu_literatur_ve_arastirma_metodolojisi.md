@@ -27,6 +27,20 @@ Bu modül, **Fizik Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - **Deney Tasarımı (DoE / Taguchi):** Parametrik varyasyonların minimum deneyle en yüksek bilgi kazancıyla incelenmesi.
 - **Tahribatsız Muayene ve Test:** Ultrasonik, termografik ve gerinim ölçer (strain gauge) doğrulaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fizik mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [CODATA recommended values of the fundamental physical constants: 2018](https://doi.org/10.1103/revmodphys.93.025010) — Eite Tiesinga, Peter J. Mohr, David B. Newell ve 1 diğer. *Reviews of Modern Physics*, 2021 · 2.025 atıf
+2. [CODATA recommended values of the fundamental physical constants: 2022](https://doi.org/10.1103/revmodphys.97.025002) — Peter J. Mohr, David B. Newell, Barry N. Taylor ve 1 diğer. *Reviews of Modern Physics*, 2025 · 1.244 atıf
+3. [The eROSITA X-ray telescope on SRG](https://doi.org/10.1051/0004-6361/202039313) — Peter Predehl, Robert Andritschke, V. Arefiev ve 90 diğer. *Astronomy and Astrophysics*, 2021 · 1.182 atıf
+4. [The Pan-STARRS1 Database and Data Products](https://doi.org/10.3847/1538-4365/abb82d) — Heather Flewelling, Eugene A. Magnier, K. C. Chambers ve 36 diğer. *The Astrophysical Journal Supplement Series*, 2020 · 1.116 atıf
+5. [The Near-Infrared Spectrograph (NIRSpec) on the James Webb Space Telescope: I. Overview of the instrument and its capabilities](https://doi.org/10.1051/0004-6361/202142663) — P. Jakobsen, Pierre Ferruit, Catarina Alves de Oliveira ve 68 diğer. *Astronomy and Astrophysics*, 2022 · 1.022 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

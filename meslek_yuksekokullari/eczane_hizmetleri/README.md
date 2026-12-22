@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Eczane** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Evaluation of Frequency of Encounters With Primary Care Physicians vs Visits to Community Pharmacies Among Medicare Beneficiaries](https://doi.org/10.1001/jamanetworkopen.2020.9132) — Lucas A. Berenbrok, Nico Gabriel, Kim C. Coley ve 1 diğer. *JAMA Network Open*, 2020 · 235 atıf
+- [Worldwide dispensing of non-prescription antibiotics in community pharmacies and associated factors: a mixed-methods systematic review](https://doi.org/10.1016/s1473-3099(23)00130-5) — Jinxi Li, Pengfei Zhou, Jing Wang ve 7 diğer. *The Lancet Infectious Diseases*, 2023 · 135 atıf
+- [Flavonoids: A vital resource in healthcare and medicine](https://doi.org/10.15406/ppij.2020.08.00285) — Syed Tazib Rahaman, Sumanta Mondal. *Pharmacy & Pharmacology International Journal*, 2020 · 131 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

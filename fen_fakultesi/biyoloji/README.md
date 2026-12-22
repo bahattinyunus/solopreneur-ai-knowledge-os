@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Biyoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2) — John Jumper, Richard Evans, Alexander Pritzel ve 31 diğer. *Nature*, 2021 · 53.089 atıf
+- [MEGA11: Molecular Evolutionary Genetics Analysis Version 11](https://doi.org/10.1093/molbev/msab120) — Koichiro Tamura, Glen Stecher, Sudhir Kumar. *Molecular Biology and Evolution*, 2021 · 24.675 atıf
+- [A pneumonia outbreak associated with a new coronavirus of probable bat origin](https://doi.org/10.1038/s41586-020-2012-7) — Peng Zhou, Xing‐Lou Yang, Xian-Guang Wang ve 26 diğer. *Nature*, 2020 · 23.807 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kuadkopter** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Accurate Tracking of Aggressive Quadrotor Trajectories Using Incremental Nonlinear Dynamic Inversion and Differential Flatness](https://doi.org/10.1109/tcst.2020.3001117) — Ezra A. Tal, Sertaç Karaman. *IEEE Transactions on Control Systems Technology*, 2020 · 328 atıf
+- [Field evaluation of spray drift and environmental impact using an agricultural unmanned aerial vehicle (UAV) sprayer](https://doi.org/10.1016/j.scitotenv.2020.139793) — Guobin Wang, Yuxing Han, Xuan Li ve 6 diğer. *The Science of The Total Environment*, 2020 · 283 atıf
+- [Automated cattle counting using Mask R-CNN in quadcopter vision system](https://doi.org/10.1016/j.compag.2020.105300) — Beibei Xu, Wensheng Wang, Greg Falzon ve 5 diğer. *Computers and Electronics in Agriculture*, 2020 · 243 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

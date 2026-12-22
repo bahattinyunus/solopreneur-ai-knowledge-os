@@ -27,6 +27,20 @@ Bu modül, **Diyaliz** alanında yüksek lisans, doktora veya bağımsız ileri 
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hemodiyaliz** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) — Charmaine E. Lok, Thomas S. Huber, Timmy C. Lee ve 13 diğer. *American Journal of Kidney Diseases*, 2020 · 3.214 atıf
+2. [Epidemiology of haemodialysis outcomes](https://doi.org/10.1038/s41581-022-00542-7) — Aminu K. Bello, Ikechi Gareth Okpechi, Mohamed A. Osman ve 5 diğer. *Nature Reviews Nephrology*, 2022 · 957 atıf
+3. [Chronic Kidney Disease](https://doi.org/10.1590/1806-9282.66.s1.3) — Adriano Luiz Ammirati. *Revista da Associação Médica Brasileira*, 2020 · 846 atıf
+4. [Acute kidney injury in critically ill patients with COVID-19](https://doi.org/10.1007/s00134-020-06153-9) — Paul Gabarre, Guillaume Dumas, Thibault Dupont ve 3 diğer. *Intensive Care Medicine*, 2020 · 616 atıf
+5. [COVID-19-related mortality in kidney transplant and dialysis patients: results of the ERACODA collaboration](https://doi.org/10.1093/ndt/gfaa261) — Luuk B. Hilbrands, Raphaël Duivenvoorden, Priya Vart ve 97 diğer. *Nephrology Dialysis Transplantation*, 2020 · 420 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

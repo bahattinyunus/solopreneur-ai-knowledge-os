@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Telekomünikasyon mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Underwater Optical Wireless Communications in Swarm Robotics: A Tutorial](https://doi.org/10.1109/comst.2021.3111984) — Peter Adam Hoeher, Jan Sticklus, Andrej Harlakin. *IEEE Communications Surveys & Tutorials*, 2021 · 112 atıf
+- [Enhancement of Online Education in Engineering College Based on Mobile Wireless Communication Networks and IOT](https://doi.org/10.3991/ijet.v18i01.35987) — Jaafar Qassim Kadhim, Ibtisam A. Aljazaery, Haider TH. Salim ALRikabi. *International Journal of Emerging Technologies in Learning (iJET)*, 2023 · 100 atıf
+- [Advancing Green Communications: The Role of Radio Frequency Engineering in Sustainable Infrastructure Design](https://doi.org/10.51583/ijltemas.2024.130511) — Damilare Samson Olaleye, Abiodun Charles Oloye., Akinkunle Olanrewaju Akinloye ve 1 diğer. *International Journal of Latest Technology in Engineering Management & Applied Science*, 2024 · 60 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Astronomi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Planck 2018 results: VI. Cosmological parameters](https://doi.org/10.1051/0004-6361/201833910) — Nabila Aghanim, Yashar Akrami, M. Ashdown ve 97 diğer. *Astronomy and Astrophysics*, 2020 · 36.935 atıf
+- [Gaia Data Release 3: Summary of the content and survey properties](https://doi.org/10.1051/0004-6361/202243940) — Antonella Vallenari, A. G. A. Brown, Timo Prusti ve 97 diğer. *Astronomy and Astrophysics*, 2023 · 7.086 atıf
+- [A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s −1 Mpc −1 Uncertainty from the Hubble Space Telescope and the SH0ES Team](https://doi.org/10.3847/2041-8213/ac5c5b) — Adam G. Riess, Wenlong Yuan, Lucas M. Macri ve 15 diğer. *The Astrophysical Journal Letters*, 2022 · 5.997 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

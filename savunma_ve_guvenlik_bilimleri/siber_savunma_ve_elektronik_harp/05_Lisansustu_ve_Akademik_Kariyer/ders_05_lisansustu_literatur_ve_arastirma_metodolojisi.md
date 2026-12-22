@@ -24,6 +24,20 @@ Kademe 05; savunma teknolojileri, bilişsel radar, siber-fiziksel güvenlik ve s
 | **A. Farina & F. A. Studer** | *Radar Data Processing* | Çoklu sensör füzyonu, Kalman filtreleme ve elektronik karıştırma altında izleme teorisi |
 | **DARPA** | *Spectrum Collaboration Challenge (SC2)* | Otonom radyo ağlarının işbirlikçi spektrum paylaşımı için yapay zekâ ölçütleri |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Elektronik harp** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Radar Jamming Decision-Making in Cognitive Electronic Warfare: A Review](https://doi.org/10.1109/jsen.2023.3267068) — Chudi Zhang, Lei Wang, Rundong Jiang ve 2 diğer. *IEEE Sensors Journal*, 2023 · 139 atıf
+2. [Artificial Intelligence Aided Electronic Warfare Systems- Recent Trends and Evolving Applications](https://doi.org/10.1109/access.2020.3044453) — Purabi Sharma, Kandarpa Kumar Sarma, Nikos E. Mastorakis. *IEEE Access*, 2020 · 131 atıf
+3. [Adaptation of Frequency Hopping Interval for Radar Anti-Jamming Based on Reinforcement Learning](https://doi.org/10.1109/tvt.2022.3197425) — Ailiya, Wei Yi, Pramod K. Varshney. *IEEE Transactions on Vehicular Technology*, 2022 · 119 atıf
+4. [Electronic Warfare Cyberattacks, Countermeasures, and Modern Defensive Strategies of UAV Avionics: A Survey](https://doi.org/10.1109/access.2025.3561068) — A Mityagin Yu., Iuliia Kolotylo, Hashim A. Hashim ve 1 diğer. *IEEE Access*, 2025 · 92 atıf
+5. [Attention-Based Radar PRI Modulation Recognition With Recurrent Neural Networks](https://doi.org/10.1109/access.2020.2982654) — Xueqiong Li, Zhangmeng Liu, Zhitao Huang. *IEEE Access*, 2020 · 81 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Savunma ve Spektrum Araştırma Metodolojileri

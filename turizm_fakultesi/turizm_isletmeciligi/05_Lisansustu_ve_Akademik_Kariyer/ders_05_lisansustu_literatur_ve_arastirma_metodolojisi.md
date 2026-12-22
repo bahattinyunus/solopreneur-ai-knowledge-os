@@ -27,6 +27,20 @@ Bu modül, **Turizm İşletmeciliği** alanında yüksek lisans, doktora veya ba
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Turizm** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy](https://doi.org/10.1016/j.ijinfomgt.2023.102642) — Yogesh Kumar Dwivedi, Nir B Kshetri, Laurie Hughes ve 70 diğer. *International Journal of Information Management*, 2023 · 9.840 atıf
+2. [Pandemics, tourism and global change: a rapid assessment of COVID-19](https://doi.org/10.1080/09669582.2020.1758708) — Stefan Gößling, Daniel J. Scott, C. Michael Hall. *Journal of Sustainable Tourism*, 2020 · 7.011 atıf
+3. [Tourism and COVID-19: Impacts and implications for advancing and resetting industry and research](https://doi.org/10.1016/j.jbusres.2020.06.015) — Μαριάννα Σιγάλα. *Journal of Business Research*, 2020 · 3.312 atıf
+4. [Understanding and managing the threat of common method bias: Detection, prevention and control](https://doi.org/10.1016/j.tourman.2021.104330) — Florian Köck, Adiyukh Berbekova, A. George Assaf. *Tourism Management*, 2021 · 2.305 atıf
+5. [PLS-SEM’s most wanted guidance](https://doi.org/10.1108/ijchm-04-2022-0474) — Jan-Michael Becker, Jun‐Hwa Cheah, Rasoul Gholamzade ve 2 diğer. *International Journal of Contemporary Hospitality Management*, 2022 · 1.969 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

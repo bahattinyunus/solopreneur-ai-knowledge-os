@@ -27,6 +27,20 @@ Bu modül, **Su Sektörü Ekonomisi ve Yönetimi** alanında yüksek lisans, dok
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Su kaynağı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Future global urban water scarcity and potential solutions](https://doi.org/10.1038/s41467-021-25026-3) — Chunyang He, Zhifeng Liu, Jianguo Wu ve 4 diğer. *Nature Communications*, 2021 · 2.332 atıf
+2. [Various Natural and Anthropogenic Factors Responsible for Water Quality Degradation: A Review](https://doi.org/10.3390/w13192660) — Naseem Akhtar, Muhammad Izzuddin Syakir Ishak, Showkat Ahmad Bhawani ve 1 diğer. *Water*, 2021 · 1.907 atıf
+3. [Global water resources and the role of groundwater in a resilient water future](https://doi.org/10.1038/s43017-022-00378-6) — Bridget R. Scanlon, Sarah Fakhreddine, Ashraf Rateb ve 21 diğer. *Nature Reviews Earth & Environment*, 2023 · 1.509 atıf
+4. [The imbalance of the Asian water tower](https://doi.org/10.1038/s43017-022-00299-4) — Tandong Yao, Tobias Bolch, Deliang Chen ve 13 diğer. *Nature Reviews Earth & Environment*, 2022 · 1.504 atıf
+5. [The United Nations World Water Development Report 2020: Water and Climate Change](https://doi.org/10.54679/ulud7700) — —. *UNESCO eBooks*, 2020 · 1.228 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

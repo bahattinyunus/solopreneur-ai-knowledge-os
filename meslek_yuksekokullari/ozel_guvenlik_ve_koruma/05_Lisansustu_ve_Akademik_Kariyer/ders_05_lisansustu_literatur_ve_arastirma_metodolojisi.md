@@ -27,6 +27,20 @@ Bu modül, **Özel Güvenlik ve Koruma** alanında yüksek lisans, doktora veya 
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Özel güvenlik görevlisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Role of security guards in Code Black events in medical and surgical settings: A retrospective chart audit](https://doi.org/10.1111/nhs.12725) — Eimear Muir‐Cochrane, Amanda Müller, Yanfen Fu ve 1 diğer. *Nursing and Health Sciences*, 2020 · 31 atıf
+2. [TEEnder: SGX enclave migration using HSMs](https://doi.org/10.1016/j.cose.2020.101874) — João Guerreiro, Rui Moura, João Nuno Silva. *Computers & Security*, 2020 · 17 atıf
+3. [Stand on Guard: Reassessing Threats to Canada's National Security](https://doi.org/10.3138/9781487534721) — Stephanie Carvin. *University of Toronto Press eBooks*, 2021 · 11 atıf
+4. [Level of Preparedness of the School Security Personnel and Their Qualifications Towards Institutional Security](https://doi.org/10.46382/mjbas.2022.6210) — Brian Chris H. Barte, Joshel L. Catugal, Clifford A. Largo ve 3 diğer. *Mediterranean Journal of Basic and Applied Sciences*, 2022 · 10 atıf
+5. [Assess the Level of Occupational Stress and to Evaluate the Effectiveness of Planned Teaching Programme on Knowledge Regarding Occupational Stress and Its Management among Security Guards of a Selected Organization, Shimoga, Karnataka](https://doi.org/10.4236/ojn.2020.102005) — M. Siddesh, Ravindra H.N.. *Open Journal of Nursing*, 2020 · 10 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

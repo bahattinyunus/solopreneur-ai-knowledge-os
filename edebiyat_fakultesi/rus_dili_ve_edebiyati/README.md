@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Rus edebiyatı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [FICTIONAL HEROES IN MODERN RUSSIAN LITERATURE](https://doi.org/10.5281/zenodo.8341046) — Муродова Дилдора Арабовна. *Современная наука и исследования*, 2023 · 140 atıf
+- [Russomania: Russian culture and the creation of British modernism, 1881-1922](https://doi.org/10.1093/oso/9780198802129.001.0001) — Rebecca Beasley. 2020 · 90 atıf
+- [Reconstruction of the «Armenian» Text in the Russian Poetry of the XX Century (Computer Research Experience)](https://doi.org/10.35785/2072-9464-2020-50-2-5-21) — Mikhail Amirkhanyan, Larisa Viktorovna Pavlova, Irina Viktorovna Romanova. *Izvestia of Smolensk State University*, 2020 · 59 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Mikro elektro-mekanik sistemler** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Recent advances in energy-saving chemiresistive gas sensors: A review](https://doi.org/10.1016/j.nanoen.2020.105369) — Sanjit Manohar Majhi, Ali Mirzaei, Hyoun Woo Kim ve 2 diğer. *Nano Energy*, 2020 · 678 atıf
+- [Fabrication Methods for Microfluidic Devices: An Overview](https://doi.org/10.3390/mi12030319) — Simon M. Scott, Zulfiqur Ali. *Micromachines*, 2021 · 592 atıf
+- [A Survey on LiDAR Scanning Mechanisms](https://doi.org/10.3390/electronics9050741) — Thinal Raj, Fazida Hanim Hashim, Aqilah Baseri Huddin ve 2 diğer. *Electronics*, 2020 · 575 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Otel** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [COVID-19 and China’s Hotel Industry: Impacts, a Disaster Management Framework, and Post-Pandemic Agenda](https://doi.org/10.1016/j.ijhm.2020.102636) — Fei Hao, Qu Xiao, Kaye Chon. *International Journal of Hospitality Management*, 2020 · 879 atıf
+- [Investigating influence of green innovation on sustainability performance: A case on Malaysian hotel industry](https://doi.org/10.1016/j.jclepro.2020.120860) — Shahla Asadi, Seyedeh OmSalameh Pourhashemi, Mehrbakhsh Nilashi ve 5 diğer. *Journal of Cleaner Production*, 2020 · 796 atıf
+- [Top management green commitment and green intellectual capital as enablers of hotel environmental performance: The mediating role of green human resource management](https://doi.org/10.1016/j.tourman.2021.104431) — Kavitha Haldorai, Woo Gon Kim, R.L. Fernando Garcia. *Tourism Management*, 2021 · 692 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Psikolojik Harp ve Sosyal Mühendislik** alanında yüksek lisans, 
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sosyal mühendislik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A comprehensive survey of AI-enabled phishing attacks detection techniques](https://doi.org/10.1007/s11235-020-00733-2) — Abdul Basit, Maham Zafar, Xuan Liu ve 3 diğer. *Telecommunication Systems*, 2020 · 671 atıf
+2. [Digital deception: generative artificial intelligence in social engineering and phishing](https://doi.org/10.1007/s10462-024-10973-2) — Marc Schmitt, Ivan Fléchais. *Artificial Intelligence Review*, 2024 · 467 atıf
+3. [Social Engineering in Cybersecurity: Effect Mechanisms, Human Vulnerabilities and Attack Methods](https://doi.org/10.1109/access.2021.3051633) — Zuoguang Wang, Hongsong Zhu, Limin Sun. *IEEE Access*, 2021 · 267 atıf
+4. [Defining Social Engineering in Cybersecurity](https://doi.org/10.1109/access.2020.2992807) — Zuoguang Wang, Limin Sun, Hongsong Zhu. *IEEE Access*, 2020 · 258 atıf
+5. [A Study on the Psychology of Social Engineering-Based Cyberattacks and Existing Countermeasures](https://doi.org/10.3390/app12126042) — Murtaza Ahmed Siddiqi, Wooguil Pak, Moquddam A. Siddiqi. *Applied Sciences*, 2022 · 234 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

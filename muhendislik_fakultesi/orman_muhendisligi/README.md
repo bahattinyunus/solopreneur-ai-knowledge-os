@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ormancılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Global Forest Resources Assessment 2020](https://doi.org/10.4060/ca9825en) — —. *FAO eBooks*, 2020 · 3.164 atıf
+- [Reconstructing Three Decades of Land Use and Land Cover Changes in Brazilian Biomes with Landsat Archive and Earth Engine](https://doi.org/10.3390/rs12172735) — Carlos Souza, Julia Z. Shimbo, Marcos Reis Rosa ve 30 diğer. *Remote Sensing*, 2020 · 2.710 atıf
+- [Climate impacts on global agriculture emerge earlier in new generation of climate and crop models](https://doi.org/10.1038/s43016-021-00400-y) — Jonas Jägermeyr, Christoph Müller, Alex C. Ruane ve 35 diğer. *Nature Food*, 2021 · 1.340 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

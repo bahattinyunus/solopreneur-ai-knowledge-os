@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sığır** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Global and countrywide prevalence of subclinical and clinical mastitis in dairy cattle and buffaloes by systematic review and meta-analysis](https://doi.org/10.1016/j.rvsc.2021.04.021) — Paramanandham Krishnamoorthy, Akshata Lokanath Goudar, Kuralayanapalya Puttahonnappa Suresh ve 1 diğer. *Research in Veterinary Science*, 2021 · 231 atıf
+- [Experimental Infection of Cattle with SARS-CoV-2](https://doi.org/10.3201/eid2612.203799) — Lorenz Ulrich, Kerstin Wernike, Donata Hoffmann ve 2 diğer. *Emerging infectious diseases*, 2020 · 181 atıf
+- [The Most Important Metabolic Diseases in Dairy Cattle during the Transition Period](https://doi.org/10.3390/ani14050816) — Vincenzo Tufarelli, Nikola Puvača, Dragan Glamočić ve 2 diğer. *Animals*, 2024 · 157 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

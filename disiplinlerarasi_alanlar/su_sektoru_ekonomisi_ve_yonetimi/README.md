@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Su kaynağı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Future global urban water scarcity and potential solutions](https://doi.org/10.1038/s41467-021-25026-3) — Chunyang He, Zhifeng Liu, Jianguo Wu ve 4 diğer. *Nature Communications*, 2021 · 2.332 atıf
+- [Various Natural and Anthropogenic Factors Responsible for Water Quality Degradation: A Review](https://doi.org/10.3390/w13192660) — Naseem Akhtar, Muhammad Izzuddin Syakir Ishak, Showkat Ahmad Bhawani ve 1 diğer. *Water*, 2021 · 1.907 atıf
+- [Global water resources and the role of groundwater in a resilient water future](https://doi.org/10.1038/s43017-022-00378-6) — Bridget R. Scanlon, Sarah Fakhreddine, Ashraf Rateb ve 21 diğer. *Nature Reviews Earth & Environment*, 2023 · 1.509 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

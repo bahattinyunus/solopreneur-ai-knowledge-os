@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İstatistik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Difference-in-Differences with multiple time periods](https://doi.org/10.1016/j.jeconom.2020.12.001) — Brantly Callaway, Pedro H. C. Sant’Anna. *Journal of Econometrics*, 2020 · 12.964 atıf
+- [Difference-in-differences with variation in treatment timing](https://doi.org/10.1016/j.jeconom.2021.03.014) — Andrew Goodman-Bacon. *Journal of Econometrics*, 2021 · 10.508 atıf
+- [Estimating dynamic treatment effects in event studies with heterogeneous treatment effects](https://doi.org/10.1016/j.jeconom.2020.09.006) — Liyang Sun, Sarah Abraham. *Journal of Econometrics*, 2020 · 7.923 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

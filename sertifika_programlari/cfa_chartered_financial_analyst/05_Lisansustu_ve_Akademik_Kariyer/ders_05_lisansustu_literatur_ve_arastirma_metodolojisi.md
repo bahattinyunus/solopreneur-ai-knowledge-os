@@ -27,6 +27,20 @@ Bu modül, **CFA (Chartered Financial Analyst)** alanında yüksek lisans, dokto
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tahvil** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Corporate green bonds](https://doi.org/10.1016/j.jfineco.2021.01.010) — Caroline Flammer. *Journal of Financial Economics*, 2021 · 4.056 atıf
+2. [A Preferred-Habitat Model of the Term Structure of Interest Rates](https://doi.org/10.3982/ecta17440) — Dimitri Vayanos, Jean-Luc Vila. *Econometrica*, 2021 · 988 atıf
+3. [Measuring the effects of federal reserve forward guidance and asset purchases on financial markets](https://doi.org/10.1016/j.jmoneco.2020.09.003) — Eric T. Swanson. *Journal of Monetary Economics*, 2020 · 782 atıf
+4. [Green bonds for sustainable development: Review of literature on development and impact of green bonds](https://doi.org/10.1016/j.techfore.2021.121378) — Umair Saeed Bhutta, Adeel Tariq, Muhammad Hashier Muneeb Farrukh ve 2 diğer. *Technological Forecasting and Social Change*, 2021 · 765 atıf
+5. [Understanding the role of green bonds in advancing sustainability](https://doi.org/10.1080/20430795.2020.1724864) — Aaron Maltais, Björn Nykvist. *Journal of Sustainable Finance & Investment*, 2020 · 764 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

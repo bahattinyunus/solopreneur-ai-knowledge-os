@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kontrol teorisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Synchronization of Coupled Neural Networks via an Event-Dependent Intermittent Pinning Control](https://doi.org/10.1109/tsmc.2020.3035173) — Sanbo Ding, Zhanshan Wang. *IEEE Transactions on Systems, Man, and Cybernetics: Systems*, 2020 · 110 atıf
+- [Rotational dynamics in motor cortex are consistent with a feedback controller](https://doi.org/10.7554/elife.67256) — Hari Teja Kalidindi, Kevin P. Cross, Timothy P Lillicrap ve 4 diğer. *eLife*, 2021 · 89 atıf
+- [Thermodynamics of continuous non-Markovian feedback control](https://doi.org/10.1038/s41467-020-15148-5) — Maxime Debiossac, David Grass, Jose Joaquin Alonso ve 2 diğer. *Nature Communications*, 2020 · 78 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

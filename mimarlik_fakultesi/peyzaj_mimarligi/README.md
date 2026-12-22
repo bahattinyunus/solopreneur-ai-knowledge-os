@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Peyzaj mimarlığı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [“In the evening, I don’t walk in the park”: The interplay between street lighting and greenery in perceived safety](https://doi.org/10.1057/s41289-020-00134-6) — Johan Rahm, Catharina Sternudd, Maria Vredin Johansson. *URBAN DESIGN International*, 2020 · 175 atıf
+- [Mapping landscape spaces: Methods for understanding spatial-visual characteristics in landscape design](https://doi.org/10.1016/j.eiar.2020.106376) — Liu Mei, Steffen Nijhuis. *Environmental Impact Assessment Review*, 2020 · 155 atıf
+- [Prediction of riverside greenway landscape aesthetic quality of urban canalized rivers using environmental modeling](https://doi.org/10.1016/j.jclepro.2022.133066) — Xin Li, Xiangrong Wang, Xin Jiang ve 7 diğer. *Journal of Cleaner Production*, 2022 · 99 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

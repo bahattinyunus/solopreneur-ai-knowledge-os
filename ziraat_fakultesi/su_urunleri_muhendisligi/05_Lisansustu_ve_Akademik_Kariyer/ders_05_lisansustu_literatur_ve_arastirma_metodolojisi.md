@@ -27,6 +27,20 @@ Bu modül, **Su Ürünleri Mühendisliği** alanında yüksek lisans, doktora ve
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kültür balıkçılığı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The State of World Fisheries and Aquaculture 2022](https://doi.org/10.4060/cc0461en) — —. *FAO eBooks*, 2022 · 8.591 atıf
+2. [The State of World Fisheries and Aquaculture 2020](https://doi.org/10.4060/ca9229en) — —. *FAO eBooks*, 2020 · 5.424 atıf
+3. [The State of World Fisheries and Aquaculture 2024](https://doi.org/10.4060/cd0683en) — Oğuzhan Kuzucu, Özcan, Mikail. *FAO eBooks*, 2024 · 3.543 atıf
+4. [A 20-year retrospective review of global aquaculture](https://doi.org/10.1038/s41586-021-03308-6) — Rosamond Lee Naylor, Ronald W. Hardy, Alejandro H. Buschmann ve 7 diğer. *Nature*, 2021 · 2.985 atıf
+5. [The future of food from the sea](https://doi.org/10.1038/s41586-020-2616-y) — Christopher J. Costello, Ling Cao, Stefan Gelcich ve 19 diğer. *Nature*, 2020 · 1.206 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Toprak bilimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty](https://doi.org/10.5194/soil-7-217-2021) — Laura Poggio, Luís Moreira de Sousa, N.H. Batjes ve 4 diğer. *SOIL*, 2021 · 3.287 atıf
+- [Heavy Metals and Pesticides Toxicity in Agricultural Soil and Plants: Ecological Risks and Human Health Implications](https://doi.org/10.3390/toxics9030042) — Ahmed Alengebawy, Sara Taha Abdelkhalek, Sundas Rana Qureshi ve 1 diğer. *Toxics*, 2021 · 3.004 atıf
+- [The concept and future prospects of soil health](https://doi.org/10.1038/s43017-020-0080-8) — Johannes C. Lehmann, Deborah A. Bossio, Ingrid Kögel‐Knabner ve 1 diğer. *Nature Reviews Earth & Environment*, 2020 · 2.522 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

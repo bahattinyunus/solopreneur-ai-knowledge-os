@@ -27,6 +27,20 @@ Bu modül, **Toprak Bilimi ve Bitki Besleme** alanında yüksek lisans, doktora 
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Toprak bilimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty](https://doi.org/10.5194/soil-7-217-2021) — Laura Poggio, Luís Moreira de Sousa, N.H. Batjes ve 4 diğer. *SOIL*, 2021 · 3.287 atıf
+2. [Heavy Metals and Pesticides Toxicity in Agricultural Soil and Plants: Ecological Risks and Human Health Implications](https://doi.org/10.3390/toxics9030042) — Ahmed Alengebawy, Sara Taha Abdelkhalek, Sundas Rana Qureshi ve 1 diğer. *Toxics*, 2021 · 3.004 atıf
+3. [The concept and future prospects of soil health](https://doi.org/10.1038/s43017-020-0080-8) — Johannes C. Lehmann, Deborah A. Bossio, Ingrid Kögel‐Knabner ve 1 diğer. *Nature Reviews Earth & Environment*, 2020 · 2.522 atıf
+4. [Phytoremediation: A Promising Approach for Revegetation of Heavy Metal-Polluted Land](https://doi.org/10.3389/fpls.2020.00359) — Yan An, Yamin Wang, Swee Ngin Tan ve 3 diğer. *Frontiers in Plant Science*, 2020 · 1.961 atıf
+5. [Land use and climate change impacts on global soil erosion by water (2015-2070)](https://doi.org/10.1073/pnas.2001403117) — Pasquale Borrelli, David A. Robinson, Panos Panagos ve 6 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 1.819 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

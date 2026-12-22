@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Organik tarım** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Role of organic farming for achieving sustainability in agriculture](https://doi.org/10.1016/j.farsys.2023.100005) — Ashoka Gamage, Ruchira Gangahagedara, Jeewan Gamage ve 4 diğer. *Farming System*, 2023 · 983 atıf
+- [Beyond organic farming – harnessing biodiversity-friendly landscapes](https://doi.org/10.1016/j.tree.2021.06.010) — Teja Tscharntke, Ingo Graß, Thomas Cherico Wanger ve 2 diğer. *Trends in Ecology & Evolution*, 2021 · 743 atıf
+- [Towards better representation of organic agriculture in life cycle assessment](https://doi.org/10.1038/s41893-020-0489-6) — Hayo M.G. van der Werf, Marie Trydeman Knudsen, Christel Cederberg. *Nature Sustainability*, 2020 · 524 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -16,6 +16,8 @@ Python standart kütüphanesiyle çalışır. Ana giriş `manage_repo.py` dosyas
 
 Üretilen README ve indeksleri elle düzenlemeyin; `generate_*`, `fix_tier_readmes.py` ve `search_curriculum.py` üreticilerini değiştirin.
 
+`fetch_research_digest.py` her bölüm için OpenAlex'ten güncel literatürü derler (`assets/research/digest.json`); `weave_research_digest.py` bunu bölümlere `ARASTIRMA_GUNDEMI.md`, rehber özeti ve 05 kademe literatür bloğu olarak yazar (`--check` CI'da çalışır).
+
 `expand_all_departments.py` boş kademelerde şablon üretir; `harvest_*` veri indirir; `fetch_*_visuals.py` görsel indirir; `render_*` diyagram çizer. Yeni site `web/` klasöründedir; artık kullanılmayan eski site üreticileri kaldırılmıştır.
 
 Kalite denetimi yalnızca kanonik `00–06` kademelerindeki `ders_*.md` dosyalarını okur; README, monograf ve veri kümelerine dokunmaz. Eksik kaynak veya uygulama bölümü bir öneridir, otomatik olarak akademik kalite puanı değildir. `--strict` yalnızca açık kod bloğu, birden fazla/eksik ana başlık ve tamamlanmamış şablon işaretlerinde başarısız olur. Eşleşmeyen bölüm adı 2 çıkış kodu verir. Yeni kod örneklerinin beklenen sonuçlarını `tests/test_content_quality.py` ile çalıştırın.

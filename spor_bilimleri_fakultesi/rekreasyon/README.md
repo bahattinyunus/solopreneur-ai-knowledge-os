@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Rekreasyon** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Physical activity behaviours in adolescence: current evidence and opportunities for intervention](https://doi.org/10.1016/s0140-6736(21)01259-9) — Esther M. F. van Sluijs, Ulf Ekelund, Inácio Crochemore‐Silva ve 6 diğer. *The Lancet*, 2021 · 1.374 atıf
+- [Urban nature in a time of crisis: recreational use of green space increases during the COVID-19 outbreak in Oslo, Norway](https://doi.org/10.1088/1748-9326/abb396) — Zander Samuel Venter, David Nicholas Barton, Vegard Sverre Gundersen ve 2 diğer. *Environmental Research Letters*, 2020 · 1.017 atıf
+- [The Impact of COVID-19 on Physical Activity Behavior and Well-Being of Canadians](https://doi.org/10.3390/ijerph17113899) — Iris Lesser, Carl P. Nienhuis. *International Journal of Environmental Research and Public Health*, 2020 · 909 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

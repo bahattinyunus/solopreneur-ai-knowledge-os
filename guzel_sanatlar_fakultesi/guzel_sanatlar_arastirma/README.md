@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Güzel sanatlar** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Artificial intelligence in fine arts: A systematic review of empirical research](https://doi.org/10.1016/j.chbah.2023.100004) — Atte Oksanen, Anica Cvetkovic, Nalan Akin ve 4 diğer. *Computers in Human Behavior: Artificial Humans*, 2023 · 285 atıf
+- [Impact of fine arts education on psychological wellbeing of higher education students through moderating role of creativity and self-efficacy](https://doi.org/10.3389/fpsyg.2022.957578) — Xuguang Jin, Ye Yuan. *Frontiers in Psychology*, 2022 · 104 atıf
+- [CONDUCTING CLASSES ON FINE ARTS BASED ON INFORMATION AND COMMUNICATION TECHNOLOGIES](https://doi.org/10.17605/osf.io/gnwat) — Toshpulatov Fakhriddin Uralovich. *International Engineering Journal For Research & Development*, 2021 · 99 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

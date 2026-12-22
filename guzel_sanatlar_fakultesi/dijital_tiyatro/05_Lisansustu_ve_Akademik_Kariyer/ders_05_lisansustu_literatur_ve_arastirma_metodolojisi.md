@@ -27,6 +27,20 @@ Bu modül, **Dijital Tiyatro** alanında yüksek lisans, doktora veya bağımsı
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hareket yakalama** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Deep Learning-based Human Pose Estimation: A Survey](https://doi.org/10.1145/3603618) — Ce Zheng, Wenhan Wu, Chen Chen ve 5 diğer. *ACM Computing Surveys*, 2023 · 1.203 atıf
+2. [Human motion trajectory prediction: a survey](https://doi.org/10.1177/0278364920917446) — Andrey Rudenko, Luigi Palmieri, Michael G. Herman ve 3 diğer. *The International Journal of Robotics Research*, 2020 · 1.195 atıf
+3. [AMP: adversarial motion priors for stylized physics-based character control](https://doi.org/10.1145/3450626.3459670) — Xue Bin Peng, Ze Ma, Pieter Abbeel ve 2 diğer. *ACM Transactions on Graphics*, 2021 · 1.012 atıf
+4. [OpenCap: Human movement dynamics from smartphone videos](https://doi.org/10.1371/journal.pcbi.1011462) — Scott D. Uhlrich, Antoine Motte dit Falisse, Łukasz Kidziński ve 5 diğer. *PLoS Computational Biology*, 2023 · 766 atıf
+5. [Applications and limitations of current markerless motion capture methods for clinical gait biomechanics](https://doi.org/10.7717/peerj.12995) — Logan Wade, Laurie Needham, Polly M. McGuigan ve 1 diğer. *PeerJ*, 2022 · 592 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

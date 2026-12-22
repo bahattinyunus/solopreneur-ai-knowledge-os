@@ -24,6 +24,20 @@ Kademe 05; afet risk bilimi, insani operasyon araştırması ve kentsel dirençl
 | **L. N. Van Wassenhove** | *Humanitarian Aid Logistics* | Ticari tedarik zinciri ile insani kriz lojistiği arasındaki yapısal farkları formalize etti |
 | **C. S. Holling** | *Resilience and Stability of Ecological Systems* | Mühendislik dengesi ile karmaşık sistemlerin ekolojik adaptasyonunu ayırdı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Afet ve acil durum yönetimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [COVID-19 and China’s Hotel Industry: Impacts, a Disaster Management Framework, and Post-Pandemic Agenda](https://doi.org/10.1016/j.ijhm.2020.102636) — Fei Hao, Qu Xiao, Kaye Chon. *International Journal of Hospitality Management*, 2020 · 879 atıf
+2. [2019 Novel coronavirus: where we are and what we know](https://doi.org/10.1007/s15010-020-01401-y) — Zhangkai Jason Cheng, Jing Shan. *Infection*, 2020 · 730 atıf
+3. [The challenge of unprecedented floods and droughts in risk management](https://doi.org/10.1038/s41586-022-04917-5) — Heidi Kreibich, Anne F. Van Loon, Kai Schröter ve 89 diğer. *Nature*, 2022 · 706 atıf
+4. [Applications of artificial intelligence for disaster management](https://doi.org/10.1007/s11069-020-04124-3) — Wenjuan Sun, Paolo Bocchini, Brian D. Davison. *Natural Hazards*, 2020 · 701 atıf
+5. [Applications of drone in disaster management: A scoping review](https://doi.org/10.1016/j.scijus.2021.11.002) — Sharifah Mastura Syed Mohd Daud, Mohd Yusmiaidil Putera Mohd Yusof, Chong Chin Heo ve 4 diğer. *Science & Justice*, 2021 · 681 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Bilimsel Araştırma Metodolojileri

@@ -27,6 +27,20 @@ Bu modül, **Açık Kaynak İstihbaratı (OSINT)** alanında yüksek lisans, dok
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Uydu görüntüleri** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Satellite imaging reveals increased proportion of population exposed to floods](https://doi.org/10.1038/s41586-021-03695-w) — Beth Tellman, Jonathan A. Sullivan, C Kuhn ve 5 diğer. *Nature*, 2021 · 1.960 atıf
+2. [A review of deep learning methods for semantic segmentation of remote sensing imagery](https://doi.org/10.1016/j.eswa.2020.114417) — Xiaohui Yuan, Jianfang Shi, Lichuan Gu. *Expert Systems with Applications*, 2020 · 938 atıf
+3. [Multiattention Network for Semantic Segmentation of Fine-Resolution Remote Sensing Images](https://doi.org/10.1109/tgrs.2021.3093977) — Rui Li, Shunyi Zheng, Ce Zhang ve 4 diğer. *IEEE Transactions on Geoscience and Remote Sensing*, 2021 · 677 atıf
+4. [FloodNet: A High Resolution Aerial Imagery Dataset for Post Flood Scene Understanding](https://doi.org/10.1109/access.2021.3090981) — Maryam Rahnemoonfar, Tashnim Chowdhury, Argho Sarkar ve 3 diğer. *IEEE Access*, 2021 · 675 atıf
+5. [Using publicly available satellite imagery and deep learning to understand economic well-being in Africa](https://doi.org/10.1038/s41467-020-16185-w) — Christopher Yeh, Anthony Perez, Anne Driscoll ve 5 diğer. *Nature Communications*, 2020 · 653 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

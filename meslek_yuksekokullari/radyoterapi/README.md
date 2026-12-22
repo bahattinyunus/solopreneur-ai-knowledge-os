@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Radyoterapi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood](https://doi.org/10.1038/s41571-020-00447-z) — Michael Weller, Martin J. van den Bent, Matthias Preusser ve 21 diğer. *Nature Reviews Clinical Oncology*, 2020 · 2.523 atıf
+- [Management of glioblastoma: State of the art and future directions](https://doi.org/10.3322/caac.21613) — Aaron C. Tan, David M. Ashley, Giselle Yvette Lopez ve 3 diğer. *CA: A Cancer Journal for Clinicians*, 2020 · 2.478 atıf
+- [New approaches and procedures for cancer treatment: Current perspectives](https://doi.org/10.1177/20503121211034366) — Dejene Tolossa Debela, Seke G. Y. Muzazu, Kidist Digamo Heraro ve 5 diğer. *SAGE Open Medicine*, 2021 · 2.099 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Siyaset Bilimi ve Kamu Yönetimi** alanında yüksek lisans, doktor
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Siyaset bilimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [PISA 2022 Results (Volume I): The State of Learning and Equity in Education](https://doi.org/10.1787/53f23881-en) — OECD. *Programme for international student assessment/Internationale Schulleistungsstudie*, 2023 · 6.976 atıf
+2. [International Labour Organization](https://doi.org/10.18356/9789210018289c229) — United Nations. *Permanent missions to the United Nations*, 2022 · 4.015 atıf
+3. [International Atomic Energy Agency](https://doi.org/10.18356/9789210018289c237) — United Nations. *Permanent missions to the United Nations*, 2022 · 3.727 atıf
+4. [OECD Digital Education Outlook 2023: Towards an Effective Digital Education Ecosystem](https://doi.org/10.1787/c74f03de-en) — OECD. *Digital education outlook*, 2023 · 2.432 atıf
+5. [Education at a Glance 2023: OECD Indicators](https://doi.org/10.1787/e13bef63-en) — OECD. *Education at a Glance*, 2023 · 2.367 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

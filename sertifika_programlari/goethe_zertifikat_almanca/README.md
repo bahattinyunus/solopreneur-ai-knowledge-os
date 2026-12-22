@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Almanca** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Effects of COVID-19 Home Confinement on Eating Behaviour and Physical Activity: Results of the ECLB-COVID19 International Online Survey](https://doi.org/10.3390/nu12061583) — Achraf Ammar, Michael Brach, Khaled Trabelsi ve 53 diğer. *Nutrients*, 2020 · 2.624 atıf
+- [Acceptance of artificial intelligence among pre-service teachers: a multigroup analysis](https://doi.org/10.1186/s41239-023-00420-7) — Chengming Zhang, Jessica Schießl, Lea Plößl ve 2 diğer. *International Journal of Educational Technology in Higher Education*, 2023 · 766 atıf
+- [COVID-19 and schooling: evaluation, assessment and accountability in times of crises—reacting quickly to explore key issues for policy, practice and research with the school barometer](https://doi.org/10.1007/s11092-020-09322-y) — Stephan Gerhard Huber, Christoph Helm. *Educational Assessment, Evaluation and Accountability*, 2020 · 749 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

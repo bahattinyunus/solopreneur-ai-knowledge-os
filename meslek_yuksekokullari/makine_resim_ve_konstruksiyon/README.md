@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Teknik resim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Deep learning for symbols detection and classification in engineering drawings](https://doi.org/10.1016/j.neunet.2020.05.025) — Eyad Elyan, Laura Jamieson, Adamu Ali-Gombe. *Neural Networks*, 2020 · 183 atıf
+- [Integration of Deep Learning for Automatic Recognition of 2D Engineering Drawings](https://doi.org/10.3390/machines11080802) — Yi-Hsin Lin, Yu-Hung Ting, Yi-Cyun Huang ve 2 diğer. *Machines*, 2023 · 86 atıf
+- [Parallel developmental changes in children’s production and recognition of line drawings of visual concepts](https://doi.org/10.1038/s41467-023-44529-9) — Bria Lorelle Long, Judith E. Fan, Holly Huey ve 2 diğer. *Nature Communications*, 2024 · 69 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

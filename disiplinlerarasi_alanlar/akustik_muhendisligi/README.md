@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Akustik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Ultrasound assisted extraction (UAE) of bioactive compounds from fruit and vegetable processing by-products: A review](https://doi.org/10.1016/j.ultsonch.2020.105325) — Kshitiz Kumar, Shivmurti Srivastav, Vijay Singh Sharanagat. *Ultrasonics Sonochemistry*, 2020 · 1.637 atıf
+- [A comprehensive review of ultrasonic assisted extraction (UAE) for bioactive components: Principles, advantages, equipment, and combined technologies](https://doi.org/10.1016/j.ultsonch.2023.106646) — Lipeng Shen, Shuixiu Pang, Mingming Zhong ve 8 diğer. *Ultrasonics Sonochemistry*, 2023 · 1.174 atıf
+- [Transportation noise pollution and cardiovascular disease](https://doi.org/10.1038/s41569-021-00532-5) — Thomas F. Münzel, Mette Sørensen, Andreas Daiber. *Nature Reviews Cardiology*, 2021 · 705 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

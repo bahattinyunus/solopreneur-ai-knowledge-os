@@ -27,6 +27,20 @@ Bu modül, **Savunma Yönetimi ve Lojistik** alanında yüksek lisans, doktora v
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ulaştırma** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Additive manufacturing in military and humanitarian missions: Advantages and challenges in the spare parts supply chain](https://doi.org/10.1016/j.jclepro.2020.120301) — Jelmar den Boer, Wim Lambrechts, Harold R. Krikke. *Journal of Cleaner Production*, 2020 · 160 atıf
+2. [Evolution of Military Logistics](https://doi.org/10.3390/logistics7020022) — Aldemar Serrano Cuervo, Dusko Kalenatic, Cesar López ve 1 diğer. *Logistics*, 2023 · 65 atıf
+3. [Russian Logistics in the Ukrainian War: Can Operational Failures be Attributed to logistics?](https://doi.org/10.31374/sjms.158) — Per Skoglund, Tore Listou, Thomas Ekström. *Scandinavian Journal of Military Studies*, 2022 · 58 atıf
+4. [Forecasting Spare Parts Demand of Military Aircraft: Comparisons of Data Mining Techniques and Managerial Features from the Case of South Korea](https://doi.org/10.3390/su12156045) — Boram Choi, Jong Hwan Suh. *Sustainability*, 2020 · 45 atıf
+5. [A role, significance and approaches for studying logistics](https://doi.org/10.5937/vojtehg68-24805) — Marjan A. Milenkov, Vlada Sokolović, Vladimir Milovanović ve 1 diğer. *Vojnotehnicki glasnik*, 2020 · 35 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

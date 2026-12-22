@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Siyah çay** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Antioxidant mechanism of tea polyphenols and its impact on health benefits](https://doi.org/10.1016/j.aninu.2020.01.001) — Zhaoming Yan, Yinzhao Zhong, Yehui Duan ve 2 diğer. *Animal nutrition*, 2020 · 888 atıf
+- [Chemical Profile and Antioxidant Activity of the Kombucha Beverage Derived from White, Green, Black and Red Tea](https://doi.org/10.3390/antiox9050447) — Karolina Jakubczyk, Justyna Kałduńska, Joanna Kochman ve 1 diğer. *Antioxidants*, 2020 · 481 atıf
+- [Characterization of the aroma profiles of oolong tea made from three tea cultivars by both GC–MS and GC-IMS](https://doi.org/10.1016/j.foodchem.2021.131933) — Xiangyang Guo, Wilfried G. Schwab, Chi‐Tang Ho ve 2 diğer. *Food Chemistry*, 2021 · 411 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

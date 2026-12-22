@@ -27,6 +27,20 @@ Bu modül, **İşletme** alanında yüksek lisans, doktora veya bağımsız iler
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İşletme yönetimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Aggregate Confusion: The Divergence of ESG Ratings](https://doi.org/10.1093/rof/rfac033) — Florian Berg, Julian Koelbel, Roberto Rigobon B C. *European Finance Review*, 2022 · 6.096 atıf
+2. [Business Research Methods](https://doi.org/10.1093/hebz/9780198869443.001.0001) — Emma Bell, Alan E. Bryman, Bill Harley. *Oxford University Press eBooks*, 2022 · 5.762 atıf
+3. [Designing conceptual articles: four approaches](https://doi.org/10.1007/s13162-020-00161-0) — Elina Jaakkola. *AMS Review*, 2020 · 5.290 atıf
+4. [Firms and social responsibility: A review of ESG and CSR research in corporate finance](https://doi.org/10.1016/j.jcorpfin.2021.101889) — Stuart L. Gillan, Andrew Koch, Laura T. Starks. *Journal of Corporate Finance*, 2021 · 4.408 atıf
+5. [Viability of intertwined supply networks: extending the supply chain resilience angles towards survivability. A position paper motivated by COVID-19 outbreak](https://doi.org/10.1080/00207543.2020.1750727) — Dmitry Ivanov, Alexandre B. Dolgui. *International Journal of Production Research*, 2020 · 3.501 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

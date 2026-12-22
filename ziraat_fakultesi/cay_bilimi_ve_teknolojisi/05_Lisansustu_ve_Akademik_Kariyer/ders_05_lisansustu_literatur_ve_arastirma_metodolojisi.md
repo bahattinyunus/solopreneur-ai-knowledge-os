@@ -27,6 +27,20 @@ Bu modül, **Çay Bilimi ve Teknolojisi** alanında yüksek lisans, doktora veya
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çay** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Beneficial Properties of Green Tea Catechins](https://doi.org/10.3390/ijms21051744) — Claudia Musiał, Alicja Kuban‐Jankowska, Magdalena Górska‐Ponikowska. *International Journal of Molecular Sciences*, 2020 · 1.006 atıf
+2. [Green Tea (Camellia sinensis): A Review of Its Phytochemistry, Pharmacology, and Toxicology](https://doi.org/10.3390/molecules27123909) — Tiantian Zhao, Chao Li, Shuai Wang ve 1 diğer. *Molecules*, 2022 · 508 atıf
+3. [The Reference Genome of Tea Plant and Resequencing of 81 Diverse Accessions Provide Insights into Its Genome Evolution and Adaptation](https://doi.org/10.1016/j.molp.2020.04.010) — Enhua Xia, Wei Tong, Yan Hou ve 23 diğer. *Molecular Plant*, 2020 · 474 atıf
+4. [Haplotype-resolved genome assembly provides insights into evolutionary history of the tea plant Camellia sinensis](https://doi.org/10.1038/s41588-021-00895-y) — Xingtan Zhang, Shuai Chen, Longqing Shi ve 30 diğer. *Nature Genetics*, 2021 · 379 atıf
+5. [Population sequencing enhances understanding of tea plant evolution](https://doi.org/10.1038/s41467-020-18228-8) — Xinchao Wang, Feng Hu, Yuxiao Chang ve 19 diğer. *Nature Communications*, 2020 · 281 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

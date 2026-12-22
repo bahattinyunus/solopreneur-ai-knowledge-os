@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Biyoenformatik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [clusterProfiler 4.0: A universal enrichment tool for interpreting omics data](https://doi.org/10.1016/j.xinn.2021.100141) — Tianzhi Wu, Erqiang Hu, Shuangbin Xu ve 11 diğer. *The Innovation*, 2021 · 16.900 atıf
+- [Integrated analysis of multimodal single-cell data](https://doi.org/10.1016/j.cell.2021.04.048) — Yuhan Hao, Stephanie Hao, Erica Andersen‐Nissen ve 22 diğer. *Cell*, 2021 · 15.908 atıf
+- [The 2021 WHO Classification of Tumors of the Central Nervous System: a summary](https://doi.org/10.1093/neuonc/noab106) — David N. Louis, Arie Perry, Pieter Wesseling ve 10 diğer. *Neuro-Oncology*, 2021 · 14.729 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Makine mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Design Justice: Community-Led Practices to Build the Worlds We Need](https://doi.org/10.7551/mitpress/12255.001.0001) — Sasha Costanza‐Chock. *The MIT Press eBooks*, 2020 · 3.406 atıf
+- [Metal additive manufacturing in aerospace: A review](https://doi.org/10.1016/j.matdes.2021.110008) — Byron Blakey-Milner, Paul R. Gradl, Glen Snedden ve 6 diğer. *Materials & Design*, 2021 · 2.720 atıf
+- [High-entropy ceramics](https://doi.org/10.1038/s41578-019-0170-8) — Corey Oses, Cormac Toher, Stefano Curtarolo. *Nature Reviews Materials*, 2020 · 2.299 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

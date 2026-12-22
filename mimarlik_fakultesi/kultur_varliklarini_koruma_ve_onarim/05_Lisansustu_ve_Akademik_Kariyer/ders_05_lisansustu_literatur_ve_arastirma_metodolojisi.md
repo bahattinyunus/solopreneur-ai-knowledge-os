@@ -27,6 +27,20 @@ Bu modül, **Kültür Varlıklarını Koruma ve Onarım** alanında yüksek lisa
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Conservation and restoration of cultural property** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Microbial deterioration and sustainable conservation of stone monuments and buildings](https://doi.org/10.1038/s41893-020-00602-5) — Xiaobo Liu, Robert J. Koestler, Thomas Warscheid ve 2 diğer. *Nature Sustainability*, 2020 · 340 atıf
+2. [Advanced Materials in Cultural Heritage Conservation](https://doi.org/10.3390/molecules26133967) — Michele Baglioni, Giovanna Poggi, David Chelazzi ve 1 diğer. *Molecules*, 2021 · 211 atıf
+3. [Conservation of Waterlogged Wood—Past, Present and Future Perspectives](https://doi.org/10.3390/f12091193) — Magdalena Broda, Callum A. S. Hill. *Forests*, 2021 · 181 atıf
+4. [Costs and Carbon Benefits of Mangrove Conservation and Restoration: A Global Analysis](https://doi.org/10.1016/j.ecolecon.2020.106758) — Catarina Conte Jakovac, Agnieszka Ewa Latawiec, Eduardo Ribeiro Lacerda ve 7 diğer. *Ecological Economics*, 2020 · 149 atıf
+5. [The application of state-of-the-art technologies to support artwork conservation: Literature review](https://doi.org/10.1016/j.culher.2020.02.010) — Braeden Borg, Michelle A. Dunn, Andrew Siao Ming Ang ve 1 diğer. *Journal of Cultural Heritage*, 2020 · 115 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

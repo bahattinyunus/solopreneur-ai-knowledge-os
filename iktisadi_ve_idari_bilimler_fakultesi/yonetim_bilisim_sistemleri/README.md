@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Management information system** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Algorithmic bias: review, synthesis, and future research directions](https://doi.org/10.1080/0960085x.2021.1927212) — Nima Kordzadeh, Maryam Ghasemaghaei. *European Journal of Information Systems*, 2021 · 1.203 atıf
+- [Digital transformation and the new logics of business process management](https://doi.org/10.1080/0960085x.2020.1718007) — Abayomi Baiyere, Hannu Salmela, Tommi Tapanainen. *European Journal of Information Systems*, 2020 · 915 atıf
+- [From information seeking to information avoidance: Understanding the health information behavior during a global health crisis](https://doi.org/10.1016/j.ipm.2020.102440) — Saira Hanif Soroya, Ali Farooq, Khalid Mahmood ve 2 diğer. *Information Processing & Management*, 2020 · 737 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

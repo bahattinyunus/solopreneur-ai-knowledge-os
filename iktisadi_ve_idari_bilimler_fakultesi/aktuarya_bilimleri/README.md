@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Actuarial science** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Why are expanded audit reports not informative to investors? Evidence from the United Kingdom](https://doi.org/10.1007/s11142-021-09650-4) — Clive S. Lennox, Jaime J. Schmidt, Anne M. Thompson. *Review of Accounting Studies*, 2022 · 380 atıf
+- [The impact of artificial intelligence along the insurance value chain and on the insurability of risks](https://doi.org/10.1057/s41288-020-00201-7) — Martin Eling, Davide Nuessle, Julian Staubli. *The Geneva Papers on Risk and Insurance Issues and Practice*, 2021 · 372 atıf
+- [Machine learning improves accounting estimates: evidence from insurance payments](https://doi.org/10.1007/s11142-020-09546-9) — Kexing Ding, Baruch Itamar Lev, Xuan Peng ve 2 diğer. *Review of Accounting Studies*, 2020 · 282 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

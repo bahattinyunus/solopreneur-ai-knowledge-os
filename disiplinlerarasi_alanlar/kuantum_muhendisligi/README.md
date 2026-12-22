@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kübit** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Circuit quantum electrodynamics](https://doi.org/10.1103/revmodphys.93.025005) — Alexandre Blais, Arne L. Grimsmo, Steven M. Girvin ve 1 diğer. *Reviews of Modern Physics*, 2021 · 2.649 atıf
+- [Suppressing quantum errors by scaling a surface code logical qubit](https://doi.org/10.1038/s41586-022-05434-1) — Google Quantum AI, Rajeev Acharya, I. L. Aleǐner ve 97 diğer. *Nature*, 2023 · 2.089 atıf
+- [How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits](https://doi.org/10.22331/q-2021-04-15-433) — Craig Gidney, Martin Ekerå. *Quantum*, 2021 · 1.711 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

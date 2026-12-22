@@ -27,6 +27,20 @@ Bu modül, **Yenilik Yönetimi** alanında yüksek lisans, doktora veya bağıms
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İnovasyon** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Rethinking the process of diffusion in innovation: A service-ecosystems and institutional perspective](https://doi.org/10.1016/j.jbusres.2020.01.038) — Stephen Louis Vargo, Melissa Archpru Akaka, Heiko Wieland. *Journal of Business Research*, 2020 · 459 atıf
+2. [“Distinguished” women entrepreneurs in the digital economy and the multitasking whirlpool](https://doi.org/10.1186/s13731-020-0114-y) — Irene Kamberidou. *Journal of Innovation and Entrepreneurship*, 2020 · 400 atıf
+3. [Perceptions toward Artificial Intelligence among Academic Library Employees and Alignment with the Diffusion of Innovations’ Adopter Categories](https://doi.org/10.5860/crl.81.5.865) — Brady Daniel Lund, Isaiah Michael Omame, Solomon Tijani ve 1 diğer. *College & Research Libraries*, 2020 · 259 atıf
+4. [The EU's Geoeconomic Turn: From Policy Laggard to Institutional Innovator](https://doi.org/10.1111/jcms.13599) — Sarah Bauerle Danzman, Sophie Meunier. *JCMS: Journal of Common Market Studies*, 2024 · 233 atıf
+5. [Peran Pesantren dalam Pendidikan Karakter di Era Globalisasi](https://doi.org/10.35316/jpii.v5i1.218) — Mita Silfiyasari, Ashif Az Zafi. *Jurnal Pendidikan Islam Indonesia*, 2020 · 229 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

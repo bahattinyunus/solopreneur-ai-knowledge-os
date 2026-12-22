@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Animasyon** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Multimedia tools in the teaching and learning processes: A systematic review](https://doi.org/10.1016/j.heliyon.2020.e05312) — Musbau Dogo Abdulrahaman, Nasir Faruk, Abdulkarim Ayopo Oloyede ve 6 diğer. *Heliyon*, 2020 · 1.315 atıf
+- [Learning an animatable detailed 3D face model from in-the-wild images](https://doi.org/10.1145/3450626.3459936) — Yao Feng, Haiwen Feng, Michael J. Black ve 1 diğer. *ACM Transactions on Graphics*, 2021 · 1.086 atıf
+- [AMP: adversarial motion priors for stylized physics-based character control](https://doi.org/10.1145/3450626.3459670) — Xue Bin Peng, Ze Ma, Pieter Abbeel ve 2 diğer. *ACM Transactions on Graphics*, 2021 · 1.012 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

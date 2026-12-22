@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ebelik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Transforming intrapartum care: Respectful maternity care](https://doi.org/10.1016/j.bpobgyn.2020.02.005) — Meghan A. Bohren, Özge Tunçalp, Suellen Miller. *Best Practice & Research Clinical Obstetrics & Gynaecology*, 2020 · 279 atıf
+- [Prenatal care redesign: creating flexible maternity care models through virtual care](https://doi.org/10.1016/j.ajog.2020.05.029) — Alex Friedman Peahl, Roger Douglas Smith, Michelle H. Moniz. *American Journal of Obstetrics and Gynecology*, 2020 · 255 atıf
+- [Systematic Review and Meta-Analysis of the Prevalence of the Maternity Blues in the Postpartum Period](https://doi.org/10.1016/j.jogn.2020.01.001) — Khadije Rezaie Keikhaie, Mohammad Edris Arbabshastan, Hosein Rafiemanesh ve 3 diğer. *Journal of Obstetric, Gynecologic & Neonatal Nursing*, 2020 · 244 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

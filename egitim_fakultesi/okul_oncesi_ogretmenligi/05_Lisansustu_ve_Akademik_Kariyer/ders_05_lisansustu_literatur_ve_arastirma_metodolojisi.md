@@ -27,6 +27,20 @@ Bu modül, **Okul Öncesi Öğretmenliği** alanında yüksek lisans, doktora ve
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Okul öncesi eğitim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Exploring the relationship between creative thinking and scientific process skills of preschool children](https://doi.org/10.1016/j.tsc.2021.100795) — Cansu YILDIZ, Tülin Güler Yıldız. *Thinking Skills and Creativity*, 2021 · 280 atıf
+2. [The Effect of STEM Activities Prepared According to the Design Thinking Model on Preschool Children's Creativity and Problem-Solving Skills](https://doi.org/10.1016/j.tsc.2021.100864) — Vakkas Yalçın, Şule Erden. *Thinking Skills and Creativity*, 2021 · 210 atıf
+3. [Enhancing Storytelling Activities to Support Early (Digital) Literacy Development in Early Childhood Education](https://doi.org/10.1007/s13158-020-00263-7) — Irena Yolanita Maureen, Hans van der Meij, Ton de Jong. *International Journal of Early Childhood*, 2020 · 196 atıf
+4. [Preschool Teachers’ Emotional Exhaustion in Relation to Classroom Instruction and Teacher-child Interactions](https://doi.org/10.1080/10409289.2020.1848301) — Arya Ansari, Robert C. Pianta, Jessica Vick Whittaker ve 2 diğer. *Early Education and Development*, 2020 · 192 atıf
+5. [Children’s Home Numeracy Environment Predicts Growth of their Early Mathematical Skills in Kindergarten](https://doi.org/10.1111/cdev.13353) — María Inés Susperreguy, Sabrina Di Lonardo Burr, Chang Xu ve 2 diğer. *Child Development*, 2020 · 165 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

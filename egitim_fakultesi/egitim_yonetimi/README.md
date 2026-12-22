@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Educational leadership** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Effect of Instructional Leadership and Distributed Leadership on Teacher Self-efficacy and Job Satisfaction: Mediating Roles of Supportive School Culture and Teacher Collaboration](https://doi.org/10.1177/1741143220910438) — Yan Liu, Mehmet Şükrü Bellibaş, Sedat Gümüş. *Educational Management Administration & Leadership*, 2020 · 953 atıf
+- [A Review of Evidence about Equitable School Leadership](https://doi.org/10.3390/educsci11080377) — Kenneth A. Leithwood. *Education Sciences*, 2021 · 630 atıf
+- [The impact of digital leadership on teachers’ technology integration during the COVID-19 pandemic in Kuwait](https://doi.org/10.1016/j.ijer.2022.101928) — Munirah Alajmi. *International Journal of Educational Research*, 2022 · 568 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

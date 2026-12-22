@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Gıda mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Digital Transformation of Food Supply Chain Management Using Blockchain: A Systematic Literature Review Towards Food Safety and Traceability](https://doi.org/10.1007/s12599-025-00948-0) — Marios Vasileiou, Leonidas Sotirios Kyrgiakos, Christina Kleisiari ve 7 diğer. *Business & Information Systems Engineering*, 2025 · 152 atıf
+- [Implementation of Food Safety Management Systems along with Other Management Tools (HAZOP, FMEA, Ishikawa, Pareto). The Case Study of Listeria monocytogenes and Correlation with Microbiological Criteria](https://doi.org/10.3390/foods10092169) — Jocelyn C. Lee, Aura Darabă, Chrysoula Chrysa Voidarou ve 3 diğer. *Foods*, 2021 · 138 atıf
+- [Food Safety in Developing Countries: Common Foodborne and Waterborne Illnesses, Regulations, Organizational Structure, and Challenges of Food Safety in the Context of Nepal](https://doi.org/10.1002/fft2.517) — Deepak Subedi, Madhav Paudel, Sandesh Poudel ve 1 diğer. *Food Frontiers*, 2024 · 113 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

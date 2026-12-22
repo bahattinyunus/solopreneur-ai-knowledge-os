@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Security studies** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Anxiety, fear, and ontological security in world politics: thinking with and beyond Giddens](https://doi.org/10.1017/s175297192000010x) — Catarina Kinnvall, Jennifer Mitzen. *International Theory*, 2020 · 365 atıf
+- [The spiralling of the securitisation of migration in the EU: from the management of a ‘crisis’ to a governance of human mobility?](https://doi.org/10.1080/1369183x.2020.1851464) — Valeria Bello. *Journal of Ethnic and Migration Studies*, 2020 · 231 atıf
+- [Digital/sovereignty and European security integration: an introduction](https://doi.org/10.1080/09662839.2022.2101887) — Rocco Bellanova, Helena Farrand Carrapico, Denis Duez. *European Security*, 2022 · 227 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

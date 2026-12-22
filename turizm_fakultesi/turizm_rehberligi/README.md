@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kültür turizmi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Influence of Cultural Identity on Tourists’ Authenticity Perception, Tourist Satisfaction, and Traveler Loyalty](https://doi.org/10.3390/su12166344) — Di Tian, Qiongyao Wang, Rob Law ve 1 diğer. *Sustainability*, 2020 · 215 atıf
+- [Analyzing cultural tourism promotion on Instagram: a cross-cultural perspective](https://doi.org/10.1080/10548408.2021.1906382) — Emanuele Mele, Peter Kerkhof, Lorenzo Cantoni. *Journal of Travel & Tourism Marketing*, 2021 · 190 atıf
+- [The effect of perceived authenticity in cultural heritage sites on tourist satisfaction: the moderating role of aesthetic experience](https://doi.org/10.1108/jhti-08-2021-0218) — Volkan Genç, Seray Gülertekın Genc. *Journal of Hospitality and Tourism Insights*, 2022 · 187 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

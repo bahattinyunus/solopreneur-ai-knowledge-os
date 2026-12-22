@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Reklam** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Setting the future of digital and social media marketing research: Perspectives and research propositions](https://doi.org/10.1016/j.ijinfomgt.2020.102168) — Yogesh Kumar Dwivedi, Elvira Ismagilova, D. Laurie Hughes ve 15 diğer. *International Journal of Information Management*, 2020 · 6.479 atıf
+- [A strategic framework for artificial intelligence in marketing](https://doi.org/10.1007/s11747-020-00749-9) — Ming‐Hui Huang, Roland T. Rust. *Journal of the Academy of Marketing Science*, 2020 · 4.596 atıf
+- [Concepts and forms of greenwashing: a systematic review](https://doi.org/10.1186/s12302-020-0300-3) — Sebastião Vieira de Freitas Netto, Marcos Felipe Falcão Sobral, Ana Regina Bezerra Ribeiro ve 1 diğer. *Environmental Sciences Europe*, 2020 · 2.654 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

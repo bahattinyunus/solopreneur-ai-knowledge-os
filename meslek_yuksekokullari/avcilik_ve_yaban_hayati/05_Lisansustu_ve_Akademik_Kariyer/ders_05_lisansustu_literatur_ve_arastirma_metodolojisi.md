@@ -27,6 +27,20 @@ Bu modül, **Avcılık ve Yaban Hayatı** alanında yüksek lisans, doktora veya
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Wildlife management** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Population genomics for wildlife conservation and management](https://doi.org/10.1111/mec.15720) — Paul A. Hohenlohe, W. Chris Funk, Om P. Rajora. *Molecular Ecology*, 2020 · 856 atıf
+2. [Human–wildlife coexistence in a changing world](https://doi.org/10.1111/cobi.13513) — Hannes Jochen König, Christian Kiffner, Stephanie Kramer‐Schadt ve 3 diğer. *Conservation Biology*, 2020 · 653 atıf
+3. [A Comprehensive Overview of Technologies for Species and Habitat Monitoring and Conservation](https://doi.org/10.1093/biosci/biab073) — José Joaquín Lahoz‐Monfort, Michael J. L. Magrath. *BioScience*, 2021 · 438 atıf
+4. [The challenges and opportunities of coexisting with wild ungulates in the human-dominated landscapes of Europe's Anthropocene](https://doi.org/10.1016/j.biocon.2020.108500) — John D. C. Linnell, Benjamin Cretois, Erlend Birkeland Nilsen ve 8 diğer. *Biological Conservation*, 2020 · 409 atıf
+5. [Rethinking the study of human–wildlife coexistence](https://doi.org/10.1111/cobi.13653) — Simon Pooley, Saloni Bhatia, Anirudh G. Vasava. *Conservation Biology*, 2020 · 376 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

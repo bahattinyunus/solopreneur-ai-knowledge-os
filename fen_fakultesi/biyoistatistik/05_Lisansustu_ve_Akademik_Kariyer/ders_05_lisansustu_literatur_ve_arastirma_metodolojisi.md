@@ -27,6 +27,20 @@ Bu modül, **Biyoistatistik** alanında yüksek lisans, doktora veya bağımsız
 - **Monte Carlo ve Bootstrap:** Analitik kapalı biçimi olmayan dağılımların sayısal tahmini.
 - **Çapraz Doğrulama ve Model Seçimi:** AIC, BIC ve örneklem dışı kestirim hatasıyla karşılaştırma.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Biyoistatistik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Difference-in-Differences with multiple time periods](https://doi.org/10.1016/j.jeconom.2020.12.001) — Brantly Callaway, Pedro H. C. Sant’Anna. *Journal of Econometrics*, 2020 · 12.964 atıf
+2. [Difference-in-differences with variation in treatment timing](https://doi.org/10.1016/j.jeconom.2021.03.014) — Andrew Goodman-Bacon. *Journal of Econometrics*, 2021 · 10.508 atıf
+3. [Estimating dynamic treatment effects in event studies with heterogeneous treatment effects](https://doi.org/10.1016/j.jeconom.2020.09.006) — Liyang Sun, Sarah Abraham. *Journal of Econometrics*, 2020 · 7.923 atıf
+4. [The coefficient of determination R-squared is more informative than SMAPE, MAE, MAPE, MSE and RMSE in regression analysis evaluation](https://doi.org/10.7717/peerj-cs.623) — Davide Chicco, Matthijs J. Warrens, Giuseppe Jurman. *PeerJ Computer Science*, 2021 · 7.619 atıf
+5. [performance: An R Package for Assessment, Comparison and Testing of Statistical Models](https://doi.org/10.21105/joss.03139) — Daniel Lüdecke, Mattan S. Ben‐Shachar, Indrajeet Patil ve 2 diğer. *The Journal of Open Source Software*, 2021 · 7.412 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

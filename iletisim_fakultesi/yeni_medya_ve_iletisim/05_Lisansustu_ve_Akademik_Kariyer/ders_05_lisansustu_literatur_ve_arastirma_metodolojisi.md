@@ -24,6 +24,20 @@ Kademe 05; iletişim bilimleri ve hesaplamalı sosyal bilimler (*Computational S
 | **Zeynep Tufekci** | *Twitter and Tear Gas* | Dijital ağlı toplumsal hareketlerin hız ve kırılganlık paradoksunu inceledi |
 | **van Dijk & Poell** | *The Platform Society* | Platformlaşma, veriyleştirme (*datafication*) ve metalaştırma mekanizmalarını tanımladı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **New media** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Platform governance at the margins: Social media creators’ experiences with algorithmic (in)visibility](https://doi.org/10.1177/01634437221111923) — Brooke Erin Duffy, Colten Meisner. *Media Culture & Society*, 2022 · 561 atıf
+2. [Media Franchising: Creative License and Collaboration in the Culture Industries](https://doi.org/10.18574/nyu/9780814743478.001.0001) — Derek Johnson. *New York University Press eBooks*, 2020 · 285 atıf
+3. [Understanding Digital Culture](https://doi.org/10.4135/9781036234591) — Vincent Miller. *SAGE Publications Ltd eBooks*, 2020 · 245 atıf
+4. [Hyperpartisan news: Rethinking the media for populist politics](https://doi.org/10.1177/1461444820910416) — Maria Rae. *New Media & Society*, 2020 · 198 atıf
+5. [How do museums foster loyalty in tech-savvy visitors? The role of social media and digital experience](https://doi.org/10.1080/13683500.2021.1896487) — Lamberto Zollo, Riccardo Rialti, Anna Marrucci ve 1 diğer. *Current Issues in Tourism*, 2021 · 191 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Bilimsel Araştırma Metodolojileri

@@ -6,11 +6,13 @@ import {
 } from "@/lib/catalog";
 import { resolveLegacyPath } from "@/lib/legacy";
 import { countDone, nextUnfinished, useProgress } from "@/lib/progress";
-import { facultyAtlasQuery, facultyModulesQuery } from "@/lib/queries";
+import { facultyAtlasQuery, facultyModulesQuery, facultyResearchQuery } from "@/lib/queries";
+import { RESEARCH_SINCE } from "@/data/catalog.generated";
 import { GithubIcon } from "@/components/site/brand";
 import { AtlasCard } from "@/components/site/atlas-card";
 import { DeptImage } from "@/components/site/dept-image";
 import { Container, Crumbs, RouteMessage } from "@/components/site/page";
+import { ResearchList, ResearchPulseBars } from "@/components/site/research-list";
 
 export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
   loader: async ({ params, context }) => {
@@ -25,6 +27,7 @@ export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
     await Promise.all([
       context.queryClient.ensureQueryData(facultyModulesQuery(faculty.slug)),
       context.queryClient.ensureQueryData(facultyAtlasQuery(faculty.slug)),
+      context.queryClient.ensureQueryData(facultyResearchQuery(faculty.slug)),
     ]);
     return { name: dept.name, faculty: faculty.title };
   },
@@ -56,6 +59,7 @@ function DeptPage() {
   const { fakulte, bolum } = Route.useParams();
   const { data: modules } = useSuspenseQuery(facultyModulesQuery(fakulte));
   const { data: atlas } = useSuspenseQuery(facultyAtlasQuery(fakulte));
+  const { data: digest } = useSuspenseQuery(facultyResearchQuery(fakulte));
   const faculty = getFaculty(fakulte);
   const dept = faculty ? getDept(faculty, bolum) : undefined;
   if (!faculty || !dept) return null;
@@ -69,6 +73,7 @@ function DeptPage() {
   const resume = finished > 0 ? nextUnfinished(progress, paths) : undefined;
   const start = resume ?? paths[0];
   const visuals = atlas?.[dept.slug] ?? [];
+  const research = digest?.[dept.slug];
 
   return (
     <>
@@ -214,6 +219,34 @@ function DeptPage() {
                 </li>
               ))}
             </ul>
+          </section>
+        )}
+
+        {research && (
+          <section className="mt-20" aria-labelledby="arastirma-gundemi">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="eyebrow">Araştırma gündemi</p>
+                <h2 id="arastirma-gundemi" className="mt-3 font-display text-3xl font-medium sm:text-4xl">Alanda şu an ne konuşuluyor?</h2>
+                <p className="mt-3 max-w-2xl text-muted-foreground">
+                  <strong className="font-medium text-foreground">{research.anchor}</strong> alanında {RESEARCH_SINCE}'den beri en çok
+                  atıf alan çalışmalar. Derlemelerle başla, açık erişimli olanları tam metinden oku.
+                </p>
+              </div>
+              <Link to="/arastirma" search={{ fakulte: faculty.slug, q: dept.name }} className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+                Tüm liste <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_19rem]">
+              <ResearchList works={research.works.slice(0, 5)} />
+              <aside className="rounded-lg border border-border bg-card p-6 lg:self-start" aria-label="Araştırma nabzı">
+                <p className="eyebrow">Araştırma nabzı</p>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  Bölümün çekirdek kavramlarında dizinlenen yayın sayısı.
+                </p>
+                <ResearchPulseBars pulse={research.pulse} className="mt-6" />
+              </aside>
+            </div>
           </section>
         )}
 

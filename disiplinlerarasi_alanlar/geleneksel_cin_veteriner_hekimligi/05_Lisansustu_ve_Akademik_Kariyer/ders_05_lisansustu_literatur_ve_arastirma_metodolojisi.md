@@ -27,6 +27,20 @@ Bu modül, **Geleneksel Çin Veteriner Hekimliği** alanında yüksek lisans, do
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çin bitki bilimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine](https://doi.org/10.1093/nar/gkaa1063) — Shuangsang Fang, Lei Dong, Liu Liu ve 12 diğer. *Nucleic Acids Research*, 2020 · 778 atıf
+2. [Efficacy and safety of Lianhuaqingwen capsules, a repurposed Chinese herb, in patients with coronavirus disease 2019: A multicenter, prospective, randomized controlled trial](https://doi.org/10.1016/j.phymed.2020.153242) — Ke Hu, Wei‐jie Guan, Ying Bi ve 16 diğer. *Phytomedicine*, 2020 · 469 atıf
+3. [BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins](https://doi.org/10.1093/nar/gkad926) — Xiangren Kong, Chao Liu, Zuzhen Zhang ve 17 diğer. *Nucleic Acids Research*, 2023 · 259 atıf
+4. [Chinese herb microneedle patch for wound healing](https://doi.org/10.1016/j.bioactmat.2021.03.023) — Junjie Chi, Lingyu Sun, Lijun Cai ve 4 diğer. *Bioactive Materials*, 2021 · 187 atıf
+5. [Targeted delivery of Chinese herb pair-based berberine/tannin acid self-assemblies for the treatment of ulcerative colitis](https://doi.org/10.1016/j.jare.2021.11.017) — Shiyun Chen, Zhejie Chen, Yi Wang ve 7 diğer. *Journal of Advanced Research*, 2021 · 140 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

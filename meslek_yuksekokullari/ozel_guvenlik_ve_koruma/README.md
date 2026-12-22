@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Özel güvenlik görevlisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Role of security guards in Code Black events in medical and surgical settings: A retrospective chart audit](https://doi.org/10.1111/nhs.12725) — Eimear Muir‐Cochrane, Amanda Müller, Yanfen Fu ve 1 diğer. *Nursing and Health Sciences*, 2020 · 31 atıf
+- [TEEnder: SGX enclave migration using HSMs](https://doi.org/10.1016/j.cose.2020.101874) — João Guerreiro, Rui Moura, João Nuno Silva. *Computers & Security*, 2020 · 17 atıf
+- [Stand on Guard: Reassessing Threats to Canada's National Security](https://doi.org/10.3138/9781487534721) — Stephanie Carvin. *University of Toronto Press eBooks*, 2021 · 11 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

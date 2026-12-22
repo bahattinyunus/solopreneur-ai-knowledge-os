@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Engellilik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Ableism, Technoableism, and Future AI](https://doi.org/10.1109/mts.2020.2967492) — Ashley Shew. *IEEE Technology and Society Magazine*, 2020 · 295 atıf
+- [An insight into smartphone-based assistive solutions for visually impaired and blind people: issues, challenges and opportunities](https://doi.org/10.1007/s10209-020-00733-8) — Akif Khan, Shah Khusro. *Universal Access in the Information Society*, 2020 · 232 atıf
+- [Compromisos institucionales de la Universidad Autónoma de Nuevo León para la igualdad de género, diversidad sexual e inclusión según la Ley General de Educación Superior](https://doi.org/10.5281/zenodo.18250171) — Jaime Arturo Castillo Elizondo, Dave Alexander López Mejía, Gerardo Tamez González. *Zenodo (CERN European Organization for Nuclear Research)*, 2023 · 160 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Ulusal Güvenlik Araştırmaları** alanında yüksek lisans, dokto
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Millî güvenlik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The role of national cybersecurity strategies on the improvement of cybersecurity education](https://doi.org/10.1016/j.cose.2022.102754) — Saleh H. AlDaajeh, Heba Saleous, Saed Alrabaee ve 3 diğer. *Computers & Security*, 2022 · 296 atıf
+2. [Back to the future? Nordic total defence concepts](https://doi.org/10.1080/14702436.2020.1718498) — James Kenneth Wither. *Defence Studies*, 2020 · 217 atıf
+3. [Illusions of Autonomy: Why Europe Cannot Provide for Its Security If the United States Pulls Back](https://doi.org/10.1162/isec_a_00405) — Hugo Meijer, Stephen G. Brooks. *International Security*, 2021 · 208 atıf
+4. [National energy security or acceleration of transition? Energy policy after the war in Ukraine](https://doi.org/10.1016/j.joule.2022.03.009) — Piotr Żuk, Paweł Żuk. *Joule*, 2022 · 194 atıf
+5. [The Pentagon, Climate Change, and War: Charting the Rise and Fall of U.S. Military Emissions](https://doi.org/10.7551/mitpress/14617.001.0001) — Neta C. Crawford. *The MIT Press eBooks*, 2022 · 169 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

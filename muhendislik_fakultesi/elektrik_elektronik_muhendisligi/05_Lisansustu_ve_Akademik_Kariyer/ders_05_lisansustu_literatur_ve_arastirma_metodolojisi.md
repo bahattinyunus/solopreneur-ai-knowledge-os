@@ -27,6 +27,20 @@ Bu modül, **Elektrik-Elektronik Mühendisliği** alanında yüksek lisans, dokt
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Elektrik mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Smart Radio Environments Empowered by Reconfigurable Intelligent Surfaces: How It Works, State of Research, and The Road Ahead](https://doi.org/10.1109/jsac.2020.3007211) — Marco Di Renzo, Alessio Zappone, Merouane Abdelkader Debbah ve 4 diğer. *IEEE Journal on Selected Areas in Communications*, 2020 · 4.018 atıf
+2. [Green AI](https://doi.org/10.1145/3381831) — Roy Schwartz, Jesse Dodge, Noah A. Smith ve 1 diğer. *Communications of the ACM*, 2020 · 3.992 atıf
+3. [Intelligent Reflecting Surface-Aided Wireless Communications: A Tutorial](https://doi.org/10.1109/tcomm.2021.3051897) — Qingqing Wu, Shuowen Zhang, Beixiong Zheng ve 2 diğer. *IEEE Transactions on Communications*, 2021 · 3.578 atıf
+4. [Perovskite solar cells with atomically coherent interlayers on SnO2 electrodes](https://doi.org/10.1038/s41586-021-03964-8) — Hanul Min, Do Yoon Lee, Junu Kim ve 9 diğer. *Nature*, 2021 · 3.408 atıf
+5. [Pseudo-halide anion engineering for α-FAPbI3 perovskite solar cells](https://doi.org/10.1038/s41586-021-03406-5) — Jaeki Jeong, Minjin Kim, Jongdeuk Seo ve 21 diğer. *Nature*, 2021 · 3.325 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

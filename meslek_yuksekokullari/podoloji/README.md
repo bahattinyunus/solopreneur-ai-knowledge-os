@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Podiatry** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The diabetic foot ulcer](https://doi.org/10.31128/ajgp-11-19-5161) — Rebecca Reardon, Dominic Simring, Bo Young Kim ve 3 diğer. *Australian Journal of General Practice*, 2020 · 288 atıf
+- [All Feet on Deck: The Role of Podiatry During the COVID-19 Pandemic: Preventing Hospitalizations in an Overburdened Health-Care System, Reducing Amputation and Death in People with Diabetes](https://doi.org/10.7547/20-051) — Lee C. Rogers, Lawrence A. Lavery, Warren S. Joseph ve 1 diğer. *Journal of the American Podiatric Medical Association*, 2020 · 134 atıf
+- [Effect of contact with podiatry in a team approach context on diabetic foot ulcer and lower extremity amputation: systematic review and meta‐analysis](https://doi.org/10.1186/s13047-020-0380-8) — Virginie Blanchette, Magali Brousseau‐Foley, Lyne Cloutier. *Journal of Foot and Ankle Research*, 2020 · 108 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Modelleme ve Simülasyon** alanında yüksek lisans, doktora veya b
 - **Ablasyon ve Duyarlılık Analizi:** Mimari bileşenlerin tek tek çıkarılmasıyla başarım katkısının nicel ayrıştırılması.
 - **Biçimsel Doğrulama ve Model Kontrolü:** TLA+, Alloy veya statik analizle kritik durum makinesi değişmezlerinin sınanması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bilgisayar simülasyonu** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Quantum simulation of 2D antiferromagnets with hundreds of Rydberg atoms](https://doi.org/10.1038/s41586-021-03585-1) — Pascal Scholl, Michael Schuler, Hannah Williams ve 9 diğer. *Nature*, 2021 · 1.041 atıf
+2. [Dedalus: A flexible framework for numerical simulations with spectral methods](https://doi.org/10.1103/physrevresearch.2.023068) — Keaton J. Burns, Geoffrey M. Vasil, Jeffrey S. Oishi ve 2 diğer. *Physical Review Research*, 2020 · 780 atıf
+3. [Qulacs: a fast and versatile quantum circuit simulator for research purpose](https://doi.org/10.22331/q-2021-10-06-559) — Yasunari Suzuki, Yoshiaki Kawase, Yuya Masumura ve 17 diğer. *Quantum*, 2021 · 501 atıf
+4. [Physics-informed deep learning for incompressible laminar flows](https://doi.org/10.1016/j.taml.2020.01.039) — Chengping Rao, Hao Sun, Yang Liu. *Theoretical and Applied Mechanics Letters*, 2020 · 425 atıf
+5. [Comparison of seven commercial SARS-CoV-2 rapid point-of-care antigen tests: a single-centre laboratory evaluation study](https://doi.org/10.1016/s2666-5247(21)00056-2) — Victor M. Corman, Verena Claudia Haage, Tobias Bleicker ve 10 diğer. *The Lancet Microbe*, 2021 · 337 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

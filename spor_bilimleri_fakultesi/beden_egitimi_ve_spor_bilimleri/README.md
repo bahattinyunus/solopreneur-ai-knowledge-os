@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Spor bilimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Methodological Considerations for Studies in Sport and Exercise Science with Women as Participants: A Working Guide for Standards of Practice for Research on Women](https://doi.org/10.1007/s40279-021-01435-8) — Kirsty Jayne Elliott-Sale, Clare L. Minahan, Xanne Janse de Jonge ve 5 diğer. *Sports Medicine*, 2021 · 1.050 atıf
+- [“Invisible Sportswomen”: The Sex Data Gap in Sport and Exercise Science Research](https://doi.org/10.1123/wspaj.2021-0028) — Emma S. Cowley, Alyssa A. Olenick, Kelly Lee McNulty ve 1 diğer. *Women in Sport and Physical Activity Journal*, 2021 · 654 atıf
+- [Talent identification and development in soccer since the millennium](https://doi.org/10.1080/02640414.2020.1766647) — Andrew Mark Williams, Paul R. Ford, Barry Drust. *Journal of Sports Sciences*, 2020 · 471 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

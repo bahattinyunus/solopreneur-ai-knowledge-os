@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Finansal okuryazarlık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Financial literacy: A systematic review and bibliometric analysis](https://doi.org/10.1111/ijcs.12605) — Kirti Goyal, Satish Kumar. *International Journal of Consumer Studies*, 2020 · 1.864 atıf
+- [OECD/INFE 2020 International Survey of Adult Financial Literacy](https://doi.org/10.1787/145f5607-en) — OECD. *OECD eBooks*, 2020 · 1.224 atıf
+- [Financial inclusion research around the world: A review](https://doi.org/10.1080/07360932.2020.1715238) — Peterson Kitakogelu Ozili. *Forum for Social Economics*, 2020 · 1.191 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

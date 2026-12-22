@@ -27,6 +27,20 @@ Bu modül, **İtalyan Dili ve Edebiyatı** alanında yüksek lisans, doktora vey
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İlahi Komedya** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Jacqueline Risset. Scritture dell’istante](https://doi.org/10.36253/978-88-5518-487-8) — Sara Svolacchia. *Biblioteca di studi di filologia moderna*, 2021 · 24 atıf
+2. [The Divine Vision of Dante's Paradiso: The Metaphysics of Representation](https://doi.org/10.1017/9781009037839) — William Franke. *Cambridge University Press eBooks*, 2021 · 12 atıf
+3. [The Illustrated Afterlife of Terence’s Comedies (800–1200)](https://doi.org/10.1163/9789004463325) — Beatrice Radden Keefe. *BRILL eBooks*, 2021 · 10 atıf
+4. [The Divine Comedy](https://doi.org/10.2307/jj.14769801) — Dante Alighieri, Charles Southward Singleton. *Princeton University Press eBooks*, 2024 · 7 atıf
+5. [I. A. Goncharov and Dante: Poetics Issues](https://doi.org/10.22455/2686-7494-2021-3-4-58-79) — Vladimir I. Melnik. *Two centuries of the Russian classics*, 2021 · 5 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

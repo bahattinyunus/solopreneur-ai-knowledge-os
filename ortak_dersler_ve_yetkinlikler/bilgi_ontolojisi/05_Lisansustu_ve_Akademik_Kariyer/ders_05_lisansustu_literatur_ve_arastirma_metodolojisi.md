@@ -27,6 +27,20 @@ Bu modül, **Bilgi Ontolojisi** alanında yüksek lisans, doktora veya bağıms�
 - **Karar Günlüğü Analizi:** Tahmin edilen ve gerçekleşen sonuçların kalibrasyon kıyası.
 - **Klasik ve Modern Literatür Sentezi:** Felsefi birincil metinlerle güncel bilişsel bilimi eşleştirme.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Semantic network** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [6G networks: Beyond Shannon towards semantic and goal-oriented communications](https://doi.org/10.1016/j.comnet.2021.107930) — Emilio Calvanese Strinati, Sergio Barbarossa. *Computer Networks*, 2021 · 764 atıf
+2. [Quantifying flexibility in thought: The resiliency of semantic networks differs across the lifespan](https://doi.org/10.1016/j.cognition.2021.104631) — Abigail L. Cosgrove, Yoed Nissan Kenett, Roger E. Beaty ve 1 diğer. *Cognition*, 2021 · 126 atıf
+3. [Fuzzy Semantic Networks as a Knowledge Representation Model of Autonomous Intelligent Systems](https://doi.org/10.3103/s0147688221050051) — Vladimir B. Melekhin, Михаил Хачумов. *Scientific and Technical Information Processing*, 2021 · 116 atıf
+4. [A Critical Review of Network‐Based and Distributional Approaches to Semantic Memory Structure and Processes](https://doi.org/10.1111/tops.12548) — Abhilasha Ashok Kumar, Mark Steyvers, David A. Balota. *Topics in Cognitive Science*, 2021 · 116 atıf
+5. [Keyword-citation-keyword network: a new perspective of discipline knowledge structure analysis](https://doi.org/10.1007/s11192-020-03576-5) — Qikai Cheng, Jiamin Wang, Wei Ping Lu ve 2 diğer. *Scientometrics*, 2020 · 98 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

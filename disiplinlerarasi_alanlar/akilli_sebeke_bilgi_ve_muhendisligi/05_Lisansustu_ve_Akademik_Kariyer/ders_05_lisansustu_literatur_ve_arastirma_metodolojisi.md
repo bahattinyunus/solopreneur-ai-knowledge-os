@@ -27,6 +27,20 @@ Bu modül, **Akıllı Şebeke Bilgi ve Mühendisliği** alanında yüksek lisans
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Akıllı şebeke** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Smart grids and renewable energy systems: Perspectives and grid integration challenges](https://doi.org/10.1016/j.esr.2024.101299) — Muhammad Khalid. *Energy Strategy Reviews*, 2024 · 977 atıf
+2. [Empowering smart grid: A comprehensive review of energy storage technology and application with renewable energy integration](https://doi.org/10.1016/j.est.2021.102591) — Kang Miao Tan, Thanikanti Sudhakar Babu, Vigna K. Ramachandaramurthy ve 3 diğer. *Journal of Energy Storage*, 2021 · 944 atıf
+3. [Cyber-security on smart grid: Threats and potential solutions](https://doi.org/10.1016/j.comnet.2019.107094) — Muhammed Zekeriya Gündüz, Resul Daş. *Computer Networks*, 2020 · 936 atıf
+4. [Data-driven probabilistic machine learning in sustainable smart energy/smart energy systems: Key developments, challenges, and future research opportunities in the context of smart grid paradigm](https://doi.org/10.1016/j.rser.2022.112128) — Tanveer Ahmad, Rafał Madoński, Dongdong Zhang ve 2 diğer. *Renewable and Sustainable Energy Reviews*, 2022 · 929 atıf
+5. [A survey on deep learning methods for power load and renewable energy forecasting in smart microgrids](https://doi.org/10.1016/j.rser.2021.110992) — Sheraz Aslam, Herodotos Herodotou, Syed Muhammad Mohsin ve 3 diğer. *Renewable and Sustainable Energy Reviews*, 2021 · 814 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Protez** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Factors Associated With Prosthesis Embodiment and Its Importance for Prosthetic Satisfaction in Lower Limb Amputees](https://doi.org/10.3389/fnbot.2020.604376) — Robin Bekrater‐Bodmann. *Frontiers in Neurorobotics*, 2021 · 433 atıf
+- [Prosthetic failures in dental implant therapy](https://doi.org/10.1111/prd.12416) — Irena Sailer, Duygu Karasan, Ana Todorović ve 2 diğer. *Periodontology 2000*, 2022 · 404 atıf
+- [Sensory feedback for limb prostheses in amputees](https://doi.org/10.1038/s41563-021-00966-9) — Staniša Raspopović, Giacomo Dalla Valle, Francesco Maria Petrini. *Nature Materials*, 2021 · 364 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

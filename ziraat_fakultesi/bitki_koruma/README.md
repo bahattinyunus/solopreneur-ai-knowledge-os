@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fitopatoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Climate change impacts on plant pathogens, food security and paths forward](https://doi.org/10.1038/s41579-023-00900-7) — Brajesh Kumar Singh, Manuel Delgado‐Baquerizo, Eleonora Egidi ve 4 diğer. *Nature Reviews Microbiology*, 2023 · 1.724 atıf
+- [Plant Disease Detection and Classification by Deep Learning—A Review](https://doi.org/10.1109/access.2021.3069646) — Lili Li, Shujuan Zhang, Bin Wang. *IEEE Access*, 2021 · 1.342 atıf
+- [Using deep transfer learning for image-based plant disease identification](https://doi.org/10.1016/j.compag.2020.105393) — Junde Chen, Jinxiu Chen, Defu Zhang ve 2 diğer. *Computers and Electronics in Agriculture*, 2020 · 1.330 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

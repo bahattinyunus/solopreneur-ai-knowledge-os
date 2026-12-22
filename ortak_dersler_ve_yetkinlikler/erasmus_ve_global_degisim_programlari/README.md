@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Desiderius Erasmus** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [An organoid‐derived bronchioalveolar model for SARS‐CoV‐2 infection of human alveolar type II‐like cells](https://doi.org/10.15252/embj.2020105912) — Mart Matthias Lamers, Jelte van der Vaart, Kèvin Knoops ve 17 diğer. *The EMBO Journal*, 2021 · 248 atıf
+- [Exploring the antecedents and outcomes of destination brand love](https://doi.org/10.1108/jpbm-08-2019-2487) — Suzanne Amaro, Cristina Barroco, Joaquim Gonçalves Antunes. *Journal of Product & Brand Management*, 2020 · 152 atıf
+- [Challenges and opportunities for culturally responsive leadership in schools: Evidence from Four European countries](https://doi.org/10.1177/14782103211040909) — Martin Brown, Herbert Altrichter, Igor B. Shiyan ve 13 diğer. *Policy Futures in Education*, 2021 · 149 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Endüstri mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Review of digital twin about concepts, technologies, and industrial applications](https://doi.org/10.1016/j.jmsy.2020.06.017) — Mengnan Liu, Shuiliang Fang, Huiyue Dong ve 1 diğer. *Journal of Manufacturing Systems*, 2020 · 2.438 atıf
+- [Partial Least Squares Structural Equation Modeling](https://doi.org/10.1007/978-3-319-05542-8_15-2) — Marko Sarstedt, Christian Marc Ringle, Joseph F. Hair. *Springer eBooks*, 2021 · 1.756 atıf
+- [A review of wind speed and wind power forecasting with deep neural networks](https://doi.org/10.1016/j.apenergy.2021.117766) — Yun Wang, Runmin Zou, Fang Liu ve 2 diğer. *Applied Energy*, 2021 · 1.137 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

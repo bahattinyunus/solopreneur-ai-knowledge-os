@@ -27,6 +27,20 @@ Bu modül, **Turizm ve Seyahat Hizmetleri** alanında yüksek lisans, doktora ve
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Turistik cazibe merkezi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Virtual reality and mixed reality for second chance tourism](https://doi.org/10.1016/j.tourman.2020.104256) — Alexandra Bec, Brent Moyle, Vikki Schaffer ve 1 diğer. *Tourism Management*, 2020 · 406 atıf
+2. [Food tourism experience and changing destination foodscape: An exploratory study of an emerging food destination](https://doi.org/10.1016/j.tmp.2022.100964) — Eerang Park, Andy Widyanta. *Tourism Management Perspectives*, 2022 · 270 atıf
+3. [Integrating Generative AI and IoT for Sustainable Smart Tourism Destinations](https://doi.org/10.3390/su16177435) — Pannee Suanpang, Pattanaphong Pothipassa. *Sustainability*, 2024 · 252 atıf
+4. [Travelers’ intention to adopt virtual reality: A consumer value perspective](https://doi.org/10.1016/j.jdmm.2020.100456) — Pankaj Vishwakarma, Srabanti Mukherjee, Biplab Datta. *Journal of Destination Marketing & Management*, 2020 · 241 atıf
+5. [Sentiment analyses of multilingual tweets on halal tourism](https://doi.org/10.1016/j.tmp.2020.100658) — Sulaiman Ainin, Ali Feizollah, Nor Badrul Anuar ve 1 diğer. *Tourism Management Perspectives*, 2020 · 236 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

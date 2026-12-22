@@ -27,6 +27,20 @@ Bu modül, **Tıbbi Görüntüleme Teknikleri** alanında yüksek lisans, doktor
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tıbbi görüntüleme** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation](https://doi.org/10.1038/s41592-020-01008-z) — Fabian Isensee, Paul F. Jaeger, Simon Köhl ve 2 diğer. *Nature Methods*, 2020 · 15.074 atıf
+2. [Covid-19: automatic detection from X-ray images utilizing transfer learning with convolutional neural networks](https://doi.org/10.1007/s13246-020-00865-4) — Ioannis D. Apostolopoulos, Mpesiana A. Tzani. *Physical and Engineering Sciences in Medicine*, 2020 · 2.584 atıf
+3. [U-Net and Its Variants for Medical Image Segmentation: A Review of Theory and Applications](https://doi.org/10.1109/access.2021.3086020) — Nahian Alam Siddique, Sidike Paheding, Colin P. Elkin ve 1 diğer. *IEEE Access*, 2021 · 2.547 atıf
+4. [Secure, privacy-preserving and federated machine learning in medical imaging](https://doi.org/10.1038/s42256-020-0186-1) — Georgios A. Kaissis, Marcus Richard Makowski, Daniel Rueckert ve 1 diğer. *Nature Machine Intelligence*, 2020 · 2.303 atıf
+5. [Deep learning-enabled medical computer vision](https://doi.org/10.1038/s41746-020-00376-2) — Andre Esteva, Katherine Chou, Serena Y. Yeung ve 7 diğer. *npj Digital Medicine*, 2021 · 1.944 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

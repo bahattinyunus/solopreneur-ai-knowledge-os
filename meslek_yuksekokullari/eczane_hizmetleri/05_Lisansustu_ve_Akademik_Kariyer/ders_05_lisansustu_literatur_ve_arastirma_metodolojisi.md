@@ -27,6 +27,20 @@ Bu modül, **Eczane Hizmetleri** alanında yüksek lisans, doktora veya bağıms
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Eczane** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Evaluation of Frequency of Encounters With Primary Care Physicians vs Visits to Community Pharmacies Among Medicare Beneficiaries](https://doi.org/10.1001/jamanetworkopen.2020.9132) — Lucas A. Berenbrok, Nico Gabriel, Kim C. Coley ve 1 diğer. *JAMA Network Open*, 2020 · 235 atıf
+2. [Worldwide dispensing of non-prescription antibiotics in community pharmacies and associated factors: a mixed-methods systematic review](https://doi.org/10.1016/s1473-3099(23)00130-5) — Jinxi Li, Pengfei Zhou, Jing Wang ve 7 diğer. *The Lancet Infectious Diseases*, 2023 · 135 atıf
+3. [Flavonoids: A vital resource in healthcare and medicine](https://doi.org/10.15406/ppij.2020.08.00285) — Syed Tazib Rahaman, Sumanta Mondal. *Pharmacy & Pharmacology International Journal*, 2020 · 131 atıf
+4. [Medication Therapy Management: Current Challenges](https://doi.org/10.2147/iprp.s179628) — Stefanie P. Ferreri, Tamera D. Hughes, Margie E. Snyder. *Integrated Pharmacy Research and Practice*, 2020 · 117 atıf
+5. [Pandemic preparedness of community pharmacies for COVID-19](https://doi.org/10.1016/j.sapharm.2020.05.009) — Mohamed Bahlol, Rebecca Susan Dewey. *Research in Social and Administrative Pharmacy*, 2020 · 110 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

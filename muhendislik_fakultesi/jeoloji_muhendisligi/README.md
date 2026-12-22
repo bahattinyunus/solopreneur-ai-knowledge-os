@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çekirdek numunesi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A review of microplastic distribution in sediment profiles](https://doi.org/10.1016/j.marpolbul.2021.111973) — Saif Uddin, Scott W. Fowler, Mohd. Faiz Uddin ve 2 diğer. *Marine Pollution Bulletin*, 2021 · 215 atıf
+- [A worldwide meta-analysis (1977–2020) of sediment core dating using fallout radionuclides including 137 Cs and 210 Pb xs](https://doi.org/10.5194/essd-13-4951-2021) — Anthony Foucher, Pierre-Alexis Chaboche, Pierre Sabatier ve 1 diğer. *Earth system science data*, 2021 · 169 atıf
+- [Organophosphorus flame retardants (OPFRs) in the seawater and sediments of the Qinzhou Bay, Northern Beibu Gulf: Occurrence, distribution, and ecological risks](https://doi.org/10.1016/j.marpolbul.2021.112368) — Li Zhang, Lu Lu, Wenjuan Zhu ve 4 diğer. *Marine Pollution Bulletin*, 2021 · 90 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

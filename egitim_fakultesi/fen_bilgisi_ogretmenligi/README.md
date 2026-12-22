@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Science education** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Examining Science Education in ChatGPT: An Exploratory Study of Generative Artificial Intelligence](https://doi.org/10.1007/s10956-023-10039-y) — Grant Cooper. *Journal of Science Education and Technology*, 2023 · 1.956 atıf
+- [Gamification in Science Education. A Systematic Review of the Literature](https://doi.org/10.3390/educsci11010022) — Michail Kalogiannakis, Stamatios Papadakis, Alkinoos-Ioannis Zourmpakis. *Education Sciences*, 2021 · 1.178 atıf
+- [Refleksi Hasil PISA (The Programme For International Student Assesment): Upaya Perbaikan Bertumpu Pada Pendidikan Anak Usia Dini)](https://doi.org/10.29408/jga.v4i01.2018) — La Hewi, Muh. Shaleh. *Jurnal Golden Age*, 2020 · 927 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Elderly care** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The National Programme for Health Care of the Elderly: A Review of its Achievements and Challenges in India](https://doi.org/10.4235/agmr.22.0062) — Lokesh Mukut Vaishnav, Shiv Hiren Joshi, Abhishek Upendra Joshi ve 1 diğer. *Annals of Geriatric Medicine and Research*, 2022 · 118 atıf
+- [What defines quality of care for older people in aged care? A comprehensive literature review](https://doi.org/10.1111/ggi.14231) — Jenny Cleland, Claire Louise Hutchinson, Jyoti Khadka ve 2 diğer. *Geriatrics and gerontology international/Geriatrics & gerontology international*, 2021 · 105 atıf
+- [COVID-19 Pandemic: The Lived Experiences of Older Adults in Aged Care Homes](https://doi.org/10.1177/0976399620958326) — Shi Yin Chee. *Millennial Asia*, 2020 · 99 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

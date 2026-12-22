@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çocuk gelişimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Parenting interventions to promote early child development in the first three years of life: A global systematic review and meta-analysis](https://doi.org/10.1371/journal.pmed.1003602) — Joshua Jeong, Emily E. Franchett, Clariana Vitória Ramos de Oliveira ve 2 diğer. *PLoS Medicine*, 2021 · 1.394 atıf
+- [Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening](https://doi.org/10.1542/peds.2019-3449) — Paul H. Lipkin, Michelle M. Macias, Kenneth W. Norwood ve 22 diğer. *PEDIATRICS*, 2020 · 952 atıf
+- [Game-based learning in early childhood education: a systematic review and meta-analysis](https://doi.org/10.3389/fpsyg.2024.1307881) — Manar Soud Alotaibi. *Frontiers in Psychology*, 2024 · 901 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

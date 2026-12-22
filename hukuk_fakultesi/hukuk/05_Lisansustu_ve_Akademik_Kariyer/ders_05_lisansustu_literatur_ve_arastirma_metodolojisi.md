@@ -25,6 +25,20 @@ Kademe 05; yüksek lisans (LL.M.), doktora (PhD) ve akademik hukuk araştırmala
 | **AİHM (ECtHR)** | *Handyside v. UK* (1976); *Sunday Times* (1979) | "Demokratik toplumda gereklilik", "takdir marjı" (*margin of appreciation*) ve ifade özgürlüğünün çoğulcu sınırlarını belirledi |
 | **Anayasa Mahkemesi** | Bireysel Başvuru İçtihadı (2012–günümüz) | Hak temelli anayasal yorum, yapısal sorun tespiti (*pilot karar*) ve ölçülülük standardını iç hukuka yerleşik kıldı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hukuk** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A survey on LLM-as-a-judge](https://doi.org/10.1016/j.xinn.2025.101253) — Jiawei Gu, Xuhui Jiang, Zhichao Shi ve 15 diğer. *The Innovation*, 2026 · 2.524 atıf
+2. [World Development Report 2021: Data for Better Lives](https://doi.org/10.1596/978-1-4648-1600-0) — World Bank. *World Bank, Washington, DC eBooks*, 2021 · 2.271 atıf
+3. [Demystifying the Draft EU Artificial Intelligence Act — Analysing the good, the bad, and the unclear elements of the proposed approach](https://doi.org/10.9785/cri-2021-220402) — Michael Veale, Frederik Zuiderveen Borgesius. *Computer Law Review International*, 2021 · 1.923 atıf
+4. [Metodologi Penelitian Hukum sebagai Instrumen Mengurai Permasalahan Hukum Kontemporer](https://doi.org/10.14710/gk.2020.7504) — Kornelius Benuf, Muhamad Azhar. *Gema Keadilan*, 2020 · 1.890 atıf
+5. [Benevolent Policing? Vulnerability and the Moral Pains of Border Controls](https://doi.org/10.1093/bjc/azaa026) — Ana Julia Aliverti. *The British Journal of Criminology*, 2020 · 1.345 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Hukukta Bilimsel Araştırma Metodolojileri

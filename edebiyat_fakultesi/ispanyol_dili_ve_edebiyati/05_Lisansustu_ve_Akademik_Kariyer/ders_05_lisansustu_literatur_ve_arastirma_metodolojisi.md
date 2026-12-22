@@ -27,6 +27,20 @@ Bu modül, **İspanyol Dili ve Edebiyatı** alanında yüksek lisans, doktora ve
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İspanyol edebiyatı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [La creación literaria de Estanislao Lluesma Uranga: memoria republicana y perspectiva trasnacional](https://doi.org/10.1080/02639904.2020.1860341) — Verónica Azcue. *Romance Studies*, 2020 · 3 atıf
+2. [Pakeliran Wayang Gambuh "Geseng Alas"](https://doi.org/10.59997/dmr.v6i1.6621) — I Wayan Kembalyana Budi Swara, I Made Marajaya, Sang Nyoman Gede Adhi Santika. *Jurnal Damar Pedalangan*, 2026 · 2 atıf
+3. [HUELLAS GENÉTICAS Y VESTIGIOS LITERARIOS EN LA PROSA BREVE DE PABLO PALACIO](https://doi.org/10.29393/al70-3gvdj10003) — Ángel Dario Jiménez Gaona. *Acta literaria*, 2025 · 2 atıf
+4. [La apertura del canon literario: la narrativa de Concha Alós para clases de C1 ELE](https://doi.org/10.15645/alabe2020.22.4) — Veronica Bernardini, Concepción López-Andrada. *Alabe Revista de Investigación sobre Lectura y Escritura*, 2020 · 2 atıf
+5. [Roman Machiavels on the Spanish Stage: Pérez de Montalbán’s Amor, privanza y castigo](https://doi.org/10.1353/boc.2020.0017) — Barbara A. Simerka. *Bulletin of the Comediantes*, 2020 · 2 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

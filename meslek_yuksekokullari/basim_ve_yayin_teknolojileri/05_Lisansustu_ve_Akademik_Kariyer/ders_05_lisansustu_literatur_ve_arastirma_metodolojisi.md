@@ -27,6 +27,20 @@ Bu modül, **Basım ve Yayın Teknolojileri** alanında yüksek lisans, doktora 
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ofset baskı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [3D printing of cementitious mortar with milled recycled carbon fibres: Influences of filament offset on mechanical properties](https://doi.org/10.1016/j.cemconcomp.2023.105169) — Junli Liu, Phuong Tran, Vuong Nguyen‐Van ve 2 diğer. *Cement and Concrete Composites*, 2023 · 52 atıf
+2. [Recent advances in reverse offset printing: an emerging process for high-resolution printed electronics](https://doi.org/10.7567/1347-4065/ab6462) — Yasuyuki Kusaka, Nobuko Fukuda, Hirobumi Ushijima. *Japanese Journal of Applied Physics*, 2020 · 50 atıf
+3. [Description of Thermochromic Offset Prints Morphologies Depending on Printing Substrate](https://doi.org/10.3390/app10228095) — Mirela Rožić, Nikola Šegota, Marina Vukoje ve 2 diğer. *Applied Sciences*, 2020 · 34 atıf
+4. [Accuracy of 3D printed models and implant-analog positions according to the implant-analog–holder offset, inner structure, and printing layer thickness: an in-vitro study](https://doi.org/10.1016/j.jdent.2022.104268) — Gan Jin, Seung-Ho Shin, June‐Sung Shim ve 2 diğer. *Journal of Dentistry*, 2022 · 32 atıf
+5. [An ecological approach to printing industry: Development of ecofriendly offset printing inks using vegetable oils and pine resin as renewable raw materials and evaluation of printability](https://doi.org/10.1002/col.22708) — Pelin HAYTA, Mehmet Oktav, Özlem Ateş Duru. *Color Research & Application*, 2021 · 31 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

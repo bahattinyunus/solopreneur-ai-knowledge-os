@@ -27,6 +27,20 @@ Bu modül, **Yerel Yönetimler** alanında yüksek lisans, doktora veya bağıms
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Yerel yönetim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Analyzing government role in rural tourism development: An empirical investigation from China](https://doi.org/10.1016/j.jrurstud.2020.08.046) — Chunyan Liu, Xueting Dou, Jiangfeng Li ve 1 diğer. *Journal of Rural Studies*, 2020 · 492 atıf
+2. [Improving service quality, accountability and transparency of local government: The intervening role of information technology governance](https://doi.org/10.1080/23311975.2020.1735690) — Hafiez Sofyani, Hosam Alden Riyadh, Heru Fahlevi. *Cogent Business & Management*, 2020 · 408 atıf
+3. [Understanding Local Government Digital Technology Adoption Strategies: A PRISMA Review](https://doi.org/10.3390/su15129645) — Anne Jeevana David, Tan Yiğitcanlar, Rita Yi Man Li ve 4 diğer. *Sustainability*, 2023 · 335 atıf
+4. [Smart Technology and the Emergence of Algorithmic Bureaucracy: Artificial Intelligence in UK Local Authorities](https://doi.org/10.1111/puar.13286) — Thomas M. Vogl, Cathrine Seidelin, Bharath Ganesh ve 1 diğer. *Public Administration Review*, 2020 · 329 atıf
+5. [Disaster Resiliency of U.S. Local Governments: Insights to Strengthen Local Response and Recovery from the COVID‐19 Pandemic](https://doi.org/10.1111/puar.13249) — Komla D. Dzigbede, Sarah Beth Gehl, Katherine Willoughby. *Public Administration Review*, 2020 · 324 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Çizgi Film ve Animasyon** alanında yüksek lisans, doktora veya b
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Animasyon** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Multimedia tools in the teaching and learning processes: A systematic review](https://doi.org/10.1016/j.heliyon.2020.e05312) — Musbau Dogo Abdulrahaman, Nasir Faruk, Abdulkarim Ayopo Oloyede ve 6 diğer. *Heliyon*, 2020 · 1.315 atıf
+2. [Learning an animatable detailed 3D face model from in-the-wild images](https://doi.org/10.1145/3450626.3459936) — Yao Feng, Haiwen Feng, Michael J. Black ve 1 diğer. *ACM Transactions on Graphics*, 2021 · 1.086 atıf
+3. [AMP: adversarial motion priors for stylized physics-based character control](https://doi.org/10.1145/3450626.3459670) — Xue Bin Peng, Ze Ma, Pieter Abbeel ve 2 diğer. *ACM Transactions on Graphics*, 2021 · 1.012 atıf
+4. [Pemanfaatan Animasi sebagai Media Pembelajaran Berbasis Teknologi untuk Meningkatkan Motivasi Belajar](https://doi.org/10.31004/joe.v6i1.2988) — Eka Melati, Ayyesha Dara Fayola, I Putu Agus Dharma Hita ve 3 diğer. *Journal on Education*, 2023 · 659 atıf
+5. [Robust motion in-betweening](https://doi.org/10.1145/3386569.3392480) — Félix G. Harvey, Mike Yurick, Derek Nowrouzezahrai ve 1 diğer. *ACM Transactions on Graphics*, 2020 · 575 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

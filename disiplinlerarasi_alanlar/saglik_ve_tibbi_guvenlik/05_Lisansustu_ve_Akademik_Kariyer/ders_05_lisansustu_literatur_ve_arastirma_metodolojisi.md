@@ -27,6 +27,20 @@ Bu modül, **Sağlık ve Tıbbi Güvenlik** alanında yüksek lisans, doktora ve
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Patient safety** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Safety and recommendations for TMS use in healthy subjects and patient populations, with updates on training, ethical and regulatory issues: Expert Guidelines](https://doi.org/10.1016/j.clinph.2020.10.003) — Símone Rossi, Andrea Antal, Sven Bestmann ve 34 diğer. *Clinical Neurophysiology*, 2020 · 1.918 atıf
+2. [Implications of Language Barriers for Healthcare: A Systematic Review](https://doi.org/10.5001/omj.2020.40) — Hilal Al Shamsi, Abdullah Ghthaith Almutairi, Sulaiman Salim Al Mashrafi ve 1 diğer. *Oman Medical Journal*, 2020 · 1.291 atıf
+3. [Nurse Burnout and Patient Safety, Satisfaction, and Quality of Care: A Systematic Review and Meta-Analysis](https://doi.org/10.1001/jamanetworkopen.2024.43059) — Lambert Zixin Li, Peilin Yang, Sara Jean Singer ve 3 diğer. *JAMA Network Open*, 2024 · 1.088 atıf
+4. [A Systematic Review of the Barriers to the Implementation of Artificial Intelligence in Healthcare](https://doi.org/10.7759/cureus.46454) — Molla Imaduddin Ahmed, Brendan B. Spooner, John Isherwood ve 3 diğer. *Cureus*, 2023 · 961 atıf
+5. [SEIPS 3.0: Human-centered design of the patient journey for patient safety](https://doi.org/10.1016/j.apergo.2019.103033) — Pascale Carayon, Abigail R. Wooldridge, Peter Hoonakker ve 2 diğer. *Applied Ergonomics*, 2020 · 679 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

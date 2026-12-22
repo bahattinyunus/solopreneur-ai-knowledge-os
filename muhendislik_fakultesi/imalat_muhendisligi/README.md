@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İmalat mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Industry 5.0: A survey on enabling technologies and potential applications](https://doi.org/10.1016/j.jii.2021.100257) — Praveen Kumar Reddy Maddikunta, Quoc‐Viet Pham, B. Prabadevi ve 5 diğer. *Journal of Industrial Information Integration*, 2021 · 2.766 atıf
+- [Metal additive manufacturing in aerospace: A review](https://doi.org/10.1016/j.matdes.2021.110008) — Byron Blakey-Milner, Paul R. Gradl, Glen Snedden ve 6 diğer. *Materials & Design*, 2021 · 2.720 atıf
+- [Material-structure-performance integrated laser-metal additive manufacturing](https://doi.org/10.1126/science.abg1487) — Dongdong Gu, Xinyu Shi, Reinhart Poprawe ve 3 diğer. *Science*, 2021 · 1.876 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

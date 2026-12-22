@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nöromühendislik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Machine Learning for Neural Decoding](https://doi.org/10.1523/eneuro.0506-19.2020) — Joshua I. Glaser, Ari S. Benjamin, Raeed H. Chowdhury ve 3 diğer. *eNeuro*, 2020 · 435 atıf
+- [Wireless and battery-free technologies for neuroengineering](https://doi.org/10.1038/s41551-021-00683-3) — Sang Min Won, Le Cai, Philipp Gutruf ve 1 diğer. *Nature Biomedical Engineering*, 2021 · 428 atıf
+- [3D high-density microelectrode array with optical stimulation and drug delivery for investigating neural circuit dynamics](https://doi.org/10.1038/s41467-020-20763-3) — Hyogeun Shin, Sohyeon Jeong, Ju‐Hyun Lee ve 3 diğer. *Nature Communications*, 2021 · 263 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

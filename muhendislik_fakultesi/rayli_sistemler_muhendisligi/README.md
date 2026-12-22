@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yüksek hızlı demiryolu** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Influence of high-speed maglev train speed on tunnel aerodynamic effects](https://doi.org/10.1016/j.buildenv.2022.109460) — Shuai Han, Jie Zhang, Xiaohui Xiong ve 4 diğer. *Building and Environment*, 2022 · 104 atıf
+- [Passenger overall comfort in high-speed railway environments based on EEG: Assessment and degradation mechanism](https://doi.org/10.1016/j.buildenv.2021.108711) — Yong Long Peng, Yating Lin, Chaojie Fan ve 5 diğer. *Building and Environment*, 2021 · 86 atıf
+- [Impact of the train-track-bridge system characteristics in the runnability of high-speed trains against crosswinds - Part I: Running safety](https://doi.org/10.1016/j.jweia.2022.104974) — Pedro Aires Montenegro, Hermes Carvalho, Miguel Ortega ve 4 diğer. *Journal of Wind Engineering and Industrial Aerodynamics*, 2022 · 73 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

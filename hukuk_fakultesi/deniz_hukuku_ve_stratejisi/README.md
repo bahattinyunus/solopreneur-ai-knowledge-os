@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Birleşmiş Milletler Deniz Hukuku Sözleşmesi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Assessment of scientific gaps related to the effective environmental management of deep-seabed mining](https://doi.org/10.1016/j.marpol.2022.105006) — Diva J. Amon, Sabine Gollner, Telmo Morato ve 28 diğer. *Marine Policy*, 2022 · 298 atıf
+- [The law of the sea](https://doi.org/10.7765/9781526159038) — Robin Churchill, Vaughan Lowe, Amy Sander. *Manchester University Press eBooks*, 2022 · 147 atıf
+- [Not ‘undermining’ who? Unpacking the emerging BBNJ regime complex](https://doi.org/10.1016/j.marpol.2022.105372) — Arne Langlet, Alice B. M. Vadrot. *Marine Policy*, 2022 · 106 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **İlk ve Acil Yardım** alanında yüksek lisans, doktora veya bağ�
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **First aid** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [European Resuscitation Council Guidelines 2025 Adult Basic Life Support](https://doi.org/10.1016/j.resuscitation.2025.110771) — Michael A. Smyth, Sander van Goor, Carolina Malta Hansen ve 10 diğer. *Resuscitation*, 2025 · 215 atıf
+2. [2020 International Consensus on First Aid Science With Treatment Recommendations](https://doi.org/10.1161/cir.0000000000000897) — Eunice M. Singletary, David Anthony Zideman, Jason Bendall ve 34 diğer. *Circulation*, 2020 · 134 atıf
+3. [2024 American Heart Association and American Red Cross Guidelines for First Aid](https://doi.org/10.1161/cir.0000000000001281) — Elizabeth K. Hewett, Matthew John Douma, Kostas Alibertis ve 12 diğer. *Circulation*, 2024 · 120 atıf
+4. [Effect of first aid training on teams from special education schools](https://doi.org/10.1590/0034-7167-2018-0288) — Jackeline Gonçalves Brito, Inês Pereira de Oliveira, Christine Baccarat de Godoy ve 1 diğer. *Revista Brasileira de Enfermagem*, 2020 · 97 atıf
+5. [The Role of a First Aid Training Program for Young Children: A Systematic Review](https://doi.org/10.3390/children10030431) — Eleana Tse, Katerina Plakitsi, Spyridon Voulgaris ve 1 diğer. *Children*, 2023 · 96 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kayıt tutma** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Detecting Anomalies in Financial Data Using Machine Learning Algorithms](https://doi.org/10.3390/systems10050130) — Alexander Bakumenko, Ahmed A. Elragal. *Systems*, 2022 · 233 atıf
+- [Understanding the Intention to Adopt Cloud-based Accounting Information System in Jordanian SMEs](https://doi.org/10.4192/1577-8517-v22_2) — Abdalwali Lutfi. *The International Journal of Digital Accounting Research*, 2022 · 139 atıf
+- [Pembukuan Sederhana Bagi UMKM](https://doi.org/10.47679/ib.2022287) — Fauzan Muttaqien, Retno Cahyaningati, Via Lailatur Rizki ve 1 diğer. *Indonesia Berdaya*, 2022 · 105 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

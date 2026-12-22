@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Maslow teorisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Konsep Dasar Anak Berkebutuhan Khusus](https://doi.org/10.58578/masaliq.v2i1.83) — Safira Aura Fakhiratunnisa, Asyharinur Ayuning Putriana Pitaloka, Tika Kusuma Ningrum. *MASALIQ*, 2022 · 382 atıf
+- [Unmet Social Needs and No-Show Visits in Primary Care in a US Northeastern Urban Health System, 2018–2019](https://doi.org/10.2105/ajph.2020.305717) — Kevin P. Fiori, Caroline G. Heller, Colin D. Rehm ve 6 diğer. *American Journal of Public Health*, 2020 · 110 atıf
+- [Teaching students with Autism Spectrum Disorders: What are the needs of educational professionals?](https://doi.org/10.1016/j.tate.2020.103036) — Steffie van der Steen, Carla H. Geveke, Anne Steenbakkers ve 1 diğer. *Teaching and Teacher Education*, 2020 · 95 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

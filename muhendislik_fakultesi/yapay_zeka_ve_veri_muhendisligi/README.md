@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yapay sinir ağları** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2) — John Jumper, Richard Evans, Alexander Pritzel ve 31 diğer. *Nature*, 2021 · 53.089 atıf
+- [A Comprehensive Survey on Graph Neural Networks](https://doi.org/10.1109/tnnls.2020.2978386) — Zonghan Wu, Shirui Pan, Fengwen Chen ve 3 diğer. *IEEE Transactions on Neural Networks and Learning Systems*, 2020 · 16.686 atıf
+- [Physics-informed machine learning](https://doi.org/10.1038/s42254-021-00314-5) — George Em Karniadakis, Ioannis G. Kevrekidis, Lu Lu ve 3 diğer. *Nature Reviews Physics*, 2021 · 14.505 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

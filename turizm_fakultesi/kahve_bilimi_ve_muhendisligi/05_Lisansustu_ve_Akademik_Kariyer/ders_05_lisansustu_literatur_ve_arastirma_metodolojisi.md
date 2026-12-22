@@ -27,6 +27,20 @@ Bu modül, **Kahve Bilimi ve Mühendisliği** alanında yüksek lisans, doktora 
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kahve çekirdeği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Neuroprotective Effects of Coffee Bioactive Compounds: A Review](https://doi.org/10.3390/ijms22010107) — Katarzyna Socała, Aleksandra Szopa, Anna Serefko ve 2 diğer. *International Journal of Molecular Sciences*, 2020 · 310 atıf
+2. [Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition](https://doi.org/10.1080/10408398.2021.1957767) — Sara E. Yeager, Mackenzie E. Batali, Jean‐Xavier Guinard ve 1 diğer. *Critical Reviews in Food Science and Nutrition*, 2021 · 240 atıf
+3. [Coffee Chlorogenic Acids Incorporation for Bioactivity Enhancement of Foods: A Review](https://doi.org/10.3390/molecules27113400) — Alexis Rojas-González, Claudia Yuritzi Figueroa-Hernández, Óscar González-Ríos ve 4 diğer. *Molecules*, 2022 · 216 atıf
+4. [Coffee bean processing: Emerging methods and their effects on chemical, biological and sensory properties](https://doi.org/10.1016/j.foodchem.2023.135489) — Noor Ariefandie Febrianto, Fan Zhu. *Food Chemistry*, 2023 · 201 atıf
+5. [Quantification of Caffeine and Chlorogenic Acid in Green and Roasted Coffee Samples Using HPLC-DAD and Evaluation of the Effect of Degree of Roasting on Their Levels](https://doi.org/10.3390/molecules26247502) — Shady Helmi Awwad, Reem Adnan Issa, Lilian Alnsour ve 2 diğer. *Molecules*, 2021 · 181 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

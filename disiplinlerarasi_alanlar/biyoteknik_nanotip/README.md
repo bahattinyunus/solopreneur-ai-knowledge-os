@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nanotıp** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Lipid Nanoparticles–From Liposomes to mRNA Vaccine Delivery, a Landscape of Research Diversity and Advancement](https://doi.org/10.1021/acsnano.1c04996) — Rumiana Tenchov, Robert E. Bird, Allison E. Curtze ve 1 diğer. *ACS Nano*, 2021 · 2.557 atıf
+- [The entry of nanoparticles into solid tumours](https://doi.org/10.1038/s41563-019-0566-2) — Shrey Sindhwani, Abdullah Muhammad Syed, Jessica Ngai ve 17 diğer. *Nature Materials*, 2020 · 2.014 atıf
+- [Nanoparticle-Based Drug Delivery in Cancer Therapy and Its Role in Overcoming Drug Resistance](https://doi.org/10.3389/fmolb.2020.00193) — Yihan Yao, Yunxiang Zhou, Lihong Liu ve 7 diğer. *Frontiers in Molecular Biosciences*, 2020 · 1.857 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

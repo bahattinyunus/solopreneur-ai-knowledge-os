@@ -27,6 +27,20 @@ Bu modül, **Peyzaj Mimarlığı** alanında yüksek lisans, doktora veya bağı
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Peyzaj mimarlığı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [“In the evening, I don’t walk in the park”: The interplay between street lighting and greenery in perceived safety](https://doi.org/10.1057/s41289-020-00134-6) — Johan Rahm, Catharina Sternudd, Maria Vredin Johansson. *URBAN DESIGN International*, 2020 · 175 atıf
+2. [Mapping landscape spaces: Methods for understanding spatial-visual characteristics in landscape design](https://doi.org/10.1016/j.eiar.2020.106376) — Liu Mei, Steffen Nijhuis. *Environmental Impact Assessment Review*, 2020 · 155 atıf
+3. [Prediction of riverside greenway landscape aesthetic quality of urban canalized rivers using environmental modeling](https://doi.org/10.1016/j.jclepro.2022.133066) — Xin Li, Xiangrong Wang, Xin Jiang ve 7 diğer. *Journal of Cleaner Production*, 2022 · 99 atıf
+4. [Creating ecologically sound buildings by integrating ecology, architecture and computational design](https://doi.org/10.1002/pan3.10411) — Wolfgang W. Weisser, Michael Ulrich Hensel, Shany Barath ve 12 diğer. *People and Nature*, 2022 · 98 atıf
+5. [Artificial Intelligence in Landscape Architecture: A Literature Review](https://doi.org/10.3368/lj.42.1.13) — Phillip Fernberg, Brent C. Chamberlain. *Landscape Journal*, 2023 · 81 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

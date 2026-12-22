@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sulama** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Effective uptake of submicrometre plastics by crop plants via a crack-entry mode](https://doi.org/10.1038/s41893-020-0567-9) — Lianzhen Li, Yongming Luo, Ruijie Li ve 6 diğer. *Nature Sustainability*, 2020 · 1.628 atıf
+- [Corporate social responsibility and environmental performance: The mediating role of environmental strategy and green innovation](https://doi.org/10.1016/j.techfore.2020.120262) — Sascha Kraus, Shafique Ur Rehman, Francisco Javier Garcia. *Technological Forecasting and Social Change*, 2020 · 1.476 atıf
+- [Climate change impacts on crop yields](https://doi.org/10.1038/s43017-023-00491-0) — Ehsan Eyshi Rezaei, Heidi A. Webber, Senthold Asseng ve 5 diğer. *Nature Reviews Earth & Environment*, 2023 · 1.107 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

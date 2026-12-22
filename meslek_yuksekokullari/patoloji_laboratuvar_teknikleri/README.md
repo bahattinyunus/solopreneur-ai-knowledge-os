@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Histoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Near real-time intraoperative brain tumor diagnosis using stimulated Raman histology and deep neural networks](https://doi.org/10.1038/s41591-019-0715-9) — Todd Charles Hollon, Balaji Pandian, Arjun Rohit Adapa ve 34 diğer. *Nature Medicine*, 2020 · 899 atıf
+- [Pan-cancer image-based detection of clinically actionable genetic alterations](https://doi.org/10.1038/s43018-020-0087-6) — Jakob Nikolas Kather, Lara Rosaline Heij, Heike Irmgard Grabsch ve 25 diğer. *Nature Cancer*, 2020 · 801 atıf
+- [Thyroid cancer incidence trends by histology in 25 countries: a population-based study](https://doi.org/10.1016/s2213-8587(21)00027-9) — Adalberto Miranda‐Filho, Joannie Lortet‐Tieulent, Freddie Ian Bray ve 4 diğer. *The Lancet Diabetes & Endocrinology*, 2021 · 734 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

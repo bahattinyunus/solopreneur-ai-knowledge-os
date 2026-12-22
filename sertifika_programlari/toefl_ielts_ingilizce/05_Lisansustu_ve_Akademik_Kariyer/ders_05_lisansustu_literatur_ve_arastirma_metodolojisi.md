@@ -27,6 +27,20 @@ Bu modül, **TOEFL & IELTS İngilizce** alanında yüksek lisans, doktora veya b
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İngilizce** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [AI and English language teaching: Affordances and challenges](https://doi.org/10.1111/bjet.13460) — Helen Crompton, Adam Edmett, Neenaz Ichaporia ve 1 diğer. *British Journal of Educational Technology*, 2024 · 815 atıf
+2. [Emotion regulation and psychological well-being in teacher work engagement: A case of British and Iranian English language teachers](https://doi.org/10.1016/j.system.2020.102446) — Vincent Greenier, Ali Derakhshan, Jalil Fathi. *System*, 2021 · 735 atıf
+3. [Transforming language education: A systematic review of AI-powered chatbots for English as a foreign language speaking practice](https://doi.org/10.1016/j.caeai.2024.100230) — Jinming Du, Ben Kei Daniel. *Computers and Education: Artificial Intelligence*, 2024 · 700 atıf
+4. [The manifold costs of being a non-native English speaker in science](https://doi.org/10.1371/journal.pbio.3002184) — Tatsuya Amano, Valeria Ramírez‐Castañeda, Violeta Berdejo‐Espinola ve 8 diğer. *PLoS Biology*, 2023 · 679 atıf
+5. [Exploring the potential of an AI-based Chatbot (ChatGPT) in enhancing English as a Foreign Language (EFL) teaching: perceptions of EFL Faculty Members](https://doi.org/10.1007/s10639-023-11917-z) — Amr Mahmoud Abdeldaim Mohamed. *Education and Information Technologies*, 2023 · 648 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

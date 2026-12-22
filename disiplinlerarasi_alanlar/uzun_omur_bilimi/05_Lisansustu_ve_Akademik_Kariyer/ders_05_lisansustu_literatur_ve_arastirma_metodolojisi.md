@@ -27,6 +27,20 @@ Bu modül, **Uzun Ömür Bilimi (Longevity)** alanında yüksek lisans, doktora 
 - **Hesaplamalı Moleküler Modelleme:** Protein yapı tahmini (AlphaFold) ve moleküler dinamik/docking.
 - **Fonksiyonel Doğrulama Deneyleri:** Gen baskılama/aşırı ekspresyon ve sitotoksisite (MTT) testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hayatın uzatılması** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Implausibility of radical life extension in humans in the twenty-first century](https://doi.org/10.1038/s43587-024-00702-3) — S. Jay Olshansky, Bradley J. Willcox, Lloyd Demetrius ve 1 diğer. *Nature Aging*, 2024 · 176 atıf
+2. [Novel Technologies for Shelf-Life Extension of Food Products as a Competitive Advantage: A Review](https://doi.org/10.1007/978-3-031-51647-4_24) — Beesetti Lohita, Mupparapu Srijaya. *Advances in Science, Technology & Innovation*, 2024 · 130 atıf
+3. [Antiaging agents: safe interventions to slow aging and healthy life span extension](https://doi.org/10.1007/s13659-022-00339-y) — Ji‐Kai Liu. *Natural Products and Bioprospecting*, 2022 · 121 atıf
+4. [Lifetime extension of offshore support structures of wind turbines: A review](https://doi.org/10.1016/j.rser.2025.115788) — Esmaeil Zavvar, Paulo Rosa-Santos, Francisco Taveira-Pinto ve 1 diğer. *Renewable and Sustainable Energy Reviews*, 2025 · 111 atıf
+5. [Surface Modifications for Implants Lifetime extension: An Overview of Sol-Gel Coatings](https://doi.org/10.3390/coatings10060589) — Elisabetta Tranquillo, Flavia Bollino. *Coatings*, 2020 · 104 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

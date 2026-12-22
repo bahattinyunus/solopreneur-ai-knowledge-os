@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Telehealth** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Virtually Perfect? Telemedicine for Covid-19](https://doi.org/10.1056/nejmp2003539) — Judd E. Hollander, Brendan G. Carr. *New England Journal of Medicine*, 2020 · 3.384 atıf
+- [Telemedicine for healthcare: Capabilities, features, barriers, and applications](https://doi.org/10.1016/j.sintl.2021.100117) — Abid Haleem, Mohd Javaid, Ravi Pratap Singh ve 1 diğer. *Sensors International*, 2021 · 2.470 atıf
+- [Tocilizumab in patients admitted to hospital with COVID-19 (RECOVERY): a randomised, controlled, open-label, platform trial](https://doi.org/10.1016/s0140-6736(21)00676-0) — Obbina Abani, Ali Abbas, Fatima Abbas ve 97 diğer. *The Lancet*, 2021 · 2.246 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

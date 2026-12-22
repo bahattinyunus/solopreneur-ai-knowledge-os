@@ -27,6 +27,20 @@ Bu modül, **Antrenörlük Eğitimi** alanında yüksek lisans, doktora veya ba�
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kas sporu** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Velocity-Based Training: From Theory to Application](https://doi.org/10.1519/ssc.0000000000000560) — Jonathon J. S. Weakley, Bryan Mann, Harry G. Banyard ve 3 diğer. *Strength and conditioning journal*, 2020 · 634 atıf
+2. [Test–Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review](https://doi.org/10.1186/s40798-020-00260-z) — Jozo Grgić, Bruno Lazinica, Brad Jon Schoenfeld ve 1 diğer. *Sports Medicine - Open*, 2020 · 630 atıf
+3. [A Review on Aging, Sarcopenia, Falls, and Resistance Training in Community-Dwelling Older Adults](https://doi.org/10.3390/ijerph19020874) — Filipe Fernandes Rodrigues, Christophe Domingos, Diogo Monteiro ve 1 diğer. *International Journal of Environmental Research and Public Health*, 2022 · 585 atıf
+4. [Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis](https://doi.org/10.1249/mss.0000000000002585) — Pedro López, Régis Radaelli, Dennis R. Taaffe ve 7 diğer. *Medicine & Science in Sports & Exercise*, 2020 · 489 atıf
+5. [Resistance Training for Children and Adolescents](https://doi.org/10.1542/peds.2020-1011) — Paul R. Stricker, Avery D. Faigenbaum, Teri Metcalf McCambridge ve 10 diğer. *PEDIATRICS*, 2020 · 456 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

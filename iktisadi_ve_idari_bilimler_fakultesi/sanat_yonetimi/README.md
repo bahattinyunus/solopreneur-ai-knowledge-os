@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Arts administration** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [From Artist to Manager—Working Conditions, Career Satisfaction, and Professional Identity among Graduated Arts Management Students](https://doi.org/10.1080/10632921.2020.1746717) — Beate Elstad, Dag Jansson. *The Journal of Arts Management Law and Society*, 2020 · 33 atıf
+- [Conceptualising arts entrepreneurship education: bridging the arts and entrepreneurship within higher education settings](https://doi.org/10.1007/s41959-024-00111-y) — Hannah Y. H. Wong, Cecilia Ka Yuk Chan. *Entrepreneurship Education*, 2024 · 23 atıf
+- [School culture change through the arts: a case study of the turnaround arts program](https://doi.org/10.1080/10632913.2021.2023059) — Ryan D. Shaw, Cara Faith Bernard. *Arts Education Policy Review*, 2022 · 13 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

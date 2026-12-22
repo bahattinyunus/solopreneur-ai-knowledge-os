@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sport management** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Co-production: A resource to guide co-producing research in the sport, exercise, and health sciences](https://doi.org/10.1080/2159676x.2022.2052946) — Brett M. Smith, Oli Williams, Lydia Bone ve 1 diğer. *Qualitative Research in Sport, Exercise and Health*, 2022 · 402 atıf
+- [Sport Ecology: Conceptualizing an Emerging Subdiscipline Within Sport Management](https://doi.org/10.1123/jsm.2019-0294) — Brian P. McCullough, Madeleine Orr, Timothy B. Kellison. *Journal of Sport Management*, 2020 · 360 atıf
+- [Sport is not industry: bringing sport back to sport management](https://doi.org/10.1080/16184742.2020.1741013) — Hallgeir Gammelsæter. *European Sport Management Quarterly*, 2020 · 209 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

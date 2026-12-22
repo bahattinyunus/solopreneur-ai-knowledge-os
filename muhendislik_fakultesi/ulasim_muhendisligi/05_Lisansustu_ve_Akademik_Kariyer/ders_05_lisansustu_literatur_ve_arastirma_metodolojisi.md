@@ -27,6 +27,20 @@ Bu modül, **Ulaşım Mühendisliği** alanında yüksek lisans, doktora veya ba
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Transportation engineering** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Graph neural network for traffic forecasting: A survey](https://doi.org/10.1016/j.eswa.2022.117921) — Weiwei Jiang, Jiayun Luo. *Expert Systems with Applications*, 2022 · 1.855 atıf
+2. [Self-driving cars: A survey](https://doi.org/10.1016/j.eswa.2020.113816) — Claudine Santos Badue, Rânik Guidolini, Raphael Vivacqua Carneiro ve 10 diğer. *Expert Systems with Applications*, 2020 · 1.690 atıf
+3. [On the road: Access to transportation infrastructure and economic growth in China](https://doi.org/10.1016/j.jdeveco.2020.102442) — Abhijit Banerjee, Esther Duflo, Nancy Qian. *Journal of Development Economics*, 2020 · 1.280 atıf
+4. [Urban planning and quality of life: A review of pathways linking the built environment to subjective well-being](https://doi.org/10.1016/j.cities.2021.103229) — Kostas Mouratidis. *Cities*, 2021 · 1.250 atıf
+5. [The effect of COVID-19 and subsequent social distancing on travel behavior](https://doi.org/10.1016/j.trip.2020.100121) — Jonas De Vos. *Transportation Research Interdisciplinary Perspectives*, 2020 · 1.196 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

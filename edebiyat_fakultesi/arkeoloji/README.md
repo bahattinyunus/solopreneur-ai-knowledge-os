@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Arkeoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Operational Guidelines for the Implementation of the World Heritage Convention](https://doi.org/10.34685/hi.2022.25.22.001) — П.О. Адамовская. 2023 · 716 atıf
+- [Digitizing Intangible Cultural Heritage Embodied: State of the Art](https://doi.org/10.1145/3494837) — Yumeng Hou, Sarah Kenderdine, Davide Picca ve 2 diğer. *Journal on Computing and Cultural Heritage*, 2022 · 567 atıf
+- [Parameters that affect the photodegradation of dyes and pigments in solution and on substrate – An overview](https://doi.org/10.1016/j.dyepig.2022.110999) — Iris Groeneveld, Maria Kanelli, Freek Ariese ve 1 diğer. *Dyes and Pigments*, 2022 · 410 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

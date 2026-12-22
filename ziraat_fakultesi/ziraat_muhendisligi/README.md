@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tarım** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Impact of Climate Change on Agriculture and Its Mitigation Strategies: A Review](https://doi.org/10.3390/su13031318) — Gurdeep Singh Malhi, Manpreet Kaur, Prashant Kaushik. *Sustainability*, 2021 · 2.142 atıf
+- [The Impact of Climate Change on Agricultural Insect Pests](https://doi.org/10.3390/insects12050440) — Sandra Skendžić, Monika Zovko, Ivana Pajač Živković ve 2 diğer. *Insects*, 2021 · 1.985 atıf
+- [Climate change impacts on plant pathogens, food security and paths forward](https://doi.org/10.1038/s41579-023-00900-7) — Brajesh Kumar Singh, Manuel Delgado‐Baquerizo, Eleonora Egidi ve 4 diğer. *Nature Reviews Microbiology*, 2023 · 1.724 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

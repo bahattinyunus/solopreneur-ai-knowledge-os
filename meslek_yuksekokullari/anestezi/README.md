@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Anestezi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) — Jeffrey L. Apfelbaum, Carin A. Hagberg, Richard T. Connis ve 12 diğer. *Anesthesiology*, 2021 · 2.059 atıf
+- [Consensus guidelines for managing the airway in patients with COVID ‐19: Guidelines from the Difficult Airway Society, the Association of Anaesthetists the Intensive Care Society, the Faculty of Intensive Care Medicine and the Royal College of Anaesthetists](https://doi.org/10.1111/anae.15054) — Tim M. Cook, Kariem El‐Boghdadly, Barry E. McGuire ve 3 diğer. *Anaesthesia*, 2020 · 1.083 atıf
+- [Intubation Practices and Adverse Peri-intubation Events in Critically Ill Patients From 29 Countries](https://doi.org/10.1001/jama.2021.1727) — Vincenzo Russotto, Sheila Nainan Myatra, John Gerard Laffey ve 97 diğer. *JAMA*, 2021 · 774 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

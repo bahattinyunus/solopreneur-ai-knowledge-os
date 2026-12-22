@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Blok zinciri** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Blockchain technology and the sustainable supply chain: Theoretically exploring adoption barriers](https://doi.org/10.1016/j.ijpe.2020.107831) — Mahtab Kouhizadeh, Sara Saberi, Joseph Sarkis. *International Journal of Production Economics*, 2020 · 2.103 atıf
+- [Blockchain technology in supply chain operations: Applications, challenges and research opportunities](https://doi.org/10.1016/j.tre.2020.102067) — Pankaj Dutta, Tsan‐Ming Choi, Surabhi Somani ve 1 diğer. *Transportation Research Part E: Logistics and Transportation Review*, 2020 · 2.063 atıf
+- [Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets](https://doi.org/10.20955/r.103.153-74) — Fabian Schär. 2021 · 1.465 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **ITIL v4 Foundation** alanında yüksek lisans, doktora veya bağım
 - **Arıza Enjeksiyonu ve Kurtarma:** Planlı kesintiyle yedeklilik ve sorun giderme süresini ölçme.
 - **Resmi Sürüm Takibi:** Değişiklik günlükleri (changelog) ve yeni hedef güncellemeleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bilgi Teknolojisi Altyapı Kütüphanesi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Comparative Analysis and Design of Cybersecurity Maturity Assessment Methodology Using NIST CSF, COBIT, ISO/IEC 27002 and PCI DSS](https://doi.org/10.30630/joiv.4.4.482) — Diah Sulistyowati, Fitri Handayani, Yohan Suryanto. *JOIV: International Journal on Informatics Visualization*, 2020 · 161 atıf
+2. [Evaluation of Governance and Management of Information Technology Services Using Cobit 2019 and ITIL 4](https://doi.org/10.29207/resti.v4i4.2265) — Erika Nachrowi, Yani Nurhadryani, Heru Sukoco. *Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)*, 2020 · 155 atıf
+3. [Digital Transformation of Public Sector Governance With IT Service Management–A Pilot Study](https://doi.org/10.1109/access.2023.3237550) — Muhammad Imran Sarwar, Qaiser Abbas, Tahir Alyas ve 3 diğer. *IEEE Access*, 2023 · 145 atıf
+4. [A comprehensive review of it governance: effective implementation of COBIT and ITIL frameworks in financial institutions](https://doi.org/10.51594/csitrj.v5i6.1224) — Oluwatosin Ilori, Nelly Tochi Nwosu, Henry Nwapali Ndidi Naiho. *Computer Science & IT Research Journal*, 2024 · 137 atıf
+5. [An IT Service Management Literature Review: Challenges, Benefits, Opportunities and Implementation Practices](https://doi.org/10.3390/info12030111) — João P. Serrano, Jo�ão Faustino, Daniel Adriano ve 2 diğer. *Information*, 2021 · 121 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

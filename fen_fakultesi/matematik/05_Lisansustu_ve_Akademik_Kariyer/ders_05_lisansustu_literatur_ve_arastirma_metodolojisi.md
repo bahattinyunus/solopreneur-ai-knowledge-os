@@ -31,6 +31,20 @@ Yüksek lisans ve doktora düzeyinde araştırma kültürünü kazanmak için ya
 - **Literatür Taraması ve Ön-Baskı Takibi:** Yeni sonuçları günlük olarak `arXiv.org` (`math.AG`, `math.AP`, `math.NT`, `math.PR`) üzerinden, tarihsel ve hakemli atıf ağlarını ise **MathSciNet (AMS)** ve **zbMATH Open** üzerinden doğrulayın.
 - **Hakemlik ve Revizyon Etiği:** Bir ispatta en ufak bir "açıktır ki" (*clearly / trivially*) ifadesi, gizli bir mantık hatasının en sık saklandığı yerdir; her adımı bağımsız bir meslektaş gözüyle sorgulayın.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Matematik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Quaternion Algebras](https://doi.org/10.1007/978-3-030-56694-4) — John Voight. *Graduate texts in mathematics*, 2021 · 613 atıf
+2. [The Riemann hypothesis is true up to 3·1012](https://doi.org/10.1112/blms.12460) — David J. Platt, Timothy S. Trudgian. *Bulletin of the London Mathematical Society*, 2021 · 557 atıf
+3. [Berkeley Lectures on p-adic Geometry](https://doi.org/10.23943/princeton/9780691202082.001.0001) — Peter Scholze, Jared Weinstein. *Princeton University Press eBooks*, 2020 · 350 atıf
+4. [The Brauer–Grothendieck Group](https://doi.org/10.1007/978-3-030-74248-5) — Jean-Louis Colliot-Thélène, Alexei N. Skorobogatov. *Ergebnisse der Mathematik und ihrer Grenzgebiete*, 2021 · 327 atıf
+5. [THE DE BRUIJN–NEWMAN CONSTANT IS NON-NEGATIVE](https://doi.org/10.1017/fmp.2020.6) — Brad Rodgers, Terence C. Tao. *Forum of Mathematics, Pi*, 2020 · 304 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Zirve Matematik Dergileri (Top-Tier Journals)

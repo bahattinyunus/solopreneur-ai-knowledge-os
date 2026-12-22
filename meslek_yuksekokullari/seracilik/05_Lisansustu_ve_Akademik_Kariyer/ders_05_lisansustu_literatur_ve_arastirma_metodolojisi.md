@@ -27,6 +27,20 @@ Bu modül, **Seracılık** alanında yüksek lisans, doktora veya bağımsız il
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sera** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Impact of Climate Change on Agriculture and Its Mitigation Strategies: A Review](https://doi.org/10.3390/su13031318) — Gurdeep Singh Malhi, Manpreet Kaur, Prashant Kaushik. *Sustainability*, 2021 · 2.142 atıf
+2. [Global climate change and greenhouse effect](https://doi.org/10.9770/jesi.2020.7.4(21)) — Alexey Yurievich Mikhaylov, Никита Александрович Моисеев, Кирилл Андреевич Алешин ve 1 diğer. *Journal of Entrepreneurship and Sustainability Issues*, 2020 · 870 atıf
+3. [Light-Quality Manipulation to Control Plant Growth and Photomorphogenesis in Greenhouse Horticulture: The State of the Art and the Opportunities of Modern LED Systems](https://doi.org/10.1007/s00344-021-10337-y) — Roberta Paradiso, Simona Proietti. *Journal of Plant Growth Regulation*, 2021 · 787 atıf
+4. [Fertirriego — La fertilización a través del riego como sistema completo: solución nutritiva, inyección, cálculo, programación por etapa y fertirriego por cultivo tropical](https://doi.org/10.5281/zenodo.24405208) — Lucas Mateo Tabares Franco. *Zenodo (CERN European Organization for Nuclear Research)*, 2026 · 583 atıf
+5. [Development of a sweet pepper harvesting robot](https://doi.org/10.1002/rob.21937) — Boaz Arad, Jos Balendonck, R. Barth ve 8 diğer. *Journal of Field Robotics*, 2020 · 564 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

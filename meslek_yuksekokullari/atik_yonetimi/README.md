@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Atık yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [An overview of the environmental pollution and health effects associated with waste landfilling and open dumping](https://doi.org/10.1007/s11356-022-21578-z) — Ayesha Siddiqua, John Ν. Hahladakis, Wadha Ahmed Khalifa Al-Attiya. *Environmental Science and Pollution Research*, 2022 · 1.506 atıf
+- [Municipal solid waste management and landfilling technologies: a review](https://doi.org/10.1007/s10311-020-01100-y) — Sonil Nanda, Franco Berruti. *Environmental Chemistry Letters*, 2020 · 1.456 atıf
+- [Environmental Sustainability Impacts of Solid Waste Management Practices in the Global South](https://doi.org/10.3390/ijerph191912717) — Ismaila Rimi Abubakar, Khandoker Md. Maniruzzaman, Umar Lawal Dano ve 5 diğer. *International Journal of Environmental Research and Public Health*, 2022 · 1.414 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

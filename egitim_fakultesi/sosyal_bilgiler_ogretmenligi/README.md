@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Social studies** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Rethinking teacher education in a VUCA world: student teachers’ social-emotional competencies during the Covid-19 crisis](https://doi.org/10.1080/02619768.2020.1807513) — Linor Lea Hadar, Oren Ergas, Bracha Alpert ve 1 diğer. *European Journal of Teacher Education*, 2020 · 484 atıf
+- [The school and society](https://doi.org/10.55094/holistence.497) — John Dewey. 2024 · 397 atıf
+- [The comprehending teacher: scaffolding in content and language integrated learning (CLIL)](https://doi.org/10.1080/09571736.2019.1705879) — Karina Rose Mahan. *Language Learning Journal*, 2020 · 300 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

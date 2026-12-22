@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İklim değişikliğini hafifletme** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Climate Change 2022 - Mitigation of Climate Change: Working Group III Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change](https://doi.org/10.1017/9781009157926) — F. Creutzig, J. Roy, Patrick Devine‐Wright ve 10 diğer. *Cambridge University Press eBooks*, 2023 · 3.537 atıf
+- [Global Warming of 1.5°C: IPCC Special Report on Impacts of Global Warming of 1.5°C above Pre-industrial Levels in Context of Strengthening Response to Climate Change, Sustainable Development, and Efforts to Eradicate Poverty](https://doi.org/10.1017/9781009157940) — IPCC. *Cambridge University Press eBooks*, 2022 · 2.901 atıf
+- [Challenges and opportunities for carbon neutrality in China](https://doi.org/10.1038/s43017-021-00244-x) — Zhu Liu, Zhu Deng, Gang He ve 5 diğer. *Nature Reviews Earth & Environment*, 2021 · 1.915 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

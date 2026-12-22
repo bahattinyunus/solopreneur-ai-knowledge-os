@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fars edebiyatı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [THE THEORETICAL ORIGIN OF FIRDAUSI'S PHILOSOPHICAL WORLD VIEWS. (ANALYSIS OF PART 1)](https://doi.org/10.37547/supsci-jsru-02-04-06) — Choriyeva Madina Aliyevna. *Journal of Social Research in Uzbekistan*, 2022 · 30 atıf
+- [THE THEORETICAL ORIGIN OF FIRDAUSI'S PHILOSOPHICAL WORLD VIEWS. (ANALYSIS OF PART 3)](https://doi.org/10.37547/builders-v2-i3-2) — Choriyeva Madina Aliyevna. *Builders of the future*, 2022 · 29 atıf
+- [SYMBIOSIS OF ARTISTIC TRENDS IN CONTEMPORARY LITERATURE OF THE ARAB COUNTRIES OF THE PERSIAN GULF](https://doi.org/10.37547/philological-crjps-02-09-23) — Shakhlo Irgashbaevna Akhmedova. *CURRENT RESEARCH JOURNAL OF PHILOLOGICAL SCIENCES*, 2021 · 24 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tekstil** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A critical review on the treatment of dye-containing wastewater: Ecotoxicological and health concerns of textile dyes and possible remediation approaches for environmental safety](https://doi.org/10.1016/j.ecoenv.2021.113160) — Rania Al-Tohamy, Sameh Samir Ali, Fanghua Li ve 6 diğer. *Ecotoxicology and Environmental Safety*, 2022 · 4.040 atıf
+- [22nd AUTEX World Textile Conference: Selected peer-reviewed full text papers from the 22nd AUTEX World Textile Conference (AUTEX 2023)](https://doi.org/10.4028/b-wjqrp6) — Lijing Wang. *Trans Tech Publications Ltd. eBooks*, 2024 · 1.889 atıf
+- [Photocatalytic degradation of dyes using semiconductor photocatalysts to clean industrial water pollution](https://doi.org/10.1016/j.jiec.2021.02.017) — Asma Rafiq, Muhammad Ikram, Salamat Ali ve 4 diğer. *Journal of Industrial and Engineering Chemistry*, 2021 · 1.264 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

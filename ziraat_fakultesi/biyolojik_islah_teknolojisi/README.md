@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bitki ıslahı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Multiple wheat genomes reveal global variation in modern breeding](https://doi.org/10.1038/s41586-020-2961-x) — Sean Walkowiak, Liangliang Gao, Cécile Monat ve 95 diğer. *Nature*, 2020 · 1.030 atıf
+- [Conventional and Molecular Techniques from Simple Breeding to Speed Breeding in Crop Plants: Recent Advances and Future Outlook](https://doi.org/10.3390/ijms21072590) — Sunny Ahmar, Rafaqat Ali Gill, Ki‐Hong Jung ve 4 diğer. *International Journal of Molecular Sciences*, 2020 · 714 atıf
+- [Recent advancements in molecular marker-assisted selection and applications in plant breeding programmes](https://doi.org/10.1186/s43141-021-00231-1) — Nazarul Hasan, Sana Choudhary, Neha Naaz ve 2 diğer. *Journal of Genetic Engineering and Biotechnology*, 2021 · 677 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

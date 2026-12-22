@@ -27,6 +27,20 @@ Bu lisansüstü modül, yüksek lisans ve doktora adaylarını uluslararası fel
 | **Derek Parfit (1984)** | *Reasons and Persons* | Kişisel özdeşlik, rasyonalite ve gelecek nesillere karşı nüfus etiği (*repugnant conclusion*) sorunlarını derinleştirdi. |
 | **Miranda Fricker (2007)** | *Epistemic Injustice* | Tanıklık adaletsizliği ve yorumsal adaletsizlik kavramlarıyla toplumsal epistemolojiyi dönüştürdü. |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Felsefe** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Diagnostic and Statistical Manual of Mental Disorders](https://doi.org/10.1176/appi.books.9780890425787) — —. *American Psychiatric Association Publishing eBooks*, 2022 · 17.863 atıf
+2. [Conscious Processing and the Global Neuronal Workspace Hypothesis](https://doi.org/10.1016/j.neuron.2020.01.026) — George A. Mashour, Pieter R. Roelfsema, Jean‐Pierre Changeux ve 1 diğer. *Neuron*, 2020 · 1.787 atıf
+3. [A Formal Taxonomy of Consciousness](https://doi.org/10.5281/zenodo.23673071) — Marlon Bulaqueña. *PhilPapers (PhilPapers Foundation)*, 2025 · 1.717 atıf
+4. [Theories of consciousness](https://doi.org/10.1038/s41583-022-00587-4) — Anil K. Seth, Tim Bayne. *Nature reviews. Neuroscience*, 2022 · 1.716 atıf
+5. [Essentials of interpretative phenomenological analysis.](https://doi.org/10.1037/0000259-000) — Jonathan Ashley Smith, Isabella E. Nizza. *American Psychological Association eBooks*, 2021 · 1.645 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Felsefi Araştırma Metodolojileri

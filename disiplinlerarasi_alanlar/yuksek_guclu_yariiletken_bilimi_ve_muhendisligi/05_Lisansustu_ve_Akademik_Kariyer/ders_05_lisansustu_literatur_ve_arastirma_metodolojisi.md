@@ -27,6 +27,20 @@ Bu modül, **Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği** alanında 
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Power semiconductor device** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [GaN-based power devices: Physics, reliability, and perspectives](https://doi.org/10.1063/5.0061354) — Matteo Meneghini, Carlo De Santi, Idriss Abid ve 11 diğer. *Journal of Applied Physics*, 2021 · 889 atıf
+2. [Ultra-wide bandgap semiconductor Ga2O3 power diodes](https://doi.org/10.1038/s41467-022-31664-y) — Jincheng Zhang, Pengfei Dong, Kui Dang ve 10 diğer. *Nature Communications*, 2022 · 754 atıf
+3. [β-Gallium oxide power electronics](https://doi.org/10.1063/5.0060327) — Andrew J. Green, James S. Speck, Grace Huili Xing ve 31 diğer. *APL Materials*, 2022 · 621 atıf
+4. [Review and Outlook on GaN and SiC Power Devices: Industrial State-of-the-Art, Applications, and Perspectives](https://doi.org/10.1109/ted.2023.3346369) — Matteo Buffolo, Davide Favero, Alberto Marcuzzi ve 4 diğer. *IEEE Transactions on Electron Devices*, 2024 · 606 atıf
+5. [Stability, Reliability, and Robustness of GaN Power Devices: A Review](https://doi.org/10.1109/tpel.2023.3266365) — Joseph P. Kozak, Ruizhe Zhang, Matthew Porter ve 6 diğer. *IEEE Transactions on Power Electronics*, 2023 · 539 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

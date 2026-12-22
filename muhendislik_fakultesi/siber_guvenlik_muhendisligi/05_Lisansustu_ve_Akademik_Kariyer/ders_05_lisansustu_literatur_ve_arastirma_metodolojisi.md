@@ -33,6 +33,20 @@ Siber güvenlik alanında hakemli (peer-reviewed) bir bilimsel makale üretmek i
 3. **Sistematik Değerlendirme ve Ek Yük (Overhead) Ölçümü:** Savunma mekanizmasının güvenlik kapsamı (gerçek CVE'ler veya kıyaslama paketleri üzerinde) ile CPU, bellek ve gecikme maliyeti birlikte raporlanır.
 4. **Etik ve Koordineli Bildirim (Coordinated Disclosure):** Gerçek sistemlerde yeni zafiyet keşfedildiğinde yayın öncesi üreticiye standart bildirim süresi (genellikle 90 gün) tanınır ve etik değerlendirme bölümü makaleye eklenir.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bilgisayar güvenliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly](https://doi.org/10.1016/j.hcc.2024.100211) — Yifan Yao, Jinhao Duan, Kaidi Xu ve 3 diğer. *High-Confidence Computing*, 2024 · 2.278 atıf
+2. [A survey on security and privacy of federated learning](https://doi.org/10.1016/j.future.2020.10.007) — Viraaji Mothukuri, Reza Meimandi Parizi, Seyedamin Pouriyeh ve 3 diğer. *Future Generation Computer Systems*, 2020 · 2.052 atıf
+3. [CICIoT2023: A Real-Time Dataset and Benchmark for Large-Scale Attacks in IoT Environment](https://doi.org/10.3390/s23135941) — Euclides Carlos Pinto Neto, Sajjad Dadkhah, Raphael Ferreira ve 3 diğer. *Sensors*, 2023 · 2.043 atıf
+4. [A Survey of Machine and Deep Learning Methods for Internet of Things (IoT) Security](https://doi.org/10.1109/comst.2020.2988293) — Mohammed Ali Al-Garadi, Amr Mahmoud Salem Mohamed, Abdulla Khalid Al-Ali ve 3 diğer. *IEEE Communications Surveys & Tutorials*, 2020 · 1.883 atıf
+5. [Digital Twin: A Comprehensive Survey of Security Threats](https://doi.org/10.1109/comst.2022.3171465) — Cristina Alcaraz, Javier López. *IEEE Communications Surveys & Tutorials*, 2022 · 1.544 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Önde Gelen Akademik Konferanslar ("Big Four") ve Dergiler

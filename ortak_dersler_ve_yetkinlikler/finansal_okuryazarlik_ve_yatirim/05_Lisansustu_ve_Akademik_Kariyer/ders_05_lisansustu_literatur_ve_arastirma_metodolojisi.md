@@ -27,6 +27,20 @@ Bu modül, **Finansal Okuryazarlık ve Yatırım** alanında yüksek lisans, dok
 - **Karar Günlüğü Analizi:** Tahmin edilen ve gerçekleşen sonuçların kalibrasyon kıyası.
 - **Klasik ve Modern Literatür Sentezi:** Felsefi birincil metinlerle güncel bilişsel bilimi eşleştirme.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Finansal okuryazarlık** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Financial literacy: A systematic review and bibliometric analysis](https://doi.org/10.1111/ijcs.12605) — Kirti Goyal, Satish Kumar. *International Journal of Consumer Studies*, 2020 · 1.864 atıf
+2. [OECD/INFE 2020 International Survey of Adult Financial Literacy](https://doi.org/10.1787/145f5607-en) — OECD. *OECD eBooks*, 2020 · 1.224 atıf
+3. [Financial inclusion research around the world: A review](https://doi.org/10.1080/07360932.2020.1715238) — Peterson Kitakogelu Ozili. *Forum for Social Economics*, 2020 · 1.191 atıf
+4. [Industry 4.0 in Finance: The Impact of Artificial Intelligence (AI) on Digital Financial Inclusion](https://doi.org/10.3390/ijfs8030045) — David Mhlanga. *International Journal of Financial Studies*, 2020 · 923 atıf
+5. [The Importance of Financial Literacy: Opening a New Field](https://doi.org/10.1257/jep.37.4.137) — Annamaria Lusardi, Olivia S. Mitchell. *The Journal of Economic Perspectives*, 2023 · 908 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

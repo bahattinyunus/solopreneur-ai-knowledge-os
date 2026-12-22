@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Odyoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Hearing loss prevalence and years lived with disability, 1990–2019: findings from the Global Burden of Disease Study 2019](https://doi.org/10.1016/s0140-6736(21)00516-x) — Lydia M Haile, Kaloyan Kamenov, Paul Svitil Briant ve 97 diğer. *The Lancet*, 2021 · 1.489 atıf
+- [Hearing Loss, Loneliness, and Social Isolation: A Systematic Review](https://doi.org/10.1177/0194599820910377) — Aishwarya Shukla, Michael G. Harper, Emily Pedersen ve 7 diğer. *Otolaryngology*, 2020 · 919 atıf
+- [Hearing Loss in Children: A Review](https://doi.org/10.1001/jama.2020.17647) — Judith E. C. Lieu, Margaret A. Kenna, Samantha Anne ve 1 diğer. *JAMA*, 2020 · 731 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

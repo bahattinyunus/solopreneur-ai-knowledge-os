@@ -90,6 +90,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Memory** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Theta Oscillations in Human Memory](https://doi.org/10.1016/j.tics.2019.12.006) — Nora Alicia Herweg, Ethan A. Solomon, Michael Jacob Kahana. *Trends in Cognitive Sciences*, 2020 · 708 atıf
+- [Large language models pass a standard three-party Turing test](https://doi.org/10.1073/pnas.2524472123) — Cameron R. Jones, Benjamin K. Bergen. *Proceedings of the National Academy of Sciences*, 2026 · 360 atıf
+- [Replay of cortical spiking sequences during human memory retrieval](https://doi.org/10.1126/science.aba0672) — Alex P. Vaz, John H. Wittig, Sara K. Inati ve 1 diğer. *Science*, 2020 · 214 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

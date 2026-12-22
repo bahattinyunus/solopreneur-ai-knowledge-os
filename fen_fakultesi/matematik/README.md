@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Matematik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Quaternion Algebras](https://doi.org/10.1007/978-3-030-56694-4) — John Voight. *Graduate texts in mathematics*, 2021 · 613 atıf
+- [The Riemann hypothesis is true up to 3·1012](https://doi.org/10.1112/blms.12460) — David J. Platt, Timothy S. Trudgian. *Bulletin of the London Mathematical Society*, 2021 · 557 atıf
+- [Berkeley Lectures on p-adic Geometry](https://doi.org/10.23943/princeton/9780691202082.001.0001) — Peter Scholze, Jared Weinstein. *Princeton University Press eBooks*, 2020 · 350 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

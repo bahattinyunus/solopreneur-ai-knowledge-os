@@ -27,6 +27,20 @@ Bu modül, **Rus Dili ve Edebiyatı** alanında yüksek lisans, doktora veya ba�
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Rus edebiyatı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [FICTIONAL HEROES IN MODERN RUSSIAN LITERATURE](https://doi.org/10.5281/zenodo.8341046) — Муродова Дилдора Арабовна. *Современная наука и исследования*, 2023 · 140 atıf
+2. [Russomania: Russian culture and the creation of British modernism, 1881-1922](https://doi.org/10.1093/oso/9780198802129.001.0001) — Rebecca Beasley. 2020 · 90 atıf
+3. [Reconstruction of the «Armenian» Text in the Russian Poetry of the XX Century (Computer Research Experience)](https://doi.org/10.35785/2072-9464-2020-50-2-5-21) — Mikhail Amirkhanyan, Larisa Viktorovna Pavlova, Irina Viktorovna Romanova. *Izvestia of Smolensk State University*, 2020 · 59 atıf
+4. [George Orwell and Russia](https://doi.org/10.5040/9781788317160) — Masha Karp. *Bloomsbury Academic eBooks*, 2023 · 56 atıf
+5. [Issues of Geopoetics in Modern Literary Criticism](https://doi.org/10.24224/2227-1295-2020-5-216-241) — Olga Nikolaevna Alexandrova-Osokina. *Nauchnyi Dialog*, 2020 · 39 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

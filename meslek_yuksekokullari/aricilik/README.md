@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Arıcılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Estimation of total flavonoid content in propolis by two complementary colometric methods](https://doi.org/10.38212/2224-6614.2748) — C.-C. Chang, M.-H. Yang, Huiyu Wen ve 1 diğer. *Journal of Food and Drug Analysis*, 2020 · 4.764 atıf
+- [Plant Secondary Metabolites as Defenses, Regulators, and Primary Metabolites: The Blurred Functional Trichotomy](https://doi.org/10.1104/pp.20.00433) — Matthias Erb, Daniel J. Kliebenstein. *Plant Physiology*, 2020 · 1.613 atıf
+- [Integrated pest management: good intentions, hard realities. A review](https://doi.org/10.1007/s13593-021-00689-w) — Jean‐Philippe Deguine, Jean‐Noël Aubertot, Rica Joy Flor ve 3 diğer. *Agronomy for Sustainable Development*, 2021 · 1.030 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

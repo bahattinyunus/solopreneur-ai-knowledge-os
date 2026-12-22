@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Resim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Humans versus AI: whether and why we prefer human-created compared to AI-created artwork](https://doi.org/10.1186/s41235-023-00499-6) — Lucas Bellaiche, Rohin Shahi, Martin Harry Turpin ve 5 diğer. *Cognitive Research: Principles and Implications*, 2023 · 506 atıf
+- [The JWST FRESCO survey: legacy NIRCam/grism spectroscopy and imaging in the two GOODS fields](https://doi.org/10.1093/mnras/stad2411) — Pascal A. Oesch, Gabriel Brammer, Rohan P. Naidu ve 38 diğer. *Monthly Notices of the Royal Astronomical Society*, 2023 · 389 atıf
+- [Defending humankind: Anthropocentric bias in the appreciation of AI art](https://doi.org/10.1016/j.chb.2023.107707) — Kobe Millet, Florian Buehler, Guanzhong Du ve 1 diğer. *Computers in Human Behavior*, 2023 · 328 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

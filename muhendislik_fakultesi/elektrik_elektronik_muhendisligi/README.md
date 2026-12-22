@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Elektrik mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Smart Radio Environments Empowered by Reconfigurable Intelligent Surfaces: How It Works, State of Research, and The Road Ahead](https://doi.org/10.1109/jsac.2020.3007211) — Marco Di Renzo, Alessio Zappone, Merouane Abdelkader Debbah ve 4 diğer. *IEEE Journal on Selected Areas in Communications*, 2020 · 4.018 atıf
+- [Green AI](https://doi.org/10.1145/3381831) — Roy Schwartz, Jesse Dodge, Noah A. Smith ve 1 diğer. *Communications of the ACM*, 2020 · 3.992 atıf
+- [Intelligent Reflecting Surface-Aided Wireless Communications: A Tutorial](https://doi.org/10.1109/tcomm.2021.3051897) — Qingqing Wu, Shuowen Zhang, Beixiong Zheng ve 2 diğer. *IEEE Transactions on Communications*, 2021 · 3.578 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

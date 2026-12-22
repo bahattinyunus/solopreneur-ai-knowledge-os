@@ -27,6 +27,20 @@ Bu modül, **Beslenme ve Diyetetik** alanında yüksek lisans, doktora veya bağ
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Diyetisyen** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Food systems are responsible for a third of global anthropogenic GHG emissions](https://doi.org/10.1038/s43016-021-00225-9) — Monica Crippa, Efisio Solazzo, Diego Guizzardi ve 3 diğer. *Nature Food*, 2021 · 4.342 atıf
+2. [Eating habits and lifestyle changes during COVID-19 lockdown: an Italian survey](https://doi.org/10.1186/s12967-020-02399-5) — Laura Di Renzo, Paola Gualtieri, Francesca Pivari ve 9 diğer. *Journal of Translational Medicine*, 2020 · 2.624 atıf
+3. [ESPEN practical guideline: Clinical Nutrition in cancer](https://doi.org/10.1016/j.clnu.2021.02.005) — Maurizio Muscaritoli, Jann Arends, Patrick Bachmann ve 19 diğer. *Clinical Nutrition*, 2021 · 2.310 atıf
+4. [PHD1 controls muscle mTORC1 in a hydroxylation-independent manner by stabilizing leucyl tRNA synthetase](https://doi.org/10.1038/s41467-019-13889-6) — Gommaar D’Hulst, Inés Soro-Arnáiz, Evi Masschelein ve 11 diğer. *Nature Communications*, 2020 · 2.291 atıf
+5. [Copper homeostasis and cuproptosis in health and disease](https://doi.org/10.1038/s41392-022-01229-y) — Liyun Chen, Junxia Min, Fudi Wang. *Signal Transduction and Targeted Therapy*, 2022 · 1.812 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

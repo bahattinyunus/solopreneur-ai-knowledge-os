@@ -29,6 +29,7 @@ export function SiteFooter() {
             <li><Link to="/monograflar" className="hover:text-foreground">Araştırma monografları</Link></li>
             <li><Link to="/rotalar" className="hover:text-foreground">Rehberli öğrenme rotaları</Link></li>
             <li><Link to="/atlas" className="hover:text-foreground">Görsel atlas</Link></li>
+            <li><Link to="/arastirma" className="hover:text-foreground">Araştırma gündemi</Link></li>
             <li><Link to="/metodoloji" className="hover:text-foreground">Metodoloji</Link></li>
             <li><Link to="/panteon" className="hover:text-foreground">Polimatlar panteonu</Link></li>
             <li><Link to="/masam" className="hover:text-foreground">Çalışma masam</Link></li>

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Cevher hazırlama** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Geometallurgy of cobalt ores: A review](https://doi.org/10.1016/j.mineng.2020.106656) — Quentin Dehaine, Laurens T. Tijsseling, Hylke Jan Glass ve 2 diğer. *Minerals Engineering*, 2020 · 328 atıf
+- [Near-zero-waste processing of low-grade, complex primary ores and secondary raw materials in Europe: technology development trends](https://doi.org/10.1016/j.resconrec.2020.104919) — Jeroen Spooren, Koen Binnemans, Johanna Björkmalm ve 20 diğer. *Resources, Conservation and Recycling*, 2020 · 252 atıf
+- [Flotation of copper oxide minerals: A review](https://doi.org/10.1016/j.ijmst.2022.09.011) — Qicheng Feng, Wenhang Yang, Shuming Wen ve 3 diğer. *International Journal of Mining Science and Technology*, 2022 · 224 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

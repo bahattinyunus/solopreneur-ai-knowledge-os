@@ -27,6 +27,20 @@ Bu modül, **Düşük İrtifa Teknolojisi ve İHA** alanında yüksek lisans, do
 - **Rüzgar Tüneli ve Ölçekleme:** Reynolds/Mach benzerlik kriterleriyle deneysel aerodinamik katsayı ölçümü.
 - **Emniyet ve Güvenilirlik Analizi:** FTA, FMEA ve arıza enjeksiyonu testleriyle kritik mod analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kuadkopter** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Accurate Tracking of Aggressive Quadrotor Trajectories Using Incremental Nonlinear Dynamic Inversion and Differential Flatness](https://doi.org/10.1109/tcst.2020.3001117) — Ezra A. Tal, Sertaç Karaman. *IEEE Transactions on Control Systems Technology*, 2020 · 328 atıf
+2. [Field evaluation of spray drift and environmental impact using an agricultural unmanned aerial vehicle (UAV) sprayer](https://doi.org/10.1016/j.scitotenv.2020.139793) — Guobin Wang, Yuxing Han, Xuan Li ve 6 diğer. *The Science of The Total Environment*, 2020 · 283 atıf
+3. [Automated cattle counting using Mask R-CNN in quadcopter vision system](https://doi.org/10.1016/j.compag.2020.105300) — Beibei Xu, Wensheng Wang, Greg Falzon ve 5 diğer. *Computers and Electronics in Agriculture*, 2020 · 243 atıf
+4. [Drone flight data reveal energy and greenhouse gas emissions savings for very small package delivery](https://doi.org/10.1016/j.patter.2022.100569) — Thiago A. Rodrigues, Jay Patrikar, Natalia Lombardi Oliveira ve 3 diğer. *Patterns*, 2022 · 162 atıf
+5. [TiltDrone: A Fully-Actuated Tilting Quadrotor Platform](https://doi.org/10.1109/lra.2020.3010460) — Peter Zheng, Xinkai Tan, Başaran Bahadır Koçer ve 2 diğer. *IEEE Robotics and Automation Letters*, 2020 · 157 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

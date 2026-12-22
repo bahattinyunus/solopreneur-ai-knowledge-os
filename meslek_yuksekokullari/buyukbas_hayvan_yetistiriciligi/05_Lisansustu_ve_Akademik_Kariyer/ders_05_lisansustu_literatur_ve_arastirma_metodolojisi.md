@@ -27,6 +27,20 @@ Bu modül, **Büyükbaş Hayvan Yetiştiriciliği** alanında yüksek lisans, do
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sığır** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Global and countrywide prevalence of subclinical and clinical mastitis in dairy cattle and buffaloes by systematic review and meta-analysis](https://doi.org/10.1016/j.rvsc.2021.04.021) — Paramanandham Krishnamoorthy, Akshata Lokanath Goudar, Kuralayanapalya Puttahonnappa Suresh ve 1 diğer. *Research in Veterinary Science*, 2021 · 231 atıf
+2. [Experimental Infection of Cattle with SARS-CoV-2](https://doi.org/10.3201/eid2612.203799) — Lorenz Ulrich, Kerstin Wernike, Donata Hoffmann ve 2 diğer. *Emerging infectious diseases*, 2020 · 181 atıf
+3. [The Most Important Metabolic Diseases in Dairy Cattle during the Transition Period](https://doi.org/10.3390/ani14050816) — Vincenzo Tufarelli, Nikola Puvača, Dragan Glamočić ve 2 diğer. *Animals*, 2024 · 157 atıf
+4. [Economic losses due to Johne's disease (paratuberculosis) in dairy cattle](https://doi.org/10.3168/jds.2020-19381) — Philip Rasmussen, Herman Wildrik Barkema, Steve Mason ve 2 diğer. *Journal of Dairy Science*, 2021 · 145 atıf
+5. [Cattle ticks and tick-borne diseases: a review of Uganda's situation](https://doi.org/10.1016/j.ttbdis.2021.101756) — Paul D. Kasaija, Agustín Estrada‐Peña, Marinela Contreras ve 2 diğer. *Ticks and Tick-borne Diseases*, 2021 · 140 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hareket yakalama** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Deep Learning-based Human Pose Estimation: A Survey](https://doi.org/10.1145/3603618) — Ce Zheng, Wenhan Wu, Chen Chen ve 5 diğer. *ACM Computing Surveys*, 2023 · 1.203 atıf
+- [Human motion trajectory prediction: a survey](https://doi.org/10.1177/0278364920917446) — Andrey Rudenko, Luigi Palmieri, Michael G. Herman ve 3 diğer. *The International Journal of Robotics Research*, 2020 · 1.195 atıf
+- [AMP: adversarial motion priors for stylized physics-based character control](https://doi.org/10.1145/3450626.3459670) — Xue Bin Peng, Ze Ma, Pieter Abbeel ve 2 diğer. *ACM Transactions on Graphics*, 2021 · 1.012 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

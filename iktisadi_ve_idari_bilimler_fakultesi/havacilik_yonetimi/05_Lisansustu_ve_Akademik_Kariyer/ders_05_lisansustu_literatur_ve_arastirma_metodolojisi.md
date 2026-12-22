@@ -27,6 +27,20 @@ Bu modül, **Havacılık Yönetimi** alanında yüksek lisans, doktora veya bağ
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hava trafik kontrol** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Designing airspace for urban air mobility: A review of concepts and approaches](https://doi.org/10.1016/j.paerosci.2021.100726) — Aleksandar Bauranov, Jasenka Rakas. *Progress in Aerospace Sciences*, 2021 · 581 atıf
+2. [Machine Learning Aided Air Traffic Flow Analysis Based on Aviation Big Data](https://doi.org/10.1109/tvt.2020.2981959) — Guan Gui, Ziqi Zhou, Juan Wang ve 2 diğer. *IEEE Transactions on Vehicular Technology*, 2020 · 158 atıf
+3. [Automated flight planning of high-density urban air mobility](https://doi.org/10.1016/j.trc.2021.103324) — Hualong Tang, Yu Zhang, Vahid Mohmoodian ve 1 diğer. *Transportation Research Part C: Emerging Technologies*, 2021 · 140 atıf
+4. [The aircraft runway scheduling problem: A survey](https://doi.org/10.1016/j.cor.2021.105336) — Sana Ikli, Catherine Mancel, Marcel Mongeau ve 2 diğer. *Computers & Operations Research*, 2021 · 130 atıf
+5. [Recognising situation awareness associated with different workloads using EEG and eye-tracking features in air traffic control tasks](https://doi.org/10.1016/j.knosys.2022.110179) — Qinbiao Li, Kam K.H. Ng, S. C. M. Yu ve 2 diğer. *Knowledge-Based Systems*, 2022 · 127 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

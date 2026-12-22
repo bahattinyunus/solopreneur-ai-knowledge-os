@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Veteriner tıp** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research](https://doi.org/10.1371/journal.pbio.3000410) — Nathalie Percie du Sert, Viki Hurst, Amrita Ahluwalia ve 25 diğer. *PLoS Biology*, 2020 · 7.335 atıf
+- [Reporting animal research: Explanation and elaboration for the ARRIVE guidelines 2.0](https://doi.org/10.1371/journal.pbio.3000411) — Nathalie Percie du Sert, Amrita Ahluwalia, Sabina Alam ve 25 diğer. *PLoS Biology*, 2020 · 2.966 atıf
+- [The MTT Assay: Utility, Limitations, Pitfalls, and Interpretation in Bulk and Single-Cell Analysis](https://doi.org/10.3390/ijms222312827) — Mahshid Ghasemi, Tyron Turnbull, Sonia Theresa Sebastian ve 1 diğer. *International Journal of Molecular Sciences*, 2021 · 1.945 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

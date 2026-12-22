@@ -27,6 +27,20 @@ Bu modül, **Optik Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Optik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Variational quantum algorithms](https://doi.org/10.1038/s42254-021-00348-9) — Marco Cerezo, Andrew Arrasmith, Ryan Babbush ve 8 diğer. *Nature Reviews Physics*, 2021 · 6.597 atıf
+2. [A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn](https://doi.org/10.1063/5.0216272) — Tian Lu. *The Journal of Chemical Physics*, 2024 · 6.346 atıf
+3. [Software update: The ORCA program system—Version 5.0](https://doi.org/10.1002/wcms.1606) — Frank Neese. *Wiley Interdisciplinary Reviews Computational Molecular Science*, 2022 · 6.156 atıf
+4. [The ORCA quantum chemistry program package](https://doi.org/10.1063/5.0004608) — Frank Neese, Frank Wennmohs, Ute Becker ve 1 diğer. *The Journal of Chemical Physics*, 2020 · 6.017 atıf
+5. [CP2K: An electronic structure and molecular dynamics software package - Quickstep: Efficient and accurate electronic structure calculations](https://doi.org/10.1063/5.0007045) — Thomas D. Kühne, Marcella Iannuzzi, Mauro Del Ben ve 36 diğer. *The Journal of Chemical Physics*, 2020 · 5.292 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

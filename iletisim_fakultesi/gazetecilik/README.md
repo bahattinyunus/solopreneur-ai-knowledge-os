@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Gazetecilik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities](https://doi.org/10.1145/3395046) — Xinyi Zhou, Reza Zafarani. *ACM Computing Surveys*, 2020 · 2.669 atıf
+- [Collaborating With ChatGPT: Considering the Implications of Generative Artificial Intelligence for Journalism and Media Education](https://doi.org/10.1177/10776958221149577) — John Vernon Pavlik. *Journalism & Mass Communication Educator*, 2023 · 1.571 atıf
+- [Impact of Covid-19 on the media system. Communicative and democratic consequences of news consumption during the outbreak](https://doi.org/10.3145/epi.2020.mar.23) — Andreu Casero-Ripollés. *El Profesional de la Informacion*, 2020 · 849 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

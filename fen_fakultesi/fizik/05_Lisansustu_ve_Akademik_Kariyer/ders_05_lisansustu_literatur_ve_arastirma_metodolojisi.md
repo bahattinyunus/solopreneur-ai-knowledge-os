@@ -28,6 +28,20 @@ Lisansüstü düzeyde bir fizikçinin kendi araştırma alanının tarihsel kır
 - **Deneysel Fizikte Kör Analiz (Blind Analysis) ve $5\sigma$ Kriteri:** Seçim yanlılığını (*confirmation bias*) önlemek için kesim parametreleri sinyal bölgesine bakılmadan sabitlenir; parçacık fiziğinde yeni bir keşif ilanı için istatistiksel anlamlılık eşiği $5\sigma$ ($p \approx 3 \times 10^{-7}$) olarak kabul edilir.
 - **Literatür Altyapısı:** Günlük ön-baskılar için `arXiv.org` (`hep-th`, `hep-ph`, `cond-mat`, `quant-ph`, `gr-qc`), yüksek enerji fiziği atıf takibi için **INSPIRE-HEP** ve astrofizik için **NASA ADS** kullanılır.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fizik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Predicting many properties of a quantum system from very few measurements](https://doi.org/10.1038/s41567-020-0932-7) — Hsin-Yuan Huang, Richard Kueng, John P. Preskill. *Nature Physics*, 2020 · 2.546 atıf
+2. [Emerging Research Landscape of Altermagnetism](https://doi.org/10.1103/physrevx.12.040501) — Libor Šmejkal, Jairo Sinova, Tomas Jungwirth. *Physical Review X*, 2022 · 2.139 atıf
+3. [Beyond Conventional Ferromagnetism and Antiferromagnetism: A Phase with Nonrelativistic Spin and Crystal Rotation Symmetry](https://doi.org/10.1103/physrevx.12.031042) — Libor Šmejkal, Jairo Sinova, Tomas Jungwirth. *Physical Review X*, 2022 · 2.091 atıf
+4. [Quantum anomalous Hall effect in intrinsic magnetic topological insulator MnBi 2 Te 4](https://doi.org/10.1126/science.aax8156) — Yujun Deng, Yijun Yu, Mengzhu Shi ve 5 diğer. *Science*, 2020 · 1.900 atıf
+5. [The ITensor Software Library for Tensor Network Calculations](https://doi.org/10.21468/scipostphyscodeb.4) — Matthew T. Fishman, Steven R. White, Edwin Miles Stoudenmire. *SciPost Physics Codebases*, 2022 · 1.838 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Zirve Fizik Dergileri (Top-Tier Journals)

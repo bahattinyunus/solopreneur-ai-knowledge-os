@@ -27,6 +27,20 @@ Bu modül, **Yer Bilimleri** alanında yüksek lisans, doktora veya bağımsız 
 - **Arazi Örneklemesi ve İzleme:** Tranşekt, quadrat, sondaj veya astronomik/okyanografik gözlem.
 - **Sayısal Modelleme:** Fiziksel/ekolojik süreçlerin Python/R üzerinde simülasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Yer bilimleri** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Earth beyond six of nine planetary boundaries](https://doi.org/10.1126/sciadv.adh2458) — Katherine Richardson, Will Steffen, Wolfgang Lucht ve 26 diğer. *Science Advances*, 2023 · 5.613 atıf
+2. [The Community Earth System Model Version 2 (CESM2)](https://doi.org/10.1029/2019ms001916) — Gökhan Danabasoglu, Jean‐François Lamarque, Julio T. Bacmeister ve 40 diğer. *Journal of Advances in Modeling Earth Systems*, 2020 · 3.715 atıf
+3. [The Role of Critical Minerals in Clean Energy Transitions](https://doi.org/10.1787/f262b91c-en) — International Energy Agency. *OECD eBooks*, 2021 · 2.649 atıf
+4. [Dynamic interactions at the mineral–organic matter interface](https://doi.org/10.1038/s43017-021-00162-y) — Markus Kleber, Ian C. Bourg, Elizabeth K. Coward ve 3 diğer. *Nature Reviews Earth & Environment*, 2021 · 1.553 atıf
+5. [Global predictions of primary soil salinization under changing climate in the 21st century](https://doi.org/10.1038/s41467-021-26907-3) — Amirhossein Hassani, Adisa Azapagic, Nima Shokri. *Nature Communications*, 2021 · 1.275 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

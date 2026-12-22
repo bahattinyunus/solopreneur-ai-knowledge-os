@@ -27,6 +27,20 @@ Bu modül, **Elektronik ve Haberleşme Mühendisliği** alanında yüksek lisans
 - **Donanım Çevrimiçi (HIL) Doğrulama:** Güç ve kontrol algoritmalarının gerçek zamanlı simülatörle stres testi.
 - **Spektral ve Gürültü Karakterizasyonu:** Faz gürültüsü, THD, BER ve EMI ön uyumluluk ölçümleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Telekomünikasyon mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Underwater Optical Wireless Communications in Swarm Robotics: A Tutorial](https://doi.org/10.1109/comst.2021.3111984) — Peter Adam Hoeher, Jan Sticklus, Andrej Harlakin. *IEEE Communications Surveys & Tutorials*, 2021 · 112 atıf
+2. [Enhancement of Online Education in Engineering College Based on Mobile Wireless Communication Networks and IOT](https://doi.org/10.3991/ijet.v18i01.35987) — Jaafar Qassim Kadhim, Ibtisam A. Aljazaery, Haider TH. Salim ALRikabi. *International Journal of Emerging Technologies in Learning (iJET)*, 2023 · 100 atıf
+3. [Advancing Green Communications: The Role of Radio Frequency Engineering in Sustainable Infrastructure Design](https://doi.org/10.51583/ijltemas.2024.130511) — Damilare Samson Olaleye, Abiodun Charles Oloye., Akinkunle Olanrewaju Akinloye ve 1 diğer. *International Journal of Latest Technology in Engineering Management & Applied Science*, 2024 · 60 atıf
+4. [Time-Varying Components for Enhancing Wireless Transfer of Power and Information](https://doi.org/10.1103/physrevapplied.16.014017) — Prasad Kumara Sampath Jayathurathnage, Fu Liu, Mohammad Sajjad Mirmoosa ve 3 diğer. *Physical Review Applied*, 2021 · 46 atıf
+5. [Fluid Reconfigurable Intelligent Surface With Element-Level Pattern Reconfigurability: Beamforming and Pattern Co-Design](https://doi.org/10.1109/twc.2026.3654098) — Han Xiao, Xiaoyan Hu, Kai‐Kit Wong ve 3 diğer. *IEEE Transactions on Wireless Communications*, 2026 · 24 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

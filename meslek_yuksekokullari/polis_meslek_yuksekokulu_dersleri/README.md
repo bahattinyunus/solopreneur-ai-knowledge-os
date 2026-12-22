@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Polis** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The role of officer race and gender in police-civilian interactions in Chicago](https://doi.org/10.1126/science.abd8694) — Bocar Ba, Dean Knox, Jonathan Mummolo ve 1 diğer. *Science*, 2021 · 375 atıf
+- [The Effects of Police Violence on Inner-City Students](https://doi.org/10.1093/qje/qjaa027) — Desmond Ang. *The Quarterly Journal of Economics*, 2020 · 297 atıf
+- [Assessing the impact of de‐escalation training on police behavior: Reducing police use of force in the Louisville, KY Metro Police Department](https://doi.org/10.1111/1745-9133.12574) — Robin Shepard Engel, Nicholas Corsaro, Gabrielle T. Isaza ve 1 diğer. *Criminology & Public Policy*, 2022 · 154 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

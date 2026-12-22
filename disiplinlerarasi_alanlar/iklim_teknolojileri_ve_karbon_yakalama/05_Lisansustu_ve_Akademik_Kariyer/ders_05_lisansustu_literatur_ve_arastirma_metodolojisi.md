@@ -27,6 +27,20 @@ Bu modül, **İklim Teknolojileri ve Karbon Yakalama** alanında yüksek lisans,
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İklim değişikliğini hafifletme** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Climate Change 2022 - Mitigation of Climate Change: Working Group III Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change](https://doi.org/10.1017/9781009157926) — F. Creutzig, J. Roy, Patrick Devine‐Wright ve 10 diğer. *Cambridge University Press eBooks*, 2023 · 3.537 atıf
+2. [Global Warming of 1.5°C: IPCC Special Report on Impacts of Global Warming of 1.5°C above Pre-industrial Levels in Context of Strengthening Response to Climate Change, Sustainable Development, and Efforts to Eradicate Poverty](https://doi.org/10.1017/9781009157940) — IPCC. *Cambridge University Press eBooks*, 2022 · 2.901 atıf
+3. [Challenges and opportunities for carbon neutrality in China](https://doi.org/10.1038/s43017-021-00244-x) — Zhu Liu, Zhu Deng, Gang He ve 5 diğer. *Nature Reviews Earth & Environment*, 2021 · 1.915 atıf
+4. [Land use and climate change impacts on global soil erosion by water (2015-2070)](https://doi.org/10.1073/pnas.2001403117) — Pasquale Borrelli, David A. Robinson, Panos Panagos ve 6 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 1.819 atıf
+5. [Technologies and perspectives for achieving carbon neutrality](https://doi.org/10.1016/j.xinn.2021.100180) — Fang Wang, Jean Damascene Harindintwali, Zhizhang Yuan ve 55 diğer. *The Innovation*, 2021 · 1.699 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

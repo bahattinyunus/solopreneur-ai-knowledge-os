@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Aşçılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Thermal processing implications on the digestibility of meat, fish and seafood proteins](https://doi.org/10.1111/1541-4337.12802) — Zuhaib Fayaz Bhat, James David Morton, Alaa El‐Din A. Bekhit ve 2 diğer. *Comprehensive Reviews in Food Science and Food Safety*, 2021 · 227 atıf
+- [Carob bean (Ceratonia siliqua L.): A new perspective for functional food](https://doi.org/10.1016/j.tifs.2021.05.037) — María Emilia Brassesco, Teresa R.S. Brandão, Cristina L.M. Silva ve 1 diğer. *Trends in Food Science & Technology*, 2021 · 201 atıf
+- [Influence of cooking techniques on food quality, digestibility, and health risks regarding lipid oxidation](https://doi.org/10.1016/j.foodres.2023.112685) — Wangxin Liu, Xianliang Luo, Ying Huang ve 4 diğer. *Food Research International*, 2023 · 137 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

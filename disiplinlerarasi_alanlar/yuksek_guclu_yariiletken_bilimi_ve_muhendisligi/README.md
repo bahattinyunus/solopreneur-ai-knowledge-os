@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Power semiconductor device** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [GaN-based power devices: Physics, reliability, and perspectives](https://doi.org/10.1063/5.0061354) — Matteo Meneghini, Carlo De Santi, Idriss Abid ve 11 diğer. *Journal of Applied Physics*, 2021 · 889 atıf
+- [Ultra-wide bandgap semiconductor Ga2O3 power diodes](https://doi.org/10.1038/s41467-022-31664-y) — Jincheng Zhang, Pengfei Dong, Kui Dang ve 10 diğer. *Nature Communications*, 2022 · 754 atıf
+- [β-Gallium oxide power electronics](https://doi.org/10.1063/5.0060327) — Andrew J. Green, James S. Speck, Grace Huili Xing ve 31 diğer. *APL Materials*, 2022 · 621 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

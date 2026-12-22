@@ -24,6 +24,20 @@ Kademe 05; bitki ıslahı, genetik ve biyoteknoloji alanlarında yüksek lisans/
 | **Meuwissen, Hayes & Goddard** | Genomik Seleksiyon (2001) | Genom çapında markörlerle ıslah değeri tahmini |
 | **Jennifer Doudna & Emmanuelle Charpentier** | CRISPR-Cas9 (2012) | Programlanabilir genom düzenleme; 2020 Nobel Kimya Ödülü |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bitki ıslahı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Multiple wheat genomes reveal global variation in modern breeding](https://doi.org/10.1038/s41586-020-2961-x) — Sean Walkowiak, Liangliang Gao, Cécile Monat ve 95 diğer. *Nature*, 2020 · 1.030 atıf
+2. [Conventional and Molecular Techniques from Simple Breeding to Speed Breeding in Crop Plants: Recent Advances and Future Outlook](https://doi.org/10.3390/ijms21072590) — Sunny Ahmar, Rafaqat Ali Gill, Ki‐Hong Jung ve 4 diğer. *International Journal of Molecular Sciences*, 2020 · 714 atıf
+3. [Recent advancements in molecular marker-assisted selection and applications in plant breeding programmes](https://doi.org/10.1186/s43141-021-00231-1) — Nazarul Hasan, Sana Choudhary, Neha Naaz ve 2 diğer. *Journal of Genetic Engineering and Biotechnology*, 2021 · 677 atıf
+4. [Genetic diversity is indispensable for plant breeding to improve crops](https://doi.org/10.1002/csc2.20377) — Shilpa Swarup, Edward J. Cargill, Kate Crosby ve 3 diğer. *Crop Science*, 2021 · 583 atıf
+5. [Genomic basis of geographical adaptation to soil nitrogen in rice](https://doi.org/10.1038/s41586-020-03091-w) — Yongqiang Liu, Hongru Wang, Zhimin Jiang ve 15 diğer. *Nature*, 2021 · 472 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Araştırma Metodolojileri

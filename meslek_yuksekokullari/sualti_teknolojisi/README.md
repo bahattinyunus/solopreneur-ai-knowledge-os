@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Aletli dalış** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Flow, satisfaction and storytelling: a causal relationship? Evidence from scuba diving in Turkey](https://doi.org/10.1080/13683500.2020.1803221) — Carl Cater, Tahir Albayrak, Meltem Caber ve 1 diğer. *Current Issues in Tourism*, 2020 · 114 atıf
+- [Digital Technologies for the Sustainable Development of the Accessible Underwater Cultural Heritage Sites](https://doi.org/10.3390/jmse8110955) — Fabio Bruno, Michela Ricca, Antonio Lagudi ve 5 diğer. *Journal of Marine Science and Engineering*, 2020 · 73 atıf
+- [The potential benefits of water sports for health and well-being in marine protected areas: a case study in the Mediterranean](https://doi.org/10.1080/11745398.2021.2015412) — Josep Lloret, Sílvia Gómez, Míriam Rocher Dolz ve 3 diğer. *Annals of Leisure Research*, 2021 · 66 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

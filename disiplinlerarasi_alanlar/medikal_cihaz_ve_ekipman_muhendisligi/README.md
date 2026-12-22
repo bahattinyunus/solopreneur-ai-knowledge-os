@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tıbbi cihaz** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [How medical AI devices are evaluated: limitations and recommendations from an analysis of FDA approvals](https://doi.org/10.1038/s41591-021-01312-x) — Eric Wu, Kevin Wu, Roxana Daneshjou ve 3 diğer. *Nature Medicine*, 2021 · 649 atıf
+- [A review of current advancements for wound healing: Biomaterial applications and medical devices](https://doi.org/10.1002/jbm.b.35086) — Xiaoxuan Deng, Maree L. Gould, Mohammed A. Ali. *Journal of Biomedical Materials Research Part B: Applied Biomaterials*, 2022 · 466 atıf
+- [Association between digital smart device use and myopia: a systematic review and meta-analysis](https://doi.org/10.1016/s2589-7500(21)00135-7) — Joshua Foreman, Arief Tjitra Salim, Anitha D. Praveen ve 7 diğer. *The Lancet Digital Health*, 2021 · 439 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

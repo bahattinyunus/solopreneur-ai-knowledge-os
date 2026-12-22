@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Patient safety** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Safety and recommendations for TMS use in healthy subjects and patient populations, with updates on training, ethical and regulatory issues: Expert Guidelines](https://doi.org/10.1016/j.clinph.2020.10.003) — Símone Rossi, Andrea Antal, Sven Bestmann ve 34 diğer. *Clinical Neurophysiology*, 2020 · 1.918 atıf
+- [Implications of Language Barriers for Healthcare: A Systematic Review](https://doi.org/10.5001/omj.2020.40) — Hilal Al Shamsi, Abdullah Ghthaith Almutairi, Sulaiman Salim Al Mashrafi ve 1 diğer. *Oman Medical Journal*, 2020 · 1.291 atıf
+- [Nurse Burnout and Patient Safety, Satisfaction, and Quality of Care: A Systematic Review and Meta-Analysis](https://doi.org/10.1001/jamanetworkopen.2024.43059) — Lambert Zixin Li, Peilin Yang, Sara Jean Singer ve 3 diğer. *JAMA Network Open*, 2024 · 1.088 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

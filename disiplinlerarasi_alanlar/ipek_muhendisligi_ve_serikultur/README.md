@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İpek böcekçiliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Mulberry (Morus spp.): An ideal plant for sustainable development](https://doi.org/10.1016/j.tfp.2020.100011) — Gulab Khan Rohela, Pawan Shukla, Muttanna ve 2 diğer. *Trees, Forests and People*, 2020 · 225 atıf
+- [AI-Driven Framework for Recognition of Guava Plant Diseases through Machine Learning from DSLR Camera Sensor Based High Resolution Imagery](https://doi.org/10.3390/s21113830) — Ahmad S. Almadhor, Hafiz Tayyab Rauf, M. Ikram Ullah Lali ve 3 diğer. *Sensors*, 2021 · 197 atıf
+- [Silk Sericin Protein Materials: Characteristics and Applications in Food-Sector Industries](https://doi.org/10.3390/ijms24054951) — Su-Jin Seo, Gitishree Das, Han-Seung Shin ve 1 diğer. *International Journal of Molecular Sciences*, 2023 · 155 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

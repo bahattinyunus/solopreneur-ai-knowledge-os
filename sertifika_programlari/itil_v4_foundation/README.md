@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bilgi Teknolojisi Altyapı Kütüphanesi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Comparative Analysis and Design of Cybersecurity Maturity Assessment Methodology Using NIST CSF, COBIT, ISO/IEC 27002 and PCI DSS](https://doi.org/10.30630/joiv.4.4.482) — Diah Sulistyowati, Fitri Handayani, Yohan Suryanto. *JOIV: International Journal on Informatics Visualization*, 2020 · 161 atıf
+- [Evaluation of Governance and Management of Information Technology Services Using Cobit 2019 and ITIL 4](https://doi.org/10.29207/resti.v4i4.2265) — Erika Nachrowi, Yani Nurhadryani, Heru Sukoco. *Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)*, 2020 · 155 atıf
+- [Digital Transformation of Public Sector Governance With IT Service Management–A Pilot Study](https://doi.org/10.1109/access.2023.3237550) — Muhammad Imran Sarwar, Qaiser Abbas, Tahir Alyas ve 3 diğer. *IEEE Access*, 2023 · 145 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

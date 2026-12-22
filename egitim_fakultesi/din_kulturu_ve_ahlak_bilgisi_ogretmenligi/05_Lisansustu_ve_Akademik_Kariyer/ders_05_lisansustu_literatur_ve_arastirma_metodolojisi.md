@@ -27,6 +27,20 @@ Bu modül, **Din Kültürü ve Ahlak Bilgisi Öğretmenliği** alanında yüksek
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Religious education** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Pendidikan Karakter melalui Pendidikan Agama Islam di Era Revolusi Digital](https://doi.org/10.33367/ji.v12i2.2287) — Ummi Kulsum, Abdul Muhid. *Jurnal Intelektual: Jurnal Pendidikan dan Studi Keislaman*, 2022 · 507 atıf
+2. [Development and evaluation of religious moderation education curriculum at higher education in Indonesia](https://doi.org/10.1080/2331186x.2024.2302308) — Mukhibat Mukhibat, Mukhlison Effendi, Wawan Herry Setyawan ve 1 diğer. *Cogent Education*, 2024 · 484 atıf
+3. [Keeping the middle path: mainstreaming religious moderation through Islamic higher education institutions in Indonesia](https://doi.org/10.18326/ijims.v11i2.213-241) — Muhammad Nasir, Muhammad Rijal. *Indonesian Journal of Islam and Muslim Societies*, 2021 · 445 atıf
+4. [BUILDING MORALITY AND ETHICS THROUGH ISLAMIC RELIGIOUS EDUCATION IN SCHOOLS](https://doi.org/10.37567/ijgie.v5i1.2685) — Bucky Wibawa Karya Guna, Sri Endah Yuwantiningrum, Firmansyah Firmansyah ve 2 diğer. *IJGIE (International Journal of Graduate of Islamic Education)*, 2024 · 371 atıf
+5. [Improving The Personality Character of Students Through Learning Islamic Religious Education](https://doi.org/10.59373/attadzkir.v2i1.15) — Nurul Komariah, Ishmatun Nihayah. *At-tadzkir: Islamic Education Journal*, 2023 · 352 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

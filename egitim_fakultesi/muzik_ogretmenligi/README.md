@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Music education** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Review of the Literature on the Relationship of Music Education to the Development of Socio-Emotional Learning](https://doi.org/10.1177/21582440211068501) — Judit Váradi. *SAGE Open*, 2022 · 325 atıf
+- [What music makes us feel: At least 13 dimensions organize subjective experiences associated with music across different cultures](https://doi.org/10.1073/pnas.1910704117) — Alan S. Cowen, Xia Fang, Disa Anna Sauter ve 1 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 314 atıf
+- [Developments and Applications of Artificial Intelligence in Music Education](https://doi.org/10.3390/technologies11020042) — Xiaofei Yu, Ning Ma, Lei Zheng ve 2 diğer. *Technologies*, 2023 · 261 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

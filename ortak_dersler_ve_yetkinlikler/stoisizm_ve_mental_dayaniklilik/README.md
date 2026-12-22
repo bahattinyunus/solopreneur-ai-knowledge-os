@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Stoacılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Konsep Stoisisme Untuk Mengatasi Emosi Negatif Menurut Henry Manampiring](https://doi.org/10.51214/bocp.v3i2.116) — Hartika Utami Fitri, Achmad Syarifuddin, Ayu Mayasari. *Bulletin of Counseling and Psychotherapy*, 2021 · 49 atıf
+- [Interactive Effects of Stoicism and Religious Coping on Psychological Distress, Fatigue and Intercultural Communication: Muslim Health Workers in Bali](https://doi.org/10.29333/ejecs/920) — A. Akrim, Rudianto Rudianto, Abrar Adhani. *Journal of Ethnic and Cultural Studies*, 2021 · 49 atıf
+- [Misunderstood Stoicism: The negative Association Between Stoic Ideology and well-Being](https://doi.org/10.1007/s10902-022-00563-w) — Johannes Alfons Karl, Paul Verhaeghen, Shelley N. Aikman ve 3 diğer. *Journal of Happiness Studies*, 2022 · 43 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

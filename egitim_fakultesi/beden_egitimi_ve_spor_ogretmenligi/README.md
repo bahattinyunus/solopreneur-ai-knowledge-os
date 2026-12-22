@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Beden eğitimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Self-determination theory applied to physical education: A systematic review and meta-analysis.](https://doi.org/10.1037/edu0000420) — Diego Vasconcellos, Philip David Parker, Toni Adele Hilland ve 8 diğer. *Journal of Educational Psychology*, 2020 · 1.369 atıf
+- [The role of gamified learning strategies in student's motivation in high school and higher education: A systematic review](https://doi.org/10.1016/j.heliyon.2023.e19033) — Elias Ratinho, Cátia Sofia Martins. *Heliyon*, 2023 · 594 atıf
+- [Self-determination theory in physical education: A systematic review of qualitative studies](https://doi.org/10.1016/j.tate.2020.103247) — Rhiannon Lee White, Andrew Bennie, Diego Vasconcellos ve 4 diğer. *Teaching and Teacher Education*, 2020 · 557 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

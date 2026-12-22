@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fransızca** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Smoking and diabetes interplay: A comprehensive review and joint statement](https://doi.org/10.1016/j.diabet.2022.101370) — Vincent Durlach, Bruno L Vergès, Abdallah Al‐Salameh ve 10 diğer. *Diabetes & Metabolism*, 2022 · 176 atıf
+- [Le français non‐binaire: Linguistic forms used by non‐binary speakers of French](https://doi.org/10.1111/flan.12500) — Kris Aric Knisely. *Foreign Language Annals*, 2020 · 113 atıf
+- [Knowledge Co-creation and Sustainable Education in the Labor Market-Driven University–Business Environment](https://doi.org/10.3389/fenvs.2022.781075) — Cristina Bianca Pocol, Liana Maria Stanca, Dan‐Cristian Dabija ve 2 diğer. *Frontiers in Environmental Science*, 2022 · 100 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

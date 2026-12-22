@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bilgisayar destekli tasarım** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Fused deposition modelling: Current status, methodology, applications and future prospects](https://doi.org/10.1016/j.addma.2021.102378) — Alba Cano-Vicent, Murtaza M. Tambuwala, Sk. Sarif Hassan ve 5 diğer. *Additive manufacturing*, 2021 · 807 atıf
+- [Fusion 360 gallery: a dataset and environment for programmatic CAD construction from human design sequences](https://doi.org/10.1145/3450626.3459818) — Karl D. D. Willis, Yewen Pu, Jieliang Luo ve 5 diğer. *ACM Transactions on Graphics*, 2021 · 488 atıf
+- [Future prospects of computer-aided design (CAD) – A review from the perspective of artificial intelligence (AI), extended reality, and 3D printing](https://doi.org/10.1016/j.rineng.2022.100478) — Bonsa Regassa Hunde, Abraham Debebe Woldeyohannes. *Results in Engineering*, 2022 · 371 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

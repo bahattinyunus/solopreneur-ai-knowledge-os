@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Müzik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Hungry Listening: Resonant Theory for Indigenous Sound Studies](https://doi.org/10.5749/j.ctvzpv6bb) — Dylan Robinson. *University of Minnesota Press eBooks*, 2020 · 897 atıf
+- [Cognitive and academic benefits of music training with children: A multilevel meta-analysis](https://doi.org/10.3758/s13421-020-01060-2) — Giovanni Sala, Fernand R. Gobet. *Memory & Cognition*, 2020 · 383 atıf
+- [Playing to the Crowd: Musicians, Audiences, and the Intimate Work of Connection](https://doi.org/10.18574/nyu/9781479896165.001.0001) — Nancy K. Baym. *New York University Press eBooks*, 2020 · 368 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

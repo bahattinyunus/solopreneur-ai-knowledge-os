@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İnsan kaynakları yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Artificial Intelligence and Management: The Automation-Augmentation Paradox](https://doi.org/10.5465/amr.2018.0072) — Sebastian Raisch, Sebastian Maximillian Krakowski. *Academy of Management Review*, 2020 · 6.018 atıf
+- [Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality](https://doi.org/10.1287/orsc.2025.21838) — Fabrizio Dell’Acqua, Edward McFowland, Ethan Mollick ve 6 diğer. *Organization Science*, 2026 · 2.151 atıf
+- [Artificial intelligence, robotics, advanced technologies and human resource management: a systematic review](https://doi.org/10.1080/09585192.2020.1871398) — Demetris Vrontis, Michael Christofi, Vijay Edward Pereira ve 3 diğer. *The International Journal of Human Resource Management*, 2021 · 2.065 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

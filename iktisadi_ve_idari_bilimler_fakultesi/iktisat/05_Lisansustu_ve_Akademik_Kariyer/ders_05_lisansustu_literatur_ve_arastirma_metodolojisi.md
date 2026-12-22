@@ -26,6 +26,20 @@ Bu lisansüstü modül, yüksek lisans ve doktora öğrencilerini modern iktisat
 | **Daron Acemoglu, Simon Johnson & James Robinson (2001)** | *"The Colonial Origins of Comparative Development"* (*AER*) | Araç değişken (IV) stratejisiyle kurumsal kalitenin uzun dönem gelir üzerindeki nedensel etkisini tahmin etti. |
 | **Joshua D. Angrist & Jörn-Steffen Pischke (2009)** | *Mostly Harmless Econometrics* | Modern nedensel çıkarım (IV, DiD, RDD, LATE) metodolojisinin lisansüstü rehberi. |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ekonomi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The socio-economic implications of the coronavirus pandemic (COVID-19): A review](https://doi.org/10.1016/j.ijsu.2020.04.018) — Maria Nicola, Zaid Alsafi, Catrin Sohrabi ve 5 diğer. *International Journal of Surgery*, 2020 · 8.165 atıf
+2. [Econometric Analysis of Panel Data](https://doi.org/10.1007/978-3-030-53953-5) — Badi H. Baltagi. *Springer texts in business and economics*, 2021 · 5.823 atıf
+3. [Measuring Geopolitical Risk](https://doi.org/10.1257/aer.20191823) — Dario Caldara, Matteo Iacoviello. *American Economic Review*, 2022 · 5.393 atıf
+4. [Experimental evidence on the productivity effects of generative artificial intelligence](https://doi.org/10.1126/science.adh2586) — Shakked Noy, Whitney Zhang. *Science*, 2023 · 5.027 atıf
+5. [The Global Findex Database 2021: Financial Inclusion, Digital Payments, and Resilience in the Age of COVID-19](https://doi.org/10.1596/978-1-4648-1897-4) — Asli Demirgüç‐Kunt, Leora F. Klapper, Dorothe Singer ve 1 diğer. *World Bank, Washington, DC eBooks*, 2022 · 4.021 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Modern Nedensel Çıkarım (Causal Inference) Metodolojisi

@@ -27,6 +27,20 @@ Bu modül, **Deniz Ulaştırma İşletme Mühendisliği** alanında yüksek lisa
 - **Simülasyon–Optimizasyon Hibritleri:** Belirsizlik altında dayanıklı (robust) politika arama.
 - **Süreç Madenciliği ve Saha Gözlemi:** ERP/MES olay günlüklerinden darboğaz ve sapma keşfi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Nautical chart** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Electronic Navigational Charts for Visualization, Simulation, and Autonomous Ship Control](https://doi.org/10.1109/access.2021.3139767) — Simon Blindheim, Tor Arne Johansen. *IEEE Access*, 2021 · 67 atıf
+2. [Electronic Navigational Charts: International Standards and Map Projections](https://doi.org/10.3390/jmse8040248) — Athanasios Pallikaris, Athanasios K. Mavraeidopoulos. *Journal of Marine Science and Engineering*, 2020 · 32 atıf
+3. [Depth Contours and Coastline Generalization for Harbour and Approach Nautical Charts](https://doi.org/10.3390/ijgi10040197) — Andriani Skopeliti, Lysandros Tsoulos, Shachak Peʼeri. *ISPRS International Journal of Geo-Information*, 2021 · 25 atıf
+4. [Generalization of Soundings across Scales: From DTM to Harbour and Approach Nautical Charts](https://doi.org/10.3390/ijgi9110693) — Andriani Skopeliti, Λήδα Στάμου, Lysandros Tsoulos ve 1 diğer. *ISPRS International Journal of Geo-Information*, 2020 · 23 atıf
+5. [Release note for the BSCD2000 height transformation grid](https://doi.org/10.58440/ihr-29-2-n11) — Gunter Liebsch, Joachim Schwabe, Sander Varbla ve 20 diğer. *The International Hydrographic Review*, 2023 · 21 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

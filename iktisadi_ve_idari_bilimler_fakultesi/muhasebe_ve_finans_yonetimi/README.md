@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Muhasebe** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Disclosure processing costs, investors’ information choice, and equity market outcomes: A review](https://doi.org/10.1016/j.jacceco.2020.101344) — Elizabeth Blankespoor, Ed deHaan, Iván Marinovic. *Journal of Accounting and Economics*, 2020 · 1.264 atıf
+- [Is artificial intelligence improving the audit process?](https://doi.org/10.1007/s11142-022-09697-x) — Anastassia Fedyk, James Hodson, Natalya V. Khimich ve 1 diğer. *Review of Accounting Studies*, 2022 · 983 atıf
+- [Entropy-balanced accruals](https://doi.org/10.1007/s11142-019-09525-9) — Jeff L. McMullin, Bryce Schonberger. *Review of Accounting Studies*, 2020 · 805 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

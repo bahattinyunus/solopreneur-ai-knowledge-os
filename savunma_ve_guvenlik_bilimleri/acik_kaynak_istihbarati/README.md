@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Uydu görüntüleri** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Satellite imaging reveals increased proportion of population exposed to floods](https://doi.org/10.1038/s41586-021-03695-w) — Beth Tellman, Jonathan A. Sullivan, C Kuhn ve 5 diğer. *Nature*, 2021 · 1.960 atıf
+- [A review of deep learning methods for semantic segmentation of remote sensing imagery](https://doi.org/10.1016/j.eswa.2020.114417) — Xiaohui Yuan, Jianfang Shi, Lichuan Gu. *Expert Systems with Applications*, 2020 · 938 atıf
+- [Multiattention Network for Semantic Segmentation of Fine-Resolution Remote Sensing Images](https://doi.org/10.1109/tgrs.2021.3093977) — Rui Li, Shunyi Zheng, Ce Zhang ve 4 diğer. *IEEE Transactions on Geoscience and Remote Sensing*, 2021 · 677 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

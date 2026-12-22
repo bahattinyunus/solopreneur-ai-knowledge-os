@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İletişim tasarımı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Circular Economy Competencies for Design](https://doi.org/10.3390/su12041561) — Deborah Sumter, Jotte de Koning, Conny A. Bakker ve 1 diğer. *Sustainability*, 2020 · 211 atıf
+- [Impact of website visual design on user experience and website evaluation: the sequential mediating roles of usability and pleasure](https://doi.org/10.1080/0267257x.2022.2085315) — Éline Jongmans, Florence Jeannot, Lan Liang ve 1 diğer. *Journal of Marketing Management*, 2022 · 168 atıf
+- [The application of computer graphics processing in visual communication design](https://doi.org/10.3233/jifs-189003) — Mingming Fan, Yunsong Li. *Journal of Intelligent & Fuzzy Systems*, 2020 · 145 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

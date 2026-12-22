@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bilgisayar mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum scales](https://doi.org/10.1016/j.cpc.2021.108171) — Aidan Patrick Thompson, Hasan Metin Aktulga, Richard A. Berger ve 12 diğer. *Computer Physics Communications*, 2021 · 15.298 atıf
+- [Scalable molecular dynamics on CPU and GPU architectures with NAMD](https://doi.org/10.1063/5.0014475) — James C. Phillips, David J. Hardy, Julio D. C. Maia ve 20 diğer. *The Journal of Chemical Physics*, 2020 · 3.482 atıf
+- [Q uantum ESPRESSO toward the exascale](https://doi.org/10.1063/5.0005082) — Paolo Giannozzi, Oscar Baseggio, Pietro Bonfà ve 12 diğer. *The Journal of Chemical Physics*, 2020 · 2.536 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

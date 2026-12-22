@@ -27,6 +27,20 @@ Bu modül, **Deniz Harp ve Su Altı Stratejileri** alanında yüksek lisans, dok
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Deniz harbi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Naval Blockade and the Russia–Ukraine Conflict](https://doi.org/10.1007/s40802-022-00228-8) — Martin Fink. *Netherlands International Law Review*, 2022 · 29 atıf
+2. [Between the devil and the deep blue sea: A review of 25 modern naval mass casualty incidents with implications for future Distributed Maritime Operations](https://doi.org/10.1097/ta.0000000000003199) — Matthew D. Tadlock, Jennifer Margaret Gurney, Michael S. Tripp ve 7 diğer. *The Journal of Trauma: Injury, Infection, and Critical Care*, 2021 · 28 atıf
+3. [Disruptive Technology and the Law of Naval Warfare](https://doi.org/10.1093/oso/9780197630181.001.0001) — James Kraska, Raul “Pete” Pedrozo. 2022 · 25 atıf
+4. [Understanding Naval Warfare](https://doi.org/10.4324/9781003272151) — Ian Speller. *Routledge eBooks*, 2023 · 19 atıf
+5. [Not so disruptive after all: The 4IR, navies and the search for sea control](https://doi.org/10.1080/01402390.2020.1848819) — Ian Bowers, Sarah Kirchberger. *Journal of Strategic Studies*, 2020 · 11 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

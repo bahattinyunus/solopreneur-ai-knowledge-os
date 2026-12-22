@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ekmek** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Interactions between Phenolic Acids, Proteins, and Carbohydrates—Influence on Dough and Bread Properties](https://doi.org/10.3390/foods10112798) — Simone Schefer, Marie Oest, Sascha Rohn. *Foods*, 2021 · 187 atıf
+- [Sustainable plant-based ingredients as wheat flour substitutes in bread making](https://doi.org/10.1038/s41538-022-00163-1) — Yaqin Wang, Ching Jian. *npj Science of Food*, 2022 · 169 atıf
+- [Effect of wheat grain protein composition on end-use quality](https://doi.org/10.1007/s13197-019-04222-6) — Ambika Sharma, Sheenu Garg, Imran Ataurrahman Sheikh ve 2 diğer. *Journal of Food Science and Technology*, 2020 · 131 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

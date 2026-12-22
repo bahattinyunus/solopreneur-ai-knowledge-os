@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Veri merkezi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Recalibrating global data center energy-use estimates](https://doi.org/10.1126/science.aba3758) — Eric R. Masanet, Arman Shehabi, Nuoa Lei ve 2 diğer. *Science*, 2020 · 2.562 atıf
+- [Database Resources of the National Genomics Data Center, China National Center for Bioinformation in 2022](https://doi.org/10.1093/nar/gkab951) — CNCB-NGDC Members and Partners, Yongbiao Xue, Yīmíng Bào ve 97 diğer. *Nucleic Acids Research*, 2021 · 1.084 atıf
+- [The Johns Hopkins University Center for Systems Science and Engineering COVID-19 Dashboard: data collection process, challenges faced, and lessons learned](https://doi.org/10.1016/s1473-3099(22)00434-0) — Ensheng Dong, Jeremy D. Ratcliff, Tamara D Goyea ve 15 diğer. *The Lancet Infectious Diseases*, 2022 · 802 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

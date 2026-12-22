@@ -27,6 +27,20 @@ Bu modül, **Alman Dili ve Edebiyatı** alanında yüksek lisans, doktora veya b
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Alman edebiyatı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [2 THE CONCEPT OF CRITICISM IN GERMAN ROMANTICISM](https://doi.org/10.1515/9781531501716-004) — Kevin McLaughlin. *Fordham University Press eBooks*, 2023 · 24 atıf
+2. [Xouth, The Ape: A Tale of Manners](https://doi.org/10.11647/obp.0493) — Iakovos Pitsipios, Neo Gereon Christodoulides. *Open book classics*, 2025 · 18 atıf
+3. [«Auf Wiedersehen in Florenz!»: Voci di ebrei tedeschi dall’Italia](https://doi.org/10.36253/979-12-215-0026-4) — Federica Rocchi. *Biblioteca di studi di filologia moderna*, 2022 · 18 atıf
+4. [Making German Jewish Literature Anew: Authorship, Memory, and Place](https://doi.org/10.2307/j.ctv2v9ffzq) — Katja Garloff. *Indiana University Press eBooks*, 2022 · 17 atıf
+5. [Goethe and the Myth of the Bildungsroman](https://doi.org/10.1017/9781108774468) — Frederick Amrine. *Cambridge University Press eBooks*, 2020 · 17 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

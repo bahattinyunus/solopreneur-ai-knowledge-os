@@ -27,6 +27,20 @@ Bu modül, **Mühendislik Ortak Dersleri** alanında yüksek lisans, doktora vey
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Mühendislik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Application of machine learning, deep learning and optimization algorithms in geoengineering and geoscience: Comprehensive review and future challenge](https://doi.org/10.1016/j.gr.2022.03.015) — Wengang Zhang, Xin Gu, Libin Tang ve 3 diğer. *Gondwana Research*, 2022 · 468 atıf
+2. [A Positioning Pad for the P Lane: L1–L5 Geometry and Tokens-Only Tests under G–Sigma–P–L](https://doi.org/10.5281/zenodo.17832163) — Richardson, William J.. *Zenodo (CERN European Organization for Nuclear Research)*, 2025 · 80 atıf
+3. [Scientific foundations of solving engineering tasks and problems](https://doi.org/10.46299/isg.2021.mono.tech.ii) — International Science Group, Denis Vladlenov. *Іnternational Science Group eBooks*, 2021 · 79 atıf
+4. [Theoretical and scientific foundations in research in Engineering](https://doi.org/10.46299/isg.2022.mono.tech.1) — International Science Group, Denis Vladlenov. *Іnternational Science Group eBooks*, 2022 · 76 atıf
+5. [Automatic Monitoring System in Underground Engineering Construction: Review and Prospect](https://doi.org/10.1155/2020/3697253) — Lixin Wang, Shuoshuo Xu, Junling Qiu ve 4 diğer. *Advances in Civil Engineering*, 2020 · 75 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

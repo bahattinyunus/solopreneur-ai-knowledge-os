@@ -27,6 +27,20 @@ Bu modül, **Enerji Yönetimi** alanında yüksek lisans, doktora veya bağıms�
 - **Anket ve Örgütsel Ölçüm:** Güvenilirlik (Cronbach $\alpha$) ve yapı geçerliliği analizleri.
 - **Karar Matrisi & Senaryo Planlama:** Belirsizlik altında alternatif stratejilerin ağırlıklı puanlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Energy management** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A comprehensive review of battery modeling and state estimation approaches for advanced battery management systems](https://doi.org/10.1016/j.rser.2020.110015) — Yujie Wang, Jiaqiang Tian, Zhendong Sun ve 4 diğer. *Renewable and Sustainable Energy Reviews*, 2020 · 1.583 atıf
+2. [A review of strategies for building energy management system: Model predictive control, demand side management, optimization, and fault detect & diagnosis](https://doi.org/10.1016/j.jobe.2020.101692) — Deyslen Mariano-Hernández, Luís Hernández-Callejo, Ángel Zorita-Lamadrid ve 2 diğer. *Journal of Building Engineering*, 2020 · 876 atıf
+3. [Energy management of hybrid electric vehicles: A review of energy optimization of fuel cell hybrid power system based on genetic algorithm](https://doi.org/10.1016/j.enconman.2020.112474) — Xueqin Lü, Yinbo Wu, Jie Lian ve 4 diğer. *Energy Conversion and Management*, 2020 · 720 atıf
+4. [Machine learning for a sustainable energy future](https://doi.org/10.1038/s41578-022-00490-5) — Zhenpeng Yao, Yanwei Lum, Andrew K. Johnston ve 6 diğer. *Nature Reviews Materials*, 2022 · 668 atıf
+5. [A Review of Deep Reinforcement Learning for Smart Building Energy Management](https://doi.org/10.1109/jiot.2021.3078462) — Liang Yu, Shuqi Qin, Meng Zhang ve 3 diğer. *IEEE Internet of Things Journal*, 2021 · 668 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

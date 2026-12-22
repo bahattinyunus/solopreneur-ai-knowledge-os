@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Oryantalizm** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [I am a virtual girl from Tokyo: Virtual influencers, digital-orientalism and the (Im)materiality of race and gender](https://doi.org/10.1177/14695405221117195) — Esperanza Miyake. *Journal of Consumer Culture*, 2022 · 118 atıf
+- [Epidemic Orientalism: Race, Capital, and the Governance of Infectious Disease](https://doi.org/10.1515/9781503634138) — Alexandre I. R. White. *Stanford University Press eBooks*, 2022 · 92 atıf
+- [Data orientalism: on the algorithmic construction of the non-Western other](https://doi.org/10.1007/s11186-020-09404-2) — Dan M. Kotliar. *Theory and Society*, 2020 · 89 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

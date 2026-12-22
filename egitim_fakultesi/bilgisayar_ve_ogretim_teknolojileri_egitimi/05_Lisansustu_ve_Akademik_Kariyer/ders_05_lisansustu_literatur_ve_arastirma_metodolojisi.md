@@ -24,6 +24,20 @@ Kademe 05; öğretim teknolojileri, öğrenme bilimleri (*Learning Sciences*) ve
 | **Albert Corbett & John Anderson** | *Knowledge Tracing* (1995) | Bilişsel öğretmen sistemlerinde ustalık olasılığı kestirimini formalize etti |
 | **Punya Mishra & Matthew Koehler** | *TPACK Framework* (2006) | Öğretmen eğitiminde teknoloji entegrasyonunun üçlü bilgi modelini kurdu |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Eğitim teknolojisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Online Learning: A Panacea in the Time of COVID-19 Crisis](https://doi.org/10.1177/0047239520934018) — Shivangi Dhawan. *Journal of Educational Technology Systems*, 2020 · 8.092 atıf
+2. [Covid-19 pandemic and online learning: the challenges and opportunities](https://doi.org/10.1080/10494820.2020.1813180) — Olasile Babatunde Adedoyın, Emrah Soykan. *Interactive Learning Environments*, 2020 · 3.940 atıf
+3. [From digital literacy to digital competence: the teacher digital competency (TDC) framework](https://doi.org/10.1007/s11423-020-09767-4) — Garry Falloon. *Educational Technology Research and Development*, 2020 · 3.499 atıf
+4. [Pentingnya Media Pembelajaran dalam Proses Belajar Mengajar](https://doi.org/10.31004/joe.v5i2.1074) — Amelia Putri Wulandari, Annisa Anastasia Salsabila, Karina Cahyani ve 2 diğer. *Journal on Education*, 2023 · 2.709 atıf
+5. [Mapping research in student engagement and educational technology in higher education: a systematic evidence map](https://doi.org/10.1186/s41239-019-0176-8) — Melissa Bond, Katja Buntins, Svenja Bedenlier ve 2 diğer. *International Journal of Educational Technology in Higher Education*, 2020 · 2.438 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Bilimsel Araştırma Metodolojileri

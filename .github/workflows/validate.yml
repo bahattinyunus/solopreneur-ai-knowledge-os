@@ -41,6 +41,9 @@ jobs:
       - name: Check that lesson illustrations are woven into the lessons
         run: python scripts/weave_lesson_visuals.py --check
 
+      - name: Check that the research digest is woven into the departments
+        run: python scripts/weave_research_digest.py --check
+
       - name: Verify Indexing & README Build
         run: |
           python scripts/manage_repo.py --build-all

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Aircraft maintenance** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Deep reinforcement learning for predictive aircraft maintenance using probabilistic Remaining-Useful-Life prognostics](https://doi.org/10.1016/j.ress.2022.108908) — Juseong Lee, Mihaela Mitici. *Reliability Engineering & System Safety*, 2022 · 292 atıf
+- [Digital twin applications in aviation industry: A review](https://doi.org/10.1007/s00170-022-09717-9) — Minglan Xiong, Huawei Wang. *The International Journal of Advanced Manufacturing Technology*, 2022 · 229 atıf
+- [Alarm-based predictive maintenance scheduling for aircraft engines with imperfect Remaining Useful Life prognostics](https://doi.org/10.1016/j.ress.2022.108341) — Ingeborg de Pater, Arthur Reijns, Mihaela Mitici. *Reliability Engineering & System Safety*, 2022 · 212 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sosyoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Homo Sacer: Sovereign Power and Bare Life](https://doi.org/10.1515/9780804764025) — Giorgio Agamben. *Stanford University Press eBooks*, 2020 · 6.966 atıf
+- [Using social and behavioural science to support COVID-19 pandemic response](https://doi.org/10.1038/s41562-020-0884-z) — Jay Joseph Van Bavel, Katherine Baicker A D, Paulo Sérgio Boggio ve 39 diğer. *Nature Human Behaviour*, 2020 · 6.168 atıf
+- [A practical guide to reflexivity in qualitative research: AMEE Guide No. 149](https://doi.org/10.1080/0142159x.2022.2057287) — Francisco Manuel Olmos‐Vega, Renée E. Stalmeijer, Lara Varpio ve 1 diğer. *Medical Teacher*, 2022 · 4.170 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Kamu Güvenliği Mühendisliği** alanında yüksek lisans, doktora
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kamu güvenliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Improving public services using artificial intelligence: possibilities, pitfalls, governance](https://doi.org/10.1080/23276665.2020.1816188) — Paul W. Fay Henman. *Asia Pacific Journal of Public Administration*, 2020 · 513 atıf
+2. [Survey on Anti-Drone Systems: Components, Designs, and Challenges](https://doi.org/10.1109/access.2021.3065926) — Seongjoon Park, Hyeong Tae Kim, Sangmin Lee ve 2 diğer. *IEEE Access*, 2021 · 446 atıf
+3. [A Review of Cybersecurity Incidents in the Water Sector](https://doi.org/10.1061/(asce)ee.1943-7870.0001686) — Amin Hassanzadeh, Amin Rasekh, Stefano Galelli ve 4 diğer. *Journal of Environmental Engineering*, 2020 · 243 atıf
+4. [Efficient Violence Detection in Surveillance](https://doi.org/10.3390/s22062216) — Romas Vijeikis, Vidas Raudonis, Gintaras Dervinis. *Sensors*, 2022 · 173 atıf
+5. [AIGC challenges and opportunities related to public safety: A case study of ChatGPT](https://doi.org/10.1016/j.jnlssr.2023.08.001) — Danhuai Guo, H S Chen, Ruoling Wu ve 1 diğer. *Journal of Safety Science and Resilience*, 2023 · 166 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

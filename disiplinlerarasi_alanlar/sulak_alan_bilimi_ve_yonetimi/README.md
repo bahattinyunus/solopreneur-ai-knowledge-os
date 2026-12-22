@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sulak alan** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Extensive global wetland loss over the past three centuries](https://doi.org/10.1038/s41586-022-05572-6) — Etienne Fluet‐Chouinard, Benjamin David Stocker, Zhen Zhang ve 18 diğer. *Nature*, 2023 · 1.285 atıf
+- [Scientists’ warning to humanity on the freshwater biodiversity crisis](https://doi.org/10.1007/s13280-020-01318-8) — James S. Albert, Georgia Destouni, Scott M. Duke‐Sylvester ve 5 diğer. *Ambio*, 2020 · 1.209 atıf
+- [The land-to-ocean loops of the global carbon cycle](https://doi.org/10.1038/s41586-021-04339-9) — Pierre A. G. Regnier, Laure Resplandy, Raymond G. Najjar ve 1 diğer. *Nature*, 2022 · 873 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

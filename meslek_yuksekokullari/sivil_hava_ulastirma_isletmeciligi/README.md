@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Pist** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Multi-strategy particle swarm and ant colony hybrid optimization for airport taxiway planning problem](https://doi.org/10.1016/j.ins.2022.08.115) — Wu Deng, Lirong Zhang, Xiangbing Zhou ve 7 diğer. *Information Sciences*, 2022 · 174 atıf
+- [Potential Urban Air Mobility Travel Time Savings: An Exploratory Analysis of Munich, Paris, and San Francisco](https://doi.org/10.3390/su13042217) — Raoul Rothfeld, Mengying Fu, Miloš Balać ve 1 diğer. *Sustainability*, 2021 · 155 atıf
+- [The aircraft runway scheduling problem: A survey](https://doi.org/10.1016/j.cor.2021.105336) — Sana Ikli, Catherine Mancel, Marcel Mongeau ve 2 diğer. *Computers & Operations Research*, 2021 · 130 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

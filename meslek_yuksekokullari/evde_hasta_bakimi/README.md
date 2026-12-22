@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hastabakıcı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Factors associated with family caregiver burden among frail older persons with multimorbidity](https://doi.org/10.1186/s12877-022-02858-2) — Teck Yong Gabriel Ding, Jacqueline Giovanna De Roza, Cheuk Ying Chan ve 5 diğer. *BMC Geriatrics*, 2022 · 80 atıf
+- [Formal Caregiver Burden in Nursing Homes: An Integrative Review](https://doi.org/10.1177/0193945920979691) — Rachel Kunkle, Claudia Chaperon, Ann M. Berger. *Western Journal of Nursing Research*, 2020 · 73 atıf
+- [Psychosocial factors and caregiver burden among primary family caregivers of frail older adults with multimorbidity](https://doi.org/10.1186/s12875-023-01985-y) — Cheuk Ying Chan, Jacqueline Giovanna De Roza, Gabriel Teck Yong Ding ve 2 diğer. *BMC Family Practice*, 2023 · 60 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Sağlık Kurumları İşletmeciliği** alanında yüksek lisans, do
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hastane** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [COVID-19 and the Risk to Health Care Workers: A Case Report](https://doi.org/10.7326/l20-0175) — Kangqi Ng, Beng Hoong Poon, Troy Hai Kiat Puar ve 5 diğer. *Annals of Internal Medicine*, 2020 · 677 atıf
+2. [Infographic: The EBJIS definition of periprosthetic joint infection](https://doi.org/10.1302/0301-620x.103b1.bjj-2020-2417) — Martin McNally, Ricardo Jorge Gomes de Sousa, Marjan Wouthuyzen‐Bakker ve 6 diğer. *The Bone & Joint Journal*, 2020 · 219 atıf
+3. [Physician Burnout, Engagement and Career Satisfaction in a Large Academic Medical Practice](https://doi.org/10.3121/cmr.2019.1516) — Sandhya K. Rao, Timothy G. G. Ferris, Michael K. Hidrue ve 5 diğer. *Clinical Medicine & Research*, 2020 · 83 atıf
+4. [Proactive Integrated Consultation-Liaison Psychiatry: A new service model for the psychiatric care of general hospital inpatients](https://doi.org/10.1016/j.genhosppsych.2020.06.005) — Michael Sharpe, Mark Toynbee, Jane Walker. *General Hospital Psychiatry*, 2020 · 58 atıf
+5. [Diminished Learning Over Repeated Exposures (LORE) in preclinical Alzheimer's disease](https://doi.org/10.1002/dad2.12132) — Aubryn H. Samaroo, Rebecca England Amariglio, Samantha C. Burnham ve 8 diğer. *Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring*, 2020 · 56 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

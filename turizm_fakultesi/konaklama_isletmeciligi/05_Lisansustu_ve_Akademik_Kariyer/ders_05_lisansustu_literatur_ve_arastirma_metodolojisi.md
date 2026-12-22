@@ -27,6 +27,20 @@ Bu modül, **Konaklama İşletmeciliği** alanında yüksek lisans, doktora veya
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Otel** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [COVID-19 and China’s Hotel Industry: Impacts, a Disaster Management Framework, and Post-Pandemic Agenda](https://doi.org/10.1016/j.ijhm.2020.102636) — Fei Hao, Qu Xiao, Kaye Chon. *International Journal of Hospitality Management*, 2020 · 879 atıf
+2. [Investigating influence of green innovation on sustainability performance: A case on Malaysian hotel industry](https://doi.org/10.1016/j.jclepro.2020.120860) — Shahla Asadi, Seyedeh OmSalameh Pourhashemi, Mehrbakhsh Nilashi ve 5 diğer. *Journal of Cleaner Production*, 2020 · 796 atıf
+3. [Top management green commitment and green intellectual capital as enablers of hotel environmental performance: The mediating role of green human resource management](https://doi.org/10.1016/j.tourman.2021.104431) — Kavitha Haldorai, Woo Gon Kim, R.L. Fernando Garcia. *Tourism Management*, 2021 · 692 atıf
+4. [The adoption of artificial intelligence and robotics in the hotel industry: prospects and challenges](https://doi.org/10.1007/s12525-020-00442-3) — Ki-Chan Nam, Christopher S. Dutt, Prakash K. Chathoth ve 2 diğer. *Electronic Markets*, 2020 · 549 atıf
+5. [A Description of Green Hotel Practices and Their Role in Achieving Sustainable Development](https://doi.org/10.3390/su12229624) — Ahmed Hassan Abdou, Thowayeb H. Hassan, Mohammed El Dief. *Sustainability*, 2020 · 452 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

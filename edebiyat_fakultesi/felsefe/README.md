@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Felsefe** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Diagnostic and Statistical Manual of Mental Disorders](https://doi.org/10.1176/appi.books.9780890425787) — —. *American Psychiatric Association Publishing eBooks*, 2022 · 17.863 atıf
+- [Conscious Processing and the Global Neuronal Workspace Hypothesis](https://doi.org/10.1016/j.neuron.2020.01.026) — George A. Mashour, Pieter R. Roelfsema, Jean‐Pierre Changeux ve 1 diğer. *Neuron*, 2020 · 1.787 atıf
+- [A Formal Taxonomy of Consciousness](https://doi.org/10.5281/zenodo.23673071) — Marlon Bulaqueña. *PhilPapers (PhilPapers Foundation)*, 2025 · 1.717 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

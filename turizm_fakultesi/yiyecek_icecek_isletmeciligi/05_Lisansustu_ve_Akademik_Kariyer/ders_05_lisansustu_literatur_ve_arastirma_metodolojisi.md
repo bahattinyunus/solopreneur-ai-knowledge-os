@@ -27,6 +27,20 @@ Bu modül, **Yiyecek İçecek İşletmeciliği** alanında yüksek lisans, dokto
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Food service** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Use of Online Food Delivery Services to Order Food Prepared Away-From-Home and Associated Sociodemographic Characteristics: A Cross-Sectional, Multi-Country Analysis](https://doi.org/10.3390/ijerph17145190) — Matthew Keeble, Jean Adams, Gary Sacks ve 4 diğer. *International Journal of Environmental Research and Public Health*, 2020 · 231 atıf
+2. [Predicting satisfaction and intentions to use online food delivery: What really makes a difference?](https://doi.org/10.1080/15378020.2020.1768039) — Katerina Annaraud, Katerina Berezina. *Journal of Foodservice Business Research*, 2020 · 231 atıf
+3. [Tackling food waste in all-inclusive resort hotels](https://doi.org/10.1016/j.ijhm.2020.102543) — Bendegül Okumuş, Babak Taheri, İbrahim Giritlioğlu ve 1 diğer. *International Journal of Hospitality Management*, 2020 · 218 atıf
+4. [The impact of COVID‐19 on food retail and food service in Canada: Preliminary assessment](https://doi.org/10.1111/cjag.12243) — Ellen W. Goddard. *Canadian Journal of Agricultural Economics/Revue canadienne d'agroeconomie*, 2020 · 217 atıf
+5. [A comparative study of food waste management in full service restaurants of the United Kingdom and the Netherlands](https://doi.org/10.1016/j.jclepro.2020.120775) — Viachaslau Filimonau, Ekaterina Todorova, Andrew Ngawenja Mzembe ve 2 diğer. *Journal of Cleaner Production*, 2020 · 215 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

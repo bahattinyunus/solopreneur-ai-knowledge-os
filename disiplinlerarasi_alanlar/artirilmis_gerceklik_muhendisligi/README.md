@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Artırılmış gerçeklik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Augmented reality and virtual reality displays: emerging technologies and future perspectives](https://doi.org/10.1038/s41377-021-00658-8) — Jianghao Xiong, En‐Lin Hsiang, Ziqian He ve 2 diğer. *Light: Science & Applications*, 2021 · 1.619 atıf
+- [Educational applications of metaverse: possibilities and limitations](https://doi.org/10.3352/jeehp.2021.18.32) — Bokyung Kye, Nara Han, Eunji Kim ve 2 diğer. *Journal of Educational Evaluation for Health Professions*, 2021 · 1.494 atıf
+- [Digital Twins: A Survey on Enabling Technologies, Challenges, Trends and Future Prospects](https://doi.org/10.1109/comst.2022.3208773) — Stefan Mihai, Mahnoor Yaqoob, Đặng Việt Hưng ve 10 diğer. *IEEE Communications Surveys & Tutorials*, 2022 · 1.475 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

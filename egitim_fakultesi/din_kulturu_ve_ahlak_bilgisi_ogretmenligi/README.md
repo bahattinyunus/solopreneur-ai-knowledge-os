@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Religious education** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Pendidikan Karakter melalui Pendidikan Agama Islam di Era Revolusi Digital](https://doi.org/10.33367/ji.v12i2.2287) — Ummi Kulsum, Abdul Muhid. *Jurnal Intelektual: Jurnal Pendidikan dan Studi Keislaman*, 2022 · 507 atıf
+- [Development and evaluation of religious moderation education curriculum at higher education in Indonesia](https://doi.org/10.1080/2331186x.2024.2302308) — Mukhibat Mukhibat, Mukhlison Effendi, Wawan Herry Setyawan ve 1 diğer. *Cogent Education*, 2024 · 484 atıf
+- [Keeping the middle path: mainstreaming religious moderation through Islamic higher education institutions in Indonesia](https://doi.org/10.18326/ijims.v11i2.213-241) — Muhammad Nasir, Muhammad Rijal. *Indonesian Journal of Islam and Muslim Societies*, 2021 · 445 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

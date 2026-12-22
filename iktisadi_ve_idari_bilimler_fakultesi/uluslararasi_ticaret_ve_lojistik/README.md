@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Havayolu kargosu** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Analysis of the air cargo transport network using a complex network theory perspective](https://doi.org/10.1016/j.tre.2020.101959) — Alessandro Bombelli, Bruno Filipe Santos, Lóránt Antal Tavasszy. *Transportation Research Part E: Logistics and Transportation Review*, 2020 · 202 atıf
+- [A SWOT analysis of China's air cargo sector in the context of COVID-19 pandemic](https://doi.org/10.1016/j.jairtraman.2020.101875) — Tao Li. *Journal of Air Transport Management*, 2020 · 130 atıf
+- [An Extended AROMAN Method for Cargo Bike Delivery Concept Selection](https://doi.org/10.31181/v120231) — Sara Bošković, Libor Švadlenka, Momčilo Đobrodolac ve 2 diğer. *Decision Making Advances*, 2023 · 115 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

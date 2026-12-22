@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Vitikültür** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Review of the Potential Climate Change Impacts and Adaptation Options for European Viticulture](https://doi.org/10.3390/app10093092) — João A. Santos, Hélder Fraga, Aureliano C. Malheiro ve 13 diğer. *Applied Sciences*, 2020 · 727 atıf
+- [Grapevine Responses to Heat Stress and Global Warming](https://doi.org/10.3390/plants9121754) — Xenophon Venios, Elias Korkas, Aspasia A. Nisiotou ve 1 diğer. *Plants*, 2020 · 330 atıf
+- [Current viticultural techniques to mitigate the effects of global warming on grape and wine quality: A comprehensive review](https://doi.org/10.1016/j.foodres.2020.109946) — Gastón Gutiérrez‐Gamboa, Wei Zheng, Fernando Martínez de Toda Fernández. *Food Research International*, 2020 · 283 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

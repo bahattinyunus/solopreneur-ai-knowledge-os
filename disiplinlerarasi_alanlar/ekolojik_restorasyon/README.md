@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Restorasyon ekolojisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Combatting global grassland degradation](https://doi.org/10.1038/s43017-021-00207-2) — Richard D. Bardgett, James M. R. Bullock, Sandra Lavorel ve 20 diğer. *Nature Reviews Earth & Environment*, 2021 · 1.748 atıf
+- [Global priority areas for ecosystem restoration](https://doi.org/10.1038/s41586-020-2784-9) — Bernardo B. N. Strassburg, Álvaro Iribarrem, Hawthorne L. Beyer ve 24 diğer. *Nature*, 2020 · 1.428 atıf
+- [Coral restoration – A systematic review of current methods, successes, failures and future directions](https://doi.org/10.1371/journal.pone.0226631) — Lisa Boström‐Einarsson, Russell C. Babcock, Elisa Bayraktarov ve 12 diğer. *PLoS ONE*, 2020 · 900 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

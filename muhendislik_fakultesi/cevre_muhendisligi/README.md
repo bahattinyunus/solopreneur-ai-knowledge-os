@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Atık su arıtımı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A critical review on the treatment of dye-containing wastewater: Ecotoxicological and health concerns of textile dyes and possible remediation approaches for environmental safety](https://doi.org/10.1016/j.ecoenv.2021.113160) — Rania Al-Tohamy, Sameh Samir Ali, Fanghua Li ve 6 diğer. *Ecotoxicology and Environmental Safety*, 2022 · 4.040 atıf
+- [Removal of heavy metal ions from wastewater: a comprehensive and critical review](https://doi.org/10.1038/s41545-021-00127-0) — Naef A.A. Qasem, Ramy H. Mohammed, Dahiru Umar Lawal. *npj Clean Water*, 2021 · 2.910 atıf
+- [First confirmed detection of SARS-CoV-2 in untreated wastewater in Australia: A proof of concept for the wastewater surveillance of COVID-19 in the community](https://doi.org/10.1016/j.scitotenv.2020.138764) — Warish Ahmed, Nicola Z. Angel, Janette Edson ve 15 diğer. *The Science of The Total Environment*, 2020 · 1.935 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

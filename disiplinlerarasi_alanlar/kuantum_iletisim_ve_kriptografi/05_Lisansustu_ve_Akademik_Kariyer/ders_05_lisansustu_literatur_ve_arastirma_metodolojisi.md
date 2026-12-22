@@ -27,6 +27,20 @@ Bu modül, **Kuantum İletişim ve Kriptografi** alanında yüksek lisans, dokto
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kuantum kriptografi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Advances in quantum cryptography](https://doi.org/10.1364/aop.361502) — Stefano Pirandola, Ulrik Lund Andersen, Leonardo Banchi ve 15 diğer. *Advances in Optics and Photonics*, 2020 · 3.171 atıf
+2. [Secure quantum key distribution with realistic devices](https://doi.org/10.1103/revmodphys.92.025002) — Feihu Xu, Xiongfeng Ma, Qiang Zhang ve 2 diğer. *Reviews of Modern Physics*, 2020 · 2.018 atıf
+3. [Entanglement-based secure quantum cryptography over 1,120 kilometres](https://doi.org/10.1038/s41586-020-2401-y) — Juan Yin, Yu-Huai Li, Sheng‐Kai Liao ve 21 diğer. *Nature*, 2020 · 976 atıf
+4. [Towards Post-Quantum Blockchain: A Review on Blockchain Cryptography Resistant to Quantum Computing Attacks](https://doi.org/10.1109/access.2020.2968985) — Tiago M. Fernández‐Caramés, Paula Fraga‐Lamas. *IEEE Access*, 2020 · 830 atıf
+5. [Experimental demonstration of memory-enhanced quantum communication](https://doi.org/10.1038/s41586-020-2103-5) — Mihir K. Bhaskar, Ralf Riedinger, Bartholomeus Machielse ve 8 diğer. *Nature*, 2020 · 799 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

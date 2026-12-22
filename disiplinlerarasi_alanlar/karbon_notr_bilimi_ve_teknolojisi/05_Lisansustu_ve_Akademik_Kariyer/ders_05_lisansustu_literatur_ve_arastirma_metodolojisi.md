@@ -27,6 +27,20 @@ Bu modül, **Karbon Nötr Bilimi ve Teknolojisi** alanında yüksek lisans, dokt
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Karbon döngüsü** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Global Carbon Budget 2020](https://doi.org/10.5194/essd-12-3269-2020) — Pierre Friedlingstein, Michael O’Sullivan, Matthew W. Jones ve 83 diğer. *Earth system science data*, 2020 · 3.076 atıf
+2. [Global Carbon Budget 2022](https://doi.org/10.5194/essd-14-4811-2022) — Pierre Friedlingstein, Michael O’Sullivan, Matthew W. Jones ve 97 diğer. *Earth system science data*, 2022 · 2.751 atıf
+3. [Global Carbon Budget 2023](https://doi.org/10.5194/essd-15-5301-2023) — Pierre Friedlingstein, Michael O’Sullivan, Matthew W. Jones ve 97 diğer. *Earth system science data*, 2023 · 2.211 atıf
+4. [Grassland soil carbon sequestration: Current understanding, challenges, and solutions](https://doi.org/10.1126/science.abo2380) — Yongfei Bai, M. Francesca Cotrufo. *Science*, 2022 · 1.641 atıf
+5. [The role of soil carbon in natural climate solutions](https://doi.org/10.1038/s41893-020-0491-z) — Deborah A. Bossio, Susan C. Cook‐Patton, Peter Woods Ellis ve 8 diğer. *Nature Sustainability*, 2020 · 1.563 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

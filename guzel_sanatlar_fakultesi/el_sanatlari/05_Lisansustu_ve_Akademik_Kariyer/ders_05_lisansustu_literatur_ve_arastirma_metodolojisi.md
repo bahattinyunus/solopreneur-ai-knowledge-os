@@ -27,6 +27,20 @@ Bu modül, **El Sanatları** alanında yüksek lisans, doktora veya bağımsız 
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **El sanatları** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Role of tourism and hospitality business in economic development](https://doi.org/10.1016/j.matpr.2021.07.059) — Abhishek Thommandru, Marcos Espinoza-Maguiña, Edwin Ramirez-Asís ve 3 diğer. *Materials Today: Proceedings*, 2021 · 328 atıf
+2. [Green training in enhancing green creativity via green dynamic capabilities in the Indian handicraft sector: The moderating effect of resource commitment](https://doi.org/10.1016/j.jclepro.2020.121948) — Gunjan Joshi, Rajib Lochan Dhar. *Journal of Cleaner Production*, 2020 · 214 atıf
+3. [The social media marketing strategies and its implementation in promoting handicrafts products: a study with special reference to Eastern India](https://doi.org/10.1108/jrme-07-2020-0097) — Sriparna Guha, Anirban Mandal, Fedric Kujur. *Journal of Research in Marketing and Entrepreneurship*, 2021 · 197 atıf
+4. [Building resilience for sustainability of MSMEs post COVID-19 outbreak: An Indian handicraft industry outlook](https://doi.org/10.1016/j.seps.2022.101443) — Vernika Agarwal, Kaliyan Mathiyazhagan, Snigdha Malhotra ve 1 diğer. *Socio-Economic Planning Sciences*, 2022 · 134 atıf
+5. [Saberes ancestrales: una revisión para fomentar el rescate y revalorización en las comunidades indígenas del Ecuador](https://doi.org/10.5281/zenodo.5659721) — Carranza Patiño Helen María, Tubay Moreira Máximo Fernando, Espinoza Briones Henry Bolívar ve 1 diğer. *Journal of Science and Research: Revista Ciencia e Investigación*, 2021 · 126 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

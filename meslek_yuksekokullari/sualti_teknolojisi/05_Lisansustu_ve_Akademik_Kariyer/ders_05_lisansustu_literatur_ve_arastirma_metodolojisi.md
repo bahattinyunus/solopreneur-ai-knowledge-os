@@ -27,6 +27,20 @@ Bu modül, **Sualtı Teknolojisi** alanında yüksek lisans, doktora veya bağı
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Aletli dalış** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Flow, satisfaction and storytelling: a causal relationship? Evidence from scuba diving in Turkey](https://doi.org/10.1080/13683500.2020.1803221) — Carl Cater, Tahir Albayrak, Meltem Caber ve 1 diğer. *Current Issues in Tourism*, 2020 · 114 atıf
+2. [Digital Technologies for the Sustainable Development of the Accessible Underwater Cultural Heritage Sites](https://doi.org/10.3390/jmse8110955) — Fabio Bruno, Michela Ricca, Antonio Lagudi ve 5 diğer. *Journal of Marine Science and Engineering*, 2020 · 73 atıf
+3. [The potential benefits of water sports for health and well-being in marine protected areas: a case study in the Mediterranean](https://doi.org/10.1080/11745398.2021.2015412) — Josep Lloret, Sílvia Gómez, Míriam Rocher Dolz ve 3 diğer. *Annals of Leisure Research*, 2021 · 66 atıf
+4. [Perlindungan Hukum Situs Bawah Air Leato / Japanese Cargo Wreck](https://doi.org/10.46257/jrh.v24i2.137) — Jufryanto Puluhulawa, Mellisa Towadi, Vifi Swarianata. *Reformasi Hukum*, 2020 · 62 atıf
+5. [Scuba diving operators’ perspective of scuba diving tourism business in Nusa Penida, Indonesia](https://doi.org/10.1016/j.jort.2020.100328) — Azalia Gerungan, Kei Wei Chia. *Journal of Outdoor Recreation and Tourism*, 2020 · 49 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

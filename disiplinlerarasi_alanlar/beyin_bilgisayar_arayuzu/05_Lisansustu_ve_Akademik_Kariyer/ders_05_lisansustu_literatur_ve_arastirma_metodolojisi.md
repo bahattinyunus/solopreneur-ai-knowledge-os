@@ -27,6 +27,20 @@ Bu modül, **Beyin-Bilgisayar Arayüzü (BCI)** alanında yüksek lisans, doktor
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Beyin-bilgisayar arayüzü** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [High-performance brain-to-text communication via handwriting](https://doi.org/10.1038/s41586-021-03506-2) — Francis R. Willett, Donald T. Avansino, Leigh R. Hochberg ve 2 diğer. *Nature*, 2021 · 1.288 atıf
+2. [A high-performance speech neuroprosthesis](https://doi.org/10.1038/s41586-023-06377-x) — Francis R. Willett, Erin M. Kunz, Chaofei Fan ve 9 diğer. *Nature*, 2023 · 985 atıf
+3. [Deep learning techniques for classification of electroencephalogram (EEG) motor imagery (MI) signals: a review](https://doi.org/10.1007/s00521-021-06352-5) — Hamdi Altaheri, Ghulam Muhammad, Mansour M. Alsulaiman ve 5 diğer. *Neural Computing and Applications*, 2021 · 774 atıf
+4. [A brain-computer interface that evokes tactile sensations improves robotic arm control](https://doi.org/10.1126/science.abd0380) — Sharlene N. Flesher, John E. Downey, Jeffrey M. Weiss ve 6 diğer. *Science*, 2021 · 760 atıf
+5. [Semantic reconstruction of continuous language from non-invasive brain recordings](https://doi.org/10.1038/s41593-023-01304-9) — Jerry Tang, Amanda LeBel, Shailee Jain ve 1 diğer. *Nature Neuroscience*, 2023 · 752 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

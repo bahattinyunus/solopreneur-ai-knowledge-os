@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Göz takibi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Best practices in eye tracking research](https://doi.org/10.1016/j.ijpsycho.2020.05.010) — Benjamin T. Carter, Steven G. Luke. *International Journal of Psychophysiology*, 2020 · 911 atıf
+- [The Impact of Online Reviews on Consumers’ Purchasing Decisions: Evidence From an Eye-Tracking Study](https://doi.org/10.3389/fpsyg.2022.865702) — Tao Chen, Premaratne Samaranayake, XiongYing Cen ve 2 diğer. *Frontiers in Psychology*, 2022 · 638 atıf
+- [Review of Eye Tracking Metrics Involved in Emotional and Cognitive Processes](https://doi.org/10.1109/rbme.2021.3066072) — Vasileios Skaramagkas, Giorgos A. Giannakakis, Emmanouil Ktistakis ve 7 diğer. *IEEE Reviews in Biomedical Engineering*, 2021 · 580 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

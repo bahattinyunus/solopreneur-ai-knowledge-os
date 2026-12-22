@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Adli bilişim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Survey on the Internet of Things (IoT) Forensics: Challenges, Approaches, and Open Issues](https://doi.org/10.1109/comst.2019.2962586) — Maria Stoyanova, Yannis Nikoloudakis, Spyros Panagiotakis ve 2 diğer. *IEEE Communications Surveys & Tutorials*, 2020 · 1.068 atıf
+- [Digital Transformation and Cybersecurity Challenges for Businesses Resilience: Issues and Recommendations](https://doi.org/10.3390/s23156666) — Saqib Saeed, Salha A. Altamimi, Norah A. Alkayyal ve 2 diğer. *Sensors*, 2023 · 770 atıf
+- [Internet of Things: Evolution, Concerns and Security Challenges](https://doi.org/10.3390/s21051809) — Parushi Malhotra, Yashwant Prasad Singh, Pooja Anand ve 3 diğer. *Sensors*, 2021 · 363 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

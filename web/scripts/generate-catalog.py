@@ -2,7 +2,7 @@
 #   python scripts/generate-catalog.py [content repo root]
 # Without an argument the content repo is the folder above this project (the layout on GitHub,
 # where this site lives in web/), else /tmp/repo. It reads readme.md, assets/curriculum_index.json
-# assets/department_images.json and assets/legacy_paths.json from there, and the unit types from
+# assets/department_images.json, assets/research/digest.json and assets/legacy_paths.json from there, and the unit types from
 # scripts/common_metadata.py.
 import json,re,collections,os,sys
 WEB=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -57,6 +57,30 @@ for k,v in atlas.items():
 HIGHLIGHTS='hubble_space_telescope mona_lisa gobekli_tepe international_space_station the_school_of_athens large_hadron_collider selimiye_mosque mandelbrot_set coral_reef dna wind_turbine rosetta_stone'.split()
 highlights=[[man['topics'][h]['file'],man['topics'][h]['title']] for h in HIGHLIGHTS if h in man['topics']]
 atlas_total=sum(len(v) for a in atlas.values() for v in a.values())
+# Research digest (assets/research/digest.json, written by scripts/fetch_research_digest.py).
+res_path=R+'research/digest.json'
+res=json.load(open(res_path,encoding='utf8')) if os.path.isfile(res_path) else {'departments':{},'since':2020,'generated':''}
+research=collections.defaultdict(dict)
+names={x['path']:x['name'] for x in idx}
+for path,e in res['departments'].items():
+    if path not in names: continue
+    fac,dept=path.split('/')
+    research[fac][dept]={'a':e['anchor'],'c':e['concept'],'p':[[p['title'],p['en'],p['works']] for p in e['pulse']],
+        'w':[[w['title'],w['year'],w['cited'],w['doi'].replace('https://doi.org/',''),w['venue'],', '.join(w['authors'])+(' ve %d diğer'%w['more'] if w['more'] else ''),1 if w['open'] else 0] for w in e['works']]}
+os.makedirs(O+'research',exist_ok=True)
+for f in os.listdir(O+'research'): os.remove(O+'research/'+f)
+for k,v in research.items():
+    json.dump(v,open(O+'research/%s.json'%k,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+research_total=sum(len(d['w']) for f in research.values() for d in f.values())
+research_depts=sum(len(f) for f in research.values())
+# The home page shows the most-cited work of these departments.
+RESEARCH_PICKS='muhendislik_fakultesi/yazilim_muhendisligi fen_fakultesi/biyoloji fen_fakultesi/astronomi_ve_uzay_bilimleri disiplinlerarasi_alanlar/prompt_muhendisligi disiplinlerarasi_alanlar/kuantum_iletisim_ve_kriptografi mimarlik_fakultesi/sehir_ve_bolge_planlama'.split()
+tops=[]
+for path in RESEARCH_PICKS:
+    fac,dept=path.split('/')
+    if dept in research.get(fac,{}):
+        w=research[fac][dept]['w'][0]
+        tops.append([w[0],w[1],w[2],w[3],fac,dept,names[path]])
 # pantheon
 lines=open(os.path.join(ROOT,'readme.md'),encoding='utf8').read().split('\n')
 pan=[];cur=None
@@ -80,6 +104,9 @@ ts+='export const MONOGRAPHS: Monograph[] = '+json.dumps(monos,ensure_ascii=Fals
 ts+='/** Lesson illustrations: how many are placed in lessons, and a few to show on the home page. */\n'
 ts+='export const ATLAS_TOTAL = %d;\n'%atlas_total
 ts+='export const ATLAS_HIGHLIGHTS: [file: string, title: string][] = '+json.dumps(highlights,ensure_ascii=False,separators=(',',':'))+';\n'
+ts+='/** Research digest: works listed, departments covered, first year counted, and the day it was compiled. */\n'
+ts+='export const RESEARCH_TOTAL = %d;\nexport const RESEARCH_DEPTS = %d;\nexport const RESEARCH_SINCE = %d;\nexport const RESEARCH_UPDATED = %s;\n'%(research_total,research_depts,res['since'],json.dumps(res['generated']))
+ts+='export const RESEARCH_HIGHLIGHTS: [title: string, year: number, cited: number, doi: string, faculty: string, dept: string, deptName: string][] = '+json.dumps(tops,ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='export const PANTHEON: PantheonGroup[] = '+json.dumps(pan,ensure_ascii=False,separators=(',',':'))+';\n'
 open(O+'catalog.generated.ts','w',encoding='utf8').write(ts)
 legacy=json.load(open(R+'legacy_paths.json',encoding='utf8'))

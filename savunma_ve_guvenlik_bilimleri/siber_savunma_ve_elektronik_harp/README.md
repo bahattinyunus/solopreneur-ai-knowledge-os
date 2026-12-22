@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Elektronik harp** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Radar Jamming Decision-Making in Cognitive Electronic Warfare: A Review](https://doi.org/10.1109/jsen.2023.3267068) — Chudi Zhang, Lei Wang, Rundong Jiang ve 2 diğer. *IEEE Sensors Journal*, 2023 · 139 atıf
+- [Artificial Intelligence Aided Electronic Warfare Systems- Recent Trends and Evolving Applications](https://doi.org/10.1109/access.2020.3044453) — Purabi Sharma, Kandarpa Kumar Sarma, Nikos E. Mastorakis. *IEEE Access*, 2020 · 131 atıf
+- [Adaptation of Frequency Hopping Interval for Radar Anti-Jamming Based on Reinforcement Learning](https://doi.org/10.1109/tvt.2022.3197425) — Ailiya, Wei Yi, Pramod K. Varshney. *IEEE Transactions on Vehicular Technology*, 2022 · 119 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

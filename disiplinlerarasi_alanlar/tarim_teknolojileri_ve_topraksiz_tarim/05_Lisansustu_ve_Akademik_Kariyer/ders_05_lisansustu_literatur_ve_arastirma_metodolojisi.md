@@ -27,6 +27,20 @@ Bu modül, **Tarım Teknolojileri ve Topraksız Tarım** alanında yüksek lisan
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hidroponik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Nano-Biotechnology in Agriculture: Use of Nanomaterials to Promote Plant Growth and Stress Tolerance](https://doi.org/10.1021/acs.jafc.9b06615) — Lijuan Zhao, Lu Li, Aodi Wang ve 6 diğer. *Journal of Agricultural and Food Chemistry*, 2020 · 809 atıf
+2. [A Review on Hydroponics and the Technologies Associated for Medium- and Small-Scale Operations](https://doi.org/10.3390/agriculture12050646) — Roberto S. Velazquez-Gonzalez, Adrian Garcia, Elsa Ventura-Zapata ve 2 diğer. *Agriculture*, 2022 · 501 atıf
+3. [An Overview of Soil and Soilless Cultivation Techniques—Chances, Challenges and the Neglected Question of Sustainability](https://doi.org/10.3390/plants11091153) — Andre Fussy, Jutta Papenbrock. *Plants*, 2022 · 467 atıf
+4. [Uptake of microplastics by carrots in presence of As (III): Combined toxic effects](https://doi.org/10.1016/j.jhazmat.2021.125055) — Youming Dong, Minling Gao, Weiwen Qiu ve 1 diğer. *Journal of Hazardous Materials*, 2021 · 406 atıf
+5. [Hydroponics: current trends in sustainable crop production](https://doi.org/10.6026/97320630019925) — Ganapathy Rajaseger, Kit Lun Chan, Kay Yee Tan ve 4 diğer. *Bioinformation*, 2023 · 359 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

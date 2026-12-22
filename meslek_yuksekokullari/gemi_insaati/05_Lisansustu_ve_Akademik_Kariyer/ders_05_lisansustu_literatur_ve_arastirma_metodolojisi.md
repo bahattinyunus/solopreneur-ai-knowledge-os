@@ -27,6 +27,20 @@ Bu modül, **Gemi İnşaatı** alanında yüksek lisans, doktora veya bağımsı
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tersane** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Developing a Digital Twin and Digital Thread Framework for an ‘Industry 4.0’ Shipyard](https://doi.org/10.3390/app11031097) — Toh Yen Pang, Juan Diego Pelaez Restrepo, Chi‐Tsun Cheng ve 3 diğer. *Applied Sciences*, 2021 · 255 atıf
+2. [Creating Collaborative Augmented Reality Experiences for Industry 4.0 Training and Assistance Applications: Performance Evaluation in the Shipyard of the Future](https://doi.org/10.3390/app10249073) — Aida Vidal-Balea, Óscar Blanco-Novoa, Paula Fraga‐Lamas ve 2 diğer. *Applied Sciences*, 2020 · 100 atıf
+3. [Energy‐related clean and green framework for shipbuilding community towards zero‐emissions: A strategic analysis from concept to case study](https://doi.org/10.1002/er.7649) — Seyedvahid Vakili, Aykut I. Ölçer, Alessandro Schönborn ve 2 diğer. *International Journal of Energy Research*, 2022 · 98 atıf
+4. [Marine Exhaust Gas Treatment Systems for Compliance with the IMO 2020 Global Sulfur Cap and Tier III NOx Limits: A Review](https://doi.org/10.3390/en15103638) — Theodoros C. Zannis, John S. Katsanis, Georgios P. Christopoulos ve 6 diğer. *Energies*, 2022 · 88 atıf
+5. [Techno-economic feasibility of photovoltaic, wind and hybrid electrification systems for stand-alone and grid-connected shipyard electrification in Italy](https://doi.org/10.1016/j.jclepro.2022.132945) — Seyedvahid Vakili, Alessandro Schönborn, Aykut I. Ölçer. *Journal of Cleaner Production*, 2022 · 80 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

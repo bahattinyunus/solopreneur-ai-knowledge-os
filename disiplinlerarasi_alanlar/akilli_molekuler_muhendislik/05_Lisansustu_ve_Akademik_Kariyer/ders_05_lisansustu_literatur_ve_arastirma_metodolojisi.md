@@ -27,6 +27,20 @@ Bu modül, **Akıllı Moleküler Mühendislik** alanında yüksek lisans, doktor
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Molecular engineering** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Molecular Engineering of NIR‐II Fluorophores for Improved Biomedical Detection](https://doi.org/10.1002/anie.202007040) — Zuhai Lei, Fan Zhang. *Angewandte Chemie International Edition*, 2021 · 715 atıf
+2. [Constructing Charge‐Transfer Excited States Based on Frontier Molecular Orbital Engineering: Narrowband Green Electroluminescence with High Color Purity and Efficiency](https://doi.org/10.1002/anie.202007210) — Yincai Xu, Chenglong Li, Zhiqiang Li ve 4 diğer. *Angewandte Chemie International Edition*, 2020 · 446 atıf
+3. [Molecular Engineering to Boost AIE‐Active Free Radical Photogenerators and Enable High‐Performance Photodynamic Therapy under Hypoxia](https://doi.org/10.1002/adfm.202002057) — Qing Wan, Rongyuan Zhang, Zeyan Zhuang ve 6 diğer. *Advanced Functional Materials*, 2020 · 376 atıf
+4. [Recent advances of BODIPY based derivatives for optoelectronic applications](https://doi.org/10.1016/j.ccr.2020.213462) — Madhurima Poddar, Rajneesh Misra. *Coordination Chemistry Reviews*, 2020 · 370 atıf
+5. [Molecular engineering strategies for fabricating efficient porphyrin-based dye-sensitized solar cells](https://doi.org/10.1039/c9ee04200h) — Kaiwen Zeng, Zhangfa Tong, Lin Ma ve 3 diğer. *Energy & Environmental Science*, 2020 · 279 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

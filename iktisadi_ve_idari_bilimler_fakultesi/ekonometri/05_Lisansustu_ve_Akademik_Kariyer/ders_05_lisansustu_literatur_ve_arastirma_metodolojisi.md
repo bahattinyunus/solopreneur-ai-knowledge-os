@@ -27,6 +27,20 @@ Bu modül, **Ekonometri** alanında yüksek lisans, doktora veya bağımsız ile
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ekonometri** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Difference-in-Differences with multiple time periods](https://doi.org/10.1016/j.jeconom.2020.12.001) — Brantly Callaway, Pedro H. C. Sant’Anna. *Journal of Econometrics*, 2020 · 12.964 atıf
+2. [Sample sizes for saturation in qualitative research: A systematic review of empirical tests](https://doi.org/10.1016/j.socscimed.2021.114523) — Monique M. Hennink, Bonnie N. Kaiser. *Social Science & Medicine*, 2021 · 10.642 atıf
+3. [Difference-in-differences with variation in treatment timing](https://doi.org/10.1016/j.jeconom.2021.03.014) — Andrew Goodman-Bacon. *Journal of Econometrics*, 2021 · 10.508 atıf
+4. [Estimating dynamic treatment effects in event studies with heterogeneous treatment effects](https://doi.org/10.1016/j.jeconom.2020.09.006) — Liyang Sun, Sarah Abraham. *Journal of Econometrics*, 2020 · 7.923 atıf
+5. [Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects](https://doi.org/10.1257/aer.20181169) — Clément de Chaisemartin, Xavier D’Haultfœuille. *American Economic Review*, 2020 · 6.867 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

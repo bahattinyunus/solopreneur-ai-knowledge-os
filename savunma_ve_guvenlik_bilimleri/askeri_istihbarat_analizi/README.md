@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Askerî istihbarat** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Artificial Intelligence in the Military: An Overview of the Capabilities, Applications, and Challenges](https://doi.org/10.1155/2023/8676366) — Adib Bin Rashid, Ashfakul Karim Kausik, Ahamed Al Hassan Sunny ve 1 diğer. *International Journal of Intelligent Systems*, 2023 · 283 atıf
+- [Artificial Intelligence in Military Application – Opportunities and Challenges](https://doi.org/10.2478/raft-2021-0022) — István Szabadföldi. *Land Forces Academy Review*, 2021 · 119 atıf
+- [Trusting machine intelligence: artificial intelligence and human-autonomy teaming in military operations](https://doi.org/10.1080/14751798.2023.2264070) — Michael S. Mayer. *Defense and Security Analysis*, 2023 · 80 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

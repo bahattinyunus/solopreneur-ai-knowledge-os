@@ -27,6 +27,20 @@ Bu modül, **Arıcılık** alanında yüksek lisans, doktora veya bağımsız il
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Arıcılık** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Estimation of total flavonoid content in propolis by two complementary colometric methods](https://doi.org/10.38212/2224-6614.2748) — C.-C. Chang, M.-H. Yang, Huiyu Wen ve 1 diğer. *Journal of Food and Drug Analysis*, 2020 · 4.764 atıf
+2. [Plant Secondary Metabolites as Defenses, Regulators, and Primary Metabolites: The Blurred Functional Trichotomy](https://doi.org/10.1104/pp.20.00433) — Matthias Erb, Daniel J. Kliebenstein. *Plant Physiology*, 2020 · 1.613 atıf
+3. [Integrated pest management: good intentions, hard realities. A review](https://doi.org/10.1007/s13593-021-00689-w) — Jean‐Philippe Deguine, Jean‐Noël Aubertot, Rica Joy Flor ve 3 diğer. *Agronomy for Sustainable Development*, 2021 · 1.030 atıf
+4. [Plant Secondary Metabolites as Defense Tools against Herbivores for Sustainable Crop Protection](https://doi.org/10.3390/ijms23052690) — Pratap Adinath Divekar, N Srinivasa, Bhupendra Adinath Divekar ve 11 diğer. *International Journal of Molecular Sciences*, 2022 · 948 atıf
+5. [Growth–defense trade-offs in plants](https://doi.org/10.1016/j.cub.2022.04.070) — Zuhua He, Shanice S. Webster, Sheng Yang He. *Current Biology*, 2022 · 772 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

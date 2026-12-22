@@ -27,6 +27,20 @@ Bu modül, **Ortopedik Protez ve Ortez** alanında yüksek lisans, doktora veya 
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Protez** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Factors Associated With Prosthesis Embodiment and Its Importance for Prosthetic Satisfaction in Lower Limb Amputees](https://doi.org/10.3389/fnbot.2020.604376) — Robin Bekrater‐Bodmann. *Frontiers in Neurorobotics*, 2021 · 433 atıf
+2. [Prosthetic failures in dental implant therapy](https://doi.org/10.1111/prd.12416) — Irena Sailer, Duygu Karasan, Ana Todorović ve 2 diğer. *Periodontology 2000*, 2022 · 404 atıf
+3. [Sensory feedback for limb prostheses in amputees](https://doi.org/10.1038/s41563-021-00966-9) — Staniša Raspopović, Giacomo Dalla Valle, Francesco Maria Petrini. *Nature Materials*, 2021 · 364 atıf
+4. [A Modular Adjustable Transhumeral Prosthetic Socket for Evaluating Myoelectric Control](https://doi.org/10.1109/jtehm.2020.3006416) — Ben W. Hallworth, James A. Austin, Heather E. Williams ve 3 diğer. *IEEE Journal of Translational Engineering in Health and Medicine*, 2020 · 359 atıf
+5. [Performance of an auto-adjusting prosthetic socket during walking with intermittent socket release](https://doi.org/10.1177/20556683221093271) — Ethan J. Weathersby, Andrew C. Vamos, Brian G. Larsen ve 11 diğer. *Journal of Rehabilitation and Assistive Technologies Engineering*, 2022 · 353 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

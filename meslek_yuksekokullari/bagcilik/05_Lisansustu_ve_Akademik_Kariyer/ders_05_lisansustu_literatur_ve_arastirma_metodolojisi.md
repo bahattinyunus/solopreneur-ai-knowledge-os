@@ -27,6 +27,20 @@ Bu modül, **Bağcılık** alanında yüksek lisans, doktora veya bağımsız il
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Vitikültür** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Review of the Potential Climate Change Impacts and Adaptation Options for European Viticulture](https://doi.org/10.3390/app10093092) — João A. Santos, Hélder Fraga, Aureliano C. Malheiro ve 13 diğer. *Applied Sciences*, 2020 · 727 atıf
+2. [Grapevine Responses to Heat Stress and Global Warming](https://doi.org/10.3390/plants9121754) — Xenophon Venios, Elias Korkas, Aspasia A. Nisiotou ve 1 diğer. *Plants*, 2020 · 330 atıf
+3. [Current viticultural techniques to mitigate the effects of global warming on grape and wine quality: A comprehensive review](https://doi.org/10.1016/j.foodres.2020.109946) — Gastón Gutiérrez‐Gamboa, Wei Zheng, Fernando Martínez de Toda Fernández. *Food Research International*, 2020 · 283 atıf
+4. [Future Climate Change Impacts on European Viticulture: A Review on Recent Scientific Advances](https://doi.org/10.3390/atmos12040495) — Fotoula E. Droulia, Ioannis Charalampopoulos. *Atmosphere*, 2021 · 249 atıf
+5. [Remote Sensing Vegetation Indices in Viticulture: A Critical Review](https://doi.org/10.3390/agriculture11050457) — Rigas Giovos, Dimitrios Tassopoulos, Dionissios P. Kalivas ve 2 diğer. *Agriculture*, 2021 · 240 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

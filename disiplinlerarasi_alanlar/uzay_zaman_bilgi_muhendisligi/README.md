@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**GPS** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [When Gaussian Process Meets Big Data: A Review of Scalable GPs](https://doi.org/10.1109/tnnls.2019.2957109) — Haitao Liu, Yew-Soon Ong, Xiaobo Shen ve 1 diğer. *IEEE Transactions on Neural Networks and Learning Systems*, 2020 · 1.217 atıf
+- [A Survey on Indoor Positioning Systems for IoT-Based Applications](https://doi.org/10.1109/jiot.2022.3149048) — Pooyan Shams Farahsary, Amirhossein Farahzadi, Javad Rezazadeh ve 1 diğer. *IEEE Internet of Things Journal*, 2022 · 660 atıf
+- [A Systematic Review of Digital Technology Adoption in Off-Site Construction: Current Status and Future Direction towards Industry 4.0](https://doi.org/10.3390/buildings10110204) — Mudan Wang, Cynthia Wang, Samad M. E. Sepasgozar ve 1 diğer. *Buildings*, 2020 · 478 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Optik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Variational quantum algorithms](https://doi.org/10.1038/s42254-021-00348-9) — Marco Cerezo, Andrew Arrasmith, Ryan Babbush ve 8 diğer. *Nature Reviews Physics*, 2021 · 6.597 atıf
+- [A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn](https://doi.org/10.1063/5.0216272) — Tian Lu. *The Journal of Chemical Physics*, 2024 · 6.346 atıf
+- [Software update: The ORCA program system—Version 5.0](https://doi.org/10.1002/wcms.1606) — Frank Neese. *Wiley Interdisciplinary Reviews Computational Molecular Science*, 2022 · 6.156 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

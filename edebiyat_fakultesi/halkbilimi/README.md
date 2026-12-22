@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Folklor** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Folklore](https://doi.org/10.1093/qje/qjab003) — Stelios Michalopoulos, Melanie Meng Xue. *The Quarterly Journal of Economics*, 2021 · 250 atıf
+- [On how religions could accidentally incite lies and violence: folktales as a cultural transmitter](https://doi.org/10.1057/s41599-020-0442-3) — Quan‐Hoang Vuong, Tung Manh Ho, Hong‐Kong T. Nguyen ve 8 diğer. *Humanities and Social Sciences Communications*, 2020 · 204 atıf
+- [Multi-dimensional hollowing characteristics of traditional villages and its influence mechanism based on the micro-scale: A case study of Dongcun Village in Suzhou, China](https://doi.org/10.1016/j.landusepol.2020.105146) — Degen Wang, Yujia Zhu, Meifeng Zhao ve 1 diğer. *Land Use Policy*, 2020 · 145 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

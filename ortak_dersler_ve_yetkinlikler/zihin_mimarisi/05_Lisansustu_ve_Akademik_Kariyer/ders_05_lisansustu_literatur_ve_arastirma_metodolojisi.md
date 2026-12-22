@@ -26,6 +26,20 @@ Bu lisansüstü modül, Zihin Mimarisi alanını bilişsel bilim, insan-bilgisay
 | **6** | **Niklas Luhmann (1981)** | *Kommunikation mit Zettelkästen* | Not kutusunun pasif bir arşiv değil, beklenmedik bağlantılar üreten bir **iletişim ortağı** olduğunu sistem teorisiyle açıkladı. |
 | **7** | **Henry L. Roediger & Jeffrey D. Karpicke (2006)** | *Test-Enhanced Learning* (*Psychological Science*, 17(3)) | Aktif geri çağırmanın (testing effect) uzun vadeli kalıcılıkta tekrar okumaya olan ezici üstünlüğünü kanıtladı. |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Memory** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Theta Oscillations in Human Memory](https://doi.org/10.1016/j.tics.2019.12.006) — Nora Alicia Herweg, Ethan A. Solomon, Michael Jacob Kahana. *Trends in Cognitive Sciences*, 2020 · 708 atıf
+2. [Large language models pass a standard three-party Turing test](https://doi.org/10.1073/pnas.2524472123) — Cameron R. Jones, Benjamin K. Bergen. *Proceedings of the National Academy of Sciences*, 2026 · 360 atıf
+3. [Replay of cortical spiking sequences during human memory retrieval](https://doi.org/10.1126/science.aba0672) — Alex P. Vaz, John H. Wittig, Sara K. Inati ve 1 diğer. *Science*, 2020 · 214 atıf
+4. [The Cultural Foundation of Human Memory](https://doi.org/10.1146/annurev-psych-070920-023638) — Qi Wang. *Annual Review of Psychology*, 2020 · 212 atıf
+5. [Human circulating and tissue-resident memory CD8+ T cells](https://doi.org/10.1038/s41590-023-01538-6) — Marcus Buggert, David A. Price, Laura K. Mackay ve 1 diğer. *Nature Immunology*, 2023 · 141 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Araştırma Metodolojisi ve Deney Tasarımı

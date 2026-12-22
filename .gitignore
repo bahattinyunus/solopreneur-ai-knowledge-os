@@ -88,3 +88,6 @@ web/.tanstack/
 web/.nitro/
 web/.oj-cache/
 web/*.tsbuildinfo
+
+# Araştırma gündemi önbelleği (scripts/fetch_research_digest.py)
+assets/research/.cache.json

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İşletme yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Aggregate Confusion: The Divergence of ESG Ratings](https://doi.org/10.1093/rof/rfac033) — Florian Berg, Julian Koelbel, Roberto Rigobon B C. *European Finance Review*, 2022 · 6.096 atıf
+- [Business Research Methods](https://doi.org/10.1093/hebz/9780198869443.001.0001) — Emma Bell, Alan E. Bryman, Bill Harley. *Oxford University Press eBooks*, 2022 · 5.762 atıf
+- [Designing conceptual articles: four approaches](https://doi.org/10.1007/s13162-020-00161-0) — Elina Jaakkola. *AMS Review*, 2020 · 5.290 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

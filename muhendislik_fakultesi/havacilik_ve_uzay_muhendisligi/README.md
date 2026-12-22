@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Havacılık ve uzay mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Integrated Sensing and Communications: Toward Dual-Functional Wireless Networks for 6G and Beyond](https://doi.org/10.1109/jsac.2022.3156632) — Fan Liu, Yuanhao Cui, Christos Masouros ve 4 diğer. *IEEE Journal on Selected Areas in Communications*, 2022 · 5.366 atıf
+- [The contribution of global aviation to anthropogenic climate forcing for 2000 to 2018](https://doi.org/10.1016/j.atmosenv.2020.117834) — David Stephen Lee, David W. Fahey, Agnieszka Skowron ve 18 diğer. *Atmospheric Environment*, 2020 · 2.528 atıf
+- [Joint Radar and Communication Design: Applications, State-of-the-Art, and the Road Ahead](https://doi.org/10.1109/tcomm.2020.2973976) — Fan Liu, Christos Masouros, Athina P. Petropulu ve 2 diğer. *IEEE Transactions on Communications*, 2020 · 2.420 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

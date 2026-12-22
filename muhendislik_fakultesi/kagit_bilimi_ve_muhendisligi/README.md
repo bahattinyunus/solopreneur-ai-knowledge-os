@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kâğıt makinesi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Rate-limiting mechanisms of water removal during the formation, vacuum dewatering, and wet-pressing of paper webs: A review](https://doi.org/10.15376/biores.15.4.hubbe) — Martin Allen Hubbe, Björn Sjöstrand, Lars S. Nilsson ve 2 diğer. *BioResources*, 2020 · 55 atıf
+- [Vibration Research on Centrifugal Loop Dryer Machines Used in Plastic Recycling Processes](https://doi.org/10.3390/machines12010029) — Mykola Karpenko, Pavel Ževžikov, Michał Stosiak ve 3 diğer. *Machines*, 2024 · 36 atıf
+- [RLGBS: Reinforcement Learning-Guided Beam Search for process optimization in a paper machine dryer section](https://doi.org/10.1016/j.compind.2025.104351) — Siyuan Chen, Munevver Elif Asar, Jamal Seyed Yagoobi ve 1 diğer. *Computers in Industry*, 2025 · 10 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

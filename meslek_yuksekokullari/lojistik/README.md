@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Lojistik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Responsiveness View of logistics and supply chain management](https://doi.org/10.1111/jbl.12290) — Robert Glenn Richey Jr, Anthony S. Roath, Frank G. Adams ve 1 diğer. *Journal of Business Logistics*, 2021 · 423 atıf
+- [Drones for supply chain management and logistics: a review and research agenda](https://doi.org/10.1080/13675567.2021.1981273) — Abderahman Rejeb, Karim Rejeb, Steven J. Simske ve 1 diğer. *International Journal of Logistics Research and Applications*, 2021 · 330 atıf
+- [Reinforcement learning for logistics and supply chain management: Methodologies, state of the art, and future opportunities](https://doi.org/10.1016/j.tre.2022.102712) — Yimo Yan, Andy H.F. Chow, Chin Pang Ho ve 3 diğer. *Transportation Research Part E: Logistics and Transportation Review*, 2022 · 310 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

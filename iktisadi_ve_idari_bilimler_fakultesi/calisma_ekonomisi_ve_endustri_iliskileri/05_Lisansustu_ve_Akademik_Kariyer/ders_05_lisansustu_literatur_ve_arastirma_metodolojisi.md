@@ -27,6 +27,20 @@ Bu modül, **Çalışma Ekonomisi ve Endüstri İlişkileri** alanında yüksek 
 - **Zaman Serisi Modelleme:** VAR, eşbütünleşme ve yapısal kırılma testleri.
 - **Finansal Stres Testi:** Faiz, kur ve talep şokları altında bilanço dayanıklılığı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çalışma ekonomisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Fall of the Labor Share and the Rise of Superstar Firms](https://doi.org/10.1093/qje/qjaa004) — David H. Autor, David Dorn, Lawrence F. Katz ve 2 diğer. *The Quarterly Journal of Economics*, 2020 · 2.999 atıf
+2. [The Rise of Market Power and the Macroeconomic Implications](https://doi.org/10.1093/qje/qjz041) — Jan De Loecker, Jan Eeckhout, Gabriel Unger. *The Quarterly Journal of Economics*, 2020 · 2.439 atıf
+3. [How many jobs can be done at home?](https://doi.org/10.1016/j.jpubeco.2020.104235) — Jonathan I. Dingel, Brent Neiman. *Journal of Public Economics*, 2020 · 2.384 atıf
+4. [Inequality in the impact of the coronavirus shock: Evidence from real time surveys](https://doi.org/10.1016/j.jpubeco.2020.104245) — Abi Adams‐Prassl, Teodora Boneva, Marta Golin ve 1 diğer. *Journal of Public Economics*, 2020 · 1.906 atıf
+5. [Startups in times of crisis – A rapid response to the COVID-19 pandemic](https://doi.org/10.1016/j.jbvi.2020.e00169) — Andreas Kuckertz, Leif Brändle, Anja Gaudig ve 5 diğer. *Journal of Business Venturing Insights*, 2020 · 1.668 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

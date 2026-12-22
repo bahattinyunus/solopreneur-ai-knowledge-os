@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Banka** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Does fintech innovation improve bank efficiency? Evidence from China’s banking industry](https://doi.org/10.1016/j.iref.2021.03.009) — Chi‐Chuan Lee, Xinrui Li, Chin‐Hsien Yu ve 1 diğer. *International Review of Economics & Finance*, 2021 · 704 atıf
+- [Can fintech improve the efficiency of commercial banks? —An analysis based on big data](https://doi.org/10.1016/j.ribaf.2020.101338) — Yang Wang, Sui Xiuping, Qi Zhang. *Research in International Business and Finance*, 2020 · 632 atıf
+- [Adoption of artificial intelligence in banking services: an empirical analysis](https://doi.org/10.1108/ijoem-06-2020-0724) — Mahfuzur Rahman, Teoh Hui Ming, Tarannum Azim Baigh ve 1 diğer. *International Journal of Emerging Markets*, 2021 · 568 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

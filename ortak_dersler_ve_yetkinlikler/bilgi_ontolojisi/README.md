@@ -28,6 +28,18 @@ Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için öneril
 > [!TIP]
 > Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Semantic network** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [6G networks: Beyond Shannon towards semantic and goal-oriented communications](https://doi.org/10.1016/j.comnet.2021.107930) — Emilio Calvanese Strinati, Sergio Barbarossa. *Computer Networks*, 2021 · 764 atıf
+- [Quantifying flexibility in thought: The resiliency of semantic networks differs across the lifespan](https://doi.org/10.1016/j.cognition.2021.104631) — Abigail L. Cosgrove, Yoed Nissan Kenett, Roger E. Beaty ve 1 diğer. *Cognition*, 2021 · 126 atıf
+- [Fuzzy Semantic Networks as a Knowledge Representation Model of Autonomous Intelligent Systems](https://doi.org/10.3103/s0147688221050051) — Vladimir B. Melekhin, Михаил Хачумов. *Scientific and Technical Information Processing*, 2021 · 116 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

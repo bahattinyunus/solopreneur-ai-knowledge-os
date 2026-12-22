@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yazılım mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [SciPy 1.0: fundamental algorithms for scientific computing in Python](https://doi.org/10.1038/s41592-019-0686-2) — Pauli Virtanen, Ralf Gommers, Travis E. Oliphant ve 97 diğer. *Nature Methods*, 2020 · 59.021 atıf
+- [Array programming with NumPy](https://doi.org/10.1038/s41586-020-2649-2) — Charles R. Harris, KJ Millman, Stefan Johann Van Walt ve 23 diğer. *Nature*, 2020 · 38.570 atıf
+- [seaborn: statistical data visualization](https://doi.org/10.21105/joss.03021) — Michael Waskom. *The Journal of Open Source Software*, 2021 · 9.468 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

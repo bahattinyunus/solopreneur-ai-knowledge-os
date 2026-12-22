@@ -27,6 +27,20 @@ Bu modül, **Çin Dili ve Edebiyatı** alanında yüksek lisans, doktora veya ba
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çin karakterleri** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Radical analysis network for learning hierarchies of Chinese characters](https://doi.org/10.1016/j.patcog.2020.107305) — Jianshu Zhang, Jun Du, Li-Rong Dai. *Pattern Recognition*, 2020 · 91 atıf
+2. [Deep Matching Network for Handwritten Chinese Character Recognition](https://doi.org/10.1016/j.patcog.2020.107471) — Zhiyuan Li, Qi Wu, Yi Xiao ve 2 diğer. *Pattern Recognition*, 2020 · 82 atıf
+3. [Multi-Lingual Optical Character Recognition System Using the Reinforcement Learning of Character Segmenter](https://doi.org/10.1109/access.2020.3025769) — Jaewoo Park, Eunji Lee, Yoonsik Kim ve 3 diğer. *IEEE Access*, 2020 · 71 atıf
+4. [Phonetic-enriched text representation for Chinese sentiment analysis with reinforcement learning](https://doi.org/10.1016/j.inffus.2021.01.005) — Haiyun Peng, Yukun Ma, Soujanya Poria ve 2 diğer. *Information Fusion*, 2021 · 60 atıf
+5. [Characters as graphs: Interpretable handwritten Chinese character recognition via Pyramid Graph Transformer](https://doi.org/10.1016/j.patcog.2023.109317) — Ji Gan, Yuyan Chen, Bo Hu ve 3 diğer. *Pattern Recognition*, 2023 · 54 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

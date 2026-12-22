@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sosyal mühendislik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A comprehensive survey of AI-enabled phishing attacks detection techniques](https://doi.org/10.1007/s11235-020-00733-2) — Abdul Basit, Maham Zafar, Xuan Liu ve 3 diğer. *Telecommunication Systems*, 2020 · 671 atıf
+- [Digital deception: generative artificial intelligence in social engineering and phishing](https://doi.org/10.1007/s10462-024-10973-2) — Marc Schmitt, Ivan Fléchais. *Artificial Intelligence Review*, 2024 · 467 atıf
+- [Social Engineering in Cybersecurity: Effect Mechanisms, Human Vulnerabilities and Attack Methods](https://doi.org/10.1109/access.2021.3051633) — Zuoguang Wang, Hongsong Zhu, Limin Sun. *IEEE Access*, 2021 · 267 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

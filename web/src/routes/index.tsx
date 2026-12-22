@@ -1,7 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { ATLAS_HIGHLIGHTS, ATLAS_TOTAL, FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
+import {
+  ATLAS_HIGHLIGHTS, ATLAS_TOTAL, FACULTIES, MONOGRAPHS, RESEARCH_DEPTS, RESEARCH_HIGHLIGHTS, RESEARCH_SINCE, RESEARCH_TOTAL,
+} from "@/data/catalog.generated";
 import { BIBTEX, DATASETS, FAQ, LEARNING_ROUTES, MENTAL_MODELS, QUOTES } from "@/data/content";
 import { GITHUB_URL, KIND_ORDER, KINDS, STATS, TIERS, formatNumber, kindCount, lessonImageUrl } from "@/lib/catalog";
 import { routeVisualName } from "@/lib/visuals";
@@ -360,6 +362,43 @@ function Index() {
           </div>
         </Container>
       </section>
+
+      {/* Research digest */}
+      {RESEARCH_HIGHLIGHTS.length > 0 && (
+        <section className="border-b border-border py-24 sm:py-32">
+          <Container>
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <SectionHeading
+                eyebrow="Araştırma gündemi"
+                title={`${RESEARCH_DEPTS} bölümün güncel literatürü.`}
+                lead={`Her bölüm için ${RESEARCH_SINCE}'den beri en çok atıf alan çalışmaları derledik: toplam ${formatNumber(RESEARCH_TOTAL)} yayın, yazarları, dergileri ve atıf sayılarıyla.`}
+              />
+              <Link to="/arastirma" className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
+                Gündemi aç <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <ul className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {RESEARCH_HIGHLIGHTS.map(([title, year, cited, doi, faculty, dept, deptName]) => (
+                <li key={doi}>
+                  <Link
+                    to="/fakulteler/$fakulte/$bolum"
+                    params={{ fakulte: faculty, bolum: dept }}
+                    hash="arastirma-gundemi"
+                    className="group flex h-full flex-col rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/50"
+                  >
+                    <span className="eyebrow">{deptName}</span>
+                    <span className="mt-4 line-clamp-4 font-display text-xl leading-snug group-hover:text-primary">{title}</span>
+                    <span className="mt-auto flex items-center justify-between gap-4 pt-6 font-mono text-xs uppercase tracking-widest text-muted-foreground">
+                      <span>{year}</span>
+                      <span className="text-primary">{formatNumber(cited)} atıf</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
 
       {/* Visual atlas */}
       {ATLAS_HIGHLIGHTS.length > 0 && (

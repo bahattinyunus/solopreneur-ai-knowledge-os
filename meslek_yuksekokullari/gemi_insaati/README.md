@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tersane** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Developing a Digital Twin and Digital Thread Framework for an ‘Industry 4.0’ Shipyard](https://doi.org/10.3390/app11031097) — Toh Yen Pang, Juan Diego Pelaez Restrepo, Chi‐Tsun Cheng ve 3 diğer. *Applied Sciences*, 2021 · 255 atıf
+- [Creating Collaborative Augmented Reality Experiences for Industry 4.0 Training and Assistance Applications: Performance Evaluation in the Shipyard of the Future](https://doi.org/10.3390/app10249073) — Aida Vidal-Balea, Óscar Blanco-Novoa, Paula Fraga‐Lamas ve 2 diğer. *Applied Sciences*, 2020 · 100 atıf
+- [Energy‐related clean and green framework for shipbuilding community towards zero‐emissions: A strategic analysis from concept to case study](https://doi.org/10.1002/er.7649) — Seyedvahid Vakili, Aykut I. Ölçer, Alessandro Schönborn ve 2 diğer. *International Journal of Energy Research*, 2022 · 98 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

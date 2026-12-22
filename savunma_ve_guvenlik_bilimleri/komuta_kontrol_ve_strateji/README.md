@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Komuta ve kontrol** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Does command-and-control regulation promote green innovation performance? Evidence from China's industrial enterprises](https://doi.org/10.1016/j.scitotenv.2019.136362) — Kai Tang, Yuan Qiu, Di Zhou. *The Science of The Total Environment*, 2020 · 460 atıf
+- [The impact of command-and-control environmental regulation on enterprise total factor productivity: A quasi-natural experiment based on China’s “Two Control Zone” policy](https://doi.org/10.1016/j.jclepro.2020.120011) — Hong-li Tang, Liu Jian-min, WU Jin-guang. *Journal of Cleaner Production*, 2020 · 304 atıf
+- [Automating the OODA loop in the age of intelligent machines: reaffirming the role of humans in command-and-control decision-making in the digital age](https://doi.org/10.1080/14702436.2022.2102486) — James Samuel Johnson. *Defence Studies*, 2022 · 162 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

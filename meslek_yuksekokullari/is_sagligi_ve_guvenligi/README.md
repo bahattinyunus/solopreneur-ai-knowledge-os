@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İş sağlığı ve güvenliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Hot weather and heat extremes: health risks](https://doi.org/10.1016/s0140-6736(21)01208-3) — Kristie L. Ebi, Anthony Guy Capon, Peter Berry ve 12 diğer. *The Lancet*, 2021 · 2.787 atıf
+- [Occupational Therapy Practice Framework: Domain and Process—Fourth Edition](https://doi.org/10.5014/ajot.2020.74s2001) — —. *American Journal of Occupational Therapy*, 2020 · 2.403 atıf
+- [Suicide Mortality and Coronavirus Disease 2019—A Perfect Storm?](https://doi.org/10.1001/jamapsychiatry.2020.1060) — Mark A. Reger, Ian H. Stanley, Thomas E. Joiner. *JAMA Psychiatry*, 2020 · 1.199 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

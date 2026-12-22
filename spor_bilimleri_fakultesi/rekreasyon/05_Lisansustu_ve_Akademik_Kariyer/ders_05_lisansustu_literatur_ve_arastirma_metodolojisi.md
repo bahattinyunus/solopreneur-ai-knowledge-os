@@ -27,6 +27,20 @@ Bu modül, **Rekreasyon** alanında yüksek lisans, doktora veya bağımsız ile
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Rekreasyon** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Physical activity behaviours in adolescence: current evidence and opportunities for intervention](https://doi.org/10.1016/s0140-6736(21)01259-9) — Esther M. F. van Sluijs, Ulf Ekelund, Inácio Crochemore‐Silva ve 6 diğer. *The Lancet*, 2021 · 1.374 atıf
+2. [Urban nature in a time of crisis: recreational use of green space increases during the COVID-19 outbreak in Oslo, Norway](https://doi.org/10.1088/1748-9326/abb396) — Zander Samuel Venter, David Nicholas Barton, Vegard Sverre Gundersen ve 2 diğer. *Environmental Research Letters*, 2020 · 1.017 atıf
+3. [The Impact of COVID-19 on Physical Activity Behavior and Well-Being of Canadians](https://doi.org/10.3390/ijerph17113899) — Iris Lesser, Carl P. Nienhuis. *International Journal of Environmental Research and Public Health*, 2020 · 909 atıf
+4. [A large-scale analysis of racial disparities in police stops across the United States](https://doi.org/10.1038/s41562-020-0858-1) — Emma Pierson, Camelia Simoiu, Jan Overgoor ve 8 diğer. *Nature Human Behaviour*, 2020 · 730 atıf
+5. [From high-touch to high-tech: COVID-19 drives robotics adoption](https://doi.org/10.1080/14616688.2020.1762118) — Zhanjing Zeng, Po‐Ju Chen, Alan August Lew. *Tourism Geographies*, 2020 · 721 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

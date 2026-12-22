@@ -27,6 +27,20 @@ Bu modül, **Bahçe Bitkileri** alanında yüksek lisans, doktora veya bağıms�
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hortikültür** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Cocoa agroforestry systems versus monocultures: a multi-dimensional meta-analysis](https://doi.org/10.1088/1748-9326/abb053) — Wiebke Niether, Johanna Jacobi, Wilma J. Blaser‐Hart ve 2 diğer. *Environmental Research Letters*, 2020 · 319 atıf
+2. [The pathogen Moniliophthora perniciosa promotes differential proteomic modulation of cacao genotypes with contrasting resistance to witches´ broom disease](https://doi.org/10.1186/s12870-019-2170-7) — Everton Cruz dos Santos, Carlos Priminho Pirovani, Stephany Correa ve 2 diğer. *BMC Plant Biology*, 2020 · 256 atıf
+3. [Cocoa production in the 2020s: challenges and solutions](https://doi.org/10.1186/s43170-024-00310-6) — John Edem Kongor, Margaret Owusu, Charlotte Oduro-Yeboah. *CABI Agriculture and Bioscience*, 2024 · 245 atıf
+4. [Challenges to Cocoa Production in the Face of Climate Change and the Spread of Pests and Diseases](https://doi.org/10.3390/agronomy10091232) — Christian Cilas, Philippe Bastide. *Agronomy*, 2020 · 140 atıf
+5. [Nutrient-Dense Orange-Fleshed Sweetpotato: Advances in Drought-Tolerance Breeding and Understanding of Management Practices for Sustainable Next-Generation Cropping Systems in Sub-Saharan Africa](https://doi.org/10.3389/fsufs.2020.00050) — Jan W. Low, Rodomiro Octavio Ortiz, Elke Vandamme ve 3 diğer. *Frontiers in Sustainable Food Systems*, 2020 · 127 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

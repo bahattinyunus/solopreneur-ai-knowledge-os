@@ -27,6 +27,20 @@ Bu modül, **Makine Mühendisliği** alanında yüksek lisans, doktora veya bağ
 - **Deney Tasarımı (DoE / Taguchi):** Parametrik varyasyonların minimum deneyle en yüksek bilgi kazancıyla incelenmesi.
 - **Tahribatsız Muayene ve Test:** Ultrasonik, termografik ve gerinim ölçer (strain gauge) doğrulaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Makine mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Design Justice: Community-Led Practices to Build the Worlds We Need](https://doi.org/10.7551/mitpress/12255.001.0001) — Sasha Costanza‐Chock. *The MIT Press eBooks*, 2020 · 3.406 atıf
+2. [Metal additive manufacturing in aerospace: A review](https://doi.org/10.1016/j.matdes.2021.110008) — Byron Blakey-Milner, Paul R. Gradl, Glen Snedden ve 6 diğer. *Materials & Design*, 2021 · 2.720 atıf
+3. [High-entropy ceramics](https://doi.org/10.1038/s41578-019-0170-8) — Corey Oses, Cormac Toher, Stefano Curtarolo. *Nature Reviews Materials*, 2020 · 2.299 atıf
+4. [Additive Manufacturing Technologies](https://doi.org/10.1007/978-3-030-56127-7) — Ian Gibson, David W. Rosen, Brent E. Stucker ve 1 diğer. *Springer eBooks*, 2020 · 2.296 atıf
+5. [Material-structure-performance integrated laser-metal additive manufacturing](https://doi.org/10.1126/science.abg1487) — Dongdong Gu, Xinyu Shi, Reinhart Poprawe ve 3 diğer. *Science*, 2021 · 1.876 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

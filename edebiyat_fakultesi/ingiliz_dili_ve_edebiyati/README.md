@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İngilizce edebiyat** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Challenges and Solutions in Teaching English through Poetry to EFL Students at Hajjah University: A Case Study of William Wordsworth’s Lucy and John Donne’s Death Poems](https://doi.org/10.61508/refl.v27i2.248043) — Akbar Joseph A. Syed, Yazid Meftah Ali Wahas. *rEFLections*, 2020 · 50 atıf
+- [THE CHALLENGES IN THE TEACHING OF ENGLISH LITERATURE: A SYSTEMATIC REVIEW](https://doi.org/10.33503/journey.v6i1.619) — Nur Syafiqa Mohd Nawi, Nurul Asma' Amani Muhmad Nor. *Journey: Journal of English Language and Pedagogy*, 2023 · 43 atıf
+- [A Systematic Literature Review on the Use of Grammarly in Improving the Writing Skills of ESL/EFL Students](https://doi.org/10.11594/ijmaber.05.09.10) — Shaina May Llausas, Eddielyne Ruiz, Syndrell Mae Ayucan ve 1 diğer. *International Journal of Multidisciplinary: Applied Business and Education Research*, 2024 · 36 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

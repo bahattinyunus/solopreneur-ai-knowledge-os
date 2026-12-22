@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yerölçüm** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Near-Earth Object Surveyor Mission](https://doi.org/10.3847/psj/ad0468) — Amy K. Mainzer, Joseph R. Masiero, Paul Abell ve 34 diğer. *The Planetary Science Journal*, 2023 · 137 atıf
+- [An investigation into the role of the quantity surveyor in the value management workshop process](https://doi.org/10.1108/jedt-07-2020-0289) — Jack Spellacy, David John Edwards, Chris James Roberts ve 2 diğer. *Journal of Engineering Design and Technology*, 2020 · 51 atıf
+- [The Function of the Delimitation Contradictory Principle in the Settlement of Land Plot Boundary Disputes](https://doi.org/10.55357/ijrs.v2i3.142) — Rahmat Ramadhani, Ummi Salamah Lubis. *International Journal Reglement & Society (IJRS*, 2021 · 40 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

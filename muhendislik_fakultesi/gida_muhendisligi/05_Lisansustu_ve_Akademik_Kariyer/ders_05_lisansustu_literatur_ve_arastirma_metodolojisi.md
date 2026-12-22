@@ -27,6 +27,20 @@ Bu modül, **Gıda Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Gıda mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Digital Transformation of Food Supply Chain Management Using Blockchain: A Systematic Literature Review Towards Food Safety and Traceability](https://doi.org/10.1007/s12599-025-00948-0) — Marios Vasileiou, Leonidas Sotirios Kyrgiakos, Christina Kleisiari ve 7 diğer. *Business & Information Systems Engineering*, 2025 · 152 atıf
+2. [Implementation of Food Safety Management Systems along with Other Management Tools (HAZOP, FMEA, Ishikawa, Pareto). The Case Study of Listeria monocytogenes and Correlation with Microbiological Criteria](https://doi.org/10.3390/foods10092169) — Jocelyn C. Lee, Aura Darabă, Chrysoula Chrysa Voidarou ve 3 diğer. *Foods*, 2021 · 138 atıf
+3. [Food Safety in Developing Countries: Common Foodborne and Waterborne Illnesses, Regulations, Organizational Structure, and Challenges of Food Safety in the Context of Nepal](https://doi.org/10.1002/fft2.517) — Deepak Subedi, Madhav Paudel, Sandesh Poudel ve 1 diğer. *Food Frontiers*, 2024 · 113 atıf
+4. [Case Studies of Small-Medium Food Enterprises around the World: Major Constraints and Benefits from the Implementation of Food Safety Management Systems](https://doi.org/10.3390/foods12173218) — Jocelyn C. Lee, Marina Neonaki, Athanasios Alexopoulos ve 1 diğer. *Foods*, 2023 · 112 atıf
+5. [AI‐Driven Food Packaging Systems: A New Frontier in Intelligent Food Safety and Shelf‐Life Management](https://doi.org/10.1111/1750-3841.70716) — Bogala Madhu. *Journal of Food Science*, 2025 · 81 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

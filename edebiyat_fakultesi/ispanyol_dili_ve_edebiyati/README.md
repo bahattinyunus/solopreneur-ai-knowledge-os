@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İspanyol edebiyatı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [La creación literaria de Estanislao Lluesma Uranga: memoria republicana y perspectiva trasnacional](https://doi.org/10.1080/02639904.2020.1860341) — Verónica Azcue. *Romance Studies*, 2020 · 3 atıf
+- [Pakeliran Wayang Gambuh "Geseng Alas"](https://doi.org/10.59997/dmr.v6i1.6621) — I Wayan Kembalyana Budi Swara, I Made Marajaya, Sang Nyoman Gede Adhi Santika. *Jurnal Damar Pedalangan*, 2026 · 2 atıf
+- [HUELLAS GENÉTICAS Y VESTIGIOS LITERARIOS EN LA PROSA BREVE DE PABLO PALACIO](https://doi.org/10.29393/al70-3gvdj10003) — Ángel Dario Jiménez Gaona. *Acta literaria*, 2025 · 2 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

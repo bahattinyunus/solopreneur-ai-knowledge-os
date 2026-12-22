@@ -27,6 +27,20 @@ Bu modül, **Aşçılık** alanında yüksek lisans, doktora veya bağımsız il
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Aşçılık** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Thermal processing implications on the digestibility of meat, fish and seafood proteins](https://doi.org/10.1111/1541-4337.12802) — Zuhaib Fayaz Bhat, James David Morton, Alaa El‐Din A. Bekhit ve 2 diğer. *Comprehensive Reviews in Food Science and Food Safety*, 2021 · 227 atıf
+2. [Carob bean (Ceratonia siliqua L.): A new perspective for functional food](https://doi.org/10.1016/j.tifs.2021.05.037) — María Emilia Brassesco, Teresa R.S. Brandão, Cristina L.M. Silva ve 1 diğer. *Trends in Food Science & Technology*, 2021 · 201 atıf
+3. [Influence of cooking techniques on food quality, digestibility, and health risks regarding lipid oxidation](https://doi.org/10.1016/j.foodres.2023.112685) — Wangxin Liu, Xianliang Luo, Ying Huang ve 4 diğer. *Food Research International*, 2023 · 137 atıf
+4. [Sous-Vide as a Technique for Preparing Healthy and High-Quality Vegetable and Seafood Products](https://doi.org/10.3390/foods9111537) — Sandra Zavadlav, Marijana Blažić, Franco Van de Velde ve 7 diğer. *Foods*, 2020 · 127 atıf
+5. [Sous vide, a culinary technique for improving quality of food products: A review](https://doi.org/10.1016/j.tifs.2021.11.031) — Deepika Kathuria, Anju Kumari Dhiman, Surekha Attri. *Trends in Food Science & Technology*, 2021 · 118 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

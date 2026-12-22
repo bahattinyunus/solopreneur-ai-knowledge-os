@@ -27,6 +27,20 @@ Bu modül, **Endüstriyel Tasarım** alanında yüksek lisans, doktora veya bağ
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Endüstriyel tasarım** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Competencies for Industry 4.0](https://doi.org/10.1007/s12008-020-00716-2) — Marcela Hernández-de-Menéndez, Rubén Morales-Menéndez, Carlos A. Escobar ve 1 diğer. *International Journal on Interactive Design and Manufacturing (IJIDeM)*, 2020 · 383 atıf
+2. [How circular is current design practice? Investigating perspectives across industrial design and architecture in the transition towards a circular economy](https://doi.org/10.1016/j.spc.2020.12.032) — Giliam Dokter, Liane Thuvander, Ulrike Rahe. *Sustainable Production and Consumption*, 2020 · 269 atıf
+3. [An exploration of how creativity, functionality, and aesthetics are related in design](https://doi.org/10.1007/s00163-021-00366-9) — Ji Han, Hannah Forbes, Dirk Schaefer. *Research in Engineering Design*, 2021 · 174 atıf
+4. [Smart design engineering: a literature review of the impact of the 4th industrial revolution on product design and development](https://doi.org/10.1007/s00163-020-00330-z) — Marcus Vinicius Pereira Pessôa, Juan Manuel Jauregui Becker. *Research in Engineering Design*, 2020 · 173 atıf
+5. [Effects of Design Aesthetics on the Perceived Value of a Product](https://doi.org/10.3389/fpsyg.2021.670800) — Aiqin Shi, Faren Huo, Guanhua Hou. *Frontiers in Psychology*, 2021 · 158 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

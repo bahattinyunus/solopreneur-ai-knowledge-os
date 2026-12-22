@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kahve çekirdeği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Neuroprotective Effects of Coffee Bioactive Compounds: A Review](https://doi.org/10.3390/ijms22010107) — Katarzyna Socała, Aleksandra Szopa, Anna Serefko ve 2 diğer. *International Journal of Molecular Sciences*, 2020 · 310 atıf
+- [Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition](https://doi.org/10.1080/10408398.2021.1957767) — Sara E. Yeager, Mackenzie E. Batali, Jean‐Xavier Guinard ve 1 diğer. *Critical Reviews in Food Science and Nutrition*, 2021 · 240 atıf
+- [Coffee Chlorogenic Acids Incorporation for Bioactivity Enhancement of Foods: A Review](https://doi.org/10.3390/molecules27113400) — Alexis Rojas-González, Claudia Yuritzi Figueroa-Hernández, Óscar González-Ríos ve 4 diğer. *Molecules*, 2022 · 216 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bioreactor** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Membrane bioreactor for wastewater treatment: A review](https://doi.org/10.1016/j.cscee.2021.100109) — Sameer Al‐Asheh, Marzieh Bagheri, Ahmed A. Aidan. *Case Studies in Chemical and Environmental Engineering*, 2021 · 391 atıf
+- [Membrane bioreactor and rapid sand filtration for the removal of microplastics in an urban wastewater treatment plant](https://doi.org/10.1016/j.marpolbul.2020.111211) — Javier Bayo, Joaquín López‐Castellanos, Sonia Olmos. *Marine Pollution Bulletin*, 2020 · 377 atıf
+- [Scale‐up economics for cultured meat](https://doi.org/10.1002/bit.27848) — David Humbird. *Biotechnology and Bioengineering*, 2021 · 349 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

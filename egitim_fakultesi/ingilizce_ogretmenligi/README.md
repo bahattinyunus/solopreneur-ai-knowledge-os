@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yabancı dil olarak İngilizce eğitimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Exploring the potential of an AI-based Chatbot (ChatGPT) in enhancing English as a Foreign Language (EFL) teaching: perceptions of EFL Faculty Members](https://doi.org/10.1007/s10639-023-11917-z) — Amr Mahmoud Abdeldaim Mohamed. *Education and Information Technologies*, 2023 · 648 atıf
+- [Online teaching placement during the COVID-19 pandemic in Chile: challenges and opportunities](https://doi.org/10.1080/02619768.2020.1820981) — Paulina Sepulveda-Escobar, Astrid Morrison. *European Journal of Teacher Education*, 2020 · 643 atıf
+- [A systematic review on artificial intelligence dialogue systems for enhancing English as foreign language students’ interactional competence in the university](https://doi.org/10.1016/j.caeai.2023.100134) — Chunpeng Zhai, Santoso Wibowo. *Computers and Education: Artificial Intelligence*, 2023 · 608 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

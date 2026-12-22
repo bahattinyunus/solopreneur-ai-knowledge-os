@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fizik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Predicting many properties of a quantum system from very few measurements](https://doi.org/10.1038/s41567-020-0932-7) — Hsin-Yuan Huang, Richard Kueng, John P. Preskill. *Nature Physics*, 2020 · 2.546 atıf
+- [Emerging Research Landscape of Altermagnetism](https://doi.org/10.1103/physrevx.12.040501) — Libor Šmejkal, Jairo Sinova, Tomas Jungwirth. *Physical Review X*, 2022 · 2.139 atıf
+- [Beyond Conventional Ferromagnetism and Antiferromagnetism: A Phase with Nonrelativistic Spin and Crystal Rotation Symmetry](https://doi.org/10.1103/physrevx.12.031042) — Libor Šmejkal, Jairo Sinova, Tomas Jungwirth. *Physical Review X*, 2022 · 2.091 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

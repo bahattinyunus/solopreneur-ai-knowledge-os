@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ergoterapi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Occupational Therapy Practice Framework: Domain and Process—Fourth Edition](https://doi.org/10.5014/ajot.2020.74s2001) — —. *American Journal of Occupational Therapy*, 2020 · 2.403 atıf
+- [Outpatient Physical, Occupational, and Speech Therapy Synchronous Telemedicine: A Survey Study of Patient Satisfaction with Virtual Visits During the COVID-19 Pandemic](https://doi.org/10.1097/phm.0000000000001571) — Adam Sebastian Tenforde, Haylee E. Donaghe Borgstrom, Ginger R. Polich ve 5 diğer. *American Journal of Physical Medicine & Rehabilitation*, 2020 · 315 atıf
+- [Emerging health challenges for children with physical disabilities and their parents during the COVID-19 pandemic: The ECHO French survey](https://doi.org/10.1016/j.rehab.2020.08.001) — Marine Cacioppo, Sandra Bouvier, Rodolphe Bailly ve 13 diğer. *Annals of Physical and Rehabilitation Medicine*, 2020 · 214 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

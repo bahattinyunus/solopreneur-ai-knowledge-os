@@ -27,6 +27,20 @@ Bu modül, **Süt ve Besi Hayvancılığı** alanında yüksek lisans, doktora v
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Süt çiftliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A review on dairy cattle farming: Is precision livestock farming the compromise for an environmental, economic and social sustainable production?](https://doi.org/10.1016/j.jclepro.2020.121409) — Daniela Lovarelli, Jacopo Bacenetti, Marcella Guarino. *Journal of Cleaner Production*, 2020 · 444 atıf
+2. [Review: Precision livestock farming, automats and new technologies: possible applications in extensive dairy sheep farming](https://doi.org/10.1016/j.animal.2020.100143) — Michael Odintsov Vaintrub, Harel Levit, Matteo Chincarini ve 3 diğer. *animal*, 2020 · 258 atıf
+3. [Keeping Dairy Cows for Longer: A Critical Literature Review on Dairy Cow Longevity in High Milk-Producing Countries](https://doi.org/10.3390/ani11030808) — Gabriel Machado Dallago, Kevin M. Wade, R.I. Cue ve 4 diğer. *Animals*, 2021 · 237 atıf
+4. [Five mechanisms blocking the transition towards ‘nature-inclusive’ agriculture: A systemic analysis of Dutch dairy farming](https://doi.org/10.1016/j.agsy.2021.103280) — Dorith A. Vermunt, Niko Wojtynia, Marko P. Hekkert ve 5 diğer. *Agricultural Systems*, 2021 · 202 atıf
+5. [Review: Application and Prospective Discussion of Machine Learning for the Management of Dairy Farms](https://doi.org/10.3390/ani10091690) — Marianne Cockburn. *Animals*, 2020 · 178 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

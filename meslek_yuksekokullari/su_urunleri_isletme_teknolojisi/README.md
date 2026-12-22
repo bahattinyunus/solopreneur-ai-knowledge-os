@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Balık işleme** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Fish and fish waste-based fertilizers in organic farming – With status in Norway: A review](https://doi.org/10.1016/j.wasman.2020.07.025) — Ishita Ahuja, Egidijus Daukšas, Jannicke Fugledal Remme ve 2 diğer. *Waste Management*, 2020 · 314 atıf
+- [Enzymatic fish protein hydrolysates in finfish aquaculture: a review](https://doi.org/10.1111/raq.12481) — Muhammad A.B. Siddik, Janet Howieson, Ravi K. Fotedar ve 1 diğer. *Reviews in Aquaculture*, 2020 · 279 atıf
+- [Valorization of Seafood Processing Discards: Bioconversion and Bio-Refinery Approaches](https://doi.org/10.3389/fsufs.2021.611835) — Vazhiyil Venugopal. *Frontiers in Sustainable Food Systems*, 2021 · 253 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

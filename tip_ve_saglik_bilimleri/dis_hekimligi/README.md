@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Diş hekimliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Transmission routes of 2019-nCoV and controls in dental practice](https://doi.org/10.1038/s41368-020-0075-9) — Xian Peng, Xin Xu, Yuqing Li ve 3 diğer. *International Journal of Oral Science*, 2020 · 2.857 atıf
+- [Coronavirus Disease 2019 (COVID-19): Emerging and Future Challenges for Dental and Oral Medicine](https://doi.org/10.1177/0022034520914246) — Liuyan Meng, Fang Hua, Zhuan Bian. *Journal of Dental Research*, 2020 · 2.479 atıf
+- [Global, Regional, and National Levels and Trends in Burden of Oral Conditions from 1990 to 2017: A Systematic Analysis for the Global Burden of Disease 2017 Study](https://doi.org/10.1177/0022034520908533) — Eduardo Bernabé, W. Marcenes, C.R. Hernandez ve 78 diğer. *Journal of Dental Research*, 2020 · 1.938 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

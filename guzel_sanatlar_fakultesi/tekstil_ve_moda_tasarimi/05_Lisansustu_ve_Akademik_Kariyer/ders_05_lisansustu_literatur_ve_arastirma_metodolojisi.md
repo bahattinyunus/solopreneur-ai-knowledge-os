@@ -27,6 +27,20 @@ Bu modül, **Tekstil ve Moda Tasarımı** alanında yüksek lisans, doktora veya
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Stilistlik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Designing for circular fashion: integrating upcycling into conventional garment manufacturing processes](https://doi.org/10.1186/s40691-021-00262-9) — Reet Aus, Harri Moora, Markus Vihma ve 3 diğer. *Fashion and Textiles*, 2021 · 239 atıf
+2. [Human vs. AI: The battle for authenticity in fashion design and consumer response](https://doi.org/10.1016/j.jretconser.2023.103690) — Garim Lee, Hye‐Young Kim. *Journal of Retailing and Consumer Services*, 2023 · 217 atıf
+3. [3D dynamic fashion design development using digital technology and its potential in online platforms](https://doi.org/10.1186/s40691-021-00286-1) — Kyunghee Choi. *Fashion and Textiles*, 2022 · 215 atıf
+4. [A Practical Guide to Sustainable Fashion](https://doi.org/10.5040/9781350067059) — Alison Gwilt. *Bloomsbury Publishing Plc eBooks*, 2020 · 190 atıf
+5. [Developing an AI-based automated fashion design system: reflecting the work process of fashion designers](https://doi.org/10.1186/s40691-023-00360-w) — Woojin Choi, 세윤 장, Ha Youn Kim ve 4 diğer. *Fashion and Textiles*, 2023 · 174 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

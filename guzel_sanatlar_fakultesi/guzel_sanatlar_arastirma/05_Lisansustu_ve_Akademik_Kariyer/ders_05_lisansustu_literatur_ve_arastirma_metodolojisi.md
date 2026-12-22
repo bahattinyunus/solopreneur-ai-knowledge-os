@@ -27,6 +27,20 @@ Bu modül, **Güzel Sanatlar Araştırma** alanında yüksek lisans, doktora vey
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Güzel sanatlar** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Artificial intelligence in fine arts: A systematic review of empirical research](https://doi.org/10.1016/j.chbah.2023.100004) — Atte Oksanen, Anica Cvetkovic, Nalan Akin ve 4 diğer. *Computers in Human Behavior: Artificial Humans*, 2023 · 285 atıf
+2. [Impact of fine arts education on psychological wellbeing of higher education students through moderating role of creativity and self-efficacy](https://doi.org/10.3389/fpsyg.2022.957578) — Xuguang Jin, Ye Yuan. *Frontiers in Psychology*, 2022 · 104 atıf
+3. [CONDUCTING CLASSES ON FINE ARTS BASED ON INFORMATION AND COMMUNICATION TECHNOLOGIES](https://doi.org/10.17605/osf.io/gnwat) — Toshpulatov Fakhriddin Uralovich. *International Engineering Journal For Research & Development*, 2021 · 99 atıf
+4. [Examination of 21st Century Skills and Technological Competences of Students of Fine Arts Faculty](https://doi.org/10.46328/ijemst.2931) — Ömer Tayfur Öztürk. *International Journal of Education in Mathematics Science and Technology*, 2022 · 86 atıf
+5. [Evaluation of Students’ Views on the Covid-19 Distance Education Process in Music Departments of Fine Arts Faculties](https://doi.org/10.20448/journal.522.2020.63.556.568) — Burcu Özer, Emre Üstün. *Asian Journal of Education and Training*, 2020 · 86 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

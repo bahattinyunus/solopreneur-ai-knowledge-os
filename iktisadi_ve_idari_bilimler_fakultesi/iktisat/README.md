@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ekonomi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The socio-economic implications of the coronavirus pandemic (COVID-19): A review](https://doi.org/10.1016/j.ijsu.2020.04.018) — Maria Nicola, Zaid Alsafi, Catrin Sohrabi ve 5 diğer. *International Journal of Surgery*, 2020 · 8.165 atıf
+- [Econometric Analysis of Panel Data](https://doi.org/10.1007/978-3-030-53953-5) — Badi H. Baltagi. *Springer texts in business and economics*, 2021 · 5.823 atıf
+- [Measuring Geopolitical Risk](https://doi.org/10.1257/aer.20191823) — Dario Caldara, Matteo Iacoviello. *American Economic Review*, 2022 · 5.393 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

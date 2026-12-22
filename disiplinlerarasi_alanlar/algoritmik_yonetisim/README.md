@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Algoritma** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [On hyperparameter optimization of machine learning algorithms: Theory and practice](https://doi.org/10.1016/j.neucom.2020.07.061) — Li Yang, Abdallah A. Shami. *Neurocomputing*, 2020 · 4.225 atıf
+- [The Arithmetic Optimization Algorithm](https://doi.org/10.1016/j.cma.2020.113609) — Laith Abualigah, Ali H. Diabat, Seyedali Mirjalili ve 2 diğer. *Computer Methods in Applied Mechanics and Engineering*, 2021 · 3.209 atıf
+- [Marine Predators Algorithm: A nature-inspired metaheuristic](https://doi.org/10.1016/j.eswa.2020.113377) — Afshin Faramarzi, Mohammad Heidarinejad, Seyedali Mirjalili ve 1 diğer. *Expert Systems with Applications*, 2020 · 2.674 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

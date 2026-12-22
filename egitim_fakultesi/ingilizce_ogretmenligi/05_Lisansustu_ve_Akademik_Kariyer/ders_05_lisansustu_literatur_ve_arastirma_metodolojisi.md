@@ -27,6 +27,20 @@ Bu modül, **İngilizce Öğretmenliği** alanında yüksek lisans, doktora veya
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Yabancı dil olarak İngilizce eğitimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Exploring the potential of an AI-based Chatbot (ChatGPT) in enhancing English as a Foreign Language (EFL) teaching: perceptions of EFL Faculty Members](https://doi.org/10.1007/s10639-023-11917-z) — Amr Mahmoud Abdeldaim Mohamed. *Education and Information Technologies*, 2023 · 648 atıf
+2. [Online teaching placement during the COVID-19 pandemic in Chile: challenges and opportunities](https://doi.org/10.1080/02619768.2020.1820981) — Paulina Sepulveda-Escobar, Astrid Morrison. *European Journal of Teacher Education*, 2020 · 643 atıf
+3. [A systematic review on artificial intelligence dialogue systems for enhancing English as foreign language students’ interactional competence in the university](https://doi.org/10.1016/j.caeai.2023.100134) — Chunpeng Zhai, Santoso Wibowo. *Computers and Education: Artificial Intelligence*, 2023 · 608 atıf
+4. [“ChatGPT is the companion, not enemies”: EFL learners’ perceptions and experiences in using ChatGPT for feedback in writing](https://doi.org/10.1016/j.caeai.2024.100270) — Mark Feng Teng. *Computers and Education: Artificial Intelligence*, 2024 · 521 atıf
+5. [Artificial intelligence in EFL speaking: Impact on enjoyment, anxiety, and willingness to communicate](https://doi.org/10.1016/j.system.2024.103259) — Cong Zhang, Yiwen Meng, Xinyu Ma. *System*, 2024 · 433 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

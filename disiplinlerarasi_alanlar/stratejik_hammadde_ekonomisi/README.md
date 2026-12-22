@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nadir toprak elementi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Recent advances in selective separation technologies of rare earth elements: a review](https://doi.org/10.1016/j.jece.2021.107104) — Ziying Chen, Zhan Li, Jia Chen ve 3 diğer. *Journal of environmental chemical engineering*, 2021 · 389 atıf
+- [Rare earth element mobility in and around carbonatites controlled by sodium, potassium, and silica](https://doi.org/10.1126/sciadv.abb6570) — Michael Anenburg, John Mavrogenes, Corinne Frigo ve 1 diğer. *Science Advances*, 2020 · 278 atıf
+- [Review of rare earth element (REE) adsorption on and desorption from clay minerals: Application to formation and mining of ion-adsorption REE deposits](https://doi.org/10.1016/j.oregeorev.2023.105446) — Zhenxiao Wu, Yu Chen, Yang Wang ve 4 diğer. *Ore Geology Reviews*, 2023 · 193 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

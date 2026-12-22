@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Food service** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Use of Online Food Delivery Services to Order Food Prepared Away-From-Home and Associated Sociodemographic Characteristics: A Cross-Sectional, Multi-Country Analysis](https://doi.org/10.3390/ijerph17145190) — Matthew Keeble, Jean Adams, Gary Sacks ve 4 diğer. *International Journal of Environmental Research and Public Health*, 2020 · 231 atıf
+- [Predicting satisfaction and intentions to use online food delivery: What really makes a difference?](https://doi.org/10.1080/15378020.2020.1768039) — Katerina Annaraud, Katerina Berezina. *Journal of Foodservice Business Research*, 2020 · 231 atıf
+- [Tackling food waste in all-inclusive resort hotels](https://doi.org/10.1016/j.ijhm.2020.102543) — Bendegül Okumuş, Babak Taheri, İbrahim Giritlioğlu ve 1 diğer. *International Journal of Hospitality Management*, 2020 · 218 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

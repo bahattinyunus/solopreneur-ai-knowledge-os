@@ -27,6 +27,20 @@ Bu modül, **Sanat Tarihi** alanında yüksek lisans, doktora veya bağımsız i
 - **Arşiv ve Belge İncelemesi:** Birincil metinlerin paleografik/tarihsel eleştirisi.
 - **İlişkisel ve Deneysel Analiz:** SPSS/R/Jamovi ile korelasyon, regresyon ve faktör analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sanat tarihi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The environmental price of fast fashion](https://doi.org/10.1038/s43017-020-0039-9) — Kirsi Niinimäki, Gregory M Peters, Helena Dahlbo ve 3 diğer. *Nature Reviews Earth & Environment*, 2020 · 3.826 atıf
+2. [Reading Images: The Grammar of Visual Design](https://doi.org/10.4324/9781003099857) — Günther Kress, Theo van Leeuwen. *Routledge eBooks*, 2020 · 2.083 atıf
+3. [22nd AUTEX World Textile Conference: Selected peer-reviewed full text papers from the 22nd AUTEX World Textile Conference (AUTEX 2023)](https://doi.org/10.4028/b-wjqrp6) — Lijing Wang. *Trans Tech Publications Ltd. eBooks*, 2024 · 1.889 atıf
+4. [Death by waste: Fashion and textile circular economy case](https://doi.org/10.1016/j.scitotenv.2020.137317) — Kamyar Shirvanimoghaddam, Bahareh Motamed, Seeram Ramakrishna ve 1 diğer. *The Science of The Total Environment*, 2020 · 1.058 atıf
+5. [Generative artificial intelligence, human creativity, and art](https://doi.org/10.1093/pnasnexus/pgae052) — Eric Zhou, Dokyun Lee. *PNAS Nexus*, 2024 · 839 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

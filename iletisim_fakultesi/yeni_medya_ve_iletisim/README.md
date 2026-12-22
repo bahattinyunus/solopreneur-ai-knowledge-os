@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**New media** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Platform governance at the margins: Social media creators’ experiences with algorithmic (in)visibility](https://doi.org/10.1177/01634437221111923) — Brooke Erin Duffy, Colten Meisner. *Media Culture & Society*, 2022 · 561 atıf
+- [Media Franchising: Creative License and Collaboration in the Culture Industries](https://doi.org/10.18574/nyu/9780814743478.001.0001) — Derek Johnson. *New York University Press eBooks*, 2020 · 285 atıf
+- [Understanding Digital Culture](https://doi.org/10.4135/9781036234591) — Vincent Miller. *SAGE Publications Ltd eBooks*, 2020 · 245 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Rüzgâr türbini** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Design and Performance Comparison of Vernier and Conventional PM Synchronous Wind Generators](https://doi.org/10.1109/tia.2020.2979111) — P. M. Tlali, Rong‐Jie Wang, Stiaan Gerber ve 2 diğer. *IEEE Transactions on Industry Applications*, 2020 · 89 atıf
+- [A critical study on optimal auxiliary frequency control of wind turbine generator and coordination with synchronous generator](https://doi.org/10.17775/cseejpes.2020.00860) — Ming Sun, Yong Min, Lei Chen ve 3 diğer. *CSEE Journal of Power and Energy Systems*, 2020 · 49 atıf
+- [Design, modelling and optimisation of a slot‐less axial flux permanent magnet generator for direct‐drive wind turbine application](https://doi.org/10.1049/iet-epa.2019.0385) — Aghil Ghaheri, Akbar Mohammadi Ajamloo, Hossein Torkaman ve 1 diğer. *IET Electric Power Applications*, 2020 · 42 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

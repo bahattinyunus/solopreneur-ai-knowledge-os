@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bulut bilişim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Toward 6G Networks: Use Cases and Technologies](https://doi.org/10.1109/mcom.001.1900411) — Marco Giordani, Michele Polese, Marco Mezzavilla ve 2 diğer. *IEEE Communications Magazine*, 2020 · 2.840 atıf
+- [Convergence of Edge Computing and Deep Learning: A Comprehensive Survey](https://doi.org/10.1109/comst.2020.2970550) — Xiaofei Wang, Yiwen Han, Victor C. M. Leung ve 3 diğer. *IEEE Communications Surveys & Tutorials*, 2020 · 1.855 atıf
+- [Efficient GPT-4V level multimodal large language model for deployment on edge devices](https://doi.org/10.1038/s41467-025-61040-5) — Yuan Yao, Tianyu Yu, Ao Zhang ve 21 diğer. *Nature Communications*, 2025 · 1.832 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

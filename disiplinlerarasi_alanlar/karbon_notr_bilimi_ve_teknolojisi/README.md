@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Karbon döngüsü** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Global Carbon Budget 2020](https://doi.org/10.5194/essd-12-3269-2020) — Pierre Friedlingstein, Michael O’Sullivan, Matthew W. Jones ve 83 diğer. *Earth system science data*, 2020 · 3.076 atıf
+- [Global Carbon Budget 2022](https://doi.org/10.5194/essd-14-4811-2022) — Pierre Friedlingstein, Michael O’Sullivan, Matthew W. Jones ve 97 diğer. *Earth system science data*, 2022 · 2.751 atıf
+- [Global Carbon Budget 2023](https://doi.org/10.5194/essd-15-5301-2023) — Pierre Friedlingstein, Michael O’Sullivan, Matthew W. Jones ve 97 diğer. *Earth system science data*, 2023 · 2.211 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

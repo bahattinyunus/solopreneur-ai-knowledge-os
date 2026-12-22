@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Jet motoru** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Recent Progress, Development Trends, and Consideration of Continuous Detonation Engines](https://doi.org/10.2514/1.j058157) — John Z. Ma, Ming-Yi Luan, Zhi-Jie Xia ve 4 diğer. *AIAA Journal*, 2020 · 256 atıf
+- [Toward highly-efficient combustion of ammonia–hydrogen engine: Prechamber turbulent jet ignition](https://doi.org/10.1016/j.fuel.2023.129009) — Lei Zhou, Lijia Zhong, Zongkuan Liu ve 1 diğer. *Fuel*, 2023 · 224 atıf
+- [Techno-economic review of alternative fuels and propulsion systems for the aviation sector](https://doi.org/10.1016/j.rser.2021.111564) — Karna Dahal, Selma Brynolf, Carlos M. Xisto ve 4 diğer. *Renewable and Sustainable Energy Reviews*, 2021 · 213 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

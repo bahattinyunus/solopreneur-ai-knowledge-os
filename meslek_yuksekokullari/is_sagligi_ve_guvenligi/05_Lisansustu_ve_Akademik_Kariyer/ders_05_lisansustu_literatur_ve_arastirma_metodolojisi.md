@@ -27,6 +27,20 @@ Bu modül, **İş Sağlığı ve Güvenliği** alanında yüksek lisans, doktora
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İş sağlığı ve güvenliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Hot weather and heat extremes: health risks](https://doi.org/10.1016/s0140-6736(21)01208-3) — Kristie L. Ebi, Anthony Guy Capon, Peter Berry ve 12 diğer. *The Lancet*, 2021 · 2.787 atıf
+2. [Occupational Therapy Practice Framework: Domain and Process—Fourth Edition](https://doi.org/10.5014/ajot.2020.74s2001) — —. *American Journal of Occupational Therapy*, 2020 · 2.403 atıf
+3. [Suicide Mortality and Coronavirus Disease 2019—A Perfect Storm?](https://doi.org/10.1001/jamapsychiatry.2020.1060) — Mark A. Reger, Ian H. Stanley, Thomas E. Joiner. *JAMA Psychiatry*, 2020 · 1.199 atıf
+4. [Mental Health Surveillance Among Children — United States, 2013–2019](https://doi.org/10.15585/mmwr.su7102a1) — Rebecca H. Bitsko, Angelika Hartl Claussen, Jesse C. Lichstein ve 18 diğer. *MMWR Supplements*, 2022 · 1.134 atıf
+5. [Gender Differences in the Epidemiology of Alcohol Use and Related Harms in the United States](https://doi.org/10.35946/arcr.v40.2.01) — Alexandra J. White. *Alcohol research*, 2020 · 955 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

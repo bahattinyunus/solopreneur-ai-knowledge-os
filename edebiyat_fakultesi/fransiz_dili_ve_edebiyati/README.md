@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fransız edebiyatı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Medieval French Literary Culture Abroad](https://doi.org/10.1093/oso/9780198832454.001.0001) — Jane Gilbert, Simon Gaunt, William E. Burgwinkle. 2020 · 22 atıf
+- [The educational books on the French language in Russia in the XVIII century](https://doi.org/10.31862/2218-8711-2020-5-163-171) — Anastasia A. Kolobkova. *Problems of Modern Education (Problemy Sovremennogo Obrazovaniya)*, 2020 · 11 atıf
+- [Past Imperfect: Time and African Decolonization, 1945-1960](https://doi.org/10.3828/liverpool/9781800348400.001.0001) — Pierre‐Philippe Fraiture. *Liverpool University Press eBooks*, 2021 · 8 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

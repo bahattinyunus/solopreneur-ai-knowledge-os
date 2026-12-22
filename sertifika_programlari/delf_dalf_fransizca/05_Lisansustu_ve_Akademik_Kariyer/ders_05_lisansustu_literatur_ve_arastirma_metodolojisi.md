@@ -27,6 +27,20 @@ Bu modül, **DELF / DALF Fransızca** alanında yüksek lisans, doktora veya ba�
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fransızca** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Smoking and diabetes interplay: A comprehensive review and joint statement](https://doi.org/10.1016/j.diabet.2022.101370) — Vincent Durlach, Bruno L Vergès, Abdallah Al‐Salameh ve 10 diğer. *Diabetes & Metabolism*, 2022 · 176 atıf
+2. [Le français non‐binaire: Linguistic forms used by non‐binary speakers of French](https://doi.org/10.1111/flan.12500) — Kris Aric Knisely. *Foreign Language Annals*, 2020 · 113 atıf
+3. [Knowledge Co-creation and Sustainable Education in the Labor Market-Driven University–Business Environment](https://doi.org/10.3389/fenvs.2022.781075) — Cristina Bianca Pocol, Liana Maria Stanca, Dan‐Cristian Dabija ve 2 diğer. *Frontiers in Environmental Science*, 2022 · 100 atıf
+4. [IFRS, FDI, economic growth and human development: The experience of Anglophone and Francophone African countries](https://doi.org/10.1016/j.ememar.2020.100725) — Orhan Akışık, Graham Gal, Mzamo P. Mangaliso. *Emerging Markets Review*, 2020 · 88 atıf
+5. [Burden of disease in francophone Africa, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017](https://doi.org/10.1016/s2214-109x(20)30024-3) — Charbel El Bcheraoui, Honoré Mimche, Yodé Miangotar ve 14 diğer. *The Lancet Global Health*, 2020 · 76 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

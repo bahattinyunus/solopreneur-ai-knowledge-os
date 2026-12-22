@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Bilgisayar güvenliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A survey on large language model (LLM) security and privacy: The Good, The Bad, and The Ugly](https://doi.org/10.1016/j.hcc.2024.100211) — Yifan Yao, Jinhao Duan, Kaidi Xu ve 3 diğer. *High-Confidence Computing*, 2024 · 2.278 atıf
+- [A survey on security and privacy of federated learning](https://doi.org/10.1016/j.future.2020.10.007) — Viraaji Mothukuri, Reza Meimandi Parizi, Seyedamin Pouriyeh ve 3 diğer. *Future Generation Computer Systems*, 2020 · 2.052 atıf
+- [CICIoT2023: A Real-Time Dataset and Benchmark for Large-Scale Attacks in IoT Environment](https://doi.org/10.3390/s23135941) — Euclides Carlos Pinto Neto, Sajjad Dadkhah, Raphael Ferreira ve 3 diğer. *Sensors*, 2023 · 2.043 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

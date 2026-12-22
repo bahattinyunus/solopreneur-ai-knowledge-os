@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Elektronik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Perspectives for electrochemical capacitors and related devices](https://doi.org/10.1038/s41563-020-0747-z) — Patrice Simon, Yury G. Gogotsi. *Nature Materials*, 2020 · 2.410 atıf
+- [A comprehensive review on the state-of-the-art of piezoelectric energy harvesting](https://doi.org/10.1016/j.nanoen.2020.105567) — Nurettin Sezer, Muammer Koç. *Nano Energy*, 2020 · 1.695 atıf
+- [Fundamentals of Power Electronics](https://doi.org/10.1007/978-3-030-43881-4) — Robert W. Erickson, Dragan Maksimović. *Springer eBooks*, 2020 · 1.591 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Endüstriyel tasarım** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Competencies for Industry 4.0](https://doi.org/10.1007/s12008-020-00716-2) — Marcela Hernández-de-Menéndez, Rubén Morales-Menéndez, Carlos A. Escobar ve 1 diğer. *International Journal on Interactive Design and Manufacturing (IJIDeM)*, 2020 · 383 atıf
+- [How circular is current design practice? Investigating perspectives across industrial design and architecture in the transition towards a circular economy](https://doi.org/10.1016/j.spc.2020.12.032) — Giliam Dokter, Liane Thuvander, Ulrike Rahe. *Sustainable Production and Consumption*, 2020 · 269 atıf
+- [An exploration of how creativity, functionality, and aesthetics are related in design](https://doi.org/10.1007/s00163-021-00366-9) — Ji Han, Hannah Forbes, Dirk Schaefer. *Research in Engineering Design*, 2021 · 174 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

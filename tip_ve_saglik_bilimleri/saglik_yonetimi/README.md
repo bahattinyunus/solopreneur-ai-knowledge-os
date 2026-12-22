@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sağlık yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The updated Consolidated Framework for Implementation Research based on user feedback](https://doi.org/10.1186/s13012-022-01245-0) — Laura J. Damschroder, Caitlin M. Reardon, Marilla A. Opra Widerquist ve 1 diğer. *Implementation Science*, 2022 · 5.553 atıf
+- [Conceptualizing outcomes for use with the Consolidated Framework for Implementation Research (CFIR): the CFIR Outcomes Addendum](https://doi.org/10.1186/s13012-021-01181-5) — Laura J. Damschroder, Caitlin M. Reardon, Marilla A. Opra Widerquist ve 1 diğer. *Implementation Science*, 2022 · 932 atıf
+- [Generative AI in healthcare: an implementation science informed translational path on application, integration and governance](https://doi.org/10.1186/s13012-024-01357-9) — Sandeep Reddy. *Implementation Science*, 2024 · 836 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

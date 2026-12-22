@@ -27,6 +27,20 @@ Bu modül, **Blokzincir ve Web3** alanında yüksek lisans, doktora veya bağım
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Blok zinciri** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Blockchain technology and the sustainable supply chain: Theoretically exploring adoption barriers](https://doi.org/10.1016/j.ijpe.2020.107831) — Mahtab Kouhizadeh, Sara Saberi, Joseph Sarkis. *International Journal of Production Economics*, 2020 · 2.103 atıf
+2. [Blockchain technology in supply chain operations: Applications, challenges and research opportunities](https://doi.org/10.1016/j.tre.2020.102067) — Pankaj Dutta, Tsan‐Ming Choi, Surabhi Somani ve 1 diğer. *Transportation Research Part E: Logistics and Transportation Review*, 2020 · 2.063 atıf
+3. [Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets](https://doi.org/10.20955/r.103.153-74) — Fabian Schär. 2021 · 1.465 atıf
+4. [A Survey of Distributed Consensus Protocols for Blockchain Networks](https://doi.org/10.1109/comst.2020.2969706) — Yang Xiao, Ning Zhang, Wenjing Lou ve 1 diğer. *IEEE Communications Surveys & Tutorials*, 2020 · 1.247 atıf
+5. [Blockchain smart contracts: Applications, challenges, and future trends](https://doi.org/10.1007/s12083-021-01127-0) — Shafaq Naheed Khan, Faiza Loukil, Chirine Ghedira-Guegan ve 2 diğer. *Peer-to-Peer Networking and Applications*, 2021 · 1.233 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

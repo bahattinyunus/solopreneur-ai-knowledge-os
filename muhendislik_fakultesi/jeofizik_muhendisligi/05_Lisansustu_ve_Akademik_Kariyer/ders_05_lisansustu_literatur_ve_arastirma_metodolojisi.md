@@ -27,6 +27,20 @@ Bu modül, **Jeofizik Mühendisliği** alanında yüksek lisans, doktora veya ba
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Jeofizik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Global water resources and the role of groundwater in a resilient water future](https://doi.org/10.1038/s43017-022-00378-6) — Bridget R. Scanlon, Sarah Fakhreddine, Ashraf Rateb ve 21 diğer. *Nature Reviews Earth & Environment*, 2023 · 1.509 atıf
+2. [International Geomagnetic Reference Field: the thirteenth generation](https://doi.org/10.1186/s40623-020-01288-x) — Patrick Alken, Erwan Thébault, Ciarán Beggan ve 62 diğer. *Earth, Planets and Space*, 2021 · 1.440 atıf
+3. [Present‐Day Crustal Deformation of Continental China Derived From GPS and Its Tectonic Implications](https://doi.org/10.1029/2019jb018774) — Min Wang, Zheng‐Kang Shen. *Journal of Geophysical Research: Solid Earth*, 2020 · 1.255 atıf
+4. [Extending the Global Mass Change Data Record: GRACE Follow‐On Instrument and Science Data Performance](https://doi.org/10.1029/2020gl088306) — Felix W. Landerer, Frank Flechtner, Himanshu V. Save ve 25 diğer. *Geophysical Research Letters*, 2020 · 986 atıf
+5. [The Rock Physics Handbook](https://doi.org/10.1017/9781108333016) — Gary M. Mavko, Tapan Mukerji, Jack Dvorkin. *Cambridge University Press eBooks*, 2020 · 963 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

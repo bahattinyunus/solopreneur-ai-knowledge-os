@@ -27,6 +27,20 @@ Bu modül, **İnşaat Teknolojisi** alanında yüksek lisans, doktora veya bağ�
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Vinç** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Digital twin: Stability analysis for tower crane hoisting safety with a scale model](https://doi.org/10.1016/j.autcon.2022.104257) — Weiguang Jiang, Lieyun Ding, Cheng Zhou. *Automation in Construction*, 2022 · 106 atıf
+2. [Swing suppression control in tower cranes with time-varying rope length using real-time modified trajectory planning](https://doi.org/10.1016/j.autcon.2021.103954) — Zheng Tian, Lili Yu, Huimin Ouyang ve 1 diğer. *Automation in Construction*, 2021 · 84 atıf
+3. [Identification of Critical Causes of Tower-Crane Accidents through System Thinking and Case Analysis](https://doi.org/10.1061/(asce)co.1943-7862.0001860) — Xiao Zhang, Wei Zhang, Ling Yun Jiang ve 1 diğer. *Journal of Construction Engineering and Management*, 2020 · 84 atıf
+4. [Virtual reality supported interactive tower crane layout planning for high-rise modular integrated construction](https://doi.org/10.1016/j.autcon.2021.103854) — Zhiqian Zhang, Wei Pan. *Automation in Construction*, 2021 · 83 atıf
+5. [Safety supervision of tower crane operation on construction sites: An evolutionary game analysis](https://doi.org/10.1016/j.ssci.2021.105578) — Yun Chen, Qin Da Zeng, Xiazhong Zheng ve 2 diğer. *Safety Science*, 2021 · 74 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

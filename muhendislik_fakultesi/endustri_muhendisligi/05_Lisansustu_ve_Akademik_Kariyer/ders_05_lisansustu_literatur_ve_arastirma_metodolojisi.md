@@ -27,6 +27,20 @@ Bu modül, **Endüstri Mühendisliği** alanında yüksek lisans, doktora veya b
 - **Simülasyon–Optimizasyon Hibritleri:** Belirsizlik altında dayanıklı (robust) politika arama.
 - **Süreç Madenciliği ve Saha Gözlemi:** ERP/MES olay günlüklerinden darboğaz ve sapma keşfi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Endüstri mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Review of digital twin about concepts, technologies, and industrial applications](https://doi.org/10.1016/j.jmsy.2020.06.017) — Mengnan Liu, Shuiliang Fang, Huiyue Dong ve 1 diğer. *Journal of Manufacturing Systems*, 2020 · 2.438 atıf
+2. [Partial Least Squares Structural Equation Modeling](https://doi.org/10.1007/978-3-319-05542-8_15-2) — Marko Sarstedt, Christian Marc Ringle, Joseph F. Hair. *Springer eBooks*, 2021 · 1.756 atıf
+3. [A review of wind speed and wind power forecasting with deep neural networks](https://doi.org/10.1016/j.apenergy.2021.117766) — Yun Wang, Runmin Zou, Fang Liu ve 2 diğer. *Applied Energy*, 2021 · 1.137 atıf
+4. [Machine learning in additive manufacturing: State-of-the-art and perspectives](https://doi.org/10.1016/j.addma.2020.101538) — Chengcheng Wang, Xipeng Tan, Shu Beng Tor ve 1 diğer. *Additive manufacturing*, 2020 · 989 atıf
+5. [A review On reinforcement learning: Introduction and applications in industrial process control](https://doi.org/10.1016/j.compchemeng.2020.106886) — Rui Nian, Jinfeng Liu, Biao Huang. *Computers & Chemical Engineering*, 2020 · 883 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

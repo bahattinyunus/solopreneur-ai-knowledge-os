@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Finans teknolojisi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The impact of the FinTech revolution on the future of banking: Opportunities and risks](https://doi.org/10.1016/j.irfa.2022.102103) — Victor Murinde, Efthymios Rizopoulos, Markos Zachariadis. *International Review of Financial Analysis*, 2022 · 1.083 atıf
+- [Green technology innovation and financial development: Do environmental regulation and innovation output matter?](https://doi.org/10.1016/j.eneco.2021.105237) — Chengchao Lv, Changhua Shao, Chien‐Chiang Lee. *Energy Economics*, 2021 · 854 atıf
+- [How Blockchain can impact financial services – The overview, challenges and recommendations from expert interviewees](https://doi.org/10.1016/j.techfore.2020.120166) — Victor I. C. Chang, Patricia Baudier, Hui Zhang ve 3 diğer. *Technological Forecasting and Social Change*, 2020 · 852 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

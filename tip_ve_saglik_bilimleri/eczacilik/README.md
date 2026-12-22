@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Eczacılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Research and scholarly methods: Semi‐structured interviews](https://doi.org/10.1002/jac5.1441) — Omolola A. Adeoye‐Olatunde, Nicole L. Olenik. *JACCP: JOURNAL OF THE AMERICAN COLLEGE OF CLINICAL PHARMACY*, 2021 · 2.793 atıf
+- [Establishing trustworthiness and authenticity in qualitative pharmacy research](https://doi.org/10.1016/j.sapharm.2020.02.005) — Mohamed Ezzat Khamis Amin, Lotte Stig Nørgaard, Afonso Miguel das Neves Cavaco ve 4 diğer. *Research in Social and Administrative Pharmacy*, 2020 · 760 atıf
+- [2023 ESC Guidelines for the management of acute coronary syndromes](https://doi.org/10.1093/ehjacc/zuad107) — Robert A. Byrne, Xavier Rosselló, John Joseph Coughlan ve 97 diğer. *European Heart Journal: Acute Cardiovascular Care*, 2023 · 628 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

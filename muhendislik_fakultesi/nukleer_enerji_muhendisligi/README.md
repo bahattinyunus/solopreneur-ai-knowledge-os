@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nükleer reaktör** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [IRDFF-II: A New Neutron Metrology Library](https://doi.org/10.1016/j.nds.2019.12.001) — Andrej Trkov, Patrick Griffin, S.P. Simakov ve 21 diğer. *Nuclear Data Sheets*, 2020 · 293 atıf
+- [Recent progress of CFD applications in PWR thermal hydraulics study and future directions](https://doi.org/10.1016/j.anucene.2020.107836) — Mingjun Wang, Yingjie Wang, Wenxi Tian ve 2 diğer. *Annals of Nuclear Energy*, 2020 · 275 atıf
+- [Generation-IV reactors and nuclear hydrogen production](https://doi.org/10.1016/j.ijhydene.2020.12.182) — Sümer Şahın, Hacı Mehmet Şahin. *International Journal of Hydrogen Energy*, 2021 · 138 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

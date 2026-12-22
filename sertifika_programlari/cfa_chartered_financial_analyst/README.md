@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tahvil** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Corporate green bonds](https://doi.org/10.1016/j.jfineco.2021.01.010) — Caroline Flammer. *Journal of Financial Economics*, 2021 · 4.056 atıf
+- [A Preferred-Habitat Model of the Term Structure of Interest Rates](https://doi.org/10.3982/ecta17440) — Dimitri Vayanos, Jean-Luc Vila. *Econometrica*, 2021 · 988 atıf
+- [Measuring the effects of federal reserve forward guidance and asset purchases on financial markets](https://doi.org/10.1016/j.jmoneco.2020.09.003) — Eric T. Swanson. *Journal of Monetary Economics*, 2020 · 782 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

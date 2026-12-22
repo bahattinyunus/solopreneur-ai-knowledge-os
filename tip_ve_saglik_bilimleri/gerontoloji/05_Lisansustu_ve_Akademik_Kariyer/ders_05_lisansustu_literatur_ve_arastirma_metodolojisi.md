@@ -27,6 +27,20 @@ Bu modül, **Gerontoloji** alanında yüksek lisans, doktora veya bağımsız il
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Gerontoloji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults](https://doi.org/10.1111/jgs.18372) — By the 2023 American Geriatrics Society Beers Criteria® Update Expert Panel. *Journal of the American Geriatrics Society*, 2023 · 2.579 atıf
+2. [Epidemiology of Covid-19 in a Long-Term Care Facility in King County, Washington](https://doi.org/10.1056/nejmoa2005412) — Temet M. McMichael, Dustin W. Currie, Shauna Clark ve 28 diğer. *New England Journal of Medicine*, 2020 · 1.455 atıf
+3. [Prevalence of frailty in 62 countries across the world: a systematic review and meta-analysis of population-level studies](https://doi.org/10.1093/ageing/afaa219) — Rónán Ó’Caoimh, Duygu Sezgin, Mark R. O’Donovan ve 4 diğer. *Age and Ageing*, 2020 · 1.393 atıf
+4. [Asymptomatic and Presymptomatic SARS-CoV-2 Infections in Residents of a Long-Term Care Skilled Nursing Facility — King County, Washington, March 2020](https://doi.org/10.15585/mmwr.mm6913e1) — Anne A. Kimball, Kelly M Hatfield, Melissa M. Arons ve 75 diğer. *MMWR Morbidity and Mortality Weekly Report*, 2020 · 1.140 atıf
+5. [Frailty in Older Adults](https://doi.org/10.1056/nejmra2301292) — Dae Hyun Kim, Kenneth J. Rockwood. *New England Journal of Medicine*, 2024 · 1.139 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

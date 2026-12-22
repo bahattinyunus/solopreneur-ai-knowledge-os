@@ -27,6 +27,20 @@ Bu modül, **Yapay Zeka Destekli Nanoteknoloji** alanında yüksek lisans, dokto
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Nanoteknoloji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Engineering precision nanoparticles for drug delivery](https://doi.org/10.1038/s41573-020-0090-8) — Michael J. Mitchell, Margaret M. Billingsley, Rebecca M. Haley ve 3 diğer. *Nature Reviews Drug Discovery*, 2020 · 9.456 atıf
+2. [Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches](https://doi.org/10.1002/jev2.12404) — Joshua A Welsh, Deborah C. I. Goberdhan, Lorraine O’Driscoll ve 69 diğer. *Journal of Extracellular Vesicles*, 2024 · 6.447 atıf
+3. [Lipid nanoparticles for mRNA delivery](https://doi.org/10.1038/s41578-021-00358-0) — Xucheng Hou, Tal Z. Zaks, Robert S. Langer ve 1 diğer. *Nature Reviews Materials*, 2021 · 5.079 atıf
+4. [Covalent Organic Frameworks: Design, Synthesis, and Functions](https://doi.org/10.1021/acs.chemrev.9b00550) — Keyu Geng, Ting He, Ruoyang Liu ve 7 diğer. *Chemical Reviews*, 2020 · 4.342 atıf
+5. [S-Scheme Heterojunction Photocatalyst](https://doi.org/10.1016/j.chempr.2020.06.010) — Quanlong Xu, Liuyang Zhang, Bei Cheng ve 2 diğer. *Chem*, 2020 · 4.154 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

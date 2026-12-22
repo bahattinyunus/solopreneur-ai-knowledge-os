@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Uluslararası ilişkiler** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [PISA 2022 Results (Volume I): The State of Learning and Equity in Education](https://doi.org/10.1787/53f23881-en) — OECD. *Programme for international student assessment/Internationale Schulleistungsstudie*, 2023 · 6.976 atıf
+- [International Labour Organization](https://doi.org/10.18356/9789210018289c229) — United Nations. *Permanent missions to the United Nations*, 2022 · 4.015 atıf
+- [International Atomic Energy Agency](https://doi.org/10.18356/9789210018289c237) — United Nations. *Permanent missions to the United Nations*, 2022 · 3.727 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

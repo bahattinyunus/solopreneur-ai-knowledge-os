@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Okul öncesi eğitim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Exploring the relationship between creative thinking and scientific process skills of preschool children](https://doi.org/10.1016/j.tsc.2021.100795) — Cansu YILDIZ, Tülin Güler Yıldız. *Thinking Skills and Creativity*, 2021 · 280 atıf
+- [The Effect of STEM Activities Prepared According to the Design Thinking Model on Preschool Children's Creativity and Problem-Solving Skills](https://doi.org/10.1016/j.tsc.2021.100864) — Vakkas Yalçın, Şule Erden. *Thinking Skills and Creativity*, 2021 · 210 atıf
+- [Enhancing Storytelling Activities to Support Early (Digital) Literacy Development in Early Childhood Education](https://doi.org/10.1007/s13158-020-00263-7) — Irena Yolanita Maureen, Hans van der Meij, Ton de Jong. *International Journal of Early Childhood*, 2020 · 196 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

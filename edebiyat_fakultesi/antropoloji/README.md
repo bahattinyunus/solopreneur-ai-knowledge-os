@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Antropoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [8 Decolonizing Methodologies: Research and Indigenous Peoples](https://doi.org/10.21832/9781800418868-012) — Linda Tuhiwai Smith. *Multilingual Matters eBooks*, 2024 · 4.638 atıf
+- [Decolonizing Methodologies: Research and Indigenous Peoples](https://doi.org/10.5040/9781350225282) — Linda Tuhiwai Smith. *Zed Books*, 2021 · 3.630 atıf
+- [Pollution Is Colonialism](https://doi.org/10.1215/9781478021445) — Max Liboiron. *Duke University Press eBooks*, 2021 · 2.544 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

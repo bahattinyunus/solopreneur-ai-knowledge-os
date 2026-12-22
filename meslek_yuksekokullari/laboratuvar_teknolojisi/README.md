@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Laboratuvar** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A semi-quantitative methodology for risk assessment of university chemical laboratory](https://doi.org/10.1016/j.jlp.2021.104553) — Xinhong Li, Luyao Zhang, Renren Zhang ve 2 diğer. *Journal of Loss Prevention in the Process Industries*, 2021 · 49 atıf
+- [Risk assessment and green chemistry applied to waste generated in university laboratories](https://doi.org/10.1016/j.heliyon.2023.e15900) — Jonathan Steven Murcia Fandiño, Saul Martinez, Valma Martins ve 5 diğer. *Heliyon*, 2023 · 47 atıf
+- [Small Molecule Probes for 19 F Magnetic Resonance Imaging](https://doi.org/10.1021/acs.analchem.2c04539) — Ao Li, Xiangjie Luo, Dongxia Chen ve 3 diğer. *Analytical Chemistry*, 2023 · 41 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

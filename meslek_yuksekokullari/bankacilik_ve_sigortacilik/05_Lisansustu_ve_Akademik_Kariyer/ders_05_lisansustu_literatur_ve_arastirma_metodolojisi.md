@@ -27,6 +27,20 @@ Bu modül, **Bankacılık ve Sigortacılık** alanında yüksek lisans, doktora 
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Banka** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Does fintech innovation improve bank efficiency? Evidence from China’s banking industry](https://doi.org/10.1016/j.iref.2021.03.009) — Chi‐Chuan Lee, Xinrui Li, Chin‐Hsien Yu ve 1 diğer. *International Review of Economics & Finance*, 2021 · 704 atıf
+2. [Can fintech improve the efficiency of commercial banks? —An analysis based on big data](https://doi.org/10.1016/j.ribaf.2020.101338) — Yang Wang, Sui Xiuping, Qi Zhang. *Research in International Business and Finance*, 2020 · 632 atıf
+3. [Adoption of artificial intelligence in banking services: an empirical analysis](https://doi.org/10.1108/ijoem-06-2020-0724) — Mahfuzur Rahman, Teoh Hui Ming, Tarannum Azim Baigh ve 1 diğer. *International Journal of Emerging Markets*, 2021 · 568 atıf
+4. [Utilization of artificial intelligence in the banking sector: a systematic literature review](https://doi.org/10.1057/s41264-022-00176-7) — Omar H. Fares, Irfan Butt, Seung Hwan Mark Lee. *Journal of Financial Services Marketing*, 2022 · 454 atıf
+5. [Measuring the perceived benefits of implementing blockchain technology in the banking sector](https://doi.org/10.1016/j.techfore.2020.120407) — Poonam Garg, Bhumika Gupta, Ajay Kumar Chauhan ve 3 diğer. *Technological Forecasting and Social Change*, 2020 · 434 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

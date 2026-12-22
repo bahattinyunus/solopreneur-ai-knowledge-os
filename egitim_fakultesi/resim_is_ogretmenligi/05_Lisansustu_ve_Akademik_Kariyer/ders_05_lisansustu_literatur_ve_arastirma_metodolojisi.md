@@ -27,6 +27,20 @@ Bu modül, **Resim-İş Öğretmenliği** alanında yüksek lisans, doktora veya
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sanat eğitimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Creative Thinking in Art and Design Education: A Systematic Review](https://doi.org/10.3390/educsci14020192) — Mariela Verónica Samaniego López, Nancy Usca, José Rafael Salguero Rosero ve 1 diğer. *Education Sciences*, 2024 · 297 atıf
+2. [Project Based Learning Pedagogical Design in STEAM Art Education](https://doi.org/10.24191/ajue.v16i3.11072) — Ahmad Dasuki Mohd Hawari, Azlin Iryani Mohd Noor. *Asian Journal of University Education*, 2020 · 261 atıf
+3. [The Impact of Integrated STEAM Education on Arts Education: A Systematic Review](https://doi.org/10.3390/educsci13111139) — Raquel Sanz Camarero, Jairo Ortiz-Revilla, Ileana M. Greca. *Education Sciences*, 2023 · 143 atıf
+4. [Modern Art Education and Teaching Based on Artificial Intelligence](https://doi.org/10.1142/s021926592141005x) — Wen Zhang, Achyut Shankar, Arokiasamy Antonidoss. *Journal of Interconnection Networks*, 2021 · 130 atıf
+5. [Developing critical thinking in early childhood through the philosophy of Reggio Emilia](https://doi.org/10.1016/j.tsc.2020.100686) — Mercè Fernández Santín, María Feliu Torruella. *Thinking Skills and Creativity*, 2020 · 129 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

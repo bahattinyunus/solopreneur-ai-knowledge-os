@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hortikültür** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Cocoa agroforestry systems versus monocultures: a multi-dimensional meta-analysis](https://doi.org/10.1088/1748-9326/abb053) — Wiebke Niether, Johanna Jacobi, Wilma J. Blaser‐Hart ve 2 diğer. *Environmental Research Letters*, 2020 · 319 atıf
+- [The pathogen Moniliophthora perniciosa promotes differential proteomic modulation of cacao genotypes with contrasting resistance to witches´ broom disease](https://doi.org/10.1186/s12870-019-2170-7) — Everton Cruz dos Santos, Carlos Priminho Pirovani, Stephany Correa ve 2 diğer. *BMC Plant Biology*, 2020 · 256 atıf
+- [Cocoa production in the 2020s: challenges and solutions](https://doi.org/10.1186/s43170-024-00310-6) — John Edem Kongor, Margaret Owusu, Charlotte Oduro-Yeboah. *CABI Agriculture and Bioscience*, 2024 · 245 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sanal makine** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Q-learning based dynamic task scheduling for energy-efficient cloud computing](https://doi.org/10.1016/j.future.2020.02.018) — Ding Ding, Xiaocong Fan, Yihuan Zhao ve 3 diğer. *Future Generation Computer Systems*, 2020 · 286 atıf
+- [Hybridization of meta-heuristic algorithm for load balancing in cloud computing environment](https://doi.org/10.1016/j.jksuci.2020.01.012) — U.K. Jena, Pradipta Kumar Das, Manas Ranjan Kabat. *Journal of King Saud University - Computer and Information Sciences*, 2020 · 267 atıf
+- [AFED-EF: An Energy-Efficient VM Allocation Algorithm for IoT Applications in a Cloud Data Center](https://doi.org/10.1109/tgcn.2021.3067309) — Zhou Zhou, Mohammad Shojafar, Mamoun Alazab ve 2 diğer. *IEEE Transactions on Green Communications and Networking*, 2021 · 260 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

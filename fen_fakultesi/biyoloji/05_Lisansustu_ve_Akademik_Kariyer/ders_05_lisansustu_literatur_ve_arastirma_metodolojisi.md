@@ -27,6 +27,20 @@ Bu modül, **Biyoloji** alanında yüksek lisans, doktora veya bağımsız ileri
 - **Arazi Örneklemesi ve İzleme:** Tranşekt, quadrat, sondaj veya astronomik/okyanografik gözlem.
 - **Sayısal Modelleme:** Fiziksel/ekolojik süreçlerin Python/R üzerinde simülasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Biyoloji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2) — John Jumper, Richard Evans, Alexander Pritzel ve 31 diğer. *Nature*, 2021 · 53.089 atıf
+2. [MEGA11: Molecular Evolutionary Genetics Analysis Version 11](https://doi.org/10.1093/molbev/msab120) — Koichiro Tamura, Glen Stecher, Sudhir Kumar. *Molecular Biology and Evolution*, 2021 · 24.675 atıf
+3. [A pneumonia outbreak associated with a new coronavirus of probable bat origin](https://doi.org/10.1038/s41586-020-2012-7) — Peng Zhou, Xing‐Lou Yang, Xian-Guang Wang ve 26 diğer. *Nature*, 2020 · 23.807 atıf
+4. [SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2 and Is Blocked by a Clinically Proven Protease Inhibitor](https://doi.org/10.1016/j.cell.2020.02.052) — Markus Hoffmann, Hannah Kleine‐Weber, Simon Schroeder ve 10 diğer. *Cell*, 2020 · 21.549 atıf
+5. [Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis](https://doi.org/10.1016/s0140-6736(21)02724-0) — Christopher J L Murray, Kevin Shunji Ikuta, Fablina Sharara ve 97 diğer. *The Lancet*, 2022 · 21.456 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

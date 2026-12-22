@@ -36,6 +36,20 @@ Bilgisayar mühendisliğinde akademik katkı iki ana metodolojik eksende doğrul
 2. **Biçimsel Modelleme ve İspat:**
    - Dağıtık protokoller için **TLA+ / TLC** model kontrolü; derleyici ve çekirdek bileşenleri için **Coq / Lean 4 / Isabelle** ile mekanize doğruluk ispatı (ör. CompCert, seL4 çizgisi).
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bilgisayar mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum scales](https://doi.org/10.1016/j.cpc.2021.108171) — Aidan Patrick Thompson, Hasan Metin Aktulga, Richard A. Berger ve 12 diğer. *Computer Physics Communications*, 2021 · 15.298 atıf
+2. [Scalable molecular dynamics on CPU and GPU architectures with NAMD](https://doi.org/10.1063/5.0014475) — James C. Phillips, David J. Hardy, Julio D. C. Maia ve 20 diğer. *The Journal of Chemical Physics*, 2020 · 3.482 atıf
+3. [Q uantum ESPRESSO toward the exascale](https://doi.org/10.1063/5.0005082) — Paolo Giannozzi, Oscar Baseggio, Pietro Bonfà ve 12 diğer. *The Journal of Chemical Physics*, 2020 · 2.536 atıf
+4. [PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel](https://doi.org/10.14778/3611540.3611569) — Yanli Zhao, Andrew Gu, Rohan Varma ve 15 diğer. *Proceedings of the VLDB Endowment*, 2023 · 1.378 atıf
+5. [PyTorch distributed: experiences on accelerating data parallel training](https://doi.org/10.14778/3415478.3415530) — Li Shen, Yanli Zhao, Rohan Varma ve 8 diğer. *Proceedings of the VLDB Endowment*, 2020 · 1.336 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. A* Düzeyi Konferanslar ve Hakemli Dergiler

@@ -87,6 +87,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tıp** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis](https://doi.org/10.1056/nejmoa2107454) — Julian David Gillmore, Ed J. Gane, Jörg Täubel ve 23 diğer. *New England Journal of Medicine*, 2021 · 2.095 atıf
+- [Prevalence of venous thromboembolism in patients with severe novel coronavirus pneumonia](https://doi.org/10.1111/jth.14830) — Songping Cui, Shuo Chen, Xiunan Li ve 2 diğer. *Journal of Thrombosis and Haemostasis*, 2020 · 1.946 atıf
+- [American Society of Hematology 2020 Guidelines for Management of Venous Thromboembolism: Treatment of Deep Vein Thrombosis and Pulmonary Embolism](https://doi.org/10.1182/bloodadvances.2020001830) — Thomas L. Ortel, Ignacio Neumann, Walter Ageno ve 19 diğer. *Blood Advances*, 2020 · 1.794 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

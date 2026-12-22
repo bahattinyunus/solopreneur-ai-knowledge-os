@@ -27,6 +27,20 @@ Bu modül, **Metalurji ve Malzeme Mühendisliği** alanında yüksek lisans, dok
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Metalurji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Role of Critical Minerals in Clean Energy Transitions](https://doi.org/10.1787/f262b91c-en) — International Energy Agency. *OECD eBooks*, 2021 · 2.649 atıf
+2. [Sustainable Recycling Technology for Li-Ion Batteries and Beyond: Challenges and Future Prospects](https://doi.org/10.1021/acs.chemrev.9b00535) — Ersha Fan, Li Li, Zhenpo Wang ve 5 diğer. *Chemical Reviews*, 2020 · 2.217 atıf
+3. [Heterostructured materials](https://doi.org/10.1016/j.pmatsci.2022.101019) — Yuntian Theodore Zhu, Xiaolei Wu. *Progress in Materials Science*, 2022 · 1.715 atıf
+4. [Development and applications of aluminum alloys for aerospace industry](https://doi.org/10.1016/j.jmrt.2023.09.274) — Shuangshuang Li, Xin Yan Yue, Q. Li ve 8 diğer. *Journal of Materials Research and Technology*, 2023 · 1.255 atıf
+5. [Heterostructured materials: superior properties from hetero-zone interaction](https://doi.org/10.1080/21663831.2020.1796836) — Yuntian Theodore Zhu, Kei Ameyama, Peter M. Anderson ve 10 diğer. *Materials Research Letters*, 2020 · 1.220 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Seramik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [High-entropy ceramics](https://doi.org/10.1038/s41578-019-0170-8) — Corey Oses, Cormac Toher, Stefano Curtarolo. *Nature Reviews Materials*, 2020 · 2.299 atıf
+- [Design of robust superhydrophobic surfaces](https://doi.org/10.1038/s41586-020-2331-8) — Dehui Wang, Qiangqiang Sun, Matti J. Hokkanen ve 12 diğer. *Nature*, 2020 · 2.211 atıf
+- [Anomalous absorption of electromagnetic waves by 2D transition metal carbonitride Ti 3 CNT x (MXene)](https://doi.org/10.1126/science.aba7977) — Aamir Iqbal, Faisal Shahzad, Kanit Hantanasirisakul ve 7 diğer. *Science*, 2020 · 1.580 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

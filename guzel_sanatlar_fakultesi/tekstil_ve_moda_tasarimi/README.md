@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Stilistlik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Designing for circular fashion: integrating upcycling into conventional garment manufacturing processes](https://doi.org/10.1186/s40691-021-00262-9) — Reet Aus, Harri Moora, Markus Vihma ve 3 diğer. *Fashion and Textiles*, 2021 · 239 atıf
+- [Human vs. AI: The battle for authenticity in fashion design and consumer response](https://doi.org/10.1016/j.jretconser.2023.103690) — Garim Lee, Hye‐Young Kim. *Journal of Retailing and Consumer Services*, 2023 · 217 atıf
+- [3D dynamic fashion design development using digital technology and its potential in online platforms](https://doi.org/10.1186/s40691-021-00286-1) — Kyunghee Choi. *Fashion and Textiles*, 2022 · 215 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

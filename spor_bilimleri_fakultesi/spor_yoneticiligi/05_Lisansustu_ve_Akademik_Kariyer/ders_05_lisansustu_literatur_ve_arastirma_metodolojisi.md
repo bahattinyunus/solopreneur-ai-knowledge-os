@@ -27,6 +27,20 @@ Bu modül, **Spor Yöneticiliği** alanında yüksek lisans, doktora veya bağı
 - **Hizmet Kalitesi (SERVQUAL):** Beklenti-algı boşluk analizi ve misafir geri bildirim kodlaması.
 - **Maliyet ve Verimlilik Analizi:** Menü mühendisliği, başabaş ve sezonluk kapasite hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sport management** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Co-production: A resource to guide co-producing research in the sport, exercise, and health sciences](https://doi.org/10.1080/2159676x.2022.2052946) — Brett M. Smith, Oli Williams, Lydia Bone ve 1 diğer. *Qualitative Research in Sport, Exercise and Health*, 2022 · 402 atıf
+2. [Sport Ecology: Conceptualizing an Emerging Subdiscipline Within Sport Management](https://doi.org/10.1123/jsm.2019-0294) — Brian P. McCullough, Madeleine Orr, Timothy B. Kellison. *Journal of Sport Management*, 2020 · 360 atıf
+3. [Sport is not industry: bringing sport back to sport management](https://doi.org/10.1080/16184742.2020.1741013) — Hallgeir Gammelsæter. *European Sport Management Quarterly*, 2020 · 209 atıf
+4. [Empowering the Sports Scientist with Artificial Intelligence in Training, Performance, and Health Management](https://doi.org/10.3390/s25010139) — Nuno Mateus, Eduardo Abade, Diogo Coutinho ve 3 diğer. *Sensors*, 2024 · 179 atıf
+5. [The Physical Activity and Sport Participation Framework—A Policy Model Toward Being Physically Active Across the Lifespan](https://doi.org/10.3389/fspor.2021.608593) — Hans M. Westerbeek, Rochelle Eime. *Frontiers in Sports and Active Living*, 2021 · 170 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

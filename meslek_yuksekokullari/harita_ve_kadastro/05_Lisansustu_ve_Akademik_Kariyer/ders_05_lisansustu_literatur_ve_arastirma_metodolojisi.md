@@ -27,6 +27,20 @@ Bu modül, **Harita ve Kadastro** alanında yüksek lisans, doktora veya bağım
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kadastro** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Developing an Urban Resource Cadaster for Circular Economy: A Case of Odense, Denmark](https://doi.org/10.1021/acs.est.9b07749) — Maud Lanau, Gang Liu. *Environmental Science & Technology*, 2020 · 194 atıf
+2. [High-Resolution Maps of Material Stocks in Buildings and Infrastructures in Austria and Germany](https://doi.org/10.1021/acs.est.0c05642) — Helmut Haberl, Dominik Wiedenhofer, Franz Schug ve 14 diğer. *Environmental Science & Technology*, 2021 · 180 atıf
+3. [A mass appraisal assessment study using machine learning based on multiple regression and random forest](https://doi.org/10.1016/j.landusepol.2020.104889) — Seckin Yilmazer, Sultan Kocaman. *Land Use Policy*, 2020 · 152 atıf
+4. [Blockchain-based framework for secure and reliable land registry system](https://doi.org/10.12928/telkomnika.v18i5.15787) — Mohammed Shuaib, Salwani Mohd Daud, Shadab Alam ve 1 diğer. *TELKOMNIKA (Telecommunication Computing Electronics and Control)*, 2020 · 147 atıf
+5. [Mapping past human land use using archaeological data: A new classification for global land use synthesis and data harmonization](https://doi.org/10.1371/journal.pone.0246662) — Kathleen D. Morrison, Emily Louise Hammer, Oliver Boles ve 61 diğer. *PLoS ONE*, 2021 · 112 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

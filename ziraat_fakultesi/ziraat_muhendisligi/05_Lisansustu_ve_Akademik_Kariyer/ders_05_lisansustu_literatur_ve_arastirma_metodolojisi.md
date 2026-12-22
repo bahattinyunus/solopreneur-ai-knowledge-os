@@ -27,6 +27,20 @@ Bu modül, **Ziraat Mühendisliği** alanında yüksek lisans, doktora veya bağ
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tarım** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Impact of Climate Change on Agriculture and Its Mitigation Strategies: A Review](https://doi.org/10.3390/su13031318) — Gurdeep Singh Malhi, Manpreet Kaur, Prashant Kaushik. *Sustainability*, 2021 · 2.142 atıf
+2. [The Impact of Climate Change on Agricultural Insect Pests](https://doi.org/10.3390/insects12050440) — Sandra Skendžić, Monika Zovko, Ivana Pajač Živković ve 2 diğer. *Insects*, 2021 · 1.985 atıf
+3. [Climate change impacts on plant pathogens, food security and paths forward](https://doi.org/10.1038/s41579-023-00900-7) — Brajesh Kumar Singh, Manuel Delgado‐Baquerizo, Eleonora Egidi ve 4 diğer. *Nature Reviews Microbiology*, 2023 · 1.724 atıf
+4. [Anthropogenic climate change has slowed global agricultural productivity growth](https://doi.org/10.1038/s41558-021-01000-1) — Ariel Ortiz‐Bobea, Toby R. Ault, Carlos M. Carrillo ve 2 diğer. *Nature Climate Change*, 2021 · 1.536 atıf
+5. [Agricultural diversification promotes multiple ecosystem services without compromising yield](https://doi.org/10.1126/sciadv.aba1715) — Giovanni Tamburini, Riccardo Bommarco, Thomas Cherico Wanger ve 4 diğer. *Science Advances*, 2020 · 1.510 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

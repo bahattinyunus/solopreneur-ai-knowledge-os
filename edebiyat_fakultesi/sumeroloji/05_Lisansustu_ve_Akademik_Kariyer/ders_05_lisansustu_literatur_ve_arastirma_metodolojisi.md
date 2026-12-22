@@ -27,6 +27,20 @@ Bu modül, **Sümeroloji** alanında yüksek lisans, doktora veya bağımsız il
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çivi yazısı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Restoration of fragmentary Babylonian texts using recurrent neural networks](https://doi.org/10.1073/pnas.2003794117) — Ethan Fetaya, Yonatan Lifshitz, Elad Aaron ve 1 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 86 atıf
+2. [Translating Akkadian to English with neural machine translation](https://doi.org/10.1093/pnasnexus/pgad096) — Gai Gutherz, Shai Gordin, Luis Sáenz ve 2 diğer. *PNAS Nexus*, 2023 · 68 atıf
+3. [Deep learning of cuneiform sign detection with weak supervision using transliteration alignment](https://doi.org/10.1371/journal.pone.0243039) — Tobias Dencker, Pablo Klinkisch, Stefan M. Maul ve 1 diğer. *PLoS ONE*, 2020 · 58 atıf
+4. [Of Priests and Kings: The Babylonian New Year Festival in the Last Age of Cuneiform Culture](https://doi.org/10.1163/9789004513037) — Céline Debourse. *BRILL eBooks*, 2021 · 50 atıf
+5. [The genetic identity of the earliest human-made hybrid animals, the kungas of Syro-Mesopotamia](https://doi.org/10.1126/sciadv.abm0218) — E. Andrew Bennett, Jill A. Weber, Wejden Ben Dhafer ve 5 diğer. *Science Advances*, 2022 · 48 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

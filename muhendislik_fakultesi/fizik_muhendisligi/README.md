@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fizik mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [CODATA recommended values of the fundamental physical constants: 2018](https://doi.org/10.1103/revmodphys.93.025010) — Eite Tiesinga, Peter J. Mohr, David B. Newell ve 1 diğer. *Reviews of Modern Physics*, 2021 · 2.025 atıf
+- [CODATA recommended values of the fundamental physical constants: 2022](https://doi.org/10.1103/revmodphys.97.025002) — Peter J. Mohr, David B. Newell, Barry N. Taylor ve 1 diğer. *Reviews of Modern Physics*, 2025 · 1.244 atıf
+- [The eROSITA X-ray telescope on SRG](https://doi.org/10.1051/0004-6361/202039313) — Peter Predehl, Robert Andritschke, V. Arefiev ve 90 diğer. *Astronomy and Astrophysics*, 2021 · 1.182 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

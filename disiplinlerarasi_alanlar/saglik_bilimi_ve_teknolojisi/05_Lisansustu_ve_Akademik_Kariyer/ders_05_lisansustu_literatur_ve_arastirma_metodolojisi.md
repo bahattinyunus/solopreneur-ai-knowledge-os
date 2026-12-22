@@ -27,6 +27,20 @@ Bu modül, **Sağlık Bilimi ve Teknolojisi** alanında yüksek lisans, doktora 
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Telehealth** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Virtually Perfect? Telemedicine for Covid-19](https://doi.org/10.1056/nejmp2003539) — Judd E. Hollander, Brendan G. Carr. *New England Journal of Medicine*, 2020 · 3.384 atıf
+2. [Telemedicine for healthcare: Capabilities, features, barriers, and applications](https://doi.org/10.1016/j.sintl.2021.100117) — Abid Haleem, Mohd Javaid, Ravi Pratap Singh ve 1 diğer. *Sensors International*, 2021 · 2.470 atıf
+3. [Tocilizumab in patients admitted to hospital with COVID-19 (RECOVERY): a randomised, controlled, open-label, platform trial](https://doi.org/10.1016/s0140-6736(21)00676-0) — Obbina Abani, Ali Abbas, Fatima Abbas ve 97 diğer. *The Lancet*, 2021 · 2.246 atıf
+4. [Telehealth for global emergencies: Implications for coronavirus disease 2019 (COVID-19)](https://doi.org/10.1177/1357633x20916567) — Anthony Carl Smith, Emma E. Thomas, Centaine L. Snoswell ve 4 diğer. *Journal of Telemedicine and Telecare*, 2020 · 2.236 atıf
+5. [The role of telehealth during COVID-19 outbreak: a systematic review based on current evidence](https://doi.org/10.1186/s12889-020-09301-4) — Elham Monaghesh, Alireza Hajizadeh. *BMC Public Health*, 2020 · 2.235 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Medikal Cihaz ve Ekipman Mühendisliği** alanında yüksek lisans,
 - **Hesaplamalı Moleküler Modelleme:** Protein yapı tahmini (AlphaFold) ve moleküler dinamik/docking.
 - **Fonksiyonel Doğrulama Deneyleri:** Gen baskılama/aşırı ekspresyon ve sitotoksisite (MTT) testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tıbbi cihaz** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [How medical AI devices are evaluated: limitations and recommendations from an analysis of FDA approvals](https://doi.org/10.1038/s41591-021-01312-x) — Eric Wu, Kevin Wu, Roxana Daneshjou ve 3 diğer. *Nature Medicine*, 2021 · 649 atıf
+2. [A review of current advancements for wound healing: Biomaterial applications and medical devices](https://doi.org/10.1002/jbm.b.35086) — Xiaoxuan Deng, Maree L. Gould, Mohammed A. Ali. *Journal of Biomedical Materials Research Part B: Applied Biomaterials*, 2022 · 466 atıf
+3. [Association between digital smart device use and myopia: a systematic review and meta-analysis](https://doi.org/10.1016/s2589-7500(21)00135-7) — Joshua Foreman, Arief Tjitra Salim, Anitha D. Praveen ve 7 diğer. *The Lancet Digital Health*, 2021 · 439 atıf
+4. [Dealing with the Foreign‐Body Response to Implanted Biomaterials: Strategies and Applications of New Materials](https://doi.org/10.1002/adfm.202007226) — Donghui Zhang, Qi Chen, Chao Shi ve 4 diğer. *Advanced Functional Materials*, 2020 · 373 atıf
+5. [ISO 10993: Biological Evaluation of Medical Devices](https://doi.org/10.1007/978-3-030-91855-2_11) — Pugazhenthan Thangaraju, Shoban Babu Varthya. *Springer eBooks*, 2022 · 351 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

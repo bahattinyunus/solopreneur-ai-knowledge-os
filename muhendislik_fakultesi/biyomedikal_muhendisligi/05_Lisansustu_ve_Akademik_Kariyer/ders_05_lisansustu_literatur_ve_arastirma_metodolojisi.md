@@ -27,6 +27,20 @@ Bu modül, **Biyomedikal Mühendisliği** alanında yüksek lisans, doktora veya
 - **Hesaplamalı Moleküler Modelleme:** Protein yapı tahmini (AlphaFold) ve moleküler dinamik/docking.
 - **Fonksiyonel Doğrulama Deneyleri:** Gen baskılama/aşırı ekspresyon ve sitotoksisite (MTT) testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Biyomedikal mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Functional Hydrogels as Wound Dressing to Enhance Wound Healing](https://doi.org/10.1021/acsnano.1c04206) — Yongping Liang, Jiahui He, Baolin Guo. *ACS Nano*, 2021 · 3.365 atıf
+2. [Effects of extracellular matrix viscoelasticity on cellular behaviour](https://doi.org/10.1038/s41586-020-2612-2) — Ovijit Chaudhuri, Justin John Cooper-White, Paul A. Janmey ve 2 diğer. *Nature*, 2020 · 2.563 atıf
+3. [Is It Time to Start Transitioning From 2D to 3D Cell Culture?](https://doi.org/10.3389/fmolb.2020.00033) — Caleb Jensen, Yong Teng. *Frontiers in Molecular Biosciences*, 2020 · 1.985 atıf
+4. [Materials design for bone-tissue engineering](https://doi.org/10.1038/s41578-020-0204-2) — Gerry L. Koons, Mani Diba, Antonios G. Mikos. *Nature Reviews Materials*, 2020 · 1.914 atıf
+5. [The stiffness of living tissues and its implications for tissue engineering](https://doi.org/10.1038/s41578-019-0169-1) — Carlos F. Guimarães, Luca Gasperini, Alexandra P. Marques ve 1 diğer. *Nature Reviews Materials*, 2020 · 1.755 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

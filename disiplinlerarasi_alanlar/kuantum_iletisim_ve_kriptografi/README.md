@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kuantum kriptografi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Advances in quantum cryptography](https://doi.org/10.1364/aop.361502) — Stefano Pirandola, Ulrik Lund Andersen, Leonardo Banchi ve 15 diğer. *Advances in Optics and Photonics*, 2020 · 3.171 atıf
+- [Secure quantum key distribution with realistic devices](https://doi.org/10.1103/revmodphys.92.025002) — Feihu Xu, Xiongfeng Ma, Qiang Zhang ve 2 diğer. *Reviews of Modern Physics*, 2020 · 2.018 atıf
+- [Entanglement-based secure quantum cryptography over 1,120 kilometres](https://doi.org/10.1038/s41586-020-2401-y) — Juan Yin, Yu-Huai Li, Sheng‐Kai Liao ve 21 diğer. *Nature*, 2020 · 976 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

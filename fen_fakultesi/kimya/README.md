@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kimya** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Deep Eutectic Solvents: A Review of Fundamentals and Applications](https://doi.org/10.1021/acs.chemrev.0c00385) — Benworth Bryce Hansen, Stephanie Spittle, Brian Chen ve 16 diğer. *Chemical Reviews*, 2020 · 3.813 atıf
+- [Martini 3: a general purpose force field for coarse-grained molecular dynamics](https://doi.org/10.1038/s41592-021-01098-3) — Paulo C. T. Souza, Riccardo Alessandri, Jonathan Barnoud ve 23 diğer. *Nature Methods*, 2021 · 1.823 atıf
+- [Pressure control using stochastic cell rescaling](https://doi.org/10.1063/5.0020514) — Mattia Bernetti, Giovanni Bussi. *The Journal of Chemical Physics*, 2020 · 1.391 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

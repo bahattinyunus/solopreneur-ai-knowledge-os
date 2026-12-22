@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tütün** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Simple Technique for Purification of Tobacco Mosaic Virus in Large Quantities](https://doi.org/10.1094/phyto-57-1285) — G. V. Gooding, T. T. Hebert. *Phytopathology*, 2025 · 381 atıf
+- [Determination of optimum humidity for air-curing of cigar tobacco leaves during the browning period](https://doi.org/10.1016/j.indcrop.2022.114939) — Songchao Zhao, Zhi‐Yong Wu, Miao Lai ve 2 diğer. *Industrial Crops and Products*, 2022 · 65 atıf
+- [Metabolomics and proteomics revealed the synthesis difference of aroma precursors in tobacco leaves at various growth stages](https://doi.org/10.1016/j.plaphy.2022.10.016) — Amin Liu, Kailong Yuan, Qi Li ve 7 diğer. *Plant Physiology and Biochemistry*, 2022 · 64 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

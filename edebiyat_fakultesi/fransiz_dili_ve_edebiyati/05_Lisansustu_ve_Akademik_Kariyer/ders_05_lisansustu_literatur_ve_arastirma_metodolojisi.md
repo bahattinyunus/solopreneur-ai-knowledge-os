@@ -27,6 +27,20 @@ Bu modül, **Fransız Dili ve Edebiyatı** alanında yüksek lisans, doktora vey
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fransız edebiyatı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Medieval French Literary Culture Abroad](https://doi.org/10.1093/oso/9780198832454.001.0001) — Jane Gilbert, Simon Gaunt, William E. Burgwinkle. 2020 · 22 atıf
+2. [The educational books on the French language in Russia in the XVIII century](https://doi.org/10.31862/2218-8711-2020-5-163-171) — Anastasia A. Kolobkova. *Problems of Modern Education (Problemy Sovremennogo Obrazovaniya)*, 2020 · 11 atıf
+3. [Past Imperfect: Time and African Decolonization, 1945-1960](https://doi.org/10.3828/liverpool/9781800348400.001.0001) — Pierre‐Philippe Fraiture. *Liverpool University Press eBooks*, 2021 · 8 atıf
+4. [Francophone Literature as World Literature](https://doi.org/10.5040/9781501347177) — Christian Moraru, Nicole Simek, Christian Moraru. *Bloomsbury Academic eBooks*, 2020 · 7 atıf
+5. [Modeling the Construction of a Literary Archetype: The Case of the Detective Figure in French Literature](https://doi.org/10.63744/smbyiwchzj87) — Jean Barré, Olga Seminck, Antoine Bourgois ve 1 diğer. 2025 · 6 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

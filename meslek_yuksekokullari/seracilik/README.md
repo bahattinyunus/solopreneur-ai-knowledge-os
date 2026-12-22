@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sera** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Impact of Climate Change on Agriculture and Its Mitigation Strategies: A Review](https://doi.org/10.3390/su13031318) — Gurdeep Singh Malhi, Manpreet Kaur, Prashant Kaushik. *Sustainability*, 2021 · 2.142 atıf
+- [Global climate change and greenhouse effect](https://doi.org/10.9770/jesi.2020.7.4(21)) — Alexey Yurievich Mikhaylov, Никита Александрович Моисеев, Кирилл Андреевич Алешин ve 1 diğer. *Journal of Entrepreneurship and Sustainability Issues*, 2020 · 870 atıf
+- [Light-Quality Manipulation to Control Plant Growth and Photomorphogenesis in Greenhouse Horticulture: The State of the Art and the Opportunities of Modern LED Systems](https://doi.org/10.1007/s00344-021-10337-y) — Roberta Paradiso, Simona Proietti. *Journal of Plant Growth Regulation*, 2021 · 787 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

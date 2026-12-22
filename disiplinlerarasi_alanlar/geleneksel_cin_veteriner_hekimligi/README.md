@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çin bitki bilimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine](https://doi.org/10.1093/nar/gkaa1063) — Shuangsang Fang, Lei Dong, Liu Liu ve 12 diğer. *Nucleic Acids Research*, 2020 · 778 atıf
+- [Efficacy and safety of Lianhuaqingwen capsules, a repurposed Chinese herb, in patients with coronavirus disease 2019: A multicenter, prospective, randomized controlled trial](https://doi.org/10.1016/j.phymed.2020.153242) — Ke Hu, Wei‐jie Guan, Ying Bi ve 16 diğer. *Phytomedicine*, 2020 · 469 atıf
+- [BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins](https://doi.org/10.1093/nar/gkad926) — Xiangren Kong, Chao Liu, Zuzhen Zhang ve 17 diğer. *Nucleic Acids Research*, 2023 · 259 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

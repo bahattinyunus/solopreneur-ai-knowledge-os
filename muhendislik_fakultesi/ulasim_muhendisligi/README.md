@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Transportation engineering** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Graph neural network for traffic forecasting: A survey](https://doi.org/10.1016/j.eswa.2022.117921) — Weiwei Jiang, Jiayun Luo. *Expert Systems with Applications*, 2022 · 1.855 atıf
+- [Self-driving cars: A survey](https://doi.org/10.1016/j.eswa.2020.113816) — Claudine Santos Badue, Rânik Guidolini, Raphael Vivacqua Carneiro ve 10 diğer. *Expert Systems with Applications*, 2020 · 1.690 atıf
+- [On the road: Access to transportation infrastructure and economic growth in China](https://doi.org/10.1016/j.jdeveco.2020.102442) — Abhijit Banerjee, Esther Duflo, Nancy Qian. *Journal of Development Economics*, 2020 · 1.280 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

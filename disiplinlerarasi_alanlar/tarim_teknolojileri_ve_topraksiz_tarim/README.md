@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hidroponik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Nano-Biotechnology in Agriculture: Use of Nanomaterials to Promote Plant Growth and Stress Tolerance](https://doi.org/10.1021/acs.jafc.9b06615) — Lijuan Zhao, Lu Li, Aodi Wang ve 6 diğer. *Journal of Agricultural and Food Chemistry*, 2020 · 809 atıf
+- [A Review on Hydroponics and the Technologies Associated for Medium- and Small-Scale Operations](https://doi.org/10.3390/agriculture12050646) — Roberto S. Velazquez-Gonzalez, Adrian Garcia, Elsa Ventura-Zapata ve 2 diğer. *Agriculture*, 2022 · 501 atıf
+- [An Overview of Soil and Soilless Cultivation Techniques—Chances, Challenges and the Neglected Question of Sustainability](https://doi.org/10.3390/plants11091153) — Andre Fussy, Jutta Papenbrock. *Plants*, 2022 · 467 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

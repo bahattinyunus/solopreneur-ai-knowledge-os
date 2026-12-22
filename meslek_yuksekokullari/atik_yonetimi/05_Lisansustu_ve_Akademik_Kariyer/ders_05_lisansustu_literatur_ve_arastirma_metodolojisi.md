@@ -27,6 +27,20 @@ Bu modül, **Atık Yönetimi** alanında yüksek lisans, doktora veya bağımsı
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Atık yönetimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [An overview of the environmental pollution and health effects associated with waste landfilling and open dumping](https://doi.org/10.1007/s11356-022-21578-z) — Ayesha Siddiqua, John Ν. Hahladakis, Wadha Ahmed Khalifa Al-Attiya. *Environmental Science and Pollution Research*, 2022 · 1.506 atıf
+2. [Municipal solid waste management and landfilling technologies: a review](https://doi.org/10.1007/s10311-020-01100-y) — Sonil Nanda, Franco Berruti. *Environmental Chemistry Letters*, 2020 · 1.456 atıf
+3. [Environmental Sustainability Impacts of Solid Waste Management Practices in the Global South](https://doi.org/10.3390/ijerph191912717) — Ismaila Rimi Abubakar, Khandoker Md. Maniruzzaman, Umar Lawal Dano ve 5 diğer. *International Journal of Environmental Research and Public Health*, 2022 · 1.414 atıf
+4. [Global Waste Management Outlook 2024 - Beyond an age of waste: Turning rubbish into a resource](https://doi.org/10.59117/20.500.11822/44939) — United Nations Environment Programme. *United Nations Environment Programme eBooks*, 2024 · 1.185 atıf
+5. [Industry 4.0 based sustainable circular economy approach for smart waste management system to achieve sustainable development goals: A case study of Indonesia](https://doi.org/10.1016/j.jclepro.2020.122263) — Yun Arifatul Fatimah, Kannan Govindan, Rochiyati Murniningsih ve 1 diğer. *Journal of Cleaner Production*, 2020 · 1.048 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

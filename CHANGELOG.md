@@ -3,6 +3,30 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-22 — Araştırma gündemi: 332 bölüm için güncel literatür
+
+### İçerik
+
+- **Araştırma gündemi**: 332 bölümün klasörüne `ARASTIRMA_GUNDEMI.md` eklendi. Her dosyada alanda
+  2020'den beri en çok atıf alan on çalışma (yazarlar, dergi, yıl, atıf sayısı, açık erişim durumu, DOI),
+  bölümün dört çekirdek kavramının yayın sayıları ve beş adımlı bir okuma rehberi var (toplam 3.316 çalışma).
+- **05 kademe dersleri**: “Lisansüstü Literatür” derslerine beş çalışmalık “📚 Güncel Literatür Taraması” eklendi.
+- **Bölüm rehberleri**: her `README.md` dosyasına üç çalışmalık “📡 Araştırma Gündemi” özeti eklendi.
+- Kökte tüm bölümlerin dizini: `ARASTIRMA_GUNDEMI.md`. Veri kaynağı OpenAlex (CC0).
+
+### Site (`web/`)
+
+- **Araştırma** (`/arastirma`): fakülte fakülte güncel literatür; başlık, yazar, dergi ya da bölüm araması
+  ve “yalnızca açık erişim” süzgeci.
+- Bölüm sayfasında “Alanda şu an ne konuşuluyor?” bölümü ve araştırma nabzı; ana sayfada araştırma vitrini.
+
+### Depo
+
+- `scripts/fetch_research_digest.py`: kavramları Wikidata üzerinden OpenAlex'e eşler, listeleri derler
+  (`assets/research/digest.json`); geniş kavramlar `scripts/data/research_overrides.txt` ile alt alana bağlanır.
+- `scripts/weave_research_digest.py`: sayfaları ve blokları yazar; `--check` CI'da çalışır.
+- `tests/test_research_digest.py`.
+
 ## 2026-12-22 — Görsel atlas: derslerin içinde 1.386 görsel ve kavram notu
 
 ### İçerik

@@ -27,6 +27,20 @@ Bu modül, **Orman Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ormancılık** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Global Forest Resources Assessment 2020](https://doi.org/10.4060/ca9825en) — —. *FAO eBooks*, 2020 · 3.164 atıf
+2. [Reconstructing Three Decades of Land Use and Land Cover Changes in Brazilian Biomes with Landsat Archive and Earth Engine](https://doi.org/10.3390/rs12172735) — Carlos Souza, Julia Z. Shimbo, Marcos Reis Rosa ve 30 diğer. *Remote Sensing*, 2020 · 2.710 atıf
+3. [Climate impacts on global agriculture emerge earlier in new generation of climate and crop models](https://doi.org/10.1038/s43016-021-00400-y) — Jonas Jägermeyr, Christoph Müller, Alex C. Ruane ve 35 diğer. *Nature Food*, 2021 · 1.340 atıf
+4. [Global greenhouse gas emissions from animal-based foods are twice those of plant-based foods](https://doi.org/10.1038/s43016-021-00358-x) — Xiaoming Xu, Prateek Sharma, Shijie Shu ve 6 diğer. *Nature Food*, 2021 · 1.314 atıf
+5. [Impacts of climate change on the livestock food supply chain; a review of the evidence](https://doi.org/10.1016/j.gfs.2020.100488) — Cécile Godde, Daniel Mason-D’Croz, Dianne Mayberry ve 2 diğer. *Global Food Security*, 2021 · 1.128 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

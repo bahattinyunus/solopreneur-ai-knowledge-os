@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Biyomedikal mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Functional Hydrogels as Wound Dressing to Enhance Wound Healing](https://doi.org/10.1021/acsnano.1c04206) — Yongping Liang, Jiahui He, Baolin Guo. *ACS Nano*, 2021 · 3.365 atıf
+- [Effects of extracellular matrix viscoelasticity on cellular behaviour](https://doi.org/10.1038/s41586-020-2612-2) — Ovijit Chaudhuri, Justin John Cooper-White, Paul A. Janmey ve 2 diğer. *Nature*, 2020 · 2.563 atıf
+- [Is It Time to Start Transitioning From 2D to 3D Cell Culture?](https://doi.org/10.3389/fmolb.2020.00033) — Caleb Jensen, Yong Teng. *Frontiers in Molecular Biosciences*, 2020 · 1.985 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

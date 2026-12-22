@@ -27,6 +27,20 @@ Bu modül, **İmalat Mühendisliği** alanında yüksek lisans, doktora veya ba�
 - **Deney Tasarımı (DoE / Taguchi):** Parametrik varyasyonların minimum deneyle en yüksek bilgi kazancıyla incelenmesi.
 - **Tahribatsız Muayene ve Test:** Ultrasonik, termografik ve gerinim ölçer (strain gauge) doğrulaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İmalat mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Industry 5.0: A survey on enabling technologies and potential applications](https://doi.org/10.1016/j.jii.2021.100257) — Praveen Kumar Reddy Maddikunta, Quoc‐Viet Pham, B. Prabadevi ve 5 diğer. *Journal of Industrial Information Integration*, 2021 · 2.766 atıf
+2. [Metal additive manufacturing in aerospace: A review](https://doi.org/10.1016/j.matdes.2021.110008) — Byron Blakey-Milner, Paul R. Gradl, Glen Snedden ve 6 diğer. *Materials & Design*, 2021 · 2.720 atıf
+3. [Material-structure-performance integrated laser-metal additive manufacturing](https://doi.org/10.1126/science.abg1487) — Dongdong Gu, Xinyu Shi, Reinhart Poprawe ve 3 diğer. *Science*, 2021 · 1.876 atıf
+4. [Artificial intelligence in the construction industry: A review of present status, opportunities and future challenges](https://doi.org/10.1016/j.jobe.2021.103299) — Sofiat Abioye, Lukumon O. Oyedele, Lukman Akanbi ve 5 diğer. *Journal of Building Engineering*, 2021 · 1.721 atıf
+5. [Photo-curing 3D printing technique and its challenges](https://doi.org/10.1016/j.bioactmat.2019.12.003) — Haoyuan Quan, Ting Zhang, Hang Xu ve 3 diğer. *Bioactive Materials*, 2020 · 1.492 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

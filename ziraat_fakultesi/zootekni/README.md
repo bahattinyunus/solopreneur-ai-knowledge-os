@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hayvancılık** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Plant-based and cell-based approaches to meat production](https://doi.org/10.1038/s41467-020-20061-y) — Natalie R. Rubio, Ning Xiang, David Lee Kaplan. *Nature Communications*, 2020 · 759 atıf
+- [The role of sensors, big data and machine learning in modern animal farming](https://doi.org/10.1016/j.sbsr.2020.100367) — Suresh Raja Neethirajan. *Sensing and Bio-Sensing Research*, 2020 · 615 atıf
+- [Probiotics in poultry feed: A comprehensive review](https://doi.org/10.1111/jpn.13454) — Mohamed Ezzat Abd El-Hack, Mohamed T. El‐Saadony, Manal Esam Shafi ve 5 diğer. *Journal of Animal Physiology and Animal Nutrition*, 2020 · 537 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

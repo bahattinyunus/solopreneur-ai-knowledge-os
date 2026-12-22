@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Zaman yönetimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [College Students’ Time Management: a Self-Regulated Learning Perspective](https://doi.org/10.1007/s10648-020-09519-z) — Christopher A. Wolters, Anna C. Brady. *Educational Psychology Review*, 2020 · 611 atıf
+- [Does time management work? A meta-analysis](https://doi.org/10.1371/journal.pone.0245066) — Brad Aeon, Aïda Faber, Alexandra Joelle Panaccio. *PLoS ONE*, 2021 · 434 atıf
+- [The “Other” Time: A Review of the Subjective Experience of Time in Organizations](https://doi.org/10.5465/annals.2018.0142) — Abbie J. Shipp, Karen J. Jansen. *Academy of Management Annals*, 2020 · 288 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

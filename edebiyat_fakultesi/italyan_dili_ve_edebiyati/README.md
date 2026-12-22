@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İlahi Komedya** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Jacqueline Risset. Scritture dell’istante](https://doi.org/10.36253/978-88-5518-487-8) — Sara Svolacchia. *Biblioteca di studi di filologia moderna*, 2021 · 24 atıf
+- [The Divine Vision of Dante's Paradiso: The Metaphysics of Representation](https://doi.org/10.1017/9781009037839) — William Franke. *Cambridge University Press eBooks*, 2021 · 12 atıf
+- [The Illustrated Afterlife of Terence’s Comedies (800–1200)](https://doi.org/10.1163/9789004463325) — Beatrice Radden Keefe. *BRILL eBooks*, 2021 · 10 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

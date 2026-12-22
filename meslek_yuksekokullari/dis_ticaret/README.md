@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Uluslararası ticaret** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The global sanctions data base](https://doi.org/10.1016/j.euroecorev.2020.103561) — Gabriel J Felbermayr, Aleksandra Kirilakha, Constantinos A. Syropoulos ve 2 diğer. *European Economic Review*, 2020 · 646 atıf
+- [The Economic Impacts of the US–China Trade War](https://doi.org/10.1146/annurev-economics-051420-110410) — Pablo D. Fajgelbaum, Amit Kumar Khandelwal. *Annual Review of Economics*, 2022 · 617 atıf
+- [Unwelcome exchange: International trade as a direct and indirect driver of biological invasions worldwide](https://doi.org/10.1016/j.oneear.2021.04.015) — Philip Eric Hulme. *One Earth*, 2021 · 512 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

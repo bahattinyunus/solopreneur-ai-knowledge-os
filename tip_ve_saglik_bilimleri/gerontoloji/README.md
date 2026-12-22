@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Gerontoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults](https://doi.org/10.1111/jgs.18372) — By the 2023 American Geriatrics Society Beers Criteria® Update Expert Panel. *Journal of the American Geriatrics Society*, 2023 · 2.579 atıf
+- [Epidemiology of Covid-19 in a Long-Term Care Facility in King County, Washington](https://doi.org/10.1056/nejmoa2005412) — Temet M. McMichael, Dustin W. Currie, Shauna Clark ve 28 diğer. *New England Journal of Medicine*, 2020 · 1.455 atıf
+- [Prevalence of frailty in 62 countries across the world: a systematic review and meta-analysis of population-level studies](https://doi.org/10.1093/ageing/afaa219) — Rónán Ó’Caoimh, Duygu Sezgin, Mark R. O’Donovan ve 4 diğer. *Age and Ageing*, 2020 · 1.393 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

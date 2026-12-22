@@ -27,6 +27,20 @@ Bu modül, **Gemi İnşaatı ve Gemi Makineleri Mühendisliği** alanında yüks
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Gemi inşaatı ve gemi makineleri mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A CFD–FEA two-way coupling method for predicting ship wave loads and hydroelastic responses](https://doi.org/10.1016/j.apor.2021.102919) — Jialong Jiao, Songxing Huang, Shan Wang ve 1 diğer. *Applied Ocean Research*, 2021 · 91 atıf
+2. [Effective ship domain – Impact of ship size and speed](https://doi.org/10.1016/j.oceaneng.2020.108423) — Zbigniew Pietrzykowski, Miroslaw Wielgosz. *Ocean Engineering*, 2020 · 79 atıf
+3. [An artificial intelligence-aided design (AIAD) of ship hull structures](https://doi.org/10.1016/j.joes.2021.11.003) — Yu Ao, Yunbo Li, Jiaye Gong ve 1 diğer. *Journal of Ocean Engineering and Science*, 2021 · 75 atıf
+4. [ShipGen: A Diffusion Model for Parametric Ship Hull Generation with Multiple Objectives and Constraints](https://doi.org/10.3390/jmse11122215) — Noah J. Bagazinski, Faez Ahmed. *Journal of Marine Science and Engineering*, 2023 · 71 atıf
+5. [Unmanned surface vehicles: From a hull design perspective](https://doi.org/10.1016/j.oceaneng.2024.118977) — Mohamad Hazwan Mohd Ghazali, Mohd Hafiz Abdul Satar, Wan Rahiman. *Ocean Engineering*, 2024 · 64 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

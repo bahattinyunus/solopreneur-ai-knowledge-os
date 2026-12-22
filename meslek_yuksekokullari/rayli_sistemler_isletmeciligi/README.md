@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Metro** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Interrelationships among service quality factors of Metro Rail Transit System: An integrated Bayesian networks and PLS-SEM approach](https://doi.org/10.1016/j.tra.2020.08.014) — Jyoti Mandhani, Jogendra Kumar Nayak, Manoranjan Parida. *Transportation Research Part A: Policy and Practice*, 2020 · 139 atıf
+- [Nonlinear public transit accessibility effects on housing prices: Heterogeneity across price segments](https://doi.org/10.1016/j.tranpol.2022.01.004) — Tanhua Jin, Long Cheng, Zhicheng Liu ve 3 diğer. *Transport Policy*, 2022 · 74 atıf
+- [Review of the AC Overhead Wires, the DC Third Rail and the DC Fourth Rail Transit Lines: Issues and Challenges](https://doi.org/10.1109/access.2020.3040018) — Farah Asyikin Abd Rahman, Mohd Zainal Abidin Ab Kadir, Miszaina Osman ve 1 diğer. *IEEE Access*, 2020 · 45 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

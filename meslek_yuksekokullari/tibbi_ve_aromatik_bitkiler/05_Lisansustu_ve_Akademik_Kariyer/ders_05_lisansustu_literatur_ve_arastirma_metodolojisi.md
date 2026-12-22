@@ -27,6 +27,20 @@ Bu modül, **Tıbbi ve Aromatik Bitkiler** alanında yüksek lisans, doktora vey
 - **Laboratuvar Kalite Analizi:** Toprak/yaprak, nem, protein, yağ, şeker (Brix) ve kalıntı testleri.
 - **Uzaktan Algılama ve Haritalama:** Sentinel-2 ve termal sensörlerle stres tespiti.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Şifalı bitki** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The effect of developmental and environmental factors on secondary metabolites in medicinal plants](https://doi.org/10.1016/j.plaphy.2020.01.006) — Yanqun Li, Dexin Kong, Ying Fu ve 2 diğer. *Plant Physiology and Biochemistry*, 2020 · 1.676 atıf
+2. [Qualitative tests for preliminary phytochemical screening: An overview](https://doi.org/10.22271/chemi.2020.v8.i2i.8834) — Junaid R Shaikh, MK Patil. *International Journal of Chemical Studies*, 2020 · 1.654 atıf
+3. [Towards Advances in Medicinal Plant Antimicrobial Activity: A Review Study on Challenges and Future Perspectives](https://doi.org/10.3390/microorganisms9102041) — Natalia Vaou, Elisavet Stavropoulou, Chrysoula Chrysa Voidarou ve 2 diğer. *Microorganisms*, 2021 · 1.460 atıf
+4. [Flavonoids a Bioactive Compound from Medicinal Plants and Its Therapeutic Applications](https://doi.org/10.1155/2022/5445291) — Arpita Roy, Ariba Khan, Irfan S. Ahmad ve 6 diğer. *BioMed Research International*, 2022 · 950 atıf
+5. [The Influence of Environmental Conditions on Secondary Metabolites in Medicinal Plants: A Literature Review](https://doi.org/10.1002/cbdv.202100345) — Poonam Pant, Sudip Pandey, Stefano Dall’Acqua. *Chemistry & Biodiversity*, 2021 · 833 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

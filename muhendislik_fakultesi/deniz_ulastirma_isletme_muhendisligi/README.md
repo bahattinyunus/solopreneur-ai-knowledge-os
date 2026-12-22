@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nautical chart** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Electronic Navigational Charts for Visualization, Simulation, and Autonomous Ship Control](https://doi.org/10.1109/access.2021.3139767) — Simon Blindheim, Tor Arne Johansen. *IEEE Access*, 2021 · 67 atıf
+- [Electronic Navigational Charts: International Standards and Map Projections](https://doi.org/10.3390/jmse8040248) — Athanasios Pallikaris, Athanasios K. Mavraeidopoulos. *Journal of Marine Science and Engineering*, 2020 · 32 atıf
+- [Depth Contours and Coastline Generalization for Harbour and Approach Nautical Charts](https://doi.org/10.3390/ijgi10040197) — Andriani Skopeliti, Lysandros Tsoulos, Shachak Peʼeri. *ISPRS International Journal of Geo-Information*, 2021 · 25 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

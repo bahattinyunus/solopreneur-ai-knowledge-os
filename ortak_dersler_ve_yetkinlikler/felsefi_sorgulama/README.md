@@ -27,6 +27,18 @@ Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için öneril
 > [!TIP]
 > Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sokratik yöntem** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Thinking more wisely: using the Socratic method to develop critical thinking skills amongst healthcare students](https://doi.org/10.1186/s12909-023-04134-2) — Yueh‐Ren Ho, Bao-Yu Chen, Chien‐Ming Li. *BMC Medical Education*, 2023 · 274 atıf
+- [ChatGPT and the frustrated Socrates](https://doi.org/10.1088/1361-6552/acc299) — Bor Gregorcic, Ann-Marie Pendrill. *Physics Education*, 2023 · 190 atıf
+- [Questioning Techniques and Teachers’ Role in the Classroom](https://doi.org/10.34293/education.v8i4.3260) — Ganesan Shanmugavelu, Khairi Ariffin, Manimaran Vadivelu ve 2 diğer. *Shanlax International Journal of Education*, 2020 · 152 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

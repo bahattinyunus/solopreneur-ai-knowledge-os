@@ -27,6 +27,20 @@ Bu modül, **Ameliyathane Hizmetleri** alanında yüksek lisans, doktora veya ba
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ameliyathane** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Emergency surgery during the COVID-19 pandemic: what you need to know for practice](https://doi.org/10.1308/rcsann.2020.0097) — Belinda D de Simone, Elie K. Chouillard, Salomone Di Saverio ve 10 diğer. *Annals of The Royal College of Surgeons of England*, 2020 · 287 atıf
+2. [Coronavirus pandemic and colorectal surgery: practical advice based on the Italian experience](https://doi.org/10.1111/codi.15056) — Salomone Di Saverio, Francesco Pata, Gaetano Gallo ve 6 diğer. *Colorectal Disease*, 2020 · 206 atıf
+3. [Neuraxial anaesthesia and peripheral nerve blocks during the COVID‐19 pandemic: a literature review and practice recommendations](https://doi.org/10.1111/anae.15105) — Vishal Uppal, Rakesh Vijayashankar Sondekoppam, Ruth Landau ve 3 diğer. *Anaesthesia*, 2020 · 191 atıf
+4. [Patient safety and staff psychological safety: A mixed methods study on aspects of teamwork in the operating room](https://doi.org/10.3389/fpubh.2022.1060473) — Dana Arad, Adi Finkelstein, Ronen Rozenblum ve 1 diğer. *Frontiers in Public Health*, 2022 · 115 atıf
+5. [The impact of noise in the operating theatre: a review of the evidence](https://doi.org/10.1308/rcsann.2020.7001) — RWJ Mcleod, L Myint-Wilks, SE Davies ve 1 diğer. *Annals of The Royal College of Surgeons of England*, 2021 · 106 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

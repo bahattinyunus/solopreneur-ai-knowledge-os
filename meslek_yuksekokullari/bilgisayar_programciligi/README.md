@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Programlama** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The effect of generative artificial intelligence (AI)-based tool use on students' computational thinking skills, programming self-efficacy and motivation](https://doi.org/10.1016/j.caeai.2023.100147) — Ramazan Yılmaz, Fatma Gizem Karaoğlan Yılmaz. *Computers and Education: Artificial Intelligence*, 2023 · 1.298 atıf
+- [Augmented intelligence in programming learning: Examining student views on the use of ChatGPT for programming learning](https://doi.org/10.1016/j.chbah.2023.100005) — Ramazan Yılmaz, Fatma Gizem Karaoğlan Yılmaz. *Computers in Human Behavior: Artificial Humans*, 2023 · 546 atıf
+- [Factors Contributing to the Difficulties in Teaching and Learning of Computer Programming: A Literature Review](https://doi.org/10.30935/cedtech/8247) — Chin Soon Cheah. *Contemporary Educational Technology*, 2020 · 338 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

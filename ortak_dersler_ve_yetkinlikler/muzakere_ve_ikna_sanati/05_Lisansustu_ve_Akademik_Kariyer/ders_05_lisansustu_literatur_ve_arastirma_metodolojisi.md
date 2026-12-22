@@ -27,6 +27,20 @@ Bu modül, **Müzakere ve İkna Sanatı** alanında yüksek lisans, doktora veya
 - **Karar Günlüğü Analizi:** Tahmin edilen ve gerçekleşen sonuçların kalibrasyon kıyası.
 - **Klasik ve Modern Literatür Sentezi:** Felsefi birincil metinlerle güncel bilişsel bilimi eşleştirme.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Müzakere** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Intercoder Reliability in Qualitative Research: Debates and Practical Guidelines](https://doi.org/10.1177/1609406919899220) — Cliódhna O’Connor, Hélène Joffé. *International Journal of Qualitative Methods*, 2020 · 6.017 atıf
+2. [Blockchain smart contracts: Applications, challenges, and future trends](https://doi.org/10.1007/s12083-021-01127-0) — Shafaq Naheed Khan, Faiza Loukil, Chirine Ghedira-Guegan ve 2 diğer. *Peer-to-Peer Networking and Applications*, 2021 · 1.233 atıf
+3. [Planning and control of autonomous mobile robots for intralogistics: Literature review and research agenda](https://doi.org/10.1016/j.ejor.2021.01.019) — Giuseppe Ismael Fragapane, René B.M. de Koster, Fabio Sgarbossa ve 1 diğer. *European Journal of Operational Research*, 2021 · 1.011 atıf
+4. [Human-level play in the game of Diplomacy by combining language models with strategic reasoning](https://doi.org/10.1126/science.ade9097) — Anton Bakhtin, Noam Brown, Emily Dinan ve 23 diğer. *Science*, 2022 · 944 atıf
+5. [Artificial Intelligence Regulation: a framework for governance](https://doi.org/10.1007/s10676-021-09593-z) — Patricia Gomes Rêgo de Almeida, Carlos Denner dos Santos, Josivânia Silva Farias. *Ethics and Information Technology*, 2021 · 748 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

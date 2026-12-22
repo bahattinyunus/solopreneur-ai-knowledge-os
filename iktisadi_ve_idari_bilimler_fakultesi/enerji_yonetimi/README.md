@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Energy management** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A comprehensive review of battery modeling and state estimation approaches for advanced battery management systems](https://doi.org/10.1016/j.rser.2020.110015) — Yujie Wang, Jiaqiang Tian, Zhendong Sun ve 4 diğer. *Renewable and Sustainable Energy Reviews*, 2020 · 1.583 atıf
+- [A review of strategies for building energy management system: Model predictive control, demand side management, optimization, and fault detect & diagnosis](https://doi.org/10.1016/j.jobe.2020.101692) — Deyslen Mariano-Hernández, Luís Hernández-Callejo, Ángel Zorita-Lamadrid ve 2 diğer. *Journal of Building Engineering*, 2020 · 876 atıf
+- [Energy management of hybrid electric vehicles: A review of energy optimization of fuel cell hybrid power system based on genetic algorithm](https://doi.org/10.1016/j.enconman.2020.112474) — Xueqin Lü, Yinbo Wu, Jie Lian ve 4 diğer. *Energy Conversion and Management*, 2020 · 720 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

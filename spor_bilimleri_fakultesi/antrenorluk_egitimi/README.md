@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kas sporu** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Velocity-Based Training: From Theory to Application](https://doi.org/10.1519/ssc.0000000000000560) — Jonathon J. S. Weakley, Bryan Mann, Harry G. Banyard ve 3 diğer. *Strength and conditioning journal*, 2020 · 634 atıf
+- [Test–Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review](https://doi.org/10.1186/s40798-020-00260-z) — Jozo Grgić, Bruno Lazinica, Brad Jon Schoenfeld ve 1 diğer. *Sports Medicine - Open*, 2020 · 630 atıf
+- [A Review on Aging, Sarcopenia, Falls, and Resistance Training in Community-Dwelling Older Adults](https://doi.org/10.3390/ijerph19020874) — Filipe Fernandes Rodrigues, Christophe Domingos, Diogo Monteiro ve 1 diğer. *International Journal of Environmental Research and Public Health*, 2022 · 585 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

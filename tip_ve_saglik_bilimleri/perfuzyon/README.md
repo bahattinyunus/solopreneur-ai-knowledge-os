@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Cardiopulmonary bypass** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Managing the coagulopathy associated with cardiopulmonary bypass](https://doi.org/10.1111/jth.15195) — Justyna M Bartoszko, Keyvan Karkouti. *Journal of Thrombosis and Haemostasis*, 2020 · 189 atıf
+- [Narrative review of the systemic inflammatory reaction to cardiac surgery and cardiopulmonary bypass](https://doi.org/10.1111/aor.14171) — Enrico Squiccimarro, Alessandra Stasi, Roberto Lorusso ve 1 diğer. *Artificial Organs*, 2022 · 185 atıf
+- [Guidelines on enhanced recovery after cardiac surgery under cardiopulmonary bypass or off-pump](https://doi.org/10.1016/j.accpm.2022.101059) — Paul‐Michel Mertès, Michel J. Kindo, Julien Amour ve 20 diğer. *Anaesthesia Critical Care & Pain Medicine*, 2022 · 166 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

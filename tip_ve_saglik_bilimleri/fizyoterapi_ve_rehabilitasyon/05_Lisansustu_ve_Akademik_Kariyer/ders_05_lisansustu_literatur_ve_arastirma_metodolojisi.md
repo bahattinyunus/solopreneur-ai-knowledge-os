@@ -27,6 +27,20 @@ Bu modül, **Fizyoterapi ve Rehabilitasyon** alanında yüksek lisans, doktora v
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Fizik tedavi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Global estimates of the need for rehabilitation based on the Global Burden of Disease study 2019: a systematic analysis for the Global Burden of Disease Study 2019](https://doi.org/10.1016/s0140-6736(20)32340-0) — Alarcos Cieza, Kate Causey, Kaloyan Kamenov ve 3 diğer. *The Lancet*, 2020 · 3.869 atıf
+2. [Chronic pain: an update on burden, best practices, and new advances](https://doi.org/10.1016/s0140-6736(21)00393-7) — Steven Paul Cohen, Lene Vase, William Michael Hooten. *The Lancet*, 2021 · 3.478 atıf
+3. [Global, regional, and national burden of osteoarthritis, 1990–2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021](https://doi.org/10.1016/s2665-9913(23)00163-7) — Jaimie D Steinmetz, Garland T Culbreth, Lydia M Haile ve 97 diğer. *The Lancet Rheumatology*, 2023 · 3.336 atıf
+4. [Global, regional, and national burden of low back pain, 1990–2020, its attributable risk factors, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021](https://doi.org/10.1016/s2665-9913(23)00098-x) — Manuela Loureiro Ferreira, Katie E. de Luca, Lydia M Haile ve 97 diğer. *The Lancet Rheumatology*, 2023 · 3.238 atıf
+5. [World guidelines for falls prevention and management for older adults: a global initiative](https://doi.org/10.1093/ageing/afac205) — Manuel Montero‐Odasso, Nathalie van der Velde, Finbarr C. Martin ve 97 diğer. *Age and Ageing*, 2022 · 2.701 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

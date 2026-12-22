@@ -27,6 +27,20 @@ Bu modül, **Radyo Televizyon ve Sinema** alanında yüksek lisans, doktora veya
 - **İzleyici ve Alımlama Çalışması:** Odak grup, anket ve platform etkileşim analizi.
 - **Açık Kaynak Doğrulama:** Dijital iz ve arşiv taramasıyla olgu teyidi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Film** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Digitalization of Motion Picture Production and Its Value Chain Implications](https://doi.org/10.3390/journalmedia2030024) — Anne Schulz, Amelie Eder, Victor Tiberius ve 3 diğer. *Journalism and Media*, 2021 · 36 atıf
+2. [Jet Age Aesthetic: The Glamour of Media in Motion](https://doi.org/10.37862/aaeportal.00209) — Vanessa R. Schwartz. *Yale University Press eBooks*, 2020 · 36 atıf
+3. [Development of Interactive Learning Media Based on Motion Graphic Animation for Basic Photography Subject](https://doi.org/10.58536/j-hytel.v2i3.146) — Yayang Yusmaningsih, Vera Irma Delianti, Lativa Mursyida ve 1 diğer. *Journal of Hypermedia & Technology-Enhanced Learning (J-HyTEL)*, 2024 · 25 atıf
+4. [Prevision model and empirical test of box office results for sequels](https://doi.org/10.1016/j.jbusres.2021.03.008) — Bertrand Belvaux, Rémi Mencarelli. *Journal of Business Research*, 2021 · 15 atıf
+5. [Ready for a Close-Up: The Effect of Tax Incentives on Film Production in California](https://doi.org/10.1177/08912424211000127) — Alec Workman. *Economic Development Quarterly*, 2021 · 15 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Bilgi ve Belge Yönetimi** alanında yüksek lisans, doktora veya b
 - **Arşiv ve Belge İncelemesi:** Birincil metinlerin paleografik/tarihsel eleştirisi.
 - **İlişkisel ve Deneysel Analiz:** SPSS/R/Jamovi ile korelasyon, regresyon ve faktör analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kütüphane kataloğu** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [From ChatGPT to CatGPT: The Implications of Artificial Intelligence on Library Cataloging](https://doi.org/10.5860/ital.v42i3.16295) — Richard Brzustowicz. *Information Technology and Libraries*, 2023 · 130 atıf
+2. [AI in automating library cataloging and classification](https://doi.org/10.1108/lhtn-07-2024-0114) — Md. Rifat Mahmud. *Library Hi Tech News*, 2024 · 57 atıf
+3. [Strategies for successful implementation of mobile phone library services](https://doi.org/10.1016/j.acalib.2020.102174) — Theophilus Kwamena Ocran, Emeritus Peter Graham Underwood, Paulina Afful-Arthur. *The Journal of Academic Librarianship*, 2020 · 42 atıf
+4. [Online Public Access Catalogues and Library Discovery Systems](https://doi.org/10.5771/0943-7444-2021-6-457) — David N. Wells. *KNOWLEDGE ORGANIZATION*, 2021 · 29 atıf
+5. [TEORI S.R. RANGANATHAN FIVE LAWS OF LIBRARY SCIENCE DALAM PENGEMBANGAN KOLEKSI PERPUSTAKAAN](https://doi.org/10.14421/fhrs.2020.151.18-30) — Almer Samantha Hidaya. *Fihris: Jurnal Ilmu Perpustakaan dan Informasi*, 2020 · 28 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

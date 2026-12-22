@@ -27,6 +27,20 @@ Bu modül, **Heykel** alanında yüksek lisans, doktora veya bağımsız ileri a
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Heykel** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Imperial Women of Rome: Power, Gender, Context](https://doi.org/10.1093/oso/9780190455897.001.0001) — Mary Taliaferro Boatwright. 2021 · 125 atıf
+2. [Mystery and history: when did Catherine the Great purchase the Lyde Browne collection?](https://doi.org/10.1093/jhc/fhaa041) — Alexander V Kruglov. *Journal of the History of Collections*, 2020 · 92 atıf
+3. [Use of 3D Laser Scanning and Additive Technologies for Reconstruction of Damaged and Destroyed Cultural Heritage Objects](https://doi.org/10.3390/qubs6010011) — Vadim A. Parfenov, Sergei Igoshin, Dmitriy V. Masaylo ve 2 diğer. *Quantum Beam Science*, 2022 · 76 atıf
+4. [Exploring the role of project-based learning in higher education to promote indigenous knowledge through sculpture students’ engagement with Ghanaian Adinkra symbols](https://doi.org/10.1007/s44282-024-00135-8) — Fredrick Boakye-Yiadom, Evans Kwadwo Donkor, Ronald Osei Mensah. *Discover Global Society*, 2025 · 67 atıf
+5. [THE ROLE OF ART IN ENVIRONMENTAL EDUCATION](https://doi.org/10.18768/ijaedu.819417) — Vasileios PAPAVASİLEİOU, Eleni Nikolaos Nikolaou, Nikos Andreadakis ve 2 diğer. *IJAEDU- International E-Journal of Advances in Education*, 2020 · 67 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

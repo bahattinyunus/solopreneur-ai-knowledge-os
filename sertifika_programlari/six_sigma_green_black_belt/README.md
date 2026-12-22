@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Altı sigma** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Lean Six Sigma and Industry 4.0 integration for Operational Excellence: evidence from Italian manufacturing companies](https://doi.org/10.1080/09537287.2020.1784485) — Andrea Chiarini, Maneesh Kumar. *Production Planning & Control*, 2020 · 426 atıf
+- [Zero-defect manufacturing the approach for higher manufacturing sustainability in the era of industry 4.0: a position paper](https://doi.org/10.1080/00207543.2021.1987551) — Foivos Psarommatis, João Sousa, João Pedro Mendonça ve 1 diğer. *International Journal of Production Research*, 2021 · 363 atıf
+- [Investigating the Impact of Total Quality Management (TQM) Practices and Six Sigma Processes to Enhance the Quality and Reduce the Cost of Quality: The Case of Dubai](https://doi.org/10.1504/ijbex.2022.123036) — Haitham M. Alzoubi, Mohammad Inairat, N.A. airat ve 1 diğer. *International Journal of Business Excellence*, 2020 · 266 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

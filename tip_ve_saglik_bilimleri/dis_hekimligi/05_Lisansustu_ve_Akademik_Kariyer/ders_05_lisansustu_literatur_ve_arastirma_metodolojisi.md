@@ -27,6 +27,20 @@ Bu modül, **Diş Hekimliği** alanında yüksek lisans, doktora veya bağımsı
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Diş hekimliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Transmission routes of 2019-nCoV and controls in dental practice](https://doi.org/10.1038/s41368-020-0075-9) — Xian Peng, Xin Xu, Yuqing Li ve 3 diğer. *International Journal of Oral Science*, 2020 · 2.857 atıf
+2. [Coronavirus Disease 2019 (COVID-19): Emerging and Future Challenges for Dental and Oral Medicine](https://doi.org/10.1177/0022034520914246) — Liuyan Meng, Fang Hua, Zhuan Bian. *Journal of Dental Research*, 2020 · 2.479 atıf
+3. [Global, Regional, and National Levels and Trends in Burden of Oral Conditions from 1990 to 2017: A Systematic Analysis for the Global Burden of Disease 2017 Study](https://doi.org/10.1177/0022034520908533) — Eduardo Bernabé, W. Marcenes, C.R. Hernandez ve 78 diğer. *Journal of Dental Research*, 2020 · 1.938 atıf
+4. [Oral potentially malignant disorders: A consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer](https://doi.org/10.1111/odi.13704) — Saman Warnakulasuriya, Omar Kujan, José M. Aguirre‐Urizar ve 9 diğer. *Oral Diseases*, 2020 · 1.648 atıf
+5. [International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations](https://doi.org/10.1111/edt.12578) — Cecilia Bourguignon, Nestor Cohenca, Eva Fejerskov Lauridsen ve 14 diğer. *Dental Traumatology*, 2020 · 1.179 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

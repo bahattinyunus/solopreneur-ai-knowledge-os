@@ -34,6 +34,20 @@ Bilimsel olarak savunulabilir bir yapay zeka çalışması yalnızca yüksek bir
 3. **İstatistiksel Anlamlılık:** Tek bir rastgele tohumla raporlama yapılmaz; en az 3–5 farklı tohum üzerinden ortalama $\pm$ standart sapma ve güven aralığı (veya eşleştirilmiş bootstrap testi) sunulur.
 4. **Tekrarlanabilirlik Paketi:** Kod, hiperparametre dosyaları, veri bölme indeksleri ve ortam sürümleri kamuya açık bir depo ve DOI ile arşivlenir.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Yapay sinir ağları** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2) — John Jumper, Richard Evans, Alexander Pritzel ve 31 diğer. *Nature*, 2021 · 53.089 atıf
+2. [A Comprehensive Survey on Graph Neural Networks](https://doi.org/10.1109/tnnls.2020.2978386) — Zonghan Wu, Shirui Pan, Fengwen Chen ve 3 diğer. *IEEE Transactions on Neural Networks and Learning Systems*, 2020 · 16.686 atıf
+3. [Physics-informed machine learning](https://doi.org/10.1038/s42254-021-00314-5) — George Em Karniadakis, Ioannis G. Kevrekidis, Lu Lu ve 3 diğer. *Nature Reviews Physics*, 2021 · 14.505 atıf
+4. [NeRF: representing scenes as neural radiance fields for view synthesis](https://doi.org/10.1145/3503250) — Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik ve 3 diğer. *Communications of the ACM*, 2021 · 11.847 atıf
+5. [Understanding deep learning (still) requires rethinking generalization](https://doi.org/10.1145/3446776) — Chiyuan Zhang, Samy Bengio, Moritz Hardt ve 2 diğer. *Communications of the ACM*, 2021 · 8.770 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Önde Gelen Akademik Konferanslar ve Dergiler (Tier-1 Venues)

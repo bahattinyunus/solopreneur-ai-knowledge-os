@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Elektroensefalografi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization](https://doi.org/10.1109/tnsre.2022.3230250) — Yonghao Song, Qingqing Zheng, Bingchuan Liu ve 1 diğer. *IEEE Transactions on Neural Systems and Rehabilitation Engineering*, 2022 · 1.753 atıf
+- [American Clinical Neurophysiology Society's Standardized Critical Care EEG Terminology: 2021 Version](https://doi.org/10.1097/wnp.0000000000000806) — Lawrence J. Hirsch, Michael W K Fong, Markus Leitinger ve 27 diğer. *Journal of Clinical Neurophysiology*, 2021 · 1.302 atıf
+- [International League Against Epilepsy classification and definition of epilepsy syndromes with onset in childhood: Position paper by the ILAE Task Force on Nosology and Definitions](https://doi.org/10.1111/epi.17241) — Nicola Specchio, Elaine C. Wirrell, Ingrid Eileen Scheffer ve 16 diğer. *Epilepsia*, 2022 · 1.256 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çay** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Beneficial Properties of Green Tea Catechins](https://doi.org/10.3390/ijms21051744) — Claudia Musiał, Alicja Kuban‐Jankowska, Magdalena Górska‐Ponikowska. *International Journal of Molecular Sciences*, 2020 · 1.006 atıf
+- [Green Tea (Camellia sinensis): A Review of Its Phytochemistry, Pharmacology, and Toxicology](https://doi.org/10.3390/molecules27123909) — Tiantian Zhao, Chao Li, Shuai Wang ve 1 diğer. *Molecules*, 2022 · 508 atıf
+- [The Reference Genome of Tea Plant and Resequencing of 81 Diverse Accessions Provide Insights into Its Genome Evolution and Adaptation](https://doi.org/10.1016/j.molp.2020.04.010) — Enhua Xia, Wei Tong, Yan Hou ve 23 diğer. *Molecular Plant*, 2020 · 474 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

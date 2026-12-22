@@ -27,6 +27,20 @@ Bu modül, **Geleneksel Çin Tıbbi** alanında yüksek lisans, doktora veya ba�
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Geleneksel Çin tıbbı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Network pharmacology, a promising approach to reveal the pharmacology mechanism of Chinese medicine formula](https://doi.org/10.1016/j.jep.2023.116306) — Li Zhao, Hong Zhang, Ning Li ve 4 diğer. *Journal of Ethnopharmacology*, 2023 · 1.139 atıf
+2. [Traditional Chinese Medicine in the Treatment of Patients Infected with 2019-New Coronavirus (SARS-CoV-2): A Review and Perspective](https://doi.org/10.7150/ijbs.45538) — Yang Yang, Md Sahidul Islam, Jin Wang ve 2 diğer. *International Journal of Biological Sciences*, 2020 · 1.026 atıf
+3. [Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine](https://doi.org/10.1093/bib/bbad518) — Peng Zhang, Dingfan Zhang, Wuai Zhou ve 4 diğer. *Briefings in Bioinformatics*, 2023 · 871 atıf
+4. [HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine](https://doi.org/10.1093/nar/gkaa1063) — Shuangsang Fang, Lei Dong, Liu Liu ve 12 diğer. *Nucleic Acids Research*, 2020 · 778 atıf
+5. [Green route to synthesize Zinc Oxide Nanoparticles using leaf extracts of Cassia fistula and Melia azadarach and their antibacterial potential](https://doi.org/10.1038/s41598-020-65949-3) — Minha Naseer, Usman Aslam, Bushra Khalid ve 1 diğer. *Scientific Reports*, 2020 · 768 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

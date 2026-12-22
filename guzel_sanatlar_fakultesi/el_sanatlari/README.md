@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**El sanatları** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Role of tourism and hospitality business in economic development](https://doi.org/10.1016/j.matpr.2021.07.059) — Abhishek Thommandru, Marcos Espinoza-Maguiña, Edwin Ramirez-Asís ve 3 diğer. *Materials Today: Proceedings*, 2021 · 328 atıf
+- [Green training in enhancing green creativity via green dynamic capabilities in the Indian handicraft sector: The moderating effect of resource commitment](https://doi.org/10.1016/j.jclepro.2020.121948) — Gunjan Joshi, Rajib Lochan Dhar. *Journal of Cleaner Production*, 2020 · 214 atıf
+- [The social media marketing strategies and its implementation in promoting handicrafts products: a study with special reference to Eastern India](https://doi.org/10.1108/jrme-07-2020-0097) — Sriparna Guha, Anirban Mandal, Fedric Kujur. *Journal of Research in Marketing and Entrepreneurship*, 2021 · 197 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

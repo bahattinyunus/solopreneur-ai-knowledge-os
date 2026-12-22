@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sanat tarihi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The environmental price of fast fashion](https://doi.org/10.1038/s43017-020-0039-9) — Kirsi Niinimäki, Gregory M Peters, Helena Dahlbo ve 3 diğer. *Nature Reviews Earth & Environment*, 2020 · 3.826 atıf
+- [Reading Images: The Grammar of Visual Design](https://doi.org/10.4324/9781003099857) — Günther Kress, Theo van Leeuwen. *Routledge eBooks*, 2020 · 2.083 atıf
+- [22nd AUTEX World Textile Conference: Selected peer-reviewed full text papers from the 22nd AUTEX World Textile Conference (AUTEX 2023)](https://doi.org/10.4028/b-wjqrp6) — Lijing Wang. *Trans Tech Publications Ltd. eBooks*, 2024 · 1.889 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

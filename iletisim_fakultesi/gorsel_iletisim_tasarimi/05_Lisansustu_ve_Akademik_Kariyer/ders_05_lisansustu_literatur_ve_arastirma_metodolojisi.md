@@ -27,6 +27,20 @@ Bu modül, **Görsel İletişim Tasarımı** alanında yüksek lisans, doktora v
 - **İkonografik ve Biçimsel Analiz:** Eserlerin kompozisyon, malzeme ve sembolik katmanlarının okunması.
 - **Kullanıcı ve Mekan Gözlemi:** Davranış haritalama ve kullanılabilirlik testleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **İletişim tasarımı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Circular Economy Competencies for Design](https://doi.org/10.3390/su12041561) — Deborah Sumter, Jotte de Koning, Conny A. Bakker ve 1 diğer. *Sustainability*, 2020 · 211 atıf
+2. [Impact of website visual design on user experience and website evaluation: the sequential mediating roles of usability and pleasure](https://doi.org/10.1080/0267257x.2022.2085315) — Éline Jongmans, Florence Jeannot, Lan Liang ve 1 diğer. *Journal of Marketing Management*, 2022 · 168 atıf
+3. [The application of computer graphics processing in visual communication design](https://doi.org/10.3233/jifs-189003) — Mingming Fan, Yunsong Li. *Journal of Intelligent & Fuzzy Systems*, 2020 · 145 atıf
+4. [Visual communication via the design of food and beverage packaging](https://doi.org/10.1186/s41235-022-00391-9) — Charles J. Spence, George H. Van Doorn. *Cognitive Research: Principles and Implications*, 2022 · 140 atıf
+5. [Aesthetics of Sustainability: Research on the Design Strategies for Emotionally Durable Visual Communication Design](https://doi.org/10.3390/su14084649) — Shaorong Ji, Pang-Soong Lin. *Sustainability*, 2022 · 139 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

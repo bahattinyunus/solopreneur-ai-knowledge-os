@@ -27,6 +27,20 @@ Bu modül, **Güvenlik Bilimleri ve Strateji** alanında yüksek lisans, doktora
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Security studies** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Anxiety, fear, and ontological security in world politics: thinking with and beyond Giddens](https://doi.org/10.1017/s175297192000010x) — Catarina Kinnvall, Jennifer Mitzen. *International Theory*, 2020 · 365 atıf
+2. [The spiralling of the securitisation of migration in the EU: from the management of a ‘crisis’ to a governance of human mobility?](https://doi.org/10.1080/1369183x.2020.1851464) — Valeria Bello. *Journal of Ethnic and Migration Studies*, 2020 · 231 atıf
+3. [Digital/sovereignty and European security integration: an introduction](https://doi.org/10.1080/09662839.2022.2101887) — Rocco Bellanova, Helena Farrand Carrapico, Denis Duez. *European Security*, 2022 · 227 atıf
+4. [Returning to the roots of ontological security: insights from the existentialist anxiety literature](https://doi.org/10.1177/1354066120927073) — Karl Gustafsson, Nina C. Krickel-Choi. *European Journal of International Relations*, 2020 · 225 atıf
+5. [Ecological Security: Climate Change and the Construction of Security](https://doi.org/10.1017/9781009024495) — Matt McDonald. *Cambridge University Press eBooks*, 2021 · 181 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

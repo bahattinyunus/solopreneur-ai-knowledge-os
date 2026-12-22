@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Mekatronik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A Review on Design of Upper Limb Exoskeletons](https://doi.org/10.3390/robotics9010016) — Muhammad Ahsan Gull, Shaoping Bai, Thomas Bak. *Robotics*, 2020 · 549 atıf
+- [PID control of quadrotor UAVs: A survey](https://doi.org/10.1016/j.arcontrol.2023.100900) — Iván López-Sánchez, Javier Moreno–Valenzuela. *Annual Reviews in Control*, 2023 · 377 atıf
+- [4D printing of shape memory polymer composites: A review on fabrication techniques, applications, and future perspectives](https://doi.org/10.1016/j.jmapro.2022.07.035) — Muhammad Yasir Khalid, Zia Ullah Arif, Reza Noroozi ve 2 diğer. *Journal of Manufacturing Processes*, 2022 · 362 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

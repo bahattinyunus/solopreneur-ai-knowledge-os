@@ -27,6 +27,20 @@ Bu modül, **Veterinerlik** alanında yüksek lisans, doktora veya bağımsız i
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Veteriner tıp** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research](https://doi.org/10.1371/journal.pbio.3000410) — Nathalie Percie du Sert, Viki Hurst, Amrita Ahluwalia ve 25 diğer. *PLoS Biology*, 2020 · 7.335 atıf
+2. [Reporting animal research: Explanation and elaboration for the ARRIVE guidelines 2.0](https://doi.org/10.1371/journal.pbio.3000411) — Nathalie Percie du Sert, Amrita Ahluwalia, Sabina Alam ve 25 diğer. *PLoS Biology*, 2020 · 2.966 atıf
+3. [The MTT Assay: Utility, Limitations, Pitfalls, and Interpretation in Bulk and Single-Cell Analysis](https://doi.org/10.3390/ijms222312827) — Mahshid Ghasemi, Tyron Turnbull, Sonia Theresa Sebastian ve 1 diğer. *International Journal of Molecular Sciences*, 2021 · 1.945 atıf
+4. [Guidelines for cell viability assays](https://doi.org/10.1002/fft2.44) — Senem Kamiloğlu, Gülce Sarı, Tuğba Özdal ve 1 diğer. *Food Frontiers*, 2020 · 1.024 atıf
+5. [Role of animal models in biomedical research: a review](https://doi.org/10.1186/s42826-022-00128-1) — Prasenjit Mukherjee, Samudra Roy, D. Ghosh ve 1 diğer. *Laboratory Animal Research*, 2022 · 705 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Evde Hasta Bakımı** alanında yüksek lisans, doktora veya bağı
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Hastabakıcı** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Factors associated with family caregiver burden among frail older persons with multimorbidity](https://doi.org/10.1186/s12877-022-02858-2) — Teck Yong Gabriel Ding, Jacqueline Giovanna De Roza, Cheuk Ying Chan ve 5 diğer. *BMC Geriatrics*, 2022 · 80 atıf
+2. [Formal Caregiver Burden in Nursing Homes: An Integrative Review](https://doi.org/10.1177/0193945920979691) — Rachel Kunkle, Claudia Chaperon, Ann M. Berger. *Western Journal of Nursing Research*, 2020 · 73 atıf
+3. [Psychosocial factors and caregiver burden among primary family caregivers of frail older adults with multimorbidity](https://doi.org/10.1186/s12875-023-01985-y) — Cheuk Ying Chan, Jacqueline Giovanna De Roza, Gabriel Teck Yong Ding ve 2 diğer. *BMC Family Practice*, 2023 · 60 atıf
+4. [Impact of advanced Parkinson’s disease on caregivers: an international real-world study](https://doi.org/10.1007/s00415-022-11546-5) — Pablo Martínez‐Martín, Matěj Škorvánek, Tove Henriksen ve 9 diğer. *Journal of Neurology*, 2023 · 59 atıf
+5. [Child Maltreatment Investigations in Canada: Main and Moderating Effects of Primary Caregiver Cognitive Impairment](https://doi.org/10.1177/1077559520910806) — David McConnell, Marjorie Aunos, Laura Pacheco ve 1 diğer. *Child Maltreatment*, 2020 · 59 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

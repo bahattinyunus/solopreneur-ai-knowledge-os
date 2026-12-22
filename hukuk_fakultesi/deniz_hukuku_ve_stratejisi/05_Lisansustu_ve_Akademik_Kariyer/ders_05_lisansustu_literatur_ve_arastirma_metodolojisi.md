@@ -27,6 +27,20 @@ Bu modül, **Deniz Hukuku ve Stratejisi** alanında yüksek lisans, doktora veya
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Birleşmiş Milletler Deniz Hukuku Sözleşmesi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Assessment of scientific gaps related to the effective environmental management of deep-seabed mining](https://doi.org/10.1016/j.marpol.2022.105006) — Diva J. Amon, Sabine Gollner, Telmo Morato ve 28 diğer. *Marine Policy*, 2022 · 298 atıf
+2. [The law of the sea](https://doi.org/10.7765/9781526159038) — Robin Churchill, Vaughan Lowe, Amy Sander. *Manchester University Press eBooks*, 2022 · 147 atıf
+3. [Not ‘undermining’ who? Unpacking the emerging BBNJ regime complex](https://doi.org/10.1016/j.marpol.2022.105372) — Arne Langlet, Alice B. M. Vadrot. *Marine Policy*, 2022 · 106 atıf
+4. [The Importance of Ocean Science Diplomacy for Ocean Affairs, Global Sustainability, and the UN Decade of Ocean Science](https://doi.org/10.3389/fmars.2021.664066) — Andrei Polejack. *Frontiers in Marine Science*, 2021 · 97 atıf
+5. [Science Collaboration for Capacity Building: Advancing Technology Transfer Through a Treaty for Biodiversity Beyond National Jurisdiction](https://doi.org/10.3389/fmars.2020.00040) — Harriet Harden‐Davies, Paul V. R. Snelgrove. *Frontiers in Marine Science*, 2020 · 97 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

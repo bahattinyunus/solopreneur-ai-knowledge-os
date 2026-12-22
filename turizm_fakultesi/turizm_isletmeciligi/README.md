@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Turizm** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy](https://doi.org/10.1016/j.ijinfomgt.2023.102642) — Yogesh Kumar Dwivedi, Nir B Kshetri, Laurie Hughes ve 70 diğer. *International Journal of Information Management*, 2023 · 9.840 atıf
+- [Pandemics, tourism and global change: a rapid assessment of COVID-19](https://doi.org/10.1080/09669582.2020.1758708) — Stefan Gößling, Daniel J. Scott, C. Michael Hall. *Journal of Sustainable Tourism*, 2020 · 7.011 atıf
+- [Tourism and COVID-19: Impacts and implications for advancing and resetting industry and research](https://doi.org/10.1016/j.jbusres.2020.06.015) — Μαριάννα Σιγάλα. *Journal of Business Research*, 2020 · 3.312 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

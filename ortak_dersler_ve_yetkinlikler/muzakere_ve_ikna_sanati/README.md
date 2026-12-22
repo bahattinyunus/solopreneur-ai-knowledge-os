@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Müzakere** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Intercoder Reliability in Qualitative Research: Debates and Practical Guidelines](https://doi.org/10.1177/1609406919899220) — Cliódhna O’Connor, Hélène Joffé. *International Journal of Qualitative Methods*, 2020 · 6.017 atıf
+- [Blockchain smart contracts: Applications, challenges, and future trends](https://doi.org/10.1007/s12083-021-01127-0) — Shafaq Naheed Khan, Faiza Loukil, Chirine Ghedira-Guegan ve 2 diğer. *Peer-to-Peer Networking and Applications*, 2021 · 1.233 atıf
+- [Planning and control of autonomous mobile robots for intralogistics: Literature review and research agenda](https://doi.org/10.1016/j.ejor.2021.01.019) — Giuseppe Ismael Fragapane, René B.M. de Koster, Fabio Sgarbossa ve 1 diğer. *European Journal of Operational Research*, 2021 · 1.011 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Fizik tedavi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Global estimates of the need for rehabilitation based on the Global Burden of Disease study 2019: a systematic analysis for the Global Burden of Disease Study 2019](https://doi.org/10.1016/s0140-6736(20)32340-0) — Alarcos Cieza, Kate Causey, Kaloyan Kamenov ve 3 diğer. *The Lancet*, 2020 · 3.869 atıf
+- [Chronic pain: an update on burden, best practices, and new advances](https://doi.org/10.1016/s0140-6736(21)00393-7) — Steven Paul Cohen, Lene Vase, William Michael Hooten. *The Lancet*, 2021 · 3.478 atıf
+- [Global, regional, and national burden of osteoarthritis, 1990–2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021](https://doi.org/10.1016/s2665-9913(23)00163-7) — Jaimie D Steinmetz, Garland T Culbreth, Lydia M Haile ve 97 diğer. *The Lancet Rheumatology*, 2023 · 3.336 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

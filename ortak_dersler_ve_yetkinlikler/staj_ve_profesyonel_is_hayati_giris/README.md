@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Staj** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The impact of COVID-19 on student experiences and expectations: Evidence from a survey](https://doi.org/10.1016/j.jpubeco.2020.104271) — Esteban M. Aucejo, Jacob French, Maria Paola Ugalde Araya ve 1 diğer. *Journal of Public Economics*, 2020 · 1.190 atıf
+- [What actually works to enhance graduate employability? The relative value of curricular, co-curricular, and extra-curricular learning and paid work](https://doi.org/10.1007/s10734-020-00570-x) — Denise A Jackson, Ruth Bridgstock. *Higher Education*, 2020 · 578 atıf
+- [Chat-GPT; validating Technology Acceptance Model (TAM) in education sector via ubiquitous learning mechanism](https://doi.org/10.1016/j.chb.2023.108097) — Naveed Saif, Sajid Ullah Khan, Imrab Shaheen ve 3 diğer. *Computers in Human Behavior*, 2023 · 463 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

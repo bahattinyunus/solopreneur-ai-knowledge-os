@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İnsan gözü** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A biomimetic eye with a hemispherical perovskite nanowire array retina](https://doi.org/10.1038/s41586-020-2285-x) — Leilei Gu, Swapnadeep Poddar, Yuanjing Lin ve 8 diğer. *Nature*, 2020 · 839 atıf
+- [Toward the next-generation VR/AR optics: a review of holographic near-eye displays from a human-centric perspective](https://doi.org/10.1364/optica.406004) — Chenliang Chang, Kiseung Bang, Gordon Wetzstein ve 2 diğer. *Optica*, 2020 · 549 atıf
+- [Dynamic full-field optical coherence tomography: 3D live-imaging of retinal organoids](https://doi.org/10.1038/s41377-020-00375-8) — Jules Scholler, Kassandra Groux, Olivier Goureau ve 5 diğer. *Light: Science & Applications*, 2020 · 237 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

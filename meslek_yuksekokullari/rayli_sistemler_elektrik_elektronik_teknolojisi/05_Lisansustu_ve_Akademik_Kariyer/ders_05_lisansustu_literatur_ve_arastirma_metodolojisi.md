@@ -27,6 +27,20 @@ Bu modül, **Raylı Sistemler Elektrik Elektronik Teknolojisi** alanında yükse
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Katener** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Performance Comparison of Impedance-Based Fault Location Methods for Transmission Line](https://doi.org/10.18178/ijeetc.11.3.234-241) — Ngo Minh Khoa, Mai Vu Cuong, Huynh Quoc Cuong ve 1 diğer. *International Journal of Electrical and Electronic Engineering & Telecommunications*, 2022 · 166 atıf
+2. [Phi-OTDR Based On-Line Monitoring of Overhead Power Transmission Line](https://doi.org/10.1109/jlt.2021.3078747) — Zhewen Ding, Xuping Zhang, Ningmu Zou ve 5 diğer. *Journal of Lightwave Technology*, 2021 · 131 atıf
+3. [InsuDet: A Fault Detection Method for Insulators of Overhead Transmission Lines Using Convolutional Neural Networks](https://doi.org/10.1109/tim.2021.3120796) — Xingtuo Zhang, Yiyi Zhang, Jiefeng Liu ve 4 diğer. *IEEE Transactions on Instrumentation and Measurement*, 2021 · 123 atıf
+4. [Measurement and monitoring of overhead transmission line sag in smart grid: A review](https://doi.org/10.1049/gtd2.12271) — Ayman Uddin Mahin, Shama Naz Islam, Fabliha Ahmed ve 1 diğer. *IET Generation Transmission & Distribution*, 2021 · 105 atıf
+5. [An Advanced Unmanned Aerial Vehicle (UAV) Approach via Learning-Based Control for Overhead Power Line Monitoring: A Comprehensive Review](https://doi.org/10.1109/access.2021.3110159) — Husam A. Foudeh, P.C.K. Luk, James Ferris Whidborne. *IEEE Access*, 2021 · 97 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

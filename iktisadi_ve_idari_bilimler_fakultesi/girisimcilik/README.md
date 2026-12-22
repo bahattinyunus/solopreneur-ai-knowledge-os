@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Girişimcilik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The art of crafting a systematic literature review in entrepreneurship research](https://doi.org/10.1007/s11365-020-00635-4) — Sascha Kraus, Matthias Breier, Sonia Dasí Rodríguez. *International Entrepreneurship and Management Journal*, 2020 · 2.001 atıf
+- [Digital Sustainability and Entrepreneurship: How Digital Innovations Are Helping Tackle Climate Change and Sustainable Development](https://doi.org/10.1177/1042258719899425) — Gerard George, Ryan Knowles Merrill, Simon J. D. Schillebeeckx. *Entrepreneurship Theory and Practice*, 2020 · 1.704 atıf
+- [Startups in times of crisis – A rapid response to the COVID-19 pandemic](https://doi.org/10.1016/j.jbvi.2020.e00169) — Andreas Kuckertz, Leif Brändle, Anja Gaudig ve 5 diğer. *Journal of Business Venturing Insights*, 2020 · 1.668 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

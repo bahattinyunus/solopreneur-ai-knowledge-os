@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ambalaj** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [A review on colorimetric indicators for monitoring product freshness in intelligent food packaging: Indicator dyes, preparation methods, and applications](https://doi.org/10.1111/1541-4337.12942) — Xiaoyu Luo, Amr Zaitoon, Loong‐Tak Lim. *Comprehensive Reviews in Food Science and Food Safety*, 2022 · 346 atıf
+- [Need for Sustainable Packaging: An Overview](https://doi.org/10.3390/polym14204430) — Idowu David Ibrahim, Yskandar Hamam, Emmanuel Rotimi Sadiku ve 5 diğer. *Polymers*, 2022 · 295 atıf
+- [The Influence of Front-of-Package Nutrition Labeling on Consumer Behavior and Product Reformulation](https://doi.org/10.1146/annurev-nutr-111120-094932) — Christina A. Roberto, Shu Wen Ng, Montserrat Ganderats‐Fuentes ve 4 diğer. *Annual Review of Nutrition*, 2021 · 274 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Sağlık Yönetimi** alanında yüksek lisans, doktora veya bağım
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Sağlık yönetimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The updated Consolidated Framework for Implementation Research based on user feedback](https://doi.org/10.1186/s13012-022-01245-0) — Laura J. Damschroder, Caitlin M. Reardon, Marilla A. Opra Widerquist ve 1 diğer. *Implementation Science*, 2022 · 5.553 atıf
+2. [Conceptualizing outcomes for use with the Consolidated Framework for Implementation Research (CFIR): the CFIR Outcomes Addendum](https://doi.org/10.1186/s13012-021-01181-5) — Laura J. Damschroder, Caitlin M. Reardon, Marilla A. Opra Widerquist ve 1 diğer. *Implementation Science*, 2022 · 932 atıf
+3. [Generative AI in healthcare: an implementation science informed translational path on application, integration and governance](https://doi.org/10.1186/s13012-024-01357-9) — Sandeep Reddy. *Implementation Science*, 2024 · 836 atıf
+4. [The Implementation Research Logic Model: a method for planning, executing, reporting, and synthesizing implementation projects](https://doi.org/10.1186/s13012-020-01041-8) — Justin Dean Smith, Dennis H. Li, Miriam R. Rafferty. *Implementation Science*, 2020 · 835 atıf
+5. [Quality communication can improve patient-centred health outcomes among older patients: a rapid review](https://doi.org/10.1186/s12913-023-09869-8) — Samer H. Sharkiya. *BMC Health Services Research*, 2023 · 779 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

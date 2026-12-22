@@ -27,6 +27,20 @@ Bu modül, **Sağlık Bilgisi Öğretmenliği** alanında yüksek lisans, doktor
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Health education** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Understanding and Responding to Health Literacy as a Social Determinant of Health](https://doi.org/10.1146/annurev-publhealth-090419-102529) — Don Nutbeam, Jane E. Lloyd. *Annual Review of Public Health*, 2020 · 1.908 atıf
+2. [A meta-analysis of self-determination theory-informed intervention studies in the health domain: effects on motivation, health behavior, physical, and psychological health](https://doi.org/10.1080/17437199.2020.1718529) — Nikos Ntoumanis, Johan Y. Y. Ng, Andrew Prestwich ve 7 diğer. *Health Psychology Review*, 2020 · 1.624 atıf
+3. [The influence of education on health: an empirical assessment of OECD countries for the period 1995–2015](https://doi.org/10.1186/s13690-020-00402-5) — Viju Raghupathi, Wullianallur Raghupathi. *Archives of Public Health*, 2020 · 1.425 atıf
+4. [Health-protective behaviour, social media usage and conspiracy belief during the COVID-19 public health emergency](https://doi.org/10.1017/s003329172000224x) — Daniel Allington, Bobby Duffy, Simon C. Wessely ve 2 diğer. *Psychological Medicine*, 2020 · 1.080 atıf
+5. [Predictors of COVID-19 voluntary compliance behaviors: An international investigation](https://doi.org/10.1016/j.glt.2020.06.003) — Cory Clark, Andrés Dávila, Maxime Regis ve 1 diğer. *Global Transitions*, 2020 · 723 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

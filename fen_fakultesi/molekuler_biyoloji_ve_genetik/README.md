@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Moleküler biyoloji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The mutational constraint spectrum quantified from variation in 141,456 humans](https://doi.org/10.1038/s41586-020-2308-7) — Konrad J. Karczewski, Laurent C. Francioli, Grace Tiao ve 97 diğer. *Nature*, 2020 · 10.559 atıf
+- [The GTEx Consortium atlas of genetic regulatory effects across human tissues](https://doi.org/10.1126/science.aaz1776) — François Aguet, Shankara K. Anand, Kristin G. Ardlie ve 97 diğer. *Science*, 2020 · 6.338 atıf
+- [FinnGen provides genetic insights from a well-phenotyped isolated population](https://doi.org/10.1038/s41586-022-05473-8) — Mitja Kurki, Juha M Karjalainen, Priit Palta ve 97 diğer. *Nature*, 2023 · 5.238 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

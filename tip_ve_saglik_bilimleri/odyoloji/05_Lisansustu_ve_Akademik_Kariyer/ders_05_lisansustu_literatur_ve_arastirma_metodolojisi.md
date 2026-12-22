@@ -27,6 +27,20 @@ Bu modül, **Odyoloji** alanında yüksek lisans, doktora veya bağımsız ileri
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Odyoloji** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Hearing loss prevalence and years lived with disability, 1990–2019: findings from the Global Burden of Disease Study 2019](https://doi.org/10.1016/s0140-6736(21)00516-x) — Lydia M Haile, Kaloyan Kamenov, Paul Svitil Briant ve 97 diğer. *The Lancet*, 2021 · 1.489 atıf
+2. [Hearing Loss, Loneliness, and Social Isolation: A Systematic Review](https://doi.org/10.1177/0194599820910377) — Aishwarya Shukla, Michael G. Harper, Emily Pedersen ve 7 diğer. *Otolaryngology*, 2020 · 919 atıf
+3. [Hearing Loss in Children: A Review](https://doi.org/10.1001/jama.2020.17647) — Judith E. C. Lieu, Margaret A. Kenna, Samantha Anne ve 1 diğer. *JAMA*, 2020 · 731 atıf
+4. [Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial](https://doi.org/10.1016/s0140-6736(23)01406-x) — Frank Robert Lin, James Russell Pike, Marilyn S. Albert ve 20 diğer. *The Lancet*, 2023 · 617 atıf
+5. [European Stroke Organisation and European Society for Swallowing Disorders guideline for the diagnosis and treatment of post-stroke dysphagia](https://doi.org/10.1177/23969873211039721) — Rainer Dziewas, Emilia Michou, Michaela Trapl‐Grundschober ve 12 diğer. *European Stroke Journal*, 2021 · 466 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

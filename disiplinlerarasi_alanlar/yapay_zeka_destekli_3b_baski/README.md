@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Üç boyutlu baskı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Printability and Shape Fidelity of Bioinks in 3D Bioprinting](https://doi.org/10.1021/acs.chemrev.0c00084) — Andrea Schwab, Riccardo Levato, Matteo D’Este ve 3 diğer. *Chemical Reviews*, 2020 · 1.609 atıf
+- [Direct Ink Writing: A 3D Printing Technology for Diverse Materials](https://doi.org/10.1002/adma.202108855) — M. A. S. R. Saadi, Alianna Maguire, Neethu T. Pottackal ve 5 diğer. *Advanced Materials*, 2022 · 1.559 atıf
+- [Photo-curing 3D printing technique and its challenges](https://doi.org/10.1016/j.bioactmat.2019.12.003) — Haoyuan Quan, Ting Zhang, Hang Xu ve 3 diğer. *Bioactive Materials*, 2020 · 1.492 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

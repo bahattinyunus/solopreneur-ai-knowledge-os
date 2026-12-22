@@ -27,6 +27,20 @@ Bu modül, **Rehberlik ve Psikolojik Danışmanlık** alanında yüksek lisans, 
 - **Ön Test–Son Test Desenleri:** Öğretim müdahalesinin etki büyüklüğünün (Cohen's $d$) ölçümü.
 - **Ders Gözlemi ve İçerik Analizi:** Yapılandırılmış gözlem formlarıyla öğretim niteliğinin incelenmesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Maslow teorisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Konsep Dasar Anak Berkebutuhan Khusus](https://doi.org/10.58578/masaliq.v2i1.83) — Safira Aura Fakhiratunnisa, Asyharinur Ayuning Putriana Pitaloka, Tika Kusuma Ningrum. *MASALIQ*, 2022 · 382 atıf
+2. [Unmet Social Needs and No-Show Visits in Primary Care in a US Northeastern Urban Health System, 2018–2019](https://doi.org/10.2105/ajph.2020.305717) — Kevin P. Fiori, Caroline G. Heller, Colin D. Rehm ve 6 diğer. *American Journal of Public Health*, 2020 · 110 atıf
+3. [Teaching students with Autism Spectrum Disorders: What are the needs of educational professionals?](https://doi.org/10.1016/j.tate.2020.103036) — Steffie van der Steen, Carla H. Geveke, Anne Steenbakkers ve 1 diğer. *Teaching and Teacher Education*, 2020 · 95 atıf
+4. [PERMASALAHAN YANG DIHADAPI DALAM PELAKSANAAN SEKOLAH INKLUSI DI INDONESIA](https://doi.org/10.51494/jpdf.v3i2.704) — Laura Tyas Pratiwi, Meilani Nur Maghfiroh, Dimas Septa Andika ve 2 diğer. *Jurnal Pendidikan Dasar Flobamorata*, 2022 · 88 atıf
+5. [The association between social needs and chronic conditions in a large, urban primary care population](https://doi.org/10.1016/j.ypmed.2021.106752) — Caroline G. Heller, Colin D. Rehm, Amanda H. Parsons ve 3 diğer. *Preventive Medicine*, 2021 · 66 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

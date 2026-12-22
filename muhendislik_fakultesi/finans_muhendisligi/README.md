@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Finans mühendisliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [AI in Finance: Challenges, Techniques, and Opportunities](https://doi.org/10.1145/3502289) — Longbing Cao. *ACM Computing Surveys*, 2022 · 970 atıf
+- [Recent advances in reinforcement learning in finance](https://doi.org/10.1111/mafi.12382) — Ben M. Hambly, Renyuan Xu, Huining Yang. *Mathematical Finance*, 2023 · 508 atıf
+- [Behavioural finance in an era of artificial intelligence: Longitudinal case study of robo-advisors in investment decisions](https://doi.org/10.1016/j.jbef.2020.100297) — Manchuna Shanmuganathan. *Journal of Behavioral and Experimental Finance*, 2020 · 352 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

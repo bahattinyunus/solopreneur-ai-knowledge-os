@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Metaverse** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Metaverse beyond the hype: Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy](https://doi.org/10.1016/j.ijinfomgt.2022.102542) — Yogesh Kumar Dwivedi, Laurie Hughes, Abdullah Mohammed Baabdullah ve 39 diğer. *International Journal of Information Management*, 2022 · 4.096 atıf
+- [A Metaverse: Taxonomy, Components, Applications, and Open Challenges](https://doi.org/10.1109/access.2021.3140175) — Sangmin Park, Young‐Gab Kim. *IEEE Access*, 2022 · 2.475 atıf
+- [A Survey on Metaverse: Fundamentals, Security, and Privacy](https://doi.org/10.1109/comst.2022.3202047) — Yuntao Wang, Zhou Su, Ning Zhang ve 4 diğer. *IEEE Communications Surveys & Tutorials*, 2022 · 2.007 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

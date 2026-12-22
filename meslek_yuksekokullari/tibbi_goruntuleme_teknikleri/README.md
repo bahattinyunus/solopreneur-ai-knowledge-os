@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tıbbi görüntüleme** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation](https://doi.org/10.1038/s41592-020-01008-z) — Fabian Isensee, Paul F. Jaeger, Simon Köhl ve 2 diğer. *Nature Methods*, 2020 · 15.074 atıf
+- [Covid-19: automatic detection from X-ray images utilizing transfer learning with convolutional neural networks](https://doi.org/10.1007/s13246-020-00865-4) — Ioannis D. Apostolopoulos, Mpesiana A. Tzani. *Physical and Engineering Sciences in Medicine*, 2020 · 2.584 atıf
+- [U-Net and Its Variants for Medical Image Segmentation: A Review of Theory and Applications](https://doi.org/10.1109/access.2021.3086020) — Nahian Alam Siddique, Sidike Paheding, Colin P. Elkin ve 1 diğer. *IEEE Access*, 2021 · 2.547 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

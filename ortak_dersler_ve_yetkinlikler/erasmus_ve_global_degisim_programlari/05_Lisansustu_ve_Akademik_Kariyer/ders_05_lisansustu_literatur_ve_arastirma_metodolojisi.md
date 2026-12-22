@@ -27,6 +27,20 @@ Bu modül, **Erasmus ve Global Değişim Programları** alanında yüksek lisans
 - **Karar Günlüğü Analizi:** Tahmin edilen ve gerçekleşen sonuçların kalibrasyon kıyası.
 - **Klasik ve Modern Literatür Sentezi:** Felsefi birincil metinlerle güncel bilişsel bilimi eşleştirme.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Desiderius Erasmus** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [An organoid‐derived bronchioalveolar model for SARS‐CoV‐2 infection of human alveolar type II‐like cells](https://doi.org/10.15252/embj.2020105912) — Mart Matthias Lamers, Jelte van der Vaart, Kèvin Knoops ve 17 diğer. *The EMBO Journal*, 2021 · 248 atıf
+2. [Exploring the antecedents and outcomes of destination brand love](https://doi.org/10.1108/jpbm-08-2019-2487) — Suzanne Amaro, Cristina Barroco, Joaquim Gonçalves Antunes. *Journal of Product & Brand Management*, 2020 · 152 atıf
+3. [Challenges and opportunities for culturally responsive leadership in schools: Evidence from Four European countries](https://doi.org/10.1177/14782103211040909) — Martin Brown, Herbert Altrichter, Igor B. Shiyan ve 13 diğer. *Policy Futures in Education*, 2021 · 149 atıf
+4. [AI Curriculum for European High Schools: An Embedded Intelligence Approach](https://doi.org/10.1007/s40593-022-00315-0) — Francisco Bellas, Sara Guerreiro-Santalla, Martín Naya-Varela ve 1 diğer. *International Journal of Artificial Intelligence in Education*, 2022 · 136 atıf
+5. [Defining STEAM Approaches for Higher Education](https://doi.org/10.20897/ejsteme/11354) — Claudia E. Carter, Heather Barnett, Kathryn Burns ve 6 diğer. *European Journal of STEM Education*, 2021 · 133 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

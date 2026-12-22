@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Şifalı bitki** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The effect of developmental and environmental factors on secondary metabolites in medicinal plants](https://doi.org/10.1016/j.plaphy.2020.01.006) — Yanqun Li, Dexin Kong, Ying Fu ve 2 diğer. *Plant Physiology and Biochemistry*, 2020 · 1.676 atıf
+- [Qualitative tests for preliminary phytochemical screening: An overview](https://doi.org/10.22271/chemi.2020.v8.i2i.8834) — Junaid R Shaikh, MK Patil. *International Journal of Chemical Studies*, 2020 · 1.654 atıf
+- [Towards Advances in Medicinal Plant Antimicrobial Activity: A Review Study on Challenges and Future Perspectives](https://doi.org/10.3390/microorganisms9102041) — Natalia Vaou, Elisavet Stavropoulou, Chrysoula Chrysa Voidarou ve 2 diğer. *Microorganisms*, 2021 · 1.460 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

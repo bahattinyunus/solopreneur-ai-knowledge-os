@@ -27,6 +27,20 @@ Bu modül, **Nöro Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Nöromühendislik** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Machine Learning for Neural Decoding](https://doi.org/10.1523/eneuro.0506-19.2020) — Joshua I. Glaser, Ari S. Benjamin, Raeed H. Chowdhury ve 3 diğer. *eNeuro*, 2020 · 435 atıf
+2. [Wireless and battery-free technologies for neuroengineering](https://doi.org/10.1038/s41551-021-00683-3) — Sang Min Won, Le Cai, Philipp Gutruf ve 1 diğer. *Nature Biomedical Engineering*, 2021 · 428 atıf
+3. [3D high-density microelectrode array with optical stimulation and drug delivery for investigating neural circuit dynamics](https://doi.org/10.1038/s41467-020-20763-3) — Hyogeun Shin, Sohyeon Jeong, Ju‐Hyun Lee ve 3 diğer. *Nature Communications*, 2021 · 263 atıf
+4. [Recent advances in neurotechnologies with broad potential for neuroscience research](https://doi.org/10.1038/s41593-020-00739-8) — Abraham Vázquez‐Guardado, Yiyuan Yang, Amay Jairaj Bandodkar ve 1 diğer. *Nature Neuroscience*, 2020 · 227 atıf
+5. [Biointegrated and Wirelessly Powered Implantable Brain Devices: A Review](https://doi.org/10.1109/tbcas.2020.2966920) — Rupam Das, Farshad Moradi, Hadi Heidari. *IEEE Transactions on Biomedical Circuits and Systems*, 2020 · 191 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

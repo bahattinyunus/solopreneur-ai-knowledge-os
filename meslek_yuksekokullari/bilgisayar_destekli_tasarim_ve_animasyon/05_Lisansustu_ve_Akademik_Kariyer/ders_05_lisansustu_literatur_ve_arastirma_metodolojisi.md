@@ -27,6 +27,20 @@ Bu modül, **Bilgisayar Destekli Tasarım ve Animasyon** alanında yüksek lisan
 - **Ölçüm Sistem Analizi:** Tekrarlanabilir ölçüm ve kumpas/cihaz doğrulama.
 - **Verim ve Duruş Analizi:** MTBF/MTTR metrikleriyle bakım etkinliği hesabı.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bilgisayar destekli tasarım** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Fused deposition modelling: Current status, methodology, applications and future prospects](https://doi.org/10.1016/j.addma.2021.102378) — Alba Cano-Vicent, Murtaza M. Tambuwala, Sk. Sarif Hassan ve 5 diğer. *Additive manufacturing*, 2021 · 807 atıf
+2. [Fusion 360 gallery: a dataset and environment for programmatic CAD construction from human design sequences](https://doi.org/10.1145/3450626.3459818) — Karl D. D. Willis, Yewen Pu, Jieliang Luo ve 5 diğer. *ACM Transactions on Graphics*, 2021 · 488 atıf
+3. [Future prospects of computer-aided design (CAD) – A review from the perspective of artificial intelligence (AI), extended reality, and 3D printing](https://doi.org/10.1016/j.rineng.2022.100478) — Bonsa Regassa Hunde, Abraham Debebe Woldeyohannes. *Results in Engineering*, 2022 · 371 atıf
+4. [A Guide to In Silico Drug Design](https://doi.org/10.3390/pharmaceutics15010049) — Yiqun Chang, Bryson A. Hawkins, Jonathan J. Du ve 3 diğer. *Pharmaceutics*, 2022 · 364 atıf
+5. [CADD, AI and ML in drug discovery: A comprehensive review](https://doi.org/10.1016/j.ejps.2022.106324) — Divya Vemula, Perka Jayasurya, Varthiya Sushmitha ve 2 diğer. *European Journal of Pharmaceutical Sciences*, 2022 · 342 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

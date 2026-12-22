@@ -24,6 +24,20 @@ Kademe 05; tıpta uzmanlık (TUS sonrası), doktora (PhD) ve akademik hekimlik y
 | **DCCT / UKPDS** | *NEJM / Lancet* (1993, 1998) | Prospektif RKÇ | Tip 1 ve Tip 2 diyabette yoğun glisemik kontrolün mikrovasküler komplikasyonları azalttığını ortaya koydu |
 | **RECOVERY Trial** | *NEJM* (2020) | Uyarlanabilir Platform RKÇ | Oksijen gereksinimi olan COVID-19 hastalarında deksametazonun 28 günlük mortaliteyi azalttığını kanıtladı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tıp** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis](https://doi.org/10.1056/nejmoa2107454) — Julian David Gillmore, Ed J. Gane, Jörg Täubel ve 23 diğer. *New England Journal of Medicine*, 2021 · 2.095 atıf
+2. [Prevalence of venous thromboembolism in patients with severe novel coronavirus pneumonia](https://doi.org/10.1111/jth.14830) — Songping Cui, Shuo Chen, Xiunan Li ve 2 diğer. *Journal of Thrombosis and Haemostasis*, 2020 · 1.946 atıf
+3. [American Society of Hematology 2020 Guidelines for Management of Venous Thromboembolism: Treatment of Deep Vein Thrombosis and Pulmonary Embolism](https://doi.org/10.1182/bloodadvances.2020001830) — Thomas L. Ortel, Ignacio Neumann, Walter Ageno ve 19 diğer. *Blood Advances*, 2020 · 1.794 atıf
+4. [Incidence of venous thromboembolism in hospitalized patients with COVID‐19](https://doi.org/10.1111/jth.14888) — Saskia Middeldorp, Michiel Coppens, Thijs F. van Haaps ve 10 diğer. *Journal of Thrombosis and Haemostasis*, 2020 · 1.592 atıf
+5. [Diagnosis and treatment of cardiac amyloidosis: a position statement of the ESC Working Group on Myocardial and Pericardial Diseases](https://doi.org/10.1093/eurheartj/ehab072) — Pablo García‐Pavía, Claudio Rapezzi, Yehuda Adler ve 21 diğer. *European Heart Journal*, 2021 · 1.539 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 📊 Kanıt Piramidi, Tasarım ve Uluslararası Raporlama Standartları

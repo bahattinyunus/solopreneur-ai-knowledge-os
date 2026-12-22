@@ -27,6 +27,20 @@ Bu modül, **Gemi Makineleri İşletme Mühendisliği** alanında yüksek lisans
 - **Simülasyon–Optimizasyon Hibritleri:** Belirsizlik altında dayanıklı (robust) politika arama.
 - **Süreç Madenciliği ve Saha Gözlemi:** ERP/MES olay günlüklerinden darboğaz ve sapma keşfi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Marine engineering** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Handbook of Marine Craft Hydrodynamics and Motion Control](https://doi.org/10.1002/9781119575016) — Thor Inge Fossen. *Wiley eBooks*, 2021 · 871 atıf
+2. [Recent Developments and Practical Feasibility of Polymer‐Based Antifouling Coatings](https://doi.org/10.1002/adfm.202000936) — Anna M. C. Maan, Anton H. Hofman, Wiebe M. de Vos ve 1 diğer. *Advanced Functional Materials*, 2020 · 800 atıf
+3. [Bioinspired marine antifouling coatings: Status, prospects, and future](https://doi.org/10.1016/j.pmatsci.2021.100889) — Huichao Jin, Limei Tian, Wei Bing ve 2 diğer. *Progress in Materials Science*, 2021 · 645 atıf
+4. [Big data and artificial intelligence in the maritime industry: a bibliometric review and future research directions](https://doi.org/10.1080/03088839.2020.1788731) — Ziaul Haque Munim, Mariia Dushenko, Veronica Jaramillo Jimenez ve 2 diğer. *Maritime Policy & Management*, 2020 · 602 atıf
+5. [A Survey of Autonomous Underwater Vehicle Formation: Performance, Formation Control, and Communication Capability](https://doi.org/10.1109/comst.2021.3059998) — Yue Yang, Yang Xiao, Tieshan Li. *IEEE Communications Surveys & Tutorials*, 2021 · 552 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

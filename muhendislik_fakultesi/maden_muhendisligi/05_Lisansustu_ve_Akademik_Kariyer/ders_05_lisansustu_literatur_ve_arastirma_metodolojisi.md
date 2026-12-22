@@ -27,6 +27,20 @@ Bu modül, **Maden Mühendisliği** alanında yüksek lisans, doktora veya bağ�
 - **Deney Tasarımı (DoE / Taguchi):** Parametrik varyasyonların minimum deneyle en yüksek bilgi kazancıyla incelenmesi.
 - **Tahribatsız Muayene ve Test:** Ultrasonik, termografik ve gerinim ölçer (strain gauge) doğrulaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Maden mühendisliği** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A comprehensive review of deep coalbed methane and recent developments in China](https://doi.org/10.1016/j.coal.2023.104369) — Song Li, Yong Zhou Qin, Dazhen Tang ve 3 diğer. *International Journal of Coal Geology*, 2023 · 455 atıf
+2. [Mechanical behaviors of coal measures and ground control technologies for China's deep coal mines – A review](https://doi.org/10.1016/j.jrmge.2022.11.004) — Hongpu Kang, Fuqiang Gao, Gang Xu ve 1 diğer. *Journal of Rock Mechanics and Geotechnical Engineering*, 2022 · 401 atıf
+3. [Global methane emissions from coal mining to continue growing even with declining coal production](https://doi.org/10.1016/j.jclepro.2020.120489) — Nazar Kholod, Meredydd Evans, Raymond C. Pilcher ve 4 diğer. *Journal of Cleaner Production*, 2020 · 333 atıf
+4. [Rockburst in underground excavations: A review of mechanism, classification, and prediction methods](https://doi.org/10.1016/j.undsp.2021.11.008) — Mahdi Askaripour, Ali Saeidi, Alain Rouleau ve 1 diğer. *Underground Space*, 2022 · 321 atıf
+5. [PECULIARITIES OF LEAD DISTRIBUTION IN COAL SEAMS OF DONETSK-MAKIIVKA GEOLOGICAL AND INDUSTRIAL AREA OF DONBAS](https://doi.org/10.30836/igs.0375-7773.2020.216155) — Valerii Ishkov, Yevhen Kozii. *Tectonics and Stratigraphy*, 2021 · 301 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

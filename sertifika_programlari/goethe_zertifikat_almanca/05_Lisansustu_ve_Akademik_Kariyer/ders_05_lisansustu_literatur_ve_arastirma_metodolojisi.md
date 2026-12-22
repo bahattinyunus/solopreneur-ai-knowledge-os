@@ -27,6 +27,20 @@ Bu modül, **Goethe-Zertifikat Almanca** alanında yüksek lisans, doktora veya 
 - **Derlem Tabanlı Nicel Analiz:** Sözcük dağılımı, eşdizimlilik (collocation) ve anahtarlık testi.
 - **Karşılaştırmalı Çeviri Analizi:** Farklı dönem veya çevirmen tercihlerinin sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Almanca** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Effects of COVID-19 Home Confinement on Eating Behaviour and Physical Activity: Results of the ECLB-COVID19 International Online Survey](https://doi.org/10.3390/nu12061583) — Achraf Ammar, Michael Brach, Khaled Trabelsi ve 53 diğer. *Nutrients*, 2020 · 2.624 atıf
+2. [Acceptance of artificial intelligence among pre-service teachers: a multigroup analysis](https://doi.org/10.1186/s41239-023-00420-7) — Chengming Zhang, Jessica Schießl, Lea Plößl ve 2 diğer. *International Journal of Educational Technology in Higher Education*, 2023 · 766 atıf
+3. [COVID-19 and schooling: evaluation, assessment and accountability in times of crises—reacting quickly to explore key issues for policy, practice and research with the school barometer](https://doi.org/10.1007/s11092-020-09322-y) — Stephan Gerhard Huber, Christoph Helm. *Educational Assessment, Evaluation and Accountability*, 2020 · 749 atıf
+4. [Impact of digitalization on technological innovations in small and medium-sized enterprises (SMEs)](https://doi.org/10.1016/j.techfore.2023.122474) — Dragana Radičić, Saša Petković. *Technological Forecasting and Social Change*, 2023 · 685 atıf
+5. [Artificial intelligence and industrial innovation: Evidence from German firm-level data](https://doi.org/10.1016/j.respol.2022.104555) — Christian Rammer, Gastón P. Fernández, Dirk Czarnitzki. *Research Policy*, 2022 · 680 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

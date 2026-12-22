@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Yerel yönetim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Analyzing government role in rural tourism development: An empirical investigation from China](https://doi.org/10.1016/j.jrurstud.2020.08.046) — Chunyan Liu, Xueting Dou, Jiangfeng Li ve 1 diğer. *Journal of Rural Studies*, 2020 · 492 atıf
+- [Improving service quality, accountability and transparency of local government: The intervening role of information technology governance](https://doi.org/10.1080/23311975.2020.1735690) — Hafiez Sofyani, Hosam Alden Riyadh, Heru Fahlevi. *Cogent Business & Management*, 2020 · 408 atıf
+- [Understanding Local Government Digital Technology Adoption Strategies: A PRISMA Review](https://doi.org/10.3390/su15129645) — Anne Jeevana David, Tan Yiğitcanlar, Rita Yi Man Li ve 4 diğer. *Sustainability*, 2023 · 335 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

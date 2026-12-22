@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Ofset baskı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [3D printing of cementitious mortar with milled recycled carbon fibres: Influences of filament offset on mechanical properties](https://doi.org/10.1016/j.cemconcomp.2023.105169) — Junli Liu, Phuong Tran, Vuong Nguyen‐Van ve 2 diğer. *Cement and Concrete Composites*, 2023 · 52 atıf
+- [Recent advances in reverse offset printing: an emerging process for high-resolution printed electronics](https://doi.org/10.7567/1347-4065/ab6462) — Yasuyuki Kusaka, Nobuko Fukuda, Hirobumi Ushijima. *Japanese Journal of Applied Physics*, 2020 · 50 atıf
+- [Description of Thermochromic Offset Prints Morphologies Depending on Printing Substrate](https://doi.org/10.3390/app10228095) — Mirela Rožić, Nikola Šegota, Marina Vukoje ve 2 diğer. *Applied Sciences*, 2020 · 34 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

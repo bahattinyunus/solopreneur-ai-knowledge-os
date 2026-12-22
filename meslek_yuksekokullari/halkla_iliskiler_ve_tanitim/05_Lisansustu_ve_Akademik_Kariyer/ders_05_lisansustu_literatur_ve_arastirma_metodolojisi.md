@@ -27,6 +27,20 @@ Bu modül, **Halkla İlişkiler ve Tanıtım** alanında yüksek lisans, doktora
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Halkla ilişkiler** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism](https://doi.org/10.1515/9781503609754) — Nick Couldry, Ulises Ali Mejias. *Stanford University Press eBooks*, 2020 · 4.014 atıf
+2. [Teaching and Assessing Intercultural Communicative Competence](https://doi.org/10.21832/byram0244) — Michael Byram. *Multilingual Matters eBooks*, 2020 · 3.958 atıf
+3. [Education at a Glance 2021: OECD Indicators](https://doi.org/10.1787/b35a14e5-en) — OECD. *Education at a Glance*, 2021 · 1.937 atıf
+4. [Functional Fear Predicts Public Health Compliance in the COVID-19 Pandemic](https://doi.org/10.1007/s11469-020-00281-5) — Craig A. Harper, Liam Paul Satchell, Dean Fido ve 1 diğer. *International Journal of Mental Health and Addiction*, 2020 · 1.753 atıf
+5. [Collaborating With ChatGPT: Considering the Implications of Generative Artificial Intelligence for Journalism and Media Education](https://doi.org/10.1177/10776958221149577) — John Vernon Pavlik. *Journalism & Mass Communication Educator*, 2023 · 1.571 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

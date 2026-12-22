@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hastane** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [COVID-19 and the Risk to Health Care Workers: A Case Report](https://doi.org/10.7326/l20-0175) — Kangqi Ng, Beng Hoong Poon, Troy Hai Kiat Puar ve 5 diğer. *Annals of Internal Medicine*, 2020 · 677 atıf
+- [Infographic: The EBJIS definition of periprosthetic joint infection](https://doi.org/10.1302/0301-620x.103b1.bjj-2020-2417) — Martin McNally, Ricardo Jorge Gomes de Sousa, Marjan Wouthuyzen‐Bakker ve 6 diğer. *The Bone & Joint Journal*, 2020 · 219 atıf
+- [Physician Burnout, Engagement and Career Satisfaction in a Large Academic Medical Practice](https://doi.org/10.3121/cmr.2019.1516) — Sandhya K. Rao, Timothy G. G. Ferris, Michael K. Hidrue ve 5 diğer. *Clinical Medicine & Research*, 2020 · 83 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

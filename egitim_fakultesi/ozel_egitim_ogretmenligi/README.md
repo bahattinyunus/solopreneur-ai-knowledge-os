@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Özel eğitim** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Promoting inclusion and equity in education: lessons from international experiences](https://doi.org/10.1080/20020317.2020.1729587) — Mel Ainscow. *Nordic Journal of Studies in Educational Policy*, 2020 · 3.821 atıf
+- [2023 Global Status Report for Buildings and Construction: Beyond foundations - Mainstreaming sustainable solutions to cut emissions from the buildings sector](https://doi.org/10.59117/20.500.11822/45095) — United Nations Environment Programme. *United Nations Environment Programme eBooks*, 2024 · 755 atıf
+- [Inclusion and equity in education: Making sense of global challenges](https://doi.org/10.1007/s11125-020-09506-w) — Mel Ainscow. *Prospects*, 2020 · 728 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

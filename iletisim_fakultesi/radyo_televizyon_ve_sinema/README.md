@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Film** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Digitalization of Motion Picture Production and Its Value Chain Implications](https://doi.org/10.3390/journalmedia2030024) — Anne Schulz, Amelie Eder, Victor Tiberius ve 3 diğer. *Journalism and Media*, 2021 · 36 atıf
+- [Jet Age Aesthetic: The Glamour of Media in Motion](https://doi.org/10.37862/aaeportal.00209) — Vanessa R. Schwartz. *Yale University Press eBooks*, 2020 · 36 atıf
+- [Development of Interactive Learning Media Based on Motion Graphic Animation for Basic Photography Subject](https://doi.org/10.58536/j-hytel.v2i3.146) — Yayang Yusmaningsih, Vera Irma Delianti, Lativa Mursyida ve 1 diğer. *Journal of Hypermedia & Technology-Enhanced Learning (J-HyTEL)*, 2024 · 25 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

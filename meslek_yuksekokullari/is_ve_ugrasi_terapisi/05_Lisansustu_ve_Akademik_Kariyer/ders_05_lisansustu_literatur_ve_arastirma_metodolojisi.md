@@ -27,6 +27,20 @@ Bu modül, **İş ve Uğraşı Terapisi** alanında yüksek lisans, doktora veya
 - **Kalite Gösterge Takibi:** İşlem süresi, tekrar çekim/numune red oranı ve memnuniyet izlemi.
 - **Protokol Karşılaştırması:** Ulusal ve uluslararası kılavuz güncellemelerinin saha uyarlaması.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Ergoterapi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Occupational Therapy Practice Framework: Domain and Process—Fourth Edition](https://doi.org/10.5014/ajot.2020.74s2001) — —. *American Journal of Occupational Therapy*, 2020 · 2.403 atıf
+2. [Outpatient Physical, Occupational, and Speech Therapy Synchronous Telemedicine: A Survey Study of Patient Satisfaction with Virtual Visits During the COVID-19 Pandemic](https://doi.org/10.1097/phm.0000000000001571) — Adam Sebastian Tenforde, Haylee E. Donaghe Borgstrom, Ginger R. Polich ve 5 diğer. *American Journal of Physical Medicine & Rehabilitation*, 2020 · 315 atıf
+3. [Emerging health challenges for children with physical disabilities and their parents during the COVID-19 pandemic: The ECHO French survey](https://doi.org/10.1016/j.rehab.2020.08.001) — Marine Cacioppo, Sandra Bouvier, Rodolphe Bailly ve 13 diğer. *Annals of Physical and Rehabilitation Medicine*, 2020 · 214 atıf
+4. [Occupational Therapy in the Promotion of Health and Well-Being](https://doi.org/10.5014/ajot.2020.743003) — S. Maggie Reitz, Marjorie E. Scaffa, Julie Dorsey. *American Journal of Occupational Therapy*, 2020 · 203 atıf
+5. [Virtual Reality Aided Therapy towards Health 4.0: A Two-Decade Bibliometric Analysis](https://doi.org/10.3390/ijerph19031525) — Zhen Liu, Lingfeng Ren, Chang Xiao ve 2 diğer. *International Journal of Environmental Research and Public Health*, 2022 · 196 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -27,6 +27,20 @@ Bu modül, **Psikoloji** alanında yüksek lisans, doktora veya bağımsız iler
 - **Arşiv ve Belge İncelemesi:** Birincil metinlerin paleografik/tarihsel eleştirisi.
 - **İlişkisel ve Deneysel Analiz:** SPSS/R/Jamovi ile korelasyon, regresyon ve faktör analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Psychology** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Past, Present, and Future of the Cognitive Theory of Multimedia Learning](https://doi.org/10.1007/s10648-023-09842-1) — Richard E. Mayer. *Educational Psychology Review*, 2024 · 2.427 atıf
+2. [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290) — Anil Rajnikant Doshi, Oliver P. Hauser. *Science Advances*, 2024 · 2.389 atıf
+3. [Comparing network structures on three aspects: A permutation test.](https://doi.org/10.1037/met0000476) — Claudia D. van Borkulo, Riet van Bork, Lynn Boschloo ve 5 diğer. *Psychological Methods*, 2023 · 2.087 atıf
+4. [Network analysis of multivariate data in psychological science](https://doi.org/10.1038/s43586-021-00055-w) — Denny Borsboom, Marie Katharina Deserno, Mijke Rhemtulla ve 12 diğer. *Nature Reviews Methods Primers*, 2021 · 1.836 atıf
+5. [Improving sleep quality leads to better mental health: A meta-analysis of randomised controlled trials](https://doi.org/10.1016/j.smrv.2021.101556) — Alexander J. Scott, Thomas Llewelyn Webb, Marrissa Martyn‐St James ve 2 diğer. *Sleep Medicine Reviews*, 2021 · 1.444 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

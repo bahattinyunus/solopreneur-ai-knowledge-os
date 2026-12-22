@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Sanat eğitimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Creative Thinking in Art and Design Education: A Systematic Review](https://doi.org/10.3390/educsci14020192) — Mariela Verónica Samaniego López, Nancy Usca, José Rafael Salguero Rosero ve 1 diğer. *Education Sciences*, 2024 · 297 atıf
+- [Project Based Learning Pedagogical Design in STEAM Art Education](https://doi.org/10.24191/ajue.v16i3.11072) — Ahmad Dasuki Mohd Hawari, Azlin Iryani Mohd Noor. *Asian Journal of University Education*, 2020 · 261 atıf
+- [The Impact of Integrated STEAM Education on Arts Education: A Systematic Review](https://doi.org/10.3390/educsci13111139) — Raquel Sanz Camarero, Jairo Ortiz-Revilla, Ileana M. Greca. *Education Sciences*, 2023 · 143 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

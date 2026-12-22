@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Şehir planlaması** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Introducing the “15-Minute City”: Sustainability, Resilience and Place Identity in Future Post-Pandemic Cities](https://doi.org/10.3390/smartcities4010006) — Carlos Moreno, Zaheer Allam, Didier Chabaud ve 2 diğer. *Smart Cities*, 2021 · 3.060 atıf
+- [The COVID-19 pandemic: Impacts on cities and major lessons for urban planning, design, and management](https://doi.org/10.1016/j.scitotenv.2020.142391) — Ayyoob Sharifi, Amir Reza Khavarian-Garmsir. *The Science of The Total Environment*, 2020 · 1.463 atıf
+- [Urban planning and quality of life: A review of pathways linking the built environment to subjective well-being](https://doi.org/10.1016/j.cities.2021.103229) — Kostas Mouratidis. *Cities*, 2021 · 1.250 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -27,6 +27,20 @@ Bu modül, **Biyokimya Mühendisliği** alanında yüksek lisans, doktora veya b
 - **Proses Simülasyonu ve Optimizasyon:** Termodinamik paket seçimiyle kütle-enerji ve duyarlılık analizi.
 - **İstatistiksel Deney Tasarımı:** Yanıt yüzeyi yöntemiyle (RSM) verim ve kalite optimizasyonu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bioreactor** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Membrane bioreactor for wastewater treatment: A review](https://doi.org/10.1016/j.cscee.2021.100109) — Sameer Al‐Asheh, Marzieh Bagheri, Ahmed A. Aidan. *Case Studies in Chemical and Environmental Engineering*, 2021 · 391 atıf
+2. [Membrane bioreactor and rapid sand filtration for the removal of microplastics in an urban wastewater treatment plant](https://doi.org/10.1016/j.marpolbul.2020.111211) — Javier Bayo, Joaquín López‐Castellanos, Sonia Olmos. *Marine Pollution Bulletin*, 2020 · 377 atıf
+3. [Scale‐up economics for cultured meat](https://doi.org/10.1002/bit.27848) — David Humbird. *Biotechnology and Bioengineering*, 2021 · 349 atıf
+4. [Use of immobilized bacteria for environmental bioremediation: A review](https://doi.org/10.1016/j.jece.2021.105920) — Tithi Mehrotra, Subhabrata Dev, Aditi Banerjee ve 3 diğer. *Journal of environmental chemical engineering*, 2021 · 342 atıf
+5. [Challenges and possibilities for bio-manufacturing cultured meat](https://doi.org/10.1016/j.tifs.2020.01.026) — Guoqiang Zhang, Xinrui Zhao, Xueliang Li ve 3 diğer. *Trends in Food Science & Technology*, 2020 · 340 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

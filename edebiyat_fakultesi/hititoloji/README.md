@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hititçe** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Severe multi-year drought coincident with Hittite collapse around 1198–1196 bc](https://doi.org/10.1038/s41586-022-05693-y) — Sturt W. Manning, Cindy Kocik, Brita Lorentzen ve 1 diğer. *Nature*, 2023 · 114 atıf
+- [Hittite Texts and Greek Religion: Contact, Interaction, and Comparison](https://doi.org/10.1093/oso/9780199593279.001.0001) — Ian Rutherford. 2020 · 105 atıf
+- [A History of Hittite Literacy: Writing and Reading in Late Bronze-Age Anatolia (1650–1200 BC)](https://doi.org/10.1017/9781108860161) — Theo van den Hout. *Cambridge University Press eBooks*, 2020 · 75 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

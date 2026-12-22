@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Halkla ilişkiler** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism](https://doi.org/10.1515/9781503609754) — Nick Couldry, Ulises Ali Mejias. *Stanford University Press eBooks*, 2020 · 4.014 atıf
+- [Teaching and Assessing Intercultural Communicative Competence](https://doi.org/10.21832/byram0244) — Michael Byram. *Multilingual Matters eBooks*, 2020 · 3.958 atıf
+- [Education at a Glance 2021: OECD Indicators](https://doi.org/10.1787/b35a14e5-en) — OECD. *Education at a Glance*, 2021 · 1.937 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

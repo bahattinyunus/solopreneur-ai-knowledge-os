@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Silah ihracatına göre ülkeler listesi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Fog of War: Russia’s War on Ukraine, European Defence Spending and Military Capabilities](https://doi.org/10.1007/s10272-022-1051-8) — Daniel Fiott. *Intereconomics*, 2022 · 84 atıf
+- [The Guns of Europe: Defence-industrial Challenges in a Time of War](https://doi.org/10.1080/00396338.2023.2218716) — Hannah Aries, Bastian Giegerich, Tim Lawrenson. *Survival*, 2023 · 57 atıf
+- [A ‘Europe of defence’? The establishment of binding commitments and supranational governance in European security and defence](https://doi.org/10.1080/07036337.2024.2379421) — Tine Elisabeth Brøgger. *Journal of European Integration*, 2024 · 52 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

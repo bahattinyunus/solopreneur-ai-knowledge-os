@@ -78,6 +78,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Alman edebiyatı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [2 THE CONCEPT OF CRITICISM IN GERMAN ROMANTICISM](https://doi.org/10.1515/9781531501716-004) — Kevin McLaughlin. *Fordham University Press eBooks*, 2023 · 24 atıf
+- [Xouth, The Ape: A Tale of Manners](https://doi.org/10.11647/obp.0493) — Iakovos Pitsipios, Neo Gereon Christodoulides. *Open book classics*, 2025 · 18 atıf
+- [«Auf Wiedersehen in Florenz!»: Voci di ebrei tedeschi dall’Italia](https://doi.org/10.36253/979-12-215-0026-4) — Federica Rocchi. *Biblioteca di studi di filologia moderna*, 2022 · 18 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

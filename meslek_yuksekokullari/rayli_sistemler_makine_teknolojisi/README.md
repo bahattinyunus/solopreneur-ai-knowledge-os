@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Boji** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Fault Diagnosis of High-Speed Train Bogie Based on the Improved-CEEMDAN and 1-D CNN Algorithms](https://doi.org/10.1109/tim.2020.3047922) — Deqing Huang, Shupan Li, Na Qin ve 1 diğer. *IEEE Transactions on Instrumentation and Measurement*, 2021 · 142 atıf
+- [AGFCN:A bearing fault diagnosis method for high-speed train bogie under complex working conditions](https://doi.org/10.1016/j.ress.2025.110907) — Deqiang He, Jinxin Wu, Zhenzhen Jin ve 3 diğer. *Reliability Engineering & System Safety*, 2025 · 130 atıf
+- [Fiber Optic Train Monitoring with Distributed Acoustic Sensing: Conventional and Neural Network Data Analysis](https://doi.org/10.3390/s20020450) — Stefan Kowarik, Maria-Teresa Hussels, Sebastian Chruscicki ve 4 diğer. *Sensors*, 2020 · 122 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

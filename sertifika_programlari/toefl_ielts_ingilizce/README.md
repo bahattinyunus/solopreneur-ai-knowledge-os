@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İngilizce** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [AI and English language teaching: Affordances and challenges](https://doi.org/10.1111/bjet.13460) — Helen Crompton, Adam Edmett, Neenaz Ichaporia ve 1 diğer. *British Journal of Educational Technology*, 2024 · 815 atıf
+- [Emotion regulation and psychological well-being in teacher work engagement: A case of British and Iranian English language teachers](https://doi.org/10.1016/j.system.2020.102446) — Vincent Greenier, Ali Derakhshan, Jalil Fathi. *System*, 2021 · 735 atıf
+- [Transforming language education: A systematic review of AI-powered chatbots for English as a foreign language speaking practice](https://doi.org/10.1016/j.caeai.2024.100230) — Jinming Du, Ben Kei Daniel. *Computers and Education: Artificial Intelligence*, 2024 · 700 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

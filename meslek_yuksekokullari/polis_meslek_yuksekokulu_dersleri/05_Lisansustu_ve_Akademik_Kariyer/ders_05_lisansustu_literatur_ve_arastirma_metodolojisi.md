@@ -27,6 +27,20 @@ Bu modül, **Polis Meslek Yüksekokulu Dersleri** alanında yüksek lisans, dokt
 - **Süreç Verimliliği İncelemesi:** Bekleme, işlem ve hata sürelerinin tablolarla ölçülmesi.
 - **Vaka ve Olay Sonrası İnceleme:** Kriz veya uygunsuzluk sonrası iyileştirme raporu.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Polis** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The role of officer race and gender in police-civilian interactions in Chicago](https://doi.org/10.1126/science.abd8694) — Bocar Ba, Dean Knox, Jonathan Mummolo ve 1 diğer. *Science*, 2021 · 375 atıf
+2. [The Effects of Police Violence on Inner-City Students](https://doi.org/10.1093/qje/qjaa027) — Desmond Ang. *The Quarterly Journal of Economics*, 2020 · 297 atıf
+3. [Assessing the impact of de‐escalation training on police behavior: Reducing police use of force in the Louisville, KY Metro Police Department](https://doi.org/10.1111/1745-9133.12574) — Robin Shepard Engel, Nicholas Corsaro, Gabrielle T. Isaza ve 1 diğer. *Criminology & Public Policy*, 2022 · 154 atıf
+4. [Police Presence, Rapid Response Rates, and Crime Prevention](https://doi.org/10.1162/rest_a_00889) — Sarit Weisburd. *The Review of Economics and Statistics*, 2021 · 135 atıf
+5. [Multiway Cluster Robust Double/Debiased Machine Learning](https://doi.org/10.1080/07350015.2021.1895815) — Harold D. Chiang, Kengo Kato, Yukun Ma ve 1 diğer. *Journal of Business and Economic Statistics*, 2021 · 116 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

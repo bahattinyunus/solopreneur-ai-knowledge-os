@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Akıllı şebeke** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Smart grids and renewable energy systems: Perspectives and grid integration challenges](https://doi.org/10.1016/j.esr.2024.101299) — Muhammad Khalid. *Energy Strategy Reviews*, 2024 · 977 atıf
+- [Empowering smart grid: A comprehensive review of energy storage technology and application with renewable energy integration](https://doi.org/10.1016/j.est.2021.102591) — Kang Miao Tan, Thanikanti Sudhakar Babu, Vigna K. Ramachandaramurthy ve 3 diğer. *Journal of Energy Storage*, 2021 · 944 atıf
+- [Cyber-security on smart grid: Threats and potential solutions](https://doi.org/10.1016/j.comnet.2019.107094) — Muhammed Zekeriya Gündüz, Resul Daş. *Computer Networks*, 2020 · 936 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

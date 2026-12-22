@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Kamu güvenliği** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Improving public services using artificial intelligence: possibilities, pitfalls, governance](https://doi.org/10.1080/23276665.2020.1816188) — Paul W. Fay Henman. *Asia Pacific Journal of Public Administration*, 2020 · 513 atıf
+- [Survey on Anti-Drone Systems: Components, Designs, and Challenges](https://doi.org/10.1109/access.2021.3065926) — Seongjoon Park, Hyeong Tae Kim, Sangmin Lee ve 2 diğer. *IEEE Access*, 2021 · 446 atıf
+- [A Review of Cybersecurity Incidents in the Water Sector](https://doi.org/10.1061/(asce)ee.1943-7870.0001686) — Amin Hassanzadeh, Amin Rasekh, Stefano Galelli ve 4 diğer. *Journal of Environmental Engineering*, 2020 · 243 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Hemşirelik** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Caregiver burden: A concept analysis](https://doi.org/10.1016/j.ijnss.2020.07.012) — Zhu Liu, Catrina Heffernan, Jie Tan. *International Journal of Nursing Sciences*, 2020 · 1.184 atıf
+- [Sampling Methods](https://doi.org/10.1177/0890334420906850) — Andrea E. Berndt. *Journal of Human Lactation*, 2020 · 1.149 atıf
+- [Family Caregiving for Older Adults](https://doi.org/10.1146/annurev-psych-010419-050754) — Richard Schulz, Scott R. Beach, Sara J. Czaja ve 2 diğer. *Annual Review of Psychology*, 2020 · 1.002 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

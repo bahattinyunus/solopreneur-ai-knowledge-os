@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**İnovasyon** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Rethinking the process of diffusion in innovation: A service-ecosystems and institutional perspective](https://doi.org/10.1016/j.jbusres.2020.01.038) — Stephen Louis Vargo, Melissa Archpru Akaka, Heiko Wieland. *Journal of Business Research*, 2020 · 459 atıf
+- [“Distinguished” women entrepreneurs in the digital economy and the multitasking whirlpool](https://doi.org/10.1186/s13731-020-0114-y) — Irene Kamberidou. *Journal of Innovation and Entrepreneurship*, 2020 · 400 atıf
+- [Perceptions toward Artificial Intelligence among Academic Library Employees and Alignment with the Diffusion of Innovations’ Adopter Categories](https://doi.org/10.5860/crl.81.5.865) — Brady Daniel Lund, Isaiah Michael Omame, Solomon Tijani ve 1 diğer. *College & Research Libraries*, 2020 · 259 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

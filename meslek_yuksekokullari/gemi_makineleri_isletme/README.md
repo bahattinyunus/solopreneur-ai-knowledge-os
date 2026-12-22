@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Engine room** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Physical influences on seafarers are different during their voyage episodes of port stay, river passage and sea passage: A maritime field study](https://doi.org/10.1371/journal.pone.0231309) — Marcus Oldenburg, Christian Felten, Jörg Hedtmann ve 1 diğer. *PLoS ONE*, 2020 · 52 atıf
+- [Phenomenological characteristics and flame radiation of dynamically evolving oil spill fires in a sealed ship engine room](https://doi.org/10.1016/j.oceaneng.2022.113298) — Jiahao Liu, Zhe Wang, Kaifei Lu ve 4 diğer. *Ocean Engineering*, 2022 · 41 atıf
+- [Fire Detection in Ship Engine Rooms Based on Deep Learning](https://doi.org/10.3390/s23146552) — Jinting Zhu, Jundong Zhang, Yongkang Wang ve 3 diğer. *Sensors*, 2023 · 33 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

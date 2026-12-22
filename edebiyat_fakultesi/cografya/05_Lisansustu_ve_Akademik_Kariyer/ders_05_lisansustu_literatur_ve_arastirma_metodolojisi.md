@@ -27,6 +27,20 @@ Bu modül, **Coğrafya** alanında yüksek lisans, doktora veya bağımsız iler
 - **Arşiv ve Belge İncelemesi:** Birincil metinlerin paleografik/tarihsel eleştirisi.
 - **İlişkisel ve Deneysel Analiz:** SPSS/R/Jamovi ile korelasyon, regresyon ve faktör analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Coğrafya** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Third Mission of the university: A systematic literature review on potentials and constraints](https://doi.org/10.1016/j.techfore.2020.120284) — Lorenzo Compagnucci, Francesca Spigarelli. *Technological Forecasting and Social Change*, 2020 · 1.472 atıf
+2. [Street view imagery in urban analytics and GIS: A review](https://doi.org/10.1016/j.landurbplan.2021.104217) — Filip Biljecki, Koichi Ito. *Landscape and Urban Planning*, 2021 · 1.215 atıf
+3. [Department of economic and social affairs](https://doi.org/10.18356/9789211069280c001) — United Nations Department of Economic and Social Affairs. *Energy statistics pocketbook*, 2025 · 629 atıf
+4. [geoBoundaries: A global database of political administrative boundaries](https://doi.org/10.1371/journal.pone.0231866) — Daniel Miller Runfola, Austin Anderson, Heather Baier ve 16 diğer. *PLoS ONE*, 2020 · 601 atıf
+5. [COVID-19: Challenges to GIS with Big Data](https://doi.org/10.1016/j.geosus.2020.03.005) — Chenghu Zhou, Fenzhen Su, Tao Pei ve 18 diğer. *Geography and sustainability*, 2020 · 601 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

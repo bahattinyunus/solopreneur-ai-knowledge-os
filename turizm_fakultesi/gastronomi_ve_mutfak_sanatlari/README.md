@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Gastronomi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [3D food printing of fresh vegetables using food hydrocolloids for dysphagic patients](https://doi.org/10.1016/j.foodhyd.2020.106546) — Aakanksha Pant, Amelia Yilin Lee, Rahul Bapusaheb Karyappa ve 7 diğer. *Food Hydrocolloids*, 2020 · 425 atıf
+- [Evolving research perspectives on food and gastronomic experiences in tourism](https://doi.org/10.1108/ijchm-10-2020-1217) — Greg Richards. *International Journal of Contemporary Hospitality Management*, 2021 · 300 atıf
+- [A Contemporary systematic literature review of gastronomy tourism and destination image](https://doi.org/10.1080/02508281.2021.1997491) — Sio Ka Pou, Barry Fraser, Liz Fredline. *Tourism Recreation Research*, 2021 · 246 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

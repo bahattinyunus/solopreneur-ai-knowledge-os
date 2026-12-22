@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Nükleer tıp** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping](https://doi.org/10.1148/radiol.2020191145) — Alex Zwanenburg, Martin Vallières, Mahmoud A. Abdalah ve 60 diğer. *Radiology*, 2020 · 4.953 atıf
+- [2024 ESC Guidelines for the management of chronic coronary syndromes](https://doi.org/10.1093/eurheartj/ehae177) — Christiaan J. Vrints, Felicita Andreotti, Konstantinos C. Koskinas ve 97 diğer. *European Heart Journal*, 2024 · 4.449 atıf
+- [COVID-Net: a tailored deep convolutional neural network design for detection of COVID-19 cases from chest X-ray images](https://doi.org/10.1038/s41598-020-76550-z) — Linda Wang, Zhong Qiu Lin, Alexander M. Wong. *Scientific Reports*, 2020 · 3.664 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

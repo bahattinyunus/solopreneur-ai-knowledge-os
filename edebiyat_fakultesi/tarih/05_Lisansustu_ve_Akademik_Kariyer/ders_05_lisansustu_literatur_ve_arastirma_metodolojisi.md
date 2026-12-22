@@ -27,6 +27,20 @@ Bu modül, **Tarih** alanında yüksek lisans, doktora veya bağımsız ileri ar
 - **Arşiv ve Belge İncelemesi:** Birincil metinlerin paleografik/tarihsel eleştirisi.
 - **İlişkisel ve Deneysel Analiz:** SPSS/R/Jamovi ile korelasyon, regresyon ve faktör analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Tarih** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [The Climate of History in a Planetary Age](https://doi.org/10.7208/chicago/9780226733050.001.0001) — Dipesh Chakrabarty. *University of Chicago Press eBooks*, 2020 · 1.066 atıf
+2. [TROPICAL MEDICINE AND INTERNATIONAL HEALTH](https://doi.org/10.1111/tmi.13602) — —. *Tropical Medicine & International Health*, 2022 · 546 atıf
+3. [History in a Crisis — Lessons for Covid-19](https://doi.org/10.1056/nejmp2004361) — David Shumway Jones. *New England Journal of Medicine*, 2020 · 450 atıf
+4. [A change of masters](https://doi.org/10.5040/9781788319027.ch-011) — Lia Paradis. *I.B.Tauris eBooks*, 2020 · 424 atıf
+5. [Vênus em dois atos](https://doi.org/10.29146/eco-pos.v23i3.27640) — Saidiya Hartman. *Revista ECO-Pós*, 2020 · 417 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Tıbbi laboratuvar** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM)](https://doi.org/10.1093/cid/ciae104) — J. Michael Miller, Matthew J. Binnicker, Sheldon M Campbell ve 17 diğer. *Clinical Infectious Diseases*, 2024 · 598 atıf
+- [Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus](https://doi.org/10.2337/dci23-0036) — David B. Sacks, Mark A. Arnold, George L. Bakris ve 6 diğer. *Diabetes Care*, 2023 · 576 atıf
+- [The critical role of laboratory medicine during coronavirus disease 2019 (COVID-19) and other viral outbreaks](https://doi.org/10.1515/cclm-2020-0240) — Giuseppe Lippi, Mario Plebani. *Clinical Chemistry and Laboratory Medicine (CCLM)*, 2020 · 540 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

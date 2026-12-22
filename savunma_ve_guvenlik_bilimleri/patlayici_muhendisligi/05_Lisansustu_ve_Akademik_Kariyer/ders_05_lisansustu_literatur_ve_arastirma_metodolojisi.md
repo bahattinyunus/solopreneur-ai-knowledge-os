@@ -27,6 +27,20 @@ Bu modül, **Patlayıcı Mühendisliği** alanında yüksek lisans, doktora veya
 - **Kırmızı Takım (Red-Teaming):** Adversarial senaryolarla başarısızlık modlarını keşfetme.
 - **Çoğaltma Çalışması (Replication):** Önde gelen makalelerin bulgularını bağımsız kodla doğrulama.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Patlayıcı madde** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Review on hydrogen safety issues: Incident statistics, hydrogen diffusion, and detonation process](https://doi.org/10.1016/j.ijhydene.2021.07.005) — Fuyuan Yang, Tianze Wang, Xintao Deng ve 5 diğer. *International Journal of Hydrogen Energy*, 2021 · 632 atıf
+2. [The Sequence Read Archive: a decade more of explosive growth](https://doi.org/10.1093/nar/gkab1053) — Kenneth S. Katz, Oleg Shutov, Richard T. Lapoint ve 3 diğer. *Nucleic Acids Research*, 2021 · 528 atıf
+3. [Fused heterocycle-based energetic materials (2012–2019)](https://doi.org/10.1039/c9ta12704f) — Haixiang Gao, Qinghua Zhang, Jean’ne M. Shreeve. *Journal of Materials Chemistry A*, 2020 · 501 atıf
+4. [Chemiresistive Hydrogen Sensors: Fundamentals, Recent Advances, and Challenges](https://doi.org/10.1021/acsnano.0c05307) — Won‐Tae Koo, Hee‐Jin Cho, Dong‐Ha Kim ve 4 diğer. *ACS Nano*, 2020 · 424 atıf
+5. [Properties and Promise of Catenated Nitrogen Systems As High-Energy-Density Materials](https://doi.org/10.1021/acs.chemrev.9b00804) — Owen T. O’Sullivan, Michael J. Zdilla. *Chemical Reviews*, 2020 · 396 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

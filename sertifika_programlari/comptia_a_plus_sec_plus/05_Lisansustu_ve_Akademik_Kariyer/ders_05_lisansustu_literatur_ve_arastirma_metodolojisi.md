@@ -27,6 +27,20 @@ Bu modül, **CompTIA A+ & Security+** alanında yüksek lisans, doktora veya ba�
 - **Arıza Enjeksiyonu ve Kurtarma:** Planlı kesintiyle yedeklilik ve sorun giderme süresini ölçme.
 - **Resmi Sürüm Takibi:** Değişiklik günlükleri (changelog) ve yeni hedef güncellemeleri.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kişisel bilgisayar** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A Study of Personal Recognition Method Based on EMG Signal](https://doi.org/10.1109/tbcas.2020.3005148) — Lijing Lu, Jingna Mao, Wuqi Wang ve 2 diğer. *IEEE Transactions on Biomedical Circuits and Systems*, 2020 · 100 atıf
+2. [Different but Equal? A Field Experiment on the Impact of Recommendation Systems on Mobile and Personal Computer Channels in Retail](https://doi.org/10.1287/isre.2020.0922) — Dongwon Lee, Anandasivam Gopal, Sung-Hyuk Park. *Information Systems Research*, 2020 · 84 atıf
+3. [ChainFaaS: An Open Blockchain-Based Serverless Platform](https://doi.org/10.1109/access.2020.3010119) — Sara Ghaemi, Hamzeh Khazaei, Petr Musílek. *IEEE Access*, 2020 · 38 atıf
+4. [Energy Efficiency of Personal Computers: A Comparative Analysis](https://doi.org/10.3390/su141912829) — Beatriz Prieto, Juan José Escobar, Juan Carlos Gómez-López ve 2 diğer. *Sustainability*, 2022 · 36 atıf
+5. [A review on personal calibration issues for video-oculographic-based gaze tracking](https://doi.org/10.3389/fpsyg.2024.1309047) — Jiahui Liu, Jiannan Chi, Zuoyun Yang. *Frontiers in Psychology*, 2024 · 32 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

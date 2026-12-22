@@ -24,6 +24,20 @@ Kademe 05; bulut bilişim mimarisi, dağıtık veri tabanları ve otonom güveni
 | **Leslie Lamport** | *Time, Clocks, and the Ordering of Events* | Dağıtık sistemlerde mantıksal saatler ve Paxos konsensüs temelini kurdu |
 | **Eric Brewer** | *CAP Twelve Years Later* | Ağ bölünmesi (P) anında Tutarlılık (C) ile Erişilebilirlik (A) arasındaki pratik ödünleşimi açıkladı |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Bulut bilişim** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Toward 6G Networks: Use Cases and Technologies](https://doi.org/10.1109/mcom.001.1900411) — Marco Giordani, Michele Polese, Marco Mezzavilla ve 2 diğer. *IEEE Communications Magazine*, 2020 · 2.840 atıf
+2. [Convergence of Edge Computing and Deep Learning: A Comprehensive Survey](https://doi.org/10.1109/comst.2020.2970550) — Xiaofei Wang, Yiwen Han, Victor C. M. Leung ve 3 diğer. *IEEE Communications Surveys & Tutorials*, 2020 · 1.855 atıf
+3. [Efficient GPT-4V level multimodal large language model for deployment on edge devices](https://doi.org/10.1038/s41467-025-61040-5) — Yuan Yao, Tianyu Yu, Ao Zhang ve 21 diğer. *Nature Communications*, 2025 · 1.832 atıf
+4. [Edge-IIoTset: A New Comprehensive Realistic Cyber Security Dataset of IoT and IIoT Applications for Centralized and Federated Learning](https://doi.org/10.1109/access.2022.3165809) — Mohamed Amine Ferrag, Othmane Friha, Djallel Hamouda ve 2 diğer. *IEEE Access*, 2022 · 1.795 atıf
+5. [Google Earth Engine for geo-big data applications: A meta-analysis and systematic review](https://doi.org/10.1016/j.isprsjprs.2020.04.001) — Haifa Tamiminia, Bahram Salehi, Masoud Mahdianpari ve 3 diğer. *ISPRS Journal of Photogrammetry and Remote Sensing*, 2020 · 1.720 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Bulut Mimarisi Deneysel Araştırma Metodolojileri

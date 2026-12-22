@@ -27,6 +27,20 @@ Bu modül, **Çocuk Gelişimi** alanında yüksek lisans, doktora veya bağıms�
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çocuk gelişimi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Parenting interventions to promote early child development in the first three years of life: A global systematic review and meta-analysis](https://doi.org/10.1371/journal.pmed.1003602) — Joshua Jeong, Emily E. Franchett, Clariana Vitória Ramos de Oliveira ve 2 diğer. *PLoS Medicine*, 2021 · 1.394 atıf
+2. [Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening](https://doi.org/10.1542/peds.2019-3449) — Paul H. Lipkin, Michelle M. Macias, Kenneth W. Norwood ve 22 diğer. *PEDIATRICS*, 2020 · 952 atıf
+3. [Game-based learning in early childhood education: a systematic review and meta-analysis](https://doi.org/10.3389/fpsyg.2024.1307881) — Manar Soud Alotaibi. *Frontiers in Psychology*, 2024 · 901 atıf
+4. [Early childhood environmental education: A systematic review of the research literature](https://doi.org/10.1016/j.edurev.2020.100353) — Nicole M. Ardoin, Alison W. Bowers. *Educational Research Review*, 2020 · 892 atıf
+5. [Effects of Excessive Screen Time on Child Development: An Updated Review and Strategies for Management](https://doi.org/10.7759/cureus.40608) — Sudheer Kumar Muppalla, Sravya Vuppalapati, Apeksha Reddy Pulliahgaru ve 1 diğer. *Cureus*, 2023 · 862 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

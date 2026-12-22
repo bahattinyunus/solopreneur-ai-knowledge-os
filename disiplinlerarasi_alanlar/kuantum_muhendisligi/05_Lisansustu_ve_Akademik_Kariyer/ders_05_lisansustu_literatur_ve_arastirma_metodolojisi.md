@@ -26,6 +26,20 @@ Bu lisansüstü modül, kuantum hesaplama ve donanım mühendisliğinin yönün�
 | **6** | **Frank Arute et al. (2019)** | *Quantum supremacy using a programmable superconducting processor* (*Nature*, 574) | 53-kübitlik Sycamore işlemcisinde rastgele devre örneklemesi (RCS) ile ilk deneysel kuantum üstünlüğü kilometre taşını gösterdi. |
 | **7** | **Jens Koch et al. (2007)** | *Charge-insensitive qubit design derived from the Cooper pair box* (*Phys. Rev. A*, 76) | Günümüz süperiletken işlemcilerinin omurgası olan **Transmon** kübit tasarımını ortaya koydu. |
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Kübit** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Circuit quantum electrodynamics](https://doi.org/10.1103/revmodphys.93.025005) — Alexandre Blais, Arne L. Grimsmo, Steven M. Girvin ve 1 diğer. *Reviews of Modern Physics*, 2021 · 2.649 atıf
+2. [Suppressing quantum errors by scaling a surface code logical qubit](https://doi.org/10.1038/s41586-022-05434-1) — Google Quantum AI, Rajeev Acharya, I. L. Aleǐner ve 97 diğer. *Nature*, 2023 · 2.089 atıf
+3. [How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits](https://doi.org/10.22331/q-2021-04-15-433) — Craig Gidney, Martin Ekerå. *Quantum*, 2021 · 1.711 atıf
+4. [Strong Quantum Computational Advantage Using a Superconducting Quantum Processor](https://doi.org/10.1103/physrevlett.127.180501) — Yulin Wu, Wan‐Su Bao, Sirui Cao ve 51 diğer. *Physical Review Letters*, 2021 · 1.531 atıf
+5. [High-threshold and low-overhead fault-tolerant quantum memory](https://doi.org/10.1038/s41586-024-07107-7) — Sergey Bravyi, Andrew W. Cross, Jay M. Gambetta ve 3 diğer. *Nature*, 2024 · 1.443 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 🔬 Araştırma Metodolojisi: Kuram, Simülasyon ve Deney Üçgeni

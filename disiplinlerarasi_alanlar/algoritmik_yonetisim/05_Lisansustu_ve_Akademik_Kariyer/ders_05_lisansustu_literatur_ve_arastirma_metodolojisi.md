@@ -27,6 +27,20 @@ Bu modül, **Algoritmik Yönetişim** alanında yüksek lisans, doktora veya ba�
 - **Rakip Hipotezler Analizi (ACH):** Doğrulama yanlılığını azaltan yapılandırılmış değerlendirme.
 - **Karşılaştırmalı Hukuk / Politika:** Farklı ülke rejimlerinin ve yargı kararlarının sistematik kıyası.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Algoritma** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [On hyperparameter optimization of machine learning algorithms: Theory and practice](https://doi.org/10.1016/j.neucom.2020.07.061) — Li Yang, Abdallah A. Shami. *Neurocomputing*, 2020 · 4.225 atıf
+2. [The Arithmetic Optimization Algorithm](https://doi.org/10.1016/j.cma.2020.113609) — Laith Abualigah, Ali H. Diabat, Seyedali Mirjalili ve 2 diğer. *Computer Methods in Applied Mechanics and Engineering*, 2021 · 3.209 atıf
+3. [Marine Predators Algorithm: A nature-inspired metaheuristic](https://doi.org/10.1016/j.eswa.2020.113377) — Afshin Faramarzi, Mohammad Heidarinejad, Seyedali Mirjalili ve 1 diğer. *Expert Systems with Applications*, 2020 · 2.674 atıf
+4. [The k-means Algorithm: A Comprehensive Survey and Performance Evaluation](https://doi.org/10.3390/electronics9081295) — Mohiuddin Ahmed, Raihan Seraj, Syed Mohammed Shamsul Islam. *Electronics*, 2020 · 2.481 atıf
+5. [Suppressing quantum errors by scaling a surface code logical qubit](https://doi.org/10.1038/s41586-022-05434-1) — Google Quantum AI, Rajeev Acharya, I. L. Aleǐner ve 97 diğer. *Nature*, 2023 · 2.089 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

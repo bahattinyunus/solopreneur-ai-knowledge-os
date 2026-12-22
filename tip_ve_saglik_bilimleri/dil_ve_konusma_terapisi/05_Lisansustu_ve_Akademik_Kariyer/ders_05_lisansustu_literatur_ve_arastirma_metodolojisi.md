@@ -27,6 +27,20 @@ Bu modül, **Dil ve Konuşma Terapisi** alanında yüksek lisans, doktora veya b
 - **Gözlemsel ve Klinik Araştırma Tasarımı:** Kohort, vaka-kontrol ve randomize kontrollü çalışma ilkeleri (CONSORT).
 - **Biyoistatistiksel Değerlendirme:** Güven aralığı, risk oranı (OR/RR), sağkalım (Kaplan–Meier) analizi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Dil ve konuşma patolojisi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [Can Dynamic Assessment Identify Language Disorder in Multilingual Children? Clinical Applications From a Systematic Review](https://doi.org/10.1044/2021_lshss-21-00094) — Emily Frances Hunt, Charn Nang, Suzanne Meldrum ve 1 diğer. *Language, Speech, and Hearing Services in Schools*, 2022 · 92 atıf
+2. [AI-based automated speech therapy tools for persons with speech sound disorder: a systematic literature review](https://doi.org/10.1080/2050571x.2024.2359274) — Chinmoy Deka, Abhishek Shrivastava, Ajish K. Abraham ve 2 diğer. *Speech, Language and Hearing*, 2024 · 84 atıf
+3. [Consensus Guidelines for the Assessments of Individuals Who Stutter Across the Lifespan](https://doi.org/10.1044/2021_ajslp-21-00107) — Shelley B. Brundage, Nan Bernstein Ratner, Michael P. Boyle ve 9 diğer. *American Journal of Speech-Language Pathology*, 2021 · 81 atıf
+4. [Transforming pediatric speech and language disorder diagnosis and therapy: The evolving role of artificial intelligence](https://doi.org/10.1016/j.hsr.2024.100188) — Ankur Bhardwaj, Mridul Sharma, Sahil Kumar ve 2 diğer. *Health Sciences Review*, 2024 · 80 atıf
+5. [Mobile Apps for Speech-Language Therapy in Adults With Communication Disorders: Review of Content and Quality](https://doi.org/10.2196/18858) — Atiyeh Vaezipour, Jessica Campbell, Deborah Theodoros ve 1 diğer. *JMIR mhealth and uhealth*, 2020 · 80 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi

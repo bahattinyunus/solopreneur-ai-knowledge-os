@@ -86,6 +86,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Çivi yazısı** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Restoration of fragmentary Babylonian texts using recurrent neural networks](https://doi.org/10.1073/pnas.2003794117) — Ethan Fetaya, Yonatan Lifshitz, Elad Aaron ve 1 diğer. *Proceedings of the National Academy of Sciences*, 2020 · 86 atıf
+- [Translating Akkadian to English with neural machine translation](https://doi.org/10.1093/pnasnexus/pgad096) — Gai Gutherz, Shai Gordin, Luis Sáenz ve 2 diğer. *PNAS Nexus*, 2023 · 68 atıf
+- [Deep learning of cuneiform sign detection with weak supervision using transliteration alignment](https://doi.org/10.1371/journal.pone.0243039) — Tobias Dencker, Pablo Klinkisch, Stefan M. Maul ve 1 diğer. *PLoS ONE*, 2020 · 58 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

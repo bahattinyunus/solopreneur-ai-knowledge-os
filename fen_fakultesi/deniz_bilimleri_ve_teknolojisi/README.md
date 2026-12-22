@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Okyanus bilimi** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1](https://doi.org/10.1175/jcli-d-20-0166.1) — Boyin Huang, Chun‐Ying Liu, Viva F. Banzon ve 5 diğer. *Journal of Climate*, 2020 · 1.576 atıf
+- [The Copernicus Global 1/12° Oceanic and Sea Ice GLORYS12 Reanalysis](https://doi.org/10.3389/feart.2021.698876) — Jean‐Michel Lellouche, Eric Greiner, Romain Bourdallé‐Badie ve 14 diğer. *Frontiers in Earth Science*, 2021 · 1.175 atıf
+- [Twenty-first century ocean warming, acidification, deoxygenation, and upper-ocean nutrient and primary production decline from CMIP6 model projections](https://doi.org/10.5194/bg-17-3439-2020) — Lester Kwiatkowski, Olivier Torres, Laurent Bopp ve 25 diğer. *Biogeosciences*, 2020 · 1.173 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

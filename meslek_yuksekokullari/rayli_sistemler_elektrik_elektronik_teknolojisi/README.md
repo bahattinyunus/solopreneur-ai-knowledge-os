@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:arastirma -->
+## 📡 Araştırma Gündemi
+
+**Katener** alanında 2020'den beri en çok atıf alan çalışmalardan üçü:
+
+- [Performance Comparison of Impedance-Based Fault Location Methods for Transmission Line](https://doi.org/10.18178/ijeetc.11.3.234-241) — Ngo Minh Khoa, Mai Vu Cuong, Huynh Quoc Cuong ve 1 diğer. *International Journal of Electrical and Electronic Engineering & Telecommunications*, 2022 · 166 atıf
+- [Phi-OTDR Based On-Line Monitoring of Overhead Power Transmission Line](https://doi.org/10.1109/jlt.2021.3078747) — Zhewen Ding, Xuping Zhang, Ningmu Zou ve 5 diğer. *Journal of Lightwave Technology*, 2021 · 131 atıf
+- [InsuDet: A Fault Detection Method for Insulators of Overhead Transmission Lines Using Convolutional Neural Networks](https://doi.org/10.1109/tim.2021.3120796) — Xingtuo Zhang, Yiyi Zhang, Jiefeng Liu ve 4 diğer. *IEEE Transactions on Instrumentation and Measurement*, 2021 · 123 atıf
+
+Tam liste ve okuma önerileri: [ARASTIRMA_GUNDEMI.md](ARASTIRMA_GUNDEMI.md)
+<!-- /uaos:arastirma -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

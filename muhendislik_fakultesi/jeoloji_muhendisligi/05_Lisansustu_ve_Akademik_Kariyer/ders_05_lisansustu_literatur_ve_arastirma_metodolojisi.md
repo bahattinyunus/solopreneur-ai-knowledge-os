@@ -27,6 +27,20 @@ Bu modül, **Jeoloji Mühendisliği** alanında yüksek lisans, doktora veya ba�
 - **Mekansal İstatistik ve Uzaktan Algılama:** Sentinel/Landsat ve InSAR verileriyle deformasyon ve kirlilik takibi.
 - **Yaşam Döngüsü ve Karbon Envanteri:** Malzeme ve enerji akışlarının çevresel etki modellemesi.
 
+<!-- uaos:literatur -->
+### 📚 Güncel Literatür Taraması
+
+Aşağıdaki çalışmalar **Çekirdek numunesi** alanında 2020'den beri en çok atıf alanlardır. Literatür taramanıza bu beş çalışmayla başlayın; her biri için problem, yöntem ve bulguyu birer cümleyle özetleyin.
+
+1. [A review of microplastic distribution in sediment profiles](https://doi.org/10.1016/j.marpolbul.2021.111973) — Saif Uddin, Scott W. Fowler, Mohd. Faiz Uddin ve 2 diğer. *Marine Pollution Bulletin*, 2021 · 215 atıf
+2. [A worldwide meta-analysis (1977–2020) of sediment core dating using fallout radionuclides including 137 Cs and 210 Pb xs](https://doi.org/10.5194/essd-13-4951-2021) — Anthony Foucher, Pierre-Alexis Chaboche, Pierre Sabatier ve 1 diğer. *Earth system science data*, 2021 · 169 atıf
+3. [Organophosphorus flame retardants (OPFRs) in the seawater and sediments of the Qinzhou Bay, Northern Beibu Gulf: Occurrence, distribution, and ecological risks](https://doi.org/10.1016/j.marpolbul.2021.112368) — Li Zhang, Lu Lu, Wenjuan Zhu ve 4 diğer. *Marine Pollution Bulletin*, 2021 · 90 atıf
+4. [Impact of the Sediment Organic vs. Mineral Content on Distribution of the Per- and Polyfluoroalkyl Substances (PFAS) in Lake Sediment](https://doi.org/10.3390/ijerph17165642) — Dauren Mussabek, Kenneth M. Persson, Ronny Berndtsson ve 3 diğer. *International Journal of Environmental Research and Public Health*, 2020 · 63 atıf
+5. [Source analysis and influencing factors of historical changes in PAHs in the sediment core of Fuxian Lake, China](https://doi.org/10.1016/j.envpol.2021.117935) — Xiaohua Ma, Hongbin Wan, Zhilong Zhao ve 6 diğer. *Environmental Pollution*, 2021 · 50 atıf
+
+> Listenin tamamı: [Araştırma Gündemi](../ARASTIRMA_GUNDEMI.md) · Kaynak: OpenAlex (CC0)
+<!-- /uaos:literatur -->
+
 ---
 
 ## 3. Açık Problemler ve Doktora Araştırma Gündemi
