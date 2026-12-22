@@ -64,3 +64,36 @@ flowchart TD
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.
 - **J. E. Hall** — *Guyton and Hall Textbook of Medical Physiology*: İnsan fizyolojisi ve homeostaz.
 - **B. G. Katzung** — *Basic & Clinical Pharmacology*: Klinik farmakoloji ve ilaç güvenliği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Enerjinin Makro Besin Ögelerine Dağılımı
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; bireysel sağlık ya da antrenman önerisi değildir.
+
+**Olay:** 70 kg ağırlığındaki bir danışan için 2.000 kcal'lik plan hazırlanacaktır. Enerjinin %50'si karbonhidrattan, %20'si proteinden, %30'u yağdan gelecektir. Atwater katsayılarına göre karbonhidrat ve protein 4 kcal/g, yağ 9 kcal/g enerji verir. Gram miktarlarını ve kilogram başına protein alımını hesaplayın.
+
+```python
+# UAOS-ornek: makro-dagilim
+enerji, kilo = 2000, 70
+oranlar = {"karbonhidrat": (0.50, 4), "protein": (0.20, 4), "yağ": (0.30, 9)}
+gram = {ad: enerji * oran / kcal for ad, (oran, kcal) in oranlar.items()}
+print(" | ".join(f"{ad}: {g:.0f} g" for ad, g in gram.items()) + f" | Protein: {gram['protein'] / kilo:.2f} g/kg")
+```
+
+**Beklenen çıktı:** `karbonhidrat: 250 g | protein: 100 g | yağ: 67 g | Protein: 1.43 g/kg`
+
+### Sık yapılan hatalar
+
+- Yüzdeyi gram sanmak: %30 yağ, 2.000 kcal'de 600 kcal eder; bu 600 g değil, yaklaşık 67 g'dır.
+- Yalnızca oranlara bakmak: protein yeterliliği kilogram başına gram üzerinden, besin kalitesi ise besin grupları üzerinden değerlendirilir.
+- Posa ve alkolü hesaba katmamak: alkol 7 kcal/g enerji verir; posanın enerji katkısı diğer karbonhidratlardan düşüktür.
+
+### Uygulama görevi
+
+Planı üç ana, iki ara öğüne dağıtın ve değişim listeleriyle bir günlük örnek menü yazın. Menünün enerji ve makro toplamlarını hesaplayıp hedeften sapmayı yüzde olarak raporlayın.
+
+### Bu bölümün kaynakları
+
+- T.C. Sağlık Bakanlığı, *Türkiye Beslenme Rehberi (TÜBER)*.
+- Mahan, L. K. & Raymond, J. L., *Krause's Food & the Nutrition Care Process*.

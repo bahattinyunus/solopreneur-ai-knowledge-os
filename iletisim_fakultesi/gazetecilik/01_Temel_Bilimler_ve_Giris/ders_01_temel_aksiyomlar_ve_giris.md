@@ -58,3 +58,34 @@ flowchart LR
 - **B. Kovach & T. Rosenstiel** — *The Elements of Journalism*: Doğruluk ve gazetecilik etiği.
 - **R. McKee** — *Story*: Senaryo ve dramatik yapı rehberi.
 - **B. Brown** — *Cinematography: Theory and Practice*: Görsel dil ve kamera teknikleri.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Anket Haberinde Hata Payı
+
+**Olay:** 1.000 kişiyle yapılan rastgele örneklemli bir ankette A seçeneği %52, B seçeneği %48 çıkmıştır. %95 güven düzeyinde bir oranın hata payı yaklaşık $1{,}96 \sqrt{p(1-p)/n}$'dir. “A önde” başlığı atılabilir mi?
+
+```python
+# UAOS-ornek: hata-payi
+n, a, b = 1000, 0.52, 0.48
+hata = 1.96 * (a * (1 - a) / n) ** 0.5
+alt, ust = a - hata, a + hata
+print(f"Hata payı: ±{hata * 100:.1f} puan | A için aralık: %{alt * 100:.1f}–%{ust * 100:.1f} | Aralık %50'yi kapsıyor: {alt < 0.5 < ust}")
+```
+
+**Beklenen çıktı:** `Hata payı: ±3.1 puan | A için aralık: %48.9–%55.1 | Aralık %50'yi kapsıyor: True`
+
+### Sık yapılan hatalar
+
+- Hata payı içindeki farkı üstünlük diye sunmak: aralık %50'yi kapsıyorsa sonuç “başa baş” olarak haberleştirilir.
+- Hata payını her anket için geçerli saymak: formül rastgele örneklem varsayar; gönüllü katılımlı çevrim içi anketlerde anlamı yoktur.
+- Alt gruplarda aynı hata payını kullanmak: alt grubun örneklemi küçüldükçe hata payı büyür.
+
+### Uygulama görevi
+
+Yayımlanmış bir anket haberini seçin: örneklem büyüklüğü, yöntem, saha tarihi, soru metni ve finansör bilgisi verilmiş mi? Eksikleri listeleyin ve haberi bu bilgilerle yeniden yazın.
+
+### Bu bölümün kaynakları
+
+- Cohn, V. & Cope, L., *News & Numbers: A Writer's Guide to Statistics*.
+- American Association for Public Opinion Research (AAPOR), anket sonuçlarının açıklanmasına ilişkin şeffaflık ölçütleri.

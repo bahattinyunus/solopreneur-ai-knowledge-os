@@ -71,3 +71,34 @@ if __name__ == "__main__":
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Toprak Analizine Göre Ticari Gübre Miktarı
+
+**Olay:** Toprak analizi ve hedef verime göre dekara 12 kg saf azot (N) önerilmiştir. Kullanılacak gübre %46 N içeren üredir. Ticari gübre miktarı, önerilen saf besin maddesinin gübredeki besin oranına bölünmesiyle bulunur. Azotun üçte biri ekimle, kalanı üst gübre olarak verilecektir; 50 dekarlık parsel için miktarları hesaplayın.
+
+```python
+# UAOS-ornek: gubre-dozu
+saf_n, oran, alan = 12, 0.46, 50
+ure_da = saf_n / oran
+toplam = ure_da * alan
+print(f"Üre: {ure_da:.1f} kg/da | Toplam: {toplam:.0f} kg | Ekimle: {toplam / 3:.0f} kg | Üst gübre: {toplam * 2 / 3:.0f} kg")
+```
+
+**Beklenen çıktı:** `Üre: 26.1 kg/da | Toplam: 1304 kg | Ekimle: 435 kg | Üst gübre: 870 kg`
+
+### Sık yapılan hatalar
+
+- Saf besin ile ticari gübreyi karıştırmak: 12 kg N, 12 kg üre değildir; etiket oranına bölünmelidir.
+- Toprak analizi olmadan doz vermek: fazla azot hem maliyeti artırır hem yıkanarak su kaynaklarını kirletir.
+- Tüm azotu tek seferde uygulamak: bitkinin alım dönemine yayılmayan azotun önemli bölümü kaybolur.
+
+### Uygulama görevi
+
+Aynı parselde dekara 6 kg P₂O₅ ihtiyacı için diamonyum fosfat (18-46-0) kullanın: gereken miktarı, bununla birlikte gelen azotu ve üre miktarında yapılacak düzeltmeyi hesaplayın.
+
+### Bu bölümün kaynakları
+
+- Kacar, B. & Katkat, A. V., *Gübreler ve Gübreleme Tekniği*.
+- T.C. Tarım ve Orman Bakanlığı, İyi Tarım Uygulamaları ve nitrat kirliliğinin önlenmesine ilişkin mevzuat.

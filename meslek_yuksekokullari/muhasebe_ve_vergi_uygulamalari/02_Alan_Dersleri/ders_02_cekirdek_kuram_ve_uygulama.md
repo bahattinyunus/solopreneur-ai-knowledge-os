@@ -63,3 +63,37 @@ flowchart LR
 - **TÜBİSAD / MEB Modülleri** — *Büro, Ofis ve İletişim Uygulamaları*: Uygulamalı mesleki rehberler.
 - **K. Gözler** — *Hukukun Temel Kavramları (Özet)*: Hukuk devleti ve norm bilgisi.
 - **D. Carnegie** — *İnsan İlişkileri ve Etkili İletişim*: Kurumsal ve vatandaşa yönelik iletişim.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Normal ve Azalan Bakiyeler Yöntemiyle Amortisman
+
+**Olay:** Maliyet bedeli 120.000 TL, faydalı ömrü beş yıl olan bir makine için amortisman ayrılacaktır. Normal yöntemde oran $1/\text{ömür}$'dür ve her yıl maliyet üzerinden eşit tutar ayrılır. Azalan bakiyeler yönteminde oran normal oranın iki katıdır (%50'yi geçemez) ve her yıl kalan değere uygulanır. İlk iki yılın tutarlarını karşılaştırın.
+
+```python
+# UAOS-ornek: amortisman
+maliyet, omur = 120_000, 5
+normal_oran = 1 / omur
+azalan_oran = min(2 * normal_oran, 0.50)
+normal = maliyet * normal_oran
+azalan1 = maliyet * azalan_oran
+azalan2 = (maliyet - azalan1) * azalan_oran
+print(f"Normal: {normal:.0f} TL/yıl | Azalan 1. yıl: {azalan1:.0f} TL | Azalan 2. yıl: {azalan2:.0f} TL | 2 yıl sonu fark: {azalan1 + azalan2 - 2 * normal:.0f} TL")
+```
+
+**Beklenen çıktı:** `Normal: 24000 TL/yıl | Azalan 1. yıl: 48000 TL | Azalan 2. yıl: 28800 TL | 2 yıl sonu fark: 28800 TL`
+
+### Sık yapılan hatalar
+
+- Azalan bakiyelerde oranı maliyete uygulamayı sürdürmek: oran her yıl kalan (amortisman düşülmüş) değere uygulanır.
+- Son yılı unutmak: azalan bakiyeler yönteminde son yıl kalan değerin tamamı gider yazılır.
+- Yöntemler arasında serbestçe geçiş yapmak: azalan bakiyelerden normale geçilebilir, normalden azalan bakiyelere dönülemez (VUK mükerrer m. 320).
+
+### Uygulama görevi
+
+Beş yılın tamamı için iki yöntemin amortisman tablosunu çıkarın; her yıl için 770 ve 257 hesaplara yapılacak kaydı yazın ve yöntem seçiminin dönem kârına etkisini yorumlayın.
+
+### Bu bölümün kaynakları
+
+- 213 sayılı Vergi Usul Kanunu, m. 313–320, mükerrer m. 315 ve mükerrer m. 320.
+- Sevilengül, O., *Genel Muhasebe*.

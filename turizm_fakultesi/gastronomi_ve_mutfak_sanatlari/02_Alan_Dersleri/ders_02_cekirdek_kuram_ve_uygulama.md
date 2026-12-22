@@ -69,3 +69,35 @@ print("Sonuç:", "Anlamlı fark VAR (α=0.05)" if p < 0.05 else "Anlamlı fark Y
 - **The Culinary Institute of America**, *The Professional Chef* (Wiley).
 - **Sandor Ellix Katz**, *The Art of Fermentation* (Chelsea Green).
 - **Harry T. Lawless & Hildegarde Heymann**, *Sensory Evaluation of Food* (Springer).
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Reçete Maliyeti ve Menü Fiyatı
+
+**Olay:** Bir tabağın standart reçete kartına göre malzeme maliyeti 120 TL'dir. İşletmenin hedef yiyecek maliyeti oranı %30'dur. KDV hariç menü fiyatı, porsiyon maliyetinin hedef orana bölünmesiyle bulunur. Fiyatı, tabak başına brüt katkıyı ve malzeme maliyeti %10 arttığında fiyat sabit kalırsa oluşacak yeni oranı hesaplayın.
+
+```python
+# UAOS-ornek: yiyecek-maliyeti
+maliyet, hedef = 120, 0.30
+fiyat = maliyet / hedef
+katki = fiyat - maliyet
+yeni_oran = maliyet * 1.10 / fiyat
+print(f"Menü fiyatı: {fiyat:.0f} TL | Brüt katkı: {katki:.0f} TL | Zamdan sonra oran: %{yeni_oran * 100:.0f}")
+```
+
+**Beklenen çıktı:** `Menü fiyatı: 400 TL | Brüt katkı: 280 TL | Zamdan sonra oran: %33`
+
+### Sık yapılan hatalar
+
+- Yalnızca orana göre menü kurmak: düşük oranlı ama az satan tabak yerine, oranı yüksek ama katkısı büyük tabak işletmeye daha çok kazandırabilir (menü mühendisliği).
+- Reçete kartını güncellememek: alış fiyatları değiştikçe kart güncellenmezse hedef oran kâğıt üzerinde kalır.
+- Garnitür, sos ve servis ekmeğini maliyete katmamak: tabak maliyeti, misafirin önüne gelen her kalemi kapsar.
+
+### Uygulama görevi
+
+On tabaklık bir menü için satış adedi ve katkı payı tablosu kurun; tabakları yıldız, at, bilmece ve köpek olarak sınıflandırıp her grup için bir eylem önerin.
+
+### Bu bölümün kaynakları
+
+- Kasavana, M. L. & Smith, D. I., *Menu Engineering: A Practical Guide to Menu Analysis*.
+- Dopson, L. R. & Hayes, D. K., *Food and Beverage Cost Control*.

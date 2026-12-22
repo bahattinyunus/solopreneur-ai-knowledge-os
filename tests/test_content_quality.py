@@ -153,6 +153,18 @@ class TestDepartmentLabs(unittest.TestCase):
         ('egitim_fakultesi/ilkogretim_matematik_ogretmenligi', '01', 'madde-analizi', 'Güçlük (p): 0.56 | Ayırt edicilik (D): 0.52'),
         ('egitim_fakultesi/ilkogretim_matematik_ogretmenligi', '02', 'kr20', 'Σpq: 0.972 | Toplam varyans: 2.917 | KR-20: 0.833'),
         ('egitim_fakultesi/ilkogretim_matematik_ogretmenligi', '03', 'normallestirilmis-kazanc', 'A: artış 30, g = 0.50 | B: artış 20, g = 0.50'),
+        ('tip_ve_saglik_bilimleri/beslenme_ve_diyetetik', '01', 'enerji-gereksinimi', 'DMH: 1780 kcal/gün | Toplam gereksinim: 2759 kcal/gün'),
+        ('tip_ve_saglik_bilimleri/beslenme_ve_diyetetik', '02', 'makro-dagilim', 'karbonhidrat: 250 g | protein: 100 g | yağ: 67 g | Protein: 1.43 g/kg'),
+        ('turizm_fakultesi/gastronomi_ve_mutfak_sanatlari', '01', 'verim-yuzdesi', 'Verim: %42 | Kullanılabilir kg maliyeti: 952.38 TL | Porsiyon: 142.86 TL | Porsiyon sayısı: 14'),
+        ('turizm_fakultesi/gastronomi_ve_mutfak_sanatlari', '02', 'yiyecek-maliyeti', 'Menü fiyatı: 400 TL | Brüt katkı: 280 TL | Zamdan sonra oran: %33'),
+        ('spor_bilimleri_fakultesi/antrenorluk_egitimi', '01', 'karvonen', 'Maksimal (kestirim): 195 | Yedek: 135 | Hedef aralık: 141–154 atım/dk'),
+        ('spor_bilimleri_fakultesi/antrenorluk_egitimi', '02', 'bir-tekrar-maksimum', '1RM (kestirim): 116.7 kg | %80: 93.3 kg | Hacim yükü: 2240 kg'),
+        ('ziraat_fakultesi/ziraat_muhendisligi', '01', 'tohumluk', 'Kullanım değeri: %88.2 | Tohumluk: 20.4 kg/da | 50 da için: 1020 kg'),
+        ('ziraat_fakultesi/ziraat_muhendisligi', '02', 'gubre-dozu', 'Üre: 26.1 kg/da | Toplam: 1304 kg | Ekimle: 435 kg | Üst gübre: 870 kg'),
+        ('iletisim_fakultesi/gazetecilik', '01', 'hata-payi', "Hata payı: ±3.1 puan | A için aralık: %48.9–%55.1 | Aralık %50'yi kapsıyor: True"),
+        ('iletisim_fakultesi/gazetecilik', '02', 'oran-degisim', 'Artış: 2 puan (%25) | A: 25 / 100 bin | B: 40 / 100 bin'),
+        ('meslek_yuksekokullari/muhasebe_ve_vergi_uygulamalari', '01', 'kdv-ayirma', 'Matrah: 1000.00 TL | Hesaplanan KDV: 200.00 TL | Ödenecek KDV: 50.00 TL'),
+        ('meslek_yuksekokullari/muhasebe_ve_vergi_uygulamalari', '02', 'amortisman', 'Normal: 24000 TL/yıl | Azalan 1. yıl: 48000 TL | Azalan 2. yıl: 28800 TL | 2 yıl sonu fark: 28800 TL'),
     ]
 
     def test_every_lab_prints_the_documented_output(self):

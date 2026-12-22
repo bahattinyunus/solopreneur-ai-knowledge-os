@@ -63,3 +63,37 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Bir Tekrar Maksimum Kestirimi ve Antrenman Yükü
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; bireysel sağlık ya da antrenman önerisi değildir.
+
+**Olay:** Bir sporcu skuatta 100 kg ile beş tekrar tamamlamıştır. Epley denklemi bir tekrar maksimumu $1RM = \text{yük} \times (1 + \text{tekrar} / 30)$ ile kestirir. Kestirilen maksimumun %80'i ile dört set, altı tekrarlık çalışmanın yükünü ve toplam hacim yükünü (set × tekrar × kg) hesaplayın.
+
+```python
+# UAOS-ornek: bir-tekrar-maksimum
+yuk, tekrar = 100, 5
+maksimum = yuk * (1 + tekrar / 30)
+calisma = 0.80 * maksimum
+hacim = 4 * 6 * calisma
+print(f"1RM (kestirim): {maksimum:.1f} kg | %80: {calisma:.1f} kg | Hacim yükü: {hacim:.0f} kg")
+```
+
+**Beklenen çıktı:** `1RM (kestirim): 116.7 kg | %80: 93.3 kg | Hacim yükü: 2240 kg`
+
+### Sık yapılan hatalar
+
+- Yüksek tekrarlı setten kestirim yapmak: tekrar sayısı arttıkça denklemin hatası büyür; kestirim için düşük tekrarlı setler tercih edilir.
+- Kestirimi tüm hareketlere aynı güvenle uygulamak: denklemlerin doğruluğu harekete ve sporcunun antrenman geçmişine göre değişir.
+- Yükü yalnızca yüzdeyle belirlemek: günlük hazır oluş değişir; yüzde, hız ya da algılanan zorlukla birlikte kullanılır.
+
+### Uygulama görevi
+
+Dört haftalık doğrusal bir kuvvet bloğu tasarlayın: haftalık şiddet ve hacim yükünü tabloya dökün, dördüncü haftada yük azaltma (deload) uygulayın ve haftalık hacim değişimini yüzde olarak gösterin.
+
+### Bu bölümün kaynakları
+
+- Epley, B. (1985), *Poundage Chart*, Boyd Epley Workout.
+- Haff, G. G. & Triplett, N. T. (ed.), *Essentials of Strength Training and Conditioning* (NSCA).

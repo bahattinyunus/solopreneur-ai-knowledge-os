@@ -58,3 +58,35 @@ flowchart LR
 - **TÜBİSAD / MEB Modülleri** — *Büro, Ofis ve İletişim Uygulamaları*: Uygulamalı mesleki rehberler.
 - **K. Gözler** — *Hukukun Temel Kavramları (Özet)*: Hukuk devleti ve norm bilgisi.
 - **D. Carnegie** — *İnsan İlişkileri ve Etkili İletişim*: Kurumsal ve vatandaşa yönelik iletişim.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: KDV Dâhil Tutardan Matrah ve KDV Ayırma
+
+**Olay:** Bir işletme KDV dâhil 1.200 TL'lik satış yapmıştır; uygulanacak KDV oranı %20 varsayılmıştır (oranlar mal ve hizmete göre değişir, güncel listeden doğrulanır). KDV dâhil tutardan matrah, tutarın $(1 + \text{oran})$'a bölünmesiyle bulunur. Aynı dönemde 150 TL indirilecek KDV varsa ödenecek KDV'yi hesaplayın.
+
+```python
+# UAOS-ornek: kdv-ayirma
+dahil, oran, indirilecek = 1200, 0.20, 150
+matrah = dahil / (1 + oran)
+hesaplanan = dahil - matrah
+print(f"Matrah: {matrah:.2f} TL | Hesaplanan KDV: {hesaplanan:.2f} TL | Ödenecek KDV: {hesaplanan - indirilecek:.2f} TL")
+```
+
+**Beklenen çıktı:** `Matrah: 1000.00 TL | Hesaplanan KDV: 200.00 TL | Ödenecek KDV: 50.00 TL`
+
+### Sık yapılan hatalar
+
+- KDV'yi dâhil tutar üzerinden çarparak bulmak: 1.200 × 0,20 = 240 TL yanlıştır; iç yüzde hesabı gerekir.
+- Tek oran varsaymak: aynı faturada farklı oranlı kalemler ayrı ayrı hesaplanır.
+- Hesaplanan ile indirilecek KDV'yi aynı hesapta izlemek: tekdüzen hesap planında 391 ve 191 hesaplar dönem sonunda karşılaştırılır; fark 360 ya da 190 hesaba aktarılır.
+
+### Uygulama görevi
+
+Bu işlemin yevmiye kaydını yazın (satış peşin yapılmıştır) ve dönem sonu KDV mahsup kaydını düzenleyin. İndirilecek KDV hesaplanandan büyük olsaydı kayıt nasıl değişirdi?
+
+### Bu bölümün kaynakları
+
+- 3065 sayılı Katma Değer Vergisi Kanunu, m. 20–29.
+- Muhasebe Sistemi Uygulama Genel Tebliği (Tekdüzen Hesap Planı).
+- Sevilengül, O., *Genel Muhasebe*.

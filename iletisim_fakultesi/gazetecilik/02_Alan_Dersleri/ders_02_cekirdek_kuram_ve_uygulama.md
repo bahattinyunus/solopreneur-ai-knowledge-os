@@ -63,3 +63,36 @@ flowchart LR
 - **B. Kovach & T. Rosenstiel** — *The Elements of Journalism*: Doğruluk ve gazetecilik etiği.
 - **R. McKee** — *Story*: Senaryo ve dramatik yapı rehberi.
 - **B. Brown** — *Cinematography: Theory and Practice*: Görsel dil ve kamera teknikleri.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Yüzde, Yüzde Puan ve Nüfusa Oranlı Hız
+
+**Olay 1:** Bir ilde işsizlik oranı %8'den %10'a çıkmıştır. **Olay 2:** Nüfusu 600.000 olan A ilçesinde yılda 150, nüfusu 150.000 olan B ilçesinde 60 olay kaydedilmiştir. Değişimi hem yüzde puan hem yüzde olarak, olayları ise 100.000 kişi başına hız olarak ifade edin.
+
+```python
+# UAOS-ornek: oran-degisim
+eski, yeni = 8, 10
+puan = yeni - eski
+yuzde = (yeni - eski) / eski * 100
+ilceler = {"A": (150, 600_000), "B": (60, 150_000)}
+hiz = {ad: olay / nufus * 100_000 for ad, (olay, nufus) in ilceler.items()}
+print(f"Artış: {puan} puan (%{yuzde:.0f}) | A: {hiz['A']:.0f} / 100 bin | B: {hiz['B']:.0f} / 100 bin")
+```
+
+**Beklenen çıktı:** `Artış: 2 puan (%25) | A: 25 / 100 bin | B: 40 / 100 bin`
+
+### Sık yapılan hatalar
+
+- Yüzde puanı yüzde diye yazmak: %8'den %10'a çıkış “%2 artış” değil, 2 puanlık yani %25'lik artıştır.
+- Ham sayılarla yer karşılaştırmak: olay sayısı fazla olan ilçe, nüfusa oranlandığında daha güvenli çıkabilir.
+- Küçük tabandan büyük yüzde üretmek: 2 olaydan 4 olaya çıkış %100 artıştır ama haber değeri taban sayıyla birlikte verilmelidir.
+
+### Uygulama görevi
+
+TÜİK'in güncel bir bülteninden üç gösterge seçin; her biri için hem doğru hem yanıltıcı birer başlık yazın ve yanıltıcı olanın hangi hesap hatasına dayandığını açıklayın.
+
+### Bu bölümün kaynakları
+
+- Cohn, V. & Cope, L., *News & Numbers: A Writer's Guide to Statistics*.
+- Cairo, A., *How Charts Lie*.

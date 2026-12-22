@@ -59,3 +59,35 @@ flowchart LR
 - **Harold McGee**, *On Food and Cooking* (Scribner).
 - **Hervé This**, *Molecular Gastronomy: Exploring the Science of Flavor* (Columbia University Press).
 - **Nathan Myhrvold vd.**, *Modernist Cuisine* (The Cooking Lab).
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Verim Yüzdesi ve Kullanılabilir Ürün Maliyeti
+
+**Olay:** Kilogramı 400 TL'den 5 kg bütün levrek alınmış, temizleme ve fileto çıkarma sonunda 2,1 kg kullanılabilir fileto elde edilmiştir. Verim yüzdesi kullanılabilir ağırlığın satın alınan ağırlığa oranıdır; kullanılabilir ürünün gerçek kilogram maliyeti alış fiyatının verime bölünmesiyle bulunur. 150 g'lık porsiyonun balık maliyetini hesaplayın.
+
+```python
+# UAOS-ornek: verim-yuzdesi
+alis_kg, fiyat, kullanilabilir_kg, porsiyon_g = 5, 400, 2.1, 150
+verim = kullanilabilir_kg / alis_kg
+gercek_maliyet = fiyat / verim
+porsiyon = gercek_maliyet * porsiyon_g / 1000
+print(f"Verim: %{verim * 100:.0f} | Kullanılabilir kg maliyeti: {gercek_maliyet:.2f} TL | Porsiyon: {porsiyon:.2f} TL | Porsiyon sayısı: {kullanilabilir_kg * 1000 / porsiyon_g:.0f}")
+```
+
+**Beklenen çıktı:** `Verim: %42 | Kullanılabilir kg maliyeti: 952.38 TL | Porsiyon: 142.86 TL | Porsiyon sayısı: 14`
+
+### Sık yapılan hatalar
+
+- Porsiyonu alış fiyatından maliyetlendirmek: fire hesaba katılmazsa balık maliyeti yarıdan fazla eksik görünür.
+- Verimi sabit saymak: verim ürünün boyuna, mevsime, tedarikçiye ve işleyen kişinin becerisine göre değişir; düzenli tartımla güncellenir.
+- Yan ürünleri yok saymak: kılçık ve baş fümeye, kırpıntılar başka reçetelere girerse gerçek maliyet düşer.
+
+### Uygulama görevi
+
+Mutfağınızda üç farklı ürün (bir balık, bir et, bir sebze) için verim testi yapın; sonuçları tartım tutanağıyla belgeleyin ve reçete kartlarındaki maliyetleri güncelleyin.
+
+### Bu bölümün kaynakları
+
+- The Culinary Institute of America, *The Professional Chef*.
+- Dopson, L. R. & Hayes, D. K., *Food and Beverage Cost Control*.
