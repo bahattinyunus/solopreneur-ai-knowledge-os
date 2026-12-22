@@ -1,18 +1,24 @@
 import { useRef, useState } from "react";
 import { createFileRoute, Link, useHydrated, useNavigate } from "@tanstack/react-router";
-import { ArrowRight, Bookmark, Check, Download, Flame, Shuffle, Trash2, Upload, X } from "lucide-react";
+import { ArrowRight, Bookmark, Check, Download, Flame, Minus, NotebookPen, Plus, Shuffle, Target, Trash2, Upload, X } from "lucide-react";
 import {
   AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription,
   AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
+import { LEARNING_ROUTES } from "@/data/content";
 import { ALL_DEPTS, STATS, formatNumber } from "@/lib/catalog";
-import { deptProgress, facultyProgress, recentlyFinished, studyStreak } from "@/lib/desk";
-import { clearProgress, currentBackup, restoreBackup, toggleLessonSaved, useProgress } from "@/lib/progress";
+import {
+  activityWeeks, deptProgress, doneThisWeek, facultyProgress, recentlyFinished, routeProgress, studyStreak,
+} from "@/lib/desk";
+import {
+  GOAL_LIMIT, clearProgress, currentBackup, restoreBackup, saveLessonNote, saveWeeklyGoal, toggleLessonSaved, useProgress,
+} from "@/lib/progress";
+import { cn } from "@/lib/utils";
 import { Container, PageHeader } from "@/components/site/page";
 
 const TITLE = "Çalışma masam — UAOS";
 const DESCRIPTION =
-  "Tamamladığın dersler, devam eden bölümler ve kaydettiğin dersler tek sayfada. İlerlemen yalnızca kendi cihazında saklanır; yedeğini alıp başka cihaza taşıyabilirsin.";
+  "Tamamladığın dersler, haftalık hedefin, çalışma takvimin, notların ve kaydettiğin dersler tek sayfada. İlerlemen yalnızca kendi cihazında saklanır; yedeğini alıp başka cihaza taşıyabilirsin.";
 
 export const Route = createFileRoute("/masam")({
   head: () => ({
@@ -47,6 +53,14 @@ function formatDay(at: number): string {
   return new Date(at).toLocaleDateString("tr-TR", { day: "numeric", month: "long" });
 }
 
+const WEEKDAYS = ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"];
+const HEAT = ["bg-border", "bg-primary/35", "bg-primary/65", "bg-primary"];
+
+function dayLabel(day: number, count: number): string {
+  const date = new Date(day * 86_400_000).toLocaleDateString("tr-TR", { day: "numeric", month: "long", timeZone: "UTC" });
+  return count > 0 ? `${date}: ${count} ders` : `${date}: ders yok`;
+}
+
 function DeskPage() {
   const hydrated = useHydrated();
   const progress = useProgress();
@@ -63,7 +77,14 @@ function DeskPage() {
   const saved = Object.entries(progress.saved).sort((a, b) => b[1].at - a[1].at);
   const recent = recentlyFinished(progress, 8);
   const streak = hydrated ? studyStreak(progress, Date.now()) : 0;
-  const isEmpty = finishedCount === 0 && saved.length === 0 && !progress.last;
+  const notes = Object.entries(progress.notes).sort((a, b) => b[1].at - a[1].at);
+  const isEmpty = finishedCount === 0 && saved.length === 0 && notes.length === 0 && !progress.last;
+  const now = hydrated ? Date.now() : 0;
+  const weekDone = hydrated ? doneThisWeek(progress, now) : 0;
+  const weeks = hydrated ? activityWeeks(progress, now, 16) : [];
+  const routes = LEARNING_ROUTES.map((route, i) => ({ route, index: i, ...routeProgress(route.stops, progress) })).filter(
+    (r) => r.done > 0,
+  );
 
   const openRandomDept = () => {
     const pick = ALL_DEPTS[Math.floor(Math.random() * ALL_DEPTS.length)];
@@ -129,7 +150,7 @@ function DeskPage() {
               İlk dersini bitirdiğinde masan dolmaya başlar.
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
-              Bir dersin sonunda “Tamamlandı olarak işaretle”ye bas ya da dersi “Kaydet” ile sonraya ayır. {" "}
+              Bir dersin sonunda “Tamamlandı olarak işaretle”ye bas, dersi “Kaydet” ile sonraya ayır ya da derse not yaz. {" "}
               {formatNumber(STATS.departments)} bölüm ve alan arasından birini seç, ya da şansına bırak.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -161,6 +182,83 @@ function DeskPage() {
                 </div>
               ))}
             </dl>
+
+            <div className="grid gap-6 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
+              <section aria-labelledby="hedef" className="rounded-lg border border-border bg-card p-6">
+                <h2 id="hedef" className="flex items-center gap-2 font-display text-2xl font-medium">
+                  <Target className="h-5 w-5 text-primary" aria-hidden="true" /> Haftalık hedef
+                </h2>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  {progress.goal === 0
+                    ? "Haftada kaç ders bitirmek istediğini seç; hafta pazartesi başlar."
+                    : weekDone >= progress.goal
+                      ? "Bu haftanın hedefine ulaştın. Eline sağlık!"
+                      : `Bu hafta ${progress.goal - weekDone} ders daha kaldı.`}
+                </p>
+                <div className="mt-5 flex items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => saveWeeklyGoal(progress.goal - 1)}
+                    disabled={progress.goal <= 0}
+                    aria-label="Hedefi azalt"
+                    className="flex h-10 w-10 items-center justify-center rounded-md border border-border transition-colors hover:border-primary/50 disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    <Minus className="h-4 w-4" />
+                  </button>
+                  <p className="min-w-24 text-center" aria-live="polite">
+                    <span className="font-display text-4xl font-medium">{weekDone}</span>
+                    <span className="font-display text-2xl text-muted-foreground"> / {progress.goal === 0 ? "–" : progress.goal}</span>
+                    <span className="block font-mono text-xs uppercase tracking-widest text-muted-foreground">ders</span>
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => saveWeeklyGoal(progress.goal + 1)}
+                    disabled={progress.goal >= GOAL_LIMIT}
+                    aria-label="Hedefi artır"
+                    className="flex h-10 w-10 items-center justify-center rounded-md border border-border transition-colors hover:border-primary/50 disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    <Plus className="h-4 w-4" />
+                  </button>
+                </div>
+                {progress.goal > 0 && (
+                  <div className="mt-5">
+                    <Bar value={Math.min(weekDone, progress.goal)} max={progress.goal} label="Haftalık hedef ilerlemesi" />
+                  </div>
+                )}
+              </section>
+
+              <section aria-labelledby="takvim" className="min-w-0 rounded-lg border border-border bg-card p-6">
+                <h2 id="takvim" className="font-display text-2xl font-medium">
+                  Çalışma takvimi
+                </h2>
+                <p className="mt-2 text-sm text-muted-foreground">Son 16 haftada ders bitirdiğin günler.</p>
+                <div className="mt-5 overflow-x-auto pb-1">
+                  <div className="grid w-max grid-cols-[auto_repeat(16,0.875rem)] gap-1">
+                    {WEEKDAYS.map((name, d) => (
+                      <div key={name} className="contents">
+                        <span className="pr-2 font-mono text-[10px] leading-[0.875rem] text-muted-foreground">{d % 2 === 0 ? name : ""}</span>
+                        {weeks.map((week) => {
+                          const cell = week[d];
+                          if (!cell) return null;
+                          return (
+                            <span
+                              key={cell.day}
+                              role="img"
+                              aria-label={cell.future ? "Henüz gelmedi" : dayLabel(cell.day, cell.count)}
+                              title={cell.future ? undefined : dayLabel(cell.day, cell.count)}
+                              className={cn("h-3.5 w-3.5 rounded-xs", cell.future ? "border border-border/60" : HEAT[Math.min(cell.count, 3)])}
+                            />
+                          );
+                        })}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <p className="mt-3 flex items-center gap-1.5 font-mono text-[10px] text-muted-foreground">
+                  Az {HEAT.map((c) => <span key={c} className={cn("h-3 w-3 rounded-xs", c)} aria-hidden="true" />)} Çok
+                </p>
+              </section>
+            </div>
 
             {progress.last && (
               <section aria-labelledby="devam">
@@ -226,6 +324,72 @@ function DeskPage() {
                       >
                         <Check className="h-4 w-4" /> {d.dept.name}
                       </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {routes.length > 0 && (
+              <section aria-labelledby="rotalarim">
+                <h2 id="rotalarim" className="font-display text-3xl font-medium">
+                  Rotalardaki ilerlemen
+                </h2>
+                <ul className="mt-6 grid gap-4 md:grid-cols-2">
+                  {routes.map((r) => (
+                    <li key={r.route.title}>
+                      <Link
+                        to="/rotalar"
+                        search={{ rota: String(r.index + 1) }}
+                        className="group block rounded-lg border border-border bg-card p-5 transition-colors hover:border-primary/50"
+                      >
+                        <div className="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-4">
+                          <span className="truncate font-display text-xl group-hover:text-primary">{r.route.title}</span>
+                          <span className="font-mono text-xs text-muted-foreground">
+                            {r.done}/{r.total}
+                          </span>
+                        </div>
+                        <p className="mt-1 truncate text-sm text-muted-foreground">
+                          {r.stops.filter((s) => s.done > 0).length}/{r.stops.length} durakta ders bitirdin
+                        </p>
+                        <div className="mt-4">
+                          <Bar value={r.done} max={r.total} label={`${r.route.title} rotası ilerlemesi`} />
+                        </div>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {notes.length > 0 && (
+              <section aria-labelledby="notlar">
+                <h2 id="notlar" className="font-display text-3xl font-medium">
+                  Notların
+                </h2>
+                <ul className="mt-6 grid gap-4 md:grid-cols-2">
+                  {notes.map(([path, note]) => (
+                    <li key={path} className="rounded-lg border border-border bg-card p-5">
+                      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-2">
+                        <Link to="/oku/$" params={{ _splat: path }} className="group min-w-0">
+                          <span className="flex items-center gap-2">
+                            <NotebookPen className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                            <span className="truncate font-display text-lg group-hover:text-primary">{note.title}</span>
+                          </span>
+                          <span className="mt-0.5 block truncate pl-6 text-xs text-muted-foreground">
+                            {note.context} · {formatDay(note.at)}
+                          </span>
+                        </Link>
+                        <button
+                          type="button"
+                          onClick={() => saveLessonNote(path, "", note)}
+                          aria-label={`${note.title} notunu sil`}
+                          className="flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-background hover:text-destructive"
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      </div>
+                      <p className="mt-3 line-clamp-5 whitespace-pre-wrap text-sm leading-relaxed text-foreground/85">{note.text}</p>
                     </li>
                   ))}
                 </ul>
@@ -368,7 +532,7 @@ function DeskPage() {
                     <AlertDialogHeader>
                       <AlertDialogTitle className="font-display text-2xl font-medium">İlerleme silinsin mi?</AlertDialogTitle>
                       <AlertDialogDescription>
-                        Tamamladığın dersler, kaydettiklerin ve kaldığın yer bu cihazdan kalıcı olarak silinir. Yedeğin yoksa
+                        Tamamladığın dersler, kaydettiklerin, notların, haftalık hedefin ve kaldığın yer bu cihazdan kalıcı olarak silinir. Yedeğin yoksa
                         geri getiremezsin.
                       </AlertDialogDescription>
                     </AlertDialogHeader>

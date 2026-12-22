@@ -35,6 +35,9 @@ jobs:
       - name: Audit engineering course quality
         run: python scripts/audit_content.py --strict --department bilgisayar_muhendisligi --department elektrik_elektronik_muhendisligi --department endustri_muhendisligi
 
+      - name: Check relative links in every Markdown file
+        run: python scripts/check_links.py --strict
+
       - name: Verify Indexing & README Build
         run: |
           python scripts/manage_repo.py --build-all

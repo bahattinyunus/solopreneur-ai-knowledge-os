@@ -3,6 +3,29 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-22 — Ders notları, haftalık hedef, yazdırma ve bağlantı denetimi
+
+### Site (`web/`)
+
+- **Ders notları**: her dersin sonunda “Bu derse notum” alanı. Notlar cihazda saklanır,
+  masada listelenir ve yedek dosyasına girer.
+- **Haftalık hedef**: haftada bitirilecek ders sayısı seçilir; hafta pazartesi başlar.
+- **Çalışma takvimi**: son 16 haftada ders bitirilen günler.
+- **Rota ilerlemesi**: `/rotalar` sayfasında durak başına ve rota toplamında tamamlanan
+  dersler; masada “Rotalardaki ilerlemen”.
+- **Günün bölümü**: ana sayfada her gün değişen bölüm önerisi.
+- **Yazdırma**: dersler açık zeminli, menüsüz bir düzenle yazdırılır ya da PDF kaydedilir.
+- **Kısayollar**: ← ve → tuşlarıyla kademeler arasında geçiş; dersin bağlantısını kopyalama.
+
+### Depo
+
+- `scripts/check_links.py`: 5.500'den fazla Markdown dosyasındaki 32 binden fazla göreli
+  bağlantıyı doğrular; `validate.yml` içinde `--strict` ile çalışır.
+- `web/scripts/generate-sitemap.py`: yayın sırasında `sitemap.xml` üretir ve `robots.txt`
+  dosyasına ekler.
+- `tests/test_links.py` ve yeni site testleri (not, hedef, takvim, rota ilerlemesi).
+- “İçerik önerisi” konu şablonu eklendi.
+
 ## 2026-12-22 — Çalışma masam ve gelişmiş ders okuyucu
 
 ### Site (`web/`)

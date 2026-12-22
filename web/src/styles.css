@@ -404,3 +404,33 @@
   font-size: 1.3rem;
   line-height: 1.85;
 }
+
+/* Printing a lesson: dark-on-light text, no site chrome (elements carry print:hidden). */
+@media print {
+  :root {
+    --background: white;
+    --foreground: black;
+    --card: white;
+    --muted-foreground: oklch(0.35 0 0);
+    --border: oklch(0 0 0 / 20%);
+    --primary: oklch(0.45 0.1 70);
+  }
+  body {
+    background: white;
+    color: black;
+  }
+  .prose-uaos {
+    color: black;
+    font-size: 11pt;
+    line-height: 1.55;
+  }
+  .prose-uaos pre,
+  .prose-uaos table,
+  .prose-uaos blockquote {
+    break-inside: avoid;
+  }
+  .prose-uaos h2,
+  .prose-uaos h3 {
+    break-after: avoid;
+  }
+}

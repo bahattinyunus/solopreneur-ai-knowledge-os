@@ -40,13 +40,17 @@ describe("migratePaths", () => {
       done: { "eski/a.md": 5, "yeni/a.md": 9, "baska/b.md": 2 },
       last: { path: "eski/a.md", title: "A", context: "B", at: 1 },
       saved: { "eski/a.md": { title: "A", context: "B", at: 3 } },
+      notes: { "eski/a.md": { text: "not", title: "A", context: "B", at: 4 } },
+      goal: 5,
     };
     expect(migratePaths(before, map)).toEqual({
       done: { "yeni/a.md": 9, "baska/b.md": 2 },
       last: { path: "yeni/a.md", title: "A", context: "B", at: 1 },
       saved: { "yeni/a.md": { title: "A", context: "B", at: 3 } },
+      notes: { "yeni/a.md": { text: "not", title: "A", context: "B", at: 4 } },
+      goal: 5,
     });
-    const untouched = { done: { "baska/b.md": 2 }, last: null, saved: {} };
+    const untouched = { done: { "baska/b.md": 2 }, last: null, saved: {}, notes: {}, goal: 0 };
     expect(migratePaths(untouched, map)).toBe(untouched);
   });
 });

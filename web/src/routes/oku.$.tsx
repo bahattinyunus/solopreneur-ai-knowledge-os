@@ -13,7 +13,8 @@ import { cleanMarkdown } from "@/lib/repo-links";
 import { GithubIcon } from "@/components/site/brand";
 import { Markdown } from "@/components/site/markdown";
 import { Container, Crumbs, RouteMessage } from "@/components/site/page";
-import { ReaderToolbar, ScrollProgress, useActiveSection } from "@/components/site/reader-tools";
+import { ReaderToolbar, ScrollProgress, useActiveSection, useLessonKeys } from "@/components/site/reader-tools";
+import { LessonNote } from "@/components/site/lesson-note";
 import { cn } from "@/lib/utils";
 import { ASSESSMENTS } from "@/data/assessments";
 import { Assessment } from "@/components/site/assessment";
@@ -97,6 +98,7 @@ function ReaderPage() {
   const saved = progress.saved[path] !== undefined;
   const title = current?.[2];
   const context = dept?.name;
+  useLessonKeys(index > 0 ? paths[index - 1] : undefined, index >= 0 ? paths[index + 1] : undefined);
 
   useEffect(() => {
     if (title && context) recordVisit({ path, title, context });
@@ -138,7 +140,7 @@ function ReaderPage() {
 
       <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[260px_minmax(0,1fr)]">
         {dept && (
-          <aside className="min-w-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:pr-2">
+          <aside className="min-w-0 print:hidden lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:pr-2">
             <p className="eyebrow">{dept.name}</p>
             <ol className="mt-4 flex gap-2 overflow-x-auto pb-2 lg:block lg:space-y-1 lg:overflow-visible lg:pb-0">
               {list.map((m, i) => {
@@ -214,8 +216,10 @@ function ReaderPage() {
             <Assessment key={path} questions={ASSESSMENTS[dept.slug] ?? []} />
           )}
 
+          {current && title && context && <LessonNote key={path} path={path} title={title} context={context} />}
+
           {current && (
-            <div className="mt-14 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-card p-5">
+            <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-card p-5 print:hidden">
               <p className="min-w-0 text-sm text-muted-foreground">
                 {done
                   ? "Bu dersi tamamladın. İlerlemen bu cihazda saklanır."
@@ -239,7 +243,7 @@ function ReaderPage() {
           )}
 
           {dept && (prev || next) && (
-            <nav aria-label="Kademeler arası geçiş" className="mt-16 grid gap-4 border-t border-border pt-8 sm:grid-cols-2">
+            <nav aria-label="Kademeler arası geçiş" className="mt-16 grid gap-4 border-t border-border pt-8 print:hidden sm:grid-cols-2">
               {prev ? (
                 <Link
                   to="/oku/$"
@@ -254,6 +258,9 @@ function ReaderPage() {
               ) : (
                 <span />
               )}
+              <p className="order-last hidden font-mono text-xs text-muted-foreground sm:col-span-2 lg:block">
+                İpucu: klavyede ← ve → tuşlarıyla kademeler arasında geçebilirsin.
+              </p>
               {next && (
                 <Link
                   to="/oku/$"

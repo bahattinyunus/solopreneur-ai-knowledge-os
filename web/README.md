@@ -12,6 +12,10 @@
 - `Ctrl K` ile bölüm, ders, monograf ve fakülte araması
 - İlerleme takibi: tamamlanan dersler, kaydedilen dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
 - Çalışma masam (`/masam`): tamamlanan ders, başlanan ve bitirilen bölüm sayıları, günlük seri, devam eden bölümler, kaydedilenler, fakültelere dağılım; ilerlemeyi `.json` yedeği olarak indirme, başka cihazda yükleyip birleştirme ve sıfırlama
+- Ders notları: her derste "Bu derse notum" alanı; notlar masada listelenir ve yedeğe dahildir
+- Haftalık hedef ve çalışma takvimi: masada haftalık ders hedefi, son 16 haftanın gün gün dökümü ve öğrenme rotalarındaki ilerleme
+- Günün bölümü: ana sayfada her gün değişen bölüm önerisi (ziyaretçinin tarihine göre tarayıcıda seçilir)
+- Yazdırma: dersler açık zeminli sade düzenle yazdırılır; ← ve → tuşları kademeler arasında geçer; bağlantı kopyalama düğmesi
 - Okuyucu araçları: okuma süresi ve kelime sayısı, üç kademeli yazı boyutu, kaydırma ilerleme çubuğu, içindekilerde etkin bölüm vurgusu
 - Monograflar, Panteon ve Metodoloji sayfaları
 - Rehberli rota atölyesi (`/rotalar`): altı disiplinlerarası yol, sırayla bölüm durakları, paylaşılabilir seçim ve sentez projesi
@@ -54,6 +58,8 @@ GITHUB_PAGES_BASE=/solopreneur-ai-knowledge-os/ bun run build   # çıktı: dist
 ```
 
 Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak üretilir; ders metinleri depodaki dosyalardan okunur (`UAOS_CONTENT_DIR`, varsayılan `web/` klasörünün üstü). Site bir alt adreste yayınlandığı için kodda `/` ile başlayan sabit adres yazılmaz; `<Link>` ya da `import.meta.env.BASE_URL` kullanılır.
+
+Yayın akışı derlemeden sonra `scripts/generate-sitemap.py` ile `dist/client/sitemap.xml` dosyasını üretir ve `robots.txt` içine `Sitemap:` satırını ekler; site adresi akıştan gelir, koda yazılmaz.
 
 ## Teknoloji
 

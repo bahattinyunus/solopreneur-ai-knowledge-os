@@ -9,6 +9,7 @@ import { GithubIcon } from "@/components/site/brand";
 import { FacultyCard } from "@/components/site/faculty-card";
 import { Visual } from "@/components/site/visual";
 import { ContinueReading } from "@/components/site/continue-reading";
+import { DeptOfTheDay } from "@/components/site/dept-of-the-day";
 import { Container, SectionHeading } from "@/components/site/page";
 import { useSearch } from "@/components/site/search";
 
@@ -110,6 +111,7 @@ function Index() {
       </section>
 
       <ContinueReading />
+      <DeptOfTheDay />
 
       {/* Manifesto */}
       <section className="border-b border-border py-24 sm:py-32">

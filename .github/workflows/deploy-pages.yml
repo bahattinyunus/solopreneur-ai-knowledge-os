@@ -72,6 +72,11 @@ jobs:
           test "$files" -le 50000
           test "$bytes" -le 3221225472
 
+      - name: Write sitemap.xml and point robots.txt at it
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python web/scripts/generate-sitemap.py web/dist/client "$SITE_URL"
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

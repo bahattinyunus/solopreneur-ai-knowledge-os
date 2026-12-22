@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Compass } from "lucide-react";
 import { LEARNING_ROUTES } from "@/data/content";
 import { getDept, getFaculty } from "@/lib/catalog";
+import { routeProgress } from "@/lib/desk";
+import { useProgress } from "@/lib/progress";
 import { useUrlFilter } from "@/lib/static-site";
 import { Container, PageHeader } from "@/components/site/page";
 import { DeptImage } from "@/components/site/dept-image";
@@ -33,7 +35,10 @@ function RoutesPage() {
   const selected = LEARNING_ROUTES.findIndex((_, i) => String(i + 1) === raw);
   const active = selected >= 0 ? selected : 0;
   const route = LEARNING_ROUTES[active];
+  const progress = useProgress();
   if (!route) return null;
+  const travelled = routeProgress(route.stops, progress);
+  const doneAt = new Map(travelled.stops.map((s) => [`${s.faculty.slug}/${s.dept.slug}`, s]));
   return (
     <>
       <PageHeader image="rotalar" eyebrow="Disiplinlerarası atölye" title={<>Bilgiyi biriktirme.<br /><span className="italic text-primary">Bir rotaya dönüştür.</span></>} lead="Hedefini seç. Temelden uzmanlığa farklı bölümleri birbirine bağla; öğrendiklerini tek bir somut projede buluştur." />
@@ -50,6 +55,14 @@ function RoutesPage() {
           <div className="flex items-center gap-3 text-primary"><Compass className="h-5 w-5" /><p className="eyebrow">Rota 0{active + 1} · {route.stops.length} durak</p></div>
           <h2 className="mt-4 font-display text-3xl sm:text-4xl">{route.title}</h2>
           <p className="mt-3 text-muted-foreground">{route.profile}</p>
+          {travelled.done > 0 && (
+            <div className="mt-6">
+              <p className="font-mono text-xs text-muted-foreground">Bu rotada {travelled.done}/{travelled.total} ders tamamladın</p>
+              <div role="progressbar" aria-label="Rota ilerlemesi" aria-valuemin={0} aria-valuemax={travelled.total} aria-valuenow={travelled.done} className="mt-2 h-1.5 overflow-hidden rounded-full bg-border">
+                <div className="h-full rounded-full bg-primary" style={{ width: `${(travelled.done / Math.max(travelled.total, 1)) * 100}%` }} />
+              </div>
+            </div>
+          )}
           <div className="mt-7 rounded-lg border border-border bg-card p-5">
             <h3 className="text-sm font-medium">Nasıl çalışmalı?</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Durakları sırayla izle. Her bölümde önce 00 hazırlık ve 01 temel derslerini oku; sonra 02 alan dersindeki uygulamayı çöz. 03–06 kademelerini projenin ihtiyaçlarına göre derinleştir. Bu önerilen bir çalışma yolu; diploma veya sabit süreli eğitim programı değildir.</p>
@@ -59,7 +72,7 @@ function RoutesPage() {
               const f = getFaculty(s.faculty);
               const d = f ? getDept(f, s.dept) : undefined;
               if (!f || !d) return null;
-              return <li key={`${s.faculty}/${s.dept}`} className="group rounded-lg border border-border transition-colors hover:border-primary/40"><Link to="/fakulteler/$fakulte/$bolum" params={{ fakulte: f.slug, bolum: d.slug }} className="flex items-center gap-4 p-5"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-card font-mono text-sm text-primary">{String(i + 1).padStart(2, "0")}</span><DeptImage dept={d} className="hidden h-14 w-20 shrink-0 rounded sm:block" /><div className="min-w-0 flex-1"><h3 className="font-display text-xl group-hover:text-primary">{d.name}</h3><p className="mt-1 text-xs text-muted-foreground">{f.title} · {d.modules} ders modülü</p></div><ArrowRight className="h-4 w-4 shrink-0 text-primary" /></Link></li>;
+              return <li key={`${s.faculty}/${s.dept}`} className="group rounded-lg border border-border transition-colors hover:border-primary/40"><Link to="/fakulteler/$fakulte/$bolum" params={{ fakulte: f.slug, bolum: d.slug }} className="flex items-center gap-4 p-5"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-card font-mono text-sm text-primary">{String(i + 1).padStart(2, "0")}</span><DeptImage dept={d} className="hidden h-14 w-20 shrink-0 rounded sm:block" /><div className="min-w-0 flex-1"><h3 className="font-display text-xl group-hover:text-primary">{d.name}</h3><p className="mt-1 text-xs text-muted-foreground">{f.title} · {d.modules} ders modülü</p></div>{(doneAt.get(`${f.slug}/${d.slug}`)?.done ?? 0) > 0 && <span className="shrink-0 font-mono text-xs text-primary">{doneAt.get(`${f.slug}/${d.slug}`)?.done}/{doneAt.get(`${f.slug}/${d.slug}`)?.total}</span>}<ArrowRight className="h-4 w-4 shrink-0 text-primary" /></Link></li>;
             })}
           </ol>
           <div className="mt-8 rounded-lg border border-verdigris/30 bg-verdigris/5 p-6">

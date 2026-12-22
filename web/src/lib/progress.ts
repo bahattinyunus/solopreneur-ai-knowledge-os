@@ -3,15 +3,24 @@ import { useSyncExternalStore } from "react";
 /** What a visitor has read, kept on their own device (no account needed). */
 export type LastVisit = { path: string; title: string; context: string; at: number };
 export type SavedLesson = { title: string; context: string; at: number };
+export type LessonNote = { text: string; title: string; context: string; at: number };
+/** Longest note kept for one lesson; longer text is cut so storage cannot fill up from one page. */
+export const NOTE_LIMIT = 4000;
+/** Highest weekly lesson target a visitor can set. */
+export const GOAL_LIMIT = 50;
 export type Progress = {
   /** Finished lessons: repo path -> time it was marked. */
   done: Record<string, number>;
   last: LastVisit | null;
   /** Lessons kept for later: repo path -> what to show in the list. */
   saved: Record<string, SavedLesson>;
+  /** The visitor's own notes: repo path -> note. */
+  notes: Record<string, LessonNote>;
+  /** Lessons the visitor wants to finish each week; 0 when no target is set. */
+  goal: number;
 };
 
-export const EMPTY_PROGRESS: Progress = { done: {}, last: null, saved: {} };
+export const EMPTY_PROGRESS: Progress = { done: {}, last: null, saved: {}, notes: {}, goal: 0 };
 const KEY = "uaos:ilerleme:v1";
 /** Marks a backup file as ours, so another JSON file is refused on import. */
 export const BACKUP_FORMAT = "uaos-ilerleme";
@@ -30,6 +39,21 @@ export function toggleSaved(progress: Progress, path: string, lesson: Omit<Saved
   if (saved[path]) delete saved[path];
   else saved[path] = { ...lesson, at: now };
   return { ...progress, saved };
+}
+
+/** Writes the note of a lesson; an empty note removes it. */
+export function setNote(progress: Progress, path: string, text: string, lesson: Omit<LessonNote, "text" | "at">, now: number): Progress {
+  const notes = { ...progress.notes };
+  const trimmed = text.trim().slice(0, NOTE_LIMIT);
+  if (trimmed) notes[path] = { ...lesson, text: trimmed, at: now };
+  else delete notes[path];
+  return { ...progress, notes };
+}
+
+/** Sets the weekly lesson target, kept between 0 (no target) and the limit. */
+export function setGoal(progress: Progress, goal: number): Progress {
+  const value = Number.isFinite(goal) ? Math.min(Math.max(Math.round(goal), 0), GOAL_LIMIT) : 0;
+  return { ...progress, goal: value };
 }
 
 export function countDone(progress: Progress, paths: string[]): number {
@@ -59,17 +83,25 @@ export function migratePaths(progress: Progress, map: (path: string) => string |
     const existing = saved[key];
     if (!existing || existing.at < lesson.at) saved[key] = lesson;
   }
+  const notes: Record<string, LessonNote> = {};
+  for (const [path, note] of Object.entries(progress.notes)) {
+    const next = map(path);
+    if (next && next !== path) changed = true;
+    const key = next ?? path;
+    const existing = notes[key];
+    if (!existing || existing.at < note.at) notes[key] = note;
+  }
   const lastPath = progress.last ? map(progress.last.path) : undefined;
   if (progress.last && lastPath && lastPath !== progress.last.path) {
-    return { done, saved, last: { ...progress.last, path: lastPath } };
+    return { ...progress, done, saved, notes, last: { ...progress.last, path: lastPath } };
   }
-  return changed ? { done, saved, last: progress.last } : progress;
+  return changed ? { ...progress, done, saved, notes } : progress;
 }
 
 /** Reads stored or imported data, dropping anything that is not in the expected shape. */
 export function normalizeProgress(value: unknown): Progress {
   if (!value || typeof value !== "object") return EMPTY_PROGRESS;
-  const input = value as { done?: unknown; last?: unknown; saved?: unknown };
+  const input = value as { done?: unknown; last?: unknown; saved?: unknown; notes?: unknown; goal?: unknown };
   const done: Record<string, number> = {};
   if (input.done && typeof input.done === "object") {
     for (const [path, at] of Object.entries(input.done)) {
@@ -85,12 +117,22 @@ export function normalizeProgress(value: unknown): Progress {
       }
     }
   }
+  const notes: Record<string, LessonNote> = {};
+  if (input.notes && typeof input.notes === "object") {
+    for (const [path, raw] of Object.entries(input.notes)) {
+      const note = raw as Partial<LessonNote> | null;
+      if (note && typeof note.text === "string" && note.text.trim() && typeof note.title === "string" && typeof note.context === "string") {
+        notes[path] = { text: note.text.slice(0, NOTE_LIMIT), title: note.title, context: note.context, at: Number(note.at) || 0 };
+      }
+    }
+  }
+  const goal = typeof input.goal === "number" && Number.isFinite(input.goal) ? Math.min(Math.max(Math.round(input.goal), 0), GOAL_LIMIT) : 0;
   const last = input.last as Partial<LastVisit> | null | undefined;
   const validLast =
     last && typeof last.path === "string" && typeof last.title === "string" && typeof last.context === "string"
       ? { path: last.path, title: last.title, context: last.context, at: Number(last.at) || 0 }
       : null;
-  return { done, last: validLast, saved };
+  return { done, last: validLast, saved, notes, goal };
 }
 
 /** Text of a backup file holding everything this device remembers. */
@@ -118,9 +160,14 @@ export function mergeProgress(current: Progress, incoming: Progress): Progress {
     const existing = saved[path];
     if (!existing || existing.at < lesson.at) saved[path] = lesson;
   }
+  const notes = { ...current.notes };
+  for (const [path, note] of Object.entries(incoming.notes)) {
+    const existing = notes[path];
+    if (!existing || existing.at < note.at) notes[path] = note;
+  }
   const last =
     incoming.last && (!current.last || incoming.last.at > current.last.at) ? incoming.last : current.last;
-  return { done, saved, last };
+  return { done, saved, notes, last, goal: current.goal || incoming.goal };
 }
 
 function parse(raw: string | null): Progress {
@@ -177,7 +224,8 @@ export function useProgress(): Progress {
 /** Moves this device's saved progress to the current folder names, once. */
 export async function migrateStoredProgress() {
   const current = read();
-  if (!current.last && Object.keys(current.done).length === 0 && Object.keys(current.saved).length === 0) return;
+  const stored = Object.keys(current.done).length + Object.keys(current.saved).length + Object.keys(current.notes).length;
+  if (!current.last && stored === 0) return;
   const { mapLegacyPath } = await import("./legacy");
   const legacy = (await import("@/data/legacy-paths.json")).default;
   const next = migratePaths(current, (path) => mapLegacyPath(legacy, path));
@@ -190,6 +238,14 @@ export function toggleLessonDone(path: string) {
 
 export function toggleLessonSaved(path: string, lesson: Omit<SavedLesson, "at">) {
   write(toggleSaved(read(), path, lesson, Date.now()));
+}
+
+export function saveLessonNote(path: string, text: string, lesson: Omit<LessonNote, "text" | "at">) {
+  write(setNote(read(), path, text, lesson, Date.now()));
+}
+
+export function saveWeeklyGoal(goal: number) {
+  write(setGoal(read(), goal));
 }
 
 export function recordVisit(visit: Omit<LastVisit, "at">) {
