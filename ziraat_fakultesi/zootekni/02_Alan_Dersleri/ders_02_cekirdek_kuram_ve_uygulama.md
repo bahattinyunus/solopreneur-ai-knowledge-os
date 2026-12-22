@@ -71,3 +71,33 @@ if __name__ == "__main__":
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Pearson Karesi ile İki Yem Karışımı
+
+**Olay:** %9 ham protein içeren mısır ile %44 ham protein içeren soya küspesinden %18 ham proteinli karışım hazırlanacaktır. Pearson karesinde hedef değer ortaya yazılır; her yemin payı, diğer yemin protein oranı ile hedef arasındaki farktır. Karışım oranlarını ve 1.000 kg'lık karışım için gereken miktarları bulun.
+
+```python
+# UAOS-ornek: pearson-karesi
+misir, soya, hedef = 9, 44, 18
+pay_misir, pay_soya = soya - hedef, hedef - misir
+toplam = pay_misir + pay_soya
+print(f"Mısır: %{pay_misir / toplam * 100:.1f} ({pay_misir / toplam * 1000:.0f} kg) | Soya küspesi: %{pay_soya / toplam * 100:.1f} ({pay_soya / toplam * 1000:.0f} kg)")
+```
+
+**Beklenen çıktı:** `Mısır: %74.3 (743 kg) | Soya küspesi: %25.7 (257 kg)`
+
+### Sık yapılan hatalar
+
+- Hedefi iki yemin değerleri dışında seçmek: yöntem yalnızca hedef, iki yemin oranları arasındaysa çalışır.
+- Tek besin ögesiyle rasyon bitirmek: enerji, amino asit, mineral ve maliyet dengesi için doğrusal programlama gerekir; Pearson karesi yalnızca ilk yaklaşımdır.
+
+### Uygulama görevi
+
+Sonucu sağlama yapın (karışımın protein oranını yeniden hesaplayın). Sonra karışımın %10'unu sabit bir premiks ve katkı payına ayırıp kalan %90 için hedefi yeniden kurun.
+
+### Bu bölümün kaynakları
+
+- McDonald, P. ve ark., *Animal Nutrition*.
+- Ensminger, M. E., Oldfield, J. E. & Heinemann, W. W., *Feeds & Nutrition*.

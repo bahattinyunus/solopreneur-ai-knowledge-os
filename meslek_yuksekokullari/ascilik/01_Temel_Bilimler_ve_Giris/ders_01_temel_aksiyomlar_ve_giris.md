@@ -62,3 +62,33 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Standart Reçeteyi Ölçekleme
+
+**Olay:** 10 porsiyonluk bir çorba reçetesi 35 porsiyona çıkarılacaktır. Dönüşüm katsayısı istenen verimin reçete verimine oranıdır; her malzeme bu katsayıyla çarpılır. Reçetede 1,2 kg sebze, 2,5 L su ve 30 g tuz vardır.
+
+```python
+# UAOS-ornek: recete-olcekleme
+recete, istenen = 10, 35
+malzeme = {"sebze (kg)": 1.2, "su (L)": 2.5, "tuz (g)": 30}
+katsayi = istenen / recete
+print(f"Katsayı: {katsayi} | " + " | ".join(f"{ad}: {miktar * katsayi:g}" for ad, miktar in malzeme.items()))
+```
+
+**Beklenen çıktı:** `Katsayı: 3.5 | sebze (kg): 4.2 | su (L): 8.75 | tuz (g): 105`
+
+### Sık yapılan hatalar
+
+- Her şeyi aynı katsayıyla çarpıp tatmadan servis etmek: tuz, baharat ve koyulaştırıcılar doğrusal ölçeklenmez; son ayar tadılarak yapılır.
+- Pişirme süresini katsayıyla çarpmak: süre miktarla doğru orantılı artmaz; kap boyutu ve ısı kaynağı belirleyicidir.
+
+### Uygulama görevi
+
+Mutfağınızdaki bir reçeteyi 4 porsiyondan 60 porsiyona ölçekleyin; ölçü birimlerini (bardak, kaşık) grama çevirerek standart reçete kartı düzenleyin.
+
+### Bu bölümün kaynakları
+
+- Gisslen, W., *Professional Cooking*.
+- The Culinary Institute of America, *The Professional Chef*.

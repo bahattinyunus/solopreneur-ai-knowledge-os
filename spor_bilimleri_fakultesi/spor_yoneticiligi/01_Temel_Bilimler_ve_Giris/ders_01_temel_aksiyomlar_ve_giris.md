@@ -62,3 +62,33 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Spor Etkinliğinde Başabaş Seyirci Sayısı
+
+**Olay:** Bir salon etkinliğinin sabit gideri 500.000 TL, bilet fiyatı 250 TL, seyirci başına değişken gider (güvenlik, temizlik, bilet komisyonu) 50 TL'dir. Salon kapasitesi 4.000 kişidir. Başabaş seyirci sayısını, gereken doluluğu ve salon dolduğunda elde edilecek kârı hesaplayın.
+
+```python
+# UAOS-ornek: etkinlik-basabas
+sabit, bilet, degisken, kapasite = 500_000, 250, 50, 4000
+basabas = sabit / (bilet - degisken)
+kar = kapasite * (bilet - degisken) - sabit
+print(f"Başabaş: {basabas:.0f} seyirci | Gereken doluluk: %{basabas / kapasite * 100:.1f} | Tam dolulukta kâr: {kar:.0f} TL")
+```
+
+**Beklenen çıktı:** `Başabaş: 2500 seyirci | Gereken doluluk: %62.5 | Tam dolulukta kâr: 300000 TL`
+
+### Sık yapılan hatalar
+
+- Tek gelir kalemiyle plan yapmak: sponsorluk, yayın ve büfe gelirleri başabaş noktasını değiştirir.
+- Davetiye ve indirimli biletleri tam fiyattan saymak: ortalama bilet geliri liste fiyatından düşüktür.
+
+### Uygulama görevi
+
+100.000 TL'lik sponsorluk geliri ve biletlerin %20'sinin yarı fiyatına satıldığı senaryoyu ekleyin; başabaş seyirci sayısını yeniden hesaplayın.
+
+### Bu bölümün kaynakları
+
+- Masteralexis, L. P., Barr, C. A. & Hums, M. A., *Principles and Practice of Sport Management*.
+- Fried, G., DeSchriver, T. D. & Mondello, M., *Sport Finance*.

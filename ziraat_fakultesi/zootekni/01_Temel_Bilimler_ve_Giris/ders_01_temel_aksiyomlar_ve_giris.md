@@ -60,3 +60,32 @@ flowchart LR
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Yemden Yararlanma Oranı ve Yem Maliyeti
+
+**Olay:** Bir etlik piliç kümesinde dönem boyunca 3.200 kg yem tüketilmiş, toplam 1.900 kg canlı ağırlık artışı sağlanmıştır. Yemden yararlanma oranı, bir kilogram canlı ağırlık artışı için tüketilen yem miktarıdır. Yemin kilogramı 14 TL ise bir kilogram canlı ağırlığın yem maliyetini hesaplayın.
+
+```python
+# UAOS-ornek: yemden-yararlanma
+yem, artis, fiyat = 3200, 1900, 14
+oran = yem / artis
+print(f"Yemden yararlanma oranı: {oran:.2f} | 1 kg canlı ağırlığın yem maliyeti: {oran * fiyat:.2f} TL")
+```
+
+**Beklenen çıktı:** `Yemden yararlanma oranı: 1.68 | 1 kg canlı ağırlığın yem maliyeti: 23.58 TL`
+
+### Sık yapılan hatalar
+
+- Oranı ters yorumlamak: değer küçüldükçe yemden yararlanma iyileşir.
+- Ölümleri hesaba katmamak: ölen hayvanların tükettiği yem ve ağırlığı nasıl ele alındığı belirtilmezse sürüler karşılaştırılamaz.
+
+### Uygulama görevi
+
+Oranın 0,05 iyileşmesinin 20.000 hayvanlık bir dönemde yem giderine etkisini hesaplayın. Bu iyileşmeyi sağlayabilecek üç yönetim önlemini kaynak göstererek sıralayın.
+
+### Bu bölümün kaynakları
+
+- McDonald, P. ve ark., *Animal Nutrition*.
+- National Research Council, *Nutrient Requirements of Poultry*.

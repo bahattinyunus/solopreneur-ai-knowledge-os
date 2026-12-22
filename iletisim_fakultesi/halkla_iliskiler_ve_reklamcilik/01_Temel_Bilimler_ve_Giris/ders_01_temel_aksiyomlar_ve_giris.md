@@ -58,3 +58,33 @@ flowchart LR
 - **B. Kovach & T. Rosenstiel** — *The Elements of Journalism*: Doğruluk ve gazetecilik etiği.
 - **R. McKee** — *Story*: Senaryo ve dramatik yapı rehberi.
 - **B. Brown** — *Cinematography: Theory and Practice*: Görsel dil ve kamera teknikleri.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Erişim, Frekans, GRP ve Bin Gösterim Maliyeti
+
+**Olay:** Bir kampanya hedef kitlenin %40'ına ortalama 3 kez ulaşmıştır. Brüt reyting puanı (GRP) erişim yüzdesi ile ortalama frekansın çarpımıdır. Kampanya 60.000 TL bütçeyle 1.500.000 gösterim almıştır; bin gösterim başına maliyeti (CPM) hesaplayın.
+
+```python
+# UAOS-ornek: erisim-frekans
+erisim, frekans, butce, gosterim = 40, 3, 60_000, 1_500_000
+grp = erisim * frekans
+cpm = butce / gosterim * 1000
+print(f"GRP: {grp} | CPM: {cpm:.0f} TL | GRP başına maliyet: {butce / grp:.0f} TL")
+```
+
+**Beklenen çıktı:** `GRP: 120 | CPM: 40 TL | GRP başına maliyet: 500 TL`
+
+### Sık yapılan hatalar
+
+- GRP'yi erişim sanmak: 120 GRP, kitlenin %120'sine ulaşıldığı anlamına gelmez; aynı kişilere yinelenen gösterimleri de sayar.
+- Ortalama frekansa güvenmek: gösterimler eşit dağılmaz; kitlenin bir bölümü mesajı çok sık, bir bölümü hiç görmez.
+
+### Uygulama görevi
+
+Aynı bütçeyle erişimi %60'a çıkarıp frekansı 2'ye düşüren alternatif planı kurun. Yeni bir ürün lansmanı ile hatırlatma kampanyası için hangisini seçersiniz, neden?
+
+### Bu bölümün kaynakları
+
+- Belch, G. E. & Belch, M. A., *Advertising and Promotion: An Integrated Marketing Communications Perspective*.
+- Sissors, J. Z. & Baron, R. B., *Advertising Media Planning*.

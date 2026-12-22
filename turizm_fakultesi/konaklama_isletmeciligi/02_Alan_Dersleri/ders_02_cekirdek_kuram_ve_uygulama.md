@@ -63,3 +63,33 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Başabaş Doluluk Oranı
+
+**Olay:** 120 odalı otelin aylık sabit gideri 3.600.000 TL, satılan oda başına değişken maliyeti 500 TL, ortalama oda fiyatı 3.000 TL'dir. Ay 30 gündür. Sabit giderleri karşılamak için satılması gereken oda-gece sayısını ve buna karşılık gelen doluluk oranını bulun.
+
+```python
+# UAOS-ornek: basabas-doluluk
+oda, gun, sabit, degisken, adr = 120, 30, 3_600_000, 500, 3000
+kapasite = oda * gun
+basabas = sabit / (adr - degisken)
+print(f"Kapasite: {kapasite} oda-gece | Başabaş: {basabas:.0f} oda-gece | Başabaş doluluk: %{basabas / kapasite * 100:.0f}")
+```
+
+**Beklenen çıktı:** `Kapasite: 3600 oda-gece | Başabaş: 1440 oda-gece | Başabaş doluluk: %40`
+
+### Sık yapılan hatalar
+
+- Yalnızca oda gelirini saymak: yiyecek-içecek ve diğer departmanların katkısı başabaş noktasını aşağı çeker.
+- Fiyatı sabit varsaymak: düşük sezonda fiyat düştükçe katkı payı küçülür ve başabaş doluluk yükselir.
+
+### Uygulama görevi
+
+Fiyatın 2.400 TL'ye düştüğü düşük sezon için hesabı yineleyin. Otelin o ay kapalı kalması mı, açık kalması mı daha az zarar ettirir? Kapalıyken de süren sabit giderleri varsayarak tartışın.
+
+### Bu bölümün kaynakları
+
+- Hayes, D. K. & Ninemeier, J. D., *Hotel Operations Management*.
+- Schmidgall, R. S., *Hospitality Industry Managerial Accounting*.

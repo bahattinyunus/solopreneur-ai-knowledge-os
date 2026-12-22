@@ -64,3 +64,35 @@ flowchart LR
 - **B. Alberts et al.** — *Molecular Biology of the Cell*: Hücre ve moleküler genetik başyapıtı.
 - **M. E. Aulton & K. M. G. Taylor** — *Aulton's Pharmaceutics*: İlaç şekilleri ve formülasyon bilimi.
 - **L. L. Brunton** — *Goodman & Gilman's Pharmacology*: Farmakokinetik ve farmakodinamik standardı.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Seyreltme Hesabı ve Yüzde Derişim
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; klinik karar ya da bireysel öneri değildir.
+
+**Olay:** Stoktaki %10 (a/h) çözeltiden 250 mL %2 (a/h) çözelti hazırlanacaktır. Seyreltmede çözünen madde miktarı korunur: $C_1 V_1 = C_2 V_2$. Alınacak stok hacmini, eklenecek çözücü hacmini ve son çözeltideki etken madde miktarını bulun (% a/h, 100 mL'deki gram sayısıdır).
+
+```python
+# UAOS-ornek: seyreltme
+c1, c2, v2 = 10, 2, 250
+v1 = c2 * v2 / c1
+madde = c2 * v2 / 100
+print(f"Stok: {v1:.0f} mL | Çözücü: {v2 - v1:.0f} mL | Etken madde: {madde:.1f} g | Seyreltme: 1:{c1 / c2:.0f}")
+```
+
+**Beklenen çıktı:** `Stok: 50 mL | Çözücü: 200 mL | Etken madde: 5.0 g | Seyreltme: 1:5`
+
+### Sık yapılan hatalar
+
+- Derişim türlerini karıştırmak: % a/h, % a/a ve % h/h farklı büyüklüklerdir; etikette hangisinin yazdığı okunmalıdır.
+- Çözücüyü 250 mL eklemek: son hacim 250 mL'dir; stok, ölçülü kapta bu hacme tamamlanır.
+
+### Uygulama görevi
+
+Aynı hesabı mg/mL ve molarite cinsinden yineleyin (molekül kütlesini kendiniz seçin). İki basamaklı seri seyreltme için bir tablo hazırlayın.
+
+### Bu bölümün kaynakları
+
+- Aulton, M. E. & Taylor, K. M. G., *Aulton's Pharmaceutics: The Design and Manufacture of Medicines*.
+- Ansel, H. C., *Pharmaceutical Calculations*.

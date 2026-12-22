@@ -63,3 +63,34 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Fırıncı Yüzdesi ile Hamur Hesabı
+
+**Olay:** Bir ekmek reçetesi fırıncı yüzdesiyle verilmiştir: un %100, su %65, tuz %2, maya %1. Fırıncı yüzdesinde her malzeme un ağırlığına oranlanır; toplam yüzde hamurun una oranını verir. 250 g'lık 12 ekmek için gereken un ve su miktarını bulun.
+
+```python
+# UAOS-ornek: firinci-yuzdesi
+yuzde = {"un": 100, "su": 65, "tuz": 2, "maya": 1}
+adet, gramaj = 12, 250
+hamur = adet * gramaj
+un = hamur / (sum(yuzde.values()) / 100)
+print(f"Hamur: {hamur} g | Un: {un:.0f} g | Su: {un * 0.65:.0f} g | Tuz: {un * 0.02:.0f} g | Maya: {un * 0.01:.0f} g")
+```
+
+**Beklenen çıktı:** `Hamur: 3000 g | Un: 1786 g | Su: 1161 g | Tuz: 36 g | Maya: 18 g`
+
+### Sık yapılan hatalar
+
+- Yüzdeleri toplam hamura oranlamak: fırıncı yüzdesinde taban undur; toplam %100'ü aşar.
+- Pişme kaybını hesaba katmamak: hamur fırında ağırlık kaybeder; istenen pişmiş gramaj için hamur gramajı artırılır.
+
+### Uygulama görevi
+
+Pişme kaybını %12 alarak 250 g pişmiş ekmek için gereken hamur gramajını bulun ve reçeteyi yeniden hesaplayın. Su oranını %70'e çıkarmanın hamurun işlenmesine etkisini deneyerek not edin.
+
+### Bu bölümün kaynakları
+
+- Gisslen, W., *Professional Baking*.
+- Hamelman, J., *Bread: A Baker's Book of Techniques and Recipes*.

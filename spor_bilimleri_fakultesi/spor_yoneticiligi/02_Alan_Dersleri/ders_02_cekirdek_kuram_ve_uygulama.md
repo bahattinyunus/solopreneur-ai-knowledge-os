@@ -63,3 +63,33 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Lig Fikstürü: Maç ve Hafta Sayısı
+
+**Olay:** 18 takımlı bir ligde her takım diğerleriyle iç sahada ve deplasmanda birer kez karşılaşacaktır (çift devreli lig). $n$ takımlı çift devreli ligde toplam maç sayısı $n(n-1)$, hafta sayısı $2(n-1)$'dir. Maç ve hafta sayısını, haftalık maç sayısını ve bir takımın alabileceği en yüksek puanı (galibiyet 3 puan) bulun.
+
+```python
+# UAOS-ornek: fikstur
+n = 18
+mac = n * (n - 1)
+hafta = 2 * (n - 1)
+print(f"Maç: {mac} | Hafta: {hafta} | Haftalık maç: {n // 2} | En yüksek puan: {hafta * 3}")
+```
+
+**Beklenen çıktı:** `Maç: 306 | Hafta: 34 | Haftalık maç: 9 | En yüksek puan: 102`
+
+### Sık yapılan hatalar
+
+- Tek sayıda takımda haftayı yanlış saymak: takım sayısı tekse her hafta bir takım maç yapmaz ve hafta sayısı $2n$ olur.
+- Fikstürü yalnızca sayı sorunu görmek: saha uygunluğu, yayın saatleri, seyahat ve dinlenme süreleri fikstürü kısıtlayan asıl etkenlerdir.
+
+### Uygulama görevi
+
+Altı takımlı bir lig için çember (round-robin) yöntemiyle tek devrelik fikstürü elle çıkarın; hiçbir takımın üst üste üç deplasman maçı oynamaması koşulunu denetleyin.
+
+### Bu bölümün kaynakları
+
+- Masteralexis, L. P., Barr, C. A. & Hums, M. A., *Principles and Practice of Sport Management*.
+- Rasmussen, R. V. & Trick, M. A. (2008), “Round robin scheduling – a survey”, *European Journal of Operational Research*, 188(3), 617–636.

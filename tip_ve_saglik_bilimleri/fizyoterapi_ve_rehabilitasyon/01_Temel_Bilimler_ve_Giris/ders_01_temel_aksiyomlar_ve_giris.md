@@ -63,3 +63,37 @@ flowchart TD
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.
 - **J. E. Hall** — *Guyton and Hall Textbook of Medical Physiology*: İnsan fizyolojisi ve homeostaz.
 - **B. G. Katzung** — *Basic & Clinical Pharmacology*: Klinik farmakoloji ve ilaç güvenliği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Dış Yükün Eklemde Oluşturduğu Tork
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; klinik karar ya da bireysel öneri değildir.
+
+**Olay:** Danışan elinde 5 kg'lık ağırlıkla dirseğini büküyor; ağırlık dirsek ekleminden 0,30 m uzaktadır (önkol ve el kütlesi ihmal edilmiştir). Tork, kuvvet ile moment kolunun çarpımıdır; moment kolu kuvvetin etki çizgisine dik uzaklıktır. Önkol yataydayken ve yataydan 60° yukarıdayken dış torku hesaplayın.
+
+```python
+# UAOS-ornek: eklem-torku
+from math import cos, radians
+kutle, uzaklik, g = 5, 0.30, 9.81
+kuvvet = kutle * g
+yatay = kuvvet * uzaklik
+egik = kuvvet * uzaklik * cos(radians(60))
+print(f"Kuvvet: {kuvvet:.1f} N | Yatayda tork: {yatay:.1f} Nm | 60° yukarıda: {egik:.1f} Nm")
+```
+
+**Beklenen çıktı:** `Kuvvet: 49.1 N | Yatayda tork: 14.7 Nm | 60° yukarıda: 7.4 Nm`
+
+### Sık yapılan hatalar
+
+- Moment kolunu segment uzunluğu sanmak: moment kolu açıyla değişir; aynı ağırlık hareketin farklı noktalarında farklı zorlar.
+- Segment kütlesini her zaman ihmal etmek: önkol ve elin kendi ağırlığı da tork üretir; erken dönem rehabilitasyonda bu tek başına yeterli yük olabilir.
+
+### Uygulama görevi
+
+Aynı ağırlığı elastik bantla değiştirin: bant direncinin uzamayla arttığını varsayarak hareket boyunca tork eğrisinin nasıl farklılaşacağını çizin ve egzersiz seçimine etkisini tartışın.
+
+### Bu bölümün kaynakları
+
+- Neumann, D. A., *Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation*.
+- Levangie, P. K. & Norkin, C. C., *Joint Structure and Function*.

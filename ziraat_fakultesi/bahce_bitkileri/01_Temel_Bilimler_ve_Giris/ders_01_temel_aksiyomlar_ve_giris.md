@@ -60,3 +60,33 @@ flowchart LR
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Dikim Sistemine Göre Dekara Ağaç Sayısı
+
+**Olay:** Bir meyve bahçesi 5 m aralıkla kurulacaktır. Kare dikimde her ağaca $a^2$ alan düşer. Eşkenar üçgen dikimde sıra arası $a \times \sqrt{3}/2$ olduğundan ağaç başına alan $a^2 \times 0{,}866$'dır. Bir dekar 1.000 m² olduğuna göre iki sistemde dekara düşen ağaç sayısını karşılaştırın.
+
+```python
+# UAOS-ornek: dikim-sikligi
+a = 5
+kare = 1000 / a ** 2
+ucgen = 1000 / (a ** 2 * 3 ** 0.5 / 2)
+print(f"Kare: {kare:.0f} ağaç/da | Üçgen: {ucgen:.1f} ağaç/da | Fark: %{(ucgen / kare - 1) * 100:.1f}")
+```
+
+**Beklenen çıktı:** `Kare: 40 ağaç/da | Üçgen: 46.2 ağaç/da | Fark: %15.5`
+
+### Sık yapılan hatalar
+
+- Parsel kenarlarını hesaba katmamak: yollar, sınır boşlukları ve dönüş alanları gerçek ağaç sayısını azaltır.
+- Aralığı yalnızca sayıya göre seçmek: anaç gücü, terbiye sistemi, ışıklanma ve makine geçişi aralığı belirleyen asıl etkenlerdir.
+
+### Uygulama görevi
+
+40 m × 60 m'lik bir parsel için sınırdan 3 m boşluk bırakarak iki sistemde gerçek ağaç sayısını bulun ve yerleşim planını ölçekli çizin.
+
+### Bu bölümün kaynakları
+
+- Westwood, M. N., *Temperate-Zone Pomology: Physiology and Culture*.
+- Özbek, S., *Genel Meyvecilik*, Çukurova Üniversitesi Ziraat Fakültesi Yayınları.

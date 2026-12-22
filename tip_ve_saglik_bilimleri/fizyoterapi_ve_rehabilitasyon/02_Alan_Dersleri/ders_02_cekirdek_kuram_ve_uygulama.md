@@ -64,3 +64,35 @@ flowchart TD
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.
 - **J. E. Hall** — *Guyton and Hall Textbook of Medical Physiology*: İnsan fizyolojisi ve homeostaz.
 - **B. G. Katzung** — *Basic & Clinical Pharmacology*: Klinik farmakoloji ve ilaç güvenliği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Ölçülen Değişim Gerçek mi? Ölçümün Standart Hatası ve En Küçük Saptanabilir Değişim
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; klinik karar ya da bireysel öneri değildir.
+
+**Olay:** Diz fleksiyonu gonyometreyle tedavi öncesi 95°, sonrası 105° ölçülmüştür. Bu ölçüm için bildirilen ölçümün standart hatası (SEM) 3°'dir. %95 güvenle en küçük saptanabilir değişim $MDC_{95} = 1{,}96 \times \sqrt{2} \times SEM$ ile bulunur; bundan küçük farklar ölçüm hatasından ayırt edilemez.
+
+```python
+# UAOS-ornek: olcum-hatasi
+once, sonra, sem = 95, 105, 3
+mdc = 1.96 * 2 ** 0.5 * sem
+degisim = sonra - once
+print(f"Değişim: {degisim}° | MDC95: {mdc:.1f}° | Ölçüm hatasının ötesinde: {degisim > mdc}")
+```
+
+**Beklenen çıktı:** `Değişim: 10° | MDC95: 8.3° | Ölçüm hatasının ötesinde: True`
+
+### Sık yapılan hatalar
+
+- Saptanabilir değişimi klinik olarak anlamlı değişimle eş saymak: hatanın ötesindeki bir fark, danışan için önemli olmayabilir; bunun için en küçük klinik anlamlı fark ayrıca aranır.
+- Başka koşulda bulunan SEM değerini kullanmak: değer ölçen kişiye, araca ve hasta grubuna göre değişir.
+
+### Uygulama görevi
+
+Kendi ölçümlerinizle bir test–tekrar test çalışması tasarlayın: on kişide iki ölçüm alın, SEM ve MDC değerlerini hesaplayıp yayımlanmış değerlerle karşılaştırın.
+
+### Bu bölümün kaynakları
+
+- Portney, L. G., *Foundations of Clinical Research: Applications to Evidence-Based Practice*.
+- Norkin, C. C. & White, D. J., *Measurement of Joint Motion: A Guide to Goniometry*.

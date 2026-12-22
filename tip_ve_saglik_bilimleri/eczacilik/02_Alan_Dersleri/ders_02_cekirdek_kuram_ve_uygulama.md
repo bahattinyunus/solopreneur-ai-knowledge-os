@@ -72,3 +72,36 @@ if __name__ == "__main__":
 - **B. Alberts et al.** — *Molecular Biology of the Cell*: Hücre ve moleküler genetik başyapıtı.
 - **M. E. Aulton & K. M. G. Taylor** — *Aulton's Pharmaceutics*: İlaç şekilleri ve formülasyon bilimi.
 - **L. L. Brunton** — *Goodman & Gilman's Pharmacology*: Farmakokinetik ve farmakodinamik standardı.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Yarı Ömür ve Kararlı Duruma Ulaşma Süresi
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; klinik karar ya da bireysel öneri değildir.
+
+**Olay:** Tek kompartmanlı modelde bir ilacın dağılım hacmi 40 L, klirensi 4 L/saat'tir. Eliminasyon hız sabiti $k = CL / V_d$, yarı ömür $t_{1/2} = \ln 2 / k$'dir. Yinelenen dozlamada kararlı durum derişiminin yaklaşık %97'sine beş yarı ömürde ulaşılır. Yarı ömrü, kararlı duruma ulaşma süresini ve 12 saat sonra kalan ilaç oranını hesaplayın.
+
+```python
+# UAOS-ornek: yari-omur
+from math import exp, log
+vd, cl = 40, 4
+k = cl / vd
+yari = log(2) / k
+print(f"k: {k:.2f} 1/saat | Yarı ömür: {yari:.1f} saat | Kararlı durum: yaklaşık {5 * yari:.0f} saat | 12 saatte kalan: %{exp(-k * 12) * 100:.0f}")
+```
+
+**Beklenen çıktı:** `k: 0.10 1/saat | Yarı ömür: 6.9 saat | Kararlı durum: yaklaşık 35 saat | 12 saatte kalan: %30`
+
+### Sık yapılan hatalar
+
+- Yarı ömrü dozla ilişkilendirmek: birinci derece kinetikte yarı ömür dozdan bağımsızdır; doz yalnızca derişim düzeyini değiştirir.
+- Modeli her ilaca uygulamak: doyurulabilir eliminasyon ya da çok kompartmanlı dağılım gösteren ilaçlarda bu basit bağıntılar geçerli olmaz.
+
+### Uygulama görevi
+
+Klirens yarıya düştüğünde (ör. böbrek işlevi azaldığında) yarı ömrün ve kararlı duruma ulaşma süresinin nasıl değiştiğini hesaplayın ve derişim–zaman eğrisini çizin.
+
+### Bu bölümün kaynakları
+
+- Shargel, L. & Yu, A. B. C., *Applied Biopharmaceutics & Pharmacokinetics*.
+- Rowland, M. & Tozer, T. N., *Clinical Pharmacokinetics and Pharmacodynamics*.

@@ -63,3 +63,33 @@ flowchart LR
 - **B. Kovach & T. Rosenstiel** — *The Elements of Journalism*: Doğruluk ve gazetecilik etiği.
 - **R. McKee** — *Story*: Senaryo ve dramatik yapı rehberi.
 - **B. Brown** — *Cinematography: Theory and Practice*: Görsel dil ve kamera teknikleri.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Dijital Kampanyada Dönüşüm Hunisi
+
+**Olay:** 24.000 TL harcanan bir kampanya 200.000 gösterim almış, tıklama oranı %1,5 ve tıklamadan satışa dönüşüm oranı %4 olmuştur. Ortalama sepet tutarı 500 TL'dir. Tıklama başına maliyeti, satış başına maliyeti ve reklam harcamasının getirisini (ROAS) hesaplayın.
+
+```python
+# UAOS-ornek: donusum-hunisi
+harcama, gosterim, tiklama_orani, donusum_orani, sepet = 24_000, 200_000, 0.015, 0.04, 500
+tiklama = gosterim * tiklama_orani
+satis = tiklama * donusum_orani
+print(f"Tıklama: {tiklama:.0f} | Satış: {satis:.0f} | Tıklama başına: {harcama / tiklama:.0f} TL | Satış başına: {harcama / satis:.0f} TL | ROAS: {satis * sepet / harcama:.1f}")
+```
+
+**Beklenen çıktı:** `Tıklama: 3000 | Satış: 120 | Tıklama başına: 8 TL | Satış başına: 200 TL | ROAS: 2.5`
+
+### Sık yapılan hatalar
+
+- ROAS'ı kâr sanmak: ciro üzerinden hesaplanır; ürün maliyeti ve operasyon giderleri düşülmeden kârlılık söylenemez.
+- Tüm satışları reklama yazmak: reklam olmasa da gerçekleşecek satışlar ayrılmadıkça etki abartılır; kontrol gruplu test gerekir.
+
+### Uygulama görevi
+
+Brüt kâr marjı %35 ise kampanyanın katkısını hesaplayın ve başabaş için gereken en düşük ROAS'ı bulun. Hunide hangi adımın iyileştirilmesi sonucu en çok değiştirir?
+
+### Bu bölümün kaynakları
+
+- Kotler, P. & Keller, K. L., *Marketing Management*.
+- Chaffey, D. & Ellis-Chadwick, F., *Digital Marketing: Strategy, Implementation and Practice*.

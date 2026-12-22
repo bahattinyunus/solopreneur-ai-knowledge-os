@@ -165,6 +165,22 @@ class TestDepartmentLabs(unittest.TestCase):
         ('iletisim_fakultesi/gazetecilik', '02', 'oran-degisim', 'Artış: 2 puan (%25) | A: 25 / 100 bin | B: 40 / 100 bin'),
         ('meslek_yuksekokullari/muhasebe_ve_vergi_uygulamalari', '01', 'kdv-ayirma', 'Matrah: 1000.00 TL | Hesaplanan KDV: 200.00 TL | Ödenecek KDV: 50.00 TL'),
         ('meslek_yuksekokullari/muhasebe_ve_vergi_uygulamalari', '02', 'amortisman', 'Normal: 24000 TL/yıl | Azalan 1. yıl: 48000 TL | Azalan 2. yıl: 28800 TL | 2 yıl sonu fark: 28800 TL'),
+        ('tip_ve_saglik_bilimleri/eczacilik', '01', 'seyreltme', 'Stok: 50 mL | Çözücü: 200 mL | Etken madde: 5.0 g | Seyreltme: 1:5'),
+        ('tip_ve_saglik_bilimleri/eczacilik', '02', 'yari-omur', 'k: 0.10 1/saat | Yarı ömür: 6.9 saat | Kararlı durum: yaklaşık 35 saat | 12 saatte kalan: %30'),
+        ('tip_ve_saglik_bilimleri/fizyoterapi_ve_rehabilitasyon', '01', 'eklem-torku', 'Kuvvet: 49.1 N | Yatayda tork: 14.7 Nm | 60° yukarıda: 7.4 Nm'),
+        ('tip_ve_saglik_bilimleri/fizyoterapi_ve_rehabilitasyon', '02', 'olcum-hatasi', 'Değişim: 10° | MDC95: 8.3° | Ölçüm hatasının ötesinde: True'),
+        ('ziraat_fakultesi/zootekni', '01', 'yemden-yararlanma', 'Yemden yararlanma oranı: 1.68 | 1 kg canlı ağırlığın yem maliyeti: 23.58 TL'),
+        ('ziraat_fakultesi/zootekni', '02', 'pearson-karesi', 'Mısır: %74.3 (743 kg) | Soya küspesi: %25.7 (257 kg)'),
+        ('iletisim_fakultesi/halkla_iliskiler_ve_reklamcilik', '01', 'erisim-frekans', 'GRP: 120 | CPM: 40 TL | GRP başına maliyet: 500 TL'),
+        ('iletisim_fakultesi/halkla_iliskiler_ve_reklamcilik', '02', 'donusum-hunisi', 'Tıklama: 3000 | Satış: 120 | Tıklama başına: 8 TL | Satış başına: 200 TL | ROAS: 2.5'),
+        ('turizm_fakultesi/konaklama_isletmeciligi', '01', 'revpar', 'Doluluk: %75 | ADR: 3000 TL | RevPAR: 2250 TL | Sağlama: 2250 TL'),
+        ('turizm_fakultesi/konaklama_isletmeciligi', '02', 'basabas-doluluk', 'Kapasite: 3600 oda-gece | Başabaş: 1440 oda-gece | Başabaş doluluk: %40'),
+        ('spor_bilimleri_fakultesi/spor_yoneticiligi', '01', 'etkinlik-basabas', 'Başabaş: 2500 seyirci | Gereken doluluk: %62.5 | Tam dolulukta kâr: 300000 TL'),
+        ('spor_bilimleri_fakultesi/spor_yoneticiligi', '02', 'fikstur', 'Maç: 306 | Hafta: 34 | Haftalık maç: 9 | En yüksek puan: 102'),
+        ('ziraat_fakultesi/bahce_bitkileri', '01', 'dikim-sikligi', 'Kare: 40 ağaç/da | Üçgen: 46.2 ağaç/da | Fark: %15.5'),
+        ('ziraat_fakultesi/bahce_bitkileri', '02', 'damla-sulama', 'ETc: 5.4 mm/gün | Ağaç başına: 43.2 L/gün | Sulama süresi: 2.7 saat'),
+        ('meslek_yuksekokullari/ascilik', '01', 'recete-olcekleme', 'Katsayı: 3.5 | sebze (kg): 4.2 | su (L): 8.75 | tuz (g): 105'),
+        ('meslek_yuksekokullari/ascilik', '02', 'firinci-yuzdesi', 'Hamur: 3000 g | Un: 1786 g | Su: 1161 g | Tuz: 36 g | Maya: 18 g'),
     ]
 
     def test_every_lab_prints_the_documented_output(self):

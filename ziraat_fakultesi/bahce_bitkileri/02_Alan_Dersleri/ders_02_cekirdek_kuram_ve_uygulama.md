@@ -71,3 +71,34 @@ if __name__ == "__main__":
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Damla Sulamada Günlük Su İhtiyacı ve Sulama Süresi
+
+**Olay:** Referans bitki su tüketimi ($ET_0$) 6 mm/gün, bitki katsayısı ($K_c$) 0,9'dur; bitki su tüketimi $ET_c = ET_0 \times K_c$ ile bulunur. Ağaç başına düşen alan 20 m², ıslatılan alan oranı %40'tır. 1 mm su, 1 m²'de 1 litreye karşılık gelir. Her ağaçta saatte 4 L veren dört damlatıcı vardır. Ağaç başına günlük su ihtiyacını ve sulama süresini hesaplayın.
+
+```python
+# UAOS-ornek: damla-sulama
+et0, kc, alan, islatma = 6, 0.9, 20, 0.40
+damlatici, debi = 4, 4
+etc = et0 * kc
+ihtiyac = etc * alan * islatma
+print(f"ETc: {etc:.1f} mm/gün | Ağaç başına: {ihtiyac:.1f} L/gün | Sulama süresi: {ihtiyac / (damlatici * debi):.1f} saat")
+```
+
+**Beklenen çıktı:** `ETc: 5.4 mm/gün | Ağaç başına: 43.2 L/gün | Sulama süresi: 2.7 saat`
+
+### Sık yapılan hatalar
+
+- Sistem randımanını unutmak: uygulama randımanı %100 değildir; brüt ihtiyaç, net ihtiyacın randımana bölünmesiyle bulunur.
+- Yağışı ve toprak nemini hesaba katmamak: etkili yağış ve toprağın su tutma kapasitesi sulama aralığını değiştirir.
+
+### Uygulama görevi
+
+Randımanı %90 alarak brüt ihtiyacı bulun. Bölgeniz için aylık $ET_0$ değerlerini bularak sezonluk sulama takvimi hazırlayın.
+
+### Bu bölümün kaynakları
+
+- Allen, R. G., Pereira, L. S., Raes, D. & Smith, M. (1998), *Crop Evapotranspiration*, FAO Irrigation and Drainage Paper 56.
+- Keller, J. & Bliesner, R. D., *Sprinkle and Trickle Irrigation*.
