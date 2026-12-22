@@ -94,3 +94,7 @@ Gerçekte 25,0 g ürün elde edilirse yüzde verimi hesaplayın. Azot miktarın�
 - P. Atkins ve J. de Paula, Physical Chemistry — stokiyometri ve tepkime ilerlemesi.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+Yüzde verim 100×25,0/34,062≈%73,40 olur. Hidrojen tükenene kadar yalnızca 1 mol azot tüketilebilir; azot stokunu artırmak teorik ürün miktarını artırmaz. Gerçek verimde denge, yan tepkimeler ve ürün kayıpları gibi nedenler ayrıca incelenmelidir.

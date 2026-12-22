@@ -95,3 +95,7 @@ Kütleleri eşitleyin ve u2=0 bırakın. Hızların yer değiştirdiğini göste
 - John R. Taylor, Classical Mechanics — momentum, enerji ve çarpışmalar.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+Eşit kütlelerde ilk cisim durur, ikinci cisim 3 m/s ile ilerler. İlk sorudaki kütlelerle yapışmalı durumda ortak hız 6/3=2 m/s olur. Son enerji 6 J olduğundan 3 J kinetik enerji iç enerji ve deformasyon gibi biçimlere dönüşür; toplam enerji yok olmaz.

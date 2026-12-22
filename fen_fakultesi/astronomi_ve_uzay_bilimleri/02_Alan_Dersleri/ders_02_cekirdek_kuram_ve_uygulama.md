@@ -103,3 +103,7 @@ Güneş kütlesinde P=1 yıl için a=1 AU sonucunu doğrulayın. M sabitken peri
 - OpenStax, Astronomy — Kepler yasaları ve Newton kütleçekimi.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+M=1 ve P=1 için a=1 AU çıkar. Kütle sabitken periyodun iki katına çıkması yarı büyük ekseni 2^(2/3)≈1,587 kat artırır; iki kat artırmaz. Bu ölçek ilişkisi, formülün birim bağımlı katsayılarıyla değil boyutsuz oranlarla daha açık görülür.

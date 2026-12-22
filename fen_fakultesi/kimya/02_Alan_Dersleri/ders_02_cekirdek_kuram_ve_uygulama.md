@@ -102,3 +102,7 @@ En az beş zaman noktasını üretin. ln(A)–t doğrusunun eğimini bulun; öl�
 - P. Atkins ve J. de Paula, Physical Chemistry — tümleşik hız yasaları.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+0, 60, 120, 180 ve 240 saniyede derişimler sırasıyla 0,100; 0,050; 0,025; 0,0125; 0,00625 mol/L olur. ln(A) doğrusunun eğimi yaklaşık −0,01155 s⁻¹ bulunur. Gürültülü veride yalnızca uyum katsayısına değil, artıkların zamana göre sistematik desenine de bakın.

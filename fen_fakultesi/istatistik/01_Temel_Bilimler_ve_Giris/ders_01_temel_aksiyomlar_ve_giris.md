@@ -95,3 +95,7 @@ Kusur oranını %20 yapın. Aynı kontrolün pozitif öngörü değerini yeniden
 - Casella ve Berger, Statistical Inference — koşullu olasılık ve Bayes kuralı.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+Kusur oranı %20 olduğunda 1.900 doğru ve 800 yanlış pozitif bulunur; pozitif öngörü değeri %70,37 olur. Duyarlılık aynı kalsa bile ana kütlenin bileşimi sonucun yorumunu değiştirir. Bu yüzden kontrol başarısını tek başına duyarlılıkla raporlamak eksiktir.

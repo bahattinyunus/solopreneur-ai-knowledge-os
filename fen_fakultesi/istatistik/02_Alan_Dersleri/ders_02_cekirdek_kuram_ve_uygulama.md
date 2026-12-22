@@ -107,3 +107,7 @@ n=20 ve k=12 için tekrar hesaplayın. Örneklem büyüklüğünün aralık geni
 - E. B. Wilson (1927), Probable Inference, the Law of Succession, and Statistical Inference, JASA 22(158), 209–212.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+20 denemede 12 başarı için Wilson sınırları yaklaşık %38,7–%78,1 olur. Nokta tahmini yine %60 olmasına rağmen aralık genişlemiştir. Daha küçük örneklem, aynı başarı oranı için daha az bilgi taşır; bu fark yöntemin hatası değil, belirsizliğin ifadesidir.

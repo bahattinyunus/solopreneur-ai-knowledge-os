@@ -109,3 +109,7 @@ eV enerji, V potansiyel birimidir; sayısal eşitlik tek elektron yükü nedeniy
 - David J. Griffiths, Introduction to Quantum Mechanics — foton ve kuantum enerjisi.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+600 nm fotonun enerjisi yaklaşık 2,066 eV, iş fonksiyonu ise 2,20 eV olduğundan tek fotonlu fotoemisyon beklenmez. Kodda emisyon = E > phi koşulunu ayrıca raporlayın. Eşik üstünde şiddet fotoakımı etkilerken frekans elektronların en büyük enerjisini belirler.

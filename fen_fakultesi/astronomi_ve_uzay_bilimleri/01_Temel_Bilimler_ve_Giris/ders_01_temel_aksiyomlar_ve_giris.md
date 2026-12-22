@@ -94,3 +94,7 @@ Hatayı 10 mas yapın. p−σ ve p+σ değerlerinden elde edilen uzaklık sını
 - OpenStax, Astronomy — yıldız uzaklıkları ve trigonometrik paralaks.
 
 Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
+
+### Görev için çözüm ipucu
+
+40 ve 60 mas sınırlarının uzaklıkları 25,00 ve 16,67 pc olur. Doğrusal yaklaşım 20±4 pc verir; gerçek ters dönüşümün sınırları asimetriktir. Uzaklık için alt sınır büyük paralakstan gelir. Hata büyüdükçe simetrik uzaklık raporu yanıltıcı olabilir.
