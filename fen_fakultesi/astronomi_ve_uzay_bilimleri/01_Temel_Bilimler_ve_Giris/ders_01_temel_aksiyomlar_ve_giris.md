@@ -64,3 +64,33 @@ flowchart LR
 - **P. Atkins & J. de Paula** — *Physical Chemistry*: Termodinamik, kinetik ve spektroskopi.
 - **N. A. Campbell & J. B. Reece** — *Campbell Biology*: Modern biyoloji ve ekoloji temelleri.
 - **S. Marshak** — *Earth: Portrait of a Planet*: Jeoloji ve yer sistemleri bilimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Paralaksla Uzaklık ve Belirsizlik
+
+Bir yıldızın paralaksı 50±1 miliaçı saniyesi ölçülsün. Önce açı saniyesine çevrilir: 0,050±0,001. d=1/p ile uzaklık 20 parsektir. Küçük göreli hata yaklaşımında σd=σp/p² olur. Işık yılı dönüşümünde 1 pc≈3,26156 ışık yılı kullanılır.
+
+```python
+# UAOS-ornek: paralaks-uzaklik
+p,sp=50/1000,1/1000
+d=1/p
+sd=sp/(p*p)
+print(f"Uzaklık: {d:.1f} ± {sd:.1f} pc | Işık yılı: {d*3.26156:.2f} | Göreli hata: %{100*sd/d:.1f}")
+```
+
+**Beklenen çıktı:** `Uzaklık: 20.0 ± 0.4 pc | Işık yılı: 65.23 | Göreli hata: %2.0`
+
+### Varsayımlar ve sık yapılan hatalar
+
+Ters alma, büyük belirsizliklerde simetrik hata üretmez. Negatif veya sıfıra yakın gözlemsel paralakslar doğrudan 1/p ile yorumlanmamalıdır. Sistematik sıfır noktası hatası bu örneğe dahil değildir.
+
+### Uygulama görevi
+
+Hatayı 10 mas yapın. p−σ ve p+σ değerlerinden elde edilen uzaklık sınırlarını doğrusal yaklaşımla karşılaştırın.
+
+### Bu bölümün kaynakları
+
+- OpenStax, Astronomy — yıldız uzaklıkları ve trigonometrik paralaks.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.

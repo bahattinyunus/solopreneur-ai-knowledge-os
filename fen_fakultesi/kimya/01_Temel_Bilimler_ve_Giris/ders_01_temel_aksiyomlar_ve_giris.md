@@ -64,3 +64,33 @@ flowchart LR
 - **P. Atkins & J. de Paula** — *Physical Chemistry*: Termodinamik, kinetik ve spektroskopi.
 - **N. A. Campbell & J. B. Reece** — *Campbell Biology*: Modern biyoloji ve ekoloji temelleri.
 - **S. Marshak** — *Earth: Portrait of a Planet*: Jeoloji ve yer sistemleri bilimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Sınırlayıcı Reaktif ve Teorik Verim
+
+N₂ + 3H₂ → 2NH₃ tepkimesinde 2 mol N₂ ve 3 mol H₂ bulunsun. Tepkime ilerlemesi min(2/1,3/3)=1 mol olur; hidrojen sınırlayıcıdır. 2 mol amonyak üretilir, 1 mol azot kalır. NH₃ mol kütlesi bu eğitim hesabında 17,031 g/mol alınmıştır.
+
+```python
+# UAOS-ornek: sinirlayici-reaktif
+nN,nH=2,3
+ilerleme=min(nN,nH/3)
+nNH=2*ilerleme
+print(f"NH3: {nNH:.1f} mol | Teorik kütle: {nNH*17.031:.3f} g | Kalan N2: {nN-ilerleme:.1f} mol | Kalan H2: {nH-3*ilerleme:.1f} mol")
+```
+
+**Beklenen çıktı:** `NH3: 2.0 mol | Teorik kütle: 34.062 g | Kalan N2: 1.0 mol | Kalan H2: 0.0 mol`
+
+### Varsayımlar ve sık yapılan hatalar
+
+En az mol bulunan madde her zaman sınırlayıcı değildir; stokiyometrik katsayıya bölmek gerekir. Teorik verim, denge veya gerçek üretim verimi değildir. Bu hesap laboratuvarda gaz tepkimesi yapma talimatı değildir.
+
+### Uygulama görevi
+
+Gerçekte 25,0 g ürün elde edilirse yüzde verimi hesaplayın. Azot miktarını artırmanın teorik sonucu neden değiştirmediğini açıklayın.
+
+### Bu bölümün kaynakları
+
+- P. Atkins ve J. de Paula, Physical Chemistry — stokiyometri ve tepkime ilerlemesi.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.

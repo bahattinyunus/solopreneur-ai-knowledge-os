@@ -74,3 +74,36 @@ if __name__ == "__main__":
 - **W. Rudin** — *Principles of Mathematical Analysis*: Kesin analiz ve ispat disiplini.
 - **G. Casella & R. L. Berger** — *Statistical Inference*: Matematiksel istatistik temel eseri.
 - **S. Ross** — *Introduction to Probability Models*: Olasılık ve stokastik süreçler.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Bir Oran İçin Wilson Güven Aralığı
+
+100 bağımsız denemede 60 başarı gözlendi. Nokta tahmini 0,60 olsa da örnekleme belirsizliği vardır. %95 Wilson aralığı, z=1,96 kullanarak merkezi ve yarı genişliği ayrı hesaplar. Normal yaklaşımın basit p ± z·SE aralığından farklı olarak sınırlar küçük örneklerde daha dengeli davranır.
+
+```python
+# UAOS-ornek: wilson-araligi
+from math import sqrt
+n,k,z=100,60,1.96
+p=k/n
+den=1+z*z/n
+merkez=(p+z*z/(2*n))/den
+yari=z*sqrt(p*(1-p)/n+z*z/(4*n*n))/den
+print(f"Oran: %{100*p:.1f} | Wilson %95: %{100*(merkez-yari):.1f}–%{100*(merkez+yari):.1f}")
+```
+
+**Beklenen çıktı:** `Oran: %60.0 | Wilson %95: %50.2–%69.1`
+
+### Varsayımlar ve sık yapılan hatalar
+
+Bağımsız Bernoulli denemeleri varsayılır. %95, sabit parametrenin bu tek aralıkta %95 olasılıkla bulunduğu anlamına gelmez; tekrarlanan örneklemelerde yöntemin kapsama oranını anlatır.
+
+### Uygulama görevi
+
+n=20 ve k=12 için tekrar hesaplayın. Örneklem büyüklüğünün aralık genişliğine etkisini karşılaştırın.
+
+### Bu bölümün kaynakları
+
+- E. B. Wilson (1927), Probable Inference, the Law of Succession, and Statistical Inference, JASA 22(158), 209–212.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.

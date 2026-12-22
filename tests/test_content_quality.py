@@ -197,6 +197,14 @@ class TestDepartmentLabs(unittest.TestCase):
         ('egitim_fakultesi/rehberlik_ve_psikolojik_danismanlik', '02', 'guvenilir-degisim', 'SEM: 2.71 | S_fark: 3.83 | RCI: -2.09 | Güvenilir değişim: True'),
         ('egitim_fakultesi/fen_bilgisi_ogretmenligi', '01', 'sarkac', 'T: 2.002 ± 0.009 s | g: 9.85 m/s² | Kabul edilen değerden sapma: %0.4'),
         ('egitim_fakultesi/fen_bilgisi_ogretmenligi', '02', 'en-kucuk-kareler', 'Yay sabiti: 49.1 N/m | En büyük sapma: 0.052 N'),
+        ('fen_fakultesi/istatistik', '01', 'bayes-tarama', 'Doğru pozitif: 190 | Yanlış pozitif: 980 | P(kusur|pozitif): %16.24'),
+        ('fen_fakultesi/istatistik', '02', 'wilson-araligi', 'Oran: %60.0 | Wilson %95: %50.2–%69.1'),
+        ('fen_fakultesi/fizik', '01', 'esnek-carpisma', 'v1: 1.0 m/s | v2: 4.0 m/s | Momentum: 6.0 kg·m/s | Enerji: 9.0 J'),
+        ('fen_fakultesi/fizik', '02', 'foton-esik', 'Foton: 3.100 eV | Kmaks: 0.900 eV | Durdurma: 0.900 V | Eşik: 563.6 nm'),
+        ('fen_fakultesi/kimya', '01', 'sinirlayici-reaktif', 'NH3: 2.0 mol | Teorik kütle: 34.062 g | Kalan N2: 1.0 mol | Kalan H2: 0.0 mol'),
+        ('fen_fakultesi/kimya', '02', 'birinci-derece-kinetik', 'k: 0.01155 1/s | Yarı ömür: 60.0 s | A(180 s): 0.0125 mol/L'),
+        ('fen_fakultesi/astronomi_ve_uzay_bilimleri', '01', 'paralaks-uzaklik', 'Uzaklık: 20.0 ± 0.4 pc | Işık yılı: 65.23 | Göreli hata: %2.0'),
+        ('fen_fakultesi/astronomi_ve_uzay_bilimleri', '02', 'kepler-yorunge', 'Yarı büyük eksen: 1.474 AU | Dairesel hız: 21.95 km/s | Sağlama P²: 4.00 yıl²'),
     ]
 
     def test_every_lab_prints_the_documented_output(self):

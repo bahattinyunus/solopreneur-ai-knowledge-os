@@ -65,3 +65,33 @@ $$\frac{d}{dt}\left(\frac{\partial L}{\partial \dot{\theta}}\right) - \frac{\par
 - **John R. Taylor**, *Classical Mechanics* (University Science Books) — Lagranjiyen ve Hamiltonyen mekaniğe en berrak lisans girişi.
 - **Herbert Goldstein, Charles Poole & John Safko**, *Classical Mechanics* (Pearson) — İleri klasik mekanik ve kanonik dönüşümler klasiği.
 - **L. D. Landau & E. M. Lifshitz**, *Mechanics (Course of Theoretical Physics, Vol. 1)* — Simetri ve en az eylem ilkesinden saf türetim şaheseri.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Tek Boyutlu Esnek Çarpışma
+
+2 kg kütleli cisim 3 m/s hızla, durmakta olan 1 kg cisme çarpsın. Dış itki ihmal edilir ve çarpışma tam esnektir. Momentum ve kinetik enerji korunumu birlikte çözülünce ilk cismin hızı 1 m/s, ikincinin 4 m/s olur. Sonucun doğruluğu iki korunum hesabıyla ayrı ayrı sınanır.
+
+```python
+# UAOS-ornek: esnek-carpisma
+m1,m2,u1,u2=2,1,3,0
+v1=((m1-m2)*u1+2*m2*u2)/(m1+m2)
+v2=(2*m1*u1+(m2-m1)*u2)/(m1+m2)
+print(f"v1: {v1:.1f} m/s | v2: {v2:.1f} m/s | Momentum: {m1*v1+m2*v2:.1f} kg·m/s | Enerji: {0.5*m1*v1*v1+0.5*m2*v2*v2:.1f} J")
+```
+
+**Beklenen çıktı:** `v1: 1.0 m/s | v2: 4.0 m/s | Momentum: 6.0 kg·m/s | Enerji: 9.0 J`
+
+### Varsayımlar ve sık yapılan hatalar
+
+Bu çözüm yapışmalı çarpışmalara uygulanmaz. Hızlar yönlüdür; negatif işaret geri hareketi belirtir. Kinetik enerjinin korunması her çarpışmada geçerli değildir.
+
+### Uygulama görevi
+
+Kütleleri eşitleyin ve u2=0 bırakın. Hızların yer değiştirdiğini gösterin; ardından yapışmalı çarpışmada enerji kaybını bulun.
+
+### Bu bölümün kaynakları
+
+- John R. Taylor, Classical Mechanics — momentum, enerji ve çarpışmalar.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.

@@ -72,3 +72,34 @@ if __name__ == "__main__":
 - **P. Atkins & J. de Paula** — *Physical Chemistry*: Termodinamik, kinetik ve spektroskopi.
 - **N. A. Campbell & J. B. Reece** — *Campbell Biology*: Modern biyoloji ve ekoloji temelleri.
 - **S. Marshak** — *Earth: Portrait of a Planet*: Jeoloji ve yer sistemleri bilimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Kepler Yasasıyla Dış Gezegen Yörüngesi
+
+Kütlesi Güneşin 0,8 katı olan bir yıldız çevresinde 2 yılda dönen gezegen için, gezegen kütlesi ihmal edilerek P²=a³/M kullanılır. P yıl, a astronomik birim, M Güneş kütlesi birimindedir. Dairesel yörünge varsayımıyla hız 2πa/P olur; 1 AU/yıl≈4,74047 km/s dönüşümü uygulanır.
+
+```python
+# UAOS-ornek: kepler-yorunge
+from math import pi
+M,P=0.8,2
+a=(M*P*P)**(1/3)
+v=2*pi*a/P*4.74047
+print(f"Yarı büyük eksen: {a:.3f} AU | Dairesel hız: {v:.2f} km/s | Sağlama P²: {a**3/M:.2f} yıl²")
+```
+
+**Beklenen çıktı:** `Yarı büyük eksen: 1.474 AU | Dairesel hız: 21.95 km/s | Sağlama P²: 4.00 yıl²`
+
+### Varsayımlar ve sık yapılan hatalar
+
+Eliptik yörüngede hız konuma bağlıdır; hesaplanan hız dairesel model içindir. Büyük gezegen kütlesinde toplam kütle kullanılmalıdır. Yörünge ölçeği tek başına yaşanabilirlik kanıtı değildir.
+
+### Uygulama görevi
+
+Güneş kütlesinde P=1 yıl için a=1 AU sonucunu doğrulayın. M sabitken periyodu iki kat artırıp a oranını açıklayın.
+
+### Bu bölümün kaynakları
+
+- OpenStax, Astronomy — Kepler yasaları ve Newton kütleçekimi.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.

@@ -72,3 +72,33 @@ if __name__ == "__main__":
 - **P. Atkins & J. de Paula** — *Physical Chemistry*: Termodinamik, kinetik ve spektroskopi.
 - **N. A. Campbell & J. B. Reece** — *Campbell Biology*: Modern biyoloji ve ekoloji temelleri.
 - **S. Marshak** — *Earth: Portrait of a Planet*: Jeoloji ve yer sistemleri bilimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Birinci Derece Kinetikte Hız Sabiti
+
+A derişimi 0,100 mol/L iken 120 saniye sonra 0,025 mol/L ölçülsün. Birinci derece modelde ln(A₀/A)=kt; iki yarı ömür geçtiği için t½=60 saniye beklenir. k hesaplandıktan sonra 180 saniyedeki derişim bağımsız bir öngörü olarak üretilir.
+
+```python
+# UAOS-ornek: birinci-derece-kinetik
+from math import log,exp
+A0,A,t=0.100,0.025,120
+k=log(A0/A)/t
+print(f"k: {k:.5f} 1/s | Yarı ömür: {log(2)/k:.1f} s | A(180 s): {A0*exp(-k*180):.4f} mol/L")
+```
+
+**Beklenen çıktı:** `k: 0.01155 1/s | Yarı ömür: 60.0 s | A(180 s): 0.0125 mol/L`
+
+### Varsayımlar ve sık yapılan hatalar
+
+İki veri noktası tepkime derecesini kanıtlamaz. Sıcaklık sabit, ölçüm güvenilir ve ters tepkime ihmal edilebilir kabul edilir. Logaritmada pozitif ve aynı birimde derişimler kullanılmalıdır.
+
+### Uygulama görevi
+
+En az beş zaman noktasını üretin. ln(A)–t doğrusunun eğimini bulun; ölçüm gürültüsü ekleyip uyum artıklarını inceleyin.
+
+### Bu bölümün kaynakları
+
+- P. Atkins ve J. de Paula, Physical Chemistry — tümleşik hız yasaları.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.

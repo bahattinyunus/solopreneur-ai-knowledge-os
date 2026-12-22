@@ -79,3 +79,33 @@ for n, (num, ex) in enumerate(zip(eigenvalues, exact)):
 - **J. J. Sakurai & Jim Napolitano**, *Modern Quantum Mechanics* (Cambridge University Press) — Dirac formalizmi, simetriler ve saçılma kuramında ileri standart.
 - **L. D. Landau & E. M. Lifshitz**, *The Classical Theory of Fields* (Vol. 2) & *Statistical Physics* (Vol. 5) — Teorik fizik derinliği için vazgeçilmez seri.
 - **Mehran Kardar**, *Statistical Physics of Particles* (Cambridge University Press) — Modern istatistiksel mekanik yaklaşımı.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Fotoelektrik Eşiği ve Durdurma Potansiyeli
+
+İş fonksiyonu 2,20 eV olan ideal bir yüzeye 400 nm ışık gönderilsin. Foton enerjisi E=hc/λ, elektronun en büyük kinetik enerjisi ise E−φ olur. hc için 1239,841984 eV·nm yaklaşımı kullanılır. Enerji eşik altında kalırsa ışık şiddetini artırmak tek fotonlu modelde elektron koparamaz.
+
+```python
+# UAOS-ornek: foton-esik
+hc,lam,phi=1239.841984,400,2.20
+E=hc/lam
+K=max(0,E-phi)
+print(f"Foton: {E:.3f} eV | Kmaks: {K:.3f} eV | Durdurma: {K:.3f} V | Eşik: {hc/phi:.1f} nm")
+```
+
+**Beklenen çıktı:** `Foton: 3.100 eV | Kmaks: 0.900 eV | Durdurma: 0.900 V | Eşik: 563.6 nm`
+
+### Varsayımlar ve sık yapılan hatalar
+
+eV enerji, V potansiyel birimidir; sayısal eşitlik tek elektron yükü nedeniyle oluşur. Eşik altında durdurma potansiyeli ölçülecek fotoakım yoktur; kodun sıfırı yalnızca enerji kesmesidir.
+
+### Uygulama görevi
+
+600 nm için fotoemisyon olup olmadığını ayrı bir mantıksal kontrolle yazın; ışık şiddeti ve frekansın etkisini ayırın.
+
+### Bu bölümün kaynakları
+
+- David J. Griffiths, Introduction to Quantum Mechanics — foton ve kuantum enerjisi.
+
+Kaynak önerisi standart kuramsal başvuru içindir; bu paket kapsamında kaynak metni çevrim içi doğrulanmamıştır. Sayısal veriler eğitim için oluşturulmuş örneklerdir.
