@@ -64,3 +64,26 @@ Yapay zeka literatürü çok hızlı ilerlediği için Keshav'ın **Üç Geçiş
 - [ ] **Akademik İngilizce:** En az 15 çekirdek yapay zeka terimi bağlam içinde tanımlanabiliyor ve bir arXiv özetinin ana iddiası 3 cümlede özetlenebiliyor.
 - [ ] **Hesaplama Ortamı:** JupyterLab / VS Code çalışma ortamı, Markdown + LaTeX not alma düzeni ve temel Linux kabuk komutları doğrulandı.
 - [ ] **Bilimsel Etik:** Atıf standartları (IEEE / BibTeX), tekrarlanabilirlik (random seed sabitleme) ve veri gizliliği ilkeleri benimsendi.
+
+---
+
+## 6. Başlangıç Atölyesi: Veri Kartı ve Sızıntı Denetimi
+
+Bir model çalışmasına başlamadan önce veri kartı hazırlamak, yalnızca dosya adlarını listelemekten daha fazlasıdır. En az şu alanlar doldurulmalıdır:
+
+| Alan | Yanıtlanacak soru |
+| :--- | :--- |
+| Kaynak ve izin | Veri kimden, hangi kullanım izniyle alındı? |
+| Örnekleme | Kimler veya hangi durumlar temsil edilmiyor? |
+| Etiket üretimi | Etiketleri kim verdi; uzlaşma ve hata oranı nedir? |
+| Zaman sınırı | Tahmin anında hangi alanlar gerçekten bilinir? |
+| Hassasiyet | Kişisel veri, yeniden tanımlama ve saklama riski nedir? |
+| Sürüm | Ham veri, dönüşüm ve bölme hangi sabit kimlikle izleniyor? |
+
+**Çözümlü vaka:** 1000 kaydın 900'ü negatif, 100'ü pozitif olsun. Her şeye “negatif” diyen model %90 doğruluk elde eder fakat pozitif sınıf duyarlılığı sıfırdır. Rastgele satır bölme aynı müşterinin farklı günlerdeki kayıtlarını eğitim ve teste dağıtabilir; müşteri kimliğine göre grup bölmesi gerekir. Gelecekte oluşan “hesap kapatma” alanı da tahmin girdisi yapılırsa zaman sızıntısı oluşur.
+
+**Yaygın hatalar:** Ölçekleyiciyi bütün veride eğitmek, test kümesine bakarak öznitelik seçmek, sentetik çoğaltılan kayıtları bölmeden önce üretmek ve sınıf dengesizliğini yalnızca doğrulukla raporlamak.
+
+**Uygulama görevi:** Küçük bir tablo için veri kartı, grup/zaman bazlı bölme planı ve beş maddelik sızıntı denetimi yazın. Basit bir çoğunluk sınıfı taban modelinin doğruluk ve duyarlılığını hesaplayın.
+
+**Kaynak:** Gebru ve diğerleri, *Datasheets for Datasets*; Deisenroth ve diğerleri, *Mathematics for Machine Learning*.

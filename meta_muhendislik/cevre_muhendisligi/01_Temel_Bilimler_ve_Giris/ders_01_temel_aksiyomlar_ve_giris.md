@@ -64,3 +64,33 @@ flowchart LR
 - **Braja M. Das** — *Principles of Geotechnical Engineering*: Zemin mekaniği ve temel mühendisliği.
 - **Metcalf & Eddy** — *Wastewater Engineering: Treatment and Resource Recovery*: Su ve atıksu mühendisliği kanonu.
 - **Paul R. Wolf & Charles D. Ghilani** — *Elementary Surveying*: Geomatik ve ölçme temelleri.
+
+---
+
+## 6. Çözümlü Kütle Dengesi: Akarsuda Birinci Mertebe Bozunma
+
+Bir kirletici piston akış varsayımıyla ilerleyen akarsuda birinci mertebe kinetikle bozunuyor. Başlangıç konsantrasyonu $C_0=100$ mg/L, bozunma katsayısı $k=0{,}20$ gün⁻¹, ortalama hız $U=0{,}50$ m/s ve mesafe $x=5000$ m olsun.
+
+Yol alma süresi:
+
+$$t=\frac{x}{U}=\frac{5000}{0{,}5}=10\,000\ \text{s}=0{,}11574\ \text{gün}$$
+
+Birinci mertebe model $C=C_0e^{-kt}$ ile $C\approx97{,}7$ mg/L verir.
+
+```python
+import math
+C0, k, velocity, distance = 100.0, 0.20, 0.50, 5000.0
+travel_days = distance / velocity / 86400
+concentration = C0 * math.exp(-k * travel_days)
+print(f"Süre: {travel_days:.3f} gün | Konsantrasyon: {concentration:.1f} mg/L")
+```
+
+**Beklenen çıktı:** `Süre: 0.116 gün | Konsantrasyon: 97.7 mg/L`.
+
+Bu sonuç yalnızca seçilen modelin tahminidir. Dispersiyon, yeniden ayrışma, yan kollar, buharlaşma, çökelme ve sıcaklığa bağlı katsayı değişimi ihmal edilmiştir. Karışım noktasının hemen altında tam karışmış başlangıç konsantrasyonu yoksa model doğrudan uygulanmaz.
+
+**Yaygın hata:** Hızı m/s, katsayıyı gün⁻¹ bırakıp üstel ifadede birimleri dönüştürmemek; $e^{-kx}$ yazarak mesafe ile zamanı karıştırmak.
+
+**Bağımsız görev:** Sıcaklık artışıyla $k=0{,}30$ gün⁻¹ olduğunda yeni konsantrasyonu bulun. Değişimi yüzde olarak hesaplayın ve modelin hangi saha ölçümleriyle doğrulanacağını yazın.
+
+**Kaynak:** Chapra, *Surface Water-Quality Modeling*, kütle dengesi ve birinci mertebe bozunma.

@@ -47,3 +47,31 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **CAD & Teknik Resim:** `FreeCAD`, `SolidWorks`, `Siemens NX`, `Fusion 360`
 - **FEA & CFD:** `OpenFOAM`, `CalculiX`, `Code_Aster`, `ANSYS`, `ParaView`
 - **Hesap & Test:** `Python (NumPy/SciPy)`, `MATLAB`, `Arduino/DAQ`, `Gmsh`
+
+---
+
+## 5. Mini Tasarım Projesi: Redüktörlü Tahrik Seçimi
+
+Bir dişli çiftinde $z_1=20$, $z_2=60$, giriş hızı $n_1=1500$ dev/dk ve giriş torku $T_1=4$ N·m olsun. Toplam verim $\eta=0{,}96$ kabul edilirse:
+
+$$n_2=n_1\frac{z_1}{z_2}=500\ \text{dev/dk},\qquad T_2=T_1\frac{z_2}{z_1}\eta=11{,}52\ \text{N·m}$$
+
+```python
+import math
+z1, z2, n1, torque1, efficiency = 20, 60, 1500.0, 4.0, 0.96
+n2 = n1 * z1 / z2
+torque2 = torque1 * z2 / z1 * efficiency
+input_power = torque1 * 2 * math.pi * n1 / 60
+output_power = torque2 * 2 * math.pi * n2 / 60
+print(f"Çıkış: {n2:.0f} dev/dk | Tork: {torque2:.2f} Nm | Güç: {output_power:.1f} W")
+```
+
+**Beklenen çıktı:** `Çıkış: 500 dev/dk | Tork: 11.52 Nm | Güç: 603.2 W`.
+
+Giriş gücü yaklaşık 628,3 W olduğundan 25,1 W kayıp oluşur. Yalnızca tork büyütme başarı ölçütü değildir: dişli temas gerilmesi, mil eğilme–burulma birleşik yükü, rulman ömrü, yağlama, gövde sıcaklığı ve koruyucu kapak birlikte doğrulanmalıdır.
+
+**Teslim paketi:** Yük spektrumu ve görev çevrimi; iki alternatif dişli oranı; mil ve rulman ön hesabı; basit FMEA; verim ve sıcaklık deneyi; montaj toleransları; sonuçları değiştiren üç duyarlılık grafiği.
+
+**Kabul ölçütü:** Ölçülen çıkış torku modelden sapıyorsa fark, sürtünme ve ölçüm belirsizliğiyle açıklanmalı; model gerçeğe uydurmak için keyfî verim seçilmemelidir.
+
+**Kaynak:** Budynas ve Nisbett, *Shigley's Mechanical Engineering Design*, dişliler, miller ve rulmanlar.

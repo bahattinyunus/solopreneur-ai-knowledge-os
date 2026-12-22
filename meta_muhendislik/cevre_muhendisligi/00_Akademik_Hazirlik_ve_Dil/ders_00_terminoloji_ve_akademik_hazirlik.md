@@ -59,3 +59,26 @@ Bu modül, **Çevre Mühendisliği** (İnşaat, Yapı, Altyapı, Harita ve Çevr
 - **CBS & Uzaktan Algılama:** `QGIS`, `GDAL`, `PostGIS`, `GRASS GIS`, `SNAP (ESA)`
 - **Yapı & Hidrolik:** `OpenSees`, `HEC-RAS`, `EPANET`, `SWMM`, `SAP2000/ETABS`
 - **BIM & CAD:** `BlenderBIM/IfcOpenShell`, `FreeCAD`, `Revit`, `Civil 3D`
+
+---
+
+## 6. Çözümlü Başlangıç Atölyesi: Debi, Konsantrasyon ve Kirlilik Yükü
+
+Bir atıksu tesisinin debisi $Q=10\,000$ m³/gün, giriş KOİ konsantrasyonu $C=400$ mg/L olsun. Su için $1$ mg/L $=1$ g/m³ olduğundan günlük kütle yükü:
+
+$$\dot M=QC=10\,000\times400\ \text{g/gün}=4\,000\ \text{kg/gün}$$
+
+Konsantrasyon tek başına toplam kirliliği söylemez. Aynı 400 mg/L konsantrasyon iki kat debide iki kat kütle yükü oluşturur. Tesis verimi %90 ise çıkış yükü ideal kütle dengesinde 400 kg/gün, uzaklaştırılan yük 3600 kg/gün olur; çıkış konsantrasyonu debi değişmiyorsa 40 mg/L'dir.
+
+| Ölçüm | Anlamı | Tipik hata |
+| :--- | :--- | :--- |
+| Debi | Birim zamanda geçen hacim | Anlık ölçümü günlük ortalama sanmak |
+| Konsantrasyon | Hacim başına madde miktarı | Numune saklama süresini ihmal etmek |
+| Yük | Debi × konsantrasyon | mg/L'yi doğrudan kg/gün yazmak |
+| Verim | Giriş ve çıkış yükü farkı | Yalnızca iki konsantrasyonu karşılaştırmak |
+
+**Örnekleme notu:** Günlük kompozit numune, tek bir sabah numunesinden daha temsil edici olabilir; ancak numune noktası, karıştırma, saklama sıcaklığı ve analiz süresi belgelenmeden sonuç karşılaştırılmamalıdır.
+
+**Uygulama görevi:** Saatlik 24 debi ve KOİ ölçümünden günlük yükü hesaplayın. Ortalama debi × ortalama konsantrasyon ile saatlik yüklerin toplamı neden farklı olabilir, gösterin.
+
+**Kaynak:** Metcalf & Eddy, *Wastewater Engineering*, debi ve kirlilik yükü; APHA, *Standard Methods for the Examination of Water and Wastewater*.

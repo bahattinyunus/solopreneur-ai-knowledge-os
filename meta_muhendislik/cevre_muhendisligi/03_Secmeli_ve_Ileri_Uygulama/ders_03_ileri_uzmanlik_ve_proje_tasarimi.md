@@ -47,3 +47,28 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **CBS & Uzaktan Algılama:** `QGIS`, `GDAL`, `PostGIS`, `GRASS GIS`, `SNAP (ESA)`
 - **Yapı & Hidrolik:** `OpenSees`, `HEC-RAS`, `EPANET`, `SWMM`, `SAP2000/ETABS`
 - **BIM & CAD:** `BlenderBIM/IfcOpenShell`, `FreeCAD`, `Revit`, `Civil 3D`
+
+---
+
+## 5. Çözümlü Sürdürülebilirlik Vakası: Yeniden Kullanımın Net Etkisi
+
+Bir tesiste yılda 100 000 m³ suyun yeniden kullanılması planlanıyor. Yerine geçtiği içme suyu arıtma ve dağıtımı 0,80 kWh/m³, geri kazanım sistemi 0,35 kWh/m³ enerji gerektiriyor. Elektrik emisyon etkeni 0,45 kg CO₂e/kWh alınsın.
+
+Enerji tasarrufu $(0{,}80-0{,}35)\times100\,000=45\,000$ kWh/yıl ve brüt kaçınılan emisyon 20,25 tCO₂e/yıl olur. Yeni boru ve ekipmanın yıllıklandırılmış gömülü etkisi 5 tCO₂e/yıl ise net yarar 15,25 tCO₂e/yıl bulunur.
+
+```python
+volume = 100000.0
+energy_saving = (0.80 - 0.35) * volume
+avoided_kg = energy_saving * 0.45
+infrastructure_kg = 5000.0
+net_kg = avoided_kg - infrastructure_kg
+print(f"Brüt: {avoided_kg / 1000:.2f} tCO2e/yıl | Net: {net_kg / 1000:.2f} tCO2e/yıl")
+```
+
+**Beklenen çıktı:** `Brüt: 20.25 tCO2e/yıl | Net: 15.25 tCO2e/yıl`.
+
+Bu yalnızca iklim etkisidir. Su kalitesi, halk sağlığı, tuzluluk, taşınan mesafe, kimyasal kullanımı ve kuraklık sırasında sağlanan güvenilirlik ayrıca değerlendirilir. Emisyon etkeni değişirse sonuç da değişir; tek bir ortalama etken gelecekteki marjinal elektrik üretimini tam temsil etmeyebilir.
+
+**Proje görevi:** Enerji farkını 0,20–0,60 kWh/m³, emisyon etkenini 0,20–0,60 kg/kWh aralığında tarayın. Net yararın sıfırlandığı eşiği bulun; su güvenilirliği ve maliyeti aynı karar matrisinde ayrı ölçütler olarak raporlayın.
+
+**Kaynak:** ISO 14040/14044, yaşam döngüsü değerlendirmesi; Metcalf & Eddy, suyun yeniden kullanımı.

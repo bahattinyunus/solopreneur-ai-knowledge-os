@@ -100,3 +100,31 @@ print(round(a,1), round(As), math.ceil(As/(math.pi*20**2/4)))
 **Görev:** 180 kNm'yi 240 kNm'ye artırıp aynı kesitle çözün; artan momentin donatı alanına etkisi neden doğrusal değildir?
 
 **Kaynak:** Ersoy, Özcebe & Tankut, *Betonarme*; TS 500 eğilme tasarımı hükümleri.
+
+---
+
+## 7. Çözümlü Temel Kontrolü: Eksenel Yük ve Moment Birlikte
+
+$2\times3$ m dikdörtgen tekil temele $N=1200$ kN düşey yük ve 3 m doğrultusunda $M=120$ kN·m moment aktarılıyor. Alan $A=6$ m², taban kesit modülü $W=2\times3^2/6=3$ m³ olur. Doğrusal basınç dağılımıyla:
+
+$$q_{\min,\max}=\frac{N}{A}\mp\frac{M}{W}=200\mp40\ \text{kPa}$$
+
+Dolayısıyla $q_{\min}=160$ kPa ve $q_{\max}=240$ kPa bulunur. Her iki değer de pozitif olduğundan bu idealize modelde tabanın tamamı basınç altındadır. İzin verilebilir taşıma gücü 250 kPa ise en büyük basınç sınırın altındadır; ancak oturma ve devrilme kontrolleri bundan ayrıdır.
+
+```python
+N, M, B, L = 1200.0, 120.0, 2.0, 3.0
+area = B * L
+section_modulus = B * L**2 / 6
+q_average = N / area
+q_min = q_average - M / section_modulus
+q_max = q_average + M / section_modulus
+print(f"q_min: {q_min:.1f} kPa | q_max: {q_max:.1f} kPa")
+```
+
+**Beklenen çıktı:** `q_min: 160.0 kPa | q_max: 240.0 kPa`.
+
+$M/N=0{,}10$ m eksantriklik, çekirdek sınırı $L/6=0{,}50$ m'nin içindedir. Eksantriklik sınırı aşarsa doğrusal üçgen dağılım ve temel–zemin ayrılması değerlendirilir; negatif basınç “zeminin çekme taşıdığı” anlamına gelmez.
+
+**Uygulama görevi:** Momenti 400 kN·m yapın; eksantrikliği ve basınç dağılımını yorumlayın. Güvenlik kararını yalnızca ortalama $200$ kPa üzerinden vermemenin nedenini açıklayın.
+
+**Kaynak:** Das, *Principles of Foundation Engineering*, eksantrik yüklü tekil temeller.

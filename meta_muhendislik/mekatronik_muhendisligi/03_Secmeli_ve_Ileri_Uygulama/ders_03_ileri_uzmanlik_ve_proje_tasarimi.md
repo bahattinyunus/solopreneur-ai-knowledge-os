@@ -70,3 +70,29 @@ flowchart LR
 **Proje:** diferansiyel sürüşlü robotta kodlayıcı ve IMU'yu birleştirerek 2×2 m kareyi izleyin. Yalnız kodlayıcı ile birleştirilmiş kestirimi aynı yörüngede karşılaştırın; başlangıca dönüş hatası, zaman grafikleri ve tekrarlar teslim edilir.
 
 **Kaynak:** Lynch & Park, *Modern Robotics*; Thrun, Burgard & Fox, *Probabilistic Robotics*.
+
+---
+
+## 7. Çözümlü Proje Adımı: Ardışık Kalman Düzeltmeleri
+
+Sabit konum kestiriminde başlangıç $x=0$, $P=1$; model gürültüsü $Q=0{,}01$, ölçüm gürültüsü $R=0{,}04$ olsun. Ardışık ölçümler 0,9 ve 1,1 birimdir. Her adımda:
+
+$$P^-=P+Q,\qquad K=\frac{P^-}{P^-+R},\qquad x\leftarrow x+K(z-x),\qquad P\leftarrow(1-K)P^-$$
+
+```python
+x, P, Q, R = 0.0, 1.0, 0.01, 0.04
+for measurement in [0.9, 1.1]:
+    predicted_covariance = P + Q
+    gain = predicted_covariance / (predicted_covariance + R)
+    x += gain * (measurement - x)
+    P = (1 - gain) * predicted_covariance
+print(f"Kestirim: {x:.3f} | Kovaryans: {P:.4f}")
+```
+
+**Beklenen çıktı:** `Kestirim: 0.994 | Kovaryans: 0.0219`.
+
+İkinci ölçümde kazanç düşer; süzgeç önceki kestirime daha fazla güvenir. Ancak küçük kovaryans doğruluğun garantisi değildir: yanlış model, zaman damgası hatası veya aykırı ölçüm süzgeci aşırı özgüvenli yapabilir. Yenilik $z-x$ ve normalize edilmiş yenilik istatistiği izlenmelidir.
+
+**Proje doğrulaması:** Diferansiyel robotta kodlayıcı–IMU birleştirmesini kapalı yörüngede en az on tekrar çalıştırın. Başlangıca dönüş hatası, kovaryans tutarlılığı ve IMU sapmasını raporlayın. Tek bir başarılı tur yerine medyan ve en kötü sonucu verin; manyetik bozulma ve tekerlek kayması senaryolarını ayrıca sınayın.
+
+**Kaynak:** Thrun, Burgard ve Fox, *Probabilistic Robotics*, Kalman süzgeci ve robot konum kestirimi.

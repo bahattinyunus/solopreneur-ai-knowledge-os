@@ -91,3 +91,32 @@ print(f"Son kayıp: {final_loss:.4f} | Ağırlık normu: {np.linalg.norm(w_hat):
 2. **Trevor Hastie, Robert Tibshirani, Jerome Friedman**, *The Elements of Statistical Learning* (2nd Ed.), Springer, 2009.
 3. **Ian Goodfellow, Yoshua Bengio, Aaron Courville**, *Deep Learning*, MIT Press, 2016.
 4. **Martin Kleppmann**, *Designing Data-Intensive Applications*, O'Reilly Media, 2017.
+
+---
+
+## 6. Çözümlü Değerlendirme: Dengesiz Sınıflarda Hata Matrisi
+
+Bir hastalık tarama modelinde `TP=40`, `FP=10`, `FN=20`, `TN=930` olsun. Toplam 1000 kayıt için:
+
+$$\text{Doğruluk}=\frac{970}{1000}=0{,}97,\qquad
+\text{Kesinlik}=\frac{40}{40+10}=0{,}80$$
+
+$$\text{Duyarlılık}=\frac{40}{40+20}=0{,}6667,\qquad
+F1=2\frac{0{,}8\times0{,}6667}{0{,}8+0{,}6667}\approx0{,}7273$$
+
+```python
+tp, fp, fn, tn = 40, 10, 20, 930
+accuracy = (tp + tn) / (tp + fp + fn + tn)
+precision = tp / (tp + fp)
+recall = tp / (tp + fn)
+f1 = 2 * precision * recall / (precision + recall)
+print(f"Doğruluk: {accuracy:.3f} | Kesinlik: {precision:.3f} | Duyarlılık: {recall:.3f} | F1: {f1:.3f}")
+```
+
+**Beklenen çıktı:** `Doğruluk: 0.970 | Kesinlik: 0.800 | Duyarlılık: 0.667 | F1: 0.727`.
+
+%97 doğruluğa rağmen 60 gerçek pozitifin 20'si kaçırılmıştır. Tarama bağlamında eşik düşürülerek duyarlılık artırılabilir; bunun bedeli daha fazla yanlış pozitif ve takip incelemesidir. Eşik, test kümesinde en yüksek F1'e göre seçilmemeli; doğrulama kümesinde belirlenip testte bir kez raporlanmalıdır. Maliyetler biliniyorsa beklenen maliyet ve PR eğrisi de eklenmelidir.
+
+**Uygulama görevi:** Eşik değişimiyle `TP=50`, `FP=40`, `FN=10`, `TN=900` olan alternatifi karşılaştırın. Hangi modelin seçileceğini yalnızca F1 ile değil, kaçırılan pozitif ve yanlış alarm maliyetiyle gerekçelendirin.
+
+**Kaynak:** Bishop ve Bishop, *Deep Learning: Foundations and Concepts*; Saito ve Rehmsmeier, dengesiz veride PR ve ROC değerlendirmesi.

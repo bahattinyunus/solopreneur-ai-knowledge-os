@@ -64,3 +64,29 @@ flowchart LR
 - **Yunus A. Çengel & Michael A. Boles** — *Thermodynamics: An Engineering Approach*: Termodinamik ve enerji çevrimleri.
 - **Frank M. White** — *Fluid Mechanics*: Akışkanlar mekaniği ve boyutsuz analiz.
 - **Richard G. Budynas & J. Keith Nisbett** — *Shigley's Mechanical Engineering Design*: Makine elemanları ve yorulma tasarımı.
+
+---
+
+## 6. Çözümlü Örnek: Konsol Kirişte Dayanım ve Sehim
+
+$0{,}5$ m uzunluğunda, dikdörtgen kesitli ($b=20$ mm, $h=10$ mm) bir konsolun ucuna $F=20$ N kuvvet uygulanıyor. Malzeme çeliği $E=200$ GPa ve akma dayanımı $250$ MPa kabul edilsin.
+
+$$I=\frac{bh^3}{12}=1{,}667\times10^{-9}\ \text{m}^4,\qquad M_{\max}=FL=10\ \text{N·m}$$
+
+En dış lifteki gerilme $\sigma=Mc/I=30$ MPa, uç sehimi $\delta=FL^3/(3EI)=2{,}5$ mm olur. Basit güvenlik katsayısı $n=250/30\approx8{,}33$ bulunur; bu değer dinamik yük, çentik, kaynak veya yorulma etkilerini içermez.
+
+```python
+F, L, b, h, E = 20.0, 0.5, 0.020, 0.010, 200e9
+I = b * h**3 / 12
+stress = (F * L) * (h / 2) / I
+deflection = F * L**3 / (3 * E * I)
+print(f"Gerilme: {stress / 1e6:.1f} MPa | Sehim: {deflection * 1000:.1f} mm")
+```
+
+**Beklenen çıktı:** `Gerilme: 30.0 MPa | Sehim: 2.5 mm`.
+
+**Model sınırı:** Küçük sehim, doğrusal elastik malzeme ve mükemmel ankastre mesnet varsayılır. Kesit yüksekliğini iki katına çıkarmak gerilme ve sehimi aynı oranda azaltmaz; $I$, $h^3$ ile değişir.
+
+**Bağımsız görev:** Yüksekliği 15 mm yapıp gerilme ve sehimdeki değişimi hesaplayın; sonucu yalnızca güvenlik katsayısıyla değil, kütle artışıyla birlikte yorumlayın.
+
+**Kaynak:** Hibbeler, *Mechanics of Materials*, eğilme gerilmesi ve kiriş sehimleri.

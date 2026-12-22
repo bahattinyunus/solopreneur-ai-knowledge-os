@@ -84,3 +84,34 @@ $$\delta_{max}=\frac{5qL^4}{384EI}=0{,}0036\ \text{m}=3{,}6\ \text{mm}$$
 **Görevler:** yük tekil P=120 kN olsaydı moment ve sehimi yeniden bulun; konsol için aynı hesabı tekrarlayın. Kiriş hesabını bütün bir yapıya doğrudan genellemeyin; mesnet koşulları her sonucu değiştirir.
 
 **Kaynak:** R. C. Hibbeler, *Mechanics of Materials*, kiriş eğilmesi ve elastik eğri bölümleri.
+
+---
+
+## 7. Çözümlü Geoteknik Örnek: Efektif Gerilme
+
+Zeminin ilk 2 m'sinde kuru birim hacim ağırlık 18 kN/m³, sonraki 3 m'sinde doygun birim hacim ağırlık 20 kN/m³ olsun. Yeraltı suyu seviyesi 2 m derinlikte ve 5 m derinlikteki boşluk suyu hidrostatik kabul edilsin.
+
+Toplam düşey gerilme:
+
+$$\sigma=2\times18+3\times20=96\ \text{kPa}$$
+
+Boşluk suyu basıncı $u=3\times9{,}81=29{,}43$ kPa ve Terzaghi efektif gerilmesi:
+
+$$\sigma'=\sigma-u=96-29{,}43=66{,}57\ \text{kPa}$$
+
+```python
+total_stress = 2 * 18 + 3 * 20
+pore_pressure = 3 * 9.81
+effective_stress = total_stress - pore_pressure
+print(f"Toplam: {total_stress:.1f} kPa | u: {pore_pressure:.1f} kPa | Efektif: {effective_stress:.1f} kPa")
+```
+
+**Beklenen çıktı:** `Toplam: 96.0 kPa | u: 29.4 kPa | Efektif: 66.6 kPa`.
+
+Suyun kaldırma etkisini toplam gerilmeden çıkarmak, zemin iskeletine aktarılan gerilmeyi verir. Yeraltı suyu seviyesi düşerse ilk anda toplam birim hacim ağırlık kabulleri de değişebileceğinden yalnızca $u$'yu azaltmak yetmez; profil yeniden kurulur. Sızıntı varsa hidrostatik varsayım geçerli değildir.
+
+**Yaygın hata:** Doygun birim hacim ağırlık yerine suyun birim hacim ağırlığını bütün tabakaya uygulamak veya efektif gerilmeyi toplam gerilmeyle aynı saymak.
+
+**Bağımsız görev:** Su seviyesini 1 m derinliğe yükseltip yeni toplam ve efektif gerilmeyi bulun; değişimin kayma direnci üzerindeki yönünü açıklayın.
+
+**Kaynak:** Das, *Principles of Geotechnical Engineering*, efektif gerilme ve geostatik gerilmeler.

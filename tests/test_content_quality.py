@@ -69,3 +69,57 @@ class TestWorkedExamples(unittest.TestCase):
 
     def test_production(self):
         self.run_example('endustri_muhendisligi', '03', 'A: 20 | B: 10 | Katkı: 1100')
+
+    def test_cantilever_beam(self):
+        self.run_example('makine_muhendisligi', '01', 'Gerilme: 30.0 MPa | Sehim: 2.5 mm')
+
+    def test_pipe_loss(self):
+        self.run_example('makine_muhendisligi', '02', 'Re: 254648 | Kayıp: 37.2 m | Güç: 4.9 kW')
+
+    def test_gear_drive(self):
+        self.run_example('makine_muhendisligi', '03', 'Çıkış: 500 dev/dk | Tork: 11.52 Nm | Güç: 603.2 W')
+
+    def test_loop_invariant(self):
+        self.run_example('yazilim_muhendisligi', '01', 'Toplam: 10 | Son koşul: True')
+
+    def test_idempotent_transfer(self):
+        self.run_example('yazilim_muhendisligi', '02', "Hesaplar: {'A': 70, 'B': 30} | Toplam: 100")
+
+    def test_error_budget(self):
+        self.run_example('yazilim_muhendisligi', '03', 'Bütçe: 43.2 dk | Kalan: 25.2 dk | Yakma: 100x')
+
+    def test_gradient_descent(self):
+        self.run_example('yapay_zeka_ve_veri_muhendisligi', '01', 'w: 2.9654 | Kayıp: 0.0012')
+
+    def test_confusion_matrix(self):
+        self.run_example('yapay_zeka_ve_veri_muhendisligi', '02', 'Doğruluk: 0.970 | Kesinlik: 0.800 | Duyarlılık: 0.667 | F1: 0.727')
+
+    def test_rag_ranking(self):
+        self.run_example('yapay_zeka_ve_veri_muhendisligi', '03', 'Recall@2: 0.667 | MRR@2: 0.333')
+
+    def test_motor_settling(self):
+        self.run_example('mekatronik_muhendisligi', '01', 'Hız: 222.2 rad/s | %95 süre: 0.222 s')
+
+    def test_encoder_speed(self):
+        self.run_example('mekatronik_muhendisligi', '02', 'Hız: 375.0 dev/dk | 39.27 rad/s')
+
+    def test_kalman_updates(self):
+        self.run_example('mekatronik_muhendisligi', '03', 'Kestirim: 0.994 | Kovaryans: 0.0219')
+
+    def test_effective_stress(self):
+        self.run_example('insaat_muhendisligi', '01', 'Toplam: 96.0 kPa | u: 29.4 kPa | Efektif: 66.6 kPa')
+
+    def test_footing_pressure(self):
+        self.run_example('insaat_muhendisligi', '02', 'q_min: 160.0 kPa | q_max: 240.0 kPa')
+
+    def test_modal_combination(self):
+        self.run_example('insaat_muhendisligi', '03', 'SRSS: 1262.9 kN | Cebirsel toplam: 1730.0 kN')
+
+    def test_river_decay(self):
+        self.run_example('cevre_muhendisligi', '01', 'Süre: 0.116 gün | Konsantrasyon: 97.7 mg/L')
+
+    def test_activated_sludge(self):
+        self.run_example('cevre_muhendisligi', '02', 'HRT: 4.8 saat | F/M: 0.50 1/gün')
+
+    def test_water_reuse_lca(self):
+        self.run_example('cevre_muhendisligi', '03', 'Brüt: 20.25 tCO2e/yıl | Net: 15.25 tCO2e/yıl')

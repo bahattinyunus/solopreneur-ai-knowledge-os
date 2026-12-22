@@ -62,3 +62,37 @@ flowchart TD
 | **Sistem Mimarisi ve MLOps** | %25 | Konteynerize servis, izleme, gecikme bütçesi | Yalnızca yerel defter (notebook) kodu |
 | **Güvenlik, Etik ve Sağlamlık** | %15 | Yanlılık analizi, uç durum (edge-case) testleri | Risk ve hata analizi yapılmamış |
 | **Teknik Belgeleme ve Sunum** | %15 | Mimari karar kaydı (ADR), açık metrik raporu | Eksik veya tekrarlanamayan dokümantasyon |
+
+---
+
+## 5. Çözümlü RAG Deneyi: Erişim ile Üretimi Ayrı Ölçmek
+
+Üç sorgu için ilk iki sıralama sonucu ve ilgili belgeler şöyle olsun:
+
+| Sorgu | Dönen belgeler | İlgili belge |
+| :--- | :--- | :--- |
+| 1 | `A, B` | `B` |
+| 2 | `C, A` | `A` |
+| 3 | `A, C` | `D` |
+
+İlk iki sorguda ilgili belge bulunduğundan `Recall@2=2/3`. İlgili belgeler her iki sorguda da ikinci sırada olduğundan ters sıraların ortalaması $MRR=(1/2+1/2+0)/3=1/3$ olur.
+
+```python
+rankings = [["A", "B"], ["C", "A"], ["A", "C"]]
+relevant = [{"B"}, {"A"}, {"D"}]
+reciprocal_ranks = []
+for ranking, expected in zip(rankings, relevant):
+    rank = next((i + 1 for i, doc in enumerate(ranking) if doc in expected), 0)
+    reciprocal_ranks.append(1 / rank if rank else 0)
+recall = sum(score > 0 for score in reciprocal_ranks) / len(rankings)
+mrr = sum(reciprocal_ranks) / len(rankings)
+print(f"Recall@2: {recall:.3f} | MRR@2: {mrr:.3f}")
+```
+
+**Beklenen çıktı:** `Recall@2: 0.667 | MRR@2: 0.333`.
+
+Bu metrikler yalnızca erişimi ölçer. Üretilen yanıtın doğru belgeye dayanması için ayrıca iddia–kanıt eşleşmesi, kaynak kapsama oranı, yanıt doğruluğu ve “kanıt yoksa bilmeme” davranışı değerlendirilmelidir. Yüksek erişim başarısı, modelin alakasız parçayı kopyalamasını veya kaynakta olmayan sonuç uydurmasını engellemez.
+
+**Ablasyon görevi:** BM25, vektör ve hibrit erişimi aynı altın sorgu kümesinde karşılaştırın. Ardından yeniden sıralayıcıyı açıp kapatarak MRR, p95 gecikme ve temelli yanıt oranını birlikte raporlayın.
+
+**Kaynak:** Lewis ve diğerleri, *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*; Manning, Raghavan ve Schütze, *Introduction to Information Retrieval*.

@@ -61,3 +61,36 @@ flowchart TD
 - **Michael Sipser** — *Introduction to the Theory of Computation*: Sonlu otomatlar, düzenli diller ve karar verilebilirlik temelleri.
 - **Ian Sommerville** — *Software Engineering*: Gereksinim analizi, sistem modelleme ve güvenilirlik mühendisliği.
 - **Robert C. Martin** — *Clean Architecture*: Bağımlılık kuralı, SOLID ilkeleri ve bileşen sınırları.
+
+---
+
+## 5. Çözümlü Örnek: Döngü Değişmeziyle Doğruluk
+
+İlk $n$ doğal sayının toplamını bulan fonksiyon için önkoşul $n\ge0$ ve döngü değişmezi
+
+$$0\le i\le n \quad\land\quad total=\frac{i(i+1)}2$$
+
+olsun. Başlangıçta $i=0$, $total=0$ olduğundan değişmez doğrudur. Her adımda önce $i$ bir artırılır, sonra $total$ yeni $i$ eklenerek güncellenir; böylece değişmez korunur. Döngü $i=n$ ile bittiğinde istenen sonkoşul elde edilir.
+
+```python
+def sum_first(n: int) -> int:
+    assert n >= 0
+    total = 0
+    for i in range(1, n + 1):
+        total += i
+        assert total == i * (i + 1) // 2
+    return total
+
+result = sum_first(4)
+print(f"Toplam: {result} | Son koşul: {result == 4 * 5 // 2}")
+```
+
+**Beklenen çıktı:** `Toplam: 10 | Son koşul: True`.
+
+Bu kanıt yalnızca `sum_first(4)` çağrısının doğru sonucunu değil, tüm geçerli $n$ değerleri için döngünün sonundaki eşitliği gerekçelendirir. Buna karşılık Python'un tamsayı dışı girdileri, iptal edilen `assert` ifadeleri ve fonksiyonun sonlanması ayrıca ele alınmalıdır; üretim kodunda girdi doğrulaması `assert`e bırakılmamalıdır.
+
+**Yaygın hata:** Değişmezi yalnızca döngü sonunda doğru olan bir ifade seçmek. Değişmez başlangıçta ve her yinelemede korunmalıdır.
+
+**Bağımsız görev:** Bir dizideki en büyük değeri bulan döngü için değişmez yazın; boş dizi önkoşulunu ve tek elemanlı sınır durumunu açıkça tanımlayın.
+
+**Kaynak:** C. A. R. Hoare, *An Axiomatic Basis for Computer Programming*; Sipser, hesaplamanın biçimsel modelleri.

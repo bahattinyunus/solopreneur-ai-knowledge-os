@@ -56,3 +56,28 @@ Yazılım mühendisliği belgelerinde ve akademik yayınlarda (ICSE, FSE, IEEE S
 - [ ] **Otomatik Kalite Kapıları:** Bir projede linter, biçimlendirici (formatter) ve temel birim testlerini çalıştıran `pre-commit` ve CI (GitHub Actions) hattı kurma.
 - [ ] **Diyagram Olarak Kod (Diagrams as Code):** Mermaid veya PlantUML kullanarak bir sistemin C4 Bağlam ve Kapsayıcı diyagramlarını metin tabanlı çizme.
 - [ ] **Teknik İngilizce Okuma Alışkanlığı:** Haftada en az bir mühendislik tasarım yazısı (ör. Martin Fowler, AWS Builders' Library veya IEEE Software makalesi) okuyup 200 kelimelik Türkçe özet çıkarma.
+
+---
+
+## 5. Uygulama: Ölçülebilir Gereksinim ve ADR Yazımı
+
+“Sistem hızlı olmalı” test edilebilir bir gereksinim değildir. Şu biçim daha denetlenebilir:
+
+> Üretim benzeri veri kümesinde, dakikada 600 istek ve hataların %1'in altında olduğu yük testinde, sipariş listeleme uç noktasının p95 yanıt süresi 400 ms'yi aşmamalıdır.
+
+Bu gereksinim **ölçütü**, **yük koşulunu** ve **kapsamı** birlikte verir. Kabul senaryosu da davranışı netleştirir:
+
+```text
+Given aktif bir müşteri ve 50 sipariş
+When müşteri siparişlerin ilk sayfasını ister
+Then yanıt 200 durum kodu ve en fazla 20 kayıt döndürür
+And kayıtlar oluşturulma zamanına göre azalan sıradadır
+```
+
+Bir ADR ise yalnızca seçimi değil, bağlamı ve bedeli kaydeder: “Olay deposu yerine ilişkisel veri tabanı seçildi; ekip deneyimi ve işlem tutarlılığı belirleyici oldu. Zamansal sorguların ayrıca modellenmesi kabul edilen sonuçtur.”
+
+**Yaygın hatalar:** Çözümü gereksinim gibi yazmak, hata ve yetkisizlik senaryolarını unutmak, p95 ile ortalamayı karıştırmak, ADR'de reddedilen alternatifleri silmek.
+
+**Uygulama görevi:** Küçük bir kütüphane sistemi için üç işlevsel gereksinim, iki kalite gereksinimi ve beş kabul senaryosu yazın. Veri saklama kararını bir sayfalık ADR ile belgeleyin; her gereksinime en az bir otomatik test bağlayın.
+
+**Kaynak:** Sommerville, *Software Engineering*, gereksinim mühendisliği; Michael Nygard, *Documenting Architecture Decisions*.

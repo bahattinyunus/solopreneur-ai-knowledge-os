@@ -73,3 +73,34 @@ if __name__ == "__main__":
 - **Braja M. Das** — *Principles of Geotechnical Engineering*: Zemin mekaniği ve temel mühendisliği.
 - **Metcalf & Eddy** — *Wastewater Engineering: Treatment and Resource Recovery*: Su ve atıksu mühendisliği kanonu.
 - **Paul R. Wolf & Charles D. Ghilani** — *Elementary Surveying*: Geomatik ve ölçme temelleri.
+
+---
+
+## 6. Çözümlü Arıtma Hesabı: Hidrolik Süre ve F/M Oranı
+
+Aktif çamur havuzuna $Q=10\,000$ m³/gün debiyle $S_0=300$ mg/L BOİ$_5$ giriyor. Havuz hacmi $V=2000$ m³ ve askıda katı konsantrasyonu $X=3000$ mg/L olsun.
+
+Hidrolik alıkonma süresi:
+
+$$\theta=\frac{V}{Q}=0{,}2\ \text{gün}=4{,}8\ \text{saat}$$
+
+Günlük organik yük $F=QS_0=3000$ kg/gün, havuzdaki mikroorganizma kütlesi göstergesi $M=VX=6000$ kg olduğundan:
+
+$$\frac FM=\frac{3000}{6000}=0{,}50\ \text{gün}^{-1}$$
+
+```python
+Q, S0, volume, X = 10000.0, 300.0, 2000.0, 3000.0
+hrt_hours = volume / Q * 24
+food_kg = Q * S0 / 1000
+biomass_kg = volume * X / 1000
+fm_ratio = food_kg / biomass_kg
+print(f"HRT: {hrt_hours:.1f} saat | F/M: {fm_ratio:.2f} 1/gün")
+```
+
+**Beklenen çıktı:** `HRT: 4.8 saat | F/M: 0.50 1/gün`.
+
+HRT, çamur yaşının yerine geçmez; mikroorganizmalar geri devirle sistemde sudan daha uzun kalabilir. F/M tek başına tasarım kararı değildir: çamur yaşı, çözünmüş oksijen, çöktürülebilirlik, sıcaklık, geri devir ve çamur üretimi birlikte incelenir. BOİ yükünün tamamının biyokütleye dönüştüğü de varsayılmaz.
+
+**Uygulama görevi:** Debi %20 arttığında HRT ve F/M'yi yeniden bulun. Aynı F/M'yi korumak için gereken havuz hacmini hesaplayıp bunun oksijen ve çöktürme kapasitesini neden tek başına garantilemediğini açıklayın.
+
+**Kaynak:** Metcalf & Eddy, *Wastewater Engineering*, aktif çamur süreci ve kütle dengeleri.

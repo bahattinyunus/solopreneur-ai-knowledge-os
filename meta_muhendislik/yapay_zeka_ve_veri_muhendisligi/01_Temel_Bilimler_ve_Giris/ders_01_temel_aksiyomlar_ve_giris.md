@@ -74,3 +74,32 @@ flowchart LR
 2. **Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong**, *Mathematics for Machine Learning*, Cambridge University Press, 2020.
 3. **Thomas M. Cover & Joy A. Thomas**, *Elements of Information Theory* (2nd Ed.), Wiley, 2006.
 4. **Sheldon Ross**, *A First Course in Probability* (10th Ed.), Pearson, 2019.
+
+---
+
+## 6. Çözümlü Optimizasyon: Gradyan İnişinin Yakınsaması
+
+Amaç fonksiyonu $f(w)=(w-3)^2$, başlangıç $w_0=0$ ve öğrenme oranı $\eta=0{,}1$ olsun. Türev $f'(w)=2(w-3)$ olduğundan güncelleme:
+
+$$w_{k+1}=w_k-0{,}2(w_k-3)=0{,}8w_k+0{,}6$$
+
+Her adım hatayı $0{,}8$ ile küçültür. Yirmi adım sonunda $w_{20}=3(1-0{,}8^{20})\approx2{,}9654$ ve kayıp yaklaşık $0{,}0012$ olur.
+
+```python
+w = 0.0
+for _ in range(20):
+    gradient = 2 * (w - 3)
+    w -= 0.1 * gradient
+loss = (w - 3)**2
+print(f"w: {w:.4f} | Kayıp: {loss:.4f}")
+```
+
+**Beklenen çıktı:** `w: 2.9654 | Kayıp: 0.0012`.
+
+Bu dışbükey örnekte $\eta<1$ yakınsama sağlar; $\eta=1$ tek adımda çözüme ulaşır, $\eta>1$ ise uzaklaşma üretebilir. Gerçek sinir ağlarında yüzey dışbükey değildir; ölçekleme, yığın boyutu, momentum ve zamanlamaya bağlı öğrenme oranı sonucu değiştirir. Kaybın azalması da genellemenin kanıtı değildir.
+
+**Yaygın hata:** Kayıp eğrisindeki küçük bir artışı hemen durdurma nedeni saymak veya yalnızca son ağırlığı bildirmek. Başlangıç, adım sayısı, tohum ve doğrulama kaybı birlikte verilmelidir.
+
+**Bağımsız görev:** $\eta\in\{0{,}01,0{,}5,1{,}1\}$ için 20 adımı karşılaştırın. Sonuçları hata büyüklüğü $|w_k-3|$ üzerinden açıklayın.
+
+**Kaynak:** Goodfellow, Bengio ve Courville, *Deep Learning*, gradyan tabanlı optimizasyon.

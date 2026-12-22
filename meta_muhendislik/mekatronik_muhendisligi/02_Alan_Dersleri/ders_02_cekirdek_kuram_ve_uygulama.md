@@ -100,3 +100,29 @@ print(round(w,1))  # 99.7
 **Görev:** sarma önlemini kaldırıp doyum sonrası yanıtı karşılaştırın. Aynı deneyi yük torku ile yapın ve yerleşme süresi/RMSE raporlayın.
 
 **Kaynak:** Åström & Hägglund, *Advanced PID Control*; Franklin, Powell & Emami-Naeini, *Feedback Control of Dynamic Systems*.
+
+---
+
+## 7. Çözümlü Laboratuvar: Kodlayıcıdan Hız Kestirimi
+
+Dört kat sayımla 4096 sayım/devir üreten bir kodlayıcıdan $\Delta t=0{,}02$ s içinde 512 sayım okunuyor. Devir sayısı $512/4096=0{,}125$ olduğundan:
+
+$$n=\frac{0{,}125}{0{,}02}\times60=375\ \text{dev/dk},\qquad
+\omega=375\frac{2\pi}{60}=39{,}27\ \text{rad/s}$$
+
+```python
+import math
+counts_per_rev, delta_counts, dt = 4096, 512, 0.02
+revolutions = delta_counts / counts_per_rev
+rpm = revolutions / dt * 60
+angular_speed = rpm * 2 * math.pi / 60
+print(f"Hız: {rpm:.1f} dev/dk | {angular_speed:.2f} rad/s")
+```
+
+**Beklenen çıktı:** `Hız: 375.0 dev/dk | 39.27 rad/s`.
+
+Sabit pencere yönteminde tek sayım belirsizliği bu örnekte $1/4096/0{,}02\times60=0{,}732$ dev/dk'dır. Düşük hızda sayım azalır ve bağıl nicemleme hatası büyür; pencereyi uzatmak çözünürlüğü artırırken kontrol gecikmesini de artırır. Yüksek hızda ise sayaç taşması ve kaçırılan kesmeler kontrol edilmelidir.
+
+**Uygulama görevi:** 10, 20 ve 50 ms pencereler için hız gürültüsü ile kontrol gecikmesini karşılaştırın. Yön bilgisini iki kanal işaretinden ekleyin; sayaç sıfırlanması yerine işaretli fark kullanın. PI çevriminin gerçek periyodunu zaman damgasıyla ölçün.
+
+**Kaynak:** Bolton, *Mechatronics*, konum ve hız algılayıcıları; Åström ve Wittenmark, *Computer-Controlled Systems*, örnekleme ve nicemleme.

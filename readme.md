@@ -96,7 +96,7 @@ UAOS yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite 
 | :--- | :--- |
 | **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
 | **✅ Açıklamalı bilgi kontrolü** | Bilgisayar, elektrik-elektronik ve endüstri mühendisliğinin `02` kademesinde dörder soruluk kontrol. Her yanıtın açıklaması vardır; sonuç geçicidir ve sertifika üretmez. |
-| **🧪 Çözümlü örnekler ve atölyeler** | Aynı üç mühendislik bölümündeki 12 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |
+| **🧪 Çözümlü örnekler ve atölyeler** | Dokuz mühendislik bölümündeki 36 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |
 | **🛡️ Kalite otomasyonu** | [`audit_content.py`](./scripts/audit_content.py) ders yapısını denetler ve editoryal öneriler üretir. Depo testleri, site testleri ve üretilen belge kontrolleri GitHub Actions'ta çalışır. |
 
 **Kurulum yapmadan okuyun:** [canlı siteyi](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) açın, bir [fakülte seçin](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) veya [öğrenme rotasıyla](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) başlayın.
@@ -940,7 +940,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 6:** Tüm fakülteler için monograflar ve fakülte portalları.
 - [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) 374 amiral portal, 2558 ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
 - [x] **Faz 8:** Yeni site (`web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
-- [ ] **Faz 9 (devam ediyor):** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; üç mühendislik bölümünde ilk 12 ders tamamlandı, kapsam diğer bölümlere genişliyor.
+- [ ] **Faz 9 (devam ediyor):** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; dokuz mühendislik bölümünde 36 ders tamamlandı, kapsam diğer bölümlere genişliyor.
 - [ ] **Faz 10:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 
 

@@ -73,3 +73,27 @@ flowchart LR
 **Proje:** aynı 5 katlı çerçeveyi eşdeğer deprem yükü ve mod birleştirme ile çözün. Taban kesme, kat ötelemesi ve düzensizlikleri karşılaştırın. Teslim: kabuller, elle sağlama, model, yönetmelik kontrolleri, bir düğümün detayı.
 
 **Kaynak:** Anil K. Chopra, *Dynamics of Structures*; TBDY 2018; Paulay & Priestley, *Seismic Design of Reinforced Concrete and Masonry Buildings*.
+
+---
+
+## 7. Çözümlü Analiz: Modal Katkıları Birleştirme
+
+Bir doğrultudaki üç mod için taban kesme kuvveti katkıları $1200$, $350$ ve $180$ kN olarak bulunsun. Mod maksimumları aynı anda gerçekleşmediğinden cebirsel toplam $1730$ kN doğrudan tasarım değeri yapılmaz. Modlar iyi ayrılmışsa basit SRSS yaklaşımı:
+
+$$V_{\max}\approx\sqrt{1200^2+350^2+180^2}=1262{,}9\ \text{kN}$$
+
+```python
+import math
+modal_forces = [1200.0, 350.0, 180.0]
+srss = math.sqrt(sum(value**2 for value in modal_forces))
+algebraic_sum = sum(modal_forces)
+print(f"SRSS: {srss:.1f} kN | Cebirsel toplam: {algebraic_sum:.1f} kN")
+```
+
+**Beklenen çıktı:** `SRSS: 1262.9 kN | Cebirsel toplam: 1730.0 kN`.
+
+SRSS, birbirine yakın periyotlu modlarda korelasyonu hesaba katmaz; bu durumda CQC gibi bir birleştirme gerekir. Yeterli modal kütle katılımı, burulma etkileri, iki doğrultulu birleştirme, kat ötelemeleri ve yönetmelikteki taban kesme alt/üst sınırları ayrıca denetlenir.
+
+**Proje görevi:** Aynı modelde mod sayısını 3, 6 ve 12 alarak taban kesme ve kat ötelemesi yakınsamasını raporlayın. Birinci modu silmenin değil, modal kütle ve hakim modları belgelemenin gerekli olduğunu gösterin. Sonuçları eşdeğer deprem yükü hesabıyla karşılaştırıp farkı taşıyıcı sistem ve periyot kabulleriyle açıklayın.
+
+**Kaynak:** Chopra, *Dynamics of Structures*, modal analiz ve tepki birleştirme; TBDY 2018, mod birleştirme yöntemi.

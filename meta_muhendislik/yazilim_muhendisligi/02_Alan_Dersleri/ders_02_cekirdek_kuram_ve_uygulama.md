@@ -108,3 +108,38 @@ if __name__ == "__main__":
 - **Martin Fowler** — *Refactoring: Improving the Design of Existing Code (2nd Ed.)*
 - **Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides** — *Design Patterns (GoF)*
 - **Vladimir Khorikov** — *Unit Testing: Principles, Practices, and Patterns*
+
+---
+
+## 6. Çözümlü Laboratuvar: Atomik Transfer ve İdempotency
+
+Bir para transferi iki ayrı güncelleme değil, tek iş değişmezidir: gönderenin bakiyesi yeterli olmalı ve iki hesabın toplam bakiyesi işlem öncesi ve sonrası aynı kalmalıdır. Aynı istek kimliği ikinci kez geldiğinde transfer tekrar uygulanmamalıdır.
+
+```python
+accounts = {"A": 100, "B": 0}
+processed = set()
+initial_total = sum(accounts.values())
+
+def transfer(request_id: str, amount: int) -> bool:
+    if request_id in processed:
+        return False
+    if amount <= 0 or accounts["A"] < amount:
+        raise ValueError("Geçersiz tutar veya yetersiz bakiye")
+    accounts["A"] -= amount
+    accounts["B"] += amount
+    processed.add(request_id)
+    assert sum(accounts.values()) == initial_total
+    return True
+
+transfer("REQ-7", 30)
+transfer("REQ-7", 30)  # yinelenen istek ikinci kez para çekmez
+print(f"Hesaplar: {accounts} | Toplam: {sum(accounts.values())}")
+```
+
+**Beklenen çıktı:** `Hesaplar: {'A': 70, 'B': 30} | Toplam: 100`.
+
+Gerçek sistemde bu üç adım aynı veri tabanı işleminde yürütülmeli; işlenen istek kaydı kalıcı ve benzersiz olmalıdır. Bellek içi küme yeniden başlatmada kaybolur ve iki eşzamanlı isteği tek başına güvenli biçimde sıralamaz. Ayrıca ağ zaman aşımı, transferin gerçekleşmediğini kanıtlamaz; istemci aynı kimlikle yeniden denemelidir.
+
+**Test görevi:** Yetersiz bakiye, sıfır/negatif tutar, iki farklı istek kimliği ve eşzamanlı yinelenen istek durumlarını ekleyin. Her testte para korunumu değişmezini doğrulayın.
+
+**Kaynak:** Kleppmann, *Designing Data-Intensive Applications*, işlemler ve idempotency; Gray ve Reuter, *Transaction Processing*.

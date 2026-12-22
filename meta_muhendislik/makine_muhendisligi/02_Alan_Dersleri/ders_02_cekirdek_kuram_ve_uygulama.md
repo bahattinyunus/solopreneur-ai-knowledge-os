@@ -72,3 +72,37 @@ if __name__ == "__main__":
 - **Yunus A. Çengel & Michael A. Boles** — *Thermodynamics: An Engineering Approach*: Termodinamik ve enerji çevrimleri.
 - **Frank M. White** — *Fluid Mechanics*: Akışkanlar mekaniği ve boyutsuz analiz.
 - **Richard G. Budynas & J. Keith Nisbett** — *Shigley's Mechanical Engineering Design*: Makine elemanları ve yorulma tasarımı.
+
+---
+
+## 6. Çözümlü Laboratuvar: Boru Hattı ve Pompa Gücü
+
+İç çapı $D=0{,}05$ m, uzunluğu $L=100$ m olan düz ve pürüzsüz borudan $Q=0{,}01$ m³/s su taşınıyor. $\rho=1000$ kg/m³, $\mu=0{,}001$ Pa·s için:
+
+$$V=\frac{Q}{\pi D^2/4}=5{,}093\ \text{m/s},\qquad Re=\frac{\rho VD}{\mu}\approx254\,648$$
+
+Akış türbülanslıdır. Darcy sürtünme katsayısı için Blasius yaklaşımı $f=0{,}3164Re^{-1/4}$ kullanılırsa $f\approx0{,}0141$ ve
+
+$$h_f=f\frac{L}{D}\frac{V^2}{2g}\approx37{,}2\ \text{m}$$
+
+bulunur. %75 pompa verimiyle gerekli mil gücü $P=\rho gQh_f/\eta\approx4{,}9$ kW olur.
+
+```python
+import math
+rho, mu, g = 1000.0, 0.001, 9.81
+D, L, Q, efficiency = 0.05, 100.0, 0.01, 0.75
+V = Q / (math.pi * D**2 / 4)
+Re = rho * V * D / mu
+f = 0.3164 * Re**(-0.25)
+hf = f * (L / D) * V**2 / (2 * g)
+power = rho * g * Q * hf / efficiency
+print(f"Re: {Re:.0f} | Kayıp: {hf:.1f} m | Güç: {power / 1000:.1f} kW")
+```
+
+**Beklenen çıktı:** `Re: 254648 | Kayıp: 37.2 m | Güç: 4.9 kW`.
+
+**Yaygın hata:** Fanning ve Darcy katsayılarını karıştırmak; ikincisi birincisinin dört katıdır. Blasius bağıntısı pürüzlülüğü, vanaları, dirsekleri ve giriş–çıkış kayıplarını kapsamaz.
+
+**Uygulama görevi:** Çapı 40 mm'ye düşürüp güç değişimini inceleyin; ardından yerel kayıp katsayıları toplamı $\sum K=6$ için toplam yük kaybını yeniden hesaplayın.
+
+**Kaynak:** White, *Fluid Mechanics*, tam gelişmiş boru akışı ve Darcy–Weisbach kayıpları.

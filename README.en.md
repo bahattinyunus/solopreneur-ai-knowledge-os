@@ -36,7 +36,7 @@ The repository is both a readable knowledge base and a working learning website.
 | :--- | :--- |
 | **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) with ordered department stops and a synthesis project for each route. |
 | **✅ Explained self-assessments** | Four-question knowledge checks in the `02` tier of computer, electrical/electronics, and industrial engineering. Answers include explanations; results stay temporary and no certificate is issued. |
-| **🧪 Worked examples and workshops** | Twelve `00–03` lessons across the same three engineering departments now connect theory to step-by-step calculations, design decisions, and practice. |
+| **🧪 Worked examples and workshops** | Thirty-six `00–03` lessons across nine engineering departments now connect theory to step-by-step calculations, design decisions, and practice. |
 | **🛡️ Quality automation** | [`audit_content.py`](./scripts/audit_content.py) checks lesson structure and reports editorial suggestions. Repository tests, web tests, and generated-document checks run in GitHub Actions. |
 
 **Read without installing anything:** open the [live site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/), choose a [faculty](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/), or start with a [learning route](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/).

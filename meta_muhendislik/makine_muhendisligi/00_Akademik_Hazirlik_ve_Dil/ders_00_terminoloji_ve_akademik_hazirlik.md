@@ -59,3 +59,21 @@ Bu modül, **Makine Mühendisliği** (Makine, Mekanik, Termodinamik ve İmalat S
 - **CAD & Teknik Resim:** `FreeCAD`, `SolidWorks`, `Siemens NX`, `Fusion 360`
 - **FEA & CFD:** `OpenFOAM`, `CalculiX`, `Code_Aster`, `ANSYS`, `ParaView`
 - **Hesap & Test:** `Python (NumPy/SciPy)`, `MATLAB`, `Arduino/DAQ`, `Gmsh`
+
+---
+
+## 6. Çözümlü Atölye: Tolerans ve Ölçüm Belirsizliği
+
+Bir milin boyutu $50{,}00 \pm 0{,}05$ mm, deliğin boyutu $50{,}10 \pm 0{,}05$ mm olsun. En küçük boşluk, en büyük mil ile en küçük delik birleşiminde oluşur:
+
+$$c_{\min}=50{,}05-50{,}05=0{,}00\ \text{mm}$$
+
+En büyük boşluk $c_{\max}=50{,}15-49{,}95=0{,}20$ mm'dir. Bu sonuç yalnızca nominal değerlerin farkını söylemekten daha kullanışlıdır: montajın garanti edilip edilmediğini gösterir. Buradaki sıfır boşluk, her parçanın zorlanmadan geçeceği anlamına gelmez; yüzey pürüzlülüğü, form hatası ve sıcaklık da değerlendirilmelidir.
+
+Üç ara parça $20{,}00 \pm 0{,}02$ mm ise en kötü durum toplamı $60{,}00 \pm 0{,}06$ mm olur. Bağımsız ve rastgele toleranslar için kareler toplamı yaklaşımı $\pm\sqrt{3}\,0{,}02=\pm0{,}035$ mm verir; ancak güvenlik açısından garanti gerekiyorsa en kötü durum kullanılır.
+
+**Yaygın hatalar:** Nominal ölçüyü gerçek ölçüm sanmak, `Ø` simgesini atlamak, kumpas çözünürlüğünü belirsizlikle karıştırmak ve tek ölçümle üretim kararı vermek.
+
+**Uygulama görevi:** Aynı mil için beş tekrarlı ölçüm alın; ortalama, standart sapma ve genişletilmiş belirsizliği raporlayın. Ardından mil–delik çiftini en kötü durum ve istatistiksel yaklaşımla karşılaştırın.
+
+**Kaynak:** ASME Y14.5, boyutlandırma ve toleranslandırma; JCGM 100 (*GUM*), ölçüm belirsizliğinin ifade edilmesi.

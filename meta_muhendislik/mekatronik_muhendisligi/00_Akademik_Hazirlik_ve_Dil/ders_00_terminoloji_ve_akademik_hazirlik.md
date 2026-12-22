@@ -82,3 +82,25 @@ $$\omega=n\,2\pi/60,\qquad P_{mekanik}=\tau\omega$$
 **Görev:** veri sayfasından nominal gerilim, boşta hız, stall akımı ve encoder çözünürlüğünü çıkarın; motor–sürücü–besleme seçim tablosu oluşturun.
 
 **Kaynak:** W. Bolton, *Mechatronics*; Alciatore & Histand, *Introduction to Mechatronics and Measurement Systems*.
+
+---
+
+## 7. Ölçüm Atölyesi: ADC Kalibrasyonu ve Zaman Tabanı
+
+12 bitlik ADC'nin referansı 3,3 V iken ideal sayım basamağı $3{,}3/4096=0{,}806$ mV'tur. Ancak gerçek sistemde referans hatası, ofset ve kazanç hatası bulunur. Üç referans noktasında aşağıdaki ölçümler alınsın:
+
+| Gerçek giriş | ADC sayımı |
+| :---: | :---: |
+| 1,000 V | 805 |
+| 2,000 V | 1610 |
+| 3,000 V | 2415 |
+
+Eğim $805$ sayım/V ve kesişim sıfır olduğundan kalibrasyon $V=code/805$ biçimindedir. Örneğin `code=2000` için düzeltilmiş değer 2,484 V olur. Nominal $code\times3{,}3/4095$ formülü ise 1,612 V verir; bu örnekteki büyük fark, kalibrasyonsuz dönüşümün sistematik hatayı taşıdığını gösterir. Kalibrasyon noktalarının kendisinin belirsizliği de raporlanmalıdır.
+
+**Zaman tabanı:** 1 ms örnekleme hedeflenirken seri port yazdırması 4 ms sürüyorsa gerçek örnekleme 1 ms değildir. Zaman damgaları mikrodenetleyici kesmesinde alınmalı, kayıt işlemi ölçüm çevrimini bloklamamalıdır. Nyquist koşulu yalnızca örnekleme hızı değil, algılayıcı bant genişliği ve ön süzgeçle birlikte değerlendirilir.
+
+**Yaygın hatalar:** 4095 yerine 4096 ayrımını düşünmeden formül ezberlemek, ortak toprak eksikliğini yazılım hatası sanmak ve ekranda sabit görünen değeri doğru kabul etmek.
+
+**Uygulama görevi:** Beş noktalı doğrusal kalibrasyon yapın; artıkları çizin. 10 Hz sinyali 100 Hz ve 1 kHz örnekleyerek zaman tabanı ve nicemleme etkisini karşılaştırın.
+
+**Kaynak:** Alciatore ve Histand, *Introduction to Mechatronics and Measurement Systems*, veri toplama ve sensör kalibrasyonu.

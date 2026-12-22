@@ -80,3 +80,23 @@ Bir projede ilk kontrol **birim tutarlılığıdır**: MPa = N/mm² = 1000 kN/m�
 **Görev:** Bir kalıp planındaki bir kirişin genişliğini, yüksekliğini, açıklığını, mesnetlerini ve taşıdığı döşemeleri tek sayfalık hesap föyüne aktarın. Her girdinin hangi paftadan geldiğini yazın.
 
 **Kaynak:** Uğur Ersoy & Güney Özcebe, *Betonarme*; TS 500, simgeler ve tanımlar bölümü.
+
+---
+
+## 7. Çözümlü Pafta Okuma: Kiriş Yükü ve Mesnet Tepkisi
+
+5 m açıklıklı bir kiriş, iki yanından toplam 3 m genişliğinde döşeme yükü alıyor. Döşeme öz ağırlığı ve kaplaması birlikte $4{,}5$ kN/m², kiriş kesiti $0{,}30\times0{,}50$ m ve beton birim hacim ağırlığı 25 kN/m³ olsun.
+
+Döşemeden gelen çizgisel yük $4{,}5\times3=13{,}5$ kN/m, kirişin kendi ağırlığı $0{,}30\times0{,}50\times25=3{,}75$ kN/m olur. Toplam düzgün yayılı yük:
+
+$$q=13{,}5+3{,}75=17{,}25\ \text{kN/m}$$
+
+Basit mesnetli kirişte her bir mesnet tepkisi $R=qL/2=43{,}125$ kN olur. Bu hesap yalnızca kalıcı yük aktarımıdır; hareketli yük, duvar, deprem ve diğer birleşimler ayrıca eklenir.
+
+**Kontrol soruları:** 3 m yük alma genişliği paftadaki komşu kiriş aralıklarıyla uyumlu mu? Kiriş öz ağırlığı döşeme kalınlığıyla çakışan hacim nedeniyle fazla mı sayılıyor? Mesnet gerçekten basit mi, yoksa süreklilik momenti var mı? Bu sorular yanıtlanmadan tek çubuk hesabı bütün yapıya genellenmez.
+
+**Yaygın hatalar:** kN/m² ile kN/m'yi karıştırmak, cm cinsinden donatı aralığını metreye çevirmemek ve çizimdeki toplam yüksekliği faydalı yükseklik sanmak.
+
+**Uygulama görevi:** Aynı kirişe 2 kN/m duvar yükü ekleyin; yük şemasını, mesnet tepkilerini ve kaynak pafta/kot listesini içeren bir hesap föyü hazırlayın.
+
+**Kaynak:** Hibbeler, *Structural Analysis*, yük aktarımı ve mesnet tepkileri; TS 500, simgeler ve tanımlar.

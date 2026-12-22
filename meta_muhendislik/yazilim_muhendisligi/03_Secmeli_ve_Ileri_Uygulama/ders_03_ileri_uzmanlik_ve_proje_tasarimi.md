@@ -48,3 +48,29 @@ Her aday, gerçekçi bir iş alanına (ör. finansal defter-i kebir, sağlık ka
 | **Doğrulama Derinliği ve Güvenilirlik** | %30 | Birim, sözleşme ve özellik tabanlı testler + hata enjeksiyonu altında veri tutarlılığı korunuyor; mutasyon skoru yüksek. |
 | **Evrimsel Tasarım ve Kod Kalitesi** | %25 | Statik analiz (SAST/linter) sıfır kritik bulgu; düşük döngüsel karmaşıklık ve yüksek modül iç bağlılığı. |
 | **Operasyonel Hazırlık ve Sunum** | %20 | Çalışan gözlemlenebilirlik panosu, net C4 diyagramları ve tekrarlanabilir kurulum/demo paketi. |
+
+---
+
+## 5. Çözümlü Operasyon Vakası: Hata Bütçesi ve Yayın Kararı
+
+30 günlük dönemde %99,9 erişilebilirlik hedefi için toplam hata bütçesi:
+
+$$30\times24\times60\times(1-0{,}999)=43{,}2\ \text{dakika}$$
+
+Dönem içinde 18 dakika tüketildiyse 25,2 dakika kalır. Son bir saatte 6 dakikalık kesinti gözlendiyse bu pencerede izin verilen süre $60\times0{,}001=0{,}06$ dakika olduğundan kısa dönem yakma oranı 100'dür.
+
+```python
+window_minutes = 30 * 24 * 60
+budget = window_minutes * (1 - 0.999)
+remaining = budget - 18
+hourly_burn = 6 / (60 * (1 - 0.999))
+print(f"Bütçe: {budget:.1f} dk | Kalan: {remaining:.1f} dk | Yakma: {hourly_burn:.0f}x")
+```
+
+**Beklenen çıktı:** `Bütçe: 43.2 dk | Kalan: 25.2 dk | Yakma: 100x`.
+
+Bu hesap tek başına “yayını durdur” komutu değildir. Önceden yazılmış politika; yüksek yakma oranında olay müdahalesini, düşük oranda ise daha sıkı canary ve ek gözlem süresini tetikleyebilir. Hata bütçesi müşteri etkisini ölçen geçerli başarısız isteklerle tanımlanmalı; yalnızca sunucu çalışma süresi kullanılmamalıdır.
+
+**Proje görevi:** İki SLI, bir SLO ve uzun/kısa pencereli alarm tanımlayın. Canary sırasında bağımlılık zaman aşımı enjekte edin; otomatik geri alma, iz korelasyonu ve olay sonrası raporu teslim edin. Geri almanın veri şemasını bozmayacağını ayrıca doğrulayın.
+
+**Kaynak:** Beyer ve diğerleri, *Site Reliability Engineering*, hizmet düzeyi hedefleri ve hata bütçeleri.

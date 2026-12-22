@@ -82,3 +82,32 @@ V=12 V, R=2 Ω, K=0,05, J=10⁻⁴ kgm², b=10⁻⁴ Nms/rad ve yük yoksa Kdc�
 **Görev:** yük torkunu 0,01 Nm yapıp kalıcı hızı bulun (214,8 rad/s). L'yi yeniden ekleyerek iki kutuplu modeli kurun; hangi zaman ölçeğinde L ihmal edilebilir?
 
 **Kaynak:** Ogata, *Modern Control Engineering*; Hughes & Drury, *Electric Motors and Drives*.
+
+---
+
+## 7. Çözümlü Örnek: Motorun Yerleşme Süresi
+
+Önceki DC motor modelinde $R=2\ \Omega$, $K=0{,}05$, $J=10^{-4}$ kg·m², $b=10^{-4}$ N·m·s/rad ve $V=12$ V için:
+
+$$K_{dc}=\frac{K}{Rb+K^2}=18{,}52,\qquad \tau=\frac{JR}{Rb+K^2}=0{,}0741\ \text{s}$$
+
+Yüksüz kalıcı hız $\omega_{ss}=K_{dc}V=222{,}2$ rad/s olur. Birinci mertebe basamak yanıtında %95 yerleşme zamanı yaklaşık $3\tau$ yerine daha doğrudan $-\tau\ln(0{,}05)=0{,}222$ s olarak bulunur.
+
+```python
+import math
+R, K, J, b, V = 2.0, 0.05, 1e-4, 1e-4, 12.0
+denominator = R * b + K**2
+Kdc = K / denominator
+tau = J * R / denominator
+steady_speed = Kdc * V
+settling_95 = -tau * math.log(0.05)
+print(f"Hız: {steady_speed:.1f} rad/s | %95 süre: {settling_95:.3f} s")
+```
+
+**Beklenen çıktı:** `Hız: 222.2 rad/s | %95 süre: 0.222 s`.
+
+Bu süre mekanik zaman sabitinin sonucudur; sürücü akım sınırı, PWM, sürtünme değişimi ve yük torku modele dahil değildir. Akım sınırı devreye girerse hız artışı lineer modelden sapar ve daha uzun sürer.
+
+**Doğrulama görevi:** Kodlayıcı verisinden hızı çıkarıp kalıcı değerin %63,2'sine ulaşma anından $\tau$ kestirin. Model ve ölçüm farkını yük, besleme düşümü ve hız hesaplama penceresiyle açıklayın. Deneyi akım sınırlı kaynakla ve sabitlenmiş gövde üzerinde yapın.
+
+**Kaynak:** Ogata, *Modern Control Engineering*, birinci mertebe sistemler; Hughes ve Drury, *Electric Motors and Drives*.
