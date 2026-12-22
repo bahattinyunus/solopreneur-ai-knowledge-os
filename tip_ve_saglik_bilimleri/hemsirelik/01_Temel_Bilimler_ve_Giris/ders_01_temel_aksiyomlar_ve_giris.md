@@ -63,3 +63,38 @@ flowchart TD
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.
 - **J. E. Hall** — *Guyton and Hall Textbook of Medical Physiology*: İnsan fizyolojisi ve homeostaz.
 - **B. G. Katzung** — *Basic & Clinical Pharmacology*: Klinik farmakoloji ve ilaç güvenliği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Beden Kitle İndeksi ve Aldığı–Çıkardığı Takibi
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir. Klinik uygulamada hekim istemi, kurum protokolü, güncel ilaç prospektüsü ve çift kontrol kuralı esastır.
+
+**Olay:** 82 kg ağırlığında ve 1,70 m boyundaki hastanın 24 saatlik izleminde aldığı: ağızdan 1.200 mL, damar yolundan 1.000 mL, ilaç seyreltmeleriyle 100 mL. Çıkardığı: idrar 1.500 mL, dren 200 mL, kusma 150 mL. Beden kitle indeksini ve ölçülebilir sıvı dengesini hesaplayın.
+
+```python
+# UAOS-ornek: sivi-dengesi
+kilo, boy = 82, 1.70
+aldigi = {"oral": 1200, "iv": 1000, "ilac": 100}
+cikardigi = {"idrar": 1500, "dren": 200, "kusma": 150}
+bki = kilo / boy ** 2
+denge = sum(aldigi.values()) - sum(cikardigi.values())
+print(f"BKİ: {bki:.1f} kg/m² | Aldığı: {sum(aldigi.values())} mL | Çıkardığı: {sum(cikardigi.values())} mL | Denge: {denge:+d} mL")
+```
+
+**Beklenen çıktı:** `BKİ: 28.4 kg/m² | Aldığı: 2300 mL | Çıkardığı: 1850 mL | Denge: +450 mL`
+
+### Sık yapılan hatalar
+
+- Ölçülemeyen kayıpları yok saymak: solunum ve ter yoluyla olan kayıplar çizelgede görünmez; ateş ve hızlı solunum bu kaybı artırır.
+- Dengeyi tek başına yorumlamak: günlük kilo, yaşamsal bulgular, ödem ve laboratuvar bulgularıyla birlikte değerlendirilir.
+- Kayıt saatlerini karıştırmak: 24 saatlik dönem her gün aynı saatte kapatılmazsa günler arası karşılaştırma anlamsızlaşır.
+
+### Uygulama görevi
+
+Saatlik idrar çıkışını kg başına mL/saat olarak hesaplayan satırı ekleyin. Hangi bulgu örüntüsünde hekime haber vermeniz gerekir? Kurumunuzun protokolündeki eşikleri bulup not edin.
+
+### Bu bölümün kaynakları
+
+- Potter, P. A. & Perry, A. G., *Fundamentals of Nursing*, sıvı-elektrolit dengesi bölümü.
+- Dünya Sağlık Örgütü, beden kitle indeksi sınıflandırması.

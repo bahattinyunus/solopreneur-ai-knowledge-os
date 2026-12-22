@@ -56,3 +56,36 @@ $\beta < 1$ parametresi "şimdi yanlılığını" (*present bias*) ve dinamik tu
 | **Tanımlama Stratejisi ve Ekonometrik Titizlik** | %35 | İçsellik tehditleri dürüstçe ele alınır; güçlü dayanıklılık testleri sunulur. |
 | **Kod Kalitesi ve Tekrarlanabilirlik** | %25 | Temiz, belgelenmiş Python/R/Stata akışı; tek komutla tabloları üretir. |
 | **Yorumlama ve Akademik Sunum** | %20 | İstatistiksel anlamlılık ile *iktisadi büyüklük* ayrılır; akıcı raporlama. |
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Gini Katsayısı ile Gelir Eşitsizliği Ölçümü
+
+**Veri:** Beş hanenin yıllık geliri (bin TL) 10, 20, 30, 40 ve 100'dür. Gini katsayısı, tüm gelir çiftleri arasındaki ortalama mutlak farkın ortalama gelirin iki katına oranıdır: $G = \sum_i \sum_j |x_i - x_j| / (2 n^2 \bar{x})$. Katsayıyı ve en yüksek gelirli hanenin toplam gelirden aldığı payı hesaplayın.
+
+```python
+# UAOS-ornek: gini
+gelir = [10, 20, 30, 40, 100]
+n, ort = len(gelir), sum(gelir) / len(gelir)
+gini = sum(abs(x - y) for x in gelir for y in gelir) / (2 * n * n * ort)
+pay = max(gelir) / sum(gelir)
+print(f"Gini: {gini:.3f} | En üst hanenin payı: %{pay * 100:.0f}")
+```
+
+**Beklenen çıktı:** `Gini: 0.400 | En üst hanenin payı: %50`
+
+### Sık yapılan hatalar
+
+- Gini'yi tek başına yorumlamak: farklı Lorenz eğrileri aynı katsayıyı verebilir; dilim payları ve P80/P20 gibi oranlarla birlikte okunmalıdır.
+- Gelir tanımını belirtmemek: hane geliri ile eşdeğer hanehalkı kullanılabilir fert geliri farklı sonuçlar üretir.
+- Küçük örneklemde düzeltme yapmamak: bu formül anakütle tanımıdır; örneklemden tahminde $n/(n-1)$ düzeltmesi tartışılmalıdır.
+
+### Uygulama görevi
+
+TÜİK Gelir ve Yaşam Koşulları Araştırması'nın en güncel bültenindeki yüzde 20'lik dilim paylarını alın, dilimlerden yaklaşık Gini hesaplayın ve yayımlanan katsayıyla farkın nedenini açıklayın.
+
+### Bu bölümün kaynakları
+
+- Atkinson, A. B., *Inequality: What Can Be Done?*.
+- Cowell, F., *Measuring Inequality*.
+- TÜİK, Gelir ve Yaşam Koşulları Araştırması haber bültenleri.

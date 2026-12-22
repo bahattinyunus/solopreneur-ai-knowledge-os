@@ -63,3 +63,44 @@ flowchart LR
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.
 - **G. Wiggins & J. McTighe** — *Understanding by Design*: Geri yönlü öğretim tasarımı.
 - **C. A. Tomlinson** — *The Differentiated Classroom*: Farklılaştırılmış öğretim pratiği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Test Güvenirliği: KR-20
+
+**Veri:** Beş maddelik kısa bir sınav altı öğrenciye uygulanmış, yanıtlar doğru (1) ve yanlış (0) olarak puanlanmıştır. İki kategorili puanlanan testlerde iç tutarlılık Kuder–Richardson 20 ile kestirilir: $KR_{20} = \frac{k}{k-1}\left(1 - \frac{\sum p_i q_i}{s_T^2}\right)$; $p_i$ maddeyi doğru yanıtlayanların oranı, $q_i = 1 - p_i$, $s_T^2$ toplam puan varyansıdır.
+
+```python
+# UAOS-ornek: kr20
+from statistics import pvariance
+yanitlar = [
+    [1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 0],
+    [1, 1, 1, 0, 0],
+    [1, 1, 0, 0, 0],
+    [1, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0],
+]
+k, n = len(yanitlar[0]), len(yanitlar)
+pq = sum((sum(sutun) / n) * (1 - sum(sutun) / n) for sutun in zip(*yanitlar))
+toplam_var = pvariance([sum(satir) for satir in yanitlar])
+kr20 = k / (k - 1) * (1 - pq / toplam_var)
+print(f"Σpq: {pq:.3f} | Toplam varyans: {toplam_var:.3f} | KR-20: {kr20:.3f}")
+```
+
+**Beklenen çıktı:** `Σpq: 0.972 | Toplam varyans: 2.917 | KR-20: 0.833`
+
+### Sık yapılan hatalar
+
+- Varyans tanımlarını karıştırmak: $\sum pq$ anakütle varyansıdır; toplam puan varyansı da aynı tanımla (payda $n$) hesaplanmalıdır.
+- Kısa testten yüksek güvenirlik beklemek: madde sayısı azaldıkça katsayı düşer; Spearman–Brown formülü test uzadığında beklenen değeri kestirir.
+- Güvenirliği testin değişmez özelliği saymak: katsayı uygulandığı grubun puan dağılımına bağlıdır; homojen sınıfta düşer.
+
+### Uygulama görevi
+
+Kendi hazırladığınız on maddelik bir sınavın sonuçlarını girin, KR-20'yi hesaplayın ve Spearman–Brown ile testi iki katına çıkarmanın etkisini kestirin. Hangi maddeyi çıkarmak katsayıyı en çok artırıyor?
+
+### Bu bölümün kaynakları
+
+- Kuder, G. F. & Richardson, M. W. (1937), “The theory of the estimation of test reliability”, *Psychometrika*, 2, 151–160.
+- Crocker, L. & Algina, J., *Introduction to Classical and Modern Test Theory*.

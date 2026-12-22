@@ -57,3 +57,40 @@ $$\|u\|_{W^{k,p}(\Omega)} = \left(\sum_{|\alpha| \le k} \int_{\Omega} |D^{\alpha
 - **Lawrence C. Evans**, *Partial Differential Equations* (AMS) — Zayıf çözümler, Sobolev uzayları ve enerji yöntemleri.
 - **Bernt Øksendal**, *Stochastic Differential Equations* (Springer) — Itô hesabı ve uygulamalarına erişilebilir giriş.
 - **Jeremy Avigad et al.**, *Mathematics in Lean* (Açık erişimli) — Lean 4 ile biçimsel matematik geliştirme rehberi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Kuvvet Yinelemesi ile Baskın Özdeğer
+
+**Problem:** $A = \begin{pmatrix} 2 & 1 \\ 1 & 3 \end{pmatrix}$ simetrik matrisinin baskın özdeğerini kuvvet yinelemesiyle bulun ve karakteristik polinomdan elde edilen kesin değerle ($\lambda = (5 + \sqrt{5})/2$) karşılaştırın. Yöntem, bir vektörü tekrar tekrar $A$ ile çarpıp normalleyerek baskın özvektöre yaklaşır; özdeğer Rayleigh oranından okunur.
+
+```python
+# UAOS-ornek: kuvvet-yinelemesi
+A = [[2, 1], [1, 3]]
+v = [1.0, 1.0]
+for _ in range(30):
+    w = [A[0][0] * v[0] + A[0][1] * v[1], A[1][0] * v[0] + A[1][1] * v[1]]
+    norm = (w[0] ** 2 + w[1] ** 2) ** 0.5
+    v = [w[0] / norm, w[1] / norm]
+Av = [A[0][0] * v[0] + A[0][1] * v[1], A[1][0] * v[0] + A[1][1] * v[1]]
+rayleigh = Av[0] * v[0] + Av[1] * v[1]
+kesin = (5 + 5 ** 0.5) / 2
+print(f"Yaklaşık: {rayleigh:.6f} | Kesin: {kesin:.6f} | Özvektör: ({v[0]:.4f}, {v[1]:.4f})")
+```
+
+**Beklenen çıktı:** `Yaklaşık: 3.618034 | Kesin: 3.618034 | Özvektör: (0.5257, 0.8507)`
+
+### Sık yapılan hatalar
+
+- Her matriste yakınsama beklemek: baskın özdeğer mutlak değerce tek olmalı ve başlangıç vektörünün baskın özvektör yönünde bileşeni bulunmalıdır.
+- Yakınsama hızını unutmak: hata her adımda yaklaşık $|\lambda_2 / \lambda_1|$ oranıyla küçülür; özdeğerler birbirine yakınsa yöntem yavaşlar.
+- Normallemeyi atlamak: vektör bileşenleri üstel büyür ve kayan noktalı aritmetikte taşar.
+
+### Uygulama görevi
+
+Bu matris için $|\lambda_2 / \lambda_1|$ oranını hesaplayın ve altı basamak doğruluk için gereken adım sayısını önceden kestirin. Sonra ters yineleme ile en küçük özdeğeri bulun.
+
+### Bu bölümün kaynakları
+
+- Trefethen, L. N. & Bau, D., *Numerical Linear Algebra*.
+- Golub, G. H. & Van Loan, C. F., *Matrix Computations*.

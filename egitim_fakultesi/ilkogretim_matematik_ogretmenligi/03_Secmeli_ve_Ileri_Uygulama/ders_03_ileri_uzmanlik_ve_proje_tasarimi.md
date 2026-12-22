@@ -47,3 +47,33 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **İçerik & Etkileşim:** `H5P`, `Moodle/Canvas`, `Anki`, `GeoGebra`, `PhET`
 - **Değerlendirme:** `Google Forms`, `Quizizz`, `Rubistar`, `Jamovi`
 - **Tasarım & Araştırma:** `Canva/Excalidraw`, `Obsidian`, `Zotero`
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Öğretim Etkisini Ölçmek: Normalleştirilmiş Kazanç
+
+**Olay:** Aynı kavram testi iki şubeye ön test ve son test olarak uygulanmıştır (100 üzerinden sınıf ortalamaları). A şubesi 40'tan 70'e, B şubesi 60'tan 80'e çıkmıştır. Ham artış başlangıç düzeyine bağlıdır; normalleştirilmiş kazanç $g = (\text{son} - \text{ön}) / (100 - \text{ön})$, kazanılabilecek puanın ne kadarının kazanıldığını gösterir.
+
+```python
+# UAOS-ornek: normallestirilmis-kazanc
+subeler = {"A": (40, 70), "B": (60, 80)}
+sonuc = {ad: (son - on, (son - on) / (100 - on)) for ad, (on, son) in subeler.items()}
+print(" | ".join(f"{ad}: artış {artis}, g = {g:.2f}" for ad, (artis, g) in sonuc.items()))
+```
+
+**Beklenen çıktı:** `A: artış 30, g = 0.50 | B: artış 20, g = 0.50`
+
+### Sık yapılan hatalar
+
+- Ham artışları doğrudan karşılaştırmak: yüksek başlayan sınıfın kazanabileceği puan daha azdır (tavan etkisi).
+- Sınıf ortalamasından hesaplanan $g$ ile öğrenci bazlı $g$ değerlerinin ortalamasını eş saymak: ikisi farklı sonuç verebilir; hangisinin raporlandığı belirtilmelidir.
+- Kazancı yalnızca öğretim yöntemine bağlamak: kontrol grubu, ön test etkisi ve olgunlaşma gibi iç geçerlik tehditleri tartışılmadan nedensel sonuç çıkarılamaz.
+
+### Uygulama görevi
+
+Projenizdeki müdahale için ön test–son test kontrol gruplu bir desen tasarlayın. Normalleştirilmiş kazancın yanında Cohen d etki büyüklüğünü ve güven aralığını raporlayacak bir analiz planı yazın.
+
+### Bu bölümün kaynakları
+
+- Hake, R. R. (1998), “Interactive-engagement versus traditional methods”, *American Journal of Physics*, 66(1), 64–74.
+- Fraenkel, J. R., Wallen, N. E. & Hyun, H. H., *How to Design and Evaluate Research in Education*.

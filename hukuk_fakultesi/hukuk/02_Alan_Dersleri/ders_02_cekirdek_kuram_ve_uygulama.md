@@ -63,3 +63,36 @@ flowchart TD
 - **Oğuzman, M. K. & Barlas, N.**, *Medeni Hukuk*; **Oğuzman, M. K. & Öz, M. T.**, *Borçlar Hukuku Genel Hükümler* — Özel hukukun klasik referansları.
 - **Koca, M. & Üzülmez, İ.**, *Türk Ceza Hukuku Genel Hükümler* — Çağdaş suç teorisi ve ceza hukuku dogmatiği.
 - **Günday, M.**, *İdare Hukuku* — İdari teşkilat, işlemler ve yargısal denetim.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Haksız Fiilde Zamanaşımının Son Günü
+
+**Olay:** Haksız fiil 10 Mayıs 2015'te işlenmiş, zarar gören zararı ve tazminat yükümlüsünü 20 Eylül 2024'te öğrenmiştir. TBK m. 72/1'e göre tazminat istemi, öğrenmeden başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar. İki süre birlikte işler; hangisi önce dolarsa o belirleyicidir.
+
+```python
+# UAOS-ornek: zamanasimi
+from datetime import date
+def yil_ekle(tarih, yil):
+    return tarih.replace(year=tarih.year + yil)
+fiil, ogrenme = date(2015, 5, 10), date(2024, 9, 20)
+nispi, mutlak = yil_ekle(ogrenme, 2), yil_ekle(fiil, 10)
+print(f"Öğrenmeden: {nispi} | Fiilden: {mutlak} | Son gün: {min(nispi, mutlak)}")
+```
+
+**Beklenen çıktı:** `Öğrenmeden: 2026-09-20 | Fiilden: 2025-05-10 | Son gün: 2025-05-10`
+
+### Sık yapılan hatalar
+
+- Yalnızca iki yıllık süreye bakmak: on yıllık üst süre, zarar gören hiçbir şey öğrenmemiş olsa bile işler.
+- Ceza zamanaşımını atlamak: fiil aynı zamanda suç oluşturuyor ve ceza kanunları daha uzun bir zamanaşımı öngörüyorsa TBK m. 72/1 son cümle uyarınca o süre uygulanır.
+- Zamanaşımını hak düşürücü süre gibi ele almak: zamanaşımı def'idir, hâkim kendiliğinden gözetmez; ayrıca durma ve kesilme hâlleri (TBK m. 153–154) süreyi değiştirir.
+
+### Uygulama görevi
+
+Olaya şu olguyu ekleyin: borçlu 1 Mart 2025'te borcu yazılı olarak ikrar etmiştir. Zamanaşımının kesilmesini (TBK m. 154) ve yeni sürenin başlangıcını koda ekleyin; sonucu bir paragraflık gerekçeyle savunun.
+
+### Bu bölümün kaynakları
+
+- 6098 sayılı Türk Borçlar Kanunu, m. 72, m. 146–161.
+- Oğuzman, M. K. & Öz, M. T., *Borçlar Hukuku Genel Hükümler*, zamanaşımı bölümü.

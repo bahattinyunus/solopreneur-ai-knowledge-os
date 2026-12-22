@@ -63,3 +63,39 @@ Burada $T(x)$ kanundaki soyut vakıa unsurlarını (*Tatbestand*), $R(x)$ hukuki
 - **Kelsen, H.**, *Pure Theory of Law (Saf Hukuk Kuramı)* — Normatif pozitivizmin kurucu metni.
 - **Hart, H. L. A.**, *The Concept of Law (Hukuk Kavramı)* — Analitik hukuk felsefesi standardı.
 - **Işıktaç, Y. & Metin, S.**, *Hukuk Metodolojisi* — Yorum, boşluk doldurma ve hukuki argümantasyon.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Kanuni Faiz Hesabı (Oran Değişikliği Olan Dönem)
+
+Hukuki tasım yalnızca sözel değildir; faiz, süre ve tazminat hesapları da aynı altlama disiplinini ister. **Olay:** 100.000 TL'lik adi (ticari olmayan) bir para borcunda borçlu 1 Mart 2024'te temerrüde düşmüş, borç 1 Mart 2025'te ödenmiştir. Sözleşmede faiz oranı kararlaştırılmamıştır. 3095 sayılı Kanun m. 1 uyarınca kanuni faiz oranı 1 Haziran 2024'e kadar yıllık %9, bu tarihten itibaren yıllık %24'tür (8485 sayılı Cumhurbaşkanı Kararı). Oran dönem ortasında değiştiği için hesap iki döneme bölünür; faiz basit yürütülür.
+
+```python
+# UAOS-ornek: yasal-faiz
+from datetime import date
+ana = 100_000
+donemler = [
+    (date(2024, 3, 1), date(2024, 6, 1), 0.09),
+    (date(2024, 6, 1), date(2025, 3, 1), 0.24),
+]
+faiz = sum(ana * oran * (bitis - baslangic).days / 365 for baslangic, bitis, oran in donemler)
+print(f"Faiz: {faiz:.2f} TL | Toplam: {ana + faiz:.2f} TL")
+```
+
+**Beklenen çıktı:** `Faiz: 20219.18 TL | Toplam: 120219.18 TL`
+
+### Sık yapılan hatalar
+
+- Tüm döneme tek oran uygulamak: oran değişikliği yürürlük tarihinden sonraki günlere uygulanır, önceki günler eski oranla hesaplanır.
+- Faize faiz yürütmek: 3095 sayılı Kanun m. 3 bileşik faizi yasaklar; işlemiş faiz anaparaya eklenip yeniden faizlendirilmez.
+- Ticari işi adi iş gibi hesaplamak: ticari işlerde alacaklı, m. 2/2 uyarınca avans faizi oranını talep edebilir; önce işin niteliği altlanmalıdır.
+
+### Uygulama görevi
+
+Aynı olayı borcun ticari iş olduğu varsayımıyla yeniden kurun: TCMB'nin ilgili dönemlerde ilan ettiği avans faizi oranlarını bulun, dönemlere bölün ve iki sonucu tablo hâlinde karşılaştırın. Hangi olgunun değişmesi hukuki nitelendirmeyi değiştirdi?
+
+### Bu bölümün kaynakları
+
+- 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun, m. 1–3.
+- 8485 sayılı Cumhurbaşkanı Kararı, 21 Mayıs 2024 tarihli ve 32552 sayılı Resmî Gazete (kanuni faiz oranının 1/6/2024'ten itibaren yıllık %24 uygulanması).
+- 6098 sayılı Türk Borçlar Kanunu, m. 88, m. 117–120.

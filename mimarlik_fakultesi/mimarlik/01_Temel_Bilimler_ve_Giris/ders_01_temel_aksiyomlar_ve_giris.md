@@ -58,3 +58,38 @@ flowchart LR
 - **Mario Salvadori**, *Why Buildings Stand Up* (W. W. Norton) — Strüktürel sezginin klasik kitabı.
 - **Norbert Lechner**, *Heating, Cooling, Lighting: Sustainable Design Methods for Architects* (Wiley).
 - **Andrea Deplazes**, *Constructing Architecture* (Birkhäuser).
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Merdiven Hesabı: Rıht, Basamak ve Kol Uzunluğu
+
+**Olay:** Asansörsüz bir konutta döşemeden döşemeye kat yüksekliği 300 cm'dir. Planlı Alanlar İmar Yönetmeliği m. 31'e göre rıht yüksekliği asansörsüz binada 16 cm'yi, asansörlü binada 18 cm'yi geçemez; basamak genişliği 27 cm'den az olamaz ve $2a + b = 60$–$64$ cm adım bağıntısı aranır ($a$: rıht, $b$: basamak genişliği). Rıht sayısını, gerçek rıhtı, 63 cm adım için basamak genişliğini ve tek kollu merdivenin kol uzunluğunu bulun.
+
+```python
+# UAOS-ornek: merdiven
+from math import ceil
+kat, ust_sinir, adim = 300, 16, 63
+riht_sayisi = ceil(kat / ust_sinir)
+riht = kat / riht_sayisi
+basamak = adim - 2 * riht
+kol = (riht_sayisi - 1) * basamak
+print(f"Rıht sayısı: {riht_sayisi} | Rıht: {riht:.2f} cm | Basamak: {basamak:.1f} cm | Kol uzunluğu: {kol:.0f} cm | Uygun: {riht <= ust_sinir and basamak >= 27}")
+```
+
+**Beklenen çıktı:** `Rıht sayısı: 19 | Rıht: 15.79 cm | Basamak: 31.4 cm | Kol uzunluğu: 566 cm | Uygun: True`
+
+### Sık yapılan hatalar
+
+- Rıht sayısını aşağı yuvarlamak: 18 rıht 16,67 cm verir ve sınırı aşar; sayı her zaman yukarı yuvarlanır.
+- Basamak sayısını rıht sayısına eşit almak: tek kolda basamak sayısı rıht sayısından bir eksiktir; son rıht döşemeye çıkar.
+- Yalnızca imar yönetmeliğine bakmak: kaçış merdivenlerinde Binaların Yangından Korunması Hakkında Yönetmelik'in genişlik ve sahanlık koşulları ayrıca sağlanmalıdır.
+
+### Uygulama görevi
+
+Aynı kat yüksekliğini iki kollu, ara sahanlıklı bir merdivene dönüştürün: her kolun basamak sayısını, sahanlık derinliğini ve merdiven evinin plandaki net ölçülerini hesaplayıp 1/50 ölçekli eskizle doğrulayın. Yönetmeliğin güncel metnini kontrol etmeyi unutmayın.
+
+### Bu bölümün kaynakları
+
+- Planlı Alanlar İmar Yönetmeliği, m. 31 (3 Temmuz 2017 tarihli ve 30113 sayılı Resmî Gazete; güncel değişiklikleriyle).
+- Binaların Yangından Korunması Hakkında Yönetmelik, kaçış merdivenleri hükümleri.
+- Neufert, E., *Yapı Tasarımı Temel Bilgileri*, merdivenler bölümü.

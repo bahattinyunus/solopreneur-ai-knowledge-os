@@ -68,3 +68,42 @@ if __name__ == "__main__":
 - **M. E. Porter** — *Competitive Strategy*: Rekabet avantajı ve sektör analizi.
 - **P. Kotler & K. L. Keller** — *Marketing Management*: Modern pazarlama ve değer önerisi.
 - **A. Osterwalder & Y. Pigneur** — *Business Model Generation*: İş modeli tasarımı ve yenilik.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Net Bugünkü Değer, İç Verim Oranı ve Geri Ödeme Süresi
+
+**Olay:** 500.000 TL'lik bir yatırımın dört yıl boyunca yıl sonlarında 150.000, 180.000, 200.000 ve 220.000 TL net nakit girişi sağlaması bekleniyor. Sermaye maliyeti yıllık %20'dir. NBD pozitifse proje değer yaratır; İVO, NBD'yi sıfırlayan iskonto oranıdır ve burada ikiye bölme yöntemiyle bulunur.
+
+```python
+# UAOS-ornek: npv-irr
+yatirim, akislar, oran = 500_000, [150_000, 180_000, 200_000, 220_000], 0.20
+def nbd(r):
+    return -yatirim + sum(a / (1 + r) ** (i + 1) for i, a in enumerate(akislar))
+alt, ust = 0.0, 1.0
+for _ in range(60):
+    orta = (alt + ust) / 2
+    alt, ust = (orta, ust) if nbd(orta) > 0 else (alt, orta)
+kalan, yil = yatirim, 0
+while kalan > akislar[yil]:
+    kalan -= akislar[yil]
+    yil += 1
+print(f"NBD: {nbd(oran):.0f} TL | İVO: %{alt * 100:.1f} | Geri ödeme: {yil + kalan / akislar[yil]:.2f} yıl")
+```
+
+**Beklenen çıktı:** `NBD: -28164 TL | İVO: %17.2 | Geri ödeme: 2.85 yıl`
+
+### Sık yapılan hatalar
+
+- Nominal akışı reel oranla iskonto etmek: enflasyon varsayımı nakit akışında ve iskonto oranında tutarlı olmalıdır.
+- Projeleri yalnızca İVO ile sıralamak: ölçek ve zamanlama farkında İVO sıralaması NBD sıralamasıyla çelişebilir; değer ölçüsü NBD'dir.
+- Geri ödeme süresini kârlılık ölçüsü saymak: süre, geri ödemeden sonraki akışları ve paranın zaman değerini dikkate almaz.
+
+### Uygulama görevi
+
+İskonto oranını %10 ile %40 arasında değiştirerek NBD profilini çizin. Nakit akışları %15 düşerse proje hâlâ kabul edilir mi? Duyarlılık tablosu hazırlayın.
+
+### Bu bölümün kaynakları
+
+- Brealey, R. A., Myers, S. C. & Allen, F., *Principles of Corporate Finance*, yatırım kararları bölümleri.
+- Ross, S. A., Westerfield, R. W. & Jaffe, J., *Corporate Finance*.

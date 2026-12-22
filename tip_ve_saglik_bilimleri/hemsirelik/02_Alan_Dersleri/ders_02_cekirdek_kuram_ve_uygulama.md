@@ -64,3 +64,38 @@ flowchart TD
 - **V. Kumar, A. Abbas, J. Aster** — *Robbins & Cotran Pathologic Basis of Disease*: Genel ve sistemik patoloji.
 - **J. E. Hall** — *Guyton and Hall Textbook of Medical Physiology*: İnsan fizyolojisi ve homeostaz.
 - **B. G. Katzung** — *Basic & Clinical Pharmacology*: Klinik farmakoloji ve ilaç güvenliği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: İnfüzyon Hızı ve İlaç Doz Hesabı
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir. Klinik uygulamada hekim istemi, kurum protokolü, güncel ilaç prospektüsü ve çift kontrol kuralı esastır.
+
+**Olay 1:** 1.000 mL izotonik çözeltinin 8 saatte verilmesi istenmiştir. Kullanılan setin damla faktörü 20 damla/mL'dir. Damla hızı = hacim × damla faktörü / süre (dakika). **Olay 2:** İstem 500 mg'dır; eldeki süspansiyon 250 mg / 5 mL'dir. Verilecek hacim = istenen doz / eldeki doz × eldeki hacim.
+
+```python
+# UAOS-ornek: damla-hizi
+hacim, saat, damla_faktoru = 1000, 8, 20
+damla = hacim * damla_faktoru / (saat * 60)
+pompa = hacim / saat
+istenen, eldeki_doz, eldeki_hacim = 500, 250, 5
+verilecek = istenen / eldeki_doz * eldeki_hacim
+print(f"Damla hızı: {round(damla)} damla/dk | Pompa: {pompa:.0f} mL/sa | Verilecek hacim: {verilecek:.0f} mL")
+```
+
+**Beklenen çıktı:** `Damla hızı: 42 damla/dk | Pompa: 125 mL/sa | Verilecek hacim: 10 mL`
+
+### Sık yapılan hatalar
+
+- Damla faktörünü ezbere almak: faktör setin ambalajında yazar; makro ve mikro setlerde farklıdır.
+- Birimleri dönüştürmeden işlem yapmak: mg–mcg, saat–dakika ve mL–L dönüşümleri en sık görülen hata kaynağıdır.
+- Sonucun akla yatkınlığını sorgulamamak: beklenenden on kat büyük ya da küçük bir sonuç, ondalık kayması işaretidir; hesap bağımsız ikinci bir kişiyle doğrulanır.
+
+### Uygulama görevi
+
+Kiloya göre doz içeren bir örnek kurun: istem mg/kg/gün ve günde üç eşit doz olsun. Tek dozu ve verilecek hacmi hesaplayan fonksiyonu yazın; sonucu ilacın prospektüsündeki üst sınırla karşılaştıran bir denetim ekleyin.
+
+### Bu bölümün kaynakları
+
+- Potter, P. A. & Perry, A. G., *Fundamentals of Nursing*, ilaç uygulamaları bölümü.
+- Dünya Sağlık Örgütü, *Medication Without Harm* küresel hasta güvenliği girişimi.

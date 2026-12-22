@@ -60,3 +60,34 @@ flowchart LR
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.
 - **G. Wiggins & J. McTighe** — *Understanding by Design*: Geri yönlü öğretim tasarımı.
 - **C. A. Tomlinson** — *The Differentiated Classroom*: Farklılaştırılmış öğretim pratiği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Madde Güçlüğü ve Ayırt Edicilik İndeksi
+
+**Olay:** 100 öğrenciye uygulanan bir kesirler testinde öğrenciler toplam puana göre sıralanmış, üst ve alt %27'lik gruplar (27'şer öğrenci) ayrılmıştır. Bir maddeyi üst grupta 22, alt grupta 8 öğrenci doğru yanıtlamıştır. Madde güçlük indeksi $p = (D_ü + D_a) / (n_ü + n_a)$, ayırt edicilik indeksi $D = (D_ü - D_a) / n$ ile hesaplanır.
+
+```python
+# UAOS-ornek: madde-analizi
+ust_dogru, alt_dogru, grup = 22, 8, 27
+guclik = (ust_dogru + alt_dogru) / (2 * grup)
+ayirt = (ust_dogru - alt_dogru) / grup
+print(f"Güçlük (p): {guclik:.2f} | Ayırt edicilik (D): {ayirt:.2f}")
+```
+
+**Beklenen çıktı:** `Güçlük (p): 0.56 | Ayırt edicilik (D): 0.52`
+
+### Sık yapılan hatalar
+
+- Güçlük indeksini ters okumak: $p$ büyüdükçe madde kolaylaşır; 0,90 çok kolay bir maddedir.
+- Düşük ayırt ediciliği yalnızca öğrenciye bağlamak: çeldiricilerin işlemesi, madde kökünün açıklığı ve cevap anahtarı da gözden geçirilmelidir.
+- İndeksleri kazanımdan bağımsız yorumlamak: temel bir kazanımı yoklayan kolay madde, ayırt ediciliği düşük olsa da testte kalabilir.
+
+### Uygulama görevi
+
+Dört seçenekli bu maddede her çeldiricinin üst ve alt grupta kaç kez işaretlendiğini gösteren bir tablo kurgulayın. Üst grubun alt gruptan daha çok seçtiği bir çeldirici ne anlama gelir? Maddeyi yeniden yazın.
+
+### Bu bölümün kaynakları
+
+- Crocker, L. & Algina, J., *Introduction to Classical and Modern Test Theory*.
+- Turgut, M. F. & Baykul, Y., *Eğitimde Ölçme ve Değerlendirme*.

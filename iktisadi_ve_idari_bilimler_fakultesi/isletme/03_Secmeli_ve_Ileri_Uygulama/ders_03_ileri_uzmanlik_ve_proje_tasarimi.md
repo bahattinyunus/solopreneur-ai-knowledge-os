@@ -47,3 +47,35 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **Analiz & Raporlama:** `Excel/Sheets`, `Power BI/Metabase`, `SQL`, `Python`
 - **Proje & İşbirliği:** `Notion`, `Jira/Linear`, `Miro`, `Trello`
 - **Süreç & Finans:** `BPMN/Draw.io`, `Odoo/ERPNext`, `Zotero`
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Abonelik İş Modelinde Birim Ekonomisi
+
+**Olay:** Bir abonelik girişiminde müşteri başına aylık gelir 200 TL, brüt kâr marjı %70, aylık müşteri kaybı (churn) %4 ve müşteri edinme maliyeti 1.000 TL'dir. Sabit kayıp oranı varsayımıyla beklenen müşteri ömrü $1/\text{churn}$ aydır; yaşam boyu değer aylık brüt katkının bu ömürle çarpımıdır.
+
+```python
+# UAOS-ornek: birim-ekonomisi
+arpu, marj, churn, cac = 200, 0.70, 0.04, 1_000
+aylik_katki = arpu * marj
+omur = 1 / churn
+ltv = aylik_katki * omur
+print(f"Ömür: {omur:.0f} ay | LTV: {ltv:.0f} TL | LTV/CAC: {ltv / cac:.1f} | CAC geri ödeme: {cac / aylik_katki:.1f} ay")
+```
+
+**Beklenen çıktı:** `Ömür: 25 ay | LTV: 3500 TL | LTV/CAC: 3.5 | CAC geri ödeme: 7.1 ay`
+
+### Sık yapılan hatalar
+
+- Geliri brüt kâr yerine kullanmak: yaşam boyu değer hizmet maliyeti düşüldükten sonraki katkıyla hesaplanır.
+- Ortalama kayıp oranını tüm müşterilere uygulamak: kayıp ilk aylarda yoğunlaşır; kohort bazlı elde tutma eğrisi daha doğru sonuç verir.
+- İskonto etmemek: uzun ömürlü müşterilerde gelecekteki katkının bugünkü değeri belirgin biçimde düşer.
+
+### Uygulama görevi
+
+Bitirme projenizdeki iş modeli için üç kohortluk bir elde tutma tablosu kurun, yaşam boyu değeri kohort bazında ve aylık %2 iskonto ile yeniden hesaplayın; sabit kayıp varsayımıyla farkı raporlayın.
+
+### Bu bölümün kaynakları
+
+- Fader, P. & Hardie, B., müşteri yaşam boyu değeri ve elde tutma modelleri üzerine çalışmalar.
+- Osterwalder, A. & Pigneur, Y., *Business Model Generation*.

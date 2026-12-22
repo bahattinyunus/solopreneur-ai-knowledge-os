@@ -123,3 +123,48 @@ class TestWorkedExamples(unittest.TestCase):
 
     def test_water_reuse_lca(self):
         self.run_example('cevre_muhendisligi', '03', 'Brüt: 20.25 tCO2e/yıl | Net: 15.25 tCO2e/yıl')
+
+
+class TestDepartmentLabs(unittest.TestCase):
+    """Worked calculation labs outside engineering; each is selected by its stable marker."""
+
+    LABS = [
+        ('hukuk_fakultesi/hukuk', '01', 'yasal-faiz', 'Faiz: 20219.18 TL | Toplam: 120219.18 TL'),
+        ('hukuk_fakultesi/hukuk', '02', 'zamanasimi', 'Öğrenmeden: 2026-09-20 | Fiilden: 2025-05-10 | Son gün: 2025-05-10'),
+        ('hukuk_fakultesi/hukuk', '03', 'kusur-paylasimi', 'Tazminat: 300000 TL | A: 180000 | B: 120000 | A tamamını öderse rücu: 120000 TL'),
+        ('iktisadi_ve_idari_bilimler_fakultesi/iktisat', '01', 'arz-talep-vergi', 'Denge: P=30, Q=60 | Esneklik: -1.00 | Vergili: P=33, Q=54 | Tüketici yükü: 3 | Üretici yükü: 2'),
+        ('iktisadi_ve_idari_bilimler_fakultesi/iktisat', '02', 'carpan', 'Açık ekonomi çarpanı: 1.667 | Gelir artışı: 166.7 | Vergisiz kapalı ekonomi çarpanı: 5.0'),
+        ('iktisadi_ve_idari_bilimler_fakultesi/iktisat', '03', 'gini', 'Gini: 0.400 | En üst hanenin payı: %50'),
+        ('iktisadi_ve_idari_bilimler_fakultesi/isletme', '01', 'basabas', 'Başabaş: 8000 adet (640000 TL) | Kâr: 60000 TL | Güvenlik marjı: %20'),
+        ('iktisadi_ve_idari_bilimler_fakultesi/isletme', '02', 'npv-irr', 'NBD: -28164 TL | İVO: %17.2 | Geri ödeme: 2.85 yıl'),
+        ('iktisadi_ve_idari_bilimler_fakultesi/isletme', '03', 'birim-ekonomisi', 'Ömür: 25 ay | LTV: 3500 TL | LTV/CAC: 3.5 | CAC geri ödeme: 7.1 ay'),
+        ('edebiyat_fakultesi/psikoloji', '01', 'z-puani', 'Ortalama: 13.50 | SS: 2.88 | z: 1.56 | Yüzdelik: 94.1'),
+        ('edebiyat_fakultesi/psikoloji', '02', 'cohen-d', 'Fark: 3.00 | Ortak SS: 1.41 | Cohen d: 2.12'),
+        ('edebiyat_fakultesi/psikoloji', '03', 'cronbach-alfa', 'Madde varyansları toplamı: 7.27 | Toplam varyans: 25.87 | Alfa: 0.959'),
+        ('tip_ve_saglik_bilimleri/hemsirelik', '01', 'sivi-dengesi', 'BKİ: 28.4 kg/m² | Aldığı: 2300 mL | Çıkardığı: 1850 mL | Denge: +450 mL'),
+        ('tip_ve_saglik_bilimleri/hemsirelik', '02', 'damla-hizi', 'Damla hızı: 42 damla/dk | Pompa: 125 mL/sa | Verilecek hacim: 10 mL'),
+        ('tip_ve_saglik_bilimleri/hemsirelik', '03', 'tarama-testi', 'PÖD: %33.3 | NÖD: %98.6 | 1000 hastada yanlış alarm: 180'),
+        ('mimarlik_fakultesi/mimarlik', '01', 'merdiven', 'Rıht sayısı: 19 | Rıht: 15.79 cm | Basamak: 31.4 cm | Kol uzunluğu: 566 cm | Uygun: True'),
+        ('mimarlik_fakultesi/mimarlik', '02', 'emsal', 'Taban alanı: 240 m² | Emsale esas alan: 960 m² | Kat sayısı: 4 | Açık alan: 560 m²'),
+        ('mimarlik_fakultesi/mimarlik', '03', 'net-sifir', 'Tüketim: 10800 kWh | Üretim: 15360 kWh | Denge: +4560 kWh | Karşılama: %142'),
+        ('fen_fakultesi/matematik', '01', 'genisletilmis-oklid', 'ebob: 2 | 240·(-9) + 46·(47) = 2 | 17⁻¹ mod 3120: 2753'),
+        ('fen_fakultesi/matematik', '02', 'newton-raphson', 'x4: 1.4142135624 | Hatalar: 8.6e-02, 2.5e-03, 2.1e-06 | e3/e2²: 0.353'),
+        ('fen_fakultesi/matematik', '03', 'kuvvet-yinelemesi', 'Yaklaşık: 3.618034 | Kesin: 3.618034 | Özvektör: (0.5257, 0.8507)'),
+        ('egitim_fakultesi/ilkogretim_matematik_ogretmenligi', '01', 'madde-analizi', 'Güçlük (p): 0.56 | Ayırt edicilik (D): 0.52'),
+        ('egitim_fakultesi/ilkogretim_matematik_ogretmenligi', '02', 'kr20', 'Σpq: 0.972 | Toplam varyans: 2.917 | KR-20: 0.833'),
+        ('egitim_fakultesi/ilkogretim_matematik_ogretmenligi', '03', 'normallestirilmis-kazanc', 'A: artış 30, g = 0.50 | B: artış 20, g = 0.50'),
+    ]
+
+    def test_every_lab_prints_the_documented_output(self):
+        for dept, tier, marker, expected in self.LABS:
+            with self.subTest(marker=marker):
+                lesson = next((ROOT / dept).glob(f'{tier}_*/ders_*.md'))
+                text = lesson.read_text(encoding='utf8')
+                blocks = [b for b in re.findall(r'```python\n(.*?)```', text, re.S) if f'UAOS-ornek: {marker}' in b]
+                self.assertEqual(len(blocks), 1)
+                output = io.StringIO()
+                with redirect_stdout(output):
+                    exec(compile(blocks[0], str(lesson), 'exec'), {})
+                self.assertEqual(output.getvalue().strip(), expected)
+                self.assertIn(f'**Beklenen çıktı:** `{expected}`', text)
+

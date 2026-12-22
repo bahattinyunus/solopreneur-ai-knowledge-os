@@ -64,3 +64,36 @@ flowchart LR
 - **M. E. Porter** — *Competitive Strategy*: Rekabet avantajı ve sektör analizi.
 - **P. Kotler & K. L. Keller** — *Marketing Management*: Modern pazarlama ve değer önerisi.
 - **A. Osterwalder & Y. Pigneur** — *Business Model Generation*: İş modeli tasarımı ve yenilik.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Başabaş Noktası ve Güvenlik Marjı
+
+**Olay:** Bir atölyenin aylık sabit gideri 240.000 TL, ürünün satış fiyatı 80 TL, birim değişken maliyeti 50 TL'dir. Başabaş noktası, toplam katkı payının sabit gideri tam karşıladığı satış miktarıdır: $Q^* = F / (p - v)$. Aylık 10.000 adet satış bekleniyorsa kârı ve güvenlik marjını bulun.
+
+```python
+# UAOS-ornek: basabas
+sabit, fiyat, degisken, satis = 240_000, 80, 50, 10_000
+katki = fiyat - degisken
+basabas = sabit / katki
+kar = satis * katki - sabit
+marj = (satis - basabas) / satis
+print(f"Başabaş: {basabas:.0f} adet ({basabas * fiyat:.0f} TL) | Kâr: {kar:.0f} TL | Güvenlik marjı: %{marj * 100:.0f}")
+```
+
+**Beklenen çıktı:** `Başabaş: 8000 adet (640000 TL) | Kâr: 60000 TL | Güvenlik marjı: %20`
+
+### Sık yapılan hatalar
+
+- Sabit gideri birime bölüp fiyatla karşılaştırmak: birim sabit maliyet satış miktarına bağlıdır; karar katkı payı üzerinden verilir.
+- Doğrusallığı sorgulamamak: iskonto, fazla mesai ve kapasite basamakları fiyatı ve değişken maliyeti miktara bağlı kılar.
+- Çok ürünlü işletmede tek ürün formülünü kullanmak: satış karması değiştikçe ağırlıklı katkı payı ve başabaş noktası değişir.
+
+### Uygulama görevi
+
+Fiyatı %10 düşürmenin başabaş miktarını nasıl değiştirdiğini hesaplayın. İndirimin kârı korunması için satışın en az kaç adede çıkması gerekir?
+
+### Bu bölümün kaynakları
+
+- Horngren, C. T., Datar, S. M. & Rajan, M. V., *Cost Accounting: A Managerial Emphasis*, maliyet-hacim-kâr analizi.
+- Büyükmirza, K., *Maliyet ve Yönetim Muhasebesi*.

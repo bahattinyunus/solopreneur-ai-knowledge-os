@@ -85,3 +85,34 @@ print(model.summary().tables[1])
 3. **Olivier Blanchard**, *Macroeconomics* — Modern kısa/orta/uzun dönem makroekonomi analizi.
 4. **Jeffrey M. Wooldridge**, *Introductory Econometrics: A Modern Approach* — Uygulamalı ekonometrinin başucu kitabı.
 5. **Robert Gibbons**, *Game Theory for Applied Economists* — İktisatçılar için stratejik oyunlar.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Açık Ekonomide Harcama Çarpanı
+
+**Model:** Marjinal tüketim eğilimi $c = 0{,}8$, gelir vergisi oranı $t = 0{,}25$, marjinal ithalat eğilimi $m = 0{,}2$. Basit Keynesyen modelde çarpan $k = 1 / (1 - c(1-t) + m)$ olur. Kamu harcaması 100 birim artarsa dengede gelir ne kadar artar? Sonucu vergisiz kapalı ekonomi çarpanıyla karşılaştırın.
+
+```python
+# UAOS-ornek: carpan
+c, t, m, dG = 0.8, 0.25, 0.2, 100
+k_acik = 1 / (1 - c * (1 - t) + m)
+k_kapali = 1 / (1 - c)
+print(f"Açık ekonomi çarpanı: {k_acik:.3f} | Gelir artışı: {k_acik * dG:.1f} | Vergisiz kapalı ekonomi çarpanı: {k_kapali:.1f}")
+```
+
+**Beklenen çıktı:** `Açık ekonomi çarpanı: 1.667 | Gelir artışı: 166.7 | Vergisiz kapalı ekonomi çarpanı: 5.0`
+
+### Sık yapılan hatalar
+
+- Sızıntıları unutmak: vergi ve ithalat, her turda harcamanın bir bölümünü yurt içi gelir akımından çıkarır ve çarpanı küçültür.
+- Çarpanı yapısal sabit sanmak: faiz tepkisi, kapasite kısıtı ve beklentiler hesaba katıldığında gerçekleşen etki modelin öngördüğünden farklı olur.
+- Ders kitabı çarpanını ampirik tahminle karıştırmak: ampirik mali çarpanlar ülkeye, döneme ve politika türüne göre değişir.
+
+### Uygulama görevi
+
+Aynı fonksiyonla $m$ değerini 0,1 ile 0,5 arasında değiştirip çarpanı tabloya dökün. Dışa açıklığı yüksek küçük bir ekonomi için mali genişlemenin etkisi hakkında ne söylenebilir?
+
+### Bu bölümün kaynakları
+
+- Blanchard, O., *Macroeconomics*, mal piyasası ve açık ekonomi bölümleri.
+- Dornbusch, R., Fischer, S. & Startz, R., *Macroeconomics*, gelir ve harcama bölümü.

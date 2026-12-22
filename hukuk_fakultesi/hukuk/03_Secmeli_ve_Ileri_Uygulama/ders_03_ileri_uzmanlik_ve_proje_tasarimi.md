@@ -56,3 +56,36 @@ Bu modülde öğrenciler iki proje formatından birini seçer: *(A) Willem C. Vi
 - **Born, G.**, *International Commercial Arbitration* — Uluslararası tahkimin küresel başucu eseri.
 - **Bradford, A.**, *The Brussels Effect* — AB teknoloji ve veri regülasyonlarının küresel etkisi.
 - **AB Yapay Zekâ Tüzüğü (Regulation [EU] 2024/1689)** & **UNCITRAL Tahkim Kuralları**.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Ortak Kusur İndirimi ve Müteselsil Sorumlular Arasında Rücu
+
+**Olay:** Bilirkişi raporuna göre 400.000 TL'lik zararın doğmasında zarar görenin kusuru %25'tir. Kalan sorumluluk iki davalıya aittir ve iç ilişkide A'nın payı %60, B'nin payı %40 olarak değerlendirilmiştir. TBK m. 52 uyarınca zarar görenin ortak kusuru tazminattan indirim sebebidir; TBK m. 61–62 uyarınca davalılar dış ilişkide zararın tamamından müteselsilen, iç ilişkide payları oranında sorumludur.
+
+```python
+# UAOS-ornek: kusur-paylasimi
+zarar, magdur_kusuru = 400_000, 0.25
+ic_iliski = {"A": 0.60, "B": 0.40}
+tazminat = zarar * (1 - magdur_kusuru)
+paylar = {kisi: tazminat * oran for kisi, oran in ic_iliski.items()}
+rucu = tazminat - paylar["A"]
+print(f"Tazminat: {tazminat:.0f} TL | A: {paylar['A']:.0f} | B: {paylar['B']:.0f} | A tamamını öderse rücu: {rucu:.0f} TL")
+```
+
+**Beklenen çıktı:** `Tazminat: 300000 TL | A: 180000 | B: 120000 | A tamamını öderse rücu: 120000 TL`
+
+### Sık yapılan hatalar
+
+- Kusur oranını mekanik çarpan saymak: TBK m. 51–52 hâkime takdir yetkisi verir; bilirkişi oranı hâkimi bağlamaz, gerekçeyle ayrılınabilir.
+- Dış ilişkiyi iç ilişkiyle karıştırmak: zarar gören, payına bakmaksızın davalıların her birinden tamamını isteyebilir; pay yalnızca rücu aşamasında önem taşır.
+- Manevi tazminatı aynı formüle sokmak: manevi tazminat zenginleşme aracı olmayan, takdire dayalı ayrı bir kalemdir; maddi zarar gibi oranlanmaz.
+
+### Uygulama görevi
+
+Bitirme projenizin olayında en az üç sorumlu ve bir sigortacı bulunan bir tablo kurun. Dış ilişki talebini, iç ilişki paylarını ve her ödeme senaryosunda doğan rücu alacağını hesaplayan bir fonksiyon yazın; varsayımlarınızı dipnotla belirtin.
+
+### Bu bölümün kaynakları
+
+- 6098 sayılı Türk Borçlar Kanunu, m. 49–52, m. 61–62.
+- Eren, F., *Borçlar Hukuku Genel Hükümler*, haksız fiil sorumluluğu ve müteselsil sorumluluk bölümleri.

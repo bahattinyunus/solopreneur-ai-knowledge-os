@@ -85,3 +85,36 @@ print(f"|S_3| = {order_G}, eleman mertebeleri = {element_orders} (hepsi {order_G
 - **David S. Dummit & Richard M. Foote**, *Abstract Algebra* (Wiley) — Grup, halka, modül ve Galois kuramında ansiklopedik temel kaynak.
 - **James R. Munkres**, *Topology* (Pearson) — Genel topoloji ve cebirsel topolojiye girişin evrensel referansı.
 - **Elias M. Stein & Rami Shakarchi**, *Complex Analysis* (Princeton Lectures in Analysis) — Modern karmaşık analiz yaklaşımı.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Newton–Raphson Yöntemi ve Karesel Yakınsama
+
+**Problem:** $f(x) = x^2 - 2$ fonksiyonunun pozitif kökünü $x_0 = 1$ başlangıcıyla Newton–Raphson yöntemiyle yaklaşıklayın: $x_{n+1} = x_n - f(x_n)/f'(x_n)$. Her adımda hatayı izleyin; basit kök yakınında hata yaklaşık olarak bir önceki hatanın karesiyle orantılı küçülür.
+
+```python
+# UAOS-ornek: newton-raphson
+x, hatalar = 1.0, []
+for _ in range(4):
+    x = x - (x * x - 2) / (2 * x)
+    hatalar.append(abs(x - 2 ** 0.5))
+oran = hatalar[2] / hatalar[1] ** 2
+print(f"x4: {x:.10f} | Hatalar: {hatalar[0]:.1e}, {hatalar[1]:.1e}, {hatalar[2]:.1e} | e3/e2²: {oran:.3f}")
+```
+
+**Beklenen çıktı:** `x4: 1.4142135624 | Hatalar: 8.6e-02, 2.5e-03, 2.1e-06 | e3/e2²: 0.353`
+
+### Sık yapılan hatalar
+
+- Yakınsamayı koşulsuz saymak: karesel yakınsama yereldir; kötü başlangıç noktası ıraksamaya ya da döngüye yol açabilir.
+- Katlı kökte aynı hızı beklemek: $f'(r) = 0$ ise yakınsama doğrusala düşer.
+- Durma ölçütünü yalnızca $|f(x_n)|$ üzerinden kurmak: düz bölgelerde küçük fonksiyon değeri köke yakınlık anlamına gelmez; adım büyüklüğü de denetlenmelidir.
+
+### Uygulama görevi
+
+Hata oranının $f''(r) / (2 f'(r))$ sınırına yaklaştığını Taylor açılımıyla kanıtlayın ve koddaki oranla karşılaştırın. Aynı yöntemi $f(x) = x^3 - 2x + 2$ için $x_0 = 0$ ile deneyin; ne gözlemliyorsunuz?
+
+### Bu bölümün kaynakları
+
+- Burden, R. L. & Faires, J. D., *Numerical Analysis*.
+- Süli, E. & Mayers, D. F., *An Introduction to Numerical Analysis*.

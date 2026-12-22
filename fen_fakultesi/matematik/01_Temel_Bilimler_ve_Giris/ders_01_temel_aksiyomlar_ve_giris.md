@@ -71,3 +71,41 @@ Böylece $\lim_{x \to 3} x^2 = 9$ ispatlanmış olur. $\blacksquare$
 - **Michael Spivak**, *Calculus* (Publish or Perish) — $\varepsilon$–$\delta$ analizine geçiş için klasik ve derinlikli lisans kaynağı.
 - **Sheldon Axler**, *Linear Algebra Done Right* (Springer) — Determinantsız, saf vektör uzayı ve lineer dönüşüm perspektifi.
 - **Paul R. Halmos**, *Naive Set Theory* (Springer) — ZFC aksiyomlarının sezgisel ama titiz özeti.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Genişletilmiş Öklid Algoritması ve Bézout Özdeşliği
+
+**Problem:** $\gcd(240, 46)$ değerini ve $240x + 46y = \gcd(240, 46)$ eşitliğini sağlayan tam sayıları bulun. Ardından aynı algoritmayla 17'nin 3120 modundaki çarpımsal tersini hesaplayın. Bézout özdeşliği, en büyük ortak bölenin iki sayının tam sayı katsayılı doğrusal bileşimi olarak yazılabildiğini söyler; algoritma bu katsayıları kalanlarla birlikte taşır.
+
+```python
+# UAOS-ornek: genisletilmis-oklid
+def genisletilmis_oklid(a, b):
+    x0, y0, x1, y1 = 1, 0, 0, 1
+    while b:
+        q = a // b
+        a, b = b, a - q * b
+        x0, x1 = x1, x0 - q * x1
+        y0, y1 = y1, y0 - q * y1
+    return a, x0, y0
+g, x, y = genisletilmis_oklid(240, 46)
+_, ters, _ = genisletilmis_oklid(17, 3120)
+print(f"ebob: {g} | 240·({x}) + 46·({y}) = {240 * x + 46 * y} | 17⁻¹ mod 3120: {ters % 3120}")
+```
+
+**Beklenen çıktı:** `ebob: 2 | 240·(-9) + 46·(47) = 2 | 17⁻¹ mod 3120: 2753`
+
+### Sık yapılan hatalar
+
+- Katsayıların tek olduğunu sanmak: $(x, y)$ bir çözümse $(x + 46k/g,\; y - 240k/g)$ de çözümdür.
+- Ters elemanın her zaman var olduğunu varsaymak: $a$'nın $n$ modunda tersi ancak $\gcd(a, n) = 1$ ise vardır.
+- Algoritmanın sonlandığını kanıtlamadan kullanmak: kalanlar kesin azalan negatif olmayan tam sayılardır; sonlanma iyi sıralama ilkesinden gelir.
+
+### Uygulama görevi
+
+Döngü değişmezini yazın ($a_0 x_0 + b_0 y_0 = a$ her adımda korunur) ve tümevarımla kanıtlayın. Sonra $240x + 46y = 10$ denkleminin tüm tam sayı çözümlerini parametrik olarak verin.
+
+### Bu bölümün kaynakları
+
+- Burton, D. M., *Elementary Number Theory*.
+- Knuth, D. E., *The Art of Computer Programming, Vol. 2: Seminumerical Algorithms*, bölüm 4.5.2.

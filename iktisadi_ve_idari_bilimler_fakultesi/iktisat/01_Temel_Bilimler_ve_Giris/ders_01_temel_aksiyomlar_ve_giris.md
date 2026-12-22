@@ -73,3 +73,37 @@ flowchart TD
 3. **Alpha C. Chiang & Kevin Wainwright**, *Fundamental Methods of Mathematical Economics* — İktisadi optimizasyon ve karşılaştırmalı statik.
 4. **Daron Acemoglu, David Laibson & John List**, *Economics* — Modern ampirik örneklerle iktisada giriş.
 5. **Mahfi Eğilmez**, *Mikroekonomi & Makroekonomi* — Türkiye ekonomisi bağlamında temel kavramsal başvuru.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Piyasa Dengesi, Esneklik ve Vergi Yükünün Paylaşımı
+
+**Model:** Talep $Q_d = 120 - 2P$, arz $Q_s = -30 + 3P$. Önce dengeyi ve denge noktasındaki talebin fiyat esnekliğini bulun. Ardından satıcılardan birim başına 5 TL spesifik vergi alındığında yeni dengeyi ve verginin tüketici ile üretici arasında nasıl paylaşıldığını hesaplayın. Vergi, satıcının eline geçen fiyatı $P - t$ yapar.
+
+```python
+# UAOS-ornek: arz-talep-vergi
+a, b, c, d, t = 120, 2, -30, 3, 5
+p0 = (a - c) / (b + d)
+q0 = a - b * p0
+esneklik = -b * p0 / q0
+p1 = (a - c + d * t) / (b + d)
+q1 = a - b * p1
+print(f"Denge: P={p0:.0f}, Q={q0:.0f} | Esneklik: {esneklik:.2f} | Vergili: P={p1:.0f}, Q={q1:.0f} | Tüketici yükü: {p1 - p0:.0f} | Üretici yükü: {t - (p1 - p0):.0f}")
+```
+
+**Beklenen çıktı:** `Denge: P=30, Q=60 | Esneklik: -1.00 | Vergili: P=33, Q=54 | Tüketici yükü: 3 | Üretici yükü: 2`
+
+### Sık yapılan hatalar
+
+- Vergiyi kimin yatırdığıyla kimin yüklendiğini karıştırmak: yasal yükümlü satıcı olsa da yük, esnekliği düşük olan tarafa daha çok biner.
+- Esnekliği eğimle özdeş saymak: eğim sabittir, esneklik ise doğrusal talep boyunca her noktada değişir.
+- Miktar düşüşünü göz ardı etmek: vergi geliri $t \times Q_1$ ile sınırlıdır; yapılmayan işlemler refah kaybı üçgenini oluşturur.
+
+### Uygulama görevi
+
+Vergi gelirini ve refah kaybını (dara kaybı) koda ekleyin. Sonra arz eğimini 3'ten 1'e düşürüp yük paylaşımının nasıl değiştiğini bir cümleyle yorumlayın.
+
+### Bu bölümün kaynakları
+
+- Mankiw, N. G., *Principles of Economics*, arz-talep ve vergilendirme bölümleri.
+- Varian, H. R., *Intermediate Microeconomics*, denge ve vergiler bölümü.

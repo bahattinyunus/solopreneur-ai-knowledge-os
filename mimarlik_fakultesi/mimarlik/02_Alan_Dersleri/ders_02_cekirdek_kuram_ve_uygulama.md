@@ -73,3 +73,36 @@ assert 0.60 <= rt60 <= 1.00, "Akustik panel oranını artırın!"
 - **Kenneth Frampton**, *Studies in Tectonic Culture* (MIT Press).
 - **Helmut Pottmann vd.**, *Architectural Geometry* (Bentley Institute Press).
 - **Edward Allen & Joseph Iano**, *Fundamentals of Building Construction* (Wiley).
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: İmar Hakkı Hesabı: TAKS ve Emsal
+
+**Olay:** 800 m² büyüklüğündeki bir imar parselinde plan notları TAKS = 0,30 ve emsal (KAKS) = 1,20 vermektedir. Taban alanı katsayısı binanın zemine oturabileceği en büyük alanı, emsal ise parsel alanına oranla yapılabilecek toplam katlar alanını belirler. Taban alanını, emsale esas toplam alanı ve taban alanı tam kullanıldığında çıkan kat sayısını bulun.
+
+```python
+# UAOS-ornek: emsal
+parsel, taks, emsal = 800, 0.30, 1.20
+taban = parsel * taks
+toplam = parsel * emsal
+kat = toplam / taban
+print(f"Taban alanı: {taban:.0f} m² | Emsale esas alan: {toplam:.0f} m² | Kat sayısı: {kat:.0f} | Açık alan: {parsel - taban:.0f} m²")
+```
+
+**Beklenen çıktı:** `Taban alanı: 240 m² | Emsale esas alan: 960 m² | Kat sayısı: 4 | Açık alan: 560 m²`
+
+### Sık yapılan hatalar
+
+- Brüt parsel alanıyla hesap yapmak: emsal, terkler düşüldükten sonraki net imar parseli üzerinden hesaplanır.
+- Emsal harici alanları göz ardı etmek ya da abartmak: yönetmelik hangi alanların emsale dâhil edilmeyeceğini ve bunların üst sınırını ayrıca düzenler.
+- Yalnızca katsayılara bakmak: çekme mesafeleri, yükseklik sınırı ve plan notları katsayıların izin verdiği kütleyi daha da daraltabilir.
+
+### Uygulama görevi
+
+Aynı parselde ön bahçe 5 m, yan bahçeler 3 m ve arka bahçe 4 m çekme mesafesi olsun; parsel 20 m × 40 m'dir. Yapılaşabilir zarfın alanını hesaplayın ve TAKS sınırıyla hangisinin bağlayıcı olduğunu gösterin.
+
+### Bu bölümün kaynakları
+
+- 3194 sayılı İmar Kanunu.
+- Planlı Alanlar İmar Yönetmeliği, tanımlar (m. 4) ve yapılaşma koşulları (m. 5).
+- Ching, F. D. K., *Building Construction Illustrated*.

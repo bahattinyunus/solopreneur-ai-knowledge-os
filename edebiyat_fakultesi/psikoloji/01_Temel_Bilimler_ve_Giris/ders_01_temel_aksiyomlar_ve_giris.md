@@ -60,3 +60,35 @@ flowchart LR
 - **İbn-i Haldun** — *Mukaddime*: Tarih, toplum ve medeniyet analizinin klasiği.
 - **E. H. Carr** — *What Is History?*: Tarih yazımı ve kaynak eleştirisi.
 - **C. Geertz** — *The Interpretation of Cultures*: Kültürel analiz ve yoğun betimleme.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Betimsel İstatistik ve z Puanı
+
+**Veri:** Sekiz katılımcının bir dikkat testindeki puanları 12, 15, 9, 18, 14, 11, 16 ve 13'tür. Örneklem ortalamasını ve standart sapmasını bulun; 18 puan alan katılımcının z puanını ve puanlar normal dağılıyorsa yaklaşık yüzdelik sırasını hesaplayın.
+
+```python
+# UAOS-ornek: z-puani
+from statistics import NormalDist, mean, stdev
+puanlar = [12, 15, 9, 18, 14, 11, 16, 13]
+ort, ss = mean(puanlar), stdev(puanlar)
+z = (18 - ort) / ss
+print(f"Ortalama: {ort:.2f} | SS: {ss:.2f} | z: {z:.2f} | Yüzdelik: {NormalDist().cdf(z) * 100:.1f}")
+```
+
+**Beklenen çıktı:** `Ortalama: 13.50 | SS: 2.88 | z: 1.56 | Yüzdelik: 94.1`
+
+### Sık yapılan hatalar
+
+- Anakütle ve örneklem standart sapmasını karıştırmak: örneklemde payda $n-1$'dir.
+- Normallik varsayımını denetlemeden yüzdelik vermek: sekiz gözlemle normal dağılım iddiası zayıftır; yüzdelik yalnızca yaklaşık bir okumadır.
+- z puanını klinik tanı gibi yorumlamak: tek bir testteki göreli konum, norm grubu ve ölçme hatası bilinmeden bireysel karar için yeterli değildir.
+
+### Uygulama görevi
+
+Aynı veriye 30 puanlık bir aykırı değer ekleyin. Ortalama, medyan ve standart sapmanın nasıl değiştiğini raporlayın; hangi merkezi eğilim ölçüsünü tercih edersiniz, neden?
+
+### Bu bölümün kaynakları
+
+- Gravetter, F. J. & Wallnau, L. B., *Statistics for the Behavioral Sciences*.
+- Field, A., *Discovering Statistics*.

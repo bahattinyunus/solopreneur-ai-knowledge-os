@@ -47,3 +47,44 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **Kaynakça & Bilgi:** `Zotero`, `Obsidian`, `Tropy` (arşiv fotoğrafı)
 - **Nitel & Nicel Analiz:** `Taguette/NVivo`, `Jamovi`, `R`, `Voyant Tools`
 - **Mekansal & Ağ:** `QGIS`, `Gephi`, `TimelineJS`, `Python`
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Ölçek Güvenirliği: Cronbach Alfa
+
+**Veri:** Dört maddelik bir ölçek altı katılımcıya uygulanmıştır (1–5 arası yanıtlar). İç tutarlılık katsayısı $\alpha = \frac{k}{k-1}\left(1 - \frac{\sum s_i^2}{s_T^2}\right)$ ile bulunur; burada $s_i^2$ madde varyansları, $s_T^2$ toplam puan varyansıdır.
+
+```python
+# UAOS-ornek: cronbach-alfa
+from statistics import variance
+yanitlar = [
+    [4, 5, 4, 4],
+    [2, 3, 2, 3],
+    [5, 5, 4, 5],
+    [3, 3, 3, 2],
+    [1, 2, 2, 1],
+    [4, 4, 5, 4],
+]
+k = len(yanitlar[0])
+madde_var = sum(variance(sutun) for sutun in zip(*yanitlar))
+toplam_var = variance([sum(satir) for satir in yanitlar])
+alfa = k / (k - 1) * (1 - madde_var / toplam_var)
+print(f"Madde varyansları toplamı: {madde_var:.2f} | Toplam varyans: {toplam_var:.2f} | Alfa: {alfa:.3f}")
+```
+
+**Beklenen çıktı:** `Madde varyansları toplamı: 7.27 | Toplam varyans: 25.87 | Alfa: 0.959`
+
+### Sık yapılan hatalar
+
+- Yüksek alfayı tek boyutluluk kanıtı saymak: alfa madde sayısıyla artar ve çok boyutlu ölçeklerde de yüksek çıkabilir.
+- Güvenirliği geçerlikle karıştırmak: tutarlı ölçen bir araç yanlış yapıyı ölçüyor olabilir.
+- Ters maddeleri çevirmeden hesaplamak: ters puanlanmamış maddeler alfayı yapay olarak düşürür.
+
+### Uygulama görevi
+
+Her madde çıkarıldığında alfanın nasıl değiştiğini hesaplayan bir döngü yazın. Projenizdeki ölçek için alfa yanında McDonald omega raporlamanın gerekçesini iki cümleyle açıklayın.
+
+### Bu bölümün kaynakları
+
+- Cronbach, L. J. (1951), “Coefficient alpha and the internal structure of tests”, *Psychometrika*, 16, 297–334.
+- DeVellis, R. F., *Scale Development: Theory and Applications*.

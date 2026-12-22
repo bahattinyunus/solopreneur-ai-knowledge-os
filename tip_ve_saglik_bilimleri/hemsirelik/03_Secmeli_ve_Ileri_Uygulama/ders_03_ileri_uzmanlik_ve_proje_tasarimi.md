@@ -47,3 +47,40 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **Literatür & Kanıt:** `PubMed`, `Cochrane Library`, `GRADEpro`, `Zotero`
 - **Veri & Biyoistatistik:** `R (epiR, survival)`, `Jamovi`, `SPSS`, `REDCap`
 - **Klinik Referans & Eğitim:** `WHO ICD-11`, `UpToDate`, `Anki`, `3D Organon/BioDigital`
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Risk Tarama Aracının Tanısal Değeri
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir. Klinik uygulamada hekim istemi, kurum protokolü, güncel ilaç prospektüsü ve çift kontrol kuralı esastır.
+
+**Olay:** Bir serviste kullanılacak risk tarama aracının duyarlılığı %90, özgüllüğü %80 olarak bildirilmiştir. Hedef durumun servisteki yaygınlığı %10'dur. Aracın “riskli” dediği hastaların gerçekten riskli olma olasılığını (pozitif öngörü değeri) ve “risksiz” dediklerinin gerçekten risksiz olma olasılığını (negatif öngörü değeri) hesaplayın.
+
+```python
+# UAOS-ornek: tarama-testi
+duyarlilik, ozgulluk, yayginlik = 0.90, 0.80, 0.10
+gercek_pozitif = duyarlilik * yayginlik
+yanlis_pozitif = (1 - ozgulluk) * (1 - yayginlik)
+gercek_negatif = ozgulluk * (1 - yayginlik)
+yanlis_negatif = (1 - duyarlilik) * yayginlik
+ppd = gercek_pozitif / (gercek_pozitif + yanlis_pozitif)
+npd = gercek_negatif / (gercek_negatif + yanlis_negatif)
+print(f"PÖD: %{ppd * 100:.1f} | NÖD: %{npd * 100:.1f} | 1000 hastada yanlış alarm: {yanlis_pozitif * 1000:.0f}")
+```
+
+**Beklenen çıktı:** `PÖD: %33.3 | NÖD: %98.6 | 1000 hastada yanlış alarm: 180`
+
+### Sık yapılan hatalar
+
+- Duyarlılığı öngörü değeri sanmak: duyarlılık testin özelliğidir; öngörü değeri yaygınlığa bağlıdır ve düşük yaygınlıkta pozitif sonuçların çoğu yanlış alarmdır.
+- Başka bir hasta grubunda bulunan değerleri doğrudan aktarmak: geçerlik çalışmasının yapıldığı örneklem ile kendi servisiniz farklı olabilir.
+- Yanlış alarmların iş yükünü hesaba katmamak: gereksiz girişimler hem hastayı hem ekibi yorar; eşik seçimi bu dengeyi gözetir.
+
+### Uygulama görevi
+
+Yaygınlığı %2, %10 ve %30 alarak öngörü değerlerini tabloya dökün. Projenizde seçtiğiniz tarama aracının geçerlik çalışmasını bulun ve bildirilen duyarlılık ile özgüllüğün hangi örneklemde elde edildiğini not edin.
+
+### Bu bölümün kaynakları
+
+- Polit, D. F. & Beck, C. T., *Nursing Research: Generating and Assessing Evidence for Nursing Practice*.
+- Altman, D. G. & Bland, J. M. (1994), “Diagnostic tests 2: predictive values”, *BMJ*, 309, 102.
