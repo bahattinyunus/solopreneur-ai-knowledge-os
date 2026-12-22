@@ -11,7 +11,7 @@ export function ContinueReading() {
 
   return (
     <section aria-label="Kaldığın yerden devam et" className="border-b border-border bg-card/60">
-      <Container className="py-5">
+      <Container className="grid items-center gap-x-8 gap-y-3 py-5 md:grid-cols-[minmax(0,1fr)_auto]">
         <Link
           to="/oku/$"
           params={{ _splat: last.path }}
@@ -30,6 +30,9 @@ export function ContinueReading() {
             </span>
           </span>
           <ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
+        </Link>
+        <Link to="/masam" className="font-mono text-xs uppercase tracking-widest text-muted-foreground transition-colors hover:text-primary">
+          Çalışma masam →
         </Link>
       </Container>
     </section>

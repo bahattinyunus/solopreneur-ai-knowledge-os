@@ -30,6 +30,7 @@ export function SiteFooter() {
             <li><Link to="/rotalar" className="hover:text-foreground">Rehberli öğrenme rotaları</Link></li>
             <li><Link to="/metodoloji" className="hover:text-foreground">Metodoloji</Link></li>
             <li><Link to="/panteon" className="hover:text-foreground">Polimatlar panteonu</Link></li>
+            <li><Link to="/masam" className="hover:text-foreground">Çalışma masam</Link></li>
           </ul>
         </div>
 

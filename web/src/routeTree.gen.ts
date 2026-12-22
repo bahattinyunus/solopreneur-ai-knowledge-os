@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BolumlerRouteImport } from './routes/bolumler'
+import { Route as MasamRouteImport } from './routes/masam'
 import { Route as MetodolojiRouteImport } from './routes/metodoloji'
 import { Route as MonograflarRouteImport } from './routes/monograflar'
 import { Route as PanteonRouteImport } from './routes/panteon'
@@ -28,6 +29,11 @@ const IndexRoute = IndexRouteImport.update({
 const BolumlerRoute = BolumlerRouteImport.update({
   id: '/bolumler',
   path: '/bolumler',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MasamRoute = MasamRouteImport.update({
+  id: '/masam',
+  path: '/masam',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MetodolojiRoute = MetodolojiRouteImport.update({
@@ -74,6 +80,7 @@ const FakultelerFakulteBolumRoute = FakultelerFakulteBolumRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/bolumler': typeof BolumlerRoute
+  '/masam': typeof MasamRoute
   '/metodoloji': typeof MetodolojiRoute
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
@@ -86,6 +93,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/bolumler': typeof BolumlerRoute
+  '/masam': typeof MasamRoute
   '/metodoloji': typeof MetodolojiRoute
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
@@ -99,6 +107,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/bolumler': typeof BolumlerRoute
+  '/masam': typeof MasamRoute
   '/metodoloji': typeof MetodolojiRoute
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
@@ -113,6 +122,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/bolumler'
+    | '/masam'
     | '/metodoloji'
     | '/monograflar'
     | '/panteon'
@@ -125,6 +135,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/bolumler'
+    | '/masam'
     | '/metodoloji'
     | '/monograflar'
     | '/panteon'
@@ -137,6 +148,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/bolumler'
+    | '/masam'
     | '/metodoloji'
     | '/monograflar'
     | '/panteon'
@@ -150,6 +162,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BolumlerRoute: typeof BolumlerRoute
+  MasamRoute: typeof MasamRoute
   MetodolojiRoute: typeof MetodolojiRoute
   MonograflarRoute: typeof MonograflarRoute
   PanteonRoute: typeof PanteonRoute
@@ -174,6 +187,13 @@ declare module '@tanstack/react-router' {
       path: '/bolumler'
       fullPath: '/bolumler'
       preLoaderRoute: typeof BolumlerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/masam': {
+      id: '/masam'
+      path: '/masam'
+      fullPath: '/masam'
+      preLoaderRoute: typeof MasamRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/metodoloji': {
@@ -238,6 +258,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BolumlerRoute: BolumlerRoute,
+  MasamRoute: MasamRoute,
   MetodolojiRoute: MetodolojiRoute,
   MonograflarRoute: MonograflarRoute,
   PanteonRoute: PanteonRoute,

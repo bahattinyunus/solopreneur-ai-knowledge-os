@@ -13,6 +13,7 @@ const NAV = [
   { to: "/rotalar", label: "Rotalar" },
   { to: "/metodoloji", label: "Metodoloji" },
   { to: "/panteon", label: "Panteon" },
+  { to: "/masam", label: "Masam" },
 ] as const;
 
 export function SiteHeader() {

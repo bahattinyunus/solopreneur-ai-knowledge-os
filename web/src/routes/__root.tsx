@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { STATS } from "@/lib/catalog";
 import { migrateStoredProgress } from "@/lib/progress";
 import { SearchProvider } from "@/components/site/search";
 import { SiteHeader } from "@/components/site/site-header";
@@ -83,8 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "UAOS — Evrensel Akademik İşletim Sistemi" },
       {
         name: "description",
-        content:
-          "Mültidisipliner solopreneurlar için açık kaynak akademik işletim sistemi: 21 fakülte, 374 disiplin ve 7 kademeli müfredat.",
+        content: `Mültidisipliner solopreneurlar için açık kaynak akademik işletim sistemi: ${STATS.faculties} fakülte ve birim, ${STATS.departments} bölüm ve 7 kademeli müfredat.`,
       },
       { name: "author", content: "Bahattin Yunus Çetin" },
       { property: "og:site_name", content: "UAOS" },

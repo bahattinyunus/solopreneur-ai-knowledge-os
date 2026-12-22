@@ -2,10 +2,19 @@ import { useSyncExternalStore } from "react";
 
 /** What a visitor has read, kept on their own device (no account needed). */
 export type LastVisit = { path: string; title: string; context: string; at: number };
-export type Progress = { done: Record<string, number>; last: LastVisit | null };
+export type SavedLesson = { title: string; context: string; at: number };
+export type Progress = {
+  /** Finished lessons: repo path -> time it was marked. */
+  done: Record<string, number>;
+  last: LastVisit | null;
+  /** Lessons kept for later: repo path -> what to show in the list. */
+  saved: Record<string, SavedLesson>;
+};
 
-export const EMPTY_PROGRESS: Progress = { done: {}, last: null };
+export const EMPTY_PROGRESS: Progress = { done: {}, last: null, saved: {} };
 const KEY = "uaos:ilerleme:v1";
+/** Marks a backup file as ours, so another JSON file is refused on import. */
+export const BACKUP_FORMAT = "uaos-ilerleme";
 
 /** Marks a lesson as finished, or clears the mark when it is already finished. */
 export function toggleDone(progress: Progress, path: string, now: number): Progress {
@@ -13,6 +22,14 @@ export function toggleDone(progress: Progress, path: string, now: number): Progr
   if (done[path]) delete done[path];
   else done[path] = now;
   return { ...progress, done };
+}
+
+/** Keeps a lesson for later, or drops it from the list when it is already kept. */
+export function toggleSaved(progress: Progress, path: string, lesson: Omit<SavedLesson, "at">, now: number): Progress {
+  const saved = { ...progress.saved };
+  if (saved[path]) delete saved[path];
+  else saved[path] = { ...lesson, at: now };
+  return { ...progress, saved };
 }
 
 export function countDone(progress: Progress, paths: string[]): number {
@@ -34,28 +51,82 @@ export function migratePaths(progress: Progress, map: (path: string) => string |
     const key = next ?? path;
     done[key] = Math.max(done[key] ?? 0, at);
   }
+  const saved: Record<string, SavedLesson> = {};
+  for (const [path, lesson] of Object.entries(progress.saved)) {
+    const next = map(path);
+    if (next && next !== path) changed = true;
+    const key = next ?? path;
+    const existing = saved[key];
+    if (!existing || existing.at < lesson.at) saved[key] = lesson;
+  }
   const lastPath = progress.last ? map(progress.last.path) : undefined;
   if (progress.last && lastPath && lastPath !== progress.last.path) {
-    return { done, last: { ...progress.last, path: lastPath } };
+    return { done, saved, last: { ...progress.last, path: lastPath } };
   }
-  return changed ? { done, last: progress.last } : progress;
+  return changed ? { done, saved, last: progress.last } : progress;
+}
+
+/** Reads stored or imported data, dropping anything that is not in the expected shape. */
+export function normalizeProgress(value: unknown): Progress {
+  if (!value || typeof value !== "object") return EMPTY_PROGRESS;
+  const input = value as { done?: unknown; last?: unknown; saved?: unknown };
+  const done: Record<string, number> = {};
+  if (input.done && typeof input.done === "object") {
+    for (const [path, at] of Object.entries(input.done)) {
+      if (typeof at === "number" && Number.isFinite(at)) done[path] = at;
+    }
+  }
+  const saved: Record<string, SavedLesson> = {};
+  if (input.saved && typeof input.saved === "object") {
+    for (const [path, raw] of Object.entries(input.saved)) {
+      const lesson = raw as Partial<SavedLesson> | null;
+      if (lesson && typeof lesson.title === "string" && typeof lesson.context === "string") {
+        saved[path] = { title: lesson.title, context: lesson.context, at: Number(lesson.at) || 0 };
+      }
+    }
+  }
+  const last = input.last as Partial<LastVisit> | null | undefined;
+  const validLast =
+    last && typeof last.path === "string" && typeof last.title === "string" && typeof last.context === "string"
+      ? { path: last.path, title: last.title, context: last.context, at: Number(last.at) || 0 }
+      : null;
+  return { done, last: validLast, saved };
+}
+
+/** Text of a backup file holding everything this device remembers. */
+export function exportProgress(progress: Progress, now: number): string {
+  return JSON.stringify({ format: BACKUP_FORMAT, version: 1, exportedAt: now, ...progress }, null, 2);
+}
+
+/** The progress inside a backup file, or null when the text is not a UAOS backup. */
+export function importProgress(raw: string): Progress | null {
+  try {
+    const value = JSON.parse(raw) as { format?: unknown } | null;
+    if (!value || typeof value !== "object" || value.format !== BACKUP_FORMAT) return null;
+    return normalizeProgress(value);
+  } catch {
+    return null;
+  }
+}
+
+/** Combines two devices' progress: nothing finished or saved on either side is lost. */
+export function mergeProgress(current: Progress, incoming: Progress): Progress {
+  const done = { ...current.done };
+  for (const [path, at] of Object.entries(incoming.done)) done[path] = Math.max(done[path] ?? 0, at);
+  const saved = { ...current.saved };
+  for (const [path, lesson] of Object.entries(incoming.saved)) {
+    const existing = saved[path];
+    if (!existing || existing.at < lesson.at) saved[path] = lesson;
+  }
+  const last =
+    incoming.last && (!current.last || incoming.last.at > current.last.at) ? incoming.last : current.last;
+  return { done, saved, last };
 }
 
 function parse(raw: string | null): Progress {
   if (!raw) return EMPTY_PROGRESS;
   try {
-    const value = JSON.parse(raw) as Partial<Progress> | null;
-    if (!value || typeof value !== "object") return EMPTY_PROGRESS;
-    const done: Record<string, number> = {};
-    for (const [path, at] of Object.entries(value.done ?? {})) {
-      if (typeof at === "number") done[path] = at;
-    }
-    const last = value.last;
-    const validLast =
-      last && typeof last.path === "string" && typeof last.title === "string" && typeof last.context === "string"
-        ? { path: last.path, title: last.title, context: last.context, at: Number(last.at) || 0 }
-        : null;
-    return { done, last: validLast };
+    return normalizeProgress(JSON.parse(raw));
   } catch {
     return EMPTY_PROGRESS;
   }
@@ -106,7 +177,7 @@ export function useProgress(): Progress {
 /** Moves this device's saved progress to the current folder names, once. */
 export async function migrateStoredProgress() {
   const current = read();
-  if (!current.last && Object.keys(current.done).length === 0) return;
+  if (!current.last && Object.keys(current.done).length === 0 && Object.keys(current.saved).length === 0) return;
   const { mapLegacyPath } = await import("./legacy");
   const legacy = (await import("@/data/legacy-paths.json")).default;
   const next = migratePaths(current, (path) => mapLegacyPath(legacy, path));
@@ -117,8 +188,29 @@ export function toggleLessonDone(path: string) {
   write(toggleDone(read(), path, Date.now()));
 }
 
+export function toggleLessonSaved(path: string, lesson: Omit<SavedLesson, "at">) {
+  write(toggleSaved(read(), path, lesson, Date.now()));
+}
+
 export function recordVisit(visit: Omit<LastVisit, "at">) {
   const current = read();
   if (current.last?.path === visit.path) return;
   write({ ...current, last: { ...visit, at: Date.now() } });
+}
+
+/** Text for a backup file of what this device remembers now. */
+export function currentBackup(): string {
+  return exportProgress(read(), Date.now());
+}
+
+/** Adds a backup file's progress to this device; false when the file is not a UAOS backup. */
+export function restoreBackup(raw: string): boolean {
+  const incoming = importProgress(raw);
+  if (!incoming) return false;
+  write(mergeProgress(read(), incoming));
+  return true;
+}
+
+export function clearProgress() {
+  write(EMPTY_PROGRESS);
 }

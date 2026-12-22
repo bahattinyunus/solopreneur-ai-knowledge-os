@@ -5,12 +5,15 @@ import { ArrowLeft, ArrowRight, Check, FlaskConical } from "lucide-react";
 import { GITHUB_URL, TIERS, getDept, getFaculty, isMonographFile, modulePath } from "@/lib/catalog";
 import { resolveLegacyPath } from "@/lib/legacy";
 import { outline } from "@/lib/outline";
-import { recordVisit, toggleLessonDone, useProgress } from "@/lib/progress";
+import { recordVisit, toggleLessonDone, toggleLessonSaved, useProgress } from "@/lib/progress";
 import { docQuery, facultyModulesQuery } from "@/lib/queries";
+import { readingStats } from "@/lib/reading";
+import { useTextSize } from "@/lib/reader-prefs";
 import { cleanMarkdown } from "@/lib/repo-links";
 import { GithubIcon } from "@/components/site/brand";
 import { Markdown } from "@/components/site/markdown";
 import { Container, Crumbs, RouteMessage } from "@/components/site/page";
+import { ReaderToolbar, ScrollProgress, useActiveSection } from "@/components/site/reader-tools";
 import { cn } from "@/lib/utils";
 import { ASSESSMENTS } from "@/data/assessments";
 import { Assessment } from "@/components/site/assessment";
@@ -84,9 +87,14 @@ function ReaderPage() {
   const prev = index > 0 ? list[index - 1] : undefined;
   const next = index >= 0 ? list[index + 1] : undefined;
   const current = index >= 0 ? list[index] : undefined;
-  const sections = outline(cleanMarkdown(source));
+  const cleaned = cleanMarkdown(source);
+  const sections = outline(cleaned);
+  const stats = readingStats(cleaned);
+  const activeSection = useActiveSection(sections.map((s) => s.id));
+  const textSize = useTextSize();
   const progress = useProgress();
   const done = progress.done[path] !== undefined;
+  const saved = progress.saved[path] !== undefined;
   const title = current?.[2];
   const context = dept?.name;
 
@@ -96,6 +104,7 @@ function ReaderPage() {
 
   return (
     <Container className="py-10 lg:py-14">
+      <ScrollProgress />
       <Crumbs
         items={[
           { label: "Fakülteler", to: <Link to="/fakulteler" className="hover:text-foreground">Fakülteler</Link> },
@@ -169,7 +178,11 @@ function ReaderPage() {
                     <li key={s.id}>
                       <a
                         href={`#${s.id}`}
-                        className="-ml-px block border-l border-transparent py-1 pl-4 text-sm leading-snug text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
+                        aria-current={activeSection === s.id ? "location" : undefined}
+                        className={cn(
+                          "-ml-px block border-l py-1 pl-4 text-sm leading-snug transition-colors hover:border-primary hover:text-foreground",
+                          activeSection === s.id ? "border-primary text-foreground" : "border-transparent text-muted-foreground",
+                        )}
                       >
                         {s.text}
                       </a>
@@ -190,7 +203,12 @@ function ReaderPage() {
         )}
 
         <article className={cn("min-w-0", dept ? "max-w-3xl" : "mx-auto max-w-3xl lg:col-span-2")}>
-          <Markdown source={source} path={path} />
+          <ReaderToolbar
+            stats={stats}
+            saved={saved}
+            {...(title && context ? { onToggleSaved: () => toggleLessonSaved(path, { title, context }) } : {})}
+          />
+          <Markdown source={source} path={path} size={textSize} />
 
           {dept && current?.[0].startsWith("02_") && ASSESSMENTS[dept.slug] && (
             <Assessment key={path} questions={ASSESSMENTS[dept.slug] ?? []} />

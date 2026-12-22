@@ -395,3 +395,12 @@
 .hljs-meta {
   color: oklch(0.82 0.06 300);
 }
+
+/* Reader text size (src/lib/reader-prefs.ts). */
+.prose-uaos[data-size="buyuk"] {
+  font-size: 1.16rem;
+}
+.prose-uaos[data-size="cok-buyuk"] {
+  font-size: 1.3rem;
+  line-height: 1.85;
+}

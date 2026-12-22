@@ -30,13 +30,16 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Content source
-- The site presents the GitHub repo `bahattinyunus/solopreneur-ai-knowledge-os`. The catalogue (faculties, departments, module titles, monographs) is generated into `src/data/` by `scripts/generate-catalog.py` from the repo's `assets/curriculum_index.json`; regenerate it instead of editing it by hand. Why: 374 departments must stay in step with the repo.
+- The site presents the GitHub repo `bahattinyunus/solopreneur-ai-knowledge-os`. The catalogue (faculties, departments, module titles, monographs) is generated into `src/data/` by `scripts/generate-catalog.py` from the repo's `assets/curriculum_index.json`; regenerate it instead of editing it by hand. Why: every department must stay in step with the repo.
 - Lesson text is not copied into the project: `/oku/$` fetches each Markdown file from raw.githubusercontent.com at request time. Why: ~2,600 files would bloat the bundle and go stale.
 - UI copy is Turkish; one dark theme only, tokens in `src/styles.css`.
 
 ## Reader state
-- Reading progress (finished lessons, last lesson) lives only in the visitor's browser storage through `src/lib/progress.ts`; read it with `useProgress`, never during render from `localStorage`. Why: the site is static on GitHub Pages and has no accounts, and prerendered pages must hydrate without the stored state.
+- Reading progress (finished lessons, saved lessons, last lesson) lives only in the visitor's browser storage through `src/lib/progress.ts`; read it with `useProgress`, never during render from `localStorage`. Why: the site is static on GitHub Pages and has no accounts, and prerendered pages must hydrate without the stored state.
 - Lesson section ids come from `src/lib/outline.ts` (the n-th `##` heading is `bolum-n`), shared by the table of contents and the Markdown renderer. Why: both must agree without parsing the lesson twice.
+
+- A route added to the site is also added to `staticPages()` in `vite.config.ts` and checked in `.github/workflows/deploy-pages.yml` of the content repo. Why: GitHub Pages serves only prerendered files.
+- The content repo's `web/` keeps its own `package.json` and `bun.lock`; site changes are pushed there through the GitHub connector as commits on `main`, without adding dependencies unless both files are updated together. Why: CI installs with `--frozen-lockfile`.
 
 ## GitHub Pages build
 - The same code is also deployed as a static site from the content repo's `web/` folder: building with `GITHUB_PAGES_BASE=/<repo>/` (see `vite.config.ts`) skips nitro, prerenders every catalogue page and every lesson (read from disk via `UAOS_CONTENT_DIR`, default the folder above `web/`) into `dist/client`, and writes the app shell to `404.html` for other repo files under `/oku/*`. Why: GitHub Pages has no server and serves the site from a sub-path.

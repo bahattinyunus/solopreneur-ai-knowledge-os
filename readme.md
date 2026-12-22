@@ -82,8 +82,9 @@
 | Rotalar | [Rotalar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
 | Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
 | Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
+| Çalışma Masam | [Masam →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/) | Tamamlanan dersler, devam eden bölümler, kaydedilenler, günlük seri ve ilerleme yedeği |
 
-`Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları ve **Tamamlandı** işareti vardır. İlerleme yalnızca kendi cihazınızda saklanır. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
+`Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları, okuma süresi, yazı boyutu ayarı, **Kaydet** ve **Tamamlandı** düğmeleri vardır. İlerleme yalnızca kendi cihazınızda saklanır; **Çalışma Masam** sayfasından yedeğini indirip başka bir cihaza taşıyabilirsiniz. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
 Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/README.md`](./web/README.md).
 
@@ -137,6 +138,8 @@ UAOS yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite 
 | Yenilik | Ne sağlıyor? |
 | :--- | :--- |
 | **🎓 Bölüm odaklı yapı** | Klasörler fakülte → bölüm düzenine geçti; [tüm bölümlerin A–Z listesi](./BOLUMLER.md) ve sitede [Tüm Bölümler](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) sayfası eklendi. |
+| **🗂️ Çalışma masam** | [Kişisel pano](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/masam/): tamamlanan dersler, devam eden bölümler, kaydedilen dersler ve günlük seri. İlerleme hesap gerektirmez; yedek dosyasıyla cihazlar arasında taşınır. |
+| **📖 Gelişmiş ders okuyucu** | Okuma süresi ve kelime sayısı, üç kademeli yazı boyutu, kaydırma ilerleme çubuğu ve içindekilerde bulunduğunuz bölümün vurgusu. |
 | **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
 | **✅ Açıklamalı bilgi kontrolü** | Bilgisayar, elektrik-elektronik ve endüstri mühendisliğinin `02` kademesinde dörder soruluk kontrol. Her yanıtın açıklaması vardır; sonuç geçicidir ve sertifika üretmez. |
 | **🧪 Çözümlü örnekler ve atölyeler** | Mühendislikten hukuka, hemşirelikten gastronomiye 43 bölümdeki 112 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |

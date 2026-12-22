@@ -17,9 +17,9 @@ function textOf(node: ReactNode): string {
 }
 
 /** Renders a Markdown file from the repository; `path` is its repo-relative location. */
-export function Markdown({ source, path }: { source: string; path: string }) {
+export function Markdown({ source, path, size }: { source: string; path: string; size?: string }) {
   return (
-    <div className="prose-uaos">
+    <div className="prose-uaos" data-size={size}>
       <ReactMarkdown
         skipHtml
         remarkPlugins={[remarkGfm, remarkMath]}

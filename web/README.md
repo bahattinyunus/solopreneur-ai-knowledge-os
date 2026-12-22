@@ -10,7 +10,9 @@
 - Fakülte ve bölüm sayfaları, bölüm içinde arama
 - Ders okuyucu: formül (KaTeX), diyagram (Mermaid), kod renklendirme, ders içi içindekiler
 - `Ctrl K` ile bölüm, ders, monograf ve fakülte araması
-- İlerleme takibi: tamamlanan dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
+- İlerleme takibi: tamamlanan dersler, kaydedilen dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
+- Çalışma masam (`/masam`): tamamlanan ders, başlanan ve bitirilen bölüm sayıları, günlük seri, devam eden bölümler, kaydedilenler, fakültelere dağılım; ilerlemeyi `.json` yedeği olarak indirme, başka cihazda yükleyip birleştirme ve sıfırlama
+- Okuyucu araçları: okuma süresi ve kelime sayısı, üç kademeli yazı boyutu, kaydırma ilerleme çubuğu, içindekilerde etkin bölüm vurgusu
 - Monograflar, Panteon ve Metodoloji sayfaları
 - Rehberli rota atölyesi (`/rotalar`): altı disiplinlerarası yol, sırayla bölüm durakları, paylaşılabilir seçim ve sentez projesi
 - Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk açıklamalı bilgi kontrolü; sonuç yalnızca açık sayfada kalır, sertifika veya kalıcı kayıt oluşturmaz
@@ -27,6 +29,8 @@ bunx vitest run      # testler
 Geliştirme sırasında ders metinleri GitHub'dan (`raw.githubusercontent.com`) okunur.
 
 Site görselleri (ana sayfa kapağı, 19 fakülte ve birim, 6 rota ve sayfa başlıkları) `src/assets/visuals/` altında WebP olarak durur ve `src/lib/visuals.ts` üzerinden dosya adıyla okunur; fakülte görselinin adı fakülte klasörünün adıdır, rota görselleri `rota-1` … `rota-6` biçimindedir. `src/test/visuals.test.ts` her fakültenin, rotanın ve sayfa başlığının görseli olduğunu doğrular.
+
+İlerleme mantığı `src/lib/progress.ts` (tamamlama, kaydetme, yedek dışa/içe aktarma, birleştirme) ve `src/lib/desk.ts` (bölüm ve fakülte özetleri, günlük seri) içindeki saf fonksiyonlardır; `src/test/desk.test.ts` bunları ve okuma süresi hesabını (`src/lib/reading.ts`) doğrular.
 
 Mini sınavlar `src/data/assessments.ts` içinde editoryal olarak hazırlanır; yapay zekâ çağrısı yapılmaz. Puanlama `src/lib/assessment.ts` ile tüm cevaplar verildikten sonra çalışır. Sorular ve açıklamalar, derslerdeki çözümlü örneklerle birlikte güncellenmelidir. `src/test/assessment.test.ts` puanlamayı, `learning-routes.test.ts` bütün rota duraklarının gerçek bölüm olduğunu doğrular. GitHub Actions site testlerini her `main` gönderiminde ve pull request'te çalıştırır.
 
