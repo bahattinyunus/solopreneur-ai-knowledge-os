@@ -272,14 +272,16 @@ UAOS bundles **`{corpus_records:,}` locally harvested open-license academic reco
 # 🌌 UNIVERSITY COURSES (UC)
 ### *Universal Academic Operating System & Solopreneur Knowledge Architecture* 🌐🧬🏗️
 
-🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [🚀 Live Site](https://bahattinyunus.github.io/university-courses/) ([Fallback](./docs/index.html))
+🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [🚀 Live Site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · [Fallback](./docs/index.html)
 
-[![Live Portal](https://img.shields.io/badge/LIVE_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Live Portal](https://img.shields.io/badge/LIVE_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
+[![Integrity and Tests](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml)
 [![Version](https://img.shields.io/badge/CORE-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
 [![Architect](https://img.shields.io/badge/ARCHITECT-Bahattin_Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/bahattinyunus)
+[![Repository](https://img.shields.io/badge/REPO-solopreneur--ai--knowledge--os-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os)
 [![Scope](https://img.shields.io/badge/SCOPE-{total_depts}_Disciplines-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Modules](https://img.shields.io/badge/TIERS-{total_tiers}_Tiers-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
-[![Course Modules](https://img.shields.io/badge/COURSE_MODULES-{total_course_modules}_Modules-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Course Modules](https://img.shields.io/badge/COURSE_MODULES-{total_course_modules}_Modules-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
 [![Monographs](https://img.shields.io/badge/MONOGRAPHS-{total_monographs}_Research_Papers-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json)
 [![License](https://img.shields.io/badge/LICENSE-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
 
@@ -290,6 +292,43 @@ UAOS bundles **`{corpus_records:,}` locally harvested open-license academic reco
 | **`{total_containers}` Containers** | **`{total_depts}` Disciplines** | **`{total_tiers}` Tiers (`00-06`)** | **`{total_course_modules}` Modules (`21/21`)** | **`{total_monographs}` Master Monographs** |
 
 </div>
+
+---
+
+## ✨ Latest Improvements & Quickstart
+
+The repository is both a readable knowledge base and a working learning website. The latest development round connects its content, practice, and quality tooling:
+
+| Improvement | What you get |
+| :--- | :--- |
+| **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) with ordered department stops and a synthesis project for each route. |
+| **✅ Explained self-assessments** | Four-question knowledge checks in the `02` tier of computer, electrical/electronics, and industrial engineering. Answers include explanations; results stay temporary and no certificate is issued. |
+| **🧪 Worked examples and workshops** | Twelve `00–03` lessons across the same three engineering departments now connect theory to step-by-step calculations, design decisions, and practice. |
+| **🛡️ Quality automation** | [`audit_content.py`](./scripts/audit_content.py) checks lesson structure and reports editorial suggestions. Repository tests, web tests, and generated-document checks run in GitHub Actions. |
+
+**Read without installing anything:** open the [live site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/), choose a [faculty](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/), or start with a [learning route](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/).
+
+For local development, Python 3.11+ and Bun are sufficient for the core tools and website:
+
+```bash
+git clone https://github.com/bahattinyunus/solopreneur-ai-knowledge-os.git
+cd solopreneur-ai-knowledge-os
+
+# Scientific example test dependency, repository integrity, and content audit
+python -m pip install numpy==2.2.6
+python -m unittest discover -s tests -v
+python scripts/audit_content.py --strict --department bilgisayar_muhendisligi
+
+# Website development server
+cd web
+bun install
+bun run dev
+
+# Run website tests from web/ in another terminal
+bun run test --maxWorkers=2
+```
+
+Regenerate all indexes and both READMEs with `python scripts/manage_repo.py --build-all` from the repository root. See [`CONTRIBUTING.md`](./CONTRIBUTING.md) and [`scripts/README.md`](./scripts/README.md) before editing generated content.
 
 ---
 
@@ -317,7 +356,7 @@ Conventional higher education locks learners into narrow vertical silos. UAOS un
 
 ### 🧠 Key Architectural Pillars
 
-* **Zero-Dependency Python CLI:** All indexing, generation, search, and verification tooling in [`scripts/`](./scripts/) runs purely on the Python standard library — zero external `pip` dependencies required.
+* **Zero-Dependency Core Python CLI:** Indexing, generation, search, and content-audit tools in [`scripts/`](./scripts/) use the Python standard library. The scientific example tests additionally use NumPy, installed by the quickstart and CI workflow.
 * **Obsidian & PKM Ready:** 100% plain-text Markdown (`.md`) with relative links, LaTeX math, and Mermaid architecture diagrams, ready to be opened directly as an **Obsidian Vault** for Graph View exploration and Zettelkasten synthesis.
 * **Automated Integrity & CI/CD:** Every container, department, tier, relative link, monograph threshold, and generated artifact is continuously verified by [`scripts/final_sanity_check.py`](./scripts/final_sanity_check.py) and [`tests/test_integrity.py`](./tests/test_integrity.py).
 
@@ -326,13 +365,13 @@ Conventional higher education locks learners into narrow vertical silos. UAOS un
 ## 🌐 Live Site & CLI Quickstart
 
 <div align="center">
-  <a href="https://bahattinyunus.github.io/university-courses/">
+  <a href="https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/">
     <img src="assets/uaos_portal_hero_v7.png" alt="UAOS v5.5 Live Site" width="100%" />
   </a>
   <sub><i>Live on GitHub Pages: ready lesson pages, instant search, KaTeX math and Mermaid diagrams.</i></sub>
 </div>
 
-Explore all **{total_containers} containers**, **{total_depts} disciplines**, **{total_tiers} modules**, and **{total_monographs} research monographs** online or directly from your terminal:
+Explore all **{total_containers} containers**, **{total_depts} disciplines**, **{total_tiers} tiers**, **{total_course_modules} course modules**, and **{total_monographs} research monographs** online or directly from your terminal:
 
 * **Live Site:** [https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/), [Monographs](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/), [Pantheon](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) and [Methodology](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/).
 * **Web App (`web/`):** TanStack Start + React; rebuilt by [deploy-pages.yml](./.github/workflows/deploy-pages.yml) on every push to `main`. Lessons come from the repository Markdown. `Ctrl K` searches lesson titles; progress is kept on the visitor's device. See [web/README.md](./web/README.md) and the [fallback entry](./docs/index.html).

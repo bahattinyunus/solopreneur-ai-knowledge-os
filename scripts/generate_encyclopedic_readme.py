@@ -157,15 +157,16 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 # 🌌 UNIVERSITY COURSES (UC)
 ### *Evrensel Akademik İşletim Sistemi & Solopreneur Bilgi Mimarisi* 🌐🧬🏗️
 
-🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/university-courses/) ([Yedek Giriş](./docs/index.html))
+🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) · [Yedek Giriş](./docs/index.html)
 
-[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-UAOS-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
+[![Bütünlük ve Testler](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/actions/workflows/validate.yml)
 [![Versiyon](https://img.shields.io/badge/%C3%87EK%C4%B0RDEK-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
-[![Mimar](https://img.shields.io/badge/M%C4%B0MAR-Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/arch-yunus)
+[![Mimar](https://img.shields.io/badge/M%C4%B0MAR-Bahattin_Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/bahattinyunus)
 [![Repo](https://img.shields.io/badge/REPO-solopreneur--ai--knowledge--os-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os)
 [![Kapsam](https://img.shields.io/badge/KAPSAM-{total_depts}_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
 [![Kademeler](https://img.shields.io/badge/KADEMELER-{total_tiers}_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
-[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-{total_course_modules}_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/university-courses/)
+[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-{total_course_modules}_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/)
 [![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-{total_monographs}_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json){corpus_badge}
 [![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
 
@@ -206,7 +207,7 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 | 🌟 [Polimat İlkeleri](#-tarihin-büyük-polimatlarinin-zihinsel-ilkeleri) | 6 tarihsel sentez ve düşünce modeli | 🛤️ [Öğrenme Rotaları](#%EF%B8%8F-disiplinlerarasi-polimatik-öğrenme-rotalari) | 6 yüksek kaldıraçlı sentez yolu |
 | 📖 [Evrensel Disiplin Matrisi](#-the-universal-discipline-matrix-{total_depts}-bölüm--{total_tiers}-kademe) | 3 sütunlu açık erişim arşivi | 🔬 [{total_monographs} Master Monograf](#-uaos-ileri-akademik-ve-teknolojik-araştirma-monograflari-{total_monographs}-master-eser) | İleri düzey bilimsel araştırmalar |
 | ⏱️ [Çalışma Metodolojisi](#-sistematik-öğrenme--bilişsel-kaldiraç-metodolojileri) | Deep Work, PKM, Feynman & haftalık ritim | 🗺️ [Yol Haritası & SSS](#%EF%B8%8F-proje-yol-haritasi-roadmap) | Fazlar, atıf (BibTeX) & katkı |
-| 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram | — | — |
+| ✨ [Yenilikler ve Hızlı Başlangıç](#-yenilikler-ve-hızlı-başlangıç) | Yeni özellikler, kurulum ve doğrulama | 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram |
 
 ---
 
@@ -235,6 +236,43 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 `Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları ve **Tamamlandı** işareti vardır. İlerleme yalnızca kendi cihazınızda saklanır. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
 Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/README.md`](./web/README.md).
+
+---
+
+## ✨ Yenilikler ve Hızlı Başlangıç
+
+UAOS yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite araçları birbirine bağlanan çalışan bir öğrenme sitesidir. Son geliştirme turunda eklenenler:
+
+| Yenilik | Ne sağlıyor? |
+| :--- | :--- |
+| **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
+| **✅ Açıklamalı bilgi kontrolü** | Bilgisayar, elektrik-elektronik ve endüstri mühendisliğinin `02` kademesinde dörder soruluk kontrol. Her yanıtın açıklaması vardır; sonuç geçicidir ve sertifika üretmez. |
+| **🧪 Çözümlü örnekler ve atölyeler** | Aynı üç mühendislik bölümündeki 12 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |
+| **🛡️ Kalite otomasyonu** | [`audit_content.py`](./scripts/audit_content.py) ders yapısını denetler ve editoryal öneriler üretir. Depo testleri, site testleri ve üretilen belge kontrolleri GitHub Actions'ta çalışır. |
+
+**Kurulum yapmadan okuyun:** [canlı siteyi](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) açın, bir [fakülte seçin](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) veya [öğrenme rotasıyla](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) başlayın.
+
+Yerel geliştirme için temel araçlarda Python 3.11+, sitede Bun yeterlidir:
+
+```bash
+git clone https://github.com/bahattinyunus/solopreneur-ai-knowledge-os.git
+cd solopreneur-ai-knowledge-os
+
+# Bilimsel örnek testinin bağımlılığı, depo bütünlüğü ve içerik denetimi
+python -m pip install numpy==2.2.6
+python -m unittest discover -s tests -v
+python scripts/audit_content.py --strict --department bilgisayar_muhendisligi
+
+# Site geliştirme sunucusu
+cd web
+bun install
+bun run dev
+
+# Site testlerini web/ içinde, başka bir terminalde çalıştırın
+bun run test --maxWorkers=2
+```
+
+Tüm indeksleri ve iki README'yi depo kökünden `python scripts/manage_repo.py --build-all` ile yeniden üretin. Üretilen içerikleri değiştirmeden önce [`CONTRIBUTING.md`](./CONTRIBUTING.md) ve [`scripts/README.md`](./scripts/README.md) belgelerini okuyun.
 
 ---
 
@@ -587,7 +625,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 6:** Tüm fakülteler için monograflar ve fakülte portalları.
 - [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) {full_tier_depts} amiral portal, {total_course_modules} ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
 - [x] **Faz 8:** Yeni site (`web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
-- [ ] **Faz 9:** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; mühendislik öncelikli.
+- [ ] **Faz 9 (devam ediyor):** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; üç mühendislik bölümünde ilk 12 ders tamamlandı, kapsam diğer bölümlere genişliyor.
 - [ ] **Faz 10:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.
 
 {corpus_section}
