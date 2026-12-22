@@ -21,8 +21,8 @@ if SCRIPTS_DIR not in sys.path:
 
 from common_metadata import ROOT_DIR, discover_all_monographs
 from search_curriculum import load_index
-PAGES_URL = "https://bahattinyunus.github.io/Z.E.H.R.A./"
-REPO_URL = "https://github.com/bahattinyunus/Z.E.H.R.A."
+PAGES_URL = "https://bahattinyunus.github.io/zehra-university/"
+REPO_URL = "https://github.com/bahattinyunus/zehra-university"
 
 DOCS_DIR = os.path.join(ROOT_DIR, "docs")
 OUTPUT_PATH = os.path.join(DOCS_DIR, "index.html")

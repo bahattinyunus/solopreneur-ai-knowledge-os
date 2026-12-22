@@ -190,6 +190,6 @@ export const BIBTEX = `@dataset{cetin_2026_zehra,
   year      = {2026},
   version   = {5.5.0},
   publisher = {GitHub},
-  url       = {https://github.com/bahattinyunus/Z.E.H.R.A.},
+  url       = {https://github.com/bahattinyunus/zehra-university},
   license   = {MIT}
 }`;

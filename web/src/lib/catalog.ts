@@ -1,6 +1,6 @@
 import { FACULTIES, MONOGRAPHS, type Dept, type Faculty, type UnitKind } from "@/data/catalog.generated";
 
-export const REPO = "bahattinyunus/Z.E.H.R.A.";
+export const REPO = "bahattinyunus/zehra-university";
 export const GITHUB_URL = `https://github.com/${REPO}`;
 export const RAW_BASE = `https://raw.githubusercontent.com/${REPO}/main/`;
 

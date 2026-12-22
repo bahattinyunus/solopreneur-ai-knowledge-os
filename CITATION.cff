@@ -8,8 +8,8 @@ title: "ZEHRA: Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası"
 abstract: "A high-density open-source universal academic operating system and knowledge architecture covering 360 university departments and fields across 19 faculties and academic units with a standardized 7-tier protocol (00-06), 2,520 curriculum tiers, 2,464 structured course modules achieving 100% 7-tier (00-06) flagship coverage across all 19 units, 60 cutting-edge research monographs across all 19 units, polymathic mental models, an interactive knowledge graph explorer (docs/index.html), and an automated CLI search indexer."
 version: 5.5.0
 date-released: 2026-12-13
-url: "https://github.com/bahattinyunus/Z.E.H.R.A."
-repository-code: "https://github.com/bahattinyunus/Z.E.H.R.A."
+url: "https://github.com/bahattinyunus/zehra-university"
+repository-code: "https://github.com/bahattinyunus/zehra-university"
 keywords:
   - polymath
   - knowledge-base

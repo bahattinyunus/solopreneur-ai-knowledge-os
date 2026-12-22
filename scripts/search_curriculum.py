@@ -434,7 +434,7 @@ def print_results(results: list, query: str):
             print(f"    🔬 Özgün Araştırma Monografları ({len(item['research_papers'])} Adet):")
             for rp in item["research_papers"]:
                 print(f"       • {rp['title']} (./{rp['path']})")
-        print(f"    Dizin    : https://github.com/bahattinyunus/Z.E.H.R.A./tree/main/{item['path']}")
+        print(f"    Dizin    : https://github.com/bahattinyunus/zehra-university/tree/main/{item['path']}")
     print("\n" + "=" * 70)
 
 def list_all_research_papers():

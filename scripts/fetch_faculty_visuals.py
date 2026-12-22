@@ -16,7 +16,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT_DIR, "assets", "faculties")
-UA = "ULUG-OpenAcademicOS/6.0 (https://github.com/bahattinyunus/Z.E.H.R.A.)"
+UA = "ULUG-OpenAcademicOS/6.0 (https://github.com/bahattinyunus/zehra-university)"
 
 ALLOWED_LICENSES = ("cc0", "public domain", "cc by", "cc-by", "pd")
 

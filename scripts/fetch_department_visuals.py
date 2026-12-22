@@ -20,7 +20,7 @@ if hasattr(sys.stdout, "reconfigure"):
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG_PATH = os.path.join(ROOT_DIR, "site", "public", "data", "catalog.json")
 OUT_PATH = os.path.join(ROOT_DIR, "assets", "department_images.json")
-UA = "ULUG-OpenAcademicOS/6.0 (https://github.com/bahattinyunus/Z.E.H.R.A.)"
+UA = "ULUG-OpenAcademicOS/6.0 (https://github.com/bahattinyunus/zehra-university)"
 
 BAD_FILENAME_TOKENS = (
     "flag_of", "coat_of_arms", "logo", "emblem", "seal_of", "map", "locator",

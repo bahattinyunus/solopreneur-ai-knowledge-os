@@ -30,7 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Content source
-- The site presents the GitHub repo `bahattinyunus/Z.E.H.R.A.`. The catalogue (faculties, departments, module titles, monographs) is generated into `src/data/` by `scripts/generate-catalog.py` from the repo's `assets/curriculum_index.json`; regenerate it instead of editing it by hand. Why: every department must stay in step with the repo.
+- The site presents the GitHub repo `bahattinyunus/zehra-university`. The catalogue (faculties, departments, module titles, monographs) is generated into `src/data/` by `scripts/generate-catalog.py` from the repo's `assets/curriculum_index.json`; regenerate it instead of editing it by hand. Why: every department must stay in step with the repo.
 - Lesson text is not copied into the project: `/oku/$` fetches each Markdown file from raw.githubusercontent.com at request time. Why: ~2,600 files would bloat the bundle and go stale.
 - UI copy is Turkish; one dark theme only, tokens in `src/styles.css`.
 

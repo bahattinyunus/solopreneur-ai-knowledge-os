@@ -167,7 +167,7 @@ ZEHRA, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik k
 
     header = f"""<div align="center">
 
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./"><img src="assets/readme/hero.svg" alt="ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/hero.svg" alt="ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" width="100%" /></a>
 
 # ZEHRA
 
@@ -178,17 +178,17 @@ Dersler, kavram görselleri, güncel literatür ve kişisel çalışma masası; 
 
 🇹🇷 **Türkçe** · [🇬🇧 English](./README.en.md) · [Yedek Giriş](./docs/index.html)
 
-[![SİTEYİ AÇ](https://img.shields.io/badge/S%C4%B0TEY%C4%B0_A%C3%87-e2b96b?style=for-the-badge&logo=githubpages&logoColor=141a26)](https://bahattinyunus.github.io/Z.E.H.R.A./)
-[![BÖLÜMLER](https://img.shields.io/badge/B%C3%96L%C3%9CMLER-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/)
-[![ATLAS](https://img.shields.io/badge/ATLAS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/)
-[![ARAŞTIRMA](https://img.shields.io/badge/ARA%C5%9ETIRMA-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/)
-[![ROTALAR](https://img.shields.io/badge/ROTALAR-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/)
-[![MASAM](https://img.shields.io/badge/MASAM-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./masam/)
+[![SİTEYİ AÇ](https://img.shields.io/badge/S%C4%B0TEY%C4%B0_A%C3%87-e2b96b?style=for-the-badge&logo=githubpages&logoColor=141a26)](https://bahattinyunus.github.io/zehra-university/)
+[![BÖLÜMLER](https://img.shields.io/badge/B%C3%96L%C3%9CMLER-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/bolumler/)
+[![ATLAS](https://img.shields.io/badge/ATLAS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/atlas/)
+[![ARAŞTIRMA](https://img.shields.io/badge/ARA%C5%9ETIRMA-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/arastirma/)
+[![ROTALAR](https://img.shields.io/badge/ROTALAR-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/rotalar/)
+[![MASAM](https://img.shields.io/badge/MASAM-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/masam/)
 
-[![Bütünlük ve Testler](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml)
-[![Yayın](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/deploy-pages.yml)
-[![Son güncelleme](https://img.shields.io/github/last-commit/bahattinyunus/Z.E.H.R.A.?style=flat-square&label=son%20g%C3%BCncelleme&color=7fd1c6&labelColor=141a26)](https://github.com/bahattinyunus/Z.E.H.R.A./commits/main)
-[![Yıldız](https://img.shields.io/github/stars/bahattinyunus/Z.E.H.R.A.?style=flat-square&label=y%C4%B1ld%C4%B1z&color=e2b96b&labelColor=141a26)](https://github.com/bahattinyunus/Z.E.H.R.A./stargazers)
+[![Bütünlük ve Testler](https://github.com/bahattinyunus/zehra-university/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/zehra-university/actions/workflows/validate.yml)
+[![Yayın](https://github.com/bahattinyunus/zehra-university/actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/zehra-university/actions/workflows/deploy-pages.yml)
+[![Son güncelleme](https://img.shields.io/github/last-commit/bahattinyunus/zehra-university?style=flat-square&label=son%20g%C3%BCncelleme&color=7fd1c6&labelColor=141a26)](https://github.com/bahattinyunus/zehra-university/commits/main)
+[![Yıldız](https://img.shields.io/github/stars/bahattinyunus/zehra-university?style=flat-square&label=y%C4%B1ld%C4%B1z&color=e2b96b&labelColor=141a26)](https://github.com/bahattinyunus/zehra-university/stargazers)
 [![Çekirdek](https://img.shields.io/badge/%C3%A7ekirdek-v5.5-7fd1c6?style=flat-square&labelColor=141a26)](./CHANGELOG.md)
 [![Lisans](https://img.shields.io/badge/lisans-MIT-e2b96b?style=flat-square&labelColor=141a26)](./LICENSE)
 
@@ -220,34 +220,34 @@ Dersler, kavram görselleri, güncel literatür ve kişisel çalışma masası; 
 <td width="33%" valign="top">
 <h3>🎓 {total_depts} bölüm, tek düzen</h3>
 Mühendislikten ilahiyata, tıptan güzel sanatlara {total_containers} fakülte ve birim. Her bölüm aynı klasör ve kademe düzenini kullanır; bir alandan ötekine geçmek kolaydır.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/"><b>Bölümleri gör →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/bolumler/"><b>Bölümleri gör →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>📖 Ders okuyucu</h3>
 Formüller, diyagramlar, okuma süresi, yazı boyutu, ders notu, kaydetme ve tamamlama. ← ve → tuşlarıyla kademeler arasında geçilir; dersler yazdırılabilir.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/"><b>Bir ders aç →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/fakulteler/"><b>Bir ders aç →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>🖼️ Görsel atlas</h3>
 Derslerin arasına yerleştirilmiş {atlas_images} kavram görseli; her birinin kısa açıklaması, kaynağı ve lisansı yanında.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./atlas/"><b>Atlası gez →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/atlas/"><b>Atlası gez →</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <h3>📡 Araştırma gündemi</h3>
 {research_depts} bölüm için 2020'den beri en çok atıf alan {research_works} çalışma: yazar, dergi, atıf sayısı ve açık erişim bilgisiyle.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/"><b>Literatüre bak →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/arastirma/"><b>Literatüre bak →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>🧭 Öğrenme rotaları</h3>
 Bölümleri sırayla birbirine bağlayan altı disiplinlerarası yol; her biri bir sentez projesiyle biter ve ilerlemeni gösterir.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/"><b>Rota seç →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/rotalar/"><b>Rota seç →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>🗂️ Çalışma masam</h3>
 Tamamlanan dersler, notlar, haftalık hedef ve 16 haftalık çalışma takvimi. Kayıt yalnızca kendi cihazında durur; yedeği indirilebilir.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./masam/"><b>Masayı aç →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/masam/"><b>Masayı aç →</b></a>
 </td>
 </tr>
 </table>
@@ -262,31 +262,31 @@ Tamamlanan dersler, notlar, haftalık hedef ve 16 haftalık çalışma takvimi. 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./"><img src="assets/readme/ekran-ana-sayfa.webp" alt="ZEHRA ana sayfası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/ekran-ana-sayfa.webp" alt="ZEHRA ana sayfası" width="100%" /></a>
 <p><b>Ana sayfa</b> — bölümlere, rotalara ve aramaya açılan kapı.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-bolum.webp" alt="Fizik bölümü sayfası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-bolum.webp" alt="Fizik bölümü sayfası" width="100%" /></a>
 <p><b>Bölüm sayfası</b> — yedi kademe, kavram görselleri ve güncel literatür.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-ders.webp" alt="Formül ve kavram görseli içeren bir ders" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-ders.webp" alt="Formül ve kavram görseli içeren bir ders" width="100%" /></a>
 <p><b>Ders okuyucu</b> — formüller, görseller ve bölüm içi gezinme.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./atlas/"><img src="assets/readme/ekran-atlas.webp" alt="Görsel atlas sayfası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/atlas/"><img src="assets/readme/ekran-atlas.webp" alt="Görsel atlas sayfası" width="100%" /></a>
 <p><b>Görsel atlas</b> — kavramlar fakülte fakülte, açıklamalarıyla.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/"><img src="assets/readme/ekran-arastirma.webp" alt="Araştırma gündemi sayfası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/arastirma/"><img src="assets/readme/ekran-arastirma.webp" alt="Araştırma gündemi sayfası" width="100%" /></a>
 <p><b>Araştırma gündemi</b> — alanda en çok atıf alan güncel çalışmalar.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/"><img src="assets/readme/ekran-rotalar.webp" alt="Öğrenme rotaları sayfası" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/rotalar/"><img src="assets/readme/ekran-rotalar.webp" alt="Öğrenme rotaları sayfası" width="100%" /></a>
 <p><b>Rotalar</b> — altı disiplinlerarası öğrenme yolu.</p>
 </td>
 </tr>
@@ -311,21 +311,21 @@ Tamamlanan dersler, notlar, haftalık hedef ve 16 haftalık çalışma takvimi. 
 ## 🌐 CANLI WEB PORTALI
 
 > [!TIP]
-> **Canlı site:** [https://bahattinyunus.github.io/Z.E.H.R.A./](https://bahattinyunus.github.io/Z.E.H.R.A./) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
+> **Canlı site:** [https://bahattinyunus.github.io/zehra-university/](https://bahattinyunus.github.io/zehra-university/) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
 > Her `main` gönderiminde GitHub Actions siteyi `web/` klasöründen yeniden kurar. Dersler bu depodaki Markdown dosyalarından hazır HTML sayfaları olarak üretilir.
 
 | Sayfa | Bağlantı | İçerik |
 | :--- | :--- | :--- |
-| Ana sayfa | [Aç →](https://bahattinyunus.github.io/Z.E.H.R.A./) | Manifesto, kademeler, öğrenme rotaları, SSS |
-| Tüm Bölümler | [Bölümler →](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/) | A'dan Z'ye {total_depts} bölüm ve alan; lisans, ön lisans ve alan süzgeçleri, harf dizini |
-| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/) | {total_containers} fakülte ve birim, bölüm içi arama |
-| Monograflar | [Monograflar →](https://bahattinyunus.github.io/Z.E.H.R.A./monograflar/) | Fakültelere göre araştırma raporları |
-| Rotalar | [Rotalar →](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
-| Panteon | [Panteon →](https://bahattinyunus.github.io/Z.E.H.R.A./panteon/) | Dokuz alanda düşünürlerden seçkiler |
-| Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/Z.E.H.R.A./metodoloji/) | Zihinsel modeller ve çalışma ritmi |
-| Çalışma Masam | [Masam →](https://bahattinyunus.github.io/Z.E.H.R.A./masam/) | Tamamlanan dersler, devam eden bölümler, kaydedilenler, günlük seri ve ilerleme yedeği |
-| Görsel Atlas | [Atlas →](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/) | Derslere yerleştirilen 1.386 kavram görseli ve kısa notlar, fakülte fakülte |
-| Araştırma Gündemi | [Araştırma →](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/) | 332 bölüm için 2020'den beri en çok atıf alan 3.316 çalışma; yazar, dergi, atıf ve açık erişim bilgisiyle |
+| Ana sayfa | [Aç →](https://bahattinyunus.github.io/zehra-university/) | Manifesto, kademeler, öğrenme rotaları, SSS |
+| Tüm Bölümler | [Bölümler →](https://bahattinyunus.github.io/zehra-university/bolumler/) | A'dan Z'ye {total_depts} bölüm ve alan; lisans, ön lisans ve alan süzgeçleri, harf dizini |
+| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/zehra-university/fakulteler/) | {total_containers} fakülte ve birim, bölüm içi arama |
+| Monograflar | [Monograflar →](https://bahattinyunus.github.io/zehra-university/monograflar/) | Fakültelere göre araştırma raporları |
+| Rotalar | [Rotalar →](https://bahattinyunus.github.io/zehra-university/rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
+| Panteon | [Panteon →](https://bahattinyunus.github.io/zehra-university/panteon/) | Dokuz alanda düşünürlerden seçkiler |
+| Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/zehra-university/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
+| Çalışma Masam | [Masam →](https://bahattinyunus.github.io/zehra-university/masam/) | Tamamlanan dersler, devam eden bölümler, kaydedilenler, günlük seri ve ilerleme yedeği |
+| Görsel Atlas | [Atlas →](https://bahattinyunus.github.io/zehra-university/atlas/) | Derslere yerleştirilen 1.386 kavram görseli ve kısa notlar, fakülte fakülte |
+| Araştırma Gündemi | [Araştırma →](https://bahattinyunus.github.io/zehra-university/arastirma/) | 332 bölüm için 2020'den beri en çok atıf alan 3.316 çalışma; yazar, dergi, atıf ve açık erişim bilgisiyle |
 
 `Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları, okuma süresi, yazı boyutu ayarı, **Kaydet** ve **Tamamlandı** düğmeleri vardır. İlerleme yalnızca kendi cihazınızda saklanır; **Çalışma Masam** sayfasından yedeğini indirip başka bir cihaza taşıyabilirsiniz. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
@@ -338,7 +338,7 @@ Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/R
 Depo artık **üniversite bölümleri** etrafında düzenlenir. Üst klasörler gerçek akademik birimlerdir (fakülteler ve meslek yüksekokulları); içlerindeki her klasör bir **bölüm** ya da **programdır**. Üniversitelerde henüz bölümü açılmamış konular doğrudan **alan adıyla** yer alır. Yinelenen bölümler birleştirildi, yabancı ve kısaltmalı klasör adları Türkçe bölüm adlarına çevrildi.
 
 > [!TIP]
-> **Bütün bölümlerin tek listesi:** [`BOLUMLER.md`](./BOLUMLER.md) — A'dan Z'ye {total_depts} bölüm ve alan. Sitede: [Tüm Bölümler](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/).
+> **Bütün bölümlerin tek listesi:** [`BOLUMLER.md`](./BOLUMLER.md) — A'dan Z'ye {total_depts} bölüm ve alan. Sitede: [Tüm Bölümler](https://bahattinyunus.github.io/zehra-university/bolumler/).
 
 | Tür | Sayı | Nerede? |
 | :--- | ---: | :--- |
@@ -362,26 +362,26 @@ ZEHRA yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite
 
 | Yenilik | Ne sağlıyor? |
 | :--- | :--- |
-| **🎓 Bölüm odaklı yapı** | Klasörler fakülte → bölüm düzenine geçti; [tüm bölümlerin A–Z listesi](./BOLUMLER.md) ve sitede [Tüm Bölümler](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/) sayfası eklendi. |
-| **🗂️ Çalışma masam** | [Kişisel pano](https://bahattinyunus.github.io/Z.E.H.R.A./masam/): tamamlanan dersler, devam eden bölümler, kaydedilen dersler ve günlük seri. İlerleme hesap gerektirmez; yedek dosyasıyla cihazlar arasında taşınır. |
+| **🎓 Bölüm odaklı yapı** | Klasörler fakülte → bölüm düzenine geçti; [tüm bölümlerin A–Z listesi](./BOLUMLER.md) ve sitede [Tüm Bölümler](https://bahattinyunus.github.io/zehra-university/bolumler/) sayfası eklendi. |
+| **🗂️ Çalışma masam** | [Kişisel pano](https://bahattinyunus.github.io/zehra-university/masam/): tamamlanan dersler, devam eden bölümler, kaydedilen dersler ve günlük seri. İlerleme hesap gerektirmez; yedek dosyasıyla cihazlar arasında taşınır. |
 | **📖 Gelişmiş ders okuyucu** | Okuma süresi ve kelime sayısı, üç kademeli yazı boyutu, kaydırma ilerleme çubuğu ve içindekilerde bulunduğunuz bölümün vurgusu. |
-| **📝 Ders notları ve haftalık hedef** | Her derse kendi notunu yaz; haftalık ders hedefi koy, 16 haftalık çalışma takvimini ve rotalardaki ilerlemeni [masada](https://bahattinyunus.github.io/Z.E.H.R.A./masam/) izle. Notlar ve hedef de yedeğe dahildir. |
-| **🖼️ Görsel atlas** | Her bölümün ilk dört kademesinde bir kavram görseli ve “Kavram Odağı” notu; tamamı [atlasta](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/). Künyeler: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
-| **📡 Araştırma gündemi** | Her bölümün klasöründe `ARASTIRMA_GUNDEMI.md`: alanda 2020'den beri en çok atıf alan on çalışma ve okuma önerileri; 05 kademe derslerinde “Güncel Literatür Taraması”. Dizin: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), sitede [Araştırma](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/). Kaynak: OpenAlex (CC0). |
+| **📝 Ders notları ve haftalık hedef** | Her derse kendi notunu yaz; haftalık ders hedefi koy, 16 haftalık çalışma takvimini ve rotalardaki ilerlemeni [masada](https://bahattinyunus.github.io/zehra-university/masam/) izle. Notlar ve hedef de yedeğe dahildir. |
+| **🖼️ Görsel atlas** | Her bölümün ilk dört kademesinde bir kavram görseli ve “Kavram Odağı” notu; tamamı [atlasta](https://bahattinyunus.github.io/zehra-university/atlas/). Künyeler: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
+| **📡 Araştırma gündemi** | Her bölümün klasöründe `ARASTIRMA_GUNDEMI.md`: alanda 2020'den beri en çok atıf alan on çalışma ve okuma önerileri; 05 kademe derslerinde “Güncel Literatür Taraması”. Dizin: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), sitede [Araştırma](https://bahattinyunus.github.io/zehra-university/arastirma/). Kaynak: OpenAlex (CC0). |
 | **🖨️ Yazdırma ve kısayollar** | Dersler açık zeminli, sade bir düzenle yazdırılır ya da PDF olarak kaydedilir; ← ve → tuşları kademeler arasında geçer; ana sayfada her gün başka bir **Günün bölümü** önerilir. |
 | **🔗 Bağlantı denetimi ve site haritası** | [`check_links.py`](./scripts/check_links.py) depodaki bütün Markdown dosyalarının göreli bağlantılarını doğrular; yayın akışı arama motorları için `sitemap.xml` üretir. |
-| **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
+| **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/zehra-university/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
 | **✅ Açıklamalı bilgi kontrolü** | Bilgisayar, elektrik-elektronik ve endüstri mühendisliğinin `02` kademesinde dörder soruluk kontrol. Her yanıtın açıklaması vardır; sonuç geçicidir ve sertifika üretmez. |
 | **🧪 Çözümlü örnekler ve atölyeler** | Mühendislikten hukuka, hemşirelikten gastronomiye 43 bölümdeki 112 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |
 | **🛡️ Kalite otomasyonu** | [`audit_content.py`](./scripts/audit_content.py) ders yapısını denetler ve editoryal öneriler üretir. Depo testleri, site testleri ve üretilen belge kontrolleri GitHub Actions'ta çalışır. |
 
-**Kurulum yapmadan okuyun:** [canlı siteyi](https://bahattinyunus.github.io/Z.E.H.R.A./) açın, bir [fakülte seçin](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/) veya [öğrenme rotasıyla](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) başlayın.
+**Kurulum yapmadan okuyun:** [canlı siteyi](https://bahattinyunus.github.io/zehra-university/) açın, bir [fakülte seçin](https://bahattinyunus.github.io/zehra-university/fakulteler/) veya [öğrenme rotasıyla](https://bahattinyunus.github.io/zehra-university/rotalar/) başlayın.
 
 Yerel geliştirme için temel araçlarda Python 3.11+, sitede Bun yeterlidir:
 
 ```bash
-git clone https://github.com/bahattinyunus/Z.E.H.R.A..git
-cd Z.E.H.R.A.
+git clone https://github.com/bahattinyunus/zehra-university.git
+cd zehra-university
 
 # Bilimsel örnek testinin bağımlılığı, depo bütünlüğü ve içerik denetimi
 python -m pip install numpy==2.2.6
@@ -859,7 +859,7 @@ Bu akademik işletim sistemini, müfredat mimarisini veya araştırma monografla
   year         = {{2026}},
   version      = {{5.5.0}},
   publisher    = {{GitHub}},
-  url          = {{https://github.com/bahattinyunus/Z.E.H.R.A.}},
+  url          = {{https://github.com/bahattinyunus/zehra-university}},
   license      = {{MIT}}
 }}
 ```

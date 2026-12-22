@@ -87,7 +87,7 @@ pan=[];cur=None
 start=next(i for i,l in enumerate(lines) if l.startswith('## ') and 'PANTEONU' in l)
 end=next(i for i in range(start+1,len(lines)) if lines[i].startswith('## '))
 for l in lines[start:end]:
-    m=re.match(r'^### \d+\. (.+)$',l)
+    m=re.match(r'^(?:### |<summary><b>)\d+\. (.+?)(?:</b></summary>)?$',l)
     if m:
         cur={'title':strip_emoji(m.group(1)),'quotes':[]};pan.append(cur);continue
     m=re.match(r'^\*\s+> \*[“"](.+?)[”"]\*\s+—\s+\*\*(.+?)\*\*',l)

@@ -15,7 +15,7 @@ Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sıras
 - Yeni ad: **ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası**.
 - Site amblemi, tarayıcı ikonu, menü, ana sayfa, başlıklar ve atıf bilgileri yenilendi.
 - Türkçe ve İngilizce ana belgeler, ders gezinme metinleri ve belge üreticileri yeni adı kullanır.
-- Depo yeni `bahattinyunus/Z.E.H.R.A.` adresine taşınmıştır; önceki UAOS okuma kayıtları ve yedekleri uyumludur.
+- Depo yeni `bahattinyunus/zehra-university` adresine taşınmıştır; önceki UAOS okuma kayıtları ve yedekleri uyumludur.
 
 ## 2026-12-22 — Araştırma gündemi: 332 bölüm için güncel literatür
 

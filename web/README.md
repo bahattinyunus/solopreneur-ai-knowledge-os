@@ -1,8 +1,8 @@
 # ZEHRA web sitesi
 
-[`bahattinyunus/Z.E.H.R.A.`](https://github.com/bahattinyunus/Z.E.H.R.A.) deposunun sitesi: üniversite bölümlerinin A'dan Z'ye listesi, 19 fakülte ve birim, 360 bölüm ve alan, tüm dersler ve araştırma monografları.
+[`bahattinyunus/zehra-university`](https://github.com/bahattinyunus/zehra-university) deposunun sitesi: üniversite bölümlerinin A'dan Z'ye listesi, 19 fakülte ve birim, 360 bölüm ve alan, tüm dersler ve araştırma monografları.
 
-- Canlı: <https://bahattinyunus.github.io/Z.E.H.R.A./>
+- Canlı: <https://bahattinyunus.github.io/zehra-university/>
 - Yansı: <https://bahattinyunus.github.io/university-courses/>
 
 ## Neler var
@@ -54,7 +54,7 @@ Yayın akışı bunu her gönderimde kendisi çalıştırır.
 `.github/workflows/deploy-pages.yml`, `main` dalına yapılan her gönderimde siteyi statik olarak kurar:
 
 ```bash
-GITHUB_PAGES_BASE=/Z.E.H.R.A./ bun run build   # çıktı: dist/client
+GITHUB_PAGES_BASE=/zehra-university/ bun run build   # çıktı: dist/client
 ```
 
 Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak üretilir; ders metinleri depodaki dosyalardan okunur (`UAOS_CONTENT_DIR`, varsayılan `web/` klasörünün üstü). Site bir alt adreste yayınlandığı için kodda `/` ile başlayan sabit adres yazılmaz; `<Link>` ya da `import.meta.env.BASE_URL` kullanılır.

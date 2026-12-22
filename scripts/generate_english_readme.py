@@ -267,7 +267,7 @@ ZEHRA bundles **`{corpus_records:,}` locally harvested open-license academic rec
 
     content = f"""<div align="center">
 
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./"><img src="assets/readme/hero-en.svg" alt="ZEHRA — Open Knowledge & Research Atlas" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/hero-en.svg" alt="ZEHRA — Open Knowledge & Research Atlas" width="100%" /></a>
 
 # ZEHRA
 
@@ -278,17 +278,17 @@ Lessons, concept images, current literature and a personal study desk: free, wit
 
 🇬🇧 **English** · [🇹🇷 Türkçe (Ana Sürüm)](./readme.md) · [Fallback](./docs/index.html)
 
-[![OPEN THE SITE](https://img.shields.io/badge/OPEN_THE_SITE-e2b96b?style=for-the-badge&logo=githubpages&logoColor=141a26)](https://bahattinyunus.github.io/Z.E.H.R.A./)
-[![DEPARTMENTS](https://img.shields.io/badge/DEPARTMENTS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/)
-[![ATLAS](https://img.shields.io/badge/ATLAS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/)
-[![RESEARCH](https://img.shields.io/badge/RESEARCH-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/)
-[![TRACKS](https://img.shields.io/badge/TRACKS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/)
-[![MY DESK](https://img.shields.io/badge/MY_DESK-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./masam/)
+[![OPEN THE SITE](https://img.shields.io/badge/OPEN_THE_SITE-e2b96b?style=for-the-badge&logo=githubpages&logoColor=141a26)](https://bahattinyunus.github.io/zehra-university/)
+[![DEPARTMENTS](https://img.shields.io/badge/DEPARTMENTS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/bolumler/)
+[![ATLAS](https://img.shields.io/badge/ATLAS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/atlas/)
+[![RESEARCH](https://img.shields.io/badge/RESEARCH-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/arastirma/)
+[![TRACKS](https://img.shields.io/badge/TRACKS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/rotalar/)
+[![MY DESK](https://img.shields.io/badge/MY_DESK-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/zehra-university/masam/)
 
-[![Integrity and Tests](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml)
-[![Deploy](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/deploy-pages.yml)
-[![Last commit](https://img.shields.io/github/last-commit/bahattinyunus/Z.E.H.R.A.?style=flat-square&color=7fd1c6&labelColor=141a26)](https://github.com/bahattinyunus/Z.E.H.R.A./commits/main)
-[![Stars](https://img.shields.io/github/stars/bahattinyunus/Z.E.H.R.A.?style=flat-square&color=e2b96b&labelColor=141a26)](https://github.com/bahattinyunus/Z.E.H.R.A./stargazers)
+[![Integrity and Tests](https://github.com/bahattinyunus/zehra-university/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/zehra-university/actions/workflows/validate.yml)
+[![Deploy](https://github.com/bahattinyunus/zehra-university/actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/zehra-university/actions/workflows/deploy-pages.yml)
+[![Last commit](https://img.shields.io/github/last-commit/bahattinyunus/zehra-university?style=flat-square&color=7fd1c6&labelColor=141a26)](https://github.com/bahattinyunus/zehra-university/commits/main)
+[![Stars](https://img.shields.io/github/stars/bahattinyunus/zehra-university?style=flat-square&color=e2b96b&labelColor=141a26)](https://github.com/bahattinyunus/zehra-university/stargazers)
 [![Core](https://img.shields.io/badge/core-v5.5-7fd1c6?style=flat-square&labelColor=141a26)](./CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-e2b96b?style=flat-square&labelColor=141a26)](./LICENSE)
 
@@ -317,34 +317,34 @@ Lessons, concept images, current literature and a personal study desk: free, wit
 <td width="33%" valign="top">
 <h3>🎓 {total_depts} departments, one layout</h3>
 {total_containers} faculties and units, from engineering to theology, medicine to fine arts. Every department uses the same folders and tiers, so moving between fields is easy.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/"><b>Browse departments →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/bolumler/"><b>Browse departments →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>📖 Lesson reader</h3>
 Formulas, diagrams, reading time, text size, lesson notes, saving and completion. Arrow keys move between tiers; lessons print cleanly.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/"><b>Open a lesson →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/fakulteler/"><b>Open a lesson →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>🖼️ Visual atlas</h3>
 {atlas_images} concept images placed inside the lessons, each with a short explanation, its source and its licence.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./atlas/"><b>Explore the atlas →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/atlas/"><b>Explore the atlas →</b></a>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <h3>📡 Research agenda</h3>
 The {research_works} most-cited papers since 2020 across {research_depts} departments, with authors, venue, citations and open-access status.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/"><b>See the literature →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/arastirma/"><b>See the literature →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>🧭 Learning tracks</h3>
 Six interdisciplinary paths that chain departments in order; each ends with a synthesis project and shows your progress.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/"><b>Pick a track →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/rotalar/"><b>Pick a track →</b></a>
 </td>
 <td width="33%" valign="top">
 <h3>🗂️ My desk</h3>
 Finished lessons, notes, a weekly goal and a 16-week study calendar. Everything stays on your device; a backup can be downloaded.<br/><br/>
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./masam/"><b>Open the desk →</b></a>
+<a href="https://bahattinyunus.github.io/zehra-university/masam/"><b>Open the desk →</b></a>
 </td>
 </tr>
 </table>
@@ -361,31 +361,31 @@ The interface and the lessons are in Turkish.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./"><img src="assets/readme/ekran-ana-sayfa.webp" alt="ZEHRA home page" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/"><img src="assets/readme/ekran-ana-sayfa.webp" alt="ZEHRA home page" width="100%" /></a>
 <p><b>Home</b> — the door to departments, tracks and search.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-bolum.webp" alt="Physics department page" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-bolum.webp" alt="Physics department page" width="100%" /></a>
 <p><b>Department page</b> — seven tiers, concept images and current literature.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-ders.webp" alt="A lesson with formulas and a concept image" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-ders.webp" alt="A lesson with formulas and a concept image" width="100%" /></a>
 <p><b>Lesson reader</b> — formulas, images and in-lesson navigation.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./atlas/"><img src="assets/readme/ekran-atlas.webp" alt="Visual atlas page" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/atlas/"><img src="assets/readme/ekran-atlas.webp" alt="Visual atlas page" width="100%" /></a>
 <p><b>Visual atlas</b> — concepts faculty by faculty, with explanations.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/"><img src="assets/readme/ekran-arastirma.webp" alt="Research agenda page" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/arastirma/"><img src="assets/readme/ekran-arastirma.webp" alt="Research agenda page" width="100%" /></a>
 <p><b>Research agenda</b> — the most-cited recent work in each field.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/"><img src="assets/readme/ekran-rotalar.webp" alt="Learning tracks page" width="100%" /></a>
+<a href="https://bahattinyunus.github.io/zehra-university/rotalar/"><img src="assets/readme/ekran-rotalar.webp" alt="Learning tracks page" width="100%" /></a>
 <p><b>Tracks</b> — six interdisciplinary learning paths.</p>
 </td>
 </tr>
@@ -398,7 +398,7 @@ The interface and the lessons are in Turkish.
 The repository now mirrors a university. Top-level folders are real academic units (faculties and vocational schools) and every folder inside them is a **department** or **programme**. Topics that have no degree programme yet are filed directly under their **field name**. Duplicate departments were merged and abbreviated folder names became proper department names.
 
 > [!TIP]
-> **One list of every department:** [`BOLUMLER.md`](./BOLUMLER.md) — {total_depts} departments and fields from A to Z. On the site: [All Departments](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/).
+> **One list of every department:** [`BOLUMLER.md`](./BOLUMLER.md) — {total_depts} departments and fields from A to Z. On the site: [All Departments](https://bahattinyunus.github.io/zehra-university/bolumler/).
 
 | Type | Count | Where |
 | :--- | ---: | :--- |
@@ -418,26 +418,26 @@ The repository is both a readable knowledge base and a working learning website.
 
 | Improvement | What you get |
 | :--- | :--- |
-| **🎓 Department-first structure** | Folders now follow faculty → department; see the [A–Z list of all departments](./BOLUMLER.md) and the site's [All Departments](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/) page. |
-| **🗂️ Study desk** | A [personal dashboard](https://bahattinyunus.github.io/Z.E.H.R.A./masam/) with finished lessons, departments in progress, saved lessons and a daily streak. No account is needed; a backup file moves progress between devices. |
+| **🎓 Department-first structure** | Folders now follow faculty → department; see the [A–Z list of all departments](./BOLUMLER.md) and the site's [All Departments](https://bahattinyunus.github.io/zehra-university/bolumler/) page. |
+| **🗂️ Study desk** | A [personal dashboard](https://bahattinyunus.github.io/zehra-university/masam/) with finished lessons, departments in progress, saved lessons and a daily streak. No account is needed; a backup file moves progress between devices. |
 | **📖 Better lesson reader** | Reading time and word count, three text sizes, a scroll progress bar, and the current section highlighted in the table of contents. |
-| **📝 Lesson notes and weekly goal** | Write your own note on any lesson, set a weekly lesson target, and follow a 16-week study calendar and route progress on the [study desk](https://bahattinyunus.github.io/Z.E.H.R.A./masam/). Notes and the goal are part of the backup file. |
-| **🖼️ Visual atlas** | Every department carries a concept picture and a short “Kavram Odağı” note in its first four tiers (1,386 placements); browse them all in the [atlas](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/). Credits: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
-| **📡 Research digest** | Every department folder has an `ARASTIRMA_GUNDEMI.md` with the ten most-cited works in its field since 2020 (332 departments, 3,316 works, from OpenAlex) and a reading guide; tier-05 lessons carry a “Güncel Literatür Taraması” block. Index: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), on the site under [Araştırma](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/). |
+| **📝 Lesson notes and weekly goal** | Write your own note on any lesson, set a weekly lesson target, and follow a 16-week study calendar and route progress on the [study desk](https://bahattinyunus.github.io/zehra-university/masam/). Notes and the goal are part of the backup file. |
+| **🖼️ Visual atlas** | Every department carries a concept picture and a short “Kavram Odağı” note in its first four tiers (1,386 placements); browse them all in the [atlas](https://bahattinyunus.github.io/zehra-university/atlas/). Credits: [assets/lessons/CREDITS.md](./assets/lessons/CREDITS.md). |
+| **📡 Research digest** | Every department folder has an `ARASTIRMA_GUNDEMI.md` with the ten most-cited works in its field since 2020 (332 departments, 3,316 works, from OpenAlex) and a reading guide; tier-05 lessons carry a “Güncel Literatür Taraması” block. Index: [ARASTIRMA_GUNDEMI.md](./ARASTIRMA_GUNDEMI.md), on the site under [Araştırma](https://bahattinyunus.github.io/zehra-university/arastirma/). |
 | **🖨️ Printing and shortcuts** | Lessons print (or save as PDF) on a clean light layout; the ← and → keys move between tiers; the home page suggests a different **department of the day**. |
 | **🔗 Link checking and sitemap** | [`check_links.py`](./scripts/check_links.py) verifies the relative links of every Markdown file; the deploy workflow writes a `sitemap.xml` for search engines. |
-| **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) with ordered department stops and a synthesis project for each route. |
+| **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/zehra-university/rotalar/) with ordered department stops and a synthesis project for each route. |
 | **✅ Explained self-assessments** | Four-question knowledge checks in the `02` tier of computer, electrical/electronics, and industrial engineering. Answers include explanations; results stay temporary and no certificate is issued. |
 | **🧪 Worked examples and workshops** | One hundred and twelve `00–03` lessons across 43 departments — from engineering, law, economics and psychology to nursing, nutrition, gastronomy, agriculture, journalism and accounting — now connect theory to step-by-step calculations, design decisions, and practice. |
 | **🛡️ Quality automation** | [`audit_content.py`](./scripts/audit_content.py) checks lesson structure and reports editorial suggestions. Repository tests, web tests, and generated-document checks run in GitHub Actions. |
 
-**Read without installing anything:** open the [live site](https://bahattinyunus.github.io/Z.E.H.R.A./), choose a [faculty](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/), or start with a [learning route](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/).
+**Read without installing anything:** open the [live site](https://bahattinyunus.github.io/zehra-university/), choose a [faculty](https://bahattinyunus.github.io/zehra-university/fakulteler/), or start with a [learning route](https://bahattinyunus.github.io/zehra-university/rotalar/).
 
 For local development, Python 3.11+ and Bun are sufficient for the core tools and website:
 
 ```bash
-git clone https://github.com/bahattinyunus/Z.E.H.R.A..git
-cd Z.E.H.R.A.
+git clone https://github.com/bahattinyunus/zehra-university.git
+cd zehra-university
 
 # Scientific example test dependency, repository integrity, and content audit
 python -m pip install numpy==2.2.6
@@ -490,7 +490,7 @@ Conventional higher education locks learners into narrow vertical silos. ZEHRA u
 ## 🌐 Live Site & CLI Quickstart
 
 <div align="center">
-  <a href="https://bahattinyunus.github.io/Z.E.H.R.A./">
+  <a href="https://bahattinyunus.github.io/zehra-university/">
     <img src="assets/uaos_portal_hero_v7.png" alt="ZEHRA v5.5 Live Site" width="100%" />
   </a>
   <sub><i>Live on GitHub Pages: ready lesson pages, instant search, KaTeX math and Mermaid diagrams.</i></sub>
@@ -498,9 +498,9 @@ Conventional higher education locks learners into narrow vertical silos. ZEHRA u
 
 Explore all **{total_containers} containers**, **{total_depts} disciplines**, **{total_tiers} tiers**, **{total_course_modules} course modules**, and **{total_monographs} research monographs** online or directly from your terminal:
 
-* **Live Site:** [https://bahattinyunus.github.io/Z.E.H.R.A./](https://bahattinyunus.github.io/Z.E.H.R.A./), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/), [Monographs](https://bahattinyunus.github.io/Z.E.H.R.A./monograflar/), [Pantheon](https://bahattinyunus.github.io/Z.E.H.R.A./panteon/) and [Methodology](https://bahattinyunus.github.io/Z.E.H.R.A./metodoloji/).
+* **Live Site:** [https://bahattinyunus.github.io/zehra-university/](https://bahattinyunus.github.io/zehra-university/), mirrored at [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/). Browse [Faculties](https://bahattinyunus.github.io/zehra-university/fakulteler/), [Monographs](https://bahattinyunus.github.io/zehra-university/monograflar/), [Pantheon](https://bahattinyunus.github.io/zehra-university/panteon/) and [Methodology](https://bahattinyunus.github.io/zehra-university/metodoloji/).
 * **Web App (`web/`):** TanStack Start + React; rebuilt by [deploy-pages.yml](./.github/workflows/deploy-pages.yml) on every push to `main`. Lessons come from the repository Markdown. `Ctrl K` searches lesson titles; progress and saved lessons are kept on the visitor's device and can be backed up from the study desk (`/masam`). See [web/README.md](./web/README.md) and the [fallback entry](./docs/index.html).
-* **Guided Learning Routes:** [Six interdisciplinary routes](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/) link department stops with synthesis projects. Core lessons in computer, electrical/electronics and industrial engineering include four-question self-assessments with explanations; scores are temporary and do not grant certificates.
+* **Guided Learning Routes:** [Six interdisciplinary routes](https://bahattinyunus.github.io/zehra-university/rotalar/) link department stops with synthesis projects. Core lessons in computer, electrical/electronics and industrial engineering include four-question self-assessments with explanations; scores are temporary and do not grant certificates.
 * **Master Navigation Index:** Browse [`SUMMARY.md`](./SUMMARY.md) or query [`assets/curriculum_index.json`](./assets/curriculum_index.json).
 * **Full Turkish Encyclopedia:** Read the primary Turkish edition at [`readme.md`](./readme.md).
 
@@ -568,7 +568,7 @@ If you reference this academic operating system, curriculum architecture, or res
   year         = {{2026}},
   version      = {{5.5.0}},
   publisher    = {{GitHub}},
-  url          = {{https://github.com/bahattinyunus/Z.E.H.R.A.}},
+  url          = {{https://github.com/bahattinyunus/zehra-university}},
   license      = {{MIT}}
 }}
 ```
