@@ -3,6 +3,13 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-22 — Yeni README vitrini
+
+- Hareketli ZEHRA afişi, depodan hesaplanan sayı kartları, adın açılımını gösteren şerit ve yedi kademe yolu (`assets/readme/`, üreten: `scripts/readme_visuals.py`).
+- Sitenin altı güncel ekran görüntüsü, altı özellik kartı ve doğrudan sayfalara giden düğmeler.
+- Rozetler sadeleştirildi; Panteon seçkileri açılır bölümlere alındı; içindekilerdeki monograf bağlantısı düzeltildi.
+- İngilizce README aynı düzeni kullanır.
+
 ## 2026-12-22 — ZEHRA marka kimliği
 
 - Yeni ad: **ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası**.

@@ -158,52 +158,141 @@ ZEHRA, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik k
         for c in CANONICAL_CONTAINERS
     )
 
+    from readme_visuals import build_readme_visuals
+    visuals = build_readme_visuals()
+    tr = lambda n: f"{n:,}".replace(",", ".")
+    atlas_images = tr(visuals["images"])
+    research_works = tr(visuals["works"])
+    research_depts = tr(visuals["research_depts"])
+
     header = f"""<div align="center">
 
-![ZEHRA Banner](assets/zehra-banner.svg)
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./"><img src="assets/readme/hero.svg" alt="ZEHRA — Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" width="100%" /></a>
 
-# 🌌 ZEHRA
-### *Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası* 🌐🧬🏗️
+# ZEHRA
 
-🇹🇷 **Türkçe** · [🇬🇧 English Overview](./README.en.md) · [🚀 Canlı Site](https://bahattinyunus.github.io/Z.E.H.R.A./) · [Yedek Giriş](./docs/index.html)
+**Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası**
 
-[![Canlı Portal](https://img.shields.io/badge/CANLI_SITE-ZEHRA-12b8c4?style=for-the-badge&logo=githubpages&logoColor=white)](https://bahattinyunus.github.io/Z.E.H.R.A./)
+Bir üniversitenin bütün bölümleri, aynı yedi kademeyle, tek bir açık haritada.<br/>
+Dersler, kavram görselleri, güncel literatür ve kişisel çalışma masası; hesap açmadan, ücretsiz.
+
+🇹🇷 **Türkçe** · [🇬🇧 English](./README.en.md) · [Yedek Giriş](./docs/index.html)
+
+[![SİTEYİ AÇ](https://img.shields.io/badge/S%C4%B0TEY%C4%B0_A%C3%87-e2b96b?style=for-the-badge&logo=githubpages&logoColor=141a26)](https://bahattinyunus.github.io/Z.E.H.R.A./)
+[![BÖLÜMLER](https://img.shields.io/badge/B%C3%96L%C3%9CMLER-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/)
+[![ATLAS](https://img.shields.io/badge/ATLAS-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./atlas/)
+[![ARAŞTIRMA](https://img.shields.io/badge/ARA%C5%9ETIRMA-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/)
+[![ROTALAR](https://img.shields.io/badge/ROTALAR-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/)
+[![MASAM](https://img.shields.io/badge/MASAM-1a2231?style=for-the-badge)](https://bahattinyunus.github.io/Z.E.H.R.A./masam/)
+
 [![Bütünlük ve Testler](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/validate.yml)
-[![Versiyon](https://img.shields.io/badge/%C3%87EK%C4%B0RDEK-v5.5--POLYMATH-00A9E0?style=for-the-badge&logo=target)](./)
-[![Mimar](https://img.shields.io/badge/M%C4%B0MAR-Bahattin_Yunus_%C3%87etin-D4AF37?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/bahattinyunus)
-[![Repo](https://img.shields.io/badge/REPO-ZEHRA-black?style=for-the-badge&logo=github)](https://github.com/bahattinyunus/Z.E.H.R.A.)
-[![Kapsam](https://img.shields.io/badge/KAPSAM-{total_depts}_Disiplin-18453B?style=for-the-badge&logo=rocket)](./SUMMARY.md)
-[![Kademeler](https://img.shields.io/badge/KADEMELER-{total_tiers}_Mod%C3%BCl-6f42c1?style=for-the-badge&logo=diagram)](./SUMMARY.md)
-[![Ders Modülleri](https://img.shields.io/badge/DERS_MOD%C3%9CLLER%C4%B0-{total_course_modules}_Ders_Mod%C3%BCl%C3%BC-0e7490?style=for-the-badge&logo=bookstack&logoColor=white)](https://bahattinyunus.github.io/Z.E.H.R.A./)
-[![Monograflar](https://img.shields.io/badge/MONOGRAFLAR-{total_monographs}_Derin_Arastirma-ff69b4?style=for-the-badge&logo=googlescholar&logoColor=white)](./assets/curriculum_index.json){corpus_badge}
-[![Lisans](https://img.shields.io/badge/L%C4%B0SANS-MIT-2ea44f?style=for-the-badge&logo=open-source-initiative&logoColor=white)](./LICENSE)
+[![Yayın](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/bahattinyunus/Z.E.H.R.A./actions/workflows/deploy-pages.yml)
+[![Son güncelleme](https://img.shields.io/github/last-commit/bahattinyunus/Z.E.H.R.A.?style=flat-square&label=son%20g%C3%BCncelleme&color=7fd1c6&labelColor=141a26)](https://github.com/bahattinyunus/Z.E.H.R.A./commits/main)
+[![Yıldız](https://img.shields.io/github/stars/bahattinyunus/Z.E.H.R.A.?style=flat-square&label=y%C4%B1ld%C4%B1z&color=e2b96b&labelColor=141a26)](https://github.com/bahattinyunus/Z.E.H.R.A./stargazers)
+[![Çekirdek](https://img.shields.io/badge/%C3%A7ekirdek-v5.5-7fd1c6?style=flat-square&labelColor=141a26)](./CHANGELOG.md)
+[![Lisans](https://img.shields.io/badge/lisans-MIT-e2b96b?style=flat-square&labelColor=141a26)](./LICENSE)
 
 <br/>
 
-| 🏛️ Fakülte ve Birim | 🎓 Bölüm ve Alan | ⚙️ Modüler Kademe | 📘 Ders Modülü | 🔬 Araştırma Monografı |
-| :---: | :---: | :---: | :---: | :---: |
-| **`{total_containers}` Birim** | **`{total_depts}` Bölüm** | **`{total_tiers}` Kademe (`00–06`)** | **`{total_course_modules}` Modül** | **`{total_monographs}` Master Eser** |
+<img src="assets/readme/stats.svg" alt="{total_containers} fakülte ve birim, {total_depts} bölüm ve alan, {total_course_modules} ders modülü, {total_monographs} araştırma monografı, {atlas_images} kavram görseli, {research_works} güncel çalışma" width="100%" />
 
----
+<br/><br/>
 
-> *“Eğer daha uzağı görebildiysem, bu benden önceki devlerin omuzlarında durduğum içindir.”*  
+> *“Eğer daha uzağı görebildiysem, bu benden önceki devlerin omuzlarında durduğum içindir.”*
 > — **Sir Isaac Newton**
-
-> *“İlim cesaret ister; cehaletin karanlığını sadece hakikatin sarsılmaz ışığı dağıtabilir.”*  
-> — **El-Farabi**
-
-> *“Basitlik, en üst düzeydeki gelişmişliktir.”*  
-> — **Leonardo da Vinci**
-
-> *“Bilim ve sanat, takdir edilmediği yerden göç eder.”*  
-> — **İbn-i Sînâ**
-
-> *“Evren her an gözlemimize açıktır; fakat onun dilini ve yazıldığı harfleri öğrenmeden anlaşılamaz. O dil matematiktir.”*  
-> — **Galileo Galilei**
 
 </div>
 
----
+<img src="assets/readme/divider.svg" alt="" width="100%" />
+
+## 🔤 ADIN ANLAMI
+
+<div align="center">
+<img src="assets/readme/acronym.svg" alt="ZEHRA: Zihinsel Etkileşim, Hakikat ve Rehberlik Atlası" width="100%" />
+</div>
+
+**Zehra**, “ışık saçan, parlak” demektir. Ad her dilde aynı kalır; açılımı projenin beş sözünü taşır: düşünmeyi öğreten içerik, okurla etkileşim, kaynağı gösterilen bilgi, yol gösteren rotalar ve bütün alanları bir arada gösteren atlas.
+
+## ✨ ZEHRA'DA NELER VAR?
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3>🎓 {total_depts} bölüm, tek düzen</h3>
+Mühendislikten ilahiyata, tıptan güzel sanatlara {total_containers} fakülte ve birim. Her bölüm aynı klasör ve kademe düzenini kullanır; bir alandan ötekine geçmek kolaydır.<br/><br/>
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./bolumler/"><b>Bölümleri gör →</b></a>
+</td>
+<td width="33%" valign="top">
+<h3>📖 Ders okuyucu</h3>
+Formüller, diyagramlar, okuma süresi, yazı boyutu, ders notu, kaydetme ve tamamlama. ← ve → tuşlarıyla kademeler arasında geçilir; dersler yazdırılabilir.<br/><br/>
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/"><b>Bir ders aç →</b></a>
+</td>
+<td width="33%" valign="top">
+<h3>🖼️ Görsel atlas</h3>
+Derslerin arasına yerleştirilmiş {atlas_images} kavram görseli; her birinin kısa açıklaması, kaynağı ve lisansı yanında.<br/><br/>
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./atlas/"><b>Atlası gez →</b></a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3>📡 Araştırma gündemi</h3>
+{research_depts} bölüm için 2020'den beri en çok atıf alan {research_works} çalışma: yazar, dergi, atıf sayısı ve açık erişim bilgisiyle.<br/><br/>
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/"><b>Literatüre bak →</b></a>
+</td>
+<td width="33%" valign="top">
+<h3>🧭 Öğrenme rotaları</h3>
+Bölümleri sırayla birbirine bağlayan altı disiplinlerarası yol; her biri bir sentez projesiyle biter ve ilerlemeni gösterir.<br/><br/>
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/"><b>Rota seç →</b></a>
+</td>
+<td width="33%" valign="top">
+<h3>🗂️ Çalışma masam</h3>
+Tamamlanan dersler, notlar, haftalık hedef ve 16 haftalık çalışma takvimi. Kayıt yalnızca kendi cihazında durur; yedeği indirilebilir.<br/><br/>
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./masam/"><b>Masayı aç →</b></a>
+</td>
+</tr>
+</table>
+
+<div align="center">
+<br/>
+<img src="assets/readme/tiers.svg" alt="Yedi kademe: 00 Akademik Hazırlık ve Dil, 01 Temel Bilimler ve Giriş, 02 Alan Dersleri, 03 Seçmeli ve İleri Uygulama, 04 Araştırma ve Bitirme, 05 Lisansüstü ve Akademik Kariyer, 06 Sertifikasyon ve Endüstri Standartları" width="100%" />
+</div>
+
+## 📸 SİTEDEN KARELER
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./"><img src="assets/readme/ekran-ana-sayfa.webp" alt="ZEHRA ana sayfası" width="100%" /></a>
+<p><b>Ana sayfa</b> — bölümlere, rotalara ve aramaya açılan kapı.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-bolum.webp" alt="Fizik bölümü sayfası" width="100%" /></a>
+<p><b>Bölüm sayfası</b> — yedi kademe, kavram görselleri ve güncel literatür.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./fakulteler/fen_fakultesi/fizik/"><img src="assets/readme/ekran-ders.webp" alt="Formül ve kavram görseli içeren bir ders" width="100%" /></a>
+<p><b>Ders okuyucu</b> — formüller, görseller ve bölüm içi gezinme.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./atlas/"><img src="assets/readme/ekran-atlas.webp" alt="Görsel atlas sayfası" width="100%" /></a>
+<p><b>Görsel atlas</b> — kavramlar fakülte fakülte, açıklamalarıyla.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./arastirma/"><img src="assets/readme/ekran-arastirma.webp" alt="Araştırma gündemi sayfası" width="100%" /></a>
+<p><b>Araştırma gündemi</b> — alanda en çok atıf alan güncel çalışmalar.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bahattinyunus.github.io/Z.E.H.R.A./rotalar/"><img src="assets/readme/ekran-rotalar.webp" alt="Öğrenme rotaları sayfası" width="100%" /></a>
+<p><b>Rotalar</b> — altı disiplinlerarası öğrenme yolu.</p>
+</td>
+</tr>
+</table>
+
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 
 ## 🧭 HIZLI ERİŞİM HARİTASI (İÇİNDEKİLER)
 
@@ -213,20 +302,13 @@ ZEHRA, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik k
 | 🏛️ [Polimatlar Panteonu](#%EF%B8%8F-büyük-düşünürler-ve-polimatlar-panteonu-the-polymath-pantheon) | 9 alanda büyük düşünürlerden seçkiler | ⏳ [Medeniyet Kronolojisi](#-epistemik-medeniyet-ve-bilim-kronolojisi) | Antik Çağ'dan Yapay Zeka Çağı'na |
 | 🧠 [Zihinsel Modeller](#-zihinsel-modeller-ve-polimatik-düşünce-alet-çantasi) | 16 temel akıl yürütme ve karar modeli | 📜 [10 Epistemik Aksiyom](#-polimatin-10-epistemik-aksiyomu) | Polimatik düşünce ilkeleri |
 | 🌟 [Polimat İlkeleri](#-tarihin-büyük-polimatlarinin-zihinsel-ilkeleri) | 6 tarihsel sentez ve düşünce modeli | 🛤️ [Öğrenme Rotaları](#%EF%B8%8F-disiplinlerarasi-polimatik-öğrenme-rotalari) | 6 yüksek kaldıraçlı sentez yolu |
-| 📖 [Evrensel Disiplin Matrisi](#-the-universal-discipline-matrix-{total_depts}-bölüm--{total_tiers}-kademe) | 3 sütunlu açık erişim arşivi | 🔬 [{total_monographs} Master Monograf](#-uaos-ileri-akademik-ve-teknolojik-araştirma-monograflari-{total_monographs}-master-eser) | İleri düzey bilimsel araştırmalar |
+| 📖 [Evrensel Disiplin Matrisi](#-the-universal-discipline-matrix-{total_depts}-bölüm--{total_tiers}-kademe) | 3 sütunlu açık erişim arşivi | 🔬 [{total_monographs} Master Monograf](#-zehra-ileri-akademik-ve-teknolojik-araştirma-monograflari-{total_monographs}-master-eser) | İleri düzey bilimsel araştırmalar |
 | ⏱️ [Çalışma Metodolojisi](#-sistematik-öğrenme--bilişsel-kaldiraç-metodolojileri) | Deep Work, PKM, Feynman & haftalık ritim | 🗺️ [Yol Haritası & SSS](#%EF%B8%8F-proje-yol-haritasi-roadmap) | Fazlar, atıf (BibTeX) & katkı |
 | 🎓 [Tüm Bölümler](./BOLUMLER.md) | A'dan Z'ye {total_depts} bölüm ve alan | 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram |
 
 ---
 
 ## 🌐 CANLI WEB PORTALI
-
-<div align="center">
-  <a href="https://bahattinyunus.github.io/Z.E.H.R.A./">
-    <img src="assets/uaos_portal_hero_v7.png" alt="ZEHRA canlı web sitesi" width="100%" />
-  </a>
-  <sub><i>Tüm fakülteler, bölümler, dersler ve monograflar; tek arayüzde.</i></sub>
-</div>
 
 > [!TIP]
 > **Canlı site:** [https://bahattinyunus.github.io/Z.E.H.R.A./](https://bahattinyunus.github.io/Z.E.H.R.A./) · **Yansı adres:** [https://bahattinyunus.github.io/university-courses/](https://bahattinyunus.github.io/university-courses/)
@@ -342,7 +424,10 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 
 > *“Bütün bilimler birbirine bağlıdır; biri tam kavranmadan diğeri hakkıyla anlaşılamaz.”* — **Roger Bacon**
 
-### 1. 🧪 Bilim, Matematik ve Doğa Felsefesi
+<details open>
+<summary><b>1. 🧪 Bilim, Matematik ve Doğa Felsefesi</b></summary>
+<br/>
+
 *   > *“Matematik, doğanın gizli kalmış armonisini insan aklına tercüme eden ilahi dildir.”* — **Leonhard Euler**
 *   > *“Matematik bilimlerin kraliçesi, sayılar teorisi ise matematiğin kraliçesidir.”* — **Carl Friedrich Gauss**
 *   > *“Doğa kanunları öylesine kusursuz bir simetriye sahiptir ki, onları keşfetmek adeta bir ibadettir.”* — **Johannes Kepler**
@@ -356,7 +441,12 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“Hakikati arayan kişi, okuduklarına hemen inanmamalı; aksine onları kendi aklı ve deneyiyle acımasızca sınamalıdır.”* — **İbn-i Heysem (Alhazen)**
 *   > *“Doğadaki her simetri, arkasında bir korunum yasası gizler.”* — **Emmy Noether**
 
-### 2. 👁️ Epistemoloji, Mantık ve Zihin Mimarisi
+</details>
+
+<details>
+<summary><b>2. 👁️ Epistemoloji, Mantık ve Zihin Mimarisi</b></summary>
+<br/>
+
 *   > *“Zihin doldurulacak bir kap değil, tutuşturulacak bir meşaledir.”* — **Plutarkhos**
 *   > *“Mantık, aklı hataya düşmekten koruyan bir terazi ve hakikatin mihenk taşıdır.”* — **İbn-i Sînâ**
 *   > *“Aklını kullanma cesaretini göster! (Sapere Aude!)”* — **Immanuel Kant**
@@ -369,7 +459,12 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“İlim, ilim bilmektir; ilim kendin bilmektir. Sen kendini bilmezsin, ya nice okumaktır.”* — **Yunus Emre**
 *   > *“Hayatta en hakiki mürşit ilimdir, fendir.”* — **Mustafa Kemal Atatürk**
 
-### 3. ⚙️ Mühendislik, Sibernetik ve Hesaplama Zekası
+</details>
+
+<details>
+<summary><b>3. ⚙️ Mühendislik, Sibernetik ve Hesaplama Zekası</b></summary>
+<br/>
+
 *   > *“Makineler düşünebilir mi sorusu, denizaltılar yüzebilir mi sorusu kadar anlamsızdır.”* — **Edsger W. Dijkstra**
 *   > *“Geleceği tahmin etmeye çalışma; geleceği kodla ve inşa et.”* — **Alan Kay**
 *   > *“Entelektüel bir problemi çözmenin ilk adımı, onu çözülebilir alt bileşenlerine ayırmaktır.”* — **Claude Shannon**
@@ -383,7 +478,12 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“Hesaplama sanatının amacı sayılar değil, içgörüdür.”* — **Richard Hamming**
 *   > *“Şu an benim zamanım geldiyse, insanlık için tasarladığım her şeyi gerçeğe dönüştüreceğim; gelecek benimdir.”* — **Nikola Tesla**
 
-### 4. ⚔️ Strateji, İrade ve Bilişsel Disiplin (Stoic & Strategic Mastery)
+</details>
+
+<details>
+<summary><b>4. ⚔️ Strateji, İrade ve Bilişsel Disiplin (Stoic & Strategic Mastery)</b></summary>
+<br/>
+
 *   > *“Dış olayları kontrol edemezsin, ama kendi zihnini ve tepkilerini her an kontrol edebilirsin.”* — **Marcus Aurelius**
 *   > *“Zorluklar olmasaydı, insanın büyüklüğü ve iradesi nasıl ortaya çıkardı?”* — **Epiktetos**
 *   > *“Planlar hiçbir şeydir, lakin planlama her şeydir.”* — **Dwight D. Eisenhower**
@@ -396,7 +496,12 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“İmkanın sınırını görmek için imkansızı denemek gerekir.”* — **Fatih Sultan Mehmet**
 *   > *“Rüzgar mumu söndürür ama yangını körükler; kırılgan olmayan sistemler kaostan beslenir.”* — **Nassim Nicholas Taleb**
 
-### 5. 🌌 Kozmoloji, Evren ve Varlık Düzeni
+</details>
+
+<details>
+<summary><b>5. 🌌 Kozmoloji, Evren ve Varlık Düzeni</b></summary>
+<br/>
+
 *   > *“Bir yerlerde inanılmaz bir şey keşfedilmeyi bekliyor.”* — **Carl Sagan**
 *   > *“Evren hakkındaki en anlaşılmaz şey, onun anlaşılabilir olmasıdır.”* — **Albert Einstein**
 *   > *“Ayaklarınızın altına değil, yıldızlara bakın. Gördüğünüz şeylerin mantığını anlamaya ve evrenin neden var olduğunu kavramaya çalışın.”* — **Stephen Hawking**
@@ -405,7 +510,12 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“Düşünce, bir kıvılcımdan ibarettir sonsuz karanlıkta; lakin her şeyi aydınlatan da o kıvılcımdır.”* — **Henri Poincaré**
 *   > *“Sen okyanusta bir damla değil, bir damlanın içindeki koca okyanussun.”* — **Mevlânâ Celâleddîn-i Rûmî**
 
-### 6. 🎨 Estetik, Sanat ve Yaratıcı Deha
+</details>
+
+<details>
+<summary><b>6. 🎨 Estetik, Sanat ve Yaratıcı Deha</b></summary>
+<br/>
+
 *   > *“Sanat, doğanın gizemlerini keşfetme ve görünmeyeni görünür kılma çabasıdır.”* — **Leonardo da Vinci**
 *   > *“Sanat, ruhlarımızdaki günlük hayatın tozunu silip süpürür.”* — **Pablo Picasso**
 *   > *“Güzellik, hakikatin parıltısıdır.”* — **Platon**
@@ -414,7 +524,12 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“Sanatçı, doğanın kölesi değil, onun sırdaşı ve tamamlayıcısıdır.”* — **John Ruskin**
 *   > *“Her bir eserimi, sanki sonsuzluğa mühür vurur gibi sabır, ölçü ve aşkla inşa ettim.”* — **Mimar Sinan**
 
-### 7. 📜 Medeniyet, Tarihsel Dinamikler ve Toplum Kuramı
+</details>
+
+<details>
+<summary><b>7. 📜 Medeniyet, Tarihsel Dinamikler ve Toplum Kuramı</b></summary>
+<br/>
+
 *   > *“Coğrafya kaderdir; lakin toplumların yükselişi ve çöküşü adalet, asabiyet ve üretim dengesine bağlıdır.”* — **İbn-i Haldun**
 *   > *“Tarih, geleceğin haritasını geçmişin ışığıyla çizen en büyük kılavuzdur.”* — **Alexis de Tocqueville**
 *   > *“İnsan, kendi yarattığı kurumların tutsağı olmamak için sürekli sorgulayan varlıktır.”* — **Max Weber**
@@ -422,19 +537,32 @@ Eğitimi tek tip kalıpların, hantal bürokratik duvarların ve dar uzmanlaşma
 *   > *“Medeniyetler dışarıdan fethedilmeden önce içeriden çözülürler.”* — **Arnold Toynbee**
 *   > *“Geçmişini bilmeyen toplumlar, geleceğin rüzgarında savrulmaya mahkumdur.”* — **Halil İnalcık**
 
-### 8. 🧬 Biyoloji, Yaşamın Kodu ve Adaptasyon
+</details>
+
+<details>
+<summary><b>8. 🧬 Biyoloji, Yaşamın Kodu ve Adaptasyon</b></summary>
+<br/>
+
 *   > *“Hayatta kalanlar en güçlüler ya da en zekiler değil; değişime en hızlı ayak uydurabilenlerdir.”* — **Charles Darwin**
 *   > *“Yaşam, entropinin kaosuna karşı düzen ve bilgi inşa etme sanatıdır.”* — **Erwin Schrödinger**
 *   > *“Doğa acele etmez, yine de her şey vaktinde tamamlanır.”* — **Lao Tzu**
 *   > *“Hücrelerimizin her birinde milyarlarca yıllık evrimsel mirasın şifresi saklıdır.”* — **Francis Crick**
 *   > *“Biyoloji mühendislik haline geldiğinde, yaşamın kendisi programlanabilir bir yazılıma dönüşür.”* — **Jennifer Doudna**
 
-### 9. 🚀 Solopreneur Kaldıraç, Özgün Bilgi ve Bağımsız Üretim
+</details>
+
+<details>
+<summary><b>9. 🚀 Solopreneur Kaldıraç, Özgün Bilgi ve Bağımsız Üretim</b></summary>
+<br/>
+
 *   > *“İzin gerektirmeyen kaldıraçlar — kod ve medya — siz uyurken bile sizin için çalışan ordulardır.”* — **Naval Ravikant**
 *   > *“Dünyadaki en değerli beceri, kimsenin size öğretemeyeceği özgün bilgiyi (specific knowledge) inşa etmektir.”* — **Paul Graham**
 *   > *“Alanınızda gerçekten önemli problemler üzerinde çalışmıyorsanız, neden zamanınızı harcıyorsunuz?”* — **Richard Hamming**
 *   > *“Rekabet kaybedenler içindir; gerçek değer, kimsenin inşa etmeye cesaret edemediği tekil sentezlerden doğar.”* — **Peter Thiel**
 *   > *“Aletleriniz zihninizin bisikleti olduğunda, tek bir birey koca bir enstitüye bedel olur.”* — **Steve Jobs**
+
+</details>
+
 
 ---
 
