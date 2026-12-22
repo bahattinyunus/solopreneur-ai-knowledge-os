@@ -47,3 +47,24 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **Optimizasyon:** `Google OR-Tools`, `PuLP`, `Pyomo`, `HiGHS`, `SCIP`
 - **Simülasyon & Analiz:** `SimPy`, `Python (pandas/statsmodels)`, `R`, `Arena`
 - **Süreç & BI:** `BPMN/Camunda`, `Power BI/Metabase`, `SQL`, `Excel Solver`
+
+---
+
+## 5. Atölye: İki Ürünlü Üretim Kararı
+
+**Senaryo:** A ürününün katkı payı 30, B'nin 50 birim. Haftalık işçilik kısıtı x + 2y ≤ 40, makine kısıtı 2x + y ≤ 50; x,y ≥ 0 ve ürünler tam sayıda üretiliyor. Amaç 30x + 50y değerini artırmak.
+
+**Çözümlü analiz:** İki kaynak kısıtının kesişimi x = 20, y = 10 verir; katkı **1.100**'dür. Bu örnekte köşe noktası tam sayılı olduğu için sürekli LP çözümüyle tam sayılı çözüm çakışır. Bu durum genellenemez: kesirli LP çözümlerini yuvarlamak kısıt ihlaline veya değer kaybına yol açabilir.
+
+```python
+feasible = [(30*x + 50*y, x, y) for x in range(51) for y in range(41)
+            if x + 2*y <= 40 and 2*x + y <= 50]
+value, x, y = max(feasible)
+print(f"A: {x} | B: {y} | Katkı: {value}")
+```
+
+**Beklenen çıktı:** `A: 20 | B: 10 | Katkı: 1100`.
+
+**Teslim:** A'nın katkı payını 20 yaparak optimumun değişip değişmediğini incele. Talep üst sınırı, kurulum maliyeti veya minimum parti koşulu eklemeden modelin saha kararı olmadığını belirt. Çözümle birlikte girdi tablosu, fizibilite kontrolü ve kapsam dışı kısıtlar sun.
+
+**Kaynak:** Winston, *Operations Research: Applications and Algorithms*, doğrusal ve tamsayılı programlama.

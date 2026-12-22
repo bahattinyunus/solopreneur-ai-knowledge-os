@@ -12,6 +12,8 @@
 - `Ctrl K` ile bölüm, ders, monograf ve fakülte araması
 - İlerleme takibi: tamamlanan dersler ve "kaldığın yerden devam et" (yalnızca ziyaretçinin cihazında saklanır)
 - Monograflar, Panteon ve Metodoloji sayfaları
+- Rehberli rota atölyesi (`/rotalar`): altı disiplinlerarası yol, sırayla bölüm durakları, paylaşılabilir seçim ve sentez projesi
+- Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk açıklamalı bilgi kontrolü; sonuç yalnızca açık sayfada kalır, sertifika veya kalıcı kayıt oluşturmaz
 
 ## Geliştirme
 
@@ -23,6 +25,8 @@ bunx vitest run      # testler
 ```
 
 Geliştirme sırasında ders metinleri GitHub'dan (`raw.githubusercontent.com`) okunur.
+
+Mini sınavlar `src/data/assessments.ts` içinde editoryal olarak hazırlanır; yapay zekâ çağrısı yapılmaz. Puanlama `src/lib/assessment.ts` ile tüm cevaplar verildikten sonra çalışır. Sorular ve açıklamalar, derslerdeki çözümlü örneklerle birlikte güncellenmelidir. `src/test/assessment.test.ts` puanlamayı, `learning-routes.test.ts` bütün rota duraklarının gerçek bölüm olduğunu doğrular. GitHub Actions site testlerini her `main` gönderiminde ve pull request'te çalıştırır.
 
 ## Katalog
 

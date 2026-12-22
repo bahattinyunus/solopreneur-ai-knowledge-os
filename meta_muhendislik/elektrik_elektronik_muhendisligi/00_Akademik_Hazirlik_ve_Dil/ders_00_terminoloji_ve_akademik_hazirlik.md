@@ -17,9 +17,9 @@ Bu modül, **Elektrik-Elektronik Mühendisliği** (Elektrik, Elektronik, Sinyal 
 | **Fourier Dönüşümü** | Fourier Transform | Zaman domeni sinyalini frekans bileşenlerine ayıran doğrusal integral dönüşümü. |
 | **Geri Besleme** | Feedback | Çıkış büyüklüğünün kararlılık ve doğruluk amacıyla girişe oranlanması mekanizması. |
 | **Harmonik Distorsiyon** | THD | Doğrusal olmayan yüklerin temel frekans katlarında oluşturduğu bozulma oranı. |
-| **Güç Faktörü** | Power Factor | Aktif gücün görünür güce oranı ($\cos \varphi$); şebeke verimlilik ölçütü. |
+| **Güç Faktörü** | Power Factor | Aktif gücün görünür güce oranı; sinüzoidal koşullarda $\cos \varphi$. |
 | **Modülasyon** | Modulation | Taşıyıcı sinyalin genlik, frekans veya fazının bilgi sinyaline göre değiştirilmesi. |
-| **Örnekleme Teoremi** | Nyquist–Shannon | Sinyalin kayıpsız geri kazanımı için $f_s \ge 2 f_{\max}$ şartı. |
+| **Örnekleme Teoremi** | Nyquist–Shannon | Sinyalin kayıpsız geri kazanımı için $f_s > 2 f_{\max}$ şartı. |
 | **Gürültü Figürü** | Noise Figure | Yükselteç veya alıcı katının SNR değerinde yarattığı bozulma ölçüsü (dB). |
 | **Yarıiletken Eklem** | PN Junction | Diyot, BJT ve MOSFET anahtarlama davranışının fiziksel temeli. |
 | **S-Parametreleri** | Scattering Parameters | Yüksek frekanslı RF devrelerde yansıma ve iletim katsayıları matrisi. |
@@ -59,3 +59,17 @@ Bu modül, **Elektrik-Elektronik Mühendisliği** (Elektrik, Elektronik, Sinyal 
 - **Devre & PCB EDA:** `KiCad`, `LTspice`, `ngspice`, `Altium Designer`, `EasyEDA`
 - **Simülasyon & Kontrol:** `MATLAB/Simulink`, `GNU Octave`, `Python (scipy.signal, control)`
 - **Gömülü & RF:** `STM32Cube`, `Yosys/Verilator`, `GNU Radio`, `OpenEMS`, `Sigrok`
+
+---
+
+## 6. Ölçüm Öncesi Birim ve Güvenlik Atölyesi
+
+**Senaryo:** 12 V doğru gerilim kaynağına seri bağlı 1 kΩ ve 2 kΩ dirençlerin akımını önce yalnızca simülasyonda incele. Toplam direnç 3 kΩ, beklenen akım **4 mA**'dır. 1 kΩ üzerindeki gerilim 4 V, 2 kΩ üzerindeki gerilim 8 V olur. Akımın A mı mA mı olarak gösterildiğini her ölçümde kontrol et.
+
+**Kayıt tablosu:** Nominal direnç, tolerans, kaynak gerilimi, beklenen değer ve gözlenen değeri ayrı sütunlara yaz. İdeal simülasyon ile fiziksel ölçüm arasındaki fark; tolerans, bağlantı direnci ve ölçü aletinin yüklemesinden kaynaklanabilir.
+
+**Güvenlik sınırı:** Bu eğitim örneği şebeke veya yüksek gerilim bağlantısı önermez. Fiziksel kurulum yalnızca yetkin gözetim altında, akım sınırlı ve izole düşük gerilim kaynağıyla yapılmalıdır. Enerjili devrede direnç ölçülmez; akım ölçme girişine bağlı ölçü aleti doğrudan gerilim kaynağına paralel bağlanmaz. Cihazın kendi güvenlik kılavuzu esas alınır.
+
+**Kontrol sorusu:** Dirençler paralel olsaydı eşdeğer direnç yaklaşık 666,7 Ω, toplam akım 18 mA olurdu. Seri/paralel ayrımını şema üzerinden gerekçelendir.
+
+**Kaynak:** Alexander ve Sadiku, *Fundamentals of Electric Circuits*, DC devre analizi.

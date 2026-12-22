@@ -58,3 +58,24 @@ S. Keshav'ın *How to Read a Paper* metodolojisi, bilgisayar mühendisliği maka
 - [ ] **Derleme ve Hata Ayıklama Araç Zinciri:** `gcc`/`clang`, `make`/`cmake`, `gdb` ve `valgrind` (veya AddressSanitizer) kurulumunu yapıp basit bir C programını derleyip adım adım izleme.
 - [ ] **Akademik Yazım (LaTeX & Markdown):** Matematiksel denklemler, algoritmik sözde kod blokları ve BibTeX kaynakçası içeren derlenebilir bir teknik rapor şablonu hazırlama.
 - [ ] **Teknik İngilizce Okuma Rutini:** Haftada en az bir RFC (ör. RFC 793 / RFC 9293 TCP) veya klasik sistem makalesini İngilizce orijinalinden özetleyebilme.
+
+---
+
+## 5. Uygulamalı Birim ve Deney Günlüğü
+
+**Hedef:** Bellek kapasitesini ve ölçüm koşullarını karıştırmadan bir deney raporu yazmak.
+
+Bir dosyanın boyutu 1.048.576 bayt olsun. Bu değer **1 MiB**, fakat **1,048576 MB**'dır. Her kayıt 64 bayt ise 16.384 kayıt sığar; nesne başlıkları, hizalama ve indeksler bu hesapta yoktur. Gerçek uygulamada veri boyutuyla süreç belleği tüketimi aynı değildir.
+
+| Günlük alanı | Kaydedilecek bilgi |
+| :--- | :--- |
+| Ortam | İşlemci modeli, işletim sistemi ve derleyici sürümü |
+| Girdi | Kayıt sayısı, veri üretim yöntemi ve varsa rastgele tohum |
+| Ölçüm | Kullanılan saat, tekrar sayısı ve birim |
+| Sonuç | Ortanca süre, dağılım ve başarısız koşular |
+
+**Teslim:** Aynı girdiyi iki veri yapısında dene. Önce bir ısınma koşusu yap, ardından en az beş ölçüm al. Ortancayı raporla; tek bir hızlı koşuyu genel sonuç gibi sunma. Ölçüm sırasında başka iş yükleri varsa bunları günlüğe ekle.
+
+**Kontrol sorusu:** 64 baytlık 1.000.000 kayıt neden bir milyon öğeli Python listesinin toplam belleğiyle aynı değildir? Referanslar, nesne başlıkları ve ayırıcı maliyetlerini ayırarak açıkla.
+
+**Kaynak:** Bryant ve O'Hallaron, *Computer Systems: A Programmer's Perspective*, bellek hiyerarşisi ve performans ölçümü bölümleri.

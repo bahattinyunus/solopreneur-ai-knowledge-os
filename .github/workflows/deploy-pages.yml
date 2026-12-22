@@ -57,12 +57,18 @@ jobs:
           test -f index.html
           test -f 404.html
           test -f fakulteler/index.html
+          test -f rotalar/index.html
           pages=$(find . -name index.html | wc -l)
           echo "Prerendered pages: $pages"
           test "$pages" -ge 3000
           lessons=$(find oku -name index.html | wc -l)
           echo "Prerendered lessons: $lessons"
           test "$lessons" -ge 2600
+          files=$(find . -type f | wc -l)
+          bytes=$(du -sb . | cut -f1)
+          echo "Output files: $files; bytes: $bytes"
+          test "$files" -le 50000
+          test "$bytes" -le 3221225472
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

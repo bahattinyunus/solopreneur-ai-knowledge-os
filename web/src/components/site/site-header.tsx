@@ -9,6 +9,7 @@ import { useSearch } from "./search";
 const NAV = [
   { to: "/fakulteler", label: "Fakülteler" },
   { to: "/monograflar", label: "Monograflar" },
+  { to: "/rotalar", label: "Rotalar" },
   { to: "/metodoloji", label: "Metodoloji" },
   { to: "/panteon", label: "Panteon" },
 ] as const;

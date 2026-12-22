@@ -20,7 +20,7 @@ Bu modül, **Endüstri Mühendisliği** disiplinini ayakta tutan temel aksiyomla
 ## 2. Temel Yasalar, Modeller ve Aksiyomlar
 
 ### Kingman Kuyruk Yaklaşımı
-Değişkenlik ve kullanım oranı yükseldikçe bekleme süresi üstel artar.
+Değişkenlik ve kullanım oranı yükseldikçe bekleme süresi doğrusal olmayan biçimde artar; kullanım 1'e yaklaşırken modelde sınırsız büyür.
 
 $$W_q \approx \left(\frac{\rho}{1 - \rho}\right)\left(\frac{c_a^2 + c_s^2}{2}\right)\frac{1}{\mu}$$
 
@@ -64,3 +64,26 @@ flowchart LR
 - **Wallace J. Hopp & Mark L. Spearman** — *Factory Physics*: Üretim ve akış fiziğinin temel yasaları.
 - **Douglas C. Montgomery** — *Introduction to Statistical Quality Control*: SPC ve deney tasarımı.
 - **Sunil Chopra** — *Supply Chain Management*: Strateji, planlama ve tedarik ağı tasarımı.
+
+---
+
+## 6. Çözümlü Örnek: Little Yasası ve Birimler
+
+**Problem:** Kararlı bir süreçte saatte 12 iş tamamlanıyor; bir işin sistemde geçirdiği ortalama süre 30 dakika. Ortalama sistemdeki iş sayısı nedir?
+
+**Çözüm:** 30 dakika = 0,5 saat. L = λW = 12 × 0,5 = **6 iş**. 12 ile 30'u doğrudan çarpmak birim hatasıdır. Sistem sınırı girişten çıkışa kadar aynı kalmalı; hız ve süre aynı iş grubunu kapsamalıdır.
+
+```python
+rate_per_hour = 12
+cycle_minutes = 30
+wip = rate_per_hour * cycle_minutes / 60
+print(f"Ortalama WIP: {wip:.1f} iş")
+```
+
+**Beklenen çıktı:** `Ortalama WIP: 6.0 iş`.
+
+**Darboğaz örneği:** Seri istasyon kapasiteleri 20, 12 ve 15 iş/saat ise ideal hat kapasitesi **12 iş/saat**tir. İlk istasyonu 30'a çıkarmak darboğazı değiştirmez. Arızalar, yeniden işleme ve kurulum süreleri gerçekleşen hızı daha da düşürebilir.
+
+**Bağımsız görev:** Aynı çıktı hızında çevrim süresini 20 dakikaya indir. Yeni WIP değerini ve 6'dan ne kadar düştüğünü hesapla. Little yasasının bu iyileşmenin nasıl yapılacağını söylemediğini açıkla: yasa bir kimlik ilişkisi, müdahale planı değildir.
+
+**Kaynak:** Hopp ve Spearman, *Factory Physics*, Little yasası ve kapasite.

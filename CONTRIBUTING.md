@@ -46,6 +46,8 @@ En değerli katkı, ortak şablonlardan üretilmiş dersleri alana özgü içeri
 - Kod örneklerini çalıştırın; beklenen çıktıyla karşılaştırın.
 - Kaynakları yazar ve eser adıyla verin; doğrulanmamış özdeyişler eklemeyin.
 - Üstteki gezinme satırını, dosya adını ve tek `#` başlığı koruyun.
+- `python scripts/audit_content.py --strict --department <bölüm_klasörü>` ile başlık ve kod bloğu bütünlüğünü kontrol edin. Bu araç içerikleri değiştirmez; kaynak/uygulama eksikliklerini editoryal öneri olarak gösterir.
+- Çalıştırılabilir yeni örneklerin çıktıları için `tests/test_content_quality.py` içine bir test ekleyin. Hesabın birimleri ve varsayımları metinde açık olmalıdır.
 
 ### 2. 🔬 İleri Araştırma Monografı Yazımı (`arastirma_*.md`)
 1. Monografı ilgili disiplinin `04_Arastirma_ve_Bitirme/` kademesi altında `arastirma_<konu_slug>.md` adıyla oluşturun.

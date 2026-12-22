@@ -228,10 +228,11 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 | Ana sayfa | [Aç →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) | Manifesto, kademeler, öğrenme rotaları, SSS |
 | Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) | 21 fakülte, 374 bölüm ve bölüm içi arama |
 | Monograflar | [Monograflar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/) | Fakültelere göre araştırma raporları |
+| Rotalar | [Rotalar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
 | Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
 | Metodoloji | [Metodoloji →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/metodoloji/) | Zihinsel modeller ve çalışma ritmi |
 
-`Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları ve **Tamamlandı** işareti vardır. İlerleme yalnızca kendi cihazınızda saklanır.
+`Ctrl K` ile bölüm, ders başlığı veya monograf arayın. Ders okuyucuda **Bu derste** bağlantıları ve **Tamamlandı** işareti vardır. İlerleme yalnızca kendi cihazınızda saklanır. Bilgisayar, elektrik-elektronik ve endüstri mühendisliği 02 alan derslerinde dört soruluk **Bilgini kontrol et** bölümü bulunur; açıklamalı sonuç geçicidir, sertifika vermez.
 
 Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/README.md`](./web/README.md).
 

@@ -72,3 +72,26 @@ if __name__ == "__main__":
 - **Alan V. Oppenheim & Alan S. Willsky** — *Signals and Systems*: Zaman-frekans analizi ve doğrusal sistem teorisi.
 - **David K. Cheng / M. N. O. Sadiku** — *Field and Wave Electromagnetics*: Elektromanyetik alan ve dalga yayılım temelleri.
 - **Muhammad H. Rashid** — *Power Electronics*: Anahtarlamalı güç dönüştürücüleri ve motor sürücüleri.
+
+---
+
+## 6. Çözümlü Örnek: Güç ve Örnekleme Sınırları
+
+**Güç hesabı:** Sinüzoidal tek fazlı bir yükte Vrms = 230 V, Irms = 5 A ve cosφ = 0,8 olsun. Görünür güç **1.150 VA**, aktif güç **920 W**, reaktif güç **690 var** olur. Üç değer aynı şey değildir. Bozulmuş dalga biçimlerinde gerçek güç faktörü yalnızca faz açısının kosinüsü değildir.
+
+```python
+import math
+v, current, pf = 230, 5, 0.8
+s = v * current
+p = s * pf
+q = s * math.sqrt(1 - pf * pf)
+print(f"S: {s:.0f} VA | P: {p:.0f} W | Q: {q:.0f} var")
+```
+
+**Beklenen çıktı:** `S: 1150 VA | P: 920 W | Q: 690 var`.
+
+**Örnekleme hesabı:** 1 kHz ile bant sınırlı bir sinyal için ideal koşul fs > 2 kHz'dir. Tam 2 kHz'de örneklemek sınırdaki faz durumlarında sinyali kaybettirebilir. 8 kHz örnekleme seçimi, analog örtüşme önleyici filtreye geçiş bandı bırakır; filtre olmadan bant dışı içerik yine katlanır.
+
+**Teslim:** 1 kHz sinyali 8 kHz ve 1,5 kHz örnekleyerek grafikle karşılaştır. İkinci durumda 500 Hz'e katlanma görülebileceğini hesapla. Bu yalnızca sayısal bir eğitim simülasyonudur; şebeke gerilimiyle deney yapılmaz.
+
+**Kaynak:** Oppenheim ve Willsky, *Signals and Systems*, örnekleme; Alexander ve Sadiku, AC güç analizi.

@@ -71,6 +71,7 @@ function Index() {
               >
                 Fakülteleri keşfet <ArrowRight className="h-4 w-4" />
               </Link>
+              <Link to="/rotalar" className="inline-flex h-12 items-center gap-2 rounded-md border border-primary/40 px-5 text-sm text-primary transition-colors hover:bg-card">Öğrenme rotanı seç <ArrowUpRight className="h-4 w-4" /></Link>
               <button
                 type="button"
                 onClick={open}
@@ -254,6 +255,7 @@ function Index() {
             title="Tek fakülteye sıkışmayan altı sentez yolu."
             lead="Her durak bir bölüme açılır. Zinciri sırayla izleyin ya da ilgi alanınıza göre kendi rotanızı kurun."
           />
+          <Link to="/rotalar" className="mt-7 inline-flex items-center gap-2 text-sm text-primary hover:underline">Rehberli rota atölyesini aç <ArrowRight className="h-4 w-4" /></Link>
           <ol className="mt-14 space-y-px overflow-hidden rounded-lg border border-border bg-border">
             {LEARNING_ROUTES.map((r, i) => (
               <li key={r.title} className="grid gap-6 bg-background p-6 lg:grid-cols-[320px_1fr] lg:items-center lg:p-8">

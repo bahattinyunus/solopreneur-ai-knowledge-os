@@ -14,4 +14,11 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("keeps a trailing slash canonical for static Pages requests", async () => {
+    const router = createRouter({ routeTree, trailingSlash: "always", context: { queryClient: new QueryClient() } });
+    const location = router.buildLocation({ to: "/rotalar" });
+    expect(location.pathname).toBe("/rotalar/");
+    expect(router.matchRoutes("/rotalar/").at(-1)?.routeId).toBe("/rotalar");
+  });
 });

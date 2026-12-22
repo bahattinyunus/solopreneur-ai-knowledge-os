@@ -59,3 +59,22 @@ Bu modül, **Endüstri Mühendisliği** (Endüstri, Yöneylem, Sistem ve Operasy
 - **Optimizasyon:** `Google OR-Tools`, `PuLP`, `Pyomo`, `HiGHS`, `SCIP`
 - **Simülasyon & Analiz:** `SimPy`, `Python (pandas/statsmodels)`, `R`, `Arena`
 - **Süreç & BI:** `BPMN/Camunda`, `Power BI/Metabase`, `SQL`, `Excel Solver`
+
+---
+
+## 6. Veri Sözlüğü ve Süreç Gözlemi Atölyesi
+
+**Senaryo:** Bir hizmet sürecinde geliş zamanı, hizmet başlangıcı ve çıkış zamanını kaydediyorsun. Bekleme süresi `başlangıç − geliş`, hizmet süresi `çıkış − başlangıç`, sistemde kalış süresi `çıkış − geliş` olarak tanımlanır. Birbirinden farklı bu ölçütleri tek bir "süre" sütununa sıkıştırma.
+
+| Alan | Birim | Kontrol |
+| :--- | :--- | :--- |
+| İş kimliği | Kimlik | Tekil olmalı |
+| Geliş / başlangıç / çıkış | Dakika | Aynı başlangıç saatine göre |
+| Bekleme | Dakika | Negatif olamaz |
+| Sonuç | Tamamlandı / iptal | İptaller ayrı görünmeli |
+
+**Çözümlü örnek:** Geliş 0, hizmet başlangıcı 4, çıkış 10 dakika ise bekleme **4 dakika**, hizmet **6 dakika**, toplam süre **10 dakika**dır. Veride başlangıç 12 ve çıkış 10 görünüyorsa bu gözlemi sessizce sıfıra çekme; veri kalitesi hatası olarak işaretle.
+
+**Teslim:** On gözlemlik sentetik tablo oluştur. Ortalama ve ortanca beklemeyi hesapla; en uzun gözlemi çıkarınca sonuçların nasıl değiştiğini göster. Gerçek müşteri adı veya kişisel veri kullanma. Simülasyon çıktısıyla saha gözlemini aynı veri türü gibi sunma.
+
+**Kaynak:** Hopp ve Spearman, *Factory Physics*, akış ve değişkenlik kavramları.

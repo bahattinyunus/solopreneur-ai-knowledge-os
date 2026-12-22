@@ -47,3 +47,24 @@ Bu modül, temel ve çekirdek kuramı (**Kademe 00–02**) tamamlayan öğrencin
 - **Devre & PCB EDA:** `KiCad`, `LTspice`, `ngspice`, `Altium Designer`, `EasyEDA`
 - **Simülasyon & Kontrol:** `MATLAB/Simulink`, `GNU Octave`, `Python (scipy.signal, control)`
 - **Gömülü & RF:** `STM32Cube`, `Yosys/Verilator`, `GNU Radio`, `OpenEMS`, `Sigrok`
+
+---
+
+## 5. Atölye: Sensör Ön Ucu İçin Tasarım Kararı
+
+**Senaryo:** 0–1 V çıkışlı, 100 Hz'e kadar anlamlı içerik taşıyan bir sensörü 3,3 V referanslı 12 bit ADC ile okuyacaksın. Yalnızca simülasyonda bir kazanç ve filtre tasarımı oluştur.
+
+**Nicel başlangıç:** ADC ideal adımı 3,3 / 4096 ≈ **0,806 mV**'dır. Kazanç 3 seçilirse sensör girişine indirgenmiş adım yaklaşık **0,269 mV** olur; çıkışın 3 V'a ulaşması 0,3 V pay bırakır. Bu pay gerçek yükseltecin çıkış salınımı ve ofseti için tek başına yeterli olduğunu kanıtlamaz.
+
+| Karar | Kanıt |
+| :--- | :--- |
+| Kazanç | Tam ölçek, ofset ve doyum hesabı |
+| Filtre | Geçiş bandı ve durdurma bandı eğrisi |
+| Örnekleme | Örtüşme önleme için gerekçeli frekans |
+| Gürültü | Girişe indirgenmiş hata bütçesi |
+
+**Doğrulama:** DC ofset, en yüksek giriş ve bant dışı bir bozucu sinyal uygula. Nominal değerlerin yanında bileşen toleranslarını tara. İdeal ADC çözünürlüğünü etkin bit sayısı (ENOB) ile eşitleme; gürültü ve doğrusal olmama etkin doğruluğu düşürür.
+
+**Teslim:** Şema, frekans yanıtı, üç sınır durumunun çıktısı ve daha düşük kazançlı alternatifle karşılaştırma. Prototip yapmadan önce cihaz veri sayfalarını ve güvenlik şartlarını incele.
+
+**Kaynak:** Sedra ve Smith, *Microelectronic Circuits*, işlemsel yükselteçler ve filtreler.

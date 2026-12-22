@@ -64,3 +64,25 @@ flowchart LR
 - **Alan V. Oppenheim & Alan S. Willsky** — *Signals and Systems*: Zaman-frekans analizi ve doğrusal sistem teorisi.
 - **David K. Cheng / M. N. O. Sadiku** — *Field and Wave Electromagnetics*: Elektromanyetik alan ve dalga yayılım temelleri.
 - **Muhammad H. Rashid** — *Power Electronics*: Anahtarlamalı güç dönüştürücüleri ve motor sürücüleri.
+
+---
+
+## 6. Çözümlü Örnek: RC Geçici Rejimi
+
+**Problem:** Başlangıçta yüksüz kondansatör, ideal 5 V basamak kaynağından R = 10 kΩ ve C = 10 µF üzerinden şarj oluyor. Bir zaman sabitindeki kondansatör gerilimi nedir?
+
+**Çözüm:** τ = RC = **0,1 s**. İdeal birinci dereceden devrede vc(t) = 5(1 − exp(−t/τ)); t = τ için **3,161 V**, yani son değerin yaklaşık %63,2'si. Beş zaman sabitinde 4,966 V elde edilir; matematiksel olarak tam 5 V'a sonlu zamanda ulaşılmaz.
+
+```python
+import math
+r, c, supply = 10_000, 10e-6, 5
+tau = r * c
+voltage = supply * (1 - math.exp(-1))
+print(f"Tau: {tau:.3f} s | V(tau): {voltage:.3f} V")
+```
+
+**Beklenen çıktı:** `Tau: 0.100 s | V(tau): 3.161 V`.
+
+**Bağımsız görev:** C'yi iki katına çıkar. Son gerilim değişmeden zaman sabitinin iki katına çıktığını göster. Direnç toleransı %5 ve kondansatör toleransı %10 ise uç değerlerle τ aralığını hesapla. Model ideal kaynak, ideal kondansatör ve başlangıç geriliminin sıfır olmasını varsayar.
+
+**Kaynak:** Nilsson ve Riedel, *Electric Circuits*, birinci dereceden devreler.

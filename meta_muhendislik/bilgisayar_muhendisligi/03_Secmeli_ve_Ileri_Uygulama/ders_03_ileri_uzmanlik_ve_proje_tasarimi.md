@@ -48,3 +48,21 @@ Her aday, seçtiği uzmanlaşma kulvarında ölçülebilir başarım hedeflerine
 | **Doğruluk ve Hata Toleransı** | %30 | Deterministik simülasyon veya stres/fuzz testleri altında sıfır veri bozulması ve bellek sızıntısı (`ASan/TSan` temiz). |
 | **Performans ve Profilleme** | %25 | `perf`, `flamegraph` veya benzeri araçlarla darboğaz analizi yapılmış; optimizasyon öncesi/sonrası p99 iyileşmesi kanıtlanmış. |
 | **Dokümantasyon ve Tekrarlanabilirlik** | %20 | Mimari diyagramlar, açık kurulum adımları ve bağımsız ortamda tek komutla yeniden üretilebilir kıyaslama sonuçları. |
+
+---
+
+## 5. Atölye: Depolama Motoru İçin Kanıt Paketi
+
+**Senaryo:** Yazma ağırlıklı bir günlük arşivi için B+ ağacı ve LSM tabanlı iki tasarımı karşılaştır. Hedefi önce belirt: veri kaybını önlemek mi, yüksek yazma hızı mı, düşük p99 okuma gecikmesi mi?
+
+1. Aynı anahtar ve değer boyutlarıyla iki iş yükü tanımla: %90 yazma/%10 okuma ve %10 yazma/%90 okuma.
+2. Başlangıç verisini, toplam kayıt sayısını ve çalışma süresini sabitle. Disk önbelleğinin sıcak/soğuk durumunu belirt.
+3. p50, p95, p99 gecikmelerini, iş/saniye hızını ve disk yazılan bayt miktarını raporla.
+4. Yazma yükseltmesini `diske yazılan bayt / mantıksal yazılan bayt` olarak ölç. Günlük ve sıkıştırma trafiğinin dahil olup olmadığını açıkla.
+5. Süreç çökmesi sonrası onaylanmış kayıtların geri geldiğini ayrı doğruluk testiyle kontrol et.
+
+**Başarı ölçütü:** Bir tasarımı her koşulda üstün ilan etmek değil, ölçülebilir bir iş yükü için seçimi savunabilmek. Performans grafiği veri bütünlüğünün kanıtı değildir.
+
+**Teslim:** Deney komutu, yapılandırma, ham sonuçlar, bir sayfalık karar kaydı ve sonuçları değiştirebilecek üç sınırlama. Küçük örneklerle `fsync` veya dayanıklılık koşullarının değiştiği karşılaştırmaları eşdeğer sayma.
+
+**Kaynak:** Martin Kleppmann, *Designing Data-Intensive Applications*, depolama ve geri getirme; O'Neil ve arkadaşları, *The Log-Structured Merge-Tree*.

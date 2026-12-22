@@ -25,8 +25,10 @@ if (pagesBase && !process.env["UAOS_CONTENT_DIR"] && existsSync(`${contentDir}as
 
 /** Every catalogue page and every lesson, so GitHub Pages answers them with real HTML. */
 function staticPages(): { path: string }[] {
+  // Stay well below hosting file limits even if the catalogue grows unexpectedly.
+  const maxPages = 10_000;
   const dir = new URL("./src/data/faculties/", import.meta.url);
-  const paths = ["/", "/fakulteler", "/monograflar", "/panteon", "/metodoloji"];
+  const paths = ["/", "/fakulteler", "/monograflar", "/panteon", "/metodoloji", "/rotalar"];
   for (const file of readdirSync(dir)) {
     if (!file.endsWith(".json")) continue;
     const faculty = file.slice(0, -".json".length);
@@ -37,6 +39,7 @@ function staticPages(): { path: string }[] {
       for (const [tier, filename] of modules) paths.push(`/oku/${faculty}/${dept}/${tier}/${filename}`);
     }
   }
+  if (paths.length > maxPages) throw new Error(`Static page limit exceeded: ${paths.length} > ${maxPages}`);
   return paths.map((path) => ({ path }));
 }
 
@@ -54,6 +57,7 @@ export default defineConfig(
           pages: staticPages(),
           prerender: {
             enabled: true,
+            concurrency: 2,
             autoStaticPathsDiscovery: false,
             crawlLinks: false,
             failOnError: true,

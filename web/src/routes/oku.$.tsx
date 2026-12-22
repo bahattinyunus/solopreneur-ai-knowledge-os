@@ -11,6 +11,8 @@ import { GithubIcon } from "@/components/site/brand";
 import { Markdown } from "@/components/site/markdown";
 import { Container, Crumbs, RouteMessage } from "@/components/site/page";
 import { cn } from "@/lib/utils";
+import { ASSESSMENTS } from "@/data/assessments";
+import { Assessment } from "@/components/site/assessment";
 
 /** Splits a repository path into the faculty and department it belongs to. */
 function locate(path: string) {
@@ -185,6 +187,10 @@ function ReaderPage() {
 
         <article className={cn("min-w-0", dept ? "max-w-3xl" : "mx-auto max-w-3xl lg:col-span-2")}>
           <Markdown source={source} path={path} />
+
+          {dept && current?.[0].startsWith("02_") && ASSESSMENTS[dept.slug] && (
+            <Assessment key={path} questions={ASSESSMENTS[dept.slug] ?? []} />
+          )}
 
           {current && (
             <div className="mt-14 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-card p-5">

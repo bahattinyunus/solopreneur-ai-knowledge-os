@@ -59,3 +59,25 @@ flowchart TD
 - **Randal E. Bryant & David R. O'Hallaron** — *Computer Systems: A Programmer's Perspective (CS:APP)*: Bit temsili, bellek hiyerarşisi ve makine düzeyi programlama.
 - **M. Morris Mano & Michael D. Ciletti** — *Digital Design*: Kombinasyonel ve ardışıl sayısal devre tasarımı.
 - **Brian W. Kernighan & Dennis M. Ritchie** — *The C Programming Language (K&R)*: İşaretçiler, bellek modeli ve düşük seviye sistem programlama disiplini.
+
+---
+
+## 5. Çözümlü Örnek: Hızlanmanın Ekonomisi
+
+**Problem:** Bir işin %80'lik kısmı dört kat hızlandırılıyor; kalan %20 aynı kalıyor. Eski toplam süre 100 saniye ise yeni süre ve hızlanma nedir?
+
+**Çözüm:** Seri bölüm 20 saniye, hızlanan bölüm 80 / 4 = 20 saniyedir. Toplam **40 saniye**, hızlanma **100 / 40 = 2,5 kat** olur. Donanım dört kat hızlansa da bütün program dört kat hızlanmaz. Model iletişim, zamanlama ve veri aktarım ek yüklerini ihmal eder; gerçek sonuç daha düşük olabilir.
+
+```python
+serial_fraction = 0.20
+accelerated_fraction = 0.80
+speed = 4
+new_time = 100 * (serial_fraction + accelerated_fraction / speed)
+print(f"Yeni süre: {new_time:.1f} s | Hızlanma: {100 / new_time:.1f}")
+```
+
+**Beklenen çıktı:** `Yeni süre: 40.0 s | Hızlanma: 2.5`.
+
+**Bağımsız görev:** Hızlanan kısmın oranını %90 yapıp dört ve sekiz kat hızlanmayı karşılaştır. Kazancı yalnızca çekirdek sayısıyla açıklamak yerine seri bölümün etkisini göster. Maliyet iki kat artıyorsa saniye başına maliyetle karar ver.
+
+**Kaynak:** Patterson ve Hennessy, *Computer Organization and Design*, performans ve Amdahl ilkesi.

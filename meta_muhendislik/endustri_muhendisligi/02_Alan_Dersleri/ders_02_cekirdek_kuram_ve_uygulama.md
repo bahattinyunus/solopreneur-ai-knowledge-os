@@ -72,3 +72,25 @@ if __name__ == "__main__":
 - **Wallace J. Hopp & Mark L. Spearman** — *Factory Physics*: Üretim ve akış fiziğinin temel yasaları.
 - **Douglas C. Montgomery** — *Introduction to Statistical Quality Control*: SPC ve deney tasarımı.
 - **Sunil Chopra** — *Supply Chain Management*: Strateji, planlama ve tedarik ağı tasarımı.
+
+---
+
+## 6. Çözümlü Örnek: Sipariş ve Kuyruk Kararı
+
+**EOQ:** Yıllık talep D = 10.000 birim, sipariş başına maliyet S = 50 ve yıllık birim elde tutma maliyeti H = 2 olsun. Q* = √(2DS/H) ≈ **707,1 birim**. Model sabit talep, stoksuz kalmama ve anlık ikmal varsayar. Miktar indirimi veya değişken tedarik süresi varsa bu çözüm tek başına yeterli değildir.
+
+**Kuyruk:** Tek sunuculu M/M/1 modelinde λ = 8 ve μ = 10 iş/saat. Kullanım ρ = 0,8, ortalama sistemdeki iş sayısı L = ρ/(1−ρ) = **4**, toplam süre W = 1/(μ−λ) = **0,5 saat**tir. Gelişler Poisson, hizmet süreleri bağımsız üstel dağılımlı varsayılır; λ ≥ μ ise kararlı sonuç yoktur.
+
+```python
+import math
+quantity = math.sqrt(2 * 10_000 * 50 / 2)
+arrival, service = 8, 10
+rho = arrival / service
+print(f"EOQ: {quantity:.1f} | Rho: {rho:.1f} | L: {rho / (1-rho):.1f} | W: {1 / (service-arrival):.1f} saat")
+```
+
+**Beklenen çıktı:** `EOQ: 707.1 | Rho: 0.8 | L: 4.0 | W: 0.5 saat`.
+
+**Teslim:** λ'yı 9 yapıp ortalama süreyi hesapla. Hız yalnızca %12,5 artarken sürenin iki katına çıktığını göster. Kullanım artışını her zaman verimlilik artışı olarak yorumlama.
+
+**Kaynak:** Winston, *Operations Research: Applications and Algorithms*, envanter ve kuyruk modelleri.

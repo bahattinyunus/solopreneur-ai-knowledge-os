@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as MetodolojiRouteImport } from './routes/metodoloji'
 import { Route as MonograflarRouteImport } from './routes/monograflar'
 import { Route as PanteonRouteImport } from './routes/panteon'
+import { Route as RotalarRouteImport } from './routes/rotalar'
 import { Route as FakultelerIndexRouteImport } from './routes/fakulteler.index'
 import { Route as OkuSplatRouteImport } from './routes/oku.$'
 import { Route as FakultelerFakulteIndexRouteImport } from './routes/fakulteler.$fakulte.index'
@@ -36,6 +37,11 @@ const MonograflarRoute = MonograflarRouteImport.update({
 const PanteonRoute = PanteonRouteImport.update({
   id: '/panteon',
   path: '/panteon',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RotalarRoute = RotalarRouteImport.update({
+  id: '/rotalar',
+  path: '/rotalar',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FakultelerIndexRoute = FakultelerIndexRouteImport.update({
@@ -64,6 +70,7 @@ export interface FileRoutesByFullPath {
   '/metodoloji': typeof MetodolojiRoute
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
+  '/rotalar': typeof RotalarRoute
   '/oku/$': typeof OkuSplatRoute
   '/fakulteler/': typeof FakultelerIndexRoute
   '/fakulteler/$fakulte/$bolum': typeof FakultelerFakulteBolumRoute
@@ -74,6 +81,7 @@ export interface FileRoutesByTo {
   '/metodoloji': typeof MetodolojiRoute
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
+  '/rotalar': typeof RotalarRoute
   '/oku/$': typeof OkuSplatRoute
   '/fakulteler': typeof FakultelerIndexRoute
   '/fakulteler/$fakulte/$bolum': typeof FakultelerFakulteBolumRoute
@@ -85,6 +93,7 @@ export interface FileRoutesById {
   '/metodoloji': typeof MetodolojiRoute
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
+  '/rotalar': typeof RotalarRoute
   '/oku/$': typeof OkuSplatRoute
   '/fakulteler/': typeof FakultelerIndexRoute
   '/fakulteler/$fakulte/$bolum': typeof FakultelerFakulteBolumRoute
@@ -97,6 +106,7 @@ export interface FileRouteTypes {
     | '/metodoloji'
     | '/monograflar'
     | '/panteon'
+    | '/rotalar'
     | '/oku/$'
     | '/fakulteler/'
     | '/fakulteler/$fakulte/$bolum'
@@ -107,6 +117,7 @@ export interface FileRouteTypes {
     | '/metodoloji'
     | '/monograflar'
     | '/panteon'
+    | '/rotalar'
     | '/oku/$'
     | '/fakulteler'
     | '/fakulteler/$fakulte/$bolum'
@@ -117,6 +128,7 @@ export interface FileRouteTypes {
     | '/metodoloji'
     | '/monograflar'
     | '/panteon'
+    | '/rotalar'
     | '/oku/$'
     | '/fakulteler/'
     | '/fakulteler/$fakulte/$bolum'
@@ -128,6 +140,7 @@ export interface RootRouteChildren {
   MetodolojiRoute: typeof MetodolojiRoute
   MonograflarRoute: typeof MonograflarRoute
   PanteonRoute: typeof PanteonRoute
+  RotalarRoute: typeof RotalarRoute
   OkuSplatRoute: typeof OkuSplatRoute
   FakultelerIndexRoute: typeof FakultelerIndexRoute
   FakultelerFakulteBolumRoute: typeof FakultelerFakulteBolumRoute
@@ -162,6 +175,13 @@ declare module '@tanstack/react-router' {
       path: '/panteon'
       fullPath: '/panteon'
       preLoaderRoute: typeof PanteonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rotalar': {
+      id: '/rotalar'
+      path: '/rotalar'
+      fullPath: '/rotalar'
+      preLoaderRoute: typeof RotalarRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fakulteler/': {
@@ -200,6 +220,7 @@ const rootRouteChildren: RootRouteChildren = {
   MetodolojiRoute: MetodolojiRoute,
   MonograflarRoute: MonograflarRoute,
   PanteonRoute: PanteonRoute,
+  RotalarRoute: RotalarRoute,
   OkuSplatRoute: OkuSplatRoute,
   FakultelerIndexRoute: FakultelerIndexRoute,
   FakultelerFakulteBolumRoute: FakultelerFakulteBolumRoute,

@@ -113,3 +113,26 @@ if __name__ == "__main__":
 - **Remzi H. Arpaci-Dusseau & Andrea C. Arpaci-Dusseau** — *Operating Systems: Three Easy Pieces (OSTEP)*
 - **James F. Kurose & Keith W. Ross** — *Computer Networking: A Top-Down Approach*
 - **Abraham Silberschatz, Henry F. Korth, S. Sudarshan** — *Database System Concepts*
+
+---
+
+## 6. Çözümlü Örnek: Önbellek ve Gecikme Bütçesi
+
+**Problem:** İsabet süresi 1 ns, ıska oranı %5 ve ıska cezası 80 ns. Ortalama bellek erişim süresi nedir?
+
+**Çözüm:** AMAT = 1 + 0,05 × 80 = **5 ns**. Iska cezası, isabet süresine ek gecikme olarak tanımlanmıştır. 80 ns toplam ıska süresi olsaydı ağırlıklı ortalama farklı kurulurdu. Iska oranı %2'ye inerse AMAT 2,6 ns olur; kazanç 5 / 2,6 ≈ 1,92 kattır.
+
+```python
+hit_ns, penalty_ns = 1, 80
+before = hit_ns + 0.05 * penalty_ns
+after = hit_ns + 0.02 * penalty_ns
+print(f"AMAT: {before:.1f} ns | Yeni: {after:.1f} ns | Kazanç: {before / after:.2f}")
+```
+
+**Beklenen çıktı:** `AMAT: 5.0 ns | Yeni: 2.6 ns | Kazanç: 1.92`.
+
+**LRU kontrolü:** Kapasitesi iki olan boş önbellekte erişim dizisi `1, 2, 1, 3` ise son iki anahtar `1, 3` olur. İkinci 1 erişimi onun güncelliğini yeniler; 3 geldiğinde 2 çıkarılır. Sonuçları mevcut LRU simülatörüyle doğrula.
+
+**Model sınırı:** Bu tek seviyeli model eşzamanlı kaçırmaları, ön getirmeyi ve çok çekirdekli tutarlılık trafiğini içermez. Laboratuvarda veri boyutunu artırarak modelin nerede yetersiz kaldığını raporla.
+
+**Kaynak:** Patterson ve Hennessy, *Computer Organization and Design*, bellek hiyerarşisi.
