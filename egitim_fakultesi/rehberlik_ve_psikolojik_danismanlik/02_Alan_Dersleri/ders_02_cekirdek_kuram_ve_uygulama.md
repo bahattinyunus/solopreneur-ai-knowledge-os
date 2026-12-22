@@ -63,3 +63,36 @@ flowchart LR
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.
 - **G. Wiggins & J. McTighe** — *Understanding by Design*: Geri yönlü öğretim tasarımı.
 - **C. A. Tomlinson** — *The Differentiated Classroom*: Farklılaştırılmış öğretim pratiği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Güvenilir Değişim İndeksi
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; bireysel değerlendirme ya da öneri değildir.
+
+**Olay:** Bir danışanın kaygı ölçeği puanı süreç başında 30, sonunda 22'dir. Ölçeğin norm grubundaki standart sapması 7, güvenirlik katsayısı 0,85'tir. Güvenilir değişim indeksi, farkın fark puanının standart hatasına oranıdır: $SEM = SS\sqrt{1 - r}$, $S_{fark} = \sqrt{2}\,SEM$, $RCI = (\text{son} - \text{ön}) / S_{fark}$. Mutlak değeri 1,96'yı aşan indeks, değişimin ölçme hatasıyla açıklanmasının güç olduğunu gösterir.
+
+```python
+# UAOS-ornek: guvenilir-degisim
+on, son, ss, guvenirlik = 30, 22, 7, 0.85
+sem = ss * (1 - guvenirlik) ** 0.5
+s_fark = 2 ** 0.5 * sem
+rci = (son - on) / s_fark
+print(f"SEM: {sem:.2f} | S_fark: {s_fark:.2f} | RCI: {rci:.2f} | Güvenilir değişim: {abs(rci) > 1.96}")
+```
+
+**Beklenen çıktı:** `SEM: 2.71 | S_fark: 3.83 | RCI: -2.09 | Güvenilir değişim: True`
+
+### Sık yapılan hatalar
+
+- Güvenilir değişimi iyileşme saymak: indeks yalnızca farkın ölçme hatasını aştığını söyler; klinik anlamlılık için puanın işlevsel aralığa girip girmediğine ayrıca bakılır.
+- Değişimi yalnızca müdahaleye bağlamak: kendiliğinden düzelme ve ortalamaya gerileme de puanı düşürür.
+
+### Uygulama görevi
+
+Jacobson ve Truax'ın klinik anlamlılık ölçütünü ekleyin: işlevsel grubun ortalaması 15, standart sapması 5 ise kesme puanını hesaplayın ve danışanın hangi kategoriye girdiğini belirleyin.
+
+### Bu bölümün kaynakları
+
+- Jacobson, N. S. & Truax, P. (1991), “Clinical significance: A statistical approach to defining meaningful change in psychotherapy research”, *Journal of Consulting and Clinical Psychology*, 59(1), 12–19.
+- Anastasi, A. & Urbina, S., *Psychological Testing*.

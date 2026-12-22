@@ -52,3 +52,32 @@ flowchart LR
 - **Claude E. Shannon & Warren Weaver**, *The Mathematical Theory of Communication*.
 - **Stuart Hall**, *Encoding and Decoding in the Television Discourse*.
 - **Albert-László Barabási**, *Linked / Network Science* — Ölçeksiz ağlar ve merkezilik yasaları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Etkileşim Oranı: Takipçiye ve Erişime Göre
+
+**Olay:** 12.000 takipçili bir hesabın gönderisi 8.000 tekil hesaba ulaşmış; 480 beğeni, 60 yorum ve 60 paylaşım almıştır. Etkileşim oranı, toplam etkileşimin seçilen tabana (takipçi sayısı ya da erişim) oranıdır. İki tabana göre oranı hesaplayın.
+
+```python
+# UAOS-ornek: etkilesim-orani
+takipci, erisim = 12_000, 8_000
+etkilesim = 480 + 60 + 60
+print(f"Etkileşim: {etkilesim} | Takipçiye göre: %{etkilesim / takipci * 100:.1f} | Erişime göre: %{etkilesim / erisim * 100:.1f}")
+```
+
+**Beklenen çıktı:** `Etkileşim: 600 | Takipçiye göre: %5.0 | Erişime göre: %7.5`
+
+### Sık yapılan hatalar
+
+- Tabanı belirtmeden oran paylaşmak: aynı gönderi iki tabanda farklı sonuç verir; raporda hangisinin kullanıldığı yazılmalıdır.
+- Tüm etkileşimleri eş değer saymak: paylaşım ve kaydetme, beğeniden farklı bir niyet gösterir; hedefe göre ağırlıklandırılır.
+
+### Uygulama görevi
+
+Bir hesabın son 20 gönderisi için etkileşim oranlarını hesaplayın, medyanı bulun ve içerik türüne göre karşılaştırın. Satın alınmış takipçinin bu oranı nasıl etkileyeceğini açıklayın.
+
+### Bu bölümün kaynakları
+
+- Chaffey, D. & Ellis-Chadwick, F., *Digital Marketing: Strategy, Implementation and Practice*.
+- Tuten, T. L. & Solomon, M. R., *Social Media Marketing*.

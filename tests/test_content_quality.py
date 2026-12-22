@@ -181,6 +181,22 @@ class TestDepartmentLabs(unittest.TestCase):
         ('ziraat_fakultesi/bahce_bitkileri', '02', 'damla-sulama', 'ETc: 5.4 mm/gün | Ağaç başına: 43.2 L/gün | Sulama süresi: 2.7 saat'),
         ('meslek_yuksekokullari/ascilik', '01', 'recete-olcekleme', 'Katsayı: 3.5 | sebze (kg): 4.2 | su (L): 8.75 | tuz (g): 105'),
         ('meslek_yuksekokullari/ascilik', '02', 'firinci-yuzdesi', 'Hamur: 3000 g | Un: 1786 g | Su: 1161 g | Tuz: 36 g | Maya: 18 g'),
+        ('ziraat_fakultesi/tarla_bitkileri', '01', 'hasat-indeksi', 'Hasat indeksi: 0.375 | Sap-saman: 750 kg/da | Tane/saman oranı: 0.60'),
+        ('ziraat_fakultesi/tarla_bitkileri', '02', 'verim-bilesenleri', 'Tane sayısı: 15000 adet/m² | Verim: 600 g/m² = 600 kg/da'),
+        ('ziraat_fakultesi/toprak_bilimi_ve_bitki_besleme', '01', 'hacim-agirligi', 'Hacim ağırlığı: 1.30 g/cm³ | Toplam gözeneklilik: %50.9'),
+        ('ziraat_fakultesi/toprak_bilimi_ve_bitki_besleme', '02', 'ppm-kg-da', 'Toprak kütlesi: 260000 kg/da | Alınabilir fosfor: 2.6 kg/da'),
+        ('turizm_fakultesi/yiyecek_icecek_isletmeciligi', '01', 'masa-devir', 'Devir hızı: 2.5 | Ortalama hesap: 600 TL | Koltuk başına gelir: 1500 TL'),
+        ('turizm_fakultesi/yiyecek_icecek_isletmeciligi', '02', 'ana-maliyet', 'Ana maliyet: 63000 TL | Oran: %63 | Kalan: 37000 TL'),
+        ('turizm_fakultesi/turizm_isletmeciligi', '01', 'tur-basabas', 'Başabaş: 25 kişi | Tam kapasitede kâr: 32000 TL | 20 kişide sonuç: -8000 TL'),
+        ('turizm_fakultesi/turizm_isletmeciligi', '02', 'talep-esnekligi', 'Esneklik: -1.34 | Gelir: 2000000 TL → 1936000 TL | Değişim: -64000 TL'),
+        ('spor_bilimleri_fakultesi/beden_egitimi_ve_spor_bilimleri', '01', 'met', 'Enerji harcaması: 280 kcal | Haftalık: 720 MET-dk'),
+        ('spor_bilimleri_fakultesi/beden_egitimi_ve_spor_bilimleri', '02', 'cooper', 'Ortalama hız: 12.0 km/sa | VO2maks (kestirim): 42.4 mL/kg/dk'),
+        ('iletisim_fakultesi/yeni_medya_ve_iletisim', '01', 'etkilesim-orani', 'Etkileşim: 600 | Takipçiye göre: %5.0 | Erişime göre: %7.5'),
+        ('iletisim_fakultesi/yeni_medya_ve_iletisim', '02', 'ab-testi', 'A: %4.0 | B: %5.0 | z: 2.41 | p: 0.016'),
+        ('egitim_fakultesi/rehberlik_ve_psikolojik_danismanlik', '01', 't-puani', 'z: 1.00 | T: 60 | Yüzdelik: 84.1'),
+        ('egitim_fakultesi/rehberlik_ve_psikolojik_danismanlik', '02', 'guvenilir-degisim', 'SEM: 2.71 | S_fark: 3.83 | RCI: -2.09 | Güvenilir değişim: True'),
+        ('egitim_fakultesi/fen_bilgisi_ogretmenligi', '01', 'sarkac', 'T: 2.002 ± 0.009 s | g: 9.85 m/s² | Kabul edilen değerden sapma: %0.4'),
+        ('egitim_fakultesi/fen_bilgisi_ogretmenligi', '02', 'en-kucuk-kareler', 'Yay sabiti: 49.1 N/m | En büyük sapma: 0.052 N'),
     ]
 
     def test_every_lab_prints_the_documented_output(self):

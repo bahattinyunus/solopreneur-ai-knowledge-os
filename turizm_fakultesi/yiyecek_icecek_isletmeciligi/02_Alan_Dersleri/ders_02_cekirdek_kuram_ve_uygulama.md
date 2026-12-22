@@ -63,3 +63,32 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Ana Maliyet (Prime Cost) Oranı
+
+**Olay:** Aylık cirosu 100.000 TL olan bir işletmenin yiyecek maliyeti 30.000 TL, içecek maliyeti 6.000 TL, işçilik gideri (yan ödemeler dâhil) 27.000 TL'dir. Ana maliyet, satılan malın maliyeti ile işçilik giderinin toplamıdır ve yöneticinin en çok denetleyebildiği iki kalemi birlikte izler.
+
+```python
+# UAOS-ornek: ana-maliyet
+ciro, yiyecek, icecek, iscilik = 100_000, 30_000, 6_000, 27_000
+ana = yiyecek + icecek + iscilik
+print(f"Ana maliyet: {ana} TL | Oran: %{ana / ciro * 100:.0f} | Kalan: {ciro - ana} TL")
+```
+
+**Beklenen çıktı:** `Ana maliyet: 63000 TL | Oran: %63 | Kalan: 37000 TL`
+
+### Sık yapılan hatalar
+
+- Yiyecek maliyetini tek başına izlemek: hazır ürün kullanımı yiyecek maliyetini artırıp işçiliği düşürebilir; iki kalem birlikte okunur.
+- Sayım yapmadan maliyet hesaplamak: satılan malın maliyeti dönem başı stok + alışlar − dönem sonu stok ile bulunur; alış tutarı maliyet değildir.
+
+### Uygulama görevi
+
+Kira ve diğer giderler cironun %25'i ise işletmenin kâr marjını bulun. Ana maliyet oranını üç puan düşürecek, biri mutfak biri servis tarafında iki somut önlem yazın.
+
+### Bu bölümün kaynakları
+
+- Dopson, L. R. & Hayes, D. K., *Food and Beverage Cost Control*.
+- Walker, J. R., *The Restaurant: From Concept to Operation*.

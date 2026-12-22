@@ -63,3 +63,32 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Turizm Talebinde Fiyat Esnekliği
+
+**Olay:** Bir paket turun fiyatı 4.000 TL'den 4.400 TL'ye çıkarıldığında satış 500'den 440'a düşmüştür. Yay esnekliği, yüzde değişimleri iki noktanın ortalamasına göre hesaplar: $E = \frac{\Delta Q / \bar{Q}}{\Delta P / \bar{P}}$. Esnekliği ve toplam gelirdeki değişimi bulun.
+
+```python
+# UAOS-ornek: talep-esnekligi
+p0, p1, q0, q1 = 4000, 4400, 500, 440
+esneklik = ((q1 - q0) / ((q0 + q1) / 2)) / ((p1 - p0) / ((p0 + p1) / 2))
+print(f"Esneklik: {esneklik:.2f} | Gelir: {p0 * q0} TL → {p1 * q1} TL | Değişim: {p1 * q1 - p0 * q0} TL")
+```
+
+**Beklenen çıktı:** `Esneklik: -1.34 | Gelir: 2000000 TL → 1936000 TL | Değişim: -64000 TL`
+
+### Sık yapılan hatalar
+
+- Esnekliği sabit saymak: sezon, pazar bölümü ve rakip fiyatlarına göre değişir; iş seyahati talebi tatil talebinden daha az esnektir.
+- Tek gözlemden sonuç çıkarmak: aynı dönemde değişen başka etkenler (hava, kur, rakip kampanyası) satışı etkilemiş olabilir.
+
+### Uygulama görevi
+
+Esneklik mutlak değerce birden büyükken fiyat artışının geliri neden düşürdüğünü cebirsel olarak gösterin. Kişi başı değişken gider 3.000 TL ise hangi fiyat daha çok katkı bırakıyor?
+
+### Bu bölümün kaynakları
+
+- Tribe, J., *The Economics of Recreation, Leisure and Tourism*.
+- Song, H., Witt, S. F. & Li, G., *The Advanced Econometrics of Tourism Demand*.

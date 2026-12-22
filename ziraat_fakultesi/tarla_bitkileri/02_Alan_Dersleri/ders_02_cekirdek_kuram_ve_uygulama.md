@@ -71,3 +71,32 @@ if __name__ == "__main__":
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Verim Bileşenlerinden Tane Verimi Tahmini
+
+**Olay:** Hasat öncesi sayımda metrekarede 500 başak, başakta ortalama 30 tane bulunmuş; bin tane ağırlığı 40 g'dır. Tane verimi bu üç bileşenin çarpımıdır. Metrekaredeki gram, sayıca dekardaki kilograma eşittir (1 da = 1.000 m²).
+
+```python
+# UAOS-ornek: verim-bilesenleri
+basak_m2, tane_basak, bin_tane_g = 500, 30, 40
+verim_g_m2 = basak_m2 * tane_basak * bin_tane_g / 1000
+print(f"Tane sayısı: {basak_m2 * tane_basak} adet/m² | Verim: {verim_g_m2:.0f} g/m² = {verim_g_m2:.0f} kg/da")
+```
+
+**Beklenen çıktı:** `Tane sayısı: 15000 adet/m² | Verim: 600 g/m² = 600 kg/da`
+
+### Sık yapılan hatalar
+
+- Bileşenleri bağımsız sanmak: başak sayısı arttıkça başaktaki tane sayısı ve tane ağırlığı genellikle düşer (telafi etkisi).
+- Tek noktadan sayım yapmak: tarla içi değişkenlik yüksektir; tahmin, rastgele seçilmiş birden çok örnekleme alanının ortalamasına dayanmalıdır.
+
+### Uygulama görevi
+
+Hasat kaybını %5 ve tane nemini %14'e düzeltmeyi hesaba katarak tahmini yeniden yapın. Beş örnekleme noktasından aldığınız varsayımsal sayımlarla ortalama ve standart sapmayı raporlayın.
+
+### Bu bölümün kaynakları
+
+- Gardner, F. P., Pearce, R. B. & Mitchell, R. L., *Physiology of Crop Plants*.
+- Kün, E., *Serin İklim Tahılları*, Ankara Üniversitesi Ziraat Fakültesi Yayınları.

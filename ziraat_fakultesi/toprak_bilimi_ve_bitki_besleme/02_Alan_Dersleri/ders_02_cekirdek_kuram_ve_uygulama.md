@@ -71,3 +71,33 @@ if __name__ == "__main__":
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Analiz Sonucunu Dekara Çevirme: mg/kg'dan kg/da'ya
+
+**Olay:** Toprak analiz raporunda alınabilir fosfor 10 mg/kg (ppm) verilmiştir. Örnek 0–20 cm derinlikten alınmıştır ve hacim ağırlığı 1,30 g/cm³'tür. Bir dekarlık alanda bu katmandaki toprak kütlesini bulun; 1 mg/kg, milyon kilogram toprakta 1 kg demektir.
+
+```python
+# UAOS-ornek: ppm-kg-da
+alan_m2, derinlik_m, hacim_agirligi, ppm = 1000, 0.20, 1.30, 10
+kutle = alan_m2 * derinlik_m * hacim_agirligi * 1000
+miktar = kutle * ppm / 1_000_000
+print(f"Toprak kütlesi: {kutle:.0f} kg/da | Alınabilir fosfor: {miktar:.1f} kg/da")
+```
+
+**Beklenen çıktı:** `Toprak kütlesi: 260000 kg/da | Alınabilir fosfor: 2.6 kg/da`
+
+### Sık yapılan hatalar
+
+- Element ile oksit biçimini karıştırmak: P ile P₂O₅, K ile K₂O farklıdır (P × 2,29 = P₂O₅); gübre etiketleri oksit biçimini kullanır.
+- Sonucu doğrudan gübre ihtiyacı saymak: gübre önerisi, analiz yöntemine özgü yeterlilik sınıflarına ve hedef verime göre yapılır.
+
+### Uygulama görevi
+
+Sonucu P₂O₅ cinsinden ifade edin. Örnekleme derinliği 30 cm olsaydı aynı ppm değeri kaç kg/da ederdi? Derinliğin raporda neden belirtilmesi gerektiğini açıklayın.
+
+### Bu bölümün kaynakları
+
+- Brady, N. C. & Weil, R. R., *The Nature and Properties of Soils*.
+- Kacar, B., *Toprak Analizleri*.

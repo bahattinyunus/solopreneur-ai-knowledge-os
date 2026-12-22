@@ -60,3 +60,33 @@ flowchart LR
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Hacim Ağırlığı ve Toplam Gözeneklilik
+
+**Olay:** 100 cm³'lük bozulmamış örnek silindiriyle alınan toprağın fırın kurusu ağırlığı 130 g'dır. Hacim ağırlığı kuru ağırlığın toplam hacme oranıdır. Mineral topraklarda özgül ağırlık yaklaşık 2,65 g/cm³ alınır; toplam gözeneklilik $1 - \text{hacim ağırlığı} / \text{özgül ağırlık}$ ile bulunur.
+
+```python
+# UAOS-ornek: hacim-agirligi
+kuru, hacim, ozgul = 130, 100, 2.65
+hacim_agirligi = kuru / hacim
+gozeneklilik = 1 - hacim_agirligi / ozgul
+print(f"Hacim ağırlığı: {hacim_agirligi:.2f} g/cm³ | Toplam gözeneklilik: %{gozeneklilik * 100:.1f}")
+```
+
+**Beklenen çıktı:** `Hacim ağırlığı: 1.30 g/cm³ | Toplam gözeneklilik: %50.9`
+
+### Sık yapılan hatalar
+
+- Nemli ağırlıkla hesap yapmak: hacim ağırlığı fırın kurusu (105 °C) ağırlık üzerinden hesaplanır.
+- Toplam gözenekliliği yeterli saymak: havalanma ve su tutma, gözeneklerin toplamına değil boyut dağılımına bağlıdır.
+
+### Uygulama görevi
+
+Aynı toprak sıkışarak hacim ağırlığı 1,55 g/cm³ olduğunda gözenekliliğin ne kadar azaldığını hesaplayın ve kök gelişimine olası etkisini kaynak göstererek tartışın.
+
+### Bu bölümün kaynakları
+
+- Brady, N. C. & Weil, R. R., *The Nature and Properties of Soils*.
+- Blake, G. R. & Hartge, K. H. (1986), “Bulk density”, *Methods of Soil Analysis, Part 1*, American Society of Agronomy.

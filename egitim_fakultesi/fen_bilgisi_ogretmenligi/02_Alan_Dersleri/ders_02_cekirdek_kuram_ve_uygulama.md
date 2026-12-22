@@ -63,3 +63,34 @@ flowchart LR
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.
 - **G. Wiggins & J. McTighe** — *Understanding by Design*: Geri yönlü öğretim tasarımı.
 - **C. A. Tomlinson** — *The Differentiated Classroom*: Farklılaştırılmış öğretim pratiği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Deney Verisine Doğru Uydurma: Yay Sabiti
+
+**Olay:** Bir yaya asılan kütlelerle şu veriler elde edilmiştir: uzama 0,020; 0,041; 0,059; 0,080 m ve kuvvet 0,98; 1,96; 2,94; 3,92 N. Hooke yasasına göre $F = kx$'tir. Orijinden geçen en küçük kareler doğrusunun eğimi $k = \sum x_i F_i / \sum x_i^2$ ile bulunur.
+
+```python
+# UAOS-ornek: en-kucuk-kareler
+uzama = [0.020, 0.041, 0.059, 0.080]
+kuvvet = [0.98, 1.96, 2.94, 3.92]
+k = sum(x * f for x, f in zip(uzama, kuvvet)) / sum(x * x for x in uzama)
+en_buyuk_sapma = max(abs(f - k * x) for x, f in zip(uzama, kuvvet))
+print(f"Yay sabiti: {k:.1f} N/m | En büyük sapma: {en_buyuk_sapma:.3f} N")
+```
+
+**Beklenen çıktı:** `Yay sabiti: 49.1 N/m | En büyük sapma: 0.052 N`
+
+### Sık yapılan hatalar
+
+- İki noktadan eğim hesaplamak: yalnızca ilk ve son nokta kullanılırsa aradaki ölçümlerin bilgisi atılır ve tek bir hatalı ölçüm sonucu belirler.
+- Doğruyu noktaları birleştirerek çizdirmek: ölçüm noktaları kırık çizgiyle değil, hepsine en yakın geçen tek doğruyla temsil edilir.
+
+### Uygulama görevi
+
+Yayın esneklik sınırını aşan beşinci bir ölçüm ekleyin ve bunun eğimi nasıl bozduğunu gösterin. Öğrencilerin grafikten aykırı noktayı fark etmesini sağlayacak üç soru yazın.
+
+### Bu bölümün kaynakları
+
+- Taylor, J. R., *An Introduction to Error Analysis: The Study of Uncertainties in Physical Measurements*.
+- Halliday, D., Resnick, R. & Walker, J., *Fundamentals of Physics*.

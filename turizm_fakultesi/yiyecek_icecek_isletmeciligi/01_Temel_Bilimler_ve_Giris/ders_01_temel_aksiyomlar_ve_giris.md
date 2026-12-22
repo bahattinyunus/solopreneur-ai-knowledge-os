@@ -62,3 +62,33 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Koltuk Devir Hızı ve Ortalama Hesap
+
+**Olay:** 60 koltuklu bir restoran akşam servisinde 150 misafir ağırlamış ve 90.000 TL ciro yapmıştır. Koltuk devir hızı misafir sayısının koltuk sayısına oranı, ortalama hesap cironun misafir sayısına oranıdır. Koltuk başına geliri de hesaplayın.
+
+```python
+# UAOS-ornek: masa-devir
+koltuk, misafir, ciro = 60, 150, 90_000
+devir = misafir / koltuk
+ortalama = ciro / misafir
+print(f"Devir hızı: {devir:.1f} | Ortalama hesap: {ortalama:.0f} TL | Koltuk başına gelir: {ciro / koltuk:.0f} TL")
+```
+
+**Beklenen çıktı:** `Devir hızı: 2.5 | Ortalama hesap: 600 TL | Koltuk başına gelir: 1500 TL`
+
+### Sık yapılan hatalar
+
+- Devir hızını her konseptte artırmaya çalışmak: yüksek hesaplı, uzun oturumlu konseptlerde devir düşük olur; ölçüt koltuk başına gelirdir.
+- Boş koltukları görmezden gelmek: dört kişilik masaya oturan iki kişi kapasiteyi yarıya indirir; masa karması devri belirler.
+
+### Uygulama görevi
+
+Ortalama oturma süresini 90 dakikadan 75 dakikaya indirmenin dört saatlik serviste devir hızına ve ciroya etkisini hesaplayın. Bunu misafir deneyimini bozmadan sağlayacak iki önlem önerin.
+
+### Bu bölümün kaynakları
+
+- Walker, J. R., *The Restaurant: From Concept to Operation*.
+- Dopson, L. R. & Hayes, D. K., *Food and Beverage Cost Control*.

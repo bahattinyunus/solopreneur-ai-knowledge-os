@@ -63,3 +63,34 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Cooper Testinden Maksimal Oksijen Tüketimi Kestirimi
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; bireysel değerlendirme ya da öneri değildir.
+
+**Olay:** Bir öğrenci 12 dakikalık koş-yürü testinde 2.400 m mesafe kat etmiştir. Cooper'ın bağıntısı maksimal oksijen tüketimini $VO_{2maks} = (\text{mesafe} - 504{,}9) / 44{,}73$ (mL/kg/dk, mesafe metre) ile kestirir.
+
+```python
+# UAOS-ornek: cooper
+mesafe = 2400
+vo2 = (mesafe - 504.9) / 44.73
+print(f"Ortalama hız: {mesafe / 12 * 60 / 1000:.1f} km/sa | VO2maks (kestirim): {vo2:.1f} mL/kg/dk")
+```
+
+**Beklenen çıktı:** `Ortalama hız: 12.0 km/sa | VO2maks (kestirim): 42.4 mL/kg/dk`
+
+### Sık yapılan hatalar
+
+- Saha testini laboratuvar ölçümüyle eş saymak: sonuç motivasyona, tempo ayarına ve zemine bağlıdır; kestirimin hata payı vardır.
+- Sonucu norm tablosu olmadan yorumlamak: değer yaş ve cinsiyete göre değerlendirilir; sınıf içi sıralama için değil bireysel gelişimi izlemek için kullanılır.
+
+### Uygulama görevi
+
+Sekiz haftalık program sonunda mesafe 2.650 m'ye çıkarsa kestirilen değerdeki değişimi mutlak ve yüzde olarak hesaplayın. Testin ortaokul düzeyinde uygulanması için bir güvenlik ve uygulama yönergesi yazın.
+
+### Bu bölümün kaynakları
+
+- Cooper, K. H. (1968), “A means of assessing maximal oxygen intake”, *JAMA*, 203(3), 201–204.
+- American College of Sports Medicine, *ACSM's Guidelines for Exercise Testing and Prescription*.

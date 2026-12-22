@@ -60,3 +60,35 @@ flowchart LR
 - **R. E. Slavin** — *Educational Psychology*: Gelişim, öğrenme ve sınıf uygulaması.
 - **G. Wiggins & J. McTighe** — *Understanding by Design*: Geri yönlü öğretim tasarımı.
 - **C. A. Tomlinson** — *The Differentiated Classroom*: Farklılaştırılmış öğretim pratiği.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Ham Puanı Standart Puana Çevirme: z ve T Puanı
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; bireysel değerlendirme ya da öneri değildir.
+
+**Olay:** Bir öğrenci, norm grubu ortalaması 28 ve standart sapması 6 olan bir ölçekten 34 ham puan almıştır. z puanı ham puanın ortalamadan kaç standart sapma uzakta olduğunu gösterir; T puanı $50 + 10z$ ile elde edilir. Puanlar normal dağılıyorsa yüzdelik sırayı da bulun.
+
+```python
+# UAOS-ornek: t-puani
+from statistics import NormalDist
+ham, ort, ss = 34, 28, 6
+z = (ham - ort) / ss
+print(f"z: {z:.2f} | T: {50 + 10 * z:.0f} | Yüzdelik: {NormalDist().cdf(z) * 100:.1f}")
+```
+
+**Beklenen çıktı:** `z: 1.00 | T: 60 | Yüzdelik: 84.1`
+
+### Sık yapılan hatalar
+
+- Yüzdeliği doğru yanıt yüzdesi sanmak: 84. yüzdelik, norm grubunun %84'ünden yüksek puan demektir; soruların %84'ünün doğru yanıtlandığı anlamına gelmez.
+- Tek puanla karar vermek: ölçme hatası nedeniyle puan bir aralık olarak yorumlanır ve görüşme, gözlem gibi diğer bilgilerle birleştirilir.
+
+### Uygulama görevi
+
+Ölçümün standart hatası 3 puan ise öğrencinin gerçek puanı için %95 güven aralığını ham puan ve T puanı cinsinden yazın. Sonucu veliye nasıl açıklayacağınızı iki cümleyle kurgulayın.
+
+### Bu bölümün kaynakları
+
+- Anastasi, A. & Urbina, S., *Psychological Testing*.
+- Cohen, R. J. & Swerdlik, M. E., *Psychological Testing and Assessment*.

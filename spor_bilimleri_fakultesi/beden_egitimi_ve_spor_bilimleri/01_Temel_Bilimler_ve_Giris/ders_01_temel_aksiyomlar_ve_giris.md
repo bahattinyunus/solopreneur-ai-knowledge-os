@@ -62,3 +62,34 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: MET ile Enerji Harcaması Tahmini
+
+> ⚠️ Bu bölüm hesaplama becerisi kazandırmak için hazırlanmış eğitsel bir örnektir; bireysel değerlendirme ya da öneri değildir.
+
+**Olay:** 70 kg ağırlığındaki bir kişi 30 dakika boyunca 8 MET şiddetinde koşmuştur. Bir MET, dinlenme hâlindeki enerji harcamasıdır ve yaklaşık 1 kcal/kg/saat kabul edilir; enerji harcaması $\text{MET} \times \text{kg} \times \text{saat}$ ile kestirilir. Haftada üç kez yapılan bu çalışmanın haftalık MET-dakika değerini de bulun.
+
+```python
+# UAOS-ornek: met
+met, kilo, dakika, gun = 8, 70, 30, 3
+kcal = met * kilo * dakika / 60
+print(f"Enerji harcaması: {kcal:.0f} kcal | Haftalık: {met * dakika * gun} MET-dk")
+```
+
+**Beklenen çıktı:** `Enerji harcaması: 280 kcal | Haftalık: 720 MET-dk`
+
+### Sık yapılan hatalar
+
+- Tablo değerini bireysel ölçüm saymak: MET değerleri grup ortalamalarıdır; kondisyon, vücut bileşimi ve teknik bireysel harcamayı değiştirir.
+- Brüt ve net harcamayı karıştırmak: formül dinlenme harcamasını da içerir; egzersizin ek katkısı için 1 MET düşülür.
+
+### Uygulama görevi
+
+Dünya Sağlık Örgütü'nün yetişkinler için haftalık fiziksel aktivite önerisini bulun ve bu programın öneriyi karşılayıp karşılamadığını MET-dakika üzerinden değerlendirin.
+
+### Bu bölümün kaynakları
+
+- Ainsworth, B. E. ve ark. (2011), “2011 Compendium of Physical Activities”, *Medicine & Science in Sports & Exercise*, 43(8), 1575–1581.
+- American College of Sports Medicine, *ACSM's Guidelines for Exercise Testing and Prescription*.

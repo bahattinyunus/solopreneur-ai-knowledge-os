@@ -62,3 +62,32 @@ flowchart LR
 - **W. D. McArdle et al.** — *Exercise Physiology*: Egzersiz fizyolojisi ve enerji sistemleri.
 - **H. McGee** — *On Food and Cooking*: Gastronomi bilimi ve kimyası.
 - **P. Kotler, J. Bowen et al.** — *Marketing for Hospitality and Tourism*: Turizm ve konaklama yönetimi.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Paket Turda Başabaş Katılımcı Sayısı
+
+**Olay:** Bir günübirlik turda otobüs ve rehber için 40.000 TL sabit gider vardır. Kişi başı değişken gider (yemek, müze girişi) 3.000 TL, satış fiyatı 4.600 TL'dir. Otobüs kapasitesi 45 kişidir. Başabaş katılımcı sayısını ve tam kapasitede kârı bulun.
+
+```python
+# UAOS-ornek: tur-basabas
+sabit, degisken, fiyat, kapasite = 40_000, 3000, 4600, 45
+basabas = sabit / (fiyat - degisken)
+print(f"Başabaş: {basabas:.0f} kişi | Tam kapasitede kâr: {kapasite * (fiyat - degisken) - sabit:.0f} TL | 20 kişide sonuç: {20 * (fiyat - degisken) - sabit:.0f} TL")
+```
+
+**Beklenen çıktı:** `Başabaş: 25 kişi | Tam kapasitede kâr: 32000 TL | 20 kişide sonuç: -8000 TL`
+
+### Sık yapılan hatalar
+
+- Sabit gideri kişi başına bölüp sabitlemek: kişi başı sabit gider katılımcı sayısına bağlıdır; fiyat, gerçekçi bir doluluk varsayımıyla kurulur.
+- Son dakika indirimini zarar saymak: başabaş aşıldıktan sonra değişken giderin üzerindeki her satış katkı sağlar.
+
+### Uygulama görevi
+
+Başabaş noktasına ulaşılamayan turu iptal etme kuralı yazın: iptal bildirim süresi, iade koşulları ve acente itibarı açısından değerlendirin. Fiyatı %10 düşürmek kaç ek katılımcı gerektirir?
+
+### Bu bölümün kaynakları
+
+- Kozak, N., Kozak, M. A. & Kozak, M., *Genel Turizm: İlkeler – Kavramlar*.
+- Holloway, J. C. & Humphreys, C., *The Business of Tourism*.

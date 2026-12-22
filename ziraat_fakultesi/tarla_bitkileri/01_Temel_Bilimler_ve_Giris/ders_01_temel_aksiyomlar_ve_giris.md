@@ -60,3 +60,32 @@ flowchart LR
 - **L. Taiz & E. Zeiger** — *Plant Physiology and Development*: Bitki fizyolojisi kanonu.
 - **J. M. Jay** — *Modern Food Microbiology*: Gıda mikrobiyolojisi ve güvenliği.
 - **D. H. Farm / NRC** — *Nutrient Requirements & Ration Guides*: Hayvan besleme standartları.
+
+---
+
+## 🧪 Çözümlü Hesap Laboratuvarı: Hasat İndeksi
+
+**Olay:** Bir buğday parselinde dekardan 450 kg tane ve toplam 1.200 kg toprak üstü kuru madde (biyolojik verim) alınmıştır. Hasat indeksi, tane veriminin biyolojik verime oranıdır ve bitkinin ürettiği kuru maddenin ne kadarını taneye aktardığını gösterir. İndeksi ve sap-saman verimini bulun.
+
+```python
+# UAOS-ornek: hasat-indeksi
+tane, biyolojik = 450, 1200
+indeks = tane / biyolojik
+print(f"Hasat indeksi: {indeks:.3f} | Sap-saman: {biyolojik - tane} kg/da | Tane/saman oranı: {tane / (biyolojik - tane):.2f}")
+```
+
+**Beklenen çıktı:** `Hasat indeksi: 0.375 | Sap-saman: 750 kg/da | Tane/saman oranı: 0.60`
+
+### Sık yapılan hatalar
+
+- Nem düzeltmesi yapmamak: tane ve biyokütle aynı nem esasına getirilmeden oranlanırsa indeks yanıltıcı olur.
+- Yüksek indeksi tek başına hedef saymak: verim, biyolojik verim ile indeksin çarpımıdır; biyokütle düşükse yüksek indeks yüksek verim getirmez.
+
+### Uygulama görevi
+
+İki çeşidi karşılaştırın: A çeşidi 1.400 kg biyolojik verim ve 0,34 indeks, B çeşidi 1.100 kg ve 0,42 indeks. Hangisi daha çok tane verir? Samanın da gelir getirdiği bir işletmede seçiminiz değişir mi?
+
+### Bu bölümün kaynakları
+
+- Donald, C. M. & Hamblin, J. (1976), “The biological yield and harvest index of cereals as agronomic and plant breeding criteria”, *Advances in Agronomy*, 28, 361–405.
+- Gardner, F. P., Pearce, R. B. & Mitchell, R. L., *Physiology of Crop Plants*.
