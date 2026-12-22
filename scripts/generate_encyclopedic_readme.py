@@ -108,7 +108,7 @@ def generate_encyclopedic_readme():
             )
         ds_table = "\n".join(ds_rows)
         vis_labels = {
-            'departments': 'Bölüm Görselleri (368/374 yerel)',
+            'departments': 'Bölüm Görselleri (yerel)',
             'diagrams': 'Bilimsel & Akademik Diyagramlar (40 kategori)',
             'polymaths': 'Polimatlar Panteonu Portreleri',
             'mit_ocw': 'MIT OCW Öne Çıkan Ders Görselleri',
@@ -150,6 +150,14 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
         )
     monographs_table = "\n".join(monograph_rows)
 
+    from generate_department_index import collect_departments
+    all_depts = collect_departments()
+    kind_counts = {k: sum(1 for d in all_depts if d['kind'] == k) for k in ('fakulte', 'myo', 'alan', 'sertifika', 'ortak')}
+    unit_rows = '\n'.join(
+        f"| [{CONTAINER_META[c]['title']}](./{c}/) | {sum(1 for d in all_depts if d['container'] == c)} | {CONTAINER_META[c]['summary']} |"
+        for c in CANONICAL_CONTAINERS
+    )
+
     header = f"""<div align="center">
 
 ![UAOS Banner](assets/uaos_hero_banner.png)
@@ -172,9 +180,9 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 
 <br/>
 
-| 🏛️ Tematik Fakülte | 📚 Akademik Disiplin | ⚙️ Modüler Kademe | 📘 Ders Modülü | 🔬 Araştırma Monografı |
+| 🏛️ Fakülte ve Birim | 🎓 Bölüm ve Alan | ⚙️ Modüler Kademe | 📘 Ders Modülü | 🔬 Araştırma Monografı |
 | :---: | :---: | :---: | :---: | :---: |
-| **`{total_containers}` Konteyner** | **`{total_depts}` Bölüm** | **`{total_tiers}` Kademe (`00–06`)** | **`{total_course_modules}` Modül (`21/21` Fakülte)** | **`{total_monographs}` Master Eser** |
+| **`{total_containers}` Birim** | **`{total_depts}` Bölüm** | **`{total_tiers}` Kademe (`00–06`)** | **`{total_course_modules}` Modül** | **`{total_monographs}` Master Eser** |
 
 ---
 
@@ -207,7 +215,7 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 | 🌟 [Polimat İlkeleri](#-tarihin-büyük-polimatlarinin-zihinsel-ilkeleri) | 6 tarihsel sentez ve düşünce modeli | 🛤️ [Öğrenme Rotaları](#%EF%B8%8F-disiplinlerarasi-polimatik-öğrenme-rotalari) | 6 yüksek kaldıraçlı sentez yolu |
 | 📖 [Evrensel Disiplin Matrisi](#-the-universal-discipline-matrix-{total_depts}-bölüm--{total_tiers}-kademe) | 3 sütunlu açık erişim arşivi | 🔬 [{total_monographs} Master Monograf](#-uaos-ileri-akademik-ve-teknolojik-araştirma-monograflari-{total_monographs}-master-eser) | İleri düzey bilimsel araştırmalar |
 | ⏱️ [Çalışma Metodolojisi](#-sistematik-öğrenme--bilişsel-kaldiraç-metodolojileri) | Deep Work, PKM, Feynman & haftalık ritim | 🗺️ [Yol Haritası & SSS](#%EF%B8%8F-proje-yol-haritasi-roadmap) | Fazlar, atıf (BibTeX) & katkı |
-| ✨ [Yenilikler ve Hızlı Başlangıç](#-yenilikler-ve-hızlı-başlangıç) | Yeni özellikler, kurulum ve doğrulama | 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram |
+| 🎓 [Tüm Bölümler](./BOLUMLER.md) | A'dan Z'ye {total_depts} bölüm ve alan | 🌐 [Canlı Web Portalı](#-canli-web-portali) | Arama, ders okuyucu, formül & diyagram |
 
 ---
 
@@ -227,7 +235,8 @@ UAOS, yerel olarak indirilen **`{corpus_records:,}` açık lisanslı akademik ka
 | Sayfa | Bağlantı | İçerik |
 | :--- | :--- | :--- |
 | Ana sayfa | [Aç →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/) | Manifesto, kademeler, öğrenme rotaları, SSS |
-| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) | 21 fakülte, 374 bölüm ve bölüm içi arama |
+| Tüm Bölümler | [Bölümler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) | A'dan Z'ye {total_depts} bölüm ve alan; lisans, ön lisans ve alan süzgeçleri, harf dizini |
+| Fakülteler | [Fakülteler →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/fakulteler/) | {total_containers} fakülte ve birim, bölüm içi arama |
 | Monograflar | [Monograflar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/monograflar/) | Fakültelere göre araştırma raporları |
 | Rotalar | [Rotalar →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) | Altı rehberli yol, bölüm durakları ve sentez projeleri |
 | Panteon | [Panteon →](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/panteon/) | Dokuz alanda düşünürlerden seçkiler |
@@ -239,12 +248,36 @@ Yerel geliştirme: `cd web && bun install && bun run dev`. Ayrıntılar: [`web/R
 
 ---
 
+## 🎓 ÜNİVERSİTE BÖLÜMLERİ ODAKLI YAPI
+
+Depo artık **üniversite bölümleri** etrafında düzenlenir. Üst klasörler gerçek akademik birimlerdir (fakülteler ve meslek yüksekokulları); içlerindeki her klasör bir **bölüm** ya da **programdır**. Üniversitelerde henüz bölümü açılmamış konular doğrudan **alan adıyla** yer alır. Yinelenen bölümler birleştirildi, yabancı ve kısaltmalı klasör adları Türkçe bölüm adlarına çevrildi.
+
+> [!TIP]
+> **Bütün bölümlerin tek listesi:** [`BOLUMLER.md`](./BOLUMLER.md) — A'dan Z'ye {total_depts} bölüm ve alan. Sitede: [Tüm Bölümler](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/).
+
+| Tür | Sayı | Nerede? |
+| :--- | ---: | :--- |
+| 🎓 **Lisans bölümleri** | {kind_counts['fakulte']} | Fakülte klasörleri (`muhendislik_fakultesi/`, `fen_fakultesi/`, `edebiyat_fakultesi/` …) |
+| 📋 **Ön lisans programları** | {kind_counts['myo']} | `meslek_yuksekokullari/` |
+| 🔬 **Henüz bölümü olmayan alanlar** | {kind_counts['alan']} | `disiplinlerarasi_alanlar/`, `savunma_ve_guvenlik_bilimleri/` |
+| 🚀 **Sertifika programları** | {kind_counts['sertifika']} | `sertifika_programlari/` |
+| 🧠 **Ortak dersler ve yetkinlikler** | {kind_counts['ortak']} | `ortak_dersler_ve_yetkinlikler/` |
+
+| Fakülte / Birim | Bölüm | Kapsam |
+| :--- | ---: | :--- |
+{unit_rows}
+
+Klasör yolu her yerde aynıdır: `<fakülte veya birim>/<bölüm>/<00–06 kademe>/<ders>.md`. Eski klasör adlarından yenilerine tam eşleme [`assets/legacy_paths.json`](./assets/legacy_paths.json) dosyasındadır; site eski adresleri yeni bölümlere yönlendirir.
+
+---
+
 ## ✨ Yenilikler ve Hızlı Başlangıç
 
 UAOS yalnızca okunabilir bir bilgi arşivi değil; içerik, uygulama ve kalite araçları birbirine bağlanan çalışan bir öğrenme sitesidir. Son geliştirme turunda eklenenler:
 
 | Yenilik | Ne sağlıyor? |
 | :--- | :--- |
+| **🎓 Bölüm odaklı yapı** | Klasörler fakülte → bölüm düzenine geçti; [tüm bölümlerin A–Z listesi](./BOLUMLER.md) ve sitede [Tüm Bölümler](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) sayfası eklendi. |
 | **🧭 Rehberli öğrenme rotaları** | [Altı disiplinlerarası rota](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/); her biri sıralı bölüm durakları ve bir sentez projesi sunar. |
 | **✅ Açıklamalı bilgi kontrolü** | Bilgisayar, elektrik-elektronik ve endüstri mühendisliğinin `02` kademesinde dörder soruluk kontrol. Her yanıtın açıklaması vardır; sonuç geçicidir ve sertifika üretmez. |
 | **🧪 Çözümlü örnekler ve atölyeler** | Dokuz mühendislik bölümündeki 36 adet `00–03` dersi; kuramı adım adım hesaplar, tasarım kararları ve uygulamayla birleştirir. |
@@ -505,12 +538,12 @@ Tek bir fakülteye sıkışmadan, yüksek kaldıraçlı sentez becerisi kazanmak
 
 | Rota | Hedef Profil | Önerilen Disiplin Zinciri (Doğrudan Erişim) |
 | :--- | :--- | :--- |
-| **🤖 1. Yapay Zeka & Bilişsel Sistemler** | AI Mimarisi & AGI Araştırmacısı | [Matematik](./temel_bilimler/matematik/) ➔ [Bilgisayar Müh.](./meta_muhendislik/bilgisayar_muhendisligi/) ➔ [Yapay Zeka & Veri Müh.](./meta_muhendislik/yapay_zeka_ve_veri_muhendisligi/) ➔ [BCI](./ozel_arastirma_alanlari/bci/) ➔ [Psikoloji](./sosyal_ve_beseri_bilimler/psikoloji/) ➔ [Felsefe](./sosyal_ve_beseri_bilimler/felsefe/) |
-| **🚀 2. Uzay, Havacılık & İleri Enerji** | Derin Teknoloji (Deep-Tech) Mühendisi | [Fizik](./temel_bilimler/fizik/) ➔ [Astronomi & Uzay](./temel_bilimler/astronomi_ve_uzay_bilimleri/) ➔ [Havacılık & Uzay Müh.](./meta_muhendislik/havacilik_ve_uzay_muhendisligi/) ➔ [Kontrol & Otomasyon](./meta_muhendislik/kontrol_ve_otomasyon_muhendisligi/) ➔ [Nükleer Enerji](./meta_muhendislik/nukleer_enerji_muhendisligi/) ➔ [Uzay Madenciliği](./ozel_arastirma_alanlari/uzay_madenciligi_ve_lojistigi/) |
-| **🛡️ 3. Siber Egemenlik & Stratejik Savunma** | Siber Savunma & Kriptografi Uzmanı | [Yazılım Müh.](./meta_muhendislik/yazilim_muhendisligi/) ➔ [Siber Güvenlik Müh.](./meta_muhendislik/siber_guvenlik_muhendisligi/) ➔ [Kuantum Kriptografi](./ozel_arastirma_alanlari/kuantum_iletisim_ve_kriptografi/) ➔ [Elektronik Harp](./askeri_bilimler_ve_savunma_teknolojileri/siber_savunma_ve_elektronik_harp/) ➔ [OSINT İleri](./ozel_arastirma_alanlari/osint_ileri_seviye/) ➔ [Hukuk & AI Etiği](./ozel_arastirma_alanlari/hukuk_ve_ai_etigi/) |
-| **🧬 4. Biyoteknoloji & Longevity** | Hesaplamalı Biyoloji & Hassas Tıp | [Biyoloji](./temel_bilimler/biyoloji/) ➔ [Kimya](./temel_bilimler/kimya/) ➔ [Moleküler Biyoloji](./saglik/molekuler_biyoloji_ve_genetik/) ➔ [Biyoinformatik](./ozel_arastirma_alanlari/biyoinformatik/) ➔ [Biyomedikal Müh.](./meta_muhendislik/biyomedikal_muhendisligi/) ➔ [Bio-Hacking & Longevity](./ozel_arastirma_alanlari/bio_hacking_ve_longevity/) ➔ [Tıp](./saglik/tip/) |
-| **💼 5. Solopreneur Kaldıraç & Fintek** | Bağımsız Kurucu & Sistem Stratejisti | [İktisat](./sosyal_ve_beseri_bilimler/iktisat/) ➔ [Finans Müh.](./meta_muhendislik/finans_muhendisligi/) ➔ [Fintek AI](./ozel_arastirma_alanlari/fintek_ai/) ➔ [Blokzincir & Web3](./ozel_arastirma_alanlari/blokzincir_ve_web3/) ➔ [Monk Mode](./meta_yetkinlikler_ve_gelisim/monk_mode_disiplin_sistemi/) ➔ [Müzakere & İkna](./meta_yetkinlikler_ve_gelisim/muzakere_ve_ikna_sanati/) |
-| **🏛️ 6. Medeniyet, Estetik & Mekân** | Tasarım Filozofu & Kültürel Mimar | [Tarih](./sosyal_ve_beseri_bilimler/tarih/) ➔ [Zihin Mimarisi](./epistemik/zihin_mimarisi/) ➔ [Mimarlık](./mimarlik_ve_tasarim/mimarlik/) ➔ [Şehir & Bölge Planlama](./mimarlik_ve_tasarim/sehir_ve_bolge_planlama/) ➔ [Endüstriyel Tasarım](./mimarlik_ve_tasarim/endustriyel_tasarim/) ➔ [Sanat Tarihi](./sosyal_ve_beseri_bilimler/sanat_tarihi/) |
+| **🤖 1. Yapay Zeka & Bilişsel Sistemler** | AI Mimarisi & AGI Araştırmacısı | [Matematik](./fen_fakultesi/matematik/) ➔ [Bilgisayar Müh.](./muhendislik_fakultesi/bilgisayar_muhendisligi/) ➔ [Yapay Zeka & Veri Müh.](./muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/) ➔ [BCI](./disiplinlerarasi_alanlar/beyin_bilgisayar_arayuzu/) ➔ [Psikoloji](./edebiyat_fakultesi/psikoloji/) ➔ [Felsefe](./edebiyat_fakultesi/felsefe/) |
+| **🚀 2. Uzay, Havacılık & İleri Enerji** | Derin Teknoloji (Deep-Tech) Mühendisi | [Fizik](./fen_fakultesi/fizik/) ➔ [Astronomi & Uzay](./fen_fakultesi/astronomi_ve_uzay_bilimleri/) ➔ [Havacılık & Uzay Müh.](./muhendislik_fakultesi/havacilik_ve_uzay_muhendisligi/) ➔ [Kontrol & Otomasyon](./muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi/) ➔ [Nükleer Enerji](./muhendislik_fakultesi/nukleer_enerji_muhendisligi/) ➔ [Uzay Madenciliği](./disiplinlerarasi_alanlar/uzay_madenciligi_ve_lojistigi/) |
+| **🛡️ 3. Siber Egemenlik & Stratejik Savunma** | Siber Savunma & Kriptografi Uzmanı | [Yazılım Müh.](./muhendislik_fakultesi/yazilim_muhendisligi/) ➔ [Siber Güvenlik Müh.](./muhendislik_fakultesi/siber_guvenlik_muhendisligi/) ➔ [Kuantum Kriptografi](./disiplinlerarasi_alanlar/kuantum_iletisim_ve_kriptografi/) ➔ [Elektronik Harp](./savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp/) ➔ [OSINT İleri](./savunma_ve_guvenlik_bilimleri/acik_kaynak_istihbarati/) ➔ [Hukuk & AI Etiği](./disiplinlerarasi_alanlar/hukuk_ve_yapay_zeka_etigi/) |
+| **🧬 4. Biyoteknoloji & Longevity** | Hesaplamalı Biyoloji & Hassas Tıp | [Biyoloji](./fen_fakultesi/biyoloji/) ➔ [Kimya](./fen_fakultesi/kimya/) ➔ [Moleküler Biyoloji](./fen_fakultesi/molekuler_biyoloji_ve_genetik/) ➔ [Biyoinformatik](./disiplinlerarasi_alanlar/biyoinformatik/) ➔ [Biyomedikal Müh.](./muhendislik_fakultesi/biyomedikal_muhendisligi/) ➔ [Bio-Hacking & Longevity](./disiplinlerarasi_alanlar/uzun_omur_bilimi/) ➔ [Tıp](./tip_ve_saglik_bilimleri/tip/) |
+| **💼 5. Solopreneur Kaldıraç & Fintek** | Bağımsız Kurucu & Sistem Stratejisti | [İktisat](./iktisadi_ve_idari_bilimler_fakultesi/iktisat/) ➔ [Finans Müh.](./muhendislik_fakultesi/finans_muhendisligi/) ➔ [Fintek AI](./disiplinlerarasi_alanlar/finansal_teknolojiler/) ➔ [Blokzincir & Web3](./disiplinlerarasi_alanlar/blokzincir_ve_web3/) ➔ [Monk Mode](./ortak_dersler_ve_yetkinlikler/monk_mode_disiplin_sistemi/) ➔ [Müzakere & İkna](./ortak_dersler_ve_yetkinlikler/muzakere_ve_ikna_sanati/) |
+| **🏛️ 6. Medeniyet, Estetik & Mekân** | Tasarım Filozofu & Kültürel Mimar | [Tarih](./edebiyat_fakultesi/tarih/) ➔ [Zihin Mimarisi](./ortak_dersler_ve_yetkinlikler/zihin_mimarisi/) ➔ [Mimarlık](./mimarlik_fakultesi/mimarlik/) ➔ [Şehir & Bölge Planlama](./mimarlik_fakultesi/sehir_ve_bolge_planlama/) ➔ [Endüstriyel Tasarım](./mimarlik_fakultesi/endustriyel_tasarim/) ➔ [Sanat Tarihi](./edebiyat_fakultesi/sanat_tarihi/) |
 
 ---
 
@@ -623,7 +656,7 @@ Bu kütüphanedeki verimi en üst düzeye çıkarmak için kanıtlanmış biliş
 - [x] **Faz 4:** Polimatik zihinsel modeller, düşünürler panteonu ve felsefi aksiyomların mimariye kazandırılması.
 - [x] **Faz 5:** İnteraktif CLI arama ve ağaç görselleştirme motoru (`scripts/search_curriculum.py`) ve {total_monographs} derin akademik araştırma monografı (`assets/curriculum_index.json`).
 - [x] **Faz 6:** Tüm fakülteler için monograflar ve fakülte portalları.
-- [x] **Faz 7:** 21/21 fakültede 7/7 tam kademeli (`00–06`) {full_tier_depts} amiral portal, {total_course_modules} ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
+- [x] **Faz 7:** {total_containers}/{total_containers} birimde 7/7 tam kademeli (`00–06`) {full_tier_depts} amiral portal, {total_course_modules} ders modülü, v5.5 Bilgi Gezgini ve gelişmiş CLI modül arama motoru.
 - [x] **Faz 8:** Yeni site (`web/`), hazır ders sayfaları, ders başlığında arama ve cihazda ilerleme takibi.
 - [ ] **Faz 9 (devam ediyor):** Bölümlerin alana özgü çözümlü örneklerle derinleştirilmesi; dokuz mühendislik bölümünde 36 ders tamamlandı, kapsam diğer bölümlere genişliyor.
 - [ ] **Faz 10:** Uluslararası çok dilli (EN/TR) akademik genişleme — İngilizce genel bakış ([README.en.md](./README.en.md)) yayında; uluslararası seminer serileri ve bölüm çevirileri devam ediyor.

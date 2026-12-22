@@ -1,6 +1,6 @@
 # UAOS web sitesi
 
-[`bahattinyunus/solopreneur-ai-knowledge-os`](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os) deposunun sitesi: 21 fakülte, 374 bölüm, tüm dersler ve araştırma monografları.
+[`bahattinyunus/solopreneur-ai-knowledge-os`](https://github.com/bahattinyunus/solopreneur-ai-knowledge-os) deposunun sitesi: üniversite bölümlerinin A'dan Z'ye listesi, 19 fakülte ve birim, 360 bölüm ve alan, tüm dersler ve araştırma monografları.
 
 - Canlı: <https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/>
 - Yansı: <https://bahattinyunus.github.io/university-courses/>
@@ -26,7 +26,7 @@ bunx vitest run      # testler
 
 Geliştirme sırasında ders metinleri GitHub'dan (`raw.githubusercontent.com`) okunur.
 
-Site görselleri (ana sayfa kapağı, 21 fakülte, 6 rota ve sayfa başlıkları) `src/assets/visuals/` altında WebP olarak durur ve `src/lib/visuals.ts` üzerinden dosya adıyla okunur; fakülte görselinin adı fakülte klasörünün adıdır, rota görselleri `rota-1` … `rota-6` biçimindedir. `src/test/visuals.test.ts` her fakültenin, rotanın ve sayfa başlığının görseli olduğunu doğrular.
+Site görselleri (ana sayfa kapağı, 19 fakülte ve birim, 6 rota ve sayfa başlıkları) `src/assets/visuals/` altında WebP olarak durur ve `src/lib/visuals.ts` üzerinden dosya adıyla okunur; fakülte görselinin adı fakülte klasörünün adıdır, rota görselleri `rota-1` … `rota-6` biçimindedir. `src/test/visuals.test.ts` her fakültenin, rotanın ve sayfa başlığının görseli olduğunu doğrular.
 
 Mini sınavlar `src/data/assessments.ts` içinde editoryal olarak hazırlanır; yapay zekâ çağrısı yapılmaz. Puanlama `src/lib/assessment.ts` ile tüm cevaplar verildikten sonra çalışır. Sorular ve açıklamalar, derslerdeki çözümlü örneklerle birlikte güncellenmelidir. `src/test/assessment.test.ts` puanlamayı, `learning-routes.test.ts` bütün rota duraklarının gerçek bölüm olduğunu doğrular. GitHub Actions site testlerini her `main` gönderiminde ve pull request'te çalıştırır.
 
@@ -54,3 +54,9 @@ Bu derlemede her fakülte, bölüm ve ders önceden hazır HTML sayfası olarak 
 ## Teknoloji
 
 TanStack Start (React 19, TanStack Router ve Query), Vite, Tailwind CSS v4, shadcn/ui, react-markdown.
+
+## Bölüm odaklı yapı
+
+- `/bolumler`, bütün bölümleri ve alanları A'dan Z'ye listeler; tür süzgeci (`tur`) ve arama (`q`) adreste durur. Liste, sıralama ve süzme `src/lib/catalog.ts` içindeki saf fonksiyonlardır (`ALL_DEPTS`, `compareTr`, `filterDepts`, `groupByLetter`).
+- Her fakülte ve birimin türü (`fakulte`, `myo`, `alan`, `sertifika`, `ortak`) deponun `scripts/common_metadata.py` dosyasından gelir; `python scripts/generate-catalog.py` bunu `src/data/catalog.generated.ts` içine yazar.
+- Eski klasör adları `assets/legacy_paths.json` dosyasında tutulur ve `src/data/legacy-paths.json` olarak siteye kopyalanır. `/fakulteler/...` ve `/oku/...` sayfaları eski bir adresle açılırsa yeni bölüme yönlendirir; cihazda kayıtlı okuma ilerlemesi de yeni adreslere taşınır (`src/lib/legacy.ts`, `src/lib/progress.ts`).

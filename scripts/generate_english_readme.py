@@ -26,110 +26,100 @@ from common_metadata import (
 )
 
 CONTAINER_EN_META: dict[str, dict[str, str]] = {
-    'askeri_bilimler_ve_savunma_teknolojileri': {
-        'title': '⚔️ Defense Industry, Military Doctrine & Strategy',
-        'short': '⚔️ Defense',
-        'summary': 'War doctrine, electronic warfare, cyber defense, intelligence analysis, and strategic command & control',
-    },
-    'edebiyat_ve_diller': {
-        'title': '📚 Philology, Linguistics & World Literature',
-        'short': '📚 Philology & Languages',
-        'summary': 'World languages, comparative literature, classical philology, translation studies, and linguistic analysis',
-    },
-    'epistemik': {
-        'title': '👁️ Epistemic Vision & Philosophy of Knowledge',
-        'short': '👁️ Epistemic',
-        'summary': 'Knowledge ontology, philosophical inquiry, mind architecture, and Personal Knowledge Management (PKM)',
-    },
-    'genel': {
-        'title': '📂 General Methodology, Archive & Shared Foundations',
-        'short': '📂 General',
-        'summary': 'Disaster management, international academic exchange, and professional transition methodology',
-    },
-    'guzel_sanatlar': {
-        'title': '🖼️ Fine Arts, Aesthetics & Visual Culture',
-        'short': '🖼️ Fine Arts',
-        'summary': 'Philosophy of aesthetics, visual arts, traditional crafts, photography, and digital performing arts',
-    },
-    'hukuk_bilimi': {
-        'title': '⚖️ Justice, Legal Theory & Regulatory Architecture',
-        'short': '⚖️ Law & Jurisprudence',
-        'summary': 'Constitutional, public, and private law, maritime law, AI regulation, and algorithmic liability',
-    },
-    'ilahiyat_ve_din': {
-        'title': '📚 Theology, History of Religions & Comparative Philosophy',
-        'short': '📚 Theology',
-        'summary': 'Comparative religion, kalam, philosophical theology, and classical wisdom traditions',
-    },
-    'iletisim': {
-        'title': '📡 Communication, Media Ecology & Digital Narrative',
-        'short': '📡 Communication',
-        'summary': 'Media ecology, journalism, digital storytelling, public relations, and audiovisual broadcasting',
-    },
-    'kariyer_ve_sertifikasyonlar': {
-        'title': '🚀 Career, Portfolio, Standards & Certifications',
-        'short': '🚀 Career & Certs',
-        'summary': 'Cloud architecture (AWS/Azure/GCP), cybersecurity, finance (CFA), project management (PMP), and language credentials',
-    },
-    'meta_muhendislik': {
-        'title': '🛠️ Engineering & Advanced Technology Sciences',
+    'muhendislik_fakultesi': {
+        'title': '🛠️ Faculty of Engineering',
         'short': '🛠️ Engineering',
-        'summary': 'Computer science, AI, aerospace, nuclear, biomedical, mechatronics, and frontier engineering disciplines',
+        'summary': 'Computer, electrical, mechanical, civil, industrial, aerospace, nuclear, biomedical and mechatronics engineering',
     },
-    'meta_yetkinlikler_ve_gelisim': {
-        'title': '🧠 Meta-Mind, Autonomous Will & Cognitive Discipline',
-        'short': '🧠 Meta-Mind',
-        'summary': 'Stoicism, Monk Mode discipline, accelerated learning, financial literacy, and strategic negotiation',
+    'fen_fakultesi': {
+        'title': '🧪 Faculty of Science',
+        'short': '🧪 Science',
+        'summary': 'Mathematics, physics, chemistry, biology, molecular biology and genetics, statistics, astronomy and earth sciences',
     },
-    'mimarlik_ve_tasarim': {
-        'title': '🏛️ Architecture, Design & Spatial Urbanism',
-        'short': '🏛️ Architecture & Design',
-        'summary': 'Spatial design, urban planning, industrial design, visual communication, and computational architecture',
+    'edebiyat_fakultesi': {
+        'title': '📚 Faculty of Letters',
+        'short': '📚 Letters',
+        'summary': 'Languages and literatures, history, philosophy, sociology, psychology, archaeology, geography, linguistics and translation',
     },
-    'ogretmenlik': {
-        'title': '🎓 Faculty of Education, Pedagogy & Didactics',
+    'iktisadi_ve_idari_bilimler_fakultesi': {
+        'title': '💼 Faculty of Economics and Administrative Sciences',
+        'short': '💼 Economics & Administration',
+        'summary': 'Economics, business, public finance, econometrics, international relations, political science and MIS',
+    },
+    'hukuk_fakultesi': {
+        'title': '⚖️ Faculty of Law',
+        'short': '⚖️ Law',
+        'summary': 'Constitutional, public and private law, maritime law and legal theory',
+    },
+    'egitim_fakultesi': {
+        'title': '🎓 Faculty of Education',
         'short': '🎓 Education',
-        'summary': 'Pedagogy, educational technology, didactics, special education, and psychological counseling',
+        'summary': 'Teacher education programmes, pedagogy, educational technology, special education and counselling',
     },
-    'on_lisans_programlari': {
-        'title': '📋 Vocational College & Applied Technical Disciplines',
-        'short': '📋 Associate Programs',
-        'summary': 'Applied technical specialization, clinical technology, industrial production, and field engineering skills',
+    'tip_ve_saglik_bilimleri': {
+        'title': '🩺 Faculties of Medicine and Health Sciences',
+        'short': '🩺 Medicine & Health',
+        'summary': 'Medicine, dentistry, pharmacy, veterinary medicine, nursing, physiotherapy, nutrition and allied health',
     },
-    'ozel_arastirma_alanlari': {
-        'title': '🔬 Special Research, Fusion & Frontier Disciplines',
-        'short': '🔬 Frontier Research',
-        'summary': 'Quantum engineering, BCI, longevity, Web3/zk-SNARKs, fintech AI, space mining, and climate tech',
+    'mimarlik_fakultesi': {
+        'title': '🏛️ Faculty of Architecture',
+        'short': '🏛️ Architecture',
+        'summary': 'Architecture, interior architecture, landscape architecture, urban planning, industrial design and conservation',
     },
-    'saglik': {
-        'title': '🩺 Health Sciences, Clinical Medicine & Life Sciences',
-        'short': '🩺 Health Sciences',
-        'summary': 'Clinical medicine, pharmacy, molecular genetics, biomedical safety, rehabilitation, and precision medicine',
+    'guzel_sanatlar_fakultesi': {
+        'title': '🖼️ Faculty of Fine Arts and Conservatory',
+        'short': '🖼️ Fine Arts',
+        'summary': 'Painting, sculpture, graphic design, ceramics, textile and fashion design, photography, music and performing arts',
     },
-    'sosyal_ve_beseri_bilimler': {
-        'title': '⚖️ Social, Human, Administrative & Behavioral Sciences',
-        'short': '⚖️ Social Sciences',
-        'summary': 'Economics, psychology, sociology, history, philosophy, international relations, and MIS',
+    'iletisim_fakultesi': {
+        'title': '📡 Faculty of Communication',
+        'short': '📡 Communication',
+        'summary': 'Journalism, public relations and advertising, radio-television-cinema, new media and visual communication design',
     },
-    'spor_bilimleri': {
-        'title': '🏅 Sports Sciences, Kinetics & Physical Performance',
-        'short': '🏅 Sports Sciences',
-        'summary': 'Kinetic performance, training science, biomechanics, recreation, and sports management',
+    'ilahiyat_fakultesi': {
+        'title': '🕌 Faculty of Theology',
+        'short': '🕌 Theology',
+        'summary': 'Islamic sciences, history of religions, kalam, philosophy of religion and comparative theology',
     },
-    'tarim_ve_ziraat_bilimleri': {
-        'title': '🌱 Agriculture, Agronomy, Biosystems & Natural Sciences',
+    'ziraat_fakultesi': {
+        'title': '🌱 Faculty of Agriculture',
         'short': '🌱 Agriculture',
-        'summary': 'Soil science, plant protection, biological breeding, animal science, and sustainable agro-ecosystems',
+        'summary': 'Agricultural engineering, horticulture, field crops, plant protection, soil science, animal science, fisheries and biosystems',
     },
-    'temel_bilimler': {
-        'title': '🧪 Fundamental Natural Sciences (Physics, Chemistry, Mathematics)',
-        'short': '🧪 Natural Sciences',
-        'summary': 'Mathematics, theoretical physics, quantum chemistry, structural biology, astronomy, and statistics',
+    'spor_bilimleri_fakultesi': {
+        'title': '🏅 Faculty of Sport Sciences',
+        'short': '🏅 Sport Sciences',
+        'summary': 'Coaching education, physical education and sport, recreation and sport management',
     },
-    'turizm_ve_gastronomi': {
-        'title': '🏨 Tourism, Hospitality & Culinary Arts',
-        'short': '🏨 Tourism & Culinary',
-        'summary': 'Culinary science, coffee engineering, hospitality management, and international tourism strategy',
+    'turizm_fakultesi': {
+        'title': '🏨 Faculty of Tourism',
+        'short': '🏨 Tourism',
+        'summary': 'Tourism management, tour guiding, gastronomy and culinary arts, hospitality and food-and-beverage management',
+    },
+    'meslek_yuksekokullari': {
+        'title': '📋 Vocational Schools (Associate Degrees)',
+        'short': '📋 Associate Programmes',
+        'summary': 'Two-year associate programmes in health technology, technical trades, transport, agriculture and services',
+    },
+    'savunma_ve_guvenlik_bilimleri': {
+        'title': '⚔️ Defence and Security Studies',
+        'short': '⚔️ Defence',
+        'summary': 'War doctrine, electronic warfare, cyber defence, intelligence analysis, security strategy and defence industry',
+    },
+    'disiplinlerarasi_alanlar': {
+        'title': '🔬 Interdisciplinary Fields and Emerging Technologies',
+        'short': '🔬 Emerging Fields',
+        'summary': 'Fields without a degree programme yet: quantum engineering, BCI, blockchain, prompt engineering, space mining and climate tech',
+    },
+    'sertifika_programlari': {
+        'title': '🚀 Certification Programmes',
+        'short': '🚀 Certifications',
+        'summary': 'Cloud architecture (AWS/Azure/GCP), networking and security, finance (CFA), project management (PMP) and language certificates',
+    },
+    'ortak_dersler_ve_yetkinlikler': {
+        'title': '🧠 Common Courses and Skills',
+        'short': '🧠 Common Courses',
+        'summary': 'Courses taken alongside any programme: learning techniques, epistemology, shared engineering courses, internships, Erasmus, leadership and financial literacy',
     },
 }
 
@@ -265,6 +255,10 @@ UAOS bundles **`{corpus_records:,}` locally harvested open-license academic reco
         )
     monographs_table = "\n".join(monograph_rows)
 
+    from generate_department_index import collect_departments
+    all_depts = collect_departments()
+    kind_counts = {k: sum(1 for d in all_depts if d['kind'] == k) for k in ('fakulte', 'myo', 'alan', 'sertifika', 'ortak')}
+
     content = f"""<div align="center">
 
 ![UAOS Banner](assets/uaos_hero_banner.png)
@@ -287,11 +281,30 @@ UAOS bundles **`{corpus_records:,}` locally harvested open-license academic reco
 
 <br/>
 
-| 🏛️ Faculty Containers | 📚 Academic Disciplines | ⚙️ Modular Tiers | 📘 Course Modules | 🔬 Research Monographs |
+| 🏛️ Faculties & Units | 📚 Academic Disciplines | ⚙️ Modular Tiers | 📘 Course Modules | 🔬 Research Monographs |
 | :---: | :---: | :---: | :---: | :---: |
-| **`{total_containers}` Containers** | **`{total_depts}` Disciplines** | **`{total_tiers}` Tiers (`00-06`)** | **`{total_course_modules}` Modules (`21/21`)** | **`{total_monographs}` Master Monographs** |
+| **`{total_containers}` Units** | **`{total_depts}` Disciplines** | **`{total_tiers}` Tiers (`00-06`)** | **`{total_course_modules}` Modules** | **`{total_monographs}` Master Monographs** |
 
 </div>
+
+---
+
+## 🎓 Organised Around University Departments
+
+The repository now mirrors a university. Top-level folders are real academic units (faculties and vocational schools) and every folder inside them is a **department** or **programme**. Topics that have no degree programme yet are filed directly under their **field name**. Duplicate departments were merged and abbreviated folder names became proper department names.
+
+> [!TIP]
+> **One list of every department:** [`BOLUMLER.md`](./BOLUMLER.md) — {total_depts} departments and fields from A to Z. On the site: [All Departments](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/).
+
+| Type | Count | Where |
+| :--- | ---: | :--- |
+| 🎓 **Bachelor's departments** | {kind_counts['fakulte']} | Faculty folders (`muhendislik_fakultesi/`, `fen_fakultesi/`, `edebiyat_fakultesi/` …) |
+| 📋 **Associate programmes** | {kind_counts['myo']} | `meslek_yuksekokullari/` |
+| 🔬 **Fields without a department yet** | {kind_counts['alan']} | `disiplinlerarasi_alanlar/`, `savunma_ve_guvenlik_bilimleri/` |
+| 🚀 **Certification programmes** | {kind_counts['sertifika']} | `sertifika_programlari/` |
+| 🧠 **Common courses and skills** | {kind_counts['ortak']} | `ortak_dersler_ve_yetkinlikler/` |
+
+Every path has the same shape: `<faculty or unit>/<department>/<tier 00–06>/<lesson>.md`. The full mapping from the previous folder names lives in [`assets/legacy_paths.json`](./assets/legacy_paths.json); the website redirects old addresses to the new departments.
 
 ---
 
@@ -301,6 +314,7 @@ The repository is both a readable knowledge base and a working learning website.
 
 | Improvement | What you get |
 | :--- | :--- |
+| **🎓 Department-first structure** | Folders now follow faculty → department; see the [A–Z list of all departments](./BOLUMLER.md) and the site's [All Departments](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/bolumler/) page. |
 | **🧭 Guided learning routes** | [Six interdisciplinary routes](https://bahattinyunus.github.io/solopreneur-ai-knowledge-os/rotalar/) with ordered department stops and a synthesis project for each route. |
 | **✅ Explained self-assessments** | Four-question knowledge checks in the `02` tier of computer, electrical/electronics, and industrial engineering. Answers include explanations; results stay temporary and no certificate is issued. |
 | **🧪 Worked examples and workshops** | Thirty-six `00–03` lessons across nine engineering departments now connect theory to step-by-step calculations, design decisions, and practice. |
@@ -396,7 +410,7 @@ python -m unittest discover -s tests -v
 
 ---
 
-## 🏛️ 21 Faculty Containers Overview
+## 🏛️ Faculties and Units Overview
 
 Each container below links to its dedicated faculty hub (`<container>/README.md`) with curated scholar quotes, department tables, and localized research monographs:
 
@@ -422,12 +436,12 @@ Synthesize high-leverage cross-domain mastery without being confined to a single
 
 | Track | Target Profile | Recommended Discipline Chain (Direct Access) |
 | :--- | :--- | :--- |
-| **🤖 1. AI & Cognitive Systems** | AI Architect & AGI Researcher | [Mathematics](./temel_bilimler/matematik/) ➔ [Computer Eng.](./meta_muhendislik/bilgisayar_muhendisligi/) ➔ [AI & Data Eng.](./meta_muhendislik/yapay_zeka_ve_veri_muhendisligi/) ➔ [BCI](./ozel_arastirma_alanlari/bci/) ➔ [Psychology](./sosyal_ve_beseri_bilimler/psikoloji/) ➔ [Philosophy](./sosyal_ve_beseri_bilimler/felsefe/) |
-| **🚀 2. Space, Aerospace & Advanced Energy** | Deep-Tech Systems Engineer | [Physics](./temel_bilimler/fizik/) ➔ [Astronomy & Space](./temel_bilimler/astronomi_ve_uzay_bilimleri/) ➔ [Aerospace Eng.](./meta_muhendislik/havacilik_ve_uzay_muhendisligi/) ➔ [Control & Automation](./meta_muhendislik/kontrol_ve_otomasyon_muhendisligi/) ➔ [Nuclear Energy](./meta_muhendislik/nukleer_enerji_muhendisligi/) ➔ [Space Mining](./ozel_arastirma_alanlari/uzay_madenciligi_ve_lojistigi/) |
-| **🛡️ 3. Cyber Sovereignty & Strategic Defense** | Cyber Defense & Cryptography Specialist | [Software Eng.](./meta_muhendislik/yazilim_muhendisligi/) ➔ [Cybersecurity Eng.](./meta_muhendislik/siber_guvenlik_muhendisligi/) ➔ [Quantum Cryptography](./ozel_arastirma_alanlari/kuantum_iletisim_ve_kriptografi/) ➔ [Electronic Warfare](./askeri_bilimler_ve_savunma_teknolojileri/siber_savunma_ve_elektronik_harp/) ➔ [Advanced OSINT](./ozel_arastirma_alanlari/osint_ileri_seviye/) ➔ [Law & AI Ethics](./ozel_arastirma_alanlari/hukuk_ve_ai_etigi/) |
-| **🧬 4. Biotechnology & Longevity** | Computational Biology & Precision Medicine | [Biology](./temel_bilimler/biyoloji/) ➔ [Chemistry](./temel_bilimler/kimya/) ➔ [Molecular Biology](./saglik/molekuler_biyoloji_ve_genetik/) ➔ [Bioinformatics](./ozel_arastirma_alanlari/biyoinformatik/) ➔ [Biomedical Eng.](./meta_muhendislik/biyomedikal_muhendisligi/) ➔ [Bio-Hacking & Longevity](./ozel_arastirma_alanlari/bio_hacking_ve_longevity/) ➔ [Medicine](./saglik/tip/) |
-| **💼 5. Solopreneur Leverage & FinTech** | Independent Founder & Systems Strategist | [Economics](./sosyal_ve_beseri_bilimler/iktisat/) ➔ [Financial Eng.](./meta_muhendislik/finans_muhendisligi/) ➔ [FinTech AI](./ozel_arastirma_alanlari/fintek_ai/) ➔ [Blockchain & Web3](./ozel_arastirma_alanlari/blokzincir_ve_web3/) ➔ [Monk Mode](./meta_yetkinlikler_ve_gelisim/monk_mode_disiplin_sistemi/) ➔ [Negotiation & Persuasion](./meta_yetkinlikler_ve_gelisim/muzakere_ve_ikna_sanati/) |
-| **🏛️ 6. Civilization, Aesthetics & Spatial Design** | Design Philosopher & Cultural Architect | [History](./sosyal_ve_beseri_bilimler/tarih/) ➔ [Mind Architecture](./epistemik/zihin_mimarisi/) ➔ [Architecture](./mimarlik_ve_tasarim/mimarlik/) ➔ [Urban & Regional Planning](./mimarlik_ve_tasarim/sehir_ve_bolge_planlama/) ➔ [Industrial Design](./mimarlik_ve_tasarim/endustriyel_tasarim/) ➔ [Art History](./sosyal_ve_beseri_bilimler/sanat_tarihi/) |
+| **🤖 1. AI & Cognitive Systems** | AI Architect & AGI Researcher | [Mathematics](./fen_fakultesi/matematik/) ➔ [Computer Eng.](./muhendislik_fakultesi/bilgisayar_muhendisligi/) ➔ [AI & Data Eng.](./muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi/) ➔ [BCI](./disiplinlerarasi_alanlar/beyin_bilgisayar_arayuzu/) ➔ [Psychology](./edebiyat_fakultesi/psikoloji/) ➔ [Philosophy](./edebiyat_fakultesi/felsefe/) |
+| **🚀 2. Space, Aerospace & Advanced Energy** | Deep-Tech Systems Engineer | [Physics](./fen_fakultesi/fizik/) ➔ [Astronomy & Space](./fen_fakultesi/astronomi_ve_uzay_bilimleri/) ➔ [Aerospace Eng.](./muhendislik_fakultesi/havacilik_ve_uzay_muhendisligi/) ➔ [Control & Automation](./muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi/) ➔ [Nuclear Energy](./muhendislik_fakultesi/nukleer_enerji_muhendisligi/) ➔ [Space Mining](./disiplinlerarasi_alanlar/uzay_madenciligi_ve_lojistigi/) |
+| **🛡️ 3. Cyber Sovereignty & Strategic Defense** | Cyber Defense & Cryptography Specialist | [Software Eng.](./muhendislik_fakultesi/yazilim_muhendisligi/) ➔ [Cybersecurity Eng.](./muhendislik_fakultesi/siber_guvenlik_muhendisligi/) ➔ [Quantum Cryptography](./disiplinlerarasi_alanlar/kuantum_iletisim_ve_kriptografi/) ➔ [Electronic Warfare](./savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp/) ➔ [Advanced OSINT](./savunma_ve_guvenlik_bilimleri/acik_kaynak_istihbarati/) ➔ [Law & AI Ethics](./disiplinlerarasi_alanlar/hukuk_ve_yapay_zeka_etigi/) |
+| **🧬 4. Biotechnology & Longevity** | Computational Biology & Precision Medicine | [Biology](./fen_fakultesi/biyoloji/) ➔ [Chemistry](./fen_fakultesi/kimya/) ➔ [Molecular Biology](./fen_fakultesi/molekuler_biyoloji_ve_genetik/) ➔ [Bioinformatics](./disiplinlerarasi_alanlar/biyoinformatik/) ➔ [Biomedical Eng.](./muhendislik_fakultesi/biyomedikal_muhendisligi/) ➔ [Bio-Hacking & Longevity](./disiplinlerarasi_alanlar/uzun_omur_bilimi/) ➔ [Medicine](./tip_ve_saglik_bilimleri/tip/) |
+| **💼 5. Solopreneur Leverage & FinTech** | Independent Founder & Systems Strategist | [Economics](./iktisadi_ve_idari_bilimler_fakultesi/iktisat/) ➔ [Financial Eng.](./muhendislik_fakultesi/finans_muhendisligi/) ➔ [FinTech AI](./disiplinlerarasi_alanlar/finansal_teknolojiler/) ➔ [Blockchain & Web3](./disiplinlerarasi_alanlar/blokzincir_ve_web3/) ➔ [Monk Mode](./ortak_dersler_ve_yetkinlikler/monk_mode_disiplin_sistemi/) ➔ [Negotiation & Persuasion](./ortak_dersler_ve_yetkinlikler/muzakere_ve_ikna_sanati/) |
+| **🏛️ 6. Civilization, Aesthetics & Spatial Design** | Design Philosopher & Cultural Architect | [History](./edebiyat_fakultesi/tarih/) ➔ [Mind Architecture](./ortak_dersler_ve_yetkinlikler/zihin_mimarisi/) ➔ [Architecture](./mimarlik_fakultesi/mimarlik/) ➔ [Urban & Regional Planning](./mimarlik_fakultesi/sehir_ve_bolge_planlama/) ➔ [Industrial Design](./mimarlik_fakultesi/endustriyel_tasarim/) ➔ [Art History](./edebiyat_fakultesi/sanat_tarihi/) |
 
 {corpus_section}
 ---

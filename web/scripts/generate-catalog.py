@@ -2,7 +2,8 @@
 #   python scripts/generate-catalog.py [content repo root]
 # Without an argument the content repo is the folder above this project (the layout on GitHub,
 # where this site lives in web/), else /tmp/repo. It reads readme.md, assets/curriculum_index.json
-# and assets/department_images.json from there.
+# assets/department_images.json and assets/legacy_paths.json from there, and the unit types from
+# scripts/common_metadata.py.
 import json,re,collections,os,sys
 WEB=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def find_root():
@@ -12,6 +13,8 @@ def find_root():
 ROOT=find_root()
 R=os.path.join(ROOT,'assets','')
 O=os.path.join(WEB,'src','data','')
+sys.path.insert(0,os.path.join(ROOT,'scripts'))
+from common_metadata import CONTAINER_META
 idx=json.load(open(R+'curriculum_index.json'))
 imgs=json.load(open(R+'department_images.json'))
 def strip_emoji(t):
@@ -19,7 +22,7 @@ def strip_emoji(t):
 facs=collections.OrderedDict()
 monos=[]
 for x in idx:
-    f=facs.setdefault(x['container'],{'slug':x['container'],'title':strip_emoji(x['container_title']),'depts':[]})
+    f=facs.setdefault(x['container'],{'slug':x['container'],'title':strip_emoji(x['container_title']),'kind':CONTAINER_META[x['container']]['kind'],'summary':CONTAINER_META[x['container']]['summary'],'depts':[]})
     im=imgs.get('dept--%s--%s'%(x['container'],x['slug']))
     d={'slug':x['slug'],'name':x['name'],'modules':x['course_module_count'],'monographs':x['monograph_count']}
     if im and im.get('local_file'):
@@ -34,6 +37,7 @@ detail=collections.defaultdict(dict)
 for x in idx:
     detail[x['container']][x['slug']]=[[t['dir'],t['files'][0]['filename'],t['files'][0]['title']] for t in x['tiers']]
     assert [t['code'] for t in x['tiers']]==['00','01','02','03','04','05','06'], x['path']
+for f in os.listdir(O+'faculties'): os.remove(O+'faculties/'+f)
 for k,v in detail.items():
     json.dump(v,open(O+'faculties/%s.json'%k,'w'),ensure_ascii=False,separators=(',',':'))
 # pantheon
@@ -50,16 +54,19 @@ for l in lines[start:end]:
 print([(p['title'],len(p['quotes'])) for p in pan])
 ts='// Generated from the repository index (assets/curriculum_index.json). Do not edit by hand.\n'
 ts+='export type Dept = { slug: string; name: string; modules: number; monographs: number; img?: string; wm?: string };\n'
-ts+='export type Faculty = { slug: string; title: string; depts: Dept[] };\n'
+ts+='export type UnitKind = "fakulte" | "myo" | "alan" | "sertifika" | "ortak";\n'
+ts+='export type Faculty = { slug: string; title: string; kind: UnitKind; summary: string; depts: Dept[] };\n'
 ts+='export type Monograph = { title: string; focus: string; path: string; faculty: string; dept: string; deptName: string };\n'
 ts+='export type PantheonGroup = { title: string; quotes: { text: string; author: string }[] };\n'
 ts+='export const FACULTIES: Faculty[] = '+json.dumps(list(facs.values()),ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='export const MONOGRAPHS: Monograph[] = '+json.dumps(monos,ensure_ascii=False,separators=(',',':'))+';\n'
 ts+='export const PANTHEON: PantheonGroup[] = '+json.dumps(pan,ensure_ascii=False,separators=(',',':'))+';\n'
 open(O+'catalog.generated.ts','w',encoding='utf8').write(ts)
+legacy=json.load(open(R+'legacy_paths.json',encoding='utf8'))
+json.dump(legacy,open(O+'legacy-paths.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print(len(ts), sum(os.path.getsize(O+'faculties/'+f) for f in os.listdir(O+'faculties')))
 # validate route slugs
-want='''temel_bilimler/matematik meta_muhendislik/bilgisayar_muhendisligi meta_muhendislik/yapay_zeka_ve_veri_muhendisligi ozel_arastirma_alanlari/bci sosyal_ve_beseri_bilimler/psikoloji sosyal_ve_beseri_bilimler/felsefe temel_bilimler/fizik temel_bilimler/astronomi_ve_uzay_bilimleri meta_muhendislik/havacilik_ve_uzay_muhendisligi meta_muhendislik/kontrol_ve_otomasyon_muhendisligi meta_muhendislik/nukleer_enerji_muhendisligi ozel_arastirma_alanlari/uzay_madenciligi_ve_lojistigi meta_muhendislik/yazilim_muhendisligi meta_muhendislik/siber_guvenlik_muhendisligi ozel_arastirma_alanlari/kuantum_iletisim_ve_kriptografi askeri_bilimler_ve_savunma_teknolojileri/siber_savunma_ve_elektronik_harp ozel_arastirma_alanlari/osint_ileri_seviye ozel_arastirma_alanlari/hukuk_ve_ai_etigi temel_bilimler/biyoloji temel_bilimler/kimya saglik/molekuler_biyoloji_ve_genetik ozel_arastirma_alanlari/biyoinformatik meta_muhendislik/biyomedikal_muhendisligi ozel_arastirma_alanlari/bio_hacking_ve_longevity saglik/tip sosyal_ve_beseri_bilimler/iktisat meta_muhendislik/finans_muhendisligi ozel_arastirma_alanlari/fintek_ai ozel_arastirma_alanlari/blokzincir_ve_web3 meta_yetkinlikler_ve_gelisim/monk_mode_disiplin_sistemi meta_yetkinlikler_ve_gelisim/muzakere_ve_ikna_sanati sosyal_ve_beseri_bilimler/tarih epistemik/zihin_mimarisi mimarlik_ve_tasarim/mimarlik mimarlik_ve_tasarim/sehir_ve_bolge_planlama mimarlik_ve_tasarim/endustriyel_tasarim sosyal_ve_beseri_bilimler/sanat_tarihi'''.split()
+want='''fen_fakultesi/matematik muhendislik_fakultesi/bilgisayar_muhendisligi muhendislik_fakultesi/yapay_zeka_ve_veri_muhendisligi disiplinlerarasi_alanlar/beyin_bilgisayar_arayuzu edebiyat_fakultesi/psikoloji edebiyat_fakultesi/felsefe fen_fakultesi/fizik fen_fakultesi/astronomi_ve_uzay_bilimleri muhendislik_fakultesi/havacilik_ve_uzay_muhendisligi muhendislik_fakultesi/kontrol_ve_otomasyon_muhendisligi muhendislik_fakultesi/nukleer_enerji_muhendisligi disiplinlerarasi_alanlar/uzay_madenciligi_ve_lojistigi muhendislik_fakultesi/yazilim_muhendisligi muhendislik_fakultesi/siber_guvenlik_muhendisligi disiplinlerarasi_alanlar/kuantum_iletisim_ve_kriptografi savunma_ve_guvenlik_bilimleri/siber_savunma_ve_elektronik_harp savunma_ve_guvenlik_bilimleri/acik_kaynak_istihbarati disiplinlerarasi_alanlar/hukuk_ve_yapay_zeka_etigi fen_fakultesi/biyoloji fen_fakultesi/kimya fen_fakultesi/molekuler_biyoloji_ve_genetik disiplinlerarasi_alanlar/biyoinformatik muhendislik_fakultesi/biyomedikal_muhendisligi disiplinlerarasi_alanlar/uzun_omur_bilimi tip_ve_saglik_bilimleri/tip iktisadi_ve_idari_bilimler_fakultesi/iktisat muhendislik_fakultesi/finans_muhendisligi disiplinlerarasi_alanlar/finansal_teknolojiler disiplinlerarasi_alanlar/blokzincir_ve_web3 ortak_dersler_ve_yetkinlikler/monk_mode_disiplin_sistemi ortak_dersler_ve_yetkinlikler/muzakere_ve_ikna_sanati edebiyat_fakultesi/tarih ortak_dersler_ve_yetkinlikler/zihin_mimarisi mimarlik_fakultesi/mimarlik mimarlik_fakultesi/sehir_ve_bolge_planlama mimarlik_fakultesi/endustriyel_tasarim edebiyat_fakultesi/sanat_tarihi'''.split()
 paths={x['path'] for x in idx}
 missing=[w for w in want if w not in paths]
 print('missing',missing)

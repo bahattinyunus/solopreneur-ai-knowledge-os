@@ -143,16 +143,16 @@ class TestTooling(unittest.TestCase):
                     f"Results for '{query}' did not contain '{expected_token}'",
                 )
 
-        filtered = search_curriculum("yapay zeka", container_filter="meta_muhendislik")
+        filtered = search_curriculum("yapay zeka", container_filter="muhendislik_fakultesi")
         self.assertGreater(
             len(filtered),
             0,
-            "Expected non-empty results for 'yapay zeka' in 'meta_muhendislik'",
+            "Expected non-empty results for 'yapay zeka' in 'muhendislik_fakultesi'",
         )
         for item in filtered:
             self.assertEqual(
                 item.get("container"),
-                "meta_muhendislik",
+                "muhendislik_fakultesi",
                 f"container_filter leaked item from {item.get('container')}",
             )
 
@@ -185,7 +185,7 @@ class TestTooling(unittest.TestCase):
         self.assertEqual(
             sorted(set(CANONICAL_CONTAINERS) - covered),
             [],
-            "Every one of the 21 canonical containers must be covered by get_flagship_disciplines().",
+            "Every one of the 19 canonical containers must be covered by get_flagship_disciplines().",
         )
 
     def test_index_enrichment_fields(self):
@@ -195,7 +195,7 @@ class TestTooling(unittest.TestCase):
         with open(index_path, "r", encoding="utf-8") as fh:
             data = json.load(fh)
 
-        self.assertEqual(len(data), 374)
+        self.assertEqual(len(data), 360)
         full_count = 0
         for item in data:
             self.assertIn("course_module_count", item)

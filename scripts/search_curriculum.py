@@ -782,7 +782,7 @@ def interactive_mode():
 def main():
     parser = argparse.ArgumentParser(description="UAOS Curriculum Search and Navigation Tool")
     parser.add_argument("query", nargs="?", default="", help="Arama sorgusu")
-    parser.add_argument("--container", "-c", help="Konteyner filtresi (örn: meta_muhendislik, saglik)")
+    parser.add_argument("--container", "-c", help="Konteyner filtresi (örn: muhendislik_fakultesi, fen_fakultesi)")
     parser.add_argument("--containers", "-C", action="store_true", help="Tüm 21 konteyneri bölüm ve monograf sayılarıyla listele")
     parser.add_argument("--flagships", "-F", action="store_true", help="7/7 tam kademeli (00-06) tüm amiral disiplinleri listele")
     parser.add_argument("--modules", "-M", action="store_true", help="Tüm ders ve uygulama modüllerini listele")

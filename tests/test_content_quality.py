@@ -41,7 +41,7 @@ class TestContentAudit(unittest.TestCase):
 
 class TestWorkedExamples(unittest.TestCase):
     def run_example(self, dept, tier, expected):
-        lesson = next((ROOT / 'meta_muhendislik' / dept).glob(f'{tier}_*/ders_*.md'))
+        lesson = next((ROOT / 'muhendislik_fakultesi' / dept).glob(f'{tier}_*/ders_*.md'))
         blocks = re.findall(r'```python\n(.*?)```', lesson.read_text(encoding='utf8'), re.S)
         self.assertTrue(blocks)
         output = io.StringIO()

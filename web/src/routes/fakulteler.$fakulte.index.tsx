@@ -1,8 +1,9 @@
 import { useUrlFilter } from "@/lib/static-site";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { facultyTotals, fold, getFaculty } from "@/lib/catalog";
+import { KINDS, facultyTotals, fold, getFaculty } from "@/lib/catalog";
+import { resolveLegacyPath } from "@/lib/legacy";
 import { DeptImage } from "@/components/site/dept-image";
 import { FacultyIcon } from "@/components/site/faculty-icon";
 import { Container, Crumbs, PageHeader, RouteMessage } from "@/components/site/page";
@@ -12,15 +13,19 @@ export const Route = createFileRoute("/fakulteler/$fakulte/")({
     const q = search["q"];
     return typeof q === "string" && q ? { q } : {};
   },
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const faculty = getFaculty(params.fakulte);
-    if (!faculty) throw notFound();
-    return { title: faculty.title, departments: faculty.depts.length };
+    if (!faculty) {
+      const moved = await resolveLegacyPath(params.fakulte);
+      if (moved) throw redirect({ to: "/fakulteler/$fakulte", params: { fakulte: moved }, replace: true });
+      throw notFound();
+    }
+    return { title: faculty.title, departments: faculty.depts.length, summary: faculty.summary };
   },
   head: ({ loaderData }) => {
     if (!loaderData) return { meta: [{ title: "Fakülte bulunamadı — UAOS" }, { name: "robots", content: "noindex" }] };
     const title = `${loaderData.title} — UAOS`;
-    const description = `${loaderData.title} fakültesindeki ${loaderData.departments} bölüm ve yedi kademeli müfredatları.`;
+    const description = `${loaderData.title}: ${loaderData.departments} bölüm ve yedi kademeli müfredatları. ${loaderData.summary}.`;
     return {
       meta: [
         { title },
@@ -59,9 +64,9 @@ function FacultyPage() {
     <>
       <PageHeader
         image={faculty.slug}
-        eyebrow="Fakülte"
+        eyebrow={KINDS[faculty.kind].plural}
         title={faculty.title}
-        lead={`${totals.departments} bölüm, ${totals.modules} ders modülü ve ${totals.monographs} araştırma monografı.`}
+        lead={`${faculty.summary}. ${totals.departments} bölüm, ${totals.modules} ders modülü ve ${totals.monographs} araştırma monografı.`}
       >
         <div className="mt-8 flex items-center gap-4">
           <FacultyIcon slug={faculty.slug} className="h-8 w-8 text-primary" />

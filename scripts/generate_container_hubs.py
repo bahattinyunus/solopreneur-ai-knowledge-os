@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 University Courses (UC) - Container Hub README Generator
-21 kanonik fakülte konteyneri için standart README.md merkez sayfaları üretir.
+Her fakülte ve birim klasörü için standart README.md merkez sayfaları üretir.
 """
 import json
 import os

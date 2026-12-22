@@ -78,6 +78,6 @@ git push origin main
 ## 🛡️ Otomatik CI Doğrulaması
 
 Yapılan her push sonrasında GitHub Actions (`.github/workflows/validate.yml`) şu kontrolleri otomatik olarak çalıştırır:
-1. `python scripts/final_sanity_check.py` (21 Konteyner, 374 Disiplin, 2618 Kademe varlığı)
+1. `python scripts/final_sanity_check.py` (19 Birim, 360 Bölüm ve Alan, 2520 Kademe varlığı)
 2. `python scripts/manage_repo.py --build-all` (Otomatik derleme senkronizasyonu)
 3. `git status --porcelain` (Temiz ve senkronize durum kontrolü)

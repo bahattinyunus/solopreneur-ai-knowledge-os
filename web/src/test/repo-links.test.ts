@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { cleanMarkdown, resolveMarkdownLink } from "@/lib/repo-links";
 
-const lesson = "temel_bilimler/fizik/02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md";
+const lesson = "fen_fakultesi/fizik/02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md";
 
 describe("resolveMarkdownLink", () => {
   it("sends the department link of a lesson to the department page", () => {
     expect(resolveMarkdownLink(lesson, "../README.md")).toEqual({
       kind: "dept",
-      faculty: "temel_bilimler",
+      faculty: "fen_fakultesi",
       dept: "fizik",
     });
   });
@@ -17,14 +17,14 @@ describe("resolveMarkdownLink", () => {
   });
 
   it("opens a tier folder as that tier's README", () => {
-    expect(resolveMarkdownLink("temel_bilimler/fizik/README.md", "02_Alan_Dersleri/")).toEqual({
+    expect(resolveMarkdownLink("fen_fakultesi/fizik/README.md", "02_Alan_Dersleri/")).toEqual({
       kind: "doc",
-      path: "temel_bilimler/fizik/02_Alan_Dersleri/README.md",
+      path: "fen_fakultesi/fizik/02_Alan_Dersleri/README.md",
     });
   });
 
   it("keeps files outside the curriculum on GitHub", () => {
-    expect(resolveMarkdownLink("temel_bilimler/fizik/README.md", "../../SUMMARY.md")).toEqual({
+    expect(resolveMarkdownLink("fen_fakultesi/fizik/README.md", "../../SUMMARY.md")).toEqual({
       kind: "external",
       href: "https://github.com/bahattinyunus/solopreneur-ai-knowledge-os/blob/main/SUMMARY.md",
     });

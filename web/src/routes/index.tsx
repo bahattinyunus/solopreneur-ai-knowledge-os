@@ -3,7 +3,7 @@ import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
 import { BIBTEX, DATASETS, FAQ, LEARNING_ROUTES, MENTAL_MODELS, QUOTES } from "@/data/content";
-import { GITHUB_URL, STATS, TIERS, formatNumber } from "@/lib/catalog";
+import { GITHUB_URL, KIND_ORDER, KINDS, STATS, TIERS, formatNumber, kindCount } from "@/lib/catalog";
 import { routeVisualName } from "@/lib/visuals";
 import { GithubIcon } from "@/components/site/brand";
 import { FacultyCard } from "@/components/site/faculty-card";
@@ -14,7 +14,7 @@ import { useSearch } from "@/components/site/search";
 
 const TITLE = "UAOS — Evrensel Akademik İşletim Sistemi";
 const DESCRIPTION =
-  "Mültidisipliner solopreneurlar için açık kaynak bilgi mimarisi: 21 fakülte, 374 disiplin, 2.558 ders modülü ve 60 araştırma monografı, tek bir 7 kademeli arayüzde.";
+  "Mültidisipliner solopreneurlar için açık kaynak bilgi mimarisi: üniversite bölümlerinin tamamı, 360 bölüm ve alan, 2.464 ders modülü ve 60 araştırma monografı, tek bir 7 kademeli arayüzde.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -31,8 +31,8 @@ export const Route = createFileRoute("/")({
 });
 
 const HERO_STATS = [
-  { value: STATS.faculties, label: "Tematik fakülte" },
-  { value: STATS.departments, label: "Akademik disiplin" },
+  { value: STATS.faculties, label: "Fakülte ve birim" },
+  { value: STATS.departments, label: "Bölüm ve alan" },
   { value: STATS.modules, label: "Ders modülü" },
   { value: STATS.monographs, label: "Araştırma monografı" },
 ];
@@ -67,15 +67,15 @@ function Index() {
               Evrensel Akademik <span className="italic text-brass">İşletim Sistemi</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/80">
-              Bir üniversitenin tamamı, tek bir arayüzde. {STATS.departments} disiplinin her biri aynı
+              Bir üniversitenin bütün bölümleri, tek bir arayüzde. {STATS.departments} bölüm ve alanın her biri aynı
               yedi kademeyle kurulu; böylece bir alandan diğerine sürtünmesiz geçersiniz.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Link
-                to="/fakulteler"
+                to="/bolumler"
                 className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
               >
-                Fakülteleri keşfet <ArrowRight className="h-4 w-4" />
+                Tüm bölümleri gör <ArrowRight className="h-4 w-4" />
               </Link>
               <Link to="/rotalar" className="inline-flex h-12 items-center gap-2 rounded-md border border-primary/40 px-5 text-sm text-primary transition-colors hover:bg-card">Öğrenme rotanı seç <ArrowUpRight className="h-4 w-4" /></Link>
               <button
@@ -179,14 +179,47 @@ function Index() {
         </Container>
       </section>
 
+      {/* Departments */}
+      <section className="border-b border-border py-24 sm:py-32">
+        <Container className="grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-center">
+          <div>
+            <SectionHeading
+              eyebrow="Üniversite bölümleri"
+              title="Aradığın bölüm burada."
+              lead="Bilgisayar Mühendisliği'nden Hukuk'a, Hemşirelik'ten Gastronomi'ye üniversite bölümlerinin tam listesi. Bölümü henüz açılmamış konular da kendi alan adıyla listede."
+            />
+            <Link
+              to="/bolumler"
+              className="mt-9 inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+            >
+              A'dan Z'ye tüm bölümler <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <ul className="grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2">
+            {KIND_ORDER.map((k) => (
+              <li key={k} className="bg-card last:sm:col-span-2">
+                <Link
+                  to="/bolumler"
+                  search={{ tur: k }}
+                  className="group flex h-full items-baseline justify-between gap-4 p-6 transition-colors hover:bg-background/60"
+                >
+                  <span className="text-foreground/90 group-hover:text-primary">{KINDS[k].plural}</span>
+                  <span className="font-display text-4xl font-medium text-brass">{kindCount(k)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
       {/* Faculties */}
       <section className="border-b border-border py-24 sm:py-32">
         <Container>
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading
               eyebrow="Fakülteler"
-              title={`${STATS.faculties} tematik fakülte, tek kampüs.`}
-              lead="Temel bilimlerden savunma teknolojilerine, güzel sanatlardan gastronomiye."
+              title={`${STATS.faculties} fakülte ve birim, tek kampüs.`}
+              lead="Bölümler üniversitedeki fakültelerine göre dizili; ön lisans programları ve henüz bölümü olmayan alanlar kendi birimlerinde."
             />
             <Link to="/fakulteler" className="inline-flex items-center gap-2 text-sm text-primary hover:underline">
               Tümünü gör <ArrowRight className="h-4 w-4" />

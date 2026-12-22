@@ -1,4 +1,4 @@
-import { FACULTIES, MONOGRAPHS, type Dept, type Faculty } from "@/data/catalog.generated";
+import { FACULTIES, MONOGRAPHS, type Dept, type Faculty, type UnitKind } from "@/data/catalog.generated";
 
 export const REPO = "bahattinyunus/solopreneur-ai-knowledge-os";
 export const GITHUB_URL = `https://github.com/${REPO}`;
@@ -24,6 +24,73 @@ export const STATS = {
   modules: FACULTIES.reduce((n, f) => n + f.depts.reduce((m, d) => m + d.modules, 0), 0),
   monographs: MONOGRAPHS.length,
 };
+
+/** What a top-level unit holds: real degree departments, or a field no university teaches as one yet. */
+export const KIND_ORDER: UnitKind[] = ["fakulte", "myo", "alan", "sertifika", "ortak"];
+export const KINDS: Record<UnitKind, { label: string; plural: string; short: string }> = {
+  fakulte: { label: "Lisans bölümü", plural: "Lisans bölümleri", short: "Lisans" },
+  myo: { label: "Ön lisans programı", plural: "Ön lisans programları", short: "Ön lisans" },
+  alan: { label: "Alan", plural: "Henüz bölümü olmayan alanlar", short: "Alanlar" },
+  sertifika: { label: "Sertifika programı", plural: "Sertifika programları", short: "Sertifika" },
+  ortak: { label: "Ortak ders", plural: "Ortak dersler ve yetkinlikler", short: "Ortak dersler" },
+};
+
+export function isUnitKind(value: unknown): value is UnitKind {
+  return typeof value === "string" && (KIND_ORDER as string[]).includes(value);
+}
+
+const ALPHABET = "abcçdefgğhıijklmnoöpqrsştuüvwxyz";
+
+/** Turkish alphabetical order that is identical on the server and in every browser. */
+export function compareTr(a: string, b: string): number {
+  const x = a.toLocaleLowerCase("tr");
+  const y = b.toLocaleLowerCase("tr");
+  const n = Math.min(x.length, y.length);
+  for (let i = 0; i < n; i++) {
+    const cx = x[i] ?? "";
+    const cy = y[i] ?? "";
+    if (cx === cy) continue;
+    const ix = ALPHABET.indexOf(cx);
+    const iy = ALPHABET.indexOf(cy);
+    if (ix >= 0 && iy >= 0) return ix - iy;
+    if (ix >= 0) return 1;
+    if (iy >= 0) return -1;
+    return cx < cy ? -1 : 1;
+  }
+  return x.length - y.length;
+}
+
+export type DeptEntry = { dept: Dept; faculty: Faculty; letter: string };
+
+/** Every department and field of every unit, A to Z. */
+export const ALL_DEPTS: DeptEntry[] = FACULTIES.flatMap((faculty) =>
+  faculty.depts.map((dept) => ({ dept, faculty, letter: dept.name.charAt(0).toLocaleUpperCase("tr") })),
+).sort((a, b) => compareTr(a.dept.name, b.dept.name) || compareTr(a.faculty.title, b.faculty.title));
+
+export function kindCount(kind: UnitKind): number {
+  return ALL_DEPTS.filter((e) => e.faculty.kind === kind).length;
+}
+
+/** Narrows the A–Z list by unit type and by every word of the query (name or faculty). */
+export function filterDepts(entries: DeptEntry[], kind: UnitKind | undefined, query: string): DeptEntry[] {
+  const terms = fold(query).split(/\s+/).filter(Boolean);
+  return entries.filter((e) => {
+    if (kind && e.faculty.kind !== kind) return false;
+    const haystack = fold(`${e.dept.name} ${e.faculty.title}`);
+    return terms.every((t) => haystack.includes(t));
+  });
+}
+
+/** Consecutive entries that share a first letter, in list order. */
+export function groupByLetter(entries: DeptEntry[]): { letter: string; entries: DeptEntry[] }[] {
+  const groups: { letter: string; entries: DeptEntry[] }[] = [];
+  for (const entry of entries) {
+    const last = groups[groups.length - 1];
+    if (last && last.letter === entry.letter) last.entries.push(entry);
+    else groups.push({ letter: entry.letter, entries: [entry] });
+  }
+  return groups;
+}
 
 export function getFaculty(slug: string): Faculty | undefined {
   return FACULTIES.find((f) => f.slug === slug);

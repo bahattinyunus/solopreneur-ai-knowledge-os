@@ -7,6 +7,7 @@ import { BrandMark, GithubIcon } from "./brand";
 import { useSearch } from "./search";
 
 const NAV = [
+  { to: "/bolumler", label: "Bölümler" },
   { to: "/fakulteler", label: "Fakülteler" },
   { to: "/monograflar", label: "Monograflar" },
   { to: "/rotalar", label: "Rotalar" },

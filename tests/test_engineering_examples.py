@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class TestEngineeringExamples(unittest.TestCase):
     def run_example(self, dept, tier, expected, marker=None):
-        folder = next((ROOT / 'meta_muhendislik' / dept).glob(tier + '_*'))
+        folder = next((ROOT / 'muhendislik_fakultesi' / dept).glob(tier + '_*'))
         lesson = next(folder.glob('ders_*.md'))
         blocks = re.findall(r'```python\n(.*?)```', lesson.read_text(encoding='utf8'), re.S)
         if marker is not None:

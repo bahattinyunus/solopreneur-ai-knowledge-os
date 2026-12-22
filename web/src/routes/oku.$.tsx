@@ -1,8 +1,9 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { ArrowLeft, ArrowRight, Check, FlaskConical } from "lucide-react";
 import { GITHUB_URL, TIERS, getDept, getFaculty, isMonographFile, modulePath } from "@/lib/catalog";
+import { resolveLegacyPath } from "@/lib/legacy";
 import { outline } from "@/lib/outline";
 import { recordVisit, toggleLessonDone, useProgress } from "@/lib/progress";
 import { docQuery, facultyModulesQuery } from "@/lib/queries";
@@ -26,7 +27,10 @@ export const Route = createFileRoute("/oku/$")({
   loader: async ({ params, context }) => {
     const path = params._splat ?? "";
     const { faculty, dept } = locate(path);
-    if (!faculty || !path.toLowerCase().endsWith(".md") || path.split("/").includes("..")) {
+    if (!path.toLowerCase().endsWith(".md") || path.split("/").includes("..")) throw notFound();
+    if (!faculty || (!dept && path.split("/").length > 2)) {
+      const moved = await resolveLegacyPath(path);
+      if (moved && moved !== path) throw redirect({ to: "/oku/$", params: { _splat: moved }, replace: true });
       throw notFound();
     }
     const [, modules] = await Promise.all([

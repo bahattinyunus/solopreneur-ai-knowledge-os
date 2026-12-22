@@ -31,3 +31,20 @@ describe("lesson outline", () => {
     ]);
   });
 });
+
+describe("migratePaths", () => {
+  it("moves finished lessons and the last visit to renamed folders and keeps the rest", async () => {
+    const { migratePaths } = await import("@/lib/progress");
+    const map = (path: string) => (path.startsWith("eski/") ? path.replace("eski/", "yeni/") : undefined);
+    const before = {
+      done: { "eski/a.md": 5, "yeni/a.md": 9, "baska/b.md": 2 },
+      last: { path: "eski/a.md", title: "A", context: "B", at: 1 },
+    };
+    expect(migratePaths(before, map)).toEqual({
+      done: { "yeni/a.md": 9, "baska/b.md": 2 },
+      last: { path: "yeni/a.md", title: "A", context: "B", at: 1 },
+    });
+    const untouched = { done: { "baska/b.md": 2 }, last: null };
+    expect(migratePaths(untouched, map)).toBe(untouched);
+  });
+});

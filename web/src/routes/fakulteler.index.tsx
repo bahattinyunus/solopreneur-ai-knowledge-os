@@ -6,7 +6,7 @@ import { Container, PageHeader } from "@/components/site/page";
 
 const TITLE = "Fakülteler — UAOS";
 const DESCRIPTION =
-  "UAOS'un 21 tematik fakültesi ve 374 akademik disiplini: mühendislikten sağlığa, hukuktan güzel sanatlara tüm bölümler.";
+  "Fakülteler, meslek yüksekokulları ve alanlar: mühendislikten tıbba, hukuktan güzel sanatlara üniversite bölümlerinin tamamı.";
 
 export const Route = createFileRoute("/fakulteler/")({
   head: () => ({
@@ -27,9 +27,9 @@ function FacultiesPage() {
     <>
       <PageHeader
         image="fakulteler"
-        eyebrow="Evrensel disiplin matrisi"
-        title={`${STATS.faculties} fakülte, ${STATS.departments} disiplin.`}
-        lead="Her fakülte bir tema etrafında toplanmış bölümlerden oluşur. Bir fakülte seçin, bölümlerine ve yedi kademeli müfredatına inin."
+        eyebrow="Fakülteler ve birimler"
+        title={`${STATS.faculties} fakülte ve birim, ${STATS.departments} bölüm.`}
+        lead="Bölümler üniversitedeki fakültelerine göre dizilidir; ön lisans programları meslek yüksekokullarında, henüz bölümü olmayan konular alan adıyla durur. Bir fakülte seçin ve bölümlerine inin."
       />
       <Container className="py-16">
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

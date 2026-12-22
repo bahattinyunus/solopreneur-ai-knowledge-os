@@ -25,11 +25,11 @@ class TestRepositoryIntegrity(unittest.TestCase):
         )
 
     def test_container_and_department_counts(self):
-        """Verify 21 canonical containers, 374 departments, and 2618 standard tiers (00-06)."""
+        """Verify 19 canonical containers, 360 departments, and 2520 standard tiers (00-06)."""
         self.assertEqual(
             len(CANONICAL_CONTAINERS),
-            21,
-            f"Expected 21 canonical containers, got {len(CANONICAL_CONTAINERS)}",
+            19,
+            f"Expected 19 canonical containers, got {len(CANONICAL_CONTAINERS)}",
         )
 
         dept_count = 0
@@ -58,11 +58,11 @@ class TestRepositoryIntegrity(unittest.TestCase):
                 ]
                 tier_count += len(tiers)
 
-        self.assertEqual(dept_count, 374, f"Expected 374 departments, got {dept_count}")
-        self.assertEqual(tier_count, 2618, f"Expected 2618 tiers (00-06), got {tier_count}")
+        self.assertEqual(dept_count, 360, f"Expected 360 departments, got {dept_count}")
+        self.assertEqual(tier_count, 2520, f"Expected 2520 tiers (00-06), got {tier_count}")
 
     def test_monograph_count_and_full_coverage(self):
-        """Verify >= 50 monographs exist and every single one of the 21 containers has >= 1."""
+        """Verify >= 50 monographs exist and every single one of the 19 containers has >= 1."""
         monographs = discover_all_monographs()
         self.assertGreaterEqual(
             len(monographs),
@@ -211,9 +211,9 @@ class TestRepositoryIntegrity(unittest.TestCase):
             "CITATION.cff abstract/metadata must mention 60 research monographs.",
         )
         self.assertIn(
-            "2,558",
+            "2,464",
             content,
-            "CITATION.cff abstract/metadata must mention 2,558 course modules.",
+            "CITATION.cff abstract/metadata must mention 2,464 course modules.",
         )
 
     def test_no_legacy_template_refs_in_tiers(self):
@@ -245,8 +245,8 @@ class TestRepositoryIntegrity(unittest.TestCase):
 
         self.assertEqual(
             tier_readme_count,
-            2618,
-            f"Expected 2618 tier README.md files, scanned {tier_readme_count}",
+            2520,
+            f"Expected 2520 tier README.md files, scanned {tier_readme_count}",
         )
         self.assertEqual(
             offenders,
@@ -269,7 +269,7 @@ class TestRepositoryIntegrity(unittest.TestCase):
         nojekyll_path = os.path.join(ROOT_DIR, "docs", ".nojekyll")
         self.assertTrue(os.path.isfile(nojekyll_path), "docs/.nojekyll does not exist.")
 
-    def test_all_21_containers_have_flagship_portal(self):
+    def test_all_containers_have_flagship_portal(self):
         """Verify every canonical container has >= 1 enriched flagship department README (>2500 bytes) and >= 26 total."""
         total_flagships = 0
         missing_containers = []
@@ -299,11 +299,11 @@ class TestRepositoryIntegrity(unittest.TestCase):
         self.assertGreaterEqual(
             total_flagships,
             26,
-            f"Expected at least 26 flagship department portals across 21 containers, found {total_flagships}",
+            f"Expected at least 26 flagship department portals across 19 containers, found {total_flagships}",
         )
 
     def test_all_seven_tiers_have_course_content(self):
-        """Verify all 21 containers have 7/7 full-tier coverage, >= 156 course modules, and >= 206 total sub-content files."""
+        """Verify all 19 containers have 7/7 full-tier coverage, >= 156 course modules, and >= 206 total sub-content files."""
         expected_tiers = tuple(f"0{i}" for i in range(7))
         expected_prefixes = tuple(f"{code}_" for code in expected_tiers)
         tier_counts = {code: 0 for code in expected_tiers}

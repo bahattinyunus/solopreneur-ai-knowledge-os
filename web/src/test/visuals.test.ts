@@ -15,7 +15,7 @@ describe("site illustrations", () => {
   });
 
   it("has every page banner", () => {
-    const banners = ["hero", "manifesto", "kademeler", "fakulteler", "rotalar", "monograflar", "metodoloji", "panteon"];
+    const banners = ["hero", "manifesto", "kademeler", "fakulteler", "bolumler", "rotalar", "monograflar", "metodoloji", "panteon"];
     expect(banners.filter((name) => !visualUrl(name))).toEqual([]);
   });
 });

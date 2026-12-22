@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import type { Faculty } from "@/data/catalog.generated";
-import { facultyTotals } from "@/lib/catalog";
+import { KINDS, facultyTotals } from "@/lib/catalog";
 import { FacultyIcon } from "./faculty-icon";
 import { Visual } from "./visual";
 
@@ -54,7 +54,7 @@ export function FacultyCard({
         )}
         <p className="mt-auto flex items-center justify-between gap-3 pt-5 font-mono text-xs text-muted-foreground">
           <span>
-            {totals.departments} bölüm · {totals.modules} modül
+            {totals.departments} {faculty.kind === "fakulte" ? "bölüm" : KINDS[faculty.kind].short.toLocaleLowerCase("tr")} · {totals.modules} modül
           </span>
           <ArrowRight className="h-4 w-4 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
         </p>

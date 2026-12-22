@@ -24,6 +24,7 @@ export function SiteFooter() {
         <div>
           <h2 className="eyebrow">Keşfet</h2>
           <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
+            <li><Link to="/bolumler" className="hover:text-foreground">Tüm bölümler</Link></li>
             <li><Link to="/fakulteler" className="hover:text-foreground">Fakülteler</Link></li>
             <li><Link to="/monograflar" className="hover:text-foreground">Araştırma monografları</Link></li>
             <li><Link to="/rotalar" className="hover:text-foreground">Rehberli öğrenme rotaları</Link></li>

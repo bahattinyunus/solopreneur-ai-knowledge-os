@@ -229,10 +229,10 @@ if __name__ == "__main__":
             ("Güvenlik & Doğrulama", "`Wireshark`, `pytest`, `k6`, `OWASP ZAP`, `Trivy`, `Terraform`"),
         ],
         bridges=[
-            ("meta_muhendislik", "bilgisayar_muhendisligi", "Çekirdek sistem mimarisi, işletim sistemleri ve algoritmalar"),
-            ("meta_muhendislik", "yazilim_muhendisligi", "Büyük ölçekli tasarım, test ve yaşam döngüsü yönetimi"),
-            ("meta_muhendislik", "yapay_zeka_ve_veri_muhendisligi", "İstatistiksel öğrenme ve veri hattı otomasyonu"),
-            ("temel_bilimler", "matematik", "Ayrık yapılar, olasılık ve biçimsel ispat temelleri"),
+            ("muhendislik_fakultesi", "bilgisayar_muhendisligi", "Çekirdek sistem mimarisi, işletim sistemleri ve algoritmalar"),
+            ("muhendislik_fakultesi", "yazilim_muhendisligi", "Büyük ölçekli tasarım, test ve yaşam döngüsü yönetimi"),
+            ("muhendislik_fakultesi", "yapay_zeka_ve_veri_muhendisligi", "İstatistiksel öğrenme ve veri hattı otomasyonu"),
+            ("fen_fakultesi", "matematik", "Ayrık yapılar, olasılık ve biçimsel ispat temelleri"),
         ],
         prereqs=[
             ("Linux ve Komut Satırı", "Temel dosya/süreç yönetimi, kabuk betikleri ve ağ tanılama komutları."),
@@ -369,10 +369,10 @@ if __name__ == "__main__":
             ("Gömülü & RF", "`STM32Cube`, `Yosys/Verilator`, `GNU Radio`, `OpenEMS`, `Sigrok`"),
         ],
         bridges=[
-            ("meta_muhendislik", "elektrik_elektronik_muhendisligi", "Çekirdek devre, sinyal ve güç mühendisliği omurgası"),
-            ("meta_muhendislik", "kontrol_ve_otomasyon_muhendisligi", "Geri besleme, durum uzayı ve endüstriyel otomasyon"),
-            ("temel_bilimler", "fizik", "Elektromanyetizma, katıhal ve optik temelleri"),
-            ("meta_muhendislik", "bilgisayar_muhendisligi", "Sayısal mantık, gömülü sistemler ve donanım-yazılım arayüzü"),
+            ("muhendislik_fakultesi", "elektrik_elektronik_muhendisligi", "Çekirdek devre, sinyal ve güç mühendisliği omurgası"),
+            ("muhendislik_fakultesi", "kontrol_ve_otomasyon_muhendisligi", "Geri besleme, durum uzayı ve endüstriyel otomasyon"),
+            ("fen_fakultesi", "fizik", "Elektromanyetizma, katıhal ve optik temelleri"),
+            ("muhendislik_fakultesi", "bilgisayar_muhendisligi", "Sayısal mantık, gömülü sistemler ve donanım-yazılım arayüzü"),
         ],
         prereqs=[
             ("Diferansiyel Denklemler ve Karmaşık Sayılar", "Laplace/Fourier analizi ve fazör cebirine tam hakimiyet."),
@@ -509,10 +509,10 @@ if __name__ == "__main__":
             ("Hesap & Test", "`Python (NumPy/SciPy)`, `MATLAB`, `Arduino/DAQ`, `Gmsh`"),
         ],
         bridges=[
-            ("meta_muhendislik", "makine_muhendisligi", "Termodinamik, mukavemet ve mekanik tasarım çekirdeği"),
-            ("meta_muhendislik", "metalurji_ve_malzeme_muhendisligi", "Malzeme seçimi, mikroyapı ve yorulma dayanımı"),
-            ("meta_muhendislik", "mekatronik_muhendisligi", "Sensör, aktüatör ve gömülü kontrol entegrasyonu"),
-            ("temel_bilimler", "fizik", "Klasik mekanik, akışkan ve termal yasalar"),
+            ("muhendislik_fakultesi", "makine_muhendisligi", "Termodinamik, mukavemet ve mekanik tasarım çekirdeği"),
+            ("muhendislik_fakultesi", "metalurji_ve_malzeme_muhendisligi", "Malzeme seçimi, mikroyapı ve yorulma dayanımı"),
+            ("muhendislik_fakultesi", "mekatronik_muhendisligi", "Sensör, aktüatör ve gömülü kontrol entegrasyonu"),
+            ("fen_fakultesi", "fizik", "Klasik mekanik, akışkan ve termal yasalar"),
         ],
         prereqs=[
             ("Vektör Cebiri ve Kalkülüs", "Çok değişkenli türev, integral ve diferansiyel denklemler."),
@@ -653,10 +653,10 @@ if __name__ == "__main__":
             ("Yapı & CAD", "`FreeCAD`, `CalculiX`, `ParaView`, `Python (poliastro, scipy)`"),
         ],
         bridges=[
-            ("meta_muhendislik", "havacilik_ve_uzay_muhendisligi", "Aerodinamik, itki ve uçuş mekaniği çekirdeği"),
-            ("meta_muhendislik", "kontrol_ve_otomasyon_muhendisligi", "GNC, durum kestirimi ve kararlılık kuramı"),
-            ("askeri_bilimler_ve_savunma_teknolojileri", "siber_savunma_ve_elektronik_harp", "Elektronik harp ve güvenli haberleşme bağlantıları"),
-            ("temel_bilimler", "astronomi_ve_uzay_bilimleri", "Gök mekaniği ve uzay ortamı fiziği"),
+            ("muhendislik_fakultesi", "havacilik_ve_uzay_muhendisligi", "Aerodinamik, itki ve uçuş mekaniği çekirdeği"),
+            ("muhendislik_fakultesi", "kontrol_ve_otomasyon_muhendisligi", "GNC, durum kestirimi ve kararlılık kuramı"),
+            ("savunma_ve_guvenlik_bilimleri", "siber_savunma_ve_elektronik_harp", "Elektronik harp ve güvenli haberleşme bağlantıları"),
+            ("fen_fakultesi", "astronomi_ve_uzay_bilimleri", "Gök mekaniği ve uzay ortamı fiziği"),
         ],
         prereqs=[
             ("İleri Matematik ve Mekanik", "Vektör analizi, diferansiyel denklemler ve rijit cisim dinamiği."),
@@ -794,10 +794,10 @@ if __name__ == "__main__":
             ("BIM & CAD", "`BlenderBIM/IfcOpenShell`, `FreeCAD`, `Revit`, `Civil 3D`"),
         ],
         bridges=[
-            ("meta_muhendislik", "insaat_muhendisligi", "Yapı statiği, deprem ve geoteknik temeller"),
-            ("mimarlik_ve_tasarim", "mimarlik", "Mekansal tasarım ve taşıyıcı sistem entegrasyonu"),
-            ("mimarlik_ve_tasarim", "sehir_ve_bolge_planlama", "Kentsel dirençlilik ve altyapı planlaması"),
-            ("genel", "afet_yonetimi_ve_acil_durum_teknolojileri", "Afet risk azaltma ve acil durum mühendisliği"),
+            ("muhendislik_fakultesi", "insaat_muhendisligi", "Yapı statiği, deprem ve geoteknik temeller"),
+            ("mimarlik_fakultesi", "mimarlik", "Mekansal tasarım ve taşıyıcı sistem entegrasyonu"),
+            ("mimarlik_fakultesi", "sehir_ve_bolge_planlama", "Kentsel dirençlilik ve altyapı planlaması"),
+            ("tip_ve_saglik_bilimleri", "acil_yardim_ve_afet_yonetimi", "Afet risk azaltma ve acil durum mühendisliği"),
         ],
         prereqs=[
             ("Matematik ve Fizik", "Kalkülüs, lineer cebir, vektör statiği ve temel hidrostatik."),
@@ -934,10 +934,10 @@ if __name__ == "__main__":
             ("Moleküler & Veri", "`RDKit`, `ASE`, `Jupyter`, `LibreOffice Calc`"),
         ],
         bridges=[
-            ("temel_bilimler", "kimya", "Termokimya, organik ve analitik kimya temelleri"),
-            ("meta_muhendislik", "kimya_muhendisligi", "Proses, reaktör ve taşınım olayları"),
-            ("meta_muhendislik", "metalurji_ve_malzeme_muhendisligi", "Faz dönüşümleri ve ileri alaşımlar"),
-            ("ozel_arastirma_alanlari", "climate_tech_ve_karbon_yakalama", "Karbon yakalama ve yeşil dönüşüm teknolojileri"),
+            ("fen_fakultesi", "kimya", "Termokimya, organik ve analitik kimya temelleri"),
+            ("muhendislik_fakultesi", "kimya_muhendisligi", "Proses, reaktör ve taşınım olayları"),
+            ("muhendislik_fakultesi", "metalurji_ve_malzeme_muhendisligi", "Faz dönüşümleri ve ileri alaşımlar"),
+            ("disiplinlerarasi_alanlar", "iklim_teknolojileri_ve_karbon_yakalama", "Karbon yakalama ve yeşil dönüşüm teknolojileri"),
         ],
         prereqs=[
             ("Genel Kimya ve Fizik", "Stokiyometri, termodinamik ve temel elektrik/mekanik."),
@@ -1074,10 +1074,10 @@ if __name__ == "__main__":
             ("Süreç & BI", "`BPMN/Camunda`, `Power BI/Metabase`, `SQL`, `Excel Solver`"),
         ],
         bridges=[
-            ("meta_muhendislik", "endustri_muhendisligi", "Yöneylem, üretim planlama ve kalite sistemleri"),
-            ("sosyal_ve_beseri_bilimler", "iktisat", "Karar teorisi, mikroekonomi ve piyasa analizi"),
-            ("meta_muhendislik", "yapay_zeka_ve_veri_muhendisligi", "Tahminleme ve büyük ölçekli analitik"),
-            ("kariyer_ve_sertifikasyonlar", "six_sigma_green_black_belt", "DMAIC ve istatistiksel kalite sertifikasyonu"),
+            ("muhendislik_fakultesi", "endustri_muhendisligi", "Yöneylem, üretim planlama ve kalite sistemleri"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "iktisat", "Karar teorisi, mikroekonomi ve piyasa analizi"),
+            ("muhendislik_fakultesi", "yapay_zeka_ve_veri_muhendisligi", "Tahminleme ve büyük ölçekli analitik"),
+            ("sertifika_programlari", "six_sigma_green_black_belt", "DMAIC ve istatistiksel kalite sertifikasyonu"),
         ],
         prereqs=[
             ("Lineer Cebir ve Kalkülüs", "Matris işlemleri, türevli optimizasyon ve kısıt kavramı."),
@@ -1206,10 +1206,10 @@ if __name__ == "__main__":
             ("Klinik Referans & Eğitim", "`WHO ICD-11`, `UpToDate`, `Anki`, `3D Organon/BioDigital`"),
         ],
         bridges=[
-            ("saglik", "tip", "Temel klinik tanı ve patofizyoloji çerçevesi"),
-            ("saglik", "eczacilik", "Farmakoterapi ve akılcı ilaç güvenliği"),
-            ("saglik", "molekuler_biyoloji_ve_genetik", "Hastalıkların moleküler ve genetik temelleri"),
-            ("temel_bilimler", "biyoistatistik", "Klinik araştırma tasarımı ve biyoistatistiksel çıkarım"),
+            ("tip_ve_saglik_bilimleri", "tip", "Temel klinik tanı ve patofizyoloji çerçevesi"),
+            ("tip_ve_saglik_bilimleri", "eczacilik", "Farmakoterapi ve akılcı ilaç güvenliği"),
+            ("fen_fakultesi", "molekuler_biyoloji_ve_genetik", "Hastalıkların moleküler ve genetik temelleri"),
+            ("fen_fakultesi", "biyoistatistik", "Klinik araştırma tasarımı ve biyoistatistiksel çıkarım"),
         ],
         prereqs=[
             ("Temel Biyoloji ve Kimya", "Hücre yapısı, biyomoleküller ve fizyolojik temel."),
@@ -1346,10 +1346,10 @@ if __name__ == "__main__":
             ("Laboratuvar & İstatistik", "`GraphPad/R`, `ImageJ`, `Zotero`, `Benchling`"),
         ],
         bridges=[
-            ("saglik", "eczacilik", "Farmakokinetik, formülasyon ve ilaç güvenliği"),
-            ("saglik", "molekuler_biyoloji_ve_genetik", "Genomik, CRISPR ve hücresel mekanizmalar"),
-            ("ozel_arastirma_alanlari", "biyoinformatik", "Hesaplamalı biyoloji ve çoklu-omik boru hatları"),
-            ("temel_bilimler", "kimya", "Organik, analitik ve fizikokimya temelleri"),
+            ("tip_ve_saglik_bilimleri", "eczacilik", "Farmakokinetik, formülasyon ve ilaç güvenliği"),
+            ("fen_fakultesi", "molekuler_biyoloji_ve_genetik", "Genomik, CRISPR ve hücresel mekanizmalar"),
+            ("disiplinlerarasi_alanlar", "biyoinformatik", "Hesaplamalı biyoloji ve çoklu-omik boru hatları"),
+            ("fen_fakultesi", "kimya", "Organik, analitik ve fizikokimya temelleri"),
         ],
         prereqs=[
             ("Genel Kimya ve Biyoloji", "Asit-baz dengesi, organik fonksiyonel gruplar ve hücre yapısı."),
@@ -1488,10 +1488,10 @@ if __name__ == "__main__":
             ("Biçimsel & Sayısal", "`SageMath`, `Lean 4`, `Octave`, `SQL`"),
         ],
         bridges=[
-            ("temel_bilimler", "matematik", "Pür analiz, cebir ve topoloji çekirdeği"),
-            ("meta_muhendislik", "yapay_zeka_ve_veri_muhendisligi", "Olasılıksal öğrenme ve optimizasyon"),
-            ("sosyal_ve_beseri_bilimler", "iktisat", "Ekonometri, oyun teorisi ve karar modelleri"),
-            ("temel_bilimler", "fizik", "Matematiksel fizik ve diferansiyel geometri"),
+            ("fen_fakultesi", "matematik", "Pür analiz, cebir ve topoloji çekirdeği"),
+            ("muhendislik_fakultesi", "yapay_zeka_ve_veri_muhendisligi", "Olasılıksal öğrenme ve optimizasyon"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "iktisat", "Ekonometri, oyun teorisi ve karar modelleri"),
+            ("fen_fakultesi", "fizik", "Matematiksel fizik ve diferansiyel geometri"),
         ],
         prereqs=[
             ("Temel Cebir ve Fonksiyonlar", "Eşitsizlikler, diziler, trigonometri ve grafik okuma."),
@@ -1628,10 +1628,10 @@ if __name__ == "__main__":
             ("Laboratuvar & Yazım", "`LaTeX`, `OpenLab/ELN`, `Git`, `LibreOffice`"),
         ],
         bridges=[
-            ("temel_bilimler", "fizik", "Mekanik, alanlar ve temel doğa yasaları"),
-            ("temel_bilimler", "kimya", "Madde yapısı, tepkime ve analitik yöntemler"),
-            ("temel_bilimler", "biyoloji", "Hücre, evrim ve ekosistem bütünlüğü"),
-            ("temel_bilimler", "istatistik", "Deneysel tasarım ve belirsizlik analizi"),
+            ("fen_fakultesi", "fizik", "Mekanik, alanlar ve temel doğa yasaları"),
+            ("fen_fakultesi", "kimya", "Madde yapısı, tepkime ve analitik yöntemler"),
+            ("fen_fakultesi", "biyoloji", "Hücre, evrim ve ekosistem bütünlüğü"),
+            ("fen_fakultesi", "istatistik", "Deneysel tasarım ve belirsizlik analizi"),
         ],
         prereqs=[
             ("Temel Fen ve Matematik", "Fonksiyonlar, logaritma, temel türev ve birim dönüşümleri."),
@@ -1763,10 +1763,10 @@ if __name__ == "__main__":
             ("Dokümantasyon", "`LaTeX`, `Zotero`, `Git`"),
         ],
         bridges=[
-            ("sosyal_ve_beseri_bilimler", "iktisat", "Mikro/makro kuram ve kamu politikası"),
-            ("meta_muhendislik", "finans_muhendisligi", "Stokastik fiyatlama ve nicel modeller"),
-            ("kariyer_ve_sertifikasyonlar", "cfa_chartered_financial_analyst", "Kurumsal değerleme ve portföy etiği"),
-            ("temel_bilimler", "istatistik", "Olasılık ve ekonometrik çıkarım temeli"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "iktisat", "Mikro/makro kuram ve kamu politikası"),
+            ("muhendislik_fakultesi", "finans_muhendisligi", "Stokastik fiyatlama ve nicel modeller"),
+            ("sertifika_programlari", "cfa_chartered_financial_analyst", "Kurumsal değerleme ve portföy etiği"),
+            ("fen_fakultesi", "istatistik", "Olasılık ve ekonometrik çıkarım temeli"),
         ],
         prereqs=[
             ("Temel Matematik", "Türev, yüzde/faiz hesapları ve doğrusal fonksiyonlar."),
@@ -1899,10 +1899,10 @@ if __name__ == "__main__":
             ("Süreç & Finans", "`BPMN/Draw.io`, `Odoo/ERPNext`, `Zotero`"),
         ],
         bridges=[
-            ("sosyal_ve_beseri_bilimler", "iktisat", "Piyasa yapısı, teşvikler ve makro bağlam"),
-            ("sosyal_ve_beseri_bilimler", "yonetim_bilisim_sistemleri", "Kurumsal veri, ERP ve karar destek"),
-            ("kariyer_ve_sertifikasyonlar", "pmp_proje_yonetimi", "Uluslararası proje yönetimi standardı"),
-            ("meta_yetkinlikler_ve_gelisim", "liderlik_ve_ekip_yonetimi", "Takım dinamikleri ve yönetici yetkinlikleri"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "iktisat", "Piyasa yapısı, teşvikler ve makro bağlam"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "yonetim_bilisim_sistemleri", "Kurumsal veri, ERP ve karar destek"),
+            ("sertifika_programlari", "pmp_proje_yonetimi", "Uluslararası proje yönetimi standardı"),
+            ("ortak_dersler_ve_yetkinlikler", "liderlik_ve_ekip_yonetimi", "Takım dinamikleri ve yönetici yetkinlikleri"),
         ],
         prereqs=[
             ("Temel Matematik ve Tablo", "Yüzde, oran, büyüme hızı ve başabaş hesaplamaları."),
@@ -2030,10 +2030,10 @@ if __name__ == "__main__":
             ("Yazım & Görselleştirme", "`Obsidian/Markdown`, `Draw.io`, `Python (networkx)`"),
         ],
         bridges=[
-            ("hukuk_bilimi", "hukuk", "Anayasa, idare ve kamu hukuku temelleri"),
-            ("sosyal_ve_beseri_bilimler", "uluslararasi_iliskiler", "Diplomatik tarih ve küresel rejimler"),
-            ("askeri_bilimler_ve_savunma_teknolojileri", "siber_savunma_ve_elektronik_harp", "Siber savunma ve elektronik harp stratejisi"),
-            ("ozel_arastirma_alanlari", "hukuk_ve_ai_etigi", "Algoritmik yönetişim ve yapay zeka hukuku"),
+            ("hukuk_fakultesi", "hukuk", "Anayasa, idare ve kamu hukuku temelleri"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "uluslararasi_iliskiler", "Diplomatik tarih ve küresel rejimler"),
+            ("savunma_ve_guvenlik_bilimleri", "siber_savunma_ve_elektronik_harp", "Siber savunma ve elektronik harp stratejisi"),
+            ("disiplinlerarasi_alanlar", "hukuk_ve_yapay_zeka_etigi", "Algoritmik yönetişim ve yapay zeka hukuku"),
         ],
         prereqs=[
             ("Eleştirel Okuma", "Birincil belgeleri propaganda ve yorumdan ayırabilme."),
@@ -2161,10 +2161,10 @@ if __name__ == "__main__":
             ("Mekansal & Ağ", "`QGIS`, `Gephi`, `TimelineJS`, `Python`"),
         ],
         bridges=[
-            ("sosyal_ve_beseri_bilimler", "felsefe", "Bilim felsefesi, etik ve kavram analizi"),
-            ("sosyal_ve_beseri_bilimler", "sosyoloji", "Toplumsal yapı, kurumlar ve eşitsizlik"),
-            ("sosyal_ve_beseri_bilimler", "psikoloji", "Biliş, davranış ve karar süreçleri"),
-            ("epistemik", "bilgi_ontolojisi", "Bilginin sınıflandırılması ve anlam mimarisi"),
+            ("edebiyat_fakultesi", "felsefe", "Bilim felsefesi, etik ve kavram analizi"),
+            ("edebiyat_fakultesi", "sosyoloji", "Toplumsal yapı, kurumlar ve eşitsizlik"),
+            ("edebiyat_fakultesi", "psikoloji", "Biliş, davranış ve karar süreçleri"),
+            ("ortak_dersler_ve_yetkinlikler", "bilgi_ontolojisi", "Bilginin sınıflandırılması ve anlam mimarisi"),
         ],
         prereqs=[
             ("Analitik Okuma", "Uzun ve kuramsal metinlerin ana tezini çıkarabilme."),
@@ -2292,10 +2292,10 @@ if __name__ == "__main__":
             ("Araştırma & Yazım", "`Zotero`, `Obsidian`, `Anki (aralıklı tekrar)`"),
         ],
         bridges=[
-            ("edebiyat_ve_diller", "turk_dili_ve_edebiyati", "Karşılaştırmalı edebiyat ve Türkoloji köprüsü"),
-            ("sosyal_ve_beseri_bilimler", "dilbilim", "Sesbilim, sözdizim ve edimbilim temelleri"),
-            ("edebiyat_ve_diller", "mutercim_ve_tercumanlik", "Çeviri kuramı ve profesyonel yerelleştirme"),
-            ("meta_muhendislik", "yapay_zeka_ve_veri_muhendisligi", "Doğal dil işleme ve büyük dil modelleri"),
+            ("edebiyat_fakultesi", "turk_dili_ve_edebiyati", "Karşılaştırmalı edebiyat ve Türkoloji köprüsü"),
+            ("edebiyat_fakultesi", "dilbilim", "Sesbilim, sözdizim ve edimbilim temelleri"),
+            ("edebiyat_fakultesi", "mutercim_ve_tercumanlik", "Çeviri kuramı ve profesyonel yerelleştirme"),
+            ("muhendislik_fakultesi", "yapay_zeka_ve_veri_muhendisligi", "Doğal dil işleme ve büyük dil modelleri"),
         ],
         prereqs=[
             ("Dilbilgisi ve Anadil Hakimiyeti", "Üst düzey okuma-yazma ve anlatım berraklığı."),
@@ -2423,10 +2423,10 @@ if __name__ == "__main__":
             ("Tasarım & Araştırma", "`Canva/Excalidraw`, `Obsidian`, `Zotero`"),
         ],
         bridges=[
-            ("ogretmenlik", "bilgisayar_ve_ogretim_teknolojileri_egitimi", "Dijital pedagoji ve öğrenme tasarımı"),
-            ("sosyal_ve_beseri_bilimler", "psikoloji", "Gelişim, bellek ve motivasyon psikolojisi"),
-            ("epistemik", "zihin_mimarisi", "Kavram haritaları ve üst-bilişsel öğrenme"),
-            ("meta_yetkinlikler_ve_gelisim", "hizli_ogrenme_teknikleri", "Aralıklı tekrar ve aktif geri çağırma"),
+            ("egitim_fakultesi", "bilgisayar_ve_ogretim_teknolojileri_egitimi", "Dijital pedagoji ve öğrenme tasarımı"),
+            ("edebiyat_fakultesi", "psikoloji", "Gelişim, bellek ve motivasyon psikolojisi"),
+            ("ortak_dersler_ve_yetkinlikler", "zihin_mimarisi", "Kavram haritaları ve üst-bilişsel öğrenme"),
+            ("ortak_dersler_ve_yetkinlikler", "hizli_ogrenme_teknikleri", "Aralıklı tekrar ve aktif geri çağırma"),
         ],
         prereqs=[
             ("Alan Bilgisi Temeli", "Öğretilecek disiplinin çekirdek kavramlarına hakimiyet."),
@@ -2554,10 +2554,10 @@ if __name__ == "__main__":
             ("Video, Ses & Kürasyon", "`DaVinci Resolve`, `Audacity`, `OBS`, `Tropy`"),
         ],
         bridges=[
-            ("mimarlik_ve_tasarim", "mimarlik", "Mekan, oran ve sürdürülebilir çevre tasarımı"),
-            ("guzel_sanatlar", "fotograf", "Işık, kadraj ve görsel anlatı dili"),
-            ("iletisim", "yeni_medya_ve_iletisim", "Dijital kültür, platform ve izleyici etkileşimi"),
-            ("sosyal_ve_beseri_bilimler", "sanat_tarihi", "Tarihsel dönemler ve ikonografi"),
+            ("mimarlik_fakultesi", "mimarlik", "Mekan, oran ve sürdürülebilir çevre tasarımı"),
+            ("guzel_sanatlar_fakultesi", "fotograf", "Işık, kadraj ve görsel anlatı dili"),
+            ("iletisim_fakultesi", "yeni_medya_ve_iletisim", "Dijital kültür, platform ve izleyici etkileşimi"),
+            ("edebiyat_fakultesi", "sanat_tarihi", "Tarihsel dönemler ve ikonografi"),
         ],
         prereqs=[
             ("Gözlem ve Eskiz Alışkanlığı", "Günlük eskiz, fotoğraf veya not defteriyle görsel hafıza."),
@@ -2685,10 +2685,10 @@ if __name__ == "__main__":
             ("Teyit & Veri", "`InVID/WeVerify`, `Flourish/Datawrapper`, `Google Earth`, `Zotero`"),
         ],
         bridges=[
-            ("iletisim", "yeni_medya_ve_iletisim", "Dijital platform ve ağ toplumu analizi"),
-            ("guzel_sanatlar", "fotograf", "Işık, kompozisyon ve görsel dil"),
-            ("sosyal_ve_beseri_bilimler", "sosyoloji", "Kamusal alan, kültür ve kitle davranışı"),
-            ("hukuk_bilimi", "hukuk", "İfade özgürlüğü, telif ve medya hukuku"),
+            ("iletisim_fakultesi", "yeni_medya_ve_iletisim", "Dijital platform ve ağ toplumu analizi"),
+            ("guzel_sanatlar_fakultesi", "fotograf", "Işık, kompozisyon ve görsel dil"),
+            ("edebiyat_fakultesi", "sosyoloji", "Kamusal alan, kültür ve kitle davranışı"),
+            ("hukuk_fakultesi", "hukuk", "İfade özgürlüğü, telif ve medya hukuku"),
         ],
         prereqs=[
             ("Anadil Yazım Hakimiyeti", "Dilbilgisi, noktalama ve açık ifade gücü."),
@@ -2824,10 +2824,10 @@ if __name__ == "__main__":
             ("Yönetim & Kayıt", "`FarmOS`, `Excel/Sheets`, `Zotero`"),
         ],
         bridges=[
-            ("tarim_ve_ziraat_bilimleri", "biyolojik_islah_teknolojisi", "Islah, genetik ve dayanıklı çeşit geliştirme"),
-            ("tarim_ve_ziraat_bilimleri", "toprak_bilimi_ve_bitki_besleme", "Toprak sağlığı ve besin dengesi"),
-            ("ozel_arastirma_alanlari", "agro_tek_ve_topraksiz_tarim", "Akıllı sera ve topraksız tarım teknolojileri"),
-            ("temel_bilimler", "biyoloji", "Bitki/hayvan fizyolojisi ve ekoloji temeli"),
+            ("ziraat_fakultesi", "biyolojik_islah_teknolojisi", "Islah, genetik ve dayanıklı çeşit geliştirme"),
+            ("ziraat_fakultesi", "toprak_bilimi_ve_bitki_besleme", "Toprak sağlığı ve besin dengesi"),
+            ("disiplinlerarasi_alanlar", "tarim_teknolojileri_ve_topraksiz_tarim", "Akıllı sera ve topraksız tarım teknolojileri"),
+            ("fen_fakultesi", "biyoloji", "Bitki/hayvan fizyolojisi ve ekoloji temeli"),
         ],
         prereqs=[
             ("Temel Biyoloji ve Kimya", "Fotosentez, metabolizma, pH ve tuzluluk bilgisi."),
@@ -2955,10 +2955,10 @@ if __name__ == "__main__":
             ("Hijyen & Kaynak", "`WHO HACCP rehberleri`, `Zotero`, `Anki`"),
         ],
         bridges=[
-            ("spor_bilimleri", "futbol_bilimi", "Performans analizi, periyodizasyon ve veri"),
-            ("turizm_ve_gastronomi", "gastronomi_ve_mutfak_sanatlari", "Mutfak bilimi, gıda güvenliği ve lezzet tasarımı"),
-            ("saglik", "beslenme_ve_diyetetik", "Performans ve sağlıklı beslenme ilkeleri"),
-            ("sosyal_ve_beseri_bilimler", "isletme", "Gelir yönetimi, bütçe ve hizmet stratejisi"),
+            ("spor_bilimleri_fakultesi", "futbol_bilimi", "Performans analizi, periyodizasyon ve veri"),
+            ("turizm_fakultesi", "gastronomi_ve_mutfak_sanatlari", "Mutfak bilimi, gıda güvenliği ve lezzet tasarımı"),
+            ("tip_ve_saglik_bilimleri", "beslenme_ve_diyetetik", "Performans ve sağlıklı beslenme ilkeleri"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "isletme", "Gelir yönetimi, bütçe ve hizmet stratejisi"),
         ],
         prereqs=[
             ("Temel Hijyen ve Güvenlik", "Kişisel hijyen, sakatlık/kaza önleme ve ilk yardım farkındalığı."),
@@ -3085,10 +3085,10 @@ if __name__ == "__main__":
             ("Dokümantasyon", "`Google Docs/LibreOffice`, `Markdown`"),
         ],
         bridges=[
-            ("saglik", "tip", "Klinik terminoloji ve hasta güvenliği omurgası"),
-            ("saglik", "hemsirelik", "Bakım protokolleri ve asepsi ilkeleri"),
-            ("saglik", "saglik_yonetimi", "Hastane işleyişi ve kalite akreditasyonu"),
-            ("on_lisans_programlari", "ilk_ve_acil_yardim", "Acil müdahale ve triyaj standartları"),
+            ("tip_ve_saglik_bilimleri", "tip", "Klinik terminoloji ve hasta güvenliği omurgası"),
+            ("tip_ve_saglik_bilimleri", "hemsirelik", "Bakım protokolleri ve asepsi ilkeleri"),
+            ("tip_ve_saglik_bilimleri", "saglik_yonetimi", "Hastane işleyişi ve kalite akreditasyonu"),
+            ("meslek_yuksekokullari", "ilk_ve_acil_yardim", "Acil müdahale ve triyaj standartları"),
         ],
         prereqs=[
             ("Sorumluluk ve Dikkat", "Kontrol listesi disiplini ve detay odaklılık."),
@@ -3216,10 +3216,10 @@ if __name__ == "__main__":
             ("Takip & Veri", "`Excel/Sheets`, `Trello/Notion`, `Markdown`"),
         ],
         bridges=[
-            ("meta_muhendislik", "makine_muhendisligi", "Mekanik tasarım ve bakım mühendisliği temeli"),
-            ("meta_muhendislik", "elektrik_elektronik_muhendisligi", "Elektrik, elektronik ve otomasyon köprüsü"),
-            ("on_lisans_programlari", "bilgisayar_programciligi", "Yazılım, gömülü sistem ve dijital otomasyon"),
-            ("on_lisans_programlari", "mekatronik_onlisans", "Disiplinlerarası teknikerlik uygulamaları"),
+            ("muhendislik_fakultesi", "makine_muhendisligi", "Mekanik tasarım ve bakım mühendisliği temeli"),
+            ("muhendislik_fakultesi", "elektrik_elektronik_muhendisligi", "Elektrik, elektronik ve otomasyon köprüsü"),
+            ("meslek_yuksekokullari", "bilgisayar_programciligi", "Yazılım, gömülü sistem ve dijital otomasyon"),
+            ("meslek_yuksekokullari", "mekatronik", "Disiplinlerarası teknikerlik uygulamaları"),
         ],
         prereqs=[
             ("Temel Matematik ve Fizik", "Dört işlem, oran-orantı, birim dönüşümü ve temel kuvvet/elektrik."),
@@ -3347,10 +3347,10 @@ if __name__ == "__main__":
             ("Mevzuat & Bilgi", "`mevzuat.gov.tr`, `Resmi Gazete`, `Anki`"),
         ],
         bridges=[
-            ("hukuk_bilimi", "hukuk", "Hukuk devleti ve temel mevzuat altyapısı"),
-            ("sosyal_ve_beseri_bilimler", "isletme", "Yönetim, muhasebe ve organizasyon"),
-            ("sosyal_ve_beseri_bilimler", "siyaset_bilimi_ve_kamu_yonetimi", "Kamu kurumları ve idari işleyiş"),
-            ("genel", "afet_yonetimi_ve_acil_durum_teknolojileri", "Acil durum ve afet koordinasyonu"),
+            ("hukuk_fakultesi", "hukuk", "Hukuk devleti ve temel mevzuat altyapısı"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "isletme", "Yönetim, muhasebe ve organizasyon"),
+            ("iktisadi_ve_idari_bilimler_fakultesi", "siyaset_bilimi_ve_kamu_yonetimi", "Kamu kurumları ve idari işleyiş"),
+            ("tip_ve_saglik_bilimleri", "acil_yardim_ve_afet_yonetimi", "Acil durum ve afet koordinasyonu"),
         ],
         prereqs=[
             ("Türkçe Yazım ve Anlama", "Açık, hatasız ve resmi üslupla yazabilme."),
@@ -3493,10 +3493,10 @@ if __name__ == "__main__":
             ("Literatür", "`arXiv`, `Semantic Scholar`, `Zotero`, `LaTeX`"),
         ],
         bridges=[
-            ("ozel_arastirma_alanlari", "kuantum_muhendisligi", "Kuantum hesaplama ve fiziksel sınırlar"),
-            ("meta_muhendislik", "yapay_zeka_ve_veri_muhendisligi", "Modelleme, veri ve sistem mühendisliği"),
-            ("epistemik", "zihin_mimarisi", "İlk ilkeler düşüncesi ve bilgi grafikleri"),
-            ("ozel_arastirma_alanlari", "hukuk_ve_ai_etigi", "Yönetişim, sorumluluk ve etik çerçeve"),
+            ("disiplinlerarasi_alanlar", "kuantum_muhendisligi", "Kuantum hesaplama ve fiziksel sınırlar"),
+            ("muhendislik_fakultesi", "yapay_zeka_ve_veri_muhendisligi", "Modelleme, veri ve sistem mühendisliği"),
+            ("ortak_dersler_ve_yetkinlikler", "zihin_mimarisi", "İlk ilkeler düşüncesi ve bilgi grafikleri"),
+            ("disiplinlerarasi_alanlar", "hukuk_ve_yapay_zeka_etigi", "Yönetişim, sorumluluk ve etik çerçeve"),
         ],
         prereqs=[
             ("Matematiksel Olgunluk", "Lineer cebir, olasılık ve temel kalkülüs."),
@@ -3624,10 +3624,10 @@ if __name__ == "__main__":
             ("Takip & Zaman", "`Pomodoro`, `Excel/Sheets (skor analizi)`"),
         ],
         bridges=[
-            ("kariyer_ve_sertifikasyonlar", "aws_certified_architect", "Bulut mimarisi ve yüksek erişilebilirlik"),
-            ("meta_muhendislik", "siber_guvenlik_muhendisligi", "Savunma, güvenlik ve risk ilkeleri"),
-            ("meta_yetkinlikler_ve_gelisim", "hizli_ogrenme_teknikleri", "Aralıklı tekrar ve aktif sınav hazırlığı"),
-            ("meta_yetkinlikler_ve_gelisim", "zaman_yonetimi_ve_u_u", "Çalışma blokları ve disiplinli program"),
+            ("sertifika_programlari", "aws_certified_architect", "Bulut mimarisi ve yüksek erişilebilirlik"),
+            ("muhendislik_fakultesi", "siber_guvenlik_muhendisligi", "Savunma, güvenlik ve risk ilkeleri"),
+            ("ortak_dersler_ve_yetkinlikler", "hizli_ogrenme_teknikleri", "Aralıklı tekrar ve aktif sınav hazırlığı"),
+            ("ortak_dersler_ve_yetkinlikler", "zaman_yonetimi_ve_uretkenlik", "Çalışma blokları ve disiplinli program"),
         ],
         prereqs=[
             ("Hedef Blueprint İndirme", "Güncel sınav kılavuzu ve yüzdelerinin incelenmesi."),
@@ -3755,10 +3755,10 @@ if __name__ == "__main__":
             ("İzleme & Veri", "`Excel/Sheets`, `Git`, `Zotero`"),
         ],
         bridges=[
-            ("epistemik", "zihin_mimarisi", "Bilişsel mimari ve ikinci beyin (PKM)"),
-            ("meta_yetkinlikler_ve_gelisim", "stoisizm_ve_mental_dayaniklilik", "İrade, sükunet ve kontrol dikotomisi"),
-            ("meta_yetkinlikler_ve_gelisim", "hizli_ogrenme_teknikleri", "Aralıklı tekrar ve Feynman pratiği"),
-            ("sosyal_ve_beseri_bilimler", "felsefe", "Mantık, etik ve epistemolojik temel"),
+            ("ortak_dersler_ve_yetkinlikler", "zihin_mimarisi", "Bilişsel mimari ve ikinci beyin (PKM)"),
+            ("ortak_dersler_ve_yetkinlikler", "stoisizm_ve_mental_dayaniklilik", "İrade, sükunet ve kontrol dikotomisi"),
+            ("ortak_dersler_ve_yetkinlikler", "hizli_ogrenme_teknikleri", "Aralıklı tekrar ve Feynman pratiği"),
+            ("edebiyat_fakultesi", "felsefe", "Mantık, etik ve epistemolojik temel"),
         ],
         prereqs=[
             ("Dürüst Öz-Değerlendirme", "Zaman ve dikkat kullanımını yargılamadan gözlemleme."),
@@ -3832,9 +3832,15 @@ DEPT_OVERRIDES: dict[str, dict] = {
 # ---------------------------------------------------------------------------
 # Classifier: map every (container, dept_slug) -> fine-grained profile key
 # ---------------------------------------------------------------------------
+_SOCIAL_HUMANITIES_SLUGS = {
+    "tarih", "sosyoloji", "psikoloji", "felsefe", "antropoloji", "arkeoloji", "cografya", "sanat_tarihi",
+    "dilbilim", "halkbilimi", "bolgesel_ve_ulke_arastirmalari", "bilgi_ve_belge_yonetimi", "muzecilik",
+}
+
+
 def select_profile_key(container: str, dept_slug: str) -> str:
     s = dept_slug.lower()
-    if container == "meta_muhendislik":
+    if container == "muhendislik_fakultesi":
         if any(k in s for k in ("bilgisayar", "yazilim", "yapay_zeka", "siber", "adli_bilisim", "bilisim_sistemleri", "modelleme", "uzay_zaman", "bci")):
             return "eng_cs"
         if any(k in s for k in ("elektrik", "elektronik", "akilli_sebeke", "akilli_gorsel", "yariiletken", "mems", "kontrol", "mikro_nano", "enerji_sistemleri", "nukleer")):
@@ -3853,17 +3859,17 @@ def select_profile_key(container: str, dept_slug: str) -> str:
             return "agri_nature"
         return "eng_mech"
 
-    if container == "saglik":
+    if container == "tip_ve_saglik_bilimleri":
         if any(k in s for k in ("eczacilik", "molekuler", "medikal_cihaz", "nukleer_eczacilik", "tibbi_laboratuvar")):
             return "health_bio"
         return "health_clinical"
 
-    if container == "temel_bilimler":
+    if container == "fen_fakultesi":
         if any(k in s for k in ("matematik", "istatistik", "biyoistatistik")):
             return "sci_math"
         return "sci_nat"
 
-    if container == "sosyal_ve_beseri_bilimler":
+    if container == "iktisadi_ve_idari_bilimler_fakultesi" or (container == "edebiyat_fakultesi" and s in _SOCIAL_HUMANITIES_SLUGS):
         if any(k in s for k in ("iktisat", "ekonomi", "ekonometri", "maliye", "muhasebe", "finans", "aktuarya", "sigortacilik", "stratejik_hammadde", "su_sektoru")):
             return "soc_econ"
         if any(k in s for k in ("isletme", "yonetim_bilisim", "girisimcilik", "insan_kaynaklari", "lojistik", "dis_ticaret", "uluslararasi_ticaret", "havacilik_yonetimi", "enerji_yonetimi", "yenilik_yonetimi", "calisma_ekonomisi", "sanat_yonetimi", "muze_yonetimi")):
@@ -3874,31 +3880,31 @@ def select_profile_key(container: str, dept_slug: str) -> str:
             return "lang_phil"
         return "soc_hum"
 
-    if container in ("hukuk_bilimi", "askeri_bilimler_ve_savunma_teknolojileri"):
+    if container in ("hukuk_fakultesi", "savunma_ve_guvenlik_bilimleri"):
         return "soc_law_pol"
 
-    if container == "edebiyat_ve_diller":
+    if container == "edebiyat_fakultesi":
         return "lang_phil"
 
-    if container == "ogretmenlik":
+    if container == "egitim_fakultesi":
         return "edu_teach"
 
-    if container in ("mimarlik_ve_tasarim", "guzel_sanatlar"):
+    if container in ("mimarlik_fakultesi", "guzel_sanatlar_fakultesi"):
         return "arch_design"
 
-    if container == "iletisim":
+    if container == "iletisim_fakultesi":
         return "comm_media"
 
-    if container == "tarim_ve_ziraat_bilimleri":
+    if container == "ziraat_fakultesi":
         return "agri_nature"
 
-    if container in ("spor_bilimleri", "turizm_ve_gastronomi"):
+    if container in ("spor_bilimleri_fakultesi", "turizm_fakultesi"):
         return "sport_tour"
 
-    if container == "ilahiyat_ve_din":
+    if container == "ilahiyat_fakultesi":
         return "soc_hum"
 
-    if container == "on_lisans_programlari":
+    if container == "meslek_yuksekokullari":
         if any(k in s for k in ("agiz_ve_dis", "diyaliz", "eczane", "elektronorofizyoloji", "evde_hasta", "ilk_ve_acil", "nukleer_tip", "optisyen", "ortopedik", "patoloji", "perfuzyon", "podoloji", "radyoterapi", "tibbi_dokumantasyon", "tibbi_tanitim", "yasli_bakimi", "is_ve_ugrasi")):
             return "myo_health"
         if any(k in s for k in ("aricilik", "avcilik", "bagcilik", "buyukbas", "cay_tarimi", "fidan", "organik_tarim", "seracilik", "su_urunleri", "sut_ve_besi", "tibbi_ve_aromatik", "un_ve_unlu")):
@@ -3909,7 +3915,7 @@ def select_profile_key(container: str, dept_slug: str) -> str:
             return "sport_tour"
         return "myo_tech"
 
-    if container == "ozel_arastirma_alanlari":
+    if container == "disiplinlerarasi_alanlar":
         if any(k in s for k in ("hukuk", "guvenlik", "ulusal", "osint", "psikolojik", "yurtdisi", "savunma", "algorithmic_governance", "kamu_guvenligi")):
             return "soc_law_pol"
         if any(k in s for k in ("bio_hacking", "longevity", "regenerative", "biyoinformatik", "biyoteknik")):
@@ -3920,14 +3926,14 @@ def select_profile_key(container: str, dept_slug: str) -> str:
             return "soc_econ"
         return "frontier_ai"
 
-    if container == "kariyer_ve_sertifikasyonlar":
+    if container == "sertifika_programlari":
         if any(k in s for k in ("toefl", "goethe", "delf")):
             return "lang_phil"
         if "cfa" in s:
             return "soc_econ"
         return "cert_tech"
 
-    if container in ("meta_yetkinlikler_ve_gelisim", "epistemik", "genel"):
+    if container == "ortak_dersler_ve_yetkinlikler":
         return "meta_skill"
 
     return "meta_skill"

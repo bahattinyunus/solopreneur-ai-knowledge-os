@@ -39,6 +39,11 @@ def _call_build_summary() -> None:
     generate_summary()
 
 
+def _call_build_departments() -> None:
+    from generate_department_index import generate_department_index
+    generate_department_index()
+
+
 def _call_build_explorer() -> None:
     from generate_knowledge_explorer import generate_knowledge_explorer
     generate_knowledge_explorer()
@@ -139,6 +144,7 @@ def main() -> None:
     parser.add_argument("--build-readme", action="store_true", help="Generate readme.md")
     parser.add_argument("--build-english", action="store_true", help="Generate README.en.md")
     parser.add_argument("--build-summary", action="store_true", help="Generate SUMMARY.md")
+    parser.add_argument("--build-departments", action="store_true", help="Generate BOLUMLER.md (A-Z list of all departments)")
     parser.add_argument("--build-index", action="store_true", help="Generate assets/curriculum_index.json")
     parser.add_argument("--build-explorer", action="store_true", help="Generate docs/index.html Knowledge Explorer")
     parser.add_argument(
@@ -187,8 +193,9 @@ def main() -> None:
         _call_build_hubs()
         print("[3/8] Building assets/curriculum_index.json...")
         _call_build_index()
-        print("[4/8] Generating SUMMARY.md...")
+        print("[4/8] Generating SUMMARY.md and BOLUMLER.md...")
         _call_build_summary()
+        _call_build_departments()
         print("[5/8] Generating docs/index.html...")
         _call_build_explorer()
         print("[6/8] Generating readme.md...")
@@ -216,6 +223,8 @@ def main() -> None:
         _call_build_index()
     if args.build_summary:
         _call_build_summary()
+    if args.build_departments:
+        _call_build_departments()
     if args.build_explorer:
         _call_build_explorer()
     if args.build_readme:

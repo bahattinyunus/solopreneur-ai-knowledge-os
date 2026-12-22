@@ -24,6 +24,23 @@ export function nextUnfinished(progress: Progress, paths: string[]): string | un
   return paths.find((p) => progress.done[p] === undefined);
 }
 
+/** Rewrites remembered lesson paths after folders were renamed; paths without a new home stay as they are. */
+export function migratePaths(progress: Progress, map: (path: string) => string | undefined): Progress {
+  let changed = false;
+  const done: Record<string, number> = {};
+  for (const [path, at] of Object.entries(progress.done)) {
+    const next = map(path);
+    if (next && next !== path) changed = true;
+    const key = next ?? path;
+    done[key] = Math.max(done[key] ?? 0, at);
+  }
+  const lastPath = progress.last ? map(progress.last.path) : undefined;
+  if (progress.last && lastPath && lastPath !== progress.last.path) {
+    return { done, last: { ...progress.last, path: lastPath } };
+  }
+  return changed ? { done, last: progress.last } : progress;
+}
+
 function parse(raw: string | null): Progress {
   if (!raw) return EMPTY_PROGRESS;
   try {
@@ -84,6 +101,16 @@ function subscribe(listener: () => void) {
 /** Reading progress; empty on the server and during hydration, the stored value right after. */
 export function useProgress(): Progress {
   return useSyncExternalStore(subscribe, read, () => EMPTY_PROGRESS);
+}
+
+/** Moves this device's saved progress to the current folder names, once. */
+export async function migrateStoredProgress() {
+  const current = read();
+  if (!current.last && Object.keys(current.done).length === 0) return;
+  const { mapLegacyPath } = await import("./legacy");
+  const legacy = (await import("@/data/legacy-paths.json")).default;
+  const next = migratePaths(current, (path) => mapLegacyPath(legacy, path));
+  if (next !== current) write(next);
 }
 
 export function toggleLessonDone(path: string) {

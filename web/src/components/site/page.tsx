@@ -86,10 +86,10 @@ export function RouteMessage({ title, text }: { title: string; text: string }) {
       <h1 className="mt-4 font-display text-4xl font-medium">{title}</h1>
       <p className="mt-3 max-w-md text-muted-foreground">{text}</p>
       <Link
-        to="/fakulteler"
+        to="/bolumler"
         className="mt-8 inline-flex h-11 items-center rounded-md bg-primary px-5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
       >
-        Fakültelere dön
+        Tüm bölümlere dön
       </Link>
     </Container>
   );

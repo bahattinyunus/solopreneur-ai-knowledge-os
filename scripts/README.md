@@ -5,6 +5,7 @@ Python standart kütüphanesiyle çalışır. Ana giriş `manage_repo.py` dosyas
 | Komut | Görev |
 | :--- | :--- |
 | `python scripts/manage_repo.py --build-all` | Kademe/fakülte README, indeks, SUMMARY, TR/EN README ve yedek giriş üretimi + bütünlük denetimi |
+| `python scripts/manage_repo.py --build-departments` | `BOLUMLER.md`: tüm bölümlerin ve alanların türe göre A–Z dizini |
 | `python scripts/manage_repo.py --search "kuantum"` | Müfredatta arama |
 | `python scripts/manage_repo.py --interactive` | Etkileşimli gezgin |
 | `python scripts/manage_repo.py --stats` | İstatistikler |

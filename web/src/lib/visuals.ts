@@ -12,7 +12,7 @@ for (const [path, url] of Object.entries(files)) {
 }
 
 /** Banner-shaped illustrations (16:9); every other one is a 3:2 card. */
-const WIDE = new Set(["hero", "kademeler", "panteon", "monograflar", "metodoloji", "fakulteler", "rotalar"]);
+const WIDE = new Set(["hero", "kademeler", "panteon", "monograflar", "metodoloji", "fakulteler", "rotalar", "bolumler"]);
 
 export function visualUrl(name: string): string | undefined {
   return VISUALS[name];

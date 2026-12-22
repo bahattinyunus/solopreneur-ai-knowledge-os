@@ -1,9 +1,10 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Check, FlaskConical } from "lucide-react";
 import {
-  GITHUB_URL, TIERS, getDept, getFaculty, isMonographFile, modulePath,
+  GITHUB_URL, KINDS, TIERS, getDept, getFaculty, isMonographFile, modulePath,
 } from "@/lib/catalog";
+import { resolveLegacyPath } from "@/lib/legacy";
 import { countDone, nextUnfinished, useProgress } from "@/lib/progress";
 import { facultyModulesQuery } from "@/lib/queries";
 import { GithubIcon } from "@/components/site/brand";
@@ -14,7 +15,12 @@ export const Route = createFileRoute("/fakulteler/$fakulte/$bolum")({
   loader: async ({ params, context }) => {
     const faculty = getFaculty(params.fakulte);
     const dept = faculty ? getDept(faculty, params.bolum) : undefined;
-    if (!faculty || !dept) throw notFound();
+    if (!faculty || !dept) {
+      const moved = await resolveLegacyPath(`${params.fakulte}/${params.bolum}`);
+      const [fakulte, bolum] = moved?.split("/") ?? [];
+      if (fakulte && bolum) throw redirect({ to: "/fakulteler/$fakulte/$bolum", params: { fakulte, bolum }, replace: true });
+      throw notFound();
+    }
     await context.queryClient.ensureQueryData(facultyModulesQuery(faculty.slug));
     return { name: dept.name, faculty: faculty.title };
   },
@@ -78,7 +84,8 @@ function DeptPage() {
                 { label: dept.name },
               ]}
             />
-            <h1 className="mt-6 font-display text-4xl font-medium leading-[1.05] sm:text-6xl">{dept.name}</h1>
+            <p className="eyebrow mt-8">{KINDS[faculty.kind].label}</p>
+            <h1 className="mt-3 font-display text-4xl font-medium leading-[1.05] sm:text-6xl">{dept.name}</h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
               Yedi kademede tam müfredat: terminoloji ve temel bilimlerden araştırma, lisansüstü ve
               sertifikasyona.
