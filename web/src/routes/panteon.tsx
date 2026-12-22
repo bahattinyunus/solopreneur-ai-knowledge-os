@@ -25,6 +25,7 @@ function PantheonPage() {
   return (
     <>
       <PageHeader
+        image="panteon"
         eyebrow="Büyük düşünürler"
         title="Polimatlar panteonu."
         lead={

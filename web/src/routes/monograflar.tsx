@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
 import { STATS, fold } from "@/lib/catalog";
 import { Container, PageHeader } from "@/components/site/page";
+import { Visual } from "@/components/site/visual";
 
 const TITLE = "Araştırma Monografları — UAOS";
 const DESCRIPTION =
@@ -44,6 +45,7 @@ function MonographsPage() {
   return (
     <>
       <PageHeader
+        image="monograflar"
         eyebrow="Sınır araştırma laboratuvarı"
         title={`${STATS.monographs} master monograf.`}
         lead="Her biri alanının en ileri matematiksel, algoritmik ve kuramsal sınırını ele alır: LaTeX denklemleri, mimari diyagramlar, kanonik kaynakça ve çalışan referans algoritmalar."
@@ -72,6 +74,7 @@ function MonographsPage() {
           {groups.map(({ f, items: list }) => (
             <section key={f.slug} className="grid gap-6 lg:grid-cols-[280px_1fr]">
               <div className="lg:sticky lg:top-24 lg:self-start">
+                <Visual name={f.slug} className="mb-5 hidden aspect-[3/2] w-full rounded-lg border border-border lg:block" />
                 <h2 className="font-display text-2xl font-medium leading-snug">{f.title}</h2>
                 <p className="mt-2 font-mono text-xs text-muted-foreground">{list.length} monograf</p>
               </div>

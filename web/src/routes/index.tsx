@@ -3,10 +3,11 @@ import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { FACULTIES, MONOGRAPHS } from "@/data/catalog.generated";
 import { BIBTEX, DATASETS, FAQ, LEARNING_ROUTES, MENTAL_MODELS, QUOTES } from "@/data/content";
-import { GITHUB_URL, STATS, TIERS, facultyTotals, formatNumber } from "@/lib/catalog";
+import { GITHUB_URL, STATS, TIERS, formatNumber } from "@/lib/catalog";
+import { routeVisualName } from "@/lib/visuals";
 import { GithubIcon } from "@/components/site/brand";
-import { FacultyIcon } from "@/components/site/faculty-icon";
-import { Orbit } from "@/components/site/orbit";
+import { FacultyCard } from "@/components/site/faculty-card";
+import { Visual } from "@/components/site/visual";
 import { ContinueReading } from "@/components/site/continue-reading";
 import { Container, SectionHeading } from "@/components/site/page";
 import { useSearch } from "@/components/site/search";
@@ -46,10 +47,15 @@ function Index() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-border">
-        <div className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_at_top,black,transparent_75%)]" aria-hidden="true" />
-        <Container className="relative grid items-center gap-10 pb-16 pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:pb-24 lg:pt-24">
-          <div>
+      <section className="relative isolate overflow-hidden border-b border-border">
+        <Visual name="hero" priority className="absolute inset-0 -z-10 size-full object-[72%_center]" />
+        <div
+          className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/80 to-background/10"
+          aria-hidden="true"
+        />
+        <div className="absolute inset-x-0 bottom-0 -z-10 h-56 bg-linear-to-t from-background to-transparent" aria-hidden="true" />
+        <Container className="relative pb-20 pt-20 lg:pb-36 lg:pt-36">
+          <div className="max-w-2xl">
             <p className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-1">
               <span>Çekirdek v5.5</span>
               <span className="h-1 w-1 rounded-full bg-primary" />
@@ -60,7 +66,7 @@ function Index() {
             <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] sm:text-7xl">
               Evrensel Akademik <span className="italic text-brass">İşletim Sistemi</span>
             </h1>
-            <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
+            <p className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/80">
               Bir üniversitenin tamamı, tek bir arayüzde. {STATS.departments} disiplinin her biri aynı
               yedi kademeyle kurulu; böylece bir alandan diğerine sürtünmesiz geçersiniz.
             </p>
@@ -83,14 +89,11 @@ function Index() {
                 href={GITHUB_URL}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex h-12 items-center gap-2 rounded-md px-4 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="inline-flex h-12 items-center gap-2 rounded-md px-4 text-sm text-foreground/80 transition-colors hover:text-foreground"
               >
                 <GithubIcon /> GitHub'da incele
               </a>
             </div>
-          </div>
-          <div className="relative mx-auto aspect-square w-full max-w-[520px]">
-            <Orbit />
           </div>
         </Container>
 
@@ -116,6 +119,10 @@ function Index() {
             <h2 className="mt-4 font-display text-3xl font-medium leading-tight sm:text-5xl">
               Bir ders notu arşivi değil. Yüksek kaldıraçlı bireyin zihinsel karargâhı.
             </h2>
+            <Visual
+              name="manifesto"
+              className="mt-10 aspect-[4/3] w-full rounded-lg border border-border shadow-lift"
+            />
           </div>
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
             <p>
@@ -150,7 +157,11 @@ function Index() {
             title="Her disiplin aynı yedi kademe."
             lead="Terminolojiden sertifikasyona kadar aynı sıra. Bir bölümde öğrendiğiniz yol haritası diğer 373 bölümde de geçerlidir."
           />
-          <ol className="mt-14 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          <div className="relative mt-12 aspect-[16/9] overflow-hidden rounded-lg border border-border sm:aspect-[21/9]">
+            <Visual name="kademeler" className="size-full" />
+            <div className="absolute inset-0 bg-linear-to-t from-ink via-transparent to-transparent" aria-hidden="true" />
+          </div>
+          <ol className="mt-5 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {TIERS.map((t) => (
               <li key={t.code} className="bg-background p-6">
                 <span className="font-mono text-sm text-verdigris">{t.code}</span>
@@ -181,32 +192,12 @@ function Index() {
               Tümünü gör <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
-          <ul className="mt-14 grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
-            {FACULTIES.map((f, i) => {
-              const totals = facultyTotals(f);
-              return (
-                <li key={f.slug} className="bg-background">
-                  <Link
-                    to="/fakulteler/$fakulte"
-                    params={{ fakulte: f.slug }}
-                    className="group flex h-full flex-col p-6 transition-colors hover:bg-card"
-                  >
-                    <div className="flex items-center justify-between">
-                      <FacultyIcon slug={f.slug} className="h-6 w-6 text-primary" />
-                      <span className="font-mono text-xs text-muted-foreground">
-                        {String(i + 1).padStart(2, "0")}
-                      </span>
-                    </div>
-                    <h3 className="mt-8 font-display text-xl font-medium leading-snug group-hover:text-primary">
-                      {f.title}
-                    </h3>
-                    <p className="mt-auto pt-6 font-mono text-xs text-muted-foreground">
-                      {totals.departments} bölüm · {totals.modules} modül
-                    </p>
-                  </Link>
-                </li>
-              );
-            })}
+          <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {FACULTIES.map((f, i) => (
+              <li key={f.slug}>
+                <FacultyCard faculty={f} index={i} />
+              </li>
+            ))}
           </ul>
         </Container>
       </section>
@@ -230,8 +221,12 @@ function Index() {
                 <Link
                   to="/oku/$"
                   params={{ _splat: m.path }}
-                  className="group flex h-full flex-col rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/50"
+                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card p-6 transition-colors hover:border-primary/50"
                 >
+                  <div className="relative -mx-6 -mt-6 mb-6 aspect-[16/7] overflow-hidden">
+                    <Visual name={m.faculty} className="size-full transition duration-700 group-hover:scale-105" />
+                    <div className="absolute inset-0 bg-linear-to-t from-card to-transparent" aria-hidden="true" />
+                  </div>
                   <p className="font-mono text-xs uppercase tracking-widest text-verdigris">{m.deptName}</p>
                   <h3 className="mt-4 font-display text-xl font-medium leading-snug group-hover:text-primary">
                     {m.title}
@@ -256,28 +251,37 @@ function Index() {
             lead="Her durak bir bölüme açılır. Zinciri sırayla izleyin ya da ilgi alanınıza göre kendi rotanızı kurun."
           />
           <Link to="/rotalar" className="mt-7 inline-flex items-center gap-2 text-sm text-primary hover:underline">Rehberli rota atölyesini aç <ArrowRight className="h-4 w-4" /></Link>
-          <ol className="mt-14 space-y-px overflow-hidden rounded-lg border border-border bg-border">
+          <ol className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {LEARNING_ROUTES.map((r, i) => (
-              <li key={r.title} className="grid gap-6 bg-background p-6 lg:grid-cols-[320px_1fr] lg:items-center lg:p-8">
-                <div>
-                  <span className="font-mono text-xs text-primary">Rota {String(i + 1).padStart(2, "0")}</span>
-                  <h3 className="mt-2 font-display text-2xl font-medium leading-snug">{r.title}</h3>
-                  <p className="mt-1 text-sm text-muted-foreground">{r.profile}</p>
+              <li key={r.title} className="flex flex-col overflow-hidden rounded-lg border border-border bg-background">
+                <Link
+                  to="/rotalar"
+                  search={{ rota: String(i + 1) }}
+                  className="group relative block aspect-[16/9] overflow-hidden"
+                >
+                  <Visual name={routeVisualName(i)} className="size-full transition duration-700 group-hover:scale-105" />
+                  <div className="absolute inset-0 bg-linear-to-t from-background via-background/30 to-transparent" aria-hidden="true" />
+                  <div className="absolute inset-x-0 bottom-0 p-5">
+                    <span className="font-mono text-xs text-primary">Rota {String(i + 1).padStart(2, "0")}</span>
+                    <h3 className="mt-1 font-display text-2xl font-medium leading-snug group-hover:text-primary">{r.title}</h3>
+                  </div>
+                </Link>
+                <div className="flex flex-1 flex-col p-5 pt-3">
+                  <p className="text-sm text-muted-foreground">{r.profile}</p>
+                  <ul className="mt-5 flex flex-wrap gap-2">
+                    {r.stops.map((stop) => (
+                      <li key={stop.dept}>
+                        <Link
+                          to="/fakulteler/$fakulte/$bolum"
+                          params={{ fakulte: stop.faculty, bolum: stop.dept }}
+                          className="inline-flex rounded-full border border-border px-3 py-1.5 text-sm transition-colors hover:border-primary hover:text-primary"
+                        >
+                          {stop.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <ul className="flex flex-wrap items-center gap-x-2 gap-y-3">
-                  {r.stops.map((s, j) => (
-                    <li key={s.dept} className="flex items-center gap-2">
-                      {j > 0 && <ArrowRight className="h-3.5 w-3.5 text-muted-foreground/60" aria-hidden="true" />}
-                      <Link
-                        to="/fakulteler/$fakulte/$bolum"
-                        params={{ fakulte: s.faculty, bolum: s.dept }}
-                        className="rounded-full border border-border px-3.5 py-1.5 text-sm transition-colors hover:border-primary hover:text-primary"
-                      >
-                        {s.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
               </li>
             ))}
           </ol>
@@ -300,11 +304,13 @@ function Index() {
                 </li>
               ))}
             </ul>
-            <Link to="/metodoloji" className="mt-10 inline-flex items-center gap-2 text-sm text-primary hover:underline">
+            <Visual name="metodoloji" className="mt-10 aspect-[16/9] w-full rounded-lg border border-border" />
+            <Link to="/metodoloji" className="mt-6 inline-flex items-center gap-2 text-sm text-primary hover:underline">
               Metodolojiyi incele <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
           <div className="space-y-10 lg:border-l lg:border-border lg:pl-16">
+            <Visual name="panteon" className="aspect-[16/9] w-full rounded-lg border border-border" />
             {QUOTES.map((q) => (
               <figure key={q.author}>
                 <blockquote className="font-display text-2xl leading-snug sm:text-[1.7rem]">“{q.text}”</blockquote>

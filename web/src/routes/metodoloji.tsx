@@ -29,6 +29,7 @@ function MethodologyPage() {
   return (
     <>
       <PageHeader
+        image="metodoloji"
         eyebrow="Bilişsel kaldıraç"
         title="Nasıl öğrenilir, nasıl sentezlenir."
         lead="Müfredat neyi öğreneceğinizi söyler. Bu sayfa nasıl düşüneceğinizi: zihinsel modeller, aksiyomlar, çalışma ritmi ve polimatların yöntemleri."

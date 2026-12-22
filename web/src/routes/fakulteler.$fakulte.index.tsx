@@ -58,6 +58,7 @@ function FacultyPage() {
   return (
     <>
       <PageHeader
+        image={faculty.slug}
         eyebrow="Fakülte"
         title={faculty.title}
         lead={`${totals.departments} bölüm, ${totals.modules} ders modülü ve ${totals.monographs} araştırma monografı.`}

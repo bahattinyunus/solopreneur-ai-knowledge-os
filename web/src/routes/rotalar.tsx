@@ -4,6 +4,9 @@ import { LEARNING_ROUTES } from "@/data/content";
 import { getDept, getFaculty } from "@/lib/catalog";
 import { useUrlFilter } from "@/lib/static-site";
 import { Container, PageHeader } from "@/components/site/page";
+import { DeptImage } from "@/components/site/dept-image";
+import { Visual } from "@/components/site/visual";
+import { routeVisualName } from "@/lib/visuals";
 
 const TITLE = "Rehberli öğrenme rotaları — UAOS";
 const DESCRIPTION = "Altı disiplinlerarası öğrenme rotası: hedefini seç, bölüm duraklarını sırayla keşfet ve somut bir sentez projesi hazırla.";
@@ -33,16 +36,17 @@ function RoutesPage() {
   if (!route) return null;
   return (
     <>
-      <PageHeader eyebrow="Disiplinlerarası atölye" title={<>Bilgiyi biriktirme.<br /><span className="italic text-primary">Bir rotaya dönüştür.</span></>} lead="Hedefini seç. Temelden uzmanlığa farklı bölümleri birbirine bağla; öğrendiklerini tek bir somut projede buluştur." />
+      <PageHeader image="rotalar" eyebrow="Disiplinlerarası atölye" title={<>Bilgiyi biriktirme.<br /><span className="italic text-primary">Bir rotaya dönüştür.</span></>} lead="Hedefini seç. Temelden uzmanlığa farklı bölümleri birbirine bağla; öğrendiklerini tek bir somut projede buluştur." />
       <Container className="grid gap-10 py-12 lg:grid-cols-[300px_minmax(0,1fr)] lg:py-16">
         <nav aria-label="Öğrenme rotası seç" className="lg:sticky lg:top-24 lg:self-start">
           <p className="eyebrow mb-5">Altı sentez yolu</p>
           <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-1">
-            {LEARNING_ROUTES.map((r, i) => <li key={r.title}><Link to="/rotalar" search={{ rota: String(i + 1) }} aria-current={active === i ? "page" : undefined} className={`flex min-h-16 items-start gap-3 rounded-lg border p-4 text-sm transition-colors ${active === i ? "border-primary/50 bg-card text-foreground" : "border-border text-muted-foreground hover:bg-card"}`}><span className="font-mono text-primary">0{i + 1}</span><span>{r.title}</span></Link></li>)}
+            {LEARNING_ROUTES.map((r, i) => <li key={r.title}><Link to="/rotalar" search={{ rota: String(i + 1) }} aria-current={active === i ? "page" : undefined} className={`flex min-h-16 items-center gap-3 rounded-lg border p-3 text-sm transition-colors ${active === i ? "border-primary/50 bg-card text-foreground" : "border-border text-muted-foreground hover:bg-card"}`}><Visual name={routeVisualName(i)} className="h-11 w-16 shrink-0 rounded" /><span className="font-mono text-primary">0{i + 1}</span><span>{r.title}</span></Link></li>)}
           </ul>
           <p className="mt-5 text-xs leading-relaxed text-muted-foreground">Seçimin sayfanın adresinde tutulur; adresi kopyalayarak aynı rotayı paylaşabilirsin.</p>
         </nav>
         <div className="min-w-0">
+          <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-lg border border-border sm:aspect-[21/9]"><Visual key={active} name={routeVisualName(active)} className="size-full" /><div className="absolute inset-0 bg-linear-to-t from-background/80 to-transparent" aria-hidden="true" /></div>
           <div className="flex items-center gap-3 text-primary"><Compass className="h-5 w-5" /><p className="eyebrow">Rota 0{active + 1} · {route.stops.length} durak</p></div>
           <h2 className="mt-4 font-display text-3xl sm:text-4xl">{route.title}</h2>
           <p className="mt-3 text-muted-foreground">{route.profile}</p>
@@ -55,7 +59,7 @@ function RoutesPage() {
               const f = getFaculty(s.faculty);
               const d = f ? getDept(f, s.dept) : undefined;
               if (!f || !d) return null;
-              return <li key={`${s.faculty}/${s.dept}`} className="group rounded-lg border border-border transition-colors hover:border-primary/40"><Link to="/fakulteler/$fakulte/$bolum" params={{ fakulte: f.slug, bolum: d.slug }} className="flex items-center gap-4 p-5"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-card font-mono text-sm text-primary">{String(i + 1).padStart(2, "0")}</span><div className="min-w-0 flex-1"><h3 className="font-display text-xl group-hover:text-primary">{d.name}</h3><p className="mt-1 text-xs text-muted-foreground">{f.title} · {d.modules} ders modülü</p></div><ArrowRight className="h-4 w-4 shrink-0 text-primary" /></Link></li>;
+              return <li key={`${s.faculty}/${s.dept}`} className="group rounded-lg border border-border transition-colors hover:border-primary/40"><Link to="/fakulteler/$fakulte/$bolum" params={{ fakulte: f.slug, bolum: d.slug }} className="flex items-center gap-4 p-5"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-card font-mono text-sm text-primary">{String(i + 1).padStart(2, "0")}</span><DeptImage dept={d} className="hidden h-14 w-20 shrink-0 rounded sm:block" /><div className="min-w-0 flex-1"><h3 className="font-display text-xl group-hover:text-primary">{d.name}</h3><p className="mt-1 text-xs text-muted-foreground">{f.title} · {d.modules} ders modülü</p></div><ArrowRight className="h-4 w-4 shrink-0 text-primary" /></Link></li>;
             })}
           </ol>
           <div className="mt-8 rounded-lg border border-verdigris/30 bg-verdigris/5 p-6">
