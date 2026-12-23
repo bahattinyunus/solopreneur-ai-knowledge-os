@@ -85,6 +85,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Havacılık ve uzay mühendisliği** — Havacılık ve uzay mühendisliği, insanlı ve insansız hava ve uzay araçlarının geliştirilmesiyle ilgili bir mühendislik dalıdır.
+- **Rüzgâr tüneli** — Rüzgâr tüneli, hava, sıvı ve plazma gibi hareketli bir akış içinde bulunan katı cisimlere akışın uyguladığı etkinin ve cisimlerin akış üzerindeki etkisinin incelenmesi, araştırılması ve yorumlanması için tasarlanarak…
+- **Roket motoru** — Roket motoru, genellikle yüksek sıcaklıktaki gaz olan yüksek hızlı itici bir sıvı jeti oluşturmak için tepkime kütlesi olarak depolanmış roket itici gazlarını kullanır.
+- **Uluslararası Uzay İstasyonu** — Uluslararası Uzay İstasyonu (İngilizce: International Space Station ya da kısaca ISS, Rusça: Междунаро́дная косми́ческая ста́нция (МКС), Mejdunarodnaya kosmiçeskaya stantsiya (MKS)), insanlığın bugüne kadarki en büyük…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gastronomi** — Gastronomi, eski Yunanca γαστήρ -τρός "mide" ve -νομία "-kural" sözcüklerinden türetilen bileşik bir kelimedir.
+- **Gastronomi ve mutfak sanatları** — Yükseköğretim kurumlarında lisans düzeyinde eğitim verilen bölümün adı.
+- **Şef** — Şef, genellikle belirli bir mutfağa odaklanan, yemek hazırlamanın tüm yönlerinde uzman, eğitimli, profesyonel bir aşçı ve esnaftır. "Şef" kelimesi, bir mutfağın yöneticisi olan chef de cuisine (Fransızca telaffuz:…
+- **Türk mutfağı** — Türk mutfağı, Türkiye'nin ulusal mutfağıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

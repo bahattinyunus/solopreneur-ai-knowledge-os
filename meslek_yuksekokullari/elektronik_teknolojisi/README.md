@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Elektronik** — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- **Lehimleme** — Lehimleme iki ya da daha fazla sayıda metal parçanın, görece düşük erime sıcaklığına sahip bir dolgu metali eritilip bağlantı yerine akıtılarak, tutturulması işlemidir.
+- **Osiloskop** — Osiloskop, elektriksel işaretlerin ölçülmesi ve değerlendirilmesi amacıyla kullanılan, en geniş ölçüm olanaklarına sahip cihazlardan biridir.
+- **Breadboard** — A breadboard, solderless breadboard, or protoboard is a construction base used to build semi-permanent prototypes of electronic circuits.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

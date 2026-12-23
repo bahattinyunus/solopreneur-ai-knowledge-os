@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Animasyon** — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür.
+- **Hikâye çizimi** — Hikâye çizimi, bir grafik çizim türüdür. Bir illüstrasyon, animasyon, hareketli grafik, resimlerden veya görüntülerden oluşur.
+- **Stop motion** — Stop motion veya Duraklı çekim, durağan 3 boyutlu objeleri hareket edermiş gibi gösteren bir animasyon türüdür.
+- **Zoetrop** — Zoetrop, durağan resimleri deviniyormuş gibi gösteren bir aygıttır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

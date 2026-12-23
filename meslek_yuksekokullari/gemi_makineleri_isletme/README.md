@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gemi makineleri** — Gemi makineleri, bir geminin ilerlemesini sağlayan gücü ve ihtiyaç duyulan elektriği, suyu, buharı üreten; kullanılan, ihtiyaç duyulan ya da atık olan her türlü akışkanın dolaşımını, ısı değişimini, arıtılmasını ve…
+- **Engine room** — On a ship, the engine room (ER) is the compartment where the machinery for marine propulsion is located.
+- **Pervane** — Pervane ya da uskur, döner bir milin üzerine yerleştirilmiş, uygun bir aerodinamik ya da hidrodinamik biçim verilmiş palalardan oluşan; itme veya çekme gücü sağlayan alet.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

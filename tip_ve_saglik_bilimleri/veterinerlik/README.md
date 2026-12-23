@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Veteriner tıp** — Veteriner tıp; hayvan hastalıkları, bozuklukları ve yaralanmalarının önlenmesi, teşhisi ve tedavisi uygulamalarının yanı sıra hayvan besleme, genetik ıslah, hijyen ve gıda güvenliği, salgın hastalıkların önlenmesi,…
+- **Veteriner hekim** — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve…
+- **At** — At (Equus ferus caballus), atgiller (Equidae) ailesine (familya) ait otobur bir toynaklı memeli.
+- **Veteriner cerrahi** — Veteriner cerrahisi, hayvanlar üzerinde veteriner hekimler tarafından gerçekleştirilen cerrahidir ve prosedürler üç geniş kategoriye ayrılır: ortopedi (kemikler, eklemler, kaslar), yumuşak doku cerrahisi (cilt, vücut…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

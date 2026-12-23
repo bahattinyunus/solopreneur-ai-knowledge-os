@@ -1,0 +1,137 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Savunma Sanayii Stratejileri — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Silah ihracatına göre ülkeler listesi** | Arms industry | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Ana muharebe tankı** | Main battle tank | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Baykar Bayraktar TB2** | Baykar Bayraktar TB2 | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Askerî teknoloji** | Military technology | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 4.531 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Savunma Sanayii Stratejileri"])
+    B --> K1["Silah ihracatına göre ülkeler listesi"]
+    K1 -.-> K1_1("Military")
+    K1 -.-> K1_2("Weapon")
+    B --> K2["Ana muharebe tankı"]
+    K2 -.-> K2_1("Muharebe")
+    K2 -.-> K2_2("Tank")
+    B --> K3["Baykar Bayraktar TB2"]
+    K3 -.-> K3_1("Türkiye")
+    K3 -.-> K3_2("Baykar Teknoloji")
+    B --> K4["Askerî teknoloji"]
+    K4 -.-> K4_1("Teknoloji")
+    K4 -.-> K4_2("Savaş")
+```
+
+---
+
+## 1. Silah ihracatına göre ülkeler listesi
+
+![Silah ihracatına göre ülkeler listesi](../../assets/lessons/arms_industry.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+The arms industry, also known as the defense (or defence) industry or military industry is a global industry which manufactures and sells weapons and other military technology to a variety of customers, including the armed forces of states and civilian individuals and organizations. Products of the arms industry include weapons, munitions, weapons platforms, communications systems, and other electronics, and related equipment. The arms industry also provides defense-related services, such as logistical and operational support. As a matter of policy, many governments of industrialized countries maintain or support a network of organizations, facilities, and resources to produce weapons and equipment for their military forces (and sometimes those of other countries). This is often referred to as a defense industrial base. Entities involved in arms production for military purposes vary widely, and include private sector commercial firms, state-owned enterprises and public sector organizations, and scientific and academic institutions. Such entities perform a wide variety of functions, including research and development, engineering, production, and servicing of military material, equipment, and facilities. The weapons they produce are often made, maintained, and stored in arsenals.
+
+In some regions of the world, there is a substantial legal trade in firearms for use by individuals (commonly cited purposes include self-defense and hunting/sporting). Illegal small arms trade occurs in many countries and regions affected by political instability.
+
+**Maddenin ana başlıkları:** History · Sectors · International arms transfers · Economics of the arms industry · Arms control
+
+**Komşu kavramlar:** [Military](https://en.wikipedia.org/wiki/Military) · [Weapon](https://en.wikipedia.org/wiki/Weapon) · [Military technology](https://en.wikipedia.org/wiki/Military_technology) · [Armed forces](https://en.wikipedia.org/wiki/Armed_forces) · [Munition](https://en.wikipedia.org/wiki/Munition)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Arms_industry) · CC BY-SA 4.0 — Görsel: 대한민국 국방부 - Ministry of National Defense of the Republic of Korea · KOGL Type 1 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KF-21_Boramae_First_Production.jpg)*
+
+---
+
+## 2. Ana muharebe tankı
+
+![Ana muharebe tankı](../../assets/lessons/main_battle_tank.webp)
+
+Ana muharebe tankı (AMT; İngilizce: main battle tank, MBT), ateş gücü, hareket kabiliyeti ve zırh korumasını tek bir araçta birleştiren ve modern ordularda zırhlı birliklerin temel muharebe aracı olarak kullanılan tank türüdür. II. Dünya Savaşı'nın ardından ortaya çıkan bu tasarım anlayışı, tankların ağırlıklarına göre hafif, orta ve ağır olarak sınıflandırılması yaklaşımının yerini almıştır.
+
+II. Dünya Savaşı sırasında tanklar genellikle ağırlıklarına ve görevlerine göre hafif, orta ve ağır sınıflara ayrılıyordu. Savaş sonrasında birçok orta tankın ağırlığı, önceki dönemin ağır tanklarına yaklaşmış ve bu ayrımlar belirginliğini yitirmiştir. Bu süreçte ağır tank ile orta tankın görevlerini tek bir araçta toplama fikri öne çıkmıştır. Birleşik Krallık'ın Centurion tankı, ağır kruvazör tankı olarak tasarlanmış ve çok sayıda muharebe görevini tek başına üstlenebilen ilk "evrensel tank" olarak nitelendirilmiştir; modern ana muharebe tankı kavramına öncülük ettiği kabul edilir. Centurion'dan 4.423 adet üretilmiş, tank Birleşik Krallık ve Kanada dışında 17 ülkenin ordusunda kullanılmıştır. Amerikan M26 Pershing ve Sovyet T-44 tankları da bu gelişimin öncülleri arasında gösterilmektedir.
+
+Soğuk Savaş döneminde Sovyetler Birliği'nin T-54/T-55 serisi çok büyük sayılarda üretilmiş ve Avrupa'daki NATO kara kuvvetleri için en ciddi tehditlerden biri olarak değerlendirilmiştir. Birleşik Krallık'ın Chieftain (FV4201) tankı ise ilk gerçek ana muharebe tanklarından biri olarak tanımlanmaktadır; tank yaklaşık yirmi yıl boyunca İngiliz Ordusu'nun ana muharebe tankı olarak hizmet vermiş ve 1990'ların başına kadar kullanılmıştır.
+
+**Maddenin ana başlıkları:** Tarihçe · Özellikleri
+
+**Komşu kavramlar:** [Muharebe](https://tr.wikipedia.org/wiki/Muharebe) · [Tank](https://tr.wikipedia.org/wiki/Tank) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ana_muharebe_tank%C4%B1) · CC BY-SA 4.0 — Görsel: Dhatfield · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M1_Abrams-TUSK.svg)*
+
+---
+
+## 3. Baykar Bayraktar TB2
+
+![Baykar Bayraktar TB2](../../assets/lessons/baykar_bayraktar_tb2.webp)
+
+Baykar Bayraktar TB2 (Taktik Blok 2),Türkiye merkezli Baykar Teknoloji tarafından üretilen silahlı insansız hava aracıdır. 14 Haziran 2014 tarihinde tam yüklü olarak gerçekleştirilen uçuş testinde 27.030 fit (8.240 m) irtifaya çıkmış, 5-6 Ağustos'ta gerçekleştirilen uçuş testinde ise tam yüklü olarak 18.000 fit (5.500 m) feet irtifada 4.040 km yol kat ederek 24 saat, 34 dakikalık uçuş gerçekleştirmiştir. 17 Aralık 2015'te iki adet Roketsan MAM-L güdümlü füzesi yüklü şekilde yapılan atış testinde %100 isabet ile hedefleri vurabilmiştir.
+
+Baykar Teknoloji Ar-Ge ekibi tarafından askerî ve sivil havacılık standartlarına uygun olarak tasarlanan Baykar Bayraktar TB2'nin tüm altyapısı Türkiye merkezli olarak üretilmiştir. Sistem ilk olarak 2014'te Türk Silahlı Kuvvetleri envanterine girmiştir.
+
+Türk Silahlı Kuvvetleri tarafından gerçekleştirilen Pençe Operasyonları'nda, Suriye İç Savaşı'na müdahalesi süresince yaptığı askerî operasyonlarda ve İkinci Libya İç Savaşı'nda aktif olarak kullanıldı. Ayrıca Azerbaycan Hava Kuvvetleri tarafından 2020 Dağlık Karabağ Savaşı'nda da etkin rol oynadı. Bu operasyonda Azerbaycan Ordusu tarafından etkisiz hale getirilen 772 hedeften 535'i Bayraktar TB2'ler tarafından etkisiz hale getirilmiştir. Dağlık Karabağ Savaşı'nda Bayraktar TB2'nin Ermenistan'a verdiği toplam hasar 1 milyar doları aşmıştır.
+
+Bayraktar TB2'nin kullanıldığı yoğun sayıda savaş ve operasyonlardaki uçuş saati toplamı 1.000.000'u geçmiştir. Böylelikle Bayraktar TB2 gökyüzünde en uzun süre görev yapan Türk yapımı İHA, SİHA, genel olarak hava aracı olmuştur.
+
+**Maddenin ana başlıkları:** Gelişim · Gelişim kronolojisi · Operasyonel geçmiş · Verdiği toplam zayiat · Varyantlar · Teknik özellikler · Yorumlar ve eleştiriler · Kullanıcılar
+
+**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Baykar Teknoloji](https://tr.wikipedia.org/wiki/Baykar_Teknoloji) · [Silahlı insansız hava aracı](https://tr.wikipedia.org/wiki/Silahl%C4%B1_insans%C4%B1z_hava_arac%C4%B1) · [Türk Silahlı Kuvvetleri](https://tr.wikipedia.org/wiki/T%C3%BCrk_Silahl%C4%B1_Kuvvetleri) · [Pençe operasyonları](https://tr.wikipedia.org/wiki/Pen%C3%A7e_operasyonlar%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Baykar_Bayraktar_TB2) · CC BY-SA 4.0 — Görsel: Bayhaluk · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_Runway.jpg)*
+
+---
+
+## 4. Askerî teknoloji
+
+![Askerî teknoloji](../../assets/lessons/military_technology.webp)
+
+Askerî teknoloji, savaş hâlinde kullanılan teknoloji tatbikatı. İmkânı dahilinde uygulaması askerî olan ve sivil olmayan teknoloji türünü kapsar. Genellikle yararlı veya yasal sivil uygulamaların eksikliği nedeniyle askerî eğitim olmadan kullanılması tehlikelidir.
+
+Sık sık incelenen askerî teknoloji, özellikle silahlı kuvvetler tarafından çatışmada kullanılması için bilim insanları ve mühendisler tarafından geliştirilmiştir. Çoğu yeni teknoloji sonuç olarak bilimin askerî fonlamasını getirmiştir. Silah mühendisliği, askerî silahlar ve sistemlerin tasarım, gelişim, deneme ve yaşam döngüsü yönetimidir. Makine mühendisliği, elektrik mühendisliği, mekatronik, elektro-optik, uzay mühendisliği, malzeme ve metalurji mühendisliği ve kimya mühendisliğini kapsayan çeşitli geleneksel mühendislik disiplinlerini düzenler.
+
+Askerî buluşlar, tarih boyunca bazı küçük değişikliklerle sivil kullanımına sunulmuştur. Aynı şekilde sivil yenilikler de askerî kullanıma eklenmiştir.
+
+**Maddenin ana başlıkları:** Tarihi · Postmodern teknoloji
+
+**Komşu kavramlar:** [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) · [Silahlı kuvvetler](https://tr.wikipedia.org/wiki/Silahl%C4%B1_kuvvetler) · [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Makine mühendisliği](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) · CC BY-SA 4.0 — Görsel: Walké · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schema_Grenade-i18n.svg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Silah ihracatına göre ülkeler listesi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Silah ihracatına göre ülkeler listesi** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Silah ihracatına göre ülkeler listesi** ile **Military** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Ana muharebe tankı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Ana muharebe tankı** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Ana muharebe tankı** ile **Muharebe** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Baykar Bayraktar TB2** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Baykar Bayraktar TB2** maddesinin «Gelişim» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Baykar Bayraktar TB2** ile **Türkiye** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Askerî teknoloji** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Askerî teknoloji** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Askerî teknoloji** ile **Teknoloji** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Silah ihracatına göre ülkeler listesi**, **Ana muharebe tankı**, **Baykar Bayraktar TB2**, **Askerî teknoloji** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Savunma Sanayii Stratejileri Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Savunma Sanayii Stratejileri: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Savunma Sanayii Stratejileri: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Savunma Sanayii Stratejileri: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Savunma Sanayii Stratejileri: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Savunma Sanayii Stratejileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Savunma Sanayii Stratejileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

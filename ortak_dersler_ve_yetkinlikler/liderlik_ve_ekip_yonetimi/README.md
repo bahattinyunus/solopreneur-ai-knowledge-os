@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Liderlik** — Lider ya da önder, bulunduğu çevreye yarar sağlayan, süregelen gelenekte köklü değişiklikler yapan ve çevreyi yönetmek için sorumluluğu; sezgi, zeka ve bilgiye dayalı karar ve uygulamalarla taşıyan kişiye denir.
+- **Teamwork** — Teamwork is the collaborative effort of a group to achieve a common goal or to complete a task in an effective and efficient way.
+- **Kürek** — Amerika Birleşik Devletleri'nde bazen Crew, (Türkçe: Mürettebat) olarak anılan Kürek sporu kökenleri Eski Mısır zamanlarına kadar uzanan bir spordur.
+- **Conducting** — Conducting is the art of directing a musical performance, such as an orchestral or choral concert.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Bitki ıslahı** — Bitki ıslahı, istenen özelliklere sahip tarım ya da süs bitkileri elde etmek için, insan eliyle uygulanan eşleştirme ve seçme yöntemlerine verilen genel isimdir.
+- **Gregor Mendel** — Gregor Johann Mendel OSA 20 Temmuz 1822 – 6 Ocak 1884) Avusturyalı-Çek, biyolog, meteorolog, matematikçi, Agustinyen rahibi ve Brno, Moravya Margravlığı'nda (Brünn) St. Thomas Manastırı'nın başrahibiydi.
+- **Yapay seçilim** — Yapay seçilim, insanların bilinçli ve amaçlı olarak bir organizmanın belli özelliklerini seçmesi ve kontrollü olarak yetiştirmesi sürecini anlatan tanım.
+- **Melez** — Melez, hibrid olarak da bilinir, iki farklı hayvanın veya bitkinin birleşmesinden ortaya çıkan yeni tür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

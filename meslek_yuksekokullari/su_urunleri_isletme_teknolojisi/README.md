@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Balık işleme** — Balık işleme, balıkçılık endüstrisi'nde en önemli işlemlerden biridir.
+- **Balık pazarı** — Balık pazarı veya balık hali, balık ve su ürünlerinin satıldığı bir pazar yeridir.
+- **Trawling** — Trawling is an industrial method of fishing that involves pulling a fishing net through the water behind one or more boats.
+- **Kültür balıkçılığı** — Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvakültür), okyanus ve deniz sularında gıda veya diğer amaçlar için balıklar, kabuklular, yumuşakçalar, algler, su bitkileri gibi sucul organizmalarının…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

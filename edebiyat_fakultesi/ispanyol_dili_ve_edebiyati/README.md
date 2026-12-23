@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Don Kişot** — Don Kişot (İspanyolca telaffuz: [doŋ kiˈxote]) veya Don Kihote (İspanyolca telaffuz: [doŋ kiˈʃote]), İspanyol yazar Miguel de Cervantes tarafından yazılan klasik bir romandır.
+- **Miguel de Cervantes** — Miguel de Cervantes Saavedra (29 Eylül 1547 - 22 Nisan 1616), İspanyol romancı, şair ve oyun yazarıdır.
+- **İspanyol edebiyatı** — İspanyol edebiyatı, İspanya'da yazılan edebiyat yapıtlarını kapsar.
+- **İspanyolca** — İspanyolca (español) veya Kastilyaca (castellano), Latin dillerinden biri.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

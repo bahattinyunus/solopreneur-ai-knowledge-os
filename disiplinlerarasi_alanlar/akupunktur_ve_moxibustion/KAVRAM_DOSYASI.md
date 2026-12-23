@@ -1,0 +1,123 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Akupunktur ve Moxibustion — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Akupunktur** | Acupuncture | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 94.019 |
+| 2 | **Moksibüsyon** | Moxibustion | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 11.354 |
+| 3 | **Meridian** | Meridian (Chinese medicine) | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Kupa tedavisi** | Cupping therapy | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 1.420 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Akupunktur ve Moxibustion"])
+    B --> K1["Akupunktur"]
+    K1 -.-> K1_1("Sözdebilim")
+    B --> K2["Moksibüsyon"]
+    K2 -.-> K2_1("Çin")
+    K2 -.-> K2_2("Çince")
+    B --> K3["Meridian"]
+    K3 -.-> K3_1("Pinyin")
+    K3 -.-> K3_2("Pseudoscientific")
+    B --> K4["Kupa tedavisi"]
+    K4 -.-> K4_1("Alternatif tıp")
+    K4 -.-> K4_2("Asya")
+```
+
+---
+
+## 1. Akupunktur
+
+![Akupunktur](../../assets/lessons/acupuncture.webp)
+
+Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalları üzerinde yer alan özel gözelerin yine GÇT kuramları doğrultusunda iğne, moksa veya masaj yöntemleriyle uyarılarak ilgili organlardaki rahatsızlıkların giderilmesi için kullanılan bir yöntemdir. 1970lerden sonra batı toplumlarında da sıklıkla görülmeye başlayan akupunktur tedavi yöntemi üzerine görüşler farklılıklar göstermektedir. Kimi uzmanlar, modern bilim kriterleriyle örtüşmediği ve etkili bir tedavi yöntemi olmadığı için akupunktur hakkında sözdebilim eleştirisi yaparlarken kimi uzmanlar da farklı kültür ve anlayışların yaklaşımlarının modern bilim yaklaşımlarından farklı olması o yöntemi bilim dışı tutmaya yeterli olmayacağını, modern tıbbın da birbiriyle çelişen bulgular sergileyebildiğini anımsatmaktadırlar Akupunktur, tüm modern dünyada tamamlayıcı tıp adı altında kendine yer edinmiş ve destek bulmuştur.
+
+**Maddenin ana başlıkları:** Tarihçe · Bilgi dayanağı · Etkileri · Bağlantılar · Savunmalar · Eleştiriler
+
+**Komşu kavramlar:** [Sözdebilim](https://tr.wikipedia.org/wiki/S%C3%B6zdebilim)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Akupunktur) · CC BY-SA 4.0 — Görsel: Kyle Hunter (= original uploader Kphunter at en.wikipedia) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acupuncture1-1.jpg)*
+
+---
+
+## 2. Moksibüsyon
+
+![Moksibüsyon](../../assets/lessons/moxibustion.webp)
+
+Yakı/Moksibüsyon (Çince: 灸; pinyin: jiǔ), kurutulmuş pelin otundan hazırlanan ve uygulamaya uygun akupunktur yuvalarına farklı yöntemlerle ısı vererek sağlığın kazanılmasını sağlayan çok eski bir tedavi yöntemidir. Çin, Tibet, Japonya, Kore, Vietnam ve Moğolistan'ın geleneksel tıbbi sistemlerinde önemli bir rol oynamaktadır. Anadolu'da da benzeri yakı yöntemleri tedavi amaçlı kullanılır. Çubuk halinde kalem gibi veya ham haliyle pirinç tanesi büyüklüğünde hazırlanılarak kullanılır. Dolaylı ve doğrudan uygulama yöntemleri kullanılabilir. Çin Tıbbı teşhis yöntemlerine göre saptanan "Yang Seyrelmesi" veya "Soğuk Etkenli Rahatsızlıklar" en sık kullanıldığı koşullardır. Yine aynı teşhis yöntemine göre "Yin Seyrelmesi" durumunda kullanılması uygun görülmez.
+
+**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Pelin otu](https://tr.wikipedia.org/wiki/Pelin_otu) · [Tibet](https://tr.wikipedia.org/wiki/Tibet)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Moksib%C3%BCsyon) · CC BY-SA 4.0 — Görsel: Li Tang 李唐 b. ca. 1070 - d. after 1150 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moxibustion_by_Li_Tang.jpg)*
+
+---
+
+## 3. Meridian
+
+![Meridian](../../assets/lessons/meridian_chinese_medicine.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+The meridian system (simplified Chinese: 经络; traditional Chinese: 經絡; pinyin: jīngluò; lit. 'meridian and collaterals'), also called channel network, is a pseudoscientific concept from traditional Chinese medicine (TCM) that alleges meridians are paths through which the life-energy known as "qi" (ch'i) flows.
+
+Scientists have found no evidence that supports their existence. One historian of medicine in China says that the term is "completely unsuitable and misguided, but nonetheless it has become a standard translation". Major proponents of their existence have not come to any consensus as to how they might work or be tested in a scientific context.
+
+**Maddenin ana başlıkları:** History · Main concepts · Scientific view of meridian theory
+
+**Komşu kavramlar:** [Pinyin](https://en.wikipedia.org/wiki/Pinyin) · [Pseudoscientific](https://en.wikipedia.org/wiki/Pseudoscientific) · [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) · [Qi](https://en.wikipedia.org/wiki/Qi)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Meridian_%28Chinese_medicine%29) · CC BY-SA 4.0 — Görsel: KVDP · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chinese_meridians.JPG)*
+
+---
+
+## 4. Kupa tedavisi
+
+![Kupa tedavisi](../../assets/lessons/cupping_therapy.webp)
+
+Kupa tedavisi, bardak çekme ya da kupa çekme, ısıtılmış kapların uygulanmasıyla ciltte lokal bir emme oluşturulduğu bir alternatif tıp şeklidir. Uygulaması esas olarak Asya'da, aynı zamanda Doğu Avrupa, Orta Doğu ve Latin Amerika'da da görülür. Tüm alternatif tıpta olduğu gibi, hacamat bir sözdebilim ve şarlatanlık olarak nitelendirilmiştir.
+
+Kupa uygulayıcıları, ateş, kronik bel ağrısı, iştahsızlık, hazımsızlık, yüksek tansiyon, akne, atopik dermatit, sedef hastalığı, kansızlık, felç rehabilitasyonu, burun tıkanıklığı, kısırlık ve adet dönemi krampları gibi çok çeşitli tıbbi durumlar için kupa tedavisini kullanmaya çalışırlar.
+
+Uygulayıcıların, kupa tedavisinin faydalı olduğunu iddia ettiği sayısız rahatsızlığa rağmen, herhangi bir sağlık yararına sahip olduğuna dair yeterli kanıt yoktur ve özellikle hacamat ve ateşli kupa tedavisinden kaynaklanan bazı zarar riskleri vardır. Ciltte morarma ve renk değişikliği, kupa tedavisinin yan etkileri arasındadır ve bazen çocuk istismarı ile karıştırılmaktadır. Ender durumlarda, çocuklarda bu izlerin varlığı, çocuklarına kupa tedavisi yaptıran ebeveynlere karşı yasal işlem yapılmasına yol açmıştır.
+
+**Maddenin ana başlıkları:** Yöntemler
+
+**Komşu kavramlar:** [Alternatif tıp](https://tr.wikipedia.org/wiki/Alternatif_t%C4%B1p) · [Asya](https://tr.wikipedia.org/wiki/Asya) · [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) · [Latin Amerika](https://tr.wikipedia.org/wiki/Latin_Amerika) · [Hacamat](https://tr.wikipedia.org/wiki/Hacamat)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kupa_tedavisi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cupping_set,_London,_England_Wellcome_L0057395.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Akupunktur** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Akupunktur** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Akupunktur** ile **Sözdebilim** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Moksibüsyon** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Moksibüsyon** ile **Çin** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Meridian** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Meridian** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Meridian** ile **Pinyin** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Kupa tedavisi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Kupa tedavisi** maddesinin «Yöntemler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Kupa tedavisi** ile **Alternatif tıp** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Akupunktur**, **Moksibüsyon**, **Meridian**, **Kupa tedavisi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Akupunktur ve Moxibustion Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Akupunktur ve Moxibustion: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Akupunktur ve Moxibustion: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Akupunktur ve Moxibustion: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Akupunktur ve Moxibustion: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Akupunktur ve Moxibustion: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Akupunktur ve Moxibustion: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

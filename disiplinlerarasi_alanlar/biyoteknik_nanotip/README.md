@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Nanotıp** — Nanotıp ya da nanaomedikal, nanoteknolojinin tıbbi uygulamada kullanan, tarihi nanobilim anlayışlarını ve buluşları pratik uygulamaya dönüştüren tıp dalıdır.
+- **Lipozom** — Bir lipozom, en az bir çift katlı lipit katmanına sahip, küre şeklinde küçük ve yapay bir veziküldür.
+- **Nanopartikül** — Nanopartikül veya nanoparçacık, bir maddenin boyutları 100 nanometre ve altında kalan toz parçalarına verilen addır.
+- **Drug delivery** — Drug delivery involves various methods and technologies designed to transport pharmaceutical compounds to their target sites helping therapeutic effect.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

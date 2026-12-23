@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Millî güvenlik** — Millî güvenlik, ulus milletin, vatan topraklarının, deniz kıta sahanlığının, millî kurumlar, değerler ve çıkarların tüm askeri, siyasi, diplomatik ve ekonomik imkânlar kullanılarak iç ve dış tehditlerden korunumunu…
+- **Jeopolitik** — Jeopolitik, siyasi coğrafyadan doğan bir bilim dalıdır.
+- **Birleşmiş Milletler Güvenlik Konseyi** — Birleşmiş Milletler Güvenlik Konseyi (BMGK), Birleşmiş Milletler'in üye ülkeler arasında güvenlik ve barışı korumakla yükümlü en güçlü organı.
+- **İstihbarat teşkilatı** — İstihbarat teşkilatı, kolluk, millî güvenlik, savunma ve dış politika hedeflerine destek amacıyla analiz ederek veya araştırarak bilgi ve istihbarat toplamaktan sorumlu kamu kurumudur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

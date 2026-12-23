@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Bilgisayar simülasyonu** — Bilgisayar simülasyonu bir bilgisayar tarafından Matematiksel modelleme yöntemi ile, gerçek veya fiziksel dünyanın tahmini için modellenmesidir.
+- **Hesaplamalı akışkanlar dinamiği** — Hesaplamalı akışkanlar dinamiği (HAD), nümerik analiz ve veri yapıları kullanarak akışkan akışı problemlerini analiz eden ve çözmeye çalışan akışkanlar mekaniğinin bir dalıdır.
+- **Uçuş simülatörü** — Uçuş simülatörü, pilot eğitimi, tasarımı veya diğer amaçlar için uçak uçuşunu ve uçtuğu ortamı yapay olarak yeniden yaratan bir simülatördür.
+- **Ajan tabanlı modelleme** — Bir ajan tabanlı modelleme (Agent-based model, ABM), sistem üzerindeki etkilerini bir bütün olarak değerlendirmek amacıyla özerk temsilcilerin (kuruluşlar veya gruplar gibi bireysel veya toplu varlıklar) eylemlerini ve…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gazetecilik** — Gazetecilik, olayların, olguların, fikirlerin ve insanların etkileşimi üzerine toplumu en azından bir dereceye kadar doğru bilgilendiren raporların araştırılması, yayınlanması ve dağıtımıdır.
+- **Gazete** — Gazete, haber, bilgi, bulmaca ve reklam içeren, genellikle düşük maliyetli kâğıt kullanılarak basılan ve dağıtımı yapılan bir yayım olup, halka güncel olaylara ilişkin bilgi verme amacı gütmektedir.
+- **Baskı makinesi** — Baskı makinası kâğıt ya da kumaş gibi bir yüzey üzerine, boya taşıyan bir başka yüzey ile mekanik baskı uygulayarak görüntüyü aktaran, matbaacılığın temel aracıdır.
+- **Newsroom** — A newsroom is the central place where journalists—reporters, editors, and producers, associate producers, news anchors, news designers, photojournalists, videojournalists, associate editors, residence editor, visual…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

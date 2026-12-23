@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Yat** — Yat, deniz seyahatlerinde genelde gezi ve iş amaçlı kullanılan lüks teknelerdır.
+- **Marina** — Marina, küçük teknelerin ve yatların barınabilmeleri için özel bir mendirekle çevrilen veya bir liman içinde ayrılan deniz alanı, yat limanı.
+- **Yelkencilik** — Yelken veya yelkencilik, yelken kullanarak, su üzerinde tekne ile yol alma yöntemi.
+- **Yacht charter** — Yacht chartering is the practice of renting, or chartering, a sailboat or motor yacht and traveling to various coastal or island destinations.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

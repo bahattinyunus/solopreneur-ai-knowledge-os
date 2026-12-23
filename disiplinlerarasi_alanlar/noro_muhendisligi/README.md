@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Nöromühendislik** — Nöromühendislik, biyomedikal mühendislik alanı içinde bir alt disiplindir ve nöral sistemlerin anlaşılması, onarımı, yenilenmesi ve geliştirilmesi için mühendislik tekniklerini kullanmaya dayanır.
+- **Derin beyin stimülasyonu** — Derin beyin stimülasyonu (DBS) (İngilizce: deep brain stimulation), beynin spesifik bölümlerini elektriksel uyaran bir beyin pacemaker (uyarıcı) implantasyonunu da içeren bir grup tedavi çeşidinden biridir.
+- **Nöroprotez** — Nöroprotez (sinir protezi olarak da adlandırılır), sinir bilimi ve biyomedikal mühendisliği ile ilgili, sinir protezlerinin geliştirilmesiyle ilgilenen bir bilim dalıdır.
+- **İnsan beyni** — İnsan beyni, insan sinir sisteminin merkezi organıdır ve omurilikle birlikte merkezi sinir sistemini oluşturur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

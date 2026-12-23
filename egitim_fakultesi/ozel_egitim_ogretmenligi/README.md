@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Özel eğitim** — Özel eğitim, öğrencilerin bireysel farklılıklarına; akademik, sosyal, günlük yaşam ve benzeri yetersizliklerine hitap eden geliştirilmiş ve bireyselleştirilmiş eğitim anlayışıdır.
+- **Braille alfabesi** — Braille alfabesi veya Körler alfabesi; 1821 yılında Louis Braille tarafından geliştirilmiş görme engelli insanların okuyup yazması için kullanılan bir alfabe yöntemidir.
+- **İşaret dili** — İşaret dilleri anlamı karşı tarafa iletmek için görsel kanalı kullanan dillere verilen addır.
+- **Bütünleştirme** — Eğitimde Bütünleştirme veya Toplumsallaşma, tüm öğrencilerin eğitime ve öğrenmeye eşit erişim ve fırsatlara sahip olmasını sağlayan bir yaklaşımdır.Bütünleştirme yaklaşımı, özel eğitim bağlamında, bireyselleştirilmiş…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

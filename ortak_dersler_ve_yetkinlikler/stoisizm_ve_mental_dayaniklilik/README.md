@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Stoacılık** — Stoacılık, MÖ 3. yüzyılın başlarında Atina Agorası'nda Kıbrıslı Zenon tarafından kurulan bir Helenistik felsefe ekolüdür.
+- **Marcus Aurelius** — Marcus Aurelius Antoninus (/ɔːˈriːliəs/ or-EE-lee-əs; Latince telaffuz: [ˈmaːrkʊs au̯ˈreːliʊs antoːˈniːnʊs]; 26 Nisan 121 - 17 Mart 180), 161 ile 180 yılları arasında Roma imparatoru olan Stoacı bir filozoftur.
+- **Lucius Annaeus Seneca** — Lucius Annaeus Seneca veya Genç Seneca (MÖ 4, Córdoba - MS 65, Roma), Romalı düşünür, devlet adamı, oyun yazarı.
+- **Epiktetos** — Epiktetos (Grekçe: Ἐπίκτητος) (d. 55 – ö. 135), Yunan stoacı filozof.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

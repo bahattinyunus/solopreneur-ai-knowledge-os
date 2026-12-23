@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Orhun Yazıtları** — Orhun Yazıtları, Göktürk Yazıtları ya da Köktürk Yazıtları, Eski Türkçe (𐰆𐰺𐰴𐰣∶𐰖𐰔𐱃𐰞𐰺𐰃) olan, Türklerin bilinen ilk alfabesi olan Orhun alfabesi ile II. Köktürk Kağanlığı döneminde Göktürkler tarafından yazılmış…
+- **Yunus Emre** — Yunus Emre (Osmanlıca: يونس امره ya da Kul Yunus, Âşık Yunus veya Yunus) (1240?-1320), Anadolu sahasında yetişmiş Türk şair ve mutasavvıf.
+- **Türk edebiyatı** — Türk edebiyatı, Türk yazını veya Türk literatürü; Türkçe olarak üretilmiş sözlü ve yazılı metinlerdir.
+- **Dede Korkut Kitabı** — Dede Korkut Kitabı (Dresden yazmasının adıyla: Kitāb-ı Dedem Ḳorḳud Alā Lisān-ı Tāife-i Oġuzân; Vatikan yazmasının adıyla: Hikâyet-i Oğuznâme, Kazan Beğ ve Gayrı), Oğuz Türklerinin bilinen en eski epik destansı…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

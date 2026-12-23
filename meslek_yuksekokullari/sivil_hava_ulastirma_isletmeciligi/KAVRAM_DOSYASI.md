@@ -1,0 +1,151 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Sivil Hava Ulaştırma İşletmeciliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Havalimanı terminali** | Airport terminal | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Havayolu şirketi** | Airline | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Pist** | Runway | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 22.119 |
+| 4 | **Ground support equipment** | Ground support equipment | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Sivil Hava Ulaştırma İşletmeciliği"])
+    B --> K1["Havalimanı terminali"]
+    K1 -.-> K1_1("Havalimanı")
+    K1 -.-> K1_2("Uçak")
+    B --> K2["Havayolu şirketi"]
+    K2 -.-> K2_1("Uçak")
+    K2 -.-> K2_2("Şirket")
+    B --> K3["Pist"]
+    K3 -.-> K3_1("Kalkış")
+    K3 -.-> K3_2("Dikdörtgen")
+    B --> K4["Ground support equipment"]
+    K4 -.-> K4_1("Airport")
+    K4 -.-> K4_2("Aircraft")
+```
+
+---
+
+## 1. Havalimanı terminali
+
+![Havalimanı terminali](../../assets/lessons/airport_terminal.webp)
+
+Havalimanı terminali veya havaalanı terminali, bir havalimanında yer alan ve yolcuların havalimanına gelişleri ile en son kalkmadan önce uçağa binişlerini sağlamak amacıyla yapılmış olan ve çeşitli bölümlerden oluşan bir binadır.
+
+Uçuşa gidecek tipik yolcu, otomobil, taksi, otobüs veya tren ile havalimanına gelir ve terminal binasına girer. Terminal binasındaki yolcu eğer bileti hazır ise kontuar denilen yerlerde biletini vererek eğer var ise bagajını teslim eder ve uçağa binmek için gerekli olan biniş kartını alır. Sonrasında uçağa binmek üzere güvenlik bölgesine gelir, burada üst aramasındna geçtikten sonra eğer yurt dışı bir uçuş yapacak ise pasaport kontrolünden geçer, yurt içi bir uçuş ise direkt olarak uçağa bineceği ve boarding kartında yazılı olan kapıya gider. Bu kapıdan eğer uçak bu kapıya bağlı bir körüğe yanaşmış ise körükten geçerek ve eğer uçak kapıya yananaşmamış ve apronda park halinde ise bir havalimanı yolcu taşıma otobüsüne binerek uçağa gider ve boarding kartında yazan numaralı koltuğa oturur.
+
+Özellikle bir havalimanında, yolcunun terminal binasına girişinden uçaktaki koltuğuna oturuşuna kadar izlediği yol, bazı havalimanlarında uygulanan ufak tefek değişiklikler dışında, yukarıda sıralandığı gibidir.
+
+Kontuarlar: Bunlar biletli yolcuların biletlerinin ve bagajlarının alınıp uçağa binmelerinin sağlandığı bir çeşit gişedirler.
+
+Güvenlik kontrolü: Özellikle 11 Eylül Olayları'ndan sonra daha da sıkılaştırılan ve bazı havalimanlarında terminalin girişinde dahi bulunan ve yolcunun uçağa binmeden önce üstünün ve bagajının arandığı bölümdür.
+
+Pasaport kontrolü: Uluslararası uçuşa gidecek olan yolcuların pasaportalrının ulusal polis tarafından kontrol edildiği yerler.
+
+**Maddenin ana başlıkları:** İşleyiş yöntemi · İçerdiği bölümler
+
+**Komşu kavramlar:** [Havalimanı](https://tr.wikipedia.org/wiki/Havaliman%C4%B1) · [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havaliman%C4%B1_terminali) · CC BY-SA 4.0 — Görsel: Benoît Prieur · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_wiew_of_Los_Angeles_International_Airport,_Juy_2022_(2).jpg)*
+
+---
+
+## 2. Havayolu şirketi
+
+![Havayolu şirketi](../../assets/lessons/airline.webp)
+
+Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket. Hızlı bir taşıma türü olan havayolu taşımacılığı diğer ulaşım metotlarına göre daha masraflıdır. Havayolu taşımacılığının önemli bir kısmı ekspres ve kurye kargo taşımacılığıdır.
+
+Havayolu ulaşımı, I. Dünya Savaşı'ndan sonra hızla gelişti. İlk seferler 1919'da Fransa'da başladı. Atlantik seferleri 1930'da başladı. Havayolu ulaşımı uçak, yakıt, havaalanı, yol, vs. unsurlarını kapsar. Havaalanları büyük, küçük, hafif, basit uçakları kabul etmelerine göre sınıflandırılırlar.
+
+Hav yolu sektöründe başlıca dört farklı iş modeli bulunmaktadır:
+
+Hibrit (Network ve Düşük Maliyetli İş Modelinin Karışımı)
+
+Bununla birlikte, önümüzdeki yıllarda bu iş modellerinin farklılaşacağı ve charter tipi iş modelinin tamamen ortadan kalkarken, ultra düşükten, premium hizmete kadar beş farklı iş modelinin sektöre hâkim olacağı belirtilmektedir.
+
+Günümüzde, network taşıyıcılara örnek olarak Türk Hava Yolları, düşük maliyetli taşıyıcılara örnek olarak ise Ryanair gösterilebilir. Amerika Birleşik Devletleri'de jetBlue ve Avrupa'da airberlin ise, hibrit iş modelini takip eden havayolu şirketlerindendir.
+
+**Maddenin ana başlıkları:** Tarihçe · İş Modelleri
+
+**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Kargo](https://tr.wikipedia.org/wiki/Kargo)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havayolu_%C5%9Firketi) · CC BY-SA 4.0 — Görsel: MarcelX42 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_United_Airlines_Boeing_777-224ER_N77006_(DSC02815).jpg)*
+
+---
+
+## 3. Pist
+
+![Pist](../../assets/lessons/runway.webp)
+
+Pist, hava araçlarının iniş ve kalkış yapması için kullanılan dikdörtgen şeklindeki alan. Türkçeye Fransızca piste sözcüğünden geçmiştir. Asfalt, toprak veya çim gibi farklı yüzeylere sahip olabilir. Piste geliş-gidişlerde ve meydanın diğer kısımlarında hava taşıtlarının kendi motor gücü ile yerdeki hareketlerine (rule) tahsis edilmiş yollara taksi veya rule yolları denir. Pistler ve rule yolları, bir meydandaki manevra sahasını (manoeuvring area) oluşturur.
+
+Pistler ikişer haneli iki rakam grubu ile tanımlanırlar. İki rakam grubu arasında 180 derece açı farkı olur. Örneğin 09-27 pistindeki rakamlar bahsi geçen pistin yaklaşık olarak 090-270 derece manyetik istikametlerinde olduğunu belirtir. Pist istikametleri belirlenirken en yakın 10 dereceye tamamlanırlar.
+
+Başta rüzgâr istikameti olmak üzere çeşitli etkenlere bakılarak pistin iniş ve kalkış istikametleri belirlenir. Her meydanda en az bir adet rüzgâr tulumu olmak zorundadır.
+
+**Maddenin ana başlıkları:** Eğim · Tanımlar · Beyan edilen mesafeler · İşaretler
+
+**Komşu kavramlar:** [Kalkış](https://tr.wikipedia.org/wiki/Kalk%C4%B1%C5%9F) · [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) · [Rule](https://tr.wikipedia.org/wiki/Rule) · [Açı](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1) · [Rüzgâr tulumu](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_tulumu)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pist_%28havac%C4%B1l%C4%B1k%29) · CC BY-SA 4.0 — Görsel: Don Ramey Logan · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg)*
+
+---
+
+## 4. Ground support equipment
+
+![Ground support equipment](../../assets/lessons/ground_support_equipment.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Ground support equipment (GSE) is the support equipment found at an airport, usually on the apron, the servicing area by the terminal. This equipment is used to service the aircraft between flights. As the name suggests, ground support equipment is there to support the operations of aircraft whilst on the ground. The role of this equipment generally involves ground power operations, aircraft mobility, and cargo/passenger loading operations.
+
+Many airlines subcontract ground handling to an airport or a handling agent, or even to another airline. Ground handling addresses the many service requirements of a passenger aircraft between the time it arrives at a terminal gate and the time it departs for its next flight. Speed, efficiency, and accuracy are important in ground handling services in order to minimize the turnaround time (the time during which the aircraft remains parked at the gate).
+
+Small airlines sometimes subcontract maintenance to a larger carrier, as it may be a better alternative to setting up an independent maintenance base. Some airlines may enter into a Maintenance and Ground Support Agreement (MAGSA) with each other, which is used by airlines to assess costs for maintenance and support to aircraft.
+
+Most ground services are not directly related to the actual flying of the aircraft, and instead involve other service tasks. Cabin services ensure passenger comfort and safety. They include such tasks as cleaning the passenger cabin and replenishment of on-board consumables or washable items such as soap, pillows, tissues, blankets, and magazines. Security checks are also made to make sure no threats have been left on the aircraft.
+
+**Maddenin ana başlıkları:** Non-powered equipment · Powered equipment
+
+**Komşu kavramlar:** [Airport](https://en.wikipedia.org/wiki/Airport) · [Aircraft](https://en.wikipedia.org/wiki/Aircraft) · [Airline](https://en.wikipedia.org/wiki/Airline) · [Turnaround time](https://en.wikipedia.org/wiki/Turnaround_time)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Ground_support_equipment) · CC BY-SA 4.0 — Görsel: darwinfish105 · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Time-lapse_and_tilt-shift_views_of_Osaka_International_Airport,_Osaka,_Japan.webm)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Havalimanı terminali** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Havalimanı terminali** maddesinin «İşleyiş yöntemi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Havalimanı terminali** ile **Havalimanı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Havayolu şirketi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Havayolu şirketi** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Havayolu şirketi** ile **Uçak** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Pist** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Pist** maddesinin «Eğim» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Pist** ile **Kalkış** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Ground support equipment** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Ground support equipment** maddesinin «Non-powered equipment» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Ground support equipment** ile **Airport** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Havalimanı terminali**, **Havayolu şirketi**, **Pist**, **Ground support equipment** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Sivil Hava Ulaştırma İşletmeciliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Sivil Hava Ulaştırma İşletmeciliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Sivil Hava Ulaştırma İşletmeciliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Sivil Hava Ulaştırma İşletmeciliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Sivil Hava Ulaştırma İşletmeciliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Sivil Hava Ulaştırma İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Sivil Hava Ulaştırma İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

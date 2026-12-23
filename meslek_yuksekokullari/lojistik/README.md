@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Lojistik** — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
+- **Palet** — Palet, dış ambalajın en önemli parçası olup, paketlenmiş ürünlerin forklift ya da transpalet aracılığı ile kolaylıkla taşınabilmesi için ahşap, plastik, metal veya bunların bileşiminden hazırlanmış malzemelerdir.
+- **Yarı römork kamyon** — Yarı römork kamyon bir kamyon türüdür. Bir ya da daha fazla yük taşıma amaçlı bir yarı römorkun birleşimidir.
+- **Depo** — Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla yapılmış özel yapılardır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

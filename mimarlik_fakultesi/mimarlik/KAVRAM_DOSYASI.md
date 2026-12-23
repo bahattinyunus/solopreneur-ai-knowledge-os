@@ -1,0 +1,120 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Mimarlık — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Mimarlık** | Architecture | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 882.249 |
+| 2 | **Mimar Sinan** | Mimar Sinan | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Şelale Evi** | Fallingwater | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Mimarlık"])
+    B --> K1["Mimarlık"]
+    K1 -.-> K1_1("Sanat")
+    K1 -.-> K1_2("Bilim")
+    B --> K2["Mimar Sinan"]
+    K2 -.-> K2_1("Mimar")
+    K2 -.-> K2_2("Osmanlıca")
+    B --> K3["Şelale Evi"]
+    K3 -.-> K3_1("Frank Lloyd Wright")
+    K3 -.-> K3_2("Villa Tugendhat")
+```
+
+---
+
+## 1. Mimarlık
+
+![Mimarlık](../../assets/lessons/architecture.webp)
+
+Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir. İnsanların yaşamasını kolaylaştırmak ve barınma, dinlenme, çalışma, eğlenme gibi eylemlerini sürdürebilmelerini sağlamak üzere gerekli mekânları, işlevsel gereksinmeleri ekonomik ve teknik olanaklarla bağdaştırarak estetik yaratıcılıkla inşa etme sanatı; başka bir tanımlamayla, yapıları ve fiziksel çevreyi uygun ölçülerde tasarlama ve inşa etme sanat ve bilimidir. İnsan yaşamak için yurtlanmak ve doğa şartlarından korunmak için bir mekan ihtiyacı duyar ve bu mekanı kendine özgü kültürel, fonksiyonel, teknik ve farklı zevklerde inşa eder.
+
+Mimarlık evrensel bir meslektir. İnsanlık tarihinin her döneminde önemli olmuştur. Dini yapıların tanrıya ulaşma arzusundan, iktidarı simgeleyen saraylara ya da bir kentin dokusunu oluşturan basit konut tiplemelerine kadar her türlü açık ve kapalı mekanı tasarlar.
+
+Bu çevre kırsal veya kentsel olabileceği gibi, yapıları veya mekanları kuşatan yakın dış çevre de mimari tasarımın kapsamına girer. Mekan, içinde yaşamın gerçekleştiği fizik ortam olarak tanımlanabilir. Mekanın oluşabilmesi ve üretilebilmesi için yapılara, yaşamın her gün artan çeşitliliği göz önüne alınırsa, oldukça karmaşık ilişkiler düzeni içinde yapılaşmış fizik çevreye gereksinme vardır. Mimari tasarımın öznesi olan yaşam, coğrafi, iklimsel, kültürel, demografik farklılıklar içerir.
+
+**Maddenin ana başlıkları:** Etimoloji · Tarihçe · Mimari disiplin · Mimari türler
+
+**Komşu kavramlar:** [Sanat](https://tr.wikipedia.org/wiki/Sanat) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Estetik](https://tr.wikipedia.org/wiki/Estetik) · [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) · [Mekan](https://tr.wikipedia.org/wiki/Mekan)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · CC BY-SA 4.0 — Görsel: Bruce Stokes on Flickr · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_Santa_Maria_del_Fiore_in_Florence.jpg)*
+
+---
+
+## 2. Mimar Sinan
+
+![Mimar Sinan](../../assets/lessons/mimar_sinan.webp)
+
+Mimar Sinan (Osmanlıca: معمار سنان; y. 1488/1490 – 17 Temmuz 1588) veya Koca Mi'mâr Sinân Ağa ya da doğum adıyla Sinaneddin Yusuf (Osmanlıca: قوجه معمار سنان آغا), Osmanlı İmparatorluğu'nda Kanunî Sultan Süleyman, II. Selim ve III. Murad dönemlerinde baş mimar, mühendis ve matematikçiydi. Edirne'deki Selimiye Camii, Büyükçekmece'deki Kanunî Sultan Süleyman Köprüsü ve Višegrad'daki Sokullu Mehmed Paşa Köprüsü dâhil olmak üzere 300'den fazla büyük yapının inşasını gerçekleştirdi. Ayrıca medreseler, külliyeler ve köprüler gibi daha küçük ölçekli projeler de tasarladı. Yetiştirdiği öğrenciler, İstanbul'daki Sultanahmet Camii ve Mostar'daki Mostar Köprüsü'nü inşa etti.
+
+Bir taş ustasının oğlu olan Sinan, 1511'de Yavuz Sultan Selim döneminde Yeniçeri Ocağı'na alındı ve teknik eğitim görerek askerî mühendis oldu. 1514'te Çaldıran Muharebesi'ne, 1517'de ise Ridâniye Muharebesi'ne katıldı. Kanuni Sultan Süleyman döneminde Belgrad Seferi, Rodos Seferi ve Mohaç Meydan Muharebesi'nde görev aldı. Bu süreçte önce Yayabaşılığa, ardından Zemberekçibaşılığa ve son olarak Başteknisyenliğe terfi etti. Yeniçeri seferlerine katılarak mimari ve mühendislik bilgisini geliştirdi; tahkimatlar, yollar, köprüler ve su kemerleri gibi askerî altyapı projelerinde uzmanlaştı. Yaklaşık elli yaşındayken Osmanlı İmparatorluğu'nun baş mimarlığına atandı. Orduda edindiği teknik deneyimi, görkemli dini yapılar ile çeşitli sivil yapıların inşasında kullandı ve bu görevde yaklaşık elli yıl hizmet verdi.
+
+**Maddenin ana başlıkları:** Yaşamı · Eserleri · Popüler kültürde yeri · Vasiyeti
+
+**Komşu kavramlar:** [Mimar](https://tr.wikipedia.org/wiki/Mimar) · [Osmanlıca](https://tr.wikipedia.org/wiki/Osmanl%C4%B1ca) · [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) · [II. Selim](https://tr.wikipedia.org/wiki/II._Selim) · [I. Selim](https://tr.wikipedia.org/wiki/I._Selim)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mimar_Sinan) · CC BY-SA 4.0 — Görsel: Sitomon · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mimar_Sinan5.jpg)*
+
+---
+
+## 3. Şelale Evi
+
+![Şelale Evi](../../assets/lessons/fallingwater.webp)
+
+Şelale Evi veya Kaufmann Evi olarak bilinen ve ABD'nin en ünlü konutlarından biri olan ev ismini sahibi ve müşterisi olan Edgar J. Kaufmann adında Amerikalı bir mağaza sahibinden almıştır.
+
+Mimarı Frank Lloyd Wright olan yapı 1935 - 1937 yılları arasında inşa edilmiştir ve Birleşik Devletler'in en meşhur konutlarından biri olmuştur. Villa Tugendhat, Villa Savoye ve Schminke Evi ile birlikte modern mimarinin en önemli temsilcilerinden biri olmuştur.
+
+Şelale Evi ABD'nin Pensilvanya eyaletine bağlı Pittsburgh şehrinde yer alan Allegheny Dağları'nın 80 kilometre güneydoğusunda yer almaktadır.
+
+Birkaç kilometre uzaklıkta Uniontown kasabasında yer alan ve yine Frank Lloyd Wright tarafından tasarlanmış olan Kentuck Knob Evi yer almaktadır.
+
+Erkek giyim perakendecisi olan Kaufmann ailesi, küçük bir şelalenin yanında, üzerinde birkaç kulübe bulunan bir araziye sahipti. Kulübelerin yıkılmaya başlanmasıyla birlikte aile yeni bir evin yapımı hakkında düşünmeye başlamıştı. Edgar J. Kaufmann Frank L. Wright ile iletişime geçerek, şelale manzarası olan bir ev isteğini dile getirmişti. Araziyi gördükten sonra Wright işverenine şunları söyledi;
+
+“Eviniz benim hayal gücümde zaten şekil almıştır. Tam olarak Bach müziği ahenginde olacak.”
+
+Arazinin tam olarak ölçümünden sonra Wright tüm ağaçlar ve bazı kayalar korunarak, binanın şelalenin üzerinde yapılmasını önerdi ve müşterisine şöyle dedi;
+
+“Ben sizin şelale ile yaşamanızı istiyorum ona sadece bakmanızı değil. O hayatınızın bir parçası olmalı”.
+
+Sonuçları hem Kaufmann’ı hem de Mimarlar Camiasını şok etmiştir. 1935'ten 1937’ye kadar yapımı süren Şelale Evi Kaufmann ailesi tarafından 1937’den 1963’e kadar hafta sonu ve tatil evi olarak kullanılmıştır.
+
+**Maddenin ana başlıkları:** Konum · Tarihçe · Mimari
+
+**Komşu kavramlar:** [Frank Lloyd Wright](https://tr.wikipedia.org/wiki/Frank_Lloyd_Wright) · [Villa Tugendhat](https://tr.wikipedia.org/wiki/Villa_Tugendhat) · [Villa Savoye](https://tr.wikipedia.org/wiki/Villa_Savoye)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eelale_Evi) · CC BY-SA 4.0 — Görsel: lachrimae72 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Mimarlık** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Mimarlık** maddesinin «Etimoloji» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Mimarlık** ile **Sanat** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Mimar Sinan** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Mimar Sinan** maddesinin «Yaşamı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Mimar Sinan** ile **Mimar** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Şelale Evi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Şelale Evi** maddesinin «Konum» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Şelale Evi** ile **Frank Lloyd Wright** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Mimarlık**, **Mimar Sinan**, **Şelale Evi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Mimarlık Terminolojisi, Tasarı Geometri Dili ve Stüdyo Hazırlığı](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Tasarı Geometri, Strüktür Mekaniği ve Yapı Fiziği Aksiyomları](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Mimari Tasarım Stüdyosu, Parametrik Geometri ve Çevresel Simülasyon](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Hesaplamalı Morfogenez, Topolojik Optimizasyon ve Net-Sıfır Tasarım Projesi](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Hesaplamalı Tasarım (Computational Design), Topolojik Optimizasyon ve Biyomimetik Mimarlık](04_Arastirma_ve_Bitirme/arastirma_hesaplamali_tasarim_ve_biyomimetik_mimari.md)
+- [Lisansüstü ve Akademik Kariyer — Lisansüstü Mimarlık Kuramı, Kentsel Morfoloji ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — LEED, BREEAM, Passive House, ISO 19650 (BIM) ve Ruhsat Standartları](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

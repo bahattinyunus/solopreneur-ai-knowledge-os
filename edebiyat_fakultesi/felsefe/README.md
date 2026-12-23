@@ -87,6 +87,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Felsefe** — Felsefe veya düşünbilim; varlık, bilgi, değerler, gerçek, doğruluk, zihin ve dil gibi konularla ilgili soyut, genel ve temel problemlere ilişkin yapılan sistematik çalışmalardır.
+- **Atina Okulu** — Atina Okulu (ya da İtalyanca: Scuola di Atene), İtalyan ressam Raffaello Sanzio tarafından 1509-1511 yılları arasında yapılmış fresk.
+- **Platon** — Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 – 348/347), Antik Yunan filozofu ve bilgesi.
+- **Immanuel Kant** — Immanuel Kant (22 Nisan 1724 - 12 Şubat 1804), Prusya kökenli Alman filozof.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

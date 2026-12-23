@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gıda mühendisliği** — Gıda mühendisliği, bilimsel bilgiler ve mühendislik bilgileri yardımıyla gıdaların güvenilir bir şekilde üretimini, hazırlanmasını, işlenmesini, paketlenmesini, dağıtılmasını ve gıdalardan uygun bir şekilde…
+- **Pastörizasyon** — Pastörizasyon, gıda sanayide, besin maddelerini hastalık yapıcı mikroorganizmalardan arındırmak amacıyla uygulanan ısıtma yöntemi.
+- **Gıda işleme** — Gıda işleme, tarımsal veya hayvani besin hammaddelerinin gıdaya ya da daha evvel tüketilebilir gıda haline getirilmiş maddelerin başka bir gıda maddesine dönüştürülmesidir.
+- **Gıda ambalajı** — Gıda ambalajı gıda ve içecek türleri için özel olarak tasarlanmış bir ambalaj sistemidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Süt çiftliği** — Süt çiftliği, uzun vadeli süt ve süt ürünleri üretimi için kurulan bir tarım tesisidir.
+- **Sağım** — Sağım, sığır, manda, insan, keçi, koyun ve daha nadiren deve, at ve eşeklerin meme bezlerinden sütün çıkarılması eylemidir.
+- **Mandıracılık** — Mandıracılık, süt üreten sığırların beslenmesine dayanan bir tür hayvancılık alanıdır.
+- **Beslenme yeri** — Beslenme yeri, yem alanı veya yem avlusu, et endüstrisi için hayvancılık, özellikle sığır, aynı zamanda domuz, atlar, koyunlar, hindiler, tavuklar veya ördeklerin kesimden önce etkili bir şekilde yetiştirilmesi ve…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

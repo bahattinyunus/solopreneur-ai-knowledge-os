@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Maliye** — Maliye, kamu maliyesi veya kamu ekonomisi, devletin mali faaliyetlerini inceleyen ve bu faaliyetlerin neden ve sonuçlarını araştıran bilim dalıdır.
+- **Vergi** — Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştiren herkesten tahsil ettiği karşılıksız bir ödemedir.
+- **Devlet bütçesi** — Devlet bütçesi, kamu gelir ve giderlerinin, yasama organı tarafından onaylanarak, hükûmet tarafından yürütülüp uygulanmasına izin veren bir kanun, bir hukuki belgedir.
+- **Merkez bankası** — Merkez bankası (rezerv bankası, para otoritesi), bir ülkenin ya da ülkeler grubunun para politikasından sorumlu kurumdur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

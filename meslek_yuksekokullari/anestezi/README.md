@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Anestezi** — Anestezi (Yunanca yoksunluk öneki an- ve aesthētos, "hissetmek"), genellikle cerrahi müdahalelerden önce uygulanan, bedenin tümünün ya da belli bir bölümünün ağrıya duyarsız hâle gelmesini sağlayan işleme verilen addır.
+- **Anestezi makinesi** — Bir anestezi makinesi, anesteziyi başlatmak ve sürdürmek amacıyla tıbbi gazların ve inhalasyon anestezik maddelerinin taze gaz akışını oluşturmak ve karıştırmak için kullanılan tıbbi bir cihazdır.
+- **Trakeal entübasyon** — Trakeal entübasyon (veya yaygın adıyla endotrakeal entübasyon), hava yolunu güvenli ve açık tutmak, akciğerlerin ventilasyonunu (havalanmasını) sağlamak veya inhalasyon anestezikleri ile ilaçları uygulamak amacıyla…
+- **Anesteziyoloji** — Anestezi bilimi ya da Anesteziyoloji (Fransızca: anesthésiologie), herhangi bir cerrahi girişim öncesinde, esnasında ve sonrasında, hastanın güvenliğini gözeten; ağrı duyusunun giderilmesi dâhil olmak üzere tüm…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

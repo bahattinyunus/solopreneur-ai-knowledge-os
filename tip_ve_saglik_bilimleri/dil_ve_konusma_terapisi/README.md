@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Dil ve konuşma patolojisi** — Konuşma dili patolojisi veya logopedi, odyoloji, optometri, ergoterapi, rehabilitasyon psikolojisi, fiziksel tıp ve rehabilitasyon, davranışçılık ve diğerleri ile beraber "profesyonel sağlık mesleği"'dir.
+- **Ses teli** — Ses telleri (plica vocalis), gırtlak boşluğunda bulunan, mukoza salgılayan iki zar katmanı.
+- **Kekemelik** — Kekemelik, sessiz duraksamalar ve kekemelerin ses üretememesi sonucu ortaya çıkan blokların yanı sıra istemsiz tekrarlar, ses, hece ve kelimelerin istemsiz uzamasıyla konuşmanın doğal akışının bozulması sonucu ortaya…
+- **Gırtlak** — Gırtlak (larinks veya larenks), boynun ön soluk borusunun üst kısmında yer alan bir solunum ve ses organıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

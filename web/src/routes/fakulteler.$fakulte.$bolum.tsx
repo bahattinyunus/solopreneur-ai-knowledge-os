@@ -222,6 +222,39 @@ function DeptPage() {
           </section>
         )}
 
+        {dept.dossier && (
+          <section className="mt-20" aria-labelledby="kavram-dosyasi">
+            <div className="grid gap-6 rounded-lg border border-border bg-card p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
+              <div>
+                <p className="eyebrow">Kavram dosyası</p>
+                <h2 id="kavram-dosyasi" className="mt-3 font-display text-2xl font-medium sm:text-3xl">
+                  Bölümün çekirdek kavramları tek sayfada
+                </h2>
+                <p className="mt-3 max-w-2xl text-muted-foreground">
+                  {visuals.length > 0 ? `${visuals.map((v) => v.title).join(", ")}: ` : ""}
+                  her kavramın açıklaması, ana başlıkları, komşu kavramları ve kendini sınaman için çalışma soruları.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  to="/oku/$"
+                  params={{ _splat: `${faculty.slug}/${dept.slug}/KAVRAM_DOSYASI.md` }}
+                  className="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+                >
+                  Kavram dosyasını aç <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  to="/oku/$"
+                  params={{ _splat: "KAVRAM_SOZLUGU.md" }}
+                  className="inline-flex h-12 items-center gap-2 rounded-md border border-border px-5 text-sm transition-colors hover:border-primary/50"
+                >
+                  Kavram sözlüğü
+                </Link>
+              </div>
+            </div>
+          </section>
+        )}
+
         {research && (
           <section className="mt-20" aria-labelledby="arastirma-gundemi">
             <div className="flex flex-wrap items-end justify-between gap-4">

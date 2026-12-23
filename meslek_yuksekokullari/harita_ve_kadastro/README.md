@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kadastro** — Kadastro, bir bölgedeki özel arsaların kaydıdır; bu arsalar sistematik şekilde numaralandırılır, her birinin çevresi ve parsel tanımlayıcısı büyük ölçekli haritalarda gösterilir, hem haritada hem de kayıt defterinde bu…
+- **Teodolit** — Teodolit, hassas bir ölçüm aletidir. Mesafe ölçme teodoliteleri; sine-teodolit ve foto teodolit olmak üzere iki tip halinde geliştirilmiştir.
+- **Yerölçüm** — Yerölçüm, yeryüzünün büyüklüğü, biçimi, yerçekim alanları ve üzerindeki değişmez noktaları konu alan bilim dalıdır.
+- **Coğrafi bilgi sistemi** — Coğrafi bilgi sistemi (CBS); Dünya üzerindeki karmaşık sosyal, ekonomik, çevresel vb. sorunların çözümüne yönelik mekana/konuma dayalı karar verme süreçlerinde kullanıcılara yardımcı olmak üzere, büyük hacimli coğrafi…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

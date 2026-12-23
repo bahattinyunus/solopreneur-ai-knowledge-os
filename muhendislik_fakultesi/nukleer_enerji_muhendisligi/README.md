@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Nükleer reaktör** — Nükleer reaktör, zincirleme çekirdek tepkimesinin başlatılıp sürekli ve denetimli bir biçimde sürdürüldüğü aygıtlardır.
+- **Nükleer enerji santrali** — Nükleer enerji santrali, ayrıca nükleer santral veya atom santrali olarak da bilinir, ısı kaynağı olarak bir nükleer reaktörün kullanıldığı bir tür termik santraldir.
+- **Nükleer fisyon** — Fisyon, kütle numarası çok büyük bir atom çekirdeğinin parçalanarak kütle numarası küçük iki veya daha fazla çekirdeğe dönüşmesi olayıdır.
+- **Çerenkov radyasyonu** — Çerenkov ışıması ya da Çerenkov radyasyonu elektrik yüklü bir parçacığın (elektron gibi) bir yalıtkan içerisinden bulunduğu ortamdaki ışık hızından daha büyük bir sabit hızda geçerken ortaya çıkan bir elektromanyetik…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

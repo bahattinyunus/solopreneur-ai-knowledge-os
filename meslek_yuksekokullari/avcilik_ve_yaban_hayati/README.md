@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Wildlife management** — Wildlife management is the management process influencing interactions among and between wildlife, its habitats and people to achieve predefined impacts.
+- **Vahşi yaşam** — Vahşi yaşam veya yaban hayatı evcilleştirilmemiş hayvan türlerini ifade eder; insanlar tarafından tanınmadan yetişen veya vahşi bölgelerde yaşayan tüm bitkiler, mantarlar ve diğer organizmalar da buna dahildir.
+- **Fotokapan** — Fotokapan, hareket sensörü veya kızılötesi sensör ile donatılmış veya tetikleyici olarak bir ışık demeti kullanan, uzaktan etkinleştirilmiş bir kameradır.
+- **Kızıl geyik** — Kızıl geyik (Cervus elaphus), dünya üstündeki en büyük geyik türlerinden biridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

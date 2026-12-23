@@ -1,0 +1,128 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Mikro-Nano Sistemler ve MEMS — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Mikro elektro-mekanik sistemler** | MEMS | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Fotolitografi** | Photolithography | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 37.681 |
+| 3 | **Cleanroom** | Cleanroom | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 4.869 |
+| 4 | **Wafer** | Wafer (electronics) | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Mikro-Nano Sistemler ve MEMS"])
+    B --> K1["Mikro elektro-mekanik sistemler"]
+    K1 -.-> K1_1("Nanoteknoloji")
+    K1 -.-> K1_2("Entegre devre")
+    B --> K2["Fotolitografi"]
+    K2 -.-> K2_1("Fotomaske")
+    K2 -.-> K2_2("Fotorezist")
+    B --> K3["Cleanroom"]
+    K3 -.-> K3_1("Particulates")
+    K3 -.-> K3_2("Contamination")
+    B --> K4["Wafer"]
+    K4 -.-> K4_1("Silikon")
+    K4 -.-> K4_2("Polonya")
+```
+
+---
+
+## 1. Mikro elektro-mekanik sistemler
+
+![Mikro elektro-mekanik sistemler](../../assets/lessons/mems.webp)
+
+Mikroelektro-mekanik sistemler (MEMS) günümüzde var olan mekanik ve elektrik sistemlerin entegre ve minyatürize versiyonları olup mikron boyutlarında olan bu sistemleri nanoelektromekanik sistemler (NEMS) vasıtası ile nanoteknoloji uygulamaları için de kullanmak da mümkündür. MEMS kavramı ilk olarak 1987 yılında bir mikrodinamik çalıştayı esnasında telaffuz edilmiştir. Fakat MEMS kavramının ortaya çıkması esas olarak entegre devre çalışmalarında yaşanan gelişmeler ışığında olmuştur. Bu gelişmeler içinde kalıba alma, kaplama teknolojileri, ıslak oyma metotları, kuru oyma metotlarında yaşanan gelişmeler mikro aygıt yapımını mümkün kılmıştır. Küçük aygıtların yapılması konusunda ortaya çıkan ilk fikir ünlü fizikçi Richard Feynman tarafından 1959 yılında yapılan "There's plenty of room at the bottom" isimli konuşmada ortaya atılmıştır. Mikro-elektromekanik sistemlerin boyutları 1 ile 100 mikrometre arasında değişim gösterir. Bu küçük boyutlarda standart fizik kuralları genellikle geçersizdir. MEMS yapılarında yüzey alanının hacme oranı oldukça yüksektir bu sebep ile yüzey etkileri (elektrostatik kuvvetler,ıslatma) hacim etkilerine (eylemsizlik,termal kütle) baskın gelir. Mikro elektro-mekanik sistem yapıları üç bölümden oluşur. Bu bölümler mekanik bölüm, mekanik bölümü çalıştıran tahrik bölümü ve mekanik hareketin davranışını inceleyen algılama bölümü olarak özetlenebilir. MEMS tahrik mekanizmaları verilen tahrik tipine göre farklılık gösterir. MEMS yapıları termal, elektrostatik, manyetik, pnömatik ve optik olarak tahrik edilebilir. Algılama işlemi ise genellikle optik ve elektronik sinyaller vasıtası ile yapılır.
+
+**Maddenin ana başlıkları:** Minimizasyon kavramı · Temel üretim teknikleri · Uygulamaları · Limitleri · Geleceği · Sonuçlar · Konu ile ilgili diğer başlıklar
+
+**Komşu kavramlar:** [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) · [Entegre devre](https://tr.wikipedia.org/wiki/Entegre_devre) · [Richard Feynman](https://tr.wikipedia.org/wiki/Richard_Feynman) · [Mikrometre](https://tr.wikipedia.org/wiki/Mikrometre) · [Elektrostatik kuvvetler](https://tr.wikipedia.org/wiki/Elektrostatik_kuvvetler)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikro_elektro-mekanik_sistemler) · CC BY-SA 4.0 — Görsel: Patrick C. Fletcher (talk) 17:48, 20 May 2008 (UTC) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MEMS_Microcantilever_in_Resonance.png)*
+
+---
+
+## 2. Fotolitografi
+
+![Fotolitografi](../../assets/lessons/photolithography.webp)
+
+Fotolitografi, bir fotomaske kullanılarak silikon devre levhası üzerinde kaplı olan fotorezistin şekillendirilmesi işlemidir. Özellikle mikroçip çekirdekleri ile cep telefonu parçalarının üretiminde kullanılmaktadır.
+
+**Komşu kavramlar:** [Fotomaske](https://tr.wikipedia.org/wiki/Fotomaske) · [Fotorezist](https://tr.wikipedia.org/wiki/Fotorezist) · [Mikroçip](https://tr.wikipedia.org/wiki/Mikro%C3%A7ip) · [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fotolitografi) · CC BY-SA 4.0 — Görsel: University College London Faculty of Mathematical & Physical Sciences · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photolithography_lab_in_the_LCN_cleanroom.jpg)*
+
+---
+
+## 3. Cleanroom
+
+![Cleanroom](../../assets/lessons/cleanroom.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+A cleanroom or clean room is an engineered space that maintains a very low concentration of airborne particulates. It is well-isolated, well-controlled from contamination, and actively cleansed. Such rooms are commonly needed for scientific research and in industrial production for all nanoscale processes, such as semiconductor device manufacturing. A cleanroom is designed to keep everything from dust to airborne organisms or vaporised particles away from it, and so from whatever material is being handled inside it.
+
+A cleanroom can also prevent the escape of materials. This is often the primary aim in hazardous biology, nuclear work, pharmaceutics, and virology.
+
+Cleanrooms typically come with a cleanliness level quantified by the number of particles per cubic meter at a predetermined molecule measure. The ambient outdoor air in a typical urban area contains 35,000,000 particles for each cubic meter in the size range 0.5 μm and bigger, equivalent to an ISO 9 certified cleanroom. By comparison, an ISO 14644-1 level 1 certified cleanroom permits no particles in that size range, and just 12 particles for each cubic meter of 0.3 μm and smaller. Semiconductor facilities often get by with level 7 or 5, while level 1 facilities are exceedingly rare.
+
+**Maddenin ana başlıkları:** History · Overview · Basic construction · Aseptic and sterile processing · Operating procedure · Cleanroom classification and standardization · Ramifications and further applications
+
+**Komşu kavramlar:** [Particulates](https://en.wikipedia.org/wiki/Particulates) · [Contamination](https://en.wikipedia.org/wiki/Contamination) · [Virology](https://en.wikipedia.org/wiki/Virology) · [ISO 14644](https://en.wikipedia.org/wiki/ISO_14644)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cleanroom) · CC BY-SA 4.0 — Görsel: Stan Zurek · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cleanroom_entrance.jpg)*
+
+---
+
+## 4. Wafer
+
+![Wafer](../../assets/lessons/wafer_electronics.webp)
+
+Wafer, bir hammaddenin, disk(yuvarlak) bir plaka şeklinde hazırlanmış halidir. Silikon temelli waferlar başlangıçta saflaştırılmış bir substrattan çekilmiş bir silindirdir. Saflaştırılmış silikon substratın içine daldırılan bir çubuğun etrafında oluşan silindir daha sonra çok ince diskler halinde kesilir; bir nevi dilimlenir. İşte bu dilimler, disk şeklinde waferı oluşturur.
+
+Waferlar, Polonyalı kimyacı Jan Czochralski tarafından bulunan Czochralski işlemiyle, son derece saf(%99.9999999 saflık) ve neredeyse kusursuz olarak kristal silikondan üretilir.
+
+Elektronikte, wafer yarı iletken silikon kristallerinden yapılmış, mikroçiplerin ve diğer elektronik aletlerin yapımında kullanılan, ince yarı iletken bir malzemedir.
+
+Çeşitli tip güneş panelleri waferla yapılır. Güneş pilindeki wafer, waferın tamamından yapılır.
+
+**Maddenin ana başlıkları:** Temizlenmesi ve işlenmesi
+
+**Komşu kavramlar:** [Silikon](https://tr.wikipedia.org/wiki/Silikon) · [Polonya](https://tr.wikipedia.org/wiki/Polonya) · [Jan Czochralski](https://tr.wikipedia.org/wiki/Jan_Czochralski) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Wafer) · CC BY-SA 4.0 — Görsel: FxJ · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Mikro elektro-mekanik sistemler** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Mikro elektro-mekanik sistemler** maddesinin «Minimizasyon kavramı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Mikro elektro-mekanik sistemler** ile **Nanoteknoloji** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Fotolitografi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Fotolitografi** ile **Fotomaske** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Cleanroom** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Cleanroom** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Cleanroom** ile **Particulates** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Wafer** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Wafer** maddesinin «Temizlenmesi ve işlenmesi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Wafer** ile **Silikon** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Mikro elektro-mekanik sistemler**, **Fotolitografi**, **Cleanroom**, **Wafer** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Mikro-Nano Sistemler ve MEMS Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Mikro-Nano Sistemler ve MEMS: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Mikro-Nano Sistemler ve MEMS: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Mikro-Nano Sistemler ve MEMS: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Mikro-Nano Sistemler ve MEMS: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Mikro-Nano Sistemler ve MEMS: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Mikro-Nano Sistemler ve MEMS: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

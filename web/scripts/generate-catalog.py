@@ -25,6 +25,7 @@ def strip_emoji(t):
     return re.sub(r'^[^\wÇĞİÖŞÜçğıöşü]+','',t).strip()
 facs=collections.OrderedDict()
 monos=[]
+dossiers=[]
 for x in idx:
     f=facs.setdefault(x['container'],{'slug':x['container'],'title':strip_emoji(x['container_title']),'kind':CONTAINER_META[x['container']]['kind'],'summary':CONTAINER_META[x['container']]['summary'],'depts':[]})
     im=imgs.get('dept--%s--%s'%(x['container'],x['slug']))
@@ -39,6 +40,10 @@ for x in idx:
         # The cover is the first landscape picture that came straight from the article.
         wide=[t for t in tops if not t.get('fallback') and t['width']>=t['height']]
         d['cover']=(wide or tops)[0]['file']
+    # Concept dossier (KAVRAM_DOSYASI.md, written by scripts/weave_concept_dossiers.py).
+    if os.path.isfile(os.path.join(ROOT,x['path'],'KAVRAM_DOSYASI.md')):
+        d['dossier']=1
+        dossiers.append(x['path'])
     atlas[x['container']][x['slug']]=[[t['file'],t['title'],t.get('summary',''),t['artist'],t['license'],t['source'],t['page'],t['width'],t['height']] for t in tops]
     f['depts'].append(d)
     for p in x['research_papers']:
@@ -94,7 +99,7 @@ for l in lines[start:end]:
     if m and cur: cur['quotes'].append({'text':m.group(1),'author':m.group(2)})
 print([(p['title'],len(p['quotes'])) for p in pan])
 ts='// Generated from the repository index (assets/curriculum_index.json). Do not edit by hand.\n'
-ts+='export type Dept = { slug: string; name: string; modules: number; monographs: number; img?: string; wm?: string; cover?: string };\n'
+ts+='export type Dept = { slug: string; name: string; modules: number; monographs: number; img?: string; wm?: string; cover?: string; dossier?: 1 };\n'
 ts+='export type UnitKind = "fakulte" | "myo" | "alan" | "sertifika" | "ortak";\n'
 ts+='export type Faculty = { slug: string; title: string; kind: UnitKind; summary: string; depts: Dept[] };\n'
 ts+='export type Monograph = { title: string; focus: string; path: string; faculty: string; dept: string; deptName: string };\n'
@@ -107,8 +112,11 @@ ts+='export const ATLAS_HIGHLIGHTS: [file: string, title: string][] = '+json.dum
 ts+='/** Research digest: works listed, departments covered, first year counted, and the day it was compiled. */\n'
 ts+='export const RESEARCH_TOTAL = %d;\nexport const RESEARCH_DEPTS = %d;\nexport const RESEARCH_SINCE = %d;\nexport const RESEARCH_UPDATED = %s;\n'%(research_total,research_depts,res['since'],json.dumps(res['generated']))
 ts+='export const RESEARCH_HIGHLIGHTS: [title: string, year: number, cited: number, doi: string, faculty: string, dept: string, deptName: string][] = '+json.dumps(tops,ensure_ascii=False,separators=(',',':'))+';\n'
+ts+='/** Departments that have a concept dossier (KAVRAM_DOSYASI.md). */\nexport const DOSSIER_TOTAL = %d;\n'%len(dossiers)
 ts+='export const PANTHEON: PantheonGroup[] = '+json.dumps(pan,ensure_ascii=False,separators=(',',':'))+';\n'
 open(O+'catalog.generated.ts','w',encoding='utf8').write(ts)
+# Read by vite.config.ts so the Pages build prerenders every dossier.
+json.dump(dossiers,open(O+'dossiers.json','w',encoding='utf8'),separators=(',',':'))
 legacy=json.load(open(R+'legacy_paths.json',encoding='utf8'))
 json.dump(legacy,open(O+'legacy-paths.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print(len(ts), sum(os.path.getsize(O+'faculties/'+f) for f in os.listdir(O+'faculties')))

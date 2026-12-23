@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Hayvancılık** — Hayvansal üretim ya da yaygın adı ile hayvancılık; ürünleri ve güçleri ile insanlara yararlı evcil hayvanların bakımı, beslenmesi, üretimi ve yetiştirilmesini kapsayan çiftlik ve tarım koludur.
+- **Sığır** — Sığır (Latince: Bos primigenius taurus veya Bos taurus), memeliler (Mammalia) sınıfının, çift toynaklılar (Artiodactyla) takımının, boynuzlugiller (Bovidae) familyasının sığırlar (Bovinae) alt familyasından evcil…
+- **Ovis aries** — Ovis aries, Ovis cinsine bağlı bir memeli türüdür.
+- **Tavukçuluk** — Tavukçuluk; et endüstrisi'nde tavukların, et, yumurta ve diğer yan ürünlerinin elde edilmesi amacı ile yetiştiriciliğinin yapıldığı hayvancılık kolu.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

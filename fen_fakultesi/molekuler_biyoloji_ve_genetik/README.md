@@ -85,6 +85,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Moleküler biyoloji** — Moleküler biyoloji, canlılardaki olayları moleküler seviyede inceleyen biyoloji dalıdır.
+- **Polimeraz zincir reaksiyonu** — Polimeraz zincirleme tepkimesi (polymerase chain reaction - PCR), DNA içerisinde yer alan, dizisi bilinen iki segment arasındaki özgün bir bölgeyi enzimatik olarak çoğaltmak için uygulanan tepkimelere verilen ortak bir…
+- **Kromozom** — Kromozom (Yunanca: chromos (renk), soma (vücut)); DNA'nın "histon" proteinleri etrafına sarılmasıyla, yoğunlaşarak oluşturduğu, canlılarda kalıtımı sağlayan genetik birimlerdir.
+- **CRISPR** — CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats), DNA dizilimleri kümesidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -1,0 +1,136 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Coğrafya — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Coğrafya** | Geography | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 38.873.547 |
+| 2 | **Yer küresi** | Globe | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Topoğrafik harita** | Topographic map | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Köppen iklim sınıflandırması** | Köppen climate classification | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Coğrafya"])
+    B --> K1["Coğrafya"]
+    K1 -.-> K1_1("Dağ")
+    K1 -.-> K1_2("Dağılış ilkesi")
+    B --> K2["Yer küresi"]
+    K2 -.-> K2_1("Dünya")
+    K2 -.-> K2_2("Gök küre")
+    B --> K3["Topoğrafik harita"]
+    K3 -.-> K3_1("Morfolojik")
+    K3 -.-> K3_2("Coğrafi")
+    B --> K4["Köppen iklim sınıflandırması"]
+    K4 -.-> K4_1("Wladimir Köppen")
+```
+
+---
+
+## 1. Coğrafya
+
+![Coğrafya](../../assets/lessons/geography.webp)
+
+Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır. Yer ve insanlar arasındaki ilişkiler coğrafyanın konusunu oluşturur. Coğrafya sözcüğü Yunanca “γεωγραφία” gaia (yer) ve gráphein (yazmak, betimlemek) sözcüklerinden türemiştir. Türkçesi yerçizim sözcüğüdür. Zamanımızdan 2200 yıl önce coğrafya terimini ilk kullanan kişi Eratosthenes (MÖ 276-MÖ 194) olmuştur. Gregg ve Leinhardt (1994), coğrafyayı 4 özellikle karakterize edilen bir disiplin olarak tanımlamaktadırlar:
+
+Birincisi, bir yere eşsiz bir karakter kazandıran, yeryüzü üzerindeki özelliklerin dağılımıdır (örneğin dağlar, ırmaklar, denizler vb.).
+
+İkincisi, bazı şeylerin oldukları yerlerde ve zamanda neden ve nasıl meydana geldiğini anlamaktır (örneğin yanardağlar gibi).
+
+Üçüncüsü, meydana gelen olayların, diğer olaylarla ilgisi ve bağlantısıdır (örneğin yağmur ormanlarının tahribi).
+
+Sonuncusu, coğrafyanın haritalar ile bilgilerin ve düşüncelerin iletişimini sağlamasıdır.
+
+Bu dört özellik birbiri ile çok çeşitli yollardan etkileşim içindedir. Bunlardan ilk üçü coğrafyanın dayanak ilkeleridir. Sonuncusu ise coğrafî araştırmalar sonucu elde edilen bilgilerin söylenişidir.
+
+Coğrafyanın bu değişik yönleri arasındaki etkileşim, onu tanımlama amaçlı olarak kesin çizgilerle bölünmesini zorlaştırır. Coğrafi beceriler, yerler, fizikî, beşerî ve çevre coğrafyası biçiminde bir bölümleme, bunlardan bir veya iki alanın coğrafya eğitiminin çeşitli basamaklarında yer alması; öğrencinin çeşitli alanlar arasındaki ilişkiyi anlamasının engellenmesi şeklinde bir sonuç doğurabilir.
+
+**Maddenin ana başlıkları:** Coğrafyanın dalları · Coğrafi bilgi · Araştırma dalları · Coğrafyada temel paradigmalar · Coğrafyanın tarihsel gelişimi · Coğrafi yer şekilleri · Coğrafi olaylar · Yerleşim birimleri
+
+**Komşu kavramlar:** [Dağ](https://tr.wikipedia.org/wiki/Da%C4%9F) · [Dağılış ilkesi](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1l%C4%B1%C5%9F_ilkesi) · [Gaia](https://tr.wikipedia.org/wiki/Gaia) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Eratosthenes](https://tr.wikipedia.org/wiki/Eratosthenes)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · CC BY-SA 4.0 — Görsel: Tom Patterson · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Equal-Earth-Map-0-EN_B.jpg)*
+
+---
+
+## 2. Yer küresi
+
+![Yer küresi](../../assets/lessons/globe.webp)
+
+Yer küresi veya dünya küresi; Dünya'nın, başka bir gök cisminin ya da gök küresinin küresel bir modelidir. Küreler haritalara benzer amaçlara hizmet eder; ancak haritaların aksine, yalnızca ölçeğini küçültmek dışında gösterdikleri yüzeyi çarpıtmazlar. Dünya'nın model küresine yer küresi denir. Gök küresinin model küresine ise göksel küre denir.
+
+**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Gök küre](https://tr.wikipedia.org/wiki/G%C3%B6k_k%C3%BCre) · [Harita](https://tr.wikipedia.org/wiki/Harita) · [Göksel küre](https://tr.wikipedia.org/wiki/G%C3%B6ksel_k%C3%BCre)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yer_k%C3%BCresi) · CC BY-SA 4.0 — Görsel: David Keddie · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Globe,_Guyot_Hall,_Princeton_University.jpg)*
+
+---
+
+## 3. Topoğrafik harita
+
+![Topoğrafik harita](../../assets/lessons/topographic_map.webp)
+
+Topoğrafik harita, yeryüzünün veya bir parçasının morfolojik yapısının belli bir ölçekte eşyükselti eğrileri
+
+yardımıyla yatay düzlem üzerinde gösterilmesiyle elde edilen harita türüdür. Haritalar üzerinde yeryüzündeki unsurlar değişik simgeler ile işaretlenmektedirler. Topoğrafik haritalar hem doğal hem de beşeri özellikleri gösterirler ve her türlü coğrafi planlama veya büyük ölçekli mimarlıklar, yerbilimleri ve diğer pek çok coğrafi dallarda, madencilik ve diğer yer esaslı kazılar, inşaat mühendisliği ile yürüyüş ve oryantiring gibi aktivitelerde kullanılırlar.
+
+Topoğrafik haritalar ölçeklerine göre küçük, orta ve büyük olmak üzere üçe ayrılırlar;
+
+Küçük ölçekli topoğrafik haritalar – 1/600.000 ve daha küçük
+
+Orta ölçekli topoğrafik haritalar – 1/600.000 ile 1/75.000 arası
+
+Büyük ölçekli topoğrafik haritalar – 1/75.000 ve daha büyük
+
+**Komşu kavramlar:** [Morfolojik](https://tr.wikipedia.org/wiki/Morfolojik) · [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) · [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · [Yerbilimleri](https://tr.wikipedia.org/wiki/Yerbilimleri) · [Madencilik](https://tr.wikipedia.org/wiki/Madencilik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita) · CC BY-SA 4.0 — Görsel: USGS · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topographic_map_example.png)*
+
+---
+
+## 4. Köppen iklim sınıflandırması
+
+![Köppen iklim sınıflandırması](../../assets/lessons/koppen_climate_classification.webp)
+
+Köppen iklim sınıflandırması, tüm dünyada en sık kullanılan iklim sınıflandırma yöntemlerinden biridir. Bu yöntem 1900'lü yıllarda Alman klimatolog Wladimir Köppen tarafından ortaya atılmış ve 1918 ile 1936 yılları arasında yine Köppen tarafından büyük ölçüde geliştirilmiştir.Köppen-Geiger iklim sınıflandırması, iklim tiplerini belirlemek için uzun dönemli aylık sıcaklık ve yağış verilerini kullanır.Bu sınıflandırma, farklı dönemlerdeki küresel ve bölgesel iklim değişimlerini incelemek için de kullanılmaktadır.Bu nedenle Köppen iklim bölgelerini ayırırken bitki örtüsünün dağılışını göz önüne almıştır. Köppen sınıflandırması bir bölgenin yıllık ve aylık sıcaklık ortalaması ile yağış miktarını hesaplayarak iklim bölgelerinin sınırlarını çizer. Köppen iklim sınıflandırması, en yaygın kullanılan iklim sınıflandırma sistemlerinden birisidir. İlk olarak Alman - Rus bilimci Wladimir Köppen (1846 - 1940) 1884'te Köppen tarafından, özellikle 1918 - 1936'da yapılan birkaç değişiklikle yayınlandı. Daha sonra, iklim bilimci Rudolf Geiger sınıflandırma sisteminde bazı değişiklikler yaptı ve bu nedenle bazen Köppen - Geiger iklim sınıflandırma sistemi olarak adlandırıldı.
+
+Köppen iklim sınıflandırması, iklimleri beş ana gruba ayırmıştır. Bu gruplar; A (tropikal), B (kuru), C (ılıman), D (kıtasal) ve E (kutupsal) olmak üzere beş farklı gruplar oluşturmuştur. Her grup ve alt gruplar bir harfle temsil edilmektedir. E grubundakiler dışında tüm iklimlere bir mevsimsel yağış, alt gruba ise bir harf atanır. Örneğin, Af, tropikal yağmur ormanı yağmur iklimini gösterir.
+
+**Maddenin ana başlıkları:** İklim ɓölgeleri · Grup B: Kuru (çöl ve yarı kurak ) İklimler · GRUP C: Ilıman / mezotermal iklimler · Grup D: Kıtasal / Mikrotermal İklimler · Grup E: Kutupsal iklimler · Diğer Köppen iklim haritaları · İklim Kayıtları
+
+**Komşu kavramlar:** [Wladimir Köppen](https://tr.wikipedia.org/wiki/Wladimir_K%C3%B6ppen)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%B6ppen_iklim_s%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1) · CC BY-SA 4.0 — Görsel: Beck, H.E., McVicar, T.R., Vergopolan, N., Alexis, B., Lutsko, N.J.,… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koppen-Geiger_Map_v2_World_1991%E2%80%932020.svg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Coğrafya** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Coğrafya** maddesinin «Coğrafyanın dalları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Coğrafya** ile **Dağ** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Yer küresi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Yer küresi** ile **Dünya** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Topoğrafik harita** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Topoğrafik harita** ile **Morfolojik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+8. **Köppen iklim sınıflandırması** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+9. **Köppen iklim sınıflandırması** maddesinin «İklim ɓölgeleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+10. **Köppen iklim sınıflandırması** ile **Wladimir Köppen** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Coğrafya**, **Yer küresi**, **Topoğrafik harita**, **Köppen iklim sınıflandırması** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Coğrafya Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Coğrafya: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Coğrafya: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Coğrafya: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Coğrafya: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Coğrafya: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Coğrafya: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

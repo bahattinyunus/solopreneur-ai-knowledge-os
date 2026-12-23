@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Bioreactor** — A bioreactor is any manufactured device or system that supports a biologically active environment.
+- **Enzim** — Enzimler, kataliz yapan (yani kimyasal tepkimelerin hızını artıran) biyomoleküllerdir.
+- **Fermantasyon** — Fermantasyon, hücre içinde oksijen yokluğunda meydana gelen metabolik bir faaliyet olarak ‘NAD+'yi yeniden oluşturmak için glikozun glikoliz yoluyla kısmi oksidasyonunu takip eden metabolik adımlar’ şeklinde…
+- **Kromatografi** — Kromatografi, bir karışımın bileşenlerini, bunlara seçimsel ilgi gösteren iki ya da daha çok evreden sistemler arasında farklı göçlerine bakarak tanımak, gerektiğinde niceliklerini belirlemek amacıyla yapılan ve ayırma…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

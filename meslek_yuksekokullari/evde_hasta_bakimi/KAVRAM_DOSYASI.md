@@ -1,0 +1,144 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Evde Hasta Bakımı — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Home care** | Home care | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Hastabakıcı** | Caregiver | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Hasta yatağı** | Hospital bed | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 1.698 |
+| 4 | **Palyatif bakım** | Palliative care | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 183.561 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Evde Hasta Bakımı"])
+    B --> K1["Home care"]
+    K1 -.-> K1_1("Social care")
+    K1 -.-> K1_2("Health care")
+    B --> K2["Hastabakıcı"]
+    K2 -.-> K2_1("Hastane")
+    K2 -.-> K2_2("Hemşire")
+    B --> K3["Hasta yatağı"]
+    K3 -.-> K3_1("Hasta")
+    K3 -.-> K3_2("Yatak")
+    B --> K4["Palyatif bakım"]
+    K4 -.-> K4_1("Latince")
+    K4 -.-> K4_2("Yaşam kalitesi")
+```
+
+---
+
+## 1. Home care
+
+![Home care](../../assets/lessons/home_care.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Homecare (also known as home care, in-home care, care at home, domiciliary care, personal care, community care, or social care) is health care or supportive care provided in the home of the individual where the patient or client is living, generally focusing on paramedical aid by professional caregivers, assistance with daily living for ill, disabled or elderly people, or a combination thereof. Depending on legislation, a wide range of other services can also be included in homecare.
+
+Homecare can be organised by national or local governments, volunteer organisations, or private providers.
+
+Homecare is an alternative to institutional care such as that provided in group accommodations and nursing home. Research shows that clients receiving home health care may incur lower costs, receive equal to better care, and have increased satisfaction in contrast to other settings.
+
+The services included vary considerably between jurisdictions, volunteer organizations, and markets. Some examples of homecare services are:
+
+assistance with activities of daily living (ADLs), such as bathing, toileting, food preparation, feeding, incontinence care, laundry, and changing bed linens,
+
+paramedical aid and qualified nursing care, such as injections, management of pressure sores, catheter and stoma care, carrying out physician orders, tracking vital signs, drawing blood, and documentation of health status,
+
+communication between patient, family and physician,
+
+mobility support, including short walks, conveyance to and from health institutions, or adapted public transportation services,
+
+counselling, including behaviour management, psychological support and reminding devices, and
+
+**Maddenin ana başlıkları:** Purpose · Services included · Caregivers
+
+**Komşu kavramlar:** [Social care](https://en.wikipedia.org/wiki/Social_care) · [Health care](https://en.wikipedia.org/wiki/Health_care) · [Supportive care](https://en.wikipedia.org/wiki/Supportive_care) · [Patient](https://en.wikipedia.org/wiki/Patient) · [Caregiver](https://en.wikipedia.org/wiki/Caregiver)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Home_care) · CC BY-SA 4.0 — Görsel: Lifecirclehealthservices · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Home_Care_Services_in_New_Delhi.jpg)*
+
+---
+
+## 2. Hastabakıcı
+
+![Hastabakıcı](../../assets/lessons/caregiver.webp)
+
+Hastabakıcı, hastanelerde doktorun hastaların tedavisiyle ilgili emirlerini yerine getiren ve hemşirelere yardım eden görevli. Hastaların her türlü hizmetlerine bakmak, yataklarının temizliğini yapmak, gerektiğinde sağlık durumunu gözlemlemek, sorumlusu olduğu araç, gereç, yatak, çamaşır ve temizlik malzemesini korumak ile görevlidirler.
+
+**Komşu kavramlar:** [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hastabak%C4%B1c%C4%B1) · CC BY-SA 4.0 — Görsel: Hauoratrust · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St_John_of_God_Hauora_Trust.jpg)*
+
+---
+
+## 3. Hasta yatağı
+
+![Hasta yatağı](../../assets/lessons/hospital_bed.webp)
+
+Hasta yatağı veya hastane karyolası, hastanede yatan hastalar veya bir tür sağlık hizmetine ihtiyaç duyan kişiler için özel olarak tasarlanmış bir yataktır. Bu yataklar hem hastanın rahatı ve iyiliği için hem de sağlık çalışanlarının rahatlığı için özel özelliklere sahiptir. Ortak özellikler arasında tüm yatak, baş ve ayaklar için ayarlanabilir yükseklik, ayarlanabilir yan korkuluklar ve hem yatağı hem de yakındaki diğer elektronik cihazları çalıştırmak için elektronik düğmeler bulunur.
+
+Hastane yatakları ve bakım yatakları gibi diğer benzer yatak türleri yalnızca hastanelerde değil, huzur evleri, yardımlı yaşam tesisleri, ayakta tedavi klinikleri ve evde sağlık hizmetleri gibi diğer sağlık bakım tesislerinde ve ortamlarında da kullanılmaktadır.
+
+"Hastane yatağı" terimi gerçek yatak anlamına gelebilirken, "yatak" terimi aynı zamanda bir sağlık kuruluşundaki alan miktarını tanımlamak için de kullanılır, çünkü tesisteki hasta sayısı kapasitesi mevcut yatak sayısı ile ölçülür.
+
+Diğer faktörlerin yanı sıra, mevcut işlev ve özelliklere bağlı olarak, farklı tipte hastane yatakları için çeşitli artılar ve eksiler vardır.
+
+**Maddenin ana başlıkları:** Hasta yataklarının tarihi · Hasta yataklarının özellikleri
+
+**Komşu kavramlar:** [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Yatak](https://tr.wikipedia.org/wiki/Yatak) · [Huzurevi](https://tr.wikipedia.org/wiki/Huzurevi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hasta_yata%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Infographic: Our World in DataData: World Health Organization (WHO)… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-beds-per-1000-people.svg)*
+
+---
+
+## 4. Palyatif bakım
+
+![Palyatif bakım](../../assets/lessons/palliative_care.webp)
+
+Palyatif bakım (Latince: palliare "örtmek" kökünden türemiştir), ciddi, karmaşık ve genellikle ölümcül hastalıkları olan kişilerde yaşam kalitesini en üst düzeye çıkarmayı ve acıyı hafifletmeyi veya azaltmayı amaçlayan disiplinlerarası bir tıbbi bakım yaklaşımıdır. Palyatif bakımın birçok tanımı bulunmaktadır.
+
+Dünya Sağlık Örgütü (DSÖ), palyatif bakımı şu şekilde tanımlamaktadır:Hayati tehlike arz eden hastalıklarla ilgili sorunlarla karşı karşıya kalan hastaların ve ailelerinin yaşam kalitesini, ağrı ile fiziksel, psikososyal ve manevi diğer sorunların erken teşhisi, kusursuz değerlendirmesi ve tedavisi yoluyla acının önlenmesi ve hafifletilmesi suretiyle iyileştiren bir yaklaşım.1990'lardan itibaren birçok palyatif bakım programı, hastalığa özgü bir yaklaşım benimsemişti. Ancak, 2000'li yıllarda bu alanın gelişmesiyle birlikte DSÖ, daha geniş kapsamlı ve hasta merkezli bir yaklaşım benimsemeye başladı; palyatif bakım ilkelerinin, kronik ve nihai olarak ölümcül olan her türlü hastalığa mümkün olduğunca erken bir aşamada uygulanması gerektiğini öne sürdü. Bu değişim önemliydi; zira hastalık odaklı bir yaklaşım izlendiğinde, hastanın ihtiyaçları ve tercihleri tam olarak karşılanamıyor ve ağrı, yaşam kalitesi, sosyal destek gibi bakım unsurlarının yanı sıra manevi ve duygusal ihtiyaçlar da göz ardı ediliyordu. Oysa hasta merkezli bir model, acının dindirilmesine öncelik verir ve terminal dönemdeki hastaların yaşam kalitesini artırmak için bakımı kişiye özel olarak düzenler.
+
+Palyatif bakım, her yaş grubundan ciddi/kronik hastalığı olan bireyler için uygundur ve bakımın ana hedefi olarak ya da tedavi edici bakım ile birlikte sunulabilir.
+
+**Maddenin ana başlıkları:** Kapsam · Tarihçe · Palyatif bakım uygulamaları · Etik · Dinler · Toplum · Medya · Araştırma
+
+**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Yaşam kalitesi](https://tr.wikipedia.org/wiki/Ya%C5%9Fam_kalitesi) · [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Klinik](https://tr.wikipedia.org/wiki/Klinik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Palyatif_bak%C4%B1m) · CC BY-SA 4.0 — Görsel: truthseeker08 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospice-1794418_1920.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Home care** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Home care** maddesinin «Purpose» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Home care** ile **Social care** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Hastabakıcı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Hastabakıcı** ile **Hastane** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Hasta yatağı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Hasta yatağı** maddesinin «Hasta yataklarının tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Hasta yatağı** ile **Hasta** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Palyatif bakım** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Palyatif bakım** maddesinin «Kapsam» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Palyatif bakım** ile **Latince** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Home care**, **Hastabakıcı**, **Hasta yatağı**, **Palyatif bakım** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Evde Hasta Bakımı Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Evde Hasta Bakımı: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Evde Hasta Bakımı: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Evde Hasta Bakımı: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Evde Hasta Bakımı: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Evde Hasta Bakımı: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Evde Hasta Bakımı: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

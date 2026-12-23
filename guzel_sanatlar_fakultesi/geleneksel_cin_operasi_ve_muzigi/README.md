@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Pekin operası** — Peking operası (Çince: 京劇\|, Pinyin: Jīngjù) 18. yüzyılda ortaya çıkmış, 19. yüzyıl ortalarında bugünkü halini almış bir Çin operası formudur.
+- **Çin operası** — Çin Operası (Çince: 戏曲/戲曲; Pinyin: xìqǔ) Çin'de popüler bir drama ve müzikal tiyatro formudur.
+- **Erhu** — Erhu, geleneksel bir yaylı müzik enstrümanı.
+- **Guzheng** — Guzheng (Çince: 古箏; pinyin: gǔzhēng), koparılmış bir Çin zitheridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

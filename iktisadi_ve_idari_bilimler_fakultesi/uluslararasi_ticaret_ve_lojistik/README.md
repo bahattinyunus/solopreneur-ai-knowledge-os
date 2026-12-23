@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Konteyner terminali** — Konteyner terminali veya konteyner limanı, yük konteynerlerinin farklı taşıma araçları arasında ileri nakliye için aktarıldığı bir tesistir.
+- **Dünya Ticaret Örgütü** — Dünya Ticaret Örgütü (DTÖ) (İngilizce: World Trade Organization, WTO), çok taraflı ticaret sisteminin yasal ve kurumsal organıdır.
+- **Kargo gemisi** — Kargo gemisi veya şilep, bir limandan başka bir limana kargo, mal veya malzeme taşıyan herhangi bir gemi veya tekne türüdür.
+- **Havayolu kargosu** — Air cargo is any property carried or to be carried in an aircraft.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

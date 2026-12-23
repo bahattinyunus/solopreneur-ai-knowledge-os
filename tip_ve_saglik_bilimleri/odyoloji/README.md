@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Odyoloji** — Odyoloji terimi Latince işitme anlamına gelen “audire” ve tanımlama anlamına gelen Yunanca son ek olan “logos” kelimesinden türemiştir.
+- **Kulak** — Kulak (auris), işitme işlevini gören ve denge organını içinde bulunduran anatomik yapıdır.
+- **Audiogram** — An audiogram is a graph that shows the audible threshold for standardized frequencies as measured by an audiometer.
+- **Kohlear implant** — Kohlear implant (KI) orta veya ağır şiddette sensörinöral işitme kaybı olan insanlara sesi modifiye ederek iletmeye yarayan bir nöroprotezdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

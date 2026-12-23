@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Çocuk gelişimi** — Çocuk gelişimi, doğumdan ergenliğin sona ermesine kadar insanlarda meydana gelen biyolojik, psikolojik ve duygusal değişiklikleri içerir.
+- **Jean Piaget** — Jean Piaget (9 Ağustos 1896 – 16 Eylül 1980), çocuk gelişimi alanında yaptığı çalışmalarla bilinen İsviçreli psikolog.
+- **Oyun** — Oyun, genellikle, eğlence amaçlı yapılan bir dizi motivasyonlu aktivitedir.
+- **Bebek** — Bebek, bir insanın en küçük hali olan doğum anından itibaren yürüme dönemine kadar olan zaman diliminde aldığı isimdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Folklor** — Halk bilimi veya folklor, bir ülkede veya bölgede yaşayan halkın kültür ürünlerini, sözlü edebiyatını, geleneklerini, törelerini, inançlarını, mutfağını, müziğini, oyunlarını, halk hekimliğini inceleyerek bunların…
+- **Karagöz ve Hacivat** — Karagöz ve Hacivat, taklide ve karşılıklı konuşmaya dayanan, iki boyutlu tasvirlerle bir perdede oynatılan gölge oyunudur.
+- **Masal** — Masal ya da erteği, esas itibarıyla sözlü anonim halk edebiyatı ürünü, kahramanları arasında olağanüstü kişi veya yaratıkların bulunabildiği, anlatılan olayların tamamen gerçek dışı olduğu, yer ve zaman ögesinin ise…
+- **Halk dansı** — Halk dansı veya folk dansı, belirli bir ülke veya bölge halkının yaşamını yansıtan, insanlar tarafından geliştirilen bir danstır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

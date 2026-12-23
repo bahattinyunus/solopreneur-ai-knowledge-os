@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Matematik eğitimi** — Matematik, bilimde olduğu kadar günlük hayatımızda karşılaştığımız sorunların çözümünde kullandığımız önemli bir araçtır.
+- **Abaküs** — Abaküs, sayı boncuğu, çörkü veya eski adıyla mihsap, basit toplama ve çarpma işlemleri için kullanılan, aritmetik hesaplamaları yapmaya yardımcı bir alet.
+- **Geometri** — Geometri (eski adı Hendese), matematiğin uzamsal ilişkiler ile ilgilenen alt dalıdır.
+- **Kesir** — Kesir, bir birimin bölündüğü parçalardan birinin veya birkaçının bütüne oranını ifade eden sayı.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

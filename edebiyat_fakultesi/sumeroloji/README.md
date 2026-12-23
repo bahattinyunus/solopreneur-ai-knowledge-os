@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sümerler** — Sümerler (Sümerce: 𒅴𒄀 eme-gi veya 𒅴𒂠 eme-g̃ir), yaklaşık MÖ 4000-2000 yılları arasında Irak'ın güneyinde (Güney Mezopotamya) ilk kentleri kurmuş ve medeniyetin beşiği olarak bilinen coğrafi bölgede yaşamış bir…
+- **Çivi yazısı** — Çivi yazısı, kilden yapılma tabletlerin üzerine resimler ya da harf görevi gören ve sesleri temsil eden semboller ile özel bir teknikle yazılan; papirüsün bulunması ile son bulan tarihteki ilk yazı sistemidir.
+- **Ur Zigguratı** — Ur Zigguratı ya da Ur'un Büyük Zigguratı (Sümerce: 𒂍𒋼𒅎𒅍; é-temen-ní-gùru "Etemenniguru", anlamı "temeli korkudan oluşan tapınak") Irak'ın bugünkü Zi Kar bölgesinde yer alan Nasıriye yakınlarındaki antik Sümer şehir…
+- **Gılgamış Destanı** — Gılgamış Destanı, antik Mezopotamya'dan günümüze ulaşan en eski edebiyat eseri ve Piramit metinlerinden sonra en eski ikinci dini metin olarak kabul edilen destansı bir şiirdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

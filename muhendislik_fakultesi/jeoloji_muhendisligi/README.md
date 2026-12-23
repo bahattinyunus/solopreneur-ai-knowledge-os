@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Geological engineering** — Geological engineering is a discipline of engineering concerned with the application of geological science and engineering principles to fields, such as civil engineering, mining, environmental engineering, and…
+- **Çekirdek numunesi** — Çekirdek numunesi, belirli makinelerin yardımıyla yer kabuğunun delinmesi ile alınan bir numunedir.
+- **Fay** — Fay ya da kırık, iki kıta sahanlığının birbirlerine sürtünerek zıt yönlerde hareketleri sonucu oluşan yapıya verilen isimdir.
+- **Heyelan** — Heyelan ya da toprak kayması, zemini kaya veya yapay dolgu malzemesinden oluşan bir yamacın yer çekimi, eğim, su ve benzeri diğer kuvvetlerin etkisiyle aşağı ve dışa doğru hareketidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Peyzaj mimarlığı** — Peyzaj mimarlığı, doğal ve kültürel kaynakları ve fiziksel çevreyi insan yararı, mutluluğu, güvenliği, sağlığı ve konforu için estetik ve bilimsel ilkeler çerçevesinde ele alan, mekan ve yaşam ortamı oluşturan,…
+- **Bahçe** — Bahçe, çeşitli çim ve çimen türleri, yerörtücü bitkiler, saksı çiçekler, çalılar, ağaççıklar, yaprak döken veya dökmeyen ağaçlar, süs bitkileri veya doğal bitki örtüsüyle oluşturulmuş, insanların doğa ve temel…
+- **Central Park** — Central Park, New York şehrindeki Manhattan'ın Yukarı Batı Yakası ve Yukarı Doğu Yakası mahalleleri arasında yer alan Central Park, Amerika Birleşik Devletleri'ndeki ilk peyzajlı parktır.
+- **Gardens of Versailles** — The Gardens of Versailles (French: Jardins du château de Versailles [ʒaʁdɛ̃ dy ʃɑto d(ə) vɛʁsɑj]) occupy part of what was once the Domaine royal de Versailles, the royal demesne of the château of Versailles.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -1,0 +1,150 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Makine Resim ve Konstrüksiyon — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Teknik resim** | Technical drawing | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 5.332 |
+| 2 | **Engineering drawing** | Engineering drawing | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 1.360.064 |
+| 3 | **Kumpas** | Calipers | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 11.854 |
+| 4 | **Screw thread** | Screw thread | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 2.687 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Makine Resim ve Konstrüksiyon"])
+    B --> K1["Teknik resim"]
+    K1 -.-> K1_1("Mühendis")
+    K1 -.-> K1_2("Mimar")
+    B --> K2["Engineering drawing"]
+    K2 -.-> K2_1("Technical drawing")
+    K2 -.-> K2_2("Assembly drawing")
+    B --> K3["Kumpas"]
+    K3 -.-> K3_1("Ölçüm")
+    B --> K4["Screw thread"]
+    K4 -.-> K4_1("Helix")
+    K4 -.-> K4_2("Threaded fastener")
+```
+
+---
+
+## 1. Teknik resim
+
+![Teknik resim](../../assets/lessons/technical_drawing.webp)
+
+Teknik resim, bir şeyin nasıl çalıştığını veya üretildiğini anlamak üzere yapılan çizim. Mühendisler ve mimarlar arasındaki iletişimi en kolay ve en doğru şekilde sağlaması açısından büyük öneme sahip teknik bir alfabedir. Temelde doğrular ve eğrilerin çeşitli şekillerde bir araya gelmesiyle oluşan teknik resim, yapılması istenen konstrüksiyon ve tasarımın kâğıt üzerinde tanımlanması sanatıdır.
+
+Teknik resim, tasarımdan üretime, pazarlamadan kullanıma kadar bir ürünün başından geçen her aşamada ilgili kişilere yol gösterir. Teknik resim, ürünün malzemesini, nasıl imal edileceğini, boyutlarını, toleranslarını, yüzey kalitesini, sertlik değerlerini, ısıl işlemini vb. tüm imalat yöntemlerini daha sonrasında ürünün montajını, taşınmasını ve hatta kullanımını belirli kurallar ve standartlar çerçevesinde anlatır.
+
+Daha önceleri çeşitli takımların (cıvata, somun ve sembol şablonları, aydınger kağıdı, iletki (minkale), gönyeler, kurşun kalemler, silgiler, resim kâğıtları, çini mürekkebi, resim masası, resim tahtası, cetvel, daire şablonu, pistole'ler (yay cetvelleri), yazı şablonları, rapido takımı, T cetveli (85 veya 100 cm), pergel takımı vs.) yardımıyla el ile çizilen teknik resimler, gelişen teknolojiye ayak uydurmuş ve günümüzde büyük bir oranda bilgisayarlarda CAD (Computer-Aided Design) programları yardımıyla çizilmektedir.
+
+**Maddenin ana başlıkları:** CAD (Bilgisayarlı Tasarım) · CAM (Bilgisayarlı Üretim) · Teknik resimde kullanılan araçlar · Görüntüler
+
+**Komşu kavramlar:** [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Mimar](https://tr.wikipedia.org/wiki/Mimar) · [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [Cıvata](https://tr.wikipedia.org/wiki/C%C4%B1vata) · [Aydınger kağıdı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nger_ka%C4%9F%C4%B1d%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Teknik_resim) · CC BY-SA 4.0 — Görsel: Wedrey · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AcotacionTecnico.svg)*
+
+---
+
+## 2. Engineering drawing
+
+![Engineering drawing](../../assets/lessons/engineering_drawing.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+An engineering drawing is a type of technical drawing. A common use is to specify the geometry necessary for the construction of a component and is called a detail drawing. Usually, a number of drawings are necessary to completely specify even a simple component. These drawings are linked together by a "master drawing." This "master drawing" is more commonly known as an assembly drawing. The assembly drawing gives the drawing numbers of the subsequent detailed components, quantities required, construction materials and possibly 3D images that can be used to locate individual items. Although mostly consisting of pictographic representations, abbreviations and symbols are used for brevity and additional textual explanations may also be provided to convey the necessary information.
+
+The process of producing engineering drawings is often referred to as technical drawing or drafting (draughting). Drawings typically contain multiple views of a component, although additional scratch views may be added of details for further explanation. Only the information that is a requirement is typically specified. Key information such as dimensions is usually only specified in one place on a drawing, avoiding redundancy and the possibility of inconsistency. Suitable tolerances are given for critical dimensions to allow the component to be manufactured and function. More detailed production drawings may be produced based on the information given in an engineering drawing. Drawings have an information box or title block containing who drew the drawing, who approved it, units of dimensions, meaning of views, the title of the drawing and the drawing number.
+
+**Maddenin ana başlıkları:** History · Standardization and disambiguation · Media · Systems of dimensioning and tolerancing · Common features · Conventional parts (areas) · Abbreviations and symbols · Example
+
+**Komşu kavramlar:** [Technical drawing](https://en.wikipedia.org/wiki/Technical_drawing) · [Assembly drawing](https://en.wikipedia.org/wiki/Assembly_drawing)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Engineering_drawing) · CC BY-SA 4.0 — Görsel: Sven Gleich · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DIN_69893_hsk_63a_drawing.png)*
+
+---
+
+## 3. Kumpas
+
+![Kumpas](../../assets/lessons/vernier_caliper.webp)
+
+Kumpas, hassas ölçüm aletidir. Nesnelerin genişlik, uzunluk ve derinliğini ölçmek için kullanılır.
+
+Ölçüm hassasiyetine, ölçüm şekline göre çeşitleri bulunur. Derinlik kumpası, delik kumpası gibi çeşitleri vardır ama tümünün ölçüm sistemleri aynıdır.
+
+İki çenesi arasında kalan kısmı ölçen, sürgülü bir alettir. Şekli kabaca boru anahtarını andırır. Bir sabit cetvel üzerinde gezen hareketli bir parçadan oluşur. Gezen kısmına verniyer adı verilir. Birçok sektörde kullanılır. Hassasiyeti, yapılan işe göre değişir.
+
+Sabit ve Hareketli Çeneler; parçanın dış ebatlarını ölçmek için kullanılır.
+
+Sabit ve Hareketli İç Çap Çenesi (Horoz); parçanın içinde kalan genişlikleri, delik ve kanalları ölçmek için kullanılır.
+
+Derinlik ölçme çubuğu (Kılıç); parça yüksekliğini ölçmede kolaylık sağlar, parçanın üzerinde bulunan derinlikleri ölçmek için kullanılır.
+
+Metrik Cetvel; kumpasın “mm” cinsinden değerleri okunması için kullanılan bölümüdür.
+
+İnç ölçüm cetveli; kumpasın “inç” cinsinden değerleri okunması için kullanılan bölümüdür.
+
+Metrik verniyer; parçanın" mm" cinsinden ondalık değerinin okunmasını sağlar. “mm” cinsinde daha hassas ölçünün alındığı yerdir.
+
+İnç verniyer; parçanın “inç” cinsinden ondalık değerinin okunmasını sağlar.” İnç” cinsinden daha hassas ölçünün alındığı yerdir.
+
+Sabitleme mandalı; hareketli çeneyi sabitler
+
+**Maddenin ana başlıkları:** Standart kumpas
+
+**Komşu kavramlar:** [Ölçüm](https://tr.wikipedia.org/wiki/%C3%96l%C3%A7%C3%BCm)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kumpas) · CC BY-SA 4.0 — Görsel: Simon A. Eugster · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Caliper_detail_view.jpeg)*
+
+---
+
+## 4. Screw thread
+
+![Screw thread](../../assets/lessons/screw_thread.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+A screw thread is a helical structure used to convert between rotational and linear movement or force. A screw thread is a ridge wrapped around a cylinder or cone in the form of a helix, with the former being called a straight thread and the latter called a tapered thread. A screw thread is the essential feature of the screw as a simple machine and also as a threaded fastener.
+
+The mechanical advantage of a screw thread depends on its lead, which is the linear distance the screw travels in one revolution. In most applications, the lead of a screw thread is chosen so that friction is sufficient to prevent linear motion being converted to rotary, that is so the screw does not slip even when linear force is applied, as long as no external rotational force is present. This characteristic is essential to the vast majority of its uses. The tightening of a fastener's screw thread is comparable to driving a wedge into a gap until it sticks fast through friction and slight elastic deformation.
+
+**Maddenin ana başlıkları:** Applications · Design · History · Standardization · Engineering drawing · Manufacturing · Inspection
+
+**Komşu kavramlar:** [Helix](https://en.wikipedia.org/wiki/Helix) · [Threaded fastener](https://en.wikipedia.org/wiki/Threaded_fastener) · [Mechanical advantage](https://en.wikipedia.org/wiki/Mechanical_advantage) · [Friction](https://en.wikipedia.org/wiki/Friction) · [Linear motion](https://en.wikipedia.org/wiki/Linear_motion)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Screw_thread) · CC BY-SA 4.0 — Görsel: Audrius Meskauskas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubendorf_floodgate.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Teknik resim** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Teknik resim** maddesinin «CAD (Bilgisayarlı Tasarım)» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Teknik resim** ile **Mühendis** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Engineering drawing** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Engineering drawing** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Engineering drawing** ile **Technical drawing** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Kumpas** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Kumpas** maddesinin «Standart kumpas» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Kumpas** ile **Ölçüm** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Screw thread** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Screw thread** maddesinin «Applications» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Screw thread** ile **Helix** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Teknik resim**, **Engineering drawing**, **Kumpas**, **Screw thread** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Makine Resim ve Konstrüksiyon Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Makine Resim ve Konstrüksiyon: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Makine Resim ve Konstrüksiyon: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Makine Resim ve Konstrüksiyon: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Makine Resim ve Konstrüksiyon: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Makine Resim ve Konstrüksiyon: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Makine Resim ve Konstrüksiyon: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

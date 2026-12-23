@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Home care** — Homecare (also known as home care, in-home care, care at home, domiciliary care, personal care, community care, or social care) is health care or supportive care provided in the home of the individual where the patient…
+- **Hastabakıcı** — Hastabakıcı, hastanelerde doktorun hastaların tedavisiyle ilgili emirlerini yerine getiren ve hemşirelere yardım eden görevli.
+- **Hasta yatağı** — Hasta yatağı veya hastane karyolası, hastanede yatan hastalar veya bir tür sağlık hizmetine ihtiyaç duyan kişiler için özel olarak tasarlanmış bir yataktır.
+- **Palyatif bakım** — Palyatif bakım (Latince: palliare "örtmek" kökünden türemiştir), ciddi, karmaşık ve genellikle ölümcül hastalıkları olan kişilerde yaşam kalitesini en üst düzeye çıkarmayı ve acıyı hafifletmeyi veya azaltmayı amaçlayan…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Müze** — Müze, somut ve somut olmayan kültürel mirası araştıran, ilgili nesneleri toplayan, muhafaza edip sergileyen kurumlar ve sergileme mekanlarıdır.
+- **Louvre Müzesi** — Louvre Müzesi (Fransızca: Musée du Louvre), dünyanın en büyük sanat müzesidir.
+- **Müzeoloji** — Müzeoloji veya müzebilim, müzelerin düzenlenmesi, barındırdıkları eserlerin korunması ve sergilenmesi konularıyla ilgilenen bilim dalıdır.
+- **British Museum** — British Museum, İngiltere'nin Londra şehrinde bulunan bir insanlık tarihi, sanat ve kültür müzesidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

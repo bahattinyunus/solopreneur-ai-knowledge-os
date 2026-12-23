@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Psikolojik savaş** — Psikolojik savaş, açıklanan bir olağanüstü durum veya savaşta, iletişim araçları ve diğer psikolojik vasıtaların düşman üzerinde psikolojik baskı yaratmak ve düşman kontrolü altındaki bölgelerdeki düşman gruplarının ve…
+- **Propaganda** — Propaganda ya da yaymaca, çok sayıda insanın düşünce ve davranışlarını etkilemek amacını taşıyan önceden planlanmış bir mesajlar bütünüdür.
+- **Airborne leaflet propaganda** — Airborne leaflet dropping is a type of propaganda where leaflets (flyers) are scattered in the air, normally by filling cluster bombs that open in midair with thousands of leaflets.
+- **Sosyal mühendislik** — Sosyal mühendislik, bilgi güvenliği bağlamında eylemler gerçekleştirmeye veya gizli bilgileri ifşa etmeye yönelik psikolojik manipülasyondurudur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

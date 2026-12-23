@@ -1,0 +1,139 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Beslenme ve Diyetetik — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Beslenme** | Nutrition | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Diyetisyen** | Dietitian | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Vitamin** | Vitamin | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 199.119 |
+| 4 | **Akdeniz diyeti** | Mediterranean diet | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 16.906 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Beslenme ve Diyetetik"])
+    B --> K1["Beslenme"]
+    K1 -.-> K1_1("Canlı")
+    K1 -.-> K1_2("Heterotrof")
+    B --> K2["Diyetisyen"]
+    K2 -.-> K2_1("Diyet")
+    K2 -.-> K2_2("Sağlık")
+    B --> K3["Vitamin"]
+    K3 -.-> K3_1("Metabolizma")
+    K3 -.-> K3_2("Besin")
+    B --> K4["Akdeniz diyeti"]
+    K4 -.-> K4_1("İspanya")
+    K4 -.-> K4_2("Güney İtalya")
+```
+
+---
+
+## 1. Beslenme
+
+![Beslenme](../../assets/lessons/nutrition.webp)
+
+Beslenme, canlılığın gereklerini yerine getirmek için gerekli olan maddeleri, canlı dışı ortamdan edinme faaliyetine verilen isimdir.
+
+Canlılar beslenme şekillerine göre 2'ye ayrılırlar. Bunlar:
+
+Heterotrof canlılar (ardıbeslek, ışbeslek)
+
+Bu ayrımda temel kriter, canlının yaşamını sürdürmek, diğer deyişle metabolizma faaliyetlerini sürdürebilmek için gereken enerjinin kaynağıdır. Ototrof canlılar bu enerjiyi doğal çevreden alırlar, heterotrof canlılar ise, başka canlıların biyokütlelerinde depolanmış enerjiyi kullanırlar.
+
+Metabolizma için gereken enerji, organizma açısından besindir. Dolayısıyla ototrof organizmalara, kendi besinini üretebilen organizmalar demek de olanaklıdır. Keza, heterotrof organizmalar da başka canlıları "yiyerek" beslenen organizmalardır.
+
+Canlıların beslenme biçimleri yönünden ototrof ve heterotrof olarak ayrımı, bu canlıların kullandıkları karbonun kaynağı açısından da net bir ayrımdır. Ototrof organizmalar, metabolizma için gereken karbonu atmosferdeki karbondioksitden alırlar. Heterotrof organizmalar ise gerekli karbonu, diğer canlıların biyokütlelerinden sağlarlar. Dolayısıyla ekosistemde yer alan canlılar, ekosistemdeki karbon çevrimi içinde farklı rollere sahiptirler.
+
+**Maddenin ana başlıkları:** Ototrof canlılar (Üretici canlılar) · Heterotrof canlılar (Tüketici canlılar) · Besin · Beslenme tıbbı · Tarihçe
+
+**Komşu kavramlar:** [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Heterotrof](https://tr.wikipedia.org/wiki/Heterotrof) · [Metabolizma](https://tr.wikipedia.org/wiki/Metabolizma) · [Ototrof](https://tr.wikipedia.org/wiki/Ototrof) · [Organizma](https://tr.wikipedia.org/wiki/Organizma)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Beslenme) · CC BY-SA 4.0 — Görsel: Anitava Roy · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Close_wing_posture_of_Amblypodia_anita_(Hewitson,_1862)_-_Purple_Leaf_Blue_(Male)_gathering_nutrients_from_bird_dropping_WLB.jpg)*
+
+---
+
+## 2. Diyetisyen
+
+![Diyetisyen](../../assets/lessons/dietitian.webp)
+
+Diyetisyen, sağlık bilimleri beslenme ve diyetetik eğitim ve öğretim programını en az dört yılda (bir yıl hazırlık ile 5 yılda) tamamlayarak Beslenme ve Diyetetik Lisans Diploması alarak diyetisyen unvanını kazanıp; diyetisyenlik mesleğini yapmaya ve uygulamaya hak kazanan profesyonel sağlık personelidir. Lisans eğitimi ardından lisanüstü eğitimini tamamlayan diyetisyenler, uzman diyetisyen ünvanına sahip olmaktadırlar.
+
+Diyetisyenlik büyüme, gelişme ve yaşam boyu tüm bireylerin sağlığının korunması, geliştirilmesi, yaşam kalitesinin artırılması için beslenme biliminin ilkeleri doğrultusunda bireysel ve toplu beslenmenin plan ve programlarını düzenleyen; besin ögesi, besin ve beslenmeden kaynaklanan sağlık sorunlarını araştıran, değerlendiren, çözüm yolları bulan; var olan besin kaynaklarının ekonomi ve sağlık kurallarına uygun olarak kullanılmasını sağlayan, besin denetimini yapan, bu konularda fizyolojik, psikolojik ve sosyolojik olarak sağlıklı yaşam biçimlerinin benimsenmesi amacıyla bireyi ve toplumu bilgilendiren, bilinçlendiren, doğuştan ve sonradan oluşan hastalıklar ve diğer özel durumlarda tıbbi ve cerrahi tedavilere uygun, doğal ve tedavi edici besinlerin bileşimlerine göre diyet programı planlayan, eğitim veren, eğitim programlarını planlayan uygulatan ve izleyen sağlık meslek alanıdır. Diyetisyenlik meslek grubu, ilk olarak 1961 yılında ILO (International Labour Organisation) tarafından yapılan meslek sınıflandırılmasında 0.69 kodu ile, 1988 yılında ise 32.23 kodu ile standartlaştırılmıştır.
+
+Beslenme ve diyet uzmanı; diyetisyen unvanını diploma ile aldıktan sonra besin, beslenme ve diyetetik alanında bilim uzmanlığı ve/veya doktora derecesi almış diyetisyendir.
+
+**Maddenin ana başlıkları:** Dünya Sağlık Örgütü sınıflandırması · Diyetisyenlerin çalışma alanları
+
+**Komşu kavramlar:** [Diyet](https://tr.wikipedia.org/wiki/Diyet) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Beslenme](https://tr.wikipedia.org/wiki/Beslenme) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Diploma](https://tr.wikipedia.org/wiki/Diploma)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diyetisyen) · CC BY-SA 4.0 — Görsel: USDAgov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8423828231).jpg)*
+
+---
+
+## 3. Vitamin
+
+![Vitamin](../../assets/lessons/vitamin.webp)
+
+Vitamin, bir canlının metabolizmasının düzgün çalışması için küçük miktarlarda ihtiyaç duyduğu temel bir mikro besin olan organik bir moleküldür (veya kimyasal olarak yakından ilişkili bir molekül grubudur, yani vitamerlerdir). Esansiyel besinler canlıda ya hiç sentezlenemez ya da yeterli miktarlarda sentezlenemez ve bu nedenle beslenme yoluyla alınması gerekir. C vitamini bazı türler tarafından sentezlenebilirken diğerleri tarafından sentezlenemez; ilk etapta bir vitamin değildir, ikinci sıradadır. Vitamin terimi diğer üç temel besin grubunu içermez: mineraller, esansiyel yağ asitleri ve esansiyel amino asitler. Çoğu vitamin tek bir molekül değil, vitaminler adı verilen ilgili molekül gruplarıdır. Örneğin, sekiz E vitamini vardır: dört tokoferol ve dört tokotrienol. Bazı kaynaklar kolin de dahil olmak üzere on dört vitamini listeler, ancak büyük sağlık kuruluşları on üç vitamini listeler: A vitamini (tüm trans-retinol, tüm-trans-retinil-esterler, ayrıca tüm-trans-beta-karoten ve diğer provitamin A karotenoidleri olarak), B1 vitamini (tiamin), B2 vitamini (riboflavin), B3 vitamini (niasin), B5 vitamini (pantotenik asit), B6 vitamini (piridoksin), B7 vitamini (biyotin), B9 vitamini (folik asit veya folat), B12 vitamini (kobalaminler), C vitamini (askorbik asit), D vitamini (kalsiferoller), E vitamini (tokoferoller ve tokotrienoller) ve K vitamini (filokinon ve menakinonlar).
+
+Tüm vitaminler 1913 ile 1948 arasında keşfedildi (tanımlandı). Tarihsel olarak, beslenmeden vitamin alımı eksik olduğunda, sonuçlar vitamin eksikliği hastalıklarıydı.
+
+**Maddenin ana başlıkları:** Kökenbilim
+
+**Komşu kavramlar:** [Metabolizma](https://tr.wikipedia.org/wiki/Metabolizma) · [Besin](https://tr.wikipedia.org/wiki/Besin) · [Vitamer](https://tr.wikipedia.org/wiki/Vitamer) · [C vitamini](https://tr.wikipedia.org/wiki/C_vitamini) · [Un](https://tr.wikipedia.org/wiki/Un)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vitamin) · CC BY-SA 4.0 — Görsel: Ragesoss · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg)*
+
+---
+
+## 4. Akdeniz diyeti
+
+![Akdeniz diyeti](../../assets/lessons/mediterranean_diet.webp)
+
+Akdeniz diyeti, Güney İspanya, Güney İtalya ve Girit'e özgü beslenme alışkanlıklarından ve geleneksel yemeklerden esinlenerek 1960'ların başında formüle edilen bir diyettir. Akdeniz ülkelerinin mutfaklarını kapsayan Akdeniz mutfağından ve kuzeybatı İspanya ve Portekiz'in Atlantik diyetinden farklıdır. Belirli bir zaman ve yerden esinlenmiş olsa da, “Akdeniz diyeti” daha sonra çok sayıda bilimsel çalışmanın sonuçlarına dayanarak rafine edilmiştir.
+
+Bu yaklaşım, işlenmemiş tahıllar, baklagiller, sebzeler ve meyvelere odaklanan bitki bazlı bir beslenmeyi vurgulamaktadır. Ayrıca orta düzeyde balık, süt ürünleri (çoğunlukla peynir ve yoğurt) ve düşük miktarda kırmızı et tüketimini de içermektedir. Diyetin önemli bir parçası olan zeytinyağı, tüm nedenlere bağlı ölüm oranını ve kronik hastalık riskini azaltan potansiyel bir sağlık faktörü olarak incelenmiştir.
+
+Akdeniz diyeti, gözlemsel çalışmalarda tüm nedenlere bağlı ölüm oranlarında azalma ile ilişkilidir. 2017 yılında yapılan bir inceleme, Akdeniz diyetinin kalp hastalığı ve erken ölüm riskini azalttığına dair kanıtlar sunmuştur. Akdeniz diyeti obez kişilerde kilo kaybına yardımcı olabilmektedir. Akdeniz diyeti, DASH diyeti ve vejetaryen diyet ile birlikte 2015-2020 Amerikalılar için Guidelines for Americans beslenme kılavuzunda önerilen üç sağlıklı diyetten biridir.
+
+**Maddenin ana başlıkları:** Sağlığa etkileri · Diyet bileşenleri · Çevreye etkisi · Tarihçe ve araştırmalar
+
+**Komşu kavramlar:** [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) · [Güney İtalya](https://tr.wikipedia.org/wiki/G%C3%BCney_%C4%B0talya) · [Girit](https://tr.wikipedia.org/wiki/Girit)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Akdeniz_diyeti) · CC BY-SA 4.0 — Görsel: G.steph.rocket · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DIETA_MEDITERRANEA_ITALIA.JPG)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Beslenme** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Beslenme** maddesinin «Ototrof canlılar (Üretici canlılar)» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Beslenme** ile **Canlı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Diyetisyen** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Diyetisyen** maddesinin «Dünya Sağlık Örgütü sınıflandırması» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Diyetisyen** ile **Diyet** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Vitamin** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Vitamin** maddesinin «Kökenbilim» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Vitamin** ile **Metabolizma** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Akdeniz diyeti** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Akdeniz diyeti** maddesinin «Sağlığa etkileri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Akdeniz diyeti** ile **İspanya** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Beslenme**, **Diyetisyen**, **Vitamin**, **Akdeniz diyeti** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Beslenme ve Diyetetik Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Beslenme ve Diyetetik: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Beslenme ve Diyetetik: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Beslenme ve Diyetetik: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Beslenme ve Diyetetik: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Beslenme ve Diyetetik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Beslenme ve Diyetetik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

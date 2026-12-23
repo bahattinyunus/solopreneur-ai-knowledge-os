@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İtfaiyeci** — İtfaiyeciler, can ve malları tehdit eden yangınlar başta olmak üzere tüm yangınları kontrol etmek ve söndürmenin yanı sıra insanları tehlikeli ve acil durumlardan kurtarmak, bölgeden uzaklaştırmak için yangınla…
+- **İtfaiye aracı** — İtfaiye aracı, itfaiye aracı olarak işlev gören bir acil durum taşıtı ve kamyon türüdür.
+- **Sivil savunma** — Sivil savunma, savaş silahlarının cephe gerisine uzanan etkileri göz önüne alınarak, I. Dünya Savaşı'ndan sonra sivil halkın bu silahların etkisinden korunması bakımından bir örgütlenmeye gidilmesi fikri ile ortaya…
+- **Yangın söndürücü** — Yangın söndürücü, genellikle acil durumlarda küçük yangınları söndürmek veya kontrol etmek için kullanılan aktif bir yangından korunma cihazıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

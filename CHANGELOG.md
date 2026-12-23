@@ -3,6 +3,22 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-23 — Kavram dosyaları: 360 bölüm, 1.295 kavram
+
+### İçerik
+- **Kavram dosyaları**: her bölümün klasöründe `KAVRAM_DOSYASI.md`. Bölümün çekirdek kavramlarının açıklaması, maddenin ana başlıkları, komşu kavramlar, kavram haritası (Mermaid), kavramın işlendiği ders, dizinlenen yayın sayısı ve çalışma soruları.
+- **Kavram sözlüğü**: kökteki [KAVRAM_SOZLUGU.md](KAVRAM_SOZLUGU.md) 1.295 kavramı alfabetik sırayla, tek cümlelik tanımı ve işlendiği bölümlerle listeler.
+- Bölüm rehberlerine “🧩 Kavram Dosyası” özeti eklendi.
+- Metinler Vikipedi'den derlenir ve CC BY-SA 4.0 ile paylaşılır; her kavramın altında kaynak maddesi ve görsel künyesi yer alır.
+
+### Araçlar
+- `scripts/fetch_concept_dossiers.py`: giriş metni, ana başlıklar ve giriş bölümündeki bağlantılardan komşu kavramlar (`assets/concepts/dossier.json`); istek sınırına uyar, kaldığı yerden sürer.
+- `scripts/weave_concept_dossiers.py`: dosyaları ve özetleri yazar; `--check` CI'da güncelliği denetler.
+- `tests/test_concept_dossiers.py`: 10 yeni test.
+
+### Site
+- Bölüm sayfasında “Kavram dosyası” kartı; kavram dosyaları ve sözlük GitHub Pages'te hazır sayfa olarak üretilir.
+
 ## 2026-12-23 — ZEHRA Yardımcısı
 
 - **Yardımcı**: her sayfadaki “Yardımcıya sor” düğmesi ve `/yardimci` sayfası. Soruyu alır, ilgili bölümün ders listesine, ders metinlerine ve araştırma gündemine bakarak yanıtlar; yararlandığı sayfalara bağlantı verir ve sıradaki öğrenme adımını önerir.

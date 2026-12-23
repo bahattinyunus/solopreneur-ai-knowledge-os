@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Muhasebe** — Muhasebe, bir işletmenin varlıkları ve kaynakları üzerindeki mali nitelikteki bilgileri kayıt, sınıflandırma, özetleme, analiz etme ve yorumlama gibi fonksiyonlar ile takip eden bilimsel bir sistemdir.
+- **Luca Pacioli** — Fra Luca Bartolomeo de Pacioli (bazen Paccioli veya Paciolo; d. y. 1447 – ö. 19 Haziran 1517), İtalyan matematikçi ve Fransisken rahip.
+- **Bilanço** — Bilanço (İtalyanca'dan bilancia, terazi; Latince bilanx); bir şirketin dönemsel faaliyetleri sonucu, dönem sonunda hazırladıkları ve yayımladıkları tablolardır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

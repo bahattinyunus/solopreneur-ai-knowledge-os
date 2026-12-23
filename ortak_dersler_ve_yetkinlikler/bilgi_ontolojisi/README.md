@@ -28,6 +28,19 @@ Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için öneril
 > [!TIP]
 > Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ontoloji** — Bilgisayar bilimi ve bilgi biliminde ontoloji, kavramlar, veriler ve varlıklar arasındaki, özelliklerin ve ilişkilerin bir temsilini, resmî ismini ve tanımını içerir.
+- **Semantic network** — A semantic network, or frame network is a knowledge base that represents semantic relations between concepts in a network.
+- **Porphyrian tree** — In philosophy (particularly the theory of categories), the Porphyrian tree (also spelled Porphyrean tree) or Tree of Porphyry is a classic device for illustrating a "scale of being" (Latin: scala praedicamentalis),…
+- **Dewey Onlu Sınıflama Sistemi** — Dewey Ondalık Sistemi, kitapları konularına göre sıralamanın bir yoludur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

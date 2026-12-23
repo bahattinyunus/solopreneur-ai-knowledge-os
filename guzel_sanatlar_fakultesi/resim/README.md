@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Resim** — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- **Yağlıboya** — Yağlıboya, resim sanatında yaygın olarak kullanılan boyama tekniği.
+- **Çizim sehpası** — Çizim sehpası ya da şövale genelde tahta ya da metalden yapılan, çalışma sırasında çizerin desenini oturtarak sabitleyebileceği bir eşya.
+- **İzlenim: Gün Doğumu** — İzlenim: Gün Doğumu (Fransızca: Impression, soleil levant), Claude Monet'nin 1872 tarihli bir tablosudur ve ilk olarak Nisan 1874'te Paris'te "İzlenimciler Sergisi" olarak bilinecek sergide gösterilmiştir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

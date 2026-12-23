@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Erasmus Programı** — Erasmus+ Programı, Erasmus+ Öğrenci Değişim Programı veya Erasmus+ Projesi (EuRopean Action Scheme for the Mobility of University Students; Üniversite Öğrencilerinin Hareketliliği için Avrupa Topluluğu Eylem Programı),…
+- **Desiderius Erasmus** — Desiderius Erasmus (28 Ekim 1466, Rotterdam - 12 Temmuz 1536, Basel), Kuzey Avrupa Rönesansı'nın önemli Felemenk katolik Augustinian rahibi, felsefeci, klasik edebiyat araştırmacısı, hümanist bilgin ve ilahiyatçı.
+- **Öğrenci değişim programı** — Öğrenci değişim programı, okullar arasındaki uluslararası eğitim yardımlaşma anlaşması gereği isteyen öğrencilerin, eğitimlerinin bir kısmını yurt dışında yapmasına olanak tanıyan öğrenci alıp-verme eğitim prosedürüdür.
+- **Bologna Üniversitesi** — Bologna Üniversitesi (İtalyanca: Alma Mater Studiorum - Università di Bologna, İngilizce: University of Bologna, UNIBO) İtalya'nın Bologna şehrinde bulunan bir araştırma üniversitesidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

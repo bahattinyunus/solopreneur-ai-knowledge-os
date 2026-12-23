@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Diş hekimliği** — Diş hekimliği ağız boşluğunun dentisyonu ve oral mukozasının yanı sıra başta maksillofasiyal (çene ve yüze ait) bölge olmak üzere çevresindeki ve ilişkili dokuların ve yapıların hastalıklarını, rahatsızlıklarını ve…
+- **İnsan dişi** — İnsan dişi, besinleri yutmaya ve sindirmeye hazırlık aşamasında keserek ve ezerek besinlerin mekanik olarak yıkımında görev yapar.
+- **Dental radiography** — Dental radiographs, commonly known as X-rays, are radiographs used to diagnose hidden dental structures, malignant or benign masses, bone loss, and cavities.
+- **Diş teli** — Diş teli (ayrıca ortodontik tel veya braket olarak da bilinir), kozmetik diş hekimliği ve diş hekimliğinin ihtisas dallarından olan ortodontide, tedavinin başlıca araçlarından biridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

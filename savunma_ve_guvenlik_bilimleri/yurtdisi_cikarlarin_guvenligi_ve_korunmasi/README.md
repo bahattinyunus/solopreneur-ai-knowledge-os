@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Dış temsilcilik** — Dış temsilcilik, bir devletin veya uluslararası bir örgütün başka bir devletteki temsilciliğidir.
+- **Peacekeeping** — Peacekeeping comprises activities, especially military ones, intended to create conditions that favor lasting peace.
+- **Hürmüz Boğazı** — Hürmüz Boğazı (Farsça: تنگه هرمز, romanize: Tange-ye Hormoz; Arapça: مضيق هرمز, romanize: Madîk Hürmüz), Umman Körfezi ile Basra Körfezi'ni birbirine bağlayan boğazdır.
+- **Somali'de korsanlık** — Somali'de korsanlık, Somali kıyılarında gerçekleşen ve Somali İç Savaşı'nın 21. yüzyılın başındaki ikinci aşamasından beri uluslararası gemi ticaretini tehdit eden etkinlikler.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

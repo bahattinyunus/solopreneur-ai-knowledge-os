@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Dante** — Dante Alighieri (Mayıs-Haziran 1265, Floransa - 14 Eylül 1321, Ravenna), İtalyan şair ve siyasetçidir.
+- **İlahi Komedya** — İlahi Komedya (İtalyanca: Divina Commedia), Dante Alighieri tarafından yazılan, yaklaşık 1308'de başlanıp yazarın ölümünden kısa süre önce, yaklaşık 1321'de tamamlanan İtalyanca bir anlatı şiiridir.
+- **İtalyan edebiyatı** — İtalyan Edebiyatı, İtalyan yazarlarca İtalyanca yazılmış edebiyat yapıtlarını kapsar.
+- **Petrarca** — Francesco Petrarca (d. 20 Temmuz 1304, Arezzo - ö. 19 Temmuz 1374, Arquà Petrarca), İtalyan hümanist ve şair.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

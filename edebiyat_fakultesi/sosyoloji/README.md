@@ -85,6 +85,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sosyoloji** — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- **Émile Durkheim** — Émile Durkheim (15 Nisan 1858, Épinal - 15 Kasım 1917, Paris), sosyolojiyi bağımsız bir bilim dalı haline getiren ve toplumsal olguları inceleyen çalışmalarıyla tanınan Fransız sosyolog.
+- **Max Weber** — Max Weber (21 Nisan 1864 - 14 Haziran 1920), Alman düşünür, sosyolog ve ekonomi politik uzmanı.
+- **Sosyal ağ** — Sosyal ağ kavramını ilk kez 1954 yılında Barnes, kişinin çevredeki diğer insanlarla olan ilişkilerini tanımlamak amacıyla kullanmıştır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

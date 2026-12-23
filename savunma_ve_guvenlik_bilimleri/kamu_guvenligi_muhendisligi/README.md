@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kamu güvenliği** — Kamu güvenliği, vatandaşların, örgütlerin ve kurumların refahını tehditlere karşı korunmasını sağlayan bir hükûmet işlevidir.
+- **Acil telefon numarası** — Acil telefon numarası ani gelişen ciddi bir durumda çabuk yardım gerektiğinde telefonla aranması gereken, bu amaçla cevap verebilecek birilerinin başında bulunduğu telefon numarasıdır.
+- **Kapalı devre televizyon** — Kapalı devre televizyon (İngilizce: Closed-Circuit Television, CCTV), kameraların görüntü sinyallerini belirli bir konuma ilettikleri sistemdir.
+- **Crowd control** — Crowd control is a public security practice in which large crowds are managed in order to prevent the outbreak of crowd crushes, affray, fights involving drunk and disorderly people or riots.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

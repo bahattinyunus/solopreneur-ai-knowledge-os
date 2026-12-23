@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Fidanlık** — Fidanlık, fidan, fide, bitkilerin çoğaltıldığı ve yetiştirildiği bir yerdir.
+- **Fide** — Fide tohumdan bitki embriyosundan gelişen genç bir sporofittir.
+- **Aşı** — Aşılama, bitkilerde uygulanan eşeysiz bir üreme biçimidir.
+- **Ağaç dikimi** — Ağaç dikimi, genellikle arborikültür, odun üretimi, toprak ıslahı veya peyzaj amacıyla ağaç fidelerinin dikilmesi işlemidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

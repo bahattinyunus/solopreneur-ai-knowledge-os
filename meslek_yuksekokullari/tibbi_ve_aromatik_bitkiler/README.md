@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Şifalı bitki** — Şifalı bitkiler içerdiği çeşitli moleküller ve vitaminler ile insanlar için oldukça faydalı bitkilerdir.
+- **Lavanta** — Lavanta, ballıbabagiller (Lamiaceae) familyasından Lavandula cinsini oluşturan Akdeniz kökenli bitki türlerinin ortak adıdır.
+- **Uçucu yağ** — Uçucu yağ ya da organik hidrosol, çiçek veya bitki özsuları, distile özsuları veya bitki suları olup damıtma işleminin su içeren bir yan ürünüdür.
+- **Fitoterapi** — Fitoterapi, bitkilerle doğal tedavi anlamına gelmektedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

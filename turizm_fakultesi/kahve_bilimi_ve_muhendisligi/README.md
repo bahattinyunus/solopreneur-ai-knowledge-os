@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kahve** — Kahve, kökboyasıgiller (Rubiaceae) familyasının Coffea cinsinde yer alan bir ağaç ve bu ağacın meyve çekirdeklerinin kavrulup öğütülmesi ile elde edilen tozun su ya da süt ile karıştırılmasıyla yapılan içecektir.
+- **Kahve kavurmak** — Roasting coffee transforms the chemical and physical properties of green coffee beans into roasted coffee products.
+- **Espresso** — Espresso, yaklaşık 9 bar basınç altındaki 90-96 °C sıcaklıktaki suyun, ince öğütülmüş kahve yatağından geçirilerek 20-30 saniye gibi kısa bir sürede demlenmesiyle elde edilen, yoğun gövdeli ve üzerinde crema adı…
+- **Kahve çekirdeği** — Kahve çekirdeği, Coffea bitkisinin tohumdur ve kahvenin hammaddesini oluşturur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

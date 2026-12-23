@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Coğrafya** — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- **Yer küresi** — Yer küresi veya dünya küresi; Dünya'nın, başka bir gök cisminin ya da gök küresinin küresel bir modelidir.
+- **Topoğrafik harita** — Topoğrafik harita, yeryüzünün veya bir parçasının morfolojik yapısının belli bir ölçekte eşyükselti eğrileri
+- **Köppen iklim sınıflandırması** — Köppen iklim sınıflandırması, tüm dünyada en sık kullanılan iklim sınıflandırma yöntemlerinden biridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

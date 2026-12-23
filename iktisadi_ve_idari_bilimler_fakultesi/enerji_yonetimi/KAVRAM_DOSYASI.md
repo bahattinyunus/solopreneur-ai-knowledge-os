@@ -1,0 +1,127 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Enerji Yönetimi — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Energy management** | Energy management | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 81.439 |
+| 2 | **Elektrik şebekesi** | Electrical grid | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Akıllı sayaç** | Smart meter | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 8.446 |
+| 4 | **Elektrik santrali** | Power station | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 106.107 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Enerji Yönetimi"])
+    B --> K1["Energy management"]
+    K1 -.-> K1_1("Energy production")
+    K1 -.-> K1_2("Energy consumption")
+    B --> K2["Elektrik şebekesi"]
+    B --> K3["Akıllı sayaç"]
+    K3 -.-> K3_1("Elektrik enerjisi")
+    K3 -.-> K3_2("Voltaj")
+    B --> K4["Elektrik santrali"]
+    K4 -.-> K4_1("Elektrik")
+    K4 -.-> K4_2("Santral")
+```
+
+---
+
+## 1. Energy management
+
+![Energy management](../../assets/lessons/energy_management.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Energy management includes planning and operation of energy production and energy consumption units as well as energy distribution and storage. Energy management is performed via energy management systems (EMS), which are designed with hardware and software components to implement the tasks. Energy management can be classified into building energy management, grid-scale energy management (including grid energy storage), and marine energy management.
+
+Energy management objectives are resource conservation, climate protection and cost savings, while the users have permanent access to the energy they need. It is connected closely to environmental management, production management, logistics and other established business functions. The VDI-Guideline 4602 released a definition which includes the economic dimension: "Energy management is the proactive, organized and systematic coordination of procurement, conversion, distribution and use of energy to meet the requirements, taking into account environmental and economic objectives". It is a systematic endeavor to optimize energy efficiency for specific political, economic, and environmental objectives through engineering and management techniques.
+
+The framework most widely used to structure such a system is ISO 50001, an international standard published by the International Organization for Standardization. ISO 50001 specifies requirements for establishing, implementing, maintaining, and improving an energy management system, providing organizations a systematic approach to achieve continual improvement in energy performance, energy efficiency, and energy use.
+
+**Maddenin ana başlıkları:** Energy efficiency · Organizational integration · Energy management in operational functions · Energy strategies
+
+**Komşu kavramlar:** [Energy production](https://en.wikipedia.org/wiki/Energy_production) · [Energy consumption](https://en.wikipedia.org/wiki/Energy_consumption) · [Energy distribution](https://en.wikipedia.org/wiki/Energy_distribution) · [Grid energy storage](https://en.wikipedia.org/wiki/Grid_energy_storage) · [Energy storage](https://en.wikipedia.org/wiki/Energy_storage)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Energy_management) · CC BY-SA 4.0 — Görsel: Jonfranconia · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HEMS_-_Home_Energy_Management_System.png)*
+
+---
+
+## 2. Elektrik şebekesi
+
+![Elektrik şebekesi](../../assets/lessons/electrical_grid.webp)
+
+Elektrik şebekesi üretilen elektrik enerjisini kullanıcılara iletmek için oluşturulmuş bileşik bir ağdır. Elektrik gücü üreten enerji santralları, üretim kaynaklarından talep merkezlerine enerji aktaran iletim (nakil) hatları ve kullanıcılara bağlantı sağlayan bileşik dağıtım hatlarından oluşur.
+
+Enerji santralları yakıt kaynaklarına erişim olan yerlerde, baraj bölgelerinde ya da yenilenebilir enerji kaynaklarına yakın olan bölgelerde ve de çoğunlukla yerleşim alanlarından uzakta konumlanmıştır. Ekonomik ölçekli olması için genellikle oldukça büyük boyutlarda inşa edilirler. Üretilen elektrik enerjisi, gerilimi yükseltilerek iletim şebekesine aktarılır.
+
+İletim şebekesi elektrik enerjisini uzak mesafelere, zaman zaman bir ülkenin sınırları haricinde de olabilen dağıtım merkezlerine aktarır. Bu dağıtım merkezleri genellikle yerel dağıtım ağını işleten kuruluşlardır.
+
+İkincil(indirici) merkeze ulaşan elektrik enerjisi, iletim hattı gerilim seviyelerinden dağıtım gerilimi seviyesine indirilir. İndirici merkez çıkışında elektrik enerjisi dağıtım şebekesine aktarılır. Son olarak da servis merkezine ulaşan elektrik enerjisi dağıtım gerilimi seviyesinden gereksinim duyulan servis gerilim(ler)ine indirilir.
+
+**Maddenin ana başlıkları:** Şebeke · Tarihçe · Özellikler · Yaşlanan altyapı · Modern eğilimler · Geleceğin eğilimleri · Akıllı şebekelerin ortaya çıkması
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektrik_%C5%9Febekesi) · CC BY-SA 4.0 — Görsel: United States Department of Energy, SVG version by User:J JMesserly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electricity_grid_simple-_North_America.svg)*
+
+---
+
+## 3. Akıllı sayaç
+
+![Akıllı sayaç](../../assets/lessons/smart_meter.webp)
+
+Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj seviyeleri, akım ve güç faktörü gibi bilgileri kaydeder. Akıllı sayaçlar, tüketim davranışının daha net olması için tüketiciye sistem izleme ve müşteri faturalandırması için elektrik tedarikçilerini iletir.
+
+**Komşu kavramlar:** [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) · [Voltaj](https://tr.wikipedia.org/wiki/Voltaj)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7) · CC BY-SA 4.0 — Görsel: EVB Energy Ltd (no mention of the photographer required) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intelligenter_zaehler-_Smart_meter.jpg)*
+
+---
+
+## 4. Elektrik santrali
+
+![Elektrik santrali](../../assets/lessons/power_station.webp)
+
+Elektrik santralı, elektrik üretecek bir fabrikayı meydana getiren tesislerin tümü.
+
+Bir elektrik santralı, jeotermik, hidrolik, nükleer, termik, rüzgâr ve gelgit enerjileri gibi değişik doğal enerjiler kullanan motorların çalıştırdığı alternatörlerle elektrik üretir. Hangi türde olursa olsun, her elektrik santralı, bir enerji kaynağı, bir motor, bir alternatör ve bir transformatör merkezinden oluşur. Transformatör, alternatörün ürettiği akımın gerilimini, ulusal veya uluslararası genel bağlantı şebekesinin füderlerini beslemek üzere uygun bir değere yükseltir. Elektrik santral tipinin seçimi, kilowatt/saatin maliyetini belirleyen ilk yatırıma, işletme ve bakım masraflarına bağlıdır.
+
+Termik santralın kuruluş masrafları, aynı güçteki hidroelektrik santrala oranla iki veya üç kat daha düşüktür. Buna karşılık, hidroelektrik santralın işletme masrafı çok azdır, termik santralda ise, daima pahalı yakıt kullanıldığından işletme masrafı çok yüksektir. Hidroelektrik santralda amortismanın yüksek olmasına rağmen kilowatt/saat, termik kilowatt/saate oranla daha ucuza malolur. Bugün, nükleer termik santralın ilk kuruluş masrafı, yaklaşık olarak hidroelektrik santral için yapılacak yatırıma eşittir. Hidroelektrik santralın işletme masrafları ihmal edilebilirse de bir nükleer santralın bakım ve işletme masrafları, neredeyse kuruluş masrafı daha düşük olan bir termik santral kadar yüksektir. Nükleer santralları, bugünden inşa etmek gerekiyorsa, bunun nedeni, verdikleri enerji fiyatının ucuz oluşu veya yakın bir gelecekte ucuzlama ihtimali değildir. Bu girişim iklim değişikliğini hafifletmeye dayanır.
+
+**Maddenin ana başlıkları:** Elektrik santral türleri
+
+**Komşu kavramlar:** [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Santral](https://tr.wikipedia.org/wiki/Santral) · [Fabrika](https://tr.wikipedia.org/wiki/Fabrika) · [Hidrolik](https://tr.wikipedia.org/wiki/Hidrolik) · [Nükleer](https://tr.wikipedia.org/wiki/N%C3%BCkleer)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektrik_santrali) · CC BY-SA 4.0 — Görsel: Dirk Jansen · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kraftwerk_Niederau%C3%9Fem_2006.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Energy management** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Energy management** maddesinin «Energy efficiency» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Energy management** ile **Energy production** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Elektrik şebekesi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Elektrik şebekesi** maddesinin «Şebeke» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Akıllı sayaç** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Akıllı sayaç** ile **Elektrik enerjisi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+8. **Elektrik santrali** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+9. **Elektrik santrali** maddesinin «Elektrik santral türleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+10. **Elektrik santrali** ile **Elektrik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Energy management**, **Elektrik şebekesi**, **Akıllı sayaç**, **Elektrik santrali** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Enerji Yönetimi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Enerji Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Enerji Yönetimi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Enerji Yönetimi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Enerji Yönetimi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Enerji Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Enerji Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

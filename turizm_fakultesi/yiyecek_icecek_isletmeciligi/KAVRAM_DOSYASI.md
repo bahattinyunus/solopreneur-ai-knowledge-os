@@ -1,0 +1,125 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Yiyecek İçecek İşletmeciliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Restoran** | Restaurant | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Food service** | Food service | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 14.071 |
+| 3 | **Menü** | Menu | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Mutfak yönetimi** | Kitchen brigade | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Yiyecek İçecek İşletmeciliği"])
+    B --> K1["Restoran"]
+    K1 -.-> K1_1("Yemek")
+    K1 -.-> K1_2("Mutfak")
+    B --> K2["Food service"]
+    K2 -.-> K2_1("US English")
+    K2 -.-> K2_2("Catering")
+    B --> K3["Menü"]
+    K3 -.-> K3_1("Restoran")
+    K3 -.-> K3_2("Kafe")
+    B --> K4["Mutfak yönetimi"]
+    K4 -.-> K4_1("Atık")
+    K4 -.-> K4_2("Mutfak şefi")
+```
+
+---
+
+## 1. Restoran
+
+![Restoran](../../assets/lessons/restaurant.webp)
+
+Restoran veya lokanta, ücret karşılığında müşterilere yemek ve içecek hazırlanıp servis edilen yer. Çoğunlukla büyük bir yemek salonu ve mutfaktan meydana gelir. Sözcük, Fransızca restaurer ('restore etmek', 'canlandırmak') kelimesinden türemiştir.
+
+Lokantalar çoğunlukla özel mülktür. Küçük işletme, aile işletmesi, ev işletmesi, franchising, şahıs işletmesi ve perakende zinciri olabilir. Yemekler genelde lokantada sunulur ve yenir ama teslimat servisi ve evlere servisi olan lokantalar da vardır. Restoranlar halka açık alanlarda, alışveriş merkezi, iş merkezleri'nde yerleşebilir. Lokantalar görünümlerine ve sundukları yemek çeşitlerine göre farklılık gösterir. Bazı lokantalar sundukları yöresel mutfaklarla, bazıları da servis anlayışlarıyla farklılık yaratırlar. Ucuz fast-food restoranları ve kafeteryalardan orta fiyatlı esnaf lokantası ve aile restoranlarına, yüksek fiyatlı lüks işletmelere kadar çok çeşitli mutfak ve hizmet modelleri bulunmaktadır. Son dönemlerde restoranlar drive-through, drive-in, take-away, yemek teslimi, yemek aboneliği, çevrimiçi yemek siparişi hizmetleri yaygın vermekdedirler.
+
+Restoran bir restorancı veya şube müdürü tarafından yönetilir. Restoran az veya çok personele sahip olabilir. Restoran personeli barmen, komi, şef garson, sommelier, garson, şef aşçı, mutfak şefi, mutfak bölüm şefi, aşçı, bulaşıkçı, pasta şefi, sote şef, yardımcı şef,mutfak tugayı'dır.
+
+**Maddenin ana başlıkları:** Etimoloji · Tarihçe
+
+**Komşu kavramlar:** [Yemek](https://tr.wikipedia.org/wiki/Yemek) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) · [Küçük işletme](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_i%C5%9Fletme) · [Franchising](https://tr.wikipedia.org/wiki/Franchising) · [Şahıs işletmesi](https://tr.wikipedia.org/wiki/%C5%9Eah%C4%B1s_i%C5%9Fletmesi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Restoran) · CC BY-SA 4.0 — Görsel: Mcg2132 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg)*
+
+---
+
+## 2. Food service
+
+![Food service](../../assets/lessons/foodservice.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+The food service (US English) or catering (British and Commonwealth English) industry includes the businesses, institutions, and companies which prepare meals outside the home. It includes restaurants, grocery stores, school and hospital cafeterias, catering operations, and many other formats.
+
+Suppliers to food service operators are food service distributors, who provide small wares (kitchen utensils) and foods. Some companies manufacture products in both consumer and food service versions. The consumer version usually comes in individual-sized packages with elaborate label design for retail sale. The food service version is packaged in a much larger industrial size and often lacks the colorful label designs of the consumer version.
+
+**Maddenin ana başlıkları:** Statistics · Health concerns · Types of service · Subsectors of the food service industry · Food safety · Food waste
+
+**Komşu kavramlar:** [US English](https://en.wikipedia.org/wiki/US_English) · [Catering](https://en.wikipedia.org/wiki/Catering) · [Commonwealth English](https://en.wikipedia.org/wiki/Commonwealth_English) · [Businesses](https://en.wikipedia.org/wiki/Businesses) · [Institutions](https://en.wikipedia.org/wiki/Institutions)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Food_service) · CC BY-SA 4.0 — Görsel: Karsten Seiferlin · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Curry_dishes.jpg)*
+
+---
+
+## 3. Menü
+
+![Menü](../../assets/lessons/menu.webp)
+
+Menü; bir restoran, kafe ya da diğer yemek servisi yapılan yerlerde sunulan yemek ve içecek seçeneklerinin listesidir. Menüler, müşterilere sunulan çeşitli yemeklerin, içeceklerin ve bunların fiyatlarının yer aldığı, genellikle yazılı bir dokümandır. Menüler, müşterilere sunulan seçenekleri göstermekle kalmaz, aynı zamanda mekanın mutfak stilini ve konseptini de yansıtır.
+
+**Komşu kavramlar:** [Restoran](https://tr.wikipedia.org/wiki/Restoran) · [Kafe](https://tr.wikipedia.org/wiki/Kafe) · [Yemek](https://tr.wikipedia.org/wiki/Yemek) · [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Men%C3%BC) · CC BY-SA 4.0 — Görsel: Andy Li · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menu_of_Fatto_a_Mano_Pizzeria,_North_Laine_(desserts).jpg)*
+
+---
+
+## 4. Mutfak yönetimi
+
+![Mutfak yönetimi](../../assets/lessons/kitchen_brigade.webp)
+
+Mutfak yönetimi, bir yemek hizmeti işletmesinde mutfak operasyonlarının etkili bir şekilde planlanması, düzenlenmesi ve yönetilmesi sürecidir. Bu, menü planlaması, malzeme alımı, personel yönetimi, maliyet kontrolü, gıda güvenliği ve hijyen standartlarının sağlanması gibi çeşitli görevleri içerir. Mutfak yönetimi, müşteri memnuniyetini maksimize etmeyi, atıkları minimize etmeyi ve mutfak verimliliğini artırmayı amaçlar.
+
+profesyonel mutfaklarda Mutfak şefinin yönettiği hizmet kadrosu bulunur. Hiyerarşik düzen içerisinde en alt tabakadan aşçıbaşına kadar herkesin bir görevi vardır. Çalışmış oldukları işletmenin personel yönetmeliğine göre sorumluluklar personel el kitabında belirtilir. Uluslararası standartlara sahip 5 yıldızlı otellerde Mutfak yönetiminde söz sahibi bölüm şefleri; Sous Şef, Sıcak Bölüm Şefi, Soğuk Bölüm Şefi, Pastahane Mutfağı Şefi, Alakart Mutfağı Şefi, Kasaphane Şefi, Kahvaltı Mutfağı Şefi, Banquet Mutfağı Şefi ve Meydancı Şefi'nden oluşur.
+
+Daha küçük mutfak çeşitlerinde daha az personel bulunduğu için mutfak yönetimi yine mutfak şefi tarafında sağlanır. Mutfak kadrosu ise; aşçı, aşçı yardımcıları, bulaşıkçı ve temizlikçilerden oluşur. Mutfak şefinin mutfak yönetimindeki yetkilerinden bazıları; haftalık izinler, çalışanların görev dağılımları, disiplin ve menü yönetimi.
+
+**Komşu kavramlar:** [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) · [Mutfak şefi](https://tr.wikipedia.org/wiki/Mutfak_%C5%9Fefi) · [Hiyerarşi](https://tr.wikipedia.org/wiki/Hiyerar%C5%9Fi) · [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) · [El kitabı](https://tr.wikipedia.org/wiki/El_kitab%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mutfak_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos… · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centro_de_Formaci%C3%B3n_Profesional_(8001298786).jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Restoran** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Restoran** maddesinin «Etimoloji» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Restoran** ile **Yemek** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Food service** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Food service** maddesinin «Statistics» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Food service** ile **US English** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Menü** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Menü** ile **Restoran** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Mutfak yönetimi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Mutfak yönetimi** ile **Atık** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Restoran**, **Food service**, **Menü**, **Mutfak yönetimi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Yiyecek İçecek İşletmeciliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Yiyecek İçecek İşletmeciliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Yiyecek İçecek İşletmeciliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Yiyecek İçecek İşletmeciliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Yiyecek İçecek İşletmeciliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Yiyecek İçecek İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Yiyecek İçecek İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

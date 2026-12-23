@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İnsan kaynakları yönetimi** — İnsan kaynakları yönetimi (İKY), herhangi bir organizasyonda insan kaynaklarının organizasyona, bireye ve çevreye yararlı olacak şekilde bulunulan yerin yasalarına ters düşmeyecek şekilde, etken yönetilmesini sağlayan…
+- **İş görüşmesi** — İş görüşmesi veya mülâkat; işveren ile potansiyel çalışan arasında gerçekleşen, iş başvurusu yapan kişinin o işe uygun olup olmadığının değerlendirildiği ciddî görüşme.
+- **Organizational chart** — An organizational chart, also called organigram, organogram, or organizational breakdown structure (OBS), is a diagram that shows the structure of an organization and the relationships and relative ranks of its parts…
+- **İşe alım** — İşe alım, bir organizasyondaki işler için (kalıcı veya geçici) uygun adayların belirlenmesi, cezbedilmesi, taranması, kısa listeye alınması ve mülakata alınmasına ilişkin genel süreci ifade eder.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

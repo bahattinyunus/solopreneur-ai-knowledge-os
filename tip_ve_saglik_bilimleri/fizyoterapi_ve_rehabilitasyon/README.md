@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Fizik tedavi** — Fizik tedavi veya fizyoterapi, yaralanma, hastalık, travma ya da yaşlılık gibi nedenlerle eksilme gösteren fonksiyonel hareketleri geri kazandırma amaçlı yapılan; elektrik akımı, sıcak ya da soğuk uygulaması,…
+- **İskelet kası** — İskelet kası, üç kas dokusu türünden biri. Çizgili kasın bir türü olan iskelet kasları, somatik sinir sistemi tarafından uyarılır.
+- **Diz** — Diz, uyluk kemiği (femur) ile kaval kemiği (tibia) arasındaki menteşe biçimli bir eklemdir.
+- **Fiziksel egzersiz** — Fiziksel egzersiz fiziksel durumu geliştirmek veya sürdürmek ve sağlık amacıyla yapılan bazı aktivitelerin icrasıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Cevher hazırlama** — Cevher hazırlama, temel olarak, kıymetli mineralleri cevherden ayırma işlemidir.
+- **Flotasyon** — Flotasyon veya yüzdürme yöntemi, üretilecek cevherin suya yatkınlığı (hidrofilik) ve suya karşıtlığı (hidrofobik) özelliklerini kullanarak sıvı içerisinde kabarcık oluşturarak suda yüzmesi veya batması ile diğer…
+- **Ball mill** — A ball mill is a type of grinder filled with grinding balls, used to grind or blend materials for use in mineral dressing processes, paints, pyrotechnics, ceramics, and selective laser sintering.
+- **Kırıcı** — Kırıcı, madenlerde ortaya çıkan ürünün işlenmesinde ilk aşama sayılır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

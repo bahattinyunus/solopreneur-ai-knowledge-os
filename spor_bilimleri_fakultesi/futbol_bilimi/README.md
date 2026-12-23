@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Futbol** — Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topla oynanan takım sporudur.
+- **Futbol sahası** — Futbol sahası, doğal veya yapay çimle kaplı, futbol maçlarının oynandığı dikdörtgen şeklindeki alandır.
+- **Diziliş** — Futbolda diziliş, oyuncuların sahadaki pozisyonlarının ne şekilde olduğunu tanımlayan terim.
+- **FIFA Dünya Kupası** — FIFA Dünya Kupası, uluslararası alanda futboldan sorumlu en üst düzey yönetim organı olan Uluslararası Futbol Federasyonları Birliği (FIFA) üyesi ülkelerin erkek millî takımlarının katılabildiği uluslararası futbol…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

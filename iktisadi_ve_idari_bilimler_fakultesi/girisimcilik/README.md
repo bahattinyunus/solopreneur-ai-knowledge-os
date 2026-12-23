@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Girişimcilik** — Girişimcilik, ekonomik değerin ortaya çıkarılması veya elde edilmesidir.
+- **Girişim şirketi** — Girişim (startup veya girişim şirketi) bir pazar ihtiyacını giderme amacı taşıyan yenilikçi bir ürün, süreç veya servis sunan, genel olarak yeni kurulmuş ve hızlı büyüme gösteren bir müessesedir.
+- **Kanvas iş modeli** — The business model canvas is a strategic management template that is used for developing new business models and documenting existing ones.
+- **Girişim sermayesi** — Girişim sermayesi veya risk sermayesi (İngilizce venture capital kökenli yaygın kısaltmasıyla VC); bu amaçla kurulan şirketler veya fonlar tarafından yüksek büyüme potansiyeline sahip olduğu düşünülen veya çalışan…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İş sağlığı ve güvenliği** — İş sağlığı ve güvenliği, insanların iş yerinde güvenliği, sağlığı ve refahı ile ilgilenen bir alandır.
+- **Kişisel koruyucu ekipman** — Kişisel koruyucu ekipman, koruyucu giysi, kask, koruma gözlüğü veya kullanıcının vücudunu yaralanma ve enfeksiyon gibi dış tehlikelere karşı koruyacak şekilde tasarlanmış diğer giysi veya ekipmandır.
+- **Baret** — Baret bir tür kasktır. Ağırlıklı olarak endüstriyel veya inşaat alanları gibi işyeri ortamlarında kullanılır.
+- **Safety sign** — A safety sign is a sign designed to warn of hazards, indicate mandatory actions or required use of personal protective equipment, prohibit actions or objects, identify the location of firefighting or safety equipment,…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

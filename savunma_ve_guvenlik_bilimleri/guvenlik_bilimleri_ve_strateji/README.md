@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Security studies** — Security studies, also known as international security studies, is an academic sub-field within the wider discipline of international relations that studies organized violence, military conflict, national security, and…
+- **Carl von Clausewitz** — Carl Philipp Gottlieb von Clausewitz (1 Temmuz 1780 - 16 Kasım 1831), Prusyalı general ve entelektüel.
+- **Nükleer caydırıcılık** — Nükleer caydırıcılık, Soğuk Savaş döneminde nükleer silahların kullanımı ile ilgili bir askerî stratejidir.
+- **NATO** — Kuzey Atlantik Antlaşması Örgütü veya NATO (İngilizce: North Atlantic Treaty Organization, Fransızca: Organisation du traité de l'Atlantique nord, OTAN), 4 Nisan 1949'da 12 ülke (Belçika, Kanada, Danimarka, Fransa,…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

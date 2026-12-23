@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Conservation and restoration of cultural property** — The conservation and restoration of cultural property focuses on protection and care of cultural property (tangible cultural heritage), including artworks, architecture, archaeology, and museum collections.
+- **Fresk** — Fresk, ıslak kireç sıva üstüne, ezildikten sonra su ya da su ve kireç bileşimi bir bağlayıcı ile karıştırılan pigmentlerle yapılan resim.
+- **Mozaik** — Sanatta mozaik; bir yüzeyin, farklı renklerdeki küçük parçacıkların yan yana getirilmesi yöntemiyle süslenmesi ve bu şekilde üretilmiş eserdir.
+- **Efes** — Efes (Hititçe: 𒀀𒉺𒊭 Apaša, Grekçe: Ἔφεσος Ephesos), Anadolu'nun batı kıyısında, bugünkü İzmir ilinin Selçuk ilçesinin üç kilometre güneybatısında yer alan antik bir Luvi şehriydi.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

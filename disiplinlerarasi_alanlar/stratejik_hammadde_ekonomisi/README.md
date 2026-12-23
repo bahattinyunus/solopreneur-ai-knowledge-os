@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Nadir toprak elementi** — Nadir toprak elementleri ya da kısaca NTE, lantanitlerle birlikte itriyum ve skandiyum elementlerinin oluşturduğu bir grubu kapsamaktadır.
+- **Lityum** — Lityum, sembolü Li atom numarası 3 olan kimyasal elementtir.
+- **Kobalt** — Kobalt kimyasal bir elementtir. Sembolü Co ve atom numarası 27'dir.
+- **Critical raw materials** — Critical raw materials (CRM), also referred to as critical materials or critical minerals, are raw materials designated by governments as critical for their economies.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

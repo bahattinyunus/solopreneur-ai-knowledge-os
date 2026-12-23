@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Yüksek hızlı demiryolu** — Yüksek hızlı demiryolu (YHD) (İngilizce: High-speed rail (HSR)), kendine özgü ray sistemi ve bu sisteme entegre özel raylı taşıtları ile geleneksel demiryolu trafiğinden önemli ölçüde daha hızlı ulaşıma imkân tanıyan…
+- **Demiryolu ulaşımı** — Bir yerden bir yere madeni bir yol üzerinde, mekanik bir güçle hareket ettirilen araçlar içinde, insan ve eşya taşımasını temin eden tesislerin hepsine birden demiryolu denir.
+- **Demiryolu hattı** — Demiryolu hattı, raylar, bağlantı elemanları, traversler ve balast ile alttaki alt kattan oluşan bir yapıdır.
+- **Demiryolu sinyalizasyon sistemi** — Railway signalling (British English), or railroad signaling (American English), is a system used to control the movement of railway traffic.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

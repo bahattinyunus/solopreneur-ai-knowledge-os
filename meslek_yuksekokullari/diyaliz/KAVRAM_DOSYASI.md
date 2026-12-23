@@ -1,0 +1,163 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Diyaliz — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Dialysis** | Dialysis (chemistry) | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Hemodiyaliz** | Hemodialysis | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 183.218 |
+| 3 | **Kidney** | Kidney | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Diyaliz** | Kidney dialysis | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Diyaliz"])
+    B --> K1["Dialysis"]
+    K1 -.-> K1_1("Chemistry")
+    K1 -.-> K1_2("Molecule")
+    B --> K2["Hemodiyaliz"]
+    K2 -.-> K2_1("Tıp")
+    K2 -.-> K2_2("Fistül")
+    B --> K3["Kidney"]
+    K3 -.-> K3_1("Mammalian kidney")
+    K3 -.-> K3_2("Retroperitoneal space")
+    B --> K4["Diyaliz"]
+    K4 -.-> K4_1("Böbrek")
+    K4 -.-> K4_2("Grekçe")
+```
+
+---
+
+## 1. Dialysis
+
+![Dialysis](../../assets/lessons/dialysis_chemistry.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+In chemistry, dialysis is the process of separating molecules in solution by the difference in their rates of diffusion through a semipermeable membrane, such as dialysis tubing.
+
+Dialysis is a common laboratory technique that operates on the same principle as medical dialysis. In the context of life science research, the most common application of dialysis is for the removal of unwanted small molecules such as salts, reducing agents, or dyes from larger macromolecules such as proteins, DNA, or polysaccharides. Dialysis is also commonly used for buffer exchange and drug binding studies.
+
+The concept of dialysis was introduced in 1861 by the Scottish chemist Thomas Graham. He used this technique to separate sucrose (small molecule) and gum Arabic solutes (large molecule) in aqueous solution. He called the diffusible solutes crystalloids and those that would not pass the membrane colloids.
+
+From this concept dialysis can be defined as a spontaneous separation process of suspended colloidal particles from dissolved ions or molecules of small dimensions through a semi permeable membrane. Most common dialysis membrane are made of cellulose, modified cellulose or synthetic polymer (cellulose acetate or nitrocellulose).
+
+**Maddenin ana başlıkları:** Etymology · Principles · Types · Procedure · Dialysis membranes and MWCO · Laboratory dialysis formats · Applications · Advantages and disadvantages
+
+**Komşu kavramlar:** [Chemistry](https://en.wikipedia.org/wiki/Chemistry) · [Molecule](https://en.wikipedia.org/wiki/Molecule) · [Diffusion](https://en.wikipedia.org/wiki/Diffusion) · [Dialysis tubing](https://en.wikipedia.org/wiki/Dialysis_tubing) · [Protein](https://en.wikipedia.org/wiki/Protein)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Dialysis_%28chemistry%29) · CC BY-SA 4.0 — Görsel: Potcherboy · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dialysis_Figure.png)*
+
+---
+
+## 2. Hemodiyaliz
+
+![Hemodiyaliz](../../assets/lessons/hemodialysis.webp)
+
+Tıpta, hemodiyaliz, fistül, greft ya da kateter adı verilen uygun bir vasküler giriş yolu kullanılarak hastadan alınan kanın, bir makine ve pompa yardımıyla diyalizör adı verilen bir süzgeçten (yapay böbrek) geçirilirken sıvı ve solüt içeriğini düzenleyerek hastaya geri verilmesine verilen addır. Genelde haftada 3 kez 4 saat süren seanslar şeklinde uygulanır.
+
+Tansiyon ve karın kramplarının daha iyi kontrolü
+
+Günlük hemodiyaliz için daha iyi erir madde temizleme etkisi: daha sık diyaliz ile daha iyi tolerans ve daha az komplikasyon.
+
+Seyahat özgürlüğünü kısıtlar. Hemodiyalize giren kişiler diyaliz merkezi ayarlamadan seyahat edemezler.
+
+Daha fazla kaynak gerektirir yüksek kaliteli su ve elektrik gibi
+
+Güvenilir teknolojide diyaliz makinelerine ihtiyaç duyar.
+
+Hemodiyaliz aşaması karmaşık olduğundan uygulayanların iyi yetiştirilmiş olmaları gerekmektedir.
+
+Kurulum ve temizlik için belirli bir süre gereklidir. Makineler ile makineyi işletmek pahalıdır.
+
+Hemodiyaliz prensibi diğer diyaliz yöntemleriyle aynıdır; yarı geçirgen bir zardan çözünenlerin difüzyonunu içerir. Hemodiyaliz, ekstrakorporeal devrede diyalizatın kan akışı ile ters yönde aktığı karşı akım akışını kullanır. Karşı akım akışı, membran içinden geçen konsantrasyon gradyanını maksimumda tutar ve diyalizin verimliliğini arttırır.
+
+Sıvı uzaklaştırma (ultrafiltrasyonu), diyalizat bölmesinin hidrostatik basıncı değiştirilerek, serbest su ve bazı çözünmüş maddelerin oluşturulan basınç gradyanı boyunca membran içinden geçmesiyle sağlanır.
+
+**Maddenin ana başlıkları:** Avantajları ve dezavantajları · Mekanizma ve teknik · Türleri · Ekipman
+
+**Komşu kavramlar:** [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Fistül](https://tr.wikipedia.org/wiki/Fist%C3%BCl) · [Kateter](https://tr.wikipedia.org/wiki/Kateter)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hemodiyaliz) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemodialysismachine.jpg)*
+
+---
+
+## 3. Kidney
+
+![Kidney](../../assets/lessons/kidney.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+The human kidneys are two reddish-brown bean-shaped blood-filtering organs that are a multilobar, multipapillary form of mammalian kidneys, usually without signs of external lobulation. They are located on the left and right in the retroperitoneal space, and in adult humans are about 12 centimetres (4+1⁄2 inches) in length. They receive blood from the paired renal arteries; blood exits into the paired renal veins. Each kidney is attached to a ureter, a tube that carries excreted urine to the bladder.
+
+The kidney participates in the control of the volume of various body fluids, fluid osmolality, acid–base balance, various electrolyte concentrations, and removal of toxins. Filtration occurs in the glomerulus: one-fifth of the blood volume that enters the kidneys is filtered. Examples of substances reabsorbed are solute-free water, sodium, bicarbonate, glucose, and amino acids. Examples of substances secreted are hydrogen, ammonium, potassium and uric acid. The nephron is the structural and functional unit of the kidney. Each adult human kidney contains around 1 million nephrons, while a mouse kidney contains only about 12,500 nephrons. The kidneys also carry out functions independent of the nephrons. For example, they convert a precursor of vitamin D to its active form, calcitriol; and synthesize the hormones erythropoietin and renin.
+
+Chronic kidney disease (CKD) has been recognized as a leading public health problem worldwide. The global estimated prevalence of CKD is 13.4%, and patients with kidney failure needing renal replacement therapy are estimated between 5 and 7 million.
+
+**Maddenin ana başlıkları:** Structure · Gene and protein expression · Development · Function · Clinical significance · Other animals · Society and culture · History
+
+**Komşu kavramlar:** [Mammalian kidney](https://en.wikipedia.org/wiki/Mammalian_kidney) · [Retroperitoneal space](https://en.wikipedia.org/wiki/Retroperitoneal_space) · [Renal vein](https://en.wikipedia.org/wiki/Renal_vein) · [Vein](https://en.wikipedia.org/wiki/Vein) · [Ureter](https://en.wikipedia.org/wiki/Ureter)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Kidney) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png)*
+
+---
+
+## 4. Diyaliz
+
+![Diyaliz](../../assets/lessons/kidney_dialysis.webp)
+
+Böbrek diyalizi (Grekçe: διάλυσις, Grekçe: diyaliz, 'çözünme'; Grekçe: διά, Grekçe: dia, 'içinden' ve Yunanca: λύσις, Yunanca: lizis, 'gevşetme veya bölme') böbrekleri artık bu işlevleri doğal olarak yapamayan kişilerde fazla su, çözünen maddeler ve toksinlerin kandan uzaklaştırılması işlemidir. İlk başarılı diyaliz 1943 yılında gerçekleştirilmiştir.
+
+Akut böbrek hasarı (önceden akut böbrek yetmezliği denirdi) olarak bilinen böbrek işlevinde ani ve hızlı bir kayıp olduğunda veya böbrek işlevinde kademeli bir düşüş olan kronik böbrek yetmezliği 5. evreye ulaştığında diyalize başlanması gerekebilir. 5. Evre kronik Glomerüler filtrasyon hızı normalin %15'inden az olduğunda, kreatinin klirensi dakikada 10 mL'den az olduğunda ve üremi mevcut olduğunda böbrek yetmezliğine ulaşılır.
+
+Diyaliz, akut böbrek hasarında veya böbrek nakli bekleyenlerde geçici bir önlem olarak ve naklin endikasyonu veya mümkün olmadığı kişilerde kalıcı önlem olarak kullanılır.
+
+Batı Avrupa ülkeleri, Avustralya, Kanada, Birleşik Krallık ve Amerika Birleşik Devletleri'nde, uygun durumdaki kişilerin diyaliz masrafları hükûmet tarafından karşılanmaktadır.
+
+Diyaliz, böbrek yetmezliği olan kişilerde, vücutta biriken fazla sıvı ve atık maddelerin yarı geçirgen bir membran (zar) aracılığıyla temizlenmesi işlemidir.
+
+Diyaliz tedavisinin iki farklı türü vardır;
+
+Diyaliz teknolojisinde sağlanan gelişmeler diyalize girenlerde öncelikle yaşam süresini uzatmış daha sonra da yaşam kalitesinin artması sağlanmıştır. Türkiye'de de 2005 sonu istatistiklerine göre yaklaşık 35.000 kişi yaşamlarını diyaliz tedavisiyle sürdürmektedir.
+
+**Maddenin ana başlıkları:** Arka plan · Prensip · Diyaliz makinesi
+
+**Komşu kavramlar:** [Böbrek](https://tr.wikipedia.org/wiki/B%C3%B6brek) · [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Su](https://tr.wikipedia.org/wiki/Su) · [Toksin](https://tr.wikipedia.org/wiki/Toksin)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diyaliz) · CC BY-SA 4.0 — Görsel: Anna Frodesiak · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patient_receiving_dialysis_03.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Dialysis** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Dialysis** maddesinin «Etymology» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Dialysis** ile **Chemistry** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Hemodiyaliz** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Hemodiyaliz** maddesinin «Avantajları ve dezavantajları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Hemodiyaliz** ile **Tıp** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Kidney** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Kidney** maddesinin «Structure» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Kidney** ile **Mammalian kidney** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Diyaliz** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Diyaliz** maddesinin «Arka plan» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Diyaliz** ile **Böbrek** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Dialysis**, **Hemodiyaliz**, **Kidney**, **Diyaliz** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Diyaliz Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Diyaliz: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Diyaliz: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Diyaliz: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Diyaliz: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Diyaliz: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Diyaliz: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

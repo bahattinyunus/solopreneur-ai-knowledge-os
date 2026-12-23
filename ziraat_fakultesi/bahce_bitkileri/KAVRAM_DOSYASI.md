@@ -1,0 +1,128 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Bahçe Bitkileri — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Hortikültür** | Horticulture | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 4.160.529 |
+| 2 | **Bostan** | Orchard | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 43.468 |
+| 3 | **Aşı** | Grafting | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 57.434 |
+| 4 | **Sera** | Greenhouse | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 144.210 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Bahçe Bitkileri"])
+    B --> K1["Hortikültür"]
+    K1 -.-> K1_1("Bahçecilik")
+    K1 -.-> K1_2("Bahçıvan")
+    B --> K2["Bostan"]
+    K2 -.-> K2_1("Farsça")
+    K2 -.-> K2_2("Sebze")
+    B --> K3["Aşı"]
+    K3 -.-> K3_1("Bitki")
+    K3 -.-> K3_2("Dal")
+    B --> K4["Sera"]
+    K4 -.-> K4_1("Bitki")
+    K4 -.-> K4_2("Cam")
+```
+
+---
+
+## 1. Hortikültür
+
+![Hortikültür](../../assets/lessons/horticulture.webp)
+
+Hortikültür, bahçecilik, bahçıvanlık ve çiçekçiliği içine alan, besin ve görünüş için veya boş zaman aktivitesi olarak bitki yetiştirme bilimi veya sanatı olarak tanımlanır. Meyve, kuruyemiş, sebze, süs bitkisi ve çiçeklerin yetiştiriciliği, işlenmesi ve satışını kapsar. Ayrıca bitki koruma, peyzaj restorasyonu, toprak yönetimi, peyzaj ve bahçe tasarımı ve ağaç yetiştiriciliğini de içerir. Tarımın aksine, bahçıvanlık ve bahçecilik (hortikültür) büyük ölçekli mahsul üretimini veya hayvancılığı içermez.
+
+Hortikültüristler gerek gıda gerkse gıda dışı tüketim amacıyla ürettikleri bitkileri yetiştirmek için kullandıkları bilgi, beceri ve teknolojileri, kişisel veya sosyal ihtiyaçlar için kullanırlar. Alandaki çalışmalar, bitki büyümesini, verimlini, kaliteyi, besin değerini ve böceklere, hastalıklara ve çevresel strese karşı direnci geliştirmek amacıyla bitki üretimini ve ekimini içerir. Hortikültüristler bitki yetiştirilmesinde bahçıvan, yetiştirici, terapist, tasarımcı veya teknik danışman olarak çalışırlar. Hortikültür, bir tarlada veya bahçede bitki yetiştirme anlamına da gelebilir.
+
+**Maddenin ana başlıkları:** Etimoloji · Kapsam · Organizasyonlar · Okuma listesi
+
+**Komşu kavramlar:** [Bahçecilik](https://tr.wikipedia.org/wiki/Bah%C3%A7ecilik) · [Bahçıvan](https://tr.wikipedia.org/wiki/Bah%C3%A7%C4%B1van) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Hayvancılık](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hortik%C3%BClt%C3%BCr) · CC BY-SA 4.0 — Görsel: MBart0525 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Young_S._lycopersicum.jpg)*
+
+---
+
+## 2. Bostan
+
+![Bostan](../../assets/lessons/orchard.webp)
+
+Bostan (Farsça: بوستان Būstān), sebze, meyve, meyve ağacı, çalı ya da çiçek bitkileri yetiştirilen yerlere verilen isimdir.
+
+Bahçe ya da bostan, sulanabilir veya sulanmayan arazilere kurulabilir. Bahçe kurulurken, içine dikileceği bitkilerin zamanında gelişip büyüyebilmeleri için, önce toprak işlenir. Daha sonra da bahçenin etrafı, içindekiler zarar görmesin diye duvar, ağaç ya da tel çitlerle çevrilir. Bahçeler genellkile su altı arazilere kurulur. Su altı olmayan, diğer bir ifade ile, kurak arazilere kurulanlara ise "deşduvan" denmektedir. Deşduvanlarda yetişen sebze ve meyveler sulak alanlarda yetişenlere göre biraz küçük olur ancak yetştirilireken sebze ve meyve bitkilerine hiçbir kimyasal gübre ve ilaç verilmeden kendiliğinden yetiştiğinden daha lezzetli olduğu söylenir. Ayrıca bazı yörelerde "Bostan" halk arasında "Karpuz" anlamına da gelir.
+
+**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Sebze](https://tr.wikipedia.org/wiki/Sebze) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Meyve ağacı](https://tr.wikipedia.org/wiki/Meyve_a%C4%9Fac%C4%B1) · [Çalı](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bostan) · CC BY-SA 4.0 — Görsel: Evansella · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orchard_Lanes.jpg)*
+
+---
+
+## 3. Aşı
+
+![Aşı](../../assets/lessons/grafting.webp)
+
+Aşılama, bitkilerde uygulanan eşeysiz bir üreme biçimidir. Çoğaltılması istenilen çeşitten, bir gözün ya da aşı kalemi adı verilen bir dal parçasının anaç adı verilen diğer bir bitki üzerine yerleştirilip tutturulmasıdır.
+
+Meyve çeşitleri, genel olarak, tohumla üretildiklerinde çeşit niteliklerini kaybederek, yabanileşmeye doğru yönelmektedirler. Üreticiler, kalıtsal özelliklerin korunumu için, aşı yöntemi ile üretmek zorunda kalırlar. Üretilmesi istenilen, nitelikli, bol verimli ve hastalıklara dayanıklı meyve çeşitlerini, aşılamak yoluyla çoğaltmak olanağı sağlanmaktadır.
+
+Bağ-bahçe tarımında kullanılan birçok aşılama biçimi vardır. Bunlardan en çok kullanılanları, göz ve kalem aşılarıdır.
+
+**Maddenin ana başlıkları:** Tarihi · Göz aşıları · Kalem aşıları
+
+**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Dal](https://tr.wikipedia.org/wiki/Dal) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_%28botanik%29) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Kobako assumed (based on… · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zweij%C3%A4hrige-Gei%C3%9Ffu%C3%9Fveredelu.jpg)*
+
+---
+
+## 4. Sera
+
+![Sera](../../assets/lessons/greenhouse.webp)
+
+Sera, bitkilerin yetişmesine uygun şartların sağlanması amacı ile çevre şartları kontrol edilebilen veya düzenlenebilen cam, plastik, fiberglas gibi ışığı geçiren materyallerle örtülü yapı.
+
+1545 yılında, Padova'da ilk botanik bahçesinin açılmasından hemen sonra Daniel Barbaro, bu bahçede ilk serayı yaptı. Yapıda taş ve tuğla kullanıldı, pencere ise yoktu. Mangalla ısıtılıyordu. Bazı hassas bitkiler, kışın bu seraya alınıyor, baharla birlikte yeniden yerlerine dikiliyorlardı. Tarihte yapılan ilk seranın bu olduğu bilinmektedir.
+
+Ilıman iklimin hüküm sürdüğü yerlerde sebze ve meyve yetiştiriciliği, genellikle sebzelerde cam örtü, meyvelerde ise plastik örtü altında yapılmaktadır. Bu nedenle Türkiye'de örtü altı sebze ve meyve yetiştiriciliği, daha çok Akdeniz İklimi'nin hüküm sürdüğü Akdeniz ve Ege Bölgesi'nde görülmektedir. Çünkü bu bölgelerde iklim, diğer bölgelere oranla ılımandır.
+
+**Maddenin ana başlıkları:** Seraların faydaları · Seralarda sağlanan yapay koşullar · Sera çeşitleri
+
+**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) · [Materyal](https://tr.wikipedia.org/wiki/Materyal)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sera) · CC BY-SA 4.0 — Görsel: User:Владимир Иванов · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Hortikültür** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Hortikültür** maddesinin «Etimoloji» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Hortikültür** ile **Bahçecilik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Bostan** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Bostan** ile **Farsça** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Aşı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Aşı** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Aşı** ile **Bitki** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Sera** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Sera** maddesinin «Seraların faydaları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Sera** ile **Bitki** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Hortikültür**, **Bostan**, **Aşı**, **Sera** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Bahçe Bitkileri Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Bahçe Bitkileri: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Bahçe Bitkileri: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Bahçe Bitkileri: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Bahçe Bitkileri: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Bahçe Bitkileri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Bahçe Bitkileri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

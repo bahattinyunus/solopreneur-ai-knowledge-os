@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Deri** — Deri, hayvan derisinin çürümesini önlemek için tabaklanarak veya kimyasal işlemden geçirilerek elde edilen güçlü, esnek ve dayanıklı bir malzemedir.
+- **Tabaklama** — Sepileme olarak da bilinen tabaklama (bazı yörelerde dabaklama), deri liflerinin yani deri kolajeninin; bozunmalara, mikroorganizmalara ve parçalanmalara karşı dayanıklılığını arttıran bir işlemdir.
+- **Tabaklama** — Sepileme olarak da bilinen tabaklama (bazı yörelerde dabaklama), deri liflerinin yani deri kolajeninin; bozunmalara, mikroorganizmalara ve parçalanmalara karşı dayanıklılığını arttıran bir işlemdir.
+- **Dericilik** — Dericilik, derinin fiziksel ve kimyasal işlemlere tabi tutulup kullanılacak hale getirilmesidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

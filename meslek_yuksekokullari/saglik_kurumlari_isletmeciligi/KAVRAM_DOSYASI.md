@@ -1,0 +1,135 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Sağlık Kurumları İşletmeciliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Hastane** | Hospital | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Sağlık hizmetleri** | Health care | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 2.431.568 |
+| 3 | **Klinik** | Clinic | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Sağlık sigortası** | Health insurance | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 84.341 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Sağlık Kurumları İşletmeciliği"])
+    B --> K1["Hastane"]
+    K1 -.-> K1_1("Hasta")
+    K1 -.-> K1_2("Acil sağlık hizmetleri")
+    B --> K2["Sağlık hizmetleri"]
+    K2 -.-> K2_1("Sağlık")
+    K2 -.-> K2_2("Sağlık hizmeti")
+    B --> K3["Klinik"]
+    K3 -.-> K3_1("İngilizce")
+    K3 -.-> K3_2("Sağlık")
+    B --> K4["Sağlık sigortası"]
+    K4 -.-> K4_1("Sigorta")
+    K4 -.-> K4_2("Halk sağlığı")
+```
+
+---
+
+## 1. Hastane
+
+![Hastane](../../assets/lessons/hospital.webp)
+
+Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu. Devlet hastaneleri, özel sağlık kuruluşları, vakıf hastaneleri ve üniversite hastaneleri gibi çok çeşitli sağlık kuruluşu işletme türleri vardır. Uzman sağlık bilimi ve yardımcı sağlık personeli ve tıbbi ekipman ile hasta tedavisi sağlar.
+
+Hastanenin Osmanlı zamanındaki adı Dârüşşifâ olup, sonraki zamanlarda hastane sözcüğü kullanılmaya başlanmıştır.
+
+Modern hastaneleŕ tanı, anamnez, fizik muayene, tedavi, aşılama, cerrahi, tıbbi test, tıbbi prosedürler, sosyal hizmetler, tıbbi araştırma'lar, klinik araştırma'lar ve başka hizmetler verebilir. Ücretli sağlık hizmetleri alınabileceği gibi Sosyal Güvenlik Kurumu gibi kurumların desteği ile de ücretsiz sağlık hizmetleri alınabilir. Eskiden sadece tıbbi tedavi yöntemleri kullanılan bu kuruluşlar, son dönemde alternatif tıp tedavi yöntemlerini de ek olarak sunmaktadır. Birçok hastanelerin tipik olarak, acil sağlık sorunlarını tedavi etmek için ilk yardım, acil sağlık hizmetleri ve acil servise sahiptir.
+
+Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakıma ihtiyacı olan hastalar için ek yatakları ile tipik olarak bölgesindeki en büyük sağlık tesisidir. İhtisas hastaneleri arasında travma merkezi, rehabilitasyon hastanesi, çocuk hastanesi, yaşlılar için (geriatri) hastaneler, ruh ve sinir hastalıkları hastanesi, farklı tıp dalları üzerine tıp eğitimi ve tıbbi staj vermek için eğitim hastanesi, doğumevi, klinik, poliklinik, belirli hastalık kategorileri gibi özel tıbbi ihtiyaçlarla ilgilenen hastaneler bulunur.
+
+**Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
+
+**Komşu kavramlar:** [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) · [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hastane) · CC BY-SA 4.0 — Görsel: H501zalc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg)*
+
+---
+
+## 2. Sağlık hizmetleri
+
+![Sağlık hizmetleri](../../assets/lessons/health_care.webp)
+
+Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir. Sağlık hizmetleri, sağlık profesyonelleri ve ilgili sağlık kuruluşları tarafından verilmektedir. Doktorlar ve diğer sağlık çalışanları bu sağlık hizmetinin bir parçasıdır. Diş hekimliği, eczacılık, diyetisyenlik, ebelik, hemşirelik, tıp, optometri, odyoloji, psikoloji, mesleki terapi, fizik tedavi, atletik eğitim ve diğer sağlık meslekleri sağlık hizmetlerinin bir parçasıdır. Birinci basamak, ikinci basamak ve üçüncü basamak sağlık hizmetlerinin yanı sıra halk sağlığında yapılan çalışmaları kapsar.
+
+Sağlık hizmetlerine erişim, sosyal ve ekonomik koşulların yanı sıra sağlık politikalarından etkilenen ülkeler, topluluklar ve bireyler arasında farklılık gösterebilir. Sağlık hizmetlerinin sağlanması, "mümkün olan en iyi sağlık sonuçlarına ulaşmak için kişisel sağlık hizmetlerinin zamanında kullanılması" anlamına gelir. Sağlık hizmetlerine erişim açısından dikkate alınması gereken faktörler arasında finansal sınırlamalar (sigorta kapsamı gibi), coğrafi engeller (ek nakliye maliyetleri, bu tür hizmetleri kullanmak için işten ücretli izin alma imkanı) ve kişisel sınırlamalar (sağlık hizmeti sağlayıcılarıyla iletişim, zayıf sağlık okuryazarlığı, düşük gelir) yer alır. Sağlık hizmetlerine yönelik sınırlamalar, tıbbi hizmetlerin kullanımını, tedavilerin etkinliğini ve genel sonucu (sağlık, ölüm oranları) olumsuz yönde etkilemektedir.
+
+**Maddenin ana başlıkları:** Erişim · İlgili sektörler
+
+**Komşu kavramlar:** [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Sağlık hizmeti](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmeti) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Diş hekimliği](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) · CC BY-SA 4.0 — Görsel: Infographic: Our World in DataData: World Health Organization (Global… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physicians-per-1000-people.svg)*
+
+---
+
+## 3. Klinik
+
+![Klinik](../../assets/lessons/clinic.webp)
+
+Klinik (İngilizce: Clinic), sağlık için kurulan küçük hastanedir. Daha uzmanlaşmış tedaviler sunan ve yatılı hastaları geceleme için kabul eden daha büyük hastanelerin aksine, bunlar genellikle yerel topluluklardaki nüfusun temel bakım ihtiyaçlarını karşılar.
+
+Poliklinik, hastaların yatmadan veya ayakta çeşitli rahatsızlıklarını fiziki temas ile veya sözlü olarak doktora ifade ettikleri, ön tanılarının, fizik muayene, aşılama, tıbbi test, tıbbi prosedürler ya da yatarak tedavi ve ayakta tedavi'lerin yapıldığı özel kliniğe verilen isimdir.
+
+Klinik ise halk arasında "servis" olarak bilinen, belli disiplinlere ait ileri araştırma ve yatarak tedavilerin yapıldığı hastane bölümleridir. Türkiye'de birçok anabilim ve bilim dallarının klinikleri vardır. Örneğin Genel Cerrahi Kliniği, Dahiliye Kliniği, (bazı büyük hastanelerde ise) Hematoloji kliniği gibi birçok klinik (servis) vardır.
+
+Kliniklerde genel olarak sorumlu asistan doktor, hemşireler, hasta bakıcılar, (üniversite hastanelerinde ise) intörn doktorlar 7 gün 24 saat bulunur. Mesai saatlerinde ise sorumlu uzman hekim ve birden fazla asistan ve intörn doktorlar da bulunur.
+
+**Maddenin ana başlıkları:** Etimoloji · Poliklinik
+
+**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Poliklinik](https://tr.wikipedia.org/wiki/Poliklinik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Klinik) · CC BY-SA 4.0 — Görsel: Wiesław Z. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legionowo,_Poliklinika_Wojskowa_-_fotopolska.eu_(343207).jpg)*
+
+---
+
+## 4. Sağlık sigortası
+
+![Sağlık sigortası](../../assets/lessons/health_insurance.webp)
+
+Sağlık sigortası bir sigorta türüdür. Bir kişinin tıbbi masraflara maruz kalma riskinin tamamını veya bir kısmını kapsar. Son yıllarda halk sağlığı ve sağlık ekonomisi'ne önemli katkı sağlamıştır. Sağlık sigortası, reçete, günlük klinik ve tıbbi muayeneler, cerrahi, hastalık veya yaralanma gibi beklenmedik durumlarla ilgili masrafları karşılar. Bir sigortacı, genel sağlık riski ve sağlık sistemi giderleri riskini tahmin ederek, aylık prim veya bordro vergisi gibi rutin bir finans yapısı geliştirebilir.
+
+Sağlık sigortası sistemleri ülkeden ülkeye farklı finansman modelleri üzerine kuruludur. Bazı ülkelerde sağlık hizmetleri genel vergilerle finanse edilirken, bazı ülkelerde zorunlu sosyal sigorta primleri temel finansman kaynağını oluşturur. Bunun yanında kamu tarafından finanse edilen sistemlerle birlikte özel sağlık sigortalarının da faaliyet gösterdiği karma modeller bulunmaktadır. Birçok ülkede temel sağlık hizmetlerine erişim kamu kaynaklarıyla güvence altına alınırken, özel sigorta uygulamaları ek hizmetler veya ilave teminatlar için kullanılmaktadır.
+
+**Maddenin ana başlıkları:** Finansman modelleri
+
+**Komşu kavramlar:** [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) · [Halk sağlığı](https://tr.wikipedia.org/wiki/Halk_sa%C4%9Fl%C4%B1%C4%9F%C4%B1) · [Reçete](https://tr.wikipedia.org/wiki/Re%C3%A7ete) · [Klinik](https://tr.wikipedia.org/wiki/Klinik) · [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_sigortas%C4%B1) · CC BY-SA 4.0 — Görsel: Infographic: Our World in DataData: Council of Economic Advisers and… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Percentage-of-persons-without-health-insurance-coverage-us.svg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Hastane** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Hastane** maddesinin «İlk hastaneler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Hastane** ile **Hasta** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Sağlık hizmetleri** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Sağlık hizmetleri** maddesinin «Erişim» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Sağlık hizmetleri** ile **Sağlık** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Klinik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Klinik** maddesinin «Etimoloji» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Klinik** ile **İngilizce** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Sağlık sigortası** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Sağlık sigortası** maddesinin «Finansman modelleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Sağlık sigortası** ile **Sigorta** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Hastane**, **Sağlık hizmetleri**, **Klinik**, **Sağlık sigortası** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Sağlık Kurumları İşletmeciliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Sağlık Kurumları İşletmeciliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Sağlık Kurumları İşletmeciliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Sağlık Kurumları İşletmeciliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Sağlık Kurumları İşletmeciliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Sağlık Kurumları İşletmeciliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Sağlık Kurumları İşletmeciliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

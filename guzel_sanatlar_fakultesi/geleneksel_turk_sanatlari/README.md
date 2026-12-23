@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İznik çinisi** — İznik çinisi, ilk olarak 15. yüzyılda Çin'den gelen mavi ve beyaz seramiklerden etkilenerek ortaya çıkmıştır.
+- **Osmanlı minyatürü** — Osmanlı minyatür sanatı, Osmanlı saray kültürünü yansıtan, el yazmaları gibi lüks öğeleri süsleyen genelde Padişah ve diğer yüksek mertebelilere sunulmuş bir resim sanatıdır.
+- **Hüsn-i hat** — Hüsn-i hat, Arap harfleri çevresinde oluşmuş güzel yazı sanatıdır. "İnce, uzun, doğru yol, birçok noktanın birbirine bitişerek sıralanmasından meydana gelen çizgi, çizgiye benzeyen şeyler ve yazı" anlamlarına gelen…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

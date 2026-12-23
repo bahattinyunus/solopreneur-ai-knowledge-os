@@ -87,6 +87,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kuantum hesaplama** — Kuantum bilgisayarı, süperpozisyon ve kuantum dolanıklığı durumlarını kullanan (gerçek ya da teorik) bir bilgisayardır.
+- **Kübit** — Kübit (kuantum biti), kuantum hesaplamada kuantum bilgisinin temel birimidir.
+- **Bloch sphere** — In quantum mechanics and computing, the Bloch sphere is a geometrical representation of the pure state space of a two-level quantum mechanical system (qubit), named after the physicist Felix Bloch.
+- **Dilution refrigerator** — A 3He/4He dilution refrigerator, or simply dilution refrigerator, is a cryogenic device that provides continuous cooling to temperatures as low as 2 mK, with no moving parts in the low-temperature region.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

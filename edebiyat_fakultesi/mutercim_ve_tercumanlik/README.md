@@ -76,6 +76,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Çeviri** — Çeviri ya da tercüme, bir dildeki bir metnin başka bir dile aktarılması işlemini ve bu süreç sonucunda elde edilen ürünü anlatmak amacıyla kullanılır.
+- **Sözlü çeviri** — Interpretation is translation from a spoken or signed language into another language, usually in real time to facilitate live communication.
+- **Rosetta Taşı** — Rosetta Taşı ya da Reşid Taşı, MÖ 196 yılında Mısır'daki Ptolemaios Hanedanı döneminde Kral V. Ptolemaios adına çıkarılan bir kararnamenin üç dilde yazılı olduğu granodiyoritten yapılmış bir dikilitaştır.
+- **Sözlük** — Sözlük veya lügat, bir dilin veya dillerin kelime haznesini (sözvarlığını), söyleyiş ve yazılış şekilleriyle veren, sözcüğün kökünü esas alarak, bunların başka unsurlarla kurdukları sözleri ve anlamlarını, değişik…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

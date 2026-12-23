@@ -1,0 +1,136 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Bilgi Ontolojisi — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Ontoloji** | Ontology (information science) | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Semantic network** | Semantic network | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 14.281 |
+| 3 | **Porphyrian tree** | Porphyrian tree | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Dewey Onlu Sınıflama Sistemi** | Dewey Decimal Classification | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 2.777 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Bilgi Ontolojisi"])
+    B --> K1["Ontoloji"]
+    K1 -.-> K1_1("Bilgi")
+    K1 -.-> K1_2("Bilgisayar bilimi")
+    B --> K2["Semantic network"]
+    K2 -.-> K2_1("Knowledge base")
+    K2 -.-> K2_2("Concept")
+    B --> K3["Porphyrian tree"]
+    K3 -.-> K3_1("Philosophy")
+    K3 -.-> K3_2("Theory of categories")
+    B --> K4["Dewey Onlu Sınıflama Sistemi"]
+    K4 -.-> K4_1("Tarih")
+    K4 -.-> K4_2("Bilim")
+```
+
+---
+
+## 1. Ontoloji
+
+![Ontoloji](../../assets/lessons/ontology_information_science.webp)
+
+Bilgisayar bilimi ve bilgi biliminde ontoloji, kavramlar, veriler ve varlıklar arasındaki, özelliklerin ve ilişkilerin bir temsilini, resmî ismini ve tanımını içerir.
+
+Her alan içerisinde, karmaşıklığı sınırlamak ve bilgileri (enformasyonu), veri ve bilgi olarak düzenlemek için ontolojiler yaratılır. Farklı alanlarda yeni ontolojiler geliştirildikçe, bu alanlardaki problemlerin çözülmesinin kolaylaşacağı umulmaktadır.
+
+Google, Bilgi Grafiği (Knowledge Graph) girişimini başlattığından beri bilgi grafiği ifadesini genelleştirilmiş bir terim olarak kullanmak için önemli miktarda araştırma yapıldı. Bilgi grafiği terimi için net bir tanım olmamasına rağmen, bazen ontoloji ile eşanlamlı olarak kullanılır. Yaygın bir yorum, bir bilgi grafiğinin, varlıkların birbirine bağlı tanımlarının - gerçek dünya nesneleri, olaylar, durumlar veya soyut kavramlar - bir koleksiyonunu temsil ettiğidir. Ontolojilerin aksine, Google'ın Bilgi Grafiği gibi bilgi grafikleri genellikle daha az resmî anlambilimine sahip büyük hacimli bilgiler içerir. Bazı bağlamlarda, bilgi grafiği terimi, bir grafik olarak gösterilen herhangi bir bilgi tabanına atıfta bulunmak için kullanılır.
+
+Günümüzde dijital veri ve kavramlar ile daha alakalı olan bu tanım aslen varlık felsefesi ile kökten bağlıdır ve felsefe tabanından doğmuştur. Başlıca örneklerden Sosyal Ontoloji veya Sanat Ontolojisi gösterilebilir.
+
+**Komşu kavramlar:** [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) · [Bilgi bilimi](https://tr.wikipedia.org/wiki/Bilgi_bilimi) · [Kavram](https://tr.wikipedia.org/wiki/Kavram) · [Veri](https://tr.wikipedia.org/wiki/Veri)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ontoloji_%28bilgi_bilimi%29) · CC BY-SA 4.0 — Görsel: Peter Shames & Joseph Skipper. NASA, JPL. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MBED_Top_Level_Ontology.jpg)*
+
+---
+
+## 2. Semantic network
+
+![Semantic network](../../assets/lessons/semantic_network.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+A semantic network, or frame network is a knowledge base that represents semantic relations between concepts in a network. This is often used as a form of knowledge representation. It is a directed or undirected graph consisting of vertices, which represent concepts, and edges, which represent semantic relations between concepts, mapping or connecting semantic fields. A semantic network may be instantiated as, for example, a graph database or a concept map. Typical standardized semantic networks are expressed as semantic triples.
+
+Semantic networks are used in natural language processing applications such as semantic parsing and word-sense disambiguation. Semantic networks can also be used as a method to analyze large texts and identify the main themes and topics (e.g., of social media posts), to reveal biases (e.g., in news coverage), or even to map an entire research field.
+
+**Maddenin ana başlıkları:** History · Basics of semantic networks · Examples · Software tools
+
+**Komşu kavramlar:** [Knowledge base](https://en.wikipedia.org/wiki/Knowledge_base) · [Concept](https://en.wikipedia.org/wiki/Concept) · [Undirected graph](https://en.wikipedia.org/wiki/Undirected_graph) · [Directed graph](https://en.wikipedia.org/wiki/Directed_graph) · [Semantic field](https://en.wikipedia.org/wiki/Semantic_field)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Semantic_network) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Semantic_Net.svg)*
+
+---
+
+## 3. Porphyrian tree
+
+![Porphyrian tree](../../assets/lessons/tree_of_porphyry.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+In philosophy (particularly the theory of categories), the Porphyrian tree (also spelled Porphyrean tree) or Tree of Porphyry is a classic device for illustrating a "scale of being" (Latin: scala praedicamentalis), attributed to the 3rd-century CE Greek Neoplatonist philosopher and logician Porphyry, and revived through the translations of Boethius.
+
+Porphyry suggests the tree in the Isagoge, his introduction to Aristotle's Categories. Porphyry presented Aristotle's classification of categories in a way that was later adopted into tree-like diagrams of two-way divisions, which indicate that a species is defined by a genus and a differentia and that this logical process continues until the lowest species is reached, which can no longer be so defined. No illustrations or diagrams occur in editions of Porphyry's original work; diagrams were eventually made, and became associated with the scheme that Porphyry describes, following Aristotle.
+
+Porphyry's Isagoge was originally written in Greek, but was translated into Latin in the early 6th century CE by Boethius. Translations by Boethius became the standard philosophical logic textbook in the Middle Ages, and theories of categories based on Porphyry's work were still being taught to students of logic until the late 19th century.
+
+**Maddenin ana başlıkları:** History · Example
+
+**Komşu kavramlar:** [Philosophy](https://en.wikipedia.org/wiki/Philosophy) · [Theory of categories](https://en.wikipedia.org/wiki/Theory_of_categories) · [Logic](https://en.wikipedia.org/wiki/Logic) · [Boethius](https://en.wikipedia.org/wiki/Boethius) · [Isagoge](https://en.wikipedia.org/wiki/Isagoge)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Porphyrian_tree) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porphyrian_Trees_Gallery.png)*
+
+---
+
+## 4. Dewey Onlu Sınıflama Sistemi
+
+![Dewey Onlu Sınıflama Sistemi](../../assets/lessons/dewey_decimal_classification.webp)
+
+Dewey Ondalık Sistemi, kitapları konularına göre sıralamanın bir yoludur. Genellikle Amerika Birleşik Devletleri ve diğer ülkelerdeki halk kütüphanelerinde ve okullarda kullanılır. Kitapları, 000'dan 999'a kadar sayılar kullanarak konuya göre rafa yerleştirir. Daha fazla ayrıntı için ondalık noktasının sağındaki sayıları kullandığı için "ondalık" olarak adlandırılır (örneğin Britanya Tarihi için 944.1). Her konunun kendi sayı grubu vardır. Sistem 1876 yılında Melvil Dewey tarafından oluşturulmuştur. Dewey Onlu Sınıflandırması olarak da adlandırılır. Sınıflandırma birçok kez değiştirilmiştir. En son değişiklik 2011 yılında 23 numara ile yapılmıştır. Küçük kütüphaneler için "Abridged Dewey" adı verilen daha küçük bir sınıflandırma da vardır.
+
+Her konu 10 küçük, daha spesifik kategoriye ayrılmıştır.
+
+000, Genel Eserler, Bilgisayar Bilimleri, Bilgi, Genel Çalışmalar
+
+**Maddenin ana başlıkları:** Dünyada Yaygın Olan Diğer Bilgi sınıflama Sistemleri
+
+**Komşu kavramlar:** [Tarih](https://tr.wikipedia.org/wiki/Tarih) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dewey_Onlu_S%C4%B1n%C4%B1flama_Sistemi) · CC BY-SA 4.0 — Görsel: Skwanem · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Library_Inside_Bookcase_a.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Ontoloji** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Ontoloji** ile **Bilgi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Semantic network** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Semantic network** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Semantic network** ile **Knowledge base** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Porphyrian tree** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Porphyrian tree** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Porphyrian tree** ile **Philosophy** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Dewey Onlu Sınıflama Sistemi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Dewey Onlu Sınıflama Sistemi** maddesinin «Dünyada Yaygın Olan Diğer Bilgi sınıflama Sistemleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Dewey Onlu Sınıflama Sistemi** ile **Tarih** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Ontoloji**, **Semantic network**, **Porphyrian tree**, **Dewey Onlu Sınıflama Sistemi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Bilgi Ontolojisi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Bilgi Ontolojisi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Bilgi Ontolojisi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Bilgi Ontolojisi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Bilgi Ontolojisi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Bilgi Ontolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Bilgi Ontolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

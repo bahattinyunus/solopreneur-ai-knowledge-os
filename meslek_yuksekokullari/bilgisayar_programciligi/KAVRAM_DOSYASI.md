@@ -1,0 +1,137 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Bilgisayar Programcılığı — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Programlama** | Computer programming | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 15.416 |
+| 2 | **Kaynak kodu** | Source code | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 207.390 |
+| 3 | **Programlama dili** | Programming language | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 9.932.362 |
+| 4 | **Ada Lovelace** | Ada Lovelace | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Bilgisayar Programcılığı"])
+    B --> K1["Programlama"]
+    K1 -.-> K1_1("Yazılım")
+    K1 -.-> K1_2("İngilizce")
+    B --> K2["Kaynak kodu"]
+    K2 -.-> K2_1("İngilizce")
+    K2 -.-> K2_2("Yazı")
+    B --> K3["Programlama dili"]
+    K3 -.-> K3_1("Yazılım")
+    K3 -.-> K3_2("Algoritma")
+    B --> K4["Ada Lovelace"]
+    K4 -.-> K4_1("Londra")
+    K4 -.-> K4_2("Matematik")
+```
+
+---
+
+## 1. Programlama
+
+![Programlama](../../assets/lessons/computer_programming.webp)
+
+Programlama ya da diğer adı ile yazılımlama (İngilizce: programming), bilgisayarın donanıma nasıl davranacağını anlatan, bilgisayara yön veren komutlar, kelimeler, aritmetik işlemlerdir. Diğer bir tanımla programlama, bilgisayar programlarının yazılması, test edilmesi ve bakımının yapılması sürecine verilen isimdir.
+
+Programlama, bir programlama dilinde yapılır. Bu programlama dili Java ve C# gibi yüksek seviyede bir dil olabileceği gibi C, assembly ve bazı durumlarda makine dili de olabilir. Yazılan kaynak kodu genellikle bir derleyici ve bağlayıcı yardımıyla belirli bir sistemde çalıştırılabilir hale getirilir. Ayrıca kaynak kodu, bir yorumlayıcı yardımıyla derlemeye gerek duyulmadan satır satır çalıştırılabilir. Derleyici, yazılan programları okuyup içerisinde mantıksal veya yazımsal hatalar olup olmadığını bulan, bulduğu hataları kullanıcıya göstererek programın düzeltilmesine yardım eden, hata yoksa programı çalıştırıp sonucunu gösteren, ayrıca çeşidine göre pek çok başka özelliği barındırabilen (bir değişkenin üzerine fare ile gelindiğinde değişkenin özelliklerini gösterme, fonksiyonun üzerine gelindiğinde kod içerisinde fonksiyonu bulup yazıldığı satıra gidebilme, kodların daha kolay okunabilmesi için etiketler yardımıyla kodları toparlayacak bölgeler oluşturabilme vb.) birer platformdur.
+
+Programcılar genelde programlamayı gerçek hayata benzetirler. Bir program yazmak veya bir problemi çözmek için öncelikle komutları unutmak ve çözümü gerçek hayatta yapıyormuş gibi düşünmek gerekir. Onlara göre komutlar sadece araçtır.
+
+**Maddenin ana başlıkları:** Programlamanın Önemi · Programcılığın katkıları · Programlama dilleri Örnekleri
+
+**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) · [Java](https://tr.wikipedia.org/wiki/Java)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Programlama) · CC BY-SA 4.0 — Görsel: Joonspoon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg)*
+
+---
+
+## 2. Kaynak kodu
+
+![Kaynak kodu](../../assets/lessons/source_code.webp)
+
+Kaynak kodu (İngilizce: source code), yazılımı oluşturan yazıdır. Kaynak kod, herhangi bir yazılımın işlenip makine diline çevrilmeden önce insanların okuyup üzerinde çalışabildiği programlama diliyle yazılmış halidir. Kaynak kod bir tümleşik geliştirme ortamında açılabilir, derlenebilir, çalışabilir kaynak kod dosyalarının tümü birleştirilip, hedef bilgisayarlarda kullanılabilir hale getirilebilir.
+
+Ürün ve hizmet sırlarının kullandıkları yazılımda kayıtlı olduğunu düşünen kâr amaçlı kuruluşlar ekseriyetle ürünlerinin kaynak kodlarını gizlerler. Kaynak kodu gizlenmeyen yazılımlar 'açık kaynak', 'özgür yazılım' gibi isimlerle anılır. Özgür yazılıma örnekler GNU/Linux işletim sistemi ve "Eclipse" tümleşik geliştirme ortamıdır. Birçok kâr amaçlı kurum da güven, "good-will" kazanmak, irdeleme ve kullanım kolaylığı sağlamak veya özgür yazılım ekler üretimine olanak vermek gibi amaçlarla yazılımlarını açık kaynak hale getirmişlerdir.
+
+**Maddenin ana başlıkları:** Örnekler
+
+**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Makine dili](https://tr.wikipedia.org/wiki/Makine_dili) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kaynak_kodu) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Tysto assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Html-source-code.png)*
+
+---
+
+## 3. Programlama dili
+
+![Programlama dili](../../assets/lessons/programming_language.webp)
+
+Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur. Programlama dilleri, yazılımcının bilgisayara hangi veri üzerinde işlem yapacağını, verinin nasıl depolanıp iletileceğini, hangi koşullarda hangi işlemlerin yapılacağını tam olarak anlatmasını sağlar.
+
+Şu ana kadar 250'den fazla programlama dili geliştirilmiştir. Bunlardan bazıları Pascal, Basic, C, C#, C++, Java, JavaScript, Cobol, Perl, PHP, Python, Ada, Fortran, Delphi ve Swift'tir.
+
+Donanım ve yazılımın bir veya daha fazla yapılandırması o programı çalıştırmak için bir tür yol sağlar. Programlama dili gerçekleniminde (implementasyon) iki temel yaklaşım vardır: Derleme ve yorumlama. Herhangi birini tekniği kullanarak bir programlama dili gerçeklemek mümkündür.
+
+Genellikle donanım üzerinde çalışan programlama dilleri, yazılım ile yorumlananlardan daha hızlıdır. Yorumlanan programların performansını geliştirmek için anında derleme programları kullanılır. Derleyiciden gelen çıktı ya donanım tarafından ya da yorumlayıcı diye adlandırılan programlar tarafından çalıştırılır.
+
+Cihaza komut göndermeyi sağlayan, verileri cihaza aktarma stilidir. Şu anda hemen hemen tüm yazılım dilleri İngilizcedir. Bazı uygulamaların dili ise İspanyolca olarak kullanılmaya başlanmıştır.
+
+**Maddenin ana başlıkları:** Gerçeklenim
+
+**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Veri](https://tr.wikipedia.org/wiki/Veri) · [BASIC](https://tr.wikipedia.org/wiki/BASIC)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Programlama_dili) · CC BY-SA 4.0 — Görsel: Esquivalience · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C_Hello_World_Program.png)*
+
+---
+
+## 4. Ada Lovelace
+
+![Ada Lovelace](../../assets/lessons/ada_lovelace.webp)
+
+Augusta Ada King, Lovelace Kontesi (10 Aralık 1815, Londra - 27 Kasım 1852, Londra), Augusta Ada Byron adıyla doğan ve günümüzde yaygın olarak Ada Lovelace adıyla bilinen, İngiliz matematikçi ve yazardır. Esas olarak Charles Babbage'in erken dönem mekanik genel amaçlı bilgisayarı Analitik Makine üzerindeki çalışmaları ile bilinir. Makine hakkındaki notları, bir bilgisayar tarafından işlenmek üzere yazılan ilk algoritmayı içerir. Bundan dolayı genel kanı dünyanın ilk bilgisayar programcısı olduğudur.
+
+Lovelace, şair olan Lord Byron ve Anne Isabella Byron çiftinin meşru tek çocuğu olarak 10 Aralık 1815'te doğmuştur. Byron'un diğer bütün çocukları gayrimeşru doğmuştur. Ada doğduktan bir ay sonra Lord Byron eşinden ayrıldı ve dört ay sonra İngiltere'yi terk etti. Ada'nın babası Ada henüz 8 yaşındayken Yunan Bağımsızlık Savaşı'nda hastalıktan öldü. Ada'nın annesi Lord Byron'a kızgındı ve onda delilik olarak gördüğü davranışları Ada'nın da geliştirmemesi için kızının matematiğe ve mantığa ilgisini destekledi. Buna rağmen, Ada'nın babasına ilgisi devam etti ve isteği üzerine öldüğünde babasının yanına gömüldü.
+
+Ada, bilime şiirsel yaklaşımını ve kendisini analizci ve metafizikçi olarak tanımladı. Daha gençken, matematiksel yetenekleri, İngiliz matematikçi Charles Babbage ile süregelen bir iş ilişkisine ve arkadaşlığa, özellikle de Babbage'ın Analitik Motor üzerine çalışmalarına neden oldu.1842-1843 yılları arasında, İtalyan ordu mühendisi Luigi Menabrea'nın motor üzerine makalesini kendi ayrıntılı notlarıyla destekleyerek çevirdi. Bu notlar birçok insanın ilk bilgisayar programı olarak düşündüğü bir makine tarafından yapılması tasarlanan algoritmayı içerir.
+
+**Maddenin ana başlıkları:** Biyografisi · Çalışmaları · İlk Bilgisayar Programı · Kavramsal  Sıçrama · Katkılarının boyutları üzerine tartışmalar · Popüler kültürde Ada Lovelace · Anmalar
+
+**Komşu kavramlar:** [Londra](https://tr.wikipedia.org/wiki/Londra) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Matematikçi](https://tr.wikipedia.org/wiki/Matematik%C3%A7i) · [Yazar](https://tr.wikipedia.org/wiki/Yazar) · [Charles Babbage](https://tr.wikipedia.org/wiki/Charles_Babbage)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ada_Lovelace) · CC BY-SA 4.0 — Görsel: Antoine Claudet · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Programlama** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Programlama** maddesinin «Programlamanın Önemi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Programlama** ile **Yazılım** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Kaynak kodu** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Kaynak kodu** maddesinin «Örnekler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Kaynak kodu** ile **İngilizce** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Programlama dili** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Programlama dili** maddesinin «Gerçeklenim» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Programlama dili** ile **Yazılım** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Ada Lovelace** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Ada Lovelace** maddesinin «Biyografisi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Ada Lovelace** ile **Londra** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Programlama**, **Kaynak kodu**, **Programlama dili**, **Ada Lovelace** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Programlama Terminolojisi, Komut Satırı ve Teknik İngilizce Hazırlığı](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Algoritma Analizi, Bellek Modeli ve Programlamanın Temel Aksiyomları](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Veri Yapıları, Veritabanı, Web API ve Nesne Yönelimli Programlama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Sistem Programlama, Bulut-Yerel Uygulamalar ve Bitirme Projesi Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Yüksek Verimli Sistem Programlama, Bellek Güvenliği ve Donanım Uyumlu Mimariler](04_Arastirma_ve_Bitirme/arastirma_yuksek_verimli_sistem_programlama_ve_bellek_guvenligi.md)
+- [Lisansüstü ve Akademik Kariyer — DGS ile Lisansa Geçiş, Yazılım Mühendisliği Literatürü ve Araştırma Yöntemleri](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Linux, Bulut ve Geliştirici Sertifikasyonları ile Profesyonel Kariyer Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

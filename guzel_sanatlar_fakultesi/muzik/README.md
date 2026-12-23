@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Müzik** — Müzik, insanın doğaya eklediği uyumlu seslerdir.
+- **Orkestra** — Orkestra, dört ana enstrüman grubundan çeşitli elemanların birlikte müzik yaptığı, büyüklüğü esere göre değişebilen çalgılar topluluğudur.
+- **Keman** — Keman veya viyolon, yaylı çalgılar ailesinin en küçük ve en yüksek tonda çalan üyesidir.
+- **Partisyon** — Partisyon; orkestra, oda müziği topluluğu, koro, bando gibi topluluklar için yazılan eserlerin bir bütün halinde görülmesini sağlayan notadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

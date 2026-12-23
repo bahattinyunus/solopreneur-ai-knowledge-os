@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Eğitim teknolojisi** — Eğitim teknolojisi "eğitim bilimleri" ailesinde yer almakla birlikte bilgisayar bilimleri, dizge kuramı, bilişsel bilimler, psikoloji, toplumbilim ve diğer bazı bilim dallarından beslenen, kendine has özellikleri olan,…
+- **Etkileşimli tahta** — Akıllı Sınıflar (İngilizce: Smart Classrooms), öğretilen müfredatın daha iyi uygulanabilmesi, derslerin işitsel ve görsel olarak daha zengin bir biçimde öğretilebilmesi ve öğrencilerin daha donanımlı eğitilebilmesi…
+- **Scratch** — Scratch, ABD’de bulunan MIT’in (Massachusetts Teknoloji Enstitüsü) geliştirdiği, 8-16 yaş arası çocukların kullanımına göre tasarlanmış ve basit bir arayüze sahip bir programlama dilidir.
+- **Bilgisayar laboratuvarı** — Bilgisayar laboratuvarı, kütüphaneler, okullar, hükümet binaları, fen laboratuvarları, toplum merkezleri gibi kamuya açık alanlarda yer alan bir odanın internete bağlı bilgisayarlarla dekore edilerek, kişilerin…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

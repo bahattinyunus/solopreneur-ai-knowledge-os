@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İpek** — İpek, ipekböceğinin ürettiği yumuşak, parlak bir liftir.
+- **İpek böcekçiliği** — İpekböcekçiliği veya ipekçilik, ipek üretmek için ipekböceklerinin yetiştirilmesidir.
+- **İpek böceği** — İpek böceği (Bombyx mori). Kelebek yumurtalarını dut yaprakları üzerine bırakır, yumurtladıktan üç dört gün sonra ölür.
+- **Dut** — Dut (Morus spp.), Asya kökenli olup, dünya genelinde geniş bir iklim yelpazesinde yetiştirilen meyvedir
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

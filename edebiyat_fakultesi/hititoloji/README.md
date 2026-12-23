@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Hititler** — Hititler veya Etiler, Batı Asya'da Tunç Çağı'nın ilk büyük medeniyetlerinden birini kuran Anadolulu, Hint-Avrupa halkıdır.
+- **Hattuşa** — Hattuşa (Hititçe: 𒌷𒄩𒀜𒌅𒊭) ya da Hattuşaş, Hititler'in Geç Tunç Çağı dönemindeki başkentidir.
+- **Hititçe** — Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tunç Çağı'nda Anadolu'da yaşamış Hititlerin veya dillerinde kendilerine verdikleri isimleri ile Neşalıların konuşmuş olduğu, Hint-Avrupa dillerinin…
+- **Kadeş Antlaşması** — Kadeş Antlaşması, ayrıca Mısır-Hitit barış antlaşması, Ebedi Antlaşma veya Gümüş Antlaşma olarak da bilinir, her iki tarafın da versiyonlarının günümüze ulaştığı tek Antik Yakın Doğu antlaşmasıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

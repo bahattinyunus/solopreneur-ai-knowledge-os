@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Mücevher** — Mücevher; altın, gümüş gibi değerli madenler ve elmas, zümrüt gibi değerli taşlar kullanılarak yapılan; genellikle vücuda veya elbiselere takılan; kolye, küpe, yüzük vb. süs eşyasıdır.
+- **Kuyumculuk** — Kuyumculuk, altın başta olmak üzere değerli metal ve taşların işlenerek takı ve yatırım aracı olarak kullanılan (devlet altınları gibi) eserlere (kuyum) dönüştürülmesi sanatıdır.
+- **Yüzük** — Yüzük, çoğu zaman süs eşyası olarak kullanılan ya da nişan, evlilik gibi kurumların simgesi olarak parmağa takılan madenî halkadır.
+- **Balmumu döküm tekniği** — Balmumu döküm tekniği veya hassas döküm tekniği olarak da bilinir (ayrıca cire perdue de kullanılır, (Fransızca telaffuz: [siʁ pɛʁdy]; dilimize Fransızca'dan geçmiştir). Genellikle gümüş, altın, pirinç veya bronz gibi…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

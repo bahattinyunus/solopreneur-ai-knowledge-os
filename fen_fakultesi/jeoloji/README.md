@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Jeoloji** — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
+- **Stratigrafi** — Stratigrafi, katmanbilim ya da tabakabilim. Yerkabuğunun kısımları olarak ele alınan tabakalı kayaların formasyonlardan, bileşimlerden, istiflenmelerden ve korelasyonlarından söz açan jeoloji koludur.
+- **Levha tektoniği** — Levha tektoniği (Yunanca: Tekton, τεκτονικός, binayla ilgili anlamında), Dünya'nın litosferinin yaklaşık 3,4 milyar yıl öncesinden beri yavaş hareket eden birçok büyük tektonik levha içerdiği düşünülen genel kabul…
+- **Yanardağ** — Yanardağ ya da volkanik dağ, magmanın (Dünya'nın iç tabakalarında bulunan, yüksek basınç ve yüksek sıcaklıkla erimiş kayalar) yeryüzünden dışarı püskürerek çıktığı coğrafi yer şekilleridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

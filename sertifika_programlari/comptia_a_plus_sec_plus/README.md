@@ -78,6 +78,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kişisel bilgisayar** — Kişisel bilgisayar veya PC (İngilizce: personal computer), şahsi kullanıma yönelik özel olarak tasarlanmış, herhangi bir uzman veya operatörün yardımı olmadan kişilerin kendi başlarına kullanabileceği bilgisayar türüdür.
+- **Bilgisayar donanımı** — Bilgisayar donanımı, bir bilgisayar sistemini oluşturan, elle tutulabilen fiziksel parçaların tümüne verilen addır.
+- **RAM** — Rastgele erişimli bellek (İngilizce: random-access memory, RAM), adres konumlarından herhangi birine istenen sırayla ve her konum için benzer bir erişim süresiyle ulaşılabilen bellektir.
+- **Bilgisayar güvenliği** — Bilgisayar güvenliği, bilgisayar sistemlerinin ve bu sistemlerde işlenen bilgilerin yetkisiz erişim, kullanım, değiştirme, ifşa, kesinti ve yok edilmeye karşı korunmasıyla ilgili önlem ve süreçleri kapsar.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -1,0 +1,106 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Kuantum İletişim ve Kriptografi — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Kuantum kriptografi** | Quantum cryptography | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 17.932 |
+| 2 | **Kuantum anahtar dağıtımı** | Quantum key distribution | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 21.350 |
+| 3 | **Kuantum dolanıklığı** | Quantum entanglement | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 145.027 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Kuantum İletişim ve Kriptografi"])
+    B --> K1["Kuantum kriptografi"]
+    K1 -.-> K1_1("Kriptografi")
+    K1 -.-> K1_2("Kuantum mekaniği")
+    B --> K2["Kuantum anahtar dağıtımı"]
+    K2 -.-> K2_1("Secure communication")
+    K2 -.-> K2_2("Cryptographic protocol")
+    B --> K3["Kuantum dolanıklığı"]
+    K3 -.-> K3_1("Parçacık")
+    K3 -.-> K3_2("Kuantum durumu")
+```
+
+---
+
+## 1. Kuantum kriptografi
+
+![Kuantum kriptografi](../../assets/lessons/quantum_cryptography.webp)
+
+Kuantum kriptografi, kriptografik görevleri gerçekleştirmek için kuantum mekaniği özelliklerinden yararlanma bilimidir. Kuantum kriptografinin en iyi bilinen örneği anahtar değişimi sorununa bilgi teorik açıdan güvenli olan bir çözüm sunan "kuantum anahtar dağıtımı"dır. Kuantum kriptografinin avantajı, yalnızca klasik (yani kuantum olmayan) iletişim kullanılarak imkansız olduğu kanıtlanan veya varsayılan çeşitli kriptografik görevlerin tamamlanmasına izin vermesidir. Örneğin, bir kuantum durumu içinde kodlanmış kopyalanması imkansız veridir. Eğer biri kodlanmış veriyi okumaya çalışırsa, kuantum durumu dalga fonksiyonu çökmesi nedeniyle değişecektir (klonlama yok teoremi). Bu, kuantum anahtar dağıtımında (QKD) gizli dinlemeyi tespit etmek için kullanılabilir.
+
+**Maddenin ana başlıkları:** Giriş · Kuantum mekaniği · Kuantum bilgisayarlar · Foton telepatisi · Kuantum kriptografi · BB84 protokolü · Günümüzde kuantum şifreleme uygulamaları · Sonuç
+
+**Komşu kavramlar:** [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Kuantum durumu](https://tr.wikipedia.org/wiki/Kuantum_durumu)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuantum_kriptografi) · CC BY-SA 4.0 — Görsel: Gauntman1 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_stage_quantum_cryptography_protocol.png)*
+
+---
+
+## 2. Kuantum anahtar dağıtımı
+
+![Kuantum anahtar dağıtımı](../../assets/lessons/quantum_key_distribution.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Quantum key distribution (QKD) is a secure communication method that implements a cryptographic protocol based on the laws of quantum mechanics, specifically quantum entanglement, the measurement-disturbance principle, and the no-cloning theorem. The goal of QKD is to enable two parties to produce a shared random secret key known only to them, which then can be used to encrypt and decrypt messages. This means, when QKD is correctly implemented, one would need to violate fundamental physical principles to break a quantum protocol. The QKD process should not be confused with quantum cryptography in general.
+
+An important and unique property of QKD is the ability of the two communicating users to detect the presence of any third party trying to gain knowledge of the key. This results from a fundamental aspect of quantum mechanics: the process of measuring a quantum system in general disturbs the system. This means, a third party attempting to eavesdrop on the key must in some way measure it, thus introducing detectable anomalies, thereby revealing the presence of the eavesdropper. This unique property ensures that the distributed keys remain secure, as any attempt at interception will be immediately apparent and will invalidate the exchanged key. By using quantum superpositions or quantum entanglement and transmitting information in quantum states, a communication system can be implemented that detects eavesdropping. If the level of eavesdropping is below a certain threshold, a key can be produced that is guaranteed to be secure (i.e., the eavesdropper has no information about it). Otherwise no secure key is possible, and communication is aborted.
+
+**Maddenin ana başlıkları:** Quantum key exchange · Information reconciliation and privacy amplification · Implementations · Attacks and security proofs · Quantum hacking · Counterfactual quantum key distribution · History · Challenges
+
+**Komşu kavramlar:** [Secure communication](https://en.wikipedia.org/wiki/Secure_communication) · [Cryptographic protocol](https://en.wikipedia.org/wiki/Cryptographic_protocol) · [Quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) · [Quantum entanglement](https://en.wikipedia.org/wiki/Quantum_entanglement) · [Messages](https://en.wikipedia.org/wiki/Messages)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Quantum_key_distribution) · CC BY-SA 4.0 — Görsel: Gpkp · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg)*
+
+---
+
+## 3. Kuantum dolanıklığı
+
+![Kuantum dolanıklığı](../../assets/lessons/quantum_entanglement.webp)
+
+Kuantum dolanıklığı, bir parçacık grubu oluşturulduğunda, etkileşime girdiğinde veya uzamsal yakınlığı paylaştığında, grubun her bir parçacığının kuantum durumunun, parçacıkların büyük bir mesafe ile ayrıldığı durumlar da dahil olmak üzere, diğerlerinin durumundan bağımsız olarak tanımlanamayacak şekilde meydana gelen olgudur. Kuantum dolanıklığı konusu, klasik ve kuantum fiziği arasındaki eşitsizliğin merkezinde yer alır: dolanıklık, klasik mekanikte bulunmayan kuantum mekaniğinin birincil özelliğidir.
+
+Dolanık parçacıklar üzerinde gerçekleştirilen konum, momentum, spin ve polarizasyon gibi fiziksel özelliklerin ölçümlerinin bazı durumlarda mükemmel bir şekilde korelasyonlu olduğu bulunabilir. Örneğin, bir çift dolaşık parçacık, toplam dönüşlerinin sıfır olduğu bilinecek şekilde üretilirse ve bir parçacığın birinci eksende saat yönünde dönüşe sahip olduğu bulunursa, o zaman diğer parçacığın aynı eksende ölçülen dönüşünün, saat yönünün tersine olduğu bulunur. Ancak, bu davranış görünüşte paradoksal etkilere yol açar: Bir parçacığın özelliklerinin herhangi bir ölçümü, o parçacığın belirgin ve geri döndürülemez bir dalga işlevinin çöküşü ile sonuçlanır ve orijinal kuantum durumunu değiştirir. Dolanık parçacıklar söz konusu olduğunda, bu tür ölçümler dolanık sistemi bir bütün olarak etkiler.
+
+Bu tür fenomenler, Albert Einstein, Boris Podolsky ve Nathan Rosen tarafından yazılan 1935 tarihli bir makalenin ve kısa bir süre sonra Erwin Schrödinger tarafından yazılan ve EPR paradoksu olarak bilinen şeyi açıklayan birkaç makalenin konusuydu.
+
+**Maddenin ana başlıkları:** Geçmiş · Konsept · Yerel olmama ve dolanıklık · Kuantum mekanik çerçeve · Kuantum alan teorisi · Uygulamalar · Moleküler Kuantum Dolanıklığı · Doğal olarak dolanık sistemler
+
+**Komşu kavramlar:** [Parçacık](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k) · [Kuantum durumu](https://tr.wikipedia.org/wiki/Kuantum_durumu) · [Kuantum fiziği](https://tr.wikipedia.org/wiki/Kuantum_fizi%C4%9Fi) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Momentum](https://tr.wikipedia.org/wiki/Momentum)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuantum_dolan%C4%B1kl%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: J-Wiki at English Wikipedia · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SPDC_figure.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Kuantum kriptografi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Kuantum kriptografi** maddesinin «Giriş» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Kuantum kriptografi** ile **Kriptografi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Kuantum anahtar dağıtımı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Kuantum anahtar dağıtımı** maddesinin «Quantum key exchange» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Kuantum anahtar dağıtımı** ile **Secure communication** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Kuantum dolanıklığı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Kuantum dolanıklığı** maddesinin «Geçmiş» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Kuantum dolanıklığı** ile **Parçacık** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Kuantum kriptografi**, **Kuantum anahtar dağıtımı**, **Kuantum dolanıklığı** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Kuantum İletişim ve Kriptografi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Kuantum İletişim ve Kriptografi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Kuantum İletişim ve Kriptografi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Kuantum İletişim ve Kriptografi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Kuantum İletişim ve Kriptografi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Kuantum İletişim ve Kriptografi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Kuantum İletişim ve Kriptografi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

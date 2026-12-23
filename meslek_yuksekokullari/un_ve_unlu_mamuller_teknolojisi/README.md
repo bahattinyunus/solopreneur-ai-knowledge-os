@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ekmek** — Ekmek, genellikle buğday, un ve su ile hazırlanan hamurun pişirilmesiyle elde edilen temel bir besindir.
+- **Un** — Un, tahılların öğütülmesiyle elde edilen ince toza verilen addır.
+- **Ekmek fırını** — Ekmek fırını, (İngilizce: bakery,Fransızca: boulangerie, Portekizce: padaria) esas olarak ekmek, pide, simit ve çörek üretilen ve satılan işyerleridir.
+- **Grist değirmeni** — Grist değirmeni (ayrıca: grist değirmeni, mısır değirmeni, un değirmeni, yem değirmeni) tahıl tanelerini un ve ufalama haline getirmektedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

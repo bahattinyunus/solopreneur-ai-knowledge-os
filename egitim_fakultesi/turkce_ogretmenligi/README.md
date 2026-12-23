@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Türkçe** — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- **Türk alfabesi** — Türk alfabesi, Türkçenin yazımında kullanılan Latin alfabesi temelli alfabedir.
+- **Okumak** — Okuma, harflerin, sembollerin vb. anlamlarını görerek veya dokunarak anlama sürecidir.
+- **Türk Dil Kurumu** — Türk Dil Kurumu (TDK), Türkiye'nin başkenti Ankara'da bulunan, Türk dili üzerine çalışmalar yapan ve eserler yayımlayan bir devlet bilim kurumudur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

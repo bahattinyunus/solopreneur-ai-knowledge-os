@@ -1,0 +1,130 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Havacılık ve Uzay Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Havacılık ve uzay mühendisliği** | Aerospace engineering | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 2.748.427 |
+| 2 | **Rüzgâr tüneli** | Wind tunnel | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 78.044 |
+| 3 | **Roket motoru** | Rocket engine | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 11.226 |
+| 4 | **Uluslararası Uzay İstasyonu** | International Space Station | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 17.172 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Havacılık ve Uzay Mühendisliği"])
+    B --> K1["Havacılık ve uzay mühendisliği"]
+    K1 -.-> K1_1("Havacılık")
+    K1 -.-> K1_2("Havacılık ve uzay")
+    B --> K2["Rüzgâr tüneli"]
+    K2 -.-> K2_1("Katı cisim")
+    K2 -.-> K2_2("Aerodinamik")
+    B --> K3["Roket motoru"]
+    K3 -.-> K3_1("Yükseltgen")
+    K3 -.-> K3_2("Balistik füze")
+    B --> K4["Uluslararası Uzay İstasyonu"]
+    K4 -.-> K4_1("Ay")
+    K4 -.-> K4_2("İngilizce")
+```
+
+---
+
+## 1. Havacılık ve uzay mühendisliği
+
+![Havacılık ve uzay mühendisliği](../../assets/lessons/aerospace_engineering.webp)
+
+Havacılık ve uzay mühendisliği, insanlı ve insansız hava ve uzay araçlarının geliştirilmesiyle ilgili bir mühendislik dalıdır. Havacılık mühendisliği ve uzay mühendisliği olarak örtüşen iki dalı bulunur. Aviyonik mühendisliği benzerdir, ancak havacılık mühendisliğinin elektronik sistemleri kısmını kapsar.
+
+"Havacılık mühendisliği", bu alan için önceden kullanılan bir terimdi. Uçuş teknolojileri, uzayda faaliyet gösteren araçları da içerecek şekilde geliştikçe daha geniş olan "havacılık ve uzay mühendisliği" terimi kullanılmaya başlandı.
+
+Uçuş taşıtları, araç bileşenlerine uygulanan yapısal yükler ile atmosfer basıncı ve sıcaklıktaki değişikliklerin neden olduğu zorlu koşullara maruz kalmaktadır. Bundan dolayı hava ve uzay taşıtları; aerodinamik, tahrik, aviyonik, malzeme bilimi, yapı statiği ve imalat gibi çok çeşitli teknolojilerin ve mühendislik alanlarının katkılarıyla üretilebilmektedir. Bu teknolojiler arasındaki etkileşim, havacılık ve uzay mühendisliği olarak bilinir. Havacılık ve uzay mühendisliği, ilgili disiplinlerin karmaşıklığı ve artan sayısı nedeniyle her biri kendi uzmanlık alanına sahip mühendis ekipleri tarafından yürütülür.
+
+**Komşu kavramlar:** [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) · [Havacılık ve uzay](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay) · [Uzay](https://tr.wikipedia.org/wiki/Uzay) · [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_13_Mailbox_at_Mission_Control.jpg)*
+
+---
+
+## 2. Rüzgâr tüneli
+
+![Rüzgâr tüneli](../../assets/lessons/wind_tunnel.webp)
+
+Rüzgâr tüneli, hava, sıvı ve plazma gibi hareketli bir akış içinde bulunan katı cisimlere akışın uyguladığı etkinin ve cisimlerin akış üzerindeki etkisinin incelenmesi, araştırılması ve yorumlanması için tasarlanarak üretilen ve içindeki akışkanla yapay olarak üretilen akışın hızının kontrol edilebildiğitünellere denir.
+
+Hava tünelinden (ya da rüzgâr tüneli)içine yerleştirilen gerçek ya da küçültülmüş boyutlardaki parça ve araçların aerodinamik niteliklerinin, denetlenebilen koşullar altında denenmesinde yararlanılır. Düzgün bir gaz (ya da hava) akışı sağlaması gerektiği gibi, gerekli hızlara göre farklı düzenekler kullanılır.
+
+Eskiden yalnızca uçak gövdelerinin aerodinamik biçimlerinin denetiminde kullanılan hava tünellerinden, günümüzde hem mermilerin ve kara-demir yolu taşıtlarının biçimlerinin belirlenmesinde, hem de yüksek yapıların, köprülerin güç iletim hatlarının ve radar tarayıcılarının rüzgâr yükleri ile gazların güvenlikle boşaltılması için, yüksek binaların çevresinde oluşan rüzgâr girdaplarının incelenmesi için, kara yollarının bulunduğu bölgelere yağan karın ne biçimde biriktiğinin araştırılması için yapılan deneyler sayılabilir.
+
+**Maddenin ana başlıkları:** Tarihçe · Tipleri
+
+**Komşu kavramlar:** [Katı cisim](https://tr.wikipedia.org/wiki/Kat%C4%B1_cisim) · [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik) · [Radar](https://tr.wikipedia.org/wiki/Radar)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCneli) · CC BY-SA 4.0 — Görsel: NASA on The Commons · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:8-Foot_Transonic_Pressure_Tunnel_(9443013405).jpg)*
+
+---
+
+## 3. Roket motoru
+
+![Roket motoru](../../assets/lessons/rocket_engine.webp)
+
+Roket motoru, genellikle yüksek sıcaklıktaki gaz olan yüksek hızlı itici bir sıvı jeti oluşturmak için tepkime kütlesi olarak depolanmış roket itici gazlarını kullanır. Roket motorları, Newton'un üçüncü yasasına göre kütleyi geriye doğru fırlatarak itme üreten tepki motorlarıdır. Çoğu roket motoru, gerekli enerjiyi sağlamak için reaktif kimyasalların yanmasını kullanır, ancak soğuk gaz iticileri ve nükleer termal roketler gibi yanmayan biçimleri de mevcuttur. Roket motorları tarafından tahrik edilen araçlara genellikle roket denir. Roket araçları, çoğu yanmalı motorun aksine kendi yükseltgen taşır, bu nedenle roket motorları, uzay aracını ve balistik füzeleri itmek için bir boşlukta kullanılabilir.
+
+Diğer jet motoru türleriyle karşılaştırıldığında, roket motorları en hafif ve en yüksek itme gücüne sahiptir, ancak en az yakıt verimliliğine sahiptir (en düşük özgül dürtüye sahiptirler). İdeal egzoz, tüm elementlerin en hafifi olan hidrojendir, ancak kimyasal roketler, egzoz hızını azaltan daha ağır türlerin bir karışımını üretir. Oberth etkisi nedeniyle roket motorları yüksek hızlarda daha verimli hale gelir.
+
+**Maddenin ana başlıkları:** Terimler · Çalışma prensibi · Tam performans · Soğuma · Mekanik sorunlar · Akustik problemler · Deneme · Güvenlik
+
+**Komşu kavramlar:** [Yükseltgen](https://tr.wikipedia.org/wiki/Y%C3%BCkseltgen) · [Balistik füze](https://tr.wikipedia.org/wiki/Balistik_f%C3%BCze) · [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) · [Hidrojen](https://tr.wikipedia.org/wiki/Hidrojen)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Roket_motoru) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RS-68_rocket_engine_test.jpg)*
+
+---
+
+## 4. Uluslararası Uzay İstasyonu
+
+![Uluslararası Uzay İstasyonu](../../assets/lessons/international_space_station.webp)
+
+Uluslararası Uzay İstasyonu (İngilizce: International Space Station ya da kısaca ISS, Rusça: Междунаро́дная косми́ческая ста́нция (МКС), Mejdunarodnaya kosmiçeskaya stantsiya (MKS)), insanlığın bugüne kadarki en büyük ve en uzun ömürlü uzay istasyonudur. Başlangıçta ABD öncülüğünde planlanan istasyon, yapımına başlandığı 1998 yılından bu yana 16 ülke ve 5 uzay ajansı tarafından uluslararası iş birliği içinde işletilmekte ve geliştirilmektedir. Uzaydaki en büyük insan yapımı nesnedir. Yapım ve işletim masrafları 2018 itibarıyla 100 milyar avroyu aşmıştır.
+
+İstasyon, alçak Dünya yörüngesine yerleştirilmiş bir yörünge üssü, başka bir deyişle üzerinde yaşanabilen yapay bir uydudur. Yörüngede bir araya getirilen modüllerden inşa edilen istasyonun ilk parçası 1998 yılında fırlatılmıştır. İstasyonun yapısı temel olarak basınçlı modüller, destekleyici dış iskelet ve güneş panellerinden meydana gelmektedir. Dünya yörüngesinde bulunan en büyük yapay uydudur. Uygun saatlerde yeryüzünden bakıldığında çıplak gözle görülebilmektedir. ISS, bugüne kadar inşa edilen ve içerisinde mürettebat barındıran dokuzuncu uzay istasyonudur.
+
+Uluslararası Uzay İstasyonu, deneyler için uzay ve düşük yer çekimi ortamı sağlayan bir laboratuvar merkezidir. Mürettebatın biyoloji, fizyoloji, fizik, kimya, astronomi, meteoroloji ve daha birçok dalda deneyler yapmasına olanak verir. İstasyon ayrıca Ay ve Mars görevlerinde kullanılması planlanan ekipman ve sistemlerin, kullanım öncesi uzayda test edilmeleri için uygun bir ortam sağlar.
+
+**Maddenin ana başlıkları:** Amaç
+
+**Komşu kavramlar:** [Ay](https://tr.wikipedia.org/wiki/Ay) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Uzay istasyonu](https://tr.wikipedia.org/wiki/Uzay_istasyonu) · [Alçak Dünya yörüngesi](https://tr.wikipedia.org/wiki/Al%C3%A7ak_D%C3%BCnya_y%C3%B6r%C3%BCngesi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Uzay_%C4%B0stasyonu) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Havacılık ve uzay mühendisliği** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Havacılık ve uzay mühendisliği** ile **Havacılık** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Rüzgâr tüneli** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Rüzgâr tüneli** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Rüzgâr tüneli** ile **Katı cisim** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Roket motoru** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Roket motoru** maddesinin «Terimler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Roket motoru** ile **Yükseltgen** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Uluslararası Uzay İstasyonu** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Uluslararası Uzay İstasyonu** maddesinin «Amaç» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Uluslararası Uzay İstasyonu** ile **Ay** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Havacılık ve uzay mühendisliği**, **Rüzgâr tüneli**, **Roket motoru**, **Uluslararası Uzay İstasyonu** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Havacılık ve Uzay Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Havacılık ve Uzay Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Havacılık ve Uzay Mühendisliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Havacılık ve Uzay Mühendisliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Hipersonik İtki Sistemleri, Scramjet Termodinamiği ve Yörünge Mekaniği](04_Arastirma_ve_Bitirme/arastirma_hipersonik_itki_ve_orbital_mekanik.md)
+- [Lisansüstü ve Akademik Kariyer — Havacılık ve Uzay Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Havacılık ve Uzay Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

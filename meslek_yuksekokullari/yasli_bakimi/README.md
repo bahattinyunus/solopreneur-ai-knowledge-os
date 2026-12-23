@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Elderly care** — Elderly care, also known as eldercare or aged care, aims to serve the daily needs of old adults.
+- **Huzurevi** — Huzurevi; belli bir yaşın üzerinde hayatını tek başına idame ettirmekte zorlanan yaşlıların 24 saat ve yaşam boyu bakımlarının yapıldığı, sosyal bir yaşam sunan ve çoğu zaman ücretli bakım merkezidir.
+- **İleri yaş** — İleri yaş, insanın yaşam beklentisine yaklaşan veya aşan yaşları ifade eder ve bu nedenle insan yaşam döngüsünün sonudur.
+- **Yaşlılık hekimliği** — Yaşlılık hekimliği ya da geriatri hekimliği, yaşlılık dönemindeki sağlık sorunları ve bu sorunların tedavileriyle ilgilenen tıp dalıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

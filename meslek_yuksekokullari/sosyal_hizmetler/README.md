@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sosyal hizmet** — Sosyal hizmet, belirli bir disiplin içerisinde birey, aile, grup ve toplum için genel refah düzeyini ve sosyal işlevselliği artırma çabalarına denir.
+- **Toplum merkezi** — Toplum merkezi, bir toplulukta yaşayan bireylerin çeşitli sosyal, kültürel, eğitsel ve dinlenme amaçlı faaliyetlerde bulunmaları için kullanılan bir tesistir.
+- **Gönüllü** — Gönüllü, içinde bulunduğu toplulukta herhangi bir karşılık ya da çıkar beklemeksizin bir işi yapmayı kendiliğinden üstlenen kişidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

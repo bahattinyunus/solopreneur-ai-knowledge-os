@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ekonomi** — Ekonomi veya İktisat, mal ve hizmetlerin üretim, dağıtım ve tüketimini inceleyen sosyal bilimdir.
+- **Arz ve talep** — Mikroekonomi teorisinde, arz ve talep arasındaki karşılıklı dengeye dayanan ekonomi modeli, rekabet içindeki piyasalardaki ürünlerin fiyatlarını ve satışlarını tanımlamak, açıklamak ve tahmin etmek için, Alfred…
+- **Adam Smith** — Adam Smith FRSA (/ˈædəm smɪθ/; y. 16 Haziran [E.U. 5 Haziran] 1723 – 17 Temmuz 1790), "Ekonominin Babası" ve "Kapitalizmin Babası" olarak anılan İskoç ekonomist, ahlak filozofu, politik ekonominin öncüsü ve İskoç…
+- **New York Menkul Kıymetler Borsası** — New York Menkul Kıymetler Borsası (İngilizce: New York Stock Exchange; NYSE), Amerika Birleşik Devletleri, New York City, Aşağı Manhattan, 11 Wall Street'te bulunan menkul kıymet borsasıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

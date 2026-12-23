@@ -1,0 +1,106 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Uluslararası Kruvaziyer Yönetimi — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Kruvaziyer** | Cruise ship | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Cruise industry** | Cruise industry | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Okyanus gemisi** | Ocean liner | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Uluslararası Kruvaziyer Yönetimi"])
+    B --> K1["Kruvaziyer"]
+    K1 -.-> K1_1("Turist")
+    K1 -.-> K1_2("Güneş")
+    B --> K2["Cruise industry"]
+    K2 -.-> K2_1("Cruise ships")
+    K2 -.-> K2_2("Ports")
+    B --> K3["Okyanus gemisi"]
+    K3 -.-> K3_1("Atlas Okyanusu")
+    K3 -.-> K3_2("Avrupa")
+```
+
+---
+
+## 1. Kruvaziyer
+
+![Kruvaziyer](../../assets/lessons/cruise_ship.webp)
+
+Kruvaziyer gemi, üzerinde birçok konaklama, yemek, eğlence seçenekleri bulunan; yüksek hizmet standartlarına sahip; programlanmış belirli rotalarda turistik amaçlı olarak çalışan yolcu gemileridir. Uluslararası Kruvaziyer Hatları Birliği'nin tanımı ile; derin sularda en az iki gün kalabilecek, en az 100 yolcu kapasiteli olmaları gerekmektedir.
+
+Deniz, Güneş'e ve kum bağlı klasik turizmden bıkan insanların alternatif arayışlarından biri de kruvaziyer turizmidir. Bu yolculuk turistin aradığı konforlu, güvenli, alternatifli güzergâh seçmelerine olanak sağlar. Dört ilâ beş yıldızlı yüzen otele benzeyen gemilerde alış-veriş merkezi, balkonlu kamaralar, bar, casino, dinlenme, eğlence, konferans salonu, kütüphane, okuma, restoran hizmeti, spor ve terapi merkezleri, tiyatro, uydu haberleşmesi gibi hizmetler bulunur. Yüzen şehre benzeyen gemilerde kendilerine ait günlük yayınlanan gazete ve dergileri bulunabilir.
+
+**Maddenin ana başlıkları:** Tarihçe · Gemi organizasyonu · Güvenlik · Çevresel etki
+
+**Komşu kavramlar:** [Turist](https://tr.wikipedia.org/wiki/Turist) · [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) · [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Casino](https://tr.wikipedia.org/wiki/Casino) · [Restoran](https://tr.wikipedia.org/wiki/Restoran)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kruvaziyer) · CC BY-SA 4.0 — Görsel: W. Bulach · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0_7842_Oslo_-_F%C3%A4hrhafen.jpg)*
+
+---
+
+## 2. Cruise industry
+
+![Cruise industry](../../assets/lessons/cruise_line.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+The cruise industry consists of all businesses involved in leisure travel for the public on cruise ships or river boats. These include cruise lines, ports, recruitment agencies, resorts, shipbuilders, tour operators and travel agents. It is part of the larger tourist industry.
+
+Cruise lines are a form of passenger line with a greater focus on leisure, hospitality and entertainment. Ships have both a regular crew headed by a ship's captain, and a hospitality staff headed by the equivalent of a hotel manager. Packages provided by cruise lines vary but all include accommodation, meals and entertainment. Extra fees may be charged for alcohol, fine dining, spa treatments and shore excursions.
+
+Among cruise lines, some are direct descendants of the traditional passenger lines (such as Cunard), while others were founded since the 1960s specifically for cruising.
+
+The business is extremely volatile. The ships are massive capital expenditures with very high operating costs, and a slight dip in bookings can easily put a company out of business. Cruise lines frequently sell, renovate or rename their ships to keep up with travel trends. Ships are operated continually and unscheduled maintenance can result in thousands of dissatisfied customers.
+
+A common practice in the cruise industry in listing cruise ship transfers and orders is to list the smaller operating company, not the larger holding corporation, as the recipient cruise line of the sale, transfer, or new order. For example, Carnival Cruise Line and Holland America Line are cruise lines whereas Carnival Corporation & plc and Royal Caribbean Group are considered holding corporations.
+
+**Maddenin ana başlıkları:** Cruise lines · History · Regional industries · Overtourism
+
+**Komşu kavramlar:** [Cruise ships](https://en.wikipedia.org/wiki/Cruise_ships) · [Ports](https://en.wikipedia.org/wiki/Ports) · [Resorts](https://en.wikipedia.org/wiki/Resorts) · [Tour operators](https://en.wikipedia.org/wiki/Tour_operators) · [Holland America Line](https://en.wikipedia.org/wiki/Holland_America_Line)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cruise_industry) · CC BY-SA 4.0 — Görsel: RCraig09 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990-_Cruise_ship_passenger_count_-_annually.svg)*
+
+---
+
+## 3. Okyanus gemisi
+
+![Okyanus gemisi](../../assets/lessons/ocean_liner.webp)
+
+Okyanus gemisi, Atlas Okyanusu'nu aşarak Avrupa ve Amerika arasında sefer yapan yolcu gemisi türüdür.
+
+**Komşu kavramlar:** [Atlas Okyanusu](https://tr.wikipedia.org/wiki/Atlas_Okyanusu) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Amerika](https://tr.wikipedia.org/wiki/Amerika) · [Yolcu gemisi](https://tr.wikipedia.org/wiki/Yolcu_gemisi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okyanus_gemisi) · CC BY-SA 4.0 — Görsel: Thcipriani · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Kruvaziyer** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Kruvaziyer** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Kruvaziyer** ile **Turist** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Cruise industry** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Cruise industry** maddesinin «Cruise lines» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Cruise industry** ile **Cruise ships** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Okyanus gemisi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Okyanus gemisi** ile **Atlas Okyanusu** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Kruvaziyer**, **Cruise industry**, **Okyanus gemisi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Uluslararası Kruvaziyer Yönetimi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Uluslararası Kruvaziyer Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Uluslararası Kruvaziyer Yönetimi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Uluslararası Kruvaziyer Yönetimi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Uluslararası Kruvaziyer Yönetimi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Uluslararası Kruvaziyer Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Uluslararası Kruvaziyer Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Bölüm rehberi](README.md)

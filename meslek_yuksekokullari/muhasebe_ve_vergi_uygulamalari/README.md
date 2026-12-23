@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kayıt tutma** — Kayıt tutma finansal işlemlerin kaydıdır ve işletmede muhasebe sürecinin bir parçasıdır.
+- **Fatura** — Fatura, satıcı firma tarafından alıcı firma adına tanzim edilen, mal veya hizmetin satıldığını gösteren bir belgedir.
+- **Hesap makinesi** — Hesap makinesi, ilk zamanlar dört işlemi yapabilen, daha sonraları geliştirilerek her türlü sayısal işlemi yapar duruma getirilen elektronik ve mekanik bir araçtır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

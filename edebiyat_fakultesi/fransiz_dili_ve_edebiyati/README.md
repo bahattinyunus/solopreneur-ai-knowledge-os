@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Fransız edebiyatı** — Fransız edebiyatı, Fransızca kullanılarak ortaya çıkan edebiyat ürünlerini kapsar.
+- **Victor Hugo** — Victor Marie Hugo (Fransızca telaffuz: [viktɔʁ maʁi yɡo]; 26 Şubat 1802, Besançon - 22 Mayıs 1885, Paris), Romantizm akımına bağlı Fransız şair, romancı ve oyun yazarıdır.
+- **Molière** — Jean-Baptiste Poquelin daha bilinen adıyla Molière (15 Ocak 1622 – 17 Şubat 1673), Fransız oyun yazarı ve oyuncu.
+- **Fransız Akademisi** — Fransız Akademisi (Fransızca: Académie française), Fransızca ile ilgili konularda Fransa'nın asli kurumu niteliğindedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

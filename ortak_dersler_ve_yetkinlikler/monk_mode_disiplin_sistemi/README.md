@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Manastır** — Manastır, din görevlilerinin ve kendini dine adayan kimselerin bir arada yaşadığı dinî yapıdır.
+- **Meditasyon** — Meditasyon ya da dalınç, Latince meditatio kelimesinden türetilmiş, sözcük anlamıyla birçok Batı dilinde "derin düşünme" anlamına gelmekte olan bir terim olup, sözlüklerde, "kişinin iç huzuru, sükûnet, değişik şuur…
+- **Zen** — Zen (Japonca: 禪, hiragana: ぜん), kökeni Hindistan'daki dhyana (ध्यान) ekolüne kadar uzanan bir Mahāyāna Budist ekolünün Japoncadaki ismidir.
+- **Scriptorium** — Scriptorium, Orta Çağda el yazması kitapların üretildiği ve kopyalandığı atölyelerdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

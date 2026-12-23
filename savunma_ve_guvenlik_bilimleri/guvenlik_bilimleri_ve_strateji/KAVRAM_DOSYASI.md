@@ -1,0 +1,134 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Güvenlik Bilimleri ve Strateji — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Security studies** | Security studies | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 20.004 |
+| 2 | **Carl von Clausewitz** | Carl von Clausewitz | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Nükleer caydırıcılık** | Deterrence theory | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 23.586 |
+| 4 | **NATO** | NATO | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Güvenlik Bilimleri ve Strateji"])
+    B --> K1["Security studies"]
+    K1 -.-> K1_1("International security")
+    K1 -.-> K1_2("National security")
+    B --> K2["Carl von Clausewitz"]
+    K2 -.-> K2_1("Prusya")
+    K2 -.-> K2_2("Napolyon Savaşları")
+    B --> K3["Nükleer caydırıcılık"]
+    K3 -.-> K3_1("Soğuk Savaş")
+    K3 -.-> K3_2("Nükleer silah")
+    B --> K4["NATO"]
+    K4 -.-> K4_1("Kuzey Atlantik Antlaşması")
+    K4 -.-> K4_2("İngilizce")
+```
+
+---
+
+## 1. Security studies
+
+![Security studies](../../assets/lessons/security_studies.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Security studies, also known as international security studies, is an academic sub-field within the wider discipline of international relations that studies organized violence, military conflict, national security, and international security.
+
+While the field (much like its parent field of international relations) is often meant to educate students who aspire to professional careers in think tanks, consulting, defense contractors, human rights NGOs or in government service positions focused on diplomacy, foreign policy, conflict resolution and prevention, emergency and disaster management, intelligence, and defense, it can also be tailored to students seeking to professionally conduct academic research within academia, or as public intellectuals, pundits or journalists writing about security policy.
+
+**Maddenin ana başlıkları:** History · Book series · Journals
+
+**Komşu kavramlar:** [International security](https://en.wikipedia.org/wiki/International_security) · [National security](https://en.wikipedia.org/wiki/National_security) · [International relations](https://en.wikipedia.org/wiki/International_relations) · [Think tanks](https://en.wikipedia.org/wiki/Think_tanks) · [Consulting](https://en.wikipedia.org/wiki/Consulting)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Security_studies) · CC BY-SA 4.0 — Görsel: Jdforrester · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg)*
+
+---
+
+## 2. Carl von Clausewitz
+
+![Carl von Clausewitz](../../assets/lessons/carl_von_clausewitz.webp)
+
+Carl Philipp Gottlieb von Clausewitz (1 Temmuz 1780 - 16 Kasım 1831), Prusyalı general ve entelektüel.
+
+Orta dereceli feodal-aristokrat bir aileden geliyordu. Adındaki "von" sözcüğü onun aristokrat olduğunu gösterir. Devrimci Fransa'nın ordularına karşı piyade askeri olarak Rus-Alman Lejyonunda çarpışmalara katıldı, ilk askeri tecrübelerini böyle kazandı. (Napolyon Savaşları.) Kısa süre sonra Prusya Krallığı kalbinde askeri-siyasi bir kurmay subayı olarak görev aldı.
+
+Babası da Prusya ordusunda subaydı. Clausewitz, ilk muharebeye 13 yaşındayken girdi. 38 yaşında tuğgeneralliğe terfi etti. Aristokrat ailelerden birinin kızıyla evlendi. Askeri yetenekleri sebebiyle Berlin'deki merkezi askeri çevrelere girdi. 1812-1814 yılları arasında Rusya'daydı. Burada da I. Napolyon'un birliklerine karşı savaşlara katıldı.
+
+Napoleon'un sonunu getiren Belçika'daki Waterloo Savaşı'nda önemli rol oynadı.
+
+1818'de tekrar Prusya Savaş Akademisi yöneticiliğine getirildi. Bu görev başındayken öldü.
+
+Clausewitz'in en ünlü eseri Savaş Üzerine'dir. Ona göre, "Savaş siyasetin başka araçlarla (şiddet araçlarıyla) devamıdır." Bütün savaşların amacı, düşman silahlı kuvvetlerini yok etme yoluyla onun iradesini teslim almaktır. Taktik, muharebe bilimi; strateji de savaş bilimidir. Taktik zaferler fiziki olgulardır; ama stratejik zafer manevi bir olgudur. Savaşta savunma pozisyonu saldırı pozisyonuna göre, pasif ve dolayısıyla savaşın doğasına aykırı olmakla birlikte avantajlı bir pozisyondur. Bu kitap hemen bütün dünya dillerine tercüme edilmiştir. Hayattayken kitabını yayınlayamadı, bunda mükemmeliyetçi üslubunun da payı vardır; ancak karısı onun notlarından yararlanarak kitabı yayına sürdü.
+
+**Maddenin ana başlıkları:** Hayatı · Eseri · Etkisi
+
+**Komşu kavramlar:** [Prusya](https://tr.wikipedia.org/wiki/Prusya) · [Napolyon Savaşları](https://tr.wikipedia.org/wiki/Napolyon_Sava%C5%9Flar%C4%B1) · [Prusya Krallığı](https://tr.wikipedia.org/wiki/Prusya_Krall%C4%B1%C4%9F%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Carl_von_Clausewitz) · CC BY-SA 4.0 — Görsel: Wilhelm Wach · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clausewitz.jpg)*
+
+---
+
+## 3. Nükleer caydırıcılık
+
+![Nükleer caydırıcılık](../../assets/lessons/deterrence_theory.webp)
+
+Nükleer caydırıcılık, Soğuk Savaş döneminde nükleer silahların kullanımı ile ilgili bir askerî stratejidir. Nükleer silahların yüksek yıkıcı gücünden dolayı bu nükleer silaha sahip bir güç sürpriz bir saldırıyla yok olmasına karşı korunması koşuluyla daha güçlü bir düşmanı caydırabilmektedir.
+
+**Komşu kavramlar:** [Soğuk Savaş](https://tr.wikipedia.org/wiki/So%C4%9Fuk_Sava%C5%9F) · [Nükleer silah](https://tr.wikipedia.org/wiki/N%C3%BCkleer_silah)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%BCkleer_cayd%C4%B1r%C4%B1c%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Frank Trevino; Department of Defense. American Forces Information… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pershing_II_missiles_(single_stage_versions)_at_McGregor_Range.jpg)*
+
+---
+
+## 4. NATO
+
+![NATO](../../assets/lessons/nato.webp)
+
+Kuzey Atlantik Antlaşması Örgütü veya NATO (İngilizce: North Atlantic Treaty Organization, Fransızca: Organisation du traité de l'Atlantique nord, OTAN), 4 Nisan 1949'da 12 ülke (Belçika, Kanada, Danimarka, Fransa, İzlanda, İtalya, Lüksemburg, Hollanda, Norveç, Portekiz, Birleşik Krallık ve Amerika Birleşik Devletleri) tarafından imzalanan Kuzey Atlantik Antlaşması'na dayanarak kurulan ve farklı dönemlerde 20 ülkenin daha katıldığı uluslararası askerî ittifaktır.
+
+İttifak üyeleri herhangi bir dış güçten gelebilecek saldırıya karşı ortak savunma yapmaktadır. NATO'nun merkezi, örgütün Kuzey Amerika ve Avrupa'daki 32 üyesinden biri olan Belçika'nın başkenti Brüksel'de bulunmaktadır. 19 ülke NATO'nun "Barış İçin Ortaklık" adlı girişiminde yer alırken 19 ülke kurumsallaşmış diyalog programlarına dâhildir. Tüm NATO üyelerinin toplam askerî harcaması, dünyadaki savunma harcamalarının %70'inden fazladır. Üyelerin savunma harcamalarının GSYİH'lerinin %5'i kadar olması taahhüt edilmiştir.
+
+NATO, Kore Savaşı üye ülkeleri harekete geçirene ve yüksek rütbeli iki Amerikalı komutanın yönlendirmesiyle birleşik bir askerî yapı kurulana kadar siyasi bir ortaklıktan ötesi değildi. Soğuk Savaş süreci, 1955'te kurulan Varşova Paktı'na üye ülkelerle çekişmelere yol açtı. Avrupa ülkeleri ile ABD arasındaki ilişkilerin dinamikleri ve savunma stratejilerinin güvenirliği konusundaki görüş ayrılıkları, bağımsız Fransız nükleer caydırıcılığına ve 1966'da Fransa'nın NATO'nun askerî kanadından çekilmesine yol açan NATO savunmasının olası bir Sovyet işgaline karşı güvenilirliğine olan şüpheler ile birlikte zaman zaman artış gösterdi.
+
+**Maddenin ana başlıkları:** Tarihçe · Askerî operasyonlar · Katılımcı ülkeler · Yapılar
+
+**Komşu kavramlar:** [Kuzey Atlantik Antlaşması](https://tr.wikipedia.org/wiki/Kuzey_Atlantik_Antla%C5%9Fmas%C4%B1) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Belçika](https://tr.wikipedia.org/wiki/Bel%C3%A7ika) · [Kanada](https://tr.wikipedia.org/wiki/Kanada)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/NATO) · CC BY-SA 4.0 — Görsel: Влада на Република Северна Македонија · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Security studies** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Security studies** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Security studies** ile **International security** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Carl von Clausewitz** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Carl von Clausewitz** maddesinin «Hayatı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Carl von Clausewitz** ile **Prusya** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Nükleer caydırıcılık** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Nükleer caydırıcılık** ile **Soğuk Savaş** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **NATO** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **NATO** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **NATO** ile **Kuzey Atlantik Antlaşması** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Security studies**, **Carl von Clausewitz**, **Nükleer caydırıcılık**, **NATO** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Güvenlik Bilimleri ve Strateji Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Güvenlik Bilimleri ve Strateji: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Güvenlik Bilimleri ve Strateji: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Güvenlik Bilimleri ve Strateji: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Güvenlik Bilimleri ve Strateji: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Güvenlik Bilimleri ve Strateji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Güvenlik Bilimleri ve Strateji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

@@ -1,0 +1,115 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Açık Kaynak İstihbaratı (OSINT) — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Uydu görüntüleri** | Satellite imagery | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 108.217 |
+| 2 | **Geopositioning** | Geopositioning | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Arama motoru** | Search engine | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Açık Kaynak İstihbaratı OSINT"])
+    B --> K1["Uydu görüntüleri"]
+    K1 -.-> K1_1("Görüntü")
+    K1 -.-> K1_2("Dünya")
+    B --> K2["Geopositioning"]
+    K2 -.-> K2_1("Geographic position")
+    K2 -.-> K2_2("Latitude")
+    B --> K3["Arama motoru"]
+    K3 -.-> K3_1("World Wide Web")
+```
+
+---
+
+## 1. Uydu görüntüleri
+
+![Uydu görüntüleri](../../assets/lessons/satellite_imagery.webp)
+
+Uydu görüntüleri (Dünya gözlem görüntüleri, uzaydan fotoğraf ya da kısaca uydu fotoğrafı), dünyada devletler ve işletmeler tarafından işletilen görüntüleme uyduları tarafından toplanan Dünya'nın görüntüleridir. Uydu görüntüleme şirketleri, Apple Haritalar ve Google Haritalar gibi işletmelere ve hükûmetlere lisans vererek görüntüleri satar.
+
+Uzaydan ilk görüntüler yörünge altı uçuşlarında çekildi. 24 Ekim 1946'da ABD tarafından başlatılan V-2 uçuşu, her 1,5 saniyede bir görüntü aldı. 65 mil (105 km) apogee ile çekilen bu fotoğraflar, 1935'te Explorer II balon görevi tarafından kaydedilen bir önceki rekor 13,7 mil (22 km)'den beş kat daha yüksekti. Dünyanın ilk uydu (yörünge) fotoğrafları 14 Ağustos 1959'da ABD Explorer 6 tarafından çekildi. Ay'ın ilk uydu fotoğrafları 6 Ekim 1959'da Sovyet uydusu Luna 3 tarafından Ay'ın uzak tarafını fotoğraflama göreviyle çekilmiş olabilir. Mavi Bilye fotoğrafı 1972 yılında uzaydan çekilmiş ve medyada ve halk arasında çok popüler olmuştur. Yine 1972'de Amerika Birleşik Devletleri, Dünya'nın uzaydan görüntülerinin alınmasına yönelik en büyük program olan Landsat programı'nı başlattı. 1977'de, ilk gerçek zamanlı uydu görüntüleri ABD'nin KH-11 uydu sistemi tarafından elde edildi. En son Landsat uydusu Landsat 9, 27 Eylül 2021'de fırlatıldı.
+
+NASA tarafından çekilen tüm uydu görüntüleri NASA Earth Observatory tarafından yayınlanır ve halka ücretsiz sunulur. Diğer bazı ülkelerde uydu görüntüleme programları vardır ve ortak bir Avrupa çabası, çeşitli sensörler taşıyan Avrupa Uzaktan Algılama Uydusu (ERS) ve Envisat uydularını başlattı. Ticari uydu görüntüleri sağlayan özel şirketler de vardır. 21.
+
+**Maddenin ana başlıkları:** Tarihçe · Veri özellikleri · Görüntüleme uyduları
+
+**Komşu kavramlar:** [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Apple Haritalar](https://tr.wikipedia.org/wiki/Apple_Haritalar) · [Google Haritalar](https://tr.wikipedia.org/wiki/Google_Haritalar) · [V-2](https://tr.wikipedia.org/wiki/V-2)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uydu_g%C3%B6r%C3%BCnt%C3%BCleri) · CC BY-SA 4.0 — Görsel: U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg)*
+
+---
+
+## 2. Geopositioning
+
+![Geopositioning](../../assets/lessons/geolocation.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Geopositioning is the process of determining or estimating the geographic position of an object or a person.
+
+Geopositioning yields a set of geographic coordinates (such as latitude and longitude) in a given map datum. Geographic positions may also be expressed indirectly, as a distance in linear referencing or as a bearing and range from a known landmark.
+
+The resulting geoposition is sometimes referred to as geolocation, and the process of geopositioning may also be described as geo-localization.
+
+In turn, positions can be used to determine a more easily understandable location, such as a street address (see reverse geocoding).
+
+animal geotracking, the process of inferring the location of animals over time;
+
+positioning system, the mechanisms for the determination of geographic positions in general;
+
+internet geolocation, geolocating a device connected to the internet;
+
+**Maddenin ana başlıkları:** Geofencing · Background
+
+**Komşu kavramlar:** [Geographic position](https://en.wikipedia.org/wiki/Geographic_position) · [Latitude](https://en.wikipedia.org/wiki/Latitude) · [Longitude](https://en.wikipedia.org/wiki/Longitude) · [Map datum](https://en.wikipedia.org/wiki/Map_datum) · [Linear referencing](https://en.wikipedia.org/wiki/Linear_referencing)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Geopositioning) · CC BY-SA 4.0 — Görsel: Éric Chassaing · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geolocation.png)*
+
+---
+
+## 3. Arama motoru
+
+![Arama motoru](../../assets/lessons/web_search_engine.webp)
+
+Web arama motoru veya internet arama motoru, web'de sistematik bir şekilde internet kullanıcılarının istedikleri bilgilere anında erişebilmek için sıkça kullandıkları bir yazılım türüdür. Birincil işlevi internette veya internetin bir kısmında bulunmuş olan verileri bir araya getirmek ve raporlamaktır. Arama sonuçları genellikle satırlara ayrılmış sonuç sayfaları şeklinde sunulur. Bulunan bilgiler arasında web sayfası bağlantıları, görseller, videolar, infografikler, yazılar, akademik makaleler ve diğer dosya türleri yer alabilir. Arama motoru, çıktı olarak elde edilmiş kayıtlar ve bilgilerin hepsini birbiriyle karşılaştırarak sorgulayan, bir sorgunun kabul edilebilmesi için gerekli faaliyetleri gerçekleştiren, elde edilen verilerin performanslarının en yüksek olmasını amaçlayan bir sorgulama ve bulma mekanizmasıdır. Bazı arama motorları, veri tabanlarında ve kamuya açık dizinlerde bulunan bilgileri de indeksler. Bu noktada toplanan veriler, web sitesi URL'sini, web sitesinin içeriğini açıklayan bazı anahtar kelimeleri veya anahtar kelime gruplarını, web sayfasını oluşturan kod yapısını ve web sitesinde verilen bağlantıları içerir. Arama motorları, insanlar tarafından derlenen web dizinlerinin aksine, "örümcek" denilen botlar tarafından toplanan bilgileri belirli bir algoritma yardımıyla gerçek zamanlı olarak yansıtabilirler. Ve de günümüzde World Wide Web ile çok iyi bir hale gelen arama motorları, giderek profesyonelleşmeye devam etmektedir.
+
+**Maddenin ana başlıkları:** Tarihi · Arama Motoru olarak Google · Arama Motoru Optimizasyonu (SEO) · İşlevleri ve Çalışması · Arama Motoru Mimarisi · Arama Motorları ve Dizinler · Arama Motorları Kullanımının Ülkelere Göre Dağılımı
+
+**Komşu kavramlar:** [World Wide Web](https://tr.wikipedia.org/wiki/World_Wide_Web)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arama_motoru) · CC BY-SA 4.0 — Görsel: Mplungjan · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Google_search_result_for_Magic_Flute_opera.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Uydu görüntüleri** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Uydu görüntüleri** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Uydu görüntüleri** ile **Görüntü** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Geopositioning** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Geopositioning** maddesinin «Geofencing» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Geopositioning** ile **Geographic position** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Arama motoru** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Arama motoru** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Arama motoru** ile **World Wide Web** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Uydu görüntüleri**, **Geopositioning**, **Arama motoru** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Açık Kaynak İstihbaratı (OSINT) Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Açık Kaynak İstihbaratı (OSINT): Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Açık Kaynak İstihbaratı (OSINT): Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Açık Kaynak İstihbaratı (OSINT): İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Açık Kaynak İstihbaratı (OSINT): Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Açık Kaynak İstihbaratı (OSINT): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Açık Kaynak İstihbaratı (OSINT): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

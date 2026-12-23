@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sosyal medya** — Sosyal medya, kullanıcıların internette aradığı, kullandığı ve içerik ürettiği interaktif iletişim platformlarıdır.
+- **Akıllı telefon** — Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik özelliklere, bilgisayar dünyasının bir ürünü olan PDA'lerin özelliklerinin de eklenmesiyle tasarlanan gelişmiş mobil iletişim cihazıdır.
+- **Podcast** — Podcasting, çoğunlukla dizi hâlindeki sayısal ses ve dijital medya ürünlerinin (radyo programları, videolar vs.) internet üzerinden -genellikle bildirim yoluyla- bilgisayar ve taşınabilir cihazlara (cep telefonu,…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

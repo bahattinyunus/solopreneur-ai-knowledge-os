@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Stadyum** — Stadyum veya stat, çeşitli spor müsabakalarının yapılabilmesi için özel olarak yapılmış spor tesisleri.
+- **Uluslararası Olimpiyat Komitesi** — Uluslararası Olimpiyat Komitesi (İngilizceː International Olympic Committee, IOC, Fransızca: Comité international olympique, CIO), 23 Haziran 1894 günü Pierre de Coubertin'in önderliğinde kurulmuş olan ve Olimpiyat…
+- **Spor pazarlaması** — Spor pazarlaması, spor türleri ile ilgili bir pazarlama'dır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

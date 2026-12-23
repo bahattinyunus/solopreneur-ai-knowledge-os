@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ofis** — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır.
+- **Sekreter** — Sekreter, kâtip ya da yazman, bir şirket veya yönetici için temel büro, kurum ve ofis sorumluluklarını yerine getiren mesleki san.
+- **Daktilo** — Daktilo ya da yazı makinesi, bir klavye aracılığıyla harekete getirilen harfleri mürekkepli bir sistem yardımıyla kağıda basarak yazı yazan makine.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

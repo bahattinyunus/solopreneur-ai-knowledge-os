@@ -76,6 +76,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Paramedik** — Paramedik (resmî adıyla ambulans ve acil bakım teknikeri) acil tıp hizmetlerinde, yaşam zincirinin anahtarı olarak tanımlanan ve hastane öncesi acil bakımın en önemli parçasını oluşturan; genellikle kritik durumdaki…
+- **Kalp masajı** — Kalp masajı, resusitasyon, kardiyopulmoner resusitasyon, kalp-akciğer canlandırması veya kısa adıyla CPR (İng: cardiopulmonary resuscitation), kalbi duran bir kişide kan dolaşımını ve solunum sistemini tekrar çalışır…
+- **Automated external defibrillator** — An automated external defibrillator (AED) is a portable electronic device that automatically diagnoses the life-threatening cardiac arrhythmias of ventricular fibrillation (VF) and pulseless ventricular tachycardia,…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

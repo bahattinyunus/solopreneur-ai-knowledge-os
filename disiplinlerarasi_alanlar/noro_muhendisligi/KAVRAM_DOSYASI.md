@@ -1,0 +1,124 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Nöro Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Nöromühendislik** | Neural engineering | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 2.562 |
+| 2 | **Derin beyin stimülasyonu** | Deep brain stimulation | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 45.718 |
+| 3 | **Nöroprotez** | Neuroprosthetics | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 6.922 |
+| 4 | **İnsan beyni** | Human brain | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 61.846 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Nöro Mühendisliği"])
+    B --> K1["Nöromühendislik"]
+    K1 -.-> K1_1("Biyomedikal mühendislik")
+    B --> K2["Derin beyin stimülasyonu"]
+    K2 -.-> K2_1("Beyin")
+    K2 -.-> K2_2("İngilizce")
+    B --> K3["Nöroprotez"]
+    K3 -.-> K3_1("Protez")
+    K3 -.-> K3_2("Bilim")
+    B --> K4["İnsan beyni"]
+    K4 -.-> K4_1("Sinir sistemi")
+    K4 -.-> K4_2("Omurilik")
+```
+
+---
+
+## 1. Nöromühendislik
+
+![Nöromühendislik](../../assets/lessons/neural_engineering.webp)
+
+Nöromühendislik, biyomedikal mühendislik alanı içinde bir alt disiplindir ve nöral sistemlerin anlaşılması, onarımı, yenilenmesi ve geliştirilmesi için mühendislik tekniklerini kullanmaya dayanır.
+
+**Komşu kavramlar:** [Biyomedikal mühendislik](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendislik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%B6rom%C3%BChendislik) · CC BY-SA 4.0 — Görsel: Sailko · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electric_catfish_in_Mastaba_of_Ti_bas-relief_colour.jpg)*
+
+---
+
+## 2. Derin beyin stimülasyonu
+
+![Derin beyin stimülasyonu](../../assets/lessons/deep_brain_stimulation.webp)
+
+Derin beyin stimülasyonu (DBS) (İngilizce: deep brain stimulation), beynin spesifik bölümlerini elektriksel uyaran bir beyin pacemaker (uyarıcı) implantasyonunu da içeren bir grup tedavi çeşidinden biridir.
+
+Bu cerrahi yöntem, Parkinson hastalığı ile alakalı şiddetli esansiyel tremor ve tremor, rijitide ve bradikinezi (yavaş hareket) için kullanılmakla birlikte distoni ve diğer durumlarda da kullanılmıştır. Beyin uyarıcılarının kullanımı FDA tarafından 1997'de epilepsi (bu tedavi yöntemi vagus siniri stimülasyonu olarak adlandırılmaktadır), Parkinson hastalığı ve esansiyel tremor tedavisi için onaylanmıştır; Nisan 2003'te de primer distoni için. Mart 2005'te de basılan bir Kanada kökenli çalışma sonuçları DBS'in tedaviye dirençli klinik depresyon semptomlarını azalttığını göstermiştir.
+
+**Komşu kavramlar:** [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Parkinson hastalığı](https://tr.wikipedia.org/wiki/Parkinson_hastal%C4%B1%C4%9F%C4%B1) · [Tremor](https://tr.wikipedia.org/wiki/Tremor) · [Bradikinezi](https://tr.wikipedia.org/wiki/Bradikinezi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Derin_beyin_stim%C3%BClasyonu) · CC BY-SA 4.0 — Görsel: Hellerhoff · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_ap.jpg)*
+
+---
+
+## 3. Nöroprotez
+
+![Nöroprotez](../../assets/lessons/neuroprosthetics.webp)
+
+Nöroprotez (sinir protezi olarak da adlandırılır), sinir bilimi ve biyomedikal mühendisliği ile ilgili, sinir protezlerinin geliştirilmesiyle ilgilenen bir bilim dalıdır. Bu protezler, bazen eksik biyolojik işlevlerin yerine geçmeyi amaçlayan bir cihazdan ziyade beyni bir bilgisayara bağlayan beyin-bilgisayar arayüzü ile karşılaştırılır.
+
+Nöral protezler, bir yaralanma veya hastalık sonucu hasar görmüş olabilecek motor, duyusal veya bilişsel işlevlerin yerine geçebilen bir dizi cihazdır. Koklear implantlar bu tür cihazlara bir örnektir. Bu cihazlar, kulak zarı ve stapes tarafından yerine getirilen işlevlerin yerine geçerken, kokleada gerçekleştirilen frekans analizini simüle eder. Harici bir ünitedeki mikrofon sesi toplar ve işler; işlenen sinyal daha sonra, bir mikroelektrot dizisi aracılığıyla işitme sinirini uyaran implante edilmiş bir üniteye aktarılır. Hasar görmüş duyuların yerine geçmesi veya güçlendirilmesi yoluyla bu cihazlar, engelli kişilerin yaşam kalitesini iyileştirmeyi amaçlamaktadır.
+
+Bu implante edilebilir cihazlar, nörobilimcilerin beyni ve işleyişini daha iyi anlamalarına yardımcı olmak amacıyla hayvan deneylerinde de yaygın olarak kullanılmaktadır. Deneklerin beynine yerleştirilen elektrotlar aracılığıyla beyinden gönderilen elektrik sinyallerini kablosuz olarak izleyerek, cihazın sonuçları etkilemesi söz konusu olmadan denek üzerinde araştırma yapılabilmektedir. Beyindeki elektrik sinyallerini doğru bir şekilde incelemek ve kaydetmek, belirli bir işlevden sorumlu olan yerel nöron popülasyonu arasındaki ilişkiyi daha iyi anlamaya yardımcı olacaktır.
+
+**Maddenin ana başlıkları:** Tarihçe
+
+**Komşu kavramlar:** [Protez](https://tr.wikipedia.org/wiki/Protez) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Biyomedikal mühendisliği](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Beyin](https://tr.wikipedia.org/wiki/Beyin)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) · CC BY-SA 4.0 — Görsel: PaulWicks at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BrainGate.jpg)*
+
+---
+
+## 4. İnsan beyni
+
+![İnsan beyni](../../assets/lessons/human_brain.webp)
+
+İnsan beyni, insan sinir sisteminin merkezi organıdır ve omurilikle birlikte merkezi sinir sistemini oluşturur.
+
+İnsan beyni, kraniyal sinirler ve omurilik sayesinde merkezî sinir sistemini kontrol eder, çevresel sinir sistemini yönetir ve hemen hemen insanın tüm işlevlerini düzenler. Kalp atışı, soluk alma ve sindirim gibi istemsiz eylemler, otonom sinir sistemi yoluyla farkına varmadan beyin tarafından yönetilir. Düşünce, mantık ve soyutlama gibi daha karmaşık zihinsel eylemler ise bilinçli olarak beyin tarafından yönetilir.
+
+Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini kontrol eder, duyu organlarından aldığı bilgileri işler, bütünleştirir ve koordine eder ve vücudun geri kalanına gönderilen talimatlara ilişkin kararlar alır. Beyin, kafatası içindedir ve kafatası kemikleri tarafından korunur.
+
+İnsan beyninin en büyük kısmı olan serebrum, iki serebral yarım küreden oluşur. Her yarım kürenin beyaz maddeden oluşan bir iç çekirdeği ve boz maddeden oluşan bir dış yüzeyi (serebral korteks) vardır. Korteksin dış katmanı neokorteks ve iç allokortekstir. Neokorteks altı nöronal katmandan oluşurken, allokorteks üç veya dört katmandan oluşur. Her yarım küre dört loba ayrılır - frontal, temporal, parietal ve oksipital loblar. Frontal lob, özdenetim, planlama, muhakeme ve soyut düşünme gibi yönetici işlevlerle ilişkilendirilirken, oksipital lob görmeyle ilişkilendirilir. Her lobda, kortikal alanlar duyusal, motor ve ilişki bölgeleri gibi belirli işlevlerle ilişkilendirilir. Sol ve sağ yarım küreler şekil ve işlev olarak genel olarak benzer olsa da, bazı işlevler bir tarafla ilişkilendirilir, örneğin solda dil ve sağda görsel-mekansal yetenek gibi.
+
+**Maddenin ana başlıkları:** Yapı · Metabolizma · İşlev · Evrim
+
+**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Omurilik](https://tr.wikipedia.org/wiki/Omurilik) · [Kraniyal sinirler](https://tr.wikipedia.org/wiki/Kraniyal_sinirler) · [Merkezî sinir sistemi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi) · [Çevresel sinir sistemi](https://tr.wikipedia.org/wiki/%C3%87evresel_sinir_sistemi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) · CC BY-SA 4.0 — Görsel: Jensflorian · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Nöromühendislik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Nöromühendislik** ile **Biyomedikal mühendislik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Derin beyin stimülasyonu** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Derin beyin stimülasyonu** ile **Beyin** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+5. **Nöroprotez** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+6. **Nöroprotez** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+7. **Nöroprotez** ile **Protez** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+8. **İnsan beyni** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+9. **İnsan beyni** maddesinin «Yapı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+10. **İnsan beyni** ile **Sinir sistemi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Nöromühendislik**, **Derin beyin stimülasyonu**, **Nöroprotez**, **İnsan beyni** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Nöro Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Nöro Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Nöro Mühendisliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Nöro Mühendisliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Nöro Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Nöro Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Nöro Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

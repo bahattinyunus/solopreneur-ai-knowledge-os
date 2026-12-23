@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Grafik tasarım** — Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşünceyi görselleştirmek için metnin ve görsellerin algılanabilir ve görülebilir bir düzlemde, iki boyutlu, üç boyut ve dört boyut olarak organize…
+- **Tipografi** — Tipografi, (Eski Yunanca: τύπος, týpos, "etki, baskı, şekil, tip" ve -graphy veya -grafie, "yazmak, çizmek") birden fazla anlamı olan bir terimdir: geleneksel anlamıyla yazılı ve basılı malzemenin tasarımını ifade eder.
+- **Afiş** — Afiş (Fransızca: affiche) veya poster, Türk Dil Kurumu'nun tanımına göre; "bir şeyi duyurmak veya tanıtmak için hazırlanan, kalabalığın görebileceği yere asılmış, genellikle resimli duvar ilanı, ası" şeklinde…
+- **Renk teorisi** — Renk teorisi, hangi renklerin birlikte iyi göründüğünü belirlemek için kullanılan sanat ve bilimin pratik bir kombinasyonudur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

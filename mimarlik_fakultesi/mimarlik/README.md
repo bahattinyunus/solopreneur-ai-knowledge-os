@@ -87,6 +87,18 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Mimarlık** — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- **Mimar Sinan** — Mimar Sinan (Osmanlıca: معمار سنان; y. 1488/1490 – 17 Temmuz 1588) veya Koca Mi'mâr Sinân Ağa ya da doğum adıyla Sinaneddin Yusuf (Osmanlıca: قوجه معمار سنان آغا), Osmanlı İmparatorluğu'nda Kanunî Sultan Süleyman, II.…
+- **Şelale Evi** — Şelale Evi veya Kaufmann Evi olarak bilinen ve ABD'nin en ünlü konutlarından biri olan ev ismini sahibi ve müşterisi olan Edgar J. Kaufmann adında Amerikalı bir mağaza sahibinden almıştır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

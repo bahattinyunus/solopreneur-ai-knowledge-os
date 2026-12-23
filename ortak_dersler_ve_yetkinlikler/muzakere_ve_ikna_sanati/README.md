@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Müzakere** — Müzakere, birbirinden birtakım şeyler elde etmek isteyen kişilerin, kurumların, devletlerin, diğer tarafı ikna etmek ve etkilemek suretiyle, kendi istekleri gibi düşünmelerini ve taleplerini kabul etmelerini sağlamaya…
+- **Retorik** — Retorik ya da eski ismiyle Belagat, etkileyici ve ikna edici konuşma sanatıdır.
+- **Handshake** — A handshake is a globally widespread, brief greeting or parting tradition in which two people grasp one of each other's hands, and in most cases, it is accompanied by a brief up-and-down movement of the grasped hands.
+- **Cicero** — Marcus Tullius Cicero (Türkçe telaffuz: [ˈtʃi.tʃe.ɾo]; Latince telaffuz: [ˈmaːrkʊs ˈtʊlli.ʊs ˈkɪkɛroː]; MÖ 3 Ocak 106 - MÖ 7 Aralık 43), Romalı bir devlet adamı, avukat, bilgin, filozof, hatip, yazar ve Akademik…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

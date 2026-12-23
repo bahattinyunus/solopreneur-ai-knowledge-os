@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İnovasyon** — İnovasyon (günlük dilde yenilik), yeni yaratıcı fikirlerin veya buluşların ticaret, endüstri ve hizmet gibi ekonomik alanlara uygun hale getirilip uygulanmasıdır.
+- **Diffusion of innovations** — Diffusion of innovations is a theory that seeks to explain how, why, and at what rate new ideas and technology spread.
+- **Araştırma ve geliştirme** — Araştırma ve geliştirme (veya kısaca Ar-Ge) OECD tarafından, "bilgi dağarcığını artırmak amacıyla sistematik olarak sürdürülen yaratıcı çalışma ve bu bilginin yeni uygulamalar yaratmak için kullanılması" olarak…
+- **Technology adoption life cycle** — The technology adoption lifecycle is a sociological model that describes the adoption or acceptance of a new product or innovation, according to the demographic and psychological characteristics of defined adopter…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

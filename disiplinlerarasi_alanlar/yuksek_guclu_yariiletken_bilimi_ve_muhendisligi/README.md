@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Power semiconductor device** — A power semiconductor device is a semiconductor device used as a switch or rectifier in power electronics (for example in a switched-mode power supply). Such a device is also called a power device or, when used in an…
+- **Silisyum karbür** — Silisyum karbür, silisyum dioksitin (SiO2) kok kömürü (grafit) ile elektrikli fırında indirgenmesi sonucunda gerçekleşen, saf olarak silisyum eldesi sırasında gerekenden daha fazla karbon kullanılması durumunda oluşan…
+- **IGBT** — IGBT(Açılımı: insulated-gate bipolar transistor), elektronik devre elemanını sürerken mosfet gibi, (voltaj kontrollü) iş yaparken bipolar transistör (yüksek akım) gibi davranır.
+- **Gallium nitride** — Gallium nitride (GaN) is a binary III/V direct bandgap semiconductor commonly used in blue light-emitting diodes since the 1990s. The compound is a very hard material that has a Wurtzite crystal structure.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

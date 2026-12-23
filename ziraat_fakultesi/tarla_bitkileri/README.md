@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Buğday** — Buğday (Triticum aestivum), Triticum cinsine bağlı bütün dünyada ıslahı yapılmış tek yıllık otsu bitki türüdür.
+- **Mısır** — Mısır (Zea mays), genellikle çok nemli iklim bölgelerinde yetiştirilebilen bir tarım bitkisi.
+- **Ekim nöbeti** — Ekim nöbeti (münavebe), bir tarlaya aynı ürünleri arka arkaya ekilmemesi, farklı bitkilerin bir düzen içinde birbirinin peşi sıra ekilmesini ifade eden tarım yöntemidir.
+- **Tarla tarımı** — Tarla tarımı, gıda, yakıt, elyaf ve arazi ıslahı için bitkiler üreten ve kullanan bilim ve teknolojidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

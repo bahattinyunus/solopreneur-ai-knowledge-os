@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Biyomedikal mühendisliği** — Biyomedikal mühendisliği, geleneksel mühendisliğin analitik deneyimlerinden yararlanarak, biyoloji ve tıpta karşılaşılan problemlerin çözümü için çalışan ve teşhis, izleme ve tedavi dahil olmak üzere sağlık bakımı…
+- **Manyetik rezonans görüntüleme** — Manyetik rezonans görüntüleme (İngilizce: Magnetic resonance imaging, MRI), nükleer manyetik rezonans görüntüleme veya manyetik rezonans tomografi, canlıların iç yapısını görüntüleme amacıyla daha çok tıpta kullanılan…
+- **Protez** — Protez, eksik olan vücut uzuvlarını taklit edecek şekilde yapılmış aygıtların genel adıdır.
+- **Kalp pili** — Kalp pili, kalbin yeterli elektriksel uyarıyı oluşturamaması ve/veya tüm kalp dokusuna yeterli şekilde ulaştıramaması durumunda yeterli elektriksel uyarıyı oluşturmak için kullanılan cihazlara verilen isimdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

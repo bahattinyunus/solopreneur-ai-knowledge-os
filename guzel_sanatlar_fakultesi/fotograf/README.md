@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Fotoğrafçılık** — Fotoğrafçılık, Kullanılacak düzene göre farklı sistemleri içermekle beraber, görüntü sensörü (fotoğraf makinesi, video kamera vs), film, karanlık oda, lens ve ışık kullanarak, gözle görebildiğimiz cisim ve şekilleri,…
+- **Fotoğraf makinesi** — Fotoğraf makinesi ışık ile resim çizmeye yarayan cihazdır.
+- **Le Gras'daki Pencereden Manzara** — Le Gras'daki Pencereden Manzara (Fransızca: Point de vue du Gras) günümüze ulaşan en eski fotoğraftır.
+- **Karanlık oda** — Karanlık oda, fotoğraf filmini işlemek, baskı yapmak ve diğer ilgili işlemleri yapmak için kullanılan odadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

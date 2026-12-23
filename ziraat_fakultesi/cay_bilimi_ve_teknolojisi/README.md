@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Çay** — Çay, çeşitli bitkilerin yapraklarının, çiçeklerinin, köklerinin, gövdelerinin, kabuklarının, tohumlarının kaynatılmasıyla veya haşlanmasıyla elde edilen bir içecek türüdür.
+- **Çay** — Çay (Camellia sinensis), çaygiller (Theaceae) familyasından nemli iklimlerde yetişen, yaprak ve tomurcukları içecek maddesi üretmekte kullanılan bir tarım bitkisi.
+- **Tea processing** — Tea processing is the method in which the leaves from the tea plant Camellia sinensis are transformed into the dried leaves for brewing tea.
+- **Çay** — Çay, çeşitli bitkilerin yapraklarının, çiçeklerinin, köklerinin, gövdelerinin, kabuklarının, tohumlarının kaynatılmasıyla veya haşlanmasıyla elde edilen bir içecek türüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

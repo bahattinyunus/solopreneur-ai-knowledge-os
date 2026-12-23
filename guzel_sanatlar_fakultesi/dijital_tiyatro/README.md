@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tiyatro** — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir.
+- **Hareket yakalama** — Motion capture, motion tracking, mocap veya Türkçesiyle Hareket Yakalama, daha gerçekçi bir 3 boyutlu modelleme için insan, hayvan veya bitkilerin üzerine hareketi sırasında kayıt yapabilme özelliğine sahip cihazların…
+- **Sahne ışıklandırması** — Sahne ışığı, tiyatro, dans, opera gibi sahne sanatlarında kullanılan bir aydınlatma sistemidir.
+- **Video haritalama** — Video haritalama, projeksiyon haritalama, video projeksiyon haritalama ya da uzamsal arttırılmış gerçeklik; genelde düzensiz bir şekle sahip olan nesnelerin, yansıtılan video için bir yüzey olarak kullanıldığı bir…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Okul öncesi eğitim** — Okul öncesi eğitim veya kreş, çocuğun doğumundan başlayarak ilköğretim'e başladığı döneme kadar geçirdiği süreç olarak tanımlanabilir.
+- **Anaokulu** — Anaokulu, 36-72 aylık çocukları, hayata ve ilkokula hazırlamak için, yarım gün veya tam gün eğitim veren okul öncesi eğitim kurumu.
+- **Montessori eğitim yöntemi** — Montessori metodu, İtalyan doktor Maria Montessori tarafından geliştirilmiş bir eğitim yöntemidir.
+- **Oyun** — Oyun, genellikle, eğlence amaçlı yapılan bir dizi motivasyonlu aktivitedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

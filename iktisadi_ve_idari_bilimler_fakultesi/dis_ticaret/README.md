@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Uluslararası ticaret** — Uluslararası ticaret; sermaye, mal ve hizmetlerin uluslararası sınırlar veya bölgeler arasında değişimidir çünkü bu mallara veya hizmetlere ihtiyaç veya istek vardır.
+- **Konteyner gemisi** — Konteyner gemisi, konteyner taşımacılığı denilen teknikle tüm yükünü kamyon boyutundaki konteynerlerde taşıyan kargo gemisidir.
+- **Konteyner** — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+- **Rotterdam Limanı** — Rotterdam Limanı Avrupa'da en geniş liman'dır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

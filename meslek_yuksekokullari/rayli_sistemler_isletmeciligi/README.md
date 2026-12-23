@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Demiryolu taşımacılığı operasyonları** — Demiryolu taşımacılığı operasyonları, demiryolunun günlük operasyonlarıdır.
+- **Tren istasyonu** — Tren istasyonu, trenlerin yolcu veya yük alıp bırakmak için düzenli olarak durdukları demiryolu tesisidir.
+- **Train dispatcher** — A train dispatcher (US), rail traffic controller (Canada), train controller (Australia), train service controller (Singapore) or signaller (UK), is employed by a rail transport company to direct and facilitate the…
+- **Metro** — Metro, genellikle kentsel alanlarda bulunan yüksek kapasiteli toplu taşıma türüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

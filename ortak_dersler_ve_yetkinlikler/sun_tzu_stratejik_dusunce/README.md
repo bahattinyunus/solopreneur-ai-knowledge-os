@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sun Tzu** — Sun Tzu (Çince: 孫子; Pinyin: Sūn Zǐ; diğer yazımlarıyla Sun Zi veya Sun Tse), MÖ 500’lü yıllarda Doğu Zhou Hanedanı döneminde yaşamış ünlü Çinli komutan, filozof ve askeri stratejisttir.Savaşan beylikler döneminde savaş…
+- **Savaş Sanatı** — Savaş Sanatı veya Bingfa (Çince: 孙子兵法, Pinyin: Sūnzĭ Bīngfǎ) Sun Zi tarafından MÖ 6. yüzyılda yazılmış, silahlı kuvvetlerin temel ilkelerini ortaya koyan antik Çince bir kitaptır.
+- **Go** — Go (Japonca: 囲碁, igo; Çince: 圍棋 / 围棋, wéiqí; Korece: 바둑, baduk), tahta üzerinde oynanan iki kişilik eski bir strateji oyunudur.
+- **Toprak Askerler** — Toprak Askerler ya da Terrakotta Ordusu (Çince (basitleştirilmiş): 兵马俑; Çince (geleneksel): 兵馬俑; pinyin: bīngmǎ yǒng; lit. 'asker ve at cenaze heykelleri'), ilk Çin imparatoru Qin Shi Huang'ın mezarında bulunan…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -78,6 +78,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Johann Wolfgang von Goethe** — Johann Wolfgang von Goethe (28 Ağustos 1749, Frankfurt – 22 Mart 1832, Weimar); Alman hezarfen, edebiyatçı, siyasetçi, ressam ve doğa bilimcidir.
+- **Alman edebiyatı** — Alman edebiyatı, Orta Avrupa'da yaşayan Almanca konuşan toplulukların edebi yaratısıdır.
+- **Grimm Kardeşler** — Grimm Kardeşler: Jacob Grimm (1785-1863) ve Wilhelm Grimm (1786-1859), tanınmış iki Alman masal yazarıdır.
+- **Gutenberg Kutsal Kitabı** — Gutenberg Kutsal Kitabı, 42 satırlık Kutsal Kitap veya Mazarin Kutsal Kitabı, Avrupa'da hareketli parçalı matbaa kullanılarak seri üretim ile basılan en eski kitaplardan biri.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

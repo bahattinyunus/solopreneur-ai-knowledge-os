@@ -1,0 +1,161 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Siber Güvenlik Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Bilgisayar güvenliği** | Computer security | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 4.931.144 |
+| 2 | **Güvenlik duvarı** | Firewall (computing) | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Enigma makinesi** | Enigma machine | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Açık anahtarlı şifreleme** | Public-key cryptography | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 100.345 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Siber Güvenlik Mühendisliği"])
+    B --> K1["Bilgisayar güvenliği"]
+    K1 -.-> K1_1("Kimlik doğrulama")
+    K1 -.-> K1_2("Güvenlik duvarı")
+    B --> K2["Güvenlik duvarı"]
+    K2 -.-> K2_1("İngilizce")
+    K2 -.-> K2_2("Ağ güvenliği")
+    B --> K3["Enigma makinesi"]
+    K3 -.-> K3_1("Enigma")
+    K3 -.-> K3_2("II. Dünya Savaşı")
+    B --> K4["Açık anahtarlı şifreleme"]
+    K4 -.-> K4_1("Şifre")
+    K4 -.-> K4_2("Şifreleme")
+```
+
+---
+
+## 1. Bilgisayar güvenliği
+
+![Bilgisayar güvenliği](../../assets/lessons/computer_security.webp)
+
+Bilgisayar güvenliği, bilgisayar sistemlerinin ve bu sistemlerde işlenen bilgilerin yetkisiz erişim, kullanım, değiştirme, ifşa, kesinti ve yok edilmeye karşı korunmasıyla ilgili önlem ve süreçleri kapsar. Bu çalışmaların temel amaçları arasında bilgilerin gizliliğinin ve bütünlüğünün korunması ile sistem ve hizmetlerin yetkili kullanıcılar için kullanılabilir durumda tutulması yer alır.
+
+Bilgi sistemlerinin güvenliğinde üç temel hedef gizlilik, bütünlük ve kullanılabilirliktir:
+
+açıklanmasının yetkili kişilerle sınırlandırılmasıdır.
+
+Bütünlük: Bilginin yetkisiz veya uygunsuz
+
+biçimde değiştirilmesine ve yok edilmesine karşı korunmasıdır.
+
+Kullanılabilirlik: Yetkili kullanıcıların
+
+bilgiye ve sistemlere zamanında ve güvenilir biçimde erişebilmesidir.
+
+Bunun sağlanması için duruma uygun güvenlik politikasının belirlenmesi ve uygulanması gereklidir.
+
+Yazılım güncellemeleri ve güvenlik açıklarının yönetimi.
+
+Güvenlik olaylarına müdahale ve kurtarma.
+
+Kullanıcı eğitimi ve kurumsal politikalar.
+
+NIST'in dijital kimlik doğrulama rehberi, kullanıcıların parolalarını yalnızca belirli bir süre geçtiği için değiştirmeye zorlanmamasını; parolanın ele geçirildiğine ilişkin kanıt bulunması durumunda ise değiştirilmesini öngörür.
+
+Bilgisayar teknolojilerinde yer alan bilgisayar güvenliğinin amacı ise: "Kişi ve kurumların bu teknolojilerini kullanırken karşılaşabilecekleri tehdit ve tehlikelerin incelemelerinin yapılarak gerekli önlemlerin önceden alınmasıdır". Bilgi ve bilgisayar güvenliği daha genel anlamda, güvenlik konularını detaylı olarak ele alan "güvenlik mühendisliği"nin bir alt alanı olarak görülmektedir.
+
+**Maddenin ana başlıkları:** Temel ilkeler · Bilgisayar güvenlik mimarisi · Risk yönetimi
+
+**Komşu kavramlar:** [Kimlik doğrulama](https://tr.wikipedia.org/wiki/Kimlik_do%C4%9Frulama) · [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) · [Siber savaş](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Golftheman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg)*
+
+---
+
+## 2. Güvenlik duvarı
+
+![Güvenlik duvarı](../../assets/lessons/firewall_computing.webp)
+
+Güvenlik duvarı veya ateş duvarı, (İngilizce: Firewall), güvenlik duvarı yazılımı, bir kural kümesi temelinde ağa gelen giden paket trafiğini kontrol eden donanım tabanlı ağ güvenliği sistemidir. Birçok farklı filtreleme özelliği ile bilgisayar ve ağın gelen ve giden paketler olmak üzere İnternet trafiğini kontrol altında tutar. IP filtreleme, port filtreleme, Web filtreleme, içerik filtreleme bunlardan birkaçıdır.
+
+Birçok kişisel bilgisayar işletim sistemleri, internetten gelen tehditlerine karşı korumak için yazılım tabanlı güvenlik duvarları içerir. Ağlar arasında veri aktaran birçok yönlendirici güvenlik duvarı bileşenleri içerir ve, birçok güvenlik duvarı temel yönlendirme işlevlerini gerçekleştirebilir.
+
+İnternet küresel kullanım ve bağlantı açısından oldukça yeni bir teknoloji iken, bugün güvenlik duvarı teknolojisinin ilk örneği olarak kabul edilen güvenlik duvarı yazılımı 1988'de Digital Equipment Corporation tarafından piyasaya sunulmuştur. Paket filtrelemeli güvenlik duvarı olan bu ilk güvenlik duvarı teknolojisi, bugün birinci nesil adıyla da anılır. Günümüzde daha yaygın olarak yeni nesil olarak adlandırılan güvenlik duvarları ise üçüncü nesile dahildir.
+
+**Maddenin ana başlıkları:** Güvenlik duvarının türleri
+
+**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Ağ güvenliği](https://tr.wikipedia.org/wiki/A%C4%9F_g%C3%BCvenli%C4%9Fi) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Web](https://tr.wikipedia.org/wiki/Web)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) · CC BY-SA 4.0 — Görsel: Bruno Pedrozo · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Firewall.png)*
+
+---
+
+## 3. Enigma makinesi
+
+![Enigma makinesi](../../assets/lessons/enigma_machine.webp)
+
+Enigma; II. Dünya Savaşı sırasında Nazi Almanyası tarafından gizli mesajların şifrelenmesi ve tekrar çözülmesi amacı ile kullanılan bir şifre makinesidir. Daha açık bir ifade ile Rotor makineleri ailesi ile ilişkili bir Elektro-Mekanik aygıttı ve birçok değişik türü vardı.
+
+Enigma makinesi, ticari olarak 1920 li yılların başında kullanılmaya başlandı. Birçok ülkede Ordu ve Devlet kurumları için özel modeller üretildi. Bunların en ünlüleri II. Dünya Savaşı öncesinde ve savaş sırasında Nazi Almanyası'nda kullanılan modellerdi. Alman ordu modeli olan Wehrmacht Enigma, en çok konuşulan modeldi.
+
+Bu makine kötü bir üne sahip oldu çünkü Müttefik şifreciler (Polonya şifre bürosu, Birleşik Krallık - Bletchley Park vb.) tarafından geniş mesajları çözümlendi. Şifre çözücülerin Müttefiklerin savaşı kazanmalarına büyük yardımları olmuştu. Bazı tarihçiler, Alman Enigma kod sisteminin deşifre olması sayesinde Avrupa'da savaşın iki yıl daha önce bittiğini ileri sürmektedirler.
+
+Enigma şifresinin bazı zayıf yanları olmakla birlikte, aslında diğer faktörler olan operatör hataları, prosedür açıkları ve nadir olarak ele geçen kod kitapları sayesinde çözümlenebildi.
+
+II. Dünya Savaşında Bletchley Park - Birleşik Krallık'ta üslenen Amerikalı ve İngiliz şifre çözücüler, o zamanın en yetenekli ve en değerli bilim insanı, matematikçi ve mühendis lerinden oluşmaktaydı.Bunlardan bazıları, daha sonra Bilgisayar biliminin kurucularından sayılacak Alan Mathison Turing ve dünyanın ilk dijital ve programlanabilir bilgisayarı olan Colossus'u yapan Thomas Harold Flowers'dır. Birçok Colossus bilgisayarı, II.
+
+**Maddenin ana başlıkları:** İkinci Dünya Savaşı'nda Kullanımı ve Deşifre Süreci · Çalışma sistemi · Diğer Enigma makineleri
+
+**Komşu kavramlar:** [Enigma](https://tr.wikipedia.org/wiki/Enigma) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [Nazi Almanyası](https://tr.wikipedia.org/wiki/Nazi_Almanyas%C4%B1) · [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) · [Makine](https://tr.wikipedia.org/wiki/Makine)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Enigma_makinesi) · CC BY-SA 4.0 — Görsel: Alessandro Nassiri · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg)*
+
+---
+
+## 4. Açık anahtarlı şifreleme
+
+![Açık anahtarlı şifreleme](../../assets/lessons/public_key_cryptography.webp)
+
+Açık anahtarlı şifreleme, şifre ve deşifre işlemleri için farklı anahtarların kullanıldığı bir şifreleme sistemidir. Haberleşen taraflardan her birinde birer çift anahtar bulunur. Bu anahtar çiftlerini oluşturan anahtarlardan biri gizli anahtar diğeri açık (gizli olmayan) anahtardır. Bu anahtarlardan bir tanesiyle şifreleme yapılırken diğeriyle de şifre çözme işlemi gerçekleştirilir. Bu iki anahtar çifti matematiksel olarak birbirleriyle bağlantılıdır.
+
+Gizli anahtarın sadece bir sahibi vardır. Gizli anahtara sahip olan taraf gizli anahtar aracılığıyla, kendi açık anahtarıyla şifrelenmiş bilgilerin şifresini çözebilir, kendisine ait sayısal imzaları oluşturabilir ya da kendi kimliğini ispat edebilir (authentication).
+
+Açık anahtar herkesin erişimine açıktır. Anahtarlar birbirlerinden farklı olsalar da, matematiksel olarak birbirleriyle ilişkilidirler. Açık anahtarla, bilgiler sadece gizli anahtarın sahibi tarafından çözülebilecek şekilde şifrelenebilir ya da gizli anahtar sahibinin dijital imzasının ve dolayısıyla kimliğinin doğruluğu kontrol edilebilir.
+
+Açık anahtarlı şifrelemenin uygulanmasında asimetrik anahtar algoritmaları kullanıldığı için asimetrik şifreleme olarak da adlandırılır. Simetrik şifreleme algoritmalarının aksine, asimetrik şifreleme algoritmalarında güvenli bir "ilk anahtar değişimi" ihtiyacı bulunmamaktadır. Bu algoritmaların çalışma şekli anahtarların oluşturulmasını, açık anahtarla şifreleme ve gizli anahtarla deşifreleme yapılmasını kolayca gerçekleştirirken yalnızca açık anahtarı bilerek gizli anahtarın bulunmasını zor kılar. Bu zorluğu anahtarlar arasındaki matematiksel ilişki (öne çıkanları örnekleri çarpanlara ayırma ve ayrık logaritma) sağlar.
+
+**Maddenin ana başlıkları:** Yapısı · Uygulama alanları · Avantajları · Dezavantajları · Örnekler
+
+**Komşu kavramlar:** [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) · [Şifreleme](https://tr.wikipedia.org/wiki/%C5%9Eifreleme) · [Deşifre](https://tr.wikipedia.org/wiki/De%C5%9Fifre) · [Dijital imza](https://tr.wikipedia.org/wiki/Dijital_imza) · [Çarpanlara ayırma](https://tr.wikipedia.org/wiki/%C3%87arpanlara_ay%C4%B1rma)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_anahtarl%C4%B1_%C5%9Fifreleme) · CC BY-SA 4.0 — Görsel: Chggr · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Public_Key_Cryptography_-_Confodentiality.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Bilgisayar güvenliği** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Bilgisayar güvenliği** maddesinin «Temel ilkeler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Bilgisayar güvenliği** ile **Kimlik doğrulama** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Güvenlik duvarı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Güvenlik duvarı** maddesinin «Güvenlik duvarının türleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Güvenlik duvarı** ile **İngilizce** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Enigma makinesi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Enigma makinesi** maddesinin «İkinci Dünya Savaşı'nda Kullanımı ve Deşifre Süreci» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Enigma makinesi** ile **Enigma** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Açık anahtarlı şifreleme** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Açık anahtarlı şifreleme** maddesinin «Yapısı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Açık anahtarlı şifreleme** ile **Şifre** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Bilgisayar güvenliği**, **Güvenlik duvarı**, **Enigma makinesi**, **Açık anahtarlı şifreleme** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Siber Güvenlik Mühendisliği Terminolojisi ve Akademik Hazırlık](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Siber Güvenliğin Temel Aksiyomları, Sayılar Kuramı ve Kriptografi İlkeleri](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Ağ Güvenliği, Sistem Savunması ve Uygulamalı Kriptografi](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — İleri Siber Güvenlik Uzmanlığı, Sıfır Güven ve Savunma Mimarisi Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Post-Kuantum Kriptografi (PQC), Sıfır Güven Mimarisi (Zero Trust) ve Çekirdek Güvenliği (eBPF)](04_Arastirma_ve_Bitirme/arastirma_post_kuantum_kriptografi_ve_sifir_guven.md)
+- [Lisansüstü ve Akademik Kariyer — Lisansüstü Siber Güvenlik Literatürü ve Bilimsel Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Siber Güvenlikte Endüstriyel Standartlar ve Küresel Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

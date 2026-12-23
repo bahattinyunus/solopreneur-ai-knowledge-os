@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Restoran** — Restoran veya lokanta, ücret karşılığında müşterilere yemek ve içecek hazırlanıp servis edilen yer.
+- **Food service** — The food service (US English) or catering (British and Commonwealth English) industry includes the businesses, institutions, and companies which prepare meals outside the home.
+- **Menü** — Menü; bir restoran, kafe ya da diğer yemek servisi yapılan yerlerde sunulan yemek ve içecek seçeneklerinin listesidir.
+- **Mutfak yönetimi** — Mutfak yönetimi, bir yemek hizmeti işletmesinde mutfak operasyonlarının etkili bir şekilde planlanması, düzenlenmesi ve yönetilmesi sürecidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

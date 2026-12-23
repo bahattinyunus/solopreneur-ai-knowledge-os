@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Atlas** — Atlas, belirli bir alanı ya da bütün dünyayı göstererek, coğrafya, astronomi, dilbilim vb. bir ya da birkaç konuyu açıklamak için hazırlanmış haritalar derlemesidir.
+- **Vatandaşlık** — Vatandaşlık ya da yurttaşlık, genellikle bir ülke olan politik kurumların bir parçası olmak demektir.
+- **Harita** — Harita, yeryüzünün tümünün ya da bir parçasının belirli oranlarda küçültülmüş bir şekilde bir düzlem üzerinde gösterimidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -85,6 +85,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Uluslararası ilişkiler** — Uluslararası ilişkiler, siyaset biliminin bir dalıdır ve "uluslararası sistem" içindeki aktörlerin, özellikle de uluslararası ilişkilerin temel aktörü olarak kabul edilen devletlerin, diğer devletlerle,…
+- **Birleşmiş Milletler** — Birleşmiş Milletler (İngilizce: United Nations), resmî kısaltmasıyla BM (İngilizce: UN), 26 Haziran 1945 tarihinde Birleşmiş Milletler Antlaşması'nın imzalanmasıyla kurulan, uluslararası barış ve güvenliği korumak,…
+- **Diplomasi** — Diplomasi, uluslararası siyasî ve hukukî iletişim demektir.
+- **Vestfalya Antlaşması** — Vestfalya Barışı (Almanca: Westfälischer Friede, Almanca telaffuz: [vɛstˈfɛːlɪʃɐ ˈfʁiːdə]) iki Vestfalya şehri olan Osnabrück ve Münster şehirlerinde Ekim 1648'de imzalanan iki barış antlaşması için kullanılan genel…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

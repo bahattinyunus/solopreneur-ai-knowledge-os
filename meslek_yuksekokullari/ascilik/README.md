@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Aşçılık** — Aşçılık, besinlerin çeşitli yöntemlerle yemeye hazır duruma getirilmesine denir.
+- **Şef** — Şef, genellikle belirli bir mutfağa odaklanan, yemek hazırlamanın tüm yönlerinde uzman, eğitimli, profesyonel bir aşçı ve esnaftır. "Şef" kelimesi, bir mutfağın yöneticisi olan chef de cuisine (Fransızca telaffuz:…
+- **Mutfak bıçağı** — Mutfak bıçağı, yiyecek hazırlamada kullanılmak üzere tasarlanmış herhangi bir bıçaktır.
+- **Mutfak** — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

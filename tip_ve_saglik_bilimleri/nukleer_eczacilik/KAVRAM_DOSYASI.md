@@ -1,0 +1,139 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Nükleer Eczacılık — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Nuclear pharmacy** | Nuclear pharmacy | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 944 |
+| 2 | **Pozitron emisyon tomografisi** | Positron emission tomography | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 134.443 |
+| 3 | **Technetium-99m** | Technetium-99m | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 7.250 |
+| 4 | **Radyofarmasötik** | Radiopharmaceutical | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Nükleer Eczacılık"])
+    B --> K1["Nuclear pharmacy"]
+    K1 -.-> K1_1("Radioactive")
+    K1 -.-> K1_2("Nuclear medicine")
+    B --> K2["Pozitron emisyon tomografisi"]
+    K2 -.-> K2_1("Pozitron")
+    K2 -.-> K2_2("Tomografi")
+    B --> K3["Technetium-99m"]
+    K3 -.-> K3_1("Technetium")
+    K3 -.-> K3_2("Technetium-99")
+    B --> K4["Radyofarmasötik"]
+    K4 -.-> K4_1("Teşhis")
+    K4 -.-> K4_2("Tedavi")
+```
+
+---
+
+## 1. Nuclear pharmacy
+
+![Nuclear pharmacy](../../assets/lessons/nuclear_pharmacy.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Nuclear pharmacy, also known as radiopharmacy, involves preparation of radioactive materials for patient administration that will be used to diagnose and treat specific diseases in nuclear medicine. It generally involves the practice of combining a radionuclide tracer with a pharmaceutical component that determines the biological localization in the patient. Radiopharmaceuticals compounded in hospitals are generally not designed to have a therapeutic effect themselves, but there is a risk to staff from radiation exposure and to patients from possible contamination in production. Due to these intersecting risks, nuclear pharmacy is a heavily regulated field. The majority of diagnostic nuclear medicine investigations are performed using technetium-99m.
+
+**Maddenin ana başlıkları:** History · Operation · Training and regulation
+
+**Komşu kavramlar:** [Radioactive](https://en.wikipedia.org/wiki/Radioactive) · [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) · [Radionuclide](https://en.wikipedia.org/wiki/Radionuclide) · [Radiopharmaceutical](https://en.wikipedia.org/wiki/Radiopharmaceutical) · [Radiation exposure](https://en.wikipedia.org/wiki/Radiation_exposure)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Nuclear_pharmacy) · CC BY-SA 4.0 — Görsel: Sahehco · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiopharmaceutical.jpg)*
+
+---
+
+## 2. Pozitron emisyon tomografisi
+
+![Pozitron emisyon tomografisi](../../assets/lessons/positron_emission_tomography.webp)
+
+Pozitron emisyon tomografisi (İngilizce: positron emission tomography, kısaca PET) adı verilen ve damar yolu ile enjekte edilen metabolik radyoaktif ajanların biriktiği normal veya patolojik dokuları görüntüleyen bir sintigrafi ve tomografi tekniği. Genel anlamda metabolik veya fonksiyonel görüntüleme için kullanılır.
+
+Pet organ ve dokularda ortaya çıkan fonksiyonel değişikleri gösteren etkinliği kanıtlanmış bir nükleer tıp görüntüleme tekniğidir. Bir şeker türevi olan ve pozitron ışıması yapan flor-18 ile işaretlenmiş fdg molekülü damar yoluyla enjekte edilerek hastaya uygulanır.
+
+Yöntem, pozitronların elektronlarla yok edilmesiyle üretilen bir çift gama ışınının kaydedilmesine dayanmaktadır. Pozitronlar, çalışmadan önce vücuda giren bir radyofarmasötiğin parçası olan bir radyonüklidin pozitron beta bozunması ile üretilir.
+
+Bir maddedeki (özellikle bir organizmanın dokusundaki) sabit bir pozitronun ortamın elektronlarından biri tarafından yok edilmesi, düz bir çizgi boyunca zıt yönlerde yayılan, aynı enerjiye sahip iki gama kuantumu yaratır. İncelenen nesnenin etrafına yerleştirilmiş geniş bir dedektör seti ve bunlardan gelen sinyallerin bilgisayar tarafından işlenmesi, taranan nesnedeki radyonüklid dağılımının üç boyutlu yeniden yapılandırılmasını sağlar. PET tomografisi neredeyse her zaman bilgisayarlı tomografi veya manyetik rezonans görüntüleme tarayıcısıyla birleştirilir.
+
+Alternatif tıbbi görüntüleme yöntemleri arasında tek foton emisyonlu bilgisayarlı tomografi (SPECT), Bilgisayarlı Tomografi (BT), manyetik rezonans görüntüleme (MRI) ve fonksiyonel manyetik rezonans görüntüleme (fMRI) ve ultrason yer alır. SPECT, PET'e benzer bir görüntüleme tekniğidir.
+
+**Maddenin ana başlıkları:** Kullanımlar · Pozitron emisyon tomografisi terimleri
+
+**Komşu kavramlar:** [Pozitron](https://tr.wikipedia.org/wiki/Pozitron) · [Tomografi](https://tr.wikipedia.org/wiki/Tomografi) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Sintigrafi](https://tr.wikipedia.org/wiki/Sintigrafi) · [Nükleer tıp](https://tr.wikipedia.org/wiki/N%C3%BCkleer_t%C4%B1p)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pozitron_emisyon_tomografisi) · CC BY-SA 4.0 — Görsel: Spacecoastcreative · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Positron_emission_tomography.png)*
+
+---
+
+## 3. Technetium-99m
+
+![Technetium-99m](../../assets/lessons/technetium_99m.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Technetium-99m (99mTc) is a metastable nuclear isomer of technetium-99 (itself an isotope of technetium), symbolized as 99mTc, that is used in tens of millions of medical diagnostic procedures annually, making it the most commonly used medical radioisotope in the world.
+
+Technetium-99m is used as a radioactive tracer and can be detected in the body by medical equipment (gamma cameras). It is well suited to the role, because it emits readily detectable gamma rays with a photon energy of 140.5 keV (within the range emitted by conventional X-ray diagnostic equipment) and its half-life is 6.0066 hours (meaning 93.7% of it decays to 99Tc in 24 hours). The relatively short physical half-life of the isotope and its biological half-life of 1 day (in terms of human activity and metabolism) allows for scanning procedures which collect data rapidly but keep total patient radiation exposure low. The same characteristics make the isotope unsuitable for therapeutic use because Technetium-99m emits penetrating gamma rays and decays quickly, so it cannot deliver a strong, localized dose to destroy diseased tissue.
+
+Technetium-99m was discovered as a product of cyclotron bombardment of molybdenum. This procedure produced molybdenum-99, a radionuclide with a longer half-life (2.75 days), which decays to 99mTc. This longer decay time allows for 99Mo to be shipped to medical facilities, where 99mTc is extracted from the sample as it is produced. In turn, the 99Mo is usually created by fission of highly enriched uranium in a small number of research and material testing nuclear reactors in several countries.
+
+**Maddenin ana başlıkları:** History · Nuclear properties · Production · Medical uses
+
+**Komşu kavramlar:** [Technetium](https://en.wikipedia.org/wiki/Technetium) · [Technetium-99](https://en.wikipedia.org/wiki/Technetium-99) · [Metastable](https://en.wikipedia.org/wiki/Metastable) · [Nuclear isomer](https://en.wikipedia.org/wiki/Nuclear_isomer) · [Isotope](https://en.wikipedia.org/wiki/Isotope)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Technetium-99m) · CC BY-SA 4.0 — Görsel: Brookhaven National Laboratory. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_technetium-99m_generator_-_1958.jpg)*
+
+---
+
+## 4. Radyofarmasötik
+
+![Radyofarmasötik](../../assets/lessons/radiopharmaceutical.webp)
+
+Radyofarmasötikler, radyoaktif izotoplar içeren bir ilaç grubudur. Teşhis ve tedavi ajanı olarak kullanılabilirler. Radyofarmasötikler, dış elektromanyetizmayı veya ultrasonu emen veya değiştiren kontrast maddeden farklı olarak radyasyonu kendileri yayarlar. Radyofarmakoloji, bu ajanlar üzerine uzmanlaşmış bir farmakoloji dalıdır.
+
+Bu bileşiklerin ana grubu, vücut dokularındaki fonksiyon kaybını teşhis etmek için kullanılan radyoizleyicilerdir. Tüm tıbbi izotoplar radyoaktif olmasa da, radyofarmasötikler bu tür ilaçların en eski ve en yaygın olanlarıdır.
+
+Diğer farmasötik ilaçlarda olduğu gibi, çeşitli standartlar bir arada bulunmasına rağmen, radyofarmasötikler için de ilaç terminolojisinde bir standardizasyon mevcuttur. Bu ajanlar için INN, Amerikan Farmakopesi (USP) adları ve IUPAC adları, önemsiz biçim farklılıkları dışında genellikle benzerdir.
+
+**Maddenin ana başlıkları:** İlaç isimlendirme
+
+**Komşu kavramlar:** [Teşhis](https://tr.wikipedia.org/wiki/Te%C5%9Fhis) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Elektromanyetizma](https://tr.wikipedia.org/wiki/Elektromanyetizma) · [Ultrason](https://tr.wikipedia.org/wiki/Ultrason) · [Kontrast madde](https://tr.wikipedia.org/wiki/Kontrast_madde)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Radyofarmas%C3%B6tik) · CC BY-SA 4.0 — Görsel: Sahehco · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiopharmaceutical.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Nuclear pharmacy** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Nuclear pharmacy** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Nuclear pharmacy** ile **Radioactive** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Pozitron emisyon tomografisi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Pozitron emisyon tomografisi** maddesinin «Kullanımlar» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Pozitron emisyon tomografisi** ile **Pozitron** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Technetium-99m** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Technetium-99m** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Technetium-99m** ile **Technetium** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Radyofarmasötik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Radyofarmasötik** maddesinin «İlaç isimlendirme» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Radyofarmasötik** ile **Teşhis** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Nuclear pharmacy**, **Pozitron emisyon tomografisi**, **Technetium-99m**, **Radyofarmasötik** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Nükleer Eczacılık Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Nükleer Eczacılık: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Nükleer Eczacılık: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Nükleer Eczacılık: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Nükleer Eczacılık: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Nükleer Eczacılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Nükleer Eczacılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

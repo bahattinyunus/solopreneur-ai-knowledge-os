@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Hangıl** — Hangıl, Kore alfabesidir. Hangıl, Korecede "h-a-n-g-ı-l" [한글] harflerine tekabül eden Kore harfleriyle yazılır.
+- **Sejong** — Sejong (Korece: 세종; Hanja: 世宗; 15 Mayıs 1397 – 30 Mart 1450), kişisel adıyla Yi To (이도; 李祹), yaygın olarak Büyük Sejong (세종대왕; 世宗大王), Kore'nin Joseon Hanedanı'nın dördüncü hükümdarıdır ve Kore tarihinin en önemli…
+- **Korece** — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili.
+- **Hunmin Congım** — Hunmin Congım, Kore yazı sistemi Hangıl'ın Coson Hanedanlığı zamanında Kral Secong tarafından halka tanıtılması için yazılan kitap.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

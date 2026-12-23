@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Hemşirelik** — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir.
+- **Florence Nightingale** — Florence Nightingale (İngilizce telaffuz: [ˈflɒrəns_ˈnaɪtɨŋɡeɪl]; 12 Mayıs 1820 – 13 Ağustos 1910), İngiliz sosyal reformcu, istatistikçi ve hemşiredir.
+- **Yoğun bakım ünitesi** — An intensive care unit (ICU), also known as an intensive therapy unit or intensive treatment unit (ITU) or critical care unit (CCU), is a special department of a hospital or health care facility that provides intensive…
+- **Stetoskop** — Stetoskop, vücut içinde oluşan sesleri dinlemek için kullanılan tıbbi bir cihazdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

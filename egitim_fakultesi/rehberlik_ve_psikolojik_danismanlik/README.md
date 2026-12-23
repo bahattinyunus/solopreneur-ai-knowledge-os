@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **School counselor** — A school counselor is a certified/licensed professional who provides academic, career, college readiness, and social-emotional support for school students.
+- **Maslow teorisi** — Maslow teorisi veya Maslow'un ihtiyaçlar hiyerarşisi, Amerikalı psikolog Abraham Maslow tarafından 1943 yılında yayınlanmış bir çalışmada ortaya atılmış ve sonrasında geliştirilmiş bir insan psikolojisi teorisidir.
+- **Psikoterapi** — Psikoterapi, bireylerin duygusal ve davranışsal sorunlarının çözümünü, ruh sağlıklarının geliştirilmesi ve korunmasını amaçlayan tekniklerin genel adı.
+- **Career counseling** — Career counseling or career counselling is a professional process that supports people in addressing questions about work, learning, career development, occupational choice, employment, transitions, and participation…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

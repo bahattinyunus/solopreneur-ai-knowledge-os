@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Seramik** — Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin, çömlekçilik", κέραμος – kéramos, "çömlekçi kili") iyonik veya kovalent bağlara sahip metal (veya metaloid) ve metal olmayan inorganik bileşik içeren katı…
+- **Kireç ocağı** — Kireç ocağı, sertleştirme, kurutma veya kimyasal değişiklikler gibi bazı işlemleri tamamlamak için yeterli sıcaklıklar üreten, ısı yalıtımlı bir tür ocaktır.
+- **Porselen** — Porselen, sadece doğal kaynaklı ham maddelerden üretilen bir maddedir.
+- **Seramik mühendisliği** — Seramik mühendisliği inorganik, metalik olmayan malzemelerden nesneleri oluşturma bilim ve teknolojisidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

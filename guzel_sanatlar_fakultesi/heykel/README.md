@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Heykel** — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
+- **Davut** — Davut, 1501 ile 1504 yılları arasında Michelangelo tarafından yapılan, İtalyan Rönesans mimar sanatının mermerden bir şaheseridir.
+- **Düşünen Adam** — Düşünen Adam (Fransızca: Le Penseur), Fransız heykeltıraş Auguste Rodin tarafından üretilmiş sanat eseri.
+- **Tunç heykel** — Tunç, heykel sanatının en sık kullanılan yapıtaşlarından biridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

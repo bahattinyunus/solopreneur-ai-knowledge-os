@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Endüstriyel tasarım** — Endüstri ürünleri tasarımı veya endüstriyel tasarım seri üretim için tüketici ihtiyaç ve sorunlarına yönelik, estetik, yaratıcılık, teknik avantaj, işlevsellik, ergonomi, malzeme bilgisi, pazarlanabilirlik, üretim…
+- **Bilgisayar destekli tasarım** — Bilgisayar destekli grafik-tasarım (İngilizce: Computer-aided design, CAD), bir tasarımın oluşturulmasına, değiştirilmesine, analizine veya optimizasyonuna yardımcı olmak için kullanılan bir yazılım programı.
+- **Prototip** — Prototip (Yunanca πρωτότυπον (prototipon, orijinal) ve τύπος (tipos, gösterim, sunum)), genel terminoloji ve semantikte belirli bir kategoride ele alınabilecek herhangi bir somut nesne, varlık veya olgunun geri…
+- **Üç boyutlu baskı** — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

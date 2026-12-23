@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Afet ve acil durum yönetimi** — Afet ve acil durum yönetimi, afet yönetimi veya acil durum yönetimi, meydana gelen bir afet veya acil durumun etkilerini azaltmak için yapılan çalışmaların tümü.
+- **Ambulans** — Ambulans ya da cankurtaran, acil sağlık hizmetleri yapmak, hastaneler arasında ya da hastaneye ulaştırmak amacıyla hasta veya yaralı taşımaya yarayan bir çeşit özel donanımlı motorlu panelvan türü araç.
+- **Triyaj** — Triyaj, savaşta ve acil servislerde tıbbî müdahale önceliklerini belirleme sistemi.
+- **Arama-kurtarma** — Arama-kurtarma, herhangi bir doğal ya da insan kaynaklı acil durum veya afet esnasında, acil yardıma ihtiyacı olan kimselerin yerini tespit etme, gerekirse ilk yardım uygulama ve daha kapsamlı yardım alabilecekleri…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

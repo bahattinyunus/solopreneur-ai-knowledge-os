@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Cerrahi maske** — Cerrahi maske, aynı zamanda prosedür maskesi, tıbbi maske veya basitçe yüz maskesi olarak da bilinen, sağlık profesyonelleri tarafından ameliyat ve hasta bakımı sırasında, kullanıcının ağzındaki ve burnundaki aerosol…
+- **Biosafety level** — A biosafety level (BSL), or pathogen/protection level, is a set of biocontainment precautions required to isolate dangerous biological agents in an enclosed laboratory facility.
+- **Pandemi** — Pandemiler veya pandemik hastalıklar, dünyada birden fazla ülkede veya kıtada, çok geniş bir alanda yayılan ve etkisini gösteren salgın hastalıklara (epidemilere) verilen genel isimdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Şehir planlaması** — Şehir planlaması, bir şehrin ve insan ihtiyaçlarını karşılayan alt alanlarının gelecekte arzu edilen koşullarda geliştirilmesi ve bu istikamette uygulanmasıyla ilgilenen bilimsel disiplindir.
+- **Şehir** — Şehir veya kent, en büyük yerleşim birimidir.
+- **Zoning** — In urban planning, zoning is a method in which a municipality or other tier of government divides land into land-use and building "zones", each of which has a set of regulations for new development that differs from…
+- **Bahçeşehir** — Bahçeşehir (İngilizce: Garden city), ilk olarak 1898 yılında Birleşik Krallık'ta Ebenezer Howard tarafından başlatılan bir kentsel planlama yöntemidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

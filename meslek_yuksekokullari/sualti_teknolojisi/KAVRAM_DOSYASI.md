@@ -1,0 +1,125 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Sualtı Teknolojisi — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Dalgıçlık** | Underwater diving | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Aletli dalış** | Scuba diving | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 5.998 |
+| 3 | **Uzaktan kumandalı sualtı aracı** | Remotely operated underwater vehicle | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 28.125 |
+| 4 | **Dalgıç çanı** | Diving bell | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Sualtı Teknolojisi"])
+    B --> K1["Dalgıçlık"]
+    K1 -.-> K1_1("Dalgıç")
+    K1 -.-> K1_2("Spor")
+    B --> K2["Aletli dalış"]
+    K2 -.-> K2_1("Sualtı")
+    K2 -.-> K2_2("Avlanma")
+    B --> K3["Uzaktan kumandalı sualtı aracı"]
+    K3 -.-> K3_1("Sualtı")
+    K3 -.-> K3_2("Petrol ve doğalgaz endüstrisi")
+    B --> K4["Dalgıç çanı"]
+    K4 -.-> K4_1("Dalış")
+    K4 -.-> K4_2("Alet")
+```
+
+---
+
+## 1. Dalgıçlık
+
+![Dalgıçlık](../../assets/lessons/underwater_diving.webp)
+
+Dalgıçlık veya dalıcılık, su altında kalmak üzere suya dalma sporu. Bu sporda nefes alma aygıtları kullanıldığı gibi, bu aygıtlar olmadan da bu spor yapılabilmektedir. Dalgıçlık zamanı farklı dalgıç elbisesi, dalış ekipmanı ve dalış destek ekipmanı kullanılır. Dalış yapan kişiye dalgıç da denir.
+
+Ortam basıncında dalışta, dalgıç doğrudan çevredeki suyun basıncına maruz kalır. Ortam basıncında dalış yapanlar nefeslerini tutarak (serbest dalış) veya tüplü dalışta kullanılan solunum cihazlarını kullanarak ya da yüzeyden beslemeli dalış yaparak dalış yapabilirler. Doygunluk dalışı tekniği ise uzun süreli derin dalışlardan sonra dekompresyon hastalığı (DCS) riskini azaltır. Atmosferik dalış kıyafetleri (ADS), dalgıcı yüksek ortam basıncından izole etmek için kullanılabilir. Mürettebatlı denizaltılar, derinlik aralığını okyanusun tam derinliğine kadar genişletebilir ve uzaktan kumandalı veya robotik makineler insanlara yönelik riski azaltabilir.
+
+**Maddenin ana başlıkları:** Tarihi · Nefes alma aygıtı olmadan dalış · Nefes alma aygıtlarını kapsayan dalışlar (SCUBA) · Tüplü dalış donanımları · Dalgıçlığın tehlikeleri · Dalış sporunun türleri (amaca göre) · Rekreasyonel dalışta eğitim seviyeleri · Rekreasyonel(Sportif) ve teknik dalgıç eğitim kuruluşları
+
+**Komşu kavramlar:** [Dalgıç](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7) · [Spor](https://tr.wikipedia.org/wiki/Spor) · [Dalgıç elbisesi](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_elbisesi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Senior Chief Mass Communication Specialist Andrew… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diving_stage.jpg)*
+
+---
+
+## 2. Aletli dalış
+
+![Aletli dalış](../../assets/lessons/scuba_diving.webp)
+
+Donanımlı (aletli) dalış, sualtında nefes almak için özel donanımların kullanıldığı dalış türüdür. Scuba diving, sualtında bağımsız ve taşınabilen bir tüpte taşıdığımız basınçlı hava ve/ veya gazların ortam basıncına regüle edilerek solunmasını sağlayan sistemi tarif eder. Scuba, scuba ekipmanı, scuba yapmak gibi farklı kullanımlarla yapılan sporu, kullanılan ekipmanı ya da rekreasyonel aktiviteyi tanımlayabilir
+
+Dünya'nın eski mesleklerinden biri olan sualtına dalma öncelerde batan gemilerin mallarını çıkarmak, hazine arayışları, avlanma veya inci, sünger ve benzeri kıymetli malzemenin çıkarılması için yapılırdı. Kore ve Japonya'da AMA adı verilen kadın dalgıçlar halen çalışmaktadır. Arthur J. Bachrach 1982 yılında dalışı beş ana metot tanımlamaktadır.
+
+4- Satıhtan(Yüzeyden) destekli veya kasklı dalış, scuba dalışı
+
+Bugün bu yöntemlerin hepsi uygulanmaktadır.
+
+**Maddenin ana başlıkları:** Tarihçe · Gerekli malzemeler · Sualtında iletişim · Dalış hastalıkları
+
+**Komşu kavramlar:** [Sualtı](https://tr.wikipedia.org/wiki/Sualt%C4%B1) · [Avlanma](https://tr.wikipedia.org/wiki/Avlanma) · [Dalgıçlık](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Aletli_dal%C4%B1%C5%9F) · CC BY-SA 4.0 — Görsel: Soljaguar · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg)*
+
+---
+
+## 3. Uzaktan kumandalı sualtı aracı
+
+![Uzaktan kumandalı sualtı aracı](../../assets/lessons/remotely_operated_underwater_vehicle.webp)
+
+Uzaktan kumandalı sualtı aracı (ROV), sualtı gözlemi, incelemesi ve valf işlemleri, hidrolik işlevler ve deniz altı petrol ve doğalgaz endüstrisi, askeri, bilimsel ve diğer uygulamalar diğer genel görevler gibi fiziksel görevleri gerçekleştirmek için kullanılan, serbest yüzen bir dalgıç aracıdır. ROV'ler ayrıca esnek akış hatlarının ve göbek bağlantılarının içeri çekilmesi ve bağlanması ve bileşen değişimi gibi belirli görevleri üstlenmek için takım paketleri de taşıyabilir.
+
+**Komşu kavramlar:** [Sualtı](https://tr.wikipedia.org/wiki/Sualt%C4%B1) · [Petrol ve doğalgaz endüstrisi](https://tr.wikipedia.org/wiki/Petrol_ve_do%C4%9Falgaz_end%C3%BCstrisi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uzaktan_kumandal%C4%B1_sualt%C4%B1_arac%C4%B1) · CC BY-SA 4.0 — Görsel: Mountains in the Sea Research Team; the IFE Crew; and NOAA/OAR/OER. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Expl1196_-_Flickr_-_NOAA_Photo_Library.jpg)*
+
+---
+
+## 4. Dalgıç çanı
+
+![Dalgıç çanı](../../assets/lessons/diving_bell.webp)
+
+Dalgıç çanı, insanlık tarihinin en eski ve en ilkel dalış aletlerindendir. Bu aletin amacı, dalgıçların suyun içerisinde nefes alacakları bir ortam oluşturmaktır.
+
+Uygulanması kolaydır, evde de imal edilebilir. Su dolu bir kabın içine boş bir bardağı ağzı suya bakacak şekilde suya daldırdığımızda içerisine bir hava sıkıştığını göreceğiz. İşte dalgıç çanında da bunun aynısı yapılmaktadır. Ve dalgıcın suda nefes alması sağlanır. Bunu yaparken suyun kaldırma kuvveti de hesaba alınarak bir ağırlık (yük) sayesinde suyun içerisinde kalması sağlanır.
+
+Dalgıç çanı suya battıkça kabın dışarıya uyguladığı hava basıncı suyun kaba uyguladığı basınç su basıncından az olmaya başlar ve basınç farkınca kabın içerisindeki hava azalır.
+
+**Komşu kavramlar:** [Dalış](https://tr.wikipedia.org/wiki/Dal%C4%B1%C5%9F) · [Alet](https://tr.wikipedia.org/wiki/Alet) · [Nefes](https://tr.wikipedia.org/wiki/Nefes) · [Hava](https://tr.wikipedia.org/wiki/Hava) · [Ağırlık](https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1rl%C4%B1k)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_%C3%A7an%C4%B1) · CC BY-SA 4.0 — Görsel: Davidhv22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Campana_h%C3%BAmeda.JPG)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Dalgıçlık** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Dalgıçlık** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Dalgıçlık** ile **Dalgıç** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Aletli dalış** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Aletli dalış** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Aletli dalış** ile **Sualtı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Uzaktan kumandalı sualtı aracı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Uzaktan kumandalı sualtı aracı** ile **Sualtı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Dalgıç çanı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Dalgıç çanı** ile **Dalış** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Dalgıçlık**, **Aletli dalış**, **Uzaktan kumandalı sualtı aracı**, **Dalgıç çanı** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Sualtı Teknolojisi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Sualtı Teknolojisi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Sualtı Teknolojisi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Sualtı Teknolojisi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Sualtı Teknolojisi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Sualtı Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Sualtı Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

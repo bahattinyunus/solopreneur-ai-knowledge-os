@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Beden eğitimi** — Beden eğitimi, eğitimin, insanın beden sağlığını ve becerilerini geliştirmeye yönelik dalına denir.
+- **Jimnastik** — Olimpiyatlarda yarışma düzenlenen dalı için bakınız: Artistik jimnastik
+- **Spor salonu** — Spor salonu beden eğitimi, jimnastik, atletizm ve jimnastik servisleri yapmak için kapalı bir mekandır.
+- **Pist ve saha** — Pist ve saha, koşu, atlama ve atma becerilerine dayalı bir spordur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

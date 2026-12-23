@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Bilgisayarlı görü** — Bilgisayarlı görü, bilgisayarların dijital görüntülerden veya videolardan nasıl bir anlam çıkarabileceğiyle ilgilenen disiplinler arası bilimsel bir alandır.
+- **Mikrofon** — Mikrofon, ses dalgalarını elektriksel titreşimlere çeviren, elektroakustik bir cihazdır.
+- **Spektrogram** — Spektrogram, zamana göre değiştiği için bir sinyalin frekans spektrumunun görsel bir gösterimidir.
+- **Dijital fotoğraf makinesi** — Dijital fotoğraf makinesi, fotoğrafları elektronik olarak çeken ve saklayan elektronik bir cihazdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

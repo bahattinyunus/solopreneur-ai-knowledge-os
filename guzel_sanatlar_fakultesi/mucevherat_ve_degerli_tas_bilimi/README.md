@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gemoloji** — Gemoloji, (kıymetli taş bilimi), mücevherlerde kullanılan kıymetli taşların ve süs taşlarının tanımlanması ve sınıflandırılmasıdır.
+- **Elmas** — Elmas, bilinen en sert maddelerden biridir ve değerli bir taştır.
+- **Zümrüt** — Zümrüt (Be3Al2SiO6), beril mineralinin bir türü.
+- **Değerli taş** — Değerli taş (mücevher, kıymetli taş, yarı kıymetli taş veya sadece mücevher de denir), kesildiğinde veya parlatıldığında mücevher veya diğer süs eşyaları yapmak için kullanılan mineral kristal parçasıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

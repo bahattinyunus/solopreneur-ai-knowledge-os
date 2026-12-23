@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Dalgıçlık** — Dalgıçlık veya dalıcılık, su altında kalmak üzere suya dalma sporu.
+- **Aletli dalış** — Donanımlı (aletli) dalış, sualtında nefes almak için özel donanımların kullanıldığı dalış türüdür.
+- **Uzaktan kumandalı sualtı aracı** — Uzaktan kumandalı sualtı aracı (ROV), sualtı gözlemi, incelemesi ve valf işlemleri, hidrolik işlevler ve deniz altı petrol ve doğalgaz endüstrisi, askeri, bilimsel ve diğer uygulamalar diğer genel görevler gibi…
+- **Dalgıç çanı** — Dalgıç çanı, insanlık tarihinin en eski ve en ilkel dalış aletlerindendir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

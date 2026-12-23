@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Biyoistatistik** — Biyoistatistik, biyolojik araştırmalarda nedensellik varsayımlarının geçerliliğini, araştırma yöntembilimi ilkeleri çerçevesinde ve istatistik biliminin olanaklarından yararlanarak değerlendirmeyi sağlayan bilim dalı.
+- **Normal dağılım** — Normal dağılım, aynı zamanda Gauss dağılımı veya Gauss tipi dağılım olarak isimlendirilen, birçok alanda pratik uygulaması olan, çok önemli bir sürekli olasılık dağılım ailesidir.
+- **Kaplan–Meier estimator** — The Kaplan–Meier estimator, also known as the product limit estimator, is a non-parametric statistic used to estimate the survival function from lifetime data.
+- **Klinik çalışma** — Klinik çalışmalar veya klinik deneyler, yeni tedaviler (yeni aşılar, ilaçlar, diyet seçenekleri, besin takviyeleri ve tıbbi cihazlar gibi) ve daha fazla çalışma ve karşılaştırma gerektiren bilinen müdahaleler dahil…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

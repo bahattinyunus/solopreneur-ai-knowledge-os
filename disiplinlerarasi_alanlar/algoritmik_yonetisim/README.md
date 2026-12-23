@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Algoritma** — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- **Algokrasi** — Algokrasi (Algoritma ile yönetim), özellikle yapay zeka ve blok zinciri gibi teknolojiler başta olmak üzere, bilgisayar algoritmalarının yasal düzenlemelerde, kanun yapımında ve genellikle ulaşım veya tapu kaydı gibi…
+- **Akış şeması** — Akış şeması algoritmaları ve işlemleri birbirine oklarla bağlı değişik tiplerdeki kutular içerisinde gösteren yaygın bir şema tipidir.
+- **E-devlet** — E-Devlet (Elektronik devlet), kamu yönetiminde bilgi ve iletişim teknolojilerinin kullanımıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

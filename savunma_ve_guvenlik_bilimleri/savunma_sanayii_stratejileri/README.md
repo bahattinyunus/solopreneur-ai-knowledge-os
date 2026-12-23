@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Silah ihracatına göre ülkeler listesi** — The arms industry, also known as the defense (or defence) industry or military industry is a global industry which manufactures and sells weapons and other military technology to a variety of customers, including the…
+- **Ana muharebe tankı** — Ana muharebe tankı (AMT; İngilizce: main battle tank, MBT), ateş gücü, hareket kabiliyeti ve zırh korumasını tek bir araçta birleştiren ve modern ordularda zırhlı birliklerin temel muharebe aracı olarak kullanılan tank…
+- **Baykar Bayraktar TB2** — Baykar Bayraktar TB2 (Taktik Blok 2),Türkiye merkezli Baykar Teknoloji tarafından üretilen silahlı insansız hava aracıdır.
+- **Askerî teknoloji** — Askerî teknoloji, savaş hâlinde kullanılan teknoloji tatbikatı.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

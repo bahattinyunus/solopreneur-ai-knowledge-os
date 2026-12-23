@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İngilizce** — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- **Cambridge Üniversitesi** — Cambridge Üniversitesi (İngilizce: University of Cambridge veya resmî adıyla The Chancellor, Masters, and Scholars of the University of Cambridge), Birleşik Krallık'a bağlı Cambridge kentinde bulunan, devlete bağlı bir…
+- **Standart test** — Standart test, test türüdür. Standart bir biçimde yönetilir ve puanlanır.
+- **Oxford English Dictionary** — Oxford English Dictionary (OED), İngilizceden İngilizceye açıklamalı sözlük.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

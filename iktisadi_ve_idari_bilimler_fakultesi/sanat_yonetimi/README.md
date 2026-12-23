@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sanat müzesi** — Sanat müzesi veya sanat galerisi, başta görsel sanatlar olmak üzere, her türlü sanat sergisinin gerçekleştirildiği binaya veya mekâna verilen isimdir.
+- **Sanat müzayedesi** — Sanat müzayedesi veya güzel sanat müzayedesi, müzayede evinde sanat eserlerinin satışıdır.
+- **Sanat sergisi** — Sanat sergisi, geleneksel olarak sanat objelerinin bir kitleyle buluştuğu alandır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

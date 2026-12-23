@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Yamaç paraşütü** — Yamaç paraşütü, hava sporlarıyla ilgilenen birkaç kişi tarafından 1980'li yılların başlarında bulunan, aerofoil yapıya sahip olan paraşütlerle yamaçlardan koşarak kalkmaya olanak sağlayan bir ekstrem spor türüdür.
+- **Planörcülük** — Gliding is a recreational activity and competitive air sport in which pilots fly unpowered aircraft known as gliders or sailplanes using naturally occurring currents of rising air in the atmosphere to remain airborne.
+- **Paraşütle atlama** — Paraşütle atlama, yeterli bir yükseklikten atlanılması sonucu paraşüt adı verilen kumaşın güvenli bir hızda yere inmek amacıyla açılması olarak gerçekleşen eğlence sporudur.
+- **Hot air ballooning** — Hot air ballooning is the recreational and competitive adventure sport of flying hot air balloons.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

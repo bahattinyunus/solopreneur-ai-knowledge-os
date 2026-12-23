@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Okul** — Okul, eğitim-öğretim verilen kurum ve bu faaliyetlerin gerçekleştirildiği eğitim kurumu ve diğer tesislerdir.
+- **Üniversite** — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır.
+- **Sınıf** — Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinlerin öğrendiği bir öğrenme alanıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

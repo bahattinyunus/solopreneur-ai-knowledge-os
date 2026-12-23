@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Endüstriyel tasarım** — Endüstri ürünleri tasarımı veya endüstriyel tasarım seri üretim için tüketici ihtiyaç ve sorunlarına yönelik, estetik, yaratıcılık, teknik avantaj, işlevsellik, ergonomi, malzeme bilgisi, pazarlanabilirlik, üretim…
+- **Bauhaus** — Bauhaus; 20. yüzyılda mimari, tasarım, sanat alanlarında yeni akımlar yaratmış bir okuldur.
+- **Dieter Rams** — Dieter Rams (20 Mayıs 1932, Wiesbaden, Hessen), tüketici ürünleri şirketi Braun, mobilya şirketi Vitsœ ve endüstriyel tasarımın fonksiyonellik ekolü ile yakından ilişkili olan Alman endüstriyel tasarımcı ve emekli…
+- **Sandalye** — Sandalye, üzerine oturmak için kullanılan bir eşyadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

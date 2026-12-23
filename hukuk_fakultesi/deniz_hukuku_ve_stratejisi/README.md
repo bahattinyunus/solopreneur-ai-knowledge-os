@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Birleşmiş Milletler Deniz Hukuku Sözleşmesi** — Birleşmiş Milletler Deniz Hukuku Sözleşmesi (İngilizce: United Nations Convention on the Law of the Sea - UNCLOS ), aynı zamanda Deniz Hukuku Sözleşmesi veya Deniz Hukuku Antlaşması olarak da adlandırılır.
+- **Münhasır ekonomik bölge** — Münhasır ekonomik bölge (MEB) (İngilizce: Exclusive economic zone (EEZ)), Birleşmiş Milletler Deniz Hukuku Sözleşmesi uyarınca bir devletin deniz kaynaklarının araştırılması ve kullanılmasında su ve rüzgâr enerjisi de…
+- **Karasuları** — Karasuları, egemen bir devletin kara topraklarına bitişik, genişliğini uluslararası hukuka göre kendisinin belirlediği, hakimiyeti kıyı devletine ait olan deniz alanını belirler.
+- **Deniz ticareti hukuku** — Deniz ticareti hukuku, deniz üzerinde yürütülen ticari ilişkileri düzenleyen hukuk dalıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

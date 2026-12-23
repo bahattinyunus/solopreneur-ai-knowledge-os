@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Cardiopulmonary bypass** — Cardiopulmonary bypass (CPB) or heart-lung machine, also called the pump or CPB pump, is a machine, operated by a cardiac perfusionist, that temporarily takes over the function of the heart and lungs during open-heart…
+- **Kalp** — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır.
+- **Ekstrakorporeal membran oksijenizasyonu** — Ekstrakorporeal membran oksijenasyonu veya kısaca ECMO, kalp ve akciğerleri yeterli oksijen, gaz değişimi veya kan akışı (perfüzyon) sağlayamayan kişilere uzun süreli kalp ve solunum desteği sunan bir ekstrakorporeal…
+- **Perfusionist** — A cardiovascular perfusionist is a healthcare professional, theoretically trained in general, pediatric, cardiac and thoracic surgery who operates the cardiopulmonary bypass during cardiac surgery and other surgeries…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

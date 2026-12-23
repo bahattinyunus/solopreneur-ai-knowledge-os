@@ -72,7 +72,7 @@ jobs:
           test -f yardimci/index.html
           pages=$(find . -name index.html | wc -l)
           echo "Prerendered pages: $pages"
-          test "$pages" -ge 2900
+          test "$pages" -ge 3200
           lessons=$(find oku -name index.html | wc -l)
           echo "Prerendered lessons: $lessons"
           test "$lessons" -ge 2500

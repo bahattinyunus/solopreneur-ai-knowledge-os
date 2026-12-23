@@ -1,0 +1,116 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Muhasebe ve Vergi Uygulamaları — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Kayıt tutma** | Bookkeeping | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 8.674 |
+| 2 | **Fatura** | Invoice | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 5.708 |
+| 3 | **Hesap makinesi** | Calculator | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 21.984 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Muhasebe ve Vergi Uygulamaları"])
+    B --> K1["Kayıt tutma"]
+    K1 -.-> K1_1("Muhasebe")
+    K1 -.-> K1_2("Defter")
+    B --> K2["Fatura"]
+    K2 -.-> K2_1("Satıcı")
+    K2 -.-> K2_2("Alıcı")
+    B --> K3["Hesap makinesi"]
+```
+
+---
+
+## 1. Kayıt tutma
+
+![Kayıt tutma](../../assets/lessons/bookkeeping.webp)
+
+Kayıt tutma finansal işlemlerin kaydıdır ve işletmede muhasebe sürecinin bir parçasıdır. İşlemler, satın alma, satış, makbuz ve bireysel bir kişi veya kuruluş / kurum tarafından yapılan ödemeleri içerir. Tek girişli ve çift girişli defter tutma sistemleri dahil olmak üzere çeşitli standart kayıt tutma yöntemleri vardır. Bunlar "gerçek" kayıt tutma olarak görünse de, finansal işlemlerin kaydedilmesi için herhangi bir işlem, kayıt tutma işlemidir.
+
+Kayıt tutma, bir işletmenin günlük finansal işlemlerini kaydeden bir muhasebecinin eseridir. Genellikle günlük defterleri (satışların, alımların, makbuzların ve ödemelerin kayıtlarını içeren) tutarlar ve nakit veya kredili her bir finansal işlemi doğru günlük defterine, yani küçük kasa defterine, tedarikçi defteri, müşteri defterine gelirler. Bundan sonra bir muhasebeci, muhasebeci tarafından kaydedilen bilgilerden finansal raporlar oluşturabilir.
+
+Kayıt tutma, temel olarak finansal muhasebenin kayıt tutma yönlerini ifade eder ve tüm işlemler ve bir işletmenin diğer etkinlikleri için kaynak belgeler hazırlamayı içerir.
+
+Muhasebeci kitapları deneme dengesi aşamasına getirir: bir muhasebeci, genel muhasebeci tarafından hazırlanan deneme dengesi ve defterlerini kullanarak gelir tablosu ve bilançoyu hazırlayabilir.
+
+**Komşu kavramlar:** [Muhasebe](https://tr.wikipedia.org/wiki/Muhasebe) · [Defter](https://tr.wikipedia.org/wiki/Defter) · [Muhasebeci](https://tr.wikipedia.org/wiki/Muhasebeci) · [Gelir](https://tr.wikipedia.org/wiki/Gelir) · [Gelir tablosu](https://tr.wikipedia.org/wiki/Gelir_tablosu)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kay%C4%B1t_tutma) · CC BY-SA 4.0 — Görsel: Narziss Renner · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuggerkontor.jpg)*
+
+---
+
+## 2. Fatura
+
+![Fatura](../../assets/lessons/invoice.webp)
+
+Fatura, satıcı firma tarafından alıcı firma adına tanzim edilen, mal veya hizmetin satıldığını gösteren bir belgedir.
+
+Genel olarak fatura içeriği aşağıdaki hususları içerir:
+
+Satıcı ve alıcı firmanın ticari ismi/unvanı, adresi, kaşesi, imzası ve fatura miktarının, örneğin katma değer vergisi için, vergi kayıt numarası,
+
+Faturanın numarası (genellikle bu numaranın satıcı tarafından belirlenememesi için numaralı baskı fatura koçanları ya da uygun bilgisayar programı kullanılması, muhasebe kaydının numara sırasıyla yapılması, iptal ve düzeltmelerin eskisini işaretleyip yeni fatura ya da kredi faturası düzenleyerek yapılması şart koşulur.)
+
+Ödemenin ne kadarının ne çeşit vergi olduğu (vergi miktarının vergiyi alan ülke para birimi ile belirtilmesi de genellikle şart koşulur.)
+
+**Maddenin ana başlıkları:** Tarihçe · Fatura yerine geçen belgeler · Fatura benzeri (karıştırılan) belgeler · Türkiye'de fatura
+
+**Komşu kavramlar:** [Satıcı](https://tr.wikipedia.org/wiki/Sat%C4%B1c%C4%B1) · [Alıcı](https://tr.wikipedia.org/wiki/Al%C4%B1c%C4%B1) · [Katma değer vergisi](https://tr.wikipedia.org/wiki/Katma_de%C4%9Fer_vergisi) · [Bilgisayar programı](https://tr.wikipedia.org/wiki/Bilgisayar_program%C4%B1) · [Muhasebe](https://tr.wikipedia.org/wiki/Muhasebe)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fatura) · CC BY-SA 4.0 — Görsel: G. Courveille 1925 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G._Courveille_Facture_de_1925.jpg)*
+
+---
+
+## 3. Hesap makinesi
+
+![Hesap makinesi](../../assets/lessons/calculator.webp)
+
+Hesap makinesi, ilk zamanlar dört işlemi yapabilen, daha sonraları geliştirilerek her türlü sayısal işlemi yapar duruma getirilen elektronik ve mekanik bir araçtır.
+
+Erken çağlarda hesap yapmak için abaküs ve benzeri sayma tahtaları kullanılırdı. En eski sayma tahtalarının ahşabın dayanıksızlığı sebebiyle günümüze ulaşmadığı düşünülmektedir.
+
+1623 yılında Wilhelm Schickard ilk mekanik hesap makinesini Almanya'daki Heidelberg Üniversitesinde geliştirdi. Schickard'ın geliştirmiş olduğu araç çarpma ve 6 haneli toplama işlemlerini yapabiliyordu.
+
+Yaklaşık yirmi yıl kadar sonra, 1642 yılında Fransız filozof Blaise Pascal dört işlemi yapabilen bir Pascaline hesap makinesini tasarladı. Gottfried Wilhelm Leibniz 1671 yılında kare kökünü alabilen dört işlemi yapabilen mekanik bir aygıt tasarladı. Ancak bu aygıtlar, çok yaygın olarak kullanılmamıştır. Bunlardan yaklaşık bir asır kadar sonra Charles Xavier Thomas'ın bulduğu dört işlemi ve karekök alma işlemini yapabilen Aritmometre, 1970'lere kadar kullanılmış olan mekanik hesap makinelerinin atası olmuştur.
+
+Daha sonra üretilen bu hesap makineleri, ara sonuçları toplayan, eski sonuçların saklanıp gerektiğinde kullanılabilmesini sağlayan, trigonometrik, istatistiksel ve ileri matematik işlevleri içeren ve programlanabilir özellikleri ile daha çok bilgisayarlara benzeyen çok karmaşık elektronik cihazlar haline gelmiştir.
+
+Şeritli hesap makinesi, genelde muhasebe alanında kullanılan, denetimi sağlamak için kağıda baskı yapabilen hesap makinesine denir.
+
+Cep hesap makinesi, dört ana işlemle beraber en az aritmetik işlevleri gerçekleştirebilen en basit ve küçük boyutlu hesap makinesidir.
+
+**Maddenin ana başlıkları:** Tarihçe · Türleri
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hesap_makinesi) · CC BY-SA 4.0 — Görsel: Mc681 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Kayıt tutma** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Kayıt tutma** ile **Muhasebe** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Fatura** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Fatura** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Fatura** ile **Satıcı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Hesap makinesi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Hesap makinesi** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Kayıt tutma**, **Fatura**, **Hesap makinesi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Muhasebe ve Vergi Uygulamaları Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Muhasebe ve Vergi Uygulamaları: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Muhasebe ve Vergi Uygulamaları: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Muhasebe ve Vergi Uygulamaları: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Muhasebe ve Vergi Uygulamaları: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Muhasebe ve Vergi Uygulamaları: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Muhasebe ve Vergi Uygulamaları: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

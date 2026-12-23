@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Rejeneratif tıp** — Rejeneratif tıp, "normal işlevi eski haline getirmek veya kurmak için insan veya hayvan hücrelerini, dokularını veya organlarını değiştirme, mühendislik veya yenileme süreci" ile ilgilenir.
+- **Kök hücre** — Kök hücre, mitoz bölünmeyle özelleşmiş hücre tiplerine farklılaşabilen ve daha fazla kök hücre üretmek için kendini yenileme yeteneğine sahip olan, bütün çok hücreli canlıların doku ve organlarını oluşturan ana hücre…
+- **Doku mühendisliği** — Doku mühendisliği, hücreler, mühendislik, malzeme yöntemlerinin bir bileşimini ve farklı tipteki biyolojik dokuları onarmak, sürdürmek, iyileştirmek veya değiştirmek için uygun biyokimyasal ve fizikokimyasal…
+- **Organoid** — An organoid is a miniaturised and simplified version of an organ produced in vitro in three dimensions that mimics the key functional, structural, and biological complexity of that organ.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

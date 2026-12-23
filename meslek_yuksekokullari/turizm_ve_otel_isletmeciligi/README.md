@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Otel** — Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir tesistir.
+- **Resepsiyon memuru** — Resepsiyon memuru, resepsiyon, ofis ve idari destek işlevi yapan, konaklama işletmesine giriş yapan müşterileri kabul etmekle görevlendirilmiş ön ofis personelidir.
+- **Turizm** — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- **Kat hizmetleri** — Kat hizmetleri bölümü, konaklama işletmelerindeki kat hizmetleri (İngilizce: housekeeping) departmanına kaliteli dil bilir eleman yetiştiren bir bölümdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

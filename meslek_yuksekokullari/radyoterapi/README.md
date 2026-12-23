@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Radyoterapi** — Radyoterapi, iyonlaştırıcı ışın kullanarak kanser hastalığının tedavisidir.
+- **Doğrusal parçacık hızlandırıcı** — Doğrusal parçacık hızlandırıcı, yüklü atomaltı parçacıkları ya da iyonları, doğrusal bir ışın hattı boyunca uygulanan birtakım salınımlı elektrik potansiyelleriyle hızlandıran bir tür parçacık hızlandırıcıdır.
+- **Brakiterapi** — Brakiterapi, radyoterapinin bir tipi olup; radyoaktif kaynak, tedavi gerektiren bölgenin içine ya da yanına yerleştirilir.
+- **Medikal fizik** — Medikal fizik ya da tıbbi fizik, genellikle fizik konu, teori ve yöntemlerinin, sağlık ve ilaç endüstrisinde kullanılmasına dayanır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

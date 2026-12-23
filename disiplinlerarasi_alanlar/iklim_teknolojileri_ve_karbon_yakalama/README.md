@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Karbondioksitin jeolojik depolanması** — CO2 emisyonunun temel kaynakları arasında fosil yakıt kullanılan termik santraller, demir-çelik, şeker ve çimento fabrikaları ve rafineriler gibi endüstriyel tesisler yer almaktadır.
+- **Direct air capture** — Direct air capture (DAC) is the use of chemical or physical processes to extract carbon dioxide (CO2) directly from the ambient air.
+- **Keeling Curve** — The Keeling Curve is a graph of the annual variation and overall accumulation of carbon dioxide in the Earth's atmosphere based on continuous measurements taken at the Mauna Loa Observatory on the island of Hawaii from…
+- **İklim değişikliğini hafifletme** — İklim değişikliğinin hafifletilmesi, uzun vadeli küresel ısınmanın ve ilgili etkilerinin büyüklüğünü veya oranını sınırlayan eylemlerden oluşur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

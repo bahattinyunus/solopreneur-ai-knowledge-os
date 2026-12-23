@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Podiatry** — Podiatry ( poh-DY-ə-tree), also known as podiatric medicine and surgery ( POH-dee-AT-rik, poh-DY-ə-trik), is a branch of medicine devoted to the study, diagnosis, and treatment of disorders of the foot, ankle and lower…
+- **Ayak** — Ayak, birçok omurgalıda bulunan anatomik bir yapıdır.
+- **Insan yürüyüşü** — A gait is a manner of limb movements made during locomotion.
+- **Arches of the foot** — The arches of the foot, formed by the tarsal and metatarsal bones, strengthened by ligaments and tendons, allow the foot to support the weight of the body in the erect posture with the least weight.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

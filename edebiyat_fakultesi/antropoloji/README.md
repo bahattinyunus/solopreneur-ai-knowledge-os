@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Antropoloji** — Antropoloji ya da insan bilimi, geçmiş ve günümüz topluluklarında yaşayan insanların çeşitli yönlerini inceleyen bilim dalı.
+- **Lucy** — Lucy (katalog numarası: AL 288-1), 1974 yılında Fransız Maurice Taieb ile Amerikalı paleontolog Donald Johanson’un ekibinin Doğu Afrika’da Etiyopya’nın Hadar (en) bölgesinde bulduğu, yaklaşık 3,2 milyon yıl yaşında,…
+- **Mağara ressamlığı** — Mağara ressamlığı, yaklaşık 40.000 yıl önce çoğunlukla tarih öncesi kökenli mağara duvarlarında boyanmış çizimlerdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

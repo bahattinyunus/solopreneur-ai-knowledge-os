@@ -1,0 +1,133 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Finans Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Finans mühendisliği** | Financial engineering | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 4.507 |
+| 2 | **Black-Scholes modeli** | Black–Scholes model | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 8.936 |
+| 3 | **Menkul kıymetler borsası** | Stock exchange | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 185.535 |
+| 4 | **Monte Carlo yöntemi** | Monte Carlo method | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 411.883 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Finans Mühendisliği"])
+    B --> K1["Finans mühendisliği"]
+    K1 -.-> K1_1("Finans")
+    K1 -.-> K1_2("Mühendislik")
+    B --> K2["Black-Scholes modeli"]
+    K2 -.-> K2_1("Finansal matematik")
+    K2 -.-> K2_2("Fischer Black")
+    B --> K3["Menkul kıymetler borsası"]
+    K3 -.-> K3_1("Menkul kıymet")
+    K3 -.-> K3_2("Borsa")
+    B --> K4["Monte Carlo yöntemi"]
+    K4 -.-> K4_1("Benzetim")
+    K4 -.-> K4_2("Algoritma")
+```
+
+---
+
+## 1. Finans mühendisliği
+
+![Finans mühendisliği](../../assets/lessons/financial_engineering.webp)
+
+Finans mühendisliği veya mali mühendislik, finansal teori, mühendislik yöntemleri, matematik araçları ve programlama pratiğini içeren çok disiplinli bir alandır. Finans pratiğinde, özellikle finansal matematik ve hesaplamalı finanstan teknik yöntemlerin uygulanması olarak da tanımlanmıştır.
+
+Finans mühendisliği, bir bankanın müşteri odaklı türevler işinde kilit bir rol oynar - Tezgâh üstü piyasa ve "egzotik ürünler" sunar ve nicel modellemeyi, nicel programlamayı ve risk yönetimini kapsayan çeşitli yapılandırılmış ürünleri uygular.
+
+Bugün daha az yaygın olan "finansal mühendislik" teriminin daha eski bir kullanımı, şirket bilançolarının agresif bir şekilde yeniden yapılandırılmasıdır. Finansal matematik, matematiğin finansa uygulanmasıdır. Hesaplamalı finans, bilgisayar bilimlerinde de bir alandır ve finansal modellemede ortaya çıkan veriler ve algoritmalarla ilgilenir.
+
+**Komşu kavramlar:** [Finans](https://tr.wikipedia.org/wiki/Finans) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Programlama](https://tr.wikipedia.org/wiki/Programlama) · [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Finans_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Amazingloong · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shenzhen_School_of_Financial_Engineering,_Nankai_University.jpg)*
+
+---
+
+## 2. Black-Scholes modeli
+
+![Black-Scholes modeli](../../assets/lessons/blackscholes_model.webp)
+
+Black-Scholes modeli, finansal matematikte bir opsiyon fiyatlama modelidir. İsmini, bu modeli 1973 yılında yayınlayan Fischer Black ve Myron Scholes'tan almıştır. Bu opsiyon modelinin sonucunda, halen opsiyon fiyatlamada piyasa katılımcılarınca yoğun olarak kullanılmakta olan Black-Scholes formülü elde edilmiştir.
+
+Black-Scholes modeli, aslında rassal hareketler izleyen sıvı moleküllerini ortaya koyan Brown hareketinin hisse fiyatlarına ve finansal hareketlere uyarlanması sonucu ortaya çıkmıştır. Daha önce bu uyarlamanın öncüsü sayılabilecek varsayımı Louis Bachelier 1900'de "Théorie de la spéculation" başlığıyla yazdığı doktora tezinde yapmıştır. Yine, benzer uyarlamalar Paul Samuelson, Sheen Kassouf, Edward O. Thorp and Case Sprenkle tarafından da yapılmıştır. Ancak, Black ve Scholes'un zamandaşlarının önüne geçtiği nokta opsiyon fiyatlarına ihtiyaç duyan opsiyon piyasa katılımcılarına piyasada gözlemlenen veri ve değişkenlerle pratik bir şekilde hesaplanabilen analitik bir formül ortaya koymalarıdır.
+
+Robert Merton'un modelde çözülemeyen bir bölümü çözmesinden sonra, model, Black-Scholes-Merton modeli olarak anılmaya da başlamıştır. Bu çalışmaları sayesinde, Merton ve Scholes, 1997de Ekonomi alanında Nobel Ödülü almışlardır.
+
+**Maddenin ana başlıkları:** Varsayımlar · Black-Scholes formülü · Risk hassasiyetleri (Yunanlar)
+
+**Komşu kavramlar:** [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik) · [Fischer Black](https://tr.wikipedia.org/wiki/Fischer_Black) · [Myron Scholes](https://tr.wikipedia.org/wiki/Myron_Scholes) · [Black-Scholes formülü](https://tr.wikipedia.org/wiki/Black-Scholes_form%C3%BCl%C3%BC) · [Brown hareketi](https://tr.wikipedia.org/wiki/Brown_hareketi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Black-Scholes_modeli) · CC BY-SA 4.0 — Görsel: Roberto Croce · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stockpricesimulation.jpg)*
+
+---
+
+## 3. Menkul kıymetler borsası
+
+![Menkul kıymetler borsası](../../assets/lessons/stock_exchange.webp)
+
+Menkul kıymetler borsası, hisse senedi komisyoncuları ve tüccarların hisse senedi, tahvil ve diğer menkul kıymetleri satın alıp satabildiği borsalardır.
+
+Bir menkul kıymetin belirli bir borsada alınıp satılabilmesi için menkul kıymetin orada listelenmiş olması gerekir. Genellikle en azından kayıt tutmak için merkezi bir konumu vardır ancak modern pazarlar elektronik iletişim ağlarını kullandığından ticaret giderek daha az fiziksel yere bağlıdır. Elektronik iletişim ağları pazarlara hız ve az işlem maliyeti sağlar. Borsada ticaret, borsaya üye olan komisyoncularla (ing:brokerler) sınırlıdır. Son yıllarda elektronik iletişim ağları, alternatif ticaret sistemlerleri ve "karanlık havuz'lar gibi çeşitli diğer ticaret mekanları ticari faaliyetlerin çoğunu geleneksel borsalardan uzaklaştırdı.
+
+Yatırımcılara ilk halka arzlarda hisse senedi ve tahvil, birincil piyasada ve müteakip alım satım ise ikincil piyasada yapılır. Borsa genellikle hisse senedi piyasasının en önemli bileşenidir. Hisse senedi piyasalarında arz ve talep, tüm serbest piyasalarda olduğu gibi hisse senetlerinin fiyatını etkileyen çeşitli faktörlerce yönlendirilir.
+
+Genellikle borsanın kendisi aracılığıyla hisse senedi ihraç etme zorunluluğu yoktur ve hisse senetleri daha sonra bir borsada işlem görmemelidir. Bu tür ticaret, "değişim dışı" veya tezgah üstü olabilir. Türevler ve tahviller'in alışılagelmiş yöntemi budur. Borsalar giderek artan şekilde küresel menkul kıymetler piyasasının parçası oldu. Borsalar ayrıca, hisselerin elden çıkarılması için etkin bir araç sağlamada hissedarlara likidite sağlamada ekonomik bir amaca da hizmet eder.
+
+**Maddenin ana başlıkları:** Tarihçe · Roller
+
+**Komşu kavramlar:** [Menkul kıymet](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymet) · [Borsa](https://tr.wikipedia.org/wiki/Borsa) · [Hisse senedi](https://tr.wikipedia.org/wiki/Hisse_senedi) · [Tahvil](https://tr.wikipedia.org/wiki/Tahvil) · [Maliye](https://tr.wikipedia.org/wiki/Maliye)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1) · CC BY-SA 4.0 — Görsel: TomasEE · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_(2).jpg)*
+
+---
+
+## 4. Monte Carlo yöntemi
+
+![Monte Carlo yöntemi](../../assets/lessons/monte_carlo_method.webp)
+
+Monte Carlo benzetimi; çok sayıda tekrarlanan rastgele örneklemelerle, bir takım nümerik sonuçlar elde etmeye yarayan ve bilimin birçok alanında yaygın olarak kullanılan bir sayısal hesaplama algoritmaları sınıfıdır. Stokastik olayların yer aldığı fiziksel süreçlerin sonuçlarının tahmin edilmesinde çok kullanışlıdır. Ayrıca, rastgele seçimlerin işe yaradığı ve prensipte deterministik olan bir takım problemlerin çözümünde de kullanılmaktadır. Monte-Carlo yöntemi, Nicholas Constantine Metropolis (1915-1999) tarafından bulunmuştur ve Atom bombasının geliştirildiği Los Alamos Ulusal Laboratuvarında, bombanın patlamasından sonra dağılan nötronlara karşı kalkan modellemek için Stanislaw Ulam tarafından günümüze taşınmıştır.
+
+Deney girdileri belirli olmayan, kesin olmayan bir şekilde gelmesi bekleniyorsa ve dağılım bir fonksiyonla hesaplanabilecekse kullanılır. Monte Carlo, rastgele sayıları baz alarak tahmini sistemleri modeller. Hücre Similasyonu, Borsa Modelleri, Dağılım Fonksiyonları, sayısal analiz, Doğal olayların simülasyonu, Atom ve molekül fiziği, nükleer fizik ve yüksek enerji fiziği modellerini test eden simülasyonlar, Deneylerde kullanılan aletlerin simülasyonu (Örneğin bir madde içerisinde x ışınlarının dağılımı).
+
+Yukarıdaki modellerde tahminler yapabilmek için; Rastgele sayı üretilir, bunun için programlama bilgisi gerekmektedir.
+
+Programlama: Temel düzeyde Monte Carlo programları öğrenildikten sonra, Monte Carlo üreteçlerini oluşturabilmek gerekmektedir. Teorik eğitimin yanında örneğin C, C++ gibi bilimsel çalışmalarda sıklıkla kullanılan programları iyi derecede bilmek gerekmektedir.
+
+**Komşu kavramlar:** [Benzetim](https://tr.wikipedia.org/wiki/Benzetim) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Stokastik](https://tr.wikipedia.org/wiki/Stokastik) · [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [Sayısal analiz](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Monte_Carlo_y%C3%B6ntemi) · CC BY-SA 4.0 — Görsel: Zureks · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monte-Carlo_method_(errors).png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Finans mühendisliği** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Finans mühendisliği** ile **Finans** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Black-Scholes modeli** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Black-Scholes modeli** maddesinin «Varsayımlar» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Black-Scholes modeli** ile **Finansal matematik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Menkul kıymetler borsası** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Menkul kıymetler borsası** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Menkul kıymetler borsası** ile **Menkul kıymet** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Monte Carlo yöntemi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Monte Carlo yöntemi** ile **Benzetim** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Finans mühendisliği**, **Black-Scholes modeli**, **Menkul kıymetler borsası**, **Monte Carlo yöntemi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Finans Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Finans Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Finans Mühendisliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Finans Mühendisliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Stokastik Kalkülüs, Heston Volatilite Modelleri ve Yüksek Frekanslı Piyasa Mikroyapısı](04_Arastirma_ve_Bitirme/arastirma_stokastik_kalkulus_ve_algoritmik_piyasa_mikroyapisi.md)
+- [Lisansüstü ve Akademik Kariyer — Finans Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Finans Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

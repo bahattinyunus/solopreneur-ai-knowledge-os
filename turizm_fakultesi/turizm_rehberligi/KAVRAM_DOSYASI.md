@@ -1,0 +1,138 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Turizm Rehberliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Rehber** | Tour guide | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Efes** | Ephesus | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Kültür turizmi** | Cultural tourism | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 21.014 |
+| 4 | **Topkapı Sarayı** | Topkapı Palace | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Turizm Rehberliği"])
+    B --> K1["Rehber"]
+    B --> K2["Efes"]
+    K2 -.-> K2_1("Hititçe")
+    K2 -.-> K2_2("Grekçe")
+    B --> K3["Kültür turizmi"]
+    K3 -.-> K3_1("Turizm")
+    K3 -.-> K3_2("Mimari")
+    B --> K4["Topkapı Sarayı"]
+    K4 -.-> K4_1("Osmanlı Türkçesi")
+    K4 -.-> K4_2("İstanbul")
+```
+
+---
+
+## 1. Rehber
+
+![Rehber](../../assets/lessons/tour_guide.webp)
+
+Rehber veya profesyonel turist rehberi, turistlere seçtikleri dilde tarih, kültür, coğrafya, sanat ve doğa gibi konularda bilgi sunarak gezi programlarını yürüten kişidir. Türkiye'de rehberler, 6326 sayılı Turist Rehberliği Meslek Kanunu uyarınca mesleğe kabul edilir ve Kültür ve Turizm Bakanlığı tarafından verilen ruhsatname (kokart) ile mesleği icra etme hak ve yetkisi kazanır.
+
+Meslek, 7 Haziran 2012'de kabul edilen ve 22 Haziran 2012 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6326 sayılı Turist Rehberliği Meslek Kanunu ile müstakil bir meslek kanununa kavuşmuştur.
+
+Turist rehberleri mesleklerini serbest meslek şeklinde (yevmiye usulü) veya iş sözleşmesine bağlı olarak icra edebilir; ayrıca belirli müzelerde lokal rehberlik hizmeti sunan rehberler de bulunmaktadır. Meslek icrası tarih, sanat, coğrafya, mitoloji ve iletişim alanlarında geniş bilgi birikimi gerektirir.
+
+**Maddenin ana başlıkları:** Dünyada turist rehberliği · Türkiye'de turist rehberliği
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rehber) · CC BY-SA 4.0 — Görsel: Si Griffiths · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tour_Guide.jpg)*
+
+---
+
+## 2. Efes
+
+![Efes](../../assets/lessons/ephesus.webp)
+
+Efes (Hititçe: 𒀀𒉺𒊭 Apaša, Grekçe: Ἔφεσος Ephesos), Anadolu'nun batı kıyısında, bugünkü İzmir ilinin Selçuk ilçesinin üç kilometre güneybatısında yer alan antik bir Luvi şehriydi. Şehir Anadolu'da Yunan sömürgeciliğinin başlamasıyla birlikte İyonya ve daha sonra Roma dönemlerinde de önemini korumuştur.
+
+Kuruluşu Cilalı Taş Devri'ne yani MÖ 6000 yıllarına dayanır.
+
+MÖ 10. yüzyılda eski Arzava başkentinin yerine Attik ve İyonyalı Yunan kolonistleri tarafından inşa edilmiştir.
+
+Klasik Yunan döneminde İyonya'nın on iki şehrinden biriydi. Şehir, MÖ 129'da Roma Cumhuriyeti'nin kontrolüne geçtikten sonra gelişti.
+
+1994'te UNESCO tarafından Dünya Mirası Geçici Listesi'ne dâhil edilen Efes 2015'te ise Dünya Mirası olarak tescil edildi.
+
+Şehir antik Dünyanın Yedi Harikası'ndan biri olan şehrin yakınındaki Artemis Tapınağı (MÖ 550 civarında tamamlandı) ile ünlüdür. Diğer birçok anıtsal yapı arasında Celsus Kütüphanesi ve 25.000 seyirci alabilen II. Claudius zamanında başlanıp, Trajan (MS 98-117) döneminde tamamlanan antik tiyatro da vardır.
+
+Efes, Vahiy Kitabı'nda adı geçen Asya'nın yedi kilisesinden biriydi. Yuhanna İncili burada yazılmış olabilir.
+
+Şehir 5. yüzyıl birkaç Hristiyan konsilinin yeriydi (bkz. Birinci Efes Konsili). Şehir 263 yılında Gotlar tarafından yıkıldı ve yeniden inşa edilmesine rağmen limanın Küçük Menderes Nehri tarafından yavaş yavaş silinmesi nedeniyle şehrin ticaret merkezi olarak önemi azaldı. MS 614'teki bir depremde kısmen tahrip oldu. Efes harabeleri Adnan Menderes Havalimanı'ndan 65,7 km, Kuşadası Limanı'ndan ise 17,9 km uzaklıktadır.
+
+**Maddenin ana başlıkları:** Tarihçe · Mimari eserler
+
+**Komşu kavramlar:** [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) · [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [İzmir](https://tr.wikipedia.org/wiki/%C4%B0zmir) · [Selçuk](https://tr.wikipedia.org/wiki/Sel%C3%A7uk)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Efes) · CC BY-SA 4.0 — Görsel: Benh LIEU SONG · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg)*
+
+---
+
+## 3. Kültür turizmi
+
+![Kültür turizmi](../../assets/lessons/cultural_tourism.webp)
+
+Kültür turizmi ziyaretçilerin kültürel cazibe merkezlerini öğrendiği, keşfettiği, deneyimlediği bir turizm türüdür. Kültürel turizm deneyimleri arasında mimari ve arkeolojik yapılar, tarihi mekanlar, mutfak aktiviteleri, festivaller veya etkinlikler, miras alanları, anıtlar, müze, tiyatro, galeri ve sergiler, eğlence alanları, millî parklar ve dini mekanlar yer alır.
+
+**Maddenin ana başlıkları:** Kültürel turizm türleri
+
+**Komşu kavramlar:** [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Mimari](https://tr.wikipedia.org/wiki/Mimari) · [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) · [Tarihi mekan](https://tr.wikipedia.org/wiki/Tarihi_mekan) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_turizmi) · CC BY-SA 4.0 — Görsel: Nationaal Archief · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Touristen_in_Egypte_-_Tourists_in_Egypt.jpg)*
+
+---
+
+## 4. Topkapı Sarayı
+
+![Topkapı Sarayı](../../assets/lessons/topkap_palace.webp)
+
+Topkapı Sarayı (Osmanlı Türkçesi: طوپقپو سرايى), İstanbul Sarayburnu'nda, Osmanlı İmparatorluğu'nun 600 yıllık tarihinin 400 yılı boyunca, devletin idare merkezi olarak kullanılan ve Osmanlı padişahlarının yaşadığı saraydır. Başlangıçta Sarây-ı Cedîd (Yeni Saray) olarak anılan saray, bugünkü adını 19. yüzyıldaki yangında yok olan Top Kapısı Sahilsarayı'ndan almıştır. Bir zamanlar içinde 4.000'e yakın insan yaşamıştır.
+
+Topkapı Sarayı Fatih Sultan Mehmed tarafından 1478'de yaptırılmış, Abdülmecid'in Dolmabahçe Sarayı'nı yaptırmasına kadar yaklaşık 380 sene boyunca devletin idare merkezi ve Osmanlı padişahlarının resmi ikâmetgâhı olmuştur. Kuruluş yıllarında yaklaşık 700.000 m²'lik bir alanda yer alan sarayın bugünkü alanı 80.000 m²'dir.
+
+Topkapı Sarayı, saray halkının Dolmabahçe Sarayı, Yıldız Sarayı ve diğer saraylarda yaşamaya başlaması ile birlikte boşaltılmıştır. Padişahlar tarafından terk edildikten sonra da içinde birçok görevlinin yaşadığı Topkapı Sarayı hiçbir zaman önemini kaybetmemiştir. Saray zaman zaman onarılmıştır. Ramazan ayı içerisinde padişah ve ailesi tarafından ziyaret edilen Kutsal Emanetler'in bulunduğu Hırka-i Saadet Dairesi'nin her yıl bakımının yapılmasına ayrı bir önem verilmiştir.
+
+Topkapı Sarayı'nın ilk defa, adeta bir müze gibi ziyarete açılması Abdülmecid dönemine rastlamıştır. O dönemin İngiliz elçisine Topkapı Sarayı Hazinesi'ndeki eşyalar gösterilmiştir. Bundan sonra Topkapı Sarayı Hazinesi'ndeki eski eserleri yabancılara göstermek gelenek haline gelir ve Abdülaziz zamanında, ampir üslupta camekanlı vitrinler yaptırılır, hazinedeki eski eserler bu vitrinler içinde yabancılara gösterilmeye başlanır. II.
+
+**Maddenin ana başlıkları:** Topkapı Sarayı'nın bölümleri · Saray-ı Hümayun ve İç Saray
+
+**Komşu kavramlar:** [Osmanlı Türkçesi](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_T%C3%BCrk%C3%A7esi) · [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) · [Sarayburnu](https://tr.wikipedia.org/wiki/Sarayburnu) · [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) · [Top Kapısı Sahilsarayı](https://tr.wikipedia.org/wiki/Top_Kap%C4%B1s%C4%B1_Sahilsaray%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Topkap%C4%B1_Saray%C4%B1) · CC BY-SA 4.0 — Görsel: Carlos Delgado · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Rehber** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Rehber** maddesinin «Dünyada turist rehberliği» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Efes** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Efes** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Efes** ile **Hititçe** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Kültür turizmi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Kültür turizmi** maddesinin «Kültürel turizm türleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Kültür turizmi** ile **Turizm** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Topkapı Sarayı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Topkapı Sarayı** maddesinin «Topkapı Sarayı'nın bölümleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Topkapı Sarayı** ile **Osmanlı Türkçesi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Rehber**, **Efes**, **Kültür turizmi**, **Topkapı Sarayı** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Turizm Rehberliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Turizm Rehberliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Turizm Rehberliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Turizm Rehberliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Turizm Rehberliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Turizm Rehberliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Turizm Rehberliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

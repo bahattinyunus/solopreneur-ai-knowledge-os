@@ -1,0 +1,153 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Odyoloji — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Odyoloji** | Audiology | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 1.005.103 |
+| 2 | **Kulak** | Ear | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Audiogram** | Audiogram | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 7.604 |
+| 4 | **Kohlear implant** | Cochlear implant | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 30.593 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Odyoloji"])
+    B --> K1["Odyoloji"]
+    K1 -.-> K1_1("Latince")
+    K1 -.-> K1_2("Yunanca")
+    B --> K2["Kulak"]
+    K2 -.-> K2_1("Vestibüler sistem")
+    K2 -.-> K2_2("Dış kulak")
+    B --> K3["Audiogram"]
+    K3 -.-> K3_1("Audiometer")
+    K3 -.-> K3_2("Decibel")
+    B --> K4["Kohlear implant"]
+    K4 -.-> K4_1("Nöroprotez")
+    K4 -.-> K4_2("Anestezi")
+```
+
+---
+
+## 1. Odyoloji
+
+![Odyoloji](../../assets/lessons/audiology.webp)
+
+Odyoloji terimi Latince işitme anlamına gelen “audire” ve tanımlama anlamına gelen Yunanca son ek olan “logos” kelimesinden türemiştir. Odyoloji, işitme ve denge bozukluklarının araştırıldığı bir bilim dalıdır. Üniversitelerin sağlık bilimleri fakültesi bünyesinde lisans eğitimini başarıyla tamamlayanlar "Odyolog" ünvanı almaya hak kazanarak sağlık profesyoneli olur.
+
+Sağlık Meslek Mensupları ile Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmelik ile (Resmî Gazete Tarihi: 22.05.2014 Resmî Gazete Sayısı: 29007) diğer sağlık meslek mensuplarının olduğu gibi Odyologların da iş ve görev tanımları düzenlenmiştir. Buna göre Odyolog:
+
+İşitme ve denge ile ilgili hastalıkların tanısında uzman hekimin yönlendirmesi ile tanısal testlerin gerçekleştirilmesi ve rehabilitasyonu ile işitme rehabilitasyonu için kullanılacak cihazların belirlenmesi, seçimi ve programlanmasını yapar.
+
+İşitme sağlığının korunması ve işitme kaybının önlenmesine yönelik çalışmalar yapar.
+
+İşitme tarama programlarında görev alır ve bu programlardaki testleri yapar.
+
+Gürültü ölçümlerini yaparak işitmenin korunması hakkında gerekli önerilerde bulunur.
+
+Cerrahi işlemler esnasında cerrahın gerekli görmesi durumunda işitme ve denge ile ilgili sinir monitörizasyonu yapar
+
+Kulağa implante edilen cihazlarda (kohlear implant) ameliyat sırasında ve sonrasında cihaz ayarlamalarını yapar.
+
+İşitsel algı değerlendirmesi ve rehabiltasyonu yapar.
+
+İşitme ile ilgili eğitim programlarının hazırlanmasında görev alır.[1] 2 Ağustos 2021 tarihinde Wayback Machine sitesinde arşivlendi.
+
+**Maddenin ana başlıkları:** Odyoloji alanları · Odyoloji alt alanları · Odyolojinin diğer alanlarla ilişkisi · Odyoloji çalışma alanları · Hasta Yaşı · Dünyada odyolojinin tarihsel gelişimi · Türkiye’de odyolojinin tarihsel gelişimi · Odyoloji alanına duyulan ihtiyaç
+
+**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Odyolog](https://tr.wikipedia.org/wiki/Odyolog) · [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) · [İşitme](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fitme)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Odyoloji) · CC BY-SA 4.0 — Görsel: HMatos (FOB) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fone_supra-aural.png)*
+
+---
+
+## 2. Kulak
+
+![Kulak](../../assets/lessons/ear.webp)
+
+Kulak (auris), işitme işlevini gören ve denge organını içinde bulunduran anatomik yapıdır. Vestibüler sistemi kullanarak işitmeyi ve vücut dengesini sağlar. Kulak; dış kulak, orta kulak ve iç kulak olacak şekilde üç kısımda incelenir.
+
+İki kısımdan oluşur. Dışa doğru çıkıntı yapan kısmına kulak kepçesi (Auricula) adı verilir. Kulak kepçesi sesin yönünün belirlenmesinde işlev görür. Burayı orta kulağa bağlayan kanal ikinci kısmı yapar ve dış kulak yolu (Meatus Acusticus Externus) adını alır. Dıştan içe doğru uzanan bu kanal yaklaşık 2,5 cm kadardır ve S harfi şeklinde kıvrılmıştır. Kıkırdak kısım (Meatus Acusticus Externus Cartilagineus) üzerinde tragi adı verilen kıllar vardır. Kanal içinde bezlerin salgısı ve bunların üzerine binen tozlar sonucu kulak kirleri (buşon) oluşur. Bu kirler birleşip kuruduğu zaman kanalı tıkayabilir ve işitmeye engel olabilir.
+
+Dış kulak yolu Concha Auricularis (kulak kepçesi) ile Membrana Tympanica (kulak zarı) arasında uzanır. Yolun ⅓ dış kısmı kıkırdak, ⅔ iç kısmı ise kemiktir. Dış kulak yolu kıkırdak ve kemiğe sıkıca yapışık ince bir deri ile örtülüdür. Bu deri Membrana Tympanica üzerinde yalnız epidermis tabakası olarak devam eder. Dış kulak yolunun biri kıkırdak kısmının sonuna doğru, diğeri ise kemik kısmında olmak üzere iki yerde darlığı vardır. Dış kulak yolunun kıkırdak kısmı 8 mm. uzunluğundadır. Kıkırdak kısım tam boru değildir, arka üst kısmı bağ dokusu ile kaplıdır. Kemik parçası (Meatus Acusticus Externus Osseus) 16 mm. uzunluğundadır. Ön-alt ve arka-alt kısımlarını temporal kemiğin timpanik parçası oluşturur. Arka-üst kısmını ise temporal kemiğin squamo parçası oluşturur.
+
+**Maddenin ana başlıkları:** Yapı · İşlev · Kulak gelişim deformiteleri
+
+**Komşu kavramlar:** [Vestibüler sistem](https://tr.wikipedia.org/wiki/Vestib%C3%BCler_sistem) · [Dış kulak](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_kulak) · [Orta kulak](https://tr.wikipedia.org/wiki/Orta_kulak) · [Kulak kepçesi](https://tr.wikipedia.org/wiki/Kulak_kep%C3%A7esi) · [Kulak zarı](https://tr.wikipedia.org/wiki/Kulak_zar%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kulak) · CC BY-SA 4.0 — Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_right_ear_(cropped).jpg)*
+
+---
+
+## 3. Audiogram
+
+![Audiogram](../../assets/lessons/audiogram.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+An audiogram is a graph that shows the audible threshold for standardized frequencies as measured by an audiometer. The Y axis represents intensity measured in decibels (dB) and the X axis represents frequency measured in hertz (Hz). The threshold of hearing is plotted relative to a standardised curve that represents 'typical' hearing, in dB(HL) (hearing level). They are not the same as equal-loudness contours, which are a set of curves representing equal loudness at different levels, as well as at the threshold of hearing, in absolute terms measured in dB(SPL) (sound pressure level).
+
+The frequencies displayed on the audiogram are octaves, which represent a doubling in frequency (e.g., 250 Hz, 500 Hz, 1000 Hz, wtc). Commonly tested "inter-octave" frequencies (e.g., 3000 Hz) may also be displayed. The intensities displayed on the audiogram appear as linear 10 dBHL steps. However, decibels are a logarithmic scale, so that successive 10 dB increments represent greater increases in loudness.
+
+Hearing thresholds of humans and other mammals can be found with behavioural hearing tests or physiological tests used in audiometry. For adults, a behavioural hearing test involves a tester who presents tones at specific frequencies (pitches) and intensities (loudnesses). When the testee hears the sound he or she responds (e.g., by raising a hand or pressing a button). The tester records the lowest intensity sound the testee can hear.
+
+**Maddenin ana başlıkları:** Testing Hearing · Measurement · Reading Audiograms · Type, Degree, and Configuration · Additional Information · Constraints
+
+**Komşu kavramlar:** [Audiometer](https://en.wikipedia.org/wiki/Audiometer) · [Decibel](https://en.wikipedia.org/wiki/Decibel) · [Hertz](https://en.wikipedia.org/wiki/Hertz) · [Threshold of hearing](https://en.wikipedia.org/wiki/Threshold_of_hearing) · [Equal-loudness contour](https://en.wikipedia.org/wiki/Equal-loudness_contour)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Audiogram) · CC BY-SA 4.0 — Görsel: Audiology6 (talk) (Uploads) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Audio23.jpg)*
+
+---
+
+## 4. Kohlear implant
+
+![Kohlear implant](../../assets/lessons/cochlear_implant.webp)
+
+Kohlear implant (KI) orta veya ağır şiddette sensörinöral işitme kaybı olan insanlara sesi modifiye ederek iletmeye yarayan bir nöroprotezdir. KI işitmenin kulak fazının atlanarak elektronik olarak gerçekleşmesini ve iletinin direkt olarak akustik sinire aktarılmasını sağlar. KI takılmış bir insan iyi bir ses eğitimi aldıktan sonra bu cihaz ile gelen duyuları ses ve konuşma olarak algılar. Bu hastaların yaklaşık üçte biri işaret dili eğitimi alamadıkları için KI takılsa bile anlamlı bir dil algıları oluşmamaktadır.
+
+KI iki temel parçadan oluşmaktadır. Bu parçalardan biri kulağın hemen arkasına takılan harici bir cihazdır. Bazı genç erişkinlerde elbiselere de takılabilir. Bu parçada sesi algılayan bir mikrofon, sesi yorumlayan bir ses işlemcisi, batarya ve uyarının ciltten aktarılmasını sağlayan bir koile sahiptir. İkinci parça ise dışarıdaki parçadan uyarıyı algılamaya yarayan bir koil, elektronik bağlantı ve kohleayla bağlantı halinde olan elektrotlardan oluşur. Kohleaya gelen uyarı kohlear sinir ile beyne taşınır.
+
+Cerrahi işlem genel anestezi altında yapılır. Cerrahi riskler düşüktür fakat kulak çınlaması, fasiyal sinir paralizileri, baş dönmesi şikayetleri ortaya çıkabilir.
+
+1970 ve 1980'lerden itibaren implantlar ile konuşma algılama işlemleri giderek geliştirilmiştir. Günümüzde iyi bir dudak okuma eğitimi sonrası hastaların çok ciddi oranlarda konuşma algılama yetenekleri geliştirdiği bilinmektedir. Dil eğitimi almadan KI kullanılan hastalarda başarısız olma ihtimalleri % 30'a kadar çıkmaktadır.
+
+**Maddenin ana başlıkları:** Tarihçe · Parçalar · Cerrahi işlem · Etkinlik · Toplum ve kültür · Maliyet · Üreticiler · Eleştiri ve tartışmalar
+
+**Komşu kavramlar:** [Nöroprotez](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) · [Anestezi](https://tr.wikipedia.org/wiki/Anestezi) · [Fasiyal sinir](https://tr.wikipedia.org/wiki/Fasiyal_sinir)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kohlear_implant) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0244_CochlearImplant_01.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Odyoloji** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Odyoloji** maddesinin «Odyoloji alanları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Odyoloji** ile **Latince** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Kulak** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Kulak** maddesinin «Yapı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Kulak** ile **Vestibüler sistem** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Audiogram** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Audiogram** maddesinin «Testing Hearing» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Audiogram** ile **Audiometer** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Kohlear implant** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Kohlear implant** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Kohlear implant** ile **Nöroprotez** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Odyoloji**, **Kulak**, **Audiogram**, **Kohlear implant** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Odyoloji Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Odyoloji: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Odyoloji: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Odyoloji: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Odyoloji: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Odyoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Odyoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

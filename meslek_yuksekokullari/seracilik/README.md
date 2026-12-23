@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sera** — Sera, bitkilerin yetişmesine uygun şartların sağlanması amacı ile çevre şartları kontrol edilebilen veya düzenlenebilen cam, plastik, fiberglas gibi ışığı geçiren materyallerle örtülü yapı.
+- **Hidroponik** — Hidroponik, toprak kullanmadan su içinde mineral besin çözümleri kullanarak bitki yetiştirme yöntemidir.
+- **Domates** — Domates (Solanum lycopersicum), patlıcangiller (Solanaceae) ailesinden, anavatanı Güney ve Orta Amerika olan, meyvesi yenebilen otsu bitki türü.
+- **Tünel sera** — A polytunnel (also known as a polyhouse, hoop greenhouse, or hoophouse, grow tunnel or high tunnel) is a tunnel typically made from steel and covered in polyethylene, usually semi-circular, square or elongated in shape.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

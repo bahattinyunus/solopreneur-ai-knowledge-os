@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kütüphane** — Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kullanılan ‘bibliothek’ kelimesinin aslı Eski Yunancadır ve biblion kitap, baskılı ürünlerin saklandığı yer demektir.
+- **Arşiv** — Arşiv ya da belgelik, bütün dünyada kurumların gerçek ve tüzel kişilerin faaliyetleri sonucunda meydana gelen, idari, hukuksal, tanıklık, kurumsal değeri olan ya da tekrar kullanılmak üzere üretilen her türlü görsel,…
+- **Kütüphane kataloğu** — Kütüphane kataloğu, bir kütüphane veya kütüphane grubunda bulunan tüm bibliyografik öğelerin kataloğudur.
+- **İskenderiye Kütüphanesi** — Büyük İskenderiye Kütüphanesi, Antik Dünya'nın en büyük ve en önemli kütüphanelerinden biri.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

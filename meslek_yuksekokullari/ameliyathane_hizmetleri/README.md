@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ameliyathane** — Ameliyathane, hastane içinde cerrahi işlemlerin aseptik bir ortamda gerçekleştirildiği bir odadır.
+- **Surgical instrument** — A surgical instrument is a medical device designed for use by a surgeon or other healthcare professional to perform a specific function during surgery, such as cutting, dissecting, grasping, surgical incision,…
+- **Asepsi** — Asepsi; bakteri, virüs, mantar, parazit gibi hastalık yapıcı maddelerin bulunmaması veya bu maddelerle temas edilmemesi durumuna verilen addır.
+- **Surgical technologist** — A surgical technologist (also called a surg tech, scrub, scrub tech, surgical technician, operating department practitioner or operating room technician) is an allied health professional working as a part of the team…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

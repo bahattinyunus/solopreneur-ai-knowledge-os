@@ -1,0 +1,124 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 İlk ve Acil Yardım — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Paramedik** | Paramedic | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Kalp masajı** | Cardiopulmonary resuscitation | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 84.095 |
+| 3 | **Automated external defibrillator** | Automated external defibrillator | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 3.156 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["İlk ve Acil Yardım"])
+    B --> K1["Paramedik"]
+    K1 -.-> K1_1("Ambulans")
+    K1 -.-> K1_2("Hastane")
+    B --> K2["Kalp masajı"]
+    K2 -.-> K2_1("Kalp")
+    K2 -.-> K2_2("Akciğer")
+    B --> K3["Automated external defibrillator"]
+    K3 -.-> K3_1("Cardiac")
+    K3 -.-> K3_2("Ventricular fibrillation")
+```
+
+---
+
+## 1. Paramedik
+
+![Paramedik](../../assets/lessons/paramedic.webp)
+
+Paramedik (resmî adıyla ambulans ve acil bakım teknikeri) acil tıp hizmetlerinde, yaşam zincirinin anahtarı olarak tanımlanan ve hastane öncesi acil bakımın en önemli parçasını oluşturan; genellikle kritik durumdaki hastaya veya yaralıya ilk anda müdahale eden sağlık profesyonelidir.
+
+Dünyada ambulanslarda paramediklerin yanı sıra ATT (acil tıp teknisyeni), doktorlar ve diğer personel görev yapmaktadır.
+
+Paramedikler, olay yerine ambulans ile gelen ilk kişilerdir.
+
+Paramediklerin görevi, hasta veya yaralının durumunu değerlendirmek,
+
+Hasta veya yaralının durumuna göre olay yerinde uygun tedaviye başlamak (oksijen tedavisi, pansuman, entübasyon, CPR, intravenöz, intreosseoz uygulamalar vb.),
+
+Komuta kontrol merkezi ile irtibata geçip hasta veya yaralının durumuna göre uygun hastaneleri değerlendirdikten sonra yine seyir hâlinde tedaviye devam ederek hastayı, hastanenin acil servis ekibine yapılan uygulamalar ile teslim etmek.
+
+Paramedikler, doktorlar dışında, her ülkede farklı olmak üzere çeşitli narkotik ve sedatif ilaçları kullanmak yetkisine sahip tek onaylı kişilerdir. Dünyada kullanılan iki tür acil tıp modeli vardır. Bunlar Anglo-Amerikan ve Franko-German modelidir. Anglo-Amerikan modelinde, paramedikler karar verenlerdir. Franko-German modelinde ambulans bakımı doktorlar tarafından yürütülmektedir. Almanya gibi bazı ülkelerde paramedikler sahada doktorları desteklemek ve yardımcı olmak için çalışmaktadırlar.
+
+**Maddenin ana başlıkları:** Görev, Yetki ve Sorumluluklar
+
+**Komşu kavramlar:** [Ambulans](https://tr.wikipedia.org/wiki/Ambulans) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) · [ATT](https://tr.wikipedia.org/wiki/ATT) · [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Paramedik) · CC BY-SA 4.0 — Görsel: Chris Wagner · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ACTAS_Paramedics-photo.jpg)*
+
+---
+
+## 2. Kalp masajı
+
+![Kalp masajı](../../assets/lessons/cardiopulmonary_resuscitation.webp)
+
+Kalp masajı, resusitasyon, kardiyopulmoner resusitasyon, kalp-akciğer canlandırması veya kısa adıyla CPR (İng: cardiopulmonary resuscitation), kalbi duran bir kişide kan dolaşımını ve solunum sistemini tekrar çalışır hâle getirmek amacıyla uygulanan acil yöntemler bütünüdür. Yöntemin bir ilk yardım yöntemi olması sebebiyle öncelikli amaç, hastaya yeterli sağlık hizmeti ulaşıncaya kadar ya da nefes ve nabız geri gelene kadar, kişinin dolaşım ve solunumunun devam ettirilmesi, dolayısıyla organların oksijensiz kalmasının geciktirilmesidir.
+
+CPR yöntemleri uygulayan kişinin niteliklerine göre ikiye ayrılır:
+
+Temel Yaşam Desteği (BLS, Basic Life Support),
+
+İleri Kardiyak Yaşam Desteği (ACLS, Advanced Cardiac Life Support)
+
+Yöntemde, kurtarıcı veya kurtarıcılar, elleriyle hastanın kalbi, ağızlarıyla da akciğeri görevini görürler. Yöntem A, B, C ve D baş harfleri ile kısaltılmış bir algoritma ile uygulanır.
+
+**Maddenin ana başlıkları:** Yöntem
+
+**Komşu kavramlar:** [Kalp](https://tr.wikipedia.org/wiki/Kalp) · [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalp_masaj%C4%B1) · CC BY-SA 4.0 — Görsel: Rama · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg)*
+
+---
+
+## 3. Automated external defibrillator
+
+![Automated external defibrillator](../../assets/lessons/automated_external_defibrillator.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+An automated external defibrillator (AED) is a portable electronic device that automatically diagnoses the life-threatening cardiac arrhythmias of ventricular fibrillation (VF) and pulseless ventricular tachycardia, and is able to treat them through defibrillation, the application of electricity which stops the arrhythmia, allowing the heart to re-establish an effective rhythm.
+
+With simple audio and visual commands, AEDs are designed to be simple to use for the layperson, and the use of AEDs is taught in many first aid, certified first responder, and basic life support (BLS) level cardiopulmonary resuscitation (CPR) classes.
+
+The portable version of the defibrillator was invented in the mid-1960s by Frank Pantridge in Belfast, Northern Ireland and the first automatic, public-use defibrillator was produced by the Cardiac Resuscitation Company in the late 1970s. The unit was launched under the name Heart-Aid.
+
+**Maddenin ana başlıkları:** Indications · Implementation · Usage · History
+
+**Komşu kavramlar:** [Cardiac](https://en.wikipedia.org/wiki/Cardiac) · [Ventricular fibrillation](https://en.wikipedia.org/wiki/Ventricular_fibrillation) · [Pulseless ventricular tachycardia](https://en.wikipedia.org/wiki/Pulseless_ventricular_tachycardia) · [Defibrillation](https://en.wikipedia.org/wiki/Defibrillation) · [First aid](https://en.wikipedia.org/wiki/First_aid)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Automated_external_defibrillator) · CC BY-SA 4.0 — Görsel: Chercher1105 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AED_machine_medisource.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Paramedik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Paramedik** maddesinin «Görev, Yetki ve Sorumluluklar» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Paramedik** ile **Ambulans** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Kalp masajı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Kalp masajı** maddesinin «Yöntem» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Kalp masajı** ile **Kalp** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Automated external defibrillator** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Automated external defibrillator** maddesinin «Indications» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Automated external defibrillator** ile **Cardiac** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Paramedik**, **Kalp masajı**, **Automated external defibrillator** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — İlk ve Acil Yardım Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — İlk ve Acil Yardım: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — İlk ve Acil Yardım: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — İlk ve Acil Yardım: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — İlk ve Acil Yardım: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — İlk ve Acil Yardım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — İlk ve Acil Yardım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

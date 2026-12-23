@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Traktör** — Traktör, tarla, bahçe, bağlarda ve şehirlerin parklarında kullanılan tarım aletlerine (pulluk, orak makinesi, mibzer, pülverizatör, ekin biçme makinesi vb.) çekicilik yapan kendinden itimli motoru olan kara taşıtıdır.
+- **Biçerdöver** — Biçerdöver, tahıl hasadında kullanılan ve hasat ve harman işlerini aynı anda yapan bir tarım makinesidir.
+- **Tarım makineleri** — Tarım makineleri tarım ve çiftlik faaliyetlerinde kullanılan makinelerdir.
+- **Saban** — Saban, tarımda yararlanılan tarlayı ekme öncesi toprağı havalandırmakta kullanılan bir alettir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

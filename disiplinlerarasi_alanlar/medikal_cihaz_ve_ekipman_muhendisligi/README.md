@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tıbbi cihaz** — Tıbbi cihaz, üreticisi tarafından özellikle teşhis veya terapötik amaçlı kullanılmak üzere tasarlanan ve doğru uygulanması için gerekli olan tıbbi yazılım da dahil olmak üzere, tek başına veya kombinasyon halinde…
+- **Solunum cihazı** — Solunum cihazı veya ventilatör, tıbbi cihaz türüdür.
+- **Infusion pump** — An infusion pump infuses fluids, medication or nutrients into a patient's circulatory system.
+- **Defibrilasyon** — Defibrilasyon ventriküler fibrilasyon (VF) ve nabızsız ventriküler taşikardi (nVT) gibi kardiyak disritmilerin, tedavisinde kullanılan bir tedavi yöntemidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

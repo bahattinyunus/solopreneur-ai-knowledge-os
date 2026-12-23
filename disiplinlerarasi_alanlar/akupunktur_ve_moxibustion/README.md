@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Akupunktur** — Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalları üzerinde yer alan özel gözelerin yine GÇT kuramları doğrultusunda iğne, moksa veya masaj yöntemleriyle uyarılarak ilgili organlardaki…
+- **Moksibüsyon** — Yakı/Moksibüsyon (Çince: 灸; pinyin: jiǔ), kurutulmuş pelin otundan hazırlanan ve uygulamaya uygun akupunktur yuvalarına farklı yöntemlerle ısı vererek sağlığın kazanılmasını sağlayan çok eski bir tedavi yöntemidir.
+- **Meridian** — The meridian system (simplified Chinese: 经络; traditional Chinese: 經絡; pinyin: jīngluò; lit. 'meridian and collaterals'), also called channel network, is a pseudoscientific concept from traditional Chinese medicine…
+- **Kupa tedavisi** — Kupa tedavisi, bardak çekme ya da kupa çekme, ısıtılmış kapların uygulanmasıyla ciltte lokal bir emme oluşturulduğu bir alternatif tıp şeklidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

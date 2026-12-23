@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Wushu** — Wushu (Wuşu), Çin savunma sanatlarına verilen genel addır.
+- **Çin dövüş sanatları** — Çin dövüş sanatları, sıklıkla "kung fu" (Çince: 功夫; pinyin: gōng fu) ve "wushu" (Çince: 武术; pinyin: wǔshù) şemsiye terimleriyle bilinir, Çin'de yüzyıllar boyunca geliştirilen yüzlerce dövüş tarzlarıdır.
+- **Taiciçüen** — Taiciçüen (太極拳, pinyin Tàijíquán) genellikle Tai-Chi olarak bilinen Çin Tao öğretisinden ortaya çıkmış evrenle uyumlanma, içrek savaş sanatıdır.
+- **Şaolin Manastırı** — Shaolin, Çin kökenli Kung Fu'nun ana dallarından biridir ve bu sanatın birçok versiyonu ve kendine özgü özellikleri bulunmaktadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Buz dansı** — Buz dansı, müzik eşliğinde buz zeminde yapılan figüratif buz pateni türü.
+- **Artistik buz pateni** — Artistik buz pateni bireysel, çift ya da grup olarak buz üstünde dönüş, atlayış, kaldırış, adım dizisi gibi hareketlerin yapıldığı bir buz pateni sporudur.
+- **Buz pateni pisti** — Buz pateni pisti ya da buz pisti, insanların kış sporları veya buz pateni yapabilmesi amacıyla, çeşitli kimyasallar kullanılarak dondurularak sertleştirilmiş bir alandır.
+- **Figür pateni** — Figür pateni, artistik patenciler tarafından kullanılan bir buz pateni türüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tekstil** — Tekstil veya dokumacılık, hayvansal, bitkisel veya kimyasal lifli kullanım ürünleridir.
+- **Dokuma tezgâhı** — Dokuma tezgâhı, dokumacılıkta kullanılan bir alettir.
+- **Eğirme** — Spinning is a twisting technique to form yarn from fibers.
+- **Tekstil üretimi** — Tekstil üretimi; lifin önce ipliğe, daha sonra giysiye dönüştürülmesine dayanan bir endüstri dalıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

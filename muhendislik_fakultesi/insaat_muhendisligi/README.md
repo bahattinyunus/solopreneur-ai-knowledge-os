@@ -76,6 +76,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sivil mühendislik** — Sivil mühendislik, bir mühendislik dalıdır. Yollar, köprüler, kanallar, barajlar, havaalanları, kanalizasyon sistemleri, boru hatları, binalar, demiryolları, kamu işleri de dahil olmak üzere tasarım, inşaat ve bakım…
+- **Asma köprü** — Asma köprü, geniş açıklıkların aşılmasında en çok tercih edilen köprü tipi.
+- **Betonarme** — Betonarme, betonun çelik (donatı) kullanılarak güçlendirilmesiyle imal edilen yapı malzemesinin ismidir.
+- **Baraj** — Baraj, eski zamanlardan beri insanlığın su ihtiyacını karşılamak ve tarımsal alanların sulanması amacıyla inşa edilen su yapılarıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

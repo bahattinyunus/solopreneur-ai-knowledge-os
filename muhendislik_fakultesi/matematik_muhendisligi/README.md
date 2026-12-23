@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Uygulamalı matematik** — Uygulamalı matematik, fizik, mühendislik, tıp, biyoloji, finans, işletme, bilgisayar bilimi ve endüstri gibi farklı alanlar tarafından matematiksel yöntemlerin uygulanmasıdır.
+- **Fourier dönüşümü** — Fourier dönüşümü, fizik, mühendislik ve matematikte, bir fonksiyonu, içerdiği frekansların belirtildiği bir biçime dönüştüren bir integral dönüşümüdür.
+- **Sonlu elemanlar yöntemi** — Sonlu elemanlar yöntemi ya da sonlu elemanlar metodu (FEM), mühendislik ve matematiksel modellerde sıklıkla kullanılan bir sayısal analiz yöntemidir.
+- **Sayısal analiz** — Sayısal analiz, diğer adıyla numerik analiz veya sayısal çözümleme, matematiksel analiz problemlerinin yaklaşık çözümlerinde kullanılan algoritmaları inceler.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

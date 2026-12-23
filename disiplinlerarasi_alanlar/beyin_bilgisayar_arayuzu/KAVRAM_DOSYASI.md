@@ -1,0 +1,139 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Beyin-Bilgisayar Arayüzü (BCI) — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Beyin-bilgisayar arayüzü** | Brain–computer interface | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 47.537 |
+| 2 | **Elektroensefalografi** | Electroencephalography | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 347.914 |
+| 3 | **Sinir hücresi** | Neuron | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 74.612 |
+| 4 | **Electrocorticography** | Electrocorticography | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 4.294 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Beyin-Bilgisayar Arayüzü BCI"])
+    B --> K1["Beyin-bilgisayar arayüzü"]
+    K1 -.-> K1_1("Ulusal Bilim Vakfı")
+    K1 -.-> K1_2("DARPA")
+    B --> K2["Elektroensefalografi"]
+    K2 -.-> K2_1("Beyin")
+    K2 -.-> K2_2("Hans Berger")
+    B --> K3["Sinir hücresi"]
+    K3 -.-> K3_1("Sinir sistemi")
+    K3 -.-> K3_2("Dendrit")
+    B --> K4["Electrocorticography"]
+    K4 -.-> K4_1("Electroencephalography")
+    K4 -.-> K4_2("Electrode")
+```
+
+---
+
+## 1. Beyin-bilgisayar arayüzü
+
+![Beyin-bilgisayar arayüzü](../../assets/lessons/braincomputer_interface.webp)
+
+Beyin-bilgisayar arayüzü veya zihin-makine arayüzü veya beyin-makine arayüzü, beyin ile dış bir cihaz arasındaki doğrudan iletişim yoludur. Beyin-bilgisayar arayüzü genellikle insanoğlunun bilişsel veya duyusal motor fonksiyonlarına yardımcı olmak veya onları tamir etmek için kullanılır.
+
+Beyin-bilgisayar arayüzü araştırmaları ilk kez 1970'li yıllarda Ulusal Bilim Vakfı tarafından sağlanan bir hibeyle ve DARPA girişimiyle Kaliforniya Üniversitesi'nde başladı. Beyin-bilgisayar arayüzü ifadesi bu çalışmaların ardından yayınlanan makalelerde ilk kez kullanılarak böylelikle bilim literatürüne girmiş oldu. Beyin-bilgisayar arayüzü araştırmaları daha çok duyma, görme ve hareket gibi duyuları onarmak üzere nöroprotez uygulamalarına odaklandı.
+
+Beynin kortikal plastisitesi nedeniyle, implante edilmiş protezlerden gelen sinyaller, adaptasyondan sonra, beyin tarafından doğal sensör veya efektör kanalları gibi kullanılabilir. Yıllarca süren hayvan deneylerinin ardından, insanlara implante edilen ilk nöroprotez cihazlar 1990'ların ortalarında ortaya çıktı.
+
+Günümüzde çok çeşitli beyin - bilgisayar arayüzü uygulamaları bulunmaktadır. Bu uygulamalar başlıca kelime işleyiciler, uyarlanmış web tarayıcıları, tekerlekli sandalye ve nöro protezlerin kullanımı olarak sayılabilir.
+
+**Maddenin ana başlıkları:** TARİHÇE · Beyindeki Elektrik ve Manyetik Alanlar · Beyin Bilgisayar Arayüzü Sınıflandırması · Hayvanlarda BBA Araştırmaları · İnsanlarda BBA Araştırmaları
+
+**Komşu kavramlar:** [Ulusal Bilim Vakfı](https://tr.wikipedia.org/wiki/Ulusal_Bilim_Vakf%C4%B1) · [DARPA](https://tr.wikipedia.org/wiki/DARPA) · [Kaliforniya Üniversitesi](https://tr.wikipedia.org/wiki/Kaliforniya_%C3%9Cniversitesi) · [Nöroprotez](https://tr.wikipedia.org/wiki/N%C3%B6roprotez)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Beyin-bilgisayar_aray%C3%BCz%C3%BC) · CC BY-SA 4.0 — Görsel: Mike Cai Chen · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photograph-by-mikeCaiChen.jpg)*
+
+---
+
+## 2. Elektroensefalografi
+
+![Elektroensefalografi](../../assets/lessons/electroencephalography.webp)
+
+Elektroensefalografi (EEG) veya beyin çizgesi yöntemi, beyin dalgaları aktivitesinin elektriksel yöntemle izlenmesini ölçen yöntemdir. Hastaya elektrik akımı verilmediğinden ağrı ya da acı hissedilmez.
+
+Elektroensefalografla elde edilen kayda elektroensefalogram (EEG) denir. Elektroensefalografi ya da halk arasında yaygın deyimle "beyin elektrosu çekme" diye adlandırılan bu teknik, 1929'da Alman ruh hekimi Hans Berger tarafından geliştirilmiştir.
+
+EEG'de çekim küçük elektrotların saçlı deriye yerleştirilmesiyle yani "pasta" denilen iletken bir madde aracılığı ile yapıştırılmasıyla olur. Bu elektrotların ikisi arasındaki elektriksel potansiyel değişiklikleri bilgisayara kayıt edilir ve sonuç uzman tarafından yorumlanarak, hastaya gerekli bilgi verilir. Elde edilen kaydın incelenmesinde, normale oranla sapmalar bulunmasına dayanılarak, beynin birçok çalışma bozukluğu (sara vb.) teşhis edilebilir.
+
+İnsanın sinir sistemi, yaklaşık 10 milyar sinir hücresi içerir. Bunların çoğu beyinde, geri kalanı omurgada ve bedenin öbür kesimlerinde, ilgili sinirlerde yer alır. Her beyin hücresi 5.000-50.000 sinir hücresiyle bağlantılıdır. Sinir akıları sinir lifleri boyunca taşınır ve beyinde elektrik dalgalarına yol açar. Bu elektrik dalgaları kafa derisinde ölçülebilir.
+
+Klinik olarak nöbeti olan her hastada EEG anormalliği gösterilemeyebileceği gibi nöbet veya epilepsisi olmayan kişilerde de EEG anormalliği görülebilir. Nöbeti veya epilepsisi olan hastalarda nöbetler arasında EEG'lerde ortalama %70 oranında anormallik gösterilebilir.
+
+Yetişkinlerde çekime gelmeden önce saçın bir gün önceden temizlenmesi gereklidir. Uyku EEG'si çekimi için, hasta kişinin 24 saat uykusuz kalması gerekebilir.
+
+**Maddenin ana başlıkları:** Karşılaştırma Tablosu · Çeşitleri
+
+**Komşu kavramlar:** [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [Hans Berger](https://tr.wikipedia.org/wiki/Hans_Berger) · [Elektrot](https://tr.wikipedia.org/wiki/Elektrot) · [Deri](https://tr.wikipedia.org/wiki/Deri) · [Sara](https://tr.wikipedia.org/wiki/Sara)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektroensefalografi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spike-waves.png)*
+
+---
+
+## 3. Sinir hücresi
+
+![Sinir hücresi](../../assets/lessons/neuron.webp)
+
+Sinir hücresi ya da nöron sinir sisteminin temel fonksiyonel birimidir. Başlıca işlevi bilgi transferini gerçekleştirmektir. İnsan sinir sisteminde yaklaşık olarak 100 milyar nöron olduğu tahmin edilmektedir. Normal bir sinir hücresi 50.000'den 250.000'e kadar başka nöronlarla bağlantılıdır. Yaptıkları özelleşmiş işlere bağlı olarak farklı şekillerde ve çeşitlerde olabilirler. Nöronların büyük çoğunluğu dört farklı yapıya sahiptir: Soma, dendritler, akson ve terminal butonlar.
+
+Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlayan mekanizma bulunur. Dendiritler ise isimlerini Yunanca bir sözcük olan dendrondan almışlardır. Bu şekilde isimlendirilmelerinin sebebi şekillerinin bir ağaca benzemesidir. Dendiritler nöral iletişimin önemli alıcılarıdır. Bir nörondan diğerine geçen mesajlar, mesajı yollayan hücrenin terminal butonlarıyla mesajı alan hücrenin dendirit membranı ya da soma (hücre gövdesi) bölümü arasındaki birleşme yerleri olan sinapslar aracılığıyla iletilir/transfer edilir. Sinapslar işlevlerinden yola çıkılarak isimlerini Yunancada "bir araya gelmek" anlamındaki sunaptein sözcüğünden almışlardır. Sinapstaki iletişim terminal butondan öteki hücrenin membranına kadar olmak üzere tek yönlü bir şekilde gerçekleşir. Nöronun bir diğer bölümü olan akson, çoğu kez miyelin kılıfı ile kaplı uzun ve ince bir tüp şeklindedir. Aksonun temel işlevi bilgiyi hücre gövdesinden terminal butonlara taşımaktır. Aksonun taşıdığı bu temel mesaj aksiyon potansiyeli olarak adlandırılır. Aksiyon potansiyeli, kısa bir nabız atışına benzeyen elektriksel/kimyasal bir olaydır. Bütün aksonlardaki aksiyon potansiyeli her zaman aynı ölçüde ve hızdadır.
+
+**Maddenin ana başlıkları:** Nöronun İç Yapısı · İşlevlerine Göre Nöron Çeşitleri
+
+**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Dendrit](https://tr.wikipedia.org/wiki/Dendrit) · [Akson](https://tr.wikipedia.org/wiki/Akson) · [Terminal butonlar](https://tr.wikipedia.org/wiki/Terminal_butonlar) · [Hücre gövdesi](https://tr.wikipedia.org/wiki/H%C3%BCcre_g%C3%B6vdesi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi) · CC BY-SA 4.0 — Görsel: BruceBlaus · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png)*
+
+---
+
+## 4. Electrocorticography
+
+![Electrocorticography](../../assets/lessons/electrocorticography.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Electrocorticography (ECoG), a type of intracranial electroencephalography (iEEG), is a type of electrophysiological monitoring that uses electrodes placed directly on the exposed surface of the brain to record electrical activity from the cerebral cortex. In contrast, conventional electroencephalography (EEG) electrodes monitor this activity from outside the skull. ECoG may be performed either in the operating room during surgery (intraoperative ECoG) or outside of surgery (extraoperative ECoG). Because a craniotomy (a surgical incision into the skull) is required to implant the electrode grid, ECoG is an invasive procedure.
+
+**Maddenin ana başlıkları:** History · Electrophysiological basis · Procedure · DCES · Clinical applications · Research applications · Recent advances
+
+**Komşu kavramlar:** [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) · [Electrode](https://en.wikipedia.org/wiki/Electrode) · [Brain](https://en.wikipedia.org/wiki/Brain) · [Cerebral cortex](https://en.wikipedia.org/wiki/Cerebral_cortex) · [Craniotomy](https://en.wikipedia.org/wiki/Craniotomy)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Electrocorticography) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intracranial_electrode_grid_for_electrocorticography.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Beyin-bilgisayar arayüzü** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Beyin-bilgisayar arayüzü** maddesinin «TARİHÇE» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Beyin-bilgisayar arayüzü** ile **Ulusal Bilim Vakfı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Elektroensefalografi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Elektroensefalografi** maddesinin «Karşılaştırma Tablosu» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Elektroensefalografi** ile **Beyin** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Sinir hücresi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Sinir hücresi** maddesinin «Nöronun İç Yapısı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Sinir hücresi** ile **Sinir sistemi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Electrocorticography** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Electrocorticography** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Electrocorticography** ile **Electroencephalography** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Beyin-bilgisayar arayüzü**, **Elektroensefalografi**, **Sinir hücresi**, **Electrocorticography** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Beyin-Bilgisayar Arayüzü (BCI) Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Beyin-Bilgisayar Arayüzü (BCI): Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Beyin-Bilgisayar Arayüzü (BCI): Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Beyin-Bilgisayar Arayüzü (BCI): İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Beyin-Bilgisayar Arayüzü (BCI): Nöral Kod Çözümleme, Elektrofizyoloji ve Nöromorfik Sinyal İşleme](04_Arastirma_ve_Bitirme/arastirma_bci_sinyal_isleme_ve_noroteknoloji.md)
+- [Lisansüstü ve Akademik Kariyer — Beyin-Bilgisayar Arayüzü (BCI): Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Beyin-Bilgisayar Arayüzü (BCI): Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

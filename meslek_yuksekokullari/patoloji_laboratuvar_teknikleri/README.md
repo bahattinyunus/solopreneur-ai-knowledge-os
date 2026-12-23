@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Histoloji** — Histoloji veya doku bilimi, bitki ve hayvan dokularının bileşimini ve yapısını özelleşmiş işlevleriyle bağlantılı olarak inceleyen bilim dalıdır.
+- **Mikrotom** — Mikrotom (Yunanca; mikros (küçük) ve temnein (kesmek)), alınan doku örneklerinin son derece ince bir şekilde kesilerek incelenmesine imkân tanıyan kesme aracı.
+- **Hematoksilen-Eozin Boyası** — Hematoksilen - Eozin Boyası (Kısaca H&E veya HE), rutin incelemelerde ve patoloji laboratuvarlarında vazgeçilmez bir histolojik boyama tekniğidir.
+- **Patoloji** — Patoloji (Tıbbi Patoloji), hastalık (Yunanca pathos) çalışması ve bilimi (Yunanca logos) kelimelerinin birleşmesi ile oluşmuş hastalıklar bilimi anlamına gelen bir sözcüktür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

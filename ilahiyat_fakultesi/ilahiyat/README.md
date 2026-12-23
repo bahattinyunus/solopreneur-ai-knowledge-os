@@ -87,6 +87,19 @@
 > [!NOTE]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İlahiyat** — İlahiyat, teoloji (Yunanca: θεος, theos, "Tanrı" + λογος, logos, "bilim") veya tanrı bilimi, "tanrı" kavramı ve din olgusunun sistematik olarak ele alan disiplindir.
+- **Kur'an** — Kur'an (Arapça: القرآن) veya Müslümanlarca kullanılan adıyla Kur'an-ı Kerim (Arapça: قُرْآنِ کَرٖیمْ), Müslüman inancına göre, yaklaşık 23 yıllık bir süreçte âyetleri Allah tarafından Cebrâil adındaki melek…
+- **Süleymaniye Camii** — Süleymaniye Camii, İstanbul'un üçüncü tepesi üzerinde yer alan ve Osmanlı döneminden kalan bir camidir.
+- **Gazzâlî** — Gazzâlî (Farsça: الغزّالی, d. 1058 - ö. 19 Aralık 1111), İranlı Sünni İslam âlimi, mutasavvıfı ve müderrisidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

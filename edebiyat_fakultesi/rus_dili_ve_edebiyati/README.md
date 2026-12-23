@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Lev Tolstoy** — Lev Nikolayeviç Tolstoy (Rusça: Лев Николаевич Толстой; Rusça telaffuz: [ˈlʲef nʲɪkɐˈla(j)ɪvʲɪtɕ tɐlˈstoj]; 9 Eylül 1828 - 20 Kasım 1910), Rus yazar ve askerdir.
+- **Fyodor Dostoyevski** — Fyodor Mihayloviç Dostoyevski (Rusça: Фёдор Миха́йлович Достое́вский, Çocukluğunu sarhoş bir baba ve hasta bir anne arasında geçiren Dostoyevski, annesinin ölümünden sonra Sankt-Peterburg'daki Mühendis Okulu'na girdi.
+- **Rus edebiyatı** — Rus edebiyatı, Rusya’nın, Rus diasporası ve Rusça yazılmış edebiyatın tümünü kapsar.
+- **Aleksandr Puşkin** — Aleksandr Puşkin (Rusça: Алекса́ндр Серге́евич Пу́шкин; 6 Haziran 1799 - Jülyen takvimine göre 29 Ocak 10, Miladi takvime göre Şubat 1837), Rus şair ve yazardır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Askerî havacılık** — Askerî havacılık, bir alanda veya cephede konuşlu kuvvetlere lojistik tedarik sağlamak için ulusal hava ikmal (hava kargosu) kapasitesi de dahil olmak üzere hava savaşının yürütülmesi veya etkinleştirilmesi amacıyla…
+- **Avcı uçağı** — Avcı uçağı veya av uçağı, öncelikli görevi diğer savaş uçaklarını avlamak olan savaş uçağı.
+- **Silahlı insansız hava aracı** — SİHA olarak da bilinen silahlı insansız hava aracı, genellikle bomba, füze ve/veya ATGM gibi uçak mühimmatlarını taşıyan ve drone saldırıları için kullanılan bir insansız hava aracı (İHA) türüdür.
+- **Casus uydu** — Casus uydu veya diğer adıyla keşif uydusu, yer gözlem uydusu veya iletişim uydusu gibi geliştirilmiş ve askerî ve/veya istihbarat donanım ve uygulamaları içeren bir yapay uydu türüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Metaverse** — Metaverse veya Türkçe tabiriyle sanal evren, geleneksel kişisel bilgisayarların yanı sıra sanal ve artırılmış gerçeklik cihazları aracılığıyla kalıcı çevrimiçi 3 boyutlu sanal ortamları destekleyen, İnternet'in…
+- **Sanal gerçeklik** — Sanal gerçeklik (İngilizce: virtual reality; VR), teknoloji kullanılarak oluşturulan kurgular ile gerçek ve hayalin birleştirilmesidir.
+- **Second Life** — Second Life, Linden Research firması tarafından 2003 yılında hizmete sokulmuş, internet tabanlı sanal dünyadır.
+- **Sanal dünya** — Sanal yaşam ortamı kullanıcıların çevrimiçi olarak 3 boyutlu modellenmiş bir dünyada işlerini yapabilmelerini sağlayan sistemlerdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

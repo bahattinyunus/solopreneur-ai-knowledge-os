@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tütün** — Tütün, Solanaceae familyasının Nicotiana cinsindeki birçok bitkinin adıdır.
+- **Nicotiana tabacum** — Nicotiana tabacum, Nicotiana cinsine bağlı bir bitki türüdür.
+- **Tütün yetişticiliği** — The cultivation of tobacco usually takes place annually.
+- **Curing of tobacco** — Tobacco is cured to dry and age it in preparation for human consumption.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

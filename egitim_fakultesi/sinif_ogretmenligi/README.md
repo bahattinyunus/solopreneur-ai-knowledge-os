@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İlköğretim** — İlköğretim, eğitimin ilk aşamasıdır. Okul öncesi eğitimin ardından gerçekleştirilir.
+- **Sınıf** — Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinlerin öğrendiği bir öğrenme alanıdır.
+- **Kara tahta** — Aynı zamanda yazı tahtası olarak da bilinen kara tahta, bu amaçla kullanıldıklarında tebeşir olarak isimlendirilen kalsiyum sülfat ve kalsiyum karbonat çubuklarla üzerlerinde yazı yazılan ve çizim yapılan yeniden…
+- **İlkokul** — İlkokul, çocukların okul öncesi eğitiminden sonra başlayacağı ilk öğretimi ifade eder.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

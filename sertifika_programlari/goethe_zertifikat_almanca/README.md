@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Almanca** — Almanca (Deutsch; Almanca telaffuz: [dɔʏtʃ]), Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir.
+- **Goethe Enstitüsü** — Goethe Enstitüsü (Almanca: Goethe-Institut), Almanya'nın dünya çapında etkinlik gösteren kültür enstitüsüdür.
+- **Brandenburg Kapısı** — Brandenburg Kapısı (Almanca: Brandenburger Tor), Almanya'nın Berlin şehrinde bulunan Brandenburg Kapısı, 18. yüzyıldan kalma neoklasik bir anıttır.
+- **Duden** — The Duden (German pronunciation: [ˈduːdn̩] ) is a dictionary of the Standard High German language, first published by Konrad Duden in 1880, and later by Bibliographisches Institut GmbH, which was merged into Cornelsen…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

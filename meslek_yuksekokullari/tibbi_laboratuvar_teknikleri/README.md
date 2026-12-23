@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tıbbi laboratuvar** — Tıbbi laboratuvar ve klinik laboratuvar, bir laboratuvar türüdür.
+- **Kan tahlili** — Kan testi, genellikle bir enjektör kullanılarak koldaki bir toplardamardan alınan kan örneği üzerinde yapılan laboratuvar analizidir.
+- **Mikroskop** — Mikroskop (Yunanca: μικρός mikrós, "küçük"; σκοπεῖν skopeîn, "görüntü"), çıplak gözle görülemeyecek kadar küçük cisimlerin birkaç çeşit mercek yardımıyla büyütülerek görüntüsünün incelenmesini sağlayan bir alettir.
+- **Petri kabı** — Petri kabı veya kültür kabı, biyologların kültür hücreleri ya da küçük yosun bitkiler için kullandığı basit bir cam veya plastik silindir şeklinde, kapağı olan bir kaptır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

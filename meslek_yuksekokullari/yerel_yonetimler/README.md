@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Yerel yönetim** — Yerel yönetimler, ulusal sınırlar içerisindeki değişik büyüklüklerdeki topluluklarda yaşayan insanların, ortak ve yerel nitelikteki gereksinimlerini karşılamak amacıyla kurulan ve hukuk düzeni içerisinde oluşturulmuş…
+- **Belediye binası** — Belediye binası, bir şehrin, kasabanın veya diğer belediyenin baş idari binasıdır.
+- **Belediye** — Belediye, kurumsal bir yapısı ile bölgesel ya da ulusal kanunlar tarafından kendisini yönetme hakkı tanınan idari bölünüştür.
+- **Toplu ulaşım** — Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişilebilir olan kişi, mal veya hizmet trafiğinin bir parçasıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

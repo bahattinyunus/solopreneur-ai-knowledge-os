@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gözlük** — Gözlük, çerçeveli mercek ya da lenslerden oluşan bir aksesuar, bir araçtır.
+- **Optisyen** — Optisyen, göz doktoru tarafından refraksiyon (kırma) kusuru tespit edilen hastaların reçetelerini inceleyen, hastanın yüz hatlarına uygun çerçeve modelini seçmesine yardımcı olan, kullanması gerekli olan optik camların…
+- **Mercek** — Mercek ya da lens ışığın yönünü değiştiren (kıran), ışık ışınlarını birbirine yaklaştıran ya da uzaklaştıran optik alet.
+- **İnsan gözü** — İnsan gözü, görünür ışığa tepki veren ve görsel bilgilerin, nesneleri görmek, dengeyi korumak ve günlük ritmi korumak gibi çeşitli amaçlarla kullanılmasına izin veren duyusal sinir sisteminin organıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

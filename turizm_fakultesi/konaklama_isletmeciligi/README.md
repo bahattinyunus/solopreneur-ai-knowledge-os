@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Otel** — Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir tesistir.
+- **Hospitality industry** — The hospitality industry is a broad category of fields within the service industry that includes lodging, food and beverage services, event planning, theme parks, water parks, travel agency, tourism, hotels, casinos,…
+- **Hotel manager** — A hotel manager is a person who leads and administers the operation of a hotel, motel, resort, or other lodging-related establishment.
+- **Tatil köyü** — Tatil köyü, genellikle yazın tatil yapmak amacı ile konaklanan çok geniş alan üzerine kurulmuş bir oteldir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

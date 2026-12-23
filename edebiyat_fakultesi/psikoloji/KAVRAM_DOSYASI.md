@@ -1,0 +1,110 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Psikoloji — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Sigmund Freud** | Sigmund Freud | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **İnsan beyni** | Human brain | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 61.846 |
+| 3 | **Klasik koşullanma** | Classical conditioning | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 19.272 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Psikoloji"])
+    B --> K1["Sigmund Freud"]
+    K1 -.-> K1_1("Psikoloji")
+    K1 -.-> K1_2("Psikanaliz")
+    B --> K2["İnsan beyni"]
+    K2 -.-> K2_1("Sinir sistemi")
+    K2 -.-> K2_2("Omurilik")
+    B --> K3["Klasik koşullanma"]
+    K3 -.-> K3_1("Psikoloji")
+    K3 -.-> K3_2("İvan Pavlov")
+```
+
+---
+
+## 1. Sigmund Freud
+
+![Sigmund Freud](../../assets/lessons/sigmund_freud.webp)
+
+Sigma Freud (Almanca telaffuz: [ˈziːkmʊnt ˈfʁɔʏt]; 6 Mayıs 1856-23 Eylül 1939) veya doğum adıyla Sigismund Schlomo Freud, psikolojinin en önemli alt dallarından biri olan psikanaliz biliminin kurucusu olan Avusturya doğumlu Yahudi nörolog. Psikanaliz, hasta ile psikanalist arasında gerçekleşen diyalog yoluyla psikopatolojik vakaları tedavi etmekte kullanılan klinik yöntemidir. Hastaların zihinsel süreçlerinin bilinç dışı unsurlarla olan bağlantılarını ortaya çıkarmaya çalışır. Freud'a göre, bilinç dışına itimler yaşantıların kendileri değil, anıları üzerinde gerçekleşirler. Ancak söz konusu istekler gerçeğe dönüştürüldüğünde, daha doğrusu doyurulduğunda karşılaşılacak üzüntü ve pişmanlık duygusundan kaçınılmaktadır.
+
+Freud, Avusturya İmparatorluğu'nun Moravya'ya bağlı Freiberg kasabasında Aşkenaz Yahudisi bir ailenin ilk çocuğu olarak dünyaya geldi. 1881'de Viyana Üniversitesinden tıp doktoru olarak mezun oldu. 1885'te habilitasyonunu tamamladıktan sonra nöropatoloji doçenti olarak atandı ve 1902'de profesör oldu. Hayatının neredeyse tamamını Viyana'da geçiren Freud, 1886'da klinik çalışmalarını da bu şehirde başlattı. 1938'de Nazi tehdidi yüzünden Avusturya'yı terk etti ve 1939'da İngiltere'de hayatını kaybetti.
+
+Psikanaliz kuramını oluştururken Freud, serbest çağrışımın kullanılması ve çözümlemelerde aktarım sürecinin anahtar olarak ele alınması gibi tedavi yöntemleri geliştirdi. Cinselliği yeniden tanımlarken çocukluk süreçlerini de buna dâhil ettiği Oidipus kompleksi kavramını psikanalitiğin merkezine yerleştirdi. Rüyaları arzu tatmin yeri kabul ederek hastalarının semptom oluşumlarına ve bastırılmış duygularına dair bulguları rüyaları inceleyerek elde etti.
+
+**Maddenin ana başlıkları:** Hayatı · Eserleri · Hayat kronolojisi
+
+**Komşu kavramlar:** [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Psikanaliz](https://tr.wikipedia.org/wiki/Psikanaliz) · [Diyalog](https://tr.wikipedia.org/wiki/Diyalog) · [Psikopatoloji](https://tr.wikipedia.org/wiki/Psikopatoloji) · [Bilinç dışı](https://tr.wikipedia.org/wiki/Bilin%C3%A7_d%C4%B1%C5%9F%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sigmund_Freud) · CC BY-SA 4.0 — Görsel: Max Halberstadt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg)*
+
+---
+
+## 2. İnsan beyni
+
+![İnsan beyni](../../assets/lessons/human_brain.webp)
+
+İnsan beyni, insan sinir sisteminin merkezi organıdır ve omurilikle birlikte merkezi sinir sistemini oluşturur.
+
+İnsan beyni, kraniyal sinirler ve omurilik sayesinde merkezî sinir sistemini kontrol eder, çevresel sinir sistemini yönetir ve hemen hemen insanın tüm işlevlerini düzenler. Kalp atışı, soluk alma ve sindirim gibi istemsiz eylemler, otonom sinir sistemi yoluyla farkına varmadan beyin tarafından yönetilir. Düşünce, mantık ve soyutlama gibi daha karmaşık zihinsel eylemler ise bilinçli olarak beyin tarafından yönetilir.
+
+Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini kontrol eder, duyu organlarından aldığı bilgileri işler, bütünleştirir ve koordine eder ve vücudun geri kalanına gönderilen talimatlara ilişkin kararlar alır. Beyin, kafatası içindedir ve kafatası kemikleri tarafından korunur.
+
+İnsan beyninin en büyük kısmı olan serebrum, iki serebral yarım küreden oluşur. Her yarım kürenin beyaz maddeden oluşan bir iç çekirdeği ve boz maddeden oluşan bir dış yüzeyi (serebral korteks) vardır. Korteksin dış katmanı neokorteks ve iç allokortekstir. Neokorteks altı nöronal katmandan oluşurken, allokorteks üç veya dört katmandan oluşur. Her yarım küre dört loba ayrılır - frontal, temporal, parietal ve oksipital loblar. Frontal lob, özdenetim, planlama, muhakeme ve soyut düşünme gibi yönetici işlevlerle ilişkilendirilirken, oksipital lob görmeyle ilişkilendirilir. Her lobda, kortikal alanlar duyusal, motor ve ilişki bölgeleri gibi belirli işlevlerle ilişkilendirilir. Sol ve sağ yarım küreler şekil ve işlev olarak genel olarak benzer olsa da, bazı işlevler bir tarafla ilişkilendirilir, örneğin solda dil ve sağda görsel-mekansal yetenek gibi.
+
+**Maddenin ana başlıkları:** Yapı · Metabolizma · İşlev · Evrim
+
+**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Omurilik](https://tr.wikipedia.org/wiki/Omurilik) · [Kraniyal sinirler](https://tr.wikipedia.org/wiki/Kraniyal_sinirler) · [Merkezî sinir sistemi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi) · [Çevresel sinir sistemi](https://tr.wikipedia.org/wiki/%C3%87evresel_sinir_sistemi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) · CC BY-SA 4.0 — Görsel: Jensflorian · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg)*
+
+---
+
+## 3. Klasik koşullanma
+
+![Klasik koşullanma](../../assets/lessons/classical_conditioning.webp)
+
+Klasik koşullanma ya da tepkisel koşullanma, organizmaların doğal uyarıcılara verdiği doğal tepkileri, yapay uyarıcılara da verip vermediğini denemek için yapılmış deneyler bütünüdür. Psikoloji tarihinde birçok yaklaşım vardır, bunlardan biri olan davranışçılar bu koşullanma türüyle ilgili ilk deneyleri yapmışlardır.
+
+Klasik koşullanma ile deney grubuna ödül veya ceza verilmez. Deney grubunda istenen veya istenmeyen davranışlar sonucunda ödül veya ceza verilmesi edimsel koşullanma ile alakalıdır. Psikoloji biliminde klasik koşullanma denince akla gelen ilk isim Rus fizyolog İvan Pavlov'dur. John B. Watson ile davranışçı yaklaşımın önde gelen isimlerden olan Pavlov, köpekler üzerinde bir takım deneyler yapmıştır.
+
+**Maddenin ana başlıkları:** Ivan Pavlov'un deneyi
+
+**Komşu kavramlar:** [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [İvan Pavlov](https://tr.wikipedia.org/wiki/%C4%B0van_Pavlov) · [John B. Watson](https://tr.wikipedia.org/wiki/John_B._Watson)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Klasik_ko%C5%9Fullanma) · CC BY-SA 4.0 — Görsel: Elf (Ellen Levy Finch) at en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dog_clicker_training.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Sigmund Freud** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Sigmund Freud** maddesinin «Hayatı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Sigmund Freud** ile **Psikoloji** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **İnsan beyni** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **İnsan beyni** maddesinin «Yapı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **İnsan beyni** ile **Sinir sistemi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Klasik koşullanma** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Klasik koşullanma** maddesinin «Ivan Pavlov'un deneyi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Klasik koşullanma** ile **Psikoloji** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Sigmund Freud**, **İnsan beyni**, **Klasik koşullanma** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Psikoloji Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Psikoloji: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Psikoloji: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Psikoloji: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Bilişsel Mimari (ACT-R & SOAR), Bayesyen Beyin Hipotezi ve Beklenti Teorisi (Prospect Theory)](04_Arastirma_ve_Bitirme/arastirma_bilissel_mimari_ve_davranissal_karar_kurami.md)
+- [Lisansüstü ve Akademik Kariyer — Psikoloji: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Psikoloji: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

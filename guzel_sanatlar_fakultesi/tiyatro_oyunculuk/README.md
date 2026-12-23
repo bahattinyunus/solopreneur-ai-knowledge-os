@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Oyunculuk** — Oyunculuk ve acting bir hikayenin bir aktör tarafından canlandırılması ve anlatılmasıdır.
+- **Tiyatro** — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir.
+- **Konstantin Stanislavski** — Konstantin Sergeyevic Alekseyev Stanislavski (Rusça: Константин Сергеевич Станиславский; d. 17 Ocak 1863 – ö. 7 Ağustos 1938) Rus tiyatro oyuncusu, yönetmen.
+- **Antik Yunan tiyatrosu** — Yunan tiyatrosu veya Yunan draması MÖ 550 ile MÖ 220 arasında antik Yunanistan'da gelişen bir tiyatro geleneğidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

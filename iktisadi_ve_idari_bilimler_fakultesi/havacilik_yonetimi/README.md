@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Havaalanı** — Havaalanı, hava meydanı veya havalimanı; hava araçlarının kalkması ve inmesi için özel olarak hazırlanmış, hava araçlarının bakım ve diğer ihtiyaçlarının karşılanmasına, yolcu ve yük alınmasına ve verilmesine ilişkin…
+- **Hava trafik kontrol** — Hava trafik kontrol hizmeti (ATC), hava araçlarının manevra sahasında, apronda veya uçuşun herhangi bir safhasında birbirleriyle ve manialarla çarpışmalarını önlemek; emniyetli, verimli ve düzenli hava trafik akışını…
+- **Havayolu şirketi** — Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket.
+- **Hava trafik kontrol** — Hava trafik kontrol hizmeti (ATC), hava araçlarının manevra sahasında, apronda veya uçuşun herhangi bir safhasında birbirleriyle ve manialarla çarpışmalarını önlemek; emniyetli, verimli ve düzenli hava trafik akışını…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

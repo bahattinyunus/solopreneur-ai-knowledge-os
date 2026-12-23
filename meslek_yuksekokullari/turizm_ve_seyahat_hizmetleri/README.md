@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Seyahat acentesi** — Seyahat acentesi, özel bir satıcı veya kamu hizmetidir.
+- **Uçak bileti** — Bir uçak bileti, bir kişinin uçakta uçuşta koltuk hakkına sahip olduğunu doğrulayan bir havayolu şirketi veya seyahat acentası tarafından verilen belge veya elektronik kayıttır.
+- **Turistik cazibe merkezi** — Turistik cazibe merkezi, turistlere önemli özellikler sunan merkezlerdir.
+- **Pasaport** — Pasaport, yabancı ülkelere gidecek olanlara yetkili kuruluşça verilen, yabancı ülke yetkililerinin kimlik incelemesinde geçerli olan belgedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

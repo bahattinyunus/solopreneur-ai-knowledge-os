@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Mikro elektro-mekanik sistemler** — Mikroelektro-mekanik sistemler (MEMS) günümüzde var olan mekanik ve elektrik sistemlerin entegre ve minyatürize versiyonları olup mikron boyutlarında olan bu sistemleri nanoelektromekanik sistemler (NEMS) vasıtası ile…
+- **Fotolitografi** — Fotolitografi, bir fotomaske kullanılarak silikon devre levhası üzerinde kaplı olan fotorezistin şekillendirilmesi işlemidir.
+- **Cleanroom** — A cleanroom or clean room is an engineered space that maintains a very low concentration of airborne particulates.
+- **Wafer** — Wafer, bir hammaddenin, disk(yuvarlak) bir plaka şeklinde hazırlanmış halidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

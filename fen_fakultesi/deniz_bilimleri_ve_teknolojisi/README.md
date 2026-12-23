@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Okyanus bilimi** — Oseonografya, oşinografi ya da okyanus bilimi; okyanusları ve denizleri inceleyen bilim dalıdır.
+- **Mercan resifi** — Mercan resifleri canlı organizmaların ürettiği aragonit yapılardır.
+- **Araştırma gemisi** — Araştırma gemisi, denizde araştırma yapmak için özel olarak dizayn edilmiş ve donatılmış gemi türüdür.
+- **Okyanus akıntısı** — Okyanus akıntısı, dalga kırılması, rüzgâr, Coriolis etkisi, gelgitler, sıcaklık ve tuzluluk farklılıkları gibi ortalama akışa etki eden kuvvetlerin yönlendirdiği deniz suyu hareketidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

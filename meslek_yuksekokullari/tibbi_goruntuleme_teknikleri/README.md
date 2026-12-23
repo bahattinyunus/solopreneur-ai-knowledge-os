@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tıbbi görüntüleme** — Tıbbi görüntüleme, tıbbi analiz ve müdahale için vücudun iç kısımlarının görsel temsillerini oluşturmak veya bazı organ veya dokuların işlevinin (fizyoloji) görsel tasvirlerini yaratmak için kullanılan teknikler ve…
+- **X ışını** — X ışınları veya Röntgen ışınları, 0,125 ile 125 keV enerji aralığında veya buna karşılık, dalgaboyu 10 ile 0,01 nm aralığında olan elektromanyetik dalgalar veya foton demetidir.
+- **Bilgisayarlı tomografi** — Bilgisayarlı tomografi (BT, İngilizce: computed tomography (CT)), 1963 yılında Allan McLeod Cormack ve Godfrey Hounsfield tarafından teorize edilmiş ve radyolojide yeni bir çığır açmış kesitsel görüntüleme yöntemidir.
+- **Ultrasonografi** — Ultrasonografi veya ekografi, ultrason kullanımına dayanan tıbbi görüntüleme ve tıbbi prosedür yöntemidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

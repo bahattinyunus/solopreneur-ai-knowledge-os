@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Yerölçüm** — Yerölçüm, yeryüzünün büyüklüğü, biçimi, yerçekim alanları ve üzerindeki değişmez noktaları konu alan bilim dalıdır.
+- **Takeometre** — Takeometre (Fransızca: tachéomètre), bir arazinin yüzölçümünü bulup planını yapmaya yarayan, saniye hassasiyetinde, yatay veya dikey açı ölçümleri yapan ve mesafe ölçer sistemi sayesinde xyz koordinat ölçümü yapabilen…
+- **Jeodezi** — Jeodezi ya da yerölçüm, yerkürenin modellenmesiyle, yerkürede ve dış alanında dört boyutlu kesin koordinat sistemlerini tanımlayan, referans ağlarını oluşturan, mekansal bilgileri bu ağ ve sistemlerle ilişkilendiren ve…
+- **Fotogrametri** — Fotogrametri, fotoğrafik görüntüleri ve elektromanyetik radyant görüntü ve diğer fenomenlerin desenlerini kaydetme, ölçme ve yorumlama sürecinde fiziksel nesneler ve çevre hakkında güvenilir bilgi edinme bilim ve…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

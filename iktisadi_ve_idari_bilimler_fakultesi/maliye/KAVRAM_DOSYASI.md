@@ -1,0 +1,143 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Maliye — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Maliye** | Public finance | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 88.224 |
+| 2 | **Vergi** | Tax | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Devlet bütçesi** | Government budget | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 6.061 |
+| 4 | **Merkez bankası** | Central bank | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 72.852 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Maliye"])
+    B --> K1["Maliye"]
+    K1 -.-> K1_1("Kamu maliyesi")
+    K1 -.-> K1_2("Ekonomi")
+    B --> K2["Vergi"]
+    K2 -.-> K2_1("Alışveriş")
+    K2 -.-> K2_2("Tüzel kişi")
+    B --> K3["Devlet bütçesi"]
+    K3 -.-> K3_1("Para politikası")
+    K3 -.-> K3_2("Para arzı")
+    B --> K4["Merkez bankası"]
+    K4 -.-> K4_1("Banka")
+    K4 -.-> K4_2("Para")
+```
+
+---
+
+## 1. Maliye
+
+![Maliye](../../assets/lessons/public_finance.webp)
+
+Maliye, kamu maliyesi veya kamu ekonomisi, devletin mali faaliyetlerini inceleyen ve bu faaliyetlerin neden ve sonuçlarını araştıran bilim dalıdır. Kamu maliyesi, devletin gelirlerinin ve harcamalarının ekonomik faaliyetler üzerindeki etkilerini incelemektedir.
+
+Maliye, kavramsal olarak finansla aynı anlamda olmasına rağmen, amaç ve uygulama yönünden kazandığı anlam itibarıyla farklı kullanılmaktadır. Maliye; İngilizcede "public finance", Fransızcada ise "finance publique" olarak kullanılmaktadır.
+
+Maliye kelimesi ise dilimize Tanzimattan önceki yıllarda girmiştir. Kelimenin kökü ise "mal" teriminden kaynaklanmaktadır. 1837 yılında kurulan Umur-ı Maliye Nezareti (Maliye Bakanlığı) ile "maliye" kelimesi Türkçeye yerleşmiş ve yaygınlaşmıştır.
+
+Maliye'nin bir bilim olarak ortaya çıkışı, insanlık tarihi açısından yeni sayılır. 17. ve 18. yüzyılda Avrupa'daki gelişmelere bağlı olarak ortaya çıkan "maliye", özellikle 1929 ekonomik buhranı ile önemi artarak ekonomi ve hukuku da içinde barındıran bir disiplin halini aldı. Klasik liberal politikalardaki piyasalara devlet müdahalesinin olmaması anlayışı -özellikle 1929 yılında yaşanan ekonomik buhranla birlikte- ekonomik sorunların maliye politikaları ile çözülmesi gerekliliği fikri nedeniyle etkinliğini yitirdi. Bu gelişmeler maliye biliminin önemini artırdı.
+
+Maliye'ye yönelik en ayrıntılı tanımlama Henry Carter Adams'a aittir. Bu tanıma göre, kamu maliyesinin mali mevzuat ve mali yönetim ilkeleri ile kamu gelir kaynaklarını ilgilendirdiğini, kamu harcamalarını, bütçeyi, mali kuruluşları, devlet mallarını, vergilemeyi ve devlet borçlanmasını kapsadığını ortaya koymaktadır.
+
+**Maddenin ana başlıkları:** Etimoloji · Tarihçe · Kamu Maliyesinin Amaçları · Kamu Maliyesinin Araçları
+
+**Komşu kavramlar:** [Kamu maliyesi](https://tr.wikipedia.org/wiki/Kamu_maliyesi) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Finans](https://tr.wikipedia.org/wiki/Finans) · [Vergi](https://tr.wikipedia.org/wiki/Vergi) · [Borç](https://tr.wikipedia.org/wiki/Bor%C3%A7)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Maliye) · CC BY-SA 4.0 — Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
+
+---
+
+## 2. Vergi
+
+![Vergi](../../assets/lessons/tax.webp)
+
+Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştiren herkesten tahsil ettiği karşılıksız bir ödemedir. Vergi mükelleffiyeti, hem gerçek kişileri, hem de tüzel kişileri kapsar. Gelir elde etmek ikincil bir amaç olabilir. Ücretler ve katkı payları ise belirli görevler ve hizmetler için kullanılır. Kamu hizmeti yapmak durumunda olan devlet, bunu yaparken mal ve hizmet üretiminde bulunur. Gerekli üretim faktörlerini sağlarken kamu fonlarını kullanır. Bu fonlar içerisinde vergi gelirlerinin oranı yüksektir. Sanayileşmiş toplumlarda %100'e ulaşmaktadır. Devlet, belirtilen temel amaç dışında kamu faaliyetlerine paralel diğer bazı fonksiyonları da vergilere yükleyebilir. Bu arada gelir dağılımının kontrolü, piyasada fiyat istikrarının sağlanması gibi fonksiyonlar da kısmen vergiye yüklenebilir.
+
+**Maddenin ana başlıkları:** Zorunlu ve karşılıksız · Verginin amacı · Dolaylı ve dolaysız vergiler · Verginin tarhı ve tahakkuku · Tarh türleri
+
+**Komşu kavramlar:** [Alışveriş](https://tr.wikipedia.org/wiki/Al%C4%B1%C5%9Fveri%C5%9F) · [Tüzel kişi](https://tr.wikipedia.org/wiki/T%C3%BCzel_ki%C5%9Fi) · [Ücret](https://tr.wikipedia.org/wiki/%C3%9Ccret) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vergi) · CC BY-SA 4.0 — Görsel: Pieter Brueghel the Younger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger,_%27Paying_the_Tax_(The_Tax_Collector)%27_oil_on_panel,_1620-1640._USC_Fisher_Museum_of_Art.jpg)*
+
+---
+
+## 3. Devlet bütçesi
+
+![Devlet bütçesi](../../assets/lessons/government_budget.webp)
+
+Devlet bütçesi, kamu gelir ve giderlerinin, yasama organı tarafından onaylanarak, hükûmet tarafından yürütülüp uygulanmasına izin veren bir kanun, bir hukuki belgedir. Bir başka deyişle kamu kaynaklarının toplanması ve harcamaların yapılması için hükûmetin, ulusal egemenliği temsil eden parlamentodan aldığı bir yetkidir; bu bağlamda toplum ile siyasi iktidar arasında kaynakların kullanımı konusunda yapılan bir sözleşme olarak görülebilir.
+
+Bütçenin tasarımında sosyal ve ekonomik faktörler etkili olur. Devletin kendine belirlediği hedeflerde maliye politikaları önemli bir araç oluşturur:
+
+Bir yandan, bütçe harcama ve gelirlerinin miktar ve bileşimi,
+
+diğer yandan harcama ve gelirler arasındaki ilişki, yani bütçenin açık, fazla vermesi ya da denk olması,
+
+devletin kullanabileceği önemli araçlar olur. Para politikası ile para arzını etkilemek yoluyla üretim, istihdam, millî gelir ve fiyat seviyesi yöneltilir.
+
+Bütçe açıklarının uzun vadeli borçlanmalarla karşılanması, faizlerin aşırı oynaklığıyla yaratılacak istikrarsızlıklar yüzünden, kısa vadeli borçlanmalara gidilmemesi önem taşır.
+
+2003'te kabul edilip 2004'te yürürlüğe giren 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na göre Devlet Bütçesi aşağıdaki şekilde tanımlanan farklı bütçelerden oluşur:
+
+Genel Bütçe: Devlet tüzel kişiliğine dahil olan kamu kurumlarının bütçesidir. (Örnekler: TBMM, Adalet Bakanlığı, Millî Güvenlik Kurulu Genel Sekreterliği, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Diyanet İşleri Başkanlığı vb.)
+
+**Maddenin ana başlıkları:** Maliye politikaları · Bütçe Türleri · Gider Bütçesi · Gelir Bütçesi · Bütçe istatistikleri · Devlet bütçesi kavramları
+
+**Komşu kavramlar:** [Para politikası](https://tr.wikipedia.org/wiki/Para_politikas%C4%B1) · [Para arzı](https://tr.wikipedia.org/wiki/Para_arz%C4%B1) · [Merkez bankası](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Devlet_b%C3%BCt%C3%A7esi) · CC BY-SA 4.0 — Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
+
+---
+
+## 4. Merkez bankası
+
+![Merkez bankası](../../assets/lessons/central_bank.webp)
+
+Merkez bankası (rezerv bankası, para otoritesi), bir ülkenin ya da ülkeler grubunun para politikasından sorumlu kurumdur. Merkez bankasının temel amacı para biriminin ve para arzının istikrarının sürdürülmesidir. Fakat merkez bankalarının bunun dışında bankacılık sektörünün son kredi mercii olmak, faiz haddinin kontrolü gibi görevleri de vardır. Bunun yanında merkez bankasının, bankalar ve diğer finansal kurumları, tedbirsizlik ve dolandırıcılığa karşı denetlemek gibi yetkileri de olabilir.
+
+Günümüzde birçok gelişmiş ülkenin, siyasi müdahaleleri engelleyen yasalarla çalışan, bağımsız merkez bankaları bulunmaktadır. Federal Reserve (FED), Avrupa Merkez Bankası, İngiltere Bankası, Türkiye Cumhuriyet Merkez Bankası, Şili Merkez Bankası, Avustralya Rezerv Bankası, Hindistan Rezerv Bankası, Kanada Bankası, Kolombiya Cumhuriyeti Bankası, Norveç Merkez Bankası ve günümüz bağımsız merkez bankası örnekleridir. Bazı merkez bankalarının sahibi kamu iken, bazıları teoride, özel mülkiyettedir. Pratikte kamu mülkiyeti ve özel mülkiyet arasındaki fark çok küçüktür çünkü ikinci durumda bankanın elde ettiği kârın tamamına yakını hükûmete vergi olarak ödenmektedir.
+
+**Maddenin ana başlıkları:** Faaliyet ve sorumluluklar · Politika araçları · Banka düzenleme ve diğer faaliyetler · Bağımsızlık · Tarihçe · Adlandırma
+
+**Komşu kavramlar:** [Banka](https://tr.wikipedia.org/wiki/Banka) · [Para](https://tr.wikipedia.org/wiki/Para) · [Para politikası](https://tr.wikipedia.org/wiki/Para_politikas%C4%B1) · [Para arzı](https://tr.wikipedia.org/wiki/Para_arz%C4%B1) · [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1) · CC BY-SA 4.0 — Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Maliye** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Maliye** maddesinin «Etimoloji» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Maliye** ile **Kamu maliyesi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Vergi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Vergi** maddesinin «Zorunlu ve karşılıksız» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Vergi** ile **Alışveriş** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Devlet bütçesi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Devlet bütçesi** maddesinin «Maliye politikaları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Devlet bütçesi** ile **Para politikası** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Merkez bankası** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Merkez bankası** maddesinin «Faaliyet ve sorumluluklar» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Merkez bankası** ile **Banka** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Maliye**, **Vergi**, **Devlet bütçesi**, **Merkez bankası** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Maliye Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Maliye: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Maliye: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Maliye: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Maliye: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Maliye: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Maliye: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

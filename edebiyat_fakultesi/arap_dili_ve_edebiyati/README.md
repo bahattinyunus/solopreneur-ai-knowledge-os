@@ -78,6 +78,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Arapça** — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- **Arap kaligrafisi** — Arap kaligrafisi, Arap alfabesine dayalı el yazısı ve hat sanatının sanatsal uygulamasıdır. 'Çizgi', 'tasarım' veya 'yapı' anlamına gelen Arapça hat (Arapça: خَطّ) kelimelerinden türetilmiştir.
+- **Binbir Gece Masalları** — Binbir Gece Masalları (kısaca Binbir Gece; Arapça: كتاب ألف ليلة وليلة, Kitāb 'Alf Layla wa-Layla; Farsça: هزار و یک شب, Hazâr-o Yak Šab), Orta Çağ'da kaleme alınmış olan Orta Doğu kökenli edebi eserdir.
+- **Arap alfabesi** — Arap alfabesi (Arapça: الأبجدية العربية), Arapçayı yazmak için kullanılan alfabedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

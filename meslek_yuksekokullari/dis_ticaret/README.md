@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Uluslararası ticaret** — Uluslararası ticaret; sermaye, mal ve hizmetlerin uluslararası sınırlar veya bölgeler arasında değişimidir çünkü bu mallara veya hizmetlere ihtiyaç veya istek vardır.
+- **Konşimento** — Konşimento (İtalyanca: conoscimento) ya da taşıma senedi, üzerinde yükleyici, alıcı, ihbar merciiden başlayarak her türlü bilginin yer aldığı kıymetli evraktır.
+- **Gümrük** — Gümrük, eşya ve malların ülke sınırlarından giriş ve çıkışlarında denetimlerinin yapıldığı ve vergilerin ödendiği kamu kurumudur.
+- **Konteyner** — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

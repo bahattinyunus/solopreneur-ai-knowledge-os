@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Mühendislik yönetimi** — Mühendislik Yönetimi, mühendislik ilkelerinin iş dünyasına ve örgütsel pratiklere uygulanmasıyla ilgili çok disiplinli bir alandır.
+- **Tedarik zinciri** — Tedarik zinciri ya da lojistik ağı, ürün(ler) ya da hizmet(ler)in tedarikçiden müşteriye doğru hareket(ler)ini kapsayan ve bu süreç içerisindeki örgütler, insanlar, teknoloji, faaliyetler ve kaynaklar sistemlerinin…
+- **Proje yönetimi** — Proje yönetimi, belirli bir projenin hedef ve amaçlarına ulaşıp bitirilmesi için kaynakların planlanması, organize edilmesi, tedarik edilmesi ve yönetilmesi disiplinidir.
+- **Yöneylem araştırması** — Yöneylem araştırması (Amerikan İngilizcesiː operations research, İngiliz İngilizcesiː operational research), belirli kısıtların olduğu bir durumda, belirli bir amaca yönelik en uygun çözümün bulunması için…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

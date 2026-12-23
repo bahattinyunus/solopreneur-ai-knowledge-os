@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Staj** — Staj (Fransızca: stage), herhangi bir meslek edinecek olan kimsenin geçirdiği uygulamalı öğrenme dönemi ve bu kimsenin, meslek bilgisini artırmak için bir kurumun bir veya birçok bölümünde çalışarak geçirdiği dönemdir.
+- **Öz geçmiş** — Öz geçmiş (Latince: curriculum vitæ (CV)), beceriler, deneyimler, eğitim durumu, iş tecrübesi vb. ile ilgili konularda hazırlanan kişiye ait özet anlamını taşır.
+- **İş görüşmesi** — İş görüşmesi veya mülâkat; işveren ile potansiyel çalışan arasında gerçekleşen, iş başvurusu yapan kişinin o işe uygun olup olmadığının değerlendirildiği ciddî görüşme.
+- **Ofis** — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

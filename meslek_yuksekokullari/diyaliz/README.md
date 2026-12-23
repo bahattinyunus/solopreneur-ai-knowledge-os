@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Dialysis** — In chemistry, dialysis is the process of separating molecules in solution by the difference in their rates of diffusion through a semipermeable membrane, such as dialysis tubing.
+- **Hemodiyaliz** — Tıpta, hemodiyaliz, fistül, greft ya da kateter adı verilen uygun bir vasküler giriş yolu kullanılarak hastadan alınan kanın, bir makine ve pompa yardımıyla diyalizör adı verilen bir süzgeçten (yapay böbrek)…
+- **Kidney** — The human kidneys are two reddish-brown bean-shaped blood-filtering organs that are a multilobar, multipapillary form of mammalian kidneys, usually without signs of external lobulation.
+- **Diyaliz** — Böbrek diyalizi (Grekçe: διάλυσις, Grekçe: diyaliz, 'çözünme'; Grekçe: διά, Grekçe: dia, 'içinden' ve Yunanca: λύσις, Yunanca: lizis, 'gevşetme veya bölme') böbrekleri artık bu işlevleri doğal olarak yapamayan…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

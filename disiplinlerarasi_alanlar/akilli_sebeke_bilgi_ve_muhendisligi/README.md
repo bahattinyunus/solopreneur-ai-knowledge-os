@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Akıllı şebeke** — Akıllı şebekeler, içlerinde çeşitli işlemlerin yürütüldüğü, akıllı sayaçlar ile enerji ölçümlerinin yapıldığı ve yenilenebilir enerji kaynakları ile birlikte diğer verimli enerji kaynaklarının bulunduğu bir çeşit…
+- **Akıllı sayaç** — Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj seviyeleri, akım ve güç faktörü gibi bilgileri kaydeder.
+- **Şalt sahası** — Şalt sahası, transformatörler kullanılarak gerilimin yükseltildiği veya alçaltıldığı elektrik üretim, iletim ve dağıtım sisteminin bir alt istasyonudur.
+- **Elektrik iletim hattı** — Electric power transmission is the bulk movement of electrical energy from a generating site, such as a power plant, to an electrical substation.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -1,0 +1,135 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 İklim Teknolojileri ve Karbon Yakalama — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Karbondioksitin jeolojik depolanması** | Carbon capture and storage | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Direct air capture** | Direct air capture | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Keeling Curve** | Keeling Curve | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **İklim değişikliğini hafifletme** | Climate change mitigation | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 53.084 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["İklim Teknolojileri ve Karbon Yakalama"])
+    B --> K1["Karbondioksitin jeolojik depolanması"]
+    K1 -.-> K1_1("Fosil yakıt")
+    K1 -.-> K1_2("Termik santral")
+    B --> K2["Direct air capture"]
+    K2 -.-> K2_1("Carbon dioxide")
+    K2 -.-> K2_2("Carbon dioxide removal")
+    B --> K3["Keeling Curve"]
+    K3 -.-> K3_1("Carbon dioxide")
+    K3 -.-> K3_2("Mauna Loa Observatory")
+    B --> K4["İklim değişikliğini hafifletme"]
+    K4 -.-> K4_1("Sera gazı")
+    K4 -.-> K4_2("Ağaçlandırma")
+```
+
+---
+
+## 1. Karbondioksitin jeolojik depolanması
+
+![Karbondioksitin jeolojik depolanması](../../assets/lessons/carbon_capture_and_storage.webp)
+
+CO2 emisyonunun temel kaynakları arasında fosil yakıt kullanılan termik santraller, demir-çelik, şeker ve çimento fabrikaları ve rafineriler gibi endüstriyel tesisler yer almaktadır. Atmosferdeki CO2 miktarını azaltmak için; enerji tasarrufu ve enerji verimliliğinin sağlanması, yenilenebilir enerji kaynaklarının kullanımının teşvik edilmesi, alternatif enerji teknolojilerinin ve enerji üretiminde sıfır CO2 emisyonu için metotların geliştirilmesi ve CO2'nin yeraltında jeolojik depolanması gibi seçenekler bir arada uygulanmalıdır. Dünyadaki doğal CO2 rezervuarlarının varlığı, yeraltında CO2'nin güvenli bir şekilde uzun süre depolanabileceğinin kanıtıdır.
+
+**Maddenin ana başlıkları:** Türkiye’ de CO2 için jeolojik depolama sahaları var mıdır? · CO2’nin jeolojik depolanması · Depolama potansiyelinin örnekleri · Depolama kapasitesi
+
+**Komşu kavramlar:** [Fosil yakıt](https://tr.wikipedia.org/wiki/Fosil_yak%C4%B1t) · [Termik santral](https://tr.wikipedia.org/wiki/Termik_santral)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Karbondioksitin_jeolojik_depolanmas%C4%B1) · CC BY-SA 4.0 — Görsel: Congressional Budget Office, U.S. Federal Government · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CBO-how-carbon-capture-works.png)*
+
+---
+
+## 2. Direct air capture
+
+![Direct air capture](../../assets/lessons/direct_air_capture.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Direct air capture (DAC) is the use of chemical or physical processes to extract carbon dioxide (CO2) directly from the ambient air. If the extracted CO2 is then sequestered in safe long-term storage, the overall process is called direct air carbon capture and sequestration (DACCS), achieving carbon dioxide removal. Systems that engage in such a process are referred to as negative emissions technologies (NET).
+
+DAC is in contrast to carbon capture and storage (CCS), which captures CO2 from point sources, such as a cement factory or a bioenergy plant. After the capture, DAC generates a concentrated stream of CO2 for sequestration or utilization. Carbon dioxide removal is achieved when ambient air makes contact with chemical media, typically an aqueous alkaline solvent or sorbents. These chemical media are subsequently stripped of CO2 through the application of energy (namely heat), resulting in a CO2 stream that can undergo dehydration and compression, while simultaneously regenerating the chemical media for reuse.
+
+DAC has yet to be integrated into emissions trading because, at over US\$1000, the cost per ton of carbon dioxide is many times the carbon price. The current high cost of DAC is driven by the scale of deployment and energy factors. In 2025 DAC costs exceeded \$1000 per tonne CO2. Some claim that for plant scales of 1 Mtpa (million tonnes per annum) and above, DAC cost could be reduced below \$200 per tonne of atmospheric CO2 removed, but others dispute this. Future innovations may reduce the energy intensity of this process.
+
+DAC was suggested in 1999 and is still in development. Several commercial plants are planned or in operation in Europe and the US.
+
+**Maddenin ana başlıkları:** Methods of capture · Environmental impact · Applications · Operational/developing DAC facilities · Cost · Development · Political discourse · Direct air capture shortcomings
+
+**Komşu kavramlar:** [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) · [Carbon dioxide removal](https://en.wikipedia.org/wiki/Carbon_dioxide_removal) · [Carbon capture and storage](https://en.wikipedia.org/wiki/Carbon_capture_and_storage) · [Cement](https://en.wikipedia.org/wiki/Cement) · [Bioenergy](https://en.wikipedia.org/wiki/Bioenergy)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Direct_air_capture) · CC BY-SA 4.0 — Görsel: StevenGandhi · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Direct_Air_Capture.jpg)*
+
+---
+
+## 3. Keeling Curve
+
+![Keeling Curve](../../assets/lessons/keeling_curve.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+The Keeling Curve is a graph of the annual variation and overall accumulation of carbon dioxide in the Earth's atmosphere based on continuous measurements taken at the Mauna Loa Observatory on the island of Hawaii from 1958 to the present day. The curve is named for the scientist Charles David Keeling, who started the monitoring program and supervised it until his death in 2005.
+
+Keeling's measurements showed the first significant evidence of rapidly increasing carbon dioxide (CO2) levels in the atmosphere. According to Naomi Oreskes, Professor of History of Science at Harvard University, the Keeling Curve is one of the most important scientific works of the 20th century. Many scientists credit the Keeling Curve with first bringing the world's attention to the current increase of CO2 in the atmosphere.
+
+**Maddenin ana başlıkları:** Background · Mauna Loa measurements · Results and interpretation · Legacy · Keeling Plot
+
+**Komşu kavramlar:** [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) · [Mauna Loa Observatory](https://en.wikipedia.org/wiki/Mauna_Loa_Observatory) · [Hawaii](https://en.wikipedia.org/wiki/Hawaii) · [Charles David Keeling](https://en.wikipedia.org/wiki/Charles_David_Keeling) · [Naomi Oreskes](https://en.wikipedia.org/wiki/Naomi_Oreskes)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Keeling_Curve) · CC BY-SA 4.0 — Görsel: Oeneis · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mauna_Loa_CO2_monthly_mean_concentration.svg)*
+
+---
+
+## 4. İklim değişikliğini hafifletme
+
+![İklim değişikliğini hafifletme](../../assets/lessons/climate_change_mitigation.webp)
+
+İklim değişikliğinin hafifletilmesi, uzun vadeli küresel ısınmanın ve ilgili etkilerinin büyüklüğünü veya oranını sınırlayan eylemlerden oluşur. İklim değişikliğinin hafifletilmesi genel olarak insan (antropojenik) sera gazı emisyonlarındaki azalmayı içerir. Karbon yutaklarının kapasitesini artırarak da hafifletme sağlanabilir. (örneğin, ağaçlandırma ile) Etki hafifletme politikaları, insan kaynaklı küresel ısınmayla ilişkili riskleri önemli ölçüde azaltabilir.
+
+IPCC'nin 2014 değerlendirme raporuna göre, "İklim Değişikliğini Hafifletme bir kamu yararıdır; İklim değişikliği müştereklerin trajedisi durumudur. Etkili bir iklim değişikliği hafifletme, eğer her bir ajan (birey, kurum veya ülke) kendi bencil çıkarına göre bağımsız hareket ederse elde edilemez (bakınız Uluslararası işbirliği ve Emisyon ticareti) ve bu, kolektif eyleme olan ihtiyacı ortaya koyar. Bazı adaptasyon eylemleri ise, en azından kısa vadede, eylemlerin faydaları onları üstlenen bireylere, bölgelere veya ülkelere daha fazla tahakkuk edebileceklerinden, özel bir fayda özelliklerine sahiptir."
+
+Etki azaltma örnekleri arasında enerji verimliliğini artırarak enerji talebini azaltma, düşük karbonlu enerji kaynaklarına geçerek fosil yakıtları geride bırakma ve karbondioksiti Dünya atmosferinden giderme sayılabilir. İklim değişikliğinin azaltılmasına bir diğer yaklaşım ise iklim mühendisliğidir. İklim değişikliğini azaltma önlemleri, ülkelerin ulusal çevre politika belgelerine yazılabilir. (örneğin Paris Anlaşması kapsamında ulusal olarak belirlenmiş katkılar (NDC)).
+
+**Maddenin ana başlıkları:** Sera gazı konsantrasyonları ve stabilizasyonu · Güç kaynaklarının enerji tüketimi · Yöntemler ve araçlar · Sektör bazında · Maliyetler ve faydalar · Hükûmet ve hükûmetler arası eylem · Sivil toplum yaklaşımları
+
+**Komşu kavramlar:** [Sera gazı](https://tr.wikipedia.org/wiki/Sera_gaz%C4%B1) · [Ağaçlandırma](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7land%C4%B1rma) · [Uluslararası işbirliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_i%C5%9Fbirli%C4%9Fi) · [Emisyon ticareti](https://tr.wikipedia.org/wiki/Emisyon_ticareti) · [Enerji verimliliği](https://tr.wikipedia.org/wiki/Enerji_verimlili%C4%9Fi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0klim_de%C4%9Fi%C5%9Fikli%C4%9Fini_hafifletme) · CC BY-SA 4.0 — Görsel: MrRenewables Westmill Solar Co-operative Neil Maw · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Westmill_Solar_2.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Karbondioksitin jeolojik depolanması** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Karbondioksitin jeolojik depolanması** maddesinin «Türkiye’ de CO2 için jeolojik depolama sahaları var mıdır?» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Karbondioksitin jeolojik depolanması** ile **Fosil yakıt** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Direct air capture** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Direct air capture** maddesinin «Methods of capture» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Direct air capture** ile **Carbon dioxide** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Keeling Curve** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Keeling Curve** maddesinin «Background» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Keeling Curve** ile **Carbon dioxide** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **İklim değişikliğini hafifletme** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **İklim değişikliğini hafifletme** maddesinin «Sera gazı konsantrasyonları ve stabilizasyonu» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **İklim değişikliğini hafifletme** ile **Sera gazı** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Karbondioksitin jeolojik depolanması**, **Direct air capture**, **Keeling Curve**, **İklim değişikliğini hafifletme** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — İklim Teknolojileri ve Karbon Yakalama Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — İklim Teknolojileri ve Karbon Yakalama: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — İklim Teknolojileri ve Karbon Yakalama: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — İklim Teknolojileri ve Karbon Yakalama: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Doğrudan Hava Yakalama (DAC), Jeolojik Mineralizasyon ve Yeşil Hidrojen Termodinamiği](04_Arastirma_ve_Bitirme/arastirma_dogrudan_hava_yakalama_ve_temiz_enerji.md)
+- [Lisansüstü ve Akademik Kariyer — İklim Teknolojileri ve Karbon Yakalama: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — İklim Teknolojileri ve Karbon Yakalama: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

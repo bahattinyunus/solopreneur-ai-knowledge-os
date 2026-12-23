@@ -1,0 +1,140 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Mekatronik — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Mekatronik** | Mechatronics | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 32.248 |
+| 2 | **Stepper motor** | Stepper motor | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 12.300 |
+| 3 | **Sensör** | Sensor | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Pnömatik** | Pneumatics | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 9.431 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Mekatronik"])
+    B --> K1["Mekatronik"]
+    K1 -.-> K1_1("Mekanik")
+    K1 -.-> K1_2("Elektronik")
+    B --> K2["Stepper motor"]
+    K2 -.-> K2_1("Brushless DC electric motor")
+    K2 -.-> K2_2("Feedback")
+    B --> K3["Sensör"]
+    K3 -.-> K3_1("Nem")
+    K3 -.-> K3_2("Ses")
+    B --> K4["Pnömatik"]
+    K4 -.-> K4_1("Vakum")
+```
+
+---
+
+## 1. Mekatronik
+
+![Mekatronik](../../assets/lessons/mechatronics.webp)
+
+Mekatronik, mekanik ve elektronik kelimelerinin uygun bir şekilde birleştirilmesinden oluşmuştur ve ilk kez 1969 yılında Japon Yasukawa Elektrik Şirketi'nden bir mühendis makine ve elektronik mühendisliği alanlarının birleşmesi anlamında "mekatronik" kelimesini kullanmıştır.Mekatronik kelimesi aynı zamanda Avrupa Kıtası'nda da yıllardır kullanılmaktadır. Her ne kadar Amerika ve İngiltere'de ayrı bir çalışma ve uygulama alanı olarak kabulü yavaş gerçekleşse de, lisans, yüksek lisans ve doktora seviyesinde açılmakta olan ders sayısındaki artış, mekatroniğin bütün dünyada ayrı bir disiplin olarak kabul edildiğinin bir göstergesidir. Mekatronik, makine, elektronik, yazılım ve kontrol mühendisliğine dayanan, çok kontrollü bir mühendislik dalıdır. Gelişen teknolojiye bağlı olarak birçok alan ve sektörle bağlantılı olan mekatronik hemen her evin içinde kullanılan elektronik cihazların üretiminde kullanılmaktadır.
+
+Mekanik ve elektronik bileşenlerden oluşan, verileri algılayıcıları (sensörler) yardımıyla çevre ortamdan algılayan, toplamış olduğu bu verileri kontrol donanımları (mikroişlemciler vs.) ve hafızasındaki yazılımlar marifetiyle yorumlayan ve gerekli kararları alabilen, tahrik elemanları (aktüatörler) ile de gerekli tepkileri veren tüm makineler, cihazlar ve sistemler birer mekatronik sistemlerdir.
+
+Algılayabilen, ölçebilen, karar verebilen ve bu karar yönünde hareket edebilen otomatik makineler (yani mekatronik sistemler) savunma sanayiinde, güvenlik sistemlerinde, makine sanayinde, endüstriyel otomasyon sistemlerinde, tıpta, tarımda, bankacılıkta, madencilikte ve birçok alanda kullanılmakta ve her geçen gün kullanım alanı artmaktadır.
+
+**Maddenin ana başlıkları:** Mekatroniğin ilgi alanları
+
+**Komşu kavramlar:** [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Algılayıcı](https://tr.wikipedia.org/wiki/Alg%C4%B1lay%C4%B1c%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mekatronik) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_worker.jpg)*
+
+---
+
+## 2. Stepper motor
+
+![Stepper motor](../../assets/lessons/stepper_motor.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that rotates in a series of small and discrete angular steps. Stepper motors can be set to any given step position without needing a position sensor for feedback. The step position can be rapidly increased or decreased to create continuous rotation, or the motor can be ordered to actively hold its position at one given step. Motors vary in size, speed, step resolution, and torque.
+
+Switched reluctance motors are very large stepping motors with a reduced pole count. They generally employ closed-loop commutators.
+
+**Maddenin ana başlıkları:** Mechanism · Types · Phases · Driver circuits · Phase current waveforms · Theory · Ratings and specifications · Applications
+
+**Komşu kavramlar:** [Brushless DC electric motor](https://en.wikipedia.org/wiki/Brushless_DC_electric_motor) · [Feedback](https://en.wikipedia.org/wiki/Feedback) · [Torque](https://en.wikipedia.org/wiki/Torque) · [Switched reluctance motor](https://en.wikipedia.org/wiki/Switched_reluctance_motor)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Stepper_motor) · CC BY-SA 4.0 — Görsel: Nicolas Kruse · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schrittmotorfoto.jpg)*
+
+---
+
+## 3. Sensör
+
+![Sensör](../../assets/lessons/sensor.webp)
+
+Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
+
+Sensör, ısı, ışık, nem, ses, basınç, kuvvet, elektrik, uzaklık, ivme gibi fiziksel ya da pH gibi kimyasal büyüklükleri elektrik sinyallerine çeviren düzeneklerin genel adıdır.
+
+İnsanların çevrelerinde olup bitenleri duyu organlarıyla algılamasına benzer biçimde, makineler de sıcaklık, basınç, hız ve benzeri değerleri algılayıcıları vasıtasıyla algılarlar. Örneğin, sıcaklık sensörü değişen ortam sıcaklığına bağlı olarak bacakları arasında elektrik potansiyel farkı (gerilim) oluşturur. Bu bilgi bir mikrodenetleyiciye aktarıldığında kapalı çevrim bir sıcaklık kontrol ünitesi elde edilir.
+
+Sensör her zaman diğer elektronik cihazlarla kullanılır.
+
+Sensörler çoğu insanın hiç farkında olmadığı sayısız uygulamanın yanı sıra dokunmaya duyarlı asansör düğmeleri (dokunsal sensör) ve tabanına dokunulduğunda kararan veya parlaklaşan lambalar gibi çeşitli nesnelerde kullanılır.
+
+Mikro makine ve kullanımı kolay mikrodenetleyici platformlardaki gelişmelerle sensörlerin kullanımı geleneksel sıcaklık, basınç veya debi ölçüm alanlarının (örneğin MARG sensörleri gibi) ötesine geçti. Ayrıca potansiyometre ve kuvvet algılama direnci gibi analog sensörler de hala kullanılmaktadır. Uygulamalar arasında imalat, makine, uçaklar ve havacılık, arabalar, tıp, robotik ve günlük yaşamımızdaki teknolojik araçlar vardır.
+
+Malzemelerin, kırılma indisi ölçen optik sensörler, viskozite ölçümü için titreşim sensörleri ve sıvı pH'ını izlemek için elektro-kimyasal sensörler gibi kimyasal ve fiziksel özelliklerini ölçen çeşitli sensörler de vardır.
+
+**Maddenin ana başlıkları:** Ölçüm hatalarının sınıflandırılması · Sensör tipleri · Sensör çeşitleri
+
+**Komşu kavramlar:** [Nem](https://tr.wikipedia.org/wiki/Nem) · [Ses](https://tr.wikipedia.org/wiki/Ses) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) · [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sens%C3%B6r) · CC BY-SA 4.0 — Görsel: www.robotplatform.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Infrared_Transceiver_Circuit.jpg)*
+
+---
+
+## 4. Pnömatik
+
+![Pnömatik](../../assets/lessons/pneumatics.webp)
+
+Pnömatik, gaz basıncını mekanik harekete çevirme amaçlı eğitim ve uygulamaları içeren endüstriyel bir bilim dalıdır. Pratik olarak vakum ve pozitif hava basıncı ile çalışan sistemler ve kullanılan devre elemanları pnömatiğin kapsamı içerisinde değerlendirilir. Pnömatik sistemlerin en yaygın kullanım alanı imalat endüstrisidir.
+
+Farklı bir tanım olarak da "yararlı bir iş yapabilmek için sıkıştırılmış hava olarak depolanan enerjiyi kullanan sistemlere pnömatik sistemler denir." Pnömatik aygıtlar için gerekli hava, basınçlı bir kompresörden sağlanır. Kompresör havayı sıkıştırarak sağlam bir hava tankında depolar.
+
+**Maddenin ana başlıkları:** Tarihçe · Pnömatik Sistemlerde Kullanılan Gazlar · Hidrolik Sistemlerle Karşılaştırma
+
+**Komşu kavramlar:** [Vakum](https://tr.wikipedia.org/wiki/Vakum)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pn%C3%B6matik) · CC BY-SA 4.0 — Görsel: User:Wikibofh · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0-4-0-engine.JPG)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Mekatronik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Mekatronik** maddesinin «Mekatroniğin ilgi alanları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Mekatronik** ile **Mekanik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Stepper motor** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Stepper motor** maddesinin «Mechanism» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Stepper motor** ile **Brushless DC electric motor** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Sensör** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Sensör** maddesinin «Ölçüm hatalarının sınıflandırılması» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Sensör** ile **Nem** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Pnömatik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Pnömatik** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Pnömatik** ile **Vakum** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Mekatronik**, **Stepper motor**, **Sensör**, **Pnömatik** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Mekatronik Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Mekatronik: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Mekatronik: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Mekatronik: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Endüstriyel PLC Gerçek Zamanlı Kontrol, Deterministik Ağlar ve Kestirimci Bakım](04_Arastirma_ve_Bitirme/arastirma_endustriyel_plc_gercek_zamanli_kontrol_ve_kestirimci_bakim.md)
+- [Lisansüstü ve Akademik Kariyer — Mekatronik: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Mekatronik: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

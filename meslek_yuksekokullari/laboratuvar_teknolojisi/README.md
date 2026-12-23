@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Laboratuvar** — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir.
+- **Santrifüj** — Santrifüj, genellikle elektrikli bir motor yardımıyla sabit eksenli, dairesel dönme hareketi gerçekleştiren bir laboratuvar aletidir.
+- **Pipette** — A pipette, or pipet, is a type of laboratory tool commonly used in chemistry and biology to transport a measured volume of liquid, often as a media dispenser.
+- **Spektrofotometri** — Spektrofotometri, bir malzemenin yansıma veya iletim özelliklerinin dalga boyuna bağlı olarak nicel ölçümüyle ilgilenen bir elektromanyetik spektroskopi dalıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

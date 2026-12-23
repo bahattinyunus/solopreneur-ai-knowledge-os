@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Su kaynağı** — Su kaynağı, örneğin içme suyu veya sulama suyu kaynağı olarak insanlar için yararlı olabilecek doğal su kaynaklarıdır.
+- **Desalinasyon** — Desalinasyon, tuzlu sudaki mineral bileşenleri uzaklaştıran bir işlemdir.
+- **Su arıtma** — Su arıtması, belirli bir son kullanım için daha kabul edilebilir hale getirmek için su kalitesini artıran herhangi bir işlemdir.
+- **Su kemeri** — Su kemeri, üzerinde su yolu bulunan kemerli köprüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

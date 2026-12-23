@@ -1,0 +1,143 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 İmalat Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **İmalat mühendisliği** | Manufacturing engineering | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 737.644 |
+| 2 | **Sayısal kontrol** | Computer numerical control | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Torna tezgâhı** | Lathe | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Kaynak** | Welding | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 911.718 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["İmalat Mühendisliği"])
+    B --> K1["İmalat mühendisliği"]
+    K1 -.-> K1_1("Mühendislik")
+    K1 -.-> K1_2("Avrupa")
+    B --> K2["Sayısal kontrol"]
+    K2 -.-> K2_1("İngilizce")
+    K2 -.-> K2_2("Matkap")
+    B --> K3["Torna tezgâhı"]
+    K3 -.-> K3_1("Metal")
+    B --> K4["Kaynak"]
+    K4 -.-> K4_1("Kaynak")
+    K4 -.-> K4_2("Metal")
+```
+
+---
+
+## 1. İmalat mühendisliği
+
+![İmalat mühendisliği](../../assets/lessons/manufacturing_engineering.webp)
+
+İmalat mühendisliği veya diğer adıyla üretim mühendisliği temel olarak, soyut halde bulunan tasarımı en nitelikli, en hızlı ve en düşük maliyetle somut hale getirme becerisini kazandırmayı amaçlayan mühendislik dalıdır. Üretim Mühendisliği,
+
+“Manufacturing Engineering” (A.B.D) veya “Production Engineering” (Avrupa) isimleri ile dünyada yıllardır var olan bir meslektir. Türkiye'de ise ilk defa İstanbul Teknik Üniversitesi Makina Fakültesi bünyesinde açılmıştır.
+
+**Komşu kavramlar:** [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Meslek](https://tr.wikipedia.org/wiki/Meslek) · [İstanbul Teknik Üniversitesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi) · [İstanbul Teknik Üniversitesi Makina Fakültesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi_Makina_Fak%C3%BCltesi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0malat_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Howard R. Hollem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B-24_bomber_at_Willow_Run.jpg)*
+
+---
+
+## 2. Sayısal kontrol
+
+![Sayısal kontrol](../../assets/lessons/numerical_control.webp)
+
+Sayısal kontrol (İngilizce: numerical control, NC) veya tam ismi ile bilgisayarlı sayısal kontrol (İngilizce: computer numerical control, CNC), işleme takımlarının (matkaplar, delme takımları, torna tezgâhları gibi) ve 3B yazıcıların bir bilgisayar aracılığıyla otomatik olarak kontrol edilerek şekil verilecek iş parçasının üzerinde operasyonda bulunan talaşlı ve talaşsız imalat işlemidir. Bir CNC makinesi, kodlar ile programlanmış talimatı takip ederek manuel bir operatöre ihtiyaç duymadan, spesifikasyonları karşılamak için belli bir malzeme bazındaki iş parçasını (metal, plastik, ahşap, seramik veya kompozit gibi) istenilen şekle gelene kadar işler.
+
+Bir CNC makinesi, programlanmış talimatlarına göre bir bilgisayar tarafından kontrol edilen, birden çok motora sahip ve hassas manevra kabiliyetine sahip bir platformdur. Programlanmış talimatlar, G-kodu ve M-kodu gibi makine kontrol kodlarının sıralı bir programı biçiminde, bir CNC makinesine yazılıp gönderilir ve ardından işlem başlatılır. Talimatlar, bir kişi tarafından veya çoğunlukla bilgisayar destekli üretim (CAM) yazılımı ile yazılabilir. Yine G-kodlarını kullanan 3B yazıcılar söz konusu iken, talimatlar oluşturulmadan önce yazdırılacak obje "dilimlenir".
+
+CNC'nin, manuel olarak (el çarkları veya kollar gibi cihazları kullanarak) veya önceden üretilmiş model kılavuzları (kamlar) tarafından mekanik olarak kontrol edilmesi bilgisayarlı olmayan diğer makinelere göre büyük bir gelişmedir. Modern CNC sistemlerinde, mekanik bir objenin tasarımı ve üretimi son derece otomatiktir.
+
+Ayarlama, ölçü, kontrolü, manuel hareket, v.b. gibi zaman harcayan işlemler olmadığından çok seridir.
+
+**Maddenin ana başlıkları:** Geçmiş · CNC makinelerinin örnekleri · Temel kullanımı
+
+**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Matkap](https://tr.wikipedia.org/wiki/Matkap) · [Kod](https://tr.wikipedia.org/wiki/Kod) · [Metal](https://tr.wikipedia.org/wiki/Metal) · [Plastik](https://tr.wikipedia.org/wiki/Plastik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Say%C4%B1sal_kontrol) · CC BY-SA 4.0 — Görsel: Elma Verhouden · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CNC_machine.jpg)*
+
+---
+
+## 3. Torna tezgâhı
+
+![Torna tezgâhı](../../assets/lessons/lathe.webp)
+
+Torna, (en. lathe) kendi ekseni etrafında dönmekte olan metal bir iş parçası üzerinden doğrusal hareket eden bir kesici takım yardımıyla talaş kaldırma işlemine tornalama, bu işin yapıldığı tezgâha ise torna tezgâhı veya kısaca torna denir.
+
+Torna tezgahları ağaç tornalama, metal işleme, metal sıvama, termal püskürtme, parça ıslahı ve cam işlemede kullanılır.
+
+Torna tezgahının en iyi bilinen tasarımı çanak çömlek yapımında çömlek çamurunu şekillendirmek için kullanılan çömlekçi çarkı’dır.
+
+En uygun şekilde donatılmış tornalar aynı zamanda katı malzemeleri döndürerek düz silindirik yüzeylerin yapımında ve vida dişleri açmada veya helis yüzeyler yapımında da kullanılır.
+
+Çıtalarla inanılmaz karmaşıklıkta üç boyutlu katılar yapılabilir.
+
+İş parçası genellikle bir veya iki punta tarafından tutulur ve bunlardan en az biri farklı iş parçası uzunluklarına uyum sağlamak için genelde yatay hareket ettirilir. İş parçası torna aynası veya pens kullanılarak veya kelepçelerle veya dog clutch’ı kullanılıp sabitlenerek de dönme ekseni etrafında döndürülebilir.
+
+Torna, Sanayi Devrimi için çok önemlidir. Takım tezgâhlarının annesi olarak kabul edilir.
+
+Ağaç işleme tornası en eski torna çeşididir. Diğer tüm çeşitler bu basit torna tezgahlarından türetilmiştir. Malzeme ile operatör arasında ayarlanabilir bir yatay metal ray (alet dayanağı) genellikle elde tutulan şekillendirme aletlerinin konumlandırılmasını sağlar. Şekillendirmeden sonra metal şekillendirme aletleriyle yapılan yüzeyi düzleştirmek için hala dönmekte olan nesneye zımpara kağıdını bastırma ve kaydırma da uygulanır.
+
+**Maddenin ana başlıkları:** Kullanımı · Tarih · Başlıca kategoriler
+
+**Komşu kavramlar:** [Metal](https://tr.wikipedia.org/wiki/Metal)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Torna_tezg%C3%A2h%C4%B1) · CC BY-SA 4.0 — Görsel: Glenn McKechnie · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HwacheonCentreLathe_460x1000.jpg)*
+
+---
+
+## 4. Kaynak
+
+![Kaynak](../../assets/lessons/welding.webp)
+
+Kaynak, malzemeleri, genellikle metalleri veya termoplastikleri, esas olarak parçaları birbirine eritmek ve soğumalarını sağlamak için yüksek sıcaklık kullanarak birleştiren bir üretim sürecidir ve füzyona neden olur. Yaygın alternatif yöntemler arasında, ısı olmadan bağlanan malzemeleri eritmek için kimyasallar kullanan çözücü kaynak (termoplastikler) ve basınç, soğuk kaynak ve difüzyon bağlama gibi erimeden bağlanan katı hal kaynak işlemleri vardır.
+
+Metal kaynağı, ana metali eritmeyen ve bunun yerine bağlarını sağlamlaştırmak için dolgu metalinin akmasını gerektiren lehimleme ve havyalama gibi alçak sıcaklıktaki bağlama tekniklerinden farklıdır.
+
+Kaynakta temel metali eritmenin yanı sıra, genellikle birleşme noktasına, temel malzemeden daha sağlam olabilen birleşme noktası oluşturmak için soğuyan bir erimiş malzeme havuzu (kaynak havuzu) oluşturmak üzere bir dolgu malzemesi eklenir. Kaynak ayrıca, dolgu metallerini veya erimiş metalleri kirlenmekten veya oksitlenmekten korumak için kalkan biçimi gerektirir.
+
+Kaynak için gaz alevi (kimyasal), elektrik arkı (elektrik), lazer, elektron ışını, sürtünme ve ultrason gibi birçok farklı enerji kaynağı kullanılabilir. Genellikle sanayi işlemi olsa da kaynak, açık havada, su altında ve uzayda olmak üzere birçok farklı ortamda gerçekleştirilebilir. Kaynak tehlikeli bir iştir ve yanıklardan, elektrik çarpmasından, görme hasarından, zehirli gazların ve dumanların solunmasından ve yoğun ultraviyole radyasyona maruz kalmaktan kaçınmak için önlemler alınması gerekir.
+
+**Maddenin ana başlıkları:** Kaynak yöntemleri · Geometri · Kalite
+
+**Komşu kavramlar:** [Kaynak](https://tr.wikipedia.org/wiki/Kaynak) · [Metal](https://tr.wikipedia.org/wiki/Metal) · [Termoplastik](https://tr.wikipedia.org/wiki/Termoplastik) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kaynak_%28imalat%29) · CC BY-SA 4.0 — Görsel: Weldscientist · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G502_Overhead.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **İmalat mühendisliği** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **İmalat mühendisliği** ile **Mühendislik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Sayısal kontrol** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Sayısal kontrol** maddesinin «Geçmiş» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Sayısal kontrol** ile **İngilizce** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Torna tezgâhı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Torna tezgâhı** maddesinin «Kullanımı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Torna tezgâhı** ile **Metal** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Kaynak** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Kaynak** maddesinin «Kaynak yöntemleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Kaynak** ile **Kaynak** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **İmalat mühendisliği**, **Sayısal kontrol**, **Torna tezgâhı**, **Kaynak** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — İmalat Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — İmalat Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — İmalat Mühendisliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — İmalat Mühendisliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — İmalat Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — İmalat Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — İmalat Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

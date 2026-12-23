@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Alan çalışmaları** — Alan çalışmaları (bölgesel çalışmalar olarak da bilinir), belirli coğrafi, ulusal/federal veya kültürel bölgelere ilişkin disiplinlerarası araştırma ve öğrenim alanlarıdır.
+- **Dünya haritası** — Dünya haritası, Dünya yüzeyinin tamamını herhangi bir harita projeksiyonu kullanarak gösteren haritadır.
+- **İpek Yolu** — İpek Yolu (Arapça: طريق الحرير: Çince: 丝绸之路; Farsça: جاده ابریشم; Rusça: Великий Шёлковый Путь; Kırgızca: Cibek Colu), Çin'den başlayarak Anadolu ve Akdeniz aracılığıyla Avrupa'ya kadar uzanan ve dünyaca ünlü ticaret…
+- **Avrupa Birliği** — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

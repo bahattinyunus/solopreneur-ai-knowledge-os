@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Organik tarım** — Organik tarım, bitki nöbetleşmesi, yeşil gübre, kompost, "biyolojik zararlı kontrolü"nü içeren ve toprak üretkenliğini sağlamada mekanik işlemeye dayanan; sentetik gübre, pestisit, hormon, hayvan yem katkıları ve…
+- **Kompost** — Kompost, bitkisel ve hayvansal atıkların nemli-oksijenli ortamda bozunarak dönüştüğü organik gübredir.
+- **Cover crop** — In agriculture, cover crops are plants that are planted to cover the soil rather than for the purpose of being harvested.
+- **Çiftçi pazarı** — Çiftçi marketi veya çiftçi pazarı, gıdaları doğrudan çiftçiler tarafından tüketicilere satmayı amaçlayan perakende pazar alanıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

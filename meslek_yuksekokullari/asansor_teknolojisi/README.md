@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Asansör** — Asansör, dikey olarak yük ve insan taşımada kullanılan bir araçtır.
+- **Elisha Otis** — Elisha Graves Otis (3 Ağustos 1811, Halifax-Vermont – 7 Nisan 1861), asansör güvenlik cihazının mucididir.
+- **Yürüyen merdiven** — Yürüyen merdiven, basamakları sürekli olarak dönen bir düzenek üzerine yerleştirilmiş, elektrikle çalışan merdivendir.
+- **Paternoster** — A paternoster (,, or ) or paternoster lift is a passenger elevator, consisting of a chain of open compartments, each usually designed for two people, that move slowly in a loop up and down inside a building without…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

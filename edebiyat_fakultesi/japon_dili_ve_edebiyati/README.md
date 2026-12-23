@@ -78,6 +78,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Genji'nin Hikâyesi** — Genji'nin Hikâyesi (Genji Monogatari 源氏物語), 11. yüzyılın başlarında Murasaki Şikibu tarafından yazılmış, Japon edebiyatının başyapıtlarından biri.
+- **Japon yazı sistemi** — Modern Japon yazı sistemi, logografik kanji, heceyazısı kana ve rōmaji (latin alfabesi) olmak üzere üç yazı sisteminin bir kombinasyonudur.
+- **Haiku** — Haiku (Japonca 俳句, Türkçesi eğlenceli mısra) bugün tüm dünyada meşhur olan geleneksel bir Japon şiir türüdür.
+- **Matsuo Bashō** — Matsuo Bashō (松尾 芭蕉; Japonca telaffuz: [ma.tsɯ.o (\|) ba.ɕoː], 1644 – 28 Kasım 1694), doğum adıyla Matsuo Kinsaku (松尾 金作), daha sonra Matsuo Chūemon Munefusa (松尾 忠右衛門 宗房) olarak bilinen Japonya'nın Edo dönemininndeki en…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

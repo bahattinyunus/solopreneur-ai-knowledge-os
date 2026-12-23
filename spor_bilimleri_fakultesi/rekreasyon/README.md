@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Rekreasyon** — Rekreasyon; kişinin iş ve ihtiyaçlarından arta kalan zamanda gönüllü olarak yaptığı aktif veya pasif aktiviteler tümüdür.
+- **Doğa yürüyüşü** — Doğa yürüyüşü veya hiking, genellikle kırsal kesimdeki patikalarda veya parkurlarda yapılan uzun ve tempolu bir yürüyüştür.
+- **Kamp** — Kamp, çadır gibi temel bir geçici barınakta gecelemeyi içeren bir açık hava rekreasyonu veya açık hava eğitim biçimidir.
+- **Millî park** — Millî park veya ulusal park, doğal alanların ve ekosistemlerin korunmasına yönelik bir korunan alan türüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

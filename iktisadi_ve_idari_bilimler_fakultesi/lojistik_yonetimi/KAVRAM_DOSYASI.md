@@ -1,0 +1,121 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Lojistik Yönetimi — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Lojistik** | Logistics | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Depo** | Warehouse | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 28.511 |
+| 3 | **Forklift** | Forklift | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Dağıtım merkezi** | Distribution center | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 3.596 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Lojistik Yönetimi"])
+    B --> K1["Lojistik"]
+    K1 -.-> K1_1("Nakliye")
+    K1 -.-> K1_2("Envanter")
+    B --> K2["Depo"]
+    K2 -.-> K2_1("Mal")
+    K2 -.-> K2_2("Ürün")
+    B --> K3["Forklift"]
+    B --> K4["Dağıtım merkezi"]
+    K4 -.-> K4_1("Ürün")
+    K4 -.-> K4_2("Depo")
+```
+
+---
+
+## 1. Lojistik
+
+![Lojistik](../../assets/lessons/logistics.webp)
+
+Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir. Herhangi bir pazarlama veya üretim organizasyonunun lojistik destek olmadan başarılması çok zordur. Lojistik; nakliye, envanter, depolama, malzeme idaresi ve ambalajlama bilgilerinin birleştirilmesini kapsar. Lojistik işletme sorumluluğu, ham maddenin coğrafi konumlanması, sürecin işletilmesi ve ihtiyaçların mümkün olan en düşük maliyetle karşılanarak işin bitirilmesidir. Lojistik yönetimi, tedarik zinciri yönetimi ve tedarik zinciri mühendisliği'nin bir parçasıdır.
+
+Lojistik kelimesinin Türk Dil Kurumu sözlüğüne göre anlamı, "geri hizmet" olarak verilmiştir. TDK sözlüğünde "Kişilerin ihtiyaçlarını karşılamak üzere her türlü ürünün, hizmetin ve bilgi akışının çıkış noktasından varış noktasına kadar taşınmasının etkili ve verimli bir biçimde planlanması ve uygulanması." olarak tanımlanmıştır.
+
+Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanımlanabilir. Lojistik bir proses bilimidir. Tüm endüstriyel sektörlerde, verimlilik, tedarik zinciri ve proje devreye alma sürelerinin istenen düzeyde olup olmadığı denetlenir. Lojistik, askerlerin ihtiyaçlarının kendileri tarafından karşılanması sürecinden doğmuş bir konsepttir ve bu temelden yola çıkarak çok daha ileriye gitmiştir. Antik Yunan, Roma ve Bizans uygarlıklarında ihtiyaçların dağıtımı ve finanse edilmesinden sorumlu Logistikas denen bölümler ve subaylar vardı. Oxford Üniversitesi, sözlüğünde lojistik kelimesi; ‘Askerlik biliminin personel, teçhizat, malzeme taşıma ve bakım ile ilgili bir dalı’ olarak tarif edilir.
+
+**Maddenin ana başlıkları:** Meslek eğitimi · (3PL) 3. parti lojistik · Lojistiğin alanları
+
+**Komşu kavramlar:** [Nakliye](https://tr.wikipedia.org/wiki/Nakliye) · [Envanter](https://tr.wikipedia.org/wiki/Envanter) · [Depolama](https://tr.wikipedia.org/wiki/Depolama) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Ham madde](https://tr.wikipedia.org/wiki/Ham_madde)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lojistik) · CC BY-SA 4.0 — Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
+
+---
+
+## 2. Depo
+
+![Depo](../../assets/lessons/warehouse.webp)
+
+Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla yapılmış özel yapılardır. Mamul mal üreticileri, ticari işletmeler, ithalat ve ihracat firmaları, toptan satıcılar, perakendeciler, nakliye firmaları gibi pek çok sektör tarafından kullanılmakta olan depolar, daha çok şehirlerin endüstriyel bölgelerinde yer almaktadır. Depo ayrıca Demiryolu, deniz taşımacılığı ve hava yolu taşımacılığı bünyesinde yükleme ve boşaltma mekanları olarak da kullanılabilmektedir. İçerisindeki mevcut mal sirkülasyonunun sağlanabilmesi amacıyla vinç, forklift gibi araçlar ve buna yardımcı palet adı verilen genellikle ağaç hammaddeli altlıkların kullanımı önemlidir.
+
+**Maddenin ana başlıkları:** Depolama ve nakliye sistemleri
+
+**Komşu kavramlar:** [Mal](https://tr.wikipedia.org/wiki/Mal) · [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) · [Forklift](https://tr.wikipedia.org/wiki/Forklift) · [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Depo) · CC BY-SA 4.0 — Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
+
+---
+
+## 3. Forklift
+
+![Forklift](../../assets/lessons/forklift.webp)
+
+Forklift, kısa mesafelerde malzeme kaldırmak ve taşımak için kullanılan motorlu bir endüstriyel araçtır. 20. yüzyılın başlarında, şanzıman üreten Clark ve vinç üreten Yale & Towne Manufacturing gibi çeşitli şirketler tarafından geliştirilmiştir.
+
+İkinci Dünya Savaşı'ndan bu yana forkliftlerin gelişimi ve kullanımı dünya genelinde büyük ölçüde artmıştır. Forkliftler, üretim ve depolama alanlarında vazgeçilmez ekipmanlar haline gelmiştir. 2013 yılında, dünya çapındaki en büyük 20 üretici toplam 30,4 milyar dolar satış hacmine ulaşmış ve 944.405 adet makine satılmıştır.
+
+Modern forkliftlerin öncüleri, yükleri kaldırmak için elle çalışan vinç sistemleriydi. 1906 yılında Pennsylvania Railroad firması Altoona, Pensilvanya istasyonunda bagaj taşımak amacıyla batarya ile çalışan platformlu taşıma araçlarını kullanıma sundu.
+
+Birinci Dünya Savaşı sırasında, İngiltere'de Ransomes, Sims & Jefferies (Ipswich) firması tarafından çeşitli malzeme taşıma ekipmanları geliştirildi. Bu gelişmeler, savaşın neden olduğu iş gücü eksikliğinden kaynaklanıyordu. 1917 yılında, Amerika Birleşik Devletleri’nde Clark firması kendi fabrikalarında motorlu ve kaldırma özellikli traktörler geliştirmeye ve kullanmaya başladı. 1919’da Towmotor Company ve 1920’de Yale & Towne Manufacturing, ABD’de kaldırma aracı pazarına girdi. 1920’ler ve 1930’lar boyunca forkliftlerin geliştirilmesi ve yaygınlaşması devam etti. Hidrolik sistemlerin kullanılmaya başlanması, ilk elektrikli forkliftlerin geliştirilmesi ve 1930’ların sonlarında standart paletlerin kullanılmaya başlanması, forkliftlerin popülerliğini büyük ölçüde artırdı.
+
+**Maddenin ana başlıkları:** Tarihi · Tasarım · Kullanım · Forklift Çeşitleri · Güvenlik · Mevzuatlar
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Forklift) · CC BY-SA 4.0 — Görsel: ForkliftTruck-blank.svg: Ewan ar Born derivative work: //Sertiontc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forklift_Truck-no_lines.svg)*
+
+---
+
+## 4. Dağıtım merkezi
+
+![Dağıtım merkezi](../../assets/lessons/distribution_center.webp)
+
+Dağıtım merkezi, ürünlerin nihai tüketicilere ulaştırılmadan önce depolandığı ve idare edildiği lojistik merkezidir. Ambar, depo, antrepo türünde olabilir. Dağıtım merkezleri; mal kabulünden depolamaya, sipariş işleme ve sevkiyata kadar bütün lojistik faaliyetlerini içermektedir. Dağıtım merkezleri, üreticiler, imalatçılar, ithalatçılar, ihracatçılar, toptancılar, perakendeciler, nakliye işletmeleri vb. tarafından kullanılır. Hammadde, mamul mal, ara mal, yedek parça, yardımcı malzeme, diğer stok ve rezervler dağıtım merkezlerinde bulunabilir.
+
+**Komşu kavramlar:** [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Depo](https://tr.wikipedia.org/wiki/Depo) · [Lojistik](https://tr.wikipedia.org/wiki/Lojistik) · [Ambar](https://tr.wikipedia.org/wiki/Ambar) · [Antrepo](https://tr.wikipedia.org/wiki/Antrepo)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1t%C4%B1m_merkezi) · CC BY-SA 4.0 — Görsel: Nick Saltmarsh · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Lojistik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Lojistik** maddesinin «Meslek eğitimi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Lojistik** ile **Nakliye** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Depo** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Depo** maddesinin «Depolama ve nakliye sistemleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Depo** ile **Mal** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Forklift** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Forklift** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Dağıtım merkezi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Dağıtım merkezi** ile **Ürün** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Lojistik**, **Depo**, **Forklift**, **Dağıtım merkezi** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Lojistik Yönetimi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Lojistik Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Lojistik Yönetimi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Lojistik Yönetimi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Lojistik Yönetimi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Lojistik Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Lojistik Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

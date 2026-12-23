@@ -1,0 +1,141 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Dış Ticaret — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Uluslararası ticaret** | International trade | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 1.256.653 |
+| 2 | **Konteyner gemisi** | Container ship | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Konteyner** | Intermodal container | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Rotterdam Limanı** | Port of Rotterdam | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Dış Ticaret"])
+    B --> K1["Uluslararası ticaret"]
+    K1 -.-> K1_1("Ticaret")
+    K1 -.-> K1_2("Sermaye")
+    B --> K2["Konteyner gemisi"]
+    K2 -.-> K2_1("Konteyner")
+    K2 -.-> K2_2("Konteyner taşımacılığı")
+    B --> K3["Konteyner"]
+    K3 -.-> K3_1("Foot")
+    K3 -.-> K3_2("Metre")
+    B --> K4["Rotterdam Limanı"]
+    K4 -.-> K4_1("Rotterdam")
+    K4 -.-> K4_2("Liman")
+```
+
+---
+
+## 1. Uluslararası ticaret
+
+![Uluslararası ticaret](../../assets/lessons/international_trade.webp)
+
+Uluslararası ticaret; sermaye, mal ve hizmetlerin uluslararası sınırlar veya bölgeler arasında değişimidir çünkü bu mallara veya hizmetlere ihtiyaç veya istek vardır.
+
+Çoğu ülkelerde bu tür ticaret, gayri safi yurtiçi hasılanın (GSYİH) önemli bir kısmıdır. Uluslararası ticaret tarih boyunca var olsa da (örneğin İpek Yolu, Kehribar Yolu, Afrika Talanı, Atlantik köle ticareti, Tuz yolları, Uttarapatha), ekonomik, sosyal ve politik önemi son yüzyıllarda gittikçe artmaktadır.
+
+Uluslararası düzeyde ticaret yapmak, iç ticaretle kıyaslandığında daha karmaşık bir süreçtir. Ticaret iki veya daha fazla devlet arasında gerçekleştiğinde para birimi, hükûmet politikaları, ekonomi, yargı sistemi, yasalar ve piyasalar gibi pek çok faktör ticareti etkiler.
+
+Modern çağda farklı ekonomik konumdaki ülkeler arasındaki ticaret sürecini kolaylaştırmak ve ayarlamak çıkarmak için Dünya Ticaret Örgütü gibi bazı uluslararası ekonomik kuruluşlar kuruldu. Bu kuruluşlar, uluslararası ticaretin kolaylaştırılması ve büyümesi için çalışır. Hükûmetler arası ve uluslar üstü organizasyonların ve hükûmet istatistik ajanslarının istatistik servisleri, uluslararası ticaret hakkında resmi istatistikler yayınlar.
+
+Uluslararası ticaret bir iktisât dalıdır ve uluslararası finans ile birlikte bir üst dal olan uluslararası iktisatı oluşturur.
+
+**Maddenin ana başlıkları:** Küresel ticaretin özellikleri · Yurtiçi ticaretten farklar · Toplam uluslararası ticarete göre en büyük ülkeler · Değerine göre en çok ticareti yapılan emtialar (ihracat) · Gözlemler
+
+**Komşu kavramlar:** [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) · [Sermaye](https://tr.wikipedia.org/wiki/Sermaye) · [Mal](https://tr.wikipedia.org/wiki/Mal) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret) · CC BY-SA 4.0 — Görsel: Roylee · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silkroutes.jpg)*
+
+---
+
+## 2. Konteyner gemisi
+
+![Konteyner gemisi](../../assets/lessons/container_ship.webp)
+
+Konteyner gemisi, konteyner taşımacılığı denilen teknikle tüm yükünü kamyon boyutundaki konteynerlerde taşıyan kargo gemisidir. Konteyner gemileri, ticari intermodal yük taşımacılığının yaygın bir yoludur ve artık çoğu denizde taşınan dökme olmayan kargoyu taşır.
+
+Konteyner gemisi kapasitesi Yirmi ayak eşdeğer birimi (TEU) cinsinden ölçülür. Tipik yükler 20 fit (1-TEU) ve 40 fit (2-TEU) ISO standart konteynerlerin karışımıdır ve ikincisi baskındır.
+
+Bugün, dünyadaki dökme olmayan kargoların yaklaşık %90'ı konteyner gemileriyle taşınmaktadır ve bunların en büyüğü 2023'ten itibaren 24.000 TEU'nun üzerinde yük taşıyabilir.
+
+Uluslararası ticari yük taşımacılığında diğer taşımacılık araçlarına kıyasla maliyetleri düşürdüğü için çoğunlukla tercih edilir. Bu yaygın kullanımından dolayı uluslararası ticaretin simgelerinden biri haline gelmiştir. Birleşmiş Milletler Ticaret ve Kalkınma Konferansı 2019 verilerine göre dünyada konteyner gemisi kapasitesi 265.668.000 tondur.
+
+**Maddenin ana başlıkları:** Genel Özellikleri · Büyüklüklerine göre sınıflandırılması
+
+**Komşu kavramlar:** [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) · [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Kargo gemisi](https://tr.wikipedia.org/wiki/Kargo_gemisi) · [Yirmi ayak eşdeğer birimi](https://tr.wikipedia.org/wiki/Yirmi_ayak_e%C5%9Fde%C4%9Fer_birimi) · [Birleşmiş Milletler Ticaret ve Kalkınma Konferansı](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Ticaret_ve_Kalk%C4%B1nma_Konferans%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner_gemisi) · CC BY-SA 4.0 — Görsel: kees torn · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg)*
+
+---
+
+## 3. Konteyner
+
+![Konteyner](../../assets/lessons/intermodal_container.webp)
+
+Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır. Konteyner, içindeki malzeme boşaltılmaksızın farklı taşımacılık şekilleriyle taşınabilir. Konteyner boyutları ISO 6346 standartıyla belirlenmiş çeşitli farklı ölçülerde olabilmektedir. Günümüzde dünya çapında farklı amaçlar için kullanılmakta olan 17 milyon konteyner olduğu düşünülmektedir. Genellikle konteyner kapasitesi TEU adı verilen 20 foot (6,1 metre) konteyner adetiyle belirtilir.
+
+Çelik konteynerlerin standardizasyonu 1950'li yıllarda ABD Silahlı Kuvvetleri tarafından geliştirilmiştir. İlgili ISO standartları 1968-1970 yılları arasında yayınlanmıştır. Ticari deniz taşımacığında günümüz standartlarında ilk taşıma 1956 yılında Amerikalı girişimci Malcolm McLean tarafından yapılmıştır. 1972 yılında yayınlanan hükûmetlerarası denizcilik konvansiyonu ile konteyner taşımacılığı düzenlenmiştir.
+
+Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez kesitli çelik sacdan üretilir. Konteynerlerin en ve yükseklikleri 8 feet (2,44 metre), uzunluğu ise 20 feet (6,1 metre) veya 40 feet (12,19 metre) olabilir. Bu konteynerler, üst üste yedi kat istiflenebilir. Sekiz köşesinde sabitlenmeleri için kilit mekanizmaları bulunur. Son dönemde, standart dışı ölçülere sahip konteynerler de geliştirilmiştir; örneğin, daha geniş ölçülere sahip olanlara "High-cube" denir. Avrupa'da yaygın paletleme şekillerine uygun olarak, palet genişliğine göre ayarlanmış olan bazı konteynerler, diğerlerinden 2 inç (5 cm) daha geniştir.
+
+**Maddenin ana başlıkları:** Tarihçe · Tanım · Türleri · Numaralandırma · Taşımacılık · Taşımacılık dışı kullanım
+
+**Komşu kavramlar:** [Foot](https://tr.wikipedia.org/wiki/Foot) · [Metre](https://tr.wikipedia.org/wiki/Metre)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner) · CC BY-SA 4.0 — Görsel: KMJ at German Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg)*
+
+---
+
+## 4. Rotterdam Limanı
+
+![Rotterdam Limanı](../../assets/lessons/port_of_rotterdam.webp)
+
+Rotterdam Limanı Avrupa'da en geniş liman'dır. Hollanda'nın Rotterdam kentindedir. 1962'den 2004'e kadar dünyanın en işlek deniz limanı olma özelliğini elinde bulundurdu. Bu unvan ilk önce Singapur'a ve ardından Şangay'a kaptırdı. 2012'de Rotterdam Limanı, (TEU) Standardı'na göre yıllık tonaj bakımından dünyanın en fazla konteyner taşımacılığı yapılan limanları arasında 6. oldu.
+
+105 kilometre kare (41 mil kare)'yi bulan yüzölçümü ve 40 km'ye ulaşan genişliği ile Rotterdam Kent Merkezi 'nde bulunan tarihi gemi barınağını, Delfshaven kasabasını, Maashaven/Rijnhaven/ Feijenoord bölgesi kompleksini, Nieuw-Mathenesse, Waalhaven ve Vondelingenplaat'ın çevresinde bulunan gemi barınaklarını da içinde bulundurmaktadır.
+
+Eemhaven; Botlek; Europoort ise Calandkanaal kanalı boyunca uzanmaktadır. Nieuwe Waterweg, Scheur ve Maaslakte alanı Kuzey Denizi'ne açılan projelerdir.
+
+**Maddenin ana başlıkları:** Tarihçe · Genel özellikler · Yönetim · Sel bariyerleri
+
+**Komşu kavramlar:** [Rotterdam](https://tr.wikipedia.org/wiki/Rotterdam) · [Liman](https://tr.wikipedia.org/wiki/Liman) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) · [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rotterdam_Liman%C4%B1) · CC BY-SA 4.0 — Görsel: NASA Earth Observatory images by Joshua Stevens, using Landsat data… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Port_of_Rotterdam_Landsat_8_Photo_8_May_2016.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Uluslararası ticaret** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Uluslararası ticaret** maddesinin «Küresel ticaretin özellikleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Uluslararası ticaret** ile **Ticaret** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Konteyner gemisi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Konteyner gemisi** maddesinin «Genel Özellikleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Konteyner gemisi** ile **Konteyner** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Konteyner** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Konteyner** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Konteyner** ile **Foot** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Rotterdam Limanı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Rotterdam Limanı** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Rotterdam Limanı** ile **Rotterdam** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Uluslararası ticaret**, **Konteyner gemisi**, **Konteyner**, **Rotterdam Limanı** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Dış Ticaret Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Dış Ticaret: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Dış Ticaret: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Dış Ticaret: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Dış Ticaret: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Dış Ticaret: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Dış Ticaret: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

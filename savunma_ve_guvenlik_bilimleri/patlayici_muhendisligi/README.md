@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Patlayıcı madde** — Patlayıcı madde, hararet veya şok tesiri ile kimyasal değişikliğe uğrayan, yüksek derecede ısı, çok hacimde gaz meydana getiren, katı, sıvı veya gaz hâlindeki kimyasal maddelerdir.
+- **Dinamit** — Dinamit, nitrogliserinin diatomite soğurulmasıyla üretilen bir patlayıcı türüdür.
+- **Alfred Nobel** — Alfred Bernhard Nobel (21 Ekim 1833; Stokholm, İsveç – 10 Aralık 1896; San Remo, İtalya), İsveçli kimyager ve mühendistir.
+- **Delme ve patlatma** — Delme ve patlatma kayayı parçalayıp kazmak için delinen deliklerin patlayıcı maddeler ile doldurulup patlatılması sürecine verilen addır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -1,0 +1,116 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Su Ürünleri İşletme Teknolojisi — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Balık işleme** | Fish processing | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 4.454 |
+| 2 | **Balık pazarı** | Fish market | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Trawling** | Trawling | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 9.027 |
+| 4 | **Kültür balıkçılığı** | Aquaculture | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 133.458 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Su Ürünleri İşletme Teknolojisi"])
+    B --> K1["Balık işleme"]
+    K1 -.-> K1_1("Balık")
+    K1 -.-> K1_2("Balıkçılık endüstrisi")
+    B --> K2["Balık pazarı"]
+    K2 -.-> K2_1("Balık")
+    K2 -.-> K2_2("Su ürünleri")
+    B --> K3["Trawling"]
+    K3 -.-> K3_1("Fishing")
+    K3 -.-> K3_2("Fishing net")
+    B --> K4["Kültür balıkçılığı"]
+```
+
+---
+
+## 1. Balık işleme
+
+![Balık işleme](../../assets/lessons/fish_processing.webp)
+
+Balık işleme, balıkçılık endüstrisi'nde en önemli işlemlerden biridir. Balık ve balık ürünleri ile ilgili süreçleri ifade eder. Terim özel olarak balıklara atıfta bulunmasına rağmen, pratikte ticari amaçlarla hasat edilen deniz ürünleri ve tüm su ekosistemi'ni kapsayacak şekilde genişletilmiştir. Vahşi balıkçılıkta yakalanmış, kültür balıkçılığı veya balık yetiştiriciliğinden hasat edilen balıklar da dahildir. Daha büyük balık işleme şirketleri genellikle kendi balıkçılık filosu veya çiftçilik faaliyetlerini yürütür. Balık işleme, zanaatkar balıkçılık yapanlar tarafından, balık işleme gemisi, balıkçı gemisi veya balık işleme tesislerinde gerçekleştirilir.
+
+**Komşu kavramlar:** [Balık](https://tr.wikipedia.org/wiki/Bal%C4%B1k) · [Balıkçılık endüstrisi](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k_end%C3%BCstrisi) · [Deniz ürünleri](https://tr.wikipedia.org/wiki/Deniz_%C3%BCr%C3%BCnleri) · [Su ekosistemi](https://tr.wikipedia.org/wiki/Su_ekosistemi) · [Kültür balıkçılığı](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k_i%C5%9Fleme) · CC BY-SA 4.0 — Görsel: Bartolomeo Passarotti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_-_The_fish_stall.jpg)*
+
+---
+
+## 2. Balık pazarı
+
+![Balık pazarı](../../assets/lessons/fish_market.webp)
+
+Balık pazarı veya balık hali, balık ve su ürünlerinin satıldığı bir pazar yeridir. Balıkçılar ve balık tüccarları arasında toptan ticarete, bireysel tüketicilere deniz ürünleri satışına veya her ikisine birden hizmet verebilir. Bir tür yaş pazar olan perakende balık pazarları, genellikle sokak yemekleri de satar.
+
+Balık pazarlarının boyutları, küçük balık tezgahlarından, yılda yaklaşık 660.000 ton ciro yapan Tokyo'daki Büyük Tsukiji Balık Pazarı gibi büyük tezgahlara kadar değişir.
+
+**Komşu kavramlar:** [Balık](https://tr.wikipedia.org/wiki/Bal%C4%B1k) · [Su ürünleri](https://tr.wikipedia.org/wiki/Su_%C3%BCr%C3%BCnleri) · [Balıkçı](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1) · [Tokyo](https://tr.wikipedia.org/wiki/Tokyo) · [Tsukiji Balık Pazarı](https://tr.wikipedia.org/wiki/Tsukiji_Bal%C4%B1k_Pazar%C4%B1)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k_pazar%C4%B1) · CC BY-SA 4.0 — Görsel: Chris 73 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsukiji.FrozenTuna.jpg)*
+
+---
+
+## 3. Trawling
+
+![Trawling](../../assets/lessons/trawling.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Trawling is an industrial method of fishing that involves pulling a fishing net through the water behind one or more boats. The net used for trawling is called a trawl. This principle requires netting bags which are towed through water to catch different species of fishes or sometimes targeted species. Trawls are often called towed gear or dragged gear.
+
+The boats that are used for trawling are called trawlers or draggers. Trawlers vary in size from small open boats with as little as 30 hp (22 kW) engines to large factory trawlers with over 10,000 hp (7.5 MW). Trawling can be carried out by one trawler or by two trawlers fishing cooperatively (pair trawling).
+
+Trawling can be contrasted with trolling. While trawling involves a net and is typically done for commercial usage, trolling instead involves a reel, rod and a bait or a lure and is typically done for recreational purposes. Trawling is also commonly used as a scientific sampling, or survey, method.
+
+**Maddenin ana başlıkları:** Types · Net structure · Environmental effects · Studies on population and trawling · Bycatch · Anti-trawling devices
+
+**Komşu kavramlar:** [Fishing](https://en.wikipedia.org/wiki/Fishing) · [Fishing net](https://en.wikipedia.org/wiki/Fishing_net) · [Pair trawling](https://en.wikipedia.org/wiki/Pair_trawling)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Trawling) · CC BY-SA 4.0 — Görsel: David Csepp, NOAA/NMFS/AKFSC/Auke Bay Lab · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Setting_a_trawl_in_Stephens_Passage_,_Alaska.jpg)*
+
+---
+
+## 4. Kültür balıkçılığı
+
+![Kültür balıkçılığı](../../assets/lessons/aquaculture.webp)
+
+Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvakültür), okyanus ve deniz sularında gıda veya diğer amaçlar için balıklar, kabuklular, yumuşakçalar, algler, su bitkileri gibi sucul organizmalarının yetiştirilmesi, okyanusların kapalı bölümlerinde, deniz suyunun doldurulduğu tanklar ve göletlerde yapılan özel yetiştiriciliktir. Tuzlu su havuzlarında balık ve karides gibi kabuklu su ürünleri, istiridye, deniz yosunu yetiştirme işi de kültür balıkçılığının bir türüdür. Akuakültür, çok eski, 4.000 ila 5.000 yıldır yapılmaktadır. Ancak, büyük bir endüstri ve insanlık için bir gıda kaynağı olarak yalnızca elli ila altmış yıldır yapılmaktadır. Su ürünlerinin yetiştiriciliği yüzlerce türden oluşan bir endüstri olmasına rağmen, üretimin büyük çoğunluğu sadece birkaç tür tarafından domine edilmektedir.
+
+**Maddenin ana başlıkları:** Kültür balıkçılığı tarihi · Yöntemler · Kültür balıkçılığında kullanılan yapılar · Dünyada kültür balıkçılığı · Türkiye'de kültür balıkçılığı · Sorunlar
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Food and Agriculture Organization of the United Nations (FAO), via… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aquaculture_farmed_fish_production,_World,_2023_(cropped).svg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Balık işleme** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Balık işleme** ile **Balık** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Balık pazarı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Balık pazarı** ile **Balık** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+5. **Trawling** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+6. **Trawling** maddesinin «Types» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+7. **Trawling** ile **Fishing** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+8. **Kültür balıkçılığı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+9. **Kültür balıkçılığı** maddesinin «Kültür balıkçılığı tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+10. **Balık işleme**, **Balık pazarı**, **Trawling**, **Kültür balıkçılığı** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Su Ürünleri İşletme Teknolojisi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Su Ürünleri İşletme Teknolojisi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Su Ürünleri İşletme Teknolojisi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Su Ürünleri İşletme Teknolojisi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Su Ürünleri İşletme Teknolojisi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Su Ürünleri İşletme Teknolojisi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Su Ürünleri İşletme Teknolojisi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

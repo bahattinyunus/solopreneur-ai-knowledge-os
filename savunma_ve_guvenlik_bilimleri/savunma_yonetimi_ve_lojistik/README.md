@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ulaştırma** — Ulaştırma ya da nakliye, muharebe hizmet destek grubunda bir sınıftır.
+- **Askerî tedarik zinciri yönetimi** — Askerî tedarik zinciri yönetimi, askeriyede tedarik zinciri yönetimidir.
+- **Lockheed C-130 Hercules** — Lockheed C-130 Hercules, Lockheed (günümüzde Lockheed Martin) tarafından tasarlanan ve üretilen dört motorlu turboprop askerî nakliye uçağıdır.
+- **Konvoy** — Konvoy, karşılıklı destek ve koruma için birlikte seyahat eden, genellikle motorlu taşıt veya gemilerden oluşan bir grup araçtır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

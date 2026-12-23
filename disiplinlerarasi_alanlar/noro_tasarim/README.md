@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Göz takibi** — Göz takibi bakış açısını ölçme sürecidir ve gözün kafaya göre hareketidir.
+- **Nöropazarlama** — Nöropazarlama, nörobilim ve pazarlama ana bilim dallarındaki yöntem ve uygulamaların disiplinlerarası bir yaklaşımla pazarlama alanında kullanılmasını ifade etmektedir.
+- **Functional magnetic resonance imaging** — Functional magnetic resonance imaging or functional MRI (fMRI) measures brain activity by detecting changes associated with blood flow.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

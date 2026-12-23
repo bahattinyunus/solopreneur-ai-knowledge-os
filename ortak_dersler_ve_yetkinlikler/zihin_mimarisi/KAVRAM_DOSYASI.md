@@ -1,0 +1,107 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Zihin Mimarisi — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Loci Metodu** | Method of loci | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | — |
+| 2 | **Hipokampus** | Hippocampus | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 235.015 |
+| 3 | **Bilişsel bilim** | Cognitive science | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 919.917 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Zihin Mimarisi"])
+    B --> K1["Loci Metodu"]
+    K1 -.-> K1_1("Latince")
+    K1 -.-> K1_2("Belâgat")
+    B --> K2["Hipokampus"]
+    K2 -.-> K2_1("Temporal lob")
+    K2 -.-> K2_2("Hafıza")
+    B --> K3["Bilişsel bilim"]
+    K3 -.-> K3_1("Biliş")
+    K3 -.-> K3_2("Zihin")
+```
+
+---
+
+## 1. Loci Metodu
+
+![Loci Metodu](../../assets/lessons/method_of_loci.webp)
+
+Loci Yöntemi (Latince locusun yani yerin çoğulu), hafıza sarayı veya zihin sarayı tekniği diye de geçer, Kadim Roma ve Yunan belâgat anlaşmalarında benimsenmiş bir nimonik cihazdır (anonim Rhetorica ad Herennium, Cicero'nun De Oratore ve Quintilian'ın Institutio Oratoriasında). Basitçe, bilgi organize etmek ve hatırlamak için görselleştirmeyi kullanan bir hafıza geliştirme metodu. Birçok hafıza müsabakası şampiyonları suratları, rakamları ve kelimeler listelerini hatırlamak için bu tekniği kullandıklarını iddia ederler. Bu şampiyonların başarıları beyin yapısı veya zeka ile fazla alakası yok, beyinlerinin uzamsal öğrenme ile alakası olan bölgelerini kullanma teknikleri ile alakası vardır.
+
+**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Belâgat](https://tr.wikipedia.org/wiki/Bel%C3%A2gat) · [Nimonik](https://tr.wikipedia.org/wiki/Nimonik) · [Cicero](https://tr.wikipedia.org/wiki/Cicero) · [Quintilian](https://tr.wikipedia.org/wiki/Quintilian)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Loci_Metodu) · CC BY-SA 4.0 — Görsel: Cesare Maccari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png)*
+
+---
+
+## 2. Hipokampus
+
+![Hipokampus](../../assets/lessons/hippocampus.webp)
+
+Hipokampus, beynin medial temporal lobunda yer alan, hafıza ve yön bulmada önemli rolü olan bölge. Bir gri cevher tabakası olup, lateral ventrikülün alt boynuz tabanı boyunca uzanır. Filogenetik olarak en eski beyin kısımlarındandır.
+
+Hipokampus, hareketlerin davranış biçimine dönüşmesinde önemli role sahip bulunan limbik sistemde rol alır. Ayrıca hafıza ve özellikle de kısa süreli hafıza üzerinde rolü vardır. Uzaysal yön bulmada da etkilidir. Beynin hafıza ve yön bulma ile ilgili bu bölgesine şekil olarak deniz atına benzediği için Yunanca denizatı anlamına gelen hippocampus (Yunanca: ιππος, hippos = at, καμπος, kampos = deniz) adı verilmiştir.
+
+Alzheimer hastalığında hipokampus beyinde ilk etkilenen yerlerden biri olur. Bu nedenle hafıza bozuklukları ve dezorientasyon erken belirtilerdir. Oksijen yetmezliği, medial temporal lob epilepsisi ve ensefalit de hipokampus hasarına yol açabilir.
+
+Deney hayvanlarında hipokampusun uzay hafızası ve yön bulmadaki rolüyle ilgili çok sayıda çalışma yapılmıştır. Hayvanlar yaşam çevrelerindeki bildik yerlerden geçerken hipokampus nöronlarının aktif hale geçerek aksiyon potansiyelleri oluşturdukları gözlenmiştir.
+
+Hipokampusta değişik nöron tipleri çok düzgün biçimde yerleştiğinden bu organ sıklıkla nörofizyoloji çalışmalarında bir model olarak kullanılmıştır. Uzun süreli potansiyasyon olarak bilinen nöroplastisite ilk olarak bu yapıda saptanmış ve incelenmiştir. Bu olgunun hafıza oluşumundaki temel sinirsel mekanizma olduğuna inanılmaktadır.
+
+**Maddenin ana başlıkları:** Fonksiyon
+
+**Komşu kavramlar:** [Temporal lob](https://tr.wikipedia.org/wiki/Temporal_lob) · [Hafıza](https://tr.wikipedia.org/wiki/Haf%C4%B1za) · [Filogenetik](https://tr.wikipedia.org/wiki/Filogenetik) · [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [Limbik sistem](https://tr.wikipedia.org/wiki/Limbik_sistem)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hipokampus) · CC BY-SA 4.0 — Görsel: Henry Vandyke Carter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png)*
+
+---
+
+## 3. Bilişsel bilim
+
+![Bilişsel bilim](../../assets/lessons/cognitive_science.webp)
+
+Bilişsel bilim, zihin ve zekânın işleyişini ele alan, zeki sistemlerin dinamiklerini ve yapılarını araştıran disiplinler arası bir yaklaşımdır. Çok geniş bir alanı kapsamasından ötürü bilişsel bilim alanında çalışan araştırmacıların bilişsel psikoloji, dil bilimi, sinir bilimi, yapay zekâ, antropoloji ve felsefe gibi alanlarda temel bilgilere sahip olması beklenir.
+
+Bilişin (geniş anlamda) doğasını, görevlerini ve işlevlerini inceler. Bilişsel bilimciler, sinir sisteminin bilgiyi (information) nasıl temsil ettikleri (represent), işledikleri (process) ve dönüştürdükleri (transform) üzerinde durarak zekayı ve davranışı araştırır. Bilişsel bilimcilerin ilgilendikleri zihinsel fakülteler (mental faculties) dil, algı, hafıza, dikkat, akıl yürütme ve duyguyu içerir. Bu fakülteleri anlamak için bilişsel bilimciler dilbilim, psikoloji, yapay zeka, felsefe, nörobilim ve antropoloji gibi alanlardan yararlanır. Bilişsel bilimin tipik bir analizi öğrenmeden karar vermeye ve mantığa; nöral ağlardan modüler beyin organizasyonuna kadar, pek çok organizasyon seviyesini kapsar. Bilişsel bilimin en temel mefhumlarından biri "düşünme, en iyi şekilde, zihindeki temsili yapılar (representational structures) ve onlar üzerinde gerçekleşen işlemsel (computational) süreçler açısından anlaşılabilir.”dir.
+
+Bilişsel bilim insanlarda, hayvanlarda ve makinelerdeki bilişin disiplinlerarası çalışılmasıdır. Psikoloji, bilgisayar bilimi, nörobilim, antropoloji, dilbilim ve felsefenin geleneksel disiplinlerini bir araya getirir. Bilişsel bilimin amacı, zihnin ve öğrenmenin daha iyi anlaşılmasının zeki araçlar geliştirmemize yol açacağı umuduyla zekanın temel prensiplerini anlamaktır.
+
+**Maddenin ana başlıkları:** İlkeler · Kapsamı · Araştırma Metotları · Tarihi · Bazı Önemli Araştırmacılar
+
+**Komşu kavramlar:** [Biliş](https://tr.wikipedia.org/wiki/Bili%C5%9F) · [Zihin](https://tr.wikipedia.org/wiki/Zihin) · [Zekâ](https://tr.wikipedia.org/wiki/Zek%C3%A2) · [Bilişsel psikoloji](https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_psikoloji) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_bilim) · CC BY-SA 4.0 — Görsel: Hexagonwithdiagonals.svg: Charles Lowe Human.svg: created by NASA… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cognitive_Science_Hexagon.svg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Loci Metodu** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Loci Metodu** ile **Latince** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Hipokampus** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Hipokampus** maddesinin «Fonksiyon» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Hipokampus** ile **Temporal lob** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Bilişsel bilim** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Bilişsel bilim** maddesinin «İlkeler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Bilişsel bilim** ile **Biliş** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Loci Metodu**, **Hipokampus**, **Bilişsel bilim** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Zihin Mimarisi Terminolojisi, Bilişsel Ergonomi ve Akademik Hazırlık](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Zihin Mimarisi Temel Aksiyomları: Bilişsel Yük, Çift Sistem ve Bayesci İnanç Güncellemesi](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Çekirdek Kuram ve Uygulama: Zettelkasten Topolojisi, Feynman Sentezi ve FSRS Bellek Mühendisliği](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — İleri Uzmanlık ve Proje Tasarımı: Yapay Zeka Destekli İkinci Beyin ve Graph-RAG PKM Mimarisi](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Polimatik Bilişsel Mimari, İkinci Beyin (PKM) ve Yüksek Kaldıraçlı Zihin Sistemleri](04_Arastirma_ve_Bitirme/arastirma_polimatik_bilissel_mimari_ve_ikinci_beyin.md)
+- [Lisansüstü ve Akademik Kariyer — Lisansüstü Literatür, Seminal Makaleler ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Endüstriyel Standartlar, Kurumsal Bilgi Yönetimi ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

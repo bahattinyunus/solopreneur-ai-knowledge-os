@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Gerontoloji** — Gerontoloji veya jerontoloji (Antik Yunanca γέρων (géron), “ihtiyar” + λόγος (lógos), “ilim”) yaşlanmanın ve yaşlılığın bilimi anlamına gelmektedir.
+- **Yaşlanma** — Her canlının belirli bir yaşam süresi vardır.
+- **Yaş piramidi** — Nüfus piramidi ya da yaş-cinsiyet piramidi, bir ülke veya bölgedeki nüfusun yaş grupları ve cinsiyete göre dağılımını gösteren grafiksel bir gösterimdir.
+- **Alzheimer hastalığı** — Alzheimer hastalığı (AH), genellikle yavaş yavaş başlayan ve giderek kötüleşen nörodejeneratif bir hastalıktır ve demans vakalarının %60-70'inin nedenidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

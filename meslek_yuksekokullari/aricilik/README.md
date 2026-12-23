@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Arıcılık** — Arıcılık, bal arısı kolonilerinin beslenmesi ve bakımı ile arı ürünleri elde edilerek zirai kazanç sağlanan meslektir.
+- **Bal arısı** — Apis mellifera veya bal arısı, Apis cinsine bağlı bir arı türüdür.
+- **Arı kovanı** — Arı kovanı, arıcılıkta balarısı kolonilerinin beslenmesi ve bakımı için kullanılan arı yuvasıdır.
+- **Bal** — Bal, arılar tarafından çiçeklerden ve meyve tomurcuklarından alınarak yutulan nektarın arıların bal midesi denilen organlarında invertaz enzimi sayesinde kimyasal değişime uğramasıyla oluşan ve kovandaki petek…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

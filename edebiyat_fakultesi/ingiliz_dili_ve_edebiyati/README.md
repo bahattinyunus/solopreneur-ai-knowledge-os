@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **William Shakespeare** — William Shakespeare (26 Nisan 1564 (vaftiz) – 23 Nisan 1616), İngiliz şair, oyun yazarı ve oyuncudur.
+- **İngilizce edebiyat** — İngilizce edebiyat, İngilizce olarak icra edilen edebiyat türüdür.
+- **İlk Folyo** — İlk Folyo ya da Birinci Folyo, William Shakespeare'in oyunlarının toplanmış ilk baskısıdır ve ölümünden yedi yıl sonra 1623'te derlenmiş ve yayınlanmıştır.
+- **Globe Tiyatrosu** — Globe Tiyatrosu (İngilizce: Globe Theatre) 1599 yılında Shakespeare'in oyuncular topluluğu tarafından Thames nehrinin güney kıyısına yakın Southwark'ta inşa edilmiştir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Asteroit madenciliği** — Asteroit madenciliği ya da uzay madenciliği, asteroitlerden ve dünyaya yakın küçük gezegenlerden hammadde çıkarılması işleminin adıdır.
+- **433 Eros** — Eros (küçük gezegen belirtmesi: (433) Eros), geçici belirtmesi 1898 DQ, Amor grubunun silikatlardan oluşmuş bir asteroitidir.
+- **Lunar resources** — The Moon bears substantial natural resources which could be exploited in the future.
+- **OSIRIS-REx** — OSIRIS-REx, Dünya'ya yakın karbonlu bir asteroit olan 101955 Bennu'yu ziyaret eden ve ondan örnekler toplayan bir NASA asteroit çalışması ve örnek getirme göreviydi.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

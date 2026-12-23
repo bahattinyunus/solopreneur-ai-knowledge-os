@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İnsansız hava aracı** — İnsansız hava aracı (İHA) veya dron (bazen orijinal İngilizce kökenli ismiyle drone, Türkçe telaffuz: [dˑɯron]), fiziksel olarak içinde insan bulunmayan bir tür uçan araçtır.
+- **Kuadkopter** — Kuadkopter veya kuadrotor, dört pervaneye sahip bir helikopter veya multicopterdir.
+- **Teslimat dronu** — Teslimat dronu, teslimat amacıyla kullanılan insansız hava aracıdır.
+- **EVTOL** — eVTOL, çeşitli VTOL (dikey kalkış ve iniş) uçaklarıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

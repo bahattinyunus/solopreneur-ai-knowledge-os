@@ -85,6 +85,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Zihin haritası** — Zihin haritası başlangıç olarak anahtar kelimeler ve şekiller kullanılarak gerçekleştirilen bir not tutma tekniği olarak ortaya çıkmıştır.
+- **Unutma eğrisi** — Unutma eğrisi bellekte tutmanın zamanla azalması varsayımıdır.
+- **Aralıklı tekrarlama** — Aralıklı tekrarlama bir öğrenme yöntemidir. Önceden öğrenilen malzemenin artan aralıklarla müteakip şekilde tekrar görülmesi ve psikolojik ara verme etkisinden faydalanılması üzerine kuruludur.
+- **Flashcard** — A flashcard or flash card is a card bearing information on both sides, usually intended to practice and/or aid memorization.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

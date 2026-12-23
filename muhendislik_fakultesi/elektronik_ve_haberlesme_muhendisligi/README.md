@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Telekomünikasyon mühendisliği** — Telekomünikasyon ya da haberleşme mühendisliği, her türlü haberleşme sisteminin tasarım, üretim ve geliştirilmesi üzerine çalışan mühendislik dalıdır.
+- **Anten** — Elektronikte antenler, boşluktaki elektromanyetik dalgaları toplayarak bu dalgaların iletim hatları içerisinde yayılmasını sağlayan ("alıcı anten") veya iletim hatlarından gelen sinyalleri boşluğa dalga olarak yayan…
+- **Optik fiber** — Fiberoptik ya da optik fiber, kendi boyunca içinden ışığın yönlendirebildiği plastik veya cam fiberlerden oluşmuş bir optik liftir.
+- **Haberleşme uydusu** — Haberleşme uyduları iletişim amacıyla uzayda konuşlu olan suni uydulardır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

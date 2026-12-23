@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Konfüçyüs** — Konfüçyüs (Çince: 孔夫子; pinyin: Kǒng Fūzǐ yani "Üstad Kong"; Latince: Confucius) ya da Kongzi (Çince: 孔子; pinyin: Kǒng Zǐ; Wade–Giles: K’ung-tzǔ), (MÖ 28 Eylül 551 - MÖ 479), Çinli filozof, eğitimci ve yazardır.
+- **Seçmeler** — Seçmeler (Çince: 論語; pinyin: Lúnyǔ), Çinli filozof Konfüçyüs ve çağdaşlarına atfedilen, geleneksel olarak Konfüçyüs'ün takipçileri tarafından derlendiğine ve yazıldığına inanılan geniş bir söz ve fikir koleksiyonundan…
+- **Dört Kitap ve Beş Klasik** — Dört Kitap ve Beş Klasik (Çince: 四書五經; pinyin: Sìshū Wǔjīng), Çin'de Konfüçyüsçülük hakkında MÖ 300'den önce yazılmış yetkili kitaplardır.
+- **Kehanet kemiği yazısı** — Kehanet kemiği yazısı (Çince: 甲骨文; pinyin: jiǎgǔwén), piromantik kehanette kullanılan kehanet kemikleri - hayvan kemikleri veya kaplumbağa plastronları - üzerine oyulmuş eski bir Çince karakter biçimidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Music education** — Music education is a field of practice in which educators are trained for careers as elementary or secondary music teachers, school or music conservatory ensemble directors.
+- **Müzik notasyonu** — Müzik notasyonu veya müzikal nota, dinlenme gibi sesin olmadığı süreler için notasyon da dahil olmak üzere yazılı, basılı veya başka şekilde üretilmiş semboller kullanılarak enstrümanlarla çalınan veya insan sesiyle…
+- **Piyano** — Piyano, İtalya'da Bartolomeo Cristofori tarafından 1700 yılı civarında icat edilmiş (tam olarak yıl belirsizdir) akustik, tuşlu bir müzik aletidir.
+- **Orff Schulwerk** — Orff-Schulwerk, Alman besteci Carl Orff ile dansçı ve pedagog Gunild Keetman tarafından geliştirilen, müzik, hareket, dans ve konuşma öğelerini bütünleştirerek çocukların doğal öğrenme yollarını temel alan yenilikçi…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

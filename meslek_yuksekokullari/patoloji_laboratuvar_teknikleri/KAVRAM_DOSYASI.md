@@ -1,0 +1,132 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Patoloji Laboratuvar Teknikleri — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Histoloji** | Histology | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 92.595 |
+| 2 | **Mikrotom** | Microtome | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 2.568 |
+| 3 | **Hematoksilen-Eozin Boyası** | H&E stain | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Patoloji** | Pathology | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 10.939.356 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Patoloji Laboratuvar Teknikleri"])
+    B --> K1["Histoloji"]
+    K1 -.-> K1_1("Bitki")
+    K1 -.-> K1_2("Hayvan")
+    B --> K2["Mikrotom"]
+    K2 -.-> K2_1("Yunanca")
+    K2 -.-> K2_2("Doku")
+    B --> K3["Hematoksilen-Eozin Boyası"]
+    K3 -.-> K3_1("Patoloji")
+    K3 -.-> K3_2("Histolojik")
+    B --> K4["Patoloji"]
+    K4 -.-> K4_1("Yunanca")
+```
+
+---
+
+## 1. Histoloji
+
+![Histoloji](../../assets/lessons/histology.webp)
+
+Histoloji veya doku bilimi, bitki ve hayvan dokularının bileşimini ve yapısını özelleşmiş işlevleriyle bağlantılı olarak inceleyen bilim dalıdır. Doku biliminin temel amacı dokuların hücre ve hücreler arası maddelerden organlara dek tüm yapı aşamalarındaki düzenini saptamaktır. Histoloji, mikroskobik anatomi olarak da tanımlanabilir. Doku alımı cerrahi, biyopsi veya otopsi (veya insan dışı hayvansal dokular için nekropsi) yollarıyla gerçekleştirilir.
+
+Histopatoloji, histolojinin hastalıklı dokular üzerine yoğunlaşmış alt dalını oluşturur ve anatomopatolojinin önemli bir parçasıdır. Bu dal, kanser gibi hastalıkların tanısı için de önem teşkil etmektedir.
+
+Histoloji terimi, "doku bilimi" anlamına gelen Yeni Latince histo- + -logy birleşmesinden türetilmiştir. Bu Latince kelimelerin kökenleri aynı anlama gelen Grekçe ἱστός (histos) ve -λογία (logia) kelimelerine dayanır.
+
+**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) · [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) · [Organ](https://tr.wikipedia.org/wiki/Organ) · [Anatomi](https://tr.wikipedia.org/wiki/Anatomi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Histoloji) · CC BY-SA 4.0 — Görsel: Waughd · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Slide_under_a_microscope.jpg)*
+
+---
+
+## 2. Mikrotom
+
+![Mikrotom](../../assets/lessons/microtome.webp)
+
+Mikrotom (Yunanca; mikros (küçük) ve temnein (kesmek)), alınan doku örneklerinin son derece ince bir şekilde kesilerek incelenmesine imkân tanıyan kesme aracı. Mikrotom, mikroskopta incelenecek materyallerin görünür ışık altında (ışık mikroskobu) veya elektron ışınımı altında (elektron mikroskobu) histopatolojik olarak incelenebilmesi için hazırlık aşamasında kullanılan önemli bir araçtır.
+
+İncelenecek dokuların istenilen kalınlıkta kesilebilmesi için mikrotomlarda çelik, cam veya elmas bıçaklar kullanılır. Çelik bıçaklar hayvan veya bitki dokularının ışık mikroskobunda incelenmesi aşamasında, cam bıçaklar ışık mikroskobisi için ince kesitler alma ve elektron mikroskobu için çok ince kesitler alınması için, endüstriyel tip elmas bıçaklar kemik ve diş gibi sert dokuların kesilmesinde ve cevher kalitesindeki elmas bıçaklar elektron mikroskobu için çok ince kesitlerin hazırlanmasında kullanılırlar.
+
+Mikrotomlar incelenecek dokuları bir insan saç telinden daha ince kesebilirler, 0.05 ve 100 µm aralığında kesitler alınabilir.
+
+Mikrotom ilk olarak 1865 yılında İsviçreli anatomist Wilhelm His tarafından keşfedilmiştir.
+
+**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Doku](https://tr.wikipedia.org/wiki/Doku) · [Mikroskop](https://tr.wikipedia.org/wiki/Mikroskop) · [Elektron mikroskobu](https://tr.wikipedia.org/wiki/Elektron_mikroskobu) · [Histopatoloji](https://tr.wikipedia.org/wiki/Histopatoloji)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikrotom) · CC BY-SA 4.0 — Görsel: Michal Maňas · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electrical_microtome.jpg)*
+
+---
+
+## 3. Hematoksilen-Eozin Boyası
+
+![Hematoksilen-Eozin Boyası](../../assets/lessons/h_e_stain.webp)
+
+Hematoksilen - Eozin Boyası (Kısaca H&E veya HE), rutin incelemelerde ve patoloji laboratuvarlarında vazgeçilmez bir histolojik boyama tekniğidir. Temel prensibi, mavi-mor renk veren hematoksilen ile, pembemsi kırmızı renk veren eozin'in hücreleri boyamasıdır.
+
+Hematoksilen alkali pH'a sahip bir boya maddesi olup hücre çekirdeğini(nükleik asit) ve kalsiyum çöküntülerini boyar. Eozin ise sitoplazma, protein birikimi, amiloid gibi yapıları boyamaktadır. Hematoksilen'in kendisi doğrudan boyama yapmaz. Hematoksilen, oksijenle tepkimeye girerek yani okside olarak aktif formu olan Hemathein'e dönüşür.
+
+HxE boyamada hücrelerin yanı sıra intranüklear, intrasitoplazmik inklüzyon cisimcikleri, bazı sekretorik granüller, amiloid birikimleri, kalsiyum ve kurşun gibi presipitasyonlar görülebilir.
+
+**Maddenin ana başlıkları:** Boya solüsyonlarının hazırlanması · Protokol
+
+**Komşu kavramlar:** [Patoloji](https://tr.wikipedia.org/wiki/Patoloji) · [Histolojik](https://tr.wikipedia.org/wiki/Histolojik)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hematoksilen-Eozin_Boyas%C4%B1) · CC BY-SA 4.0 — Görsel: Mikael Häggström, M.D. Author info - Reusing images- Conflicts of… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eosinophilic,_basophilic,_chromophobic_and_amphophilic_staining.png)*
+
+---
+
+## 4. Patoloji
+
+![Patoloji](../../assets/lessons/pathology.webp)
+
+Patoloji (Tıbbi Patoloji), hastalık (Yunanca pathos) çalışması ve bilimi (Yunanca logos) kelimelerinin birleşmesi ile oluşmuş hastalıklar bilimi anlamına gelen bir sözcüktür. Ayrıca belirli bir bozukluğun tipik özellikleriyle birlikte bütününe patoloji denilebilir.
+
+Hekimliğin en zor ve en fazla disipline sahip bölümlerinden biri olan patoloji, klinikler ve paraklinikler arasında bir nevi köprü görevi görür.
+
+Patoloji alanında uzman olan kişilere patolog veya patoloji uzmanı denmektedir.
+
+Amerika'da patoloji anatomik patoloji ve klinik patoloji olarak ayrılmaktadır. Bu sınıflamada anatomik patoloji ülkemizdeki ve Avrupa'daki tıbbi patolojiye karşılık gelmekte iken; klinik patoloji uygulama alanına giren konular tıbbi biyokimya, tıbbi mikrobiyoloji gibi laboratuvar bölümleri tarafından yürütülmektedir.
+
+**Maddenin ana başlıkları:** Patolojinin tarihçesi · Ana inceleme alanları · Kullanılan inceleme yöntemleri · Tıbbî patolojinin alt dalları[8] · Patolojik sıfatı ve kullanımı · Önerilen okumalar
+
+**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Patoloji) · CC BY-SA 4.0 — Görsel: Linda Bartlett (Photographer) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pathologists_looking_into_microscopes_(1).jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Histoloji** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Histoloji** ile **Bitki** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Mikrotom** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Mikrotom** ile **Yunanca** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+5. **Hematoksilen-Eozin Boyası** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+6. **Hematoksilen-Eozin Boyası** maddesinin «Boya solüsyonlarının hazırlanması» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+7. **Hematoksilen-Eozin Boyası** ile **Patoloji** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+8. **Patoloji** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+9. **Patoloji** maddesinin «Patolojinin tarihçesi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+10. **Patoloji** ile **Yunanca** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Histoloji**, **Mikrotom**, **Hematoksilen-Eozin Boyası**, **Patoloji** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Patoloji Laboratuvar Teknikleri Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Patoloji Laboratuvar Teknikleri: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Patoloji Laboratuvar Teknikleri: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Patoloji Laboratuvar Teknikleri: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Patoloji Laboratuvar Teknikleri: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Patoloji Laboratuvar Teknikleri: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Patoloji Laboratuvar Teknikleri: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

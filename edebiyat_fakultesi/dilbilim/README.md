@@ -76,6 +76,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Dilbilim** — Dilbilim, dil bilimi, lengüistik ya da lisaniyat; dilleri dilbilgisi, sözdizim (sentaks), ses bilgisi (fonetik), sesbilim (fonoloji), biçimbilim (morfoloji) ve edimbilim (pragmatik) gibi çeşitli yönlerden yapısal,…
+- **Uluslararası Fonetik Alfabe** — Uluslararası Fonetik Alfabe (İngilizce: International Phonetic Alphabet; IPA), seslerin kâğıt üzerinde gösterilebilmesi için oluşturulmuş standart alfabedir.
+- **Rosetta Taşı** — Rosetta Taşı ya da Reşid Taşı, MÖ 196 yılında Mısır'daki Ptolemaios Hanedanı döneminde Kral V. Ptolemaios adına çıkarılan bir kararnamenin üç dilde yazılı olduğu granodiyoritten yapılmış bir dikilitaştır.
+- **Dil ailesi** — Dil ailesi, birbiriyle aynı kökten gelen ve soysal açıdan akraba dil topluluğuna verilen ad. Aynı dil ailesine mensup dillerin, ortak bir proto dilden türediği kabul edilir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

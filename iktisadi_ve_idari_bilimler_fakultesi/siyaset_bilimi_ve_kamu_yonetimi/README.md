@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Siyaset bilimi** — Siyaset bilimi, politika bilimi ya da politoloji, siyasi teorileri ve siyasi teorilerin pratiklerini inceleyen, siyasi sistemler ve siyasi davranışlar alanıyla ilgilenen bir sosyal bilim alanıdır.
+- **Parlamento** — Parlamento ya da yasama kurulu, birincil görevi yürütmeyi denetlemek olan, yasama gücüne ve yetkisine sahip meclis veya meclislerdir.
+- **Kuvvetler ayrılığı** — Kuvvetler ayrılığı veya güçler ayrılığı, devlet organları olan yasama, yürütme ve yargı güçlerinin birbirinden ayrılmış oldukları bir devlet yönetim modelidir.
+- **Seçim** — Seçim, birinin kamu görevini yerine getirmesi için bir veya birden fazla birey seçtiği resmi bir grup karar alma sürecidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

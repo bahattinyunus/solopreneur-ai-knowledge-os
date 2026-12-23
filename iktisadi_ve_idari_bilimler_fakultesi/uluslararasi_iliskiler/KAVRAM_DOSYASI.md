@@ -1,0 +1,133 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Uluslararası İlişkiler — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Uluslararası ilişkiler** | International relations | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 255.774 |
+| 2 | **Birleşmiş Milletler** | United Nations | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Diplomasi** | Diplomacy | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 156.574 |
+| 4 | **Vestfalya Antlaşması** | Peace of Westphalia | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Uluslararası İlişkiler"])
+    B --> K1["Uluslararası ilişkiler"]
+    K1 -.-> K1_1("Siyaset")
+    K1 -.-> K1_2("Siyaset Bilimi")
+    B --> K2["Birleşmiş Milletler"]
+    K2 -.-> K2_1("İngilizce")
+    K2 -.-> K2_2("Birleşmiş Milletler Antlaşması")
+    B --> K3["Diplomasi"]
+    K3 -.-> K3_1("Diplomat")
+    K3 -.-> K3_2("Dış temsilcilik")
+    B --> K4["Vestfalya Antlaşması"]
+    K4 -.-> K4_1("Almanca")
+    K4 -.-> K4_2("Osnabrück")
+```
+
+---
+
+## 1. Uluslararası ilişkiler
+
+![Uluslararası ilişkiler](../../assets/lessons/international_relations.webp)
+
+Uluslararası ilişkiler, siyaset biliminin bir dalıdır ve "uluslararası sistem" içindeki aktörlerin, özellikle de uluslararası ilişkilerin temel aktörü olarak kabul edilen devletlerin, diğer devletlerle, uluslararası/bölgesel/hükûmetler arası örgütler, çok uluslu şirketler, uluslararası normlar ve uluslararası toplumla olan ilişkilerini inceleyen disiplinlerarası bir disiplindir.
+
+Disiplinler arası bir disiplin olması sebebiyle siyaset bilimi, iktisat (uluslararası iktisat, uluslararası politik ekonomi), tarih (siyasi tarih), hukuk (anayasa hukuku, yönetim hukuku ve özellikle uluslararası hukuk), felsefe (siyaset felsefesi ve etik), sosyoloji, psikoloji, coğrafya, antropoloji, sosyal çalışma, kriminoloji, toplumsal cinsiyet çalışmaları ve kültürel çalışmalar gibi pek çok farklı disiplinden faydalanır.
+
+Uluslararası İlişkilerin çalışma alanı oldukça geniştir. Küreselleşme, devlet egemenliği, uluslararası güvenlik, ekolojik sürdürebilirlik, nükleer silahların yayılması, milliyetçilik, ekonomik kalkınma, küresel finans, terörizm, organize suç, insan güvenliği, dış müdahalecilik ve insan haklarına kadar pek çok konuyu uluslararası düzeyde inceler.
+
+**Maddenin ana başlıkları:** Tarih · Teoriler · Uluslararası ilişkilere sosyolojik yaklaşım · Kavramlar · Kuruluşlar
+
+**Komşu kavramlar:** [Siyaset](https://tr.wikipedia.org/wiki/Siyaset) · [Siyaset Bilimi](https://tr.wikipedia.org/wiki/Siyaset_Bilimi) · [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) · [Uluslararası iktisat](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_iktisat) · [Tarih](https://tr.wikipedia.org/wiki/Tarih)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) · CC BY-SA 4.0 — Görsel: Tom Page · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Flags_-_cropped.jpg)*
+
+---
+
+## 2. Birleşmiş Milletler
+
+![Birleşmiş Milletler](../../assets/lessons/united_nations.webp)
+
+Birleşmiş Milletler (İngilizce: United Nations), resmî kısaltmasıyla BM (İngilizce: UN), 26 Haziran 1945 tarihinde Birleşmiş Milletler Antlaşması'nın imzalanmasıyla kurulan, uluslararası barış ve güvenliği korumak, devletler arasında dostane ilişkiler geliştirmek, uluslararası işbirliğini teşvik etmek ve bu hedeflere ulaşmak için devletlerin eylemlerini uyumlaştırma merkezi olarak hizmet etmek amacıyla kurulmuş küresel bir uluslararası kuruluştur.
+
+Birleşmiş Milletler'in genel merkezi New York şehrinde yer almakta olup, Cenevre, Nairobi, Viyana ve Lahey'de de çeşitli ofisleri bulunmaktadır. BM, altı ana organdan oluşur: Genel Kurul, Güvenlik Konseyi, Ekonomik ve Sosyal Konsey, Uluslararası Adalet Divanı, Sekreterya ve Vesayet Konseyi. Bu organlar, birçok uzman ve bağlı kuruluşla birlikte Birleşmiş Milletler Sistemini oluşturur. Kuruluşun toplamda 193 üye devleti ve 2 gözlemci devleti bulunmaktadır.
+
+Birleşmiş Milletler, özellikle 20. yüzyılın ortalarındaki dekolonizasyon süreci sırasında, öncelikli olarak ekonomik ve sosyal kalkınmaya odaklandı. Birçok yetkilisi ve kurumu Nobel Barış Ödülü'ne layık görülerek barış ve insani kalkınma alanında küresel bir lider olarak tanındı. Bununla birlikte, BM zaman zaman etkisizliği, taraflı tutumları ve yolsuzluk iddiaları nedeniyle eleştirilmektedir.
+
+**Maddenin ana başlıkları:** Tarihi · Örgüt yapısı · Üyelik
+
+**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Birleşmiş Milletler Antlaşması](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Antla%C5%9Fmas%C4%B1) · [Devlet](https://tr.wikipedia.org/wiki/Devlet) · [Uluslararası işbirliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_i%C5%9Fbirli%C4%9Fi) · [Uluslararası kuruluş](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_kurulu%C5%9F)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) · CC BY-SA 4.0 — Görsel: U.S. Department of State from United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg)*
+
+---
+
+## 3. Diplomasi
+
+![Diplomasi](../../assets/lessons/diplomacy.webp)
+
+Diplomasi, uluslararası siyasî ve hukukî iletişim demektir. Sorunların çözümü için karşılıklı (iki veya daha fazla ülkenin bir araya gelmesiyle) anlaşma/antlaşma imzalanır. Devletlerin temsilcilerinin sözlü veya yazılı konuşma eylemlerini ifade eder. Diplomatlar dış temsilcilik ve diplomatik görevler yoluyla faaliyet gösterir.
+
+Diplomasi, dış politikanın ve küresel yönetişimin ana aracıdır. Uluslararası anlaşmalar, sözleşmeler, ittifaklar ve uluslararası ilişkiler genellikle diplomatik görüşmeler ve süreçlerin sonucudur. Diplomatlar ayrıca hükûmet yetkilileri ve danışmanlık tarafından bir devlet şekillendirmeye yardımcı olabilir.
+
+**Maddenin ana başlıkları:** Tanım ve özellikler · Antik çağda · Açık diplomasi · Gizli diplomasi · Diplomasi türleri · Edebiyat
+
+**Komşu kavramlar:** [Diplomat](https://tr.wikipedia.org/wiki/Diplomat) · [Dış temsilcilik](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_temsilcilik) · [Dış politika](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_politika) · [Uluslararası ilişkiler](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) · [Danışmanlık](https://tr.wikipedia.org/wiki/Dan%C4%B1%C5%9Fmanl%C4%B1k)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diplomasi) · CC BY-SA 4.0 — Görsel: You may select the license of your choice. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UN_Headquarters_2.jpg)*
+
+---
+
+## 4. Vestfalya Antlaşması
+
+![Vestfalya Antlaşması](../../assets/lessons/peace_of_westphalia.webp)
+
+Vestfalya Barışı (Almanca: Westfälischer Friede, Almanca telaffuz: [vɛstˈfɛːlɪʃɐ ˈfʁiːdə]) iki Vestfalya şehri olan Osnabrück ve Münster şehirlerinde Ekim 1648'de imzalanan iki barış antlaşması için kullanılan genel addır. İki antlaşmanın metni de hemen hemen aynıdır ve Kutsal Roma Cermen İmparatorluğu'nun iç meselelerinden bahsetmektedir. Otuz Yıl Savaşları'nı (1618-1648) bitirerek 4,5 ile 8 milyon arasında kişinin öldüğü Avrupa tarihinin felaket dolu bir dönemini kapatarak Kutsal Roma İmparatorluğu'na barışı getirmiştir. Kutsal Roma İmparatoru III. Ferdinand, Fransa ve İsveç krallıkları ile tarafların Kutsal Roma İmparatorluğu prensi müttefikleri antlaşmalara katılmıştır.
+
+Müzakere süreci uzun ve karmaşıktı. İki taraf da kendi kontrolü altındaki bölgede buluşmak istediği için görüşmeler iki şehirde yapıldı. Her ne kadar aynı anda müzakereye katılmasalar da savaşan tarafları temsil etmek için toplamda 109 delege gelmiştir. İmparatorlukta meydana gelen savaşı bitirmek için iki antlaşma imzalanmıştır: Münster Antlaşması ve Osnabrück Antlaşması. Bu antlaşmalar Kutsal Roma İmparatorluğu'ndaki bir yanda Habsburglar (Avusturya ve İspanya hükümdarları) ve onların Katolik müttefikleriyle diğer yanda (Katolik olmasına rağmen Kral XIV. Louis döneminde şiddetli derecede Habsburg karşıtı olan) Fransa ile ittifak kurmuş Protestan güçler (İsveç ve bazı Kutsal Roma prenslikleri) arasında gerçekleşen Otuz Yıl Savaşlarını bitirmiştir.
+
+Bazı uluslararası ilişkiler akademisyenleri Vestfalya Barışını, Vestfalya egemenliği olarak da bilinen modern uluslararası ilişkiler için önemli olan ilkelerin kaynağı olarak tanımlamışlardır. Ancak bazı tarihçiler bu tür görüşlerin 19. ve 20.
+
+**Maddenin ana başlıkları:** Arka plan · Barışın yapıldığı bölge · Temsilciler · Antlaşmalar · Sonuçları · Uluslararası ilişkiler teorisindeki önemi
+
+**Komşu kavramlar:** [Almanca](https://tr.wikipedia.org/wiki/Almanca) · [Osnabrück](https://tr.wikipedia.org/wiki/Osnabr%C3%BCck) · [Münster](https://tr.wikipedia.org/wiki/M%C3%BCnster) · [Barış antlaşması](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F_antla%C5%9Fmas%C4%B1) · [Kutsal Roma Cermen İmparatorluğu](https://tr.wikipedia.org/wiki/Kutsal_Roma_Cermen_%C4%B0mparatorlu%C4%9Fu)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vestfalya_Antla%C5%9Fmas%C4%B1) · CC BY-SA 4.0 — Görsel: Dietmar Rabich · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Historisches_Rathaus_--_2014_--_6855.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Uluslararası ilişkiler** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Uluslararası ilişkiler** maddesinin «Tarih» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Uluslararası ilişkiler** ile **Siyaset** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Birleşmiş Milletler** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Birleşmiş Milletler** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Birleşmiş Milletler** ile **İngilizce** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Diplomasi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Diplomasi** maddesinin «Tanım ve özellikler» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Diplomasi** ile **Diplomat** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Vestfalya Antlaşması** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Vestfalya Antlaşması** maddesinin «Arka plan» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Vestfalya Antlaşması** ile **Almanca** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Uluslararası ilişkiler**, **Birleşmiş Milletler**, **Diplomasi**, **Vestfalya Antlaşması** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Uluslararası İlişkiler Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Uluslararası İlişkiler: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Uluslararası İlişkiler: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Uluslararası İlişkiler: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Jeopolitik Oyun Teorisi, Yarı İletken Tedarik Savaşları ve Çok Kutuplu Düzende Teknolojik Egemenlik](04_Arastirma_ve_Bitirme/arastirma_jeopolitik_oyun_teorisi_ve_teknolojik_egemenlik.md)
+- [Lisansüstü ve Akademik Kariyer — Uluslararası İlişkiler: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Uluslararası İlişkiler: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

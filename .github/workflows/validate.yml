@@ -44,6 +44,9 @@ jobs:
       - name: Check that the research digest is woven into the departments
         run: python scripts/weave_research_digest.py --check
 
+      - name: Check that the concept dossiers are written into the departments
+        run: python scripts/weave_concept_dossiers.py --check
+
       - name: Verify Indexing & README Build
         run: |
           python scripts/manage_repo.py --build-all

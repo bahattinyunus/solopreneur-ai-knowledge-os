@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Mahkeme** — Mahkeme, taraflar arasındaki hukukî anlaşmazlıkları (davaları) hukukun üstünlüğüne uygun olarak sivil ya da askerî, adlî veya idarî konularda adaleti sağlamak üzere yetkilendirilmiş, toplum yapısına ve kültüre göre…
+- **Courtroom** — A courtroom is the enclosed space in which courts of law are held in front of a judge.
+- **Hâkim** — Hâkim veya yargıç, adaleti sağlamak üzere bağlı bulunduğu topluluğun hukuk kural ve prensiplerine dayanarak bağımsız ve tarafsız olarak karar veren kimsedir.
+- **Gavel** — A gavel is a small ceremonial mallet/hammer commonly made of hardwood, typically fashioned with a handle.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:atlas -->
 ## 🖼️ Görsel Atlas
 

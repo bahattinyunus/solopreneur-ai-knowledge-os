@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kâğıt makinesi** — Kâğıt makinesi, kâğıt hamuru ve kâğıt endüstrisinde yüksek hızda büyük miktarlarda kâğıt üretmek için kullanılan endüstriyel bir makinedir.
+- **Kâğıt hamuru** — Kâğıt hamuru, kâğıt yapımında kullanılan ve tahtadan kimyasal ya da mekanik olarak ayrılmış selüloz elyafları, lif bitkilerinin veya atık kâğıt ile hazırlanan bir lignoselülozik elyaflı malzemedir.
+- **Papermaking** — Papermaking is the process of manufacturing paper and cardboard, which are widely used for printing, writing, and packaging, and numerous other purposes.
+- **Kâğıt fabrikası** — Kâğıt fabrikası veya kâğıthane, odun hamuru, eski paçavralar ve diğer bileşenler gibi bitkisel liflerden kağıt yapmaya adanmış bir fabrikadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

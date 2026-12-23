@@ -1,0 +1,142 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Liderlik ve Ekip Yönetimi — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Liderlik** | Leadership | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 31.459 |
+| 2 | **Teamwork** | Teamwork | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 83.460 |
+| 3 | **Kürek** | Rowing (sport) | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Conducting** | Conducting | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Liderlik ve Ekip Yönetimi"])
+    B --> K1["Liderlik"]
+    K1 -.-> K1_1("Sezgi")
+    K1 -.-> K1_2("Zeka")
+    B --> K2["Teamwork"]
+    K2 -.-> K2_1("Team")
+    K2 -.-> K2_2("Goal")
+    B --> K3["Kürek"]
+    K3 -.-> K3_1("Spor")
+    K3 -.-> K3_2("Kürekçi")
+    B --> K4["Conducting"]
+    K4 -.-> K4_1("Music")
+    K4 -.-> K4_2("Performance")
+```
+
+---
+
+## 1. Liderlik
+
+![Liderlik](../../assets/lessons/leadership.webp)
+
+Lider ya da önder, bulunduğu çevreye yarar sağlayan, süregelen gelenekte köklü değişiklikler yapan ve çevreyi yönetmek için sorumluluğu; sezgi, zeka ve bilgiye dayalı karar ve uygulamalarla taşıyan kişiye denir. Lider; elindeki gücü kullanabilme kapasitesine bağlı olarak, çevresini etkileyen kişidir. Gerektiğinde aldığı zor kararların ve sonuçlarının ardında durmasını bilir.
+
+Lider, insanın başkalarından aldığı bilgilerle bilgili olabildiğini, ancak sadece kendi aklı ile akıllı olabildiğini bilir.
+
+Bu nedenle çevresine danışır ancak son kararı tüm sorumluluğu alarak hep kendisi verir.
+
+Temel yaklaşım olarak; çevresinde bulunan bireyleri hitabet gücü, sahip olduğu bilgi ve vizyonu ile etkileyip, sürükleyen bir yapıya sahiptir. İnsanları dinler ve anlamak için özel çaba sarf eder. Çevresindeki herkesin en iyi yanlarını geliştirmelerine olanak sağlayacak olumlu değişim ve sürekli öğrenme ortamları sağlar. Sahip olduğu güçlü sosyal değerler sayesinde çevresinde yarattığı "karizma" sahip olduğu örnek kişilik ve tutarlı davranışları, diğer insanlar için etkin bir rol modeli olmasına yol açar.
+
+**Komşu kavramlar:** [Sezgi](https://tr.wikipedia.org/wiki/Sezgi) · [Zeka](https://tr.wikipedia.org/wiki/Zeka) · [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Kişi](https://tr.wikipedia.org/wiki/Ki%C5%9Fi)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Liderlik) · CC BY-SA 4.0 — Görsel: ABAC Indonesia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wishnu_Wardhana_-_Opening_APEC_CEO_Summit_2013.jpg)*
+
+---
+
+## 2. Teamwork
+
+![Teamwork](../../assets/lessons/teamwork.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Teamwork is the collaborative effort of a group to achieve a common goal or to complete a task in an effective and efficient way. Teamwork is seen within the framework of a team, which is a group of interdependent individuals who work together towards a common goal.
+
+The four key characteristics of a team include a shared goal, interdependence, boundedness, stability, the ability to manage their own work and internal process, and operate in a bigger social system.
+
+Teams need to be able to leverage resources to be productive (i.e. playing fields or meeting spaces, scheduled times for planning, guidance from coaches or supervisors, support from the organization, etc.), and clearly defined roles within the team in order for everyone to have a clear purpose. Teamwork is present in contexts including an industrial organization (formal work teams), athletics (sports teams), a school (classmates working on a project), and the healthcare system (operating room teams). In each of these settings, the level of teamwork and interdependence can vary from low (e.g. golf, track and field), to intermediate (e.g. baseball, football), to high (e.g. basketball, soccer), depending on the amount of communication, interaction, and collaboration present between team members.
+
+Among the requirements for effective teamwork are an adequate team size. The context is important, and team sizes can vary depending upon the objective. A team must include at least two members, and most teams range in size from two to 100. Sports teams generally have fixed sizes based upon set rules, and work teams may change in size depending upon the phase and complexity of the objective.
+
+**Maddenin ana başlıkları:** History · Effective teamwork characteristics · Basic team dynamics · Processes · Training to improve teamwork · Drawbacks and benefits
+
+**Komşu kavramlar:** [Team](https://en.wikipedia.org/wiki/Team) · [Goal](https://en.wikipedia.org/wiki/Goal) · [Social system](https://en.wikipedia.org/wiki/Social_system) · [Planning](https://en.wikipedia.org/wiki/Planning) · [Role](https://en.wikipedia.org/wiki/Role)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Teamwork) · CC BY-SA 4.0 — Görsel: UNICEF Ukraine from Kyiv, Ukraine · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UNICEF_DSC03709_(21074874624).jpg)*
+
+---
+
+## 3. Kürek
+
+![Kürek](../../assets/lessons/rowing_sport.webp)
+
+Amerika Birleşik Devletleri'nde bazen Crew, (Türkçe: Mürettebat) olarak anılan Kürek sporu kökenleri Eski Mısır zamanlarına kadar uzanan bir spordur.
+
+Kürek sporu kürek kullanarak su üzerinde teknenin (yarış teknesi) ileri doğru sevkedilerek itilmesi ile yapılır. Kürek iki disipline ayrılır: kürek çekme ve tarama kürek.
+
+Kürekçi su sporuyla uğraşan kişiye denir. Kürekçiler suya kürekle bastırarak tekneyi hareket ettirmek için kuvvet uygularlar. Spor, sporcular teknelerde birbirlerine karşı yarıştıklarında, eğlence veya zindelik için eğlence amaçlı veya rekabetçi olabilir.
+
+Başarılı bir kürekçi olmak için gereken eğitim ve vücut üzerinde fiziksel zorlanma yoğundur. Başarılı olmak için çok sağlam bir zihin ve beden gerekir.
+
+Kürek sporu, sporcuların birbirleri ile yarışarak göl, nehir ve denizde kürekler vasıtası ile hareketin sağlandığı özel olarak üretilmiş tekneler ile gerçekleştirilen bir takım sporudur. Sporcuların yarışabilecekleri, bireysel bir tekneden (tek kürek), coxswain (coxed sekiz) ile sekiz kişilik bir tekne arasında değişen birkaç farklı tekne sınıfı vardır.
+
+**Maddenin ana başlıkları:** Tarih · Kürek sporu uygulama çeşitleri · Kurallar · Olimpiyatlarda kürek
+
+**Komşu kavramlar:** [Spor](https://tr.wikipedia.org/wiki/Spor) · [Kürekçi](https://tr.wikipedia.org/wiki/K%C3%BCrek%C3%A7i)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCrek_%28spor%29) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG)*
+
+---
+
+## 4. Conducting
+
+![Conducting](../../assets/lessons/conducting.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Conducting is the art of directing a musical performance, such as an orchestral or choral concert. It has been defined as "the art of directing the simultaneous performance of several players or singers by the use of gesture". The main duties of the conductor are to interpret the score in a way that reflects the specific indications in that score, set the tempo, ensure correct entries by ensemble members, and "shape" the phrasing where appropriate. Conductors communicate with their musicians primarily through hand gestures, usually with the aid of a baton, and may use other gestures or signals such as facial expression and eye contact. A conductor usually supplements his direction with verbal instructions to his musicians in rehearsal.
+
+The conductor typically stands on a raised podium with a large music stand for the full score, which contains the musical notation for all the instruments or voices. Since the mid-19th century, most conductors have not played an instrument when conducting, although in earlier periods of classical music history, leading an ensemble while playing an instrument was common. In Baroque music, the group would typically be led by the harpsichordist or first violinist (concertmaster), an approach that in modern times has been revived by several music directors for music from this period. Conducting while playing a piano or synthesizer may also be done with musical theatre pit orchestras. Instrumentalists may perform challenging works while conducting – for instance, it is not uncommon to see a pianist perform a concerto while also conducting the orchestra. Communication is typically non-verbal during a performance.
+
+**Maddenin ana başlıkları:** Nomenclature · History · Technique · Field conducting · Roles · Training and education
+
+**Komşu kavramlar:** [Music](https://en.wikipedia.org/wiki/Music) · [Performance](https://en.wikipedia.org/wiki/Performance) · [Orchestra](https://en.wikipedia.org/wiki/Orchestra) · [Concert](https://en.wikipedia.org/wiki/Concert) · [Tempo](https://en.wikipedia.org/wiki/Tempo)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Conducting) · CC BY-SA 4.0 — Görsel: Unknown photographer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_-_1950s.JPG)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Liderlik** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Liderlik** ile **Sezgi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Teamwork** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Teamwork** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Teamwork** ile **Team** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Kürek** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Kürek** maddesinin «Tarih» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Kürek** ile **Spor** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Conducting** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Conducting** maddesinin «Nomenclature» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Conducting** ile **Music** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Liderlik**, **Teamwork**, **Kürek**, **Conducting** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Liderlik ve Ekip Yönetimi Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Liderlik ve Ekip Yönetimi: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Liderlik ve Ekip Yönetimi: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Liderlik ve Ekip Yönetimi: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Liderlik ve Ekip Yönetimi: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Liderlik ve Ekip Yönetimi: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Liderlik ve Ekip Yönetimi: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

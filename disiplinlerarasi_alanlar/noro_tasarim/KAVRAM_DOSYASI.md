@@ -1,0 +1,104 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Nöro-Tasarım — Kavram Dosyası
+
+> Bu dosya bölümün 3 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Göz takibi** | Eye tracking | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 81.352 |
+| 2 | **Nöropazarlama** | Neuromarketing | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 6.978 |
+| 3 | **Functional magnetic resonance imaging** | Functional magnetic resonance imaging | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 105.833 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Nöro-Tasarım"])
+    B --> K1["Göz takibi"]
+    K1 -.-> K1_1("Göz")
+    K1 -.-> K1_2("Göz hareketi")
+    B --> K2["Nöropazarlama"]
+    K2 -.-> K2_1("Pazarlama")
+    K2 -.-> K2_2("Nörobilim")
+    B --> K3["Functional magnetic resonance imaging"]
+    K3 -.-> K3_1("Brain")
+    K3 -.-> K3_2("Blood flow")
+```
+
+---
+
+## 1. Göz takibi
+
+![Göz takibi](../../assets/lessons/eye_tracking.webp)
+
+Göz takibi bakış açısını ölçme sürecidir ve gözün kafaya göre hareketidir. Bir göz izleyici cihazı, göz konumlarını ve göz hareketini ölçmek için bir cihazdır. Göz takibi, görme sisteminde, görsel sistem araştırmasında, psikolojide, psikodilbilimde, pazarlamada, insan-bilgisayar etkileşimi ve ürün tasarımında kullanılır. Son yıllar'da göz takip teknolojisi daha yaygın hale gelmekdedir. Önümüzdeki yıllarda bu teknolojinin bilgisayar ve mobil işletim sistemlerine entegre olunması bekleniyor. Teknolojinin gelişimi USB aygıtları, akıllı cam, akıllı gözlük, lens, sanal gerçeklik cihazları ile gerçekleşir.
+
+**Maddenin ana başlıkları:** Göz takib teknoloji şirketleri
+
+**Komşu kavramlar:** [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) · [Göz hareketi](https://tr.wikipedia.org/wiki/G%C3%B6z_hareketi) · [Görme sistemi](https://tr.wikipedia.org/wiki/G%C3%B6rme_sistemi) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Psikodilbilim](https://tr.wikipedia.org/wiki/Psikodilbilim)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6z_takibi) · CC BY-SA 4.0 — Görsel: Z22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EYE-SYNC_eye-tracking_analyzer.JPG)*
+
+---
+
+## 2. Nöropazarlama
+
+![Nöropazarlama](../../assets/lessons/neuromarketing.webp)
+
+Nöropazarlama, nörobilim ve pazarlama ana bilim dallarındaki yöntem ve uygulamaların disiplinlerarası bir yaklaşımla pazarlama alanında kullanılmasını ifade etmektedir. Nöropazarlama, literatürde pazarlamanın alt dallarından biri olarak geçmekle birlikte "Nörobilim" ve "Davranış Bilimleri (Behavioral Science)" alt kategorisi olarak da bahsedilmektedir. Dolayısıyla hangi bilim dalına ait bir kategori olduğu konusunda net bir sınıflandırma yapmak henüz mümkün değildir.
+
+Akademik olarak nöropazarlama, "pazarlama stratejilerini geliştirmek için beyin aktivitelerini ve biyolojik tepkileri analiz eden bir yaklaşım" olarak tanımlanabilir. Tüketicilerin satın alma sürecindeki davranışlarını anlamak ve anlamlandırmak amacıyla Nörobilim verilerinden yararlanılmasına dayanan Nöropazarlama, markaların müşterileriyle daha etkili bir şekilde iletişim kurmasını amaçlar.
+
+**Maddenin ana başlıkları:** Tarihçe · Teknik ve yöntemler · Eğitim
+
+**Komşu kavramlar:** [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) · [Nörobilim](https://tr.wikipedia.org/wiki/N%C3%B6robilim) · [Marka](https://tr.wikipedia.org/wiki/Marka)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%B6ropazarlama) · CC BY-SA 4.0 — Görsel: Alanmkg · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Outil_Eye_tracking_fixe.jpeg)*
+
+---
+
+## 3. Functional magnetic resonance imaging
+
+![Functional magnetic resonance imaging](../../assets/lessons/functional_magnetic_resonance_imaging.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Functional magnetic resonance imaging or functional MRI (fMRI) measures brain activity by detecting changes associated with blood flow. This technique relies on the fact that cerebral blood flow and neuronal activation are coupled: When an area of the brain is in use, blood flow to that region increases.
+
+The primary form of fMRI uses the blood-oxygen-level dependent (BOLD) contrast, discovered by Seiji Ogawa and his colleagues in 1990. This is a type of specialized brain and body scan used to map neural activity in the brain or spinal cord of humans or other animals by imaging the change in blood flow (hemodynamic response) related to energy use by nerve cells. Since the early 1990s, fMRI has come to dominate brain mapping research because it is noninvasive, typically requiring no injections, surgery, or the ingestion of substances such as radioactive tracers as in positron emission tomography. Data acquired using fMRI, however, is frequently corrupted by noise from various sources; hence, statistical procedures are used to extract the underlying signal. The resulting brain activation can be graphically represented by color-coding the strength of activation across the brain or the specific region studied. The technique can localize activity to within millimeters but, using standard techniques, no better than within a window of a few seconds. Other methods of obtaining contrast are arterial spin labeling and diffusion MRI. Diffusion MRI is similar to BOLD fMRI but provides contrast based on the magnitude of diffusion of water molecules in the brain.
+
+**Maddenin ana başlıkları:** Overview · BOLD hemodynamic response · Matching neural activity to the BOLD signal · Medical use · Animal research · Analyzing the data · Combining with other methods · Issues in fMRI
+
+**Komşu kavramlar:** [Brain](https://en.wikipedia.org/wiki/Brain) · [Blood flow](https://en.wikipedia.org/wiki/Blood_flow) · [Neuron](https://en.wikipedia.org/wiki/Neuron) · [Blood-oxygen-level dependent](https://en.wikipedia.org/wiki/Blood-oxygen-level_dependent) · [Seiji Ogawa](https://en.wikipedia.org/wiki/Seiji_Ogawa)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) · CC BY-SA 4.0 — Görsel: OpenStax · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1206_FMRI.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Göz takibi** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Göz takibi** maddesinin «Göz takib teknoloji şirketleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Göz takibi** ile **Göz** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Nöropazarlama** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Nöropazarlama** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Nöropazarlama** ile **Pazarlama** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Functional magnetic resonance imaging** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Functional magnetic resonance imaging** maddesinin «Overview» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Functional magnetic resonance imaging** ile **Brain** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Göz takibi**, **Nöropazarlama**, **Functional magnetic resonance imaging** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Nöro-Tasarım Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Nöro-Tasarım: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Nöro-Tasarım: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Nöro-Tasarım: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Nöro-Tasarım: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Nöro-Tasarım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Nöro-Tasarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

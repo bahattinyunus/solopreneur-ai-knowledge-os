@@ -76,6 +76,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Hidroponik** — Hidroponik, toprak kullanmadan su içinde mineral besin çözümleri kullanarak bitki yetiştirme yöntemidir.
+- **Dikey tarım** — Vertical farming is the practice of growing crops in vertically and horizontally stacked layers.
+- **Aeroponik** — Aeroponics is the process of cultivating plants in an air or mist environment, eliminating the need for soil or an aggregate medium.
+- **Tarımsal drone** — Bir tarımsal drone, tarım operasyonlarını optimize etmeye, mahsul üretimini artırmaya ve mahsul büyümesini izlemeye yardımcı olmak için kullanılan insansız bir hava aracıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

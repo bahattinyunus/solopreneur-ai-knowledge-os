@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Geleneksel Çin tıbbı** — Geleneksel Çin Tıbbı (GÇT), (Klasik Çin Tıbbı veya Çin Tıbbı da denir) (Çince (basitleştirilmiş): 中医学; Çince (geleneksel): 中醫學; pinyin: Zhōngyī xué), Antik Çin'de ortaya çıkıp günümüze dek süregelen ve Doğu Asya'da…
+- **Çin bitki bilimi** — Çin bitki bilimi (Çince: 中药学; pinyin: zhōngyào xué), geleneksel Çin tıbbındaki tedavilerin çoğunu açıklayan geleneksel bir Çin bitkisel tedavisi teorisidir.
+- **Bencao Gangmu** — The Bencao gangmu, known in English as the Compendium of Materia Medica or Great Pharmacopoeia, is an encyclopedic gathering of medicine, natural history, and Chinese herbology compiled and edited by Li Shizhen and…
+- **Yin ile yang** — Yin ile yang, yin ve yang ya da yin-yang (Basitleştirilmiş Çince'de: 阴阳, Klasik Çince'de 陰陽) kuramı ve ilkeleri, bütün evrenin işleyişini ve hareketini açıklar.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

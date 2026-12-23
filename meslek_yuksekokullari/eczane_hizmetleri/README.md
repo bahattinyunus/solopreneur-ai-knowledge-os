@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Eczane** — Eczane, Türk Dil Kurumunun sözlüğünde ilaçların yapıldığı ve satıldığı yer olarak tanımlanmaktadır.
+- **Eczane teknisyeni** — Eczane teknisyeni veya yaygın Türkçe adıyla eczacı kalfası, eczanelerde çalışan meslek grubudur.
+- **İlaç tedavisi** — İlaç tedavisi, hastalığı teşhis etmek, iyileştirmek, tedavi etmek veya önlemek için ilaç ile kullanılan bir yöntemdir.
+- **Reçete** — Reçete, doktor, diş hekimi veya veteriner hekim tarafından tedavi amaçlı yazılan ve üzerinde hastaya tavsiye edilen ya da uygun görülen ilaç isimleri yazılı olduğu belgedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Polis** — Polis, halkın emniyetini sağlamak, ülkenin ve milletin bölünmez bütünlüğüne, Anayasal düzenine ve genel güvenliğine dair önleyici ve koruyucu tedbirler almak üzere görev yapan kamusal hizmet birimi.
+- **Parmak izi** — Parmak izi, parmakların son eklemi ve uç kısmındaki kıvrımların oluşturduğu iz. Parmak izi, insan bedeninin doğal durumu kullanılarak bulunmuş ve bugün kişi belirlenmesinde çok kullanılan bir yöntemdir.
+- **Adli bilimler** — Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla suçların ve hukuki uyuşmazlıkların çözümüne çalışılan bilimler demeti.
+- **Polis arabası** — Polis arabası, polisler tarafından resmî görevlerini yerine getirmek amacıyla kullanılan acil durum taşıtı'dır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

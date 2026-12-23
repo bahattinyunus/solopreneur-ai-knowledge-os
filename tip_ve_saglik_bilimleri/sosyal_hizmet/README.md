@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sosyal hizmet** — Sosyal hizmet, belirli bir disiplin içerisinde birey, aile, grup ve toplum için genel refah düzeyini ve sosyal işlevselliği artırma çabalarına denir.
+- **Jane Addams** — Jane Addams (d. 6 Eylül 1860, Illinois - ö. 21 Mayıs 1935, Chicago), Amerikalı toplumsal reformcu, barış yanlısı ve kadın hakları savunucusudur.
+- **Topluluk** — Topluluk, ortak değerleri paylaşma, aynı mekânda yaşama, benzer yaşama deneyimlerine, ortak çıkarlara sahip olma gibi ortaklıklara sahip insanların (ya da canlıların) meydana getirdiği sosyal birimleridir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

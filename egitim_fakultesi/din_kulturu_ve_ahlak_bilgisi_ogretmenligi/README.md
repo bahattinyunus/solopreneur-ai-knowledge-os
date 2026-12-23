@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Kur'an** — Kur'an (Arapça: القرآن) veya Müslümanlarca kullanılan adıyla Kur'an-ı Kerim (Arapça: قُرْآنِ کَرٖیمْ), Müslüman inancına göre, yaklaşık 23 yıllık bir süreçte âyetleri Allah tarafından Cebrâil adındaki melek…
+- **Etik** — Etik veya ahlak felsefesi, doğru davranışlarda bulunmak, iyi bir insan olmak ve insani değerler hakkında düşünme pratiğidir.
+- **Cami** — Cami, İslam dininin ibadet mekânıdır. Genellikle minaresiz küçük camilere veya bazı kurum ve kuruluşlarda ibadet için ayrılmış ufak mekânlara ise mescit denir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

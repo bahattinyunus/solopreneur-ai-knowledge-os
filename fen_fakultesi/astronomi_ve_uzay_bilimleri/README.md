@@ -86,6 +86,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Astronomi** — Astronomi veya gök bilimi, gök cisimlerini ve evrende meydana gelen fiziksel olguları inceleyen bir doğa bilimidir.
+- **Hubble Uzay Teleskobu** — Hubble Uzay Teleskobu (kısaca Hubble, kısaltılmışı HUT, İngilizce kısaltılmışı HST), ismi Amerikalı astronom Edwin Hubble'ın anısına verilmiş; Nisan 1990'da STS-31 Görevi esnasında Discovery Uzay Mekiği tarafından…
+- **Samanyolu** — Samanyolu (Samanyolu Galaksisi ya da eski adıyla Kehkeşan), Güneş Sistemi'ni de içeren bir galaksidir.
+- **Gözlemevi** — Gözlemevi ya da Rasathane; rasat gözlem, hane ise ev anlamına gelir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

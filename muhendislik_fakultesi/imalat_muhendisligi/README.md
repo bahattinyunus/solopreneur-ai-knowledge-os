@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İmalat mühendisliği** — İmalat mühendisliği veya diğer adıyla üretim mühendisliği temel olarak, soyut halde bulunan tasarımı en nitelikli, en hızlı ve en düşük maliyetle somut hale getirme becerisini kazandırmayı amaçlayan mühendislik dalıdır.
+- **Sayısal kontrol** — Sayısal kontrol (İngilizce: numerical control, NC) veya tam ismi ile bilgisayarlı sayısal kontrol (İngilizce: computer numerical control, CNC), işleme takımlarının (matkaplar, delme takımları, torna tezgâhları gibi) ve…
+- **Torna tezgâhı** — Torna, (en. lathe) kendi ekseni etrafında dönmekte olan metal bir iş parçası üzerinden doğrusal hareket eden bir kesici takım yardımıyla talaş kaldırma işlemine tornalama, bu işin yapıldığı tezgâha ise torna tezgâhı…
+- **Kaynak** — Kaynak, malzemeleri, genellikle metalleri veya termoplastikleri, esas olarak parçaları birbirine eritmek ve soğumalarını sağlamak için yüksek sıcaklık kullanarak birleştiren bir üretim sürecidir ve füzyona neden olur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

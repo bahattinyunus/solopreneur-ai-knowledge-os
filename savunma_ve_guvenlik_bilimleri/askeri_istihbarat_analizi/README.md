@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Askerî istihbarat** — Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî disiplindir.
+- **Havadan keşif** — Havadan keşif, stratejik amaçlı bir askerî keşiftir.
+- **Sinyal istihbaratı** — Sinyal istihbaratı (İngilizce: Signals Intelligence, akronimiyle SIGINT), modern ve yüksek teknolojinin etkin kullanımına dayalı bir bilgi toplama yöntemidir.
+- **Bletchley Park** — Bletchley Park, Milton Keynes - İngiltere'de Bletchley kasabasındadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

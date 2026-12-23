@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ebelik** — Ebelik, gebelik döneminde gebeliğin teşhisi ve gözetimi ile normal doğum yaptırmakla görevli kişilerin oluşturduğu tıbbi bir meslektir.
+- **Çocuk doğurma** — Çocuk doğurma, bir veya birden fazla bebeğin gebeliğin sonunda anne rahminden vajinal yoldan veya sezaryen ile dışarıya çıkmasıdır.
+- **Obstetric ultrasonography** — Obstetric ultrasonography, or prenatal ultrasound, is the use of medical ultrasound in pregnancy, in which sound waves are used to create real-time visual images of the developing embryo or fetus in the uterus (womb).…
+- **Ebe** — Ebe, gebelik, doğum ve doğum sonrası dönemde bakım, destek ve danışmanlık sunan; yenidoğan'ın bakımında da görev alan bir sağlık mesleği mensubudur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

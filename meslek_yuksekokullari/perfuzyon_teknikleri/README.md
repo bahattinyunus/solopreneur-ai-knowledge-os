@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Cardiopulmonary bypass** — Cardiopulmonary bypass (CPB) or heart-lung machine, also called the pump or CPB pump, is a machine, operated by a cardiac perfusionist, that temporarily takes over the function of the heart and lungs during open-heart…
+- **Kalp ve damar cerrahisi** — Kalp ve damar cerrahisi, kalp cerrahları tarafından gerçekleştirilen kalp veya dört büyük damar üzerinde yapılan cerrahi operasyonlardır.
+- **Oxygenator** — An oxygenator is a medical device that is capable of exchanging oxygen and carbon dioxide in the blood of human patients during surgical procedures that may necessitate the interruption or cessation of blood flow in…
+- **Dolaşım sistemi** — Dolaşım sistemi veya kardiyovasküler sistem maddelerin vücuttaki dolaşımını sağlayan organ sistemidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

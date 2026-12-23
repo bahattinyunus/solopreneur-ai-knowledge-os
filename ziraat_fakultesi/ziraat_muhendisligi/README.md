@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tarım** — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- **Tarım bilimi** — Tarım bilimleri veya nadiren tarım bilimi, insan ve hayvan gıdalarının yanı sıra yenilenebilir hammaddelerin (tarım sektörü) yetiştirilmesiyle ilgili tüm konularla ilgilenen bilimsel bir alandır.
+- **Hasat** — Hasat; bostan, sera ve tarladan ekin toplama işine verilen genel ad. Orak ve tırpan gibi el aletleriyle yapılabilen hasat işleminde makineleşme süreci sonrasında traktör ve biçerdöver gibi araçlar da kullanılmaya…
+- **Teras** — Tarım terası, yüksek eğimli alanların tarım yapmak amacıyla basamak biçiminde düzeltilerek ve duvarlarla desteklenerek düzenlenmesine verilen isimdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

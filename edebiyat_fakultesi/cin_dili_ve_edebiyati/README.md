@@ -78,6 +78,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Çin karakterleri** — Çin karakterleri veya Çin harfleri (Çince: 汉字 b / 漢字 g, romanize: hànzì), günümüzde Çince, Japonca ve nadiren Korecenin yazılmasında kullanılan simgesel grafikler ya da logogramlardır.
+- **Çin kaligrafisi** — Çin kaligrafisi (Çince: 書法; pinyin: shūfǎ), Çince karakterlerin tamamen görsel sanatı ve edebi anlamın yorumunu birleştiren bir sanat formu olarak yazılmasıdır.
+- **Batı'ya Yolculuk** — Batı'ya Yolculuk (Geleneksel Çince: 西遊記; Basitleştirilmiş Çince: 西游记; Hanyu Pinyin: Xīyóu-jì) Çin edebiyatının Dört Büyük Klasik Romanından biridir.
+- **Çin edebiyatı** — Çin edebiyatı, hem geçmişte hem de günümüzde toplumun ve yaşamın yansıması olmanın yanı sıra tek başına bir siyasi meseledir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

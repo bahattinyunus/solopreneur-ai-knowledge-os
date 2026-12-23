@@ -76,6 +76,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Metalurji** — Metalurji veya diğer adıyla metal bilimi, metal ve alaşımların, cevher veya metal içeren ham maddelerden; kullanım sürecine uygun kalitede üretilmesini, saflaştırılmasını, alaşımlaştırılmasını, şekillendirilmesini,…
+- **Yüksek fırın** — Yüksek fırın, metal cevherlerini (çoğunlukla demir cevheri) işlemekte kullanılan dikey izabe fırını.
+- **Çelik** — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
+- **Kristal yapı** — Kristal yapı, malzeme biliminde makroskopik olarak kristalli minerallerin yüzeyleri arasında, mikroskobik olarak ise çoğu katının atomları arasında görülen tekrarlı düzeni ifade eder.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Akustik** — Akustik (ses bilimi), sesi inceleyen bir bilim dalıdır.
+- **Anechoic chamber** — An anechoic chamber (an-echoic meaning "non-reflective" or "without echoes") is a room designed to stop reflections or echoes of either sound or electromagnetic waves.
+- **Ses** — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- **Konser salonları listesi** — Konser salonu özellikle enstrümantal müzik için icra yeri olarak kullanılan kültürel alanların bulunduğu binadır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

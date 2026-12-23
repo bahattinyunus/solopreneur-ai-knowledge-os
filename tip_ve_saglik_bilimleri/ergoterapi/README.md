@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ergoterapi** — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir.
+- **Yardımcı teknoloji** — Yardımcı teknoloji (AT), engelli insanlar ve yaşlılar için kullanılan bir terimdir.
+- **Tekerlekli sandalye** — Tekerlekli sandalye; fiziksel bir rahatsızlık ya da engel nedeniyle yürüyemeyen veya kolayca hareket edemeyen kişilerin mobilizasyonu için kullanılan bir araçtır.
+- **Günlük yaşam aktiviteleri** — Günlük yaşam aktiviteleri(GYA), sağlık hizmetlerinde insanların günlük öz bakım aktivitelerini ifade etmek için kullanılan bir terimdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

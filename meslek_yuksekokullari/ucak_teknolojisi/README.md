@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Aircraft maintenance** — Aircraft maintenance is the operation and completion of scheduled, co-ordinated and pre-planned series of tasks required to ensure the continuing airworthiness of an aircraft or aircraft part; including overhaul,…
+- **Hangar** — Hangar, uçak veya uzay araçlarını barındırmak için kullanılan kapalı bir yapıdır.
+- **Turbofan** — Turbofan, itişi egzoz gazıyla beraber, ön kısımdaki geniş fanla da sağlanan güvenilir ve bakımı kolay jet motoru tipidir.
+- **İniş takımı** — İniş takımı, havacılıkta uçağın yere inişini kolaylaştıran yapıya (genelde bu tekerlek olur) denir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

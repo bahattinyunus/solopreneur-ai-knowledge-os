@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Güzel sanatlar** — Güzel sanatlar, güzellik ve zevkle ilgilenen sanatlar için kullanılan bir ifadedir.
+- **Sanat müzesi** — Sanat müzesi veya sanat galerisi, başta görsel sanatlar olmak üzere, her türlü sanat sergisinin gerçekleştirildiği binaya veya mekâna verilen isimdir.
+- **Art criticism** — Art criticism is the discussion or evaluation of visual art.
+- **Nedimeler** — Nedimeler (İspanyolca: Las Meninas), Geç Orta Çağ İspanyası'nın en önemli ressamı sayılan Diego Velazquez'in 1656 tarihli tablosudur.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

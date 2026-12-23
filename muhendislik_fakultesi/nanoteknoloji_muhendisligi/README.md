@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Nanoteknoloji** — Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kontrolüdür.
+- **Karbon nanotüp** — Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu.
+- **Taramalı tünelleme mikroskobu** — Taramalı tünelleme mikroskobu, yüzeyleri atomik düzeyde görüntülemek için kullanılan alettir.
+- **Grafen** — Grafen, karbon atomunun bal peteği örgülü yapılarından bir tanesine verilen isimdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

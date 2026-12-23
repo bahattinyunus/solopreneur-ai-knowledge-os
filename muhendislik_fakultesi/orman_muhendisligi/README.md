@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Ormancılık** — Ormancılık, ormanların ve ormanla ilişkili doğal kaynakların idaresi ağaçlandırma faaliyetleri ve bu faaliyetlerin yapılabilmesi için gerekli olan altyapı hizmetlerinin gerçekleştirildiği bir bilim dalı ve yönetim…
+- **Orman** — Orman, belirli yükseklikteki ve büyüklükteki çeşitli ağaçlar, çalılar, otsu bitkiler, mantarlar, mikroorganizmalar, böcekler ve hayvanlar bütününü içeren, topraklı alanda genellikle doğal yollardan oluşmuş bir kara…
+- **Kütük** — Kütük, kalın ve kabaca kesilmiş ağaç gövdesine denir.
+- **Dendrokronoloji** — Dendrokronoloji, Yunanca ağaç (δένδρον déndron) ve zaman (χρόνος chrónos) sözcük köklerinden oluşmakta ve ağaç halkaları ile tarihleme yapma yöntemi anlamına gelmektedir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

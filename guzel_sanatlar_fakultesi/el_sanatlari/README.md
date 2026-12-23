@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **El sanatları** — El sanatları, kişinin kendi elleriyle üretimde bulunduğu hobi ve faaliyetleri kapsayan bir sanat dalıdır.
+- **Dokuma** — Dokuma, atkı ve çözgü ipliklerinin dikey açı yapacak şekilde, birbirinin altından, üstünden geçirilmesiyle ortaya çıkan düz yüzeyli üründür.
+- **Halı** — Halı; atkılarının atılmasından sonra (arka iplikleri) üzerine desene göre istenilen hav yüksekliğinde iplerin geçirilerek düğümlenmesi ile yapılan ev içinde ve genellikle yer örtüsü olarak kullanılan eşyadır.
+- **Çömlekçilik** — Çömlekçilik, toprağın ya da asıl olarak killi toprağın çeşitli aşamalardan geçirildikten sonra şekillendirilip kullanılmak üzere çeşitli eşyalar üretilmesine verilen addır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

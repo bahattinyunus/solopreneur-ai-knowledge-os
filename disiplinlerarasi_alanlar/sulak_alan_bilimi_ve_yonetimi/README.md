@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sulak alan** — Sulak alanlar, yeryüzünün en zengin ve en üretken ekosistemlerini oluşturmaktadır.
+- **Bataklık** — In ecology, a marsh is a wetland that is dominated by herbaceous plants rather than by woody plants.
+- **Ramsar Sözleşmesi** — Ramsar Sözleşmesi (Özellikle Su Kuşları Yaşama Ortamı Olarak Uluslararası Öneme Sahip Sulak Alanlar Hakkında Sözleşme) sulak alanların korunması ve sürdürülebilir kullanımını sağlamayı amaçlayan uluslararası bir…
+- **Mangrov** — Mangrov, gelgit sonucu oluşan haliçlerde, tuzlu bataklıklarda ve çamurlu kıyılarda sık ormanlar oluşturan bazı ağaç ve çalı türlerine ve oluşturdukları ormanlara verilen addır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

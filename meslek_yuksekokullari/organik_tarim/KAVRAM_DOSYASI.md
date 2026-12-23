@@ -1,0 +1,124 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Organik Tarım — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Organik tarım** | Organic farming | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 61.090 |
+| 2 | **Kompost** | Compost | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 57.288 |
+| 3 | **Cover crop** | Cover crop | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 25.746 |
+| 4 | **Çiftçi pazarı** | Farmers' market | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Organik Tarım"])
+    B --> K1["Organik tarım"]
+    B --> K2["Kompost"]
+    K2 -.-> K2_1("Solucan")
+    B --> K3["Cover crop"]
+    K3 -.-> K3_1("Agriculture")
+    K3 -.-> K3_2("Harvest")
+    B --> K4["Çiftçi pazarı"]
+    K4 -.-> K4_1("Çiftçi")
+    K4 -.-> K4_2("Et")
+```
+
+---
+
+## 1. Organik tarım
+
+![Organik tarım](../../assets/lessons/organic_farming.webp)
+
+Organik tarım, bitki nöbetleşmesi, yeşil gübre, kompost, "biyolojik zararlı kontrolü"nü içeren ve toprak üretkenliğini sağlamada mekanik işlemeye dayanan; sentetik gübre, pestisit, hormon, hayvan yem katkıları ve genetiği değiştirilmiş organizmaların kullanımını reddeden veya sınırlayan tarım yöntemidir. Organik tarımda toprak ve su gibi doğal çevrenin tarım eliyle kirletilmesini engellemek, temiz malzeme ve teknikler kullanılarak üretilen tarım ürünleri ile insan, hayvan ve çevrenin sağlığı üzerinde olumlu katkı sağlamak amaçlanır. Yapay tohumlar ve kimyasal ilaçlama yöntemleri kullanılmadan insana ve çevreye en faydalı şekilde besin üretmeyi hedefler.
+
+**Maddenin ana başlıkları:** Yaygınlık · Kurallar ve amaç · Organik sebze yetiştiriciliği · Organik hobi bahçeleri · Dış okuma
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Organik_tar%C4%B1m) · CC BY-SA 4.0 — Görsel: Hajhouse · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg)*
+
+---
+
+## 2. Kompost
+
+![Kompost](../../assets/lessons/compost.webp)
+
+Kompost, bitkisel ve hayvansal atıkların nemli-oksijenli ortamda bozunarak dönüştüğü organik gübredir.
+
+Kompost değişik şekillerde ve değişik araçlar kullanarak elde edilebilir. Doğal ortamdakine benzer şekilde bitkisel artıklar koku yapan anaerobik bozunmaya izin vermeyecek şekilde oksijenli bozunmaya uğratılır, böylece hızlı ve temiz bir gübre elde edilmiş olur. Bu sistemde yer solucanlarının ve bakteri kültürlerinin kullanımı da söz konusu olabilir. Bakteri kültürü ile uygun nem ve ısı koşulları sağlandığında çok hızlı bir kompost eldesi mümkün hale gelmektedir.
+
+Evsel Organik Mutfak Atıklarının ayrıştırılarak, kimi uygulamalarda solucanlar yardımıyla geri dönüşüm yapılarak yüksek kaliteli organik gübre elde etmek için tasarlanan bir araçtır.
+
+ABD Kaliforniya eyaletinde, evsel atıkları değerlendirme için geliştirilen bir proje sonucu dünya ilk kez KompostBox ile tanıştı.
+
+Eyaletin amacı, kâğıt, plastik, cam vb. evsel atıkları değerlendiren “Evsel atıkları değerlendirme” projelerine bir yenisini eklemek ve evlerden çöpe atılan ve koku, sinek yaratan sebze, meyve benzeri organik atıkları ayrıştırarak geri dönüşüme dahil edip, tekrar doğaya kazandırmaktı. Çünkü evlerden atılan sebze ve meyve atıkları, aslında kompostlaştırıldığında (yığın haline getirip, bekletildiğinde) verimli bir gübre haline gelmekteydi.
+
+Proje çalışmaları başladığında, Kaliforniya Üniversitesi, bu evsel atıkların toplanması için yine kamyonlarla taşıma yapılacağı, bunun da yine mazot, yağ, lastik vs.
+
+Bunun üzerine Eyalet, Evsel Atıkları tüketicinin evlerinde kompost'a nasıl çevrilebileceği üzerine bir proje sipariş etti.
+
+**Maddenin ana başlıkları:** Yapımı · Tarımda kırmızı Kaliforniya solucanının faydaları
+
+**Komşu kavramlar:** [Solucan](https://tr.wikipedia.org/wiki/Solucan)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kompost) · CC BY-SA 4.0 — Görsel: Crystalclear · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG)*
+
+---
+
+## 3. Cover crop
+
+![Cover crop](../../assets/lessons/cover_crop.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+In agriculture, cover crops are plants that are planted to cover the soil rather than for the purpose of being harvested. Cover crops manage soil erosion, soil fertility, soil quality, water, weeds, pests, diseases, biodiversity and wildlife in an agroecosystem—an ecological system managed and shaped by humans. Cover crops can increase microbial activity in the soil, which has a positive effect on nitrogen availability, nitrogen uptake in target crops, and crop yields. Cover crops reduce water pollution risks and remove CO2 from the atmosphere. Cover crops may be an off-season crop planted after harvesting the cash crop. Cover crops are nurse crops in that they increase the survival of the main crop being harvested, and are often grown over the winter.
+
+**Maddenin ana başlıkları:** Soil erosion · Soil fertility management · Soil quality management · Water management · Weed management · Disease management · Pest management · Biodiversity and wildlife
+
+**Komşu kavramlar:** [Agriculture](https://en.wikipedia.org/wiki/Agriculture) · [Harvest](https://en.wikipedia.org/wiki/Harvest) · [Erosion](https://en.wikipedia.org/wiki/Erosion) · [Soil fertility](https://en.wikipedia.org/wiki/Soil_fertility) · [Soil quality](https://en.wikipedia.org/wiki/Soil_quality)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cover_crop) · CC BY-SA 4.0 — Görsel: Ethanstuckey · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_cover_crop_of_Tillage_Radish_in_early_November.jpg)*
+
+---
+
+## 4. Çiftçi pazarı
+
+![Çiftçi pazarı](../../assets/lessons/farmers_market.webp)
+
+Çiftçi marketi veya çiftçi pazarı, gıdaları doğrudan çiftçiler tarafından tüketicilere satmayı amaçlayan perakende pazar alanıdır. Çiftçi pazarları kapalı mekânda veya açık alanda olabilir. Çiftçi pazarları dünya çapında birçok ülkede bulunmakta olup yerel kültür ve ekonomiyi yansıtmaktadır. Çiftçi pazarlarında en yaygın satılan ürünler meyve, sebze, et, balık, mandıra ürünü, bal, kuru yemiş, içecekler, baharat gibi ürünlerdir.
+
+**Komşu kavramlar:** [Çiftçi](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i) · [Et](https://tr.wikipedia.org/wiki/Et) · [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) · [Tüketici](https://tr.wikipedia.org/wiki/T%C3%BCketici) · [Perakende](https://tr.wikipedia.org/wiki/Perakende)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i_pazar%C4%B1) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Sstevenson24 assumed (based on… · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmers_and_Artisans_Market_at_Farmington_-_Michigan.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Organik tarım** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Organik tarım** maddesinin «Yaygınlık» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Kompost** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Kompost** maddesinin «Yapımı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Kompost** ile **Solucan** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Cover crop** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Cover crop** maddesinin «Soil erosion» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Cover crop** ile **Agriculture** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Çiftçi pazarı** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Çiftçi pazarı** ile **Çiftçi** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Organik tarım**, **Kompost**, **Cover crop**, **Çiftçi pazarı** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Organik Tarım Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Organik Tarım: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Organik Tarım: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Organik Tarım: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Organik Tarım: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Organik Tarım: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Organik Tarım: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Reklam** — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin…
+- **Halkla ilişkiler** — Halkla ilişkiler bir işletmenin, kurumun ya da örgütün bağlantı kurduğu ya da kurabileceği kimselerin anlayış, sempati ve desteğini elde etmek ve bunu devam ettirmek için yaptığı sürekli ve örgütlenmiş bir yönetim…
+- **Reklam panosu** — Reklam panosu, genellikle kalabalık yolların kenarında bulunan bir sokak reklamı yapısı.
+- **Basın toplantısı** — Basın toplantısı, herhangi bir konu hakkında bilgi veren kişilerin belli bir konu hakkında açıklamada bulunmak için gazetecileri davet ettiği ve çoğunlukla soru-cevap şeklinde düzenlenen medya etkinliğidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

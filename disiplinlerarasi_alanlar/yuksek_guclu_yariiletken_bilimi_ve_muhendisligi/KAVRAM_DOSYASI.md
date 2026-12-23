@@ -1,0 +1,127 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Power semiconductor device** | Power semiconductor device | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 27.454 |
+| 2 | **Silisyum karbür** | Silicon carbide | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 71.628 |
+| 3 | **IGBT** | Insulated-gate bipolar transistor | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 19.781 |
+| 4 | **Gallium nitride** | Gallium nitride | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 35.338 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği"])
+    B --> K1["Power semiconductor device"]
+    K1 -.-> K1_1("Semiconductor device")
+    K1 -.-> K1_2("Switch")
+    B --> K2["Silisyum karbür"]
+    K2 -.-> K2_1("Silisyum")
+    K2 -.-> K2_2("Kok kömürü")
+    B --> K3["IGBT"]
+    K3 -.-> K3_1("Elektronik")
+    K3 -.-> K3_2("MOSFET")
+    B --> K4["Gallium nitride"]
+    K4 -.-> K4_1("Gallium")
+    K4 -.-> K4_2("Nitride")
+```
+
+---
+
+## 1. Power semiconductor device
+
+![Power semiconductor device](../../assets/lessons/power_semiconductor_device.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+A power semiconductor device is a semiconductor device used as a switch or rectifier in power electronics (for example in a switched-mode power supply). Such a device is also called a power device or, when used in an integrated circuit, a power IC.
+
+A power semiconductor device is usually used in "commutation mode" (i.e., it is either on or off), and therefore has a design optimized for such usage; it should usually not be used in linear operation. Linear power circuits are widespread as voltage regulators, audio amplifiers, and radio frequency amplifiers.
+
+Power semiconductors are found in systems delivering as little as a few tens of milliwatts for a headphone amplifier, up to around a gigawatt in a high-voltage direct current transmission line.
+
+**Maddenin ana başlıkları:** History · Common devices · Solid-state devices · Classifications · Parameters · Research and development · Notes and references
+
+**Komşu kavramlar:** [Semiconductor device](https://en.wikipedia.org/wiki/Semiconductor_device) · [Switch](https://en.wikipedia.org/wiki/Switch) · [Rectifier](https://en.wikipedia.org/wiki/Rectifier) · [Power electronics](https://en.wikipedia.org/wiki/Power_electronics) · [Switched-mode power supply](https://en.wikipedia.org/wiki/Switched-mode_power_supply)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Power_semiconductor_device) · CC BY-SA 4.0 — Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dell_PowerEdge_2800_-_system_board_-_Lattice_ispMACH_LC4128V-8712.jpg)*
+
+---
+
+## 2. Silisyum karbür
+
+![Silisyum karbür](../../assets/lessons/silicon_carbide.webp)
+
+Silisyum karbür, silisyum dioksitin (SiO2) kok kömürü (grafit) ile elektrikli fırında indirgenmesi sonucunda gerçekleşen, saf olarak silisyum eldesi sırasında gerekenden daha fazla karbon kullanılması durumunda oluşan bileşiktir (SiC). Genellikle aşınmayı önleyici olarak kullanılır. Mucidi Edward Goodrich Acheson'dır.
+
+**Komşu kavramlar:** [Silisyum](https://tr.wikipedia.org/wiki/Silisyum) · [Kok kömürü](https://tr.wikipedia.org/wiki/Kok_k%C3%B6m%C3%BCr%C3%BC) · [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Edward Goodrich Acheson](https://tr.wikipedia.org/wiki/Edward_Goodrich_Acheson)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Silisyum_karb%C3%BCr) · CC BY-SA 4.0 — Görsel: David Monniaux · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SiC_p1390066.jpg)*
+
+---
+
+## 3. IGBT
+
+![IGBT](../../assets/lessons/insulated_gate_bipolar_transistor.webp)
+
+IGBT(Açılımı: insulated-gate bipolar transistor), elektronik devre elemanını sürerken mosfet gibi, (voltaj kontrollü) iş yaparken bipolar transistör (yüksek akım) gibi davranır.
+
+Bir devre yardımıyla açıp kapatabileceğiniz bir diyot gibi, gate ucu ile kontrol edebileceğiniz triak gibi ya da yine gate ile kontrol edebileceğiniz bir mosfet transistor gibi kullanabilirsiniz.
+
+**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [MOSFET](https://tr.wikipedia.org/wiki/MOSFET) · [Mosfet](https://tr.wikipedia.org/wiki/Mosfet) · [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) · [Diyot](https://tr.wikipedia.org/wiki/Diyot)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/IGBT) · CC BY-SA 4.0 — Görsel: User:ArséniureDeGallium (2005) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IGBT_3300V_1200A_Mitsubishi.jpg)*
+
+---
+
+## 4. Gallium nitride
+
+![Gallium nitride](../../assets/lessons/gallium_nitride.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Gallium nitride (GaN) is a binary III/V direct bandgap semiconductor commonly used in blue light-emitting diodes since the 1990s. The compound is a very hard material that has a Wurtzite crystal structure. Its wide band gap of 3.4 eV affords it special properties for applications in optoelectronics, high-power and high-frequency devices. For example, GaN is the substrate that makes violet (405 nm) laser diodes possible, without requiring nonlinear optical frequency doubling.
+
+Its sensitivity to ionizing radiation is low (like other group III nitrides), making it a suitable material for solar cell arrays for satellites. Military and space applications could also benefit as devices have shown stability in high-radiation environments.
+
+Because GaN transistors can operate at much higher temperatures and work at much higher voltages than gallium arsenide (GaAs) transistors, they make ideal power amplifiers at microwave frequencies. In addition, GaN offers promising characteristics for THz devices. Due to high power density and voltage breakdown limits GaN is also emerging as a promising candidate for 5G cellular base station applications. Since the early 2020s, GaN power transistors have come into increasing use in power supplies in electronic equipment, converting AC mains electricity to low-voltage DC, as well as higher-voltage applications such as electric vehicle traction inverters due to their small size, fast switching speed and high efficiency.
+
+**Maddenin ana başlıkları:** Physical properties · Developments · Applications · Synthesis · Safety
+
+**Komşu kavramlar:** [Gallium](https://en.wikipedia.org/wiki/Gallium) · [Nitride](https://en.wikipedia.org/wiki/Nitride) · [Direct bandgap](https://en.wikipedia.org/wiki/Direct_bandgap) · [Semiconductor](https://en.wikipedia.org/wiki/Semiconductor) · [Light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Gallium_nitride) · CC BY-SA 4.0 — Görsel: https://commons.wikimedia.org/wiki/User:SolidState · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GaN_Wurtzite_polyhedra.png)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Power semiconductor device** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Power semiconductor device** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Power semiconductor device** ile **Semiconductor device** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Silisyum karbür** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Silisyum karbür** ile **Silisyum** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **IGBT** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **IGBT** ile **Elektronik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+8. **Gallium nitride** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+9. **Gallium nitride** maddesinin «Physical properties» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+10. **Gallium nitride** ile **Gallium** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+11. **Power semiconductor device**, **Silisyum karbür**, **IGBT**, **Gallium nitride** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Yüksek Güçlü Yarıiletken Bilimi ve Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

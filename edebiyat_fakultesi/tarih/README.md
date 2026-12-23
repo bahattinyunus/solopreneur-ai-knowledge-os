@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Tarih** — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
+- **Herodot** — Herodotos veya Herodot (Grekçe: Ἡρόδοτος, romanizasyon: Hēródotos; MÖ 484– 425), MÖ 5. yüzyılda Pers kontrolü altındaki, Halikarnas (günümüzde Bodrum, Türkiye) adlı Yunan şehrinden bir Yunan tarihçi ve coğrafyacı.
+- **Bayeux İşlemesi** — Bayeux İşlemesi, (Fransızca: Tapisserie de Bayeux, Eski İngilizce: Baius tæpped) 1066 yılındaki Hastings Muharebesi sonucu Normanlar tarafından ele geçirilen İngiltere'nin tarihini Norman bakış açısıyla anlatan işleme…
+- **İstanbul'un Fethi** — İstanbul'un Fethi, Kostantiniyye'nin Fethi veya Konstantinopolis'in Düşüşü (Yunanca: Άλωση της Κωνσταντινούπολης), 6 Nisan - 29 Mayıs 1453 tarihleri arasında, 53 gün süren yoğun bir kuşatmanın sonucunda Osmanlı…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

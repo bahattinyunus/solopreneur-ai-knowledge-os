@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Katener** — Katener, elektrikli demiryolu, metro ve tramvay araçlarına elektrik enerjisinin hareket hâlindeyken aktarılmasını sağlayan havai temas hattı sistemidir.
+- **Demiryolu elektrifikasyon sistemi** — Demiryolu elektrifikasyonu, trenlerin hareketini sağlamak için elektrik enerjisinin kullanılmasıdır.
+- **Pantograf** — Pantograf, bir elektrikli tren, tramvay veya troleybüs çatısına monte edilen, üst katener telle temas yoluyla elektrik enerjisi toplamak için kullanılan bir cihazdır.
+- **Demiryolu sinyalizasyonu** — Demiryolu sinyalizasyonu, demiryolu hattının yanında, makinistlere ilerideki hattın durumuyla ilgili bilgi vermek amacıyla kurulan mekanik veya elektrikli cihazlardan oluşan sistemdir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

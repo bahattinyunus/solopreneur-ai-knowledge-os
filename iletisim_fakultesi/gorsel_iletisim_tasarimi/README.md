@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İletişim tasarımı** — İletişim tasarımı yazılı, zanaat ürünü, elektronik medya ya da sunumların insanlarla nasıl iletişim kuracağı ile ilgilenen bilgi geliştirmenin ve tasarımın bir arada olduğu multi disiplinler bir alandır.
+- **İnfografik** — Bilgilendirme grafikleri ya da infografikler; bilgi, veri ve bilgi birikimlerini görsel olarak sergileyen grafiklerdir.
+- **Kullanıcı arayüzü tasarımı** — Arayüz tasarımı (İngilizce: User interface design), bir hizmeti sunan sistem (makine, bilgisayar) ile kullanan sistem (kullanıcı) arasında bir iletişim ve etkileşim köprüsü görevi gören kullanıcı arayüzlerinin tasarımı…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Hortikültür** — Hortikültür, bahçecilik, bahçıvanlık ve çiçekçiliği içine alan, besin ve görünüş için veya boş zaman aktivitesi olarak bitki yetiştirme bilimi veya sanatı olarak tanımlanır.
+- **Bostan** — Bostan (Farsça: بوستان Būstān), sebze, meyve, meyve ağacı, çalı ya da çiçek bitkileri yetiştirilen yerlere verilen isimdir.
+- **Aşı** — Aşılama, bitkilerde uygulanan eşeysiz bir üreme biçimidir.
+- **Sera** — Sera, bitkilerin yetişmesine uygun şartların sağlanması amacı ile çevre şartları kontrol edilebilen veya düzenlenebilen cam, plastik, fiberglas gibi ışığı geçiren materyallerle örtülü yapı.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

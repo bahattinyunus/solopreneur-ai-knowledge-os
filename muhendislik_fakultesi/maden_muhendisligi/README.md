@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Maden mühendisliği** — Maden mühendisliği, madenlerin bulunması, çıkarılması ve zenginleştirilmesi konularında eğitim ve araştırma yapan mühendislik dalıdır.
+- **Açık ocak madenciliği** — Open-pit mining, also known as open-cast or open-cut mining and in larger contexts mega-mining, is a surface mining technique that extracts rock or minerals from the earth.
+- **Underground hard-rock mining** — Underground hard-rock mining refers to various underground mining techniques used to excavate "hard" minerals, usually those containing metals, such as ore containing gold, silver, iron, copper, zinc, nickel, tin, and…
+- **Döner kepçeli ekskavatör** — Döner kepçeli ekskavatörler madencilikte ve inşaatlarda kullanılan ağır araçlardır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

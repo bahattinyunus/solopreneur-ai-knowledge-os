@@ -1,0 +1,141 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Bağcılık — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Vitikültür** | Viticulture | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 14.166 |
+| 2 | **Bağ** | Vineyard | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 35.235 |
+| 3 | **Üzüm** | Grape | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Vitis vinifera üzüm asması** | Vitis vinifera | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 61.880 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Bağcılık"])
+    B --> K1["Vitikültür"]
+    K1 -.-> K1_1("Vine")
+    K1 -.-> K1_2("Wine")
+    B --> K2["Bağ"]
+    K2 -.-> K2_1("Sofralık üzüm")
+    K2 -.-> K2_2("Üzüm")
+    B --> K3["Üzüm"]
+    K3 -.-> K3_1("Bitki")
+    K3 -.-> K3_2("Vitis")
+    B --> K4["Vitis vinifera üzüm asması"]
+    K4 -.-> K4_1("Vitis")
+    K4 -.-> K4_2("Species")
+```
+
+---
+
+## 1. Vitikültür
+
+![Vitikültür](../../assets/lessons/viticulture.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Viticulture (Latin: vitis cultura, 'vine-growing'), viniculture (vinis cultura, 'wine-growing'), or winegrowing is the cultivation and harvesting of grapes. It is a branch of the science of horticulture. While the native territory of Vitis vinifera, the common grape vine, ranges from Western Europe to the Persian shores of the Caspian Sea, the vine has demonstrated high levels of adaptability to new environments, hence viticulture can be found on every continent except Antarctica.
+
+The duties of a viticulturist include monitoring and controlling pests and diseases, fertilizing, irrigation, canopy management, monitoring fruit development and characteristics, deciding when to harvest, and vine pruning during the winter months. Viticulturists are often intimately involved with winemakers, because vineyard management and the resulting grape characteristics provide the basis from which winemaking can begin. A great number of varieties are now approved in the European Union as true grapes for winegrowing and viticulture.
+
+The history of wine dates back at least 8,000 years. Evidence suggests that some of the earliest domestication of Vitis vinifera occurred in the area of the modern countries Georgia and Armenia. The oldest-known winery was discovered in the "Areni-1" cave in Vayots Dzor, Armenia. Dated to c. 4100 BC, the site contained a wine press, fermentation vats, jars, and cups.
+
+**Maddenin ana başlıkları:** The grape vine · The grape · Green harvest · Field blend · Sustainability
+
+**Komşu kavramlar:** [Vine](https://en.wikipedia.org/wiki/Vine) · [Wine](https://en.wikipedia.org/wiki/Wine) · [Grape](https://en.wikipedia.org/wiki/Grape) · [Horticulture](https://en.wikipedia.org/wiki/Horticulture) · [Vitis vinifera](https://en.wikipedia.org/wiki/Vitis_vinifera)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Viticulture) · CC BY-SA 4.0 — Görsel: Fir0002 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wine_grapes03.jpg)*
+
+---
+
+## 2. Bağ
+
+![Bağ](../../assets/lessons/vineyard.webp)
+
+Bağ, sofralık üzüm, kuru üzüm,alkolsüz üzüm suyu ve şarapçılık için üzerinde salkımlar halinde üzüm toplanan üzüm bitkisi asmanın yetiştirildiği yerdir. Bağ üretimi, bilimi, uygulaması ve çalışmasına bağcılık denir. Üzüm bağları, şarabın kendisine pay çıkarılabilecek bağın özel coğrafi ve jeolojik özelliklerine atıfta bulunan ve Türkçeye "yer duygusu" gibi tercüme edilebilecek Fransızca terroir kelimesiyle nitelenir.
+
+Asmaya omca, bağ kütüğü de denir. Asmanın anavatanı Kafkasya - Anadolu' dur. Bağcılığın Türkiye'deki tarihçesi M.Ö. 5000-3500' lere dayanır. Türkiye'de yaklaşık 1,439 üzüm çeşidi yetiştirilir. Bu çeşitler Tekirdağ Bağcılık Araştırma Enstitüsü Müdürlüğü Milli Koleksiyon Bağı nda canlı olarak muhafaza edilmektedir.
+
+Asma çok serin iklimleri (Doğu Anadolu Bölgesinin 1,500 m' den yüksek yerleri), bol yağış alan (Karadeniz Bölgesi'nin bol yağışlı yerlerini), ayrıca çok killi, ağır ve su tutan toprakları sevmez. Türkiye'de bu yerlerin dışında hemen her bölgede ekonomik bağcılık yapılmaktadır.
+
+Türkiye bağcılık açısından 9 bölgeye ayrılmıştır. Bağcılığın yapıldığı bölgeler alan bakımından sırasıyla, Ege, Akdeniz, Orta Güney Anadolu, Güneydoğu Anadolu Bölgesi, Ortakuzey Anadolu, Ortadoğu Anadolu, Marmara, Karadeniz ve Kuzeydoğu Anadolu' dur.
+
+Türkiye' de 2019 yılı FAO verilerine göre 405,439 ha bağ alanından 4,100,000 ton üzüm hasat edildi.
+
+**Maddenin ana başlıkları:** Tarihçe · Modern uygulamalar · Terroir · Üretim · Üzümün değerlendirilme şekilleri
+
+**Komşu kavramlar:** [Sofralık üzüm](https://tr.wikipedia.org/wiki/Sofral%C4%B1k_%C3%BCz%C3%BCm) · [Üzüm](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm) · [Kuru üzüm](https://tr.wikipedia.org/wiki/Kuru_%C3%BCz%C3%BCm) · [Üzüm suyu](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm_suyu) · [Şarapçılık](https://tr.wikipedia.org/wiki/%C5%9Earap%C3%A7%C4%B1l%C4%B1k)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ba%C4%9F_%28tar%C4%B1m%29) · CC BY-SA 4.0 — Görsel: FrogsLegs71 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vineyards_in_Burgundy_France.jpg)*
+
+---
+
+## 3. Üzüm
+
+![Üzüm](../../assets/lessons/grape.webp)
+
+Üzüm, çiçekli bitki cinsi Vitis'in yaprak döken odunsu asmalarının bir meyvesidir; botanik açıdan ise bir tür bakka olarak sınıflandırılır. Üzüm, genellikle salkımlar halinde oluşan, klimakterik olmayan bir meyve türüdür.
+
+Üzüm yetiştiriciliği yaklaşık 8.000 yıl önce başlamış ve meyvesi tarih boyunca insan gıdası olarak kullanılmıştır. Taze veya kurutulmuş olarak (kuru üzüm, kuş üzümü ve sultaniye üzümü gibi) tüketilen üzümler, özellikle şarap yapımındaki rolü nedeniyle dünyanın birçok yerinde kültürel öneme sahiptir. Üzümden elde edilen diğer ürünler arasında çeşitli reçeller, üzüm suyu, sirke ve yağ bulunur.
+
+**Maddenin ana başlıkları:** Tarihçe · Tanımı · Edebiyatta Üzüm · Üzüm asmaları · Dağılımı ve üretimi · Türkiye'de yetiştirilen bazı üzüm çeşitlerinin özellikleri · Sofralık ve şaraplık üzümler · Çekirdeksiz üzüm
+
+**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Vitis](https://tr.wikipedia.org/wiki/Vitis) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Bakka](https://tr.wikipedia.org/wiki/Bakka) · [Kuru üzüm](https://tr.wikipedia.org/wiki/Kuru_%C3%BCz%C3%BCm)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm) · CC BY-SA 4.0 — Görsel: Vyacheslav Argenberg · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg)*
+
+---
+
+## 4. Vitis vinifera üzüm asması
+
+![Vitis vinifera üzüm asması](../../assets/lessons/vitis_vinifera.webp)
+
+> Bu kavramın Türkçe Vikipedi maddesi henüz yok; metin İngilizce Vikipedi'den alınmıştır.
+
+Vitis vinifera, the common grape vine, is a species of flowering plant, native to the Mediterranean region, Central Europe, and southwestern Asia, from Morocco and Portugal north to southern Germany and east to northern Iran. As of 2012, there were between 5,000 and 10,000 varieties of Vitis vinifera grapes though only a few are of commercial significance for wine and table grape production.
+
+The wild grape is sometimes classified as Vitis vinifera var. sylvestris (in some classifications considered Vitis sylvestris), with Vitis vinifera var. vinifera restricted to cultivated forms. Domesticated vines have hermaphrodite flowers, but V. vinifera var. sylvestris is dioecious (male and female flowers on separate plants) and pollination is required for fruit to develop.
+
+Grapes can be eaten fresh or dried to produce raisins, sultanas, and currants. Grape leaves are used in the cuisine of many cultures. The fresh grapes can also be processed into juice that is fermented to make wine and vinegar. Cultivars of Vitis vinifera form the basis of the majority of wines produced around the world. All of the familiar wine varieties belong to Vitis vinifera, which is cultivated on every continent except for Antarctica, and in all the major wine regions of the world.
+
+**Maddenin ana başlıkları:** History · Description · Distribution · Cultivation · Genome · Chemistry
+
+**Komşu kavramlar:** [Vitis](https://en.wikipedia.org/wiki/Vitis) · [Species](https://en.wikipedia.org/wiki/Species) · [Flowering plant](https://en.wikipedia.org/wiki/Flowering_plant) · [Plant](https://en.wikipedia.org/wiki/Plant) · [Central Europe](https://en.wikipedia.org/wiki/Central_Europe)
+
+*Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Vitis_vinifera) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cabernet_Sauvignon_Gaillac.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Vitikültür** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Vitikültür** maddesinin «The grape vine» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Vitikültür** ile **Vine** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Bağ** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Bağ** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Bağ** ile **Sofralık üzüm** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Üzüm** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Üzüm** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Üzüm** ile **Bitki** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Vitis vinifera üzüm asması** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Vitis vinifera üzüm asması** maddesinin «History» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Vitis vinifera üzüm asması** ile **Vitis** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Vitikültür**, **Bağ**, **Üzüm**, **Vitis vinifera üzüm asması** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Bağcılık Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Bağcılık: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Bağcılık: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Bağcılık: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Bağcılık: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Bağcılık: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Bağcılık: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

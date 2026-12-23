@@ -27,6 +27,19 @@ Akademik ve profesyonel sistem entegrasyonu kapsamında bu bölüm için öneril
 > [!TIP]
 > Yeni bir ders veya çalışma eklerken [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayarak ilgili alt klasörün içine koyabilir ve kolayca kendi dökümantasyonunuzu oluşturabilirsiniz!
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sokrates** — Sokrates (Grekçe telaffuz: /sɔː.krá.tɛːs/, Orta Çağ Yunancası telaffuz: [soˈkra.tis]; Grekçe: Σωκράτης, romanize: Sōkrátēs), Batı felsefesinin kurucularından biri olarak kabul edilen ve ahlaki düşünce geleneğine…
+- **Sokrates'in Ölümü** — Sokrates'in Ölümü, Fransız ressam Jacques-Louis David'in 1787 yılında yaptığı bir yağlı boya tablodur.
+- **Sokratik yöntem** — Sokratik yöntem, antik dönem Yunan filozofu Sokrates'in (MÖ 470 Alopeke, Attika - MÖ 399 Atina) felsefi düşünüşü ve bilgiyi sınayarak öğretme yöntemidir.
+- **Düşünen Adam** — Düşünen Adam (Fransızca: Le Penseur), Fransız heykeltıraş Auguste Rodin tarafından üretilmiş sanat eseri.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Havalimanı terminali** — Havalimanı terminali veya havaalanı terminali, bir havalimanında yer alan ve yolcuların havalimanına gelişleri ile en son kalkmadan önce uçağa binişlerini sağlamak amacıyla yapılmış olan ve çeşitli bölümlerden oluşan…
+- **Havayolu şirketi** — Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket.
+- **Pist** — Pist, hava araçlarının iniş ve kalkış yapması için kullanılan dikdörtgen şeklindeki alan.
+- **Ground support equipment** — Ground support equipment (GSE) is the support equipment found at an airport, usually on the apron, the servicing area by the terminal.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

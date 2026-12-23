@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Stilistlik** — Fashion design is the art of applying design, aesthetics, clothing construction, and natural beauty to clothing and its accessories.
+- **Dikiş makinesi** — Dikiş makinesi, çeşitli kumaş ve tekstil ürünlerini dikmek için kullanılan bir makinedir.
+- **Haute Couture** — Haute couture, kişinin özel siparişi üzerine hazırlanmış, özel dikim giysi anlamına gelen ve Fransızcadan gelen bir moda terimidir.
+- **Defile** — Moda gösterisi veya defile, moda tasarımcıları tarafından moda haftası'nda giyim veya aksesuar serisini sergilemek için düzenlenen bir etkinliktir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -87,6 +87,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Fizik** — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- **Çift yarık deneyi** — Modern fizikte Young deneyi olarak da bilinen çift-yarık deneyi, ışığın dalga özelliği sergilediğini gösterir.
+- **Büyük Hadron Çarpıştırıcısı** — Büyük Hadron Çarpıştırıcısı (LHC, İngilizce: Large Hadron Collider) dünyanın en büyük ve en güçlü parçacık çarpıştırıcısı ve dünyanın en büyük makinesi.
+- **Genel görelilik** — Genel görelilik teorisi (kısaca genel görelilik), 1915'te Albert Einstein tarafından yayımlanan, kütleçekimin geometrik teorisidir ve modern fizikte kütle çekiminin güncel açıklamasıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

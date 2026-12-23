@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İç tasarım** — İç tasarım bir binanın, mekânın içini güzelleştirme ve tasarım yapma sanatıdır.
+- **İç mimarlık** — İç mimarlık, bir mimari mekânın içinde, kullanıcılara işlevsel, yapısal ve estetik ölçütlere göre en uygun tasarımı sunmak için çözümler üreten teknik bir meslek dalıdır.
+- **Mobilya** — Mobilya, oturulan yerlerin süslenmesine ve türlü amaçlarla donatılmasına yarayan eşya.
+- **Aydınlatma tasarımcısı** — Lighting design is essentially the careful design of lighting systems to meet specific objectives and requirements.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

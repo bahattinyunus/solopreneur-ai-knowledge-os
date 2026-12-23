@@ -1,0 +1,137 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Stoisizm ve Mental Dayanıklılık — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Stoacılık** | Stoicism | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 3.340 |
+| 2 | **Marcus Aurelius** | Marcus Aurelius | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | — |
+| 3 | **Lucius Annaeus Seneca** | Seneca the Younger | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | — |
+| 4 | **Epiktetos** | Epictetus | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | — |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Stoisizm ve Mental Dayanıklılık"])
+    B --> K1["Stoacılık"]
+    K1 -.-> K1_1("Atina Agorası")
+    K1 -.-> K1_2("Kıbrıslı Zenon")
+    B --> K2["Marcus Aurelius"]
+    K2 -.-> K2_1("Latince")
+    K2 -.-> K2_2("Roma")
+    B --> K3["Lucius Annaeus Seneca"]
+    K3 -.-> K3_1("Roma")
+    K3 -.-> K3_2("Sokrates")
+    B --> K4["Epiktetos"]
+    K4 -.-> K4_1("Grekçe")
+    K4 -.-> K4_2("Filozof")
+```
+
+---
+
+## 1. Stoacılık
+
+![Stoacılık](../../assets/lessons/stoicism.webp)
+
+Stoacılık, MÖ 3. yüzyılın başlarında Atina Agorası'nda Kıbrıslı Zenon tarafından kurulan bir Helenistik felsefe ekolüdür. Mantık sistemi ve doğal dünya hakkındaki görüşleriyle beslenen bir kişisel erdem etiği felsefesidir ve erdem pratiğinin eudaimonia'ya ulaşmak için hem gerekli hem de yeterli olduğunu savunur: Kişi etik bir yaşam sürerek gelişir. Stoacılar eudaimonia'ya giden yolu erdemi uygulayarak ve doğaya uygun yaşayarak geçirilen bir hayatla özdeşleştirmişlerdir.
+
+Aristotelesçi etiğin yanı sıra Stoacı gelenek de erdem etiğinin başlıca kurucu yaklaşımlarından birini oluşturur. Stoacılar özellikle insanlar için "erdemin tek iyi" olduğunu ve sağlık, zenginlik ve zevk gibi dışsal şeylerin kendi başlarına iyi ya da kötü olmadıklarını (adiafora), ancak "erdemin üzerinde hareket edeceği malzeme" olarak değer taşıdıklarını öğretmeleriyle bilinir. Seneca ve Epiktetos gibi birçok Stoacı, "erdem mutluluk için yeterli olduğundan", bir bilgenin talihsizliklere karşı duygusal olarak dirençli olacağını vurgulamıştır. Stoacılar ayrıca bazı yıkıcı duyguların yargı hatalarından kaynaklandığını ve insanların "doğaya uygun" bir iradeyi (prohairesis olarak adlandırılır) sürdürmeyi amaçlamaları gerektiğine inanmışlardır. Bu nedenle, Stoacılar bir bireyin felsefesinin en iyi göstergesinin bir kişinin ne söylediği değil, nasıl davrandığı olduğunu düşünüyorlardı. İyi bir hayat yaşamak için doğal düzenin kurallarını anlamak gerekiyordu, çünkü her şeyin doğadan kaynaklandığına inanıyorlardı.
+
+Stoacılık MS 3. yüzyıla kadar Roma ve Yunan dünyasında gelişti ve taraftarları arasında İmparator Marcus Aurelius da vardı. MS 4. yüzyılda Hristiyanlığın devlet dini olmasından sonra bir düşüş yaşamıştır.
+
+**Maddenin ana başlıkları:** Tarih · Felsefi sistem · Miras
+
+**Komşu kavramlar:** [Atina Agorası](https://tr.wikipedia.org/wiki/Atina_Agoras%C4%B1) · [Kıbrıslı Zenon](https://tr.wikipedia.org/wiki/K%C4%B1br%C4%B1sl%C4%B1_Zenon) · [Helenistik felsefe](https://tr.wikipedia.org/wiki/Helenistik_felsefe) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) · [Erdem](https://tr.wikipedia.org/wiki/Erdem)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stoac%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Paolo Monti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg)*
+
+---
+
+## 2. Marcus Aurelius
+
+![Marcus Aurelius](../../assets/lessons/marcus_aurelius.webp)
+
+Marcus Aurelius Antoninus (/ɔːˈriːliəs/ or-EE-lee-əs; Latince telaffuz: [ˈmaːrkʊs au̯ˈreːliʊs antoːˈniːnʊs]; 26 Nisan 121 - 17 Mart 180), 161 ile 180 yılları arasında Roma imparatoru olan Stoacı bir filozoftur. Nerva-Antoninus hanedanının bir üyesi, daha sonra Beş İyi İmparator olarak bilinen yöneticilerin sonuncusu ve Roma İmparatorluğu için MÖ 27'den MS 180'e kadar süren göreceli bir barış, sükûnet ve istikrar çağı olan Pax Romana'nın son imparatoruydu. 140, 145 ve 161 yıllarında Roma Konsülü olarak görev yaptı.
+
+Marcus Aurelius, praetor Marcus Annius Verus ve karısı Domitia Calvilla'nın oğluydu. İmparator Trajan ve Hadrianus ile evlilik yoluyla akrabaydı. Babası öldüğünde Marcus üç yaşındaydı ve annesi ile dedesi tarafından büyütüldü. Hadrianus'un evlatlık oğlu Aelius Caesar 138 yılında öldükten sonra, Hadrianus Marcus'un amcası Antoninus Pius'u yeni varisi olarak evlat edindi. Antoninus da Marcus'u ve Aelius'un oğlu Lucius'u evlat edindi. Hadrianus o yıl öldü ve Antoninus imparator oldu. Artık tahtın varisi olan Marcus, İrodis Attikos ve Marcus Cornelius Fronto gibi öğretmenlerden Yunanca ve Latince eğitimi aldı. Antoninus'un kızı Faustina ile 145 yılında evlendi.
+
+Antoninus, 161 yılında öldükten sonra Marcus, Lucius Aurelius Verus adını alan üvey kardeşiyle birlikte tahta geçti. Marcus Aurelius'un hükümdarlığı döneminde Roma İmparatorluğu pek çok askeri çatışmaya sahne oldu. Doğu'da Romalılar, Part İmparatorluğu ve isyancı Ermenistan Krallığı ile savaştı. Marcus, Markoman Savaşları'nda Markomanlar, Quadi ve Sarmatian Iazyges'i yendi. Bunlar ve diğer Cermen halkları, İmparatorluk için rahatsız edici bir gerçeklik oluşturmaya başladı.
+
+**Maddenin ana başlıkları:** İlk yılları · Roma imparatoru · Savaşları · Çin'le ilk temas · Ölümü ve halefi · Evliliği ve çocukları · Popüler kültürde Marcus Aurelius
+
+**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Roma](https://tr.wikipedia.org/wiki/Roma) · [Roma imparatoru](https://tr.wikipedia.org/wiki/Roma_imparatoru) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Nerva](https://tr.wikipedia.org/wiki/Nerva)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Marcus_Aurelius) · CC BY-SA 4.0 — Görsel: Daniel Martin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg)*
+
+---
+
+## 3. Lucius Annaeus Seneca
+
+![Lucius Annaeus Seneca](../../assets/lessons/seneca_the_younger.webp)
+
+Lucius Annaeus Seneca veya Genç Seneca (MÖ 4, Córdoba - MS 65, Roma), Romalı düşünür, devlet adamı, oyun yazarı. Roma Stoası (Yeni Stoa) döneminin kurucu filozofları arasındadır. Sokrates’in bilgi görüşü ve Kinikler’in doğaya uygun yaşama ideali Seneca'nın üzerinde oldukça büyük bir etki yaratmıştır. Ona göre felsefe, ruhu geliştirip aydınlatan, yaşama düzen veren, karşısına çıkan sorulara cevap vermekte aracı olacak başlıca disiplindir ve bunu elde etme amacı gören araç ise akıldır.
+
+Seneca, Córdoba, Hispanya'da dünyaya geldi, Roma'da retorik ve felsefe eğitimi aldı. Babası Yaşlı Seneca, abisi Lucius Junius Gallio Annaeanus ve yeğeni şair Lucanus'tu. İmparator Claudius döneminde, MS 41'de Korsika Adasına sürgün edildi fakat çok geçmeden 49'da Nero'ya eğitim vermesi amacıyla dönmesine izin verildi. Nero 54 yılında tahta geçtiğinde, Nero için Sextus Afranius Burrus ile birlikte danışmanlık yaptı ve ilk beş yıl üzerinde etkin bir rol oynadı. Seneca'nın Nero'ya karşı tesiri zamanla azalmaya başladı. Bunun ardından yüksek ihtimalle masum olmasına karşın, 65 yılında bir komploya karıştığı iddiasıyla kendi bileklerini keserek idam edilmesine karar verildi. Bu kararı büyük bir metanet ve soğukkanlılıkla karşılayarak "intihar" etti. Bu ölümü ondan sonra birçok resme konu oldu.
+
+Bir yazar olarak, felsefe üzerine yazdığı eserler ve birçoğu tragedya olan oyunlarıyla tanınmaktadır. Ahlaki konulara değinen 12 düzyazı ve 124 tane mektup kaleme almıştır. Bu eserler antik Stoacılık için büyük öneme sahiptir. Kaleme aldığı trajediler arasında Medea, Thyestes ve Phaedra en önemlileri kabul edilir.
+
+**Maddenin ana başlıkları:** Hayatı · Felsefe tarihindeki önemi · Eserleri · Türkçeye çevrilen kitapları · İnternet kaynakları
+
+**Komşu kavramlar:** [Roma](https://tr.wikipedia.org/wiki/Roma) · [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) · [Retorik](https://tr.wikipedia.org/wiki/Retorik) · [İmparator](https://tr.wikipedia.org/wiki/%C4%B0mparator)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca) · CC BY-SA 4.0 — Görsel: Calidius · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg)*
+
+---
+
+## 4. Epiktetos
+
+![Epiktetos](../../assets/lessons/epictetus.webp)
+
+Epiktetos (Grekçe: Ἐπίκτητος) (d. 55 – ö. 135), Yunan stoacı filozof. Muhtemelen Hierapolis, Frigya'da köle olarak doğdu. Kuzeybatı Yunanistan'daki Nicopolis'e sürülene kadar Antik Roma'da yaşadı, hayatının büyük bölümü Nicopolis'de geçti ve orada da öldü. Şayet bir isim verilmişse, ailesince verilen ismi bilinmiyor. Epiktetos sözcüğü Yunancada en basit anlamıyla “kazanılmış, elde edilmiş” anlamına gelen "epiktetos" ismi, daha sonra azat edildiği için bu filozofa bu ismin verildiğini göstermez; özgür kişilere de bu adın verildiği görülmektedir.
+
+Epiktetos gençliğini Neron tarafından azat edilmiş oldukça zengin Epaphroditos'un kölesi olarak Antik Roma'da geçirdi. Köle olarak bile Epiktetos zamanını oldukça verimli kullandı, Musonius Rufus'un gözetiminde stoacı felsefeyle uğraştı.
+
+Sonunda azat edildi ve Roma'da sağlık sorunlarıyla nispeten zor bir hayat sürdürdü. Topal olduğu yaygın bir şekilde kabul edilir. Her ne kadar sebebi konusunda fikir ayrılıkları olsa da, sakat kaldığı biliniyor. Kimi kayıtlar efendisi Epaphroditus'un zulmünün bir sonucu olarak sakat kaldığını söylerken, kimi başka kayıtlar Epaphroditus'un Epiktetos'un çalışmalarını şevkle destekleyen ideal bir efendi olduğunu belirtiyor. 89 – 95 yılları arasında bir tarihte Domitianus tarafından diğer filozoflarla sürgüne gönderildi.
+
+Hayatının en ünlü dönemini başlatan aslına bakılırsa Domitianus'un sürgün kararıdır. Sürülmesinin ardından Epiktetos Nicopolis'e gitti ve orada ünlü bir felsefe okulu kurdu. Bu okul imparator Hadrianus tarafından bile ziyaret edildi ve en meşhur öğrencisi Flavius Arrianus hakkını vererek büyük bir tarihçi oldu.
+
+**Maddenin ana başlıkları:** Hayatı · Düşüncesi · Anısına Yapılanlar
+
+**Komşu kavramlar:** [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Hierapolis](https://tr.wikipedia.org/wiki/Hierapolis) · [Frigya](https://tr.wikipedia.org/wiki/Frigya) · [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Epiktetos) · CC BY-SA 4.0 — Görsel: William Sonmans / Michael Burghers · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Stoacılık** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Stoacılık** maddesinin «Tarih» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+3. **Stoacılık** ile **Atina Agorası** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+4. **Marcus Aurelius** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+5. **Marcus Aurelius** maddesinin «İlk yılları» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+6. **Marcus Aurelius** ile **Latince** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+7. **Lucius Annaeus Seneca** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+8. **Lucius Annaeus Seneca** maddesinin «Hayatı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+9. **Lucius Annaeus Seneca** ile **Roma** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+10. **Epiktetos** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+11. **Epiktetos** maddesinin «Hayatı» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+12. **Epiktetos** ile **Grekçe** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+13. **Stoacılık**, **Marcus Aurelius**, **Lucius Annaeus Seneca**, **Epiktetos** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Stoacı Terminoloji, Antik Felsefe Kavramları ve Zihinsel Hazırlık](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Kontrol Dikotomisi, Bilişsel Çerçeveleme ve Otonom Sinir Sistemi Aksiyomları](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Stres Altında Karar Alma, İrade Mimarisi ve Uygulamalı Stoacı Protokoller](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Kişisel Bilişsel İşletim Sistemi, Biyo-Geribildirim ve Dayanıklılık Projesi](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Stoik Bilişsel Mimari, Otonom Düzenleme ve Stres Altında Karar Alma](04_Arastirma_ve_Bitirme/arastirma_stoik_bilissel_mimari_ve_stres_altinda_karar_alma.md)
+- [Lisansüstü ve Akademik Kariyer — Lisansüstü Stoacı Felsefe, Pozitif Psikoloji ve Karar Kuramı Literatürü](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Performans Psikolojisi, Liderlik Standartları ve Dayanıklılık Akreditasyonu](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

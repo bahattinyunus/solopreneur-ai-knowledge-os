@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Oral hygiene** — Oral hygiene is the practice of keeping one's oral cavity clean and free of disease and other problems (e.g. bad breath) by regular brushing of the teeth (dental hygiene) and adopting good hygiene habits.
+- **Dental hygienist** — A dental hygienist or oral hygienist is a licensed dental professional, registered with a dental association or regulatory body within their country of practice.
+- **Diş fırçası** — Diş fırçası, dişleri temizlemek için kullanılan bir fırça türü.
+- **Dental plaque** — Dental plaque is a biofilm of microorganisms (mostly bacteria, but also fungi) that grows on surfaces within the mouth.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

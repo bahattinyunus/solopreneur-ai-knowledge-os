@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Halkla ilişkiler** — Halkla ilişkiler bir işletmenin, kurumun ya da örgütün bağlantı kurduğu ya da kurabileceği kimselerin anlayış, sempati ve desteğini elde etmek ve bunu devam ettirmek için yaptığı sürekli ve örgütlenmiş bir yönetim…
+- **Basın açıklaması** — Basın açıklaması, basın bildirisi ya da basın bülteni, haber medyası için bir duyurudur.
+- **Basın toplantısı** — Basın toplantısı, herhangi bir konu hakkında bilgi veren kişilerin belli bir konu hakkında açıklamada bulunmak için gazetecileri davet ettiği ve çoğunlukla soru-cevap şeklinde düzenlenen medya etkinliğidir.
+- **Marka** — Marka, bir işletmenin mal veya hizmetlerini bir başka işletmenin mal veya hizmetlerinden ayırt etmeyi sağlaması koşuluyla kişi adları dahil, özellikle sözcükler, şekiller, harfler, sayılar, malların biçimi veya…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

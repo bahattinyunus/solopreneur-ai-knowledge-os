@@ -1,0 +1,139 @@
+[📚 Bölüm](README.md) · [🗂️ Kavram Sözlüğü](../../KAVRAM_SOZLUGU.md) · [🌌 ZEHRA Ana Sayfa](../../readme.md)
+
+# 🧩 Elektronik ve Haberleşme Mühendisliği — Kavram Dosyası
+
+> Bu dosya bölümün 4 çekirdek kavramını tek sayfada toplar: tanım, maddenin ana başlıkları, komşu kavramlar ve çalışma soruları. Metinler `scripts/fetch_concept_dossiers.py` ile Vikipedi'den derlenir (son derleme: 2026-12-23) ve [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılır.
+
+## 🗺️ Kavram Haritası
+
+| # | Kavram | İngilizce karşılığı | İşlendiği ders | Dizinlenen yayın |
+| ---: | :--- | :--- | :--- | ---: |
+| 1 | **Telekomünikasyon mühendisliği** | Telecommunications engineering | [Akademik Hazırlık ve Dil](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md) | 1.165 |
+| 2 | **Anten** | Antenna (radio) | [Temel Bilimler ve Seminerler](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md) | 451.677 |
+| 3 | **Optik fiber** | Optical fiber | [Alan Dersleri ve Pratik](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md) | 319.904 |
+| 4 | **Haberleşme uydusu** | Communications satellite | [Seçmeli ve İleri Uygulama](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md) | 58.493 |
+
+Düz oklar bölümün çekirdek kavramlarını, kesikli oklar her kavramın en yakın komşularını gösterir:
+
+```mermaid
+flowchart LR
+    B(["Elektronik ve Haberleşme Mühendisliği"])
+    B --> K1["Telekomünikasyon mühendisliği"]
+    K1 -.-> K1_1("Haberleşme")
+    K1 -.-> K1_2("Üretim")
+    B --> K2["Anten"]
+    K2 -.-> K2_1("Elektronik")
+    K2 -.-> K2_2("Elektromanyetik dalga")
+    B --> K3["Optik fiber"]
+    K3 -.-> K3_1("Optik")
+    K3 -.-> K3_2("Plastik")
+    B --> K4["Haberleşme uydusu"]
+    K4 -.-> K4_1("Suni uydu")
+```
+
+---
+
+## 1. Telekomünikasyon mühendisliği
+
+![Telekomünikasyon mühendisliği](../../assets/lessons/telecommunications_engineering.webp)
+
+Telekomünikasyon ya da haberleşme mühendisliği, her türlü haberleşme sisteminin tasarım, üretim ve geliştirilmesi üzerine çalışan mühendislik dalıdır.
+
+Temelde telekomünikasyon, işaret işleme ve elektromanyetik uygulamalarıyla ilgili bir mühendislik disiplinidir. GSM, 3G, LTE gibi haberleşme teknolojileriyle ilgilenen haberleşme mühendisleri telekomünikasyon sektöründe çalışmalarına devam etmektedirler. İşaret işleme ise daha çok matematikle ilgili bir konu olup, elektriksel işaretlerin yorumlanıp belirli algoritmalarla işlevsel hale getirilmesiyle ilgili bir alt disiplindir. Elektromanyetik alanı ise antenler ve tıp elektroniğiyle ilgili daha çok matematik ve fizikle ilgili bir bilim alanıdır.
+
+**Komşu kavramlar:** [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme) · [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [GSM](https://tr.wikipedia.org/wiki/GSM) · [3G](https://tr.wikipedia.org/wiki/3G)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Ministry of Information Photo Division Photographer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Telephone_Service_Carries_On,_London,_January_1942_D6437.jpg)*
+
+---
+
+## 2. Anten
+
+![Anten](../../assets/lessons/antenna_radio.webp)
+
+Elektronikte antenler, boşluktaki elektromanyetik dalgaları toplayarak bu dalgaların iletim hatları içerisinde yayılmasını sağlayan ("alıcı anten") veya iletim hatlarından gelen sinyalleri boşluğa dalga olarak yayan ("verici anten") cihazlardır. Antenlerde enerjinin iletimi ve alınması anteni oluşturan metal iletkenlerin uygulanan elektrik akımı ile yüklenmesi ile gerçekleşir. Alıcı antene eşlenen güç sinyalin arttırılması için bir amplifikatöre iletilebilir. Antenler radyo, telsiz ve benzeri kablosuz iletişim cihazlarının temel elemanlarındandır.
+
+Antenler, radyo dalgalarını belirli bir yöne ("yüksek kazançlı anten") veya tüm yönlere eşit bir şekilde ("tümyönlü anten") yaymak için tasarlanabilir. Antenlerde istenilen bir ışıma desenini veya hüzmeleri elde etmek için parabolik yansıtıcı, boynuz veya parazitik eleman gibi ek parçalar kullanılabilir. Anten dizileri de aynı zamanda farklı ışıma desenleri elde etmek için kullanılabilir.
+
+Tarihte antenler ilk kez 1888 yılında Alman fizikçi Heinrich Hertz tarafından üretilmiş ve Hertz'in deneyleri James Clerk Maxwell'in öngördüğü elektromanyetik dalgaların varlığını kanıtlamıştır. 1895 yılı itibari ile Guglielmo Marconi uzun mesafeli radyotelgraf haberleşme için anten tasarımlarına başlamış ve bu çalışması kendisine Nobel Ödülü kazandırmıştır.
+
+**Maddenin ana başlıkları:** Antenlerin özellikleri · Anten tipleri
+
+**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Elektromanyetik dalga](https://tr.wikipedia.org/wiki/Elektromanyetik_dalga) · [Elektrik akımı](https://tr.wikipedia.org/wiki/Elektrik_ak%C4%B1m%C4%B1) · [Amplifikatör](https://tr.wikipedia.org/wiki/Amplifikat%C3%B6r) · [Radyo](https://tr.wikipedia.org/wiki/Radyo)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anten_%28elektronik%29) · CC BY-SA 4.0 — Görsel: Adityamadhav83 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG)*
+
+---
+
+## 3. Optik fiber
+
+![Optik fiber](../../assets/lessons/optical_fiber.webp)
+
+Fiberoptik ya da optik fiber, kendi boyunca içinden ışığın yönlendirebildiği plastik veya cam fiberlerden oluşmuş bir optik liftir. Optik fiberler diğer iletişim malzemelerine oranla uzun mesafelerdeki veri iletişiminin daha hızlı ve yüksek değerlerde yapılabilmesine olanak verdikleri için fiberoptik haberleşme sistemlerinde çok sıklıkla kullanılmaktadırlar. Metal kablolar yerine fiber kabloların kullanılmasının nedeni, daha az kayba neden olmaları ve elektromanyetik etkileşimden etkilenmemeleridir. Optik fiberler aynı zamanda birçok sensör (alıcı) ve benzeri uygulamaların yapımında oldukça sık olarak kullanılmaktadırlar.
+
+Işık, iç yansımalar aracılığıyla Optik fiberin merkezinde tutulmaktadır. Bu sayede fiber bir dalga kılavuzu gibi hareket etmektedir. Çoklu yayınma hatlarını ya da çapraz modları destekleyen fiberlere çok modlu fiberler (İngilizce, multimode fibers- MMF) denilir. Sadece tek bir modu destekleyen fiberlere ise tek modlu fiberler (İngilizce, singlemode fibers - SMF) denilmektedir. Çok modlu fiberler genellikle geniş çaplı bir merkeze sahiptir ve daha çok gücün iletilmesinin gerekli olduğu kısa mesafeli iletişim hatlarında kullanılırlar. Tek modlu fiberler ise 200 metrenin üzerindeki iletişim hatlarında kullanılmaktadırlar.
+
+Fiberoptik kabloları birbirine eklemek elektrik tellerini ya da kablolarını eklemekten çok daha karmaşık bir işlemdir. Fiberlerin birleştirilecek uçları dikkatlice ayrılmalı ve mekanik olarak ya da elektrik arkı ile eritilerek birleştirilmelidir. Ayrıca daha sonra ayrılabilecek şekilde tasarlanmış özel konnektörler de mevcuttur.
+
+**Maddenin ana başlıkları:** Tarihi · Plastik fiberler · Elektrik güç transferi · Preform · Türleri
+
+**Komşu kavramlar:** [Optik](https://tr.wikipedia.org/wiki/Optik) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Lif](https://tr.wikipedia.org/wiki/Lif) · [Kablo](https://tr.wikipedia.org/wiki/Kablo)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Optik_fiber) · CC BY-SA 4.0 — Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg)*
+
+---
+
+## 4. Haberleşme uydusu
+
+![Haberleşme uydusu](../../assets/lessons/communications_satellite.webp)
+
+Haberleşme uyduları iletişim amacıyla uzayda konuşlu olan suni uydulardır. Günümüzde haberleşme uyduları Yersabit Yörünge, Molniya Yörünge ve Alçak Kutupsal Yörüngelerde konumludurlar.
+
+Haberleşme uyduları, sabit iletişim hizmetleri için denizaltı fiberoptik iletişim ağlarını tamamlayıcı bir teknolojiyi sağlar. Karasal iletişim ağının ulaşamadığı coğrafi bölgeler ve hareketli deniz ve hava araçlarıyla iletişim amacıyla da kullanılmaktadırlar.
+
+Üzerinde radyo vericisi olan Sputnik 1 uydusu 1957 yılında SSCB tarafından fırlatılmıştır. Sputnik 1 uydusu uzaya gönderilen ilk uydu olmuştur. Üzerinde manyetik band kaydedici cihaz olan ve sesin iletilmesini sağlayan Project SCORE uydusu, ABD tarafından 1958 yılında uzaya gönderilmiştir.
+
+Yersabit yörüngede konuşlu uydular yerden bakan gözlemciye göre sabit pozisyonda bulunurlar. Yersabit yörüngede bulunan uydular dünya çevresinde dünya ile eşzamanlı olarak hareket ederler.
+
+Bu sayede uyduya yöneltilmiş uydu yer terminali antenleri herhangi bir tarama mekanizmasına ihtiyaç duymaksızın uydular ile verimli ve ucuz bir şekilde haberleşebilir. ve her kullanıcı bundan faydalanabilir.
+
+Türksat 1A (1994)(Yörüngesine oturamadan uyduyu taşıyan Ariane 4 Roketinin beklenmeyen arızası nedeniyle Atlantik Okyanusu'nun güneydoğusuna düştü)
+
+Ömrünü Tamamlamış Türksat Haberleşme Uyduları
+
+Türksat 1B (1994) (Türksat 1A nın Talihsiz kazası sırasında tasarlanan 2.uydu)
+
+**Maddenin ana başlıkları:** Tarihçe · Türkiye Tarafından Fırlatılan Haberleşme Uyduları · Türkiye Tarafından Fırlatılan Haberleşme Uyduları-Kaynakça
+
+**Komşu kavramlar:** [Suni uydu](https://tr.wikipedia.org/wiki/Suni_uydu)
+
+*Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme_uydusu) · CC BY-SA 4.0 — Görsel: Flickr user ideonexus · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg)*
+
+---
+
+## 📝 Çalışma Soruları
+
+1. **Telekomünikasyon mühendisliği** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+2. **Telekomünikasyon mühendisliği** ile **Haberleşme** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+3. **Anten** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+4. **Anten** maddesinin «Antenlerin özellikleri» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+5. **Anten** ile **Elektronik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+6. **Optik fiber** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+7. **Optik fiber** maddesinin «Tarihi» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+8. **Optik fiber** ile **Optik** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+9. **Haberleşme uydusu** kavramını, bu bölümü hiç bilmeyen birine iki cümleyle anlat; ardından tanımını yukarıdaki metinle karşılaştır.
+10. **Haberleşme uydusu** maddesinin «Tarihçe» başlığını oku ve oradaki üç ana fikri kendi cümlelerinle yaz.
+11. **Haberleşme uydusu** ile **Suni uydu** arasındaki ilişkiyi somut bir örnekle açıkla: hangisi diğerini kapsar, hangisi diğerinin aracıdır?
+12. **Telekomünikasyon mühendisliği**, **Anten**, **Optik fiber**, **Haberleşme uydusu** kavramlarını tek bir şemada birleştir ve her oka ilişkiyi adlandıran bir fiil yaz.
+
+## 🔗 Sonraki Adım
+
+- [Akademik Hazırlık ve Dil — Elektronik ve Haberleşme Mühendisliği Terminolojisi ve Akademik Hazırlık Modülü](00_Akademik_Hazirlik_ve_Dil/ders_00_terminoloji_ve_akademik_hazirlik.md)
+- [Temel Bilimler ve Seminerler — Elektronik ve Haberleşme Mühendisliği: Temel Aksiyomlar ve Kuramsal Giriş](01_Temel_Bilimler_ve_Giris/ders_01_temel_aksiyomlar_ve_giris.md)
+- [Alan Dersleri ve Pratik — Elektronik ve Haberleşme Mühendisliği: Çekirdek Kuram ve Uygulama](02_Alan_Dersleri/ders_02_cekirdek_kuram_ve_uygulama.md)
+- [Seçmeli ve İleri Uygulama — Elektronik ve Haberleşme Mühendisliği: İleri Uzmanlık ve Proje Tasarımı](03_Secmeli_ve_Ileri_Uygulama/ders_03_ileri_uzmanlik_ve_proje_tasarimi.md)
+- [Araştırma ve Bitirme — Elektronik ve Haberleşme Mühendisliği: Araştırma Metodolojisi ve Bitirme Projesi](04_Arastirma_ve_Bitirme/ders_04_arastirma_metodolojisi_ve_bitirme_projesi.md)
+- [Lisansüstü ve Akademik Kariyer — Elektronik ve Haberleşme Mühendisliği: Lisansüstü Literatür ve Araştırma Metodolojisi](05_Lisansustu_ve_Akademik_Kariyer/ders_05_lisansustu_literatur_ve_arastirma_metodolojisi.md)
+- [Sertifikasyon ve Endüstriyel Standartlar — Elektronik ve Haberleşme Mühendisliği: Endüstriyel Standartlar ve Sertifikasyon Rehberi](06_Sertifikasyon_ve_Endustriyel_Standartlar/ders_06_endustriyel_standartlar_ve_sertifikasyon_rehberi.md)
+- [Araştırma Gündemi](ARASTIRMA_GUNDEMI.md) — bu kavramlarda en çok atıf alan güncel çalışmalar
+- [Bölüm rehberi](README.md)

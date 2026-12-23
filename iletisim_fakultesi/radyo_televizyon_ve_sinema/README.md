@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Film** — Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir yapıttır.
+- **Televizyon stüdyosu** — Televizyon yapım stüdyosu olarak da adlandırılan televizyon stüdyosu bir kurulum odasıdır.
+- **Film kamerası** — Film kamerası (sine-kamera olarak da bilinir), bir ekranda görüntülenecek hareketli bir görüntü üretmek için film stoğu veya bir görüntü sensörü üzerine hızlı bir şekilde bir dizi fotoğraf çeken bir fotoğraf makinesi…
+- **Radyo yayıncılığı** — Radyo yayıncılığı, sesin (bazen ilgili metadatalar) geniş bir kitleye ulaşması amacıyla radyo dalgalarıyla iletilmesidir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

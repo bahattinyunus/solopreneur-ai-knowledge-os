@@ -85,6 +85,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Sigmund Freud** — Sigma Freud (Almanca telaffuz: [ˈziːkmʊnt ˈfʁɔʏt]; 6 Mayıs 1856-23 Eylül 1939) veya doğum adıyla Sigismund Schlomo Freud, psikolojinin en önemli alt dallarından biri olan psikanaliz biliminin kurucusu olan Avusturya…
+- **İnsan beyni** — İnsan beyni, insan sinir sisteminin merkezi organıdır ve omurilikle birlikte merkezi sinir sistemini oluşturur.
+- **Klasik koşullanma** — Klasik koşullanma ya da tepkisel koşullanma, organizmaların doğal uyarıcılara verdiği doğal tepkileri, yapay uyarıcılara da verip vermediğini denemek için yapılmış deneyler bütünüdür.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

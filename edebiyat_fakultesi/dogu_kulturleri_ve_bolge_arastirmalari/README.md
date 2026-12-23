@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **İpek Yolu** — İpek Yolu (Arapça: طريق الحرير: Çince: 丝绸之路; Farsça: جاده ابریشم; Rusça: Великий Шёлковый Путь; Kırgızca: Cibek Colu), Çin'den başlayarak Anadolu ve Akdeniz aracılığıyla Avrupa'ya kadar uzanan ve dünyaca ünlü ticaret…
+- **Oryantalizm** — Oryantalizm veya Şarkiyatçılık, Yakın Doğu ve Uzak Doğu toplumlarının, kültürlerinin, dillerinin ve halklarının incelendiği Batı kökenli araştırma alanlarının tümüne verilen isimdir.
+- **Semerkant** — Semerkant, Özbekistan'ın 12 ilinden biri olan Semerkant ilinin yönetim merkezi olan şehir.
+- **Çin Seddi** — Çin Seddi, Çin'de bulunan bir dizi tahkimattır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Finansal okuryazarlık** — Finansal okuryazarlık, dünyada paranın nasıl kullanıldığını anlayabilme yeteneği ya da kişinin finansı anlayabilme becerisi olarak tanımlanabilir.
+- **Bileşik faiz** — Bileşik faiz, her devre kazanılan faizin ana paraya ilave edilerek, bu miktara tekrar faiz işletilmesi usulüdür.
+- **Hisse senedi piyasası** — Hisse senedi piyasası, işletmeler üzerindeki sahiplik iddialarını temsil eden ve stok alışverişi yapan alıcı ve satıcıların toplamasıdır.
+- **Madenî para** — Madenî para veya eski dilde sikke; altın, gümüş, bakır, bronz, alüminyum vb. madenlerin alaşımından yapılan para.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

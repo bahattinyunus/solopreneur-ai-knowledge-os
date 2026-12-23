@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Deniz harbi** — Deniz savaşı, denizlerde en az iki devletin mevcut donanmaları arasında gerçekleşen savaşlara verilen isim.
+- **Denizaltı** — Denizaltı, su altında ve su yüzeyinde hareket edebilen bir deniz aracıdır.
+- **Uçak gemisi** — Uçak gemisi, tam uzunlukta bir uçuş güvertesi ve uçakları taşıma, silahlandırma, konuşlandırma ve kurtarma tesisleri gibi olanaklarla donatılmış, açık deniz hava üssü olarak hizmet veren bir savaş gemisidir.
+- **Sonar** — Sonar (Sound Navigation and Ranging), ses dalgalarını kullanarak cismin boyut, uzaklık ve diğer verileri görmemize yarayan alet.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

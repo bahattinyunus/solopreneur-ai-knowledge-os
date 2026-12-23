@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Net sıfır emisyon** — Küresel net sıfır emisyon, insan faaliyetlerinden kaynaklanan sera gazı emisyonları ile bu gazların uzaklaştırılmasının belirli bir süre boyunca dengede olduğu durumu tanımlamaktadır.
+- **Karbon döngüsü** — Karbon döngüsü, ekosistemdeki canlıların yapısını oluşturan en önemli elementlerden biri karbondur.
+- **Yenilenebilir enerji** — Yenilenebilir enerji, güneş ışığı, rüzgar, yağmur, gelgitler, dalgalar ve jeotermal ısı gibi doğal süreçlerle sürekli yenilenen ve insan zaman ölçeğinde tükenmeyen enerji kaynaklarından elde edilen enerjidir.
+- **Sera etkisi** — Sera etkisi, bir gezegenin atmosferinden gelen radyasyonun, gezegenin yüzeyini normalden daha yüksek bir sıcaklığa ulaştırarak ısıtması sürecine denir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

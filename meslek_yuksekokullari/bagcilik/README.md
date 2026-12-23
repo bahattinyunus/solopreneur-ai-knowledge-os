@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Vitikültür** — Viticulture (Latin: vitis cultura, 'vine-growing'), viniculture (vinis cultura, 'wine-growing'), or winegrowing is the cultivation and harvesting of grapes.
+- **Bağ** — Bağ, sofralık üzüm, kuru üzüm,alkolsüz üzüm suyu ve şarapçılık için üzerinde salkımlar halinde üzüm toplanan üzüm bitkisi asmanın yetiştirildiği yerdir.
+- **Üzüm** — Üzüm, çiçekli bitki cinsi Vitis'in yaprak döken odunsu asmalarının bir meyvesidir; botanik açıdan ise bir tür bakka olarak sınıflandırılır.
+- **Vitis vinifera üzüm asması** — Vitis vinifera, the common grape vine, is a species of flowering plant, native to the Mediterranean region, Central Europe, and southwestern Asia, from Morocco and Portugal north to southern Germany and east to…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

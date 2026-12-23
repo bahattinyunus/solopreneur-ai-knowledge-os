@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Restorasyon ekolojisi** — Ecological restoration, or ecosystem restoration, is the process of assisting the recovery of an ecosystem that has been degraded, damaged, destroyed or transformed.
+- **Yeniden ağaçlandırma** — Yeniden ağaçlandırma (zaman zaman yeniden ağaçlandırma), genellikle ormansızlaşma yoluyla tükenen mevcut ormanların ve ormanlık alanların (ağaçlandırma) doğal veya kasıtlı olarak yeniden stoklanmasıdır.
+- **Sulak alan** — Sulak alanlar, yeryüzünün en zengin ve en üretken ekosistemlerini oluşturmaktadır.
+- **Yeniden yabanileştirme** — Rewilding is a form of ecological restoration aimed at increasing biodiversity and restoring natural processes.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

@@ -77,6 +77,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Çalışma ekonomisi** — Çalışma ekonomisi, ücretli işçi pazarının etkinliğiyle dinamiğini anlamaya çalışan iktisat dalıdır.
+- **İşçi sendikası** — İşçi sendikası, çalışanların sosyal, ekonomik hak ve çıkarlarını korumak, sorunlarını çözme amacı ile kurulmuş ekonomik öğeler taşıyan, devlet, siyasi parti ve iktidar örgütlenmelerinden bağımsız örgütlerdir.
+- **Grev** — Grev; çalışanların, yaptıkları işi toplu reddedişinden kaynaklanan iş durdurma eylemidir.
+- **Sanayi Devrimi** — Sanayi Devrimi veya Endüstri Devrimi, insanlık tarihinin Tarım Devrimi'nden sonraki en köklü dönüşümlerinden biri olarak kabul edilen; üretim süreçlerinin daha yaygın, verimli ve mekanikleşmiş bir yapıya evrilmesiyle…
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

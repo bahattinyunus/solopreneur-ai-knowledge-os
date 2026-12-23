@@ -85,6 +85,19 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Toprak bilimi** — Toprak bilimi veya agroloji; (Yunanca "agros" (tarla, kara) ve "logos" çalışma); toprağın yeryüzündeki sınıflandırılması, cinsleri, doğal kaynak alanları gibi konularla ilgilenir.
+- **Toprak horizonları** — Horizon, kelime anlamı olarak toprağı meydana getiren katmanlara horizon adı verilir.
+- **Gübre** — Gübre, bitkinin beslenmesinde gerekli olan kimyasal elementleri sağlamak için toprağa ilave edilen herhangi bir madde.
+- **Kompost** — Kompost, bitkisel ve hayvansal atıkların nemli-oksijenli ortamda bozunarak dönüştüğü organik gübredir.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 

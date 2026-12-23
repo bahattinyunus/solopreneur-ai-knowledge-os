@@ -77,6 +77,18 @@
 > [!TIP]
 > Bu bölüm altına yeni bir ders veya çalışma notu eklerken kök dizindeki [templates/COURSE_TEMPLATE.md](../../templates/COURSE_TEMPLATE.md) şablonunu kopyalayıp ilgili katman klasörüne yerleştirin.
 
+<!-- uaos:kavram -->
+## 🧩 Kavram Dosyası
+
+Bölümün çekirdek kavramları tek sayfada: tanım, ana başlıklar, komşu kavramlar ve çalışma soruları.
+
+- **Zaman yönetimi** — Zaman yönetimi; üreticiliği ve verimliliği artırmak amaçlı olarak, belirli aktiviteler üzerinde harcanan zamanı bilinçli bir şekilde kontrol etme yöntemidir.
+- **Pomodoro Tekniği** — Pomodoro Tekniği, 1980'lerin sonunda Francesco Cirillo tarafından geliştirilen bir zaman yönetimi yöntemidir.
+- **Kum saati** — Kum saatleri içinde kum olan, altı üstü geniş, beli ince, bir sıvının ya da çok ince taneli bir katının bir delikten geçerken daima aynı zamana ihtiyaç göstereceği ilkesine dayanarak çalışan zaman ölçme aracıdır.
+
+Tamamı: [KAVRAM_DOSYASI.md](KAVRAM_DOSYASI.md)
+<!-- /uaos:kavram -->
+
 <!-- uaos:arastirma -->
 ## 📡 Araştırma Gündemi
 
