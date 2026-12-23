@@ -42,7 +42,13 @@ Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, 
 
 **Maddenin ana başlıkları:** Ambalajın tarihi · Malzeme cinslerine göre ambalaj malzemeleri · Ambalaj ve paketlemede kullanılan semboller · Ambalaj türleri · Paketleme makineleri
 
-**Komşu kavramlar:** [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Tüketici](https://tr.wikipedia.org/wiki/T%C3%BCketici) · [Paket](https://tr.wikipedia.org/wiki/Paket) · [Kutu](https://tr.wikipedia.org/wiki/Kutu) · [Teneke](https://tr.wikipedia.org/wiki/Teneke)
+**Komşu kavramlar:**
+
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Tüketici](https://tr.wikipedia.org/wiki/T%C3%BCketici) — Tüketici, iktisadi mal ve hizmetleri belirli bir bedel karşılığında satın alarak kullanan kişidir.
+- [Paket](https://tr.wikipedia.org/wiki/Paket)
+- [Kutu](https://tr.wikipedia.org/wiki/Kutu) — Kutu; çoğunlukla düz bir tabanı ve kapağı bulunan; genellikle küp veya dikdörtgenler prizması şeklinde üretilmiş kap.
+- [Teneke](https://tr.wikipedia.org/wiki/Teneke) — Teneke, iki yüzü elektroliz yoluyla kaplanan sac malzemeye ve bu malzemeden yapılan 20 litrelik kaplara verilen isim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ambalaj) · CC BY-SA 4.0 — Görsel: Astets · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_tubusu2_30x15.jpg)*
 
@@ -66,7 +72,10 @@ Oluklu mukavvakutular ilk olarak cam ve porselen çanak gibi nakliye esnasında 
 
 **Maddenin ana başlıkları:** Tarihçe · Oluklu mukavva üretimi
 
-**Komşu kavramlar:** [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) · [Karton](https://tr.wikipedia.org/wiki/Karton)
+**Komşu kavramlar:**
+
+- [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) — Kâğıt, çoğunlukla yazma işlemlerinde kullanılan, üzerine baskı ya da çizim yapılabilen veya ambalaj amacıyla kullanılan ince malzemedir.
+- [Karton](https://tr.wikipedia.org/wiki/Karton) — Bir karton, genellikle kağıt tahta ve bazen oluklu mukavvadan yapılmış bir kutu veya kaptır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oluklu_mukavva) · CC BY-SA 4.0 — Görsel: Richard Wheeler (Zephyris) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG)*
 
@@ -86,7 +95,13 @@ Paketlenecek ürün, ısıyla şekil verilerek açılan yuvalara yerleştirilir.
 
 Paketlenecek olan ürün çeşidine göre blister malzemesi şeffaf plastik, opak plastik, alüminyum veya karton olabilir.
 
-**Komşu kavramlar:** [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Nem](https://tr.wikipedia.org/wiki/Nem) · [Mikroorganizma](https://tr.wikipedia.org/wiki/Mikroorganizma) · [PVC](https://tr.wikipedia.org/wiki/PVC) · [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7)
+**Komşu kavramlar:**
+
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Nem](https://tr.wikipedia.org/wiki/Nem) — Nem ölçümlerinde; mutlak nem, bağıl nem ve spesifik nem gibi türler hesaplanır.
+- [Mikroorganizma](https://tr.wikipedia.org/wiki/Mikroorganizma) — Bir mikroorganizma (Yunanca mikrós; "küçük" ve ὀργανισμός, organismós; canlı "organizma"'dan gelmektedir.) veya mikrop (genellikle çıplak gözle görülemeyecek kadar küçük anlamında) mikroskobik bir organizmadır.
+- [PVC](https://tr.wikipedia.org/wiki/PVC) — Polivinil klorür, (genelde PVC olarak kısaltılır) oldukça geniş kullanım alanı olan bir plastik polimer.
+- [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) — İlaç, canlı hücre üzerinde oluşturduğu etki ile bir hastalığın tanısını, iyileştirilmesi veya semptomlarının azaltılması amacıyla tedavisini veya bu hastalıktan korunmayı mümkün kılan, canlılara değişik uygulama…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Blister_paketi) · CC BY-SA 4.0 — Görsel: Michiel4 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pharmaceutical_Blister_Pack_b.png)*
 
@@ -112,7 +127,13 @@ Alüminyum kutular genellikle geri dönüştürülmüş alüminyumdan - alüminy
 
 **Maddenin ana başlıkları:** Kullanım
 
-**Komşu kavramlar:** [Konserve kutusu](https://tr.wikipedia.org/wiki/Konserve_kutusu) · [Alüminyum](https://tr.wikipedia.org/wiki/Al%C3%BCminyum) · [Teneke](https://tr.wikipedia.org/wiki/Teneke) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Süt](https://tr.wikipedia.org/wiki/S%C3%BCt)
+**Komşu kavramlar:**
+
+- [Konserve kutusu](https://tr.wikipedia.org/wiki/Konserve_kutusu) — Bir konserve bankası, teneke, teneke kutu, çelik teneke kutu, çelik ambalaj veya kutudur.
+- [Alüminyum](https://tr.wikipedia.org/wiki/Al%C3%BCminyum) — Alüminyum, atom numarası 13 ve simgesi Al olan kimyasal element.
+- [Teneke](https://tr.wikipedia.org/wiki/Teneke) — Teneke, iki yüzü elektroliz yoluyla kaplanan sac malzemeye ve bu malzemeden yapılan 20 litrelik kaplara verilen isim.
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Süt](https://tr.wikipedia.org/wiki/S%C3%BCt) — Süt, memelilerin meme bezleri tarafından üretilen beyaz sıvı bir besindir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Al%C3%BCminyum_kutu) · CC BY-SA 4.0 — Görsel: Marcos André · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drinking_can_ring-pull_tab.jpg)*
 

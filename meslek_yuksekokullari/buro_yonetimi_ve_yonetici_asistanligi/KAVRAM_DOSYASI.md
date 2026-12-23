@@ -40,7 +40,13 @@ Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel
 
 **Maddenin ana başlıkları:** Sınıflandırma
 
-**Komşu kavramlar:** [Departman](https://tr.wikipedia.org/wiki/Departman) · [Konferans odası](https://tr.wikipedia.org/wiki/Konferans_odas%C4%B1) · [Mutfak dolabı](https://tr.wikipedia.org/wiki/Mutfak_dolab%C4%B1) · [Kantin](https://tr.wikipedia.org/wiki/Kantin) · [Beyaz yakalı işçi](https://tr.wikipedia.org/wiki/Beyaz_yakal%C4%B1_i%C5%9F%C3%A7i)
+**Komşu kavramlar:**
+
+- [Departman](https://tr.wikipedia.org/wiki/Departman) — Departman (Fransızca: département; İspanyolca: departamento), Fransızca ve İspanyolca konuşan bazı ülkelerdeki idari yapıların her biridir.
+- [Konferans odası](https://tr.wikipedia.org/wiki/Konferans_odas%C4%B1) — Konferans salonu veya konferans odası, iş konferansları ve toplantılar gibi özel etkinlikler için sağlanan bir odadır.
+- [Mutfak dolabı](https://tr.wikipedia.org/wiki/Mutfak_dolab%C4%B1) — Mutfak dolabı, birçok mutfaklarda yiyecek depolamak, pişirme ekipmanları, sofra servisi için çatal-bıçak takımı ve bulaşıklar için yerleştirilmiş mobilyalardır.
+- [Kantin](https://tr.wikipedia.org/wiki/Kantin) — Bazen ABD dışında kantin olarak adlandırılan bir kafeterya, bir tür yemek servisi yeridir.
+- [Beyaz yakalı işçi](https://tr.wikipedia.org/wiki/Beyaz_yakal%C4%B1_i%C5%9F%C3%A7i) — Beyaz yakalı işçi (İngilizce: white-collar worker), toplumsal sınıf olarak profesyonel, yönetsel veya idari işler yapan kişidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ofis) · CC BY-SA 4.0 — Görsel: Rhododendrites · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg)*
 
@@ -52,7 +58,13 @@ Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel
 
 Sekreter, kâtip ya da yazman, bir şirket veya yönetici için temel büro, kurum ve ofis sorumluluklarını yerine getiren mesleki san. Sekreter, ofise gelen insanlara uzmanlaşmış bir karşılama sunarak iş imgesini yansıtır. Birçok şirket ve kurumlarda sekreterler kişisel asistan olarak çalışırlar. Sekreterin üstlendiği göreve, dala, işverenin büyüklüğüne ve sorumluluk düzeylerine göre farklılıklar gösterir. Çeşitli proje yönetimi, iletişim veya organizasyon becerilerini kullanarak yöneticiler dâhil olmak üzere ofis yönetiminde önemli rol oynarlar.
 
-**Komşu kavramlar:** [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Ofis](https://tr.wikipedia.org/wiki/Ofis) · [Kişisel asistan](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_asistan) · [Proje yönetimi](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi) · [Ofis yönetimi](https://tr.wikipedia.org/wiki/Ofis_y%C3%B6netimi)
+**Komşu kavramlar:**
+
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Ofis](https://tr.wikipedia.org/wiki/Ofis) — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır.
+- [Kişisel asistan](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_asistan) — Kişisel asistan, bir iş türüdür. Günlük iş veya kişisel görevleri ile belirli bir kişiyi assiste eder.
+- [Proje yönetimi](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi) — Proje yönetimi, belirli bir projenin hedef ve amaçlarına ulaşıp bitirilmesi için kaynakların planlanması, organize edilmesi, tedarik edilmesi ve yönetilmesi disiplinidir.
+- [Ofis yönetimi](https://tr.wikipedia.org/wiki/Ofis_y%C3%B6netimi) — Ofis yönetimi, bir şirket ve kurum içinde iş yönetimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sekreter) · CC BY-SA 4.0 — Görsel: Holy Trinity Lutheran Church, Thousand Oaks, California · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secretary_at_work.jpg)*
 
@@ -72,7 +84,13 @@ Sholes'in yaptığı makineyi inceleyen Thomas Edison, elektrikle çalışabilec
 
 **Maddenin ana başlıkları:** Türleri · Günümüzde üretim · Resim galerisi
 
-**Komşu kavramlar:** [Klavye](https://tr.wikipedia.org/wiki/Klavye) · [Dikiş makinesi](https://tr.wikipedia.org/wiki/Diki%C5%9F_makinesi) · [Olivetti](https://tr.wikipedia.org/wiki/Olivetti) · [Olympia](https://tr.wikipedia.org/wiki/Olympia) · [Adler](https://tr.wikipedia.org/wiki/Adler)
+**Komşu kavramlar:**
+
+- [Klavye](https://tr.wikipedia.org/wiki/Klavye) — Klavye (bilgisayar), bilgisayar veri giriş ögesi
+- [Dikiş makinesi](https://tr.wikipedia.org/wiki/Diki%C5%9F_makinesi) — Dikiş makinesi, çeşitli kumaş ve tekstil ürünlerini dikmek için kullanılan bir makinedir.
+- [Olivetti](https://tr.wikipedia.org/wiki/Olivetti) — Ing. C. Olivetti & Co., SpA. Büro makineleri ve bilişim sistemleri üreten çok uluslu İtalyan şirketi.
+- [Olympia](https://tr.wikipedia.org/wiki/Olympia)
+- [Adler](https://tr.wikipedia.org/wiki/Adler) — Adler (eski Almanca adelare ← edelaar = kartal) aşağıdaki anlamlara gelebilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Daktilo) · CC BY-SA 4.0 — Görsel: GodeNehler · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg)*
 

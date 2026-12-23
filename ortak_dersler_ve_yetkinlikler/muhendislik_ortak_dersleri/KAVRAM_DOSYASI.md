@@ -44,7 +44,13 @@ Modern anlamda mühendis, bilim insanlarının ürettiği teorik bilgiyi teknisy
 
 **Maddenin ana başlıkları:** Tanım · Etimoloji · Mühendislik felsefesi · Mühendislik dalları · Disiplinlerarası mühendislik · Diğer mühendislik dalları
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Antropoloji](https://tr.wikipedia.org/wiki/Antropoloji) · [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) · [Astronomi](https://tr.wikipedia.org/wiki/Astronomi)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Antropoloji](https://tr.wikipedia.org/wiki/Antropoloji) — Antropoloji ya da insan bilimi, geçmiş ve günümüz topluluklarında yaşayan insanların çeşitli yönlerini inceleyen bilim dalı.
+- [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) — Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını (eser, alet, yapı, anıt, bitki ve hayvan kalıntıları, insan iskeleti vb.) bilimsel yöntemlerle ortaya çıkararak; tarih, sosyoloji, coğrafya,…
+- [Astronomi](https://tr.wikipedia.org/wiki/Astronomi) — Astronomi veya gök bilimi, gök cisimlerini ve evrende meydana gelen fiziksel olguları inceleyen bir doğa bilimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · CC BY-SA 4.0 — Görsel: Nicolás Pérez · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg)*
 
@@ -66,7 +72,13 @@ Kalkülüs, aslında "küçük çakıl taşı" anlamına gelen Latince bir kelim
 
 **Maddenin ana başlıkları:** Geçmiş · Prensipler · Uygulamalar
 
-**Komşu kavramlar:** [Sonsuz küçük](https://tr.wikipedia.org/wiki/Sonsuz_k%C3%BC%C3%A7%C3%BCk) · [Geometri](https://tr.wikipedia.org/wiki/Geometri) · [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Diferansiyel kalkülüs](https://tr.wikipedia.org/wiki/Diferansiyel_kalk%C3%BCl%C3%BCs)
+**Komşu kavramlar:**
+
+- [Sonsuz küçük](https://tr.wikipedia.org/wiki/Sonsuz_k%C3%BC%C3%A7%C3%BCk) — Sonsuz küçük (İngilizce: infinitesimal), matematikte sezgisel olarak mutlak değeri her pozitif reel sayıdan daha küçük olan ancak sıfırdan farklı bir niceliği ifade eden bir kavramdır.
+- [Geometri](https://tr.wikipedia.org/wiki/Geometri) — Geometri (eski adı Hendese), matematiğin uzamsal ilişkiler ile ilgilenen alt dalıdır.
+- [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) — Aritmetik; matematiğin sayılar arasındaki ilişkiler ile sayıların problem çözmede kullanımı ile ilgilenen dalı.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Diferansiyel kalkülüs](https://tr.wikipedia.org/wiki/Diferansiyel_kalk%C3%BCl%C3%BCs) — Matematikte diferansiyel kalkülüs, fonksiyonların girdileri değiştikçe nasıl değiştiklerini konu alan bir kalkülüs alanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalk%C3%BCl%C3%BCs) · CC BY-SA 4.0 — Görsel: Leonid 2 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Riemann_sqrt.svg)*
 
@@ -84,7 +96,13 @@ Daha önceleri çeşitli takımların (cıvata, somun ve sembol şablonları, ay
 
 **Maddenin ana başlıkları:** CAD (Bilgisayarlı Tasarım) · CAM (Bilgisayarlı Üretim) · Teknik resimde kullanılan araçlar · Görüntüler
 
-**Komşu kavramlar:** [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Mimar](https://tr.wikipedia.org/wiki/Mimar) · [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [Cıvata](https://tr.wikipedia.org/wiki/C%C4%B1vata) · [Aydınger kağıdı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nger_ka%C4%9F%C4%B1d%C4%B1)
+**Komşu kavramlar:**
+
+- [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) — Mühendisler, mühendisliğin uygulayıcıları olarak, işlevsel hedefleri ve gereksinimleri yerine getirmek için makineler, karmaşık sistemler, yapılar, aletler ve malzemeler icat eden, tasarlayan, analiz eden, inşa eden ve…
+- [Mimar](https://tr.wikipedia.org/wiki/Mimar) — Mimar veya arkitekt, yapıları mimari ilkeler (sağlamlık, işlevsellik, estetik) doğrultusunda dizayn eden, bunu yaparken kullanıcı isteklerini göz önünde bulunduran ve genellikle yapım sürecini de kontrol eden,…
+- [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) — Tasarım, bir nesne, süreç veya sistem için kavram veya öneridir.
+- [Cıvata](https://tr.wikipedia.org/wiki/C%C4%B1vata) — Cıvata, birbirine bağlanmak istenen parçaların üzerine delik açılıp ucuna somun takılarak sıkıştırılan bir bağlantı elemanıdır.
+- [Aydınger kağıdı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nger_ka%C4%9F%C4%B1d%C4%B1) — Aydınger kağıdı; kaygan yüzeyli, yarı saydam, genel olarak çizim yaparken ve yapılan çizimleri kopyalarken kullanılan özel bir kâğıt çeşididir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Teknik_resim) · CC BY-SA 4.0 — Görsel: Wedrey · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AcotacionTecnico.svg)*
 
@@ -98,7 +116,11 @@ Sürgülü hesap cetveli, bilimsel hesap makinesinin yaygınlaşması ile 1976'd
 
 Zamanla cetveller üzerine yeni skalalar eklenmiş ve çok fonksiyonlu cetveller ortaya çıkmıştır. Faber Castell'in 2/83 Novo Duplex ürünü (1974) en gelişmiş modellerdendir, üzerinde 140 çeşit hesap yapılabilmektedir.
 
-**Komşu kavramlar:** [Bilimsel hesap makinesi](https://tr.wikipedia.org/wiki/Bilimsel_hesap_makinesi) · [Logaritma](https://tr.wikipedia.org/wiki/Logaritma) · [John Napier](https://tr.wikipedia.org/wiki/John_Napier)
+**Komşu kavramlar:**
+
+- [Bilimsel hesap makinesi](https://tr.wikipedia.org/wiki/Bilimsel_hesap_makinesi) — Bilimsel hesap makinesi bir tür elektronik hesap makinesidir.
+- [Logaritma](https://tr.wikipedia.org/wiki/Logaritma) — Matematikte logaritma, üstel fonksiyonların tersi olan bir matematiksel fonksiyondur.
+- [John Napier](https://tr.wikipedia.org/wiki/John_Napier) — John Napier veya latince Neper, (d. 1 Şubat 1550, Merchiston-Edinburgh - ö. 4 Nisan 1617, Merchiston Castle), Merchiston Baronu ve İskoçyalı bir matematikçi olan Napier, logaritmanın bulucusu olarak bilinir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C3%BCrg%C3%BCl%C3%BC_hesap_cetveli) · CC BY-SA 4.0 — Görsel: ArnoldReinhold · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg)*
 

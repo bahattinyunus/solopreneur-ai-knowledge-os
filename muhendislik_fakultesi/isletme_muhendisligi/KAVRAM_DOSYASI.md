@@ -46,7 +46,10 @@ Mühendislik yönetimi Endüstri Mühendisliği / Sistem Mühendisliği tekniği
 
 **Maddenin ana başlıkları:** Tarihçe · Alanları · Eğitim · Mühendislik Yönetim Danışmanlığı · Meslek Kuruluşları
 
-**Komşu kavramlar:** [Endüstri mühendisliği](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi) · [Sistem mühendisliği](https://tr.wikipedia.org/wiki/Sistem_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Endüstri mühendisliği](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi) — Endüstri mühendisliği ya da sanayi mühendisliği (İngilizce: Industrial engineering), insan, malzeme ve makineden oluşan bütünleşik sistemlerin kuruluş ve devamlılığının yönetimi ile ilgilenen mühendislik dalıdır.
+- [Sistem mühendisliği](https://tr.wikipedia.org/wiki/Sistem_m%C3%BChendisli%C4%9Fi) — Sistem mühendisliği, karmaşık sistemlerin ve bu sistemleri oluşturan alt sistemlerin tasarımı, üretimi ve bakımını, zaman ve maliyet kısıtlarını dikkate alarak gerçekleştirmeyi amaçlayan bir mühendisliktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BChendislik_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Robert Markowitz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robonaut_2%27s_back.jpg)*
 
@@ -62,7 +65,11 @@ Tipik olarak tedarik zinciri doğal kaynakların çevresel ve biyolojik duzenlen
 
 Tedarik zinciri içerisindeki değişimlerin birçoğu farklı şirketler arasında gerçekleşir. Bu şirketler, aynı sınıfa ait şirketler arasında kendi gelirlerini en üst düzeye çıkarmaya gayret gösterirler fakat tedarik zincirlerinde var olan diğer oyunculardan pek haberleri bulunmaz. Yakın zamanlarda, hizmet sunmak ve ürün sağlamak için işbirliği yapmış olan, gevşekçe eşleştirilmiş, kendi kendine örgütlenmiş bu iş ağı "Genişlemiş Girişim" olarak adlandırılmaya başlandı.
 
-**Komşu kavramlar:** [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Doğal kaynaklar](https://tr.wikipedia.org/wiki/Do%C4%9Fal_kaynaklar)
+**Komşu kavramlar:**
+
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Doğal kaynaklar](https://tr.wikipedia.org/wiki/Do%C4%9Fal_kaynaklar) — Doğal kaynaklar, oluşumunda insanların etkisinin olmadığı ve doğal ortam içerisindeki belirli şartlara bağlı olarak oluşan doğal zenginliklerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tedarik_zinciri) · CC BY-SA 4.0 — Görsel: FlippyFlink · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supply_and_demand-stacked4.png)*
 
@@ -80,7 +87,10 @@ Proje yönetiminde gösterilen temel çaba, proje hedef ve amaçlarına ulaşmay
 
 **Maddenin ana başlıkları:** Tarihçe · Yaklaşımlar · Aşamalar
 
-**Komşu kavramlar:** [Proje](https://tr.wikipedia.org/wiki/Proje) · [Esneklik](https://tr.wikipedia.org/wiki/Esneklik)
+**Komşu kavramlar:**
+
+- [Proje](https://tr.wikipedia.org/wiki/Proje) — Proje, bir probleme çözüm bulma ya da beliren bir fırsatı değerlendirmeye yönelik, bir ekibin, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman dahilinde, birtakım kaynaklar kullanarak, müşteri…
+- [Esneklik](https://tr.wikipedia.org/wiki/Esneklik) — Esneklik, bir cismin üzerine kuvvet uygulandığında cismin şeklinin değişmesi; kuvvet kaldırıldığında cismin ilk haline gelmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Ninamorrison · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cogs-Baravs-6-Steps-Project-Management_.png)*
 
@@ -102,7 +112,13 @@ Yöneylem araştırması endüstri mühendisliği ile yakından ilişkilidir. En
 
 **Maddenin ana başlıkları:** Yöneylem araştırmasının kapsamı · Tarihçe · Matematiksel modeller · Topluluklar · Makaleler
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Halim Doğrusöz](https://tr.wikipedia.org/wiki/Halim_Do%C4%9Frus%C3%B6z) · [Science](https://tr.wikipedia.org/wiki/Science) · [Endüstri mühendisliği](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [Halim Doğrusöz](https://tr.wikipedia.org/wiki/Halim_Do%C4%9Frus%C3%B6z) — Halim Doğrusöz (14 Şubat 1922, Malkara, Tekirdağ, 9 Mart 2019, Ankara), Türk makine mühendisi ve akademisyen.
+- [Science](https://tr.wikipedia.org/wiki/Science) — Science, Amerikan Bilimde İlerleme Derneği'nin akademik dergisidir ve dünyanın en prestijli bilimsel dergilerinden biri olarak kabul edilmektedir.
+- [Endüstri mühendisliği](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi) — Endüstri mühendisliği ya da sanayi mühendisliği (İngilizce: Industrial engineering), insan, malzeme ve makineden oluşan bütünleşik sistemlerin kuruluş ve devamlılığının yönetimi ile ilgilenen mühendislik dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%B6neylem_ara%C5%9Ft%C4%B1rmas%C4%B1) · CC BY-SA 4.0 — Görsel: Wiki4des at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Design_Management_in_brief.jpg)*
 

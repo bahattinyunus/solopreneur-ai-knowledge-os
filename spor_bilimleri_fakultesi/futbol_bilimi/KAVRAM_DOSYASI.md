@@ -44,7 +44,13 @@ Her iki kısa kenarında birer kalenin yer aldığı, dikdörtgen şeklindeki bi
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Temel oynanış · Kurallar ve ölçüler · Yönetim kurumları · Yarışmalar · Kadın futbolu · Türevleri ve günlük oynanış
 
-**Komşu kavramlar:** [Takım sporu](https://tr.wikipedia.org/wiki/Tak%C4%B1m_sporu) · [Spor](https://tr.wikipedia.org/wiki/Spor) · [Gol](https://tr.wikipedia.org/wiki/Gol) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Taç atışı](https://tr.wikipedia.org/wiki/Ta%C3%A7_at%C4%B1%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Takım sporu](https://tr.wikipedia.org/wiki/Tak%C4%B1m_sporu) — Takım sporu, aynı amacı paylaşan oyunculardan oluşan takımların karşılaştığı sporlardır.
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Gol](https://tr.wikipedia.org/wiki/Gol) — Gol, futbol, hentbol, hokey ve buz hokeyi gibi spor müsabakalarında, topun kale çizgisini geçmesi ile kazanılan sayının isimdir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Taç atışı](https://tr.wikipedia.org/wiki/Ta%C3%A7_at%C4%B1%C5%9F%C4%B1) — Taç atışı (İngilizcede "dokunmak" anlamında "touch" sözünden); futbolda topun, sahanın yan çizgilerinden dışarı çıkmasının ardından oyunun tekrar başlaması yöntemi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Futbol) · CC BY-SA 4.0 — Görsel: Rick Dikeman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg)*
 
@@ -64,7 +70,10 @@ Her iki kale çizgisinin ortasına birer kale yerleştirilir. Zemine dik iki dir
 
 **Maddenin ana başlıkları:** Sınırları · Kaleler · Kale ve ceza alanı · Diğer ölçüler · Zemin
 
-**Komşu kavramlar:** [Futbol](https://tr.wikipedia.org/wiki/Futbol) · [Futbol kuralları](https://tr.wikipedia.org/wiki/Futbol_kurallar%C4%B1)
+**Komşu kavramlar:**
+
+- [Futbol](https://tr.wikipedia.org/wiki/Futbol) — Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topla oynanan takım sporudur.
+- [Futbol kuralları](https://tr.wikipedia.org/wiki/Futbol_kurallar%C4%B1) — Futbol kuralları, futbolun oynanması için hazırlanan kurallardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Futbol_sahas%C4%B1) · CC BY-SA 4.0 — Görsel: snater.com · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Association_Football_field_diagram_-en.svg)*
 
@@ -80,7 +89,12 @@ Futboldaki dizilişleri tanımlamak için, oyuncuların sahanın boylamasına ye
 
 **Maddenin ana başlıkları:** Terminoloji · Dizilişlerin seçimi ve kullanımı · Tarihsel dizilişler · Çağdaş dizilişler · 1-6-3 · Eksik futbolcuyla dizilişler
 
-**Komşu kavramlar:** [Futbol](https://tr.wikipedia.org/wiki/Futbol) · [Defans](https://tr.wikipedia.org/wiki/Defans) · [Orta saha](https://tr.wikipedia.org/wiki/Orta_saha) · [Futbol sahası](https://tr.wikipedia.org/wiki/Futbol_sahas%C4%B1)
+**Komşu kavramlar:**
+
+- [Futbol](https://tr.wikipedia.org/wiki/Futbol) — Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topla oynanan takım sporudur.
+- [Defans](https://tr.wikipedia.org/wiki/Defans) — Defans (lit. "savunma"), futbol, basketbol ve diğer bazı takım oyunlarında takım halinde yapılan savunmadır.
+- [Orta saha](https://tr.wikipedia.org/wiki/Orta_saha) — Orta saha pozisyonu, futbolda oyuna yön veren ve defans ile forvet arasında köprü görevi gören pozisyondur.
+- [Futbol sahası](https://tr.wikipedia.org/wiki/Futbol_sahas%C4%B1) — Futbol sahası, doğal veya yapay çimle kaplı, futbol maçlarının oynandığı dikdörtgen şeklindeki alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dizili%C5%9F) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leaflet_advert_for_blackburn_rovers_match-1887.jpg)*
 
@@ -100,7 +114,12 @@ Turnuvanın son şampiyonu, 2026'da düzenlenen turnuvada finalde Arjantin'i uza
 
 **Maddenin ana başlıkları:** Tarihçe · Kupa · Format · Ev sahipleri · Yayın ve tanıtım · Seyirciler · Sonuçlar · Ödüller
 
-**Komşu kavramlar:** [FIFA](https://tr.wikipedia.org/wiki/FIFA) · [Futbol](https://tr.wikipedia.org/wiki/Futbol) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [Tek maçlı eleme sistemi](https://tr.wikipedia.org/wiki/Tek_ma%C3%A7l%C4%B1_eleme_sistemi)
+**Komşu kavramlar:**
+
+- [FIFA](https://tr.wikipedia.org/wiki/FIFA) — FIFA ya da açılımıyla Uluslararası Futbol Federasyonu (Fransızca: Fédération Internationale de Football Association), futbol ve futsalın dünya çapındaki en üst düzey yönetim organıdır.
+- [Futbol](https://tr.wikipedia.org/wiki/Futbol) — Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topla oynanan takım sporudur.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
+- [Tek maçlı eleme sistemi](https://tr.wikipedia.org/wiki/Tek_ma%C3%A7l%C4%B1_eleme_sistemi) — Tek maçlı eleme sistemi, bazı spor turnuvalarında iki tarafın tek bir maç üzerinden karşılaştığı ve kaybeden tarafın turnuvayı kazanma şansını kaybettiği sistemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/FIFA_D%C3%BCnya_Kupas%C4%B1) · CC BY-SA 4.0 — Görsel: Djuradj Vujcic · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg)*
 

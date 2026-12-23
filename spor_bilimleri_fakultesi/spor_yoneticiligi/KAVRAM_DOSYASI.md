@@ -42,7 +42,13 @@ Yunanistan'da büyük stadyumlar yapıldı. Romalılar stadyumlar yerine arenala
 
 İlk modern stadyumlar açık hava stadyumlarıydı. Daha sonraları tamamen kapalı stadyumlar yapıldı. Günümüzde inşa edilen stadyumların ana mekanını dikdörtgen seklinde çimlendirilmiş bir saha ile bu sahanın etrafında yer alan pistler oluşturur. Sahanın kenarlarında seyircilerin müsabakaları seyretmesi için tribünler bulunur. Ayrıca sporcuların soyunma odaları, revir, çalışma ve toplantı salonları, radyo ve televizyon muhabirlerinin, naklen yayın ekiplerinin maçları takip ettiği kısımlar, VIP salonları, restoranlar, büfeler ve gişeler de stadyumların bölümlerini oluşturur.
 
-**Komşu kavramlar:** [Spor](https://tr.wikipedia.org/wiki/Spor) · [Asır](https://tr.wikipedia.org/wiki/As%C4%B1r) · [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan) · [Radyo](https://tr.wikipedia.org/wiki/Radyo) · [Televizyon](https://tr.wikipedia.org/wiki/Televizyon)
+**Komşu kavramlar:**
+
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Asır](https://tr.wikipedia.org/wiki/As%C4%B1r) — Yüzyıl veya asır kelime anlamı olarak arka arkaya gelen yüz yılı anlatmak için kullanılır.
+- [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan) — Yunanistan, resmî adıyla Helen Cumhuriyeti, Güneydoğu Avrupa'da yer alan bir ülkedir.
+- [Radyo](https://tr.wikipedia.org/wiki/Radyo) — Radyo, elektromanyetik radyo dalgalarındaki ses modülasyonunu önce elektronik ortama sonra da sese çeviren elektronik alet.
+- [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) — Televizyon veya kısaca TV, bir vericiden elektromanyetik dalga hâlinde yayımlanan görüntü ve seslerin, ekranlı ve hoparlörlü elektronik alıcılar sayesinde yeniden görüntü ve sese çevrilmesini sağlayan haberleşme…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stadyum) · CC BY-SA 4.0 — Görsel: A Cricket Premi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg)*
 
@@ -60,7 +66,13 @@ IOC, 1896 yılında başlayan Modern Yaz Olimpiyat Oyunlarının yanı sıra ilk
 
 **Maddenin ana başlıkları:** Organizasyonları
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Pierre de Coubertin](https://tr.wikipedia.org/wiki/Pierre_de_Coubertin) · [Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1) · [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Pierre de Coubertin](https://tr.wikipedia.org/wiki/Pierre_de_Coubertin) — Pierre de Coubertin (d. 1 Ocak 1863, Paris - ö. 2 Eylül 1937, Cenevre), Fransız pedagog, tarihçi ve sporcu.
+- [Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1) — Olimpiyat Oyunları veya kısaca Olimpiyatlar, Yaz ve Kış Olimpiyat Oyunları olmak üzere iki ayrı kategoride, dört yılda bir düzenlenen uluslararası çok sporlu etkinlik.
+- [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re) — İsviçre, resmî adıyla İsviçre Konfederasyonu, Batı, Orta ve Güney Avrupa'nın kesişme noktasında bulunan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Olimpiyat_Komitesi) · CC BY-SA 4.0 — Görsel: Gzzz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_CIO_2020_(1).jpg)*
 
@@ -72,7 +84,13 @@ IOC, 1896 yılında başlayan Modern Yaz Olimpiyat Oyunlarının yanı sıra ilk
 
 Spor pazarlaması, spor türleri ile ilgili bir pazarlama'dır. Spor pazarlaması; spor yayıncılığı, reklam, sosyal medya, dijital platformlar, bilet satışları, ticaret ve topluluk ilişkileri dahil olmak üzere spor endüstrisinin çok çeşitli sektörlerini içerir.
 
-**Komşu kavramlar:** [Spor](https://tr.wikipedia.org/wiki/Spor) · [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) · [Spor yayıncılığı](https://tr.wikipedia.org/wiki/Spor_yay%C4%B1nc%C4%B1l%C4%B1%C4%9F%C4%B1) · [Reklam](https://tr.wikipedia.org/wiki/Reklam) · [Sosyal medya](https://tr.wikipedia.org/wiki/Sosyal_medya)
+**Komşu kavramlar:**
+
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) — Pazarlama firmaların veya şirketlerin, herhangi ürün veya hizmet'lerin müşterilerinin ilgisini çekeceğini tayin etmeleri ve satış, hizmet, ticaret, reklam, iletişim ve işletme idaresi geliştirmeleri için stratejileri…
+- [Spor yayıncılığı](https://tr.wikipedia.org/wiki/Spor_yay%C4%B1nc%C4%B1l%C4%B1%C4%9F%C4%B1) — Spor yayıncılığı, sporla ilgili haberlerin, maçların, etkinliklerin kitlelere ulaştırılmasıdır.
+- [Reklam](https://tr.wikipedia.org/wiki/Reklam) — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin…
+- [Sosyal medya](https://tr.wikipedia.org/wiki/Sosyal_medya) — Sosyal medya, kullanıcıların internette aradığı, kullandığı ve içerik ürettiği interaktif iletişim platformlarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Spor_pazarlamas%C4%B1) · CC BY-SA 4.0 — Görsel: Nike · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tour_de_France_2006_yellow_jersey_(Floyd_Landis).jpg)*
 

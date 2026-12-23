@@ -44,7 +44,13 @@ Logoped'ler iletişim bozukluğu, konuşma ve dil bozukluğu, bilişsel-iletişi
 
 Dil ve konuşma terapistleri üniversitelerin sağlık bilimleri fakültesine bağlı dil ve konuşma terapisi lisans bölümünde 4 ile 5 yıl arası eğitim almış kişilerdir.
 
-**Komşu kavramlar:** [Odyoloji](https://tr.wikipedia.org/wiki/Odyoloji) · [Optometri](https://tr.wikipedia.org/wiki/Optometri) · [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) · [Fiziksel tıp ve rehabilitasyon](https://tr.wikipedia.org/wiki/Fiziksel_t%C4%B1p_ve_rehabilitasyon) · [Davranışçılık](https://tr.wikipedia.org/wiki/Davran%C4%B1%C5%9F%C3%A7%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Odyoloji](https://tr.wikipedia.org/wiki/Odyoloji) — Odyoloji terimi Latince işitme anlamına gelen “audire” ve tanımlama anlamına gelen Yunanca son ek olan “logos” kelimesinden türemiştir.
+- [Optometri](https://tr.wikipedia.org/wiki/Optometri) — Optometri, gözleri ve ilgili yapıları kusur veya anormallik açısından incelemeyi içeren uzmanlaşmış bir sağlık mesleğidir.
+- [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir.
+- [Fiziksel tıp ve rehabilitasyon](https://tr.wikipedia.org/wiki/Fiziksel_t%C4%B1p_ve_rehabilitasyon) — Fiziksel tıp ve rehabilitasyon (eskiden fizik tedavi ve rehabilitasyon; kısaltılmış olarak FTR), temelde kas-iskelet sistemi hastalıklarının tanısı, konservatif (cerrahi dışı) tedavisi ve rehabilitasyonunu konu edinen…
+- [Davranışçılık](https://tr.wikipedia.org/wiki/Davran%C4%B1%C5%9F%C3%A7%C4%B1l%C4%B1k) — Davranışçılık veya behaviorizm, I. Dünya Savaşı sıralarında bir grup Amerikalı psikoloğun, yapısalcılığa ve işlevselciliğe karşı çıkmaları ve bilincin iç gözlem yöntemi ile incelenmesine kuşku ile bakmaları sonucu…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) · CC BY-SA 4.0 — Görsel: UX Stalin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_-_Broca%27s_and_Wernicke%27s_area_Diagram.svg)*
 
@@ -58,7 +64,13 @@ Ses telleri (plica vocalis), gırtlak boşluğunda bulunan, mukoza salgılayan i
 
 Sesler, nefes alıp-verme esnasında akciğerlerden gelen havanın, ses tellerini, aralarından geçerken titreştirmesi sonucu oluşur. Bu titreşimlerin frekansı, sesin perdesini belirler. Kadınlarda ve çocuklarda ses telleri kısa ve incedir. Bu nedenle kadın ve çocuk sesleri erkeklere nazaran daha yüksek perdedendir.
 
-**Komşu kavramlar:** [Ses](https://tr.wikipedia.org/wiki/Ses) · [Gırtlak](https://tr.wikipedia.org/wiki/G%C4%B1rtlak) · [Mukoza](https://tr.wikipedia.org/wiki/Mukoza) · [Zar](https://tr.wikipedia.org/wiki/Zar) · [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer)
+**Komşu kavramlar:**
+
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Gırtlak](https://tr.wikipedia.org/wiki/G%C4%B1rtlak) — Gırtlak (larinks veya larenks), boynun ön soluk borusunun üst kısmında yer alan bir solunum ve ses organıdır.
+- [Mukoza](https://tr.wikipedia.org/wiki/Mukoza) — Mukoza veya sümükdoku bazı iç organlar ve dışarıya açılan boşluklarda en dış katmanı oluşturan, ektodermik kökenli, kaplayıcı, sümük (mukus) salgılayan zar.
+- [Zar](https://tr.wikipedia.org/wiki/Zar) — Zar; çoğunlukla küp şeklinde, her bir yüzünde 1-6 arası rakamlardan birini temsil eden sayıda nokta bulunan, rastgele sayı üretmeye yarayan araç.
+- [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) — Hava soluyan omurgalılardaki temel solunum organıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ses_teli) · CC BY-SA 4.0 — Görsel: Henry Vandyke Carter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray956.png)*
 
@@ -72,7 +84,11 @@ Kekemelik, sessiz duraksamalar ve kekemelerin ses üretememesi sonucu ortaya ç�
 
 **Maddenin ana başlıkları:** Karakteristiği · Nörolojisi · Kekemeliğin genetiği · Kekemelere yönelik davranışlar
 
-**Komşu kavramlar:** [Ses](https://tr.wikipedia.org/wiki/Ses) · [Hece](https://tr.wikipedia.org/wiki/Hece) · [Yetişkin](https://tr.wikipedia.org/wiki/Yeti%C5%9Fkin)
+**Komşu kavramlar:**
+
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Hece](https://tr.wikipedia.org/wiki/Hece) — Hece veya seslem, kelimeleri oluşturan, en küçük birimi harf olan ve ağzın tek hareketinde sarf edilebilen ses modelidir.
+- [Yetişkin](https://tr.wikipedia.org/wiki/Yeti%C5%9Fkin) — Yetişkin, belirli bir olgunluk düzeyine ulaşmış insan ya da canlıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kekemelik) · CC BY-SA 4.0 — Görsel: Xoaw · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tartamudez_escrita.png)*
 
@@ -90,7 +106,13 @@ Büluğ çağında erkek çocukların gırtlağı hızla büyümeye başlar. Bü
 
 **Maddenin ana başlıkları:** Gırtlak tümörleri · Gırtlak kanserleri
 
-**Komşu kavramlar:** [Ses](https://tr.wikipedia.org/wiki/Ses) · [Yetişkin](https://tr.wikipedia.org/wiki/Yeti%C5%9Fkin) · [Bebek](https://tr.wikipedia.org/wiki/Bebek) · [Boyun](https://tr.wikipedia.org/wiki/Boyun) · [Kıkırdak](https://tr.wikipedia.org/wiki/K%C4%B1k%C4%B1rdak)
+**Komşu kavramlar:**
+
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Yetişkin](https://tr.wikipedia.org/wiki/Yeti%C5%9Fkin) — Yetişkin, belirli bir olgunluk düzeyine ulaşmış insan ya da canlıdır.
+- [Bebek](https://tr.wikipedia.org/wiki/Bebek) — Bebek, bir insanın en küçük hali olan doğum anından itibaren yürüme dönemine kadar olan zaman diliminde aldığı isimdir.
+- [Boyun](https://tr.wikipedia.org/wiki/Boyun) — Boyun, anatomik olarak kafa ve gövde arasında yer alarak bağlantı görevi gören vücut kısmı.
+- [Kıkırdak](https://tr.wikipedia.org/wiki/K%C4%B1k%C4%B1rdak) — Kıkırdak esnek ve pürüzsüz bir bağ dokusu türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C4%B1rtlak) · CC BY-SA 4.0 — Görsel: Olek Remesz (wiki-pl: Orem, commons: Orem) · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Larynx_external_en.svg)*
 

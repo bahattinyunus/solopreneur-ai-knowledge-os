@@ -48,7 +48,13 @@ Rivayete göre, Gazneli, sarayında Firdevsî'ye tarihî, efsanevî birçok resi
 
 **Maddenin ana başlıkları:** İçerik
 
-**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Firdevsî](https://tr.wikipedia.org/wiki/Firdevs%C3%AE) · [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) · [İran edebiyatı](https://tr.wikipedia.org/wiki/%C4%B0ran_edebiyat%C4%B1) · [I. Hüsrev](https://tr.wikipedia.org/wiki/I._H%C3%BCsrev)
+**Komşu kavramlar:**
+
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Firdevsî](https://tr.wikipedia.org/wiki/Firdevs%C3%AE) — Firdevsî (Farsça: حکیم ابوالقاسم فردوسی توسی, d. 940, Tus - ö. 1020 ay.), Samanîler ve Gazneliler dönemleri İran edebiyatının önde gelen Fars şairidir.
+- [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) — İran (Farsça: ایران), resmî adıyla İran İslam Cumhuriyeti (Farsça: جمهوری اسلامی ایران), Batı Asya'da yer alan bir ülkedir.
+- [İran edebiyatı](https://tr.wikipedia.org/wiki/%C4%B0ran_edebiyat%C4%B1) — Fars edebiyatı, Farsça sözlü kompozisyonlardan ve yazılı metinlerden oluşan dünyanın en eski edebiyatlarından biridir.
+- [I. Hüsrev](https://tr.wikipedia.org/wiki/I._H%C3%BCsrev) — I. Hüsrev ya da Farsçada bilinen haliyle Enûşirvân (Farsça: انوشيروان, ölümsüz ruh), Âdil Enûşirvân adıyla da tanınan 531–579 yılları arasında Sasani İmparatorluğu'nun hükümdarıydı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eehn%C3%A2me) · CC BY-SA 4.0 — Görsel: Attributed to Sultan Muhammad · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Court_of_Gayumars_(Cropped).jpg)*
 
@@ -64,7 +70,13 @@ Fars edebiyatının kökleri, Antik Çağ'da Birinci Pers İmparatorluğu dönem
 
 **Maddenin ana başlıkları:** İslamiyet Öncesi · I - Kahramanlık şiiri devri: (10. yüzyıl) · II - Saray şiiri devri (11. yüzyıl) · III - Mistik ve moral devir (13. yüzyıl) · IV - Lirik şiirin parlak devri (14. yüzyıl) · V - Duraklama devri (15. - 16. yüzyıllar) · VI - Yeni devir (17. - 19. yüzyıllar) · VII - Çağdaş devir
 
-**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) · [Orta Asya](https://tr.wikipedia.org/wiki/Orta_Asya) · [Batı Asya](https://tr.wikipedia.org/wiki/Bat%C4%B1_Asya) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu)
+**Komşu kavramlar:**
+
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) — İran (Farsça: ایران), resmî adıyla İran İslam Cumhuriyeti (Farsça: جمهوری اسلامی ایران), Batı Asya'da yer alan bir ülkedir.
+- [Orta Asya](https://tr.wikipedia.org/wiki/Orta_Asya) — Orta Asya, dar anlamıyla geçmişte Sovyetler Birliği'nin parçası olan beş ülkeyi (Kazakistan, Özbekistan, Kırgızistan, Türkmenistan ve Tacikistan) tanımlar.
+- [Batı Asya](https://tr.wikipedia.org/wiki/Bat%C4%B1_Asya) — Batı Asya, Asya'nın en batıdaki bölgesidir. Anadolu, Arap Yarımadası, İran, Mezopotamya, Levant bölgesi, Kıbrıs adası, Sina Yarımadası ve Transkafkasya'yı (kısmen) kapsamaktadır.
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fars_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: User Zereshk on en.wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kelileh_va_Demneh.jpg)*
 
@@ -84,7 +96,13 @@ Hafız, İran edebiyatını olduğu gibi Türk edebiyatını da etkilemiştir. Y
 
 **Maddenin ana başlıkları:** Hayatı · Etkileri
 
-**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Şiraz](https://tr.wikipedia.org/wiki/%C5%9Eiraz) · [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Goethe](https://tr.wikipedia.org/wiki/Goethe)
+**Komşu kavramlar:**
+
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Şiraz](https://tr.wikipedia.org/wiki/%C5%9Eiraz) — Şiraz (Farsça: شیراز,), İran'ın beşinci en kalabalık şehri ve tarihsel olarak Persia olarak bilinen Fars eyaletinin başkentidir.
+- [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) — İran (Farsça: ایران), resmî adıyla İran İslam Cumhuriyeti (Farsça: جمهوری اسلامی ایران), Batı Asya'da yer alan bir ülkedir.
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Goethe](https://tr.wikipedia.org/wiki/Goethe) — Johann Wolfgang von Goethe (28 Ağustos 1749, Frankfurt – 22 Mart 1832, Weimar); Alman hezarfen, edebiyatçı, siyasetçi, ressam ve doğa bilimcidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/H%C3%A2f%C4%B1z-%C4%B1_%C5%9Eir%C3%A2z%C3%AE) · CC BY-SA 4.0 — Görsel: 1570 author, Shiraz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hafiz_at_a_party_(detail)._Divan_of_Hafez,_1570,_Shiraz_(BNF_Suppl._persan_1477).jpg)*
 
@@ -96,7 +114,13 @@ Hafız, İran edebiyatını olduğu gibi Türk edebiyatını da etkilemiştir. Y
 
 İran minyatürü (Farsça: نگارگری ایرانی, negârgari Irâni), kağıt üzerinde süsleme yapılan küçük bir İran resmidir, ister kitap illüstrasyonu isterse ayrı bir sanat eseri olsun, murakka adı verilen bu tür çalışmalardan oluşan bir albümde tutulması amaçlanan ayrı bir sanat eseridir. Minyatür teknikleri, tezhipli el yazmalarındaki Batı Orta Çağ ve Bizans minyatür gelenekleriyle büyük ölçüde karşılaştırılabilir. Aynı derecede köklü bir Pers duvar resmi geleneği olmasına rağmen, minyatürlerin hayatta kalma oranı ve korunma durumu daha iyidir ve minyatürler Batı'da İran resminin en çok bilinen biçimidir ve en önemli örneklerin çoğu Batı veya Türk müzelerindedir. Minyatür resim, 13. yüzyılda İran sanatında önemli bir tür haline gelmiş, Moğol fetihlerinden sonra Çin etkisine girmiş ve geleneğin en yüksek noktasına 15. ve 16. yüzyıllarda ulaşılmıştır. Gelenek bundan sonra bir miktar Batı etkisi altında devam etti ve birçok modern yorumcusu var. İran minyatürü, başta Türkiye'deki Osmanlı minyatürü ve Hindistan alt kıtasındaki Babürlü minyatürü olmak üzere diğer İslami minyatür gelenekleri üzerinde baskın etkiye sahipti.
 
-**Komşu kavramlar:** [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) · [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Osmanlı minyatürü](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_minyat%C3%BCr%C3%BC) · [Hindistan](https://tr.wikipedia.org/wiki/Hindistan)
+**Komşu kavramlar:**
+
+- [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) — İran (Farsça: ایران), resmî adıyla İran İslam Cumhuriyeti (Farsça: جمهوری اسلامی ایران), Batı Asya'da yer alan bir ülkedir.
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Osmanlı minyatürü](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_minyat%C3%BCr%C3%BC) — Osmanlı minyatür sanatı, Osmanlı saray kültürünü yansıtan, el yazmaları gibi lüks öğeleri süsleyen genelde Padişah ve diğer yüksek mertebelilere sunulmuş bir resim sanatıdır.
+- [Hindistan](https://tr.wikipedia.org/wiki/Hindistan) — Hindistan, resmî adıyla Hindistan Cumhuriyeti (Hintçe: भारत गणराज्य Bhārat Gaṇarājya), Güney Asya'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0ran_minyat%C3%BCr%C3%BC) · CC BY-SA 4.0 — Görsel: Kamāl ud-Dīn Behzād · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg)*
 

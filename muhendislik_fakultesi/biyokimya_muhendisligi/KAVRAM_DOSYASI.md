@@ -50,7 +50,13 @@ Organisms or biochemically active substances growing in bioreactors may be subme
 
 **Maddenin ana başlıkları:** Design · Types · Modelling
 
-**Komşu kavramlar:** [Organism](https://en.wikipedia.org/wiki/Organism) · [Stainless steel](https://en.wikipedia.org/wiki/Stainless_steel) · [Cell culture](https://en.wikipedia.org/wiki/Cell_culture) · [Tissue engineering](https://en.wikipedia.org/wiki/Tissue_engineering) · [Bioprocess engineering](https://en.wikipedia.org/wiki/Bioprocess_engineering)
+**Komşu kavramlar:**
+
+- [Organism](https://en.wikipedia.org/wiki/Organism) — An organism is any living thing that functions as an individual.
+- [Stainless steel](https://en.wikipedia.org/wiki/Stainless_steel) — Stainless steel is an iron-based alloy that contains chromium, making it resistant to rust and corrosion.
+- [Cell culture](https://en.wikipedia.org/wiki/Cell_culture) — Cell culture or tissue culture is the process by which cells are grown under controlled conditions, generally outside of their natural environment.
+- [Tissue engineering](https://en.wikipedia.org/wiki/Tissue_engineering) — Tissue engineering is a biomedical engineering discipline that uses a combination of cells, engineering, materials methods, and suitable biochemical and physicochemical factors to restore, maintain, improve, or replace…
+- [Bioprocess engineering](https://en.wikipedia.org/wiki/Bioprocess_engineering) — Biochemical engineering, also known as bioprocess engineering, is a field of study with roots stemming from chemical engineering and biological engineering.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Bioreactor) · CC BY-SA 4.0 — Görsel: GYassineMrabetTalk✉ · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bioreactor_principle.svg)*
 
@@ -70,7 +76,13 @@ Enzimlerin etkinliği başka moleküller tarafından etkilenebilir. İnhibitörl
 
 **Maddenin ana başlıkları:** Etimoloji ve tarih · Adlandırma ve terminoloji · Yapılar ve mekanizmalar · Kofaktörler ve koenzimler · Termodinamik · Kinetik · İnhibisyon · Biyolojik işlev
 
-**Komşu kavramlar:** [Kataliz](https://tr.wikipedia.org/wiki/Kataliz) · [Kimyasal tepkime](https://tr.wikipedia.org/wiki/Kimyasal_tepkime) · [Biyomolekül](https://tr.wikipedia.org/wiki/Biyomolek%C3%BCl) · [Protein](https://tr.wikipedia.org/wiki/Protein) · [Substrat](https://tr.wikipedia.org/wiki/Substrat)
+**Komşu kavramlar:**
+
+- [Kataliz](https://tr.wikipedia.org/wiki/Kataliz) — Katalizör (Yunanca: κατάλυσις; "çözülme"), bir kimyasal tepkimenin aktivasyon enerjisini düşürerek tepkime hızını artıran ve tepkime sonrasında kimyasal yapısında bir değişiklik meydana gelmeyen maddelerdir.
+- [Kimyasal tepkime](https://tr.wikipedia.org/wiki/Kimyasal_tepkime) — Kimyasal tepkime ya da kimyasal reaksiyon, iki veya daha fazla maddenin birbiri ile etkileşmesi sonucu kendi özelliklerini kaybederek yeni özellikte maddeler oluşturmasıdır.
+- [Biyomolekül](https://tr.wikipedia.org/wiki/Biyomolek%C3%BCl) — Biyomolekül, canlılarda yer alan moleküllere verilen isimdir.
+- [Protein](https://tr.wikipedia.org/wiki/Protein) — Proteinler, bir veya daha fazla uzun amino asit artık zincirini içeren büyük biyomoleküller ve makromolekül'lerdir.
+- [Substrat](https://tr.wikipedia.org/wiki/Substrat) — Substrat, biyokimyada enzimlerin tepkimelerinde işlenen maddelere verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Enzim) · CC BY-SA 4.0 — Görsel: Thomas Shafee · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glucosidase_enzyme.png)*
 
@@ -92,7 +104,13 @@ Mikroorganizmalarda, fermantasyon, organik besinlerin anaerobik olarak bozunmas�
 
 **Maddenin ana başlıkları:** Fermantasyonun Biyokimyası · Türleri · Fermantasyon Teknolojisinde Kullanılan Mikroorganizmalar · Fermantasyon Teknolojisinin Çalışma Alanları · Endüstriyel Fermantasyon Yöntemleri · Tarihçe
 
-**Komşu kavramlar:** [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) · [Glikoliz](https://tr.wikipedia.org/wiki/Glikoliz) · [Oksidatif fosforilasyon](https://tr.wikipedia.org/wiki/Oksidatif_fosforilasyon) · [Zimoloji](https://tr.wikipedia.org/wiki/Zimoloji) · [Glukoz](https://tr.wikipedia.org/wiki/Glukoz)
+**Komşu kavramlar:**
+
+- [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) — Oksijen atom numarası 8 olan ve O harfi ile simgelenen kimyasal elementtir.
+- [Glikoliz](https://tr.wikipedia.org/wiki/Glikoliz) — Glikoliz, glikozun enzimlerle pirüvik asite (pirüvat) kadar yıkılması olayıdır.
+- [Oksidatif fosforilasyon](https://tr.wikipedia.org/wiki/Oksidatif_fosforilasyon) — Oksidatif fosforilasyon, canlılarda enerji kaynağı olarak kullanılan ATP sentezinde kullanılan yollardan biridir.
+- [Zimoloji](https://tr.wikipedia.org/wiki/Zimoloji) — Zimoloji veya zimürji, fermantasyon fermantasyon ile ilgili uygulamalı bilim alanı.
+- [Glukoz](https://tr.wikipedia.org/wiki/Glukoz) — Basit bir şeker (monosakkarit) olan glukoz (veya glükoz) yaşam için en önemli karbonhidratlardan biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fermantasyon) · CC BY-SA 4.0 — Görsel: Tjhackmann · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phylogenetic_tree_of_bacteria_and_archaea,_highlighting_those_that_carry_out_fermentation.png)*
 
@@ -118,7 +136,12 @@ Kromatografi, bir karışımın gözenekli bir ortamda, hareketli bir çözücü
 
 **Maddenin ana başlıkları:** Kromatografi türleri
 
-**Komşu kavramlar:** [Pigment](https://tr.wikipedia.org/wiki/Pigment) · [Kimyasal bağlar](https://tr.wikipedia.org/wiki/Kimyasal_ba%C4%9Flar) · [Damıtma](https://tr.wikipedia.org/wiki/Dam%C4%B1tma) · [Ayrımsal kristallendirme](https://tr.wikipedia.org/wiki/Ayr%C4%B1msal_kristallendirme)
+**Komşu kavramlar:**
+
+- [Pigment](https://tr.wikipedia.org/wiki/Pigment) — Pigment ya da boyar madde, suda tamamen veya hemen hemen çözünmeyen renkli bir malzemedir.
+- [Kimyasal bağlar](https://tr.wikipedia.org/wiki/Kimyasal_ba%C4%9Flar) — Kimyasal bağ, atomların veya iyonların molekülleri, kristalleri ve diğer yapıları oluşturmak üzere birleşmesidir.
+- [Damıtma](https://tr.wikipedia.org/wiki/Dam%C4%B1tma) — Damıtma ya da destilasyon, iki veya daha fazla bileşen içeren bir karışımın ısıtılıp, buhar ve sıvı faz oluşturmak suretiyle daha uçucu bileşence zengin karışımların elde edilmesini sağlayan ayırma işlemidir.
+- [Ayrımsal kristallendirme](https://tr.wikipedia.org/wiki/Ayr%C4%B1msal_kristallendirme) — Ayrımsal kristallendirme, karışımdaki iki bileşen de suda çözündüğünden, bileşenlerin farklı çözünürlüklere sahip olmalarından yararlanılarak uygulanan ayırma tekniğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kromatografi) · CC BY-SA 4.0 — Görsel: The original uploader was Natrij at English Wikipedia. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TLC_black_ink.jpg)*
 

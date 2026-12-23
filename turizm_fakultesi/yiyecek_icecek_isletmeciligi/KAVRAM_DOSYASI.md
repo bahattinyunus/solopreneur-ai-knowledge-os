@@ -46,7 +46,13 @@ Restoran bir restorancı veya şube müdürü tarafından yönetilir. Restoran a
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe
 
-**Komşu kavramlar:** [Yemek](https://tr.wikipedia.org/wiki/Yemek) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) · [Küçük işletme](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_i%C5%9Fletme) · [Franchising](https://tr.wikipedia.org/wiki/Franchising) · [Şahıs işletmesi](https://tr.wikipedia.org/wiki/%C5%9Eah%C4%B1s_i%C5%9Fletmesi)
+**Komşu kavramlar:**
+
+- [Yemek](https://tr.wikipedia.org/wiki/Yemek) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
+- [Küçük işletme](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_i%C5%9Fletme) — Küçük işletmeler, özel sektöre ait küçük şirketler, korporasyonlar, ortaklıklar, ev işletmeciliği veya şahıs işletmesi'dir.
+- [Franchising](https://tr.wikipedia.org/wiki/Franchising) — Franchising ya da imtiyaz hakkı, sözleşmeye dayalı, direkt bütünleşmiş bir pazarlama sistemidir.
+- [Şahıs işletmesi](https://tr.wikipedia.org/wiki/%C5%9Eah%C4%B1s_i%C5%9Fletmesi) — Şahıs işletmeler, tek bir kişinin sahip olduğu, yönettiği ve işletme sahibi ile işletme arasında hiçbir hukuki ayrımın bulunmadığı bir işletme türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Restoran) · CC BY-SA 4.0 — Görsel: Mcg2132 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg)*
 
@@ -64,7 +70,13 @@ Suppliers to food service operators are food service distributors, who provide s
 
 **Maddenin ana başlıkları:** Statistics · Health concerns · Types of service · Subsectors of the food service industry · Food safety · Food waste
 
-**Komşu kavramlar:** [US English](https://en.wikipedia.org/wiki/US_English) · [Catering](https://en.wikipedia.org/wiki/Catering) · [Commonwealth English](https://en.wikipedia.org/wiki/Commonwealth_English) · [Businesses](https://en.wikipedia.org/wiki/Businesses) · [Institutions](https://en.wikipedia.org/wiki/Institutions)
+**Komşu kavramlar:**
+
+- [US English](https://en.wikipedia.org/wiki/US_English) — American English, sometimes called United States English or U.S. English, is the set of varieties of the English language native to the United States.
+- [Catering](https://en.wikipedia.org/wiki/Catering) — Catering is the business of providing food and beverages at a variety of venues, including private residences, banquet halls, special event spaces, hotels, business parks, festivals, film locations/studios, and other…
+- [Commonwealth English](https://en.wikipedia.org/wiki/Commonwealth_English) — The English language is widely used in the Commonwealth, having largely been inherited through British colonisation.
+- [Businesses](https://en.wikipedia.org/wiki/Businesses) — Business is the practice of making one's living or making money by producing or buying and selling products (such as goods and services). It is also "any activity or enterprise entered into for profit".
+- [Institutions](https://en.wikipedia.org/wiki/Institutions) — An institution is a humanly devised structure of rules and norms that shape and constrain social behavior.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Food_service) · CC BY-SA 4.0 — Görsel: Karsten Seiferlin · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Curry_dishes.jpg)*
 
@@ -76,7 +88,13 @@ Suppliers to food service operators are food service distributors, who provide s
 
 Menü; bir restoran, kafe ya da diğer yemek servisi yapılan yerlerde sunulan yemek ve içecek seçeneklerinin listesidir. Menüler, müşterilere sunulan çeşitli yemeklerin, içeceklerin ve bunların fiyatlarının yer aldığı, genellikle yazılı bir dokümandır. Menüler, müşterilere sunulan seçenekleri göstermekle kalmaz, aynı zamanda mekanın mutfak stilini ve konseptini de yansıtır.
 
-**Komşu kavramlar:** [Restoran](https://tr.wikipedia.org/wiki/Restoran) · [Kafe](https://tr.wikipedia.org/wiki/Kafe) · [Yemek](https://tr.wikipedia.org/wiki/Yemek) · [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+**Komşu kavramlar:**
+
+- [Restoran](https://tr.wikipedia.org/wiki/Restoran) — Restoran veya lokanta, ücret karşılığında müşterilere yemek ve içecek hazırlanıp servis edilen yer.
+- [Kafe](https://tr.wikipedia.org/wiki/Kafe) — Kafe veya Fransızca orijinal yazımıyla café, müşterilere yiyecek ve içecek servisi yapılan küçük işletme.
+- [Yemek](https://tr.wikipedia.org/wiki/Yemek) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri) — Müşteri, satış, tecim ve ticaret'de sunulan bir ürün ya da hizmetin tüketicisidir.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Men%C3%BC) · CC BY-SA 4.0 — Görsel: Andy Li · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menu_of_Fatto_a_Mano_Pizzeria,_North_Laine_(desserts).jpg)*
 
@@ -92,7 +110,13 @@ profesyonel mutfaklarda Mutfak şefinin yönettiği hizmet kadrosu bulunur. Hiye
 
 Daha küçük mutfak çeşitlerinde daha az personel bulunduğu için mutfak yönetimi yine mutfak şefi tarafında sağlanır. Mutfak kadrosu ise; aşçı, aşçı yardımcıları, bulaşıkçı ve temizlikçilerden oluşur. Mutfak şefinin mutfak yönetimindeki yetkilerinden bazıları; haftalık izinler, çalışanların görev dağılımları, disiplin ve menü yönetimi.
 
-**Komşu kavramlar:** [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) · [Mutfak şefi](https://tr.wikipedia.org/wiki/Mutfak_%C5%9Fefi) · [Hiyerarşi](https://tr.wikipedia.org/wiki/Hiyerar%C5%9Fi) · [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) · [El kitabı](https://tr.wikipedia.org/wiki/El_kitab%C4%B1)
+**Komşu kavramlar:**
+
+- [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) — Atık, kullanılmış, artık istenmeyen ve çevre için zarar oluşturan her türlü maddedir.
+- [Mutfak şefi](https://tr.wikipedia.org/wiki/Mutfak_%C5%9Fefi) — Mutfak şefi, bir restoran ya da otel mutfağını idare eden en üst yetkili aşçıdır.
+- [Hiyerarşi](https://tr.wikipedia.org/wiki/Hiyerar%C5%9Fi) — Hiyerarşi ya da aşama sırası, oluşum açısından (Yunanca: Ἱεραρχία) kelimesine dayanan, bir toplumdaki ya da kuruluştaki bireylerin belirli faktörlere bağlı olarak statü, görev, alt ve üst arası ilişkiler sınıflandıran…
+- [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) — Aşçı restoranlar gibi ortamlarda gıda endüstrisinde tüketime yiyecek hazırlayan bireyler için bir meslektir.
+- [El kitabı](https://tr.wikipedia.org/wiki/El_kitab%C4%B1) — El kitabı, bir konu hakkındaki olguların toplanması veya belirli görevlerin yerine getirilebilmesi için işlemlerin, yöntemlerin anlatıldığı kitap.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mutfak_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos… · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centro_de_Formaci%C3%B3n_Profesional_(8001298786).jpg)*
 

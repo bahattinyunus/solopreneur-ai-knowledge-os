@@ -48,7 +48,11 @@ Wushu ustaları çalışmalarını bir kültür olarak tanımlarlar.
 
 **Maddenin ana başlıkları:** Tarihçe · Wushu Felsefesi · Türkiye'de Wushu
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Akrobasi](https://tr.wikipedia.org/wiki/Akrobasi) · [Bale](https://tr.wikipedia.org/wiki/Bale)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Akrobasi](https://tr.wikipedia.org/wiki/Akrobasi) — Akrobasi geleneksel olarak yerde, ip, tel, bisiklet veya at üstünde yapılan; insan bedeninin denge, koordinasyon ve kıvraklıkla ilgili tüm yetkinliklerinden yararlanan, vücut kontrolüne dayalı bir gösteri sanatıdır.
+- [Bale](https://tr.wikipedia.org/wiki/Bale) — Bale, geçmişte Avrupa saraylarında bir saray dansı olarak icra edilen, zamanla büyük bir evrim geçirerek bir sahne sanatı haline gelen; belli figürlere, adım atışlara dayalı, dünya çapında yaygın bir danstır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Wushu) · CC BY-SA 4.0 — Görsel: Photo from Wushu One Family, · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10th_all_china_games_floor.jpg)*
 
@@ -60,7 +64,13 @@ Wushu ustaları çalışmalarını bir kültür olarak tanımlarlar.
 
 Çin dövüş sanatları, sıklıkla "kung fu" (Çince: 功夫; pinyin: gōng fu) ve "wushu" (Çince: 武术; pinyin: wǔshù) şemsiye terimleriyle bilinir, Çin'de yüzyıllar boyunca geliştirilen yüzlerce dövüş tarzlarıdır. Bu dövüş tarzları genellikle ortak özelliklere göre sınıflandırılır ve bunlar "aile" (家; jiā), "mezhep" (派; pài) ya da "okul" (門; mén) olarak bilinir. Beş Hayvan taklidini içeren Shaolinquan (少林拳) bedensel egzersizleri ya da Çin felsefeleri, dinleri ve efsanelerinden esinlenen antrenman yöntemleri, bahsi geçen ortak özelliklerin bazı örnekleridir. Çi manipülasyonuyla odaklanan tarzlar "içsel" (内家拳; nèijiāquán), kas ve kardiyovasküler fitnesiyle odaklanan tarzlar ise "dışsal" (外家拳; wàijiāquán) olarak bilinir. Coğrafi sınıflandırmalar da yaygın kullanımdadır; ör. "kuzey" (北拳; běiquán) ya da "güney" (南拳; nánquán).
 
-**Komşu kavramlar:** [Çi](https://tr.wikipedia.org/wiki/%C3%87i) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Wushu](https://tr.wikipedia.org/wiki/Wushu)
+**Komşu kavramlar:**
+
+- [Çi](https://tr.wikipedia.org/wiki/%C3%87i) — Çi (Geleneksel Çince: 氣; Basitleştirilmiş Çince: 气; Pinyin: Qi, Japonca okunuşu:Ki); geleneksel Çin düşünce akımlarının ve tıbbının temel kavramlarından biridir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Wushu](https://tr.wikipedia.org/wiki/Wushu) — Wushu (Wuşu), Çin savunma sanatlarına verilen genel addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_d%C3%B6v%C3%BC%C5%9F_sanatlar%C4%B1) · CC BY-SA 4.0 — Görsel: Shi Deru (a.k.a. Shawn Xiangyang Liu) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shi_DeRu_and_Shi_DeYang.jpg)*
 
@@ -78,7 +88,11 @@ Tai-Chi günümüzde çoğunlukla sağlık ve uzun yaşam amacıyla başvurulan 
 
 **Maddenin ana başlıkları:** Stiller · Sağlığa Faydaları
 
-**Komşu kavramlar:** [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Savaş sanatı](https://tr.wikipedia.org/wiki/Sava%C5%9F_sanat%C4%B1) · [Yi Çing](https://tr.wikipedia.org/wiki/Yi_%C3%87ing)
+**Komşu kavramlar:**
+
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Savaş sanatı](https://tr.wikipedia.org/wiki/Sava%C5%9F_sanat%C4%B1) — Savaş Sanatı veya Bingfa (Çince: 孙子兵法, Pinyin: Sūnzĭ Bīngfǎ) Sun Zi tarafından MÖ 6. yüzyılda yazılmış, silahlı kuvvetlerin temel ilkelerini ortaya koyan antik Çince bir kitaptır.
+- [Yi Çing](https://tr.wikipedia.org/wiki/Yi_%C3%87ing) — Yi Jing, (Çince: 易經, Pinyin: Yì Jīng; Wade–Giles: I Ching) Değişimler Kitabı/Klasiği, en eski antik Çin klasik metinlerinden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Taici%C3%A7%C3%BCen) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Mjoseph assumed (based on… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Associaci%C3%B3_Catalana_de_Choy_Li_Fut,_Tai_Chi_Chuan_i_Chi_Kung.jpg)*
 
@@ -94,7 +108,13 @@ Bu sanat sadece erkeklere özgü bir sanattır ve kızlar bu sanatın içinde ye
 
 Şaolin Manastırı ve Pagoda Ormanı, "Dengfeng'in Tarihi Anıtları"nın bir parçası olarak 2010'da UNESCO tarafından Dünya Mirası olarak ilan edilmiştir.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Pirinç](https://tr.wikipedia.org/wiki/Pirin%C3%A7) · [Tavuk](https://tr.wikipedia.org/wiki/Tavuk) · [UNESCO](https://tr.wikipedia.org/wiki/UNESCO) · [Dünya Mirası](https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Pirinç](https://tr.wikipedia.org/wiki/Pirin%C3%A7) — Pirinç, Buğdaygiller familyasından Oryza sativa (Asya pirinci) veya daha az yaygın olarak Oryza glaberrima (Afrika pirinci) türüne ait bitki ve bu bitkinin tohumlarıdır.
+- [Tavuk](https://tr.wikipedia.org/wiki/Tavuk) — Tavuk (Latince: Gallus gallus domesticus), sülüngiller familyasından evcilleştirilebilir bir kuş alt türüdür ve genelde çiftliklerde yetiştirilir.
+- [UNESCO](https://tr.wikipedia.org/wiki/UNESCO) — Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (İngilizce: United Nations Educational, Scientific and Cultural Organization, kısaca UNESCO); eğitim, sanat, bilim ve kültür alanlarında uluslararası iş birliği…
+- [Dünya Mirası](https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1) — Dünya Mirası, UNESCO tarafından listelenen, özel kültürel veya fiziksel öneme sahip yerlerden (orman, dağ, göl, ada, çöl, anıt, kompleks veya şehir gibi) her birine verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eaolin_Manast%C4%B1r%C4%B1) · CC BY-SA 4.0 — Görsel: Gary Todd from Xinzheng, China · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg)*
 

@@ -46,7 +46,12 @@ Bu nedenle çevresine danışır ancak son kararı tüm sorumluluğu alarak hep 
 
 Temel yaklaşım olarak; çevresinde bulunan bireyleri hitabet gücü, sahip olduğu bilgi ve vizyonu ile etkileyip, sürükleyen bir yapıya sahiptir. İnsanları dinler ve anlamak için özel çaba sarf eder. Çevresindeki herkesin en iyi yanlarını geliştirmelerine olanak sağlayacak olumlu değişim ve sürekli öğrenme ortamları sağlar. Sahip olduğu güçlü sosyal değerler sayesinde çevresinde yarattığı "karizma" sahip olduğu örnek kişilik ve tutarlı davranışları, diğer insanlar için etkin bir rol modeli olmasına yol açar.
 
-**Komşu kavramlar:** [Sezgi](https://tr.wikipedia.org/wiki/Sezgi) · [Zeka](https://tr.wikipedia.org/wiki/Zeka) · [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Kişi](https://tr.wikipedia.org/wiki/Ki%C5%9Fi)
+**Komşu kavramlar:**
+
+- [Sezgi](https://tr.wikipedia.org/wiki/Sezgi) — Sezgi; felsefe, mistisizm, ezoterizm ve farklı öğreti sistemlerinde farklı anlamlarda kullanılan terim.
+- [Zeka](https://tr.wikipedia.org/wiki/Zeka) — Zekâ ya da psikolojide anlak, zihnin öğrenme, öğrenilenden yararlanabilme, yeni durumlara uyabilme ve yeni çözüm yolları bulabilme yeteneğidir.
+- [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) — Bilgi, genellikle geçerliliği veya doğruluğu varsayılacak şekilde mümkün olan en yüksek kesinlik derecesi ile karakterize edilen, kişiler veya gruplar için mevcut olan bir dizi gerçek.
+- [Kişi](https://tr.wikipedia.org/wiki/Ki%C5%9Fi) — Kişi ya da şahıs; akıl, ahlak, bilinç gibi özellikleri olan ve akrabalık, mülkiyet, yasal sorumluluk gibi kültürel temelli sosyal ilişkilere sahip insani varlıktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Liderlik) · CC BY-SA 4.0 — Görsel: ABAC Indonesia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wishnu_Wardhana_-_Opening_APEC_CEO_Summit_2013.jpg)*
 
@@ -68,7 +73,13 @@ Among the requirements for effective teamwork are an adequate team size. The con
 
 **Maddenin ana başlıkları:** History · Effective teamwork characteristics · Basic team dynamics · Processes · Training to improve teamwork · Drawbacks and benefits
 
-**Komşu kavramlar:** [Team](https://en.wikipedia.org/wiki/Team) · [Goal](https://en.wikipedia.org/wiki/Goal) · [Social system](https://en.wikipedia.org/wiki/Social_system) · [Planning](https://en.wikipedia.org/wiki/Planning) · [Role](https://en.wikipedia.org/wiki/Role)
+**Komşu kavramlar:**
+
+- [Team](https://en.wikipedia.org/wiki/Team) — A team is a group of individuals (human or non-human) working together to achieve their goal.
+- [Goal](https://en.wikipedia.org/wiki/Goal) — A goal or objective is an idea of the future or desired result that a person or a group of people envision, plan, and commit to achieve.
+- [Social system](https://en.wikipedia.org/wiki/Social_system) — In sociology, a social system is the patterned network of relationships constituting a coherent whole that exist between individuals, groups, and institutions.
+- [Planning](https://en.wikipedia.org/wiki/Planning) — Planning is the process of thinking regarding the activities required to achieve a desired goal.
+- [Role](https://en.wikipedia.org/wiki/Role) — A role (also rôle or social role) is a set of connected behaviors, rights, obligations, beliefs, and norms as conceptualized by people in a social situation.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Teamwork) · CC BY-SA 4.0 — Görsel: UNICEF Ukraine from Kyiv, Ukraine · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UNICEF_DSC03709_(21074874624).jpg)*
 
@@ -90,7 +101,10 @@ Kürek sporu, sporcuların birbirleri ile yarışarak göl, nehir ve denizde kü
 
 **Maddenin ana başlıkları:** Tarih · Kürek sporu uygulama çeşitleri · Kurallar · Olimpiyatlarda kürek
 
-**Komşu kavramlar:** [Spor](https://tr.wikipedia.org/wiki/Spor) · [Kürekçi](https://tr.wikipedia.org/wiki/K%C3%BCrek%C3%A7i)
+**Komşu kavramlar:**
+
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Kürekçi](https://tr.wikipedia.org/wiki/K%C3%BCrek%C3%A7i) — Kürekçi bir yer ismidir ve şu anlamlara gelebilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCrek_%28spor%29) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG)*
 
@@ -108,7 +122,13 @@ The conductor typically stands on a raised podium with a large music stand for t
 
 **Maddenin ana başlıkları:** Nomenclature · History · Technique · Field conducting · Roles · Training and education
 
-**Komşu kavramlar:** [Music](https://en.wikipedia.org/wiki/Music) · [Performance](https://en.wikipedia.org/wiki/Performance) · [Orchestra](https://en.wikipedia.org/wiki/Orchestra) · [Concert](https://en.wikipedia.org/wiki/Concert) · [Tempo](https://en.wikipedia.org/wiki/Tempo)
+**Komşu kavramlar:**
+
+- [Music](https://en.wikipedia.org/wiki/Music) — Music is the arrangement of sound to create some combination of form, harmony, melody, rhythm, or otherwise expressive content.
+- [Performance](https://en.wikipedia.org/wiki/Performance) — A performance is an act or process of staging or presenting a play, concert, or other forms of entertainment.
+- [Orchestra](https://en.wikipedia.org/wiki/Orchestra) — An orchestra (; OR-ki-strə) is a large instrumental ensemble typical of classical music or jazz, which combines instruments from different families.
+- [Concert](https://en.wikipedia.org/wiki/Concert) — A concert, known informally as a gig or show, is a live performance of music in front of an audience.
+- [Tempo](https://en.wikipedia.org/wiki/Tempo) — In musical terminology, tempo (from Italian for 'time'; plural 'tempos', or tempi from the Italian plural), measured in beats per minute, is the speed or pace of a given composition, and is often also an indication of…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Conducting) · CC BY-SA 4.0 — Görsel: Unknown photographer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_-_1950s.JPG)*
 

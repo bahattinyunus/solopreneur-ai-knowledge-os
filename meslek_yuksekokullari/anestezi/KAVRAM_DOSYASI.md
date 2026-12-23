@@ -42,7 +42,13 @@ Anestezi, duyumsama yokluğudur. Genel anestezi, geçici bilinç kaybı ile birl
 
 **Maddenin ana başlıkları:** Anestezi Tarihi · Anestezi türleri
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) · [Beden](https://tr.wikipedia.org/wiki/Beden) · [Lokal anestezi](https://tr.wikipedia.org/wiki/Lokal_anestezi) · [Anestezikler](https://tr.wikipedia.org/wiki/Anestezikler)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır.
+- [Beden](https://tr.wikipedia.org/wiki/Beden) — İnsan vücudu bir insanın tüm yapısıdır. Birlikte dokular ve ardından organları ve sonra organ sistemlerini oluşturan birçok farklı hücre türünden oluşur.
+- [Lokal anestezi](https://tr.wikipedia.org/wiki/Lokal_anestezi) — Lokal anestezi, vücudun sadece belirli bir bölgesini uyuşturan bir anestezi türüdür.
+- [Anestezikler](https://tr.wikipedia.org/wiki/Anestezikler) — Anestezik, hücrelerin özellikle sinir sistemi hücrelerinin biyolojik fonksiyonlarını geçici olarak yavaşlatan veya durduran ilaç.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anestezi) · CC BY-SA 4.0 — Görsel: William Campbell · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_gray_wolf_being_radio-collared.jpg)*
 
@@ -60,7 +66,9 @@ Gelişmiş ülkelerde en sık kullanılan tür, sürekli akışlı anestezi maki
 
 **Maddenin ana başlıkları:** Tarihçe · Vaporizatör · Tipik makine bileşenleri
 
-**Komşu kavramlar:** [Anestezi](https://tr.wikipedia.org/wiki/Anestezi)
+**Komşu kavramlar:**
+
+- [Anestezi](https://tr.wikipedia.org/wiki/Anestezi) — Anestezi (Yunanca yoksunluk öneki an- ve aesthētos, "hissetmek"), genellikle cerrahi müdahalelerden önce uygulanan, bedenin tümünün ya da belli bir bölümünün ağrıya duyarsız hâle gelmesini sağlayan işleme verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anestezi_makinesi) · CC BY-SA 4.0 — Görsel: DiverDave · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maquet_Flow-I_anesthesia_machine.jpg)*
 
@@ -80,7 +88,9 @@ Genellikle genel anestezi gerektiren cerrahi operasyonlarda, yoğun bakım ünit
 
 **Maddenin ana başlıkları:** Uygulama Alanları ve Yöntem
 
-**Komşu kavramlar:** [Soluk borusu](https://tr.wikipedia.org/wiki/Soluk_borusu)
+**Komşu kavramlar:**
+
+- [Soluk borusu](https://tr.wikipedia.org/wiki/Soluk_borusu) — Soluk borusu (veya nefes borusu ya da trachea) vücutta solunan havanın geçtiği, boru şeklinde bir organdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Trakeal_ent%C3%BCbasyon) · CC BY-SA 4.0 — Görsel: Own work by DiverDave (talk) (Transfered by PhilippN/Original… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glidescope_02.JPG)*
 
@@ -94,7 +104,12 @@ Anestezi bilimi ya da Anesteziyoloji (Fransızca: anesthésiologie), herhangi bi
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Anestezi](https://tr.wikipedia.org/wiki/Anestezi) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) · [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji)
+**Komşu kavramlar:**
+
+- [Anestezi](https://tr.wikipedia.org/wiki/Anestezi) — Anestezi (Yunanca yoksunluk öneki an- ve aesthētos, "hissetmek"), genellikle cerrahi müdahalelerden önce uygulanan, bedenin tümünün ya da belli bir bölümünün ağrıya duyarsız hâle gelmesini sağlayan işleme verilen addır.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır.
+- [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) — Fizyoloji (işlevbilim), canlıların mekanik, fiziksel ve biyokimyasal fonksiyonlarını ve sistemlerinin işleyişini inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anesteziyoloji) · CC BY-SA 4.0 — Görsel: Lt.Cmdr. Jesse Ehrenfeld · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physician_anesthesiologist.jpg)*
 

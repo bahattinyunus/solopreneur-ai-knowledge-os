@@ -36,7 +36,13 @@ flowchart LR
 
 Komuta ve kontrol, askerî bir örgütte görevlerin yerine getirilmesi için görevlendirilen kuvvetlerin bir komutan tarafından emir ve talimatların verilmesidir.
 
-**Komşu kavramlar:** [Komutan](https://tr.wikipedia.org/wiki/Komutan) · [Askerî istihbarat](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) · [Askerî tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) · [Askerî teknoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) · [Lojistik](https://tr.wikipedia.org/wiki/Lojistik)
+**Komşu kavramlar:**
+
+- [Komutan](https://tr.wikipedia.org/wiki/Komutan) — Komutan, herhangi silahlı kuvvetler birimini komuta eden askerler için kullanılan genel terimdir, örneğin "manga komutanı", "tugay komutanı", "tabur komutanı" ve "alay komutanı" gibi.
+- [Askerî istihbarat](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) — Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî disiplindir.
+- [Askerî tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) — Askerî tedarik zinciri yönetimi, askeriyede tedarik zinciri yönetimidir.
+- [Askerî teknoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) — Askerî teknoloji, savaş hâlinde kullanılan teknoloji tatbikatı.
+- [Lojistik](https://tr.wikipedia.org/wiki/Lojistik) — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Komuta_ve_kontrol) · CC BY-SA 4.0 — Görsel: U.S. Navy Photo by Photographer's Mate Airman Inez Lawson. (RELEASED) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CIC-USS-CarlVinson-2001.jpg)*
 
@@ -60,7 +66,10 @@ Conceptually, a command center is a source of leadership and guidance to ensure 
 
 **Maddenin ana başlıkları:** Types of command centers · Military and government · In service businesses
 
-**Komşu kavramlar:** [Control room](https://en.wikipedia.org/wiki/Control_room) · [Help desk](https://en.wikipedia.org/wiki/Help_desk)
+**Komşu kavramlar:**
+
+- [Control room](https://en.wikipedia.org/wiki/Control_room) — A control room or operations room is a central space where a large physical facility (such as a power plant) or physically dispersed service (such as a network of driverless transit trains) can be monitored and…
+- [Help desk](https://en.wikipedia.org/wiki/Help_desk) — A help desk is a department or person that provides assistance and information, usually for electronic or computer problems.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Command_center) · CC BY-SA 4.0 — Görsel: Niels Elgaard Larsen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:StevnsfortetWarRoom.JPG)*
 
@@ -76,7 +85,11 @@ The OODA loop (observe, orient, decide, act loop) is a decision-making model dev
 
 **Maddenin ana başlıkları:** Use in law and business · Criticism
 
-**Komşu kavramlar:** [United States Air Force](https://en.wikipedia.org/wiki/United_States_Air_Force) · [Combat operations process](https://en.wikipedia.org/wiki/Combat_operations_process) · [PDCA](https://en.wikipedia.org/wiki/PDCA)
+**Komşu kavramlar:**
+
+- [United States Air Force](https://en.wikipedia.org/wiki/United_States_Air_Force) — The United States Air Force (USAF) is the air service branch of the United States Armed Forces.
+- [Combat operations process](https://en.wikipedia.org/wiki/Combat_operations_process) — Combat operations area - process is undertaken by armed forces during military campaigns, major operations, battles, and engagements to facilitate the setting of objectives, direction of combat, and assessment of the…
+- [PDCA](https://en.wikipedia.org/wiki/PDCA) — PDCA (plan–do–check–act), sometimes called plan–do–check–adjust is an iterative design and management method used in business for the control and continual improvement of processes and products.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/OODA_loop) · CC BY-SA 4.0 — Görsel: Patrick Edwin Moran · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OODA.Boyd.svg)*
 

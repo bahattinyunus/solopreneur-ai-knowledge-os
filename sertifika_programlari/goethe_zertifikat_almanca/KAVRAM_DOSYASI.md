@@ -48,7 +48,13 @@ Almanya'nın geçmişte sömürgesi olan bazı ülkelerde (örneğin Namibya ve 
 
 **Maddenin ana başlıkları:** Etimoloji · Coğrafi dağılım · Alman alfabesi ve telaffuzu
 
-**Komşu kavramlar:** [Hint-Avrupa dil ailesi](https://tr.wikipedia.org/wiki/Hint-Avrupa_dil_ailesi) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Dil ailesi](https://tr.wikipedia.org/wiki/Dil_ailesi) · [Batı Avrupa](https://tr.wikipedia.org/wiki/Bat%C4%B1_Avrupa) · [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Hint-Avrupa dil ailesi](https://tr.wikipedia.org/wiki/Hint-Avrupa_dil_ailesi) — Hint-Avrupa dil ailesi, yüzlerce dil ve lehçe içeren dünyanın en büyük dil ailesi.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Dil ailesi](https://tr.wikipedia.org/wiki/Dil_ailesi) — Dil ailesi, birbiriyle aynı kökten gelen ve soysal açıdan akraba dil topluluğuna verilen ad. Aynı dil ailesine mensup dillerin, ortak bir proto dilden türediği kabul edilir.
+- [Batı Avrupa](https://tr.wikipedia.org/wiki/Bat%C4%B1_Avrupa) — Batı Avrupa, Avrupa kıtasının batısında yer alan bölgeye verilen isim.
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Almanca) · CC BY-SA 4.0 — Görsel: 37ophiuchi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legal_status_of_German_in_the_world.svg)*
 
@@ -66,7 +72,10 @@ Goethe enstitüleri, Goethe merkezleri, kültür toplulukları, okuma salonları
 
 Almanya, Alman dili ve kültürüyle aktif olarak ilgilenen herkese hizmet veriyor. Etkinliklerde özgür ve siyasi açıdan bağımsızdır.
 
-**Komşu kavramlar:** [Almanca](https://tr.wikipedia.org/wiki/Almanca) · [Almanya](https://tr.wikipedia.org/wiki/Almanya)
+**Komşu kavramlar:**
+
+- [Almanca](https://tr.wikipedia.org/wiki/Almanca) — Almanca (Deutsch; Almanca telaffuz: [dɔʏtʃ]), Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Goethe_Enstit%C3%BCs%C3%BC) · CC BY-SA 4.0 — Görsel: Henning Schlottmann (User:H-stt) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oskar-von-Miller-Ring_18_9632.jpg)*
 
@@ -84,7 +93,13 @@ Brandenburg Kapısı, varlığı boyunca sıklıkla önemli tarihi olaylara sahn
 
 **Maddenin ana başlıkları:** Plan
 
-**Komşu kavramlar:** [Almanca](https://tr.wikipedia.org/wiki/Almanca) · [Almanya](https://tr.wikipedia.org/wiki/Almanya) · [Berlin](https://tr.wikipedia.org/wiki/Berlin) · [Brandenburg an der Havel](https://tr.wikipedia.org/wiki/Brandenburg_an_der_Havel) · [II. Friedrich Wilhelm](https://tr.wikipedia.org/wiki/II._Friedrich_Wilhelm)
+**Komşu kavramlar:**
+
+- [Almanca](https://tr.wikipedia.org/wiki/Almanca) — Almanca (Deutsch; Almanca telaffuz: [dɔʏtʃ]), Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
+- [Berlin](https://tr.wikipedia.org/wiki/Berlin) — Berlin, hem yüzölçümü hem de nüfus bakımından Almanya'nın başkenti ve en büyük şehridir.
+- [Brandenburg an der Havel](https://tr.wikipedia.org/wiki/Brandenburg_an_der_Havel) — Brandenburg an der Havel, Almanya'nın Brandenburg eyaletinde bulunan bir kasabadır.
+- [II. Friedrich Wilhelm](https://tr.wikipedia.org/wiki/II._Friedrich_Wilhelm) — Prusya Kralı II. Friedrich Wilhelm (d. 25 Eylül 1744 - ö. 16 Kasım 1797), 1786 ile 1797 yılları arasındaki dönemin Prusya hükümdarı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Brandenburg_Kap%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Thomas Wolf, www.foto-tw.de · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg)*
 
@@ -104,7 +119,13 @@ The first of these volumes, Die deutsche Rechtschreibung (English: The German or
 
 **Maddenin ana başlıkları:** History · Volumes
 
-**Komşu kavramlar:** [Pronunciation](https://en.wikipedia.org/wiki/Pronunciation) · [Dictionary](https://en.wikipedia.org/wiki/Dictionary) · [German language](https://en.wikipedia.org/wiki/German_language) · [Konrad Duden](https://en.wikipedia.org/wiki/Konrad_Duden) · [Bibliographisches Institut GmbH](https://en.wikipedia.org/wiki/Bibliographisches_Institut_GmbH)
+**Komşu kavramlar:**
+
+- [Pronunciation](https://en.wikipedia.org/wiki/Pronunciation) — Pronunciation is the way in which a word or a language is spoken.
+- [Dictionary](https://en.wikipedia.org/wiki/Dictionary) — A dictionary is a listing of words or lexemes—typically base forms—from the lexicon of one or more specific languages, often arranged alphabetically (or by consonantal root for Semitic languages or radical and stroke…
+- [German language](https://en.wikipedia.org/wiki/German_language) — German (Deutsch, pronounced [dɔɪ̯tʃ] ) is a West Germanic language from the Indo-European language family, mainly spoken in Western and Central Europe.
+- [Konrad Duden](https://en.wikipedia.org/wiki/Konrad_Duden) — Konrad Alexander Friedrich Duden (3 January 1829 – 1 August 1911) was a German philologist and teacher.
+- [Bibliographisches Institut GmbH](https://en.wikipedia.org/wiki/Bibliographisches_Institut_GmbH) — The Bibliographisches Institut was a German publishing company founded 1826 in Gotha by Joseph Meyer.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Duden) · CC BY-SA 4.0 — Görsel: Konrad Duden · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duden_woerterbuch_iii.jpg)*
 

@@ -42,7 +42,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Akademik dereceler
 
-**Komşu kavramlar:** [İşletme](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fletme) · [Yönetim](https://tr.wikipedia.org/wiki/Y%C3%B6netim) · [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Denetim](https://tr.wikipedia.org/wiki/Denetim) · [Liderlik](https://tr.wikipedia.org/wiki/Liderlik)
+**Komşu kavramlar:**
+
+- [İşletme](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fletme) — İşletme; kâr amaçlı kurumların kuruluşu, finansmanı, üretim araçlarının sağlanması, üretilen mal ve hizmetlerin pazarlanması, örgütlenmesi, yönetilmesi ve finansal olaylarının izlenmesini inceleyen bir sosyal bilimdir.
+- [Yönetim](https://tr.wikipedia.org/wiki/Y%C3%B6netim) — Bir devletin yönetimi, devleti kontrol eden idari bürokrasi içinde yer alan yasamacılar, idareciler ve hakimlere karşılık gelir.
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Denetim](https://tr.wikipedia.org/wiki/Denetim) — Bağımsız denetim, herhangi bir işletmenin finansal bilgilerinin, kitaplarının, menkul kıymet hesaplarının, yasal kayıtlarının, belgelerinin ve kuponlarının sistematik ve bağımsız bir incelemesidir.
+- [Liderlik](https://tr.wikipedia.org/wiki/Liderlik) — Lider ya da önder, bulunduğu çevreye yarar sağlayan, süregelen gelenekte köklü değişiklikler yapan ve çevreyi yönetmek için sorumluluğu; sezgi, zeka ve bilgiye dayalı karar ve uygulamalarla taşıyan kişiye denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fletme_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Original: MisterMatt Vector: MesserWoland · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Society.svg)*
 
@@ -58,7 +64,13 @@ Daha büyük kuruluşların genellikle üç düzey yöneticisi vardır. Tipik ol
 
 Kârlı organizasyonlarda, yönetimin birincil işlevi, çeşitli paydaşların memnuniyetidir. Bu, genellikle kâr etmeyi (hissedarlar için), makul bir maliyetle değerli ürünler yaratmayı (müşteriler için) ve çalışanlar için harika istihdam fırsatları sağlamayı içerir. Çoğu yönetim modelinde, hissedarlar yönetim kurulu için oy kullanır ve kurul daha sonra üst yönetimi işe alır. Bazı kuruluşlar, yönetici seçmek veya gözden geçirmek için başka yöntemler (çalışan oylama modelleri gibi) denemişlerdir, ancak bu nadirdir.
 
-**Komşu kavramlar:** [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) · [Finans](https://tr.wikipedia.org/wiki/Finans) · [Doğal kaynak](https://tr.wikipedia.org/wiki/Do%C4%9Fal_kaynak) · [Üst düzey yönetim](https://tr.wikipedia.org/wiki/%C3%9Cst_d%C3%BCzey_y%C3%B6netim)
+**Komşu kavramlar:**
+
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) — Kuruluş, kurum, organizasyon veya teşkilat; ortak bir amaç çerçevesinde kurulmuş, ortak bir çalışma düzenine sahip, kendi verimini yönetebilen toplumsal bir düzendir.
+- [Finans](https://tr.wikipedia.org/wiki/Finans) — Finans, para, döviz ve sermaye varlıklarının incelenmesi ve disiplinidir.
+- [Doğal kaynak](https://tr.wikipedia.org/wiki/Do%C4%9Fal_kaynak) — Doğal kaynaklar, oluşumunda insanların etkisinin olmadığı ve doğal ortam içerisindeki belirli şartlara bağlı olarak oluşan doğal zenginliklerdir.
+- [Üst düzey yönetim](https://tr.wikipedia.org/wiki/%C3%9Cst_d%C3%BCzey_y%C3%B6netim) — Üst yönetim veya yönetim ekibi, genellikle bir organizasyon, şirket ve kurumda bir organizasyonun en üst idarecilik düzeyinde bireylerden oluşan bir ekiptir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0darecilik) · CC BY-SA 4.0 — Görsel: Metropolitan Transportation Authority of the State of New York · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_Board_Room_at_2_Broadway_(16458634290).jpg)*
 
@@ -76,7 +88,13 @@ Pazarlama müşterileri tanımlamak, halihazırdaki müşterileri gelecekte de t
 
 **Maddenin ana başlıkları:** Tarihçe · Daha ileri tanımlamalar · Pazarlamanın gelişmesi · Önceki yaklaşımlar · Pazarlama karması (bileşenleri) ve pazarlama yönetimi · Pazarlama araştırması · Pazarlama türleri
 
-**Komşu kavramlar:** [Firma](https://tr.wikipedia.org/wiki/Firma) · [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri)
+**Komşu kavramlar:**
+
+- [Firma](https://tr.wikipedia.org/wiki/Firma) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri) — Müşteri, satış, tecim ve ticaret'de sunulan bir ürün ya da hizmetin tüketicisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pazarlama) · CC BY-SA 4.0 — Görsel: Photo: Bernard Gotfryd - Edited from tif by Cart · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg)*
 
@@ -96,7 +114,12 @@ Fabrika sistemi ile üretim, talep artışı doğrultusunda bir gereksinme olara
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Makine](https://tr.wikipedia.org/wiki/Makine) · [Tüketim](https://tr.wikipedia.org/wiki/T%C3%BCketim) · [Endüstri](https://tr.wikipedia.org/wiki/End%C3%BCstri) · [Sermaye](https://tr.wikipedia.org/wiki/Sermaye)
+**Komşu kavramlar:**
+
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Tüketim](https://tr.wikipedia.org/wiki/T%C3%BCketim) — Tüketim; üretilen mal ve hizmetlerin; gereksinim ve isteklerini karşılamaları amacıyla insanlar tarafından kullanılmasıdır.
+- [Endüstri](https://tr.wikipedia.org/wiki/End%C3%BCstri) — Sanayi, endüstri veya işleyim; devamlı veya belli zamanlarda, makine ve benzeri araçlar kullanarak bir madde veya gücün niteliğini veya biçimini değiştirerek toplu üretimde bulunan faaliyet dalı ve ekonominin ana…
+- [Sermaye](https://tr.wikipedia.org/wiki/Sermaye) — Sermaye veya kapital veya anamal; ekonomi biliminde mal üretmek için kullanılan makine, fabrika gibi fiziksel araçlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fabrika) · CC BY-SA 4.0 — Görsel: AndreasPraefcke · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wolfsburg_VW-Werk.jpg)*
 

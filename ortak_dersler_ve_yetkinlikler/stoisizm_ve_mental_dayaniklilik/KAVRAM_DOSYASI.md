@@ -46,7 +46,13 @@ Stoacılık MS 3. yüzyıla kadar Roma ve Yunan dünyasında gelişti ve tarafta
 
 **Maddenin ana başlıkları:** Tarih · Felsefi sistem · Miras
 
-**Komşu kavramlar:** [Atina Agorası](https://tr.wikipedia.org/wiki/Atina_Agoras%C4%B1) · [Kıbrıslı Zenon](https://tr.wikipedia.org/wiki/K%C4%B1br%C4%B1sl%C4%B1_Zenon) · [Helenistik felsefe](https://tr.wikipedia.org/wiki/Helenistik_felsefe) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) · [Erdem](https://tr.wikipedia.org/wiki/Erdem)
+**Komşu kavramlar:**
+
+- [Atina Agorası](https://tr.wikipedia.org/wiki/Atina_Agoras%C4%B1) — Atina Agorası (Yunanca: Αρχαία Αγορά της Αθήνας; Arhia Agora tis Atinas) ya da bilinen adıyla Klasik Agora, Yunanistan'ın başkenti Atina'da bulunan bir agoradır.
+- [Kıbrıslı Zenon](https://tr.wikipedia.org/wiki/K%C4%B1br%C4%B1sl%C4%B1_Zenon) — Kıbrıslı Zenon (Grekçe: Ζήνων ὁ Κιτιεύς, Zēnōn ho Kitieŭs), MÖ. 334-262 yılları arasında yaşamış olan, Stoa Okulu'nun kurucusu, Yunan filozof.
+- [Helenistik felsefe](https://tr.wikipedia.org/wiki/Helenistik_felsefe) — Antik Çağ Yunan Felsefesinde Aristoteles'ten itibaren Yeni Platonculuk'un ortaya çıkmasına kadar geçen döneme Helenistik felsefe adı verilir.
+- [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) — Felsefe veya düşünbilim; varlık, bilgi, değerler, gerçek, doğruluk, zihin ve dil gibi konularla ilgili soyut, genel ve temel problemlere ilişkin yapılan sistematik çalışmalardır.
+- [Erdem](https://tr.wikipedia.org/wiki/Erdem) — Erdem veya fazilet, ahlaki olarak doğru olan şeyi yapıp yanlış olanı yapmamaktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stoac%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Paolo Monti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg)*
 
@@ -64,7 +70,13 @@ Antoninus, 161 yılında öldükten sonra Marcus, Lucius Aurelius Verus adını 
 
 **Maddenin ana başlıkları:** İlk yılları · Roma imparatoru · Savaşları · Çin'le ilk temas · Ölümü ve halefi · Evliliği ve çocukları · Popüler kültürde Marcus Aurelius
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Roma](https://tr.wikipedia.org/wiki/Roma) · [Roma imparatoru](https://tr.wikipedia.org/wiki/Roma_imparatoru) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Nerva](https://tr.wikipedia.org/wiki/Nerva)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Roma](https://tr.wikipedia.org/wiki/Roma) — Roma (Latince: Rōma) veya Roma komünü, İtalya'nın başkenti ve en kalabalık belediyesidir.
+- [Roma imparatoru](https://tr.wikipedia.org/wiki/Roma_imparatoru) — Roma imparatoru, ilk olarak MÖ 27 yılında teşkil edilen Roma İmparatorluğu'nun hükümdarlarınca kullanılmaya başlanan ünvan.
+- [Filozof](https://tr.wikipedia.org/wiki/Filozof) — Filozof, felsefe ile uğraşan kişidir. Filozof kelimesi Antik Yunanca bilgelik aşığı anlamına gelen φιλόσοφος (filosofos) kelimesinden gelir.
+- [Nerva](https://tr.wikipedia.org/wiki/Nerva) — Marcus Cocceius Nerva (d. 8 Kasım 30 (ya da 35) – ö. 27 Ocak 98). 96 - 98 arası Roma imparatoru.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Marcus_Aurelius) · CC BY-SA 4.0 — Görsel: Daniel Martin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg)*
 
@@ -82,7 +94,13 @@ Bir yazar olarak, felsefe üzerine yazdığı eserler ve birçoğu tragedya olan
 
 **Maddenin ana başlıkları:** Hayatı · Felsefe tarihindeki önemi · Eserleri · Türkçeye çevrilen kitapları · İnternet kaynakları
 
-**Komşu kavramlar:** [Roma](https://tr.wikipedia.org/wiki/Roma) · [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) · [Retorik](https://tr.wikipedia.org/wiki/Retorik) · [İmparator](https://tr.wikipedia.org/wiki/%C4%B0mparator)
+**Komşu kavramlar:**
+
+- [Roma](https://tr.wikipedia.org/wiki/Roma) — Roma (Latince: Rōma) veya Roma komünü, İtalya'nın başkenti ve en kalabalık belediyesidir.
+- [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) — Sokrates (Grekçe telaffuz: /sɔː.krá.tɛːs/, Orta Çağ Yunancası telaffuz: [soˈkra.tis]; Grekçe: Σωκράτης, romanize: Sōkrátēs), Batı felsefesinin kurucularından biri olarak kabul edilen ve ahlaki düşünce geleneğine…
+- [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) — Felsefe veya düşünbilim; varlık, bilgi, değerler, gerçek, doğruluk, zihin ve dil gibi konularla ilgili soyut, genel ve temel problemlere ilişkin yapılan sistematik çalışmalardır.
+- [Retorik](https://tr.wikipedia.org/wiki/Retorik) — Retorik ya da eski ismiyle Belagat, etkileyici ve ikna edici konuşma sanatıdır.
+- [İmparator](https://tr.wikipedia.org/wiki/%C4%B0mparator) — İmparator, kralların da kendisine bağlı olduğu en yüksek hükümdar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca) · CC BY-SA 4.0 — Görsel: Calidius · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg)*
 
@@ -102,7 +120,13 @@ Hayatının en ünlü dönemini başlatan aslına bakılırsa Domitianus'un sür
 
 **Maddenin ana başlıkları:** Hayatı · Düşüncesi · Anısına Yapılanlar
 
-**Komşu kavramlar:** [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Hierapolis](https://tr.wikipedia.org/wiki/Hierapolis) · [Frigya](https://tr.wikipedia.org/wiki/Frigya) · [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan)
+**Komşu kavramlar:**
+
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Filozof](https://tr.wikipedia.org/wiki/Filozof) — Filozof, felsefe ile uğraşan kişidir. Filozof kelimesi Antik Yunanca bilgelik aşığı anlamına gelen φιλόσοφος (filosofos) kelimesinden gelir.
+- [Hierapolis](https://tr.wikipedia.org/wiki/Hierapolis) — Hierapolis (Yunanca: Ἱεράπολις 'kutsal şehir'), Pamukkale (Denizli) yakınlarında bulunan ve Frigler döneminde ana tanrıça Kibele kültünün merkezlerinden biri olarak faaliyet göstermiş bir antik kenttir.
+- [Frigya](https://tr.wikipedia.org/wiki/Frigya) — Frigya veya Firigya (Antik Yunanca: Φρυγία Phrygía), Sakarya Irmağı ile Büyük Menderes'in yukarı çığırları arasında kalan bölgenin eski çağdaki adıdır.
+- [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan) — Yunanistan, resmî adıyla Helen Cumhuriyeti, Güneydoğu Avrupa'da yer alan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Epiktetos) · CC BY-SA 4.0 — Görsel: William Sonmans / Michael Burghers · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg)*
 

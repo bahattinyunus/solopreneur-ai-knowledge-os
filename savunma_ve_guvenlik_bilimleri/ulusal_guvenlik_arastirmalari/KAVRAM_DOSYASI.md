@@ -58,7 +58,13 @@ Sivil savunma teşkilatları, profesyonel arama ve kurtarma ekipleri, acil müda
 
 **Maddenin ana başlıkları:** Türkiye'de millî güvenlik siyasetini saptayan sorumlu organlar
 
-**Komşu kavramlar:** [Ulus](https://tr.wikipedia.org/wiki/Ulus) · [Vatan](https://tr.wikipedia.org/wiki/Vatan) · [Kıta sahanlığı](https://tr.wikipedia.org/wiki/K%C4%B1ta_sahanl%C4%B1%C4%9F%C4%B1) · [Kurum](https://tr.wikipedia.org/wiki/Kurum) · [Asker](https://tr.wikipedia.org/wiki/Asker)
+**Komşu kavramlar:**
+
+- [Ulus](https://tr.wikipedia.org/wiki/Ulus) — Millet ya da ulus, çoğunlukla aynı topraklar üzerinde yaşayan, aralarında dil, tarih, ülkü, duygu, gelenek ve görenek birliği olan insanların oluşturduğu topluluk.
+- [Vatan](https://tr.wikipedia.org/wiki/Vatan) — Anavatan, toplumların ilk yurdu, ilk vatanları, ilk yerleşimleri anlamına gelir.
+- [Kıta sahanlığı](https://tr.wikipedia.org/wiki/K%C4%B1ta_sahanl%C4%B1%C4%9F%C4%B1) — Kıta sahanlığı, jeolojik olarak ülkeyi oluşturan kara parçasının deniz altındaki uzantısıdır ve kıtanın bitip okyanusun başladığı kıtasal çizgiye kadardır.
+- [Kurum](https://tr.wikipedia.org/wiki/Kurum) — Kurum ya da siyah karbon, hidrokarbonların eksik yanmasıyla ortaya çıkan ve saf olmayan karbon parçacıklarından oluşan kütledir.
+- [Asker](https://tr.wikipedia.org/wiki/Asker) — Asker; orduda görevli, erden mareşale kadar rütbeye sahip kişi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik) · CC BY-SA 4.0 — Görsel: President (1981-1989 : Reagan). White House Photographic Office.… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Being_Briefed_By_The_National_Security_Council_Staff_on_The_Libya_Air_Strike_in_The_White_House_Situation_Room_(Left_to_Right)_President_Ronald_Reagan_George_-_DPLA_-_7c6d3dcca4052608e60cd03cc2b61404.jpg)*
 
@@ -76,7 +82,13 @@ Jeopolitik bilimi, coğrafyacı ve siyasi coğrafyacıların öncülüğünde or
 
 Jeopolitik kelimesini kelime olarak incelersek “ jeo ” kelime olarak coğrafyada yer anlamına gelirken politik kelimesi politikadan gelmektedir. Jeopolitik ülkelerin bulunduğu konum ile ülkenin toplumsal, kültürel, ekonomik ve siyasal durumunu ve bunların getirisi olarak askeri, iç ve dış politikasını inceleyen bilim dalıdır. Bu kavram ilk kez İsveçli Coğrafyacı “ Rudolf Kjellen “ tarafından kullanılmıştır.
 
-**Komşu kavramlar:** [Siyasi coğrafya](https://tr.wikipedia.org/wiki/Siyasi_co%C4%9Frafya) · [Bilim dalı](https://tr.wikipedia.org/wiki/Bilim_dal%C4%B1) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [20. yüzyıl](https://tr.wikipedia.org/wiki/20._y%C3%BCzy%C4%B1l) · [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Siyasi coğrafya](https://tr.wikipedia.org/wiki/Siyasi_co%C4%9Frafya) — Siyasi coğrafya, siyasi otorite ve organizasyonlar tarafından alınan kararlar üzerinde coğrafi etmenlerin etkisini, siyasi kararların uygulanmasının coğrafi çevreye etkisi ve bunun sonucunda oluşan coğrafi olayları…
+- [Bilim dalı](https://tr.wikipedia.org/wiki/Bilim_dal%C4%B1) — Bilim dalları, genellikle dört ana gruba ayrılır:
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [20. yüzyıl](https://tr.wikipedia.org/wiki/20._y%C3%BCzy%C4%B1l) — 20. yüzyıl, Gregoryen takvimine göre 1 Ocak 1901'de başlayıp 31 Aralık 2000'de sona eren yüzyıldır.
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jeopolitik) · CC BY-SA 4.0 — Görsel: Abraham Ortelius · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg)*
 
@@ -94,7 +106,13 @@ Güvenlik Konseyi kararları genellikle üye devletler tarafından gönüllü ol
 
 **Maddenin ana başlıkları:** Üyeler · İşleyiş · Dünya barışına katkısı ve karşıt görüşler · Dipnot
 
-**Komşu kavramlar:** [Birleşmiş Milletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) · [Güvenlik](https://tr.wikipedia.org/wiki/G%C3%BCvenlik) · [Barış](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F) · [Uluslararası Adalet Divanı](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Adalet_Divan%C4%B1) · [Birleşmiş Milletler Antlaşması](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Antla%C5%9Fmas%C4%B1)
+**Komşu kavramlar:**
+
+- [Birleşmiş Milletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) — Birleşmiş Milletler (İngilizce: United Nations), resmî kısaltmasıyla BM (İngilizce: UN), 26 Haziran 1945 tarihinde Birleşmiş Milletler Antlaşması'nın imzalanmasıyla kurulan, uluslararası barış ve güvenliği korumak,…
+- [Güvenlik](https://tr.wikipedia.org/wiki/G%C3%BCvenlik) — Güvenlik; toplum yaşamında yasal düzenin aksamadan yürütülmesi, kişilerin korkusuzca yaşayabilmesi durumudur.
+- [Barış](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F) — Barış kelimesi genel anlamda düşmanlığın olmaması anlamında kabul görülür.
+- [Uluslararası Adalet Divanı](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Adalet_Divan%C4%B1) — Uluslararası Adalet Divanı (İngilizce: International Court of Justice, Fransızca: Cour Internationale de Justice), halk arasında Dünya Mahkemesi olarak da bilinen, Birleşmiş Milletler'in (BM) başlıca yargı organı ve…
+- [Birleşmiş Milletler Antlaşması](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Antla%C5%9Fmas%C4%B1) — Birleşmiş Milletler Antlaşması, Birleşmiş Milletler adlı uluslararası örgütü kuran 1945 tarihli antlaşma.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_G%C3%BCvenlik_Konseyi) · CC BY-SA 4.0 — Görsel: Joowwww · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Nations.svg)*
 
@@ -110,7 +128,13 @@ Güvenlik Konseyi kararları genellikle üye devletler tarafından gönüllü ol
 
 En ünlü istihbarat teşkilatları CIA, KGB, Mossad ve MI6'dır.
 
-**Komşu kavramlar:** [İstihbarat](https://tr.wikipedia.org/wiki/%C4%B0stihbarat) · [Millî güvenlik](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik) · [Savunma](https://tr.wikipedia.org/wiki/Savunma) · [Dış politika](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_politika) · [Kamu kurumu](https://tr.wikipedia.org/wiki/Kamu_kurumu)
+**Komşu kavramlar:**
+
+- [İstihbarat](https://tr.wikipedia.org/wiki/%C4%B0stihbarat) — İstihbarat ya da Bilgi alma, siyasi makamlara sunulmak üzere toplanmış ve çözümlenmiş izlemsel veya taktik içerikli işlenmiş bilgilere denir.
+- [Millî güvenlik](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik) — Millî güvenlik, ulus milletin, vatan topraklarının, deniz kıta sahanlığının, millî kurumlar, değerler ve çıkarların tüm askeri, siyasi, diplomatik ve ekonomik imkânlar kullanılarak iç ve dış tehditlerden korunumunu…
+- [Savunma](https://tr.wikipedia.org/wiki/Savunma) — Savunma saldırıyı önleme için yapılan harekettir.
+- [Dış politika](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_politika) — Dış politika, veya dış siyaset, bir siyaset yapma biçimidir.
+- [Kamu kurumu](https://tr.wikipedia.org/wiki/Kamu_kurumu) — Kamu kurumu veya devlet kurumu, bir devletin yönetiminden ve işleyişinden sorumlu kurumdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0stihbarat_te%C5%9Fkilat%C4%B1) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secret_Intelligence_Service_building_-_Vauxhall_Cross_-_Vauxhall_-_London_-_24042004.jpg)*
 

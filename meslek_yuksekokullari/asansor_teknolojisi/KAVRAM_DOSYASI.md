@@ -63,7 +63,9 @@ Otis, Halifax-Vermont'ta Stephen Otis ve Phoebe Glynn'de doğdu. 19 yaşında ev
 
 **Maddenin ana başlıkları:** İlk yıllar · Başarı ve aksilik · Kalıcı başarı · Son yılları ve ölümü · Mirası
 
-**Komşu kavramlar:** [Vermont](https://tr.wikipedia.org/wiki/Vermont)
+**Komşu kavramlar:**
+
+- [Vermont](https://tr.wikipedia.org/wiki/Vermont) — Vermont, Amerika Birleşik Devletleri'nin kuzeydoğusundaki New England bölgesinde yer alan, denize kıyısı olmayan bir eyalettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elisha_Otis) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg)*
 
@@ -81,7 +83,13 @@ Terim olarak yürüyen merdiven anlamına gelen İngilizce "Escalator" ismi ilk 
 
 **Maddenin ana başlıkları:** Tarih
 
-**Komşu kavramlar:** [Merdiven](https://tr.wikipedia.org/wiki/Merdiven) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Asansör](https://tr.wikipedia.org/wiki/Asans%C3%B6r) · [Otel](https://tr.wikipedia.org/wiki/Otel) · [Tren](https://tr.wikipedia.org/wiki/Tren)
+**Komşu kavramlar:**
+
+- [Merdiven](https://tr.wikipedia.org/wiki/Merdiven) — Merdiven, (Farsça: Nerdubân) birbirinden farklı yükseklikte bulunan iki yüzeyi eğimli ya da dik basamaklar yardımıyla birbirine bağlayan mimari yapı.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Asansör](https://tr.wikipedia.org/wiki/Asans%C3%B6r) — Asansör, dikey olarak yük ve insan taşımada kullanılan bir araçtır.
+- [Otel](https://tr.wikipedia.org/wiki/Otel) — Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir tesistir.
+- [Tren](https://tr.wikipedia.org/wiki/Tren) — Tren, raylar üzerinde bir ya da birkaç lokomotif tarafından çekilen veya itilen vagonlardan oluşan ulaşım aracı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%BCr%C3%BCyen_merdiven) · CC BY-SA 4.0 — Görsel: Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg)*
 
@@ -103,7 +111,13 @@ Construction of paternosters was stopped in the mid-1970s out of concern for saf
 
 **Maddenin ana başlıkları:** History · Safety · Surviving examples
 
-**Komşu kavramlar:** [Elevator](https://en.wikipedia.org/wiki/Elevator) · [Filing cabinet](https://en.wikipedia.org/wiki/Filing_cabinet) · [Belt manlift](https://en.wikipedia.org/wiki/Belt_manlift) · [Lord's Prayer](https://en.wikipedia.org/wiki/Lord%27s_Prayer) · [Latin](https://en.wikipedia.org/wiki/Latin)
+**Komşu kavramlar:**
+
+- [Elevator](https://en.wikipedia.org/wiki/Elevator) — An elevator (North American English, Philippine English) or lift (Commonwealth English except Canada) is a machine that vertically transports people or freight between levels.
+- [Filing cabinet](https://en.wikipedia.org/wiki/Filing_cabinet) — A filing cabinet (or sometimes file cabinet in American English) is a piece of office furniture for storing paper documents in file folders.
+- [Belt manlift](https://en.wikipedia.org/wiki/Belt_manlift) — A belt manlift, or manlift, is a device for moving passengers between floors of a building.
+- [Lord's Prayer](https://en.wikipedia.org/wiki/Lord%27s_Prayer) — The Lord's Prayer, also known by its incipit Our Father (Greek: Πάτερ ἡμῶν, romanized: Páter ēmôn; Latin: Pater Noster), is a central Christian prayer attributed to Jesus.
+- [Latin](https://en.wikipedia.org/wiki/Latin) — Latin (lingua Latina or Latinum) is a classical language belonging to the Italic branch of the Indo-European languages.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Paternoster_lift) · CC BY-SA 4.0 — Görsel: Helfmann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paternoster.png)*
 

@@ -50,7 +50,13 @@ Muhasebeye neden gerek duyulduğu, hangi ihtiyaçlara çözüm olarak getirildi�
 
 **Maddenin ana başlıkları:** Tarihi · Muhasebenin amacı, yararları ve ilgilenenleri · Muhasebenin temel kavramları · Muhasebenin İşlevleri
 
-**Komşu kavramlar:** [Denetim](https://tr.wikipedia.org/wiki/Denetim) · [Bütçe](https://tr.wikipedia.org/wiki/B%C3%BCt%C3%A7e) · [Maliyet muhasebesi](https://tr.wikipedia.org/wiki/Maliyet_muhasebesi) · [Çevresel muhasebe](https://tr.wikipedia.org/wiki/%C3%87evresel_muhasebe) · [Finansal muhasebe](https://tr.wikipedia.org/wiki/Finansal_muhasebe)
+**Komşu kavramlar:**
+
+- [Denetim](https://tr.wikipedia.org/wiki/Denetim) — Bağımsız denetim, herhangi bir işletmenin finansal bilgilerinin, kitaplarının, menkul kıymet hesaplarının, yasal kayıtlarının, belgelerinin ve kuponlarının sistematik ve bağımsız bir incelemesidir.
+- [Bütçe](https://tr.wikipedia.org/wiki/B%C3%BCt%C3%A7e) — Bütçe (eski Fransızca: bougette sözcüğünden), devletin, bir kuruluşun, bir aile veya bir kimsenin gelecekteki belirli bir süre için tasarladığı gelir ve giderlerinin tümüdür.
+- [Maliyet muhasebesi](https://tr.wikipedia.org/wiki/Maliyet_muhasebesi) — Maliyet muhasebesi, "ticari malların üretimi ve hizmetlerin gerçekleştirilmesi için yapılan maliyet ölçümlerinin kayıt altına alınması ve raporlanması için sistematik bir prosedür dizisi olarak tanımlanır.
+- [Çevresel muhasebe](https://tr.wikipedia.org/wiki/%C3%87evresel_muhasebe) — Çevresel muhasebe bir muhasebe alt kümesidir, hedefi ekonomik ve çevresel bilgiyi birleştirmektir.
+- [Finansal muhasebe](https://tr.wikipedia.org/wiki/Finansal_muhasebe) — Finansal muhasebe, bir işletme ile ilgili finansal işlemlerin özeti, analizi ve raporlanması ile ilgili muhasebe alanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Muhasebe) · CC BY-SA 4.0 — Görsel: Jacopo de' Barbari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacopo_de_Barbari_(attributed)_-_Portrait_of_Fra_Luca_Pacioli.png)*
 
@@ -70,7 +76,13 @@ Arkadaşı Da Vinci'nin yapıtlarıyla tanındığını ve böylece ölmezler ar
 
 Hint matematikçisi Bhaskara'nın aritmetiğini çeviriyor, o günlerde başlayan ve bugün genelleşen rakamları, kazığa bağlanıp yakılma korkusu duymadan kullanıyordu. Bunu büyük günah ve kiliseye hakaret olarak görebilecek çevreleri yatıştırmak için Egeli ve Mısırlı matematikçilerden de söz ediyor, özellikle Theon'un unutulmuş karekök alma işlemini gösteriyordu.
 
-**Komşu kavramlar:** [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [Venedik](https://tr.wikipedia.org/wiki/Venedik) · [Perugia](https://tr.wikipedia.org/wiki/Perugia) · [Napoli](https://tr.wikipedia.org/wiki/Napoli) · [Milano](https://tr.wikipedia.org/wiki/Milano)
+**Komşu kavramlar:**
+
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [Venedik](https://tr.wikipedia.org/wiki/Venedik) — Venedik (İtalyanca: Venezia [veˈnɛttsia], Venedikçe: Venexia [veˈnɛsja]), kuzeydoğu İtalya'da bir şehir ve Veneto bölgesinin başkentidir.
+- [Perugia](https://tr.wikipedia.org/wiki/Perugia) — Perugia (okunuşu: Peruca), merkezi İtalya'da Umbria bölgesinin merkezi ve aynı ismi taşıyan Perugia ilinin merkezidir.
+- [Napoli](https://tr.wikipedia.org/wiki/Napoli) — Napoli (Napolice: Napule), İtalya'nın Campania bölgesinin başkentidir.
+- [Milano](https://tr.wikipedia.org/wiki/Milano) — Milano, Kuzey İtalya'da bulunan Lombardiya bölgesinde kendi ismini taşıyan Milano ilinde bulunan bir şehir ve bir komündür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Luca_Pacioli) · CC BY-SA 4.0 — Görsel: Attributed to Jacopo de' Barbari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pacioli.jpg)*
 
@@ -94,7 +106,11 @@ Tekdüzen Hesap Planı bilanço hesaplarını beş grupta toplamıştır.
 
 **Maddenin ana başlıkları:** Bilanço eşitliği · Mali Bilanço
 
-**Komşu kavramlar:** [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket)
+**Komşu kavramlar:**
+
+- [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) — İtalyanca (italiano ya da lingua italiana), çoğunluğu İtalya ve İsviçre'nin güneyindeki Ticino kantonunda yaşayan 61 milyon kişi tarafından konuşulan Hint-Avrupa dil ailesine mensup bir Latin dilidir.
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilan%C3%A7o) · CC BY-SA 4.0 — Görsel: Минфин РФ · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81_%D0%BB%D0%B8%D1%81%D1%82_1.png)*
 

@@ -52,7 +52,10 @@ Pasaport kontrolü: Uluslararası uçuşa gidecek olan yolcuların pasaportalrı
 
 **Maddenin ana başlıkları:** İşleyiş yöntemi · İçerdiği bölümler
 
-**Komşu kavramlar:** [Havalimanı](https://tr.wikipedia.org/wiki/Havaliman%C4%B1) · [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak)
+**Komşu kavramlar:**
+
+- [Havalimanı](https://tr.wikipedia.org/wiki/Havaliman%C4%B1) — Havaalanı, hava meydanı veya havalimanı; hava araçlarının kalkması ve inmesi için özel olarak hazırlanmış, hava araçlarının bakım ve diğer ihtiyaçlarının karşılanmasına, yolcu ve yük alınmasına ve verilmesine ilişkin…
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havaliman%C4%B1_terminali) · CC BY-SA 4.0 — Görsel: Benoît Prieur · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_wiew_of_Los_Angeles_International_Airport,_Juy_2022_(2).jpg)*
 
@@ -76,7 +79,11 @@ Günümüzde, network taşıyıcılara örnek olarak Türk Hava Yolları, düş�
 
 **Maddenin ana başlıkları:** Tarihçe · İş Modelleri
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Kargo](https://tr.wikipedia.org/wiki/Kargo)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Kargo](https://tr.wikipedia.org/wiki/Kargo) — Yük, herhangi bir araç veya yük hayvanı ile, genellikle kazanç elde etmek amacıyla taşınan emtia ve mal.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havayolu_%C5%9Firketi) · CC BY-SA 4.0 — Görsel: MarcelX42 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_United_Airlines_Boeing_777-224ER_N77006_(DSC02815).jpg)*
 
@@ -94,7 +101,13 @@ Başta rüzgâr istikameti olmak üzere çeşitli etkenlere bakılarak pistin in
 
 **Maddenin ana başlıkları:** Eğim · Tanımlar · Beyan edilen mesafeler · İşaretler
 
-**Komşu kavramlar:** [Kalkış](https://tr.wikipedia.org/wiki/Kalk%C4%B1%C5%9F) · [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) · [Rule](https://tr.wikipedia.org/wiki/Rule) · [Açı](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1) · [Rüzgâr tulumu](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_tulumu)
+**Komşu kavramlar:**
+
+- [Kalkış](https://tr.wikipedia.org/wiki/Kalk%C4%B1%C5%9F) — Kalkış; uçabilen canlılar ve hava taşıtlarının yer, su ve diğer yüzeylerle temasının kesilerek uçmaya başlaması.
+- [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) — Dikdörtgen, karşılıklı kenarları birbirine eşit, dik ve paralel olan dörtgene denir.
+- [Rule](https://tr.wikipedia.org/wiki/Rule) — Rule veya taksi; bir hava taşıtının kendi gücünü (motor vs.) kullanarak yerdeki yolculuğu.
+- [Açı](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1) — Açı, başlangıç noktaları ortak olan iki ışının birleşimidir.
+- [Rüzgâr tulumu](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_tulumu) — Rüzgâr tulumu; yüzey rüzgârının yönünü ve şiddetini tespit etmekte kullanılan, içi hava ile dolduğunda yere paralel konuma gelen ve rüzgâr içine dönen, kumaş vb. malzemelerden üretilmiş araç.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pist_%28havac%C4%B1l%C4%B1k%29) · CC BY-SA 4.0 — Görsel: Don Ramey Logan · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palm_Springs_International_Airport_photo_Don_Ramey_Logan.jpg)*
 
@@ -116,7 +129,12 @@ Most ground services are not directly related to the actual flying of the aircra
 
 **Maddenin ana başlıkları:** Non-powered equipment · Powered equipment
 
-**Komşu kavramlar:** [Airport](https://en.wikipedia.org/wiki/Airport) · [Aircraft](https://en.wikipedia.org/wiki/Aircraft) · [Airline](https://en.wikipedia.org/wiki/Airline) · [Turnaround time](https://en.wikipedia.org/wiki/Turnaround_time)
+**Komşu kavramlar:**
+
+- [Airport](https://en.wikipedia.org/wiki/Airport) — An airport is an aerodrome with extended facilities, mostly for commercial air transport.
+- [Aircraft](https://en.wikipedia.org/wiki/Aircraft) — An aircraft or aerial vehicle is a vehicle that can fly by gaining support from the air.
+- [Airline](https://en.wikipedia.org/wiki/Airline) — An airline is a company that provides a regular service of air transportation for passengers or freight (cargo). Airlines use aircraft to supply these services.
+- [Turnaround time](https://en.wikipedia.org/wiki/Turnaround_time) — Turnaround time (TAT) is the amount of time taken to complete a process or fulfill a request.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Ground_support_equipment) · CC BY-SA 4.0 — Görsel: darwinfish105 · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Time-lapse_and_tilt-shift_views_of_Osaka_International_Airport,_Osaka,_Japan.webm)*
 

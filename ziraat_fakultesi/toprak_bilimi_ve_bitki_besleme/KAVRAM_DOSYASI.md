@@ -43,7 +43,13 @@ Toprak Dünya yüzeyinde doğal bir kaynaktır. Toprak yeryüzünü ince bir tab
 
 **Maddenin ana başlıkları:** Toprak bilimi inceleme ve çalışma alanları · Toprak haritası · Toprak sınıflandırılması
 
-**Komşu kavramlar:** [Toprak](https://tr.wikipedia.org/wiki/Toprak) · [Pedoloji](https://tr.wikipedia.org/wiki/Pedoloji) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Kimyager](https://tr.wikipedia.org/wiki/Kimyager) · [Jeolog](https://tr.wikipedia.org/wiki/Jeolog)
+**Komşu kavramlar:**
+
+- [Toprak](https://tr.wikipedia.org/wiki/Toprak) — Toprak, bitki örtüsünün beslendiği kaynakların ana deposudur.
+- [Pedoloji](https://tr.wikipedia.org/wiki/Pedoloji) — Toprak bilimi veya agroloji; (Yunanca "agros" (tarla, kara) ve "logos" çalışma); toprağın yeryüzündeki sınıflandırılması, cinsleri, doğal kaynak alanları gibi konularla ilgilenir.
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Kimyager](https://tr.wikipedia.org/wiki/Kimyager) — Kimyager veya kimyacı, kimya alanında eğitim almış ve bu alanda çalışmalar yapan bilim insanıdır.
+- [Jeolog](https://tr.wikipedia.org/wiki/Jeolog) — Jeolog, jeoloji'yi, dünyayı ve diğer karasal gezegenleri oluşturan katı, sıvı ve gaz halindeki maddeleri inceleyen bir bilim adamıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Toprak_bilimi) · CC BY-SA 4.0 — Görsel: Serhey0211994 · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A3%D1%80%D0%B5%D0%B0%D0%B7%D0%B0.jpg)*
 
@@ -63,7 +69,10 @@ Toprak horizonları genetik gelişme ve ana materyalden meydana gelen sapmalar (
 
 **Maddenin ana başlıkları:** Toprak Horizonları
 
-**Komşu kavramlar:** [Toprak](https://tr.wikipedia.org/wiki/Toprak) · [Genetik](https://tr.wikipedia.org/wiki/Genetik)
+**Komşu kavramlar:**
+
+- [Toprak](https://tr.wikipedia.org/wiki/Toprak) — Toprak, bitki örtüsünün beslendiği kaynakların ana deposudur.
+- [Genetik](https://tr.wikipedia.org/wiki/Genetik) — Genetik ya da kalıtım bilimi, biyolojinin organizmalardaki kalıtım ve genetik varyasyonu inceleyen bir dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Toprak_horizonlar%C4%B1) · CC BY-SA 4.0 — Görsel: Original: Wilsonbiggs Vector: EssensStrassen · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soil_Horizons.svg)*
 
@@ -81,7 +90,13 @@ Azot ve fosfor içeren kimyasal ya da hayvansal gübrelerin dikkat ve özen gös
 
 **Maddenin ana başlıkları:** Bitkinin beslenmesi · Bitkilerde besin eksikliği ve belirtileri · Doğal gübreler · Kimyasal (yapay) gübreler
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Element](https://tr.wikipedia.org/wiki/Element) · [Organik gübre](https://tr.wikipedia.org/wiki/Organik_g%C3%BCbre) · [Kümes gübresi](https://tr.wikipedia.org/wiki/K%C3%BCmes_g%C3%BCbresi) · [Hayvan gübresi](https://tr.wikipedia.org/wiki/Hayvan_g%C3%BCbresi)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Element](https://tr.wikipedia.org/wiki/Element) — Element, aynı cins atomlardan oluşan ve kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere verilen isimdir.
+- [Organik gübre](https://tr.wikipedia.org/wiki/Organik_g%C3%BCbre) — Organik gübreler, doğal olarak üretilebilen ve karbon (C) içeren gübrelerdir.
+- [Kümes gübresi](https://tr.wikipedia.org/wiki/K%C3%BCmes_g%C3%BCbresi) — Tarımda, kümes hayvanı altlığı veya piliç altlığı, kümes hayvanı dışkısı, dökülen yem, tüy ve kümes hayvanı faaliyetlerinde altlık olarak kullanılan malzemenin bir karışımıdır.
+- [Hayvan gübresi](https://tr.wikipedia.org/wiki/Hayvan_g%C3%BCbresi) — Gübre, tarımda organik gübre olarak kullanılan organik bir maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCbre) · CC BY-SA 4.0 — Görsel: Alandmanson · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manure_spreading_Hlokozi_2007_11_29.jpg)*
 
@@ -107,7 +122,9 @@ Bunun üzerine Eyalet, Evsel Atıkları tüketicinin evlerinde kompost'a nasıl 
 
 **Maddenin ana başlıkları:** Yapımı · Tarımda kırmızı Kaliforniya solucanının faydaları
 
-**Komşu kavramlar:** [Solucan](https://tr.wikipedia.org/wiki/Solucan)
+**Komşu kavramlar:**
+
+- [Solucan](https://tr.wikipedia.org/wiki/Solucan) — Solucanlar, polifiletik omurgasız türlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kompost) · CC BY-SA 4.0 — Görsel: Crystalclear · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG)*
 

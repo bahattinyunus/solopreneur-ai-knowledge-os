@@ -44,7 +44,13 @@ Ekonomideki diğer geniş ayrımlar arasında "olanı" tanımlayan pozitif ekono
 
 **Maddenin ana başlıkları:** Metodoloji · Ekonomi biliminin dalları
 
-**Komşu kavramlar:** [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) · [Tüketim](https://tr.wikipedia.org/wiki/T%C3%BCketim) · [Mikroekonomi](https://tr.wikipedia.org/wiki/Mikroekonomi) · [Makroekonomi](https://tr.wikipedia.org/wiki/Makroekonomi)
+**Komşu kavramlar:**
+
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) — Üretim; insan ihtiyaçlarını karşılamak için mal ve hizmetlerin miktarını ya da faydalarını artırmaya yönelik çabalar olarak tanımlanabilir.
+- [Tüketim](https://tr.wikipedia.org/wiki/T%C3%BCketim) — Tüketim; üretilen mal ve hizmetlerin; gereksinim ve isteklerini karşılamaları amacıyla insanlar tarafından kullanılmasıdır.
+- [Mikroekonomi](https://tr.wikipedia.org/wiki/Mikroekonomi) — Mikroekonomi, ekonomiyi tüketiciler, firmalar ve endüstriler düzeyinde inceleyen disiplindir.
+- [Makroekonomi](https://tr.wikipedia.org/wiki/Makroekonomi) — Makroekonomi, ekonomi biliminin; toplam tüketim, toplam üretim, toplam tasarruf, toplam yatırım, toplam gelir (millî gelir) ve istihdam gibi toplam büyüklüklerini inceleyen ve bunlar ile ilgili çözümleme ve çıkarımlar…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekonomi_%28bilim_dal%C4%B1%29) · CC BY-SA 4.0 — Görsel: SilverStar at English Wikipedia · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supply-demand-right-shift-demand.svg)*
 
@@ -62,7 +68,13 @@ Talep yasası (The Law of Demand), bir piyasada bulunan satın alıcıların dav
 
 **Maddenin ana başlıkları:** Tarihi · Talep Yasası · Arz yasası · Piyasa dengesi
 
-**Komşu kavramlar:** [Mikroekonomi](https://tr.wikipedia.org/wiki/Mikroekonomi) · [Talep](https://tr.wikipedia.org/wiki/Talep) · [Alfred Marshall](https://tr.wikipedia.org/wiki/Alfred_Marshall) · [Leon Walras](https://tr.wikipedia.org/wiki/Leon_Walras) · [Ockham'ın Usturası](https://tr.wikipedia.org/wiki/Ockham%27%C4%B1n_Usturas%C4%B1)
+**Komşu kavramlar:**
+
+- [Mikroekonomi](https://tr.wikipedia.org/wiki/Mikroekonomi) — Mikroekonomi, ekonomiyi tüketiciler, firmalar ve endüstriler düzeyinde inceleyen disiplindir.
+- [Talep](https://tr.wikipedia.org/wiki/Talep) — Talep piyasalarda, belirli bir mal ve hizmete yönelen, belirli bir satın alma gücüyle desteklenmiş, satın alma isteğidir.
+- [Alfred Marshall](https://tr.wikipedia.org/wiki/Alfred_Marshall) — Alfred Marshall, (26 Temmuz 1842, Bermondsey - 13 Temmuz 1924 Cambridge), İngiliz iktisatçı.
+- [Leon Walras](https://tr.wikipedia.org/wiki/Leon_Walras) — Marie-Esprit-Léon Walras (Fransızca telaffuz: [valʁas]; 16 Aralık 1834 – 5 Ocak 1910) Fransız matematiksel iktisatçı ve Georgist idi. marjinal değer teorisini (William Stanley Jevons ve Carl Menger'den bağımsız olarak)…
+- [Ockham'ın Usturası](https://tr.wikipedia.org/wiki/Ockham%27%C4%B1n_Usturas%C4%B1) — Ockham'ın usturası, Occam'ın usturası, Ocham'ın usturası (Latince: Novacula Occami), tutumluluk yasası veya basitlik yasası (Latince: Lex parsimoniae), "olasılıkların zorunluluk olmadan çoğaltılmaması gerektiği"…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arz_ve_talep) · CC BY-SA 4.0 — Görsel: The Editors of Encyclopaedia Britannica · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Supply_and_Demand_curve.png)*
 
@@ -80,7 +92,13 @@ Genellikle etik problemleri üzerine filozofluk yapması nedeniyle ekonomik aç�
 
 **Maddenin ana başlıkları:** Yaşamı · Ulusların Zenginliği · Teorileri
 
-**Komşu kavramlar:** [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Kapitalizm](https://tr.wikipedia.org/wiki/Kapitalizm) · [Ekonomist](https://tr.wikipedia.org/wiki/Ekonomist) · [İskoç Aydınlanması](https://tr.wikipedia.org/wiki/%C4%B0sko%C3%A7_Ayd%C4%B1nlanmas%C4%B1) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Kapitalizm](https://tr.wikipedia.org/wiki/Kapitalizm) — Kapitalizm, bir yandan belirli bir ekonomik ve toplumsal düzeni, diğer yandan ise ekonomi tarihinin bir dönemini ifade eder.
+- [Ekonomist](https://tr.wikipedia.org/wiki/Ekonomist) — Ekonomist veya iktisatçı, sosyal bilimlerin bir dalı olan ekonomi alanında uzmanlaşan kişi.
+- [İskoç Aydınlanması](https://tr.wikipedia.org/wiki/%C4%B0sko%C3%A7_Ayd%C4%B1nlanmas%C4%B1) — İskoç Aydınlanması (İskoçça (Cermen dili): Scots Enlichtenment, İskoçça (Kelt dili): Soillseachadh na h-Alba) olarak adlandırılan tarihsel dönem, İskoçya'da 18. yüzyılda entelektüel ve bilimsel başarıların dışavurumu…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Adam_Smith) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg)*
 
@@ -98,7 +116,13 @@ Wall Street 1907 yılında ağır bir banka krizi geçirmiştir. 14 Mart 1907'de
 
 **Maddenin ana başlıkları:** Tarihçe · NYSE Endeksleri · Popüler kültürde
 
-**Komşu kavramlar:** [New York](https://tr.wikipedia.org/wiki/New_York) · [Menkul kıymetler borsası](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) · [Wall Street](https://tr.wikipedia.org/wiki/Wall_Street)
+**Komşu kavramlar:**
+
+- [New York](https://tr.wikipedia.org/wiki/New_York) — New York, genellikle New York City (NYC) olarak anılır, Amerika Birleşik Devletleri'nin en kalabalık şehridir.
+- [Menkul kıymetler borsası](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1) — Menkul kıymetler borsası, hisse senedi komisyoncuları ve tüccarların hisse senedi, tahvil ve diğer menkul kıymetleri satın alıp satabildiği borsalardır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) — Amerika Birleşik Devletleri (ABD), daha yaygın kullanılan adıyla Amerika veya Birleşik Devletler, Kuzey Amerika kıtasında Kanada ve Meksika arasında bulunan bir ülkedir.
+- [Wall Street](https://tr.wikipedia.org/wiki/Wall_Street) — Wall Street, New York şehrinin Aşağı Manhattan bölgesindeki Finans Bölgesi'nde yer alan bir caddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/New_York_Menkul_K%C4%B1ymetler_Borsas%C4%B1) · CC BY-SA 4.0 — Görsel: Jeffrey Zeldman from Manhattan, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg)*
 

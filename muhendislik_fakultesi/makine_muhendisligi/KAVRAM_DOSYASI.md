@@ -52,7 +52,13 @@ Makine mühendisliği, 18. yüzyılda Avrupa'da Sanayi Devrimi sırasında bir a
 
 **Maddenin ana başlıkları:** Ana faaliyet alanları · Eğitim · Makine mühendisliği ders programı · Makine mühendisinin çalışma alanları · Görevler
 
-**Komşu kavramlar:** [Makine](https://tr.wikipedia.org/wiki/Makine) · [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) · [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Malzeme bilimi](https://tr.wikipedia.org/wiki/Malzeme_bilimi)
+**Komşu kavramlar:**
+
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) — Mekanik (Grekçe: μηχανική), fiziğin fiziksel nesnelerin hareketleriyle, özellikle kuvvet, madde ve hareket arasındaki ilişkilerle ilgili alanıdır.
+- [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) — Tasarım, bir nesne, süreç veya sistem için kavram veya öneridir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Malzeme bilimi](https://tr.wikipedia.org/wiki/Malzeme_bilimi) — Malzeme bilimi, malzemelerin yapı ve özelliklerini inceleyen, yeni malzemelerin üretilmesini veya sentezlenmesini de içine alan disiplinlerarası bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Simiprof · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mechanical_components.png)*
 
@@ -70,7 +76,13 @@ Dişli çarkların bir avantajı, dişlerin kaymayı önlemesidir.
 
 **Maddenin ana başlıkları:** Tarih · Avantaj ve Dezavantajları · Formülü
 
-**Komşu kavramlar:** [Tork](https://tr.wikipedia.org/wiki/Tork) · [Hız](https://tr.wikipedia.org/wiki/H%C4%B1z) · [Daire](https://tr.wikipedia.org/wiki/Daire) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [Basit makine](https://tr.wikipedia.org/wiki/Basit_makine)
+**Komşu kavramlar:**
+
+- [Tork](https://tr.wikipedia.org/wiki/Tork) — Tork, kuvvet momenti ya da dönme momenti, bir cismin bir eksen etrafındaki dönme, bükülme veya burulma eğilimini dönme ekseni merkezine indirgeyerek ölçen fiziksel büyüklüktür.
+- [Hız](https://tr.wikipedia.org/wiki/H%C4%B1z) — Hız, bir nesnenin hareket yönü ile birlikte olan süratini ifade eder.
+- [Daire](https://tr.wikipedia.org/wiki/Daire) — Daire ya da dönge, çemberin içinde kalan alana verilen isimdir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Basit makine](https://tr.wikipedia.org/wiki/Basit_makine) — Basit makineler, insanların işlerini kolaylaştırmak için geliştirildiği araçlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Di%C5%9Fli_%C3%A7ark) · CC BY-SA 4.0 — Görsel: Inductiveload · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spur_Gear_12mm,_18t.svg)*
 
@@ -88,7 +100,13 @@ Bir buhar makinesi basınç altında buhar üretmek için suyu kaynatacak bir ka
 
 **Maddenin ana başlıkları:** İlk örnek · Buhar gücünün ilk faydalı uygulaması · Buhar makineleri · Buhar makinesinin verimi · Buharlı ulaşım araçları · Buhar makinesi tipleri · Bağlantılar
 
-**Komşu kavramlar:** [Buhar](https://tr.wikipedia.org/wiki/Buhar) · [Mekanik enerji](https://tr.wikipedia.org/wiki/Mekanik_enerji) · [Dıştan yanmalı motor](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9Ftan_yanmal%C4%B1_motor) · [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) · [Buharlı gemi](https://tr.wikipedia.org/wiki/Buharl%C4%B1_gemi)
+**Komşu kavramlar:**
+
+- [Buhar](https://tr.wikipedia.org/wiki/Buhar) — Buhar, bir maddenin, kritik noktasından düşük bir sıcaklıktaki gaz fazıdır.
+- [Mekanik enerji](https://tr.wikipedia.org/wiki/Mekanik_enerji) — Fizikte mekanik enerji, mekanik bir sistemin bileşenlerinde yer alan potansiyel ve kinetik enerjinin toplamı olarak ifade edilir.
+- [Dıştan yanmalı motor](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9Ftan_yanmal%C4%B1_motor) — Dıştan yanmalı motor, yakıtın yanması ile sistemde çalışacak olan farklı bir akışkanı ısıtarak o akışkan aracılığı ile enerji dönüşümünü yapan bir motordur (örneğin buhar makinesi ve Stirling motoru).
+- [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) — Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya da bir motorla çalışan makinedir.
+- [Buharlı gemi](https://tr.wikipedia.org/wiki/Buharl%C4%B1_gemi) — Buharlı gemi, hareket enerjisini su buharı gücünden alan deniz taşıtıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Buhar_makinesi) · CC BY-SA 4.0 — Görsel: Petar Milošević · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg)*
 
@@ -110,7 +128,13 @@ Bir enerji formunu (elektrik, kimyasal enerji, benzin, tiner, LPG vb.) mekanik e
 
 **Maddenin ana başlıkları:** Sınıflandırma · Pistonlu motorlar · Çalışma prensibi · Enerji verimi · Diğer bileşenler
 
-**Komşu kavramlar:** [Motor](https://tr.wikipedia.org/wiki/Motor) · [Yakıt](https://tr.wikipedia.org/wiki/Yak%C4%B1t) · [Piston](https://tr.wikipedia.org/wiki/Piston) · [Christiaan Huygens](https://tr.wikipedia.org/wiki/Christiaan_Huygens) · [Denis Papin](https://tr.wikipedia.org/wiki/Denis_Papin)
+**Komşu kavramlar:**
+
+- [Motor](https://tr.wikipedia.org/wiki/Motor) — Motor, herhangi bir enerji formunu (elektrik, kimyasal enerji, ısı vb.) alarak mekanik enerjiye, yani hareket enerjisine dönüştüren düzenektir.
+- [Yakıt](https://tr.wikipedia.org/wiki/Yak%C4%B1t) — Yakıt, fiziksel ve kimyasal yapısında bir değişim meydana geldiğinde ısı enerjisi açığa çıkaran her türlü maddenin genel adı.
+- [Piston](https://tr.wikipedia.org/wiki/Piston) — Piston veya itenek, bir silindir içine 1000'de 7 boşluk olacak şekilde yerleştirilmiş disk şeklinde parça.
+- [Christiaan Huygens](https://tr.wikipedia.org/wiki/Christiaan_Huygens) — Christiaan Huygens (/ˈhaɪɡənz/ HY-gənz, ayrıca US /ˈhɔɪɡənz/ HOY-gənz, Felemenkçe telaffuz: [ˈkrɪstijaːn ˈɦœyɣə(n)s]; Latince: Hugenius; 14 Nisan 1629 - 8 Temmuz 1695), ayrıca Huyghens olarak da yazılır, tanınmış…
+- [Denis Papin](https://tr.wikipedia.org/wiki/Denis_Papin) — Denis Papin FRS (Fransızca telaffuz: [dəni papɛ̃]; 22 Ağustos 1647 - 26 Ağustos 1713), Fransız fizikçi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7ten_yanmal%C4%B1_motor) · CC BY-SA 4.0 — Görsel: User:Wapcaplet · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Four_stroke_engine_diagram.jpg)*
 

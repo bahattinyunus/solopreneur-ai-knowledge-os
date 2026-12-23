@@ -58,7 +58,11 @@ Dünya genelinde yapılan balık yetiştiriciliği üretimini büyük kısmı i�
 
 **Maddenin ana başlıkları:** Tarihçesi · Rakamlarla dünyada su ürünleri yetiştiriciliği · Dünyada yetiştirilen balık türleri · Türkiye'de su ürünleri yetiştiriciliği · Kullanım alanları
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Sazan](https://tr.wikipedia.org/wiki/Sazan) · [Alabalık](https://tr.wikipedia.org/wiki/Alabal%C4%B1k)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Sazan](https://tr.wikipedia.org/wiki/Sazan) — Sazan (Cyprinus carpio), sazangiller (Cyprinidae) familyasına adını veren tatlı su balığı.
+- [Alabalık](https://tr.wikipedia.org/wiki/Alabal%C4%B1k) — Alabalık (Trout), Oncorhynchus, Salmo ve Salvelinus cinslerine ait çok sayıda etçil tatlı su ışın yüzgeçli balık türü için kullanılan genel bir addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k_yeti%C5%9Ftiricili%C4%9Fi) · CC BY-SA 4.0 — Görsel: Jebulon, edited by Bammesk · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fish_farm_Amarynthos_Euboea_Greece_-_edit1.jpg)*
 
@@ -88,7 +92,13 @@ Somon balığı, önemli bir besin balığıdır ve dünyanın birçok yerinde y
 
 **Maddenin ana başlıkları:** Türler · Yiyecek olarak · Tarih · Üretim
 
-**Komşu kavramlar:** [Salmo](https://tr.wikipedia.org/wiki/Salmo) · [Salmonidae](https://tr.wikipedia.org/wiki/Salmonidae) · [Örihalin](https://tr.wikipedia.org/wiki/%C3%96rihalin) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) · [Subarktik](https://tr.wikipedia.org/wiki/Subarktik)
+**Komşu kavramlar:**
+
+- [Salmo](https://tr.wikipedia.org/wiki/Salmo) — Salmo, Somon balığı Salmonidae familyasının büyük bir bölümünü oluşturan bir balık cinsinin adı.
+- [Salmonidae](https://tr.wikipedia.org/wiki/Salmonidae) — Alabalıkgiller (Salmonidae), Salmoniformes takımına ait olan ve birçok tüketici tarafından sevilen alabalık ve somon balığı gibi türlerini içeren balık familyası.
+- [Örihalin](https://tr.wikipedia.org/wiki/%C3%96rihalin) — Örihalin, organizmalar çok çeşitli tuzluluk derecelerine uyum sağlayabilmiş canlılardır.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
+- [Subarktik](https://tr.wikipedia.org/wiki/Subarktik) — Yarı Arktik bölge, Subarktik bölge ya da kısaca Subarktik, Kuzey yarıkürede Arktika'nın güneyinde kalan Arktik altı bölge.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Somon) · CC BY-SA 4.0 — Görsel: Knepp, Timothy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg)*
 

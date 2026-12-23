@@ -48,7 +48,13 @@ Diş hekimliği tarihi, insanlık ve medeniyet tarihi kadar eskidir. Erken Harap
 
 **Maddenin ana başlıkları:** Eğitim
 
-**Komşu kavramlar:** [Dentisyon](https://tr.wikipedia.org/wiki/Dentisyon) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Lenf](https://tr.wikipedia.org/wiki/Lenf) · [Diş hekimi](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimi) · [Estetik diş hekimliği](https://tr.wikipedia.org/wiki/Estetik_di%C5%9F_hekimli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Dentisyon](https://tr.wikipedia.org/wiki/Dentisyon) — Dentisyon, dişlerin gelişimi ve ağızdaki konumlanması ile alakalıdır.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Lenf](https://tr.wikipedia.org/wiki/Lenf) — Lenf ya da Akkan, akyuvar içeren, kan plazmasına benzeyen renksiz sıvı.
+- [Diş hekimi](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimi) — Diş hekimi, diş doktoru veya diş tabibi, diş hekimliği mesleğini icra eden, ağız, diş ve dudaklardan oluşan ağız boşluğu ve çevre dokularının hekimidir.
+- [Estetik diş hekimliği](https://tr.wikipedia.org/wiki/Estetik_di%C5%9F_hekimli%C4%9Fi) — Estetik diş hekimliği veya kozmetik diş hekimliği, estetik ve kozmetik yönümlü diş hekimliği dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi) · CC BY-SA 4.0 — Görsel: 2009-05 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GI_at_Guantanamo_visits_the_dentist.JPG)*
 
@@ -64,7 +70,13 @@ Dişler, memelilerin en özgün (ve kalıcı) özellikleri arasındadır. İnsan
 
 **Maddenin ana başlıkları:** Anatomi · Bölümler · Gelişim · Sürme · Destek yapılar · Diş çürüğü · Diş bakımı · Restorasyonlar
 
-**Komşu kavramlar:** [Besin](https://tr.wikipedia.org/wiki/Besin) · [Kesici diş](https://tr.wikipedia.org/wiki/Kesici_di%C5%9F) · [Köpek dişi](https://tr.wikipedia.org/wiki/K%C3%B6pek_di%C5%9Fi) · [Küçük azı dişi](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_az%C4%B1_di%C5%9Fi) · [Azı dişi](https://tr.wikipedia.org/wiki/Az%C4%B1_di%C5%9Fi)
+**Komşu kavramlar:**
+
+- [Besin](https://tr.wikipedia.org/wiki/Besin) — Besin ya da gıda, yaşamı sürdürmek için gereksinim duyulan inorganik ve organik kimyasal maddeleri topluca belirten terim.
+- [Kesici diş](https://tr.wikipedia.org/wiki/Kesici_di%C5%9F) — Kesici diş (dens incisivus), memelilerin bir kısmında var olan ön kısımdaki dişlerdir.
+- [Köpek dişi](https://tr.wikipedia.org/wiki/K%C3%B6pek_di%C5%9Fi) — Köpek dişi, memeli oral anatomisinde incelenen uzun ve sivri diş.
+- [Küçük azı dişi](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_az%C4%B1_di%C5%9Fi) — Küçük azı dişi (dens premolaris) ya da diğer adıyla ön azı dişi, memelilerin bir kısmında, köpek dişleri ile azı dişleri arasında yer alan dişlerdir.
+- [Azı dişi](https://tr.wikipedia.org/wiki/Az%C4%B1_di%C5%9Fi) — Azı dişi (dens molaris), hayvanların bir kısmında, ağzın arka kısmında yer alan dişlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_di%C5%9Fi) · CC BY-SA 4.0 — Görsel: dozenist · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:06-10-06smile.jpg)*
 
@@ -86,7 +98,13 @@ Once photographic film has been exposed to X-ray radiation, it needs to be devel
 
 **Maddenin ana başlıkları:** Intraoral radiographic views · Intra-oral radiographic techniques · Extraoral radiographic views · Computed tomography · Localisation techniques · Faults · Regulations
 
-**Komşu kavramlar:** [Radiograph](https://en.wikipedia.org/wiki/Radiograph) · [X-rays](https://en.wikipedia.org/wiki/X-rays) · [Dental caries](https://en.wikipedia.org/wiki/Dental_caries) · [Periodontal ligament](https://en.wikipedia.org/wiki/Periodontal_ligament) · [Photographic film](https://en.wikipedia.org/wiki/Photographic_film)
+**Komşu kavramlar:**
+
+- [Radiograph](https://en.wikipedia.org/wiki/Radiograph) — Radiography is an imaging technique using X-rays, gamma rays, or similar ionizing radiation and non-ionizing radiation to view the internal form of an object.
+- [X-rays](https://en.wikipedia.org/wiki/X-rays) — An X-ray is a form of high-energy electromagnetic radiation with a wavelength shorter than those of ultraviolet rays and longer than those of gamma rays.
+- [Dental caries](https://en.wikipedia.org/wiki/Dental_caries) — Tooth decay, also known as caries (lit. 'rottenness', from Latin), is the breakdown of teeth due to acids produced by bacteria.
+- [Periodontal ligament](https://en.wikipedia.org/wiki/Periodontal_ligament) — The periodontal ligament, commonly abbreviated as the PDL, are a group of specialized connective tissue fibers that essentially attach a tooth to the alveolar bone within which they sit.
+- [Photographic film](https://en.wikipedia.org/wiki/Photographic_film) — Photographic film is a strip or sheet of transparent film base coated on one side with a gelatin emulsion containing microscopically small light-sensitive silver halide crystals, for the purpose of taking photographs.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Dental_radiography) · CC BY-SA 4.0 — Görsel: Kiran891 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:X-Mind_Unity_dental_X-ray_generator_for_Intraoral_Imaging.jpg)*
 
@@ -100,7 +118,13 @@ Diş teli (ayrıca ortodontik tel veya braket olarak da bilinir), kozmetik diş 
 
 Genellikle malokluzyonları, diş fırlaklığı, diastema, çapraz kapanış, açık kapanışları, boşlukları, derin kapanışları, çarpık dişleri, dişlerin ve çenenin diğer çeşitli kusurlarını düzeltmek için kullanılırlar. Diş braketleri kozmetik, lingual veya yapısal olabilir. Şeffaf plak, ortodonti lastiği de, dişleri ve çeneleri şekillendirmeye yardımcı olmak için braket ile beraber kullanılır.
 
-**Komşu kavramlar:** [Ortodonti](https://tr.wikipedia.org/wiki/Ortodonti) · [Diş hekimliği](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi) · [Paslanmaz çelik](https://tr.wikipedia.org/wiki/Paslanmaz_%C3%A7elik) · [Seramik](https://tr.wikipedia.org/wiki/Seramik) · [Plastik](https://tr.wikipedia.org/wiki/Plastik)
+**Komşu kavramlar:**
+
+- [Ortodonti](https://tr.wikipedia.org/wiki/Ortodonti) — Ortodonti, bir diş hekimliği dalıdır. Kelime, Yunancada ortho düzgün ve odons diş kelimelerinden oluşmaktadır.
+- [Diş hekimliği](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi) — Diş hekimliği ağız boşluğunun dentisyonu ve oral mukozasının yanı sıra başta maksillofasiyal (çene ve yüze ait) bölge olmak üzere çevresindeki ve ilişkili dokuların ve yapıların hastalıklarını, rahatsızlıklarını ve…
+- [Paslanmaz çelik](https://tr.wikipedia.org/wiki/Paslanmaz_%C3%A7elik) — Paslanmaz çelik, bileşiminde minimum %10,5 ve üzeri krom ve %1,2'den az karbon içeren ve korozyona karşı dayanıklılığı ile bilinen bir çelik alaşımıdır.
+- [Seramik](https://tr.wikipedia.org/wiki/Seramik) — Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin, çömlekçilik", κέραμος – kéramos, "çömlekçi kili") iyonik veya kovalent bağlara sahip metal (veya metaloid) ve metal olmayan inorganik bileşik içeren katı…
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Di%C5%9F_teli) · CC BY-SA 4.0 — Görsel: MAKY.OREL · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orthobraces_-_dental_braces_lower_upper_jaw.jpg)*
 

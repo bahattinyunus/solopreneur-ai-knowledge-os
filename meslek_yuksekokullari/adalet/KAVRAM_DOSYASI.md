@@ -44,7 +44,13 @@ Hukuku yorumlayan ve uygulayan mahkemeler sistemi topluca yargı olarak bilinir.
 
 **Maddenin ana başlıkları:** Etimoloji · Değişik modeller · Mahkeme türleri
 
-**Komşu kavramlar:** [Dava](https://tr.wikipedia.org/wiki/Dava) · [Hukukun üstünlüğü](https://tr.wikipedia.org/wiki/Hukukun_%C3%BCst%C3%BCnl%C3%BC%C4%9F%C3%BC) · [Sivil](https://tr.wikipedia.org/wiki/Sivil) · [Askerî](https://tr.wikipedia.org/wiki/Asker%C3%AE) · [Adalet](https://tr.wikipedia.org/wiki/Adalet)
+**Komşu kavramlar:**
+
+- [Dava](https://tr.wikipedia.org/wiki/Dava) — Dava, bir hakkın, devlet kanalıyla devletin organları olan mahkemeler vasıtasıyla kullanılması anlamına gelmektedir.
+- [Hukukun üstünlüğü](https://tr.wikipedia.org/wiki/Hukukun_%C3%BCst%C3%BCnl%C3%BC%C4%9F%C3%BC) — Hukukun üstünlüğü, temel olarak hukukun bir topluluktaki veya ülkedeki yayılmışlığını ve yetkisinin yüksekliğini ifade eder.
+- [Sivil](https://tr.wikipedia.org/wiki/Sivil) — Sivil, uluslararası hukukta herhangi bir ülkenin silahlı kuvvetlerine veya diğer silahlı gruplara mensup olmayan kişi.
+- [Askerî](https://tr.wikipedia.org/wiki/Asker%C3%AE) — Askeriye veya ordu, ağırlıklı olarak savaşa yönelik, toplu olarak silahlı kuvvetler olarak da bilinen, ağır silahlı, son derece organize bir güçtür.
+- [Adalet](https://tr.wikipedia.org/wiki/Adalet) — Adalet, en geniş bağlamda, hem adil olanın sağlanmasını hem de felsefi açıdan neyin adil olduğunun tartışmasını içerir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mahkeme) · CC BY-SA 4.0 — Görsel: Thomas Rowlandson and Augustus Pugin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg)*
 
@@ -66,7 +72,10 @@ Irish legal tradition is inherited from English tradition and so an Irish courtr
 
 **Maddenin ana başlıkları:** Ancient history · By country
 
-**Komşu kavramlar:** [Courthouse](https://en.wikipedia.org/wiki/Courthouse) · [Testimony](https://en.wikipedia.org/wiki/Testimony)
+**Komşu kavramlar:**
+
+- [Courthouse](https://en.wikipedia.org/wiki/Courthouse) — A courthouse or court house is a structure which houses judicial functions for a governmental entity such as a state, region, province, county, prefecture, regency, or similar governmental unit.
+- [Testimony](https://en.wikipedia.org/wiki/Testimony) — Testimony is a solemn attestation as to the truth of a situation.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Courtroom) · CC BY-SA 4.0 — Görsel: Adrian Grycuk · CC BY-SA 3.0 pl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG)*
 
@@ -80,7 +89,13 @@ Hâkim veya yargıç, adaleti sağlamak üzere bağlı bulunduğu topluluğun hu
 
 **Maddenin ana başlıkları:** Meslek esasları · Güç ve yetkileri · Dünyada hâkimlik
 
-**Komşu kavramlar:** [Adalet](https://tr.wikipedia.org/wiki/Adalet) · [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) · [Yasama organı](https://tr.wikipedia.org/wiki/Yasama_organ%C4%B1) · [Kanun](https://tr.wikipedia.org/wiki/Kanun) · [Anayasa](https://tr.wikipedia.org/wiki/Anayasa)
+**Komşu kavramlar:**
+
+- [Adalet](https://tr.wikipedia.org/wiki/Adalet) — Adalet, en geniş bağlamda, hem adil olanın sağlanmasını hem de felsefi açıdan neyin adil olduğunun tartışmasını içerir.
+- [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) — Hukuk ya da tüze birey, toplum ve devletin hareketlerini, birbirleriyle olan ilişkilerini; yetkili organlar tarafından usulüne uygun olarak çıkarılan, kamu gücüyle desteklenen, muhatabına genel olarak nasıl davranması…
+- [Yasama organı](https://tr.wikipedia.org/wiki/Yasama_organ%C4%B1) — Yasama organı, bir ülke veya şehir gibi siyasi bir birim için yasalar yapma yetkisine sahip bir topluluktur.
+- [Kanun](https://tr.wikipedia.org/wiki/Kanun) — Yasa ya da diğer adıyla kanun (Grekçe kanōn κανων 1. kargı, çıta, cetvel, 2. kural&lt; EYun kánna κάννα kamış, kargı = Aram ḳanyā קניא) anayasal hukuk sisteminde, yetkili organlarca meydana getirilen hukuk kurallarıdır.
+- [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) — Anayasa, ülke üzerindeki egemenlik haklarının kullanım yetkisinin içeriğinde belirtildiği şekliyle devlete verildiğini belirleyen toplumsal sözleşmelerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/H%C3%A2kim) · CC BY-SA 4.0 — Görsel: Jeroen Bouman · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICJ-CJI_hearing_1.jpg)*
 
@@ -98,7 +113,13 @@ According to tradition, Vice President of the United States John Adams used a ga
 
 **Maddenin ana başlıkları:** Etymology · Use in auctions · Use in meetings · Use by courts · United States Congress gavels · United Nations
 
-**Komşu kavramlar:** [Mallet](https://en.wikipedia.org/wiki/Mallet) · [Hammer](https://en.wikipedia.org/wiki/Hammer) · [Hardwood](https://en.wikipedia.org/wiki/Hardwood) · [Auction](https://en.wikipedia.org/wiki/Auction) · [United States](https://en.wikipedia.org/wiki/United_States)
+**Komşu kavramlar:**
+
+- [Mallet](https://en.wikipedia.org/wiki/Mallet) — A mallet is a tool used for imparting force on another object, often made of rubber or sometimes wood, that is smaller than a maul, and usually has a relatively large head.
+- [Hammer](https://en.wikipedia.org/wiki/Hammer) — A hammer is a tool that delivers concentrated force to an object or surface.
+- [Hardwood](https://en.wikipedia.org/wiki/Hardwood) — Hardwood is wood from flowering (angiosperm) trees.
+- [Auction](https://en.wikipedia.org/wiki/Auction) — An auction is usually a process of buying and selling goods or services by offering them up for bids, taking bids, and then selling the item to the highest bidder or buying the item from the lowest bidder.
+- [United States](https://en.wikipedia.org/wiki/United_States) — The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Gavel) · CC BY-SA 4.0 — Görsel: Jonathunder · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CourtGavel.JPG)*
 

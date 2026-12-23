@@ -46,7 +46,13 @@ Programcılar genelde programlamayı gerçek hayata benzetirler. Bir program yaz
 
 **Maddenin ana başlıkları:** Programlamanın Önemi · Programcılığın katkıları · Programlama dilleri Örnekleri
 
-**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) · [Java](https://tr.wikipedia.org/wiki/Java)
+**Komşu kavramlar:**
+
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) — Aritmetik; matematiğin sayılar arasındaki ilişkiler ile sayıların problem çözmede kullanımı ile ilgilenen dalı.
+- [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
+- [Java](https://tr.wikipedia.org/wiki/Java) — Java; Sun Microsystems mühendislerinden James Gosling tarafından geliştirilmeye başlanmış açık kaynak kodlu, nesneye yönelik, platform bağımsız, yüksek verimli, çok işlevli, yüksek seviye, hem yorumlanan hem de…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Programlama) · CC BY-SA 4.0 — Görsel: Joonspoon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Programmer_writing_code_with_Unit_Tests.jpg)*
 
@@ -62,7 +68,13 @@ Kaynak kodu (İngilizce: source code), yazılımı oluşturan yazıdır. Kaynak 
 
 **Maddenin ana başlıkları:** Örnekler
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Makine dili](https://tr.wikipedia.org/wiki/Makine_dili) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) — Yazı, belirli işaretler kullanılarak kişiler arasında görsel tabanlı iletişim kurulmasını sağlayan bir araçtır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Makine dili](https://tr.wikipedia.org/wiki/Makine_dili) — Makine dili (İngilizce: machine code ya da machine language), bir işlemcinin doğrudan yürütebildiği ikilik (bit) dizilerinden oluşan en alt düzey programlama dilidir.
+- [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kaynak_kodu) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Tysto assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Html-source-code.png)*
 
@@ -84,7 +96,13 @@ Cihaza komut göndermeyi sağlayan, verileri cihaza aktarma stilidir. Şu anda h
 
 **Maddenin ana başlıkları:** Gerçeklenim
 
-**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Veri](https://tr.wikipedia.org/wiki/Veri) · [BASIC](https://tr.wikipedia.org/wiki/BASIC)
+**Komşu kavramlar:**
+
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [BASIC](https://tr.wikipedia.org/wiki/BASIC) — BASIC (İngilizce: Beginner's All-Purpose Symbolic Instruction Code Türkçe: Yeni başlayanların çok amaçlı simgesel öğretim kodu) 1964'te John George Kemeny ve Thomas Eugene Kurtz tarafından New Hampshire, ABD'de icat…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Programlama_dili) · CC BY-SA 4.0 — Görsel: Esquivalience · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C_Hello_World_Program.png)*
 
@@ -102,7 +120,13 @@ Ada, bilime şiirsel yaklaşımını ve kendisini analizci ve metafizikçi olara
 
 **Maddenin ana başlıkları:** Biyografisi · Çalışmaları · İlk Bilgisayar Programı · Kavramsal  Sıçrama · Katkılarının boyutları üzerine tartışmalar · Popüler kültürde Ada Lovelace · Anmalar
 
-**Komşu kavramlar:** [Londra](https://tr.wikipedia.org/wiki/Londra) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Matematikçi](https://tr.wikipedia.org/wiki/Matematik%C3%A7i) · [Yazar](https://tr.wikipedia.org/wiki/Yazar) · [Charles Babbage](https://tr.wikipedia.org/wiki/Charles_Babbage)
+**Komşu kavramlar:**
+
+- [Londra](https://tr.wikipedia.org/wiki/Londra) — Londra, İngiltere'nin ve Birleşik Krallık'ın başkenti ve en büyük şehridir.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Matematikçi](https://tr.wikipedia.org/wiki/Matematik%C3%A7i) — Bir matematikçi, genellikle matematik problemlerini çözmek için çalışmalarında kapsamlı bir matematik bilgisini kullanan kişidir.
+- [Yazar](https://tr.wikipedia.org/wiki/Yazar) — Yazar, fikirleri iletmek, hisleri ve duyguları uyandırmak veya eğlendirmek için farklı yazı stilleri, türleri ve teknikleriyle yazılı kelimeler kullanan kişidir.
+- [Charles Babbage](https://tr.wikipedia.org/wiki/Charles_Babbage) — Charles Babbage (d. 26 Aralık 1791 – ö. 18 Ekim 1871), İngiliz matematikçi, analitik filozof, makine mühendisi ve programlanabilir bilgisayar fikrini ortaya atan (proto-)bilgisayar bilimcisi mucit.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ada_Lovelace) · CC BY-SA 4.0 — Görsel: Antoine Claudet · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png)*
 

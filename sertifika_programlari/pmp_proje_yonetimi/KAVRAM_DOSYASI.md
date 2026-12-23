@@ -46,7 +46,10 @@ Proje yönetiminde gösterilen temel çaba, proje hedef ve amaçlarına ulaşmay
 
 **Maddenin ana başlıkları:** Tarihçe · Yaklaşımlar · Aşamalar
 
-**Komşu kavramlar:** [Proje](https://tr.wikipedia.org/wiki/Proje) · [Esneklik](https://tr.wikipedia.org/wiki/Esneklik)
+**Komşu kavramlar:**
+
+- [Proje](https://tr.wikipedia.org/wiki/Proje) — Proje, bir probleme çözüm bulma ya da beliren bir fırsatı değerlendirmeye yönelik, bir ekibin, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman dahilinde, birtakım kaynaklar kullanarak, müşteri…
+- [Esneklik](https://tr.wikipedia.org/wiki/Esneklik) — Esneklik, bir cismin üzerine kuvvet uygulandığında cismin şeklinin değişmesi; kuvvet kaldırıldığında cismin ilk haline gelmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Proje_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Ninamorrison · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cogs-Baravs-6-Steps-Project-Management_.png)*
 
@@ -60,7 +63,10 @@ Gantt çizelgesi, Henry Gantt tarafından tasarlanan, iş yönetiminde planlıl�
 
 **Maddenin ana başlıkları:** İşlevleri ve yapısı · Proje çizelgesi · Avantajlar ve sınırlamalar
 
-**Komşu kavramlar:** [Çizelge](https://tr.wikipedia.org/wiki/%C3%87izelge) · [Henry Gantt](https://tr.wikipedia.org/wiki/Henry_Gantt)
+**Komşu kavramlar:**
+
+- [Çizelge](https://tr.wikipedia.org/wiki/%C3%87izelge) — Çizelge, birbirine bağlanan düz çizgi parçalarının veri noktaları serisinin bilgisini gösteren bir tür çizimdir.
+- [Henry Gantt](https://tr.wikipedia.org/wiki/Henry_Gantt) — Henry Laurence Gantt (Türkçe söyleyiş: Hânri Lôvrens Gent), (1861 - 23 Kasım 1919), Amerikan makine mühendisi ve yönetim danışmanı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gantt_%C3%A7izelgesi) · CC BY-SA 4.0 — Görsel: GanttChartAnatomy.png: Original uploader was Garrybooker at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GanttChartAnatomy.svg)*
 
@@ -78,7 +84,12 @@ A WBS provides the necessary framework for detailed cost estimation and control 
 
 **Maddenin ana başlıkları:** Overview · History · Design principles · Example
 
-**Komşu kavramlar:** [Project management](https://en.wikipedia.org/wiki/Project_management) · [Systems engineering](https://en.wikipedia.org/wiki/Systems_engineering) · [Project Management Body of Knowledge](https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge) · [Project team](https://en.wikipedia.org/wiki/Project_team)
+**Komşu kavramlar:**
+
+- [Project management](https://en.wikipedia.org/wiki/Project_management) — Project management is the process of supervising the work of a team to achieve all project goals within the given constraints.
+- [Systems engineering](https://en.wikipedia.org/wiki/Systems_engineering) — Systems engineering is an interdisciplinary field of engineering and engineering management that focuses on how to design, integrate, and manage complex systems over their life cycles.
+- [Project Management Body of Knowledge](https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge) — The Project Management Body of Knowledge (PMBOK) is a set of standard terminology and guidelines (a body of knowledge) for project management.
+- [Project team](https://en.wikipedia.org/wiki/Project_team) — In a project, a project team or team is defined as "an interdependent collection of individuals who work together towards a common goal and who share responsibility for specific outcomes of their organizations". An…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Work_breakdown_structure) · CC BY-SA 4.0 — Görsel: US gov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Work_Breakdown_Structure_of_Aircraft_System.jpg)*
 
@@ -100,7 +111,11 @@ The essential technique for using CPM is to construct a model of the project tha
 
 **Maddenin ana başlıkları:** History · Basic techniques · Usage · In popular culture
 
-**Komşu kavramlar:** [Algorithm](https://en.wikipedia.org/wiki/Algorithm) · [Program Evaluation and Review Technique](https://en.wikipedia.org/wiki/Program_Evaluation_and_Review_Technique) · [Program evaluation and review technique](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique)
+**Komşu kavramlar:**
+
+- [Algorithm](https://en.wikipedia.org/wiki/Algorithm) — In mathematics and computer science, an algorithm  is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation.
+- [Program Evaluation and Review Technique](https://en.wikipedia.org/wiki/Program_Evaluation_and_Review_Technique) — The program evaluation and review technique (PERT) is a statistical tool used in project management, which was designed to analyze and represent the tasks involved in completing a given project.
+- [Program evaluation and review technique](https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique) — The program evaluation and review technique (PERT) is a statistical tool used in project management, which was designed to analyze and represent the tasks involved in completing a given project.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Critical_path_method) · CC BY-SA 4.0 — Görsel: Pertchartcolored.gif: Original uploader was Jeremykemp at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pert_chart_colored.svg)*
 

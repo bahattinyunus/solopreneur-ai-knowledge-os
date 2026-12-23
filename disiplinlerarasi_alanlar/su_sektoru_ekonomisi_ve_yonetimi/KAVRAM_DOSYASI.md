@@ -42,7 +42,13 @@ Su kaynağı, örneğin içme suyu veya sulama suyu kaynağı olarak insanlar i�
 
 Su kaynakları, su kıtlığı, su kirliliği, su çatışması ve iklim değişikliği gibi nedenlerle tehdit altındadır. Tatlı su yenilenebilir bir kaynaktır, ancak dünyanın yer altı suyu arzı sürekli olarak azalmaktadır. Yer altı sularının tükenmesi en belirgin şekilde Asya, Güney Amerika ve Kuzey Amerika'da meydana gelmektedir ancak doğal yenilenmenin bu kullanımı ne kadar dengelediği ve ekosistemlerin tehdit altında olup olmadığı henüz belirsizdir. Su kaynaklarını su kullanıcılarına tahsis etme sistemine (böyle bir sistemin mevcut olduğu yerlerde) su hakları adı verilir.
 
-**Komşu kavramlar:** [Su](https://tr.wikipedia.org/wiki/Su) · [Sulama](https://tr.wikipedia.org/wiki/Sulama) · [Tatlı su](https://tr.wikipedia.org/wiki/Tatl%C4%B1_su) · [Buz](https://tr.wikipedia.org/wiki/Buz) · [Buzul](https://tr.wikipedia.org/wiki/Buzul)
+**Komşu kavramlar:**
+
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Sulama](https://tr.wikipedia.org/wiki/Sulama) — Sulama, mahsullerin, peyzaj bitkilerinin ve çimenlerin büyümesine yardımcı olmak için toprağa kontrollü olarak su verilmesidir.
+- [Tatlı su](https://tr.wikipedia.org/wiki/Tatl%C4%B1_su) — Tatlı su, içerisinde düşük derişimlerde çözünmüş tuzlar ve diğer toplam çözünmüş katı maddeler bulunan, doğal olarak oluşan herhangi bir sıvı veya donmuş sudur.
+- [Buz](https://tr.wikipedia.org/wiki/Buz) — Buz, suyun donmuş haline verilen addır. Oda koşullarında 0 °C ve altında bulunur.
+- [Buzul](https://tr.wikipedia.org/wiki/Buzul) — Buzul, dağ zirvelerinde yaz kış erimeyen ve yer çekiminin etkisiyle yer değiştiren büyük kar ve buz kütlesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Su_kayna%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Spotter2 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sluis_van_Ooigem_-_2020-1.jpg)*
 
@@ -56,7 +62,11 @@ Desalinasyon, tuzlu sudaki mineral bileşenleri uzaklaştıran bir işlemdir. Da
 
 Deniz sularının desalinasyonu özellikle su sıkıntısı çekilen Orta Doğu'da yaygın olarak kullanılmaktadır. Dünyanın en büyük desalinasyon tesisi Ashkelon/İsrail'de bulunmaktadır.
 
-**Komşu kavramlar:** [Deniz](https://tr.wikipedia.org/wiki/Deniz) · [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) · [İsrail](https://tr.wikipedia.org/wiki/%C4%B0srail)
+**Komşu kavramlar:**
+
+- [Deniz](https://tr.wikipedia.org/wiki/Deniz) — Deniz, bir okyanus ile bağı olan ve büyük bir alanı kaplayan ve genellikle tuzlu olan su kütlesi.
+- [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) — Orta Doğu, Afrika-Avrasya'da genellikle Batı Asya'yı (Güney Kafkasya hariç), tüm Mısır'ı (çoğunlukla Kuzey Afrika'da) ve Türkiye'yi (kısmen Balkanlar'da) kapsayan kıtalararası bir bölgedir.
+- [İsrail](https://tr.wikipedia.org/wiki/%C4%B0srail) — İsrail (İbranice: יִשְׂרָאֵל‎‎; Arapça: إِسْرَائِيل), resmî adıyla İsrail Devleti (İbranice: מְדִינַת יִשְׂרָאֵל‎, İsrail toprakları, hominidlerin Afrika dışındaki ilk göç noktalarından biriydi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Desalinasyon) · CC BY-SA 4.0 — Görsel: James Grellier · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reverse_osmosis_desalination_plant.JPG)*
 
@@ -70,7 +80,13 @@ Su arıtması, belirli bir son kullanım için daha kabul edilebilir hale getirm
 
 İçme suyu üretimi için arıtma, herhangi bir olumsuz sağlık etkisi için kısa veya uzun vadeli bir risk olmadan insan tüketimi için yeterince saf su üretmek üzere kirletici maddelerin ham sudan çıkarılmasını içerir. İçme suyu arıtımı işlemi sırasında uzaklaştırılan maddeler arasında asılı katı maddeler, bakteri, yosun, virüs, mantarlar, demir ve manganez gibi mineraller bulunur. Kirleticilerin uzaklaştırılmasında yer alan işlemler, çökeltme ve filtrasyon gibi fiziksel işlemleri, dezenfeksiyon ve pıhtılaşma gibi kimyasal işlemleri ve yavaş kum filtrasyonu gibi biyolojik işlemleri içerir. Su kalitesini sağlamak için alınan önlemler, sadece suyun arıtılması ile değil, arıtmadan sonra taşınması ve dağılmasıyla da ilgilidir. Bu nedenle, dağıtım sırasında bakteriyolojik kontaminasyonu öldürmek için dezenfektanları arıtılmış suda tutmak yaygın bir uygulamadır. Dünya Sağlık Örgütü (WHO) kılavuzları, daha iyi yerel standartların uygulanmadığı durumlarda uygulanması amaçlanan genel bir standartlar bütünüdür. Avrupa, ABD ve diğer birçok gelişmiş ülkede daha sıkı standartlar uygulanır.
 
-**Komşu kavramlar:** [Su](https://tr.wikipedia.org/wiki/Su) · [Su kalitesi](https://tr.wikipedia.org/wiki/Su_kalitesi) · [Sulama](https://tr.wikipedia.org/wiki/Sulama) · [Nehir](https://tr.wikipedia.org/wiki/Nehir) · [Atık su arıtma](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1tma)
+**Komşu kavramlar:**
+
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Su kalitesi](https://tr.wikipedia.org/wiki/Su_kalitesi) — Su kalitesi, suyun kimyasal, fiziksel, biyolojik ve radyolojik özelliklerini ifade eder.
+- [Sulama](https://tr.wikipedia.org/wiki/Sulama) — Sulama, mahsullerin, peyzaj bitkilerinin ve çimenlerin büyümesine yardımcı olmak için toprağa kontrollü olarak su verilmesidir.
+- [Nehir](https://tr.wikipedia.org/wiki/Nehir) — Nehir ya da ırmak, genellikle denizlere, göllere ya da bir başka büyük akarsuya dökülen akarsulara verilen genel isimdir.
+- [Atık su arıtma](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1tma) — Atık su arıtma, gün geçtikçe hızlı bir şekilde kirlenmekte olan temel yaşam kaynağı olan suyun evsel veya endüstriyel amaçlarla kullanıldıktan sonra arıtılması işidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Su_ar%C4%B1tma) · CC BY-SA 4.0 — Görsel: AgnosticPreachersKid · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dalecarlia_Water_Treatment_Plant.jpg)*
 
@@ -82,7 +98,13 @@ Su arıtması, belirli bir son kullanım için daha kabul edilebilir hale getirm
 
 Su kemeri, üzerinde su yolu bulunan kemerli köprüdür. Başka bir tanımla; su kemerleri su taşımak amacıyla insanlarca inşa edilen kanallardır. Modern mühendislik ve mimarlıkta ise; suyu kaynağından istenilen noktaya götürmekte kullanılan, boru, ark, kanal, tünel ve bunları destekleyen her türlü yapıdan oluşan bir sistemdir.
 
-**Komşu kavramlar:** [Kanal](https://tr.wikipedia.org/wiki/Kanal) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · [Boru](https://tr.wikipedia.org/wiki/Boru) · [Ark](https://tr.wikipedia.org/wiki/Ark)
+**Komşu kavramlar:**
+
+- [Kanal](https://tr.wikipedia.org/wiki/Kanal) — Kanal veya Ark, insan eliyle yapılmış, sulama ya da ulaşım amacı ile kullanılan su yoludur.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- [Boru](https://tr.wikipedia.org/wiki/Boru) — Boru, genelde tesisat yapımında kullanılan, içi boş silindir şeklinde bir malzemedir.
+- [Ark](https://tr.wikipedia.org/wiki/Ark) — Kanal veya Ark, insan eliyle yapılmış, sulama ya da ulaşım amacı ile kullanılan su yoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Su_kemeri) · CC BY-SA 4.0 — Görsel: Benh LIEU SONG (Flickr) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg)*
 

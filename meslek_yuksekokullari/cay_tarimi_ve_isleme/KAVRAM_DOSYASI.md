@@ -46,7 +46,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Üretim · Sınıflandırma · Tıbbi etkileri ve besin değeri
 
-**Komşu kavramlar:** [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) · [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) · [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) · [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) · [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde)
+**Komşu kavramlar:**
+
+- [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) — Çay, genellikle sıcak içilen bitkisel içeceklerin çoğuna genel olarak verilen ad.
+- [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) — Yaprak, bitkilerde fotosentez, transpirasyon ve solunumun gerçekleştiği temel organlardır.
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
+- [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) — Kök, kara hayatına uymuş olan gelişmiş bitkilerde, genel olarak toprak içerisine doğru büyüyen ama nadiren toprak üstünde de bulunan bir organdır.
+- [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde) — Gövde kelimesi ile şunlardan biri kastedilmiş olabilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29) · CC BY-SA 4.0 — Görsel: Difference engine · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg)*
 
@@ -66,7 +72,11 @@ The innate flavor of the dried tea leaves is determined by the type of cultivar 
 
 **Maddenin ana başlıkları:** History · Procedure
 
-**Komşu kavramlar:** [Tea](https://en.wikipedia.org/wiki/Tea) · [Camellia sinensis](https://en.wikipedia.org/wiki/Camellia_sinensis) · [Oolong](https://en.wikipedia.org/wiki/Oolong)
+**Komşu kavramlar:**
+
+- [Tea](https://en.wikipedia.org/wiki/Tea) — Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern…
+- [Camellia sinensis](https://en.wikipedia.org/wiki/Camellia_sinensis) — Camellia sinensis, commonly known as tea plant, tea shrub, and tea tree, is a species of evergreen shrub in the flowering plant family Theaceae.
+- [Oolong](https://en.wikipedia.org/wiki/Oolong) — Oolong (UK:, US:; simplified Chinese: 乌龙茶; traditional Chinese: 烏龍茶; pinyin: wūlóngchá; Jyutping: wu1lung4 caa4; Pe̍h-ōe-jī: o͘-liông tê, 'black dragon' tea) is a traditional semi-oxidized Chinese tea (Camellia…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Tea_processing) · CC BY-SA 4.0 — Görsel: Sjschen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teaprocessing.svg)*
 
@@ -84,7 +94,13 @@ The innate flavor of the dried tea leaves is determined by the type of cultivar 
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Üretim · Sınıflandırma · Tıbbi etkileri ve besin değeri
 
-**Komşu kavramlar:** [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) · [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) · [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) · [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) · [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde)
+**Komşu kavramlar:**
+
+- [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) — Çay, genellikle sıcak içilen bitkisel içeceklerin çoğuna genel olarak verilen ad.
+- [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) — Yaprak, bitkilerde fotosentez, transpirasyon ve solunumun gerçekleştiği temel organlardır.
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
+- [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) — Kök, kara hayatına uymuş olan gelişmiş bitkilerde, genel olarak toprak içerisine doğru büyüyen ama nadiren toprak üstünde de bulunan bir organdır.
+- [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde) — Gövde kelimesi ile şunlardan biri kastedilmiş olabilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29) · CC BY-SA 4.0 — Görsel: Difference engine · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg)*
 
@@ -100,7 +116,13 @@ Siyah çay, Çin ve çevresindeki ülkelerde kırmızı çay (Çince: 紅茶; pi
 
 **Maddenin ana başlıkları:** Siyah çay çeşitleri
 
-**Komşu kavramlar:** [Oolong](https://tr.wikipedia.org/wiki/Oolong) · [Beyaz çay](https://tr.wikipedia.org/wiki/Beyaz_%C3%A7ay) · [Camellia sinensis](https://tr.wikipedia.org/wiki/Camellia_sinensis) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin)
+**Komşu kavramlar:**
+
+- [Oolong](https://tr.wikipedia.org/wiki/Oolong) — Oolong (Çince (basitleştirilmiş): 乌龙; Çince (geleneksel): 烏龍; pinyin: wūlóng), kıvırmadan önce, bitkiyi güçlü güneş altında oksitlenmesi ve oksidasyonu içeren bir işlemle üretilen geleneksel bir Çin çayıdır.
+- [Beyaz çay](https://tr.wikipedia.org/wiki/Beyaz_%C3%A7ay) — Beyaz çay, genellikle Camellia sinensis bitkisinin olgunlaşmamış ve az işlenmiş yapraklarından üretilen çay türlerinin ortak adı.
+- [Camellia sinensis](https://tr.wikipedia.org/wiki/Camellia_sinensis) — Çay (Camellia sinensis), çaygiller (Theaceae) familyasından nemli iklimlerde yetişen, yaprak ve tomurcukları içecek maddesi üretmekte kullanılan bir tarım bitkisi.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Siyah_%C3%A7ay) · CC BY-SA 4.0 — Görsel: AntanO · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cup_of_black_tea.JPG)*
 

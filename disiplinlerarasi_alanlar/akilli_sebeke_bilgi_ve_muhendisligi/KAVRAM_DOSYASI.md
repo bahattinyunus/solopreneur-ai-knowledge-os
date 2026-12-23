@@ -50,7 +50,10 @@ Elektrik üretim santralleri genelde fosil yakıt rezervlerine yakın konumland�
 
 **Maddenin ana başlıkları:** Tarihi · Akıllı şebekelerin özellikleri
 
-**Komşu kavramlar:** [Akıllı sayaç](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik)
+**Komşu kavramlar:**
+
+- [Akıllı sayaç](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7) — Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj seviyeleri, akım ve güç faktörü gibi bilgileri kaydeder.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_%C5%9Febeke) · CC BY-SA 4.0 — Görsel: Bartz/Stockmar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Staying_big_or_getting_smaller.jpg)*
 
@@ -62,7 +65,10 @@ Elektrik üretim santralleri genelde fosil yakıt rezervlerine yakın konumland�
 
 Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj seviyeleri, akım ve güç faktörü gibi bilgileri kaydeder. Akıllı sayaçlar, tüketim davranışının daha net olması için tüketiciye sistem izleme ve müşteri faturalandırması için elektrik tedarikçilerini iletir.
 
-**Komşu kavramlar:** [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) · [Voltaj](https://tr.wikipedia.org/wiki/Voltaj)
+**Komşu kavramlar:**
+
+- [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) — Elektrik enerjisi, elektriksel potansiyel enerjiden yeniden türetilen enerjidir.
+- [Voltaj](https://tr.wikipedia.org/wiki/Voltaj) — Gerilim ya da voltaj (elektrik potansiyeli farkı) elektronları maruz kaldıkları elektrostatik alan kuvvetine karşı hareket ettiren kuvvettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saya%C3%A7) · CC BY-SA 4.0 — Görsel: EVB Energy Ltd (no mention of the photographer required) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intelligenter_zaehler-_Smart_meter.jpg)*
 
@@ -82,7 +88,11 @@ Akıllı sayaç elektronik bir cihazdır. Elektrik enerjisi tüketimi, voltaj se
 
 **Maddenin ana başlıkları:** Şalt sahasının elemanları
 
-**Komşu kavramlar:** [Transformatör](https://tr.wikipedia.org/wiki/Transformat%C3%B6r) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Elektrik iletim hattı](https://tr.wikipedia.org/wiki/Elektrik_iletim_hatt%C4%B1)
+**Komşu kavramlar:**
+
+- [Transformatör](https://tr.wikipedia.org/wiki/Transformat%C3%B6r) — Transformatör ya da kısa adıyla trafo iki veya daha fazla elektrik devresini elektromanyetik indüksiyonla birbirine bağlayan bir elektrik aletidir.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Elektrik iletim hattı](https://tr.wikipedia.org/wiki/Elektrik_iletim_hatt%C4%B1) — Elektrik iletim hattı (kısaca EİH), elektrik santralinde kontrollü ve planlı olarak elde edilmiş elektrik enerjisinin, santrallerden dağıtım hatlarına iletilmesini sağlayan hatlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Ealt_sahas%C4%B1) · CC BY-SA 4.0 — Görsel: Allalone89 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Melbourne_Terminal_Station.JPG)*
 
@@ -104,7 +114,13 @@ Historically, transmission and distribution lines were often owned by the same c
 
 **Maddenin ana başlıkları:** Systems · History · Bulk transmission · Advantage of high-voltage transmission · Modeling · High-voltage direct current · Capacity · Control
 
-**Komşu kavramlar:** [Electrical energy](https://en.wikipedia.org/wiki/Electrical_energy) · [Power plant](https://en.wikipedia.org/wiki/Power_plant) · [Electrical substation](https://en.wikipedia.org/wiki/Electrical_substation) · [Voltage](https://en.wikipedia.org/wiki/Voltage) · [Electric power distribution](https://en.wikipedia.org/wiki/Electric_power_distribution)
+**Komşu kavramlar:**
+
+- [Electrical energy](https://en.wikipedia.org/wiki/Electrical_energy) — Electrical energy is the energy transferred as electric charges move between points with different electric potential, that is, as they move across a potential difference.
+- [Power plant](https://en.wikipedia.org/wiki/Power_plant) — A power station, also referred to as a power plant and sometimes generating station or generating plant, is an industrial facility for the generation of electric power.
+- [Electrical substation](https://en.wikipedia.org/wiki/Electrical_substation) — A substation is a part of an electrical generation, transmission, and distribution system.
+- [Voltage](https://en.wikipedia.org/wiki/Voltage) — Voltage, also known as (electrical) potential difference, electric pressure, or electric tension, is the difference in electric potential between two points.
+- [Electric power distribution](https://en.wikipedia.org/wiki/Electric_power_distribution) — Electric power distribution is the final stage in the delivery of electricity.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Electric_power_transmission) · CC BY-SA 4.0 — Görsel: Varistor60 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:500kV_3-Phase_Transmission_Lines.png)*
 

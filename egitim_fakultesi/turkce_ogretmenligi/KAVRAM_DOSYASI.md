@@ -46,7 +46,13 @@ Türkçe, 1928'de Atatürk önderliğinde gerçekleştirilmiş Harf Devrimi'nden
 
 **Maddenin ana başlıkları:** Sınıflandırma · Coğrafi dağılım · Kurumsal yapı ve kullanım · Tarihçe · Yazı sistemleri · Türkçe ağızları · Dil bilgisi · Sesbilim (fonoloji)
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Güneydoğu Avrupa](https://tr.wikipedia.org/wiki/G%C3%BCneydo%C4%9Fu_Avrupa) · [Batı Asya](https://tr.wikipedia.org/wiki/Bat%C4%B1_Asya) · [Türk dilleri](https://tr.wikipedia.org/wiki/T%C3%BCrk_dilleri) · [Dil](https://tr.wikipedia.org/wiki/Dil)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Güneydoğu Avrupa](https://tr.wikipedia.org/wiki/G%C3%BCneydo%C4%9Fu_Avrupa) — Güneydoğu Avrupa, büyük bir kısmını Balkan Yarımadası'nın oluşturduğu Avrupa'da yer alan bir coğrafi bölgedir.
+- [Batı Asya](https://tr.wikipedia.org/wiki/Bat%C4%B1_Asya) — Batı Asya, Asya'nın en batıdaki bölgesidir. Anadolu, Arap Yarımadası, İran, Mezopotamya, Levant bölgesi, Kıbrıs adası, Sina Yarımadası ve Transkafkasya'yı (kısmen) kapsamaktadır.
+- [Türk dilleri](https://tr.wikipedia.org/wiki/T%C3%BCrk_dilleri) — Türk dilleri veya Türkî diller, Doğu Avrupa ve Güney Avrupa'dan Orta Asya, Doğu Asya, Kuzey Asya (Sibirya) ve Batı Asya'ya kadar Türk halkları tarafından konuşulan, belgelenmiş 35'ten fazla dilden oluşan bir dil…
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · CC BY-SA 4.0 — Görsel: Kurmanbek · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map_of_Turkish_Language.svg)*
 
@@ -66,7 +72,10 @@ Türkçe, 1000 yılı aşkın bir süre Arap alfabesinin Türkçe formu kullanı
 
 **Maddenin ana başlıkları:** Tarihi · Alfabe · Düzeltme işareti (^) · Harflerin kullanım sıklığı · Harflerin sınıflandırılması · Latin kaynaklı diğer alfabelerle farklar · Yazılımlarda yerelleştirme
 
-**Komşu kavramlar:** [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Latin harfleri](https://tr.wikipedia.org/wiki/Latin_harfleri)
+**Komşu kavramlar:**
+
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [Latin harfleri](https://tr.wikipedia.org/wiki/Latin_harfleri) — Latin veya Romen harfleri, kökeni antik Roma tarafından Eski Latinceyi yazmak için kullanılan Latin alfabesine dayanan bir yazı sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C3%BCrk_alfabesi) · CC BY-SA 4.0 — Görsel: Presidency of the Republic of Turkey · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg)*
 
@@ -90,7 +99,13 @@ Eğlenceli ve ilginç olduğu için çocuklar ve yetişkinler bir boş zaman etk
 
 **Maddenin ana başlıkları:** Genel bakış · Okumayı öğrenme
 
-**Komşu kavramlar:** [Harf](https://tr.wikipedia.org/wiki/Harf) · [Sembol](https://tr.wikipedia.org/wiki/Sembol) · [Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma) · [Ses bilgisi](https://tr.wikipedia.org/wiki/Ses_bilgisi) · [Fonemik farkındalık](https://tr.wikipedia.org/wiki/Fonemik_fark%C4%B1ndal%C4%B1k)
+**Komşu kavramlar:**
+
+- [Harf](https://tr.wikipedia.org/wiki/Harf) — Harf, yazı yazmak için kullanılan semboldür.
+- [Sembol](https://tr.wikipedia.org/wiki/Sembol) — Sembol veya simge, kavramın uzlaşımsal olarak betimlendiği gösterge türü.
+- [Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma) — Araştırma, en genel tanımıyla, birtakım olguların ortaya çıkarılması ve bilgi birikiminin arttırılması için yapılan her türlü sistematik çalışmayı içeren çok yönlü incelemedir.
+- [Ses bilgisi](https://tr.wikipedia.org/wiki/Ses_bilgisi) — Sesbilgisi, ses bilgisi ya da fonetik dilsel seslerin öğelerini araştıran modern dilbilim, biyoloji, akustik bilimi, sinirbilim, tıp ve diğer bilimlerle ilişkili olan kendine özgü, disiplinler arası bir alandır.
+- [Fonemik farkındalık](https://tr.wikipedia.org/wiki/Fonemik_fark%C4%B1ndal%C4%B1k) — Fonemik farkındalık, dinleyicilerin anlam birimlerini (morfemler) ayırt etmeye yardımcı olan en küçük zihinsel ses birimleri olan fonemleri duyabildiği, tanımlayabildiği ve manipüle edebildiği fonolojik farkındalığın…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okumak) · CC BY-SA 4.0 — Görsel: Klügmann Painter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Muse_reading_Louvre_CA2220_(cropped).jpg)*
 
@@ -112,7 +127,13 @@ Sözlük çalışmalarının sürmesi için, herhangi bir bakanlığa ya da resm
 
 **Maddenin ana başlıkları:** Tarihçe · Tartışmalı kelimeler ve tanımlar · Türk Dil Kurumu Ödülleri · Yapısı · Süreli yayınlar · Kurucular · Başkanlar · Genel Sekreterler
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Ankara](https://tr.wikipedia.org/wiki/Ankara) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Mustafa Kemal Atatürk](https://tr.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Ankara](https://tr.wikipedia.org/wiki/Ankara) — Ankara, Türkiye'nin başkenti ve Ankara ilinin merkezi olan şehirdir.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [Mustafa Kemal Atatürk](https://tr.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk) — Mustafa Kemal Atatürk (1881, Selanik - 10 Kasım 1938, İstanbul), Türk mareşal, devlet adamı, yazar, Türk Kurtuluş Savaşı'nın başkomutanı, Türkiye Cumhuriyeti'nin kurucusu ve ilk cumhurbaşkanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) · CC BY-SA 4.0 — Görsel: Reality006 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turkish_Language_Association_building.jpg)*
 

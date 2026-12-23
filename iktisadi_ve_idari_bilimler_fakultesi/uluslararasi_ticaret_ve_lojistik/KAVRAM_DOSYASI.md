@@ -44,7 +44,10 @@ Deniz konteyner limanları genellikle daha büyük bir limanın parçası olma e
 
 Hem deniz hem de iç konteyner limanları genellikle hem yüklü hem de boş konteynerler için depolama tesisleri sağlamaktadır. Yüklenen konteynerler, daha sonraki nakliyeyi beklerken nispeten kısa süreler boyunca depolanırken, boşaltılan konteynerler bir sonraki kullanımlarını beklerken daha uzun süreler boyunca depolanabilir. Konteynerler normalde depolama için istiflenir ve ortaya çıkan depolar konteyner istifleri olarak bilinir.
 
-**Komşu kavramlar:** [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) · [Nakliye](https://tr.wikipedia.org/wiki/Nakliye)
+**Komşu kavramlar:**
+
+- [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+- [Nakliye](https://tr.wikipedia.org/wiki/Nakliye) — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner_terminali) · CC BY-SA 4.0 — Görsel: Dkvtig · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haven_van_Rotterdam_2023_(04).jpg)*
 
@@ -64,7 +67,12 @@ WTO'nun esas fonksiyonları; topyekûn olarak WTO'yu oluşturan çok taraflı ti
 
 **Maddenin ana başlıkları:** Kuruluş ve fonksiyonları · Tarife indirimleri · WTO ve GATT arasındaki farklar · WTO karar alma yöntemleri · WTO'da anlaşmazlıkların çözülmesi · Kalkınmakta olan ülkelere ve geçiş ekonomilerine yardım · Ticaret ve çevre · Üyeler
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Uluslararası kuruluş](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_kurulu%C5%9F) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [İspanyolca](https://tr.wikipedia.org/wiki/%C4%B0spanyolca)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Uluslararası kuruluş](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_kurulu%C5%9F) — Uluslararası organizasyon ya da uluslararası kuruluş veya uluslararası örgüt, uluslararası üyelere veya üyelik sistemine, kapsama ya da varlığa sahip kuruluşlar için kullanılan bir isim olup, uluslararası sivil toplum…
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [İspanyolca](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) — İspanyolca (español) veya Kastilyaca (castellano), Latin dillerinden biri.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%BCnya_Ticaret_%C3%96rg%C3%BCt%C3%BC) · CC BY-SA 4.0 — Görsel: BlankMap-World6.svg: Happenstance et al / derivative work: Danlaycock · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WTO_members_and_observers.svg)*
 
@@ -88,7 +96,13 @@ Daha büyük kargo gemileri genellikle nakliye hatlarınca işletilir: genellikl
 
 **Maddenin ana başlıkları:** Tanımlar
 
-**Komşu kavramlar:** [Kargo](https://tr.wikipedia.org/wiki/Kargo) · [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Liman](https://tr.wikipedia.org/wiki/Liman) · [Tekne](https://tr.wikipedia.org/wiki/Tekne) · [Uluslararası ticaret](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret)
+**Komşu kavramlar:**
+
+- [Kargo](https://tr.wikipedia.org/wiki/Kargo) — Yük, herhangi bir araç veya yük hayvanı ile, genellikle kazanç elde etmek amacıyla taşınan emtia ve mal.
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Liman](https://tr.wikipedia.org/wiki/Liman) — Liman; gemi, tekne gibi deniz araçlarının park yeri, gemilerin konteyner ve kargolarını boşaltıp yüklediği ticaret merkezi, vinç barındıran ve genellikle gümrük de bulunduran mekanlardır.
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
+- [Uluslararası ticaret](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret) — Uluslararası ticaret; sermaye, mal ve hizmetlerin uluslararası sınırlar veya bölgeler arasında değişimidir çünkü bu mallara veya hizmetlere ihtiyaç veya istek vardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kargo_gemisi) · CC BY-SA 4.0 — Görsel: Luis Alfredo Romero · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cargo_Ship_Puerto_Cortes.jpg)*
 
@@ -116,7 +130,10 @@ The world's first official airmail flight by airplane took place on 18 February 
 
 **Maddenin ana başlıkları:** Aircraft types · History
 
-**Komşu kavramlar:** [Aircraft](https://en.wikipedia.org/wiki/Aircraft) · [Airmail](https://en.wikipedia.org/wiki/Airmail)
+**Komşu kavramlar:**
+
+- [Aircraft](https://en.wikipedia.org/wiki/Aircraft) — An aircraft or aerial vehicle is a vehicle that can fly by gaining support from the air.
+- [Airmail](https://en.wikipedia.org/wiki/Airmail) — Airmail (or air mail) is a mail transport service branded and sold on the basis of at least one leg of its journey being by air.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Air_cargo) · CC BY-SA 4.0 — Görsel: Maarten Visser from Capelle aan den IJssel, Nederland · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:N885FD_B777F_Fedex_(7001569004).jpg)*
 

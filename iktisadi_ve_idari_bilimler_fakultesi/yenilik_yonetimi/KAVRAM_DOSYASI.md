@@ -45,7 +45,12 @@ Bir diğer tanımıyla, gözle görülür açık ihtiyaçların çözümüne yö
 
 **Maddenin ana başlıkları:** Döngüsü · Sistemi · Yönetimi
 
-**Komşu kavramlar:** [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [ISO](https://tr.wikipedia.org/wiki/ISO) · [OECD](https://tr.wikipedia.org/wiki/OECD)
+**Komşu kavramlar:**
+
+- [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) — Ticaret, malların/ürünlerin üretim sürecinden tüketimine kadar geçen zamanda, ekonomik değer taşıyan başka nesneler ile değiştirilmesi, alışı ve satışı anlamında kullanılmaktadır.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [ISO](https://tr.wikipedia.org/wiki/ISO) — Uluslararası Standardizasyon Örgütü (İngilizce: International Organization for Standardization; ISO), Uluslararası Elektroteknik Komisyonu'nun çalışma sahasına giren elektrik ve elektronik mühendisliği konuları…
+- [OECD](https://tr.wikipedia.org/wiki/OECD) — Ekonomik Kalkınma ve İş Birliği Örgütü bazen de İktisadi İş Birliği ve Gelişme Teşkilatı (İngilizce: Organisation for Economic Co-operation and Development -OECD, Fransızca: Organisation de coopération et de…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0novasyon) · CC BY-SA 4.0 — Görsel: Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg)*
 
@@ -65,7 +70,13 @@ The categories of adopters are innovators, early adopters, early majority, late 
 
 **Maddenin ana başlıkları:** History · Elements · Process · Decisions · Rate of adoption · Adopter categories · Failed diffusion · Heterophily and communication channels
 
-**Komşu kavramlar:** [Diffusion of Innovations](https://en.wikipedia.org/wiki/Diffusion_of_Innovations) · [Innovation](https://en.wikipedia.org/wiki/Innovation) · [Theory](https://en.wikipedia.org/wiki/Theory) · [Idea](https://en.wikipedia.org/wiki/Idea) · [Technology](https://en.wikipedia.org/wiki/Technology)
+**Komşu kavramlar:**
+
+- [Diffusion of Innovations](https://en.wikipedia.org/wiki/Diffusion_of_Innovations) — Diffusion of Innovations is a 1962 book by Everett Rogers.
+- [Innovation](https://en.wikipedia.org/wiki/Innovation) — Innovation is the practical implementation of ideas that result in the creation or improvements of goods or services.
+- [Theory](https://en.wikipedia.org/wiki/Theory) — A theory is, in general, a set of propositions or ideas about something, developed in a variety of ways through any sort of reasoning.
+- [Idea](https://en.wikipedia.org/wiki/Idea) — An idea (from the Greek word: ἰδέα (idea), meaning 'a form, or a pattern') is the result of thought.
+- [Technology](https://en.wikipedia.org/wiki/Technology) — Technology is the application of conceptual knowledge to achieve practical goals, especially in a reproducible way.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Diffusion_of_innovations) · CC BY-SA 4.0 — Görsel: Rogers Everett · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diffusion_of_ideas.svg)*
 
@@ -81,7 +92,9 @@ Araştırma ve geliştirme, kültür, insan ve toplumun bilgisinden oluşan bilg
 
 Araştırma ve geliştirme; hem bir şirket, hem de bir ülke için yenilikçilik yoluyla büyüme ve gelişmenin başlıca bir unsurudur. Ar-Ge yapan kuruluşlar, üretkenliklerini ve üretim kalitelerini artırmak veya yeni ürün ve hizmetler yaratmak amacını güderler.
 
-**Komşu kavramlar:** [OECD](https://tr.wikipedia.org/wiki/OECD)
+**Komşu kavramlar:**
+
+- [OECD](https://tr.wikipedia.org/wiki/OECD) — Ekonomik Kalkınma ve İş Birliği Örgütü bazen de İktisadi İş Birliği ve Gelişme Teşkilatı (İngilizce: Organisation for Economic Co-operation and Development -OECD, Fransızca: Organisation de coopération et de…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_ve_geli%C5%9Ftirme) · CC BY-SA 4.0 — Görsel: Gorantek-en · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cycle_of_Research_and_Development.svg)*
 
@@ -111,7 +124,13 @@ The model has subsequently been adapted for many areas of technology adoption in
 
 **Maddenin ana başlıkları:** Adaptations of the model · Examples · History
 
-**Komşu kavramlar:** [Demographic](https://en.wikipedia.org/wiki/Demographic) · [Psychological](https://en.wikipedia.org/wiki/Psychological) · [Normal distribution](https://en.wikipedia.org/wiki/Normal_distribution) · [Innovators](https://en.wikipedia.org/wiki/Innovators) · [Early adopter](https://en.wikipedia.org/wiki/Early_adopter)
+**Komşu kavramlar:**
+
+- [Demographic](https://en.wikipedia.org/wiki/Demographic) — Demography (from Ancient Greek δῆμος (dêmos) 'people, society' and -γραφία (-graphía) 'writing, drawing, description') is the statistical study of human populations: their size, composition (e.g., ethnic group, age),…
+- [Psychological](https://en.wikipedia.org/wiki/Psychological) — Psychology is the scientific study of the mind and behavior.
+- [Normal distribution](https://en.wikipedia.org/wiki/Normal_distribution) — In probability theory and statistics, a normal distribution or Gaussian distribution is a type of continuous probability distribution for a real-valued random variable.
+- [Innovators](https://en.wikipedia.org/wiki/Innovators) — Innovation is the practical implementation of ideas that result in the creation or improvements of goods or services.
+- [Early adopter](https://en.wikipedia.org/wiki/Early_adopter) — An early adopter or lighthouse customer is an early customer of a given company, product, or technology.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Technology_adoption_life_cycle) · CC BY-SA 4.0 — Görsel: Jim McKeeth · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Innovation_Adoption_Curve.svg)*
 

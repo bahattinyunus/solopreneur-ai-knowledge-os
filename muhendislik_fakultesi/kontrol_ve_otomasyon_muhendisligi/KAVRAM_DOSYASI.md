@@ -39,7 +39,10 @@ flowchart LR
 
 Kontrol teorisi, kontrol sistemleri mühendisliğinde mühendislik süreçlerinde ve makinelerde sürekli çalışan dinamik sistemlerin kontrolü ile ilgilenen bir matematik alt alanıdır. Amaç, gecikme veya aşma olmadan bir kontrol eylemini kullanarak bu tür sistemleri kontrol etmek ve kontrol stabilitesini sağlamak için bir kontrol modeli geliştirmektir.
 
-**Komşu kavramlar:** [Dinamik sistem](https://tr.wikipedia.org/wiki/Dinamik_sistem) · [Matematik](https://tr.wikipedia.org/wiki/Matematik)
+**Komşu kavramlar:**
+
+- [Dinamik sistem](https://tr.wikipedia.org/wiki/Dinamik_sistem) — Dinamik sistem, geometrik uzay katmanındaki bir noktanın zamana bağlı durumunu tarif eder.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kontrol_teorisi) · CC BY-SA 4.0 — Görsel: Dougsim · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Industrial_control_loop.jpg)*
 
@@ -55,7 +58,9 @@ Genel kullanımlı bilgisayarların aksine PLC birçok girişi ve çıkışı ol
 
 **Maddenin ana başlıkları:** Giriş · Özellikleri · Programlama Yazılımı · Gelecek
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/PLC) · CC BY-SA 4.0 — Görsel: Pierre75000 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Automate_industriel_WAGO_pour_un_syst%C3%A8me_de_monitoring_en_industrie_pharmaceutique.jpg)*
 
@@ -81,7 +86,13 @@ Kartezyen robotun efektör organını her yöne hareket ettirebilmesi ve yönlen
 
 **Maddenin ana başlıkları:** Türler ve özellikler · Daha az hareket yetenekli paralel manipülatörler ve eş zamanlı hareket
 
-**Komşu kavramlar:** [Robot](https://tr.wikipedia.org/wiki/Robot) · [Malzeme elleçleme](https://tr.wikipedia.org/wiki/Malzeme_elle%C3%A7leme) · [Robotik](https://tr.wikipedia.org/wiki/Robotik) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Baskılı devre kartı](https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1)
+**Komşu kavramlar:**
+
+- [Robot](https://tr.wikipedia.org/wiki/Robot) — Robot, otonom veya önceden programlanmış görevleri yerine getirebilen elektro-mekanik bir makinedir.
+- [Malzeme elleçleme](https://tr.wikipedia.org/wiki/Malzeme_elle%C3%A7leme) — Malzeme elleçleme, (İngilizce Material Handling), doğru malzemeyi, doğru yere, doğru miktarda, doğru koşullarda, doğru sıklıkla, doğru yönlendirerek, doğru zamanda doğru yöntem kullanımı ile doğru maliyette sağlayan…
+- [Robotik](https://tr.wikipedia.org/wiki/Robotik) — Robotik, robotların tasarımı, yapımı, işletimi ve kullanımına ilişkin disiplinler arası bir çalışma ve uygulamadır.
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Baskılı devre kartı](https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1) — Baskılı devre kartı (kısaca BDK, İngilizce kısaltması PCB), elektronik devre elemanlarını monte etmek için yüzeyinde iletken (örneğin bakır) yollar ve adalar, yüzeyler arasında ise içi lehim kaplı delikler içeren…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_robot) · CC BY-SA 4.0 — Görsel: Phasmatisnox · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FANUC_6-axis_welding_robots.jpg)*
 
@@ -99,7 +110,11 @@ Bazı uygulamalarda, uygun bir sistem kontrolü sağlamak için sadece bir veya 
 
 **Maddenin ana başlıkları:** Temel işlevi
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Geri besleme](https://tr.wikipedia.org/wiki/Geri_besleme) · [Parametre](https://tr.wikipedia.org/wiki/Parametre)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Geri besleme](https://tr.wikipedia.org/wiki/Geri_besleme) — Geri bildirim, geri dönüş veya geri besleme, bir sürecin basamaklarındaki bir değişimin önceki bir basamağa etki etmesi ve neden-sonuç ilişkisi içerisinde bir döngü oluşturması olayına denir.
+- [Parametre](https://tr.wikipedia.org/wiki/Parametre) — Parametre (Eski Yunancadan παρά para: "yanında", "karşın"; ve μέτρον, metron: "ölçmek") belirli bir sistemi tanımlamak veya sınıflandırmak için yardımcı olabilecek herhangi bir özellik (bir etkinlik, proje, nesne,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/PID) · CC BY-SA 4.0 — Görsel: K043434 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DTK4848V01.jpg)*
 

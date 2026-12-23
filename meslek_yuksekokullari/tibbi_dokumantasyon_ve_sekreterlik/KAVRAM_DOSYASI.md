@@ -42,7 +42,13 @@ Because many consider the information in medical records to be sensitive private
 
 **Maddenin ana başlıkları:** Uses · Contents · Media applied · Administrative issues · Ownership of patient's record · Privacy · Regional medical records
 
-**Komşu kavramlar:** [Patient](https://en.wikipedia.org/wiki/Patient) · [Medical history](https://en.wikipedia.org/wiki/Medical_history) · [Health care](https://en.wikipedia.org/wiki/Health_care) · [Healthcare professional](https://en.wikipedia.org/wiki/Healthcare_professional) · [X-ray](https://en.wikipedia.org/wiki/X-ray)
+**Komşu kavramlar:**
+
+- [Patient](https://en.wikipedia.org/wiki/Patient) — A patient is any recipient of health care services that are performed by healthcare professionals.
+- [Medical history](https://en.wikipedia.org/wiki/Medical_history) — The medical history, case history, or anamnesis (from Greek: ἀνά, aná, "again", and μνήσις, mnesis, "memory") of a patient is a set of information the physicians collect over medical interviews.
+- [Health care](https://en.wikipedia.org/wiki/Health_care) — Health care or healthcare, is the improvement or maintenance of health via the prevention, diagnosis, treatment, amelioration or cure of disease, illness, injury, and other physical and mental impairments in people.
+- [Healthcare professional](https://en.wikipedia.org/wiki/Healthcare_professional) — A health professional, healthcare professional (HCP), or healthcare worker (sometimes abbreviated as HCW) is a provider of health care treatment and advice based on formal training and experience.
+- [X-ray](https://en.wikipedia.org/wiki/X-ray) — An X-ray is a form of high-energy electromagnetic radiation with a wavelength shorter than those of ultraviolet rays and longer than those of gamma rays.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Medical_record) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Photographer's Mate 3rd Class Jason T. Poplin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_041019-N-5821P-019_Airman_Lauren_Thurgood_of_Las_Vegas,_Nev.,_pulls_patient_medical_records_in_the_inpatient_ward_aboard_the_conventionally_powered_aircraft_carrier_USS_Kitty_Hawk.jpg)*
 
@@ -62,7 +68,13 @@ Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakı
 
 **Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
 
-**Komşu kavramlar:** [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) · [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2)
+**Komşu kavramlar:**
+
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) — Acil sağlık hizmetleri, ciddi hastalık ve yaralanmalar için hastane öncesi acil tedavi ve stabilizasyon ve kesin bakıma nakil sağlayan acil servislerdir.
+- [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) — Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2) — Darüşşifa; kökeni arapça dilinden gelmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hastane) · CC BY-SA 4.0 — Görsel: H501zalc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg)*
 

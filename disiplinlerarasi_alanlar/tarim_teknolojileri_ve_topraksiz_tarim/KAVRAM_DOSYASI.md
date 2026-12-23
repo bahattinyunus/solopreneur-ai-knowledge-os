@@ -54,7 +54,13 @@ Her ortam için başlıca iki çeşit vardır: alttan sulama ve üstten sulama. 
 
 **Maddenin ana başlıkları:** Avantajları [kaynak belirtilmeli] · Teknikler · Aeroponik
 
-**Komşu kavramlar:** [Besin](https://tr.wikipedia.org/wiki/Besin) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Hidrokültür](https://tr.wikipedia.org/wiki/Hidrok%C3%BClt%C3%BCr) · [Perlit](https://tr.wikipedia.org/wiki/Perlit) · [Çakıl](https://tr.wikipedia.org/wiki/%C3%87ak%C4%B1l)
+**Komşu kavramlar:**
+
+- [Besin](https://tr.wikipedia.org/wiki/Besin) — Besin ya da gıda, yaşamı sürdürmek için gereksinim duyulan inorganik ve organik kimyasal maddeleri topluca belirten terim.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Hidrokültür](https://tr.wikipedia.org/wiki/Hidrok%C3%BClt%C3%BCr) — Hidrokültür, bir su ortamıdır. Bitki besin maddeleri su ile dağıtılır. "Hidro" kelimesi adını ὕδωρ (hudōr) anlamındaki su kelimesinden alır.
+- [Perlit](https://tr.wikipedia.org/wiki/Perlit) — Perlit, petrografide soğumaya bağlı olarak meydana gelen uzamanın, gözle veya mikroskopla görülebilecek konsantrik yapı ya da kırılmasının meydana getirdiği özel bir volkanik camsı kayaç türünü ifade eder.
+- [Çakıl](https://tr.wikipedia.org/wiki/%C3%87ak%C4%B1l) — Çakıl taşı ya da çakıl, deniz kıyılarında ve derelerde suyun aşındırması sonucu sivrilikleri kaybolmuş, yuvarlak biçimindeki ufak bir taş türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hidroponik) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hydroponic_onions,_NASA_--_17_June_2004.jpg)*
 
@@ -74,7 +80,13 @@ The main advantage of utilizing vertical farming technologies is the increased c
 
 **Maddenin ana başlıkları:** Types · Technology · History · Advantages · Problems · Technologies and devices · Vertical farming around the world
 
-**Komşu kavramlar:** [Controlled-environment agriculture](https://en.wikipedia.org/wiki/Controlled-environment_agriculture) · [Hydroponics](https://en.wikipedia.org/wiki/Hydroponics) · [Aquaponics](https://en.wikipedia.org/wiki/Aquaponics) · [Aeroponics](https://en.wikipedia.org/wiki/Aeroponics) · [Shipping container](https://en.wikipedia.org/wiki/Shipping_container)
+**Komşu kavramlar:**
+
+- [Controlled-environment agriculture](https://en.wikipedia.org/wiki/Controlled-environment_agriculture) — Controlled-environment agriculture (CEA)—which includes indoor agriculture (IA) and vertical farming— consists of crop production systems in greenhouses or other structures that use horticulture and engineering…
+- [Hydroponics](https://en.wikipedia.org/wiki/Hydroponics) — Hydroponics is a type of horticulture and a subset of hydroculture which involves growing plants, usually crops or medicinal plants, without soil, by using water-based mineral nutrient solutions in an artificial…
+- [Aquaponics](https://en.wikipedia.org/wiki/Aquaponics) — Aquaponics is a food production system that couples aquaculture (raising aquatic animals such as fish, crayfish, snails or prawns in tanks) with hydroponics (cultivating plants in water) whereby the nutrient-rich…
+- [Aeroponics](https://en.wikipedia.org/wiki/Aeroponics) — Aeroponics is the process of cultivating plants in an air or mist environment, eliminating the need for soil or an aggregate medium.
+- [Shipping container](https://en.wikipedia.org/wiki/Shipping_container) — A shipping container is a container with strength suitable to withstand shipment, storage, and handling.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Vertical_farming) · CC BY-SA 4.0 — Görsel: Valcenteu · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VertiCrop.jpg)*
 
@@ -96,7 +108,13 @@ Due to the sensitivity of root systems, aeroponics is often combined with conven
 
 **Maddenin ana başlıkları:** Methods · Benefits and drawbacks · Terminology · Types of aeroponics · History · Aeroponics in space · Benefits of aeroponics for earth and space · 21st century aeroponics
 
-**Komşu kavramlar:** [Plants](https://en.wikipedia.org/wiki/Plants) · [Air](https://en.wikipedia.org/wiki/Air) · [Mist](https://en.wikipedia.org/wiki/Mist) · [Soil](https://en.wikipedia.org/wiki/Soil) · [Hydroponics](https://en.wikipedia.org/wiki/Hydroponics)
+**Komşu kavramlar:**
+
+- [Plants](https://en.wikipedia.org/wiki/Plants) — Plants are the eukaryotic organisms that constitute the kingdom Plantae (/'plænteɪ/). They are predominantly photosynthetic or came from photosynthetic ancestors, meaning that they obtain their energy from sunlight by…
+- [Air](https://en.wikipedia.org/wiki/Air) — The atmosphere of Earth consists of a multi-layered gas mixture (commonly referred to as air) surrounding the Earth's planetary surface, which is retained by gravity.
+- [Mist](https://en.wikipedia.org/wiki/Mist) — Mist is a natural phenomenon caused by small droplets of water aerosols suspended in the cold air, usually by condensation.
+- [Soil](https://en.wikipedia.org/wiki/Soil) — Soil, also commonly referred to as earth, is a mixture of organic matter, minerals, gases, water and organisms that together form the substrate that support the life of plants, macrofungi and various other soil…
+- [Hydroponics](https://en.wikipedia.org/wiki/Hydroponics) — Hydroponics is a type of horticulture and a subset of hydroculture which involves growing plants, usually crops or medicinal plants, without soil, by using water-based mineral nutrient solutions in an artificial…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Aeroponics) · CC BY-SA 4.0 — Görsel: https://www.flickr.com/people/69061470@N05 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Aeroponics_at_the_Satariya_Settlement.jpg)*
 
@@ -110,7 +128,11 @@ Bir tarımsal drone, tarım operasyonlarını optimize etmeye, mahsul üretimini
 
 **Maddenin ana başlıkları:** Yasallık · Güvenlik ve etik · Gelecekteki kullanım · Tanınmış dronlar
 
-**Komşu kavramlar:** [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) · [Haşere](https://tr.wikipedia.org/wiki/Ha%C5%9Fere) · [Kızılötesi](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C3%B6tesi)
+**Komşu kavramlar:**
+
+- [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
+- [Haşere](https://tr.wikipedia.org/wiki/Ha%C5%9Fere) — Haşere, insanlara veya insan faaliyetlerine zarar veren herhangi bir canlıdır.
+- [Kızılötesi](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C3%B6tesi) — Kızılötesi (IR; bazen kızılötesi ışın olarak da adlandırılır), görünür ışıktan daha uzun ancak mikrodalgalardan daha kısa dalga boylarına sahip elektromanyetik radyasyondur (EMR). Kızılötesi spektral bant, kırmızı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tar%C4%B1msal_drone) · CC BY-SA 4.0 — Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drone_crop_fertilizer.jpg)*
 

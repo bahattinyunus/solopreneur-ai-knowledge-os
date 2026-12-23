@@ -44,7 +44,13 @@ Etimolojik olarak "ekonomik ölçüm" anlamına gelmektedir. Matematiksel İktis
 
 **Maddenin ana başlıkları:** Ekonometrik modeller
 
-**Komşu kavramlar:** [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Ampirik](https://tr.wikipedia.org/wiki/Ampirik) · [Etimoloji](https://tr.wikipedia.org/wiki/Etimoloji)
+**Komşu kavramlar:**
+
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) — Bilgisayar bilimi, bilgisayarların tasarımı ve kullanımı için temel oluşturan teori, deney ve mühendislik çalışmasıdır.
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Ampirik](https://tr.wikipedia.org/wiki/Ampirik) — Deneycilik, empirizm veya ampirizm, bilginin duyumlar sayesinde ve deneyimle kazanılabileceğini öne
+- [Etimoloji](https://tr.wikipedia.org/wiki/Etimoloji) — Etimoloji veya kökenbilim, sözcüklerin köklerini, hangi dile ait olduklarını, ne zaman ortaya çıktıklarını, ilk olarak hangi kaynakta kayıt altına alındıklarını, ses ve anlam bakımından geçirdikleri dönüşümleri…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekonometri) · CC BY-SA 4.0 — Görsel: JackintheBox · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Countries_by_GDP_(PPP)_per_capita_in_2019.png)*
 
@@ -62,7 +68,13 @@ Regresyonda, değişkenlerden biri bağımlı diğerleri bağımsız değişken 
 
 **Maddenin ana başlıkları:** Regresyon analizinin tarihi · Temeldeki varsayımlar · Doğrusal regresyon · Diğer yaklaşımlar
 
-**Komşu kavramlar:** [Regresyon](https://tr.wikipedia.org/wiki/Regresyon) · [Ziraat mühendisi](https://tr.wikipedia.org/wiki/Ziraat_m%C3%BChendisi) · [Buğday](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) · [Sıcaklık](https://tr.wikipedia.org/wiki/S%C4%B1cakl%C4%B1k)
+**Komşu kavramlar:**
+
+- [Regresyon](https://tr.wikipedia.org/wiki/Regresyon) — Regresyon, aşağıdaki anlamlara gelebilir:
+- [Ziraat mühendisi](https://tr.wikipedia.org/wiki/Ziraat_m%C3%BChendisi) — Ziraat mühendisliği, bitkisel üretim (tarla bitkileri, bahçe bitkileri) ve zootekni (büyükbaş ve küçükbaş hayvan yetiştirme ve ıslahı, kümes hayvanları, arıcılık, yemler ve hayvan besleme, biyometri ve genetik) yanında…
+- [Buğday](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) — Buğday (Triticum aestivum), Triticum cinsine bağlı bütün dünyada ıslahı yapılmış tek yıllık otsu bitki türüdür.
+- [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) — Basınç, bir yüzey üzerine etkide bulunan dik kuvvetin, birim alana düşen miktarıdır.
+- [Sıcaklık](https://tr.wikipedia.org/wiki/S%C4%B1cakl%C4%B1k) — Sıcaklık ya da suhunet, bir cismin sıcaklığının ya da soğukluğunun bir ölçüsüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Regresyon_analizi) · CC BY-SA 4.0 — Görsel: Amatulic at English Wikipedia (same as Anachronist on Wikimedia) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Normdist_regression.png)*
 
@@ -78,7 +90,13 @@ Zaman serisi analizinin yöntemleri iki sınıfa ayrılabilir: frekans domeni (f
 
 **Maddenin ana başlıkları:** Analiz · Modeller
 
-**Komşu kavramlar:** [Sinyal işleme](https://tr.wikipedia.org/wiki/Sinyal_i%C5%9Fleme) · [Ekonometri](https://tr.wikipedia.org/wiki/Ekonometri) · [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik) · [İMKB](https://tr.wikipedia.org/wiki/%C4%B0MKB) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye)
+**Komşu kavramlar:**
+
+- [Sinyal işleme](https://tr.wikipedia.org/wiki/Sinyal_i%C5%9Fleme) — Sinyaller ve sistemler kavram ve teorisi diğer birçok mühendislik ve bilim dallarıyla birlikte, elektrik ve elektronik mühendisliğinin hemen her alanında ve Biyomedikal mühendisliğinin tıbbi cihazlar ve biyoelektrik…
+- [Ekonometri](https://tr.wikipedia.org/wiki/Ekonometri) — Ekonometri, iki veya daha fazla verinin, birbirleri arasındaki ilişkiyi ve bu ilişkiden yola çıkarak, matematik, istatistik ve bilgisayar bilimi aracılığıyla ekonomik ilişkilerin ampirik bir biçimde değerlendirilerek,…
+- [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik) — Finansal matematik ya da yabancı dillerdeki yaygınlaşmış adıyla matematiksel finans, finans problemlerinin matematiksel modellenmesiyle ilgilenen uygulamalı matematiğin ve finansın ortak bir alt dalıdır.
+- [İMKB](https://tr.wikipedia.org/wiki/%C4%B0MKB) — Borsa İstanbul A.Ş. ya da kısaca BİST, Türkiye'de 1985 yılında açılan sermaye piyasasında faaliyet gösteren Türk ve yabancı kaynaklı bankalara, aracı kurumlara saklama ile takas hizmeti verir.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Zaman_serisi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Random-data-plus-trend-r2.png)*
 
@@ -94,7 +112,13 @@ Lineer regresyonda ilişkiler, bilinmeyen model parametreleri verilerden tahmin 
 
 Ayrıca lineer regresyon makine öğrenimi alanında çok sık kullanılan bir araçtır. Matematiksel olarak ifade edilmesi "y = w \* x + b" şeklidedir. Buradaki w değeri bize eğimi verir yani doğrunun ne kadar dik olduğunu gösterir. Aslında bizim ağırlığımız(weight) b değeri ise bizim koordinat düzleminde y eksenini kestiğini gösterir yani bias değerimizdir.
 
-**Komşu kavramlar:** [İstatistik](https://tr.wikipedia.org/wiki/%C4%B0statistik) · [Bağımlı ve bağımsız değişkenler](https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1ml%C4%B1_ve_ba%C4%9F%C4%B1ms%C4%B1z_de%C4%9Fi%C5%9Fkenler) · [Parametre](https://tr.wikipedia.org/wiki/Parametre) · [Veri](https://tr.wikipedia.org/wiki/Veri) · [Medyan](https://tr.wikipedia.org/wiki/Medyan)
+**Komşu kavramlar:**
+
+- [İstatistik](https://tr.wikipedia.org/wiki/%C4%B0statistik) — İstatistik veya sayım bilimi, belirli bir amaç için veri toplama, tablo ve grafiklerle özetleme, sonuçları yorumlama, sonuçların güven derecelerini açıklama, örneklerden elde edilen sonuçları kitle için genelleme,…
+- [Bağımlı ve bağımsız değişkenler](https://tr.wikipedia.org/wiki/Ba%C4%9F%C4%B1ml%C4%B1_ve_ba%C4%9F%C4%B1ms%C4%B1z_de%C4%9Fi%C5%9Fkenler) — Bağımlı ve bağımsız değişkenler terimleri bilimin standart kelimeleri içinde matematik ve istatistik bilim alanlarında birbirine benzer fakat fark edilir gibi değişik anlamlarda kullanılır.
+- [Parametre](https://tr.wikipedia.org/wiki/Parametre) — Parametre (Eski Yunancadan παρά para: "yanında", "karşın"; ve μέτρον, metron: "ölçmek") belirli bir sistemi tanımlamak veya sınıflandırmak için yardımcı olabilecek herhangi bir özellik (bir etkinlik, proje, nesne,…
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [Medyan](https://tr.wikipedia.org/wiki/Medyan) — Medyan (ya da ortanca) bir anakütle ya da örneklem veri serisini küçükten büyüğe doğru sıraladığımızda, seriyi ortadan ikiye ayıran değere denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lineer_regresyon) · CC BY-SA 4.0 — Görsel: Krishnavedala · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linear_least_squares_example2.svg)*
 

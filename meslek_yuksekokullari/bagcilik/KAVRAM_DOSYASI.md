@@ -48,7 +48,13 @@ The history of wine dates back at least 8,000 years. Evidence suggests that some
 
 **Maddenin ana başlıkları:** The grape vine · The grape · Green harvest · Field blend · Sustainability
 
-**Komşu kavramlar:** [Vine](https://en.wikipedia.org/wiki/Vine) · [Wine](https://en.wikipedia.org/wiki/Wine) · [Grape](https://en.wikipedia.org/wiki/Grape) · [Horticulture](https://en.wikipedia.org/wiki/Horticulture) · [Vitis vinifera](https://en.wikipedia.org/wiki/Vitis_vinifera)
+**Komşu kavramlar:**
+
+- [Vine](https://en.wikipedia.org/wiki/Vine) — A vine is any plant with a growth habit of trailing or scandent (that is, climbing) stems, lianas, or runners.
+- [Wine](https://en.wikipedia.org/wiki/Wine) — Wine is an alcoholic drink made from fermented grape juice.
+- [Grape](https://en.wikipedia.org/wiki/Grape) — A grape is a fruit, botanically a berry, of the deciduous woody vines of the flowering plant genus Vitis.
+- [Horticulture](https://en.wikipedia.org/wiki/Horticulture) — Horticulture (from Latin: horti + culture) is the science and art of growing ornamental plants, flowers, as well as fruits, vegetables, and other economically valuable crops or trees on a controlled scale.
+- [Vitis vinifera](https://en.wikipedia.org/wiki/Vitis_vinifera) — Vitis vinifera, the common grape vine, is a species of flowering plant, native to the Mediterranean region, Central Europe, and southwestern Asia, from Morocco and Portugal north to southern Germany and east to…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Viticulture) · CC BY-SA 4.0 — Görsel: Fir0002 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wine_grapes03.jpg)*
 
@@ -70,7 +76,13 @@ Türkiye' de 2019 yılı FAO verilerine göre 405,439 ha bağ alanından 4,100,0
 
 **Maddenin ana başlıkları:** Tarihçe · Modern uygulamalar · Terroir · Üretim · Üzümün değerlendirilme şekilleri
 
-**Komşu kavramlar:** [Sofralık üzüm](https://tr.wikipedia.org/wiki/Sofral%C4%B1k_%C3%BCz%C3%BCm) · [Üzüm](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm) · [Kuru üzüm](https://tr.wikipedia.org/wiki/Kuru_%C3%BCz%C3%BCm) · [Üzüm suyu](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm_suyu) · [Şarapçılık](https://tr.wikipedia.org/wiki/%C5%9Earap%C3%A7%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Sofralık üzüm](https://tr.wikipedia.org/wiki/Sofral%C4%B1k_%C3%BCz%C3%BCm) — Sofralık üzüm, hasat edildikten sonra hiçbir işleme uğramadan doğrudan tüketmeye yönelik üretilen bir üzüm çeşididir.
+- [Üzüm](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm) — Üzüm, çiçekli bitki cinsi Vitis'in yaprak döken odunsu asmalarının bir meyvesidir; botanik açıdan ise bir tür bakka olarak sınıflandırılır.
+- [Kuru üzüm](https://tr.wikipedia.org/wiki/Kuru_%C3%BCz%C3%BCm) — Kuru üzüm, bir kurutulmuş meyve türüdür. Üzümün kurusudur ve kuruyemiş olarak kabul edilmese de onun gibi çiğ tüketildiği gibi, üzüm hoşafı olarak ya da üzümlü ekmek ve üzümlü keklerde de kullanılır.
+- [Üzüm suyu](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm_suyu) — Üzüm suyu, üzümlerin ezilerek sıvı hale getirilmesiyle elde edilen meyve suyudur.
+- [Şarapçılık](https://tr.wikipedia.org/wiki/%C5%9Earap%C3%A7%C4%B1l%C4%B1k) — Şarapçılık, şarap üretimine verilen addır. Şarabın yapılacağı üzüm veya başka bir meyvenin seçimiyle başlar, yapımı biten şarabın şişelenmesiyle sona erer.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ba%C4%9F_%28tar%C4%B1m%29) · CC BY-SA 4.0 — Görsel: FrogsLegs71 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vineyards_in_Burgundy_France.jpg)*
 
@@ -86,7 +98,13 @@ Türkiye' de 2019 yılı FAO verilerine göre 405,439 ha bağ alanından 4,100,0
 
 **Maddenin ana başlıkları:** Tarihçe · Tanımı · Edebiyatta Üzüm · Üzüm asmaları · Dağılımı ve üretimi · Türkiye'de yetiştirilen bazı üzüm çeşitlerinin özellikleri · Sofralık ve şaraplık üzümler · Çekirdeksiz üzüm
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Vitis](https://tr.wikipedia.org/wiki/Vitis) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Bakka](https://tr.wikipedia.org/wiki/Bakka) · [Kuru üzüm](https://tr.wikipedia.org/wiki/Kuru_%C3%BCz%C3%BCm)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Vitis](https://tr.wikipedia.org/wiki/Vitis) — Vitis, çiçekli bitki ailesi Vitaceae'deki 81 kabul edilmiş türden oluşan bir asma cinsidir.
+- [Meyve](https://tr.wikipedia.org/wiki/Meyve) — Botanikte meyve çiçeklenmeden sonra yumurtalıktan oluşan, çiçekli bitkilerde (anjiyosperm olarak da bilinir) tohum taşıyan yapıdır.
+- [Bakka](https://tr.wikipedia.org/wiki/Bakka) — Bakka, bir ovaryumdan oluşan tek bir çiçekten üretilen, çekirdeksiz, etli bir meyvedir.
+- [Kuru üzüm](https://tr.wikipedia.org/wiki/Kuru_%C3%BCz%C3%BCm) — Kuru üzüm, bir kurutulmuş meyve türüdür. Üzümün kurusudur ve kuruyemiş olarak kabul edilmese de onun gibi çiğ tüketildiği gibi, üzüm hoşafı olarak ya da üzümlü ekmek ve üzümlü keklerde de kullanılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%9Cz%C3%BCm) · CC BY-SA 4.0 — Görsel: Vyacheslav Argenberg · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg)*
 
@@ -106,7 +124,13 @@ Grapes can be eaten fresh or dried to produce raisins, sultanas, and currants. G
 
 **Maddenin ana başlıkları:** History · Description · Distribution · Cultivation · Genome · Chemistry
 
-**Komşu kavramlar:** [Vitis](https://en.wikipedia.org/wiki/Vitis) · [Species](https://en.wikipedia.org/wiki/Species) · [Flowering plant](https://en.wikipedia.org/wiki/Flowering_plant) · [Plant](https://en.wikipedia.org/wiki/Plant) · [Central Europe](https://en.wikipedia.org/wiki/Central_Europe)
+**Komşu kavramlar:**
+
+- [Vitis](https://en.wikipedia.org/wiki/Vitis) — Vitis (grapevine) is a genus of about 80 species of twining plants in the family Vitaceae.
+- [Species](https://en.wikipedia.org/wiki/Species) — A species (pl. species) is the basic unit of classification and a taxonomic rank of an organism, as well as a unit of biodiversity.
+- [Flowering plant](https://en.wikipedia.org/wiki/Flowering_plant) — Flowering plants are plants that bear flowers and fruits, and form the clade Angiospermae  or Magnoliophyta.
+- [Plant](https://en.wikipedia.org/wiki/Plant) — Plants are the eukaryotic organisms that constitute the kingdom Plantae (/'plænteɪ/). They are predominantly photosynthetic or came from photosynthetic ancestors, meaning that they obtain their energy from sunlight by…
+- [Central Europe](https://en.wikipedia.org/wiki/Central_Europe) — Central Europe is a geographical region of Europe between Eastern, Southern, Western, and Northern Europe.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Vitis_vinifera) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cabernet_Sauvignon_Gaillac.jpg)*
 

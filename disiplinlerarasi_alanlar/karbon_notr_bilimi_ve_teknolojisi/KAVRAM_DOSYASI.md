@@ -42,7 +42,11 @@ Küresel net sıfır emisyon, insan faaliyetlerinden kaynaklanan sera gazı emis
 
 Son birkaç yılda, net sıfır iklim eylemlerinin ana çerçevesi haline gelmiştir. Birçok ülke ve kuruluş net sıfır hedefleri belirlemektedir. Kasım 2023 itibarıyla, yaklaşık 145 ülke küresel emisyonların %90'ına yakınını kapsayan net sıfır hedeflerini açıklamış veya açıklamayı düşünmektedir. Bu ülkeler arasında önceki yıllarda iklim eylemlerine direnç gösteren bazı ülkeler de bulunmaktadır. Ülke düzeyindeki net sıfır hedefleri artık küresel GSYİH'nın %92'sini, emisyonların %88'ini ve dünya nüfusunun %89'unu kapsamaktadır.
 
-**Komşu kavramlar:** [Sera gazı emisyonları](https://tr.wikipedia.org/wiki/Sera_gaz%C4%B1_emisyonlar%C4%B1) · [Sürdürülebilir enerji](https://tr.wikipedia.org/wiki/S%C3%BCrd%C3%BCr%C3%BClebilir_enerji) · [İklim değişikliğini hafifletme](https://tr.wikipedia.org/wiki/%C4%B0klim_de%C4%9Fi%C5%9Fikli%C4%9Fini_hafifletme)
+**Komşu kavramlar:**
+
+- [Sera gazı emisyonları](https://tr.wikipedia.org/wiki/Sera_gaz%C4%B1_emisyonlar%C4%B1) — Sera gazı emisyonları, insan faaliyetlerinden kaynaklanan ve gezegendeki sera etkisini güçlendirerek iklim değişikliğine neden olan gazların atmosfere salınan miktarıdır.
+- [Sürdürülebilir enerji](https://tr.wikipedia.org/wiki/S%C3%BCrd%C3%BCr%C3%BClebilir_enerji) — Sürdürülebilir enerji, gelecek nesillerin ihtiyaçlarını karşılayabilmeleri için gerekli olan kaynakları tüketmeden ve yeterlilikleri tehlikeye atmadan, bugünün ihtiyaçlarını karşılayabilen enerji biçimini ifade eden…
+- [İklim değişikliğini hafifletme](https://tr.wikipedia.org/wiki/%C4%B0klim_de%C4%9Fi%C5%9Fikli%C4%9Fini_hafifletme) — İklim değişikliğinin hafifletilmesi, uzun vadeli küresel ısınmanın ve ilgili etkilerinin büyüklüğünü veya oranını sınırlayan eylemlerden oluşur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Net_s%C4%B1f%C4%B1r_emisyon) · CC BY-SA 4.0 — Görsel: Global Carbon Project · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Global_CO2_Pathways_Using_Remaining_Carbon_Budgets.svg)*
 
@@ -60,7 +64,13 @@ Karada genellikle kömür, petrol ve kireçtaşının yapısındadır.
 
 **Maddenin ana başlıkları:** Ana bölümler · Derin karbon döngüsü · Karbon döngüsü genel anlatımı
 
-**Komşu kavramlar:** [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) · [Organik bileşik](https://tr.wikipedia.org/wiki/Organik_bile%C5%9Fik) · [Biyosfer](https://tr.wikipedia.org/wiki/Biyosfer) · [Pedosfer](https://tr.wikipedia.org/wiki/Pedosfer)
+**Komşu kavramlar:**
+
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) — Ekosistem, belirli bir kısımda bulunan canlılar ile bunları saran cansız çevrelerinin karşılıklı ilişkileri ile meydana gelen ve süreklilik arz eden ekolojik sistemlerdir.
+- [Organik bileşik](https://tr.wikipedia.org/wiki/Organik_bile%C5%9Fik) — Organik bileşikler, molekülleri karbon içeren kalabalık kimyasal bileşikler sınıfındandır.
+- [Biyosfer](https://tr.wikipedia.org/wiki/Biyosfer) — Biyosfer, (Yunanca βίος "bíos" "yaşam" ve σφαῖρα "sphaira" "küre" anlamında), Dünya'da canlıların yaşadığı 16–20 km kalınlığındaki tabaka; (Yunanca οἶκος "oîkos" "çevre" ve σφαῖρα "sphaira" "küre" anlamında), tüm…
+- [Pedosfer](https://tr.wikipedia.org/wiki/Pedosfer) — Pedosfer (Toprakküre), yerkürenin en dış katmanı olan Litosfer (Taşküre) üzerini kaplayan toprakların oluşturduğu katmandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Karbon_d%C3%B6ng%C3%BCs%C3%BC) · CC BY-SA 4.0 — Görsel: Diagram adapted from U.S. DOE, Biological and Environmental Research… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carbon_cycle.jpg)*
 
@@ -80,7 +90,13 @@ Dünyadaki en az 30 ülke halihazırda enerji arzlarının yüzde 20'sinden fazl
 
 **Maddenin ana başlıkları:** Çeşitleri · % 100 yenilenebilir enerji · Yenilenebilir Enerji Projeleri
 
-**Komşu kavramlar:** [Enerji](https://tr.wikipedia.org/wiki/Enerji) · [Güneş ışığı](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1) · [Yağmur](https://tr.wikipedia.org/wiki/Ya%C4%9Fmur) · [Gelgit](https://tr.wikipedia.org/wiki/Gelgit) · [Jeotermal ısı](https://tr.wikipedia.org/wiki/Jeotermal_%C4%B1s%C4%B1)
+**Komşu kavramlar:**
+
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
+- [Güneş ışığı](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1) — Güneş ışığı ya da Güneş ışını, Güneş'ten gelen toplam elektromanyetik ışınımdır.
+- [Yağmur](https://tr.wikipedia.org/wiki/Ya%C4%9Fmur) — Yağmur, atmosferik su buharından yoğunlaşan ve daha sonra yerçekiminin etkisiyle düşen su damlacıklarıdır.
+- [Gelgit](https://tr.wikipedia.org/wiki/Gelgit) — Gelgit veya med cezir, bir gök cisminin başka bir gök cismine uyguladığı kütleçekimi nedeniyle her iki cisimde meydana gelen şekil bozulmaları.
+- [Jeotermal ısı](https://tr.wikipedia.org/wiki/Jeotermal_%C4%B1s%C4%B1) — Jeolojideki anlamıyla yer ısısı (jeotermal ısı) gezegenin içindeki ısı kaynaklarına değinir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yenilenebilir_enerji) · CC BY-SA 4.0 — Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andasol_Guadix_4.jpg)*
 

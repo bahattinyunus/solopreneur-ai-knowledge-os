@@ -48,7 +48,12 @@ Günümüzde çok çeşitli beyin - bilgisayar arayüzü uygulamaları bulunmakt
 
 **Maddenin ana başlıkları:** TARİHÇE · Beyindeki Elektrik ve Manyetik Alanlar · Beyin Bilgisayar Arayüzü Sınıflandırması · Hayvanlarda BBA Araştırmaları · İnsanlarda BBA Araştırmaları
 
-**Komşu kavramlar:** [Ulusal Bilim Vakfı](https://tr.wikipedia.org/wiki/Ulusal_Bilim_Vakf%C4%B1) · [DARPA](https://tr.wikipedia.org/wiki/DARPA) · [Kaliforniya Üniversitesi](https://tr.wikipedia.org/wiki/Kaliforniya_%C3%9Cniversitesi) · [Nöroprotez](https://tr.wikipedia.org/wiki/N%C3%B6roprotez)
+**Komşu kavramlar:**
+
+- [Ulusal Bilim Vakfı](https://tr.wikipedia.org/wiki/Ulusal_Bilim_Vakf%C4%B1) — Ulusal Bilim Vakfı (İngilizce: National Science Foundation (NSF)), Amerika Birleşik Devletleri'nde bilim ve mühendislik alanlarında temel araştırma ve eğitim veren federal bir kuruluştur.
+- [DARPA](https://tr.wikipedia.org/wiki/DARPA) — The Defense Advanced Research Projects Agency (DARPA) (Savunma İleri Araştırma Projeleri Ajansı), Amerikan ordusu tarafından kullanılmak üzere, yeni teknolojiler üretmekle sorumlu ABD Savunma Bakanlığı'na bağlı bir…
+- [Kaliforniya Üniversitesi](https://tr.wikipedia.org/wiki/Kaliforniya_%C3%9Cniversitesi) — Kaliforniya Üniversitesi (İngilizce: University of California (kısaca UC) Kaliforniya'da Kaliforniya Üniversitesi sistemi içinde yer alan, arazisi devlet tarafından bağışlanmış bir araştırma ve devlet üniversitesidir.
+- [Nöroprotez](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) — Nöroprotez (sinir protezi olarak da adlandırılır), sinir bilimi ve biyomedikal mühendisliği ile ilgili, sinir protezlerinin geliştirilmesiyle ilgilenen bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Beyin-bilgisayar_aray%C3%BCz%C3%BC) · CC BY-SA 4.0 — Görsel: Mike Cai Chen · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photograph-by-mikeCaiChen.jpg)*
 
@@ -72,7 +77,13 @@ Yetişkinlerde çekime gelmeden önce saçın bir gün önceden temizlenmesi ger
 
 **Maddenin ana başlıkları:** Karşılaştırma Tablosu · Çeşitleri
 
-**Komşu kavramlar:** [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [Hans Berger](https://tr.wikipedia.org/wiki/Hans_Berger) · [Elektrot](https://tr.wikipedia.org/wiki/Elektrot) · [Deri](https://tr.wikipedia.org/wiki/Deri) · [Sara](https://tr.wikipedia.org/wiki/Sara)
+**Komşu kavramlar:**
+
+- [Beyin](https://tr.wikipedia.org/wiki/Beyin) — Beyin (Eski Türkçede meñi, Orta Türkçede mengi ya da meyin), sinir sisteminin merkezi olarak hizmet eden bir organıdır.
+- [Hans Berger](https://tr.wikipedia.org/wiki/Hans_Berger) — Hans Berger (21 Mayıs 1873 - 1 Haziran 1941) bir Alman psikiyatristti.
+- [Elektrot](https://tr.wikipedia.org/wiki/Elektrot) — Elektrot, elektrokimyasal tepkimede oluşan elektronları ortamdan uzaklaştırmak ya da gereken elektronları sağlamak için kullanılan artı ya da eksi yüklü iletken maddedir.
+- [Deri](https://tr.wikipedia.org/wiki/Deri) — Deri, cilt veya ten, bazı hayvanların vücutlarını kaplayan en üst katman olup, altında barındırdığı kas ve organları koruyan doku tabakalarından oluşan bir örtü sistemi organıdır.
+- [Sara](https://tr.wikipedia.org/wiki/Sara) — Epilepsi ya da sara, beyin içinde bulunan sinir hücrelerinin olağan dışı bir elektro-kimyasal boşalma yapması sonucu ortaya çıkan sinirsel bozukluktur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektroensefalografi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spike-waves.png)*
 
@@ -88,7 +99,13 @@ Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlay
 
 **Maddenin ana başlıkları:** Nöronun İç Yapısı · İşlevlerine Göre Nöron Çeşitleri
 
-**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Dendrit](https://tr.wikipedia.org/wiki/Dendrit) · [Akson](https://tr.wikipedia.org/wiki/Akson) · [Terminal butonlar](https://tr.wikipedia.org/wiki/Terminal_butonlar) · [Hücre gövdesi](https://tr.wikipedia.org/wiki/H%C3%BCcre_g%C3%B6vdesi)
+**Komşu kavramlar:**
+
+- [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) — Sinir sistemi veya sinir ağı, canlıların içsel ve dışsal çevresini algılamasına yol açan, bilgi elde eden ve elde edilen bilgiyi işleyen, vücut içerisinde hücreler ağı sayesinde sinyallerin farklı bölgelere iletimini…
+- [Dendrit](https://tr.wikipedia.org/wiki/Dendrit) — Dendrit (Yunanca déndron, "ağaç"), nöronda diğer nörondan alınan elektrokimyasal uyartının somaya (hücre gövdesine) iletilmesini sağlayan, dal benzeri yapılardır.
+- [Akson](https://tr.wikipedia.org/wiki/Akson) — Akson (Yunanca, axis), bir sinir lifi olarak da bilinir, bir sinir hücresinin (nöronun) ince, uzun bir çıkıntısıdır.
+- [Terminal butonlar](https://tr.wikipedia.org/wiki/Terminal_butonlar) — Akson uçları (akson terminali), bir aksonun dallarındaki distal uçlardır.
+- [Hücre gövdesi](https://tr.wikipedia.org/wiki/H%C3%BCcre_g%C3%B6vdesi) — Soma, perikaryon, nörositon ya da hücre gövdesi, sinir hücresinin gövde kısmıdır ve merkezinde çekirdek bulunur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi) · CC BY-SA 4.0 — Görsel: BruceBlaus · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png)*
 
@@ -104,7 +121,13 @@ Electrocorticography (ECoG), a type of intracranial electroencephalography (iEEG
 
 **Maddenin ana başlıkları:** History · Electrophysiological basis · Procedure · DCES · Clinical applications · Research applications · Recent advances
 
-**Komşu kavramlar:** [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) · [Electrode](https://en.wikipedia.org/wiki/Electrode) · [Brain](https://en.wikipedia.org/wiki/Brain) · [Cerebral cortex](https://en.wikipedia.org/wiki/Cerebral_cortex) · [Craniotomy](https://en.wikipedia.org/wiki/Craniotomy)
+**Komşu kavramlar:**
+
+- [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) — is a method to record an electrogram of the spontaneous electrical activity of the brain.
+- [Electrode](https://en.wikipedia.org/wiki/Electrode) — An electrode is an electrical conductor used to make contact with a nonmetallic part of a circuit (e.g. a semiconductor, an electrolyte, a vacuum or a gas). In electrochemical cells, electrodes are essential parts that…
+- [Brain](https://en.wikipedia.org/wiki/Brain) — The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals.
+- [Cerebral cortex](https://en.wikipedia.org/wiki/Cerebral_cortex) — The cerebral cortex, also known as the cerebral mantle, is the outer layer of neural tissue of the cerebrum of the brain in humans and other mammals.
+- [Craniotomy](https://en.wikipedia.org/wiki/Craniotomy) — A craniotomy is a type of brain surgery where surgeons temporarily remove a portion of the skull to access the brain.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Electrocorticography) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intracranial_electrode_grid_for_electrocorticography.png)*
 

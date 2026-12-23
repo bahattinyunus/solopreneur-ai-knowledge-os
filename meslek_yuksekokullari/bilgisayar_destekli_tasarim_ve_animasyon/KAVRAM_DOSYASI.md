@@ -48,7 +48,13 @@ Pazar istatistiklerine göre Autodesk, Dassault Systems, Siemens PLM Software ve
 
 **Maddenin ana başlıkları:** Geçmiş · Yazılım
 
-**Komşu kavramlar:** [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Dokümantasyon](https://tr.wikipedia.org/wiki/Dok%C3%BCmantasyon) · [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1)
+**Komşu kavramlar:**
+
+- [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) — Tasarım, bir nesne, süreç veya sistem için kavram veya öneridir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Dokümantasyon](https://tr.wikipedia.org/wiki/Dok%C3%BCmantasyon) — Belgeleme veya dokümantasyon, ses bandı veya CD'ler gibi dijital ya da analog medyaların olduğu kağıt üzerinde saklanan biçimidir.
+- [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) — Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_destekli_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Thorsten Hartmann · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schneckengetriebe.png)*
 
@@ -64,7 +70,11 @@ Modeller otomatik veya el yordamıyla oluşturulabilir. Üç boyutlu bilgisayar 
 
 Üç boyutlu model üretmek için özel üç boyutlu modelleme yazılımları bulunmaktadır. Bu yazılımlar modelleme uygulaması veya modelleme yazılımı (3D Motoru)olarak anılırlar.
 
-**Komşu kavramlar:** [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) · [Heykel](https://tr.wikipedia.org/wiki/Heykel) · [Plastik sanatlar](https://tr.wikipedia.org/wiki/Plastik_sanatlar)
+**Komşu kavramlar:**
+
+- [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
+- [Plastik sanatlar](https://tr.wikipedia.org/wiki/Plastik_sanatlar) — Plastik sanatlar, kalıplanabilen veya şekil verilebilen (plastik niteliğe sahip) boya, kil, alçı taşı gibi malzemelerin uygulanmasıyla oluşturulan resim, heykel, çizim, vb. sanat dallarının tümüne verilen genel addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_modelleme) · CC BY-SA 4.0 — Görsel: Drummyfish · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hand-painted_house_3D_model_stages.png)*
 
@@ -78,7 +88,13 @@ Bilgisayar animasyonu, animasyonlu görüntüler üretmek için kullanılan işl
 
 Bilgisayar animasyonu, günümüzde 3 boyutlu animasyon modellerinde tanımını bulur.Ve geleneksel animasyonda kullanılan "stop motion" tekniklerinin ve 2 boyutlu çizimlerdeki çerçeve-çerçeve animasyonunun dijital dünyadaki ardılıdır. Bilgisayar tarafından üretilen animasyonlar, diğer fiziksel tabanlı süreçlerden daha kolay kontrol edilebilir, efekt çekimleri için minyatürler oluşturulabilir veya kalabalık sahneler için ekstra fenomenleri dahil edebilir. Çünkü herhangi bir teknolojiyi kullanarak gerçekte mümkün olmayacak görüntülerin oluşturulmasına izin verir. Ayrıca, tek bir grafik sanatçısının aktörlere, pahalı set parçalarına veya sahne kullanmasına gerek kalmaksızın bu tür içerik üretmesine izin verebilir. Hareket yanılsaması oluşturmak için, bilgisayar monitöründe bir görüntü görüntülenir ve art arda buna benzer ama zamanla biraz ilerlemiş (genellikle 24 veya 30 çerçeve/ saniye hızında) yeni bir görüntü ile değiştirilir. Bu teknik, hareket yanılsamasının televizyonda ve hareketli görüntülerde kullanılmasıyla aynı tekniktir.
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) · [Bilgisayar üretimli imgeleme](https://tr.wikipedia.org/wiki/Bilgisayar_%C3%BCretimli_imgeleme) · [2 boyutlu bilgisayar grafikleri](https://tr.wikipedia.org/wiki/2_boyutlu_bilgisayar_grafikleri) · [Bilgisayar grafikleri](https://tr.wikipedia.org/wiki/Bilgisayar_grafikleri)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür.
+- [Bilgisayar üretimli imgeleme](https://tr.wikipedia.org/wiki/Bilgisayar_%C3%BCretimli_imgeleme) — Bilgisayar üretimli imgeleme, kısaca CGI (İngilizce: Computer-generated imagery), görsel oluşturmayı sağlayan bir bilgisayar grafikleri uygulaması.
+- [2 boyutlu bilgisayar grafikleri](https://tr.wikipedia.org/wiki/2_boyutlu_bilgisayar_grafikleri) — 2 boyutlu bilgisayar grafikleri (2D), çoğunlukla iki boyutlu modellerden (2D geometrik modeller, metin ve dijital görüntüler gibi) ve bunlara özgü tekniklerle bilgisayar tabanlı dijital görüntüler neslidir.
+- [Bilgisayar grafikleri](https://tr.wikipedia.org/wiki/Bilgisayar_grafikleri) — Bilgisayar grafikleri, bilgisayarların ve özel bir grafik donanımı ve yazılımının yardımıyla bir bilgisayar tarafından görüntü verisinin temsilini kullanarak oluşturulmuş grafiklerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_animasyonu) · CC BY-SA 4.0 — Görsel: SnoopLoops · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rendering_Side-by-side.jpg)*
 
@@ -98,7 +114,13 @@ Yazılımın haklarını elinde tutan NaN, 2002 yılında batar. Yazılımın ha
 
 **Maddenin ana başlıkları:** Tarih
 
-**Komşu kavramlar:** [Açık kaynak](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_kaynak) · [Üç boyutlu modelleme](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_modelleme) · [Modelleme](https://tr.wikipedia.org/wiki/Modelleme) · [C](https://tr.wikipedia.org/wiki/C) · [Canlandırma](https://tr.wikipedia.org/wiki/Canland%C4%B1rma)
+**Komşu kavramlar:**
+
+- [Açık kaynak](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_kaynak) — Açık kaynak, kaynak kodun; kopyalanması, değiştirilebilmesi ve yeniden dağıtım için serbestçe kullanıma sunulmasıdır.
+- [Üç boyutlu modelleme](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_modelleme) — Üç boyutlu modelleme, bir nesnenin herhangi bir yüzeyinin özel bir yazılım aracılığıyla üç boyutlu matematiksel temsili oluşturma sürecidir.
+- [Modelleme](https://tr.wikipedia.org/wiki/Modelleme) — Modelleme, gerçeğe benzer görüntüler yapmaktır.
+- [C](https://tr.wikipedia.org/wiki/C) — C, c, ISO temel Latin alfabesi ve Türk alfabesinin üçüncü harfidir.
+- [Canlandırma](https://tr.wikipedia.org/wiki/Canland%C4%B1rma) — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Blender_%28yaz%C4%B1l%C4%B1m%29) · CC BY-SA 4.0 — Görsel: EnDeeDoubleYou (Screenshot)Blender Foundation (Blender software) · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blender_4.5.1_startup_screen.png)*
 

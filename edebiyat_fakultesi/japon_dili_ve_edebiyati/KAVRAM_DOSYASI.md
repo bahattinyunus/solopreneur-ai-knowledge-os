@@ -44,7 +44,13 @@ Genji'nin Hikâyesi (Genji Monogatari 源氏物語), 11. yüzyılın başlarınd
 
 Genji'nin Hikâyesi, erken dönem Heian Japonya'sının aristokrasisi hakkında pek çok ipucu verir. Eserde dönemin eğlence kültürü, giyim kuşam, gündelik hayat ve ahlak anlayışı gibi konulara ışık tutulur. Saray ahalisinden, yakışıklı, duyarlı, iyi bir dost ve sevgili olan Genji'nin öyküsü anlatılırken, dönemin Japonya'sı da harikulade bir şekilde resmedilir. Romanın büyük bir kısmı Genji'nin aşklarına ayrılmıştır ve Genji'nin hayatına giren her bir kadın detaylı bir şekilde anlatılır. Eser insan duygularına ve doğanın güzelliklerine büyük yer ayırır ancak öykünün giderek kararan tonu Budizm'deki 'bu dünyanın geçici olduğu' inanışını daha fazla yansıtır.
 
-**Komşu kavramlar:** [Japon edebiyatı](https://tr.wikipedia.org/wiki/Japon_edebiyat%C4%B1) · [Roman](https://tr.wikipedia.org/wiki/Roman) · [Nedime](https://tr.wikipedia.org/wiki/Nedime) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Japonca](https://tr.wikipedia.org/wiki/Japonca)
+**Komşu kavramlar:**
+
+- [Japon edebiyatı](https://tr.wikipedia.org/wiki/Japon_edebiyat%C4%B1) — Japon edebiyatı, yaklaşık iki bin yıllık bir sürece yayılmıştır.
+- [Roman](https://tr.wikipedia.org/wiki/Roman) — Roman, genellikle düzyazı biçiminde yazılan, kurgusal, görece uzun, insanın (ya da insan özellikleri atfedilen varlıkların) deneyimlerini bir olay örgüsü içinde aktaran ve genellikle kitap halinde basılan bir edebî tür.
+- [Nedime](https://tr.wikipedia.org/wiki/Nedime) — Nedime, soylu bir kadına eşlik ve arkadaşlık etmekle yükümlü yardımcı kadın.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Japonca](https://tr.wikipedia.org/wiki/Japonca) — Japonca (日本語, Nihongo), Japonlar tarafından konuşulan Japon dil ailesine bağlı bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Genji%27nin_Hik%C3%A2yesi) · CC BY-SA 4.0 — Görsel: Imperial Palace Kyoto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Genji_emaki_01003_002.jpg)*
 
@@ -60,7 +66,13 @@ Japonca dikey veya yatay olarak yazılabilmektedir. Dikey olarak yazılan metinl
 
 **Maddenin ana başlıkları:** Örnekler
 
-**Komşu kavramlar:** [Yazı sistemi](https://tr.wikipedia.org/wiki/Yaz%C4%B1_sistemi) · [Kanji](https://tr.wikipedia.org/wiki/Kanji) · [Heceyazısı](https://tr.wikipedia.org/wiki/Heceyaz%C4%B1s%C4%B1) · [Kana](https://tr.wikipedia.org/wiki/Kana) · [Rōmaji](https://tr.wikipedia.org/wiki/R%C5%8Dmaji)
+**Komşu kavramlar:**
+
+- [Yazı sistemi](https://tr.wikipedia.org/wiki/Yaz%C4%B1_sistemi) — Yazı sistemi, bir dildeki unsurları ve tarif edilebilir durumları temsil etmek için kullanılan bir çeşit semboller sistemidir.
+- [Kanji](https://tr.wikipedia.org/wiki/Kanji) — Kanji (漢字, かんじ, Çin Harfi anlamında), Japoncada kullanılan Çin karakterlerine verilen isimdir.
+- [Heceyazısı](https://tr.wikipedia.org/wiki/Heceyaz%C4%B1s%C4%B1) — Hece yazısı, yazılan her bir sembolün konuşmadaki bir heceyi belirttiği bir yazı sistemidir.
+- [Kana](https://tr.wikipedia.org/wiki/Kana) — Kana (Japonca: 仮名), Japoncanın yazımında kullanılan heceyazılarıdır.
+- [Rōmaji](https://tr.wikipedia.org/wiki/R%C5%8Dmaji) — Rōmaji (Japonca: ローマ字), Japoncanın yazımında kullanılan latin alfabesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Japon_yaz%C4%B1_sistemi) · CC BY-SA 4.0 — Görsel: User:Hatukanezumi · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heibon-pp.10-11.jpg)*
 
@@ -80,7 +92,13 @@ Modern Haiku ekolleri tüm dünyada sadece geleneksel şekilleri değil, aynı z
 
 **Maddenin ana başlıkları:** Yapı · Genel bilgiler · Tarihi · Bazı haiku şairleri (genel) · Farklı okuma türlerine açıklık
 
-**Komşu kavramlar:** [Japonca](https://tr.wikipedia.org/wiki/Japonca) · [Matsuo Bashō](https://tr.wikipedia.org/wiki/Matsuo_Bash%C5%8D) · [Yosa Buson](https://tr.wikipedia.org/wiki/Yosa_Buson) · [Kobayashi Issa](https://tr.wikipedia.org/wiki/Kobayashi_Issa) · [Masaoka Shiki](https://tr.wikipedia.org/wiki/Masaoka_Shiki)
+**Komşu kavramlar:**
+
+- [Japonca](https://tr.wikipedia.org/wiki/Japonca) — Japonca (日本語, Nihongo), Japonlar tarafından konuşulan Japon dil ailesine bağlı bir dildir.
+- [Matsuo Bashō](https://tr.wikipedia.org/wiki/Matsuo_Bash%C5%8D) — Matsuo Bashō (松尾 芭蕉; Japonca telaffuz: [ma.tsɯ.o (\|) ba.ɕoː], 1644 – 28 Kasım 1694), doğum adıyla Matsuo Kinsaku (松尾 金作), daha sonra Matsuo Chūemon Munefusa (松尾 忠右衛門 宗房) olarak bilinen Japonya'nın Edo dönemininndeki en…
+- [Yosa Buson](https://tr.wikipedia.org/wiki/Yosa_Buson) — Yosa Buson (Japonca: 与謝 蕪村; 1716-17 Ocak 1784), Edo döneminde yaşamış bir Japon şair ve ressamdır.
+- [Kobayashi Issa](https://tr.wikipedia.org/wiki/Kobayashi_Issa) — Kobayashi Issa (Japonca: 小林 一茶; 15 Haziran 1763-1 Mayıs 1828), Edo döneminde yaşamış bir Japon şair.
+- [Masaoka Shiki](https://tr.wikipedia.org/wiki/Masaoka_Shiki) — Masaoka Shiki (Japonca: 正岡 子規; 14 Ekim 1867-19 Eylül 1902) veya kalem adıyla Masaoka Noboru (正岡 升), Meiji döneminde yaşamış bir Japon şair, yazar ve edebiyat eleştirmeni.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Haiku) · CC BY-SA 4.0 — Görsel: Matsuo Basho · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basho_Horohoroto.jpg)*
 
@@ -92,7 +110,13 @@ Modern Haiku ekolleri tüm dünyada sadece geleneksel şekilleri değil, aynı z
 
 Matsuo Bashō (松尾 芭蕉; Japonca telaffuz: [ma.tsɯ.o (\|) ba.ɕoː], 1644 – 28 Kasım 1694), doğum adıyla Matsuo Kinsaku (松尾 金作), daha sonra Matsuo Chūemon Munefusa (松尾 忠右衛門 宗房) olarak bilinen Japonya'nın Edo dönemininndeki en ünlü Japon şairlerinden biridir. Yaşamı süresince haikai no renga formunda eserleriyle tanındı; sonraki yüzyıllarda yapılan yorum ve değerlendirmeler sonucunda ise günümüzde, o dönemde hokku adı verilen haikunun en büyük ustası kabul edilmiştir. Ayrıca 1684'te Kyoto ve Nara'ya yaptığı batı yolculuğunun ardından kaleme aldığı Nozarashi Kikō ile başlayan gezi yazılarıyla da tanınır.
 
-**Komşu kavramlar:** [Japonya](https://tr.wikipedia.org/wiki/Japonya) · [Edo Dönemi](https://tr.wikipedia.org/wiki/Edo_D%C3%B6nemi) · [Haiku](https://tr.wikipedia.org/wiki/Haiku) · [Kyoto](https://tr.wikipedia.org/wiki/Kyoto) · [Nara](https://tr.wikipedia.org/wiki/Nara)
+**Komşu kavramlar:**
+
+- [Japonya](https://tr.wikipedia.org/wiki/Japonya) — Japonya, Doğu Asya'da yer alan bir ada ülkesidir.
+- [Edo Dönemi](https://tr.wikipedia.org/wiki/Edo_D%C3%B6nemi) — Edo dönemi (Japonca: 江戸時代 Edo-jidai) veya Tokugawa dönemi (徳川時代, Tokugawa jidai), Japonya tarihinde 1603-1868 yıllarını kapsayan dönemdir.
+- [Haiku](https://tr.wikipedia.org/wiki/Haiku) — Haiku (Japonca 俳句, Türkçesi eğlenceli mısra) bugün tüm dünyada meşhur olan geleneksel bir Japon şiir türüdür.
+- [Kyoto](https://tr.wikipedia.org/wiki/Kyoto) — Kyoto (Japonca: 京都市 Kyōto-shi; "başkent başkenti" ya da "başkentlerin başkenti"), Japonya'nın Kyoto prefektörlüğünün merkezi ve en büyük şehridir.
+- [Nara](https://tr.wikipedia.org/wiki/Nara) — Nara (Japonca: 奈良市 Nara-shi), Japonya'nın Nara prefektörlüğünün merkezi ve en büyük şehridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Matsuo_Bash%C5%8D) · CC BY-SA 4.0 — Görsel: Morikawa Kyoriku (1656-1715) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Basho_by_Morikawa_Kyoriku_(1656-1715).jpg)*
 

@@ -40,7 +40,10 @@ flowchart LR
 
 Kâğıt makinesi, kâğıt hamuru ve kâğıt endüstrisinde yüksek hızda büyük miktarlarda kâğıt üretmek için kullanılan endüstriyel bir makinedir. Modern kâğıt yapım makineleri, kağıt stoğunda tutulan lifleri filtreleyerek ve sürekli hareket eden ıslak bir lif matı üreterek sürekli bir kağıt ağı oluşturmak için hareketli bir dokuma ağ kullanan Fourdrinier makinesinin prensiplerine dayanmaktadır. Bu, güçlü bir kağıt ağı üretmek için makinede kurutulur.
 
-**Komşu kavramlar:** [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) · [Kâğıt hamuru](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_hamuru)
+**Komşu kavramlar:**
+
+- [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) — Kâğıt, çoğunlukla yazma işlemlerinde kullanılan, üzerine baskı ya da çizim yapılabilen veya ambalaj amacıyla kullanılan ince malzemedir.
+- [Kâğıt hamuru](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_hamuru) — Kâğıt hamuru, kâğıt yapımında kullanılan ve tahtadan kimyasal ya da mekanik olarak ayrılmış selüloz elyafları, lif bitkilerinin veya atık kâğıt ile hazırlanan bir lignoselülozik elyaflı malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_makinesi) · CC BY-SA 4.0 — Görsel: Chris Allen · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fourdrinier_paper_machine,_Frogmore_Mills_-_geograph.org.uk_-_1544694.jpg)*
 
@@ -52,7 +55,13 @@ Kâğıt makinesi, kâğıt hamuru ve kâğıt endüstrisinde yüksek hızda bü
 
 Kâğıt hamuru, kâğıt yapımında kullanılan ve tahtadan kimyasal ya da mekanik olarak ayrılmış selüloz elyafları, lif bitkilerinin veya atık kâğıt ile hazırlanan bir lignoselülozik elyaflı malzemedir. Kâğıt hamuru dünyada en bol bulunan hammaddelerden biridir.
 
-**Komşu kavramlar:** [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) · [Tahta](https://tr.wikipedia.org/wiki/Tahta) · [Banknot](https://tr.wikipedia.org/wiki/Banknot) · [Kâğıt fabrikası](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_fabrikas%C4%B1) · [Oluklu mukavva](https://tr.wikipedia.org/wiki/Oluklu_mukavva)
+**Komşu kavramlar:**
+
+- [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) — Kâğıt, çoğunlukla yazma işlemlerinde kullanılan, üzerine baskı ya da çizim yapılabilen veya ambalaj amacıyla kullanılan ince malzemedir.
+- [Tahta](https://tr.wikipedia.org/wiki/Tahta) — Tahta, ağaçların gövdelerini ve dallarını meydana getiren sert bir maddedir.
+- [Banknot](https://tr.wikipedia.org/wiki/Banknot) — Banknot ya da kâğıt para; taşıyana üzerinde yazan miktarın ödenmesi basan kurum tarafından garanti edilen, faiz taşımayan, yasal bir ödeme aracı.
+- [Kâğıt fabrikası](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_fabrikas%C4%B1) — Kâğıt fabrikası veya kâğıthane, odun hamuru, eski paçavralar ve diğer bileşenler gibi bitkisel liflerden kağıt yapmaya adanmış bir fabrikadır.
+- [Oluklu mukavva](https://tr.wikipedia.org/wiki/Oluklu_mukavva) — Oluklu mukavva iki düz kâğıt kökenli plaka arasına yivle dalga verilmiş kâğıt kökenli malzeme konulması ile oluşturulan malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_hamuru) · CC BY-SA 4.0 — Görsel: Jan Homann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zellstoff_200_fach_Polfilter.jpg)*
 
@@ -72,7 +81,11 @@ Before the invention and current widespread adoption of automated machinery, all
 
 **Maddenin ana başlıkları:** History · Manual · Industrial · Notable papermakers · Notes and references
 
-**Komşu kavramlar:** [Paper](https://en.wikipedia.org/wiki/Paper) · [Cardboard](https://en.wikipedia.org/wiki/Cardboard) · [China](https://en.wikipedia.org/wiki/China)
+**Komşu kavramlar:**
+
+- [Paper](https://en.wikipedia.org/wiki/Paper) — Paper is a thin sheet of matted cellulose fibers.
+- [Cardboard](https://en.wikipedia.org/wiki/Cardboard) — Cardboard is a generic term for heavy paper-based products ranging from a thick paper known as paperboard to corrugated fiberboard.
+- [China](https://en.wikipedia.org/wiki/China) — China, officially the People's Republic of China (PRC), is a country in East Asia.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Papermaking) · CC BY-SA 4.0 — Görsel: Matti&Keti · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paper_museum_20250309_144543.jpg)*
 
@@ -86,7 +99,13 @@ Kâğıt fabrikası veya kâğıthane, odun hamuru, eski paçavralar ve diğer b
 
 Fourdrinier makinesinin ve sonsuz bir bant kullanan diğer kâğıt makinesi türlerinin icat edilmesinden ve benimsenmesinden önce, bir kâğıt fabrikasında tüm kağıtlar, uzman işçiler tarafından, her seferinde bir yaprak olmak üzere elle yapılırdı.
 
-**Komşu kavramlar:** [Fabrika](https://tr.wikipedia.org/wiki/Fabrika) · [Odun](https://tr.wikipedia.org/wiki/Odun) · [Hamur](https://tr.wikipedia.org/wiki/Hamur) · [Selüloz](https://tr.wikipedia.org/wiki/Sel%C3%BCloz) · [Kâğıt makinesi](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_makinesi)
+**Komşu kavramlar:**
+
+- [Fabrika](https://tr.wikipedia.org/wiki/Fabrika) — Fabrika, üretimevi ya da imalathane, içerisinde işlenmemiş veya yarı işlenmiş ürünün işçiler tarafından, makine, araç ve aygıtlar yardımıyla işlenerek tüketime hazır duruma getirildiği sanayi kuruluşu.
+- [Odun](https://tr.wikipedia.org/wiki/Odun) — Odun, ağaçlardan yakıt için toplanan ve kullanılan herhangi bir ahşap malzemedir.
+- [Hamur](https://tr.wikipedia.org/wiki/Hamur) — Hamur, tahıl veya baklagillerden üretilen yoğrulabilir, bazen elastik bir besin maddesidir.
+- [Selüloz](https://tr.wikipedia.org/wiki/Sel%C3%BCloz) — Selüloz, formülü (C6H10O5)n olan ve birkaç yüz ila binlerce β(1→4) bağlantılı D-glikoz biriminden ve doğrusal zincirden oluşan polisakkarit ve organik bir bileşiktir.
+- [Kâğıt makinesi](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_makinesi) — Kâğıt makinesi, kâğıt hamuru ve kâğıt endüstrisinde yüksek hızda büyük miktarlarda kâğıt üretmek için kullanılan endüstriyel bir makinedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t_fabrikas%C4%B1) · CC BY-SA 4.0 — Görsel: Quintin Soloviev · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thunder_Bay_Pulp_and_Paper.jpg)*
 

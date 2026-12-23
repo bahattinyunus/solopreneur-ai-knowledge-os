@@ -48,7 +48,10 @@ Büyük ölçekli inşaatlar birden fazla bölüm arasında iş birliği gerekti
 
 **Maddenin ana başlıkları:** İnşaat Süreci · Etimoloji · Tarihçe · Güvenlik · Yapı çeşitleri · Bina İnşaatı · Konut İnşaatı
 
-**Komşu kavramlar:** [Bina](https://tr.wikipedia.org/wiki/Bina) · [Altyapı](https://tr.wikipedia.org/wiki/Altyap%C4%B1)
+**Komşu kavramlar:**
+
+- [Bina](https://tr.wikipedia.org/wiki/Bina) — Bina; içinde barınmak veya başka amaçlarla kullanmak üzere dayanıklı malzemelerden inşa edilen, kapalı ve genellikle çok bölmeli yapı.
+- [Altyapı](https://tr.wikipedia.org/wiki/Altyap%C4%B1) — Altyapı; bir yapı, kent ve ülke için gerekli olan yol, su, elektrik, gaz, kanalizasyon, peyzaj, çevre ve ulaşım gibi donanımların tümü.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat) · CC BY-SA 4.0 — Görsel: Whiteghost.ink · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Construction_site_in_Cologne,_Germany_(2017).jpg)*
 
@@ -60,7 +63,13 @@ Büyük ölçekli inşaatlar birden fazla bölüm arasında iş birliği gerekti
 
 İskele ya da yapı iskelesi, binaların ve yapıların cephelerine kaba inşaat işleri bittikten sonra ince işlerde boya ve yalıtım işlerinde kullanılmak üzere kurulur. Genellikle çelik, kimi yerlerde ahşap ve Uzak Doğu'da bambunun bol bulunduğu yerlerde hafifliğinden ve sağlamlığından dolayı bambudan yapılır. Kullanım alanlarına göre boya iskelesi, flanşlı iskele, asma iskele, cephe iskelesi gibi isimler almaktadır.
 
-**Komşu kavramlar:** [Boya](https://tr.wikipedia.org/wiki/Boya) · [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) · [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap) · [Uzak Doğu](https://tr.wikipedia.org/wiki/Uzak_Do%C4%9Fu) · [Bambu](https://tr.wikipedia.org/wiki/Bambu)
+**Komşu kavramlar:**
+
+- [Boya](https://tr.wikipedia.org/wiki/Boya) — Boya, herhangi bir nesneye renk vermek amacıyla yalıtım ve koruma sağlamak için uygulanan bir kaplamadır.
+- [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
+- [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap) — Ahşap, ağaçtan elde edilen doğal ve organik bir malzemedir.
+- [Uzak Doğu](https://tr.wikipedia.org/wiki/Uzak_Do%C4%9Fu) — Uzak Doğu, Avrupa merkezli yaklaşımda Asya'nın doğusu ve güneydoğusundaki ülkeler.
+- [Bambu](https://tr.wikipedia.org/wiki/Bambu) — Bambu (Bambusoideae), buğdaygiller (Poaceae) familyasına ait ve 1.200 adede yakın sayıda, kimi farklı görünen bitki türlerinden oluşan alt familyanın üyesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0skele_%28in%C5%9Faat%29) · CC BY-SA 4.0 — Görsel: Felalo · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Andamio_de_tres_cuerpos_de_Aneur.jpg)*
 
@@ -82,7 +91,12 @@ Yüksek Orta Çağ döneminde ise yük gemilerinin yüklenmesi/boşaltılmasınd
 
 **Maddenin ana başlıkları:** Vinçlerin tarihi · Türler
 
-**Komşu kavramlar:** [Halat](https://tr.wikipedia.org/wiki/Halat) · [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [İnşaat](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat)
+**Komşu kavramlar:**
+
+- [Halat](https://tr.wikipedia.org/wiki/Halat) — Halat, doğal ya da yapay elyafın ya da tellerin bükülmesi ya da şerit biçiminde örülmesi yoluyla elde edilen uzun, esnek ve sağlam ip. Tellerden hazırlanan halat türlerinde çoğunlukla kablo ya da tel halat denir.
+- [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [İnşaat](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat) — İnşaat ya da yapım, bina, altyapı, endüstriyel sanayi yapıları gibi insan ihtiyaçlarına karşılık gelen, üretime dayalı her çeşit yapının amacına uygun inşa edilme sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vin%C3%A7) · CC BY-SA 4.0 — Görsel: Wilfredo R. Rodriguez H. edited by Gregory David Harington · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crane_machine_slewing_platform.svg)*
 
@@ -100,7 +114,10 @@ Gemlik Kampüsü arazi şartları anlamında deniz seviyesinde olması nedeniyle
 
 **Maddenin ana başlıkları:** Türleri
 
-**Komşu kavramlar:** [Beton](https://tr.wikipedia.org/wiki/Beton) · [İnşaat](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat)
+**Komşu kavramlar:**
+
+- [Beton](https://tr.wikipedia.org/wiki/Beton) — Beton, agrega malzemelerinin sıvı hâlde bulunan çimento ile bir araya getirilmesi ve bu çimentonun sertleşerek katılaşmasıyla oluşan kompozit bir yapı malzemesidir.
+- [İnşaat](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat) — İnşaat ya da yapım, bina, altyapı, endüstriyel sanayi yapıları gibi insan ihtiyaçlarına karşılık gelen, üretime dayalı her çeşit yapının amacına uygun inşa edilme sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kal%C4%B1p_%28in%C5%9Faat%29) · CC BY-SA 4.0 — Görsel: Alexander.t482 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D0%B0%D0%BB%D1%83%D0%B1%D0%BA%D0%B0.JPG)*
 

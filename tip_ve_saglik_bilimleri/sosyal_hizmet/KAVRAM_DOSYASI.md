@@ -36,7 +36,13 @@ Sosyal hizmet, belirli bir disiplin içerisinde birey, aile, grup ve toplum içi
 
 Sosyal işlevsellik 19. yüzyıldaki gönüllü hayırseverlik ve halk örgütlenmesinde kökleri olan sosyal çalışmaları kapsar. Bununla birlikte daha önceki tarihsel dönemlerde toplumsal ihtiyaçlara cevap verme eylemi özellikle özel hayır kurumlarından ve dini örgütlerden çok önce var olmuştur. Sanayi Devrimi'nin ve 1929 Dünya Ekonomik Bunalımı'nın etkileri, sosyal hizmet üzerine daha sıkı bir disiplin uygulanmasına neden oldu.
 
-**Komşu kavramlar:** [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) · [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) · [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler)
+**Komşu kavramlar:**
+
+- [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) — Siyaset bilimi, politika bilimi ya da politoloji, siyasi teorileri ve siyasi teorilerin pratiklerini inceleyen, siyasi sistemler ve siyasi davranışlar alanıyla ilgilenen bir sosyal bilim alanıdır.
+- [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) — Hukuk ya da tüze birey, toplum ve devletin hareketlerini, birbirleriyle olan ilişkilerini; yetkili organlar tarafından usulüne uygun olarak çıkarılan, kamu gücüyle desteklenen, muhatabına genel olarak nasıl davranması…
+- [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) — Sosyal bilimler, toplumsal bilimler veya toplum bilimleri; insanın muhatabı olan her şey ile ilişkisini araştıran, olayları incelerken merkeze insanı ve insanların oluşturduğu toplumu koyan akademik disiplinler…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sosyal_hizmet) · CC BY-SA 4.0 — Görsel: Lovelyn Obiakor · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benue_mission_field.jpg)*
 
@@ -54,7 +60,13 @@ Jane Addams 1919'da Barış ve Özgürlük İçin Uluslararası Kadınlar Birli�
 
 **Maddenin ana başlıkları:** Kitapları
 
-**Komşu kavramlar:** [Illinois](https://tr.wikipedia.org/wiki/Illinois) · [Chicago](https://tr.wikipedia.org/wiki/Chicago) · [Barış](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F) · [Kadın hakları](https://tr.wikipedia.org/wiki/Kad%C4%B1n_haklar%C4%B1) · [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere)
+**Komşu kavramlar:**
+
+- [Illinois](https://tr.wikipedia.org/wiki/Illinois) — Illinois (İngilizce telaffuz: [ˌɪlɨˈnɔɪ] ( dinle) IL-i-NOY), Amerika Birleşik Devletleri'nin Orta Batı bölgesinde yer alan bir eyalettir.
+- [Chicago](https://tr.wikipedia.org/wiki/Chicago) — Chicago ([ʃɪˈkɑːgoʊ]) veya Türkçeleştirilmiş adı ile Şikago, ABD'nin Illinois eyaletinin ve Orta Batı Amerika Birleşik Devletleri'nin en kalabalık şehridir.
+- [Barış](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F) — Barış kelimesi genel anlamda düşmanlığın olmaması anlamında kabul görülür.
+- [Kadın hakları](https://tr.wikipedia.org/wiki/Kad%C4%B1n_haklar%C4%B1) — Kadın hakları, kadınların erkeklerle eşit şekilde sahip olduğu sosyoekonomik, siyasi ve yasal hakların tamamına verilen isim.
+- [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) — İngiltere (İngilizce: England İngilizce telaffuz: [ˈɪŋɡlənd] ( dinle)), Birleşik Krallık'ı meydana getiren dört ülkeden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jane_Addams) · CC BY-SA 4.0 — Görsel: Adam Cuerden · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jane_Addams_-_Bain_News_Service.jpg)*
 

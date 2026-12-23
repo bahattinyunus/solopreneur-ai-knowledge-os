@@ -46,7 +46,13 @@ Beden eğitimi dersleri yaş gruplarına göre uygulanır. Çok küçük çocukl
 
 Beden eğitimi derslerinde öğrencilere bedenlerini geliştirme ve formda tutmanın yanı sıra, başkalarıyla iş birliği yapma, kendi güçlü ve zayıf yönlerini tanıma da öğretilir.
 
-**Komşu kavramlar:** [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Platon](https://tr.wikipedia.org/wiki/Platon) · [Eski Yunan](https://tr.wikipedia.org/wiki/Eski_Yunan) · [Jean-Jacques Rousseau](https://tr.wikipedia.org/wiki/Jean-Jacques_Rousseau) · [Danimarka](https://tr.wikipedia.org/wiki/Danimarka)
+**Komşu kavramlar:**
+
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Platon](https://tr.wikipedia.org/wiki/Platon) — Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 – 348/347), Antik Yunan filozofu ve bilgesi.
+- [Eski Yunan](https://tr.wikipedia.org/wiki/Eski_Yunan) — Antik Yunanistan, bugünkü Yunanistan toprakları ile Küçük Asya'da (Anadolu) yaşayan toplumların kurduğu devlet ve uygarlıkların, MÖ 756 (Arkaik dönem) ile MÖ 146 (Roma işgali) tarihleri arasında hüküm sürdükleri…
+- [Jean-Jacques Rousseau](https://tr.wikipedia.org/wiki/Jean-Jacques_Rousseau) — Jean-Jacques Rousseau (UK /ˈruːsoʊ/, US /ruːˈsoʊ/; 28 Haziran 1712 - 2 Temmuz 1778), Cenevreli filozof, yazar ve besteciydi.
+- [Danimarka](https://tr.wikipedia.org/wiki/Danimarka) — Danimarka, resmî adıyla Danimarka Krallığı (Danca: ), Kuzey Avrupa'da bir İskandinav ülkesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Beden_e%C4%9Fitimi) · CC BY-SA 4.0 — Görsel: David Shankbone · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Calhan_Colorado_High_School_Physical_Education_equipment_by_David_Shankbone.jpg)*
 
@@ -66,7 +72,13 @@ Jimnastikte yapılan hareketler kol, bacak, omuz, sırt, göğüs ve karın kas 
 
 Dünya çapında jimnastik müsabakalarının yönetim organı Uluslararası Jimnastik Federasyonu'dur (FIG). Herkes için jimnastik, erkekler ve kadınlar için artistik jimnastik, ritmik jimnastik, trambolin jimnastik, (çift mini trambolin dahil), yuvarlanma, akrobatik jimnastik, aerobik jimnastik ve parkour dahil olmak üzere sekiz spor FIG tarafından yönetilmektedir.
 
-**Komşu kavramlar:** [Artistik jimnastik](https://tr.wikipedia.org/wiki/Artistik_jimnastik) · [Kulplu beygir](https://tr.wikipedia.org/wiki/Kulplu_beygir) · [Paralel bar](https://tr.wikipedia.org/wiki/Paralel_bar) · [Yer hareketleri](https://tr.wikipedia.org/wiki/Yer_hareketleri) · [Atlama masası](https://tr.wikipedia.org/wiki/Atlama_masas%C4%B1)
+**Komşu kavramlar:**
+
+- [Artistik jimnastik](https://tr.wikipedia.org/wiki/Artistik_jimnastik) — Artistik jimnastik, jimnastik sporunun bir dalıdır.
+- [Kulplu beygir](https://tr.wikipedia.org/wiki/Kulplu_beygir) — Kulplu beygir, yalnızca erkeklerin mücadele ettiği jimnastik disiplinidir.
+- [Paralel bar](https://tr.wikipedia.org/wiki/Paralel_bar) — Paralel bar, bir artistik jimnastik aleti ve disiplinidir.
+- [Yer hareketleri](https://tr.wikipedia.org/wiki/Yer_hareketleri) — Yer hareketleri, genellikle minderle kaplı bir alanda yapılan, hem kadın her erkeklerin yarıştığı bir artistik jimnastik disiplinidir.
+- [Atlama masası](https://tr.wikipedia.org/wiki/Atlama_masas%C4%B1) — Atlama masası ya da atlama beygiri, bir artistik jimnastik branşıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jimnastik) · CC BY-SA 4.0 — Görsel: Fernando Frazão/Agência Brasil · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_(28849586476).jpg)*
 
@@ -84,7 +96,13 @@ Spor salonları dünyada hemen hemen tüm orta ve yüksek öğretim kurumlarınd
 
 İlk olarak spor salonları 19. yüzyılda Avrupa ve Amerika Birleşik Devletleri'nde ortaya çıktılar. Almanya'da 1852'de, daha sonra Cincinnati'de, St. Louis ve New York'ta inşa edildi. Kural olarak, spor organizasyonları tarafından inşa edildiler. Beden eğitiminin popülerleşmesiyle birlikte eğitim kurumları da katıldılar. XX yüzyılda, uzmanlaşmış spor salonları, kalıcı olarak kurulan vücut geliştirme, çeşitli kas grupları ve kaslar üzerindeki hedeflenen etkiler için çeşitli simülatörler ile donatılmıştır. Spor salonları kural olarak, geleneksel yerleşim yerlerinden daha küçüktür. Spor salonları büyüklükleri ve spor ekipmanlarının doygunlukları nedeniyle kolektif spor oyunlarına adapte edilmezler, ancak katılımcıların ikamet yerlerine daha yakın düzenlenirler ve çoğu durumda neredeyse her zaman açıktırlar.
 
-**Komşu kavramlar:** [Beden eğitimi](https://tr.wikipedia.org/wiki/Beden_e%C4%9Fitimi) · [Jimnastik](https://tr.wikipedia.org/wiki/Jimnastik) · [Atletizm](https://tr.wikipedia.org/wiki/Atletizm) · [Fitness merkezi](https://tr.wikipedia.org/wiki/Fitness_merkezi) · [Barbell](https://tr.wikipedia.org/wiki/Barbell)
+**Komşu kavramlar:**
+
+- [Beden eğitimi](https://tr.wikipedia.org/wiki/Beden_e%C4%9Fitimi) — Beden eğitimi, eğitimin, insanın beden sağlığını ve becerilerini geliştirmeye yönelik dalına denir.
+- [Jimnastik](https://tr.wikipedia.org/wiki/Jimnastik) — Olimpiyatlarda yarışma düzenlenen dalı için bakınız: Artistik jimnastik
+- [Atletizm](https://tr.wikipedia.org/wiki/Atletizm) — Atletizm; koşu, yürüyüş, atma ve atlama branşlarını içeren; bir pist veya sahada yapılan dünyanın en eski sporlarından biridir.
+- [Fitness merkezi](https://tr.wikipedia.org/wiki/Fitness_merkezi) — Fitness merkezi veya spor salonu, fitness ve spor yapıldığı alandır.
+- [Barbell](https://tr.wikipedia.org/wiki/Barbell) — Barbell, ağırlık antrenmanında, vücut geliştirmede, halterde ve powerliftingde kullanılan ve genellikle her bir ucunda ağırlıklar bulunan uzun bir çubuktan oluşan bir egzersiz ekipmanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Spor_salonu) · CC BY-SA 4.0 — Görsel: Jorge Royan · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amsterdam_-_Gymnasium_-_0591.jpg)*
 
@@ -96,7 +114,13 @@ Spor salonları dünyada hemen hemen tüm orta ve yüksek öğretim kurumlarınd
 
 Pist ve saha, koşu, atlama ve atma becerilerine dayalı bir spordur. Yol koşusu, kros koşusu ve yarış yürüyüşünü de içeren atletizm sporu altında sınıflandırılır.
 
-**Komşu kavramlar:** [Koşu](https://tr.wikipedia.org/wiki/Ko%C5%9Fu) · [Atlama](https://tr.wikipedia.org/wiki/Atlama) · [Spor](https://tr.wikipedia.org/wiki/Spor) · [Yol koşusu](https://tr.wikipedia.org/wiki/Yol_ko%C5%9Fusu) · [Kros koşusu](https://tr.wikipedia.org/wiki/Kros_ko%C5%9Fusu)
+**Komşu kavramlar:**
+
+- [Koşu](https://tr.wikipedia.org/wiki/Ko%C5%9Fu) — Koşu, koşmak eylemi esas alınarak yapılan bir tür spordur.
+- [Atlama](https://tr.wikipedia.org/wiki/Atlama) — Atlama ile aşağıdakilerden biri kastedilmiş olabilir:
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Yol koşusu](https://tr.wikipedia.org/wiki/Yol_ko%C5%9Fusu) — Yol koşusu, koşu yarışlarının, pist yarışları ve krostan farklı olarak, mesafesi belirli bir yolda yapılan biçimidir.
+- [Kros koşusu](https://tr.wikipedia.org/wiki/Kros_ko%C5%9Fusu) — Kros koşusu ya da kır koşusu, bireysel ve takım olarak açık arazide, doğal zemin üzerinde koşulan bir spor dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pist_ve_saha) · CC BY-SA 4.0 — Görsel: Eija · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Track_and_field_stadium.jpg)*
 

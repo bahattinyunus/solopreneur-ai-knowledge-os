@@ -46,7 +46,13 @@ Uluslararası İlişkilerin çalışma alanı oldukça geniştir. Küreselleşme
 
 **Maddenin ana başlıkları:** Tarih · Teoriler · Uluslararası ilişkilere sosyolojik yaklaşım · Kavramlar · Kuruluşlar
 
-**Komşu kavramlar:** [Siyaset](https://tr.wikipedia.org/wiki/Siyaset) · [Siyaset Bilimi](https://tr.wikipedia.org/wiki/Siyaset_Bilimi) · [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) · [Uluslararası iktisat](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_iktisat) · [Tarih](https://tr.wikipedia.org/wiki/Tarih)
+**Komşu kavramlar:**
+
+- [Siyaset](https://tr.wikipedia.org/wiki/Siyaset) — Siyaset veya politika, gruplar arasında kararların alındığı veya bireyler arasındaki güç ilişkilerinin, kaynakların dağıtımı veya statü gibi diğer etkileşim biçimlerinin ilişkilendirildiği bir dizi faaliyeti ifade eder.
+- [Siyaset Bilimi](https://tr.wikipedia.org/wiki/Siyaset_Bilimi) — Siyaset bilimi, politika bilimi ya da politoloji, siyasi teorileri ve siyasi teorilerin pratiklerini inceleyen, siyasi sistemler ve siyasi davranışlar alanıyla ilgilenen bir sosyal bilim alanıdır.
+- [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) — Siyaset bilimi, politika bilimi ya da politoloji, siyasi teorileri ve siyasi teorilerin pratiklerini inceleyen, siyasi sistemler ve siyasi davranışlar alanıyla ilgilenen bir sosyal bilim alanıdır.
+- [Uluslararası iktisat](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_iktisat) — Uluslararası İktisat, biliminin aşağı yukarı iki yüz yıllık bir geçmişi vardır ve bu zaman zarfı içerisinde birçok insan bu bilimin gelişmesi için katkıda bulunmuştur.
+- [Tarih](https://tr.wikipedia.org/wiki/Tarih) — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) · CC BY-SA 4.0 — Görsel: Tom Page · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Flags_-_cropped.jpg)*
 
@@ -64,7 +70,13 @@ Birleşmiş Milletler, özellikle 20. yüzyılın ortalarındaki dekolonizasyon 
 
 **Maddenin ana başlıkları:** Tarihi · Örgüt yapısı · Üyelik
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Birleşmiş Milletler Antlaşması](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Antla%C5%9Fmas%C4%B1) · [Devlet](https://tr.wikipedia.org/wiki/Devlet) · [Uluslararası işbirliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_i%C5%9Fbirli%C4%9Fi) · [Uluslararası kuruluş](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_kurulu%C5%9F)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Birleşmiş Milletler Antlaşması](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Antla%C5%9Fmas%C4%B1) — Birleşmiş Milletler Antlaşması, Birleşmiş Milletler adlı uluslararası örgütü kuran 1945 tarihli antlaşma.
+- [Devlet](https://tr.wikipedia.org/wiki/Devlet) — Devlet, toprak bütünlüğüne bağlı olarak siyasal bakımdan örgütlenmiş millet veya milletler topluluğunun oluşturduğu tüzel varlıktır.
+- [Uluslararası işbirliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_i%C5%9Fbirli%C4%9Fi) — Uluslararası işbirliği, ortak bir veya birçok hedefi paylaşan devletlerin ittifakını ifade eder.
+- [Uluslararası kuruluş](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_kurulu%C5%9F) — Uluslararası organizasyon ya da uluslararası kuruluş veya uluslararası örgüt, uluslararası üyelere veya üyelik sistemine, kapsama ya da varlığa sahip kuruluşlar için kullanılan bir isim olup, uluslararası sivil toplum…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) · CC BY-SA 4.0 — Görsel: U.S. Department of State from United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26514585581).jpg)*
 
@@ -80,7 +92,13 @@ Diplomasi, dış politikanın ve küresel yönetişimin ana aracıdır. Uluslara
 
 **Maddenin ana başlıkları:** Tanım ve özellikler · Antik çağda · Açık diplomasi · Gizli diplomasi · Diplomasi türleri · Edebiyat
 
-**Komşu kavramlar:** [Diplomat](https://tr.wikipedia.org/wiki/Diplomat) · [Dış temsilcilik](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_temsilcilik) · [Dış politika](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_politika) · [Uluslararası ilişkiler](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) · [Danışmanlık](https://tr.wikipedia.org/wiki/Dan%C4%B1%C5%9Fmanl%C4%B1k)
+**Komşu kavramlar:**
+
+- [Diplomat](https://tr.wikipedia.org/wiki/Diplomat) — Diplomat, dış temsilcilik, dış politikayla uğraşan ve ülkesini yurt dışında temsil etmekle görevlendirilen kimsedir.
+- [Dış temsilcilik](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_temsilcilik) — Dış temsilcilik, bir devletin veya uluslararası bir örgütün başka bir devletteki temsilciliğidir.
+- [Dış politika](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_politika) — Dış politika, veya dış siyaset, bir siyaset yapma biçimidir.
+- [Uluslararası ilişkiler](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) — Uluslararası ilişkiler, siyaset biliminin bir dalıdır ve "uluslararası sistem" içindeki aktörlerin, özellikle de uluslararası ilişkilerin temel aktörü olarak kabul edilen devletlerin, diğer devletlerle,…
+- [Danışmanlık](https://tr.wikipedia.org/wiki/Dan%C4%B1%C5%9Fmanl%C4%B1k) — Danışmanlık ya da müşavirlik, danışman ya da müşavir sıfatındaki kişilerin yapmakta oldukları meslektir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diplomasi) · CC BY-SA 4.0 — Görsel: You may select the license of your choice. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UN_Headquarters_2.jpg)*
 
@@ -98,7 +116,13 @@ Bazı uluslararası ilişkiler akademisyenleri Vestfalya Barışını, Vestfalya
 
 **Maddenin ana başlıkları:** Arka plan · Barışın yapıldığı bölge · Temsilciler · Antlaşmalar · Sonuçları · Uluslararası ilişkiler teorisindeki önemi
 
-**Komşu kavramlar:** [Almanca](https://tr.wikipedia.org/wiki/Almanca) · [Osnabrück](https://tr.wikipedia.org/wiki/Osnabr%C3%BCck) · [Münster](https://tr.wikipedia.org/wiki/M%C3%BCnster) · [Barış antlaşması](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F_antla%C5%9Fmas%C4%B1) · [Kutsal Roma Cermen İmparatorluğu](https://tr.wikipedia.org/wiki/Kutsal_Roma_Cermen_%C4%B0mparatorlu%C4%9Fu)
+**Komşu kavramlar:**
+
+- [Almanca](https://tr.wikipedia.org/wiki/Almanca) — Almanca (Deutsch; Almanca telaffuz: [dɔʏtʃ]), Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir.
+- [Osnabrück](https://tr.wikipedia.org/wiki/Osnabr%C3%BCck) — Osnabrück (Almanca telaffuz: [ɔsnaˈbʁʏk]; Aşağı Almanca: Ossenbrügge), Almanya'nın Aşağı Saksonya eyaletinde bir şehir.
+- [Münster](https://tr.wikipedia.org/wiki/M%C3%BCnster) — Münster, Almanya'nın batısında Kuzey Ren-Vestfalya eyaletinde bir kent.
+- [Barış antlaşması](https://tr.wikipedia.org/wiki/Bar%C4%B1%C5%9F_antla%C5%9Fmas%C4%B1) — Barış antlaşması ya da (Ahit'ten) Sulh Muahedesi, iki veya daha fazla düşman taraf, ekseriyetle milletler veya hükûmetler arasındaki savaşı resmen sona erdiren anlaşmadır.
+- [Kutsal Roma Cermen İmparatorluğu](https://tr.wikipedia.org/wiki/Kutsal_Roma_Cermen_%C4%B0mparatorlu%C4%9Fu) — Kutsal Roma İmparatorluğu, 1512'den sonra Alman Milletinin Kutsal Roma İmparatorluğu olarak da bilinen ve genellikle bir Kutsal Roma imparatoru tarafından yönetilen Orta ve Batı Avrupa'daki bir siyasi oluşumdu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vestfalya_Antla%C5%9Fmas%C4%B1) · CC BY-SA 4.0 — Görsel: Dietmar Rabich · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Historisches_Rathaus_--_2014_--_6855.jpg)*
 

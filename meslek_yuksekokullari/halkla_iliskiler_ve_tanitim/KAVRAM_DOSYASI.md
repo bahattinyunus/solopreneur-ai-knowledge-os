@@ -46,7 +46,12 @@ Halkla ilişkiler uzmanları örgüt yönetimine halkın düşünce ve tutumlar�
 
 **Maddenin ana başlıkları:** Yapay Zekâ ve Üretken Motor Optimizasyonu (GEO) · Tanımı · Tarihçe · Halkla ilişkiler modelleri
 
-**Komşu kavramlar:** [Kampanya](https://tr.wikipedia.org/wiki/Kampanya) · [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) · [Propaganda](https://tr.wikipedia.org/wiki/Propaganda) · [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F)
+**Komşu kavramlar:**
+
+- [Kampanya](https://tr.wikipedia.org/wiki/Kampanya) — Bir amacı, bir işi veya bir çalışmayı gerçekleştirmek için belirli bir süreyi içine alan her türlü siyasi, sosyal ve ekonomik girişimdir.
+- [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) — Pazarlama firmaların veya şirketlerin, herhangi ürün veya hizmet'lerin müşterilerinin ilgisini çekeceğini tayin etmeleri ve satış, hizmet, ticaret, reklam, iletişim ve işletme idaresi geliştirmeleri için stratejileri…
+- [Propaganda](https://tr.wikipedia.org/wiki/Propaganda) — Propaganda ya da yaymaca, çok sayıda insanın düşünce ve davranışlarını etkilemek amacını taşıyan önceden planlanmış bir mesajlar bütünüdür.
+- [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) — Sosyal ağ kavramını ilk kez 1954 yılında Barnes, kişinin çevredeki diğer insanlarla olan ilişkilerini tanımlamak amacıyla kullanmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Halkla_ili%C5%9Fkiler) · CC BY-SA 4.0 — Görsel: Richard O'Reilly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FEMA_-_42468_-_Participants_at_Joint_Field_Office_News_Media_Conference.jpg)*
 
@@ -58,7 +63,13 @@ Halkla ilişkiler uzmanları örgüt yönetimine halkın düşünce ve tutumlar�
 
 Basın açıklaması, basın bildirisi ya da basın bülteni, haber medyası için bir duyurudur. Bilgi vermek, resmi açıklama yapmak veya duyuru yapmak amacıyla haber medyası üyelerine teslim edilir. Bültenden sonra genellikle basın toplantısı düzenlenir. Bir basın bülteni, geleneksel olarak bir başlık, giriş, gövde ve diğer bilgiler dahil olmak üzere dokuz yapısal unsurdan oluşur. Basın bülteninde sözcü ve diğer kişiler baş rolda olabilir. Brifing de işlemine göre bir basın bülteni sayılabilir. Basın bültenleri basın mensuplarına fiziksel olarak kağıt üzerinde ve elektronik ortamda iletilebilir. Bilişim Çağı'nda basın bültenleri de dijital şeklini almıştır.
 
-**Komşu kavramlar:** [Haber medyası](https://tr.wikipedia.org/wiki/Haber_medyas%C4%B1) · [Basın toplantısı](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1) · [Sözcü](https://tr.wikipedia.org/wiki/S%C3%B6zc%C3%BC) · [Brifing](https://tr.wikipedia.org/wiki/Brifing) · [Bilişim Çağı](https://tr.wikipedia.org/wiki/Bili%C5%9Fim_%C3%87a%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Haber medyası](https://tr.wikipedia.org/wiki/Haber_medyas%C4%B1) — Haber medyası veya haber endüstrisi, kamuoyuna veya hedef kitleye haber aktarmaya odaklanan basın-yayın araçlarıdır.
+- [Basın toplantısı](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1) — Basın toplantısı, herhangi bir konu hakkında bilgi veren kişilerin belli bir konu hakkında açıklamada bulunmak için gazetecileri davet ettiği ve çoğunlukla soru-cevap şeklinde düzenlenen medya etkinliğidir.
+- [Sözcü](https://tr.wikipedia.org/wiki/S%C3%B6zc%C3%BC) — Sözcü, bir kuruluş veya kişi adına konuşma yetkisi olan kişidir.
+- [Brifing](https://tr.wikipedia.org/wiki/Brifing) — Brifing, bir konuda yetkili birine ya da yetkililere, özet bilgi verilen basın toplantısıdır.
+- [Bilişim Çağı](https://tr.wikipedia.org/wiki/Bili%C5%9Fim_%C3%87a%C4%9F%C4%B1) — Bilişim Çağı (Almanca Informationszeitalter; İngilizce Information Age) bilişim ve iletişim teknolojilerindeki gelişimin insanlık tarihinde toplumsal, ekonomik ve bilimsel değişimin yönünü yeniden belirlediği ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bas%C4%B1n_a%C3%A7%C4%B1klamas%C4%B1) · CC BY-SA 4.0 — Görsel: U.S. National Archives & Records Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U.S._National_Archives_Press_Release,_September_22,_2004,_regarding_the_2004_NPRC_records_hoax.jpg)*
 
@@ -80,7 +91,10 @@ Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında
 
 **Maddenin ana başlıkları:** Etkinlik
 
-**Komşu kavramlar:** [Gazeteci](https://tr.wikipedia.org/wiki/Gazeteci) · [Medya etkinliği](https://tr.wikipedia.org/wiki/Medya_etkinli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Gazeteci](https://tr.wikipedia.org/wiki/Gazeteci) — Gazeteci, gazetecilik mesleğini icra eden; güncel olaylar, akımlar, konular ve kişiler hakkında veri toplayıp, araştırıp, arşivleyip olabildiğince tarafsız bir şekilde yayımlamaya gayret gösteren kişidir.
+- [Medya etkinliği](https://tr.wikipedia.org/wiki/Medya_etkinli%C4%9Fi) — Medya etkinliği medya tanıtımı amacıyla yürütülen bir olay veya etkinliktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Valter Campanato · CC BY 3.0 br · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coletiva_de_Impresa_voo_447.jpg)*
 

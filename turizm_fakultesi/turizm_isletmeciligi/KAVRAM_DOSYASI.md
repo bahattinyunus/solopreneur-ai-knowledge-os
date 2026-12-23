@@ -48,7 +48,13 @@ Turistlerin barınmaları, eğlenip dinlenmeleri için yapılan oteller, motelle
 
 **Maddenin ana başlıkları:** Turizm türleri
 
-**Komşu kavramlar:** [Ekonomik](https://tr.wikipedia.org/wiki/Ekonomik) · [Toplumsal](https://tr.wikipedia.org/wiki/Toplumsal) · [İngilizler](https://tr.wikipedia.org/wiki/%C4%B0ngilizler) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Ekonomik](https://tr.wikipedia.org/wiki/Ekonomik) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Toplumsal](https://tr.wikipedia.org/wiki/Toplumsal) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [İngilizler](https://tr.wikipedia.org/wiki/%C4%B0ngilizler) — İngilizler (İngilizce: English people), İngilizce dilini konuşan ve ortak tarih ve kültürü paylaşan bir topluluk olarak İngiltere'de ortaya çıkmış etnik grup ve millettir.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Turizm) · CC BY-SA 4.0 — Görsel: Terabass · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg)*
 
@@ -62,7 +68,13 @@ Seyahat acentesi, özel bir satıcı veya kamu hizmetidir. Seyahat ve turizmle i
 
 **Maddenin ana başlıkları:** Kökenleri ve tarihçesi · Operasyonlar · Ajans geliri · Ajans türleri · Konsolidatör · Online seyahat acenteleri · Kariyer
 
-**Komşu kavramlar:** [Seyahat](https://tr.wikipedia.org/wiki/Seyahat) · [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) · [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Vize](https://tr.wikipedia.org/wiki/Vize) · [Hava yolu](https://tr.wikipedia.org/wiki/Hava_yolu)
+**Komşu kavramlar:**
+
+- [Seyahat](https://tr.wikipedia.org/wiki/Seyahat) — Seyahat ya da yolculuk, kişi ya da nesnelerin (uçak, bot, tren, vb.) uzak yerler arasında gerçekleştirdiği devinimdir.
+- [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) — Kamu hizmeti, bir hükûmet tarafından kamu kurumu aracılığı ile yetki alanlarında yaşayan kişilere doğrudan sağlanabilen (kamu sektörü aracılığıyla) veya hizmet sunumunun finansmanıyla sağlanan bir hizmettir.
+- [Turizm](https://tr.wikipedia.org/wiki/Turizm) — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- [Vize](https://tr.wikipedia.org/wiki/Vize) — Vize, bir ülkeye girmek veya bir ülkeden çıkmak için yetkili makamlardan alınması gereken izin.
+- [Hava yolu](https://tr.wikipedia.org/wiki/Hava_yolu) — Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Seyahat_acentesi) · CC BY-SA 4.0 — Görsel: Jean-François Gornet from Paris, France · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allamanda_Voyages,_3_Impasse_de_la_Gait%C3%A9,_75014_Paris_2014.jpg)*
 
@@ -84,7 +96,13 @@ Coğrafyacı Strabo, Roma İmparatoru Agustus döneminde yazılan ''Geographika'
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Jeolojik oluşumu · Turizm · Kilise · Resim galerisi
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [İç Anadolu Bölgesi](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_Anadolu_B%C3%B6lgesi) · [Göreme Tarihî Millî Parkı](https://tr.wikipedia.org/wiki/G%C3%B6reme_Tarih%C3%AE_Mill%C3%AE_Park%C4%B1) · [Hasandağı](https://tr.wikipedia.org/wiki/Hasanda%C4%9F%C4%B1) · [Lav](https://tr.wikipedia.org/wiki/Lav)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [İç Anadolu Bölgesi](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_Anadolu_B%C3%B6lgesi) — İç Anadolu Bölgesi, Anadolu'nun orta kısmında yer alan, Türkiye'nin yedi coğrafi bölgesinden biridir.
+- [Göreme Tarihî Millî Parkı](https://tr.wikipedia.org/wiki/G%C3%B6reme_Tarih%C3%AE_Mill%C3%AE_Park%C4%B1) — Göreme Tarihî Millî Parkı, Türkiye'nin Nevşehir ili sınırları içerisinde yer alan tarihî, kültürel ve doğal sit alanıdır.
+- [Hasandağı](https://tr.wikipedia.org/wiki/Hasanda%C4%9F%C4%B1) — Hasandağı ya da Hasan Dağı deniz seviyesinden 3268 metre yüksek olan tepesiyle bir volkanik dağdır.
+- [Lav](https://tr.wikipedia.org/wiki/Lav) — Lav ya da püskürtü, yanardağ patlaması sırasında çıkan çok sıcak, sıvı ve akıcı erimiş maddeye denilmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kapadokya) · CC BY-SA 4.0 — Görsel: Arian Zwegers from Brussels, Belgium · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg)*
 
@@ -106,7 +124,13 @@ Ekoturizm, genellikle küçük gruplar halinde, ailelerin işlettiği küçük t
 
 **Maddenin ana başlıkları:** Sürdürülebilir ekoturizm
 
-**Komşu kavramlar:** [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) · [Fauna](https://tr.wikipedia.org/wiki/Fauna) · [Kültürel miras](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_miras) · [Koruma biyolojisi](https://tr.wikipedia.org/wiki/Koruma_biyolojisi)
+**Komşu kavramlar:**
+
+- [Turizm](https://tr.wikipedia.org/wiki/Turizm) — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) — Doğa (Türkçe doğ- fiilinden türetilmiştir, "Tabiat"), i&lt;nsan yapımı dışında kalan, sürekli değişen ve dönüşen tüm fiziki evren veya onun kendiliğinden işleyişi.
+- [Fauna](https://tr.wikipedia.org/wiki/Fauna) — Fauna, (aynı zamanda hayvanlar alemi), bir bölgede doğal olarak oluşan tüm hayvanların toplamını ya da daha dar anlamda, bu bölgedeki tüm hayvan türlerini ifade eden bir terimdir.
+- [Kültürel miras](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_miras) — Kültürel miras veya kültür mirası, daha önceki kuşaklar tarafından oluşturulmuş ve evrensel değerlere sahip olduğuna inanılan eserlere verilen genel bir isimdir.
+- [Koruma biyolojisi](https://tr.wikipedia.org/wiki/Koruma_biyolojisi) — Koruma biyolojisi türler, onların habitatları ve ekosistemleri aşırı yok olma oranlarından ve biyotik etkileşimlerin erozyonundan korumayı amaçlayan doğanın ve yerkürenin biyoçeşitliliğinin muhafazasının incelemesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekoturizm) · CC BY-SA 4.0 — Görsel: Woodwalker · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ecotourism_Svalbard.JPG)*
 

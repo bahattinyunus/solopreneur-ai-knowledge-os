@@ -38,7 +38,13 @@ Antrenörlük belgeleri belirli sürelerle geçerliliğini korumakta olup, günc
 
 **Maddenin ana başlıkları:** Futbol antrenörü
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Spor](https://tr.wikipedia.org/wiki/Spor) · [Strateji](https://tr.wikipedia.org/wiki/Strateji) · [Boks](https://tr.wikipedia.org/wiki/Boks) · [Futbol](https://tr.wikipedia.org/wiki/Futbol)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Strateji](https://tr.wikipedia.org/wiki/Strateji) — Strateji (Fransızca stratégie) ya da izlem, bir ulusun veya uluslar topluluğunun, barış ve savaşta benimsenen politikalara destek vermek amacıyla politik, ekonomik, psikolojik ve askerî güçleri bir arada kullanma…
+- [Boks](https://tr.wikipedia.org/wiki/Boks) — Boks, iki kişinin boks hakemi gözetiminde karşılıklı yumruklaştıkları ve birbirlerini nakavtla ya da puanla yenmeye çalıştıkları spor müsabakasıdır.
+- [Futbol](https://tr.wikipedia.org/wiki/Futbol) — Futbol, on birer oyuncudan oluşan iki takım arasında, kendine özgü bir topla oynanan takım sporudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Antren%C3%B6r) · CC BY-SA 4.0 — Görsel: keithallison · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torre_and_coaches.jpg)*
 
@@ -58,7 +64,13 @@ Strength training can increase muscle, tendon, and ligament strength as well as 
 
 **Maddenin ana başlıkları:** Principles and training methods · Aerobic exercise versus anaerobic exercise · Nutrition · Effects · History · Subpopulations
 
-**Komşu kavramlar:** [Exercise](https://en.wikipedia.org/wiki/Exercise) · [Physical strength](https://en.wikipedia.org/wiki/Physical_strength) · [Bodyweight exercises](https://en.wikipedia.org/wiki/Bodyweight_exercises) · [Push-up](https://en.wikipedia.org/wiki/Push-up) · [Pull-up](https://en.wikipedia.org/wiki/Pull-up)
+**Komşu kavramlar:**
+
+- [Exercise](https://en.wikipedia.org/wiki/Exercise) — Exercise or working out is physical activity that enhances or maintains fitness and overall health.
+- [Physical strength](https://en.wikipedia.org/wiki/Physical_strength) — Physical strength is the measure of an individual's exertion of force on physical objects.
+- [Bodyweight exercises](https://en.wikipedia.org/wiki/Bodyweight_exercises) — Calisthenics (American English) or callisthenics (British English) (, also known as bodyweight exercises) is a form of strength training that utilizes an individual's body weight as resistance to perform multi-joint,…
+- [Push-up](https://en.wikipedia.org/wiki/Push-up) — The push-up (press-up in British English) is a calisthenics exercise beginning from the prone position.
+- [Pull-up](https://en.wikipedia.org/wiki/Pull-up) — A pull-up is an upper-body strength exercise.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Strength_training) · CC BY-SA 4.0 — Görsel: Getmotivatedfitnes · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg)*
 

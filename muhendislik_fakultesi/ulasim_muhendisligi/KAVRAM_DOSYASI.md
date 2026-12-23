@@ -47,7 +47,11 @@ Highway engineering, railroad engineering, port and harbor engineering, and airp
 
 **Maddenin ana başlıkları:** Theory · Specialization
 
-**Komşu kavramlar:** [Engineering](https://en.wikipedia.org/wiki/Engineering) · [Scientific principles](https://en.wikipedia.org/wiki/Scientific_principles) · [Highway engineering](https://en.wikipedia.org/wiki/Highway_engineering)
+**Komşu kavramlar:**
+
+- [Engineering](https://en.wikipedia.org/wiki/Engineering) — Engineering is the practice of systematically applying natural science and mathematics to design and improve systems, devices, or processes that solve problems under constraints.
+- [Scientific principles](https://en.wikipedia.org/wiki/Scientific_principles) — The scientific method is an empirical method for acquiring knowledge through careful observation, rigorous skepticism, hypothesis testing, and experimental validation.
+- [Highway engineering](https://en.wikipedia.org/wiki/Highway_engineering) — Highway engineering is a professional engineering discipline branching from the civil engineering subdiscipline of transportation engineering that involves the planning, design, construction, operation, and maintenance…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Transportation_engineering) · CC BY-SA 4.0 — Görsel: United States Federal Highway Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_25E_right-of-way_engineering_drawing.jpg)*
 
@@ -59,7 +63,13 @@ Highway engineering, railroad engineering, port and harbor engineering, and airp
 
 Köprülü kavşak, en az iki farklı seviyeden (alt geçit ve üst geçit), tünellerden oluşan, kesintisiz ve güvenli trafik akışı sağlayan kavşaklardır. İki veya daha fazla karayolu veya otoyol arasında trafiğin hareketine izin vermek için seviye ayrımı kullanır. Burada hız sınırı kontrollü erişimli otoyol ve sınırlı erişimli otoyola kıyasla daha yüksektir.
 
-**Komşu kavramlar:** [Kavşak](https://tr.wikipedia.org/wiki/Kav%C5%9Fak) · [Alt geçit](https://tr.wikipedia.org/wiki/Alt_ge%C3%A7it) · [Üst geçit](https://tr.wikipedia.org/wiki/%C3%9Cst_ge%C3%A7it) · [Tünel](https://tr.wikipedia.org/wiki/T%C3%BCnel) · [Trafik](https://tr.wikipedia.org/wiki/Trafik)
+**Komşu kavramlar:**
+
+- [Kavşak](https://tr.wikipedia.org/wiki/Kav%C5%9Fak) — Kavşak, farklı istikametlerdeki yolların birbiri ile aynı düzlemde kesiştiği, farklı yönlerden gelen araçların emniyetle birbirlerinin güzergâhlarından geçtiği veya yön değiştirdiği nokta.
+- [Alt geçit](https://tr.wikipedia.org/wiki/Alt_ge%C3%A7it) — Alt geçit, trafik akışını kesmemek için bir yolun altından geçirilen, bisikletçiler ve yayaların diğer tarafa güvenli bir şekilde ulaşmalarını sağlayan bir geçit türüdür.
+- [Üst geçit](https://tr.wikipedia.org/wiki/%C3%9Cst_ge%C3%A7it) — Üst geçit bir yolun iki yanını, basamaklarla yükseltilmiş bir bağlantı ile birleştiren ve yayaların yoldaki taşıt trafiğinin çekinceleriyle karşılaşmaksızın karşıdan karşıya geçmelerini sağlayan yoldur.
+- [Tünel](https://tr.wikipedia.org/wiki/T%C3%BCnel) — Tünel, uluslararası literatürde anlaşma sağlanmış bir tanımı olmamakla birlikte; genel anlamıyla yer altından kazı yapılarak oluşturulan geçitlerdir.
+- [Trafik](https://tr.wikipedia.org/wiki/Trafik) — Trafik, kara yollarında taşıtların ve yayaların hareketidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BCl%C3%BC_kav%C5%9Fak) · CC BY-SA 4.0 — Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lakalaivan_eritasoliittym%C3%A4_1.jpg)*
 
@@ -83,7 +93,9 @@ Yeşil-kırmızı renk körü insanlara kolaylık olması için genellikle kırm
 
 Türkiye'de İlk trafik ışığı 1929'da İstanbul'a konmuştur.
 
-**Komşu kavramlar:** [Kavşak](https://tr.wikipedia.org/wiki/Kav%C5%9Fak)
+**Komşu kavramlar:**
+
+- [Kavşak](https://tr.wikipedia.org/wiki/Kav%C5%9Fak) — Kavşak, farklı istikametlerdeki yolların birbiri ile aynı düzlemde kesiştiği, farklı yönlerden gelen araçların emniyetle birbirlerinin güzergâhlarından geçtiği veya yön değiştirdiği nokta.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Trafik_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Unisouth · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg)*
 
@@ -101,7 +113,13 @@ Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişileb
 
 **Maddenin ana başlıkları:** Özellikleri
 
-**Komşu kavramlar:** [Ulaşım](https://tr.wikipedia.org/wiki/Ula%C5%9F%C4%B1m) · [Yük taşımacılığı](https://tr.wikipedia.org/wiki/Y%C3%BCk_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Yol](https://tr.wikipedia.org/wiki/Yol) · [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) · [Taşıt](https://tr.wikipedia.org/wiki/Ta%C5%9F%C4%B1t)
+**Komşu kavramlar:**
+
+- [Ulaşım](https://tr.wikipedia.org/wiki/Ula%C5%9F%C4%B1m) — Ulaşım, bir yük veya kişinin bulunduğu yerden farklı bir yere taşınması faaliyetidir.
+- [Yük taşımacılığı](https://tr.wikipedia.org/wiki/Y%C3%BCk_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) — Yük taşımacılığı, ticari malların ve kargoların taşınmasının fiziksel sürecidir.
+- [Yol](https://tr.wikipedia.org/wiki/Yol) — Yol; ulaşımda kullanılan, uzun bir şerit şeklindeki sert yüzey.
+- [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) — Telekomünikasyon, birden fazla kişinin teknolojiyi kullanarak bilgi alışverişinde bulunmasına denir.
+- [Taşıt](https://tr.wikipedia.org/wiki/Ta%C5%9F%C4%B1t) — Taşıt, ulaşım aracı veya vasıta, yük ve yolcu taşımaya yarayan araçların genel adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Toplu_ula%C5%9F%C4%B1m) · CC BY-SA 4.0 — Görsel: MaedaAkihiko · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Series-E235-0_9.jpg)*
 

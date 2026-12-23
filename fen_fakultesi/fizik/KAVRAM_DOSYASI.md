@@ -44,7 +44,13 @@ Fizik, tüm bilimsel sahalar üzerinde etkilidir. Matematik, felsefe gibi soyut 
 
 **Maddenin ana başlıkları:** Tarihi · Fizikte Temel Kollar · Araştırma yöntemleri · Felsefi Yönleri · Temel Kuramlar · Araştırma Alanları · Temel fizik · Uygulamaları ve etkileri
 
-**Komşu kavramlar:** [Uzayzaman](https://tr.wikipedia.org/wiki/Uzayzaman) · [Enerji](https://tr.wikipedia.org/wiki/Enerji) · [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Temel bilimler](https://tr.wikipedia.org/wiki/Temel_bilimler)
+**Komşu kavramlar:**
+
+- [Uzayzaman](https://tr.wikipedia.org/wiki/Uzayzaman) — Uzay-zaman, uzay ile zamanı "uzay-zaman sürekliliği" adı verilen dört boyutlu bir yapıda birleştiren matematiksel bir modeldir.
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
+- [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) — Fizik disiplininde, kuvvet bir cismin hızını değiştirmeye zorlayabilen, yani ivmelenmeye sebebiyet verebilen — hızında veya yönünde bir değişiklik oluşturabilen — bir etki olarak tanımlanır; bu etki diğer kuvvetlerle…
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Temel bilimler](https://tr.wikipedia.org/wiki/Temel_bilimler) — Temel Bilimler fizik, kimya, biyoloji'den oluşur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fizik) · CC BY-SA 4.0 — Görsel: Daniele Pugliesi · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CollageFisica.jpg)*
 
@@ -60,7 +66,13 @@ Bu durum dalga-parçacık ikiliği olarak bilinen prensibi ortaya koyar.
 
 **Maddenin ana başlıkları:** Genel bakış · Young'ın düzeneği · Deneyin çeşitlemeleri · Matematiksel analiz · Detaylar · Deneyin yorumlanması
 
-**Komşu kavramlar:** [Modern fizik](https://tr.wikipedia.org/wiki/Modern_fizik) · [Fotoelektrik etki](https://tr.wikipedia.org/wiki/Fotoelektrik_etki) · [Girişim](https://tr.wikipedia.org/wiki/Giri%C5%9Fim) · [Foton](https://tr.wikipedia.org/wiki/Foton) · [Dalga-parçacık ikiliği](https://tr.wikipedia.org/wiki/Dalga-par%C3%A7ac%C4%B1k_ikili%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Modern fizik](https://tr.wikipedia.org/wiki/Modern_fizik) — Modern fizik, klasik fizik ile tanımlanamayan olayları açıklamak üzere ortaya atılmış teorilerin tümüdür.
+- [Fotoelektrik etki](https://tr.wikipedia.org/wiki/Fotoelektrik_etki) — Fotoelektrik etki ya da fotoemisyon, ışık bir maddeyi aydınlattığında elektronların ya da diğer serbest taşıyıcıların ortaya çıkmasıdır.
+- [Girişim](https://tr.wikipedia.org/wiki/Giri%C5%9Fim) — Girişim, iki veya daha çok dalga hareketinin, aynı noktaya aynı anda gelmesiyle birbirini yok edebilmesi veya kuvvetlendirebilmesi olayıdır.
+- [Foton](https://tr.wikipedia.org/wiki/Foton) — Foton, (Grekçe: φῶς, φωτός (phôs, phōtós) 'ışık') Modern Fizikte ışık, radyo dalgaları gibi elektromanyetik radyasyonu içeren Elektromanyetik Alan kuantumu yani ışığın temel birimidir.
+- [Dalga-parçacık ikiliği](https://tr.wikipedia.org/wiki/Dalga-par%C3%A7ac%C4%B1k_ikili%C4%9Fi) — Dalga-parçacık ikililiği teorisi tüm maddelerin
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ift_yar%C4%B1k_deneyi) · CC BY-SA 4.0 — Görsel: Original: NekoJaNekoJa Vector: Johannes Kalliauer · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double-slit.svg)*
 
@@ -78,7 +90,13 @@ Sistem iki yıllık modernizasyonun ardından, iki katına çıkartılmış ener
 
 **Maddenin ana başlıkları:** LHC'deki deneyler
 
-**Komşu kavramlar:** [Çarpıştırıcı](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1) · [CERN](https://tr.wikipedia.org/wiki/CERN) · [Cenevre](https://tr.wikipedia.org/wiki/Cenevre) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re)
+**Komşu kavramlar:**
+
+- [Çarpıştırıcı](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1) — Çarpıştırıcı, yönlendirilmiş parçacık ışınlarını içeren bir tür parçacık hızlandırıcıdır.
+- [CERN](https://tr.wikipedia.org/wiki/CERN) — Avrupa Nükleer Araştırma Merkezi veya Fransızca adı olan Conseil Européen pour la Recherche Nucléaire'in kısaltmasıyla CERN, İsviçre ve Fransa sınırında yer alan, dünyanın en büyük parçacık fiziği laboratuvarını…
+- [Cenevre](https://tr.wikipedia.org/wiki/Cenevre) — Cenevre (Fransızca: Genève, Arpitanca: Genèva, Almanca: Genf, Romanşça: Genevra; İtalyanca: Ginevra, dil devriminde Jönev), İsviçre'de Cenevre Gölü kıyısında yer alan, İsviçre'nin Zürih şehrinden sonra en yüksek…
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re) — İsviçre, resmî adıyla İsviçre Konfederasyonu, Batı, Orta ve Güney Avrupa'nın kesişme noktasında bulunan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Hadron_%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CERN_LHC_map_en_AB.svg)*
 
@@ -96,7 +114,13 @@ Einstein'ın teorisinin astrofiziğe kayda değer etkileri olmuştur; örneğin,
 
 **Maddenin ana başlıkları:** Tarihi · Klasik mekanikten genel göreliliğe · Tanım ve temel uygulamalar · Einstein’in teorisinin sonuçları · Işık sapması ve kütleçekimsel zaman gecikmesi · Yörüngesel etkiler ve göreliliğin yönü · Apsislerin devinimi · Yörüngesel gecikme
 
-**Komşu kavramlar:** [Teori](https://tr.wikipedia.org/wiki/Teori) · [Albert Einstein](https://tr.wikipedia.org/wiki/Albert_Einstein) · [Kütleçekim](https://tr.wikipedia.org/wiki/K%C3%BCtle%C3%A7ekim) · [Modern fizik](https://tr.wikipedia.org/wiki/Modern_fizik) · [Uzay](https://tr.wikipedia.org/wiki/Uzay)
+**Komşu kavramlar:**
+
+- [Teori](https://tr.wikipedia.org/wiki/Teori) — Teori veya kuram, bilimde bir olgunun, sürekli olarak doğrulanmış gözlem ve deneyler temel alınarak yapılan bir açıklamasıdır.
+- [Albert Einstein](https://tr.wikipedia.org/wiki/Albert_Einstein) — Albert Einstein (14 Mart 1879 - 18 Nisan 1955), en çok görelilik kuramını geliştirmesiyle tanınan Almanya doğumlu teorik fizikçi ve bilim adamı.
+- [Kütleçekim](https://tr.wikipedia.org/wiki/K%C3%BCtle%C3%A7ekim) — Kütleçekim ya da çekim kuvveti, kütleli her şeyin gezegenler, yıldızlar ve galaksiler de dahil olmak üzere birbirine doğru hareket ettiği (ya da birbirine doğru çekildiği) doğal bir fenomendir.
+- [Modern fizik](https://tr.wikipedia.org/wiki/Modern_fizik) — Modern fizik, klasik fizik ile tanımlanamayan olayları açıklamak üzere ortaya atılmış teorilerin tümüdür.
+- [Uzay](https://tr.wikipedia.org/wiki/Uzay) — Uzay veya dış uzay (Arapçadan geçtiği haliyle feza), Dünya atmosferinin ötesinde ve gök cisimleri arasında var olan genişliktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Genel_g%C3%B6relilik) · CC BY-SA 4.0 — Görsel: Simulating eXtreme Spacetimes Lensing (SXS) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BBH_gravitational_lensing_of_gw150914.webm)*
 

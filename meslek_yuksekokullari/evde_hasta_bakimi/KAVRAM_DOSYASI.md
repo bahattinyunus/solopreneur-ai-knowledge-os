@@ -60,7 +60,13 @@ counselling, including behaviour management, psychological support and reminding
 
 **Maddenin ana başlıkları:** Purpose · Services included · Caregivers
 
-**Komşu kavramlar:** [Social care](https://en.wikipedia.org/wiki/Social_care) · [Health care](https://en.wikipedia.org/wiki/Health_care) · [Supportive care](https://en.wikipedia.org/wiki/Supportive_care) · [Patient](https://en.wikipedia.org/wiki/Patient) · [Caregiver](https://en.wikipedia.org/wiki/Caregiver)
+**Komşu kavramlar:**
+
+- [Social care](https://en.wikipedia.org/wiki/Social_care) — Social care is a term used to describe all forms of personal care and practical assistance for children, young people, and adults who need help because of their disabilities.
+- [Health care](https://en.wikipedia.org/wiki/Health_care) — Health care or healthcare, is the improvement or maintenance of health via the prevention, diagnosis, treatment, amelioration or cure of disease, illness, injury, and other physical and mental impairments in people.
+- [Supportive care](https://en.wikipedia.org/wiki/Supportive_care) — Symptomatic treatment, also called supportive care, supportive therapy, or palliative treatment, is any medical therapy of a disease that only affects its symptoms, not the underlying cause.
+- [Patient](https://en.wikipedia.org/wiki/Patient) — A patient is any recipient of health care services that are performed by healthcare professionals.
+- [Caregiver](https://en.wikipedia.org/wiki/Caregiver) — A caregiver, caretaker or direct care worker is a person who provides physical, emotional or personal care for people who can not function independently due to age, chronic illness, injury or disability.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Home_care) · CC BY-SA 4.0 — Görsel: Lifecirclehealthservices · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Home_Care_Services_in_New_Delhi.jpg)*
 
@@ -72,7 +78,10 @@ counselling, including behaviour management, psychological support and reminding
 
 Hastabakıcı, hastanelerde doktorun hastaların tedavisiyle ilgili emirlerini yerine getiren ve hemşirelere yardım eden görevli. Hastaların her türlü hizmetlerine bakmak, yataklarının temizliğini yapmak, gerektiğinde sağlık durumunu gözlemlemek, sorumlusu olduğu araç, gereç, yatak, çamaşır ve temizlik malzemesini korumak ile görevlidirler.
 
-**Komşu kavramlar:** [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire)
+**Komşu kavramlar:**
+
+- [Hastane](https://tr.wikipedia.org/wiki/Hastane) — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu.
+- [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire) — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hastabak%C4%B1c%C4%B1) · CC BY-SA 4.0 — Görsel: Hauoratrust · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St_John_of_God_Hauora_Trust.jpg)*
 
@@ -92,7 +101,11 @@ Diğer faktörlerin yanı sıra, mevcut işlev ve özelliklere bağlı olarak, f
 
 **Maddenin ana başlıkları:** Hasta yataklarının tarihi · Hasta yataklarının özellikleri
 
-**Komşu kavramlar:** [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Yatak](https://tr.wikipedia.org/wiki/Yatak) · [Huzurevi](https://tr.wikipedia.org/wiki/Huzurevi)
+**Komşu kavramlar:**
+
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Yatak](https://tr.wikipedia.org/wiki/Yatak) — Yatak, üzerinde uyumak, dinlenmek veya rahatlamak için kullanılan mobilya.
+- [Huzurevi](https://tr.wikipedia.org/wiki/Huzurevi) — Huzurevi; belli bir yaşın üzerinde hayatını tek başına idame ettirmekte zorlanan yaşlıların 24 saat ve yaşam boyu bakımlarının yapıldığı, sosyal bir yaşam sunan ve çoğu zaman ücretli bakım merkezidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hasta_yata%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Infographic: Our World in DataData: World Health Organization (WHO)… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-beds-per-1000-people.svg)*
 
@@ -110,7 +123,13 @@ Palyatif bakım, her yaş grubundan ciddi/kronik hastalığı olan bireyler içi
 
 **Maddenin ana başlıkları:** Kapsam · Tarihçe · Palyatif bakım uygulamaları · Etik · Dinler · Toplum · Medya · Araştırma
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Yaşam kalitesi](https://tr.wikipedia.org/wiki/Ya%C5%9Fam_kalitesi) · [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Klinik](https://tr.wikipedia.org/wiki/Klinik)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Yaşam kalitesi](https://tr.wikipedia.org/wiki/Ya%C5%9Fam_kalitesi) — Yaşam kalitesi, bireylerin veya toplumların genel refah ve erişim düzeyini ifade eden terimdir.
+- [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) — Dünya Sağlık Örgütü (DSÖ), (İngilizce: World Health Organization, WHO), Birleşmiş Milletler'in uluslararası halk sağlığından sorumlu uzmanlaşmış bir kuruluşudur.
+- [Hastane](https://tr.wikipedia.org/wiki/Hastane) — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu.
+- [Klinik](https://tr.wikipedia.org/wiki/Klinik) — Klinik (İngilizce: Clinic), sağlık için kurulan küçük hastanedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Palyatif_bak%C4%B1m) · CC BY-SA 4.0 — Görsel: truthseeker08 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospice-1794418_1920.jpg)*
 

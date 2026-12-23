@@ -46,7 +46,13 @@ Bugün, yeni milenyum eşiğinde, insanoğlunun doğal ortamı ve taşıma kapas
 
 **Maddenin ana başlıkları:** Uluslararası Peyzaj Mimarlığı Federasyonu'na Göre Kapsayan Görevler · Proje ve Faaliyet alanları · Peyzaj Planlama Hizmetleri · İlgili diğer meslekler · Peyzaj mimarlığı tarihi · Eğitim · Alt Disiplinleri · Peyzaj mimarlarının çalışma alanları
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Kırsal](https://tr.wikipedia.org/wiki/K%C4%B1rsal) · [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Central Park](https://tr.wikipedia.org/wiki/Central_Park)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Kırsal](https://tr.wikipedia.org/wiki/K%C4%B1rsal) — Kırsal alan ya da taşra, demografik olarak nüfus yoğunluğunun düşük olduğu yerleşim birimlerinin görüldüğü, üretimin endüstriyel nitelikten daha çok tarım ve hayvancılığa dayandığı coğrafi ve beşeri açıdan…
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Central Park](https://tr.wikipedia.org/wiki/Central_Park) — Central Park, New York şehrindeki Manhattan'ın Yukarı Batı Yakası ve Yukarı Doğu Yakası mahalleleri arasında yer alan Central Park, Amerika Birleşik Devletleri'ndeki ilk peyzajlı parktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Peyzaj_mimarl%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Hamburg103a · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stourhead_Bridge_A.jpg)*
 
@@ -64,7 +70,13 @@ Bahçe düzenlemesi çok özel bilgi ve deneyim gerektirmektedir.Ülke politikas
 
 **Maddenin ana başlıkları:** Kelime Kökeni · Fotoğraflar · Bahçe türleri
 
-**Komşu kavramlar:** [Çim](https://tr.wikipedia.org/wiki/%C3%87im) · [Çimen](https://tr.wikipedia.org/wiki/%C3%87imen) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Saksı](https://tr.wikipedia.org/wiki/Saks%C4%B1) · [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek)
+**Komşu kavramlar:**
+
+- [Çim](https://tr.wikipedia.org/wiki/%C3%87im) — Çim, çeşitli bitki familyalarını ifade eder.
+- [Çimen](https://tr.wikipedia.org/wiki/%C3%87imen) — Çimen, üzerinde otların büyüdüğü ve ziraat amaçlı kullanılmayan bir alandır.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Saksı](https://tr.wikipedia.org/wiki/Saks%C4%B1) — Saksı, çiçek ve diğer bitkilerin yetiştirildiği ve sergilendiği bir konteyner.
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bah%C3%A7e) · CC BY-SA 4.0 — Görsel: King of Hearts · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brooklyn_Botanic_Garden_New_York_May_2015_010.jpg)*
 
@@ -80,7 +92,13 @@ Manhattan'da büyük bir park oluşturulması ilk olarak 1840'larda önerildi ve
 
 **Maddenin ana başlıkları:** Tanım · Tarihi · Doğal yaşam
 
-**Komşu kavramlar:** [New York](https://tr.wikipedia.org/wiki/New_York) · [Manhattan](https://tr.wikipedia.org/wiki/Manhattan) · [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) · [Şehir parkı](https://tr.wikipedia.org/wiki/%C5%9Eehir_park%C4%B1) · [Frederick Law Olmsted](https://tr.wikipedia.org/wiki/Frederick_Law_Olmsted)
+**Komşu kavramlar:**
+
+- [New York](https://tr.wikipedia.org/wiki/New_York) — New York, genellikle New York City (NYC) olarak anılır, Amerika Birleşik Devletleri'nin en kalabalık şehridir.
+- [Manhattan](https://tr.wikipedia.org/wiki/Manhattan) — Manhattan, New York şehrinin beş ilçesinden en yoğun nüfuslu ve coğrafi olarak en küçük olanıdır.
+- [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) — Amerika Birleşik Devletleri (ABD), daha yaygın kullanılan adıyla Amerika veya Birleşik Devletler, Kuzey Amerika kıtasında Kanada ve Meksika arasında bulunan bir ülkedir.
+- [Şehir parkı](https://tr.wikipedia.org/wiki/%C5%9Eehir_park%C4%B1) — Şehir parkı (gezi parkı, kentsel park, halka açık park, kamusal açık alan veya belediye parkı), sakinler ve ziyaretçiler için açık alan rezervi, yeşil peyzaj ve çimenler, rekreasyon türleri içeren parklardır.
+- [Frederick Law Olmsted](https://tr.wikipedia.org/wiki/Frederick_Law_Olmsted) — Frederick Law Olmsted (FLO), (d. 26 Nisan 1822, Kansas - ö. 28 Ağustos 1903, Hartford) ABD'nin ilk peyzaj mimarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Central_Park) · CC BY-SA 4.0 — Görsel: Anthony Quintano from Hillsborough, NJ, United States · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_(15351915006).jpg)*
 
@@ -100,7 +118,13 @@ In addition to the meticulous manicured lawns, parterres, and sculptures are the
 
 **Maddenin ana başlıkları:** Planning diagram · Louis XIII · Louis XIV · Louis XV · Louis XVI · Revolution · Napoléon I · Restoration
 
-**Komşu kavramlar:** [Demesne](https://en.wikipedia.org/wiki/Demesne) · [French formal garden](https://en.wikipedia.org/wiki/French_formal_garden) · [André Le Nôtre](https://en.wikipedia.org/wiki/Andr%C3%A9_Le_N%C3%B4tre) · [Le Chesnay](https://en.wikipedia.org/wiki/Le_Chesnay) · [Arboretum de Chèvreloup](https://en.wikipedia.org/wiki/Arboretum_de_Ch%C3%A8vreloup)
+**Komşu kavramlar:**
+
+- [Demesne](https://en.wikipedia.org/wiki/Demesne) — A demesne ( di-MAYN, -⁠MEEN) or domain was all the land retained and managed by a lord of the manor under the feudal system for his own use, occupation, or support.
+- [French formal garden](https://en.wikipedia.org/wiki/French_formal_garden) — The French formal garden, also called the jardin à la française (French for 'garden in the French manner'), is a style of "landscape" garden based on symmetry and the principle of imposing order on nature.
+- [André Le Nôtre](https://en.wikipedia.org/wiki/Andr%C3%A9_Le_N%C3%B4tre) — André Le Nôtre (French pronunciation: [ɑ̃dʁe lə notʁ]; 12 March 1613 – 15 September 1700), originally rendered as André Le Nostre, was a French landscape architect and the principal gardener of King Louis XIV of France.
+- [Le Chesnay](https://en.wikipedia.org/wiki/Le_Chesnay) — Le Chesnay (French pronunciation: [lə ʃɛnɛ] ) is a former commune in the Yvelines department in the Île-de-France region in north-central France.
+- [Arboretum de Chèvreloup](https://en.wikipedia.org/wiki/Arboretum_de_Ch%C3%A8vreloup) — The Arboretum de Versailles-Chèvreloup (French pronunciation: [aʁbɔʁetɔm də vɛʁsɑj ʃɛvʁəlu]; 200 hectares) is a major arboretum located just north of the Palace of Versailles at 30, route de Versailles, Rocquencourt,…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Gardens_of_Versailles) · CC BY-SA 4.0 — Görsel: ToucanWings · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_le_20_ao%C3%BBt_2014_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_22.jpg)*
 

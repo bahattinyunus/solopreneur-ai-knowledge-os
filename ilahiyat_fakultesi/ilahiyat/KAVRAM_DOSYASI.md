@@ -48,7 +48,13 @@ Aydınlanma ile birlikte üniversiteler değişmeye ve hümanist bir perspektifl
 
 **Maddenin ana başlıkları:** Hristiyan teolojisi · İslam ilahiyatı · Hristiyan teolojisi ile İslam teolojisi/Kelâm ilmi'nin karşılaştırılması
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Tanrı](https://tr.wikipedia.org/wiki/Tanr%C4%B1) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Din](https://tr.wikipedia.org/wiki/Din) · [Doğaüstü](https://tr.wikipedia.org/wiki/Do%C4%9Fa%C3%BCst%C3%BC)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Tanrı](https://tr.wikipedia.org/wiki/Tanr%C4%B1) — Tanrı, klasik teistik inanç sistemlerinde Mutlak Varlık, Mutlak Benlik ve tüm varoluşun temel kaynağı olarak görülen varlık.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Din](https://tr.wikipedia.org/wiki/Din) — Din, genellikle doğaüstü, transandantal ve cansal unsurlarla ilişkilendirilmiş, çeşitli ayinler ve uygulamaları içeren, ahlak, dünya görüşleri, kutsal metinler ve yerler, kehanetler, etik kuruluşlarından oluşan bir…
+- [Doğaüstü](https://tr.wikipedia.org/wiki/Do%C4%9Fa%C3%BCst%C3%BC) — Doğaüstü veya tabiatüstü, doğa kanunlarının bilimsel anlayışının kapsamı dışında kalan tüm varlıkları, yerleri ve olayları kapsayan olgulardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0lahiyat) · CC BY-SA 4.0 — Görsel: Sandro Botticelli · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_050.jpg)*
 
@@ -64,7 +70,13 @@ Kur'an'ın, Müslümanlar tarafından Tanrı'nın gerçek ve nihai sözü olduğ
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · İçeriği ve yorumlanması · Bilimlerle ilgisi · İslam toplumundaki yeri · Metin ve düzenlemeler · Edebî eser olarak özellikleri · En eski Kur'an'lar
 
-**Komşu kavramlar:** [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Müslüman](https://tr.wikipedia.org/wiki/M%C3%BCsl%C3%BCman) · [Allah](https://tr.wikipedia.org/wiki/Allah) · [Cebrâil](https://tr.wikipedia.org/wiki/Cebr%C3%A2il) · [Melek](https://tr.wikipedia.org/wiki/Melek)
+**Komşu kavramlar:**
+
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Müslüman](https://tr.wikipedia.org/wiki/M%C3%BCsl%C3%BCman) — Müslüman, İslam dinine mensup kişi demektir.
+- [Allah](https://tr.wikipedia.org/wiki/Allah) — Allah (Arapça: الله, romanize: İbrahimî dinlerin kitaplarında Tanrı kişileştirilmiş bir yaratıcıdır.
+- [Cebrâil](https://tr.wikipedia.org/wiki/Cebr%C3%A2il) — Cebrâil (Arapça: جبرائيل, romanize: Jibrāʾīl) veya Gabriel, İbrahimî dinlerde Tanrı'nın mesaj ve emirlerini vahiy yoluyla peygamberlere ulaştıran ve ilk olarak Tanah'da tanımlanmış bir başmelektir.
+- [Melek](https://tr.wikipedia.org/wiki/Melek) — Melek (Arapça: ملاك, İbranice: מלאך, Latince: Angelus, Yunanca: Άγγελος), dinî bir terim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kur%27an) · CC BY-SA 4.0 — Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg)*
 
@@ -82,7 +94,13 @@ Süleymaniye Camii ve çevresindeki koruma alanı, UNESCO Dünya Mirası Listesi
 
 **Maddenin ana başlıkları:** Mimarisi · Evliya Çelebi anlatımıyla Süleymaniye Cami · Süleymaniye Medreseleri
 
-**Komşu kavramlar:** [Cami](https://tr.wikipedia.org/wiki/Cami) · [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) · [Mimar Sinan](https://tr.wikipedia.org/wiki/Mimar_Sinan) · [Külliye](https://tr.wikipedia.org/wiki/K%C3%BClliye) · [Haliç](https://tr.wikipedia.org/wiki/Hali%C3%A7)
+**Komşu kavramlar:**
+
+- [Cami](https://tr.wikipedia.org/wiki/Cami) — Cami, İslam dininin ibadet mekânıdır. Genellikle minaresiz küçük camilere veya bazı kurum ve kuruluşlarda ibadet için ayrılmış ufak mekânlara ise mescit denir.
+- [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) — İstanbul, Türkiye'nin ekonomik, kültürel ve tarihî merkezini oluşturan en kalabalık şehridir.
+- [Mimar Sinan](https://tr.wikipedia.org/wiki/Mimar_Sinan) — Mimar Sinan (Osmanlıca: معمار سنان; y. 1488/1490 – 17 Temmuz 1588) veya Koca Mi'mâr Sinân Ağa ya da doğum adıyla Sinaneddin Yusuf (Osmanlıca: قوجه معمار سنان آغا), Osmanlı İmparatorluğu'nda Kanunî Sultan Süleyman, II.…
+- [Külliye](https://tr.wikipedia.org/wiki/K%C3%BClliye) — Külliye (Arapça: كلية‎, romanize: kulliyya), cami ile birlikte hamam, medrese, mektep, imaret, türbe, kütüphane, aşevi, darüşşifa, çarşı, tekke, zaviye binalarından oluşan yapılar topluluğu.
+- [Haliç](https://tr.wikipedia.org/wiki/Hali%C3%A7) — Haliç (Altın Boynuz olarak da bilinir), İstanbul'un Avrupa yakasını kaplayan Çatalca Yarımadası'nın güneydoğu ucunda, Boğaziçi girişinde, İstanbul (Tarihi yarımada) ve Beyoğlu platolarını birbirinden ayıran deniz…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C3%BCleymaniye_Camii) · CC BY-SA 4.0 — Görsel: Hunanuk · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg)*
 
@@ -98,7 +116,13 @@ Felsefe ilmine vakıf olduktan sonra çeşitli yönlerden felsefeyi eleştirmesi
 
 **Maddenin ana başlıkları:** Hayatı · Dönemi ve siyasi durum · Fikir hayatı ve etkileri · Etkisi · Eserleri · Popüler kültürdeki yeri
 
-**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) · [Mutasavvıf](https://tr.wikipedia.org/wiki/Mutasavv%C4%B1f) · [Müderris](https://tr.wikipedia.org/wiki/M%C3%BCderris) · [Müftü](https://tr.wikipedia.org/wiki/M%C3%BCft%C3%BC)
+**Komşu kavramlar:**
+
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) — İslam (Arapça: اَلْإِسْلَامُ, romanize: İslam inancına göre İslam'ın kutsal kitabı olan Kur'an'ı oluşturan ayetler ve sureler, Cebrâil isimli melek aracılığıyla, ilki 610 yılında olmak üzere sözlü olarak Muhammed'e…
+- [Mutasavvıf](https://tr.wikipedia.org/wiki/Mutasavv%C4%B1f) — Mutasavvıf (Arapça: متصوف), tasavvuf yoluna girmiş, Allah'ın yakınlığını kazanmak için gayret eden kimseye verilen isimdir.
+- [Müderris](https://tr.wikipedia.org/wiki/M%C3%BCderris) — Müderris, Osmanlı Devleti ve Selçuklular'da devlet ve toplum yapısında günümüz üniversite öğretim üyesine karşılık olarak kullanılan bir kavramdır.
+- [Müftü](https://tr.wikipedia.org/wiki/M%C3%BCft%C3%BC) — Müftü, il ve ilçelerde Müslümanların din işlerine bakan, fetva verebilen görevli.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gazz%C3%A2l%C3%AE) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Al-Ghaz%C4%81l%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png)*
 

@@ -60,7 +60,13 @@ Kulağa implante edilen cihazlarda (kohlear implant) ameliyat sırasında ve son
 
 **Maddenin ana başlıkları:** Odyoloji alanları · Odyoloji alt alanları · Odyolojinin diğer alanlarla ilişkisi · Odyoloji çalışma alanları · Hasta Yaşı · Dünyada odyolojinin tarihsel gelişimi · Türkiye’de odyolojinin tarihsel gelişimi · Odyoloji alanına duyulan ihtiyaç
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Odyolog](https://tr.wikipedia.org/wiki/Odyolog) · [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) · [İşitme](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fitme)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Odyolog](https://tr.wikipedia.org/wiki/Odyolog) — Odyolog, her yaştan birey için işitme, denge ve diğer işitsel bozukluklarının önlenmesi, teşhis edilmesi, tedavi ve rehabilite edilmesinde hasta odaklı bakım sağlayan sağlık uzmanıdır.
+- [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) — Bir sağlık profesyoneli, sağlık çalışanı, sağlık uygulayıcısı veya sağlık hizmeti sağlayıcısı insanlara ailelere veya topluluklara sistematik bir şekilde önleyici, iyileştirici, tanıtım veya rahabilite edici sağlık…
+- [İşitme](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fitme) — İşitme veya duyma, canlıların etraflarında oluşan sesleri işitme organları vasıtasıyla algılamasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Odyoloji) · CC BY-SA 4.0 — Görsel: HMatos (FOB) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fone_supra-aural.png)*
 
@@ -78,7 +84,13 @@ Dış kulak yolu Concha Auricularis (kulak kepçesi) ile Membrana Tympanica (kul
 
 **Maddenin ana başlıkları:** Yapı · İşlev · Kulak gelişim deformiteleri
 
-**Komşu kavramlar:** [Vestibüler sistem](https://tr.wikipedia.org/wiki/Vestib%C3%BCler_sistem) · [Dış kulak](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_kulak) · [Orta kulak](https://tr.wikipedia.org/wiki/Orta_kulak) · [Kulak kepçesi](https://tr.wikipedia.org/wiki/Kulak_kep%C3%A7esi) · [Kulak zarı](https://tr.wikipedia.org/wiki/Kulak_zar%C4%B1)
+**Komşu kavramlar:**
+
+- [Vestibüler sistem](https://tr.wikipedia.org/wiki/Vestib%C3%BCler_sistem) — Vestibüler sistem, çoğu memelilerde denge ve uzaysal oryantasyon duyusuyla ilişkili, motor koordinasyon ve denge duyusuna liderlik eden duyu sistemidir.
+- [Dış kulak](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_kulak) — Dış kulak veya auris externa, kulak kepçesi ve kulak kanalından oluşan ve kulağın en dış bölümünü oluşturan yapı.
+- [Orta kulak](https://tr.wikipedia.org/wiki/Orta_kulak) — Orta kulak, kulağın kulak zarı ile kokleanın oval penceresi arasında kalan kısmıdır.
+- [Kulak kepçesi](https://tr.wikipedia.org/wiki/Kulak_kep%C3%A7esi) — Kulak kepçesi, başın dışında kalan ve görünen kulak kısmıdır.
+- [Kulak zarı](https://tr.wikipedia.org/wiki/Kulak_zar%C4%B1) — Kulak zarı, insan ve çeşitli diğer dört üyelilerin anatomisinde ince, koni şeklinde bir yapıya sahip, dış kulağı orta kulaktan ayıran bir zar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kulak) · CC BY-SA 4.0 — Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_right_ear_(cropped).jpg)*
 
@@ -98,7 +110,13 @@ Hearing thresholds of humans and other mammals can be found with behavioural hea
 
 **Maddenin ana başlıkları:** Testing Hearing · Measurement · Reading Audiograms · Type, Degree, and Configuration · Additional Information · Constraints
 
-**Komşu kavramlar:** [Audiometer](https://en.wikipedia.org/wiki/Audiometer) · [Decibel](https://en.wikipedia.org/wiki/Decibel) · [Hertz](https://en.wikipedia.org/wiki/Hertz) · [Threshold of hearing](https://en.wikipedia.org/wiki/Threshold_of_hearing) · [Equal-loudness contour](https://en.wikipedia.org/wiki/Equal-loudness_contour)
+**Komşu kavramlar:**
+
+- [Audiometer](https://en.wikipedia.org/wiki/Audiometer) — An audiometer is a machine used for evaluating hearing acuity.
+- [Decibel](https://en.wikipedia.org/wiki/Decibel) — The decibel (symbol: dB) is a relative unit of measurement equal to one tenth of a bel (B). It expresses the ratio of two values of a power or root-power quantity on a logarithmic scale.
+- [Hertz](https://en.wikipedia.org/wiki/Hertz) — The hertz (symbol: Hz) is the unit of frequency in the International System of Units (SI), often described as being equivalent to one event (or cycle) per second.
+- [Threshold of hearing](https://en.wikipedia.org/wiki/Threshold_of_hearing) — The absolute threshold of hearing (ATH), also known as the absolute hearing threshold or auditory threshold, is the minimum sound level of a pure tone that an average human ear with normal hearing can hear with no…
+- [Equal-loudness contour](https://en.wikipedia.org/wiki/Equal-loudness_contour) — An equal-loudness contour is a measure of sound pressure level, over the frequency spectrum, for which a listener perceives a constant loudness when presented with pure steady tones.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Audiogram) · CC BY-SA 4.0 — Görsel: Audiology6 (talk) (Uploads) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Audio23.jpg)*
 
@@ -118,7 +136,11 @@ Cerrahi işlem genel anestezi altında yapılır. Cerrahi riskler düşüktür f
 
 **Maddenin ana başlıkları:** Tarihçe · Parçalar · Cerrahi işlem · Etkinlik · Toplum ve kültür · Maliyet · Üreticiler · Eleştiri ve tartışmalar
 
-**Komşu kavramlar:** [Nöroprotez](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) · [Anestezi](https://tr.wikipedia.org/wiki/Anestezi) · [Fasiyal sinir](https://tr.wikipedia.org/wiki/Fasiyal_sinir)
+**Komşu kavramlar:**
+
+- [Nöroprotez](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) — Nöroprotez (sinir protezi olarak da adlandırılır), sinir bilimi ve biyomedikal mühendisliği ile ilgili, sinir protezlerinin geliştirilmesiyle ilgilenen bir bilim dalıdır.
+- [Anestezi](https://tr.wikipedia.org/wiki/Anestezi) — Anestezi (Yunanca yoksunluk öneki an- ve aesthētos, "hissetmek"), genellikle cerrahi müdahalelerden önce uygulanan, bedenin tümünün ya da belli bir bölümünün ağrıya duyarsız hâle gelmesini sağlayan işleme verilen addır.
+- [Fasiyal sinir](https://tr.wikipedia.org/wiki/Fasiyal_sinir) — Fasiyal sinir (CN VII, Latince: nervus facialis) on iki çift olan kraniyal sinirlerin yedincisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kohlear_implant) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0244_CochlearImplant_01.png)*
 

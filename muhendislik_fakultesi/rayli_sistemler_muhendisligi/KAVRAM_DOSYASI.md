@@ -44,7 +44,13 @@ Yüksek hızlı demiryolu (YHD) (İngilizce: High-speed rail (HSR)), kendine öz
 
 **Maddenin ana başlıkları:** Tanımlar · Tarihçe · Ağ · Yüksek hızlı yük demiryolu · Araç stoğu · Diğer ulaşım yöntemleriyle karşılaştırma · Kazalar · Yolcu sayısı
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Raylı taşıt](https://tr.wikipedia.org/wiki/Rayl%C4%B1_ta%C5%9F%C4%B1t) · [Tōkaidō Shinkansen](https://tr.wikipedia.org/wiki/T%C5%8Dkaid%C5%8D_Shinkansen) · [Japonya](https://tr.wikipedia.org/wiki/Japonya) · [Şinkansen](https://tr.wikipedia.org/wiki/%C5%9Einkansen)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Raylı taşıt](https://tr.wikipedia.org/wiki/Rayl%C4%B1_ta%C5%9F%C4%B1t) — Raylı taşıt, bir ray üzerinde hareket eden herhangi bir taşıttır.
+- [Tōkaidō Shinkansen](https://tr.wikipedia.org/wiki/T%C5%8Dkaid%C5%8D_Shinkansen) — Tōkaidō Shinkansen (Japonca: 東海道新幹線), Japonya'da Central Japan Railway Company tarafından işletilen bir shinkansen demiryolu hattıdır.
+- [Japonya](https://tr.wikipedia.org/wiki/Japonya) — Japonya, Doğu Asya'da yer alan bir ada ülkesidir.
+- [Şinkansen](https://tr.wikipedia.org/wiki/%C5%9Einkansen) — Şinkansen (Japonca: 新幹線 Shinkansen; "yeni ana hat"), Japonya'da Japan Railways tarafından işletilen yüksek hızlı demiryolu ağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%BCksek_h%C4%B1zl%C4%B1_demiryolu) · CC BY-SA 4.0 — Görsel: MaedaAkihiko · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:N700a-Mt.Fuji.jpg)*
 
@@ -64,7 +70,13 @@ George Stephenson'un yaptığı ilk yolda bu açıklık 4 fit 8½ inç = 1435 mm
 
 **Maddenin ana başlıkları:** Tarihi · Osmanlı İmparatorluğu'nda demiryolları · Türkiye Cumhuriyeti'nde demiryolları
 
-**Komşu kavramlar:** [Yol](https://tr.wikipedia.org/wiki/Yol) · [Travers](https://tr.wikipedia.org/wiki/Travers) · [Köprü](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BC) · [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) · [Telgraf](https://tr.wikipedia.org/wiki/Telgraf)
+**Komşu kavramlar:**
+
+- [Yol](https://tr.wikipedia.org/wiki/Yol) — Yol; ulaşımda kullanılan, uzun bir şerit şeklindeki sert yüzey.
+- [Travers](https://tr.wikipedia.org/wiki/Travers) — Travers, demiryolu raylarındaki raylar için dikdörtgen şeklinde bir destektir.
+- [Köprü](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BC) — Köprü, nehir ve vadi gibi geçilmesi güç bir engelin iki kıyısını bağlayan veya herhangi bir engelle ayrılmış iki yakayı birbirine bağlayan veya trafik akımının, başka bir trafik akımını kesmeden üstten geçmesini…
+- [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) — Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya da bir motorla çalışan makinedir.
+- [Telgraf](https://tr.wikipedia.org/wiki/Telgraf) — Telgraf, iki merkez arasında, kararlaştırılmış işaretlerin yardımıyla yazılı haberlerin veya belgelerin iletimini sağlayan bir telekomünikasyon düzenidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: Carl Chapman from Phoenix · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alaska_Railroad_oil_train_at_Nenna.jpg)*
 
@@ -100,7 +112,12 @@ Karbon(C): Karbon çelik içerisindeki en önemli alaşım elementidir. Karbon i
 
 **Maddenin ana başlıkları:** Raylar · Makinalı ray alın kaynağı
 
-**Komşu kavramlar:** [Travers](https://tr.wikipedia.org/wiki/Travers) · [Raylı taşıt](https://tr.wikipedia.org/wiki/Rayl%C4%B1_ta%C5%9F%C4%B1t) · [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) · [Demiryolu elektrifikasyon sistemi](https://tr.wikipedia.org/wiki/Demiryolu_elektrifikasyon_sistemi)
+**Komşu kavramlar:**
+
+- [Travers](https://tr.wikipedia.org/wiki/Travers) — Travers, demiryolu raylarındaki raylar için dikdörtgen şeklinde bir destektir.
+- [Raylı taşıt](https://tr.wikipedia.org/wiki/Rayl%C4%B1_ta%C5%9F%C4%B1t) — Raylı taşıt, bir ray üzerinde hareket eden herhangi bir taşıttır.
+- [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) — Tramvay, genel olarak yerleşim yerleri içerisinde insan taşımacılığında kullanılan, kara yolunda tekerlekleri raylar üzerinde hareket eden toplu ulaşım aracıdır.
+- [Demiryolu elektrifikasyon sistemi](https://tr.wikipedia.org/wiki/Demiryolu_elektrifikasyon_sistemi) — Demiryolu elektrifikasyonu, trenlerin hareketini sağlamak için elektrik enerjisinin kullanılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1) · CC BY-SA 4.0 — Görsel: Australian National Railways Commission employee · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Australian_National_Railways_track_with_concrete_sleepers.jpg)*
 
@@ -120,7 +137,13 @@ The earliest rail cars were hauled by horses or mules. A mounted flagman on a ho
 
 **Maddenin ana başlıkları:** Timetable operation · Block signalling · Centralized traffic control · Train detection · Fixed signals · Signalling the layout · Safety systems · Cab signalling
 
-**Komşu kavramlar:** [Railway](https://en.wikipedia.org/wiki/Railway) · [Railway signal](https://en.wikipedia.org/wiki/Railway_signal) · [British English](https://en.wikipedia.org/wiki/British_English) · [American English](https://en.wikipedia.org/wiki/American_English) · [Collision](https://en.wikipedia.org/wiki/Collision)
+**Komşu kavramlar:**
+
+- [Railway](https://en.wikipedia.org/wiki/Railway) — Rail transport (also known as train transport) is a mode of transport using wheeled vehicles running on tracks, which usually consist of two parallel steel rails.
+- [Railway signal](https://en.wikipedia.org/wiki/Railway_signal) — A railway signal is a visual display device that conveys instructions or provides warning of instructions regarding the driver's authority to proceed.
+- [British English](https://en.wikipedia.org/wiki/British_English) — British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain.
+- [American English](https://en.wikipedia.org/wiki/American_English) — American English, sometimes called United States English or U.S. English, is the set of varieties of the English language native to the United States.
+- [Collision](https://en.wikipedia.org/wiki/Collision) — In physics, a collision is any event in which two or more bodies exert forces on each other in a relatively short time.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Railway_signalling) · CC BY-SA 4.0 — Görsel: Chris McKenna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Freightliner_66549_gives_way_to_a_FGW_HST.jpg)*
 

@@ -46,7 +46,13 @@ Bir diğer önemli deniz savaşı Eski Yunanlar ile Pers İmparatorluğu arasın
 
 **Maddenin ana başlıkları:** Tarihi
 
-**Komşu kavramlar:** [Deniz](https://tr.wikipedia.org/wiki/Deniz) · [Deniz savaşı](https://tr.wikipedia.org/wiki/Deniz_sava%C5%9F%C4%B1) · [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) · [Donanma](https://tr.wikipedia.org/wiki/Donanma) · [Askerî istihbarat](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat)
+**Komşu kavramlar:**
+
+- [Deniz](https://tr.wikipedia.org/wiki/Deniz) — Deniz, bir okyanus ile bağı olan ve büyük bir alanı kaplayan ve genellikle tuzlu olan su kütlesi.
+- [Deniz savaşı](https://tr.wikipedia.org/wiki/Deniz_sava%C5%9F%C4%B1) — Deniz savaşı, denizlerde en az iki devletin mevcut donanmaları arasında gerçekleşen savaşlara verilen isim.
+- [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) — Savaş veya harp; ülkeler, hükûmetler, bloklar ya da bir ülke içerisindeki toplumlar, isyancılar veya milisler gibi büyük gruplar arasında gerçekleşen silahlı çatışmaya denir.
+- [Donanma](https://tr.wikipedia.org/wiki/Donanma) — Donanma, deniz kuvvetleri, askeri deniz filosu, savaş donanması, gölde, nehirde, kıyıda veya okyanusta yapılan muharebe operasyonları ve ilgili işlevler için bir ülkenin silahlı kuvvetlerinin esasen deniz ve amfibi…
+- [Askerî istihbarat](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) — Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî disiplindir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Deniz_harbi) · CC BY-SA 4.0 — Görsel: U.S. Navy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zuikaku_at_Cape_Engano.jpg)*
 
@@ -68,7 +74,10 @@ Denizaltının dalışını oluşturan esaslardan biridir. Denizaltı hareketsiz
 
 **Maddenin ana başlıkları:** Tarihsel gelişimi · Türk denizlerinde ilk önemli denizaltı faaliyetleri · Su altına dalma mekanizması · İtici güç · Silahları
 
-**Komşu kavramlar:** [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
+- [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) — I. Dünya Savaşı, 28 Temmuz 1914 tarihinde başlayıp 11 Kasım 1918 tarihinde sona eren Avrupa merkezli küresel bir savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Denizalt%C4%B1) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by General Dynamics Electric Boat · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg)*
 
@@ -88,7 +97,13 @@ Uçak gemilerinden sabit kanatlı savaş helikopteri ve bombardıman uçakları 
 
 **Maddenin ana başlıkları:** Genel Özellikleri · Tarihi · Nükleer Uçak Gemileri · Günümüzde
 
-**Komşu kavramlar:** [Uçuş güvertesi](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F_g%C3%BCvertesi) · [Hava üssü](https://tr.wikipedia.org/wiki/Hava_%C3%BCss%C3%BC) · [Savaş gemisi](https://tr.wikipedia.org/wiki/Sava%C5%9F_gemisi) · [Hava gücü](https://tr.wikipedia.org/wiki/Hava_g%C3%BCc%C3%BC) · [Hattıharp gemisi](https://tr.wikipedia.org/wiki/Hatt%C4%B1harp_gemisi)
+**Komşu kavramlar:**
+
+- [Uçuş güvertesi](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F_g%C3%BCvertesi) — Uçuş güvertesi, denizde minyatür bir hava meydanı görevi gören uçak gemilerinde, uçakların kalkış ve iniş yaptıkları yüzeydir.
+- [Hava üssü](https://tr.wikipedia.org/wiki/Hava_%C3%BCss%C3%BC) — Hava üssü, bir askerî üs türüdür. Havaalanı ve aerodrom alanlarında kurulur.
+- [Savaş gemisi](https://tr.wikipedia.org/wiki/Sava%C5%9F_gemisi) — Savaş gemisi, öncelikli olarak deniz kuvvetleri ve donanma tarafından deniz savaşlarında kullanılmak üzere yapılan bir askerî gemi türüdür.
+- [Hava gücü](https://tr.wikipedia.org/wiki/Hava_g%C3%BCc%C3%BC) — Hava gücü, askerî havacılığın, askerî stratejinin ve stratejik teorinin hava savaşı ve yakın hava desteği alanına uygulanmasından oluşur.
+- [Hattıharp gemisi](https://tr.wikipedia.org/wiki/Hatt%C4%B1harp_gemisi) — Hattiharp gemileri, bir donanmanın en önemli savaş gemileridir; kendi filolarındaki diğer savaş gemilerine kıyasla genellikle daha büyüklerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/U%C3%A7ak_gemisi) · CC BY-SA 4.0 — Görsel: U.S. Navy/PH3 Alta I. Cutler · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fleet_5_nations.jpg)*
 

@@ -42,7 +42,12 @@ Sivil mühendislik, bir mühendislik dalıdır. Yollar, köprüler, kanallar, ba
 
 **Maddenin ana başlıkları:** Sivil mühendislik dalları
 
-**Komşu kavramlar:** [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Askeri mühendislik](https://tr.wikipedia.org/wiki/Askeri_m%C3%BChendislik) · [Bayındırlık hizmetleri](https://tr.wikipedia.org/wiki/Bay%C4%B1nd%C4%B1rl%C4%B1k_hizmetleri) · [Kamu sektörü](https://tr.wikipedia.org/wiki/Kamu_sekt%C3%B6r%C3%BC)
+**Komşu kavramlar:**
+
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Askeri mühendislik](https://tr.wikipedia.org/wiki/Askeri_m%C3%BChendislik) — İstihkâm veya askerî mühendislik, savaşan birliklerin saldırısını kolaylaştıran, savunma gücünü artıran, yapı işleriyle uğraşan teknik askerî sınıftır.
+- [Bayındırlık hizmetleri](https://tr.wikipedia.org/wiki/Bay%C4%B1nd%C4%B1rl%C4%B1k_hizmetleri) — Bayındırlık hizmetleri, devlet tarafından finanse edilen ve inşa edilen, büyük toplumda rekreasyon, istihdam ve sağlık ve güvenlik kullanımları için geniş bir altyapı projeleri kategorisidir.
+- [Kamu sektörü](https://tr.wikipedia.org/wiki/Kamu_sekt%C3%B6r%C3%BC) — Kamu sektörü, çeşitli kamu hizmetlerinin sağlanması ile ilgili bir ekonomik sektördür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sivil_m%C3%BChendislik) · CC BY-SA 4.0 — Görsel: Tennessee Valley Authority · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TVA_engineers_monitoring_Tellico_Dam_model.jpg)*
 
@@ -58,7 +63,11 @@ Asma köprüler geniş açıklıkların aşılmasını sağlayabilirler; ama cid
 
 **Maddenin ana başlıkları:** Başlıca asma köprüler
 
-**Komşu kavramlar:** [Trafik](https://tr.wikipedia.org/wiki/Trafik) · [Kablo](https://tr.wikipedia.org/wiki/Kablo) · [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik)
+**Komşu kavramlar:**
+
+- [Trafik](https://tr.wikipedia.org/wiki/Trafik) — Trafik, kara yollarında taşıtların ve yayaların hareketidir.
+- [Kablo](https://tr.wikipedia.org/wiki/Kablo) — Kablo, elektrik akımı iletiminde kullanılan üzeri yalıtkan bir madde ile kaplı metalik bir iletken tel.
+- [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asma_k%C3%B6pr%C3%BC) · CC BY-SA 4.0 — Görsel: Glabb · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge1.JPG)*
 
@@ -74,7 +83,13 @@ Yapıda kullanılan betonarme elemanlar (kolon, kiriş, döşeme vb.) birtakım 
 
 **Maddenin ana başlıkları:** Tasarım Kuralları · Paspayı
 
-**Komşu kavramlar:** [Beton](https://tr.wikipedia.org/wiki/Beton) · [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) · [Donatı](https://tr.wikipedia.org/wiki/Donat%C4%B1) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca)
+**Komşu kavramlar:**
+
+- [Beton](https://tr.wikipedia.org/wiki/Beton) — Beton, agrega malzemelerinin sıvı hâlde bulunan çimento ile bir araya getirilmesi ve bu çimentonun sertleşerek katılaşmasıyla oluşan kompozit bir yapı malzemesidir.
+- [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
+- [Donatı](https://tr.wikipedia.org/wiki/Donat%C4%B1) — Donatı, betonarme elemanı oluşturan iki asli unsurdan biridir.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Betonarme) · CC BY-SA 4.0 — Görsel: Photos: Benutzer:Störfix. Combination: Florian.Arnd · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Talbruecke-Bruenn_2005-08-04.jpg)*
 
@@ -100,7 +115,13 @@ Tarımsal arazilerin sulanması için büyük önem taşırlar. Barajlardan araz
 
 **Maddenin ana başlıkları:** Tarihi · Barajların yapım amacı · Barajın bölümleri[1] · Baraj türleri[1] · Barajlarda elektrik üretimi · Barajların çevresel etkileri
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Modern](https://tr.wikipedia.org/wiki/Modern) · [Strateji](https://tr.wikipedia.org/wiki/Strateji) · [Enerji](https://tr.wikipedia.org/wiki/Enerji) · [Taşkın](https://tr.wikipedia.org/wiki/Ta%C5%9Fk%C4%B1n)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Modern](https://tr.wikipedia.org/wiki/Modern) — Modern (Fransızca), Çağdaş (Türkçe), genellikle bir şeyin "yeni" ve "güncel olduğunu belirtmek için kullanılır.
+- [Strateji](https://tr.wikipedia.org/wiki/Strateji) — Strateji (Fransızca stratégie) ya da izlem, bir ulusun veya uluslar topluluğunun, barış ve savaşta benimsenen politikalara destek vermek amacıyla politik, ekonomik, psikolojik ve askerî güçleri bir arada kullanma…
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
+- [Taşkın](https://tr.wikipedia.org/wiki/Ta%C5%9Fk%C4%B1n) — Sel, genellikle kuru olan araziyi sular altında bırakan bir su taşkını olayıdır. "Akma halinde olan su" anlamına gelen kelime, gelgitin içeri akışına da uygulanabilmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Baraj) · CC BY-SA 4.0 — Görsel: Wiki Commons users Qurren at… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takato_Dam.jpg)*
 

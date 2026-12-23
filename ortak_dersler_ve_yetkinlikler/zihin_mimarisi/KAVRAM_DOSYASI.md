@@ -36,7 +36,13 @@ flowchart LR
 
 Loci Yöntemi (Latince locusun yani yerin çoğulu), hafıza sarayı veya zihin sarayı tekniği diye de geçer, Kadim Roma ve Yunan belâgat anlaşmalarında benimsenmiş bir nimonik cihazdır (anonim Rhetorica ad Herennium, Cicero'nun De Oratore ve Quintilian'ın Institutio Oratoriasında). Basitçe, bilgi organize etmek ve hatırlamak için görselleştirmeyi kullanan bir hafıza geliştirme metodu. Birçok hafıza müsabakası şampiyonları suratları, rakamları ve kelimeler listelerini hatırlamak için bu tekniği kullandıklarını iddia ederler. Bu şampiyonların başarıları beyin yapısı veya zeka ile fazla alakası yok, beyinlerinin uzamsal öğrenme ile alakası olan bölgelerini kullanma teknikleri ile alakası vardır.
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Belâgat](https://tr.wikipedia.org/wiki/Bel%C3%A2gat) · [Nimonik](https://tr.wikipedia.org/wiki/Nimonik) · [Cicero](https://tr.wikipedia.org/wiki/Cicero) · [Quintilian](https://tr.wikipedia.org/wiki/Quintilian)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Belâgat](https://tr.wikipedia.org/wiki/Bel%C3%A2gat) — Retorik ya da eski ismiyle Belagat, etkileyici ve ikna edici konuşma sanatıdır.
+- [Nimonik](https://tr.wikipedia.org/wiki/Nimonik) — Nimonik (İngilizce: mnemonic, okunurken "m" düşer, Türkçe: Belleç) hafızaya yardımcı bir öğrenme tekniğidir.
+- [Cicero](https://tr.wikipedia.org/wiki/Cicero) — Marcus Tullius Cicero (Türkçe telaffuz: [ˈtʃi.tʃe.ɾo]; Latince telaffuz: [ˈmaːrkʊs ˈtʊlli.ʊs ˈkɪkɛroː]; MÖ 3 Ocak 106 - MÖ 7 Aralık 43), Romalı bir devlet adamı, avukat, bilgin, filozof, hatip, yazar ve Akademik…
+- [Quintilian](https://tr.wikipedia.org/wiki/Quintilian) — Marcus Fabius Quintilianus (Calahorra, y. 30 - yaklaşıky.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Loci_Metodu) · CC BY-SA 4.0 — Görsel: Cesare Maccari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png)*
 
@@ -58,7 +64,13 @@ Hipokampusta değişik nöron tipleri çok düzgün biçimde yerleştiğinden bu
 
 **Maddenin ana başlıkları:** Fonksiyon
 
-**Komşu kavramlar:** [Temporal lob](https://tr.wikipedia.org/wiki/Temporal_lob) · [Hafıza](https://tr.wikipedia.org/wiki/Haf%C4%B1za) · [Filogenetik](https://tr.wikipedia.org/wiki/Filogenetik) · [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [Limbik sistem](https://tr.wikipedia.org/wiki/Limbik_sistem)
+**Komşu kavramlar:**
+
+- [Temporal lob](https://tr.wikipedia.org/wiki/Temporal_lob) — Temporal lob, memelilerin beynindeki serebral korteksin dört ana lobundan biridir.
+- [Hafıza](https://tr.wikipedia.org/wiki/Haf%C4%B1za) — Bellek ya da hafıza, yaşananları, öğrenilen konuları, bunların geçmişle ilişkisini bilinçli olarak zihinde saklama gücüdür.
+- [Filogenetik](https://tr.wikipedia.org/wiki/Filogenetik) — Filogenetik, biyolojide çeşitli organizma grupları (örneğin türler veya topluluklar) arasındaki evrimsel ilişkinin araştırmasıdır.
+- [Beyin](https://tr.wikipedia.org/wiki/Beyin) — Beyin (Eski Türkçede meñi, Orta Türkçede mengi ya da meyin), sinir sisteminin merkezi olarak hizmet eden bir organıdır.
+- [Limbik sistem](https://tr.wikipedia.org/wiki/Limbik_sistem) — Limbik sistem, talamusun her iki yanında, serebrum'un sağ altında bulunan beyin yapılarının tümü.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hipokampus) · CC BY-SA 4.0 — Görsel: Henry Vandyke Carter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png)*
 
@@ -76,7 +88,13 @@ Bilişsel bilim insanlarda, hayvanlarda ve makinelerdeki bilişin disiplinlerara
 
 **Maddenin ana başlıkları:** İlkeler · Kapsamı · Araştırma Metotları · Tarihi · Bazı Önemli Araştırmacılar
 
-**Komşu kavramlar:** [Biliş](https://tr.wikipedia.org/wiki/Bili%C5%9F) · [Zihin](https://tr.wikipedia.org/wiki/Zihin) · [Zekâ](https://tr.wikipedia.org/wiki/Zek%C3%A2) · [Bilişsel psikoloji](https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_psikoloji) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji)
+**Komşu kavramlar:**
+
+- [Biliş](https://tr.wikipedia.org/wiki/Bili%C5%9F) — Bilişsellik (ya da biliş veya kognisyon) aralarında dikkat, bellek, dil kullanma ve anlama, öğrenme, değerlendirme, sorun çözme ve karar verme gibi zihinsel yetileri oluşturan bir kümeyi tanımlamada kullanılan bilimsel…
+- [Zihin](https://tr.wikipedia.org/wiki/Zihin) — Zihin ya da bilinç; düşüncenin, algılamanın, belleğin, duygunun, isteğin ve düşlemenin belirli bileşimlerinde ortaya çıkan bilinç ve zekânın kolektif görünümlerini kapsar.
+- [Zekâ](https://tr.wikipedia.org/wiki/Zek%C3%A2) — Zekâ ya da psikolojide anlak, zihnin öğrenme, öğrenilenden yararlanabilme, yeni durumlara uyabilme ve yeni çözüm yolları bulabilme yeteneğidir.
+- [Bilişsel psikoloji](https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_psikoloji) — Bilişsel psikoloji, düşünme, hissetme, öğrenme, anımsama, karar verme, dil, problem çözme ve yargılama gibi zihinsel süreçlerin en geniş anlamda incelenmesidir.
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bili%C5%9Fsel_bilim) · CC BY-SA 4.0 — Görsel: Hexagonwithdiagonals.svg: Charles Lowe Human.svg: created by NASA… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cognitive_Science_Hexagon.svg)*
 

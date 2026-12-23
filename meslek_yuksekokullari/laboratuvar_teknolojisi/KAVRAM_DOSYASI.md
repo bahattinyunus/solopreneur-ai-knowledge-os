@@ -42,7 +42,13 @@ Laboratuvarlar, hastane ve tıbbi merkezler, sanayi ve imalat tesisleri, enstit�
 
 **Maddenin ana başlıkları:** Laboratuvar türleri
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma) · [Deney](https://tr.wikipedia.org/wiki/Deney) · [Tesis](https://tr.wikipedia.org/wiki/Tesis)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma) — Araştırma, en genel tanımıyla, birtakım olguların ortaya çıkarılması ve bilgi birikiminin arttırılması için yapılan her türlü sistematik çalışmayı içeren çok yönlü incelemedir.
+- [Deney](https://tr.wikipedia.org/wiki/Deney) — Bilimsel yönteme göre yapılan bir kuramın testi.
+- [Tesis](https://tr.wikipedia.org/wiki/Tesis) — Tesis, bir şeyin yapıldığı veya bir aktivitenin kolaylaştırıldığı yerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Laboratuvar) · CC BY-SA 4.0 — Görsel: Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg)*
 
@@ -58,7 +64,11 @@ Santrifüj aletinin yüksek devir sayısı, içerisine yerleştirilen karışım
 
 **Maddenin ana başlıkları:** Tasarımı ve çeşitleri · Kullanım alanları
 
-**Komşu kavramlar:** [Motor](https://tr.wikipedia.org/wiki/Motor) · [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) · [Merkezkaç kuvveti](https://tr.wikipedia.org/wiki/Merkezka%C3%A7_kuvveti)
+**Komşu kavramlar:**
+
+- [Motor](https://tr.wikipedia.org/wiki/Motor) — Motor, herhangi bir enerji formunu (elektrik, kimyasal enerji, ısı vb.) alarak mekanik enerjiye, yani hareket enerjisine dönüştüren düzenektir.
+- [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir.
+- [Merkezkaç kuvveti](https://tr.wikipedia.org/wiki/Merkezka%C3%A7_kuvveti) — Newton mekaniğinde merkezkaç kuvveti, dönen bir referans çerçevesinde bakıldığında tüm nesneler üzerinde etkili gibi görünen bir eylemsizlik kuvvetidir ("hayali" veya "sözde" kuvvet olarak da adlandırılır).
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Santrif%C3%BCj) · CC BY-SA 4.0 — Görsel: Magnus Manske · CC BY 1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tabletop_centrifuge.jpg)*
 
@@ -84,7 +94,13 @@ The modern adjustable micropipette is a Wisconsin invention developed through in
 
 **Maddenin ana başlıkları:** History · Nomenclature · Common pipettes · Specialized pipettes · Calibration · Posture and injuries · Pipette stand · Alternatives
 
-**Komşu kavramlar:** [Chemistry](https://en.wikipedia.org/wiki/Chemistry) · [Biology](https://en.wikipedia.org/wiki/Biology) · [Media dispenser](https://en.wikipedia.org/wiki/Media_dispenser) · [Accuracy and precision](https://en.wikipedia.org/wiki/Accuracy_and_precision) · [Vacuum](https://en.wikipedia.org/wiki/Vacuum)
+**Komşu kavramlar:**
+
+- [Chemistry](https://en.wikipedia.org/wiki/Chemistry) — Chemistry is the scientific study of the properties and behavior of matter.
+- [Biology](https://en.wikipedia.org/wiki/Biology) — Biology is the scientific study of life and living organisms.
+- [Media dispenser](https://en.wikipedia.org/wiki/Media_dispenser) — A media dispenser or a culture media dispenser is a device for repeatedly delivering small fixed volumes (typically between 1 ml and 50 ml) of liquid such as a laboratory growth medium like molten agar or caustic or…
+- [Accuracy and precision](https://en.wikipedia.org/wiki/Accuracy_and_precision) — Accuracy and precision are measures of observational error; accuracy is how close a given set of measurements is to the true value and precision is how close the measurements are to each other.
+- [Vacuum](https://en.wikipedia.org/wiki/Vacuum) — A vacuum (pl.: vacuums or vacua) is space devoid of matter.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Pipette) · CC BY-SA 4.0 — Görsel: User:Squidonius, myself, and User:Beliason (assumed). · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pipette_gallery.jpg)*
 

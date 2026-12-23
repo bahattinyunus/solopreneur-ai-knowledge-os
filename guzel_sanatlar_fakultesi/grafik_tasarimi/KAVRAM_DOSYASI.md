@@ -44,7 +44,13 @@ Grafiker, Almanca Graphiker kelimesinin karşılığı, Grafik Tasarımcı ise �
 
 **Maddenin ana başlıkları:** Tarih · Aletler · Meslekler · Grafik tasarım ile ilgili alanlar · Grafik Tasarım ile ilişkili diğer disiplinler · Konular
 
-**Komşu kavramlar:** [Hareket](https://tr.wikipedia.org/wiki/Hareket) · [Grafik sanatı](https://tr.wikipedia.org/wiki/Grafik_sanat%C4%B1) · [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) · [Denge](https://tr.wikipedia.org/wiki/Denge) · [Vurgulama](https://tr.wikipedia.org/wiki/Vurgulama)
+**Komşu kavramlar:**
+
+- [Hareket](https://tr.wikipedia.org/wiki/Hareket) — Hareket (fizik), sıfırdan büyük kütleli herhangi bir cismin sabit bir noktaya göre pozisyonunun zaman fonksiyonuyla değişmesini ifade eden kavram.
+- [Grafik sanatı](https://tr.wikipedia.org/wiki/Grafik_sanat%C4%B1) — Grafik sanatı veya Grafik sanatları, geniş bir kapsamda ele alınabilecek bir sanat türüdür.
+- [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) — Görsel sanatlar göze hitap eden ürünler çıkaran sanatlardır.
+- [Denge](https://tr.wikipedia.org/wiki/Denge)
+- [Vurgulama](https://tr.wikipedia.org/wiki/Vurgulama) — Dilbiliminde vurgu, bir sözcükteki belli bir hecede ya da bir tümcedeki belli bir sözcükte bulunan göreceli belirginliğe denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Dintrex · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graphic-designer-application-projects-collage-2.0.jpg)*
 
@@ -60,7 +66,13 @@ Yazı tipi, punto büyüklüğü, satır uzunluğu, satır arası boşluk ve ben
 
 Tipografi dalında uzmanlaşmış kişilere tipograf denir. Tipograflar; grafik tasarım, reklamcılık ve web tasarımı gibi görsel mesajların ağırlıklı olduğu iş kollarında görev yapmaktadırlar.
 
-**Komşu kavramlar:** [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) · [Grafik tasarım](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m) · [Reklamcılık](https://tr.wikipedia.org/wiki/Reklamc%C4%B1l%C4%B1k) · [Web tasarımı](https://tr.wikipedia.org/wiki/Web_tasar%C4%B1m%C4%B1) · [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) — Yazı, belirli işaretler kullanılarak kişiler arasında görsel tabanlı iletişim kurulmasını sağlayan bir araçtır.
+- [Grafik tasarım](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m) — Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşünceyi görselleştirmek için metnin ve görsellerin algılanabilir ve görülebilir bir düzlemde, iki boyutlu, üç boyut ve dört boyut olarak organize…
+- [Reklamcılık](https://tr.wikipedia.org/wiki/Reklamc%C4%B1l%C4%B1k) — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin…
+- [Web tasarımı](https://tr.wikipedia.org/wiki/Web_tasar%C4%B1m%C4%B1) — Web grafik tasarımı, grafik tasarım ile yakından ilişkili olmakla birlikte, web ortamına özgü gereksinimlere yanıt veren bağımsız bir tasarım disiplinidir.
+- [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) — Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt gibi yüzeyler üzerine basılarak çoğaltılma işidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tipografi) · CC BY-SA 4.0 — Görsel: Willi Heidelbach · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg)*
 
@@ -80,7 +92,13 @@ Manet, Gavarni, Daumier, Toulouse Lautrec gibi sanatçılar, afişin gelişmesin
 
 **Maddenin ana başlıkları:** Türkiye'de afiş · Propaganda Afişi
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) · [Taşbaskı](https://tr.wikipedia.org/wiki/Ta%C5%9Fbask%C4%B1) · [Modern sanat](https://tr.wikipedia.org/wiki/Modern_sanat) · [Jules Chéret](https://tr.wikipedia.org/wiki/Jules_Ch%C3%A9ret)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) — Türk Dil Kurumu (TDK), Türkiye'nin başkenti Ankara'da bulunan, Türk dili üzerine çalışmalar yapan ve eserler yayımlayan bir devlet bilim kurumudur.
+- [Taşbaskı](https://tr.wikipedia.org/wiki/Ta%C5%9Fbask%C4%B1) — Taş baskı ya da litografi/litografya, kireç taşı üzerine yağlı mürekkeple çizilmiş şekil ve yazıların basım sanatı.
+- [Modern sanat](https://tr.wikipedia.org/wiki/Modern_sanat) — Modern sanat ya da İngilizce karşılığı modern art, 20. yüzyılın avangart sanat eserlerini tanımlamak için kullanılan bir ifadedir.
+- [Jules Chéret](https://tr.wikipedia.org/wiki/Jules_Ch%C3%A9ret) — Jules Chéret (d. 31 Mayıs 1836, Paris - ö. 23 Eylül 1932, Nice), Belle Époque afiş sanatının ustası olan Fransız ressam ve litograf.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Afi%C5%9F) · CC BY-SA 4.0 — Görsel: Louis Tauzin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vichy-Louis_Tauzin.jpg)*
 
@@ -100,7 +118,11 @@ Renk teorisi, rengi kullanmanın hem bilimi hem de sanatıdır.
 
 **Maddenin ana başlıkları:** Renk kombinasyonları · Birincil, ikincil ve üçüncül renkler · Sıcak renkler · Soğuk Renkler · Gölge, renk tonları ve tonlar · Ton, Doygunluk ve Parlaklık · Renk anlamları
 
-**Komşu kavramlar:** [Spektrum](https://tr.wikipedia.org/wiki/Spektrum) · [Isaac Newton](https://tr.wikipedia.org/wiki/Isaac_Newton) · [Canva](https://tr.wikipedia.org/wiki/Canva)
+**Komşu kavramlar:**
+
+- [Spektrum](https://tr.wikipedia.org/wiki/Spektrum) — Spektrum, özellikleri bir süreklilik oluşturacak şekilde birbiriyle örtüşen ilişkili fikirler, nesneler veya özellikler kümesidir.
+- [Isaac Newton](https://tr.wikipedia.org/wiki/Isaac_Newton) — Isaac Newton (4 Ocak 1643, Woolsthorpe-by-Colsterworth - 31 Mart 1727, Kensington), İngiliz fizikçi, matematikçi, astronom, mucit, simyacı, teolog ve filozoftur.
+- [Canva](https://tr.wikipedia.org/wiki/Canva) — Canva, kullanıcıların sosyal medya grafikleri, sunumları, posterleri ve diğer görsel içerikleri oluşturmasına olanak tanıyan bir grafik tasarım platformudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Renk_teorisi) · CC BY-SA 4.0 — Görsel: Zena O'Connor, PhD · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albers_color_model.png)*
 

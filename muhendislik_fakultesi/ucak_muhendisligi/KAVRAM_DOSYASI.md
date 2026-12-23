@@ -43,7 +43,13 @@ Günümüzde birçok jet motoru çeşidi geliştirilmiştir. Bunlardan bazılar�
 
 **Maddenin ana başlıkları:** Tarihçe · Gelişimi ve çalışma prensibi
 
-**Komşu kavramlar:** [Motor](https://tr.wikipedia.org/wiki/Motor) · [Hava](https://tr.wikipedia.org/wiki/Hava) · [Jet yakıtı](https://tr.wikipedia.org/wiki/Jet_yak%C4%B1t%C4%B1) · [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) · [Gaz](https://tr.wikipedia.org/wiki/Gaz)
+**Komşu kavramlar:**
+
+- [Motor](https://tr.wikipedia.org/wiki/Motor) — Motor, herhangi bir enerji formunu (elektrik, kimyasal enerji, ısı vb.) alarak mekanik enerjiye, yani hareket enerjisine dönüştüren düzenektir.
+- [Hava](https://tr.wikipedia.org/wiki/Hava) — Dünya atmosferi, Dünya'nın kütleçekimi ile gezegenin çevresini sarmalayan gaz tabakası.
+- [Jet yakıtı](https://tr.wikipedia.org/wiki/Jet_yak%C4%B1t%C4%B1) — Jet yakıtı veya havacılık türbin yakıtı (ATF, ayrıca kısaltılmış avtur), gaz türbinli motorlarla çalışan uçaklarda kullanılmak üzere tasarlanmış bir tür havacılık yakıtıdır.
+- [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) — Havacılık, insanlar tarafından üretilmiş hava taşıtlarıyla uçmak ya da uçmak için gerekli olan makinelerin tasarımıyla veya bakımlarıyla uğraşmak demektir.
+- [Gaz](https://tr.wikipedia.org/wiki/Gaz) — Gaz, maddenin 4 temel hâlinden biridir. Bu haldeyken maddenin yoğunluğu çok az, akışkanlığı son derece fazladır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jet_motoru) · CC BY-SA 4.0 — Görsel: Shelley Gill · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:F100_F-15_engine.JPG)*
 
@@ -65,7 +71,11 @@ Kıtalar arası yolcu uçakları 20 yüzyılın başında deniz uçakları ile s
 
 **Maddenin ana başlıkları:** Tarihçe · Modern yolcu uçakları · Aktif üreticiler
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Hafif uçak](https://tr.wikipedia.org/wiki/Hafif_u%C3%A7ak) · [Havayolu](https://tr.wikipedia.org/wiki/Havayolu)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Hafif uçak](https://tr.wikipedia.org/wiki/Hafif_u%C3%A7ak) — Hafif hava aracı, maksimum gross kalkış ağırlığı 12.500 lb (5.670 kg) veya daha düşük olan havadan ağır hava aracı.
+- [Havayolu](https://tr.wikipedia.org/wiki/Havayolu) — Hava yolu, seyrüsefer yardımcıları arasında oluşturulmuş, koridor şeklinde kontrollü hava sahası.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: G BNZ · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg)*
 
@@ -105,7 +115,9 @@ Kokpit kelimesi, 17. yüzyılda horoz dövüşüne atıfta bulunmadan, denizcili
 
 **Maddenin ana başlıkları:** Etimoloji
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kokpit) · CC BY-SA 4.0 — Görsel: Dmitry Petrov · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Polet_Antonov_An-124-100_cockpit_Petrov.jpg)*
 

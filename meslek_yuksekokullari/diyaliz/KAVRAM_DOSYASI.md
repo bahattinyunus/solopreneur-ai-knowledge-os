@@ -50,7 +50,13 @@ From this concept dialysis can be defined as a spontaneous separation process of
 
 **Maddenin ana başlıkları:** Etymology · Principles · Types · Procedure · Dialysis membranes and MWCO · Laboratory dialysis formats · Applications · Advantages and disadvantages
 
-**Komşu kavramlar:** [Chemistry](https://en.wikipedia.org/wiki/Chemistry) · [Molecule](https://en.wikipedia.org/wiki/Molecule) · [Diffusion](https://en.wikipedia.org/wiki/Diffusion) · [Dialysis tubing](https://en.wikipedia.org/wiki/Dialysis_tubing) · [Protein](https://en.wikipedia.org/wiki/Protein)
+**Komşu kavramlar:**
+
+- [Chemistry](https://en.wikipedia.org/wiki/Chemistry) — Chemistry is the scientific study of the properties and behavior of matter.
+- [Molecule](https://en.wikipedia.org/wiki/Molecule) — A molecule is a group of two or more atoms that are held together by attractive forces known as chemical bonds; depending on context, the term may or may not include ions that satisfy this criterion.
+- [Diffusion](https://en.wikipedia.org/wiki/Diffusion) — Diffusion is the net movement of anything (for example, atoms, ions, molecules, energy) generally from a region of higher concentration to a region of lower concentration.
+- [Dialysis tubing](https://en.wikipedia.org/wiki/Dialysis_tubing) — Dialysis tubing, also known as Visking tubing, is an artificial semi-permeable membrane tubing used in separation techniques, that facilitates the flow of tiny molecules in solution based on differential diffusion.
+- [Protein](https://en.wikipedia.org/wiki/Protein) — Proteins are large biomolecules and macromolecules that comprise one or more long chains of amino acid residues.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Dialysis_%28chemistry%29) · CC BY-SA 4.0 — Görsel: Potcherboy · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dialysis_Figure.png)*
 
@@ -82,7 +88,11 @@ Sıvı uzaklaştırma (ultrafiltrasyonu), diyalizat bölmesinin hidrostatik bas�
 
 **Maddenin ana başlıkları:** Avantajları ve dezavantajları · Mekanizma ve teknik · Türleri · Ekipman
 
-**Komşu kavramlar:** [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Fistül](https://tr.wikipedia.org/wiki/Fist%C3%BCl) · [Kateter](https://tr.wikipedia.org/wiki/Kateter)
+**Komşu kavramlar:**
+
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Fistül](https://tr.wikipedia.org/wiki/Fist%C3%BCl) — Anatomide fistül (Latince: fistula, "tüp, boru"), kan damarları, bağırsaklar veya diğer içi boş organlar gibi iki içi boş alan (teknik olarak iki epitelize yüzey) arasındaki anormal bir bağlantıdır.
+- [Kateter](https://tr.wikipedia.org/wiki/Kateter) — Tıpta kateter, bir vücut boşluğuna, damarına veya kanalına sokulabilen bir tüptür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hemodiyaliz) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemodialysismachine.jpg)*
 
@@ -102,7 +112,13 @@ Chronic kidney disease (CKD) has been recognized as a leading public health prob
 
 **Maddenin ana başlıkları:** Structure · Gene and protein expression · Development · Function · Clinical significance · Other animals · Society and culture · History
 
-**Komşu kavramlar:** [Mammalian kidney](https://en.wikipedia.org/wiki/Mammalian_kidney) · [Retroperitoneal space](https://en.wikipedia.org/wiki/Retroperitoneal_space) · [Renal vein](https://en.wikipedia.org/wiki/Renal_vein) · [Vein](https://en.wikipedia.org/wiki/Vein) · [Ureter](https://en.wikipedia.org/wiki/Ureter)
+**Komşu kavramlar:**
+
+- [Mammalian kidney](https://en.wikipedia.org/wiki/Mammalian_kidney) — The mammalian kidneys are a pair of excretory organs of the urinary system of mammals, being functioning kidneys in postnatal-to-adult individuals (i.e. metanephric kidneys). The kidneys in mammals are usually…
+- [Retroperitoneal space](https://en.wikipedia.org/wiki/Retroperitoneal_space) — The retroperitoneal space (retroperitoneum) is the anatomical space (sometimes a potential space) behind (retro) the peritoneum.
+- [Renal vein](https://en.wikipedia.org/wiki/Renal_vein) — The renal veins in the renal circulation, are large-calibre veins that drain blood filtered by the kidneys into the inferior vena cava.
+- [Vein](https://en.wikipedia.org/wiki/Vein) — A vein  is a blood vessel in the circulatory system of humans and most other animals that carries blood towards the heart.
+- [Ureter](https://en.wikipedia.org/wiki/Ureter) — The ureters are tubes composed of smooth muscle that transports urine from the kidneys to the urinary bladder.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Kidney) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png)*
 
@@ -128,7 +144,13 @@ Diyaliz teknolojisinde sağlanan gelişmeler diyalize girenlerde öncelikle yaş
 
 **Maddenin ana başlıkları:** Arka plan · Prensip · Diyaliz makinesi
 
-**Komşu kavramlar:** [Böbrek](https://tr.wikipedia.org/wiki/B%C3%B6brek) · [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Su](https://tr.wikipedia.org/wiki/Su) · [Toksin](https://tr.wikipedia.org/wiki/Toksin)
+**Komşu kavramlar:**
+
+- [Böbrek](https://tr.wikipedia.org/wiki/B%C3%B6brek) — Böbrekler, omurgalılarda bulunan fasulye biçiminde boşaltım organlarıdır.
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Toksin](https://tr.wikipedia.org/wiki/Toksin) — Toksinler ya da ağılar, mikroorganizmaların salgıladıkları birtakım zehirli maddelerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diyaliz) · CC BY-SA 4.0 — Görsel: Anna Frodesiak · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patient_receiving_dialysis_03.jpg)*
 

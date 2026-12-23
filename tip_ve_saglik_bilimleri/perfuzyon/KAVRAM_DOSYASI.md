@@ -52,7 +52,13 @@ CPB can be used for the induction of total body hypothermia, a state in which th
 
 **Maddenin ana başlıkları:** Uses · Usage scenarios · Contraindications and special considerations · Risks and complications · Components · Technique · History
 
-**Komşu kavramlar:** [Heart](https://en.wikipedia.org/wiki/Heart) · [Lung](https://en.wikipedia.org/wiki/Lung) · [Perfusionist](https://en.wikipedia.org/wiki/Perfusionist) · [Open-heart surgery](https://en.wikipedia.org/wiki/Open-heart_surgery) · [Extracorporeal](https://en.wikipedia.org/wiki/Extracorporeal)
+**Komşu kavramlar:**
+
+- [Heart](https://en.wikipedia.org/wiki/Heart) — The heart is a muscular organ found in humans and other animals.
+- [Lung](https://en.wikipedia.org/wiki/Lung) — The lungs are the primary organs of the respiratory system in many animals, including humans.
+- [Perfusionist](https://en.wikipedia.org/wiki/Perfusionist) — A cardiovascular perfusionist is a healthcare professional, theoretically trained in general, pediatric, cardiac and thoracic surgery who operates the cardiopulmonary bypass during cardiac surgery and other surgeries…
+- [Open-heart surgery](https://en.wikipedia.org/wiki/Open-heart_surgery) — Cardiac surgery, or cardiovascular surgery, is a surgery on the heart or great vessels performed by cardiac surgeons.
+- [Extracorporeal](https://en.wikipedia.org/wiki/Extracorporeal) — An extracorporeal procedure is a medical procedure which is performed outside the body.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass) · CC BY-SA 4.0 — Görsel: Jerry Hecht · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657C-PH.jpg)*
 
@@ -70,7 +76,13 @@ Elimizi göğsümüzün sol tarafına koyduğumuzda, kalbimizden gelen sesin ned
 
 **Maddenin ana başlıkları:** Köken bilim · Yapı · Fizyoloji
 
-**Komşu kavramlar:** [Dolaşım sistemi](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi) · [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) · [Göğüs](https://tr.wikipedia.org/wiki/G%C3%B6%C4%9F%C3%BCs) · [Sternum](https://tr.wikipedia.org/wiki/Sternum) · [Stetoskop](https://tr.wikipedia.org/wiki/Stetoskop)
+**Komşu kavramlar:**
+
+- [Dolaşım sistemi](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi) — Dolaşım sistemi veya kardiyovasküler sistem maddelerin vücuttaki dolaşımını sağlayan organ sistemidir.
+- [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) — Hava soluyan omurgalılardaki temel solunum organıdır.
+- [Göğüs](https://tr.wikipedia.org/wiki/G%C3%B6%C4%9F%C3%BCs) — Göğüs ya da toraks, insan ve çeşitli diğer hayvanların anatomik bir parçasıdır.
+- [Sternum](https://tr.wikipedia.org/wiki/Sternum) — Sternum veya göğüs kemiği, sağ ve sol kaburga kemiklerini bir arada tutan göğüs kafesi kemiği.
+- [Stetoskop](https://tr.wikipedia.org/wiki/Stetoskop) — Stetoskop, vücut içinde oluşan sesleri dinlemek için kullanılan tıbbi bir cihazdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalp) · CC BY-SA 4.0 — Görsel: Jerm · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png)*
 
@@ -84,7 +96,13 @@ Ekstrakorporeal membran oksijenasyonu veya kısaca ECMO, kalp ve akciğerleri ye
 
 Kullanılan cihaz, membran oksijenatör olarak da bilinen yapay bir akciğerdir. ECMO, kanı geçici olarak vücuttan alarak kırmızı kan hücrelerinin yapay olarak oksijenlenmesini ve karbondioksitin uzaklaştırılmasını sağlar. Genellikle kardiyopulmoner baypas sonrası veya ciddi kalp ve/veya akciğer yetmezliği olan bir kişinin ileri evre tedavisinde kullanılır. Bununla birlikte, bazı merkezlerde kalp durması tedavisinde de kullanılmaya başlanmıştır; bu, altta yatan nedenin tedavi edilmesine olanak tanırken dolaşım ve oksijenlenmeyi destekler.
 
-**Komşu kavramlar:** [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) · [Kalp](https://tr.wikipedia.org/wiki/Kalp) · [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) · [Kan](https://tr.wikipedia.org/wiki/Kan) · [Perfüzyon](https://tr.wikipedia.org/wiki/Perf%C3%BCzyon)
+**Komşu kavramlar:**
+
+- [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) — Oksijen atom numarası 8 olan ve O harfi ile simgelenen kimyasal elementtir.
+- [Kalp](https://tr.wikipedia.org/wiki/Kalp) — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır.
+- [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) — Hava soluyan omurgalılardaki temel solunum organıdır.
+- [Kan](https://tr.wikipedia.org/wiki/Kan) — Kan, atardamar, toplardamar ve kılcal damarlardan oluşan damar ağının içinde dolaşan; akıcı plazma ve hücrelerden (alyuvar, akyuvar ve kan pulcukları) meydana gelmiş kırmızı renkli hayati sıvıdır.
+- [Perfüzyon](https://tr.wikipedia.org/wiki/Perf%C3%BCzyon) — Perfüzyon; iğne, intranül ya da sonda yardımıyla bir çözeltinin damar yoluyla kana akıtılması.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekstrakorporeal_membran_oksijenizasyonu) · CC BY-SA 4.0 — Görsel: Jürgen Schaub. de:User:Mr.Flintstone · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ecmo_schema-1-.jpg)*
 
@@ -104,7 +122,13 @@ Perfusionists are trained theoretically in a wide range of surgeries – includi
 
 **Maddenin ana başlıkları:** Duties · Training and certification
 
-**Komşu kavramlar:** [Healthcare professional](https://en.wikipedia.org/wiki/Healthcare_professional) · [Surgery](https://en.wikipedia.org/wiki/Surgery) · [Cardiopulmonary bypass](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass) · [Cardiac surgery](https://en.wikipedia.org/wiki/Cardiac_surgery) · [Blood flow](https://en.wikipedia.org/wiki/Blood_flow)
+**Komşu kavramlar:**
+
+- [Healthcare professional](https://en.wikipedia.org/wiki/Healthcare_professional) — A health professional, healthcare professional (HCP), or healthcare worker (sometimes abbreviated as HCW) is a provider of health care treatment and advice based on formal training and experience.
+- [Surgery](https://en.wikipedia.org/wiki/Surgery) — Surgery is a medical specialty that uses manual and instrumental techniques to diagnose or treat pathological conditions (e.g., trauma, disease, injury, malignancy), to alter bodily functions (e.g., malabsorption…
+- [Cardiopulmonary bypass](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass) — Cardiopulmonary bypass (CPB) or heart-lung machine, also called the pump or CPB pump, is a machine, operated by a cardiac perfusionist, that temporarily takes over the function of the heart and lungs during open-heart…
+- [Cardiac surgery](https://en.wikipedia.org/wiki/Cardiac_surgery) — Cardiac surgery, or cardiovascular surgery, is a surgery on the heart or great vessels performed by cardiac surgeons.
+- [Blood flow](https://en.wikipedia.org/wiki/Blood_flow) — Hemodynamics or haemodynamics are the dynamics of blood flow as well as a branch of biofluid dynamics.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Perfusionist) · CC BY-SA 4.0 — Görsel: Jerry Hecht · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657C-PH.jpg)*
 

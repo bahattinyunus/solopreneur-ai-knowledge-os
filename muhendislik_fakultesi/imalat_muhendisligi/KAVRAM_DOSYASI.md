@@ -41,7 +41,13 @@ flowchart LR
 
 “Manufacturing Engineering” (A.B.D) veya “Production Engineering” (Avrupa) isimleri ile dünyada yıllardır var olan bir meslektir. Türkiye'de ise ilk defa İstanbul Teknik Üniversitesi Makina Fakültesi bünyesinde açılmıştır.
 
-**Komşu kavramlar:** [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Meslek](https://tr.wikipedia.org/wiki/Meslek) · [İstanbul Teknik Üniversitesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi) · [İstanbul Teknik Üniversitesi Makina Fakültesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi_Makina_Fak%C3%BCltesi)
+**Komşu kavramlar:**
+
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Meslek](https://tr.wikipedia.org/wiki/Meslek) — Meslek, insan yaşamını sürdürebilmek için yaptığı ve genellikle yoğun bir eğitim, çalışmayı gerektiren sürecin sonunda kişilerin kazandığı unvanın adıdır.
+- [İstanbul Teknik Üniversitesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi) — İstanbul Teknik Üniversitesi (İTÜ) (İngilizce: İstanbul Technical University), kökleri 1773 yılına dayanan ve İstanbul'da yer alan bir devlet üniversitesidir.
+- [İstanbul Teknik Üniversitesi Makina Fakültesi](https://tr.wikipedia.org/wiki/%C4%B0stanbul_Teknik_%C3%9Cniversitesi_Makina_Fak%C3%BCltesi) — İTÜ Makina Fakültesi bugünkü adını 1944 yılında almıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0malat_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Howard R. Hollem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B-24_bomber_at_Willow_Run.jpg)*
 
@@ -61,7 +67,13 @@ Ayarlama, ölçü, kontrolü, manuel hareket, v.b. gibi zaman harcayan işlemler
 
 **Maddenin ana başlıkları:** Geçmiş · CNC makinelerinin örnekleri · Temel kullanımı
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Matkap](https://tr.wikipedia.org/wiki/Matkap) · [Kod](https://tr.wikipedia.org/wiki/Kod) · [Metal](https://tr.wikipedia.org/wiki/Metal) · [Plastik](https://tr.wikipedia.org/wiki/Plastik)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Matkap](https://tr.wikipedia.org/wiki/Matkap) — Matkap veya delgi, temel olarak delik delme, ek olarak havşa açma işlemleri için kullanılan, iki kesme kenarına sahip bir kesici takım türüdür.
+- [Kod](https://tr.wikipedia.org/wiki/Kod) — Haber ve bilgiler gönderilirken iletişimde kolaylık sağlamak amacıyla bazen, mesajda kullanılan harf, sözcük ya da sözcük grupları belirli bir kurala göre başka simgelerle değiştirilir.
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Say%C4%B1sal_kontrol) · CC BY-SA 4.0 — Görsel: Elma Verhouden · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CNC_machine.jpg)*
 
@@ -89,7 +101,9 @@ Ağaç işleme tornası en eski torna çeşididir. Diğer tüm çeşitler bu bas
 
 **Maddenin ana başlıkları:** Kullanımı · Tarih · Başlıca kategoriler
 
-**Komşu kavramlar:** [Metal](https://tr.wikipedia.org/wiki/Metal)
+**Komşu kavramlar:**
+
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Torna_tezg%C3%A2h%C4%B1) · CC BY-SA 4.0 — Görsel: Glenn McKechnie · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HwacheonCentreLathe_460x1000.jpg)*
 
@@ -109,7 +123,13 @@ Kaynak için gaz alevi (kimyasal), elektrik arkı (elektrik), lazer, elektron ı
 
 **Maddenin ana başlıkları:** Kaynak yöntemleri · Geometri · Kalite
 
-**Komşu kavramlar:** [Kaynak](https://tr.wikipedia.org/wiki/Kaynak) · [Metal](https://tr.wikipedia.org/wiki/Metal) · [Termoplastik](https://tr.wikipedia.org/wiki/Termoplastik) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7)
+**Komşu kavramlar:**
+
+- [Kaynak](https://tr.wikipedia.org/wiki/Kaynak) — Kaynak (imalat); metal veya plastik mühendislik malzemelerinin kalıcı olarak birleştirilmesi için uygulanan imalat yöntemi.
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
+- [Termoplastik](https://tr.wikipedia.org/wiki/Termoplastik) — Termoplastik veya ısıyla yumuşayan plastik belirli sıcaklıkta bükülebilir veya kalıplanabilir hale gelen ve soğuduktan sonra katılaşan bir plastik polimer malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) — Basınç, bir yüzey üzerine etkide bulunan dik kuvvetin, birim alana düşen miktarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kaynak_%28imalat%29) · CC BY-SA 4.0 — Görsel: Weldscientist · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G502_Overhead.jpg)*
 

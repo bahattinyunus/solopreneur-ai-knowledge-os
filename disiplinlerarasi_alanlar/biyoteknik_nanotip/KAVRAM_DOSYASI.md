@@ -42,7 +42,13 @@ Nanotıp ya da nanaomedikal, nanoteknolojinin tıbbi uygulamada kullanan, tarihi
 
 Nanomedikal, yakın gelecekte değerli bir araştırma araçları ve klinik olarak yararlı cihazlar seti sunmayı amaçlamaktadır. Ulusal Nanoteknoloji Girişimi, gelişmiş ilaç verme sistemleri, yeni terapiler ve in vivo görüntüleme içerebilecek ilaç endüstrisinde yeni ticari uygulamalar beklemektedir. Nanomedikal araştırmaları, dört nanomedikal geliştirme merkezini destekleyen ABD Ulusal Sağlık Enstitüleri Ortak Fon programından fon almaktadır. Bu yeni bilim biçiminin fonlanmasının amacı, canlı dokuların biyolojik, biyokimyasal ve biyofiziksel mekanizmalarını daha da geliştirmektir. Günümüzde daha fazla tıp ve ilaç şirketi nanomedikal araştırma ve ilaçlara dahil olmaktadır. Bunlar arasında immünoloji ve fibrotik hastalıklar için ilaç verme sistemlerine odaklanan Bristol-Myers Squibb; COVID-19 aşısı ve mRNA terapötikleri üzerindeki çalışmalarıyla bilinen Moderna; ve kansere odaklanan ve şu anda hedeflenen hücreler üzerindeki radyasyonun etkisini artıran bir ilacı test aşamasında olan bir şirket olan Nanobiotix bulunmaktadır.
 
-**Komşu kavramlar:** [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) · [Nanomalzemeler](https://tr.wikipedia.org/wiki/Nanomalzemeler) · [Nanoelektronik](https://tr.wikipedia.org/wiki/Nanoelektronik) · [Moleküler nanoteknoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_nanoteknoloji) · [Metre](https://tr.wikipedia.org/wiki/Metre)
+**Komşu kavramlar:**
+
+- [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) — Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kontrolüdür.
+- [Nanomalzemeler](https://tr.wikipedia.org/wiki/Nanomalzemeler) — ISO / TS 80004'te nanomateryal, "nano ölçekte herhangi bir dış boyuta sahip olan veya nano ölçekte iç yapıya veya yüzey yapısına sahip malzeme" olarak tanımlanmaktadır.
+- [Nanoelektronik](https://tr.wikipedia.org/wiki/Nanoelektronik) — Nanoelektronik, nanoteknolojinin elektronik bileşenlerde kullanımıdır.
+- [Moleküler nanoteknoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_nanoteknoloji) — Moleküler nanoteknoloji (MNT) mekanosentez yoluyla atomik özellikli, kompleks yapılar yapabilen bir teknolojidir.
+- [Metre](https://tr.wikipedia.org/wiki/Metre) — Metre (Fransızca birim mètre ve Yunancadaki ölçüm anlamındaki μετρούν isminden gelir), Uluslararası Birimler Sistemi'nce uzunluğun temel birimi olarak belirlenmiştir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nanot%C4%B1p) · CC BY-SA 4.0 — Görsel: Yesint · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cylindrical_squalenoyl-doxorubicin_nanoparticle.png)*
 
@@ -60,7 +66,13 @@ Lipozomlar çoğunlukla fosfolipitlerden, özellikle de fosfatidilkolin ve koles
 
 Lipozomlar, lizozomlarla, misellerle ve tek katmandan oluşan ters misellerle karıştırılmamalıdır.
 
-**Komşu kavramlar:** [Çift katlı lipit katmanı](https://tr.wikipedia.org/wiki/%C3%87ift_katl%C4%B1_lipit_katman%C4%B1) · [Vezikül](https://tr.wikipedia.org/wiki/Vezik%C3%BCl) · [Partikül](https://tr.wikipedia.org/wiki/Partik%C3%BCl) · [DNA](https://tr.wikipedia.org/wiki/DNA) · [Besin](https://tr.wikipedia.org/wiki/Besin)
+**Komşu kavramlar:**
+
+- [Çift katlı lipit katmanı](https://tr.wikipedia.org/wiki/%C3%87ift_katl%C4%B1_lipit_katman%C4%B1) — Bir çift katlı lipit veya çift katmanlı lipit katmanı lipit moleküllerinden (genellikle fosfolipitlerden) meydana gelmiş bir zardır.
+- [Vezikül](https://tr.wikipedia.org/wiki/Vezik%C3%BCl) — Hücre biyolojisi'nde vezikül, maddeleri (ing:substance) depolayan veya taşıyan kapalı zardan oluşan, görece küçük hücre içi bir kesedir.
+- [Partikül](https://tr.wikipedia.org/wiki/Partik%C3%BCl) — Partikül madde (PM) veya partiküller, havada asılı duran mikroskobik katı veya sıvı maddelerdir.
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
+- [Besin](https://tr.wikipedia.org/wiki/Besin) — Besin ya da gıda, yaşamı sürdürmek için gereksinim duyulan inorganik ve organik kimyasal maddeleri topluca belirten terim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lipozom) · CC BY-SA 4.0 — Görsel: SuperManu · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Liposome_scheme-en.svg)*
 
@@ -74,7 +86,13 @@ Nanopartikül veya nanoparçacık, bir maddenin boyutları 100 nanometre ve alt�
 
 Nanopartikül demir, çinko, demiroksit ve magnetaktik cisimlerden elde edilir. Nanopartikül kimyasal, fiziksel ve biyolojik yöntemlerle üretilir. Kimyasal yöntemlere daha çok üretilir ama bazen toksik etki yaratabilir. Nanopartikül kutuplu yapılardır.
 
-**Komşu kavramlar:** [Madde](https://tr.wikipedia.org/wiki/Madde) · [Nanometre](https://tr.wikipedia.org/wiki/Nanometre) · [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) · [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Karbon nanotüp](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp)
+**Komşu kavramlar:**
+
+- [Madde](https://tr.wikipedia.org/wiki/Madde) — Madde ya da özdek, uzayda yer kaplayan hacmi ve kütlesi olan tanecikli yapılara denir.
+- [Nanometre](https://tr.wikipedia.org/wiki/Nanometre) — Nanometre (Uluslararası Ağırlıklar ve Ölçüler Bürosu tarafından kullanılan uluslararası yazım; SI sembolü: nm), bir metrenin milyarda birine denk gelen uzunluk birimidir.
+- [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) — Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kontrolüdür.
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Karbon nanotüp](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp) — Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl) · CC BY-SA 4.0 — Görsel: Nandiyanto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mesoporous_Silica_Nanoparticle.jpg)*
 
@@ -92,7 +110,13 @@ Drug delivery is closely linked with dosage form and route of administration, th
 
 **Maddenin ana başlıkları:** Current efforts
 
-**Komşu kavramlar:** [Pharmaceutical](https://en.wikipedia.org/wiki/Pharmaceutical) · [Therapeutic effect](https://en.wikipedia.org/wiki/Therapeutic_effect) · [Route of administration](https://en.wikipedia.org/wiki/Route_of_administration) · [Metabolism](https://en.wikipedia.org/wiki/Metabolism) · [Toxicity](https://en.wikipedia.org/wiki/Toxicity)
+**Komşu kavramlar:**
+
+- [Pharmaceutical](https://en.wikipedia.org/wiki/Pharmaceutical) — Medication (also called medicament, medicine, pharmaceutical drug, medicinal product, medicinal drug, or simply drug) is a drug used to diagnose, cure, treat, or prevent disease.
+- [Therapeutic effect](https://en.wikipedia.org/wiki/Therapeutic_effect) — Therapeutic effect refers to the response(s) after a treatment of any kind, the results of which are judged to be useful or favorable.
+- [Route of administration](https://en.wikipedia.org/wiki/Route_of_administration) — In pharmacology and toxicology, a route of administration (ROA) is the way by which a drug, fluid, poison, or other substance is introduced into the body.
+- [Metabolism](https://en.wikipedia.org/wiki/Metabolism) — Metabolism (, from Greek μεταβολή (metabolē) 'change') refers to the set of life-sustaining chemical reactions that occur within living organisms.
+- [Toxicity](https://en.wikipedia.org/wiki/Toxicity) — Toxicity is the degree to which a chemical substance or a particular mixture of substances can damage an organism.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Drug_delivery) · CC BY-SA 4.0 — Görsel: robin24 · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Action_photo_of_nasal_spray_on_a_black_background.jpg)*
 

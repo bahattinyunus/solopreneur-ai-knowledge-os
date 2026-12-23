@@ -38,7 +38,11 @@ Biyobilişim veya Biyoenformatik, biyolojinin çeşitli dalları, ancak özellik
 
 **Maddenin ana başlıkları:** Tarihçe · Amaçlar · Uygulama alanları · Kullanılan araçlar ve veritabanları · Çalışma alanları
 
-**Komşu kavramlar:** [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Moleküler biyoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji) · [Kadir Has Üniversitesi](https://tr.wikipedia.org/wiki/Kadir_Has_%C3%9Cniversitesi)
+**Komşu kavramlar:**
+
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Moleküler biyoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji) — Moleküler biyoloji, canlılardaki olayları moleküler seviyede inceleyen biyoloji dalıdır.
+- [Kadir Has Üniversitesi](https://tr.wikipedia.org/wiki/Kadir_Has_%C3%9Cniversitesi) — Kadir Has Üniversitesi (KHAS), İstanbul'un Fatih ilçesinde, Haliç kıyısında yer alan bir vakıf üniversitesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Biyoenformatik) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Genome_viewer_screenshot_small.png)*
 
@@ -56,7 +60,13 @@ DNA dizilerinin bilinmesi temel biyoloji, biyoteknoloji, adli bilim, viroloji ve
 
 **Maddenin ana başlıkları:** Uygulamalar · Tarih · Maxam - Gilbert dizilemesi · Zincir sonlandırma yöntemleri · Amplifikasyon ve klonal seleksiyon · Yüksek hacimli dizileme · Gelecek yöntemler · DNA dizilemesinde önemli aşamalar
 
-**Komşu kavramlar:** [DNA](https://tr.wikipedia.org/wiki/DNA) · [Adenin](https://tr.wikipedia.org/wiki/Adenin) · [Guanin](https://tr.wikipedia.org/wiki/Guanin) · [Sitozin](https://tr.wikipedia.org/wiki/Sitozin) · [Timin](https://tr.wikipedia.org/wiki/Timin)
+**Komşu kavramlar:**
+
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
+- [Adenin](https://tr.wikipedia.org/wiki/Adenin) — Adenin, toplam iki tane olan pürin bazlarından biri olan moleküldür.
+- [Guanin](https://tr.wikipedia.org/wiki/Guanin) — Guanin (IUPAC ID: 2-amino-1H-purin-6(9H)-one) DNA ve RNA nükleik asitlerinde bulunan bir moleküldür.
+- [Sitozin](https://tr.wikipedia.org/wiki/Sitozin) — Sitozin (C) (2-oksi-4-aminopirimidin ya da 4-amino-2(1H)-pirimidinon) guanin, adenin ve timin (RNA'da urasil) ile beraber DNA ve RNA'daki temel azotlu bazlardan biri olan moleküldür.
+- [Timin](https://tr.wikipedia.org/wiki/Timin) — Timin (C5H6N2O2, 5-metilurasil), DNA'daki nükleik asitlerin bazlarından biri olan moleküldür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/DNA_dizileme) · CC BY-SA 4.0 — Görsel: Original: Darekk2, SVG: Palosirkka · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hybridogenesis_in_water_frogs_gametes.svg)*
 
@@ -68,7 +78,13 @@ DNA dizilerinin bilinmesi temel biyoloji, biyoteknoloji, adli bilim, viroloji ve
 
 Bir filogenetik ağaç veya evrim ağacı, farklı biyolojik türler veya ortak bir atası olan diğer varlıkların arasındaki evrimsel ilişkileri gösteren bir grafik ağaçtır. Bir filogenetik ağaçta, iki dalın ayrıldığı her bir düğüm noktası altsoyların ortak atasını temsil etmektedir. Bazı ağaçların dal uzunlukları alt türlerin birbirinden evrimsel olarak ayrışma zamanı ile ilişkilidir. Her düğüm bir takson, yani bir taksonomi birimidir. İç düğümler geçmişte var olmuş taksonlara ait olup doğrudan gözlemlenemeyeceği için hipotetik taksonlar olarak adlandırılır.
 
-**Komşu kavramlar:** [Filogenetik](https://tr.wikipedia.org/wiki/Filogenetik) · [Genetik](https://tr.wikipedia.org/wiki/Genetik) · [Evrim](https://tr.wikipedia.org/wiki/Evrim) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr)
+**Komşu kavramlar:**
+
+- [Filogenetik](https://tr.wikipedia.org/wiki/Filogenetik) — Filogenetik, biyolojide çeşitli organizma grupları (örneğin türler veya topluluklar) arasındaki evrimsel ilişkinin araştırmasıdır.
+- [Genetik](https://tr.wikipedia.org/wiki/Genetik) — Genetik ya da kalıtım bilimi, biyolojinin organizmalardaki kalıtım ve genetik varyasyonu inceleyen bir dalıdır.
+- [Evrim](https://tr.wikipedia.org/wiki/Evrim) — Evrim, popülasyondaki gen ve özellik dağılımının nesiller içerisinde seçilim baskısıyla değişmesidir.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Filogenetik_a%C4%9Fac%C4%B1) · CC BY-SA 4.0 — Görsel: Charles Darwin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Darwin_tree.png)*
 

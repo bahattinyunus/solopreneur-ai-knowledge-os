@@ -44,7 +44,13 @@ Genel dilbilim (ya da kuramsal dilbilim), dillerin yapılarını (dilbilgisi) ve
 
 **Maddenin ana başlıkları:** Tarihçe · Dilin yapısı · Dilin işlevi · Dilbilimin alt dalları · Söylem çözümlemesi · Yazı bilgisi · Ünlü dilbilimciler
 
-**Komşu kavramlar:** [Dil](https://tr.wikipedia.org/wiki/Dil) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Dilbilgisi](https://tr.wikipedia.org/wiki/Dilbilgisi) · [Sözdizim](https://tr.wikipedia.org/wiki/S%C3%B6zdizim) · [Ses bilgisi](https://tr.wikipedia.org/wiki/Ses_bilgisi)
+**Komşu kavramlar:**
+
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Dilbilgisi](https://tr.wikipedia.org/wiki/Dilbilgisi) — Dilbilgisi, dil bilgisi ya da gramer (Grekçe: γραμματική, grammatikḗ), bir dilin ses, biçim ve cümle yapısını inceleyip kurallarını saptayan bilim dalı.
+- [Sözdizim](https://tr.wikipedia.org/wiki/S%C3%B6zdizim) — Sözdizim, söz dizimi ya da Fransızcadan ödünçleme biçimiyle sentaks, doğal dillerdeki cümle kurma ilke ve kurallarını inceleyen ve bu dildeki cümlelerin esnekliğini inceleyen dilbilim dalıdır.
+- [Ses bilgisi](https://tr.wikipedia.org/wiki/Ses_bilgisi) — Sesbilgisi, ses bilgisi ya da fonetik dilsel seslerin öğelerini araştıran modern dilbilim, biyoloji, akustik bilimi, sinirbilim, tıp ve diğer bilimlerle ilişkili olan kendine özgü, disiplinler arası bir alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dilbilim) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spraakfamiliar.png)*
 
@@ -66,7 +72,13 @@ Uluslararası Ses Abecesi umulduğu kadar başarılı olamamıştır. ABD'de Avr
 
 **Maddenin ana başlıkları:** IPA tablosu
 
-**Komşu kavramlar:** [Alfabe](https://tr.wikipedia.org/wiki/Alfabe) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Dilbilim](https://tr.wikipedia.org/wiki/Dilbilim) · [Latin harfleri](https://tr.wikipedia.org/wiki/Latin_harfleri) · [Yunan Alfabesi](https://tr.wikipedia.org/wiki/Yunan_Alfabesi)
+**Komşu kavramlar:**
+
+- [Alfabe](https://tr.wikipedia.org/wiki/Alfabe) — Alfabe veya abece, her biri dildeki bir sese karşılık gelen harfler dizisidir. "Abece" kelimesi, Türkçedeki ilk üç harfin okunuşundan oluşur.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Dilbilim](https://tr.wikipedia.org/wiki/Dilbilim) — Dilbilim, dil bilimi, lengüistik ya da lisaniyat; dilleri dilbilgisi, sözdizim (sentaks), ses bilgisi (fonetik), sesbilim (fonoloji), biçimbilim (morfoloji) ve edimbilim (pragmatik) gibi çeşitli yönlerden yapısal,…
+- [Latin harfleri](https://tr.wikipedia.org/wiki/Latin_harfleri) — Latin veya Romen harfleri, kökeni antik Roma tarafından Eski Latinceyi yazmak için kullanılan Latin alfabesine dayanan bir yazı sistemidir.
+- [Yunan Alfabesi](https://tr.wikipedia.org/wiki/Yunan_Alfabesi) — Yunan alfabesi, tarihî dönemden çağdaş döneme kadar çeşitli değişikliklerle aslen Yunancanın yazımında kullanılan alfabedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Fonetik_Alfabe) · CC BY-SA 4.0 — Görsel: International Phonetic Association · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IPA_Kiel_2019_full_tur_Turkish_T%C3%BCrk%C3%A7e.png)*
 
@@ -86,7 +98,13 @@ Yüzyıllar boyunca çözülemeyen bir sır olarak kalan hiyeroglif, Napolyon'un
 
 **Maddenin ana başlıkları:** Rosetta Taşı'nda yazanlar · Tarih · Keşfi
 
-**Komşu kavramlar:** [MÖ 196](https://tr.wikipedia.org/wiki/M%C3%96_196) · [Mısır](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r) · [Ptolemaios Hanedanı](https://tr.wikipedia.org/wiki/Ptolemaios_Hanedan%C4%B1) · [V. Ptolemaios](https://tr.wikipedia.org/wiki/V._Ptolemaios) · [Granodiyorit](https://tr.wikipedia.org/wiki/Granodiyorit)
+**Komşu kavramlar:**
+
+- [MÖ 196](https://tr.wikipedia.org/wiki/M%C3%96_196)
+- [Mısır](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r) — Mısır (Arapça: مصر, romanize: Mısr), resmî adıyla Mısır Arap Cumhuriyeti, Afrika'nın kuzeydoğu köşesi ile Sina Yarımadası üzerinden Asya'nın güneybatı köşesini kapsayan bir ülkedir.
+- [Ptolemaios Hanedanı](https://tr.wikipedia.org/wiki/Ptolemaios_Hanedan%C4%B1) — Ptolemaios hanedanı ya da Batlamyus Hânedânı, Mısır'da MÖ 305 ile MÖ 30 yılları arasında yönetimde bulunmuş bir hanedandı.
+- [V. Ptolemaios](https://tr.wikipedia.org/wiki/V._Ptolemaios) — V. Ptolemaios Epiphanes (Yunanca: Πτολεμαῖος Ἐπιφανής Εὐχάριστος, Ptolemaĩos Epiphanḗs Eucharistos "Görünen Tanrı, Hayırsever Ptolemaios, "; 9 Ekim 210 - Eylül 180), IV. Ptolemaios Filopater ve Mısırlı III.
+- [Granodiyorit](https://tr.wikipedia.org/wiki/Granodiyorit) — Granodiyorit, granite benzer, ancak ortoklaz feldispattan daha fazla plajiyoklaz feldispat içeren iri taneli (faneritik) müdahaleci bir magmatik kayaçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rosetta_Ta%C5%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG)*
 
@@ -104,7 +122,13 @@ Dil aileleri, bir filogenetik ağaç şeması olarak gösterildikleri için kend
 
 **Maddenin ana başlıkları:** Liste
 
-**Komşu kavramlar:** [Dil](https://tr.wikipedia.org/wiki/Dil) · [Ethnologue](https://tr.wikipedia.org/wiki/Ethnologue) · [Filogenetik ağaç](https://tr.wikipedia.org/wiki/Filogenetik_a%C4%9Fa%C3%A7) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Hint-Avrupa dil ailesi](https://tr.wikipedia.org/wiki/Hint-Avrupa_dil_ailesi)
+**Komşu kavramlar:**
+
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
+- [Ethnologue](https://tr.wikipedia.org/wiki/Ethnologue) — Ethnologue: Languages of the World (Ethnoloɠue olarak stilize edilmiştir), 2015'teki yayımındaki 18. sayısında 7,472 dil ile lehçenin istatistiklerini barındıran ağ tabanlı bir yayındır.
+- [Filogenetik ağaç](https://tr.wikipedia.org/wiki/Filogenetik_a%C4%9Fa%C3%A7) — Bir filogenetik ağaç veya evrim ağacı, farklı biyolojik türler veya ortak bir atası olan diğer varlıkların arasındaki evrimsel ilişkileri gösteren bir grafik ağaçtır.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Hint-Avrupa dil ailesi](https://tr.wikipedia.org/wiki/Hint-Avrupa_dil_ailesi) — Hint-Avrupa dil ailesi, yüzlerce dil ve lehçe içeren dünyanın en büyük dil ailesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dil_ailesi) · CC BY-SA 4.0 — Görsel: Alumnum · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Primary_Human_Languages_Improved_Version.png)*
 

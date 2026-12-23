@@ -39,7 +39,13 @@ Tersane veya gemilik, gemilerin inşa ve tamir edildiği tesise verilen addır. 
 
 Tersanelerin iç alanlarında malzemeler için istif depoları, vinçler, kızaklar, havuz, kesim / CNC, ön imalat, montaj, boru ve boya atölyeleri bulunur. Bu tarz tesislerin iç yapılarını etkileyen en önemli unsur inşa ettiği geminin cinsidir. İçindeki iş akışına göre bu yapıların içerikleri ve yerleri, üretim kolaylığı açısından önem kazanır.
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) · [Yat](https://tr.wikipedia.org/wiki/Yat) · [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) · [CNC](https://tr.wikipedia.org/wiki/CNC)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) — İtalyanca (italiano ya da lingua italiana), çoğunluğu İtalya ve İsviçre'nin güneyindeki Ticino kantonunda yaşayan 61 milyon kişi tarafından konuşulan Hint-Avrupa dil ailesine mensup bir Latin dilidir.
+- [Yat](https://tr.wikipedia.org/wiki/Yat) — Yat, deniz seyahatlerinde genelde gezi ve iş amaçlı kullanılan lüks teknelerdır.
+- [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) — Vinç, genellikle bir halat, tel halat veya zincirlerle donatılmış, malzemeleri hem kaldırmak hem indirmek hem de yatay olarak hareket ettirmek için kullanılabilen bir makine türüdür.
+- [CNC](https://tr.wikipedia.org/wiki/CNC) — Sayısal kontrol (İngilizce: numerical control, NC) veya tam ismi ile bilgisayarlı sayısal kontrol (İngilizce: computer numerical control, CNC), işleme takımlarının (matkaplar, delme takımları, torna tezgâhları gibi) ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tersane) · CC BY-SA 4.0 — Görsel: Acaro · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constanta_shipyard.JPG)*
 
@@ -77,7 +83,9 @@ Kuru havuz, önünde bulunan kapakları ile denizden ayrılan yapılardır. Kapa
 
 Yüzer havuz, bünyesinde bulunan tankların pompalar ile doldurulması ile batırılarak içerisine geminin girmesi sağlanır. İstendiği takdirde başka yerlere yüzdürülerek götürülebilir.
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havuz_%28Tersane%29) · CC BY-SA 4.0 — Görsel: Unknown; DoD photo (according to its source) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USS_Greeneville_(SSN_772)_-_dry_dock_Pearl_Harbor_(1).jpg)*
 
@@ -105,7 +113,11 @@ In carvel-built hulls, construction began with the laying of the keel, followed 
 
 **Maddenin ana başlıkları:** Etymology · History · Structural keels · Hydrodynamic keels
 
-**Komşu kavramlar:** [Structural element](https://en.wikipedia.org/wiki/Structural_element) · [Watercraft](https://en.wikipedia.org/wiki/Watercraft) · [Sailboat](https://en.wikipedia.org/wiki/Sailboat)
+**Komşu kavramlar:**
+
+- [Structural element](https://en.wikipedia.org/wiki/Structural_element) — In structural engineering, structural elements are used in structural analysis to split a complex structure into simple elements (each bearing a structural load). Within a structure, an element cannot be broken down…
+- [Watercraft](https://en.wikipedia.org/wiki/Watercraft) — A watercraft or waterborne vessel is any vehicle designed for travel across or through water bodies, such as a boat, ship, hovercraft, submersible or submarine.
+- [Sailboat](https://en.wikipedia.org/wiki/Sailboat) — A sailboat or sailing boat is a boat propelled partly or entirely by sails and is smaller than a sailing ship.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Keel) · CC BY-SA 4.0 — Görsel: U.S. Navy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_keel_plate_of_USS_United_States_(CVA-58)_being_laid_in_a_construction_dry_dock_on_18_April_1948.jpg)*
 

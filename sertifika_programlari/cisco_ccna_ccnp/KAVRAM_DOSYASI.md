@@ -45,7 +45,11 @@ Her ne kadar IP iletişim kuralı günümüzde en çok bilinen yöneltilebilir i
 
 **Maddenin ana başlıkları:** Çalışma Şekli · Farklılıkları
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) · [Ağ donanımı](https://tr.wikipedia.org/wiki/A%C4%9F_donan%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) — Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgisayarların ve/veya iletişim cihazını iletişim hatları aracılığıyla birbirine bağlandığı, dolayısıyla bilgi ve sistem kaynaklarının farklı…
+- [Ağ donanımı](https://tr.wikipedia.org/wiki/A%C4%9F_donan%C4%B1m%C4%B1) — Ağ donanımı, bir bilgisayar ağındaki aygıtlar arasında iletişim ve etkileşim için gerekli olan elektronik aygıtlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%B6nlendirici) · CC BY-SA 4.0 — Görsel: The original uploader was Redfox hq at Romanian Wikipedia. · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ASR9006.jpg)*
 
@@ -65,7 +69,9 @@ Dağıtıcı yıldız topolojisine sahip yerel ağlar oluşturmanın yanında, p
 
 **Maddenin ana başlıkları:** Çalışma Şekli · Kullanımı · Ayrıca Gözat
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C4%9F_anahtar%C4%B1) · CC BY-SA 4.0 — Görsel: Simon A. Eugster · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Netgear_Gigabit_Switch_5-port.jpg)*
 
@@ -89,7 +95,12 @@ Daha fazla kaynak erişimi için aşağıdan yukarıya doğru İngilizce karşı
 
 **Maddenin ana başlıkları:** OSI Katmanlarının Açıklaması · TCP/IP ile OSI arasındaki Farklar
 
-**Komşu kavramlar:** [International Organization for Standardization](https://tr.wikipedia.org/wiki/International_Organization_for_Standardization) · [IBM](https://tr.wikipedia.org/wiki/IBM) · [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) · [Protokol](https://tr.wikipedia.org/wiki/Protokol)
+**Komşu kavramlar:**
+
+- [International Organization for Standardization](https://tr.wikipedia.org/wiki/International_Organization_for_Standardization) — Uluslararası Standardizasyon Örgütü (İngilizce: International Organization for Standardization; ISO), Uluslararası Elektroteknik Komisyonu'nun çalışma sahasına giren elektrik ve elektronik mühendisliği konuları…
+- [IBM](https://tr.wikipedia.org/wiki/IBM) — IBM (International Business Machines; Uluslararası İş Makineleri), merkezi Armonk, New York, ABD'de olan, dünyanın en büyük bilişim teknolojisi şirketlerinden biridir.
+- [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) — Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgisayarların ve/veya iletişim cihazını iletişim hatları aracılığıyla birbirine bağlandığı, dolayısıyla bilgi ve sistem kaynaklarının farklı…
+- [Protokol](https://tr.wikipedia.org/wiki/Protokol) — Protokol bir olayı, gerçeği veya anlaşmayı kaydeden bir belge.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/OSI_modeli) · CC BY-SA 4.0 — Görsel: Runtux · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSI-model-Communication.svg)*
 
@@ -107,7 +118,13 @@ Ethernet IEEE 802.3 olarak standartlaştırılmıştır. Uç sistemleri ağa ba�
 
 **Maddenin ana başlıkları:** Tarihçe · Standartlaştırma · Genel tanım · Birden fazla istemciyi destekleme · Autonegotiation ve çift yönlülük uygunsuzluğu · Donanım Katmanı · Ethernet çerçevesi tipleri ve  EtherType alanı · Ethernet türleri
 
-**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Yerel alan ağı](https://tr.wikipedia.org/wiki/Yerel_alan_a%C4%9F%C4%B1) · [Fiziksel katman](https://tr.wikipedia.org/wiki/Fiziksel_katman) · [Veri bağlantısı katmanı](https://tr.wikipedia.org/wiki/Veri_ba%C4%9Flant%C4%B1s%C4%B1_katman%C4%B1) · [Ortam erişim kontrolü](https://tr.wikipedia.org/wiki/Ortam_eri%C5%9Fim_kontrol%C3%BC)
+**Komşu kavramlar:**
+
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Yerel alan ağı](https://tr.wikipedia.org/wiki/Yerel_alan_a%C4%9F%C4%B1) — Yerel alan ağı (İngilizcesi: local area network), ev, okul, laboratuvar, iş binaları gibi sınırlı coğrafi alanda bilgisayarları ve araçları birbirine bağlayan bir bilgisayar ağıdır.
+- [Fiziksel katman](https://tr.wikipedia.org/wiki/Fiziksel_katman) — Fiziki katman, donanım katmanı veya 1. katman, verinin kablo üzerinde alacağı fiziksel yapıyı tanımlar.
+- [Veri bağlantısı katmanı](https://tr.wikipedia.org/wiki/Veri_ba%C4%9Flant%C4%B1s%C4%B1_katman%C4%B1) — Veri bağlantısı katmanı veya 2. katman: (İngilizce: Data Link Layer) OSI modelinde donanım katmanına erişmek ve kullanmak ile ilgili kuralları belirler.
+- [Ortam erişim kontrolü](https://tr.wikipedia.org/wiki/Ortam_eri%C5%9Fim_kontrol%C3%BC) — Ortam erişim kontrolü (İngilizce: Media access control, MAC), bilgisayar ağlarıyla ilgili bir terimdir ve hangi ağ öğesinin hangi zaman aralığında ağ ortamına (Örn.: kabloya) veri aktarabileceğini belirleyen bir alt…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ethernet) · CC BY-SA 4.0 — Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ethernet_connector.webp)*
 

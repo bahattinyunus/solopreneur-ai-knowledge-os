@@ -45,7 +45,13 @@ Matematiğin soyutluluğu, elemanları, önermeleri öğretimin başından beri 
 
 **Maddenin ana başlıkları:** İlköğretim matematik konuları · Ortaöğretim matematik konuları
 
-**Komşu kavramlar:** [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Yükseköğretim](https://tr.wikipedia.org/wiki/Y%C3%BCksek%C3%B6%C4%9Fretim) · [İlköğretim](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) · [Ortaöğretim](https://tr.wikipedia.org/wiki/Orta%C3%B6%C4%9Fretim) · [Önerme](https://tr.wikipedia.org/wiki/%C3%96nerme)
+**Komşu kavramlar:**
+
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Yükseköğretim](https://tr.wikipedia.org/wiki/Y%C3%BCksek%C3%B6%C4%9Fretim) — Yükseköğretim, yüksekokullar ve üniversitelerde yapılan öğretim.
+- [İlköğretim](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) — İlköğretim, eğitimin ilk aşamasıdır. Okul öncesi eğitimin ardından gerçekleştirilir.
+- [Ortaöğretim](https://tr.wikipedia.org/wiki/Orta%C3%B6%C4%9Fretim) — Orta öğretim, ulusal eğitim sisteminde belirlediği müfredata ve süreçlere göre 14-18 yaşları arasındaki öğrencilerin genel, mesleki ve teknik alanlarda eğitimlerini sürdürebilmesini sağlayan kurum.
+- [Önerme](https://tr.wikipedia.org/wiki/%C3%96nerme) — Mantıkta, doğrulanabilir ya da yanlışlanabilir olmak zorunda olan ifadelere önerme denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Matematik_e%C4%9Fitimi) · CC BY-SA 4.0 — Görsel: Dr. Klaus Retzlaff at German WikipediaOriginal text: Autor des… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konkretismus_(DSC04014).jpg)*
 
@@ -65,7 +71,10 @@ Her boncuk ya da metal topçuğun değeri, büyüklüğüne değil konumuna bağ
 
 **Maddenin ana başlıkları:** Tarihi · Düzen değiştirici etkenler · Etimoloji
 
-**Komşu kavramlar:** [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) · [Matematik](https://tr.wikipedia.org/wiki/Matematik)
+**Komşu kavramlar:**
+
+- [Aritmetik](https://tr.wikipedia.org/wiki/Aritmetik) — Aritmetik; matematiğin sayılar arasındaki ilişkiler ile sayıların problem çözmede kullanımı ile ilgilenen dalı.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Abak%C3%BCs) · CC BY-SA 4.0 — Görsel: Pearson Scott Foresman · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abacus_(PSF).png)*
 
@@ -85,7 +94,13 @@ Günümüzde kullanılan doğru, yay, ışın, açı ortay, kenarortay gibi bir�
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım alanları
 
-**Komşu kavramlar:** [Hendese](https://tr.wikipedia.org/wiki/Hendese) · [Herodot](https://tr.wikipedia.org/wiki/Herodot) · [M.Ö. 450](https://tr.wikipedia.org/wiki/M.%C3%96._450) · [Aristo](https://tr.wikipedia.org/wiki/Aristo) · [Thales](https://tr.wikipedia.org/wiki/Thales)
+**Komşu kavramlar:**
+
+- [Hendese](https://tr.wikipedia.org/wiki/Hendese) — Geometri (eski adı Hendese), matematiğin uzamsal ilişkiler ile ilgilenen alt dalıdır.
+- [Herodot](https://tr.wikipedia.org/wiki/Herodot) — Herodotos veya Herodot (Grekçe: Ἡρόδοτος, romanizasyon: Hēródotos; MÖ 484– 425), MÖ 5. yüzyılda Pers kontrolü altındaki, Halikarnas (günümüzde Bodrum, Türkiye) adlı Yunan şehrinden bir Yunan tarihçi ve coğrafyacı.
+- [M.Ö. 450](https://tr.wikipedia.org/wiki/M.%C3%96._450)
+- [Aristo](https://tr.wikipedia.org/wiki/Aristo) — Aristoteles (Grekçe: Ἀριστοτέλης, Aristotélēs, y. MÖ 384 – y. MÖ 322) veya kısaca Aristo, Antik Yunanistan'da klasik dönem aralığında yaşamını sürdürmüş olan Yunan filozof, polimat ve bilgedir.
+- [Thales](https://tr.wikipedia.org/wiki/Thales) — Thales (Grekçe: Θαλῆς, Thalēs; MÖ 624/623–548/545), İyonya'nın Milet şehrinde doğmuş bir antik Yunan matematikçi, astronom ve Sokrates öncesi filozoftur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Geometri) · CC BY-SA 4.0 — Görsel: Anonymous painter,15th century · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Westerner_and_Arab_practicing_geometry_15th_century_manuscript.jpg)*
 
@@ -113,7 +128,9 @@ Payı paydasına eşit veya payı paydasından büyük olan kesirler bileşik ke
 
 **Maddenin ana başlıkları:** Bayağı kesirler · Kesir Türleri · Ondalık sayılar · Kesirlerle işlemler · Yüzdeler
 
-**Komşu kavramlar:** [Yüzde](https://tr.wikipedia.org/wiki/Y%C3%BCzde)
+**Komşu kavramlar:**
+
+- [Yüzde](https://tr.wikipedia.org/wiki/Y%C3%BCzde) — Matematikte yüzdelik veya mühendislikte yüzde (Latince per centum, "yüz başına" anlamına gelir), 100'ün kesri olarak ifade edilen bir sayı veya orandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kesir) · CC BY-SA 4.0 — Görsel: R. S. Shaw · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cake_quarters.svg)*
 

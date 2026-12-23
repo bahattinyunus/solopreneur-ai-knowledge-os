@@ -41,7 +41,13 @@ Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir ya
 
 **Maddenin ana başlıkları:** Film tarihi · Film kuramı · Film eleştirisi · Bağımsız film yapımı
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim) · [Obje](https://tr.wikipedia.org/wiki/Obje) · [Kamera](https://tr.wikipedia.org/wiki/Kamera) · [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) · [Özel efekt](https://tr.wikipedia.org/wiki/%C3%96zel_efekt)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Obje](https://tr.wikipedia.org/wiki/Obje) — Nesne ile şu maddeler kastedilmiş olabilir:
+- [Kamera](https://tr.wikipedia.org/wiki/Kamera) — Kamera video veya film olarak gösterilmek üzere hareketli görüntü yakalayan optik bir araçtır.
+- [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür.
+- [Özel efekt](https://tr.wikipedia.org/wiki/%C3%96zel_efekt) — Özel efekt, (jargonda kısaca SPFX ya da SFX) film, televizyon ve eğlence sektörlerinde yaygın olarak kullanılan, normal yollarla yaratılması mümkün olmayan veya çok riskli olan olayları yaratma yoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Film) · CC BY-SA 4.0 — Görsel: Georges Méliès · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm)*
 
@@ -53,7 +59,9 @@ Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir ya
 
 Televizyon yapım stüdyosu olarak da adlandırılan televizyon stüdyosu bir kurulum odasıdır. Canlı yayınların video kasete kaydedilmesi veya yapım sonrası ham görüntülerin alınması için video prodüksiyonları gerçekleşir.
 
-**Komşu kavramlar:** [Yapım sonrası](https://tr.wikipedia.org/wiki/Yap%C4%B1m_sonras%C4%B1)
+**Komşu kavramlar:**
+
+- [Yapım sonrası](https://tr.wikipedia.org/wiki/Yap%C4%B1m_sonras%C4%B1) — Yapım sonrası ya da post-prodüksiyon; film yapımı, video prodüksiyonu, ses prodüksiyonu ve fotoğrafçılık sürecinin bir parçasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Televizyon_st%C3%BCdyosu) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MDR_Kripo_live.jpg)*
 
@@ -71,7 +79,10 @@ Televizyon kamerası, optik görüntüyü bir dizi elektrik sinyaline dönüşt�
 
 **Maddenin ana başlıkları:** Üreticiler
 
-**Komşu kavramlar:** [Fotoğraf makinesi](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi) · [Vizör](https://tr.wikipedia.org/wiki/Viz%C3%B6r)
+**Komşu kavramlar:**
+
+- [Fotoğraf makinesi](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi) — Fotoğraf makinesi ışık ile resim çizmeye yarayan cihazdır.
+- [Vizör](https://tr.wikipedia.org/wiki/Viz%C3%B6r) — Vizör, fotoğrafçılıkta cismin görüntü karesinin çerçevelenmesi ve gerekli ayarların yapılmasına yarayan mercek ya da elektronik ekrana denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Film_kameras%C4%B1) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMAX_camera_1.jpg)*
 
@@ -99,7 +110,13 @@ Frekansı çok düşük olduğundan dalgalar atmosferden yansıyarak çok geniş
 
 **Maddenin ana başlıkları:** Yayın türleri
 
-**Komşu kavramlar:** [Metadata](https://tr.wikipedia.org/wiki/Metadata) · [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) · [FM radyo](https://tr.wikipedia.org/wiki/FM_radyo) · [AM yayını](https://tr.wikipedia.org/wiki/AM_yay%C4%B1n%C4%B1) · [Sayısal ses](https://tr.wikipedia.org/wiki/Say%C4%B1sal_ses)
+**Komşu kavramlar:**
+
+- [Metadata](https://tr.wikipedia.org/wiki/Metadata) — Üstveri ya da Türkçede de kullanılan özgün adıyla metadata, bir kaynağın ya da verinin öğelerini tanımlayan bilgilerdir.
+- [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) — Radyo dalgaları, radyo frekansı ile gerçekleşen elektromanyetik dalgalardır.
+- [FM radyo](https://tr.wikipedia.org/wiki/FM_radyo) — FM radyo, frekans modülasyonu (FM) teknolojisi kullanan bir radyodur.
+- [AM yayını](https://tr.wikipedia.org/wiki/AM_yay%C4%B1n%C4%B1) — Genlik modülasyonu İletişim teknolojisinde (yayıncılıkta) kullanılan bir modülasyon türüdür.
+- [Sayısal ses](https://tr.wikipedia.org/wiki/Say%C4%B1sal_ses) — Dijital ses, analog ses verisinin bilgisayarlarda işlenebilmesi için dönüştürülmüş haline denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Radyo_yay%C4%B1nc%C4%B1l%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Alex Brasetvik · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tyholt_taarnet.jpg)*
 

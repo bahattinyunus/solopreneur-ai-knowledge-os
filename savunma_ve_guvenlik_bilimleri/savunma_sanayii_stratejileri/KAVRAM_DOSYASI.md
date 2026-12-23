@@ -46,7 +46,13 @@ In some regions of the world, there is a substantial legal trade in firearms for
 
 **Maddenin ana başlıkları:** History · Sectors · International arms transfers · Economics of the arms industry · Arms control
 
-**Komşu kavramlar:** [Military](https://en.wikipedia.org/wiki/Military) · [Weapon](https://en.wikipedia.org/wiki/Weapon) · [Military technology](https://en.wikipedia.org/wiki/Military_technology) · [Armed forces](https://en.wikipedia.org/wiki/Armed_forces) · [Munition](https://en.wikipedia.org/wiki/Munition)
+**Komşu kavramlar:**
+
+- [Military](https://en.wikipedia.org/wiki/Military) — A military, also known collectively as armed forces, is a heavily armed, highly organized force primarily intended for warfare.
+- [Weapon](https://en.wikipedia.org/wiki/Weapon) — A weapon, arm, or armament is any implement or tool that is used to deter, threaten, inflict physical damage, harm, or kill.
+- [Military technology](https://en.wikipedia.org/wiki/Military_technology) — Military technology is the application of technology for use in warfare.
+- [Armed forces](https://en.wikipedia.org/wiki/Armed_forces) — A military, also known collectively as armed forces, is a heavily armed, highly organized force primarily intended for warfare.
+- [Munition](https://en.wikipedia.org/wiki/Munition) — Ammunition, also known as ammo, is the material fired, scattered, dropped, or detonated from any weapon or weapon system.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Arms_industry) · CC BY-SA 4.0 — Görsel: 대한민국 국방부 - Ministry of National Defense of the Republic of Korea · KOGL Type 1 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KF-21_Boramae_First_Production.jpg)*
 
@@ -64,7 +70,12 @@ Soğuk Savaş döneminde Sovyetler Birliği'nin T-54/T-55 serisi çok büyük sa
 
 **Maddenin ana başlıkları:** Tarihçe · Özellikleri
 
-**Komşu kavramlar:** [Muharebe](https://tr.wikipedia.org/wiki/Muharebe) · [Tank](https://tr.wikipedia.org/wiki/Tank) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Muharebe](https://tr.wikipedia.org/wiki/Muharebe) — Muharebe, iki veya daha fazla sayıda ordunun birbirlerine askerî açıdan üstün gelmek üzere belirli bir süre ve askerî güç kullanarak yaptıkları çatışma.
+- [Tank](https://tr.wikipedia.org/wiki/Tank) — Tank; ana görevi doğrudan ateş gücü kullanımıyla düşman kuvvetlerine saldırmak olan, paletli ve zırhlı savaş aracı veya bu araçlardan oluşan birlikleri kapsayan askerî araç ve askeri sınıf.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ana_muharebe_tank%C4%B1) · CC BY-SA 4.0 — Görsel: Dhatfield · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M1_Abrams-TUSK.svg)*
 
@@ -84,7 +95,13 @@ Bayraktar TB2'nin kullanıldığı yoğun sayıda savaş ve operasyonlardaki uç
 
 **Maddenin ana başlıkları:** Gelişim · Gelişim kronolojisi · Operasyonel geçmiş · Verdiği toplam zayiat · Varyantlar · Teknik özellikler · Yorumlar ve eleştiriler · Kullanıcılar
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Baykar Teknoloji](https://tr.wikipedia.org/wiki/Baykar_Teknoloji) · [Silahlı insansız hava aracı](https://tr.wikipedia.org/wiki/Silahl%C4%B1_insans%C4%B1z_hava_arac%C4%B1) · [Türk Silahlı Kuvvetleri](https://tr.wikipedia.org/wiki/T%C3%BCrk_Silahl%C4%B1_Kuvvetleri) · [Pençe operasyonları](https://tr.wikipedia.org/wiki/Pen%C3%A7e_operasyonlar%C4%B1)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Baykar Teknoloji](https://tr.wikipedia.org/wiki/Baykar_Teknoloji) — Baykar, Türkiye merkezli bir makine imalat ve savunma şirketidir.
+- [Silahlı insansız hava aracı](https://tr.wikipedia.org/wiki/Silahl%C4%B1_insans%C4%B1z_hava_arac%C4%B1) — SİHA olarak da bilinen silahlı insansız hava aracı, genellikle bomba, füze ve/veya ATGM gibi uçak mühimmatlarını taşıyan ve drone saldırıları için kullanılan bir insansız hava aracı (İHA) türüdür.
+- [Türk Silahlı Kuvvetleri](https://tr.wikipedia.org/wiki/T%C3%BCrk_Silahl%C4%B1_Kuvvetleri) — Türk Silahlı Kuvvetleri (TSK), yurt dışından gelecek tehditlere ve tehlikelere karşı Türk vatanını savunmakla görevli askerî kuvvettir.
+- [Pençe operasyonları](https://tr.wikipedia.org/wiki/Pen%C3%A7e_operasyonlar%C4%B1) — Pençe operasyonları, Türk Silahlı Kuvvetlerinin (TSK) Irak'a bağlı Kürdistan Bölgesel Yönetimi'nde PKK'ya karşı başlattığı sınır ötesi harekât olan Kararlılık Harekâtı'nın devamı olan operasyonlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Baykar_Bayraktar_TB2) · CC BY-SA 4.0 — Görsel: Bayhaluk · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_Runway.jpg)*
 
@@ -102,7 +119,13 @@ Askerî buluşlar, tarih boyunca bazı küçük değişikliklerle sivil kullanı
 
 **Maddenin ana başlıkları:** Tarihi · Postmodern teknoloji
 
-**Komşu kavramlar:** [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) · [Silahlı kuvvetler](https://tr.wikipedia.org/wiki/Silahl%C4%B1_kuvvetler) · [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Makine mühendisliği](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) — Savaş veya harp; ülkeler, hükûmetler, bloklar ya da bir ülke içerisindeki toplumlar, isyancılar veya milisler gibi büyük gruplar arasında gerçekleşen silahlı çatışmaya denir.
+- [Silahlı kuvvetler](https://tr.wikipedia.org/wiki/Silahl%C4%B1_kuvvetler) — Silahlı kuvvetler bir devletin veya bir grup devletin askeri güvenliği sağlamak, saldırganlık ve savaşta devlet çıkarlarını korumak, barışa yönelik tehditleri önlemek veya ortadan kaldırmak için tasarlanmış ana silahlı…
+- [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) — Mühendisler, mühendisliğin uygulayıcıları olarak, işlevsel hedefleri ve gereksinimleri yerine getirmek için makineler, karmaşık sistemler, yapılar, aletler ve malzemeler icat eden, tasarlayan, analiz eden, inşa eden ve…
+- [Makine mühendisliği](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi) — Makine mühendisliği, mekanik sistemlerin tasarım, analiz, imalat ve bakımı için mühendislik fiziği ve mühendislik matematiği ilkelerini malzeme bilimi ile birleştiren bir mühendislik dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) · CC BY-SA 4.0 — Görsel: Walké · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schema_Grenade-i18n.svg)*
 

@@ -50,7 +50,13 @@ Avustralya topraklarında güvenlikle ilgili bir iş yürüten veya çalışan h
 
 **Maddenin ana başlıkları:** Dünya'daki bazı uygulamalar
 
-**Komşu kavramlar:** [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) · [Afet](https://tr.wikipedia.org/wiki/Afet) · [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) · [Narkotik](https://tr.wikipedia.org/wiki/Narkotik) · [Silah](https://tr.wikipedia.org/wiki/Silah)
+**Komşu kavramlar:**
+
+- [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) — Yangın, maddenin ısı ve oksijenle birleşmesi sonucu oluşan yanma reaksiyonlarının kontrol dışına çıkması durumudur.
+- [Afet](https://tr.wikipedia.org/wiki/Afet) — Afet, insanlar için fiziksel, ekonomik ve sosyal kayıplar ortaya çıkaran, insanın normal yaşantısını ve eylemlerini durduracak veya kesintiye uğratacak, imkânların yetersiz kaldığı olaylara verilen genel bir isimdir.
+- [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) — Hukuk ya da tüze birey, toplum ve devletin hareketlerini, birbirleriyle olan ilişkilerini; yetkili organlar tarafından usulüne uygun olarak çıkarılan, kamu gücüyle desteklenen, muhatabına genel olarak nasıl davranması…
+- [Narkotik](https://tr.wikipedia.org/wiki/Narkotik) — Uyuşturucu veya Narkotik (Yunanca: Narkotikos), kişisel zevk veya tıbbi amaçlı kullanılan beyindeki dopamin salınımını dolaylı ya da doğrudan olmak üzere etkileyen ve bunun vesilesi ile bağımlılık potansiyeline sahip…
+- [Silah](https://tr.wikipedia.org/wiki/Silah) — Silah veya teçhizat, canlıların diğer canlılara karşı savunma veya saldırı amacıyla kullandığı her türlü araç.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%96zel_g%C3%BCvenlik_g%C3%B6revlisi) · CC BY-SA 4.0 — Görsel: Chidgk1 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UN_security_COP26.jpg)*
 
@@ -66,7 +72,12 @@ Bir CCTV sistemi CCTV kameralar, lensler, dijital kayıt cihazı ve monitörlerd
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım alanları
 
-**Komşu kavramlar:** [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Kamera](https://tr.wikipedia.org/wiki/Kamera) · [Dijital Kayıt Cihazı](https://tr.wikipedia.org/wiki/Dijital_Kay%C4%B1t_Cihaz%C4%B1)
+**Komşu kavramlar:**
+
+- [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) — Televizyon veya kısaca TV, bir vericiden elektromanyetik dalga hâlinde yayımlanan görüntü ve seslerin, ekranlı ve hoparlörlü elektronik alıcılar sayesinde yeniden görüntü ve sese çevrilmesini sağlayan haberleşme…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Kamera](https://tr.wikipedia.org/wiki/Kamera) — Kamera video veya film olarak gösterilmek üzere hareketli görüntü yakalayan optik bir araçtır.
+- [Dijital Kayıt Cihazı](https://tr.wikipedia.org/wiki/Dijital_Kay%C4%B1t_Cihaz%C4%B1) — Dijital Kayıt Cihazı, DVR (digital video recorder) olarak da bilinen, analog video sinyallerini önce sayısala dönüştüren ve sabit disk (HDD) içerisinde depolayan bir tür kayıt cihazı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kapal%C4%B1_devre_televizyon) · CC BY-SA 4.0 — Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg)*
 
@@ -82,7 +93,13 @@ Bir metal dedektörünün en basit şekli, alternatif bir manyetik alan üreten 
 
 İlk endüstriyel metal dedektörleri 1960'larda ortaya çıktı. Metallerin haricinde mineralleri bulmak için de kullanıldılar. Metal dedektörleri kara mayınlarının bulunmasına da yardımcı olmaktadır. Ayrıca havaalanı güvenliği için önemli olan bıçak ve silah gibi materyalleri de tespit ederler. İnsanlar bunları arkeoloji ve define avcılığında olduğu gibi gömülü nesneleri aramak için bile kullanırlar. Metal dedektörleri ayrıca gıdalardaki yabancı maddeleri tespit etmek için ve inşaat sektöründe betondaki çelik takviye çubuklarını ve duvarlara ve zeminlere gömülü boruları ve telleri tespit etmek için de kullanılır.
 
-**Komşu kavramlar:** [Metal](https://tr.wikipedia.org/wiki/Metal) · [Adliye](https://tr.wikipedia.org/wiki/Adliye) · [Silah](https://tr.wikipedia.org/wiki/Silah) · [Manyetik alan](https://tr.wikipedia.org/wiki/Manyetik_alan) · [Bobin](https://tr.wikipedia.org/wiki/Bobin)
+**Komşu kavramlar:**
+
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
+- [Adliye](https://tr.wikipedia.org/wiki/Adliye) — Adalet Sarayı şu anlamlara geliyor olabilir;
+- [Silah](https://tr.wikipedia.org/wiki/Silah) — Silah veya teçhizat, canlıların diğer canlılara karşı savunma veya saldırı amacıyla kullandığı her türlü araç.
+- [Manyetik alan](https://tr.wikipedia.org/wiki/Manyetik_alan) — Mıknatıssal veya manyetik alan, bir mıknatısın mıknatıssal özelliklerini gösterebildiği alandır.
+- [Bobin](https://tr.wikipedia.org/wiki/Bobin) — Bobin ya da makara, içinden elektrik akımı geçebilen, yalıtılmış tel ile bu telin sarılı bulunduğu silindirden oluşan aygıt.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Metal_dedekt%C3%B6r%C3%BC) · CC BY-SA 4.0 — Görsel: U.S. Army photo by Spc. Bill Putnam/131st MPAD · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B020311e_-_PFC_Generett_and_SGT_Rutledge_probe_in_yard_of_house.png)*
 
@@ -106,7 +123,13 @@ Geçiş kontrol sistemleri, günümüzde çok yaygın olarak kullanılmaktadır.
 
 **Maddenin ana başlıkları:** Elektronik Geçiş Kontrolü · Elektronik Geçiş Kontrolü Kullanılan Alanlar
 
-**Komşu kavramlar:** [Fiziksel güvenlik](https://tr.wikipedia.org/wiki/Fiziksel_g%C3%BCvenlik) · [Bilgi güvenliği](https://tr.wikipedia.org/wiki/Bilgi_g%C3%BCvenli%C4%9Fi) · [Parmak izi](https://tr.wikipedia.org/wiki/Parmak_izi) · [Kilit](https://tr.wikipedia.org/wiki/Kilit) · [Banka](https://tr.wikipedia.org/wiki/Banka)
+**Komşu kavramlar:**
+
+- [Fiziksel güvenlik](https://tr.wikipedia.org/wiki/Fiziksel_g%C3%BCvenlik) — Fiziksel güvenlik, tesislere, teçhizata ve kaynaklara yetkisiz erişimi engellemek ve personeli ve mülkleri hasar veya zararlardan (casusluk, hırsızlık veya terörizm saldırıları gibi) korumak için tasarlanmış güvenlik…
+- [Bilgi güvenliği](https://tr.wikipedia.org/wiki/Bilgi_g%C3%BCvenli%C4%9Fi) — Bilgi güvenliği, (Gizlilik, Bütünlük ve Erişilebilirlik) bilgilerin izinsiz kullanımından, izinsiz ifşa edilmesinden, izinsiz yok edilmesinden, izinsiz değiştirilmesinden, bilgilere hasar verilmesinden koruma veya…
+- [Parmak izi](https://tr.wikipedia.org/wiki/Parmak_izi) — Parmak izi, parmakların son eklemi ve uç kısmındaki kıvrımların oluşturduğu iz. Parmak izi, insan bedeninin doğal durumu kullanılarak bulunmuş ve bugün kişi belirlenmesinde çok kullanılan bir yöntemdir.
+- [Kilit](https://tr.wikipedia.org/wiki/Kilit) — Kilit, fiziksel bir nesne (anahtar, anahtar kartı, parmak izi, RFID kartı, güvenlik belirteci veya madeni para gibi) tarafından, gizli bilgi sağlanarak (sayı veya harf permütasyonu veya parola gibi), bir kombinasyonla…
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ge%C3%A7i%C5%9F_Kontrol_Sistemi) · CC BY-SA 4.0 — Görsel: Park taeho · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:-32_Security_system.jpg)*
 

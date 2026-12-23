@@ -40,7 +40,13 @@ flowchart LR
 
 Bilgisayar simülasyonu bir bilgisayar tarafından Matematiksel modelleme yöntemi ile, gerçek veya fiziksel dünyanın tahmini için modellenmesidir. Bilgisayar simülasyonları seçilmiş olan matematiksel modellerin güvenilirliklerini kontrol edebilmeleri sayesinde, birçok doğal sistemin fizik (sayısal fizik), astrofizik, iklim bilimi, kimya, biyoloji and üretim, aynı zamanda insan kaynaklı sistemlerinekonomi, psikoloji, sosyal bilimler, sağlık hizmetleri ve mühendislik, matematiksel modellemesinde faydalı bir araç olmuştur. Bir sistemin simülasyonu, o sistemin modelinin çalışmasını temsil eder. Keşif için, yeni teknoloji lere yeni bakış açısı getirmek için ve karmaşık sistemlerin performansını tahmin etmek, analitik çözüm
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Astrofizik](https://tr.wikipedia.org/wiki/Astrofizik) · [Kimya](https://tr.wikipedia.org/wiki/Kimya) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Astrofizik](https://tr.wikipedia.org/wiki/Astrofizik) — Astrofizik, gök fiziği ya da yıldız fiziği, gök cisimlerinin, uzaydaki konumu ile devinimlerindense yapılarını saptamak adına fizik ve kimya ilkelerini kullanan gökbilim dalı.
+- [Kimya](https://tr.wikipedia.org/wiki/Kimya) — Kimya, maddelerin yapısını, özelliklerini, birleşimlerini, etkileşimlerini, tepkimelerini araştıran ve uygulayan bilim dalıdır.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_sim%C3%BClasyonu) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FAE_visualization.jpg)*
 
@@ -62,7 +68,13 @@ Gelişen teknoloji ile bilgisayarların artan hesap güçleri üç boyutlu yönt
 
 **Maddenin ana başlıkları:** Arka plan ve Tarihçe · Metodoloji
 
-**Komşu kavramlar:** [Akışkan](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9Fkan) · [Nümerik analiz](https://tr.wikipedia.org/wiki/N%C3%BCmerik_analiz) · [Veri yapıları](https://tr.wikipedia.org/wiki/Veri_yap%C4%B1lar%C4%B1) · [Akışkanlar mekaniği](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9Fkanlar_mekani%C4%9Fi) · [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik)
+**Komşu kavramlar:**
+
+- [Akışkan](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9Fkan) — Akışkan, sıvıları, gazları, plazmaları ve bazı durumlarda plastik katıları (eriyik) kapsayan, maddenin hallerinin bir altkümesidir.
+- [Nümerik analiz](https://tr.wikipedia.org/wiki/N%C3%BCmerik_analiz) — Sayısal analiz, diğer adıyla numerik analiz veya sayısal çözümleme, matematiksel analiz problemlerinin yaklaşık çözümlerinde kullanılan algoritmaları inceler.
+- [Veri yapıları](https://tr.wikipedia.org/wiki/Veri_yap%C4%B1lar%C4%B1) — Veri yapısı, bilgisayar ortamında verilerin etkin olarak saklanması ve işlenmesi için kullanılan yapı.
+- [Akışkanlar mekaniği](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9Fkanlar_mekani%C4%9Fi) — Akışkanlar mekaniği, akışkanların (sıvılar, gazlar ve plazmalar) davranışlarını ve onlara etkiyen kuvvetleri inceleyen fizik dalı.
+- [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik) — Aerodinamik, hareket eden katı kütlelerin havayla etkileşimlerini inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hesaplamal%C4%B1_ak%C4%B1%C5%9Fkanlar_dinami%C4%9Fi) · CC BY-SA 4.0 — Görsel: Lawrence Livermore National Laboratory · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rayleigh-Taylor_instability.jpg)*
 
@@ -76,7 +88,12 @@ Uçuş simülatörü, pilot eğitimi, tasarımı veya diğer amaçlar için uça
 
 **Maddenin ana başlıkları:** Bibliyografi
 
-**Komşu kavramlar:** [Uçuş](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F) · [Hava yoğunluğu](https://tr.wikipedia.org/wiki/Hava_yo%C4%9Funlu%C4%9Fu) · [Türbülans](https://tr.wikipedia.org/wiki/T%C3%BCrb%C3%BClans) · [Simülasyon](https://tr.wikipedia.org/wiki/Sim%C3%BClasyon)
+**Komşu kavramlar:**
+
+- [Uçuş](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F) — Uçma; bir canlının veya hava aracının yeryüzüne temas etmeden, atmosferde ya da uzayda mesafe katetmesi.
+- [Hava yoğunluğu](https://tr.wikipedia.org/wiki/Hava_yo%C4%9Funlu%C4%9Fu) — Havanın yoğunluğu, atmosferdeki birim hacimdeki havanın kütlesi.
+- [Türbülans](https://tr.wikipedia.org/wiki/T%C3%BCrb%C3%BClans) — Türbülans veya Çalkantı (Latince turbare - dönmek, şaşmak) bir akışkanın hareket hâlindeki düzensizliğidir.
+- [Simülasyon](https://tr.wikipedia.org/wiki/Sim%C3%BClasyon) — Simülasyon veya benzetim, teknik olmayan anlamda bir şeyin benzeri veya sahtesi anlamında kullanılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/U%C3%A7u%C5%9F_sim%C3%BClat%C3%B6r%C3%BC) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Photographer's Mates Airman Chris Howell. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:980310-N-7355H-003_Simulator_Training.jpg)*
 
@@ -92,7 +109,13 @@ Ajan tabanlı modeller, karmaşık olayların görünümünü yeniden yaratma ve
 
 **Maddenin ana başlıkları:** Tarihsel Gelişimi · Teori · Uygulamaları
 
-**Komşu kavramlar:** [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [Özerk](https://tr.wikipedia.org/wiki/%C3%96zerk) · [Oyun teorisi](https://tr.wikipedia.org/wiki/Oyun_teorisi) · [Monte Carlo](https://tr.wikipedia.org/wiki/Monte_Carlo) · [Olay](https://tr.wikipedia.org/wiki/Olay)
+**Komşu kavramlar:**
+
+- [Sistem](https://tr.wikipedia.org/wiki/Sistem) — Dizge ya da sistem, birbiriyle etkileşen veya ilişkili olan, bir bütün oluşturan cisim veya varlıkların bileşkesidir.
+- [Özerk](https://tr.wikipedia.org/wiki/%C3%96zerk) — Özerklik ya da otonomi, başka bir kişi ya da durumdan bağımsız karar verme, kendi kendini yönetebilme yetisi.
+- [Oyun teorisi](https://tr.wikipedia.org/wiki/Oyun_teorisi) — Oyun teorisi veya Oyun kuramı, istatistik, sosyal bilimler (en fazla ekonomide olmak üzere), biyoloji, mühendislik, siyasi bilimler, bilgisayar bilimleri (temel olarak yapay zekâ çalışmaları üzerinde) kullanılan meşhur…
+- [Monte Carlo](https://tr.wikipedia.org/wiki/Monte_Carlo) — Monte Carlo, Monako'nun kumarhaneleriyle bilinen zengin bir semt-şehridir.
+- [Olay](https://tr.wikipedia.org/wiki/Olay) — Olasılık kuramında olay, kendisine bir olasılık değeri atanan sonuç kümesine verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ajan_tabanl%C4%B1_modelleme) · CC BY-SA 4.0 — Görsel: Vassia Atanassova - Spiritia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model-based-reflex-intelligent-agent-bg.png)*
 

@@ -41,7 +41,13 @@ Finansal okuryazarlık, dünyada paranın nasıl kullanıldığını anlayabilme
 
 Ekonomik Kalkınma ve İşbirliği Örgütü (OECD) 2003'te, ortak finansal okuryazarlık ilkeleri yoluyla finansal eğitim ve okuryazarlık standartları geliştirmek amacıyla devletler arası bir proje başlattı. Mart 2008'de OECD finansal eğitim programları, bilgi edinme ve araştırma için dünya çapında bir takas odası olarak hizmet görmeyi amaçlayan Uluslararası Finansal Eğitim Kapısı'nı (International Gateway for Financial Education) başlattı. Birleşik Krallık'ta devlet ve devletin birimleri tarafından bu terimin alternatifi olarak "financial capability" ("finansal yetenek") kullanılmaktadır: Birleşik Krallık'ta Financial Services Authority (FSA) 2003 yılında finansal yeteneğe ilişkin bir ulusal strateji başlattı. ABD ise 2003'te Financial Literacy and Education Commission (Finansal Okuryazarlık ve Eğitim Komisyonu) kurdu.
 
-**Komşu kavramlar:** [Finans](https://tr.wikipedia.org/wiki/Finans) · [Para](https://tr.wikipedia.org/wiki/Para) · [Yatırım](https://tr.wikipedia.org/wiki/Yat%C4%B1r%C4%B1m) · [Avustralya](https://tr.wikipedia.org/wiki/Avustralya) · [Kanada](https://tr.wikipedia.org/wiki/Kanada)
+**Komşu kavramlar:**
+
+- [Finans](https://tr.wikipedia.org/wiki/Finans) — Finans, para, döviz ve sermaye varlıklarının incelenmesi ve disiplinidir.
+- [Para](https://tr.wikipedia.org/wiki/Para) — Para, mal ve hizmetlerin değiş-tokuşu için kullanılan araçlardan en yaygın olanı.
+- [Yatırım](https://tr.wikipedia.org/wiki/Yat%C4%B1r%C4%B1m) — Yatırım, belirli bir kaynağın ya da değerin, gelir sağlamak amacıyla kalıcı bir biçimde kullanılmasıdır.
+- [Avustralya](https://tr.wikipedia.org/wiki/Avustralya) — Avustralya, resmî adıyla Avustralya Kamuvarlığı (İngilizce: Commonwealth of Australia), Güney Yarımkürede yer alan bir kıta ülkesidir.
+- [Kanada](https://tr.wikipedia.org/wiki/Kanada) — Kanada (İngilizce:; Fransızca: ), Kuzey Amerika'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Finansal_okuryazarl%C4%B1k) · CC BY-SA 4.0 — Görsel: Consumer Financial Protection Bureau from United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geraldine_Walsh-_CFPB_Financial_Education_Project_Launch_(13739433415).jpg)*
 
@@ -55,7 +61,9 @@ Bileşik faiz, her devre kazanılan faizin ana paraya ilave edilerek, bu miktara
 
 Faiz hesaplamasında, anapara üzerine hesap dönemi için işletilen faizin anaparaya eklenmediği, böylece her hesap dönemi için aynı kalan anapara üzerinden aynı oranda faiz işletilmesini sağlayan basit faiz yönteminden farklılık içermektedir. Bileşik faiz hesabında, bir hesap dönemi için anaparaya işleyen faiz, hesap dönemi sonunda anaparaya eklenir. Yeni hesap döneminde faiz, önceki dönemde işleyen faizin anaparaya eklenmesiyle bulunan miktar üzerinden işler. Bu şekilde, faize de faiz işletilmiş olur.
 
-**Komşu kavramlar:** [Faiz](https://tr.wikipedia.org/wiki/Faiz)
+**Komşu kavramlar:**
+
+- [Faiz](https://tr.wikipedia.org/wiki/Faiz) — Faiz, ekonomi biliminde iki anlamda kullanılmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bile%C5%9Fik_faiz) · CC BY-SA 4.0 — Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compound_interest.webp)*
 
@@ -69,7 +77,13 @@ Hisse senedi piyasası, işletmeler üzerindeki sahiplik iddialarını temsil ed
 
 Borsaya yatırım genellikle borsalar ve elektronik ticaret platformları aracılığıyla yapılır. Yatırım genellikle akılda bir yatırım stratejisi ile yapılır.
 
-**Komşu kavramlar:** [Hisse senedi](https://tr.wikipedia.org/wiki/Hisse_senedi) · [Stok](https://tr.wikipedia.org/wiki/Stok) · [Borsa](https://tr.wikipedia.org/wiki/Borsa) · [Menkul kıymet](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymet) · [Yatırım](https://tr.wikipedia.org/wiki/Yat%C4%B1r%C4%B1m)
+**Komşu kavramlar:**
+
+- [Hisse senedi](https://tr.wikipedia.org/wiki/Hisse_senedi) — Finans piyasalarında hisse, bir şirketin sermaye stoku içindeki özkaynak sahipliği birimidir ve yatırım fonu, limited ortaklık ve gayrimenkul yatırım ortaklığı birimlerine atıfta bulunabilir.
+- [Stok](https://tr.wikipedia.org/wiki/Stok) — Bir şirketin stoku (aynı zamanda sermaye stoku), şirketin sahipliğinin bölündüğü hisselerin tamamıdır.
+- [Borsa](https://tr.wikipedia.org/wiki/Borsa) — Borsa, alınıp satılabilir menkul kıymetler, stok, hisse senedi, emtialar, döviz, istikraz, vadeli kontratlar ve opsiyon sözleşmelerinin halka açık satıldığı veya satın alındığı organize bir piyasadır.
+- [Menkul kıymet](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymet) — Varlığa dayalı menkul kıymet ya da kısa adıyla menkul kıymet, değiş tokuş edilebilir, devredebilir finansal değer taşıyan enstrümanlara verilen genel ad.
+- [Yatırım](https://tr.wikipedia.org/wiki/Yat%C4%B1r%C4%B1m) — Yatırım, belirli bir kaynağın ya da değerin, gelir sağlamak amacıyla kalıcı bir biçimde kullanılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hisse_senedi_piyasas%C4%B1) · CC BY-SA 4.0 — Görsel: Katrina.Tuliao · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philippine-stock-market-board.jpg)*
 
@@ -89,7 +103,13 @@ Eski metal paralar "sikke" biçiminde adlandırılır. Kazılarda, temel altınd
 
 **Maddenin ana başlıkları:** Para · Sikke · Malzemeler · İslam ülkelerinde · Literatür
 
-**Komşu kavramlar:** [Maden](https://tr.wikipedia.org/wiki/Maden) · [Para](https://tr.wikipedia.org/wiki/Para) · [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) · [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) · [Bakır](https://tr.wikipedia.org/wiki/Bak%C4%B1r)
+**Komşu kavramlar:**
+
+- [Maden](https://tr.wikipedia.org/wiki/Maden) — Maden cevheri ya da kısaca maden ya da cevher, yer kabuğunda iç ve dış doğal etkenlerle oluşan, ekonomik yönden değer taşıyan minerallere verilen ad. Her mineral cevher değeri taşımaz.
+- [Para](https://tr.wikipedia.org/wiki/Para) — Para, mal ve hizmetlerin değiş-tokuşu için kullanılan araçlardan en yaygın olanı.
+- [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) — Altın, kimyasal bir elementtir; kimyasal sembolü Au (Latince aurum'dan), atom numarası 79'dur.
+- [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) — Gümüş, elementlerin periyodik tablosunda simgesi Ag (Ag sembolü Latince argentum kelimesinden gelir) olan, beyaz, parlak, değerli bir metalik element.
+- [Bakır](https://tr.wikipedia.org/wiki/Bak%C4%B1r) — Bakır, Cu sembollü ve 29 atom sayılı bir kimyasal elementtir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Maden%C3%AE_para) · CC BY-SA 4.0 — Görsel: Michael Sander · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiloware.JPG)*
 

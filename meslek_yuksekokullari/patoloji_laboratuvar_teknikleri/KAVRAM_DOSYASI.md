@@ -43,7 +43,13 @@ Histopatoloji, histolojinin hastalıklı dokular üzerine yoğunlaşmış alt da
 
 Histoloji terimi, "doku bilimi" anlamına gelen Yeni Latince histo- + -logy birleşmesinden türetilmiştir. Bu Latince kelimelerin kökenleri aynı anlama gelen Grekçe ἱστός (histos) ve -λογία (logia) kelimelerine dayanır.
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) · [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) · [Organ](https://tr.wikipedia.org/wiki/Organ) · [Anatomi](https://tr.wikipedia.org/wiki/Anatomi)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
+- [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir.
+- [Organ](https://tr.wikipedia.org/wiki/Organ) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [Anatomi](https://tr.wikipedia.org/wiki/Anatomi) — Anatomi (Eski Yunanca ἀνατομή (anatomḗ) 'diseksiyon'), organizmaların ve parçalarının yapısının incelenmesi ile ilgili biyoloji dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Histoloji) · CC BY-SA 4.0 — Görsel: Waughd · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Slide_under_a_microscope.jpg)*
 
@@ -61,7 +67,13 @@ Mikrotomlar incelenecek dokuları bir insan saç telinden daha ince kesebilirler
 
 Mikrotom ilk olarak 1865 yılında İsviçreli anatomist Wilhelm His tarafından keşfedilmiştir.
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Doku](https://tr.wikipedia.org/wiki/Doku) · [Mikroskop](https://tr.wikipedia.org/wiki/Mikroskop) · [Elektron mikroskobu](https://tr.wikipedia.org/wiki/Elektron_mikroskobu) · [Histopatoloji](https://tr.wikipedia.org/wiki/Histopatoloji)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Doku](https://tr.wikipedia.org/wiki/Doku) — Doku, bitki, hayvan ve insan organlarını meydana getiren, şekil ve yapı bakımından benzer olup, aynı vazifeyi gören, birbirleriyle sıkı alâkaları olan aynı kökten gelen hücrelerin topluluğu.
+- [Mikroskop](https://tr.wikipedia.org/wiki/Mikroskop) — Mikroskop (Yunanca: μικρός mikrós, "küçük"; σκοπεῖν skopeîn, "görüntü"), çıplak gözle görülemeyecek kadar küçük cisimlerin birkaç çeşit mercek yardımıyla büyütülerek görüntüsünün incelenmesini sağlayan bir alettir.
+- [Elektron mikroskobu](https://tr.wikipedia.org/wiki/Elektron_mikroskobu) — Elektron mikroskobu, elektron demetlerini görüntüleme sağlamak için kullanan ve ışık mikroskobu ile görüntülenemeyen daha küçük objelerin imgelenmesine imkân veren bir mikroskoptur.
+- [Histopatoloji](https://tr.wikipedia.org/wiki/Histopatoloji) — Histopatoloji ya da patolojik histoloji, hastalıklı dokunun histolojik incelenmesinde uzmanlaşan patoloji dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikrotom) · CC BY-SA 4.0 — Görsel: Michal Maňas · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electrical_microtome.jpg)*
 
@@ -79,7 +91,10 @@ HxE boyamada hücrelerin yanı sıra intranüklear, intrasitoplazmik inklüzyon 
 
 **Maddenin ana başlıkları:** Boya solüsyonlarının hazırlanması · Protokol
 
-**Komşu kavramlar:** [Patoloji](https://tr.wikipedia.org/wiki/Patoloji) · [Histolojik](https://tr.wikipedia.org/wiki/Histolojik)
+**Komşu kavramlar:**
+
+- [Patoloji](https://tr.wikipedia.org/wiki/Patoloji) — Patoloji (Tıbbi Patoloji), hastalık (Yunanca pathos) çalışması ve bilimi (Yunanca logos) kelimelerinin birleşmesi ile oluşmuş hastalıklar bilimi anlamına gelen bir sözcüktür.
+- [Histolojik](https://tr.wikipedia.org/wiki/Histolojik) — Histoloji veya doku bilimi, bitki ve hayvan dokularının bileşimini ve yapısını özelleşmiş işlevleriyle bağlantılı olarak inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hematoksilen-Eozin_Boyas%C4%B1) · CC BY-SA 4.0 — Görsel: Mikael Häggström, M.D. Author info - Reusing images- Conflicts of… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eosinophilic,_basophilic,_chromophobic_and_amphophilic_staining.png)*
 
@@ -99,7 +114,9 @@ Amerika'da patoloji anatomik patoloji ve klinik patoloji olarak ayrılmaktadır.
 
 **Maddenin ana başlıkları:** Patolojinin tarihçesi · Ana inceleme alanları · Kullanılan inceleme yöntemleri · Tıbbî patolojinin alt dalları[8] · Patolojik sıfatı ve kullanımı · Önerilen okumalar
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Patoloji) · CC BY-SA 4.0 — Görsel: Linda Bartlett (Photographer) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pathologists_looking_into_microscopes_(1).jpg)*
 

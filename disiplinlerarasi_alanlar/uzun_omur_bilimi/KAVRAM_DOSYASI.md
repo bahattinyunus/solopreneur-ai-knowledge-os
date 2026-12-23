@@ -34,7 +34,12 @@ Hayatın uzatılması bilimi, ayrıca yaşlanma karşıtı tıp, süresiz hayat 
 
 Beslenme, fiziki uygunluk, cilt bakımı, hormon yenilenmesi, vitaminler, takviyeler ve şifalı otlar gibi yaşlanma karşıtı iddialı ürünlerin satışı çok karlı, global bir endüstridir. ABD pazarı yılda yaklaşık \$50 milyar üretir. Bazı tıp uzmanları bu tür ürünlerin kullanımıyla ilgili, yaşlanma sürecinin etkilendiği kanıtlanmadığını söyler. Bu pazarlanan ürünlerin yararları ile ilgili birçok iddia, Amerikan Tıp Derneği (İngilizce: American Medical Association) dahil, tıbbi uzmanlar tarafından tamamen eleştirilmiştir.
 
-**Komşu kavramlar:** [Biyomedikal](https://tr.wikipedia.org/wiki/Biyomedikal) · [Gerontoloji](https://tr.wikipedia.org/wiki/Gerontoloji) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Tıb](https://tr.wikipedia.org/wiki/T%C4%B1b)
+**Komşu kavramlar:**
+
+- [Biyomedikal](https://tr.wikipedia.org/wiki/Biyomedikal) — Biyomedikal teknoloji ve biyoteknoloji, esas olarak tıpta teşhis ve tedavi amacıyla kullanılabilecek tüm madde, malzeme, aparat ve cihazların üretimi ile ilgilenen disiplinlerarası bir teknoloji dalıdır.
+- [Gerontoloji](https://tr.wikipedia.org/wiki/Gerontoloji) — Gerontoloji veya jerontoloji (Antik Yunanca γέρων (géron), “ihtiyar” + λόγος (lógos), “ilim”) yaşlanmanın ve yaşlılığın bilimi anlamına gelmektedir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Tıb](https://tr.wikipedia.org/wiki/T%C4%B1b) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hayat%C4%B1n_uzat%C4%B1lmas%C4%B1) · CC BY-SA 4.0 — Görsel: LBM1948 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan,_N.Y.C._1997_51.jpg)*
 
@@ -54,7 +59,13 @@ Memeli telomerleri, canlı türüne, hücre türüne ve genetik geçmişe bağl�
 
 **Maddenin ana başlıkları:** Yapıları · Hücre yaşlanması ve Telomerler
 
-**Komşu kavramlar:** [Ökaryot](https://tr.wikipedia.org/wiki/%C3%96karyot) · [Kromozom](https://tr.wikipedia.org/wiki/Kromozom) · [Gen](https://tr.wikipedia.org/wiki/Gen) · [Heterokromatin](https://tr.wikipedia.org/wiki/Heterokromatin) · [DNA](https://tr.wikipedia.org/wiki/DNA)
+**Komşu kavramlar:**
+
+- [Ökaryot](https://tr.wikipedia.org/wiki/%C3%96karyot) — Ökaryotlar (Latince: Eukaryota), hücrelerinde bir çekirdek ve genellikle de organeller içeren bir canlılar grubu olup bilimsel sınıflandırmada arkeler ve bakterilerle beraber tüm canlıları kapsayan üç ana gruptan…
+- [Kromozom](https://tr.wikipedia.org/wiki/Kromozom) — Kromozom (Yunanca: chromos (renk), soma (vücut)); DNA'nın "histon" proteinleri etrafına sarılmasıyla, yoğunlaşarak oluşturduğu, canlılarda kalıtımı sağlayan genetik birimlerdir.
+- [Gen](https://tr.wikipedia.org/wiki/Gen) — Gen, bir kalıtım birimidir. Bir DNA'nın belirli bir kısmını oluşturan nükleotid dizisidir.
+- [Heterokromatin](https://tr.wikipedia.org/wiki/Heterokromatin) — Heterokromatin, interfaz aşamasında yoğunlaşmış halde bulunan kromatindir.
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Telomer) · CC BY-SA 4.0 — Görsel: Courtesy: National Human Genome Research Institute. This version: San… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chromosom_und_DNA.png)*
 

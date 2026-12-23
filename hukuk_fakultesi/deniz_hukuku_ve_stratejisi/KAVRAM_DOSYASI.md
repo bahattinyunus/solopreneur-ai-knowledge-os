@@ -48,7 +48,13 @@ Birleşmiş Milletler Genel Sekreteri, onay ve katılım belgelerini kabul etmek
 
 **Maddenin ana başlıkları:** Arka plan
 
-**Komşu kavramlar:** [Birleşmiş Milletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Jamaika](https://tr.wikipedia.org/wiki/Jamaika) · [Montego Bay](https://tr.wikipedia.org/wiki/Montego_Bay) · [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Birleşmiş Milletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) — Birleşmiş Milletler (İngilizce: United Nations), resmî kısaltmasıyla BM (İngilizce: UN), 26 Haziran 1945 tarihinde Birleşmiş Milletler Antlaşması'nın imzalanmasıyla kurulan, uluslararası barış ve güvenliği korumak,…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Jamaika](https://tr.wikipedia.org/wiki/Jamaika) — Jamaika, Karayipler'de 10.990 kilometrekare (4.240 mil kare) alanı kaplayan bir ada ülkesidir.
+- [Montego Bay](https://tr.wikipedia.org/wiki/Montego_Bay) — Montego Bay, Jamaika'da yer alan aynı zamanda da St. James ilçesi'nin başkenti olan şehirdir.
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi) · CC BY-SA 4.0 — Görsel: Original uploader was Japinderum at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Convention_on_the_Law_of_the_Sea.png)*
 
@@ -68,7 +74,13 @@ Türkiye, anlaşmanın aksine, Girit ya da Sicilya gibi üzerinde yerleşim olan
 
 **Maddenin ana başlıkları:** Tanımı · Alanlarına göre sıralama · [6][7] Kaynakça
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Birleşmiş Milletler Deniz Hukuku Sözleşmesi](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi) · [Karasuları](https://tr.wikipedia.org/wiki/Karasular%C4%B1) · [Kıta sahanlığı](https://tr.wikipedia.org/wiki/K%C4%B1ta_sahanl%C4%B1%C4%9F%C4%B1) · [Deniz mili](https://tr.wikipedia.org/wiki/Deniz_mili)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Birleşmiş Milletler Deniz Hukuku Sözleşmesi](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi) — Birleşmiş Milletler Deniz Hukuku Sözleşmesi (İngilizce: United Nations Convention on the Law of the Sea - UNCLOS ), aynı zamanda Deniz Hukuku Sözleşmesi veya Deniz Hukuku Antlaşması olarak da adlandırılır.
+- [Karasuları](https://tr.wikipedia.org/wiki/Karasular%C4%B1) — Karasuları, egemen bir devletin kara topraklarına bitişik, genişliğini uluslararası hukuka göre kendisinin belirlediği, hakimiyeti kıyı devletine ait olan deniz alanını belirler.
+- [Kıta sahanlığı](https://tr.wikipedia.org/wiki/K%C4%B1ta_sahanl%C4%B1%C4%9F%C4%B1) — Kıta sahanlığı, jeolojik olarak ülkeyi oluşturan kara parçasının deniz altındaki uzantısıdır ve kıtanın bitip okyanusun başladığı kıtasal çizgiye kadardır.
+- [Deniz mili](https://tr.wikipedia.org/wiki/Deniz_mili) — Deniz mili (sembolü M, NM veya nmi) bir boylamın bir dakikalık yay parçasına karşılık gelen uzunluk birimi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCnhas%C4%B1r_ekonomik_b%C3%B6lge) · CC BY-SA 4.0 — Görsel: Dr. Jean-Paul Rodrigue · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Exclusive_Economic_Zones_by_boundary_type.png)*
 
@@ -86,7 +98,11 @@ Devletler kara topraklarında sahip olduğu haklara; karasularında, karasuları
 
 **Maddenin ana başlıkları:** Tarihi süreç · Türkiye karasuları · Yunanistan karasuları
 
-**Komşu kavramlar:** [Uluslararası hukuk](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_hukuk) · [Hakimiyet](https://tr.wikipedia.org/wiki/Hakimiyet) · [Uluslararası sular](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_sular)
+**Komşu kavramlar:**
+
+- [Uluslararası hukuk](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_hukuk) — Uluslararası hukuk veya devletlerarası hukuk, uluslararası ilişkiler altında bir disiplin olmasının yanı sıra kamu hukukunun bir dalıdır.
+- [Hakimiyet](https://tr.wikipedia.org/wiki/Hakimiyet) — Egemenlik ya da hâkimiyet, bir toprak parçası ya da mekân üzerindeki kural koyma gücü ve hukuk yaratma kudretidir.
+- [Uluslararası sular](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_sular) — Uluslararası sular, denizlerde karasuları sınırlarının egemenlik sahasını belirlediği alanın dışında kalan uluslararası bölgedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Karasular%C4%B1) · CC BY-SA 4.0 — Görsel: U.S. Department of State as modified by NOAA to add Three Nautical… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maritime_Zones_under_International_Law.png)*
 
@@ -118,7 +134,13 @@ Savaş gemileri ve kamuya ait gemiler dışında hacmi 18 gros tonilatoyu (50,94
 
 **Maddenin ana başlıkları:** Gemi · Gemi Sicili · Gemi ipoteği · Türk bayrağı çekme hakkı · Donatan · Navlun Sözleşmeleri · Denizde Yolcu Taşıma Sözleşmesi · Müşterek Avarya
 
-**Komşu kavramlar:** [Türk Ticaret Kanunu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Ticaret_Kanunu) · [Yolcu](https://tr.wikipedia.org/wiki/Yolcu) · [Birleşmiş Milletler Deniz Hukuku Sözleşmesi](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi) · [Fatura](https://tr.wikipedia.org/wiki/Fatura) · [Gemi inşaatı ve deniz mühendisliği](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_deniz_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Türk Ticaret Kanunu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Ticaret_Kanunu) — Türk Ticaret Kanunu, Türkiye Büyük Millet Meclisinde 13 Ocak 2011'de kabul edilen, 14 Şubat 2011'de Resmî gazetede yayınlanarak yürürlüğe giren 6102 sayılı Kanun, 29 Haziran 1956 tarihli ve 6762 sayılı eski kanunu…
+- [Yolcu](https://tr.wikipedia.org/wiki/Yolcu) — Yolcu, bir araçta seyahat eden ancak içinde olduğu aracın kullanımında ya da gittiği yere gitmesinde etkili olmayan kişilere verilen genel bir isimdir.
+- [Birleşmiş Milletler Deniz Hukuku Sözleşmesi](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Deniz_Hukuku_S%C3%B6zle%C5%9Fmesi) — Birleşmiş Milletler Deniz Hukuku Sözleşmesi (İngilizce: United Nations Convention on the Law of the Sea - UNCLOS ), aynı zamanda Deniz Hukuku Sözleşmesi veya Deniz Hukuku Antlaşması olarak da adlandırılır.
+- [Fatura](https://tr.wikipedia.org/wiki/Fatura) — Fatura, satıcı firma tarafından alıcı firma adına tanzim edilen, mal veya hizmetin satıldığını gösteren bir belgedir.
+- [Gemi inşaatı ve deniz mühendisliği](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_deniz_m%C3%BChendisli%C4%9Fi) — Gemi inşaatı ve deniz mühendisliği, gemilerin, yatların, denizaltıların ve petrol platformları gibi açık deniz yapılarının tasarım, analiz ve üretim süreçlerini kapsayan bir mühendislik disiplinidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Deniz_ticareti_hukuku) · CC BY-SA 4.0 — Görsel: Authors of the study: Marcus Eriksen, Win Cowger, Lisa M. Erdle,… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:International_policy_interventions_and_maritime_law_against_marine_plastic_pollution.png)*
 

@@ -45,7 +45,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Çeviri tarihi · Çeviri Bilimi - Çeviribilim · Çeviri süreci · Çeviri sorunları · Çeviride eşdeğerlik · Yazılı ve sözlü çeviri · Çevirmenin özellikleri · Kitap çevirisi
 
-**Komşu kavramlar:** [Dil](https://tr.wikipedia.org/wiki/Dil) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Çevirmen](https://tr.wikipedia.org/wiki/%C3%87evirmen) · [Mütercim](https://tr.wikipedia.org/wiki/M%C3%BCtercim) · [Tercüman](https://tr.wikipedia.org/wiki/Terc%C3%BCman)
+**Komşu kavramlar:**
+
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Çevirmen](https://tr.wikipedia.org/wiki/%C3%87evirmen) — Çevirmen bir metni veya sözlü iletişimi bir dilden başka bir dile çevirmeyi meslek edinen kişiye denir.
+- [Mütercim](https://tr.wikipedia.org/wiki/M%C3%BCtercim) — Çevirmen bir metni veya sözlü iletişimi bir dilden başka bir dile çevirmeyi meslek edinen kişiye denir.
+- [Tercüman](https://tr.wikipedia.org/wiki/Terc%C3%BCman) — Tercüman, Orta Doğu'nun Türkçe, Arapça ve Farsça konuşulan ülkeleri ve politikaları ile Avrupa'daki büyükelçilikler, konsolosluklar, konsolosluk yardımcıları ve ticaret merkezleri arasında tercüman ve resmî rehberdi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87eviri) · CC BY-SA 4.0 — Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG)*
 
@@ -65,7 +71,9 @@ Interpretation is an ancient human activity which predates the invention of writ
 
 **Maddenin ana başlıkları:** History · Etymology · Modes · Types · Modalities · Venues · Associations · Certifications
 
-**Komşu kavramlar:** [Translation](https://en.wikipedia.org/wiki/Translation)
+**Komşu kavramlar:**
+
+- [Translation](https://en.wikipedia.org/wiki/Translation) — Translation, in reference to language, is the communication of the meaning of a source-language text by means of an equivalent target-language text.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Language_interpretation) · CC BY-SA 4.0 — Görsel: Ed Edahl · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FEMA_-_18226_-_Photograph_by_Ed_Edahl_taken_on_10-31-2005_in_Texas.jpg)*
 
@@ -85,7 +93,13 @@ Yüzyıllar boyunca çözülemeyen bir sır olarak kalan hiyeroglif, Napolyon'un
 
 **Maddenin ana başlıkları:** Rosetta Taşı'nda yazanlar · Tarih · Keşfi
 
-**Komşu kavramlar:** [MÖ 196](https://tr.wikipedia.org/wiki/M%C3%96_196) · [Mısır](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r) · [Ptolemaios Hanedanı](https://tr.wikipedia.org/wiki/Ptolemaios_Hanedan%C4%B1) · [V. Ptolemaios](https://tr.wikipedia.org/wiki/V._Ptolemaios) · [Granodiyorit](https://tr.wikipedia.org/wiki/Granodiyorit)
+**Komşu kavramlar:**
+
+- [MÖ 196](https://tr.wikipedia.org/wiki/M%C3%96_196)
+- [Mısır](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r) — Mısır (Arapça: مصر, romanize: Mısr), resmî adıyla Mısır Arap Cumhuriyeti, Afrika'nın kuzeydoğu köşesi ile Sina Yarımadası üzerinden Asya'nın güneybatı köşesini kapsayan bir ülkedir.
+- [Ptolemaios Hanedanı](https://tr.wikipedia.org/wiki/Ptolemaios_Hanedan%C4%B1) — Ptolemaios hanedanı ya da Batlamyus Hânedânı, Mısır'da MÖ 305 ile MÖ 30 yılları arasında yönetimde bulunmuş bir hanedandı.
+- [V. Ptolemaios](https://tr.wikipedia.org/wiki/V._Ptolemaios) — V. Ptolemaios Epiphanes (Yunanca: Πτολεμαῖος Ἐπιφανής Εὐχάριστος, Ptolemaĩos Epiphanḗs Eucharistos "Görünen Tanrı, Hayırsever Ptolemaios, "; 9 Ekim 210 - Eylül 180), IV. Ptolemaios Filopater ve Mısırlı III.
+- [Granodiyorit](https://tr.wikipedia.org/wiki/Granodiyorit) — Granodiyorit, granite benzer, ancak ortoklaz feldispattan daha fazla plajiyoklaz feldispat içeren iri taneli (faneritik) müdahaleci bir magmatik kayaçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rosetta_Ta%C5%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG)*
 
@@ -105,7 +119,13 @@ Sözlüklerde madde başlarını a-be-ce sırası takip eder. Arap harfli eski s
 
 **Maddenin ana başlıkları:** Türk sözlükleri · Türkçe Sözlük Kaynakçası · Türk Diyalektleri Sözlük Kaynakçası · Büyük sözlüklerin listesi · Yayımcılar
 
-**Komşu kavramlar:** [Lügat](https://tr.wikipedia.org/wiki/L%C3%BCgat) · [Kelime](https://tr.wikipedia.org/wiki/Kelime) · [Kamus](https://tr.wikipedia.org/wiki/Kamus) · [Leksikografi](https://tr.wikipedia.org/wiki/Leksikografi) · [Kitap](https://tr.wikipedia.org/wiki/Kitap)
+**Komşu kavramlar:**
+
+- [Lügat](https://tr.wikipedia.org/wiki/L%C3%BCgat) — Sözlük veya lügat, bir dilin veya dillerin kelime haznesini (sözvarlığını), söyleyiş ve yazılış şekilleriyle veren, sözcüğün kökünü esas alarak, bunların başka unsurlarla kurdukları sözleri ve anlamlarını, değişik…
+- [Kelime](https://tr.wikipedia.org/wiki/Kelime) — Kelime veya sözcük, tek başına anlamlı, bir ya da birbirine bağlı birden fazla biçimbirimden (morfem) oluşan, ses değeri taşıyan dil birimidir.
+- [Kamus](https://tr.wikipedia.org/wiki/Kamus) — Sözlük veya lügat, bir dilin veya dillerin kelime haznesini (sözvarlığını), söyleyiş ve yazılış şekilleriyle veren, sözcüğün kökünü esas alarak, bunların başka unsurlarla kurdukları sözleri ve anlamlarını, değişik…
+- [Leksikografi](https://tr.wikipedia.org/wiki/Leksikografi)
+- [Kitap](https://tr.wikipedia.org/wiki/Kitap) — Kitap ya da betik, bir kenarından birleştirilerek dışına kapak takılmış, yani ciltlenmiş kâğıt, parşömen, vb. malzemeden üretilmiş üzeri baskılı sayfaların bir araya gelmesiyle oluşan okumalıktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C3%B6zl%C3%BCk) · CC BY-SA 4.0 — Görsel: Langenscheidt · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woerterbuchstapel_Langenscheidt.jpg)*
 

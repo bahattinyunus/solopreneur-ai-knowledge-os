@@ -48,7 +48,13 @@ Tarihin nihai amacı, insanın kendini tanımasıdır. 20. yüzyıl tarihçisi R
 
 **Maddenin ana başlıkları:** Tarihin tarihçesi · Tarihi kaynaklar ve yöntemler · Tarih Yazıcılığı Çeşitleri · Diğer Bakışlar · Tarihin yararlandığı bilimler
 
-**Komşu kavramlar:** [Geçmiş zaman](https://tr.wikipedia.org/wiki/Ge%C3%A7mi%C5%9F_zaman) · [Zaman](https://tr.wikipedia.org/wiki/Zaman) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) · [Sunum](https://tr.wikipedia.org/wiki/Sunum)
+**Komşu kavramlar:**
+
+- [Geçmiş zaman](https://tr.wikipedia.org/wiki/Ge%C3%A7mi%C5%9F_zaman) — Geçmiş zaman, dil bilgisinde şu andan ya da geçmiş veya gelecekteki herhangi bir olaydan önce yaşanmış bir olayı veya durumu anlatan zamandır.
+- [Zaman](https://tr.wikipedia.org/wiki/Zaman) — Zaman veya vakit, ölçülmüş veya ölçülebilen bir dönem, uzaysal boyutu olmayan bir süreklilik.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) — Kuruluş, kurum, organizasyon veya teşkilat; ortak bir amaç çerçevesinde kurulmuş, ortak bir çalışma düzenine sahip, kendi verimini yönetebilen toplumsal bir düzendir.
+- [Sunum](https://tr.wikipedia.org/wiki/Sunum) — Sunum bir grupla konuşmak, bir toplantıya gitmek veya bir ekibin brifingi gibi çeşitli konuşma durumlarına uyarlanabilen bir iletişim aracıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tarih) · CC BY-SA 4.0 — Görsel: Carstian Luyckx · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carstian_Luyckx_-_Still_life_with_a_globe,_books,_shells_and_corals_resting_on_a_stone_ledge.jpg)*
 
@@ -66,7 +72,13 @@ Herodot, antik dönemde eserindeki "efsaneler ve hayalî hikayeler" nedeniyle el
 
 **Maddenin ana başlıkları:** Yaşamı · Tarihteki yeri · Dipnot
 
-**Komşu kavramlar:** [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Halikarnas](https://tr.wikipedia.org/wiki/Halikarnas) · [Tarih](https://tr.wikipedia.org/wiki/Tarih) · [Tarihçi](https://tr.wikipedia.org/wiki/Tarih%C3%A7i) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya)
+**Komşu kavramlar:**
+
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Halikarnas](https://tr.wikipedia.org/wiki/Halikarnas) — Halikarnas (Yunanca: Αλικαρνασσός, romanize: Halikarnassos), günümüzde Muğla'nın Bodrum ilçesinde bulunan, Karya dönemine ait antik yerleşimdir.
+- [Tarih](https://tr.wikipedia.org/wiki/Tarih) — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
+- [Tarihçi](https://tr.wikipedia.org/wiki/Tarih%C3%A7i) — Tarihçi, tarih bilimi ile ilgilenen, geçmişe ilişkin olayları yer ve zaman göstererek araştıran ve sebep-sonuç ilişkisine bağlı sistemli bilgilerle uğraşan kişilere denir.
+- [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Herodot) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg)*
 
@@ -84,7 +96,13 @@ Bayeux İşlemesi'ne kanaviçe anlamına gelen tapestry dense de aslında bez ü
 
 **Maddenin ana başlıkları:** Kökeni · Yapımı ve kullanılan teknik · Öykü · Gizli kalan yanlar · Güvenilirlik · Aslının aynı kopyaları · Popüler kültürdeki yeri · Konuyla ilgili yazılan eserler
 
-**Komşu kavramlar:** [Bayeux](https://tr.wikipedia.org/wiki/Bayeux) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Eski İngilizce](https://tr.wikipedia.org/wiki/Eski_%C4%B0ngilizce) · [Hastings Muharebesi](https://tr.wikipedia.org/wiki/Hastings_Muharebesi) · [Normanlar](https://tr.wikipedia.org/wiki/Normanlar)
+**Komşu kavramlar:**
+
+- [Bayeux](https://tr.wikipedia.org/wiki/Bayeux) — Bayeux, Fransa'nın Normandiya bölgesinde ve Calvados departmanında bulunan bir komündür.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Eski İngilizce](https://tr.wikipedia.org/wiki/Eski_%C4%B0ngilizce) — Eski İngilizce (eski İngilizce Anglo-Saxon ya da Anglosaksonların kendi verdikleri adla Englisc) şu anki İngiltere olan bölgenin belli bölümlerinde ve Güney İskoçya'da 5. yüzyılın ortalarından 12. yüzyılın ortalarına…
+- [Hastings Muharebesi](https://tr.wikipedia.org/wiki/Hastings_Muharebesi) — Hastings Muharebesi, 14 Ekim 1066'da Normandiya Dükü William önderliğindeki Norman-Fransız ordusuyla İngiltere'nin Anglosakson Kralı Harold Godwinson önderliğindeki İngiliz ordusu arasında gerçekleşen ve İngiltere'nin…
+- [Normanlar](https://tr.wikipedia.org/wiki/Normanlar) — Normanlar (kuzeyli adamlar), MS 912 yılından itibaren Normandiya'ya yerleşen Frenk ve İskandinav karışımı halk.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bayeux_%C4%B0%C5%9Flemesi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png)*
 
@@ -100,7 +118,13 @@ Bayeux İşlemesi'ne kanaviçe anlamına gelen tapestry dense de aslında bez ü
 
 **Maddenin ana başlıkları:** Kuşatma öncesi · Kuşatma · Son hücum · Sonuçları · Efsaneler ve söylentiler · İstanbul'un ismi · Popüler kültür
 
-**Komşu kavramlar:** [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) · [Konstantinopolis](https://tr.wikipedia.org/wiki/Konstantinopolis) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [II. Mehmed](https://tr.wikipedia.org/wiki/II._Mehmed) · [I. Mehmed](https://tr.wikipedia.org/wiki/I._Mehmed)
+**Komşu kavramlar:**
+
+- [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) — İstanbul, Türkiye'nin ekonomik, kültürel ve tarihî merkezini oluşturan en kalabalık şehridir.
+- [Konstantinopolis](https://tr.wikipedia.org/wiki/Konstantinopolis) — Konstantinopolis, Roma İmparatorluğu (330-395), Bizans İmparatorluğu (395-1204 ve 1261-1453), Latin İmparatorluğu (1204-1261) ve Osmanlı İmparatorluğu'na (1453-1922) başkentlik yapmış tarihî bir şehir.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [II. Mehmed](https://tr.wikipedia.org/wiki/II._Mehmed) — II. Mehmed (Osmanlıca: محمد ثانى, romanize: Meḥemmed-i Sânî), bilinen adıyla Fâtih Sultan Mehmed ya da kısaca Fâtih (30 Mart 1432, Edirne - 3 Mayıs 1481, Gebze), Osmanlı İmparatorluğu'nun yedinci padişahıdır.
+- [I. Mehmed](https://tr.wikipedia.org/wiki/I._Mehmed) — I. Mehmed veya Çelebi Mehmed (Osmanlı Türkçesi: چلبی محمد - Çelebi Mehmed; 1386, Edirne - 26 Mayıs 1421, Edirne), beşinci Osmanlı padişahı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0stanbul%27un_Fethi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg)*
 

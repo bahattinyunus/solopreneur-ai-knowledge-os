@@ -44,7 +44,12 @@ Manastır binaları genellikle kilise, yemekhane, yatakhane, kütüphane, revir 
 
 **Maddenin ana başlıkları:** Etimoloji · Manastır hayatı
 
-**Komşu kavramlar:** [Hristiyanlık](https://tr.wikipedia.org/wiki/Hristiyanl%C4%B1k) · [Budizm](https://tr.wikipedia.org/wiki/Budizm) · [Hinduizm](https://tr.wikipedia.org/wiki/Hinduizm) · [Kütüphane](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane)
+**Komşu kavramlar:**
+
+- [Hristiyanlık](https://tr.wikipedia.org/wiki/Hristiyanl%C4%B1k) — Hristiyanlık, İsevîlik veya Nasranîlik, Nasıralı İsa'nın (Yeşua) yaşamına, öğretilerine ve vaazlarına dayanan, tek Tanrılı İbrahimî bir dindir.
+- [Budizm](https://tr.wikipedia.org/wiki/Budizm) — Budizm, bir dindir. İlk önce Hindistan’da ortaya çıkmış, daha sonra zaman içinde Güneydoğu ve Doğu Asya’da (Çin, Japonya, Kore, Moğolistan, Nepal, Sri Lanka, Tayland ve Tibet gibi ülkelerde) yayılmıştır.
+- [Hinduizm](https://tr.wikipedia.org/wiki/Hinduizm) — Hinduizm (Sanātana Dharma - सनातन धर्म, "Ezeli-Ebedi Töre" veya Vaidika-Dharma - वैदिक धर्म, "Vedik Töre"), çok kapsamlı inanç ve yaşam felsefesinin toplamıdır.
+- [Kütüphane](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) — Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kullanılan ‘bibliothek’ kelimesinin aslı Eski Yunancadır ve biblion kitap, baskılı ürünlerin saklandığı yer demektir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Manast%C4%B1r) · CC BY-SA 4.0 — Görsel: Rajani Gairshail · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dechen_Choekhor_Mahavihara_,_Sarabai,_Kullu_(_Himachal_Pradesh).jpg)*
 
@@ -60,7 +65,13 @@ Meditasyon, birçok kültürde ve dinde uygulanan manevi bir arınma tekniğidir
 
 **Maddenin ana başlıkları:** Meditasyonun amacı · Meditasyon teknikleri · Meditasyonun etkileri · Uzakdoğu’dan esinlenmiş yeni meditasyon teknikleri · Meditasyon’un Doğulu ve Batılı tarafından yorumlanma farkı · Dinsel sistemlerde meditasyon · Meditasyonun faydaları · Meditasyon üzerine araştırmalar
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Budizm](https://tr.wikipedia.org/wiki/Budizm) · [Hindistan](https://tr.wikipedia.org/wiki/Hindistan) · [Taoizm](https://tr.wikipedia.org/wiki/Taoizm) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Budizm](https://tr.wikipedia.org/wiki/Budizm) — Budizm, bir dindir. İlk önce Hindistan’da ortaya çıkmış, daha sonra zaman içinde Güneydoğu ve Doğu Asya’da (Çin, Japonya, Kore, Moğolistan, Nepal, Sri Lanka, Tayland ve Tibet gibi ülkelerde) yayılmıştır.
+- [Hindistan](https://tr.wikipedia.org/wiki/Hindistan) — Hindistan, resmî adıyla Hindistan Cumhuriyeti (Hintçe: भारत गणराज्य Bhārat Gaṇarājya), Güney Asya'da bir ülkedir.
+- [Taoizm](https://tr.wikipedia.org/wiki/Taoizm) — Taoizm (Daoizm, Dao Öğretisi), Antik Çin'de ortaya çıkmıştır ve temeli Laozi'nın yazılı eseri Dao De Jing'e dayanan bir öğretidir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Meditasyon) · CC BY-SA 4.0 — Görsel: 尹真人 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%80%A7%E5%91%BD%E5%9C%AD%E6%97%A8_%E4%B8%AD%E5%BF%83%E5%9C%96.png)*
 
@@ -76,7 +87,13 @@ Zen, diğer Budist okulların arasından aydınlanma amacıyla yapılan meditasy
 
 **Maddenin ana başlıkları:** Zen okulunun kökeni · Zen Öğreti ve Pratikleri · Zen ve Sanat · Batı'da Zen · Kitaplar
 
-**Komşu kavramlar:** [Japonca](https://tr.wikipedia.org/wiki/Japonca) · [Hiragana](https://tr.wikipedia.org/wiki/Hiragana) · [Hindistan](https://tr.wikipedia.org/wiki/Hindistan) · [Dhyana](https://tr.wikipedia.org/wiki/Dhyana) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in)
+**Komşu kavramlar:**
+
+- [Japonca](https://tr.wikipedia.org/wiki/Japonca) — Japonca (日本語, Nihongo), Japonlar tarafından konuşulan Japon dil ailesine bağlı bir dildir.
+- [Hiragana](https://tr.wikipedia.org/wiki/Hiragana) — Hiragana (平仮名, ひらがな): Japonca yazmak için kullanılan hece yazısı.
+- [Hindistan](https://tr.wikipedia.org/wiki/Hindistan) — Hindistan, resmî adıyla Hindistan Cumhuriyeti (Hintçe: भारत गणराज्य Bhārat Gaṇarājya), Güney Asya'da bir ülkedir.
+- [Dhyana](https://tr.wikipedia.org/wiki/Dhyana) — Sanskritçe dhyāna (ध्यान dhyāna) veya Pāli dilinde jhāna, meditasyonda samadhiye ulaşmak için varılan bir aşamayı ifade eder.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Zen) · CC BY-SA 4.0 — Görsel: Christopher J. Fynn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ashtamangala_Lotus.svg)*
 
@@ -88,7 +105,13 @@ Zen, diğer Budist okulların arasından aydınlanma amacıyla yapılan meditasy
 
 Scriptorium, Orta Çağda el yazması kitapların üretildiği ve kopyalandığı atölyelerdir. Bu atölyeler genellikle manastır içinde bulunur ve kopyalama işi keşişler tarafından yapılırdı. Manastırlarda en çok çoğaltılan eserler dinsel metinlerdir.
 
-**Komşu kavramlar:** [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F) · [El yazması](https://tr.wikipedia.org/wiki/El_yazmas%C4%B1) · [Atölye](https://tr.wikipedia.org/wiki/At%C3%B6lye) · [Manastır](https://tr.wikipedia.org/wiki/Manast%C4%B1r) · [Keşiş](https://tr.wikipedia.org/wiki/Ke%C5%9Fi%C5%9F)
+**Komşu kavramlar:**
+
+- [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F) — Orta Çağ, tarihçiler tarafından 5. yüzyılın sonlarından 15. yüzyılın sonlarına kadar sürdüğü söylenen tarihî dönemi ifade eden kavramdır.
+- [El yazması](https://tr.wikipedia.org/wiki/El_yazmas%C4%B1) — Elyazması ya da el yazması, elle yazılan ve çizimleri yapılan; genellikle edebî, sanatsal ya da tarihî önemi haiz kitap.
+- [Atölye](https://tr.wikipedia.org/wiki/At%C3%B6lye) — Atölye, hem alet hem de araç ve makinelerle sağlanan bir odadır.
+- [Manastır](https://tr.wikipedia.org/wiki/Manast%C4%B1r) — Manastır, din görevlilerinin ve kendini dine adayan kimselerin bir arada yaşadığı dinî yapıdır.
+- [Keşiş](https://tr.wikipedia.org/wiki/Ke%C5%9Fi%C5%9F) — Keşiş, Hristiyanlık'ta evlenmemiş, manastırda yaşayan rahip ve rahibe.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Scriptorium) · CC BY-SA 4.0 — Görsel: Medieval scribe and illuminator · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BL_Royal_Vincent_of_Beauvais.jpg)*
 

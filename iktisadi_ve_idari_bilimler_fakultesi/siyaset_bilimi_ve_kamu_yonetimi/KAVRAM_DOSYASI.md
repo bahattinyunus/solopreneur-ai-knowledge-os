@@ -48,7 +48,13 @@ Siyaset bilimi metodolojik olarak çeşitlidir ve psikoloji, sosyal araştırma 
 
 **Maddenin ana başlıkları:** Siyaset biliminin alanları · Tarihi · Metodoloji · Uluslararası ilişkiler · Krizlerin öngörülmesi · Yakın dönemdeki gelişmeler · Çalışma alanları · Konuyla ilgili İngilizce yayınlar
 
-**Komşu kavramlar:** [Siyaset](https://tr.wikipedia.org/wiki/Siyaset) · [Teori](https://tr.wikipedia.org/wiki/Teori) · [Siyasi sistem](https://tr.wikipedia.org/wiki/Siyasi_sistem) · [Karşılaştırmalı siyaset](https://tr.wikipedia.org/wiki/Kar%C5%9F%C4%B1la%C5%9Ft%C4%B1rmal%C4%B1_siyaset) · [Siyasi ekonomi](https://tr.wikipedia.org/wiki/Siyasi_ekonomi)
+**Komşu kavramlar:**
+
+- [Siyaset](https://tr.wikipedia.org/wiki/Siyaset) — Siyaset veya politika, gruplar arasında kararların alındığı veya bireyler arasındaki güç ilişkilerinin, kaynakların dağıtımı veya statü gibi diğer etkileşim biçimlerinin ilişkilendirildiği bir dizi faaliyeti ifade eder.
+- [Teori](https://tr.wikipedia.org/wiki/Teori) — Teori veya kuram, bilimde bir olgunun, sürekli olarak doğrulanmış gözlem ve deneyler temel alınarak yapılan bir açıklamasıdır.
+- [Siyasi sistem](https://tr.wikipedia.org/wiki/Siyasi_sistem) — Yönetim sistemleri veya siyasal sistemler, herhangi bir devletin, mikrodevletin ve mikroulusun yönetimi için, hükmetme (özellikle yasama ve yürütme) gücünün kimin veya kimlerin elinde bulunacağını belirleyerek oluşan…
+- [Karşılaştırmalı siyaset](https://tr.wikipedia.org/wiki/Kar%C5%9F%C4%B1la%C5%9Ft%C4%B1rmal%C4%B1_siyaset) — Karşılaştırmalı siyaset, hem bir ülke içindeki hem de ülkeler arasındaki siyasal etkileşimi analiz etmek için karşılaştırmalı yöntemi kullanan siyaset biliminin bir alt alanıdır.
+- [Siyasi ekonomi](https://tr.wikipedia.org/wiki/Siyasi_ekonomi) — Siyasi iktisat aslen üretim, alım-satım ve bunların kanun, gümrük ve devlet ile ilişkilerinin incelenmesine verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Siyaset_bilimi) · CC BY-SA 4.0 — Görsel: Robert Viñas (Presidential Communications Operations Office, Office… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2011_Philippine_State_of_the_Nation_Address.jpg)*
 
@@ -82,7 +88,13 @@ Kuvvetler ayrılığı sistemi; yasama, yürütme ve yargı olarak tanımlanan k
 
 **Maddenin ana başlıkları:** Tarihçe · Bakiye durumunu dengede tutmak · Kuvvetler ayrılığı modellerinin temel görünümleri ve mukayeseleri
 
-**Komşu kavramlar:** [Devlet](https://tr.wikipedia.org/wiki/Devlet) · [Yasama](https://tr.wikipedia.org/wiki/Yasama) · [Yürütme](https://tr.wikipedia.org/wiki/Y%C3%BCr%C3%BCtme) · [Yargı](https://tr.wikipedia.org/wiki/Yarg%C4%B1) · [Mahkeme](https://tr.wikipedia.org/wiki/Mahkeme)
+**Komşu kavramlar:**
+
+- [Devlet](https://tr.wikipedia.org/wiki/Devlet) — Devlet, toprak bütünlüğüne bağlı olarak siyasal bakımdan örgütlenmiş millet veya milletler topluluğunun oluşturduğu tüzel varlıktır.
+- [Yasama](https://tr.wikipedia.org/wiki/Yasama) — Yasama organı, bir ülke veya şehir gibi siyasi bir birim için yasalar yapma yetkisine sahip bir topluluktur.
+- [Yürütme](https://tr.wikipedia.org/wiki/Y%C3%BCr%C3%BCtme) — Yürütme erki, yasaların uygulanmasından sorumlu olan ve bir devletin yönetiminden genel olarak sorumlu olan hükûmetin bir parçasını tanımlamak için yaygın olarak kullanılan bir terimdir.
+- [Yargı](https://tr.wikipedia.org/wiki/Yarg%C4%B1) — Yargı (yargı kolu veya yargı sistemi olarak da bilinir), yasal anlaşmazlıkları/uyuşmazlıkları karara bağlayan ve yasal davalarda yasayı yorumlayan, savunan ve uygulayan mahkemeler sistemidir.
+- [Mahkeme](https://tr.wikipedia.org/wiki/Mahkeme) — Mahkeme, taraflar arasındaki hukukî anlaşmazlıkları (davaları) hukukun üstünlüğüne uygun olarak sivil ya da askerî, adlî veya idarî konularda adaleti sağlamak üzere yetkilendirilmiş, toplum yapısına ve kültüre göre…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuvvetler_ayr%C4%B1l%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Judkessler · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Separation_of_powers_(EN).png)*
 
@@ -106,7 +118,13 @@ Türkiye'de seçim siyasi bakımdan, 1876 Birinci Meşrutiyet Anayasasıyla ilk 
 
 **Maddenin ana başlıkları:** Tarihçe · Düzenlenme · Seçmenler · Seçilenler · Seçim sistemleri · Kampanya · Seçim tarihi · Demokratik olmayan seçimler
 
-**Komşu kavramlar:** [Milletvekili](https://tr.wikipedia.org/wiki/Milletvekili) · [Meclis](https://tr.wikipedia.org/wiki/Meclis) · [Dernek](https://tr.wikipedia.org/wiki/Dernek) · [Demokratik](https://tr.wikipedia.org/wiki/Demokratik) · [Ülke](https://tr.wikipedia.org/wiki/%C3%9Clke)
+**Komşu kavramlar:**
+
+- [Milletvekili](https://tr.wikipedia.org/wiki/Milletvekili) — Milletvekili, parlamenter, mebus ya da saylav bir parlamentoda oy verenleri temsil eden kişidir.
+- [Meclis](https://tr.wikipedia.org/wiki/Meclis) — Meclis danışmak, müzakere etmek veya karar almak amacıyla bir araya gelen insan grubudur.
+- [Dernek](https://tr.wikipedia.org/wiki/Dernek) — Dernek veya cemiyet, kazanç paylaşma dışında, belirli ve ortak bir amacı gerçekleştirmek üzere bir araya gelmiş insanların oluşturduğu tüzel kişidir.
+- [Demokratik](https://tr.wikipedia.org/wiki/Demokratik) — Demokrasi veya el erki, halkın yasaları müzakere etme ve yasal düzenlemelere karar verme yetkisine (doğrudan demokrasi) veya bunu yapmak için yönetim görevlilerini seçme yetkisine (temsili demokrasi) sahip olduğu bir…
+- [Ülke](https://tr.wikipedia.org/wiki/%C3%9Clke) — Ülke, devlet, ulus veya diğer siyasi oluşumlar gibi dünyanın farklı bir parçasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Se%C3%A7im) · CC BY-SA 4.0 — Görsel: Rama · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG)*
 

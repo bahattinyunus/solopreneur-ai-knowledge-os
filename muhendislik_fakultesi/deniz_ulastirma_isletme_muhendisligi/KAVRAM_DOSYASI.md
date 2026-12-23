@@ -48,7 +48,13 @@ Uluslararası ticari yük taşımacılığında diğer taşımacılık araçlar�
 
 **Maddenin ana başlıkları:** Genel Özellikleri · Büyüklüklerine göre sınıflandırılması
 
-**Komşu kavramlar:** [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) · [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Kargo gemisi](https://tr.wikipedia.org/wiki/Kargo_gemisi) · [Yirmi ayak eşdeğer birimi](https://tr.wikipedia.org/wiki/Yirmi_ayak_e%C5%9Fde%C4%9Fer_birimi) · [Birleşmiş Milletler Ticaret ve Kalkınma Konferansı](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Ticaret_ve_Kalk%C4%B1nma_Konferans%C4%B1)
+**Komşu kavramlar:**
+
+- [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+- [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) — Konteyner taşımacılığı, çeşitli konteyner türleri sayesinde yapılan taşımacılığı anlatır.
+- [Kargo gemisi](https://tr.wikipedia.org/wiki/Kargo_gemisi) — Kargo gemisi veya şilep, bir limandan başka bir limana kargo, mal veya malzeme taşıyan herhangi bir gemi veya tekne türüdür.
+- [Yirmi ayak eşdeğer birimi](https://tr.wikipedia.org/wiki/Yirmi_ayak_e%C5%9Fde%C4%9Fer_birimi) — Yirmi ayak eşdeğer birimi (İngilizce: twenty-foot equivalent unit) veya kısaca TEU, genellikle kargo kapasitesi bir kesin olmayan konteyner gemileri ve konteyner terminallerinin kapasitesini tanımlamak için kullanılan…
+- [Birleşmiş Milletler Ticaret ve Kalkınma Konferansı](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Ticaret_ve_Kalk%C4%B1nma_Konferans%C4%B1) — Birleşmiş Milletler Ticaret ve Kalkınma Konferansı, Birleşmiş Milletler Genel Kurulunun ticaret ve kalkınma alanında temel organıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner_gemisi) · CC BY-SA 4.0 — Görsel: kees torn · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg)*
 
@@ -60,7 +66,11 @@ Uluslararası ticari yük taşımacılığında diğer taşımacılık araçlar�
 
 Köprü üstü, geminin sevk ve idaresinin yapıldığı mahaldir. Seyir, haberleşme ekipmanlarının bulunduğu, üst yapının en üst kısmında bulunur.
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Seyir](https://tr.wikipedia.org/wiki/Seyir) · [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Seyir](https://tr.wikipedia.org/wiki/Seyir) — Seyir, yolbul, seyrüsefer ya da navigasyon, bir noktadan başka bir noktaya gitmek için en elverişli yolu tayin etme ve planlanan rota üzerinde yolculuğu gerçekleştirme anlamına gelir.
+- [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme) — İletişim, iletilmek istenen bilginin hem gönderici hem de alıcı tarafından anlaşıldığı ortamda, bilginin bir göndericiden bir alıcıya aktarılma sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%B6pr%C3%BC_%C3%BCst%C3%BC) · CC BY-SA 4.0 — Görsel: Yanjipy · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bridge_of_Cargo_Ship_in_Port_Everglades.jpg)*
 
@@ -78,7 +88,13 @@ of the Earth's magnetic field, and human-made structures such as harbours, build
 
 **Maddenin ana başlıkları:** Data sources · Publication · Chart correction · Map projection, positions, and bearings · Electronic and paper charts · Details on a nautical chart
 
-**Komşu kavramlar:** [Sea](https://en.wikipedia.org/wiki/Sea) · [Water body](https://en.wikipedia.org/wiki/Water_body) · [Coast](https://en.wikipedia.org/wiki/Coast) · [Bathymetry](https://en.wikipedia.org/wiki/Bathymetry) · [Topography](https://en.wikipedia.org/wiki/Topography)
+**Komşu kavramlar:**
+
+- [Sea](https://en.wikipedia.org/wiki/Sea) — A sea is a very large body of salty water. The term has two distinct meanings.
+- [Water body](https://en.wikipedia.org/wiki/Water_body) — A body of water is a significant accumulation of water on the surface of the earth.
+- [Coast](https://en.wikipedia.org/wiki/Coast) — A coast (also called the coastline, shoreline, or seashore) is the land next to the sea or the line that forms the boundary between the land and the ocean.
+- [Bathymetry](https://en.wikipedia.org/wiki/Bathymetry) — Bathymetry (/bəˈθɪmətɹi/) is the study of underwater depth of ocean floors (seabed topography), river floors, or lake floors; the underwater equivalent to hypsometry or topography.
+- [Topography](https://en.wikipedia.org/wiki/Topography) — Topography is the study of forms and features of land surfaces.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Nautical_chart) · CC BY-SA 4.0 — Görsel: National Oceanic and Atmospheric Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NOAA_chart_25664_1976.png)*
 
@@ -98,7 +114,13 @@ Limanların yerel ekolojiler ve su yolları üzerinde, en önemlisi de su kalite
 
 **Maddenin ana başlıkları:** Bazı antik limanlar
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Tekne](https://tr.wikipedia.org/wiki/Tekne) · [Deniz](https://tr.wikipedia.org/wiki/Deniz) · [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) · [Kargo](https://tr.wikipedia.org/wiki/Kargo)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
+- [Deniz](https://tr.wikipedia.org/wiki/Deniz) — Deniz, bir okyanus ile bağı olan ve büyük bir alanı kaplayan ve genellikle tuzlu olan su kütlesi.
+- [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+- [Kargo](https://tr.wikipedia.org/wiki/Kargo) — Yük, herhangi bir araç veya yük hayvanı ile, genellikle kazanç elde etmek amacıyla taşınan emtia ve mal.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Liman) · CC BY-SA 4.0 — Görsel: Maureen from Buffalo, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan.jpg)*
 

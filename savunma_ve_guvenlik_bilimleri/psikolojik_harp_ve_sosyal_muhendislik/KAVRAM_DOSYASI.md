@@ -42,7 +42,13 @@ Psikolojik savaş, açıklanan bir olağanüstü durum veya savaşta, iletişim 
 
 Devletler aralarındaki münasebetler için asırlar boyunca savaş, ticaret ve diplomasi gibi yöntemler kullanmışlardır. Ancak ulusların ortaya çıkmaları ve konvansiyonel savaşların maddi-manevi yıkıcı maliyetleri sebebiyle farklı savaş metotları geliştirilmiştir. Psikolojik Savaş, ekonomik ve diplomatik yöntemleri de içerecek biçimde özellikle İkinci Dünya Savaşı'ndan sonra devletlerin milli güvenlik stratejileri arasında yer almıştır.
 
-**Komşu kavramlar:** [Psikolojik](https://tr.wikipedia.org/wiki/Psikolojik) · [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) · [Dünya savaşı](https://tr.wikipedia.org/wiki/D%C3%BCnya_sava%C5%9F%C4%B1) · [Askerî istihbarat](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) · [Askerî tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi)
+**Komşu kavramlar:**
+
+- [Psikolojik](https://tr.wikipedia.org/wiki/Psikolojik) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) — Savaş veya harp; ülkeler, hükûmetler, bloklar ya da bir ülke içerisindeki toplumlar, isyancılar veya milisler gibi büyük gruplar arasında gerçekleşen silahlı çatışmaya denir.
+- [Dünya savaşı](https://tr.wikipedia.org/wiki/D%C3%BCnya_sava%C5%9F%C4%B1) — Dünya savaşı, dünyanın büyük güçlerinin çoğunu veya tamamını kapsayan uluslararası bir çatışmadır.
+- [Askerî istihbarat](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) — Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî disiplindir.
+- [Askerî tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) — Askerî tedarik zinciri yönetimi, askeriyede tedarik zinciri yönetimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Psikolojik_sava%C5%9F) · CC BY-SA 4.0 — Görsel: NATO · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nato_flyer.jpg)*
 
@@ -58,7 +64,11 @@ Bilginin benzer bir manipülasyonu örneğin reklamda kullanılır ama buna gene
 
 **Maddenin ana başlıkları:** Propaganda ve halkla ilişkiler · Propaganda çeşitleri · Propagandanın tarihçesi · Propaganda oluşturma teknikleri
 
-**Komşu kavramlar:** [Politika](https://tr.wikipedia.org/wiki/Politika) · [Kampanya](https://tr.wikipedia.org/wiki/Kampanya) · [Reklam](https://tr.wikipedia.org/wiki/Reklam)
+**Komşu kavramlar:**
+
+- [Politika](https://tr.wikipedia.org/wiki/Politika) — Siyaset veya politika, gruplar arasında kararların alındığı veya bireyler arasındaki güç ilişkilerinin, kaynakların dağıtımı veya statü gibi diğer etkileşim biçimlerinin ilişkilendirildiği bir dizi faaliyeti ifade eder.
+- [Kampanya](https://tr.wikipedia.org/wiki/Kampanya) — Bir amacı, bir işi veya bir çalışmayı gerçekleştirmek için belirli bir süreyi içine alan her türlü siyasi, sosyal ve ekonomik girişimdir.
+- [Reklam](https://tr.wikipedia.org/wiki/Reklam) — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Propaganda) · CC BY-SA 4.0 — Görsel: A. Erhardt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg)*
 
@@ -78,7 +88,13 @@ Leaflet droppings have also been used to limit civilian casualties by alerting c
 
 **Maddenin ana başlıkları:** Objectives · History · Means of delivery · Use by revolutionary groups
 
-**Komşu kavramlar:** [Propaganda](https://en.wikipedia.org/wiki/Propaganda) · [Cluster bomb](https://en.wikipedia.org/wiki/Cluster_bomb) · [Cluster bombs](https://en.wikipedia.org/wiki/Cluster_bombs) · [Military forces](https://en.wikipedia.org/wiki/Military_forces) · [Aircraft](https://en.wikipedia.org/wiki/Aircraft)
+**Komşu kavramlar:**
+
+- [Propaganda](https://en.wikipedia.org/wiki/Propaganda) — Propaganda is a form of mass communication that is primarily used to influence an audience and persuade them to further an agenda.
+- [Cluster bomb](https://en.wikipedia.org/wiki/Cluster_bomb) — A cluster munition is a form of air-dropped or ground-launched explosive weapon that releases or ejects smaller submunitions.
+- [Cluster bombs](https://en.wikipedia.org/wiki/Cluster_bombs) — A cluster munition is a form of air-dropped or ground-launched explosive weapon that releases or ejects smaller submunitions.
+- [Military forces](https://en.wikipedia.org/wiki/Military_forces) — A military, also known collectively as armed forces, is a heavily armed, highly organized force primarily intended for warfare.
+- [Aircraft](https://en.wikipedia.org/wiki/Aircraft) — An aircraft or aerial vehicle is a vehicle that can fly by gaining support from the air.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Airborne_leaflet_propaganda) · CC BY-SA 4.0 — Görsel: User Taak on en.wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korean-leaflet-bomb.jpg)*
 
@@ -102,7 +118,11 @@ Operatif Planlama: İç iletişim, yönetimin katılımı, güvenlik bilinci ve 
 
 **Maddenin ana başlıkları:** Bilgi güvenliği kültürü · Teknikler ve terimler · Sosyal mühendisliğin yaşam döngüsü · Önleyici tedbirler · Popüler kültürde
 
-**Komşu kavramlar:** [Bilgi güvenliği](https://tr.wikipedia.org/wiki/Bilgi_g%C3%BCvenli%C4%9Fi) · [Psikolojik manipülasyon](https://tr.wikipedia.org/wiki/Psikolojik_manip%C3%BClasyon) · [Toplum mühendisliği](https://tr.wikipedia.org/wiki/Toplum_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Bilgi güvenliği](https://tr.wikipedia.org/wiki/Bilgi_g%C3%BCvenli%C4%9Fi) — Bilgi güvenliği, (Gizlilik, Bütünlük ve Erişilebilirlik) bilgilerin izinsiz kullanımından, izinsiz ifşa edilmesinden, izinsiz yok edilmesinden, izinsiz değiştirilmesinden, bilgilere hasar verilmesinden koruma veya…
+- [Psikolojik manipülasyon](https://tr.wikipedia.org/wiki/Psikolojik_manip%C3%BClasyon) — Manipülasyon, başkalarını kendi yararı için kullanmak, kontrol etmek veya başka bir şekilde etkilemek için tasarlanmış davranış.
+- [Toplum mühendisliği](https://tr.wikipedia.org/wiki/Toplum_m%C3%BChendisli%C4%9Fi) — Toplum mühendisliği ya da toplumsal psikolojik bilinç mimarlığı denilen faaliyet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sosyal_m%C3%BChendislik) · CC BY-SA 4.0 — Görsel: JTF-GTMO · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OPSEC_alert_--_What_is_social_engineering....jpg)*
 

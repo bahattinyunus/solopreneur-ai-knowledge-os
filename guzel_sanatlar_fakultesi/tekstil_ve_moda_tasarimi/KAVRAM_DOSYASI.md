@@ -50,7 +50,11 @@ Some clothes are made specifically for an individual, as in the case of haute co
 
 **Maddenin ana başlıkları:** Fashion designers · Technology within fashion · History · Types of fashion · Income · Fashion industry · Terms
 
-**Komşu kavramlar:** [Design](https://en.wikipedia.org/wiki/Design) · [Aesthetics](https://en.wikipedia.org/wiki/Aesthetics) · [Clothing](https://en.wikipedia.org/wiki/Clothing)
+**Komşu kavramlar:**
+
+- [Design](https://en.wikipedia.org/wiki/Design) — A design is the concept or proposal for an object, process, or system.
+- [Aesthetics](https://en.wikipedia.org/wiki/Aesthetics) — Aesthetics is the branch of philosophy that studies beauty, taste, and related phenomena.
+- [Clothing](https://en.wikipedia.org/wiki/Clothing) — Clothing (also known as clothes, garments, dress, apparel, or attire) consists of items worn on the body.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Fashion_design) · CC BY-SA 4.0 — Görsel: Ulrich Haessler · CC BY-SA 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0409-0320,_VEB_Bekleidungswerk_%22Steppke%22_G%C3%B6rlitz,_Gestaltung_Kinderkonfektion_(cropped).jpg)*
 
@@ -80,7 +84,12 @@ Elle işleyen dikiş makinesi olduğu gibi, ayakla, elektrikle çalışan dikiş
 
 **Maddenin ana başlıkları:** Çalışma prensibi · Tarihi
 
-**Komşu kavramlar:** [Dikiş](https://tr.wikipedia.org/wiki/Diki%C5%9F) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [Kumaş](https://tr.wikipedia.org/wiki/Kuma%C5%9F) · [Tekstil](https://tr.wikipedia.org/wiki/Tekstil)
+**Komşu kavramlar:**
+
+- [Dikiş](https://tr.wikipedia.org/wiki/Diki%C5%9F) — Dikiş, bir dikiş iğnesi ve ipliği ile yapılan dikiş tekniği kullanarak nesneleri tutturma işidir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Kumaş](https://tr.wikipedia.org/wiki/Kuma%C5%9F) — Kumaş, ipliklerin, çeşitli yöntemlerle bir araya getirilerek oluşturduğu kaplayıcı yüzeylerdir.
+- [Tekstil](https://tr.wikipedia.org/wiki/Tekstil) — Tekstil veya dokumacılık, hayvansal, bitkisel veya kimyasal lifli kullanım ürünleridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diki%C5%9F_makinesi) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sewingmachine1.jpg)*
 
@@ -94,7 +103,13 @@ Haute couture, kişinin özel siparişi üzerine hazırlanmış, özel dikim giy
 
 Özel olarak tasarlanmış, kişiye özel yüksek kaliteli moda tasarımlarının üretilmesidir. Haute couture terimi genellikle 16. yüzyıldan 18. yüzyıla kadar Avrupa'da yaygın olan belirli bir üst giysi türünü veya etek ve kollardan ayırt etmek için modern bir elbisenin üst kısmını ifade eder. On dokuzuncu yüzyılın ortalarından itibaren Paris, yüksek kaliteli, pahalı, genellikle sıra dışı kumaşlardan kıyafetler üretmeye odaklanan ve detaylara son derece özen gösterilerek dikilen ve en deneyimli ve yetenekli terziler tarafından, genellikle zaman alan, elle yapılan teknikler kullanılarak tamamlanan, büyüyen bir endüstrinin merkezi haline geldi. Couture, haute couture'un kısaltması olarak da yaygın olarak kullanılır ve ruhen aynı kavramı ifade eder.
 
-**Komşu kavramlar:** [Haute couture](https://tr.wikipedia.org/wiki/Haute_couture) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Moda](https://tr.wikipedia.org/wiki/Moda) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Etek](https://tr.wikipedia.org/wiki/Etek)
+**Komşu kavramlar:**
+
+- [Haute couture](https://tr.wikipedia.org/wiki/Haute_couture) — Haute couture, kişinin özel siparişi üzerine hazırlanmış, özel dikim giysi anlamına gelen ve Fransızcadan gelen bir moda terimidir.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Moda](https://tr.wikipedia.org/wiki/Moda) — Moda (Latince modo "hemen şimdi"), özellikle giyim kuşam, ayakkabı, aksesuar, makyaj, piercing ya da mobilyada popüler stil ya da uygulama için kullanılan genel bir terimdir.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Etek](https://tr.wikipedia.org/wiki/Etek) — Etek, belden sarkan ve bacakların tamamını veya kısmen kaplayan boru veya koni şeklinde bir giysi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Haute_Couture) · CC BY-SA 4.0 — Görsel: Carl Van Vechten · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Balmain_and_Ruth_Ford,_photographed_by_Carl_Van_Vechten,_November_9,_1947.jpg)*
 
@@ -106,7 +121,13 @@ Haute couture, kişinin özel siparişi üzerine hazırlanmış, özel dikim giy
 
 Moda gösterisi veya defile, moda tasarımcıları tarafından moda haftası'nda giyim veya aksesuar serisini sergilemek için düzenlenen bir etkinliktir. Bunları mankenler sahnede gösterir. Defileler her mevsim, özellikle ilkbahar/yaz ve sonbahar/kış dönemlerinde düzenlenir. Bu zaman en son moda trendleri yapılır. Dünya çapında en etkili iki moda haftası Paris Moda Haftası ve New York Moda Haftası'dır.
 
-**Komşu kavramlar:** [Moda haftası](https://tr.wikipedia.org/wiki/Moda_haftas%C4%B1) · [Giyim](https://tr.wikipedia.org/wiki/Giyim) · [Aksesuar](https://tr.wikipedia.org/wiki/Aksesuar) · [Manken](https://tr.wikipedia.org/wiki/Manken) · [Paris Moda Haftası](https://tr.wikipedia.org/wiki/Paris_Moda_Haftas%C4%B1)
+**Komşu kavramlar:**
+
+- [Moda haftası](https://tr.wikipedia.org/wiki/Moda_haftas%C4%B1) — Bir moda haftası, bir moda endüstrisi etkinliğidir.
+- [Giyim](https://tr.wikipedia.org/wiki/Giyim) — Giyim, vücudun bir kısmını veya tamamını kapsayan her türlü kıyafet ve aksesuar.
+- [Aksesuar](https://tr.wikipedia.org/wiki/Aksesuar)
+- [Manken](https://tr.wikipedia.org/wiki/Manken) — Manken ya da model, sanat, moda veya reklam için poz veren kişidir.
+- [Paris Moda Haftası](https://tr.wikipedia.org/wiki/Paris_Moda_Haftas%C4%B1) — Paris Moda Haftası, İlkbahar/Yaz ve Sonbahar/Kış sezonları olmak üzere Fransa'nın başkenti Paris'te düzenlenen giyim fuarı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Defile) · CC BY-SA 4.0 — Görsel: CHRISTOPHER MACSURAK · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diane_von_F%C3%BCrstenberg_Spring-Summer_2014_06.jpg)*
 

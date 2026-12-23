@@ -50,7 +50,13 @@ Uluslararası ticaret bir iktisât dalıdır ve uluslararası finans ile birlikt
 
 **Maddenin ana başlıkları:** Küresel ticaretin özellikleri · Yurtiçi ticaretten farklar · Toplam uluslararası ticarete göre en büyük ülkeler · Değerine göre en çok ticareti yapılan emtialar (ihracat) · Gözlemler
 
-**Komşu kavramlar:** [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) · [Sermaye](https://tr.wikipedia.org/wiki/Sermaye) · [Mal](https://tr.wikipedia.org/wiki/Mal) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r)
+**Komşu kavramlar:**
+
+- [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) — Ticaret, malların/ürünlerin üretim sürecinden tüketimine kadar geçen zamanda, ekonomik değer taşıyan başka nesneler ile değiştirilmesi, alışı ve satışı anlamında kullanılmaktadır.
+- [Sermaye](https://tr.wikipedia.org/wiki/Sermaye) — Sermaye veya kapital veya anamal; ekonomi biliminde mal üretmek için kullanılan makine, fabrika gibi fiziksel araçlardır.
+- [Mal](https://tr.wikipedia.org/wiki/Mal) — Mal veya emtia, ekonomide insan gereksinimlerini ve isteklerini gidermek amacıyla alınıp satılan somut araçlar.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r) — Sınır veya hudut, hükümetler, devletler veya bir ülkenin idari olarak birbirinden bağımsız bölümleri gibi politik varlıkların coğrafi bitiş noktalarını ya da yasal yetki alanlarını tanımlayan bir terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret) · CC BY-SA 4.0 — Görsel: Roylee · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silkroutes.jpg)*
 
@@ -70,7 +76,13 @@ Uluslararası ticari yük taşımacılığında diğer taşımacılık araçlar�
 
 **Maddenin ana başlıkları:** Genel Özellikleri · Büyüklüklerine göre sınıflandırılması
 
-**Komşu kavramlar:** [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) · [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Kargo gemisi](https://tr.wikipedia.org/wiki/Kargo_gemisi) · [Yirmi ayak eşdeğer birimi](https://tr.wikipedia.org/wiki/Yirmi_ayak_e%C5%9Fde%C4%9Fer_birimi) · [Birleşmiş Milletler Ticaret ve Kalkınma Konferansı](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Ticaret_ve_Kalk%C4%B1nma_Konferans%C4%B1)
+**Komşu kavramlar:**
+
+- [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+- [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) — Konteyner taşımacılığı, çeşitli konteyner türleri sayesinde yapılan taşımacılığı anlatır.
+- [Kargo gemisi](https://tr.wikipedia.org/wiki/Kargo_gemisi) — Kargo gemisi veya şilep, bir limandan başka bir limana kargo, mal veya malzeme taşıyan herhangi bir gemi veya tekne türüdür.
+- [Yirmi ayak eşdeğer birimi](https://tr.wikipedia.org/wiki/Yirmi_ayak_e%C5%9Fde%C4%9Fer_birimi) — Yirmi ayak eşdeğer birimi (İngilizce: twenty-foot equivalent unit) veya kısaca TEU, genellikle kargo kapasitesi bir kesin olmayan konteyner gemileri ve konteyner terminallerinin kapasitesini tanımlamak için kullanılan…
+- [Birleşmiş Milletler Ticaret ve Kalkınma Konferansı](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Ticaret_ve_Kalk%C4%B1nma_Konferans%C4%B1) — Birleşmiş Milletler Ticaret ve Kalkınma Konferansı, Birleşmiş Milletler Genel Kurulunun ticaret ve kalkınma alanında temel organıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner_gemisi) · CC BY-SA 4.0 — Görsel: kees torn · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg)*
 
@@ -88,7 +100,10 @@ Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez k
 
 **Maddenin ana başlıkları:** Tarihçe · Tanım · Türleri · Numaralandırma · Taşımacılık · Taşımacılık dışı kullanım
 
-**Komşu kavramlar:** [Foot](https://tr.wikipedia.org/wiki/Foot) · [Metre](https://tr.wikipedia.org/wiki/Metre)
+**Komşu kavramlar:**
+
+- [Foot](https://tr.wikipedia.org/wiki/Foot) — Fit (İngilizce tekili İngilizce: foot (fût), çoğulu İngilizce: feet; kısaltması ft) İngiliz birim sisteminde bir uzunluk ölçüsü birimidir. ′ sembolüyle de gösterilir.
+- [Metre](https://tr.wikipedia.org/wiki/Metre) — Metre (Fransızca birim mètre ve Yunancadaki ölçüm anlamındaki μετρούν isminden gelir), Uluslararası Birimler Sistemi'nce uzunluğun temel birimi olarak belirlenmiştir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner) · CC BY-SA 4.0 — Görsel: KMJ at German Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg)*
 
@@ -106,7 +121,13 @@ Eemhaven; Botlek; Europoort ise Calandkanaal kanalı boyunca uzanmaktadır. Nieu
 
 **Maddenin ana başlıkları:** Tarihçe · Genel özellikler · Yönetim · Sel bariyerleri
 
-**Komşu kavramlar:** [Rotterdam](https://tr.wikipedia.org/wiki/Rotterdam) · [Liman](https://tr.wikipedia.org/wiki/Liman) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) · [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Rotterdam](https://tr.wikipedia.org/wiki/Rotterdam) — Rotterdam (Felemenkçe telaffuz: [ˌrɔtərˈdɑm]), Hollanda'nın Güney Hollanda eyaletinde, başkent Amsterdam'dan sonra ülkenin en büyük ikinci şehridir.
+- [Liman](https://tr.wikipedia.org/wiki/Liman) — Liman; gemi, tekne gibi deniz araçlarının park yeri, gemilerin konteyner ve kargolarını boşaltıp yüklediği ticaret merkezi, vinç barındıran ve genellikle gümrük de bulunduran mekanlardır.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) — Hollanda (Felemenkçe: ), Karayipler'de denizaşırı toprakları olan Kuzeybatı Avrupa'da bir ülkedir.
+- [Konteyner taşımacılığı](https://tr.wikipedia.org/wiki/Konteyner_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) — Konteyner taşımacılığı, çeşitli konteyner türleri sayesinde yapılan taşımacılığı anlatır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rotterdam_Liman%C4%B1) · CC BY-SA 4.0 — Görsel: NASA Earth Observatory images by Joshua Stevens, using Landsat data… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Port_of_Rotterdam_Landsat_8_Photo_8_May_2016.jpg)*
 

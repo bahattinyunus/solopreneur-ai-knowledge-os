@@ -48,7 +48,13 @@ Hem Doğu hem de Batı sanatında resim tarihinin önemli bir bölümü dini san
 
 **Maddenin ana başlıkları:** Tarihçe · Teknikler · Malzemeler · Resim yapmakta kullanılan malzemeler · Resim sanatı akımları · Resim yapma kavramı içinde kullanılan ortak deyimler · Resim oluşturmakta kullanılan teknikler · Ünlü eserlere örnekler
 
-**Komşu kavramlar:** [Yüzey](https://tr.wikipedia.org/wiki/Y%C3%BCzey) · [Renk](https://tr.wikipedia.org/wiki/Renk) · [Kavram](https://tr.wikipedia.org/wiki/Kavram) · [Boyut](https://tr.wikipedia.org/wiki/Boyut) · [Anlatım](https://tr.wikipedia.org/wiki/Anlat%C4%B1m)
+**Komşu kavramlar:**
+
+- [Yüzey](https://tr.wikipedia.org/wiki/Y%C3%BCzey) — Yüzey, matematikte ve özellikle topolojide iki boyutlu çokkatlı.
+- [Renk](https://tr.wikipedia.org/wiki/Renk) — Renk ya da tüs, ışığın gözün ağ katmanına değişik biçimde ulaşması ile ortaya çıkan bir algılamadır.
+- [Kavram](https://tr.wikipedia.org/wiki/Kavram) — Kavram, nesnelerin ya da olayların ortak özelliklerini kapsayan ve bir ortak ad altında toplayan genel tasarımdır.
+- [Boyut](https://tr.wikipedia.org/wiki/Boyut) — Fizik ve matematikte bir uzayın ya da nesnenin boyutu, gayriresmî olarak bu uzay ve nesne üzerindeki herhangi bir noktayı belirlemek için gereken minimum koordinat sayısı olarak tanımlanır.
+- [Anlatım](https://tr.wikipedia.org/wiki/Anlat%C4%B1m) — Anlatım veya ifade; duygu, düşünce ve olguların yazılı veya sözlü olarak karşı tarafa bildirilmesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Resim) · CC BY-SA 4.0 — Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)*
 
@@ -66,7 +72,12 @@ Son yıllarda, suyla karışabilen sentetik yağlıboyalar üretiliyor. Suda ç�
 
 **Maddenin ana başlıkları:** Kullanımı · Yağlıboya örnekleri
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim) · [Pigment](https://tr.wikipedia.org/wiki/Pigment) · [Budist](https://tr.wikipedia.org/wiki/Budist) · [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Pigment](https://tr.wikipedia.org/wiki/Pigment) — Pigment ya da boyar madde, suda tamamen veya hemen hemen çözünmeyen renkli bir malzemedir.
+- [Budist](https://tr.wikipedia.org/wiki/Budist) — Budizm, bir dindir. İlk önce Hindistan’da ortaya çıkmış, daha sonra zaman içinde Güneydoğu ve Doğu Asya’da (Çin, Japonya, Kore, Moğolistan, Nepal, Sri Lanka, Tayland ve Tibet gibi ülkelerde) yayılmıştır.
+- [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F) — Orta Çağ, tarihçiler tarafından 5. yüzyılın sonlarından 15. yüzyılın sonlarına kadar sürdüğü söylenen tarihî dönemi ifade eden kavramdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ya%C4%9Fl%C4%B1boya) · CC BY-SA 4.0 — Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)*
 
@@ -84,7 +95,10 @@ Sanatevlerinde genelde ağır ve büyük çizim sehpaları bulunur. Dışarıda 
 
 **Maddenin ana başlıkları:** Muhteviyatı · Türleri
 
-**Komşu kavramlar:** [Tahta](https://tr.wikipedia.org/wiki/Tahta) · [Metal](https://tr.wikipedia.org/wiki/Metal)
+**Komşu kavramlar:**
+
+- [Tahta](https://tr.wikipedia.org/wiki/Tahta) — Tahta, ağaçların gövdelerini ve dallarını meydana getiren sert bir maddedir.
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87izim_sehpas%C4%B1) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:StateLibQld_1_102016_Interior_of_Brisbane_Technical_College_Signwriting_class,_ca._1900.jpg)*
 
@@ -100,7 +114,10 @@ Sanatevlerinde genelde ağır ve büyük çizim sehpaları bulunur. Dışarıda 
 
 **Maddenin ana başlıkları:** İçeriği
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Claude Monet](https://tr.wikipedia.org/wiki/Claude_Monet)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Claude Monet](https://tr.wikipedia.org/wiki/Claude_Monet) — Claude Monet (14 Kasım 1840 - 5 Aralık 1926), Fransız empresyonist ressam.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0zlenim%3A_G%C3%BCn_Do%C4%9Fumu) · CC BY-SA 4.0 — Görsel: Claude Monet · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg)*
 

@@ -48,7 +48,13 @@ Yazıtlar, 1889 yılında Moğolistan'da Orhun Vadisi'nde bulunmuşlardır. Bu y
 
 **Maddenin ana başlıkları:** Bulunması ve üzerinde yapılan incelemeler · Yazıtlar · Yazıtların yazıcısı · Orhun Abideleri'nde Binicilik · Orhun Abideleri'nde Sosyal Devlet Anlayışı · Eski Türk runik yazısı · Yankılar
 
-**Komşu kavramlar:** [Eski Türkçe](https://tr.wikipedia.org/wiki/Eski_T%C3%BCrk%C3%A7e) · [Göktürkler](https://tr.wikipedia.org/wiki/G%C3%B6kt%C3%BCrkler) · [Çoyr Yazıtı](https://tr.wikipedia.org/wiki/%C3%87oyr_Yaz%C4%B1t%C4%B1) · [Yollıg Tigin](https://tr.wikipedia.org/wiki/Yoll%C4%B1g_Tigin) · [Moğolistan](https://tr.wikipedia.org/wiki/Mo%C4%9Folistan)
+**Komşu kavramlar:**
+
+- [Eski Türkçe](https://tr.wikipedia.org/wiki/Eski_T%C3%BCrk%C3%A7e) — Eski Türkçe, Türk yazı dilinin ilk dönemidir.
+- [Göktürkler](https://tr.wikipedia.org/wiki/G%C3%B6kt%C3%BCrkler) — Göktürkler veya Kök Türkler (Göktürkçe: 𐱅𐰇𐰼𐰰:𐰜𐰇𐰛 Kök Türük veya 𐱅𐰇𐰼𐰛 Türk; Çince: 突厥/تُكِئ; pinyin: Tūjué), Orta Çağ'da Orta Asya'da göçebe bir Türk halkları konfederasyonuydu.
+- [Çoyr Yazıtı](https://tr.wikipedia.org/wiki/%C3%87oyr_Yaz%C4%B1t%C4%B1) — Çoyr Yazıtı, Çöyr Yazıtı ya da Çoyren Bengi Taşı, İkinci Göktürk Kağanlığı dönemi, 7. yüzyılda (687 yılı) 6 dizelik bir bengi taş olarak dikilmiş şimdiye dek bulunan en eski Türk yazıtıdır.
+- [Yollıg Tigin](https://tr.wikipedia.org/wiki/Yoll%C4%B1g_Tigin) — Yollıg Tigin (Eski Türkçe:; Türkiye Türkçesi Sesletimi: Yollug Tigin, Yolluğ Tigin) ya da tahta oturduktan sonraki adıyla Ay Kağan (Çince: 伊然可汗 Yī rán kè hán, Türkiye Türkçesi Söyleyişi: Ayhan), Türkçenin Tonyukuk'tan…
+- [Moğolistan](https://tr.wikipedia.org/wiki/Mo%C4%9Folistan) — Moğolistan (Moğolca: Монгол Улс, Mongol Uls; Moğol harfleri: ᠮᠤᠩᠭᠤᠯᠤᠯᠤᠰ, Mongγol ulus), Doğu ve Orta Asya'da bulunan denize kıyısı olmayan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Orhun_Yaz%C4%B1tlar%C4%B1) · CC BY-SA 4.0 — Görsel: Vezirtonyukuk · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kultigin_Monument_of_Orkhon_Inscriptions.jpeg)*
 
@@ -68,7 +74,13 @@ Yunus Emre, resmî yazışma ve edebiyat dilinin Farsça olduğu, ilmî eserleri
 
 **Maddenin ana başlıkları:** Hayatı · Menkıbevi ve edebî kişiliği · Ölüm tarihi · Türbesi · Eserleri
 
-**Komşu kavramlar:** [Osmanlıca](https://tr.wikipedia.org/wiki/Osmanl%C4%B1ca) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Mutasavvıf](https://tr.wikipedia.org/wiki/Mutasavv%C4%B1f) · [Şam](https://tr.wikipedia.org/wiki/%C5%9Eam)
+**Komşu kavramlar:**
+
+- [Osmanlıca](https://tr.wikipedia.org/wiki/Osmanl%C4%B1ca) — Osmanlıca veya Osmanlı Türkçesi, Osmanlı İmparatorluğu'nun ilk anayasası olan 1876 tarihli Kânûn-ı Esâsî'de geçtiği hâliyle Türkçe (Osmanlıca: لسان توركى, romanize: Lisân-ı Türkî; توركى, romanize: Türkî; توركجه,…
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Mutasavvıf](https://tr.wikipedia.org/wiki/Mutasavv%C4%B1f) — Mutasavvıf (Arapça: متصوف), tasavvuf yoluna girmiş, Allah'ın yakınlığını kazanmak için gayret eden kimseye verilen isimdir.
+- [Şam](https://tr.wikipedia.org/wiki/%C5%9Eam) — Şam veya Dımaşk (Arapça: دمشق Dımaşk ya da الشام Eş-şam), Suriye'nin başkentidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yunus_Emre) · CC BY-SA 4.0 — Görsel: Dosseman · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karaman_Yunus_Emre_monument_4725.jpg)*
 
@@ -86,7 +98,13 @@ Türk dilinin, Türkiye topraklarında gelişen ilk ürünleri 13. yüzyılın s
 
 **Maddenin ana başlıkları:** İslamiyet öncesi · İslamiyet etkisinde Türk edebiyatı · Batı uygarlığı etkisinde gelişen Türk edebiyatı · Millî Edebiyat · Cumhuriyet dönemi Türk edebiyatı · Türk edebiyatında mizah
 
-**Komşu kavramlar:** [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) · [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) · [Divan edebiyatı](https://tr.wikipedia.org/wiki/Divan_edebiyat%C4%B1)
+**Komşu kavramlar:**
+
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) — İran (Farsça: ایران), resmî adıyla İran İslam Cumhuriyeti (Farsça: جمهوری اسلامی ایران), Batı Asya'da yer alan bir ülkedir.
+- [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) — İslam (Arapça: اَلْإِسْلَامُ, romanize: İslam inancına göre İslam'ın kutsal kitabı olan Kur'an'ı oluşturan ayetler ve sureler, Cebrâil isimli melek aracılığıyla, ilki 610 yılında olmak üzere sözlü olarak Muhammed'e…
+- [Divan edebiyatı](https://tr.wikipedia.org/wiki/Divan_edebiyat%C4%B1) — Divan edebiyatı, Türk kültürüne has süslü ve sanatlı bir edebiyat türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C3%BCrk_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: Unknown artistUnknown artist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Horse_Archer_Miniature_with_Ottoman_Turkish_Poetry.webp)*
 
@@ -104,7 +122,13 @@ Dede Korkut Kitabı’ndaki bazı hikâyeler ile Batı mitolojisi arasında benz
 
 **Maddenin ana başlıkları:** Eser · Eserin basılması ve çevirileri · Hikâyelerde Yer Alan Eski Türk Gelenekleri · İçerik
 
-**Komşu kavramlar:** [Dresden](https://tr.wikipedia.org/wiki/Dresden) · [Vatikan](https://tr.wikipedia.org/wiki/Vatikan) · [Epik](https://tr.wikipedia.org/wiki/Epik) · [Destan](https://tr.wikipedia.org/wiki/Destan) · [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam)
+**Komşu kavramlar:**
+
+- [Dresden](https://tr.wikipedia.org/wiki/Dresden) — Dresden, Almanya'nın Saksonya eyaletinin başkenti ve Leipzig'den sonra ikinci en kalabalık şehridir.
+- [Vatikan](https://tr.wikipedia.org/wiki/Vatikan) — Vatikan, resmî adıyla Vatikan Şehir Devleti (İtalyanca: Stato della Città del Vaticano; Latince: Status Civitatis Vaticanae), İtalya'nın Roma kentiyle çevrili, denize kıyısı olmayan bir ülke, şehir devleti, mikrodevlet…
+- [Epik](https://tr.wikipedia.org/wiki/Epik) — Epik, "destansı" anlamına gelen bir sözcüktür ve birden çok anlamda kullanılabilir:
+- [Destan](https://tr.wikipedia.org/wiki/Destan) — Destanların nazım şekli ve türünü, hem halk edebiyatı hem de âşık edebiyatı bünyesinde bulmak mümkündür.
+- [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) — İslam (Arapça: اَلْإِسْلَامُ, romanize: İslam inancına göre İslam'ın kutsal kitabı olan Kur'an'ı oluşturan ayetler ve sureler, Cebrâil isimli melek aracılığıyla, ilki 610 yılında olmak üzere sözlü olarak Muhammed'e…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dede_Korkut_Kitab%C4%B1) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kitab-%C4%B1_Dede_Korkut_ala-lisan-i_Ta%27ife-i_O%C4%9Fuzhan,_Dresden.jpg)*
 

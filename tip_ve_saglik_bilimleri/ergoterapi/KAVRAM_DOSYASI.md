@@ -42,7 +42,12 @@ Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişileri
 
 Ergoterapistler devlet hastaneleri, özel hastaneler, özel eğitim merkezleri, huzurevleri, dernekler, belediyeler gibi birçok farklı merkezde çalışabilirler.
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Pediatri](https://tr.wikipedia.org/wiki/Pediatri) · [Psikiyatri](https://tr.wikipedia.org/wiki/Psikiyatri) · [Duyu bütünleme](https://tr.wikipedia.org/wiki/Duyu_b%C3%BCt%C3%BCnleme)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Pediatri](https://tr.wikipedia.org/wiki/Pediatri) — Pediatri, yenidoğan, bebek, çocuk ve ergenlerin (yeni doğmuşlardan yaklaşık 18-19 yaşındakilere kadar) sağlığı ve hastalıkları ile ilgilenen tıp dalıdır.
+- [Psikiyatri](https://tr.wikipedia.org/wiki/Psikiyatri) — Psikiyatri ya da ruh hekimliği, ruhsal durumların teşhisi, korunması ve tedavisine adanmış tıbbi uzmanlık alanıdır.
+- [Duyu bütünleme](https://tr.wikipedia.org/wiki/Duyu_b%C3%BCt%C3%BCnleme) — Duyu bütünleme, tüm dünyada yalnızca ergoterapistler tarafından uygulanan bir terapi yöntemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ergoterapi) · CC BY-SA 4.0 — Görsel: derivative work: Grazioso2; photographs by Joseph A. Boomhower and… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_Occupational_therapists_working_with_outpatients.png)*
 
@@ -60,7 +65,11 @@ Bu teknoloji, toplumsal katılımı artırabilir, güvenlik ve kontrolü artıra
 
 **Maddenin ana başlıkları:** Uyarlanabilir teknoloji · İş terapisi
 
-**Komşu kavramlar:** [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Tekerlekli sandalye](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim)
+**Komşu kavramlar:**
+
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Tekerlekli sandalye](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye) — Tekerlekli sandalye; fiziksel bir rahatsızlık ya da engel nedeniyle yürüyemeyen veya kolayca hareket edemeyen kişilerin mobilizasyonu için kullanılan bir araçtır.
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yard%C4%B1mc%C4%B1_teknoloji) · CC BY-SA 4.0 — Görsel: photo taken by Udo Schröter · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hoergeraet_analog_050609.jpg)*
 
@@ -78,7 +87,10 @@ Tekerlekli sandalye ile yapılan onlarca spor dalı bulunmaktadır ve her spor d
 
 **Maddenin ana başlıkları:** Tipleri
 
-**Komşu kavramlar:** [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) · [Akü](https://tr.wikipedia.org/wiki/Ak%C3%BC)
+**Komşu kavramlar:**
+
+- [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) — Tekerlek ya da teker; daire veya çember şeklinde, bir eksen etrafında dönen ve çoğunlukla taşımacılıkta kullanılan araç.
+- [Akü](https://tr.wikipedia.org/wiki/Ak%C3%BC) — Akümülatör, Akü, Akımtoplar, Batarya ya da Biriktireç, elektrik enerjisini kimyasal enerji olarak depo eden, istenildiğinde bunu elektrik enerjisi olarak veren cihaz, araçlarda bulunan elektrik enerjisi kaynağı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye) · CC BY-SA 4.0 — Görsel: File:Man in wheelchair with AFO braces and crutches.jpg: Pagemaker787… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg)*
 
@@ -96,7 +108,13 @@ GYA'lar, bebeklikten başlayarak edinilen temel öz bakım becerileri ve ergenli
 
 **Maddenin ana başlıkları:** Temel
 
-**Komşu kavramlar:** [Dil ve konuşma patolojisi](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) · [Engellilik](https://tr.wikipedia.org/wiki/Engellilik) · [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) · [Evrensel tasarım](https://tr.wikipedia.org/wiki/Evrensel_tasar%C4%B1m) · [Fizik tedavi](https://tr.wikipedia.org/wiki/Fizik_tedavi)
+**Komşu kavramlar:**
+
+- [Dil ve konuşma patolojisi](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) — Konuşma dili patolojisi veya logopedi, odyoloji, optometri, ergoterapi, rehabilitasyon psikolojisi, fiziksel tıp ve rehabilitasyon, davranışçılık ve diğerleri ile beraber "profesyonel sağlık mesleği"'dir.
+- [Engellilik](https://tr.wikipedia.org/wiki/Engellilik) — Engelli, yaralanma ya da fiziksel veya zihinsel bir rahatsızlık nedeniyle bazı hareketleri, duyuları veya işlevleri kısıtlanan kişidir.
+- [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir.
+- [Evrensel tasarım](https://tr.wikipedia.org/wiki/Evrensel_tasar%C4%B1m) — Evrensel tasarım, üretilecek bir yapının, ürünlerin, yazılımın veya ortamların; dünyadaki tüm insanların fizyolojik özelliklerine, yaşına, cinsiyetine, ırkına, boyuna, kilosuna, yetersizliğine, ekonomik ve eğitim…
+- [Fizik tedavi](https://tr.wikipedia.org/wiki/Fizik_tedavi) — Fizik tedavi veya fizyoterapi, yaralanma, hastalık, travma ya da yaşlılık gibi nedenlerle eksilme gösteren fonksiyonel hareketleri geri kazandırma amaçlı yapılan; elektrik akımı, sıcak ya da soğuk uygulaması,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCnl%C3%BCk_ya%C5%9Fam_aktiviteleri) · CC BY-SA 4.0 — Görsel: Shinshines1110 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daily_activities_at_the_Assisted_Living_Center_include_family_visits,_holiday_parties,_and_a_commitment_by_a_dedicated_staff_to_the_highest_levels_of_attention_and_care.png)*
 

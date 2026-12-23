@@ -42,7 +42,13 @@ Mikroelektro-mekanik sistemler (MEMS) günümüzde var olan mekanik ve elektrik 
 
 **Maddenin ana başlıkları:** Minimizasyon kavramı · Temel üretim teknikleri · Uygulamaları · Limitleri · Geleceği · Sonuçlar · Konu ile ilgili diğer başlıklar
 
-**Komşu kavramlar:** [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) · [Entegre devre](https://tr.wikipedia.org/wiki/Entegre_devre) · [Richard Feynman](https://tr.wikipedia.org/wiki/Richard_Feynman) · [Mikrometre](https://tr.wikipedia.org/wiki/Mikrometre) · [Elektrostatik kuvvetler](https://tr.wikipedia.org/wiki/Elektrostatik_kuvvetler)
+**Komşu kavramlar:**
+
+- [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) — Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kontrolüdür.
+- [Entegre devre](https://tr.wikipedia.org/wiki/Entegre_devre) — Tümleşik devre (entegre devre ya da tümdevre olarak da bilinir; İngilizce: integrated circuit, IC), transistörlerin, dirençlerin, kondansatörlerin ve bunlar arasındaki bağlantıların tamamının aynı yarı iletken malzeme…
+- [Richard Feynman](https://tr.wikipedia.org/wiki/Richard_Feynman) — Richard Phillips Feynman (11 Mayıs 1918 - 15 Şubat 1988), kuantum mekaniğinin ayrılmaz formülasyonu, kuantum elektrodinamiği teorisi, aşırı soğutulmuş sıvı helyumun süper-akışkan fiziği ve partonu önerdiği parçacık…
+- [Mikrometre](https://tr.wikipedia.org/wiki/Mikrometre) — Mikrometre (eski adıyla mikron; İngilizce: Micrometer, micrometre, micron), Milimetrenin binde birine (1/1000 mm, 10^-3 mm), metrenin milyonda birine (1/1000000 m, 10^-6 m) eşit uzunluk birimi. µm sembolü ile gösterilir.
+- [Elektrostatik kuvvetler](https://tr.wikipedia.org/wiki/Elektrostatik_kuvvetler) — Coulomb yasası ya da Coulomb'un ters kare yasası, bir fizik yasasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikro_elektro-mekanik_sistemler) · CC BY-SA 4.0 — Görsel: Patrick C. Fletcher (talk) 17:48, 20 May 2008 (UTC) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MEMS_Microcantilever_in_Resonance.png)*
 
@@ -54,7 +60,12 @@ Mikroelektro-mekanik sistemler (MEMS) günümüzde var olan mekanik ve elektrik 
 
 Fotolitografi, bir fotomaske kullanılarak silikon devre levhası üzerinde kaplı olan fotorezistin şekillendirilmesi işlemidir. Özellikle mikroçip çekirdekleri ile cep telefonu parçalarının üretiminde kullanılmaktadır.
 
-**Komşu kavramlar:** [Fotomaske](https://tr.wikipedia.org/wiki/Fotomaske) · [Fotorezist](https://tr.wikipedia.org/wiki/Fotorezist) · [Mikroçip](https://tr.wikipedia.org/wiki/Mikro%C3%A7ip) · [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu)
+**Komşu kavramlar:**
+
+- [Fotomaske](https://tr.wikipedia.org/wiki/Fotomaske) — Fotomaske, ışığın belli bir kalıp içinde parlamasına izin veren delikli veya asetatlı opak bir plakadır.
+- [Fotorezist](https://tr.wikipedia.org/wiki/Fotorezist) — Fotorezist, bir yüzey üzerinde desenli bir kaplama oluşturmak için fotolitografi ve fotoengraj gibi birçok endüstriyel işlemde kullanılan ışığa duyarlı bir malzemedir.
+- [Mikroçip](https://tr.wikipedia.org/wiki/Mikro%C3%A7ip) — Tümleşik devre (entegre devre ya da tümdevre olarak da bilinir; İngilizce: integrated circuit, IC), transistörlerin, dirençlerin, kondansatörlerin ve bunlar arasındaki bağlantıların tamamının aynı yarı iletken malzeme…
+- [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu) — Cep telefonu, kolayca taşınabilen, geniş kapsama alanlı, kablosuz telefon sistemini kullanan bir iletişim ve multimedya aygıtı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fotolitografi) · CC BY-SA 4.0 — Görsel: University College London Faculty of Mathematical & Physical Sciences · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photolithography_lab_in_the_LCN_cleanroom.jpg)*
 
@@ -74,7 +85,12 @@ Cleanrooms typically come with a cleanliness level quantified by the number of p
 
 **Maddenin ana başlıkları:** History · Overview · Basic construction · Aseptic and sterile processing · Operating procedure · Cleanroom classification and standardization · Ramifications and further applications
 
-**Komşu kavramlar:** [Particulates](https://en.wikipedia.org/wiki/Particulates) · [Contamination](https://en.wikipedia.org/wiki/Contamination) · [Virology](https://en.wikipedia.org/wiki/Virology) · [ISO 14644](https://en.wikipedia.org/wiki/ISO_14644)
+**Komşu kavramlar:**
+
+- [Particulates](https://en.wikipedia.org/wiki/Particulates) — Particulate matter (PM) or particulates are microscopic particles of solid or liquid matter suspended in the air.
+- [Contamination](https://en.wikipedia.org/wiki/Contamination) — Contamination is the presence of a constituent, impurity, or some other undesirable element that renders something unsuitable, unfit or harmful for the physical body, natural environment, workplace, etc.
+- [Virology](https://en.wikipedia.org/wiki/Virology) — Virology is the scientific study of biological viruses.
+- [ISO 14644](https://en.wikipedia.org/wiki/ISO_14644) — ISO 14644 Standards were first formed from the US Federal Standard 209E Airborne Particulate Cleanliness Classes in Cleanrooms and Clean Zones.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cleanroom) · CC BY-SA 4.0 — Görsel: Stan Zurek · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cleanroom_entrance.jpg)*
 
@@ -94,7 +110,13 @@ Elektronikte, wafer yarı iletken silikon kristallerinden yapılmış, mikroçip
 
 **Maddenin ana başlıkları:** Temizlenmesi ve işlenmesi
 
-**Komşu kavramlar:** [Silikon](https://tr.wikipedia.org/wiki/Silikon) · [Polonya](https://tr.wikipedia.org/wiki/Polonya) · [Jan Czochralski](https://tr.wikipedia.org/wiki/Jan_Czochralski) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken)
+**Komşu kavramlar:**
+
+- [Silikon](https://tr.wikipedia.org/wiki/Silikon) — Silikon veya polisiloksan, siloksanlardan (−R2Si−O−SiR2−, burada R = organik grup) oluşan bir polimerdir.
+- [Polonya](https://tr.wikipedia.org/wiki/Polonya) — Polonya, resmî adıyla Polonya Cumhuriyeti, Orta Avrupa'da yer alan bir ülkedir.
+- [Jan Czochralski](https://tr.wikipedia.org/wiki/Jan_Czochralski) — Jan Czochralski (23 Ekim 1885 - 22 Nisan 1953), Polonyalı kimyager.
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken) — Yarı iletken üzerine yapılan mekanik işin etkisiyle iletken özelliği kazanabilen, normal şartlar altında yalıtkan olan maddelerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Wafer) · CC BY-SA 4.0 — Görsel: FxJ · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png)*
 

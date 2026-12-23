@@ -46,7 +46,13 @@ Arıcılık genellikle "arılık" denilen, coğrafi konumu ve ekolojisi bu işe 
 
 **Maddenin ana başlıkları:** Tarihi · Uygulamalar
 
-**Komşu kavramlar:** [Arıcı](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1) · [Bal](https://tr.wikipedia.org/wiki/Bal) · [Bal arısı](https://tr.wikipedia.org/wiki/Bal_ar%C4%B1s%C4%B1) · [Meslek](https://tr.wikipedia.org/wiki/Meslek) · [Balmumu](https://tr.wikipedia.org/wiki/Balmumu)
+**Komşu kavramlar:**
+
+- [Arıcı](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1) — Arıcı, arı kovanlarında bal arısı yetiştirip, bakımını yaparak bal, balmumu, arı sütü ve diğer arı ürünleri elde eden kişidir.
+- [Bal](https://tr.wikipedia.org/wiki/Bal) — Bal, arılar tarafından çiçeklerden ve meyve tomurcuklarından alınarak yutulan nektarın arıların bal midesi denilen organlarında invertaz enzimi sayesinde kimyasal değişime uğramasıyla oluşan ve kovandaki petek…
+- [Bal arısı](https://tr.wikipedia.org/wiki/Bal_ar%C4%B1s%C4%B1) — Apis mellifera veya bal arısı, Apis cinsine bağlı bir arı türüdür.
+- [Meslek](https://tr.wikipedia.org/wiki/Meslek) — Meslek, insan yaşamını sürdürebilmek için yaptığı ve genellikle yoğun bir eğitim, çalışmayı gerektiren sürecin sonunda kişilerin kazandığı unvanın adıdır.
+- [Balmumu](https://tr.wikipedia.org/wiki/Balmumu) — Bal mumu, arıların peteklerini yapmak için karın halkalarında (segmentlerde) bulunan balmumu bezlerinden salgıladıkları yumuşak sarı veya daha koyu madde.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: COD Newsroom · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beekeeper_2017_Honeybee_Conservancy,_College_of_DuPage.jpg)*
 
@@ -68,7 +74,13 @@ Erkek arılar, dişilerden iridirler ancak iğneleri ve kendilerine besin toplay
 
 **Maddenin ana başlıkları:** Özellikler · Dağılım ve habitat · Ekoloji
 
-**Komşu kavramlar:** [Apis](https://tr.wikipedia.org/wiki/Apis) · [Bal](https://tr.wikipedia.org/wiki/Bal) · [Arı](https://tr.wikipedia.org/wiki/Ar%C4%B1) · [Cins](https://tr.wikipedia.org/wiki/Cins) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr)
+**Komşu kavramlar:**
+
+- [Apis](https://tr.wikipedia.org/wiki/Apis) — Apis, Apini oymağına bağlı bir hayvan türüdür.
+- [Bal](https://tr.wikipedia.org/wiki/Bal) — Bal, arılar tarafından çiçeklerden ve meyve tomurcuklarından alınarak yutulan nektarın arıların bal midesi denilen organlarında invertaz enzimi sayesinde kimyasal değişime uğramasıyla oluşan ve kovandaki petek…
+- [Arı](https://tr.wikipedia.org/wiki/Ar%C4%B1) — Arı, zar kanatlılar takımına ait Apoidea familyasını oluşturan tüm böcek türlerine verilen isimdir.
+- [Cins](https://tr.wikipedia.org/wiki/Cins) — Cins, birbirine benzeyen ve ortak birçok karakterleri olan türler topluluğu.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal_ar%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Andreas Trepte · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg)*
 
@@ -92,7 +104,13 @@ Dadant kovanlar çiçeklenme dönemi uzun ve şiddetli kış yaşanan bölgelerd
 
 Langstroth kovanlar çok kurak ve florası zayıf bölgelerde kullanılır. Seyyar arıcılıkta bu kovanlar tercih edilmektedir. Hem petekli hem de süzme bal üretimi için uygundur.
 
-**Komşu kavramlar:** [Arıcılık](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k) · [Bal](https://tr.wikipedia.org/wiki/Bal) · [Balarısı](https://tr.wikipedia.org/wiki/Balar%C4%B1s%C4%B1) · [Kara kovan](https://tr.wikipedia.org/wiki/Kara_kovan) · [Kestane](https://tr.wikipedia.org/wiki/Kestane)
+**Komşu kavramlar:**
+
+- [Arıcılık](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k) — Arıcılık, bal arısı kolonilerinin beslenmesi ve bakımı ile arı ürünleri elde edilerek zirai kazanç sağlanan meslektir.
+- [Bal](https://tr.wikipedia.org/wiki/Bal) — Bal, arılar tarafından çiçeklerden ve meyve tomurcuklarından alınarak yutulan nektarın arıların bal midesi denilen organlarında invertaz enzimi sayesinde kimyasal değişime uğramasıyla oluşan ve kovandaki petek…
+- [Balarısı](https://tr.wikipedia.org/wiki/Balar%C4%B1s%C4%B1) — Apis mellifera veya bal arısı, Apis cinsine bağlı bir arı türüdür.
+- [Kara kovan](https://tr.wikipedia.org/wiki/Kara_kovan) — Kara kovan veya kütük kovan, arıların içine petek oluşturdukları sazdan, çamurdan veya sepetten yapılmış arı kovanı türüdür.
+- [Kestane](https://tr.wikipedia.org/wiki/Kestane) — Kestane ya da konur, kayıngiller (Fagaceae) familyasından Castanea cinsini oluşturan ağaçlara ve bu ağaçların yenilebilen tohumlarına verilen ad.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ar%C4%B1_kovan%C4%B1) · CC BY-SA 4.0 — Görsel: Frank Schulenburg · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beehives_in_Butte_County_(2025)-104A8312.jpg)*
 
@@ -108,7 +126,13 @@ Hızlı üretim için Türkiye'de bal üreticilerinin yasal olarak kovan başın
 
 **Maddenin ana başlıkları:** Oluşum · Fiziksel ve kimyasal özellikleri · Besin olarak kullanımı · Sağlık üzerine etkileri · Üretim · Tarihçe · Fotogaleri
 
-**Komşu kavramlar:** [Arı](https://tr.wikipedia.org/wiki/Ar%C4%B1) · [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Tomurcuk](https://tr.wikipedia.org/wiki/Tomurcuk) · [Nektar](https://tr.wikipedia.org/wiki/Nektar)
+**Komşu kavramlar:**
+
+- [Arı](https://tr.wikipedia.org/wiki/Ar%C4%B1) — Arı, zar kanatlılar takımına ait Apoidea familyasını oluşturan tüm böcek türlerine verilen isimdir.
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
+- [Meyve](https://tr.wikipedia.org/wiki/Meyve) — Botanikte meyve çiçeklenmeden sonra yumurtalıktan oluşan, çiçekli bitkilerde (anjiyosperm olarak da bilinir) tohum taşıyan yapıdır.
+- [Tomurcuk](https://tr.wikipedia.org/wiki/Tomurcuk) — Tomurcuk, yaprakları biri biri üzerine sıkıca kapanmış ve internodları uzamamış embriyonik sürgün.
+- [Nektar](https://tr.wikipedia.org/wiki/Nektar) — Nektar, çiçeklerin ürettiği, şekerce zengin, böcek ve kuş benzeri tozlaşmaya yardımcı hayvanları kendine çeken salgıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal) · CC BY-SA 4.0 — Görsel: Scott Bauer, USDA ARS · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg)*
 

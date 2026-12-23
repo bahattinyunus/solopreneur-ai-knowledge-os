@@ -46,7 +46,13 @@ Sektörün büyümesinin önemli bir faktör tıbbi teknolojinin'in tüketimidir
 
 **Maddenin ana başlıkları:** Tıbbi teknoloji · Benzer meslekler
 
-**Komşu kavramlar:** [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) · [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam) · [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) · [Biyoenformatik](https://tr.wikipedia.org/wiki/Biyoenformatik) · [Biyoistatistik](https://tr.wikipedia.org/wiki/Biyoistatistik)
+**Komşu kavramlar:**
+
+- [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) — Dünya Sağlık Örgütü (DSÖ), (İngilizce: World Health Organization, WHO), Birleşmiş Milletler'in uluslararası halk sağlığından sorumlu uzmanlaşmış bir kuruluşudur.
+- [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam) — Yaşam veya hayat, sinyalizasyon ve kendi kendini idame ettirme süreçleri gibi biyolojik süreçlere sahip olan maddeyi, bu özelliklere sahip olmayan maddeden ayıran bir niteliktir ve büyüme, uyaranlara tepki verme,…
+- [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) — Biyoteknoloji; hücre ve doku biyolojisi kültürü, moleküler biyoloji, mikrobiyoloji, genetik, fizyoloji ve biyokimya gibi doğa bilimlerinin yanı sıra makine mühendisliği, elektrik-elektronik mühendisliği ve bilgisayar…
+- [Biyoenformatik](https://tr.wikipedia.org/wiki/Biyoenformatik) — Biyobilişim veya Biyoenformatik, biyolojinin çeşitli dalları, ancak özellikle moleküler biyoloji ile bilgisayar teknolojisini ve bununla ilişkili veri işleme aygıtlarını bünyesinde barındıran disiplinlerarası bir bilim…
+- [Biyoistatistik](https://tr.wikipedia.org/wiki/Biyoistatistik) — Biyoistatistik, biyolojik araştırmalarda nedensellik varsayımlarının geçerliliğini, araştırma yöntembilimi ilkeleri çerçevesinde ve istatistik biliminin olanaklarından yararlanarak değerlendirmeyi sağlayan bilim dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_teknolojisi) · CC BY-SA 4.0 — Görsel: Max Roser · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scientists-who-saved-lives.png)*
 
@@ -70,7 +76,11 @@ Physical therapy conducted using digital monitoring instruments, live feed, and 
 
 **Maddenin ana başlıkları:** Telehealth versus telemedicine · Methods and modalities · Categories · Major developments · Licensing · Major implications and impacts · Limitations and restrictions · Ethical issues
 
-**Komşu kavramlar:** [Synonym](https://en.wikipedia.org/wiki/Synonym) · [Health data](https://en.wikipedia.org/wiki/Health_data) · [Clinician](https://en.wikipedia.org/wiki/Clinician)
+**Komşu kavramlar:**
+
+- [Synonym](https://en.wikipedia.org/wiki/Synonym) — A synonym is a word, morpheme, or phrase that has a similar or identical meaning to another word, morpheme, or phrase in a given language.
+- [Health data](https://en.wikipedia.org/wiki/Health_data) — Health data is any data "related to health conditions, reproductive outcomes, causes of death, and quality of life" for an individual or population.
+- [Clinician](https://en.wikipedia.org/wiki/Clinician) — A clinician is a health care professional. Clinicians work directly with patients rather than in a laboratory, community health setting or in research.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Telehealth) · CC BY-SA 4.0 — Görsel: Ceibos · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Doctor_attending_by_teleconsultation.jpg)*
 
@@ -88,7 +98,13 @@ Giyilebilir teknoloji ürünleri genellikle, Wi-Fi, Bluetooth ve mobil internet 
 
 **Maddenin ana başlıkları:** Geçmiş · Prototipler · Kullanım · Sağlık · Epidermal (cilt) elektronik · Eğlence · Moda · Askerî
 
-**Komşu kavramlar:** [Alet](https://tr.wikipedia.org/wiki/Alet) · [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) · [Akıllı saat](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saat) · [Akıllı gözlük](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_g%C3%B6zl%C3%BCk) · [Mücevher](https://tr.wikipedia.org/wiki/M%C3%BCcevher)
+**Komşu kavramlar:**
+
+- [Alet](https://tr.wikipedia.org/wiki/Alet) — Alet, belirli bir işi yapmak için özel olarak üretilmiş, iş sürecinde kullanılan ancak tüketilmeyen nesnedir.
+- [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
+- [Akıllı saat](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_saat) — Akıllı saat, bir bilgisayar sistemi ile entegre edilmiş kol saati ve giyilebilir bilgisayardır.
+- [Akıllı gözlük](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_g%C3%B6zl%C3%BCk) — Akıllı gözlük akıllı bir giyilebilir bilgisayar türüdür.
+- [Mücevher](https://tr.wikipedia.org/wiki/M%C3%BCcevher) — Mücevher; altın, gümüş gibi değerli madenler ve elmas, zümrüt gibi değerli taşlar kullanılarak yapılan; genellikle vücuda veya elbiselere takılan; kolye, küpe, yüzük vb. süs eşyasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Giyilebilir_teknoloji) · CC BY-SA 4.0 — Görsel: Ka Kit Pang · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Smartwatches.jpg)*
 

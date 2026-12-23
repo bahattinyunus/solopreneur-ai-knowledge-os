@@ -46,7 +46,13 @@ Algılayabilen, ölçebilen, karar verebilen ve bu karar yönünde hareket edebi
 
 **Maddenin ana başlıkları:** Mekatroniğin ilgi alanları
 
-**Komşu kavramlar:** [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Algılayıcı](https://tr.wikipedia.org/wiki/Alg%C4%B1lay%C4%B1c%C4%B1)
+**Komşu kavramlar:**
+
+- [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) — Mekanik (Grekçe: μηχανική), fiziğin fiziksel nesnelerin hareketleriyle, özellikle kuvvet, madde ve hareket arasındaki ilişkilerle ilgili alanıdır.
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Algılayıcı](https://tr.wikipedia.org/wiki/Alg%C4%B1lay%C4%B1c%C4%B1) — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mekatronik) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_worker.jpg)*
 
@@ -66,7 +72,13 @@ Evlerde robot kullanımı giderek artmaktadır. Evlere giren ilk robotlar Furby,
 
 **Maddenin ana başlıkları:** Tanım · Etimoloji · Modern robotlar · Asimov'un robot yasaları · Robotik · Robotik tarihi · Sinemalardaki robotlar · Robot türleri ve alt dalları
 
-**Komşu kavramlar:** [Otonom](https://tr.wikipedia.org/wiki/Otonom) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Operatör](https://tr.wikipedia.org/wiki/Operat%C3%B6r)
+**Komşu kavramlar:**
+
+- [Otonom](https://tr.wikipedia.org/wiki/Otonom) — Özerklik ya da otonomi, başka bir kişi ya da durumdan bağımsız karar verme, kendi kendini yönetebilme yetisi.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Operatör](https://tr.wikipedia.org/wiki/Operat%C3%B6r) — Operatör televizyon, radyo, internet servis sağlayıcısı, lojistik, fabrika, banka, şirket, müşteri hizmetleri, santral, toplu ulaşım ve inşaat dahil olmak üzere çeşitli endüstrilerde iş yapan birisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Robot) · CC BY-SA 4.0 — Görsel: Gnsin · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg)*
 
@@ -90,7 +102,13 @@ DC servo motorlar çok küçük güçten çok büyük güce kadar imal edilirler
 
 **Maddenin ana başlıkları:** Servomotor ve AC Servomotorun karşılaştırılması
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Hidrolik](https://tr.wikipedia.org/wiki/Hidrolik) · [Pnömatik](https://tr.wikipedia.org/wiki/Pn%C3%B6matik) · [Konum](https://tr.wikipedia.org/wiki/Konum) · [Hız](https://tr.wikipedia.org/wiki/H%C4%B1z)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Hidrolik](https://tr.wikipedia.org/wiki/Hidrolik) — Hidrolik kelimesi (hydraulics) Yunan dilindeki ὑδϱαυλικός (hydraulikos) kelimesinden gelir.
+- [Pnömatik](https://tr.wikipedia.org/wiki/Pn%C3%B6matik) — Pnömatik, gaz basıncını mekanik harekete çevirme amaçlı eğitim ve uygulamaları içeren endüstriyel bir bilim dalıdır.
+- [Konum](https://tr.wikipedia.org/wiki/Konum) — Coğrafi konum bir yapı ve etmenin bulunduğu yerin paralel, meridyen gibi ölçü birimleri ile gösterilmesi ve yerinin belirlenmesidir.
+- [Hız](https://tr.wikipedia.org/wiki/H%C4%B1z) — Hız, bir nesnenin hareket yönü ile birlikte olan süratini ifade eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Servo_motor) · CC BY-SA 4.0 — Görsel: SEW-EURODRIVE GmbH & Co KG · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3417_09_Servogetriebe.jpg)*
 
@@ -110,7 +128,12 @@ Arduino mikrodenetleyicileri, programların çip üzerindeki flash belleğe yük
 
 **Maddenin ana başlıkları:** Donanım · Arduino çeşitleri · Yazılım · Özgür donanım ve açık kaynak kodu · Geliştirme takımı
 
-**Komşu kavramlar:** [Processing](https://tr.wikipedia.org/wiki/Processing) · [Fiziksel programlama](https://tr.wikipedia.org/wiki/Fiziksel_programlama) · [Macromedia Flash](https://tr.wikipedia.org/wiki/Macromedia_Flash) · [Mikrodenetleyici](https://tr.wikipedia.org/wiki/Mikrodenetleyici)
+**Komşu kavramlar:**
+
+- [Processing](https://tr.wikipedia.org/wiki/Processing) — Processing, dijital sanat ve görsel tasarım toplulukları tarafından programlamanın temellerini görsel bir yaklaşımla öğretmek için kullanılan veya elektronik bir eskiz defteri görevi de görebilen açık kaynaklı bir…
+- [Fiziksel programlama](https://tr.wikipedia.org/wiki/Fiziksel_programlama) — Fiziksel veya gömülü programlama en geniş anlamıyla yazılım ve donanım kullanarak analog dış dünyayla veri alışverisi yapan fiziksel sistemler tasarlama işine verilen isimdir.
+- [Macromedia Flash](https://tr.wikipedia.org/wiki/Macromedia_Flash) — Adobe Flash Player, Adobe şirketinin Macromedia şirketinden satın alıp çıkardığı Windows ve Mac OS işletim sistemleri üzerinde çalışabilen bir vektörel grafik yazılımıdır.
+- [Mikrodenetleyici](https://tr.wikipedia.org/wiki/Mikrodenetleyici) — Mikrodenetleyici (mikrodenetleyiciye İngilizcede kısaca MCU, MC, UC veya μC de denir) bir VLSI entegre devre çipinde küçük bir bilgisayar'dır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arduino) · CC BY-SA 4.0 — Görsel: Harvie · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_IDE_-_v0011_Alpha.png)*
 

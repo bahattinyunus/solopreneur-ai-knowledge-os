@@ -47,7 +47,9 @@ Yansımış bir sesi işitirseniz buna yankı (akis) adı verilir. Geniş bir od
 
 **Maddenin ana başlıkları:** Çalışmalar
 
-**Komşu kavramlar:** [Gürültü](https://tr.wikipedia.org/wiki/G%C3%BCr%C3%BClt%C3%BC)
+**Komşu kavramlar:**
+
+- [Gürültü](https://tr.wikipedia.org/wiki/G%C3%BCr%C3%BClt%C3%BC) — Gürültü, yaygın olarak, istenmeyen ses veya ses kirliliği anlamıyla kullanılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Akustik) · CC BY-SA 4.0 — Görsel: Amitchell125 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lindsay%27s_Wheel_of_Acoustics.svg)*
 
@@ -67,7 +69,13 @@ Anechoic chambers range from small compartments the size of household microwave 
 
 **Maddenin ana başlıkları:** Acoustic anechoic chambers · Radio-frequency anechoic chambers
 
-**Komşu kavramlar:** [Sound](https://en.wikipedia.org/wiki/Sound) · [Electromagnetic waves](https://en.wikipedia.org/wiki/Electromagnetic_waves) · [Leo Beranek](https://en.wikipedia.org/wiki/Leo_Beranek) · [Radio frequency](https://en.wikipedia.org/wiki/Radio_frequency) · [Microwave oven](https://en.wikipedia.org/wiki/Microwave_oven)
+**Komşu kavramlar:**
+
+- [Sound](https://en.wikipedia.org/wiki/Sound) — Sound is a phenomenon in which pressure disturbances propagate through an elastic material medium.
+- [Electromagnetic waves](https://en.wikipedia.org/wiki/Electromagnetic_waves) — In physics, electromagnetic radiation (EMR) or an electromagnetic wave (EMW) is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space.
+- [Leo Beranek](https://en.wikipedia.org/wiki/Leo_Beranek) — Leo Leroy Beranek (September 15, 1914 – October 10, 2016) was an American acoustician, former MIT professor, and a founder and former president of Bolt, Beranek and Newman (now BBN Technologies). He authored Acoustics,…
+- [Radio frequency](https://en.wikipedia.org/wiki/Radio_frequency) — Radio frequency (RF) is the oscillation rate of an alternating electric current or voltage or of a magnetic, electric or electromagnetic field or mechanical system in the frequency range from around 9 kHz to around 300…
+- [Microwave oven](https://en.wikipedia.org/wiki/Microwave_oven) — A microwave oven, or simply microwave, is an electric oven that heats and cooks food by exposing it to electromagnetic radiation in the microwave frequency range.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Anechoic_chamber) · CC BY-SA 4.0 — Görsel: Daniel Wong-McSweeney · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:360_anechoic_chamber_salford_university_uk.jpg)*
 
@@ -87,7 +95,13 @@ Ses veren her madde bir ses kaynağıdır. Sesler, kaynaktan aldığı enerjiyle
 
 **Maddenin ana başlıkları:** Yayılma · Ses kaynakları · Frekans (f) · Şiddet · Ses grupları · Sesin yayılımı · Sesin yapısal yönü · Sesin tınısı
 
-**Komşu kavramlar:** [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) · [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl)
+**Komşu kavramlar:**
+
+- [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) — Basınç, bir yüzey üzerine etkide bulunan dik kuvvetin, birim alana düşen miktarıdır.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) — Mekanik (Grekçe: μηχανική), fiziğin fiziksel nesnelerin hareketleriyle, özellikle kuvvet, madde ve hareket arasındaki ilişkilerle ilgili alanıdır.
+- [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) — Molekül, birbirine bağlı gruplar halindeki atomların oluşturduğu kimyasal bileşiklerin en küçük temel yapısına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ses) · CC BY-SA 4.0 — Görsel: Infrogmation of New Orleans · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thoth08BigasDrumEvansChalmette.jpg)*
 

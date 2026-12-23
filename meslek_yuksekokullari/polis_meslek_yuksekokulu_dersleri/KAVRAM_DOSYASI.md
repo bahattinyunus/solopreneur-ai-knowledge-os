@@ -44,7 +44,13 @@ Tüm ülkelerde polis kuvvetlerine veya polise benzer yetkiler ile donatılmış
 
 **Maddenin ana başlıkları:** Köken bilimi · Tarihçe · Yetkileri · Dünyada polis · Polis türleri
 
-**Komşu kavramlar:** [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) · [Güvenlik](https://tr.wikipedia.org/wiki/G%C3%BCvenlik) · [Millî güvenlik](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik) · [Kamu güvenliği](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi) · [Tabanca](https://tr.wikipedia.org/wiki/Tabanca)
+**Komşu kavramlar:**
+
+- [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) — Anayasa, ülke üzerindeki egemenlik haklarının kullanım yetkisinin içeriğinde belirtildiği şekliyle devlete verildiğini belirleyen toplumsal sözleşmelerdir.
+- [Güvenlik](https://tr.wikipedia.org/wiki/G%C3%BCvenlik) — Güvenlik; toplum yaşamında yasal düzenin aksamadan yürütülmesi, kişilerin korkusuzca yaşayabilmesi durumudur.
+- [Millî güvenlik](https://tr.wikipedia.org/wiki/Mill%C3%AE_g%C3%BCvenlik) — Millî güvenlik, ulus milletin, vatan topraklarının, deniz kıta sahanlığının, millî kurumlar, değerler ve çıkarların tüm askeri, siyasi, diplomatik ve ekonomik imkânlar kullanılarak iç ve dış tehditlerden korunumunu…
+- [Kamu güvenliği](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi) — Kamu güvenliği, vatandaşların, örgütlerin ve kurumların refahını tehditlere karşı korunmasını sağlayan bir hükûmet işlevidir.
+- [Tabanca](https://tr.wikipedia.org/wiki/Tabanca) — Tabanca, namlusu ve haznesi bütünleşik olan bir tür el tabancasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Polis) · CC BY-SA 4.0 — Görsel: Daniel Schwen · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HH_Polizeihauptmeister_MZ.jpg)*
 
@@ -60,7 +66,11 @@ Parmak izi, parmakların son eklemi ve uç kısmındaki kıvrımların oluşturd
 
 **Maddenin ana başlıkları:** Parmak izinin tarihçesi · Parmak izinin alınması · Parmak izinden faydalanma · DNA parmak izi
 
-**Komşu kavramlar:** [Parmak](https://tr.wikipedia.org/wiki/Parmak) · [Eklem](https://tr.wikipedia.org/wiki/Eklem) · [Ter](https://tr.wikipedia.org/wiki/Ter)
+**Komşu kavramlar:**
+
+- [Parmak](https://tr.wikipedia.org/wiki/Parmak) — Parmak, insanlarda ve bazı hayvanlarda ellerin ve ayakların son bölümünü oluşturan, boğumlu, hareket ettirilebilen, uzunca organların her birine verilen addır.
+- [Eklem](https://tr.wikipedia.org/wiki/Eklem) — Eklem, iki veya daha fazla kemiğin, vücut bölümlerinin hareket edebilmesini sağlamak maksadıyla birleştiği kısma verilen ad.
+- [Ter](https://tr.wikipedia.org/wiki/Ter) — Ter, su ve çözünmüş katılardan (başlıca kloritler) oluşan ve memelilerin derilerindeki ter bezlerinden salgılanan sıvı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Parmak_izi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fingerprintonfinger.JPG)*
 
@@ -80,7 +90,13 @@ Adli bilimler; suçlunun ortaya çıkarılması kadar, masumların hatalı biçi
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Suç](https://tr.wikipedia.org/wiki/Su%C3%A7) · [Ceza hukuku](https://tr.wikipedia.org/wiki/Ceza_hukuku) · [Ceza soruşturması](https://tr.wikipedia.org/wiki/Ceza_soru%C5%9Fturmas%C4%B1) · [Ceza muhakemesi](https://tr.wikipedia.org/wiki/Ceza_muhakemesi) · [DNA](https://tr.wikipedia.org/wiki/DNA)
+**Komşu kavramlar:**
+
+- [Suç](https://tr.wikipedia.org/wiki/Su%C3%A7) — Suç, kanunlar tarafından yanlış veya zararlı olduğu için ceza tehdidiyle yasaklanan ve bazı durumlarda cezalandırılabilen davranıştır.
+- [Ceza hukuku](https://tr.wikipedia.org/wiki/Ceza_hukuku) — Ceza hukuku, suç ve ceza kavramlarını inceleyen kamu hukuku bölümüdür.
+- [Ceza soruşturması](https://tr.wikipedia.org/wiki/Ceza_soru%C5%9Fturmas%C4%B1) — Ceza soruşturması; ceza muhakemesi ve ceza hukukunda bir süreçtir.
+- [Ceza muhakemesi](https://tr.wikipedia.org/wiki/Ceza_muhakemesi) — Ceza muhakemesi veya ceza yargılaması, ceza hukukunda iddia, savunma ve yargılama sürecidir.
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Adli_bilimler) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Army_CID_agents_at_crime_scene.jpg)*
 
@@ -94,7 +110,10 @@ Polis arabası, polisler tarafından resmî görevlerini yerine getirmek amacıy
 
 İlk polis arabası 1899 yılında Akron'da kullanılmaya başlanmış olup elektrikle çalışıyordu ve ilk kez bir kavşakta sarhoş bir adamın gözaltına alınmasında kullanıldı.
 
-**Komşu kavramlar:** [Polis](https://tr.wikipedia.org/wiki/Polis) · [Siren](https://tr.wikipedia.org/wiki/Siren)
+**Komşu kavramlar:**
+
+- [Polis](https://tr.wikipedia.org/wiki/Polis) — Polis, halkın emniyetini sağlamak, ülkenin ve milletin bölünmez bütünlüğüne, Anayasal düzenine ve genel güvenliğine dair önleyici ve koruyucu tedbirler almak üzere görev yapan kamusal hizmet birimi.
+- [Siren](https://tr.wikipedia.org/wiki/Siren) — Sirenler ya da Seireneler (Yunanca Σειρήνες ya da Acheloides), Yunan mitolojisinde Sirenum scopuli denen bir adada yaşadıklarına inanılan deniz yaratıklarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Polis_arabas%C4%B1) · CC BY-SA 4.0 — Görsel: Raymond Wambsgans · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Washington_DC_Metropolitan_Police_Department_Dodge_Charger_No._1605.jpg)*
 

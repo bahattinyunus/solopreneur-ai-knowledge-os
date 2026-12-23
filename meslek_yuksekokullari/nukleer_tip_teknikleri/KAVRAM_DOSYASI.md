@@ -52,7 +52,13 @@ Türkiye'de birçok üniversite hastanesinde Nükleer Tıp Anabilim Dallarında,
 
 **Maddenin ana başlıkları:** Türleri ile kimi kullanım alanları · Radyonükleid jeneratörler (üreteçler) · Ek bilgiler · Onkolojide kullanımı · Endokrinde kullanım · Nefroürolojide (böbrek ile boşaltım yollarında) kullanımı · Kardiyolojide kullanımı
 
-**Komşu kavramlar:** [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Radyoaktif](https://tr.wikipedia.org/wiki/Radyoaktif) · [Radyoaktivite](https://tr.wikipedia.org/wiki/Radyoaktivite) · [Pozitron Emisyon Tomografisi](https://tr.wikipedia.org/wiki/Pozitron_Emisyon_Tomografisi) · [Radyonüklid](https://tr.wikipedia.org/wiki/Radyon%C3%BCklid)
+**Komşu kavramlar:**
+
+- [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Radyoaktif](https://tr.wikipedia.org/wiki/Radyoaktif) — Radyoaktivite, radyoaktiflik, ışınetkinlik veya nükleer bozunma; atom çekirdeğinin, daha küçük çekirdekler veya elektromanyetik ışımalar yayarak kendiliğinden parçalanmasıdır.
+- [Radyoaktivite](https://tr.wikipedia.org/wiki/Radyoaktivite) — Radyoaktivite, radyoaktiflik, ışınetkinlik veya nükleer bozunma; atom çekirdeğinin, daha küçük çekirdekler veya elektromanyetik ışımalar yayarak kendiliğinden parçalanmasıdır.
+- [Pozitron Emisyon Tomografisi](https://tr.wikipedia.org/wiki/Pozitron_Emisyon_Tomografisi) — Pozitron emisyon tomografisi (İngilizce: positron emission tomography, kısaca PET) adı verilen ve damar yolu ile enjekte edilen metabolik radyoaktif ajanların biriktiği normal veya patolojik dokuları görüntüleyen bir…
+- [Radyonüklid](https://tr.wikipedia.org/wiki/Radyon%C3%BCklid) — En basit çekirdek olan hidrojen çekirdeği hariç bütün çekirdeklerde nötron ve proton bulunur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%BCkleer_t%C4%B1p) · CC BY-SA 4.0 — Görsel: Mco44 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viewer_medecine_nucleaire_keosys.JPG)*
 
@@ -76,7 +82,12 @@ The system accumulates events, or counts, of gamma photons that are absorbed by 
 
 **Maddenin ana başlıkları:** Imaging techniques · Construction · Signal processing · Spatial resolution
 
-**Komşu kavramlar:** [Scintigraphy](https://en.wikipedia.org/wiki/Scintigraphy) · [Drug development](https://en.wikipedia.org/wiki/Drug_development) · [Radionuclides](https://en.wikipedia.org/wiki/Radionuclides) · [Gamma ray](https://en.wikipedia.org/wiki/Gamma_ray)
+**Komşu kavramlar:**
+
+- [Scintigraphy](https://en.wikipedia.org/wiki/Scintigraphy) — Scintigraphy (from Latin scintilla, "spark"), previously also known as scintillography, also known as a gamma scan, is a diagnostic test in nuclear medicine, in which a radiopharmaceutical (a radioisotope attached to a…
+- [Drug development](https://en.wikipedia.org/wiki/Drug_development) — Drug development is the process of bringing a new pharmaceutical drug to the market once a lead compound has been identified through the process of drug discovery.
+- [Radionuclides](https://en.wikipedia.org/wiki/Radionuclides) — A radionuclide (radioactive nuclide, radioisotope, radioactive isotope, or unstable isotope) is a nuclide that is unstable and known to undergo radioactive decay into a different nuclide, which may be another…
+- [Gamma ray](https://en.wikipedia.org/wiki/Gamma_ray) — A gamma ray, also known as gamma radiation (symbol γ), is a penetrating form of electromagnetic radiation arising from high-energy interactions like the radioactive decay of atomic nuclei or astronomical events like…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Gamma_camera) · CC BY-SA 4.0 — Görsel: Mco44 (talk) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lung_scintigraphy_keosys.JPG)*
 
@@ -94,7 +105,13 @@ The technique needs delivery of a gamma-emitting radioisotope (a radionuclide) i
 
 **Maddenin ana başlıkları:** Principles · Application · Reconstruction · Typical SPECT acquisition protocols · SPECT/CT · Quality control
 
-**Komşu kavramlar:** [Tomography](https://en.wikipedia.org/wiki/Tomography) · [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) · [Gamma ray](https://en.wikipedia.org/wiki/Gamma_ray) · [Gamma camera](https://en.wikipedia.org/wiki/Gamma_camera) · [Scintigraphy](https://en.wikipedia.org/wiki/Scintigraphy)
+**Komşu kavramlar:**
+
+- [Tomography](https://en.wikipedia.org/wiki/Tomography) — Tomography is imaging by sections or sectioning that uses any kind of penetrating wave.
+- [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) — Nuclear medicine (nuclear radiology) is a medical specialty involving the application of radioactive substances in the diagnosis and treatment of disease.
+- [Gamma ray](https://en.wikipedia.org/wiki/Gamma_ray) — A gamma ray, also known as gamma radiation (symbol γ), is a penetrating form of electromagnetic radiation arising from high-energy interactions like the radioactive decay of atomic nuclei or astronomical events like…
+- [Gamma camera](https://en.wikipedia.org/wiki/Gamma_camera) — A gamma camera (γ-camera), also called a scintillation camera or Anger camera, is a device used to image gamma radiation emitting radioisotopes, a technique known as scintigraphy.
+- [Scintigraphy](https://en.wikipedia.org/wiki/Scintigraphy) — Scintigraphy (from Latin scintilla, "spark"), previously also known as scintillography, also known as a gamma scan, is a diagnostic test in nuclear medicine, in which a radiopharmaceutical (a radioisotope attached to a…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Single-photon_emission_computed_tomography) · CC BY-SA 4.0 — Görsel: Ytrottier · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SPECT_CT.JPG)*
 
@@ -112,7 +129,13 @@ PET–CT has revolutionized medical diagnosis in many fields by integrating the 
 
 **Maddenin ana başlıkları:** History · Procedure for FDG imaging
 
-**Komşu kavramlar:** [Positron emission tomography](https://en.wikipedia.org/wiki/Positron_emission_tomography) · [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) · [Functional imaging](https://en.wikipedia.org/wiki/Functional_imaging) · [CT scan](https://en.wikipedia.org/wiki/CT_scan) · [Image reconstruction](https://en.wikipedia.org/wiki/Image_reconstruction)
+**Komşu kavramlar:**
+
+- [Positron emission tomography](https://en.wikipedia.org/wiki/Positron_emission_tomography) — Positron emission tomography (PET) is a functional imaging technique that uses radioactive substances known as radiotracers to visualize and measure changes in metabolic processes, and in other physiological activities…
+- [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) — Nuclear medicine (nuclear radiology) is a medical specialty involving the application of radioactive substances in the diagnosis and treatment of disease.
+- [Functional imaging](https://en.wikipedia.org/wiki/Functional_imaging) — Functional imaging (or physiological imaging) is a medical imaging technique of detecting or measuring changes in metabolism, blood flow, regional chemical composition, and absorption.
+- [CT scan](https://en.wikipedia.org/wiki/CT_scan) — A computed tomography scan (CT scan), formerly known in a more rudimentary state as computed axial tomography scan (CAT scan), is a medical imaging technique used to obtain detailed internal images of the body.
+- [Image reconstruction](https://en.wikipedia.org/wiki/Image_reconstruction) — Iterative reconstruction refers to iterative algorithms used to reconstruct 2D and 3D images in certain imaging techniques.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/PET%E2%80%93CT) · CC BY-SA 4.0 — Görsel: Mco44 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Viewer_medecine_nucleaire_keosys.JPG)*
 

@@ -48,7 +48,13 @@ Bulunma şekli ne olursa olsun, çömlekçiliğin gelişmesi, göçebe kavimleri
 
 Günümüzde Anadolu'nun pek çok yerleşim yerinde çömlek yapılmaktadır. Hatta çağdaş tekniklerle günümüzden binlerce yıl önce uygulanan teknikler, aynı zamanda, birbirine yakın mekanlarda süregelmektedir. Örneğin Eskişehir'in Mihalıççık ilçesi Sorkun mahallesinde kadınlar, Neolitik dönemde uygulanan teknikle çamuru şekillendiriyor, topraktan çeşitli eşyalar yapıyor ve aynı dönemin yöntemiyle çömleklerini açıkta pişiriyorlar. Manisa'nın Salihli ilçesine bağlı Gökeyüp mahallesindeki kadınlar da aynı şekilde çömlek üretiyorlar.
 
-**Komşu kavramlar:** [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) · [Çömlekçi](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [Neolitik](https://tr.wikipedia.org/wiki/Neolitik) · [Fırın](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1n)
+**Komşu kavramlar:**
+
+- [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) — Çömlek, genellikle killi, yumuşak topraktan yapılıp bir fırında pişirilmek suretiyle üretilen mutfak aracı ya da pişirme kabı.
+- [Çömlekçi](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i)
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [Neolitik](https://tr.wikipedia.org/wiki/Neolitik) — Cilalı Taş Devri veya bilimsel adıyla Neolitik Çağ (Yeni Taş Devri), Mezopotamya, Asya, Avrupa ve Afrika'da Taş Devri'nin son bölümü olan arkeolojik dönemdir (MÖ 10.000 - MÖ 2.000 civarı). Neolitik Çağ veya Yeni Taş…
+- [Fırın](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1n) — Fırın, malzemeleri sıcak bir ortama maruz bırakmak için kullanılan bir araçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik) · CC BY-SA 4.0 — Görsel: Chukwukajustice · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_(Ikpu_ite)_19.jpg)*
 
@@ -68,7 +74,11 @@ To increase the stiffness of the molten glass, which in turn makes the process o
 
 **Maddenin ana başlıkları:** Technology · History
 
-**Komşu kavramlar:** [Glass](https://en.wikipedia.org/wiki/Glass) · [Lampworker](https://en.wikipedia.org/wiki/Lampworker) · [Borosilicate glass](https://en.wikipedia.org/wiki/Borosilicate_glass)
+**Komşu kavramlar:**
+
+- [Glass](https://en.wikipedia.org/wiki/Glass) — Glass (UK:, US: ) is an amorphous (non-crystalline) solid.
+- [Lampworker](https://en.wikipedia.org/wiki/Lampworker) — Lampworking is a type of glasswork in which a torch or lamp is used to melt the glass.
+- [Borosilicate glass](https://en.wikipedia.org/wiki/Borosilicate_glass) — Borosilicate glass is glass with silica and boron trioxide as its main constituents.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Glassblowing) · CC BY-SA 4.0 — Görsel: KamauxKamau · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glass_bubble.jpg)*
 
@@ -88,7 +98,11 @@ Vitray, Antik Çağlardan itibaren kullanılan cam süsleme sanatının gelişim
 
 İslam sanatında revzen, Avrupa sanatına kıyasen çok daha sadedir. Cam parçaları daima renkli olmak zorunda değildir ve bağlayıcı eleman olarak alçı kullanılmaktadır. Revzen süslemeleri figüratif desenlerden ziyade, daha çok çiçek, bitki ve geometrik şekillere yer vermektedir. Yoğun biçimde bezenmiş revzenler revzen-i menkuş olarak da adlandırılmaktadırlar.
 
-**Komşu kavramlar:** [Cam](https://tr.wikipedia.org/wiki/Cam) · [Alçı](https://tr.wikipedia.org/wiki/Al%C3%A7%C4%B1) · [Lehimleme](https://tr.wikipedia.org/wiki/Lehimleme)
+**Komşu kavramlar:**
+
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Alçı](https://tr.wikipedia.org/wiki/Al%C3%A7%C4%B1) — Alçı taşı, alçı ya da jips; kalsiyum sülfat dihidrattan oluşan yumuşak bir sülfat mineralidir ve kimyasal formül CaSO4·2H2O'dur.
+- [Lehimleme](https://tr.wikipedia.org/wiki/Lehimleme) — Lehimleme iki ya da daha fazla sayıda metal parçanın, görece düşük erime sıcaklığına sahip bir dolgu metali eritilip bağlantı yerine akıtılarak, tutturulması işlemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vitray) · CC BY-SA 4.0 — Görsel: PtrQs · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chartres_RosetteNord_121_DSC08241.jpg)*
 
@@ -106,7 +120,13 @@ Jiggerleme ve jolleying teknikleri çömlekçi çarkının uzantıları olarak g
 
 **Maddenin ana başlıkları:** Efsane ve mitte çömlekçi çarkı
 
-**Komşu kavramlar:** [Çömlekçilik](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik) · [Kil](https://tr.wikipedia.org/wiki/Kil) · [Seramik](https://tr.wikipedia.org/wiki/Seramik) · [Eski Dünya](https://tr.wikipedia.org/wiki/Eski_D%C3%BCnya) · [Yeni Dünya](https://tr.wikipedia.org/wiki/Yeni_D%C3%BCnya)
+**Komşu kavramlar:**
+
+- [Çömlekçilik](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik) — Çömlekçilik, toprağın ya da asıl olarak killi toprağın çeşitli aşamalardan geçirildikten sonra şekillendirilip kullanılmak üzere çeşitli eşyalar üretilmesine verilen addır.
+- [Kil](https://tr.wikipedia.org/wiki/Kil) — Kil, doğada bol miktarda bulunan bir malzemedir.
+- [Seramik](https://tr.wikipedia.org/wiki/Seramik) — Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin, çömlekçilik", κέραμος – kéramos, "çömlekçi kili") iyonik veya kovalent bağlara sahip metal (veya metaloid) ve metal olmayan inorganik bileşik içeren katı…
+- [Eski Dünya](https://tr.wikipedia.org/wiki/Eski_D%C3%BCnya) — Eski Dünya, bugün Avrasya ve Afrika'yı tarif etmek için kullanılan terimdir.
+- [Yeni Dünya](https://tr.wikipedia.org/wiki/Yeni_D%C3%BCnya) — Yeni Dünya, Afrika-Avrasya dışında kalan ana karaları ifade eden terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i_%C3%A7ark%C4%B1) · CC BY-SA 4.0 — Görsel: Oliver Kurmis · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T%C3%B6pferscheibe.jpg)*
 

@@ -44,7 +44,11 @@ Ortam basıncında dalışta, dalgıç doğrudan çevredeki suyun basıncına ma
 
 **Maddenin ana başlıkları:** Tarihi · Nefes alma aygıtı olmadan dalış · Nefes alma aygıtlarını kapsayan dalışlar (SCUBA) · Tüplü dalış donanımları · Dalgıçlığın tehlikeleri · Dalış sporunun türleri (amaca göre) · Rekreasyonel dalışta eğitim seviyeleri · Rekreasyonel(Sportif) ve teknik dalgıç eğitim kuruluşları
 
-**Komşu kavramlar:** [Dalgıç](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7) · [Spor](https://tr.wikipedia.org/wiki/Spor) · [Dalgıç elbisesi](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_elbisesi)
+**Komşu kavramlar:**
+
+- [Dalgıç](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7) — Dalgıç, su altına dalma işini gerçekleştiren kişidir.
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Dalgıç elbisesi](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_elbisesi) — Dalgıç elbisesi, dalgıçların kullandıkları özel sentetik bazlı giysiye verilen ad. Modern otonom dalgıç giysisi, 1943'te, Jacques-Yves Cousteau ve Emile Gagnan tarafından icat edilmiştir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Senior Chief Mass Communication Specialist Andrew… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diving_stage.jpg)*
 
@@ -64,7 +68,11 @@ Bugün bu yöntemlerin hepsi uygulanmaktadır.
 
 **Maddenin ana başlıkları:** Tarihçe · Gerekli malzemeler · Sualtında iletişim · Dalış hastalıkları
 
-**Komşu kavramlar:** [Sualtı](https://tr.wikipedia.org/wiki/Sualt%C4%B1) · [Avlanma](https://tr.wikipedia.org/wiki/Avlanma) · [Dalgıçlık](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Sualtı](https://tr.wikipedia.org/wiki/Sualt%C4%B1) — Sualtı, suyun altı yani deniz, göl ve ırmak gibi doğal ya da yapay su kütleleri için su yüzeyinin altını ifade eden birleşik sözcük.
+- [Avlanma](https://tr.wikipedia.org/wiki/Avlanma) — Avcılık, başlangıçta insanların ve etçil hayvanların karınlarını doyurmasına yönelik olan bir faaliyet.
+- [Dalgıçlık](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7l%C4%B1k) — Dalgıçlık veya dalıcılık, su altında kalmak üzere suya dalma sporu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Aletli_dal%C4%B1%C5%9F) · CC BY-SA 4.0 — Görsel: Soljaguar · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg)*
 
@@ -76,7 +84,10 @@ Bugün bu yöntemlerin hepsi uygulanmaktadır.
 
 Uzaktan kumandalı sualtı aracı (ROV), sualtı gözlemi, incelemesi ve valf işlemleri, hidrolik işlevler ve deniz altı petrol ve doğalgaz endüstrisi, askeri, bilimsel ve diğer uygulamalar diğer genel görevler gibi fiziksel görevleri gerçekleştirmek için kullanılan, serbest yüzen bir dalgıç aracıdır. ROV'ler ayrıca esnek akış hatlarının ve göbek bağlantılarının içeri çekilmesi ve bağlanması ve bileşen değişimi gibi belirli görevleri üstlenmek için takım paketleri de taşıyabilir.
 
-**Komşu kavramlar:** [Sualtı](https://tr.wikipedia.org/wiki/Sualt%C4%B1) · [Petrol ve doğalgaz endüstrisi](https://tr.wikipedia.org/wiki/Petrol_ve_do%C4%9Falgaz_end%C3%BCstrisi)
+**Komşu kavramlar:**
+
+- [Sualtı](https://tr.wikipedia.org/wiki/Sualt%C4%B1) — Sualtı, suyun altı yani deniz, göl ve ırmak gibi doğal ya da yapay su kütleleri için su yüzeyinin altını ifade eden birleşik sözcük.
+- [Petrol ve doğalgaz endüstrisi](https://tr.wikipedia.org/wiki/Petrol_ve_do%C4%9Falgaz_end%C3%BCstrisi) — Petrol endüstrisi, petrol sanayi veya petrol ve doğal gaz endüstrisi, küresel olarak petrol ve petrol ürünlerinin aranması, çıkarılması, rafine edilmesi, taşınması ve pazarlanması süreçlerini kapsayan terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uzaktan_kumandal%C4%B1_sualt%C4%B1_arac%C4%B1) · CC BY-SA 4.0 — Görsel: Mountains in the Sea Research Team; the IFE Crew; and NOAA/OAR/OER. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Expl1196_-_Flickr_-_NOAA_Photo_Library.jpg)*
 
@@ -92,7 +103,13 @@ Uygulanması kolaydır, evde de imal edilebilir. Su dolu bir kabın içine boş 
 
 Dalgıç çanı suya battıkça kabın dışarıya uyguladığı hava basıncı suyun kaba uyguladığı basınç su basıncından az olmaya başlar ve basınç farkınca kabın içerisindeki hava azalır.
 
-**Komşu kavramlar:** [Dalış](https://tr.wikipedia.org/wiki/Dal%C4%B1%C5%9F) · [Alet](https://tr.wikipedia.org/wiki/Alet) · [Nefes](https://tr.wikipedia.org/wiki/Nefes) · [Hava](https://tr.wikipedia.org/wiki/Hava) · [Ağırlık](https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1rl%C4%B1k)
+**Komşu kavramlar:**
+
+- [Dalış](https://tr.wikipedia.org/wiki/Dal%C4%B1%C5%9F) — Dalgıçlık veya dalıcılık, su altında kalmak üzere suya dalma sporu.
+- [Alet](https://tr.wikipedia.org/wiki/Alet) — Alet, belirli bir işi yapmak için özel olarak üretilmiş, iş sürecinde kullanılan ancak tüketilmeyen nesnedir.
+- [Nefes](https://tr.wikipedia.org/wiki/Nefes) — Nefes, akciğerlere çekilen veya akciğerlerden atılan hava.
+- [Hava](https://tr.wikipedia.org/wiki/Hava) — Dünya atmosferi, Dünya'nın kütleçekimi ile gezegenin çevresini sarmalayan gaz tabakası.
+- [Ağırlık](https://tr.wikipedia.org/wiki/A%C4%9F%C4%B1rl%C4%B1k) — Ağırlık, bir cisme uygulanan kütleçekim kuvvetidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dalg%C4%B1%C3%A7_%C3%A7an%C4%B1) · CC BY-SA 4.0 — Görsel: Davidhv22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Campana_h%C3%BAmeda.JPG)*
 

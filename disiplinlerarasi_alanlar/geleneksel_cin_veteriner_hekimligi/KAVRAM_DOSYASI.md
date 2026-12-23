@@ -52,7 +52,11 @@ Acupuncture is used mainly for functional problems such as those involving nonin
 
 **Maddenin ana başlıkları:** History · Practice · Efficacy · Related methods · Organizations
 
-**Komşu kavramlar:** [Acupuncture](https://en.wikipedia.org/wiki/Acupuncture) · [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) · [Animal](https://en.wikipedia.org/wiki/Animal)
+**Komşu kavramlar:**
+
+- [Acupuncture](https://en.wikipedia.org/wiki/Acupuncture) — Acupuncture is a form of alternative medicine and a component of traditional Chinese medicine (TCM) in which thin needles are inserted into the body.
+- [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) — Traditional Chinese medicine (TCM) is an alternative medical practice drawn from traditional medicine in China.
+- [Animal](https://en.wikipedia.org/wiki/Animal) — Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Veterinary_acupuncture) · CC BY-SA 4.0 — Görsel: Hindawi Publishing Corporation · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acupuncture_animals.jpg)*
 
@@ -72,7 +76,13 @@ At, cesur ve atılgan olduğu gibi sahibine son derece itaatkârdır. Sahibi dil
 
 **Maddenin ana başlıkları:** Özellikler · Taksonomi ve Evrim · Irklar · Atın rengi (don) · Atın tarihçesi · Fotoğraf galerisi · Kitap
 
-**Komşu kavramlar:** [Equus](https://tr.wikipedia.org/wiki/Equus) · [Atgiller](https://tr.wikipedia.org/wiki/Atgiller) · [Familya](https://tr.wikipedia.org/wiki/Familya) · [Otobur](https://tr.wikipedia.org/wiki/Otobur) · [Toynaklı](https://tr.wikipedia.org/wiki/Toynakl%C4%B1)
+**Komşu kavramlar:**
+
+- [Equus](https://tr.wikipedia.org/wiki/Equus) — Atgiller (Equidae), at ve benzeri memelileri içeren, Tek toynaklılar takımına ait bir familyadır.
+- [Atgiller](https://tr.wikipedia.org/wiki/Atgiller) — Atgiller (Equidae), at ve benzeri memelileri içeren, Tek toynaklılar takımına ait bir familyadır.
+- [Familya](https://tr.wikipedia.org/wiki/Familya) — Familya (Latince:familia, çoğul: Latince: familiae), Linnaean taksonomisindeki dokuz büyük hiyerarşik taksonomik seviyeden biridir.
+- [Otobur](https://tr.wikipedia.org/wiki/Otobur) — Otoburlar ya da herbivor bitkisel organizmaları besin olarak kullanan hayvanlardır.
+- [Toynaklı](https://tr.wikipedia.org/wiki/Toynakl%C4%B1) — Toynaklılar (Latince: Ungulata), memelilerin Ferungulata grubundan, pençelerini toynak biçiminde geliştirmiş bir memeli üst takımıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/At) · CC BY-SA 4.0 — Görsel: NokotaHorses.jpg: François Marchal derivative work: Dana boomer (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg)*
 
@@ -88,7 +98,13 @@ Bitki bilimi terimi, açık ara farkla en yaygın olarak kullanılan maddeler bi
 
 Geleneksel Çin bitkisel tedavisinin etkinliğine ilişkin araştırmalar düşük kalitededir ve çoğu zaman çok az veya hiç kesin etkinlik kanıtı olmaksızın önyargı ile lekelenmiştir. Bir dizi potansiyel olarak toksik Çin bitkisi hakkında endişeler bulunmaktadır.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Geleneksel Çin tıbbı](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1) · [Bitkisel tedavi](https://tr.wikipedia.org/wiki/Bitkisel_tedavi)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Geleneksel Çin tıbbı](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1) — Geleneksel Çin Tıbbı (GÇT), (Klasik Çin Tıbbı veya Çin Tıbbı da denir) (Çince (basitleştirilmiş): 中医学; Çince (geleneksel): 中醫學; pinyin: Zhōngyī xué), Antik Çin'de ortaya çıkıp günümüze dek süregelen ve Doğu Asya'da…
+- [Bitkisel tedavi](https://tr.wikipedia.org/wiki/Bitkisel_tedavi) — Fitoterapi, bitkilerle doğal tedavi anlamına gelmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_bitki_bilimi) · CC BY-SA 4.0 — Görsel: Vberger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_traditionnal_medecine_market_(20).JPG)*
 
@@ -108,7 +124,13 @@ Veteriner tıp bilimi zoonoz hastalıklar (insanlara hayvanlardan bulaşan hasta
 
 **Maddenin ana başlıkları:** Tarih · Veteriner tıp çalışanları
 
-**Komşu kavramlar:** [Gıda güvenliği](https://tr.wikipedia.org/wiki/G%C4%B1da_g%C3%BCvenli%C4%9Fi) · [Anatomi](https://tr.wikipedia.org/wiki/Anatomi) · [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) · [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) · [Zoonoz hastalıklar](https://tr.wikipedia.org/wiki/Zoonoz_hastal%C4%B1klar)
+**Komşu kavramlar:**
+
+- [Gıda güvenliği](https://tr.wikipedia.org/wiki/G%C4%B1da_g%C3%BCvenli%C4%9Fi) — Gıda güvenliği, gıda kaynaklı hastalıkları engelleyerek, gıdaların işlenmesi ve depolanmasını ele alan bilimsel bir disiplin.
+- [Anatomi](https://tr.wikipedia.org/wiki/Anatomi) — Anatomi (Eski Yunanca ἀνατομή (anatomḗ) 'diseksiyon'), organizmaların ve parçalarının yapısının incelenmesi ile ilgili biyoloji dalıdır.
+- [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) — Fizyoloji (işlevbilim), canlıların mekanik, fiziksel ve biyokimyasal fonksiyonlarını ve sistemlerinin işleyişini inceleyen bilim dalıdır.
+- [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve…
+- [Zoonoz hastalıklar](https://tr.wikipedia.org/wiki/Zoonoz_hastal%C4%B1klar) — Zoonoz omurgalı hayvanlardan insanlara geçen (zooantroponoz) ve insanlardan omurgalı hayvanlara geçen (antropozoonoz) herhangi bir enfeksiyon hastalığını tanımlayan terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p) · CC BY-SA 4.0 — Görsel: US Army Africa · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Veterinary_Outreach_Hawaye_Kebele_Ethiopia.jpg)*
 

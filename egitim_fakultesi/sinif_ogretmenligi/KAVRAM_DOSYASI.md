@@ -48,7 +48,13 @@ Genel olarak, ilköğretimi bitirip lise ve orta öğretim'e geçmeden önce dev
 
 **Maddenin ana başlıkları:** İlköğretim not düzeni
 
-**Komşu kavramlar:** [Orta öğretim](https://tr.wikipedia.org/wiki/Orta_%C3%B6%C4%9Fretim) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · [Tarih](https://tr.wikipedia.org/wiki/Tarih) · [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler)
+**Komşu kavramlar:**
+
+- [Orta öğretim](https://tr.wikipedia.org/wiki/Orta_%C3%B6%C4%9Fretim) — Orta öğretim, ulusal eğitim sisteminde belirlediği müfredata ve süreçlere göre 14-18 yaşları arasındaki öğrencilerin genel, mesleki ve teknik alanlarda eğitimlerini sürdürebilmesini sağlayan kurum.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Tarih](https://tr.wikipedia.org/wiki/Tarih) — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
+- [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) — Sosyal bilimler, toplumsal bilimler veya toplum bilimleri; insanın muhatabı olan her şey ile ilişkisini araştıran, olayları incelerken merkeze insanı ve insanların oluşturduğu toplumu koyan akademik disiplinler…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) · CC BY-SA 4.0 — Görsel: Pontificia Universidad Católica de Chile from Santiago, Chile · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ni%C3%B1os_estudiantes_chilenos.jpg)*
 
@@ -64,7 +70,12 @@ Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinleri
 
 **Maddenin ana başlıkları:** Sınıf türleri · Dekor ve tasarım · Sınıftaki zorluklar · Daha çok ayrıntı
 
-**Komşu kavramlar:** [Sınıf](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f) · [Öğrenme alanı](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme_alan%C4%B1) · [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) · [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim)
+**Komşu kavramlar:**
+
+- [Sınıf](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f) — Sınıf kavramı, aşağıdaki anlamlara gelebilir:
+- [Öğrenme alanı](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme_alan%C4%B1) — Öğrenme alanı veya öğrenme ortamı, öğretme ve öğrenmenin gerçekleştiği bir yeri ifade eder.
+- [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır.
+- [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) — Okul öncesi eğitim veya kreş, çocuğun doğumundan başlayarak ilköğretim'e başladığı döneme kadar geçirdiği süreç olarak tanımlanabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_%28e%C4%9Fitim%29) · CC BY-SA 4.0 — Görsel: Liz · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg)*
 
@@ -86,7 +97,13 @@ Beyaztahtalarla karşılaştırıldıklarında kara tahtaların bazı avantajlar
 
 **Maddenin ana başlıkları:** Tasarım
 
-**Komşu kavramlar:** [Tebeşir](https://tr.wikipedia.org/wiki/Tebe%C5%9Fir) · [Kalsiyum sülfat](https://tr.wikipedia.org/wiki/Kalsiyum_s%C3%BClfat) · [Kalsiyum karbonat](https://tr.wikipedia.org/wiki/Kalsiyum_karbonat) · [Kayrak](https://tr.wikipedia.org/wiki/Kayrak) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Tebeşir](https://tr.wikipedia.org/wiki/Tebe%C5%9Fir) — Karatahta tebeşiri, gerçek tebeşirden yapılmamaktadır.
+- [Kalsiyum sülfat](https://tr.wikipedia.org/wiki/Kalsiyum_s%C3%BClfat) — Kristal suyu içeren kalsiyum sülfat (CaSO4.2H2O), alçı taşı (jips) olarak adlandırılır.
+- [Kalsiyum karbonat](https://tr.wikipedia.org/wiki/Kalsiyum_karbonat) — Kalsiyum karbonat, halk arasında kireç taşı olarak bilinen bir tür kimyasal bileşiktir.
+- [Kayrak](https://tr.wikipedia.org/wiki/Kayrak) — Kayrak ya da arduvaz, dam taşı, kayağan taşı, kolayca ince yapraklar halinde ayrılabilen ya da yarılabilen ince taneli ve killi, mikalı, kloritli, kuvarslı, kara, gök ve kül rengi olabilen başkalaşım kayasıdır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kara_tahta) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homer_E_Newell_NASA.jpg)*
 
@@ -108,7 +125,13 @@ Türkiye'de ilkokul; Anaokulu'ndan sonra,Ortaokul'dan öncedir. 4 yıllık eğit
 
 **Maddenin ana başlıkları:** Türkiye'de ilkokul · Okul ve öğrenci sayıları[2]
 
-**Komşu kavramlar:** [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) · [Erken çocukluk eğitimi](https://tr.wikipedia.org/wiki/Erken_%C3%A7ocukluk_e%C4%9Fitimi) · [Çocuk bakımı](https://tr.wikipedia.org/wiki/%C3%87ocuk_bak%C4%B1m%C4%B1) · [Anaokulu](https://tr.wikipedia.org/wiki/Anaokulu) · [İlköğretim](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim)
+**Komşu kavramlar:**
+
+- [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) — Okul öncesi eğitim veya kreş, çocuğun doğumundan başlayarak ilköğretim'e başladığı döneme kadar geçirdiği süreç olarak tanımlanabilir.
+- [Erken çocukluk eğitimi](https://tr.wikipedia.org/wiki/Erken_%C3%A7ocukluk_e%C4%9Fitimi) — Erken çocukluk eğitimi, eğitim bilimleri'nin bir dalıdır.
+- [Çocuk bakımı](https://tr.wikipedia.org/wiki/%C3%87ocuk_bak%C4%B1m%C4%B1) — Çocuk bakımı, yaşları iki hafta ile on sekiz arasında değişen çocukların eğitimi, bakımı ve denetimidir.
+- [Anaokulu](https://tr.wikipedia.org/wiki/Anaokulu) — Anaokulu, 36-72 aylık çocukları, hayata ve ilkokula hazırlamak için, yarım gün veya tam gün eğitim veren okul öncesi eğitim kurumu.
+- [İlköğretim](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) — İlköğretim, eğitimin ilk aşamasıdır. Okul öncesi eğitimin ardından gerçekleştirilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0lkokul) · CC BY-SA 4.0 — Görsel: Angie from Sawara, Chiba-ken, Japan · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head,_Shoulders,_Knees_and_Toes.jpg)*
 

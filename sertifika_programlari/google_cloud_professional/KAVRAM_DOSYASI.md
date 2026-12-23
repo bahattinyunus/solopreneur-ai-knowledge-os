@@ -44,7 +44,13 @@ Originally designed in the early 2000s around clusters of commodity personal com
 
 **Maddenin ana başlıkları:** Locations · Hardware · Software · Search infrastructure · Security · Environmental impact
 
-**Komşu kavramlar:** [Google](https://en.wikipedia.org/wiki/Google) · [Data center](https://en.wikipedia.org/wiki/Data_center) · [Fault tolerance](https://en.wikipedia.org/wiki/Fault_tolerance) · [Gartner](https://en.wikipedia.org/wiki/Gartner) · [Google Search](https://en.wikipedia.org/wiki/Google_Search)
+**Komşu kavramlar:**
+
+- [Google](https://en.wikipedia.org/wiki/Google) — Google LLC (also known simply as Google and pronounced or GOO-gəl) is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud…
+- [Data center](https://en.wikipedia.org/wiki/Data_center) — A data center is a facility (typically a building or room) dedicated to housing computer equipment for the storage, manipulation, and transmission of digital information.
+- [Fault tolerance](https://en.wikipedia.org/wiki/Fault_tolerance) — Fault tolerance is the ability of a system to contain the propagation of faults (e.g. failed transistor, shorted connector, intermittent data bus). Faults may manifest as errors (e.g. bad data value, missing message)…
+- [Gartner](https://en.wikipedia.org/wiki/Gartner) — Gartner, Inc. is an American research and advisory firm focusing on business and technology topics.
+- [Google Search](https://en.wikipedia.org/wiki/Google_Search) — Google Search (also known simply as Google) is a search engine operated by Google.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Google_data_centers) · CC BY-SA 4.0 — Görsel: erwinboogert · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Google_datacenter_(2007)_-_panoramio_-_erwinboogert_(2).jpg)*
 
@@ -60,7 +66,11 @@ Kubernetes, Docker, Containerd ve CRI-O ile çalışmaktadır. Başlangıçta, b
 
 **Maddenin ana başlıkları:** Tarih · Kavramlar · Dağıtımlar · Sürüm çizelgesi
 
-**Komşu kavramlar:** [Google](https://tr.wikipedia.org/wiki/Google) · [Docker](https://tr.wikipedia.org/wiki/Docker) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili)
+**Komşu kavramlar:**
+
+- [Google](https://tr.wikipedia.org/wiki/Google) — Google LLC, internet araması, çevrim içi bilgi dağıtımı, reklam teknolojileri ve arama motorları için yatırımlar yapan çok uluslu Amerikan şirketidir.
+- [Docker](https://tr.wikipedia.org/wiki/Docker) — Docker, bir konteynerleştirme teknolojisi olarak tanımlanır ve yazılım uygulamalarının bağımsız ve izole bir ortamda çalıştırılmasını sağlar.
+- [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kubernetes) · CC BY-SA 4.0 — Görsel: Khtan66 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kubernetes.png)*
 
@@ -86,7 +96,13 @@ Aşağıdaki sanal makine yazılımları android işletim sistemi için tasarlan
 
 **Maddenin ana başlıkları:** Tanımı · Sanal makine yazılımları listesi
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) · [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Platform](https://tr.wikipedia.org/wiki/Platform)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) — Bilgisayar bilimi, bilgisayarların tasarımı ve kullanımı için temel oluşturan teori, deney ve mühendislik çalışmasıdır.
+- [Sistem](https://tr.wikipedia.org/wiki/Sistem) — Dizge ya da sistem, birbiriyle etkileşen veya ilişkili olan, bir bütün oluşturan cisim veya varlıkların bileşkesidir.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Platform](https://tr.wikipedia.org/wiki/Platform)
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanal_makine) · CC BY-SA 4.0 — Görsel: Software: Haiku, Inc. and Red Hat, Inc. Screenshot: VulcanSphere · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Virt-manager_3.2.0_QEMU_KVM_screenshot.png)*
 

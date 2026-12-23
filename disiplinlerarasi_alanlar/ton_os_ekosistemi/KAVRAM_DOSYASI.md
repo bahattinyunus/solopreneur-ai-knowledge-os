@@ -30,7 +30,13 @@ Kripto para cüzdanı, internet üzerinde bir dijital para olarak kabul edilen B
 
 **Maddenin ana başlıkları:** Sıcak ve soğuk cüzdan
 
-**Komşu kavramlar:** [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) · [Para](https://tr.wikipedia.org/wiki/Para) · [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) · [IBAN](https://tr.wikipedia.org/wiki/IBAN) · [P2p](https://tr.wikipedia.org/wiki/P2p)
+**Komşu kavramlar:**
+
+- [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) — Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit. "gizlenmiş, şifreli"), bir değişim aracı olarak çalışmak üzere, işlemleri güvence altına almak için matematiğin bir dalı olan kriptografi…
+- [Para](https://tr.wikipedia.org/wiki/Para) — Para, mal ve hizmetlerin değiş-tokuşu için kullanılan araçlardan en yaygın olanı.
+- [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) — Bitcoin, Satoshi Nakamoto adını kullanmış bilinmeyen bir kişi veya grup tarafından 2008'de icat edilmiş bir kripto paradır.
+- [IBAN](https://tr.wikipedia.org/wiki/IBAN) — IBAN (International Bank Account Number), para transferlerinin yanlış hesap numaralarına yapılmasını önlemek amacıyla ilk olarak Avrupa Birliği ülkelerinde ortaya çıkmış bir hesap numarası standardıdır.
+- [P2p](https://tr.wikipedia.org/wiki/P2p) — Eşten eşe ya da eşlerarası, İngilizcesiyle Peer-to-peer (P2P), iki veya daha fazla istemci arasında veri paylaşmak için kullanılan bir ağ protokolüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kripto_para_c%C3%BCzdan%C4%B1) · CC BY-SA 4.0 — Görsel: FlippyFlink · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_actual_Bitcoin_transaction_from_the_Kraken_cryptocurrency_exchange_to_a_hardware_LedgerWallet.jpg)*
 

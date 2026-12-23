@@ -53,7 +53,9 @@ Temel olarak 6 Sigma, karar verme süreçlerinde deneyim yanında, doğru verini
 
 **Maddenin ana başlıkları:** Altı Sigmanın Tarihsel Gelişimi · Altı Sigmanın İstatistiksel Anlamı · Altı Sigma Personeli · Altı Sigma İlkeleri · Yöntemleri · Yalın Altı Sigma · Altı Sigma Projelerinin Başarısı · Altı Sigma Başarı Örnekleri
 
-**Komşu kavramlar:** [İstatistik](https://tr.wikipedia.org/wiki/%C4%B0statistik)
+**Komşu kavramlar:**
+
+- [İstatistik](https://tr.wikipedia.org/wiki/%C4%B0statistik) — İstatistik veya sayım bilimi, belirli bir amaç için veri toplama, tablo ve grafiklerle özetleme, sonuçları yorumlama, sonuçların güven derecelerini açıklama, örneklerden elde edilen sonuçları kitle için genelleme,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Alt%C4%B1_sigma) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Six_sigma-2.svg)*
 
@@ -93,7 +95,11 @@ Malzemeler: Hammaddeler, parçalar, kalemler, kâğıtlar vb. türden son ürün
 
 **Maddenin ana başlıkları:** Uygulanışı · Hazırlanmasında dikkat edilecek hususlar
 
-**Komşu kavramlar:** [Kalite](https://tr.wikipedia.org/wiki/Kalite) · [Yedi kalite aracı](https://tr.wikipedia.org/wiki/Yedi_kalite_arac%C4%B1) · [Kaoru Ishikawa](https://tr.wikipedia.org/wiki/Kaoru_Ishikawa)
+**Komşu kavramlar:**
+
+- [Kalite](https://tr.wikipedia.org/wiki/Kalite) — Kalite, insanlık tarihi boyunca hakkında ciddi olarak düşünülmüş, farklı fikirler ortaya konulmuş ve tarihin gelecek seyri boyunca da yoğun ilgisine devam edecek olan bir kavramdır.
+- [Yedi kalite aracı](https://tr.wikipedia.org/wiki/Yedi_kalite_arac%C4%B1) — Yedi kalite aracı, toplam kalite yönetiminde sorun çözme tekniğine temel oluşturan yedi temel araç.
+- [Kaoru Ishikawa](https://tr.wikipedia.org/wiki/Kaoru_Ishikawa) — Kaoru Ishikawa, Japonya'da toplam kalite yönetimine katkıda bulunan liderlerin başında gelmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k_k%C4%B1l%C3%A7%C4%B1%C4%9F%C4%B1_diyagram%C4%B1) · CC BY-SA 4.0 — Görsel: DanielPenfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cause_and_effect_diagram_for_defect_XXX.svg)*
 
@@ -115,7 +121,11 @@ Pareto diyagramı 7 temel kalite kontrol aracından birisidir.
 
 **Maddenin ana başlıkları:** Nasıl oluşturulur? · Faydaları
 
-**Komşu kavramlar:** [Vilfredo Pareto](https://tr.wikipedia.org/wiki/Vilfredo_Pareto) · [Kalite kontrol](https://tr.wikipedia.org/wiki/Kalite_kontrol) · [Pareto İlkesi](https://tr.wikipedia.org/wiki/Pareto_%C4%B0lkesi)
+**Komşu kavramlar:**
+
+- [Vilfredo Pareto](https://tr.wikipedia.org/wiki/Vilfredo_Pareto) — Vilfredo Frederico Damaso Pareto (15 Temmuz 1848, Paris – 19 Ağustos 1923, Cenova), İtalyan iktisatçı ve sosyolog.
+- [Kalite kontrol](https://tr.wikipedia.org/wiki/Kalite_kontrol) — Kalite kontrolü (İngilizce: quality control), Latince contra kelimesinden gelir, İngilizce karşılığı control olup sürekli standartları karşılamak için yapılan süreç idaresi anlamında kullanılır.
+- [Pareto İlkesi](https://tr.wikipedia.org/wiki/Pareto_%C4%B0lkesi) — Pareto ilkesi (80-20 kuralı, önemli azın yasası ve etken seyrekliliği ilkesi olarak da bilinir), çoğu olay için, etkilerin kabaca %80'inin etkenlerin %20'sinden kaynaklandığını belirtir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pareto_diyagram%C4%B1) · CC BY-SA 4.0 — Görsel: DanielPenfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pareto_chart_of_titanium_investment_casting_defects.svg)*
 

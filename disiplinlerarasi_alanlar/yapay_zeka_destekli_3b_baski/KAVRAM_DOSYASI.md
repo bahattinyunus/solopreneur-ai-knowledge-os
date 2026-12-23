@@ -47,7 +47,9 @@ ham madde dökülerek üst üste gelecek şekilde basılmasına dayanır.
 
 **Maddenin ana başlıkları:** Tarihçe · Genel ilkeler · Kullanım alanları
 
-**Komşu kavramlar:** [Üç boyutlu yazıcı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_yaz%C4%B1c%C4%B1)
+**Komşu kavramlar:**
+
+- [Üç boyutlu yazıcı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_yaz%C4%B1c%C4%B1) — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) · CC BY-SA 4.0 — Görsel: RepRapPro · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_3D_print_timelapse_on_RepRapPro_Fisher.webm)*
 
@@ -67,7 +69,13 @@ The 3D printer head or 3D printer extruder is a part in material extrusion addit
 
 **Maddenin ana başlıkları:** History and spread · Process · Applications · Print head kinematics · Ambient temperature · Health
 
-**Komşu kavramlar:** [3D printing](https://en.wikipedia.org/wiki/3D_printing) · [Thermoplastic](https://en.wikipedia.org/wiki/Thermoplastic) · [G-code](https://en.wikipedia.org/wiki/G-code) · [RepRap](https://en.wikipedia.org/wiki/RepRap) · [Stereolithography](https://en.wikipedia.org/wiki/Stereolithography)
+**Komşu kavramlar:**
+
+- [3D printing](https://en.wikipedia.org/wiki/3D_printing) — 3D printing, also called additive manufacturing, is the construction of a three-dimensional object from a CAD model or a digital 3D model.
+- [Thermoplastic](https://en.wikipedia.org/wiki/Thermoplastic) — A thermoplastic, or thermosoftening plastic, is any plastic polymer material that becomes pliable or moldable at a certain elevated temperature and solidifies upon cooling.
+- [G-code](https://en.wikipedia.org/wiki/G-code) — G-code (abbreviation for geometric code; also called RS-274, standardized today in ISO 6983-1) is the most widely used computer numerical control (CNC) and 3D printing programming language.
+- [RepRap](https://en.wikipedia.org/wiki/RepRap) — RepRap (a contraction of replicating rapid prototyper) is a project to develop low-cost 3D printers that can print most of their own components.
+- [Stereolithography](https://en.wikipedia.org/wiki/Stereolithography) — Stereolithography (SLA or SL; also known as vat photopolymerisation, optical fabrication, photo-solidification, or resin printing) is a form of 3D printing technology used for creating models, prototypes, patterns, and…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Fused_filament_fabrication) · CC BY-SA 4.0 — Görsel: John Abella · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg)*
 
@@ -85,7 +93,13 @@ Generative design has become more important, largely due to new programming envi
 
 **Maddenin ana başlıkları:** Use in architecture · Use in sustainable design · Use in additive manufacturing
 
-**Komşu kavramlar:** [Iterative design](https://en.wikipedia.org/wiki/Iterative_design) · [Art](https://en.wikipedia.org/wiki/Art) · [Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) · [Algorithm](https://en.wikipedia.org/wiki/Algorithm) · [Feasible region](https://en.wikipedia.org/wiki/Feasible_region)
+**Komşu kavramlar:**
+
+- [Iterative design](https://en.wikipedia.org/wiki/Iterative_design) — Iterative design is a design methodology based on a cyclic process of prototyping, testing, analyzing, and refining a product or process.
+- [Art](https://en.wikipedia.org/wiki/Art) — Art is a diverse range of human activity centered around works, crafted as an expression of creativity or imagination, which are expected to provide an audience with a worthwhile experience—generally, an experience of…
+- [Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) — Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.
+- [Algorithm](https://en.wikipedia.org/wiki/Algorithm) — In mathematics and computer science, an algorithm  is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation.
+- [Feasible region](https://en.wikipedia.org/wiki/Feasible_region) — In mathematical optimization and computer science, a feasible region, feasible set, or solution space is the set of all possible points (sets of values of the choice variables) of an optimization problem that satisfy…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Generative_design) · CC BY-SA 4.0 — Görsel: Hartmut Bohnacker · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Generative_Design_Process.png)*
 
@@ -101,7 +115,13 @@ Stereolithography (SLA or SL; also known as vat photopolymerisation, optical fab
 
 **Maddenin ana başlıkları:** History · Technology · Materials · Uses · Advantages and disadvantages
 
-**Komşu kavramlar:** [3D printing](https://en.wikipedia.org/wiki/3D_printing) · [Prototype](https://en.wikipedia.org/wiki/Prototype) · [Pattern](https://en.wikipedia.org/wiki/Pattern) · [Monomer](https://en.wikipedia.org/wiki/Monomer) · [Oligomer](https://en.wikipedia.org/wiki/Oligomer)
+**Komşu kavramlar:**
+
+- [3D printing](https://en.wikipedia.org/wiki/3D_printing) — 3D printing, also called additive manufacturing, is the construction of a three-dimensional object from a CAD model or a digital 3D model.
+- [Prototype](https://en.wikipedia.org/wiki/Prototype) — A prototype is an early sample, model, or release of a product built to test a concept or process.
+- [Pattern](https://en.wikipedia.org/wiki/Pattern) — A pattern is a regularity in the world, in human-made design, or in abstract ideas.
+- [Monomer](https://en.wikipedia.org/wiki/Monomer) — A monomer ( MON-ə-mər; mono-, "one" + -mer, "part") is a molecule that can react together with other monomer molecules to form a larger polymer chain or two- or three-dimensional network in a process called…
+- [Oligomer](https://en.wikipedia.org/wiki/Oligomer) — In chemistry and biochemistry, an oligomer  is a molecule that consists of a few repeating units which could be derived, actually or conceptually, from smaller molecules, monomers.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Stereolithography) · CC BY-SA 4.0 — Görsel: Paolo Cignoni · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schematic_representation_of_Stereolithography.png)*
 

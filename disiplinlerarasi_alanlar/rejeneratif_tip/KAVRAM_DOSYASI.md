@@ -44,7 +44,13 @@ Rejeneratif tıp alanındaki bazı biyomedikal yaklaşımlar, kök hücrelerin k
 
 **Maddenin ana başlıkları:** Tarihçe · Araştırma
 
-**Komşu kavramlar:** [Organ](https://tr.wikipedia.org/wiki/Organ) · [Organ nakli](https://tr.wikipedia.org/wiki/Organ_nakli) · [Kök hücre](https://tr.wikipedia.org/wiki/K%C3%B6k_h%C3%BCcre) · [In vitro](https://tr.wikipedia.org/wiki/In_vitro) · [Doku mühendisliği](https://tr.wikipedia.org/wiki/Doku_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Organ](https://tr.wikipedia.org/wiki/Organ) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [Organ nakli](https://tr.wikipedia.org/wiki/Organ_nakli) — Organ nakli ya da organ transplantasyonu organ donörü tarafından verilen sağlam organ parçası ya da tamamının alıcının hasarlı veya çalışmayan organı yerine koymak amacıyla bir vücuttan diğerine nakledilmesidir.
+- [Kök hücre](https://tr.wikipedia.org/wiki/K%C3%B6k_h%C3%BCcre) — Kök hücre, mitoz bölünmeyle özelleşmiş hücre tiplerine farklılaşabilen ve daha fazla kök hücre üretmek için kendini yenileme yeteneğine sahip olan, bütün çok hücreli canlıların doku ve organlarını oluşturan ana hücre…
+- [In vitro](https://tr.wikipedia.org/wiki/In_vitro) — In vitro, sıklıkla biyoloji ve tıp alanlarında kullanılan ve "laboratuvar ortamında ya da yapay koşullarda" manası taşıyan bir terimdir.
+- [Doku mühendisliği](https://tr.wikipedia.org/wiki/Doku_m%C3%BChendisli%C4%9Fi) — Doku mühendisliği, hücreler, mühendislik, malzeme yöntemlerinin bir bileşimini ve farklı tipteki biyolojik dokuları onarmak, sürdürmek, iyileştirmek veya değiştirmek için uygun biyokimyasal ve fizikokimyasal…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rejeneratif_t%C4%B1p) · CC BY-SA 4.0 — Görsel: Ryddragyn at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Humanstemcell.JPG)*
 
@@ -74,7 +80,13 @@ Günümüzde yüksek oranda değişkenlik gösterebilen kök hücreler, kemik il
 
 **Maddenin ana başlıkları:** Özellikleri · Embriyonik · Fetal · Yetişkin · Amniyotik · Uyarılmış pluripotent · Hücre hattı · Tedavide kullanım
 
-**Komşu kavramlar:** [Mitoz bölünme](https://tr.wikipedia.org/wiki/Mitoz_b%C3%B6l%C3%BCnme) · [Çok hücreli canlılar](https://tr.wikipedia.org/wiki/%C3%87ok_h%C3%BCcreli_canl%C4%B1lar) · [Memeliler](https://tr.wikipedia.org/wiki/Memeliler) · [Blastokist](https://tr.wikipedia.org/wiki/Blastokist) · [Embriyo](https://tr.wikipedia.org/wiki/Embriyo)
+**Komşu kavramlar:**
+
+- [Mitoz bölünme](https://tr.wikipedia.org/wiki/Mitoz_b%C3%B6l%C3%BCnme) — Mitoz ya da mitoz bölünme, ana hücrenin sitoplazmasının eşlendikten sonra bölünerek ana hücreyle aynı genetik yapıya sahip iki yeni hücrenin oluştuğu bölünme çeşidine denir.
+- [Çok hücreli canlılar](https://tr.wikipedia.org/wiki/%C3%87ok_h%C3%BCcreli_canl%C4%B1lar) — Çok hücreli canlı, tek hücreli bir canlının aksine birden fazla hücreden oluşan bir canlıdır.
+- [Memeliler](https://tr.wikipedia.org/wiki/Memeliler) — Memeliler (Latince: Mammalia), hayvanlar aleminin insanların da dâhil olduğu, dişilerinde bulunan meme bezleri ve hem dişi hem erkek bireylerinde bulunan ter bezleri, kıl, işitmede kullanılan üç orta kulak kemiği ve…
+- [Blastokist](https://tr.wikipedia.org/wiki/Blastokist) — Blastokist (Yunanca βλαστός (blastos) « tomurcuk » anlamına gelir, κύστις (kistis) ise « idrar kesesini » ifade eder), canlı gelişiminde blastosöl aşamasındaki hücre kitlesine verilen ad. Bu evrede hücreler daha hızlı…
+- [Embriyo](https://tr.wikipedia.org/wiki/Embriyo) — Embriyo, (İngilizce: Embryo Eski Yunanca: ἔμβρυον (oku. embrüon tohum) çok hücreli diploid ökaryotlarda gelişimin ilk basamaklarından biri.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%B6k_h%C3%BCcre) · CC BY-SA 4.0 — Görsel: Robert M. Hunt · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MSC_high_magnification.jpg)*
 
@@ -96,7 +108,13 @@ Rejeneratif tıp terimi özellikle yaşlanma, hastalık ya da yaralanma gibi seb
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Biyokimya](https://tr.wikipedia.org/wiki/Biyokimya) · [Biyomedikal mühendisliği](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Biyokimya](https://tr.wikipedia.org/wiki/Biyokimya) — Biyokimya, insan, bitki, hayvan ve mikroorganizma biçimindeki bütün canlıların yapısında yer alan kimyasal maddeleri ve canlının yaşamı boyunca sürüp giden kimyasal süreçleri inceleyen bilim dalıdır.
+- [Biyomedikal mühendisliği](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi) — Biyomedikal mühendisliği, geleneksel mühendisliğin analitik deneyimlerinden yararlanarak, biyoloji ve tıpta karşılaşılan problemlerin çözümü için çalışan ve teşhis, izleme ve tedavi dahil olmak üzere sağlık bakımı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Doku_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Annaisasp · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tissue_Engineering.png)*
 
@@ -112,7 +130,13 @@ An organoid is a miniaturised and simplified version of an organ produced in vit
 
 **Maddenin ana başlıkları:** History · Properties · Process · Types · Basic research · Models of disease · Personalized medicine · Organoid transplants
 
-**Komşu kavramlar:** [In vitro](https://en.wikipedia.org/wiki/In_vitro) · [Stem cell](https://en.wikipedia.org/wiki/Stem_cell) · [Stem cells](https://en.wikipedia.org/wiki/Stem_cells) · [Embryonic stem cell](https://en.wikipedia.org/wiki/Embryonic_stem_cell) · [Induced pluripotent stem cell](https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell)
+**Komşu kavramlar:**
+
+- [In vitro](https://en.wikipedia.org/wiki/In_vitro) — In vitro (meaning in glass, or in the glass) studies are performed with cells or biological molecules outside their normal biological context.
+- [Stem cell](https://en.wikipedia.org/wiki/Stem_cell) — In multicellular organisms, stem cells are undifferentiated or partially differentiated cells that can change into various types of cells and proliferate indefinitely to produce more of the same stem cell.
+- [Stem cells](https://en.wikipedia.org/wiki/Stem_cells) — In multicellular organisms, stem cells are undifferentiated or partially differentiated cells that can change into various types of cells and proliferate indefinitely to produce more of the same stem cell.
+- [Embryonic stem cell](https://en.wikipedia.org/wiki/Embryonic_stem_cell) — Embryonic stem cells (ESCs) are pluripotent stem cells derived from the inner cell mass of a blastocyst, an early-stage pre-implantation embryo.
+- [Induced pluripotent stem cell](https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell) — Induced pluripotent stem cells (also known as iPS cells or iPSCs) are a type of pluripotent stem cell that can be generated directly from a somatic cell.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Organoid) · CC BY-SA 4.0 — Görsel: explorebiology · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Organoid.png)*
 

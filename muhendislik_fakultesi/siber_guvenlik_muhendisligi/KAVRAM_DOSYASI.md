@@ -66,7 +66,11 @@ Bilgisayar teknolojilerinde yer alan bilgisayar güvenliğinin amacı ise: "Kiş
 
 **Maddenin ana başlıkları:** Temel ilkeler · Bilgisayar güvenlik mimarisi · Risk yönetimi
 
-**Komşu kavramlar:** [Kimlik doğrulama](https://tr.wikipedia.org/wiki/Kimlik_do%C4%9Frulama) · [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) · [Siber savaş](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F)
+**Komşu kavramlar:**
+
+- [Kimlik doğrulama](https://tr.wikipedia.org/wiki/Kimlik_do%C4%9Frulama) — Kimlik doğrulama (Yunanca: αὐθεντικός authentikos, "gerçek, hakiki", αὐθέντης authentes, "yazar"), bir varlığın (kurum, kişi ya da sistem) doğruladığı bir veri parçasının doğruluğunun teyit edilmesidir.
+- [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) — Güvenlik duvarı veya ateş duvarı, (İngilizce: Firewall), güvenlik duvarı yazılımı, bir kural kümesi temelinde ağa gelen giden paket trafiğini kontrol eden donanım tabanlı ağ güvenliği sistemidir.
+- [Siber savaş](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F) — Siber savaş, bir devletin, başka bir devletin bilgisayar sistemlerine veya ağlarına hasar vermek ya da kesinti yaratmak üzere gerçekleştirilen sızma faaliyetleridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Golftheman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg)*
 
@@ -84,7 +88,13 @@ Birçok kişisel bilgisayar işletim sistemleri, internetten gelen tehditlerine 
 
 **Maddenin ana başlıkları:** Güvenlik duvarının türleri
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Ağ güvenliği](https://tr.wikipedia.org/wiki/A%C4%9F_g%C3%BCvenli%C4%9Fi) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Web](https://tr.wikipedia.org/wiki/Web)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Ağ güvenliği](https://tr.wikipedia.org/wiki/A%C4%9F_g%C3%BCvenli%C4%9Fi) — Ağ güvenliği, bilgisayar ağının ve ağdan erişilebilen kaynakların yetkisiz erişimini, kötüye kullanımını, değiştirilmesini veya reddedilmesini önlemek, tespit etmek ve izlemek için benimsenen politika, süreç ve…
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
+- [Web](https://tr.wikipedia.org/wiki/Web) — World Wide Web (Dünya Çapında Ağ; kısaca WWW veya Web), internet üzerinde yayınlanan birbirleriyle bağlantılı hiper-metin dokümanlarından oluşan bir bilgi sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) · CC BY-SA 4.0 — Görsel: Bruno Pedrozo · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Firewall.png)*
 
@@ -106,7 +116,13 @@ II. Dünya Savaşında Bletchley Park - Birleşik Krallık'ta üslenen Amerikal�
 
 **Maddenin ana başlıkları:** İkinci Dünya Savaşı'nda Kullanımı ve Deşifre Süreci · Çalışma sistemi · Diğer Enigma makineleri
 
-**Komşu kavramlar:** [Enigma](https://tr.wikipedia.org/wiki/Enigma) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [Nazi Almanyası](https://tr.wikipedia.org/wiki/Nazi_Almanyas%C4%B1) · [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) · [Makine](https://tr.wikipedia.org/wiki/Makine)
+**Komşu kavramlar:**
+
+- [Enigma](https://tr.wikipedia.org/wiki/Enigma) — Enigma (film, 2001), Robert Harris'in romanından uyarlanan sinema filmi
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
+- [Nazi Almanyası](https://tr.wikipedia.org/wiki/Nazi_Almanyas%C4%B1) — Nazi Almanyası, 1933 ile 1945 yılları arasında Adolf Hitler ve Nasyonal Sosyalist Alman İşçi Partisi'nin iktidarı altında totaliter bir diktatörlüğe dönüşen Alman devletiydi.
+- [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) — Kriptografide, bir şifre (İngilizce: cipher veya cypher) şifreleme veya şifre çözme—bir prosedür olarak izlenebilen bir dizi iyi tanımlanmış adım gerçekleştirmek için bir algoritmadır.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Enigma_makinesi) · CC BY-SA 4.0 — Görsel: Alessandro Nassiri · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg)*
 
@@ -126,7 +142,13 @@ Açık anahtarlı şifrelemenin uygulanmasında asimetrik anahtar algoritmaları
 
 **Maddenin ana başlıkları:** Yapısı · Uygulama alanları · Avantajları · Dezavantajları · Örnekler
 
-**Komşu kavramlar:** [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) · [Şifreleme](https://tr.wikipedia.org/wiki/%C5%9Eifreleme) · [Deşifre](https://tr.wikipedia.org/wiki/De%C5%9Fifre) · [Dijital imza](https://tr.wikipedia.org/wiki/Dijital_imza) · [Çarpanlara ayırma](https://tr.wikipedia.org/wiki/%C3%87arpanlara_ay%C4%B1rma)
+**Komşu kavramlar:**
+
+- [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) — Kriptografide, bir şifre (İngilizce: cipher veya cypher) şifreleme veya şifre çözme—bir prosedür olarak izlenebilen bir dizi iyi tanımlanmış adım gerçekleştirmek için bir algoritmadır.
+- [Şifreleme](https://tr.wikipedia.org/wiki/%C5%9Eifreleme) — Şifreleme, kriptografide bilgiyi kodlama işlemidir.
+- [Deşifre](https://tr.wikipedia.org/wiki/De%C5%9Fifre) — Deşifre, kriptoloji biliminde şifre işleminin geriye alınarak asıl veriye tekrar ulaşılması işlemi.
+- [Dijital imza](https://tr.wikipedia.org/wiki/Dijital_imza) — Dijital imza dijital mesajların veya belgelerin gerçekliğini doğrulamak için imza ve matematiksel bir şemadır.
+- [Çarpanlara ayırma](https://tr.wikipedia.org/wiki/%C3%87arpanlara_ay%C4%B1rma) — Çarpanlara ayırma, bir polinomun, tam sayının ya da matrisin kendisini oluşturan bileşenlerin çarpımı şeklinde yazılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_anahtarl%C4%B1_%C5%9Fifreleme) · CC BY-SA 4.0 — Görsel: Chggr · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Public_Key_Cryptography_-_Confodentiality.png)*
 

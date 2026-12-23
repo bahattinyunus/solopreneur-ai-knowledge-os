@@ -50,7 +50,13 @@ Maliye'ye yönelik en ayrıntılı tanımlama Henry Carter Adams'a aittir. Bu ta
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Kamu Maliyesinin Amaçları · Kamu Maliyesinin Araçları
 
-**Komşu kavramlar:** [Kamu maliyesi](https://tr.wikipedia.org/wiki/Kamu_maliyesi) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Finans](https://tr.wikipedia.org/wiki/Finans) · [Vergi](https://tr.wikipedia.org/wiki/Vergi) · [Borç](https://tr.wikipedia.org/wiki/Bor%C3%A7)
+**Komşu kavramlar:**
+
+- [Kamu maliyesi](https://tr.wikipedia.org/wiki/Kamu_maliyesi) — Maliye, kamu maliyesi veya kamu ekonomisi, devletin mali faaliyetlerini inceleyen ve bu faaliyetlerin neden ve sonuçlarını araştıran bilim dalıdır.
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Finans](https://tr.wikipedia.org/wiki/Finans) — Finans, para, döviz ve sermaye varlıklarının incelenmesi ve disiplinidir.
+- [Vergi](https://tr.wikipedia.org/wiki/Vergi) — Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştiren herkesten tahsil ettiği karşılıksız bir ödemedir.
+- [Borç](https://tr.wikipedia.org/wiki/Bor%C3%A7) — Borç, geniş anlamda, bir borç ilişkisini, dar anlamda ise borçlu tarafın ödemekle yükümlü olduğu parasal değeri ya da yerine getirme taahhüdünde olduğu edimi ifade eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Maliye) · CC BY-SA 4.0 — Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
 
@@ -64,7 +70,13 @@ Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştire
 
 **Maddenin ana başlıkları:** Zorunlu ve karşılıksız · Verginin amacı · Dolaylı ve dolaysız vergiler · Verginin tarhı ve tahakkuku · Tarh türleri
 
-**Komşu kavramlar:** [Alışveriş](https://tr.wikipedia.org/wiki/Al%C4%B1%C5%9Fveri%C5%9F) · [Tüzel kişi](https://tr.wikipedia.org/wiki/T%C3%BCzel_ki%C5%9Fi) · [Ücret](https://tr.wikipedia.org/wiki/%C3%9Ccret) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti)
+**Komşu kavramlar:**
+
+- [Alışveriş](https://tr.wikipedia.org/wiki/Al%C4%B1%C5%9Fveri%C5%9F) — Alışveriş, müşterinin bir mal ya da hizmeti para karşılığı alma ve satma işidir.
+- [Tüzel kişi](https://tr.wikipedia.org/wiki/T%C3%BCzel_ki%C5%9Fi) — Tüzel kişi, hukuk bakımından birçok kişinin veya malın topluluğundan doğan ve tek bir kişi sayılan oluşum.
+- [Ücret](https://tr.wikipedia.org/wiki/%C3%9Ccret) — Ücret; işgücünün kullanımı karşılığında ödenen bedeldir.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) — Kamu hizmeti, bir hükûmet tarafından kamu kurumu aracılığı ile yetki alanlarında yaşayan kişilere doğrudan sağlanabilen (kamu sektörü aracılığıyla) veya hizmet sunumunun finansmanıyla sağlanan bir hizmettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vergi) · CC BY-SA 4.0 — Görsel: Pieter Brueghel the Younger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger,_%27Paying_the_Tax_(The_Tax_Collector)%27_oil_on_panel,_1620-1640._USC_Fisher_Museum_of_Art.jpg)*
 
@@ -92,7 +104,11 @@ Genel Bütçe: Devlet tüzel kişiliğine dahil olan kamu kurumlarının bütçe
 
 **Maddenin ana başlıkları:** Maliye politikaları · Bütçe Türleri · Gider Bütçesi · Gelir Bütçesi · Bütçe istatistikleri · Devlet bütçesi kavramları
 
-**Komşu kavramlar:** [Para politikası](https://tr.wikipedia.org/wiki/Para_politikas%C4%B1) · [Para arzı](https://tr.wikipedia.org/wiki/Para_arz%C4%B1) · [Merkez bankası](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1)
+**Komşu kavramlar:**
+
+- [Para politikası](https://tr.wikipedia.org/wiki/Para_politikas%C4%B1) — Para politikası, hükûmetin, merkez bankasının ya da para otoritesinin, ekonomiye, para arzı yönetimi ya da döviz piyasası işlemlerini kullanmak yoluyla yön vermesidir.
+- [Para arzı](https://tr.wikipedia.org/wiki/Para_arz%C4%B1) — Makroekonomide, para arzı veya para stoğu, belirli bir zaman aralığında ekonomi genelinde dönen toplam paranın değeridir.
+- [Merkez bankası](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1) — Merkez bankası (rezerv bankası, para otoritesi), bir ülkenin ya da ülkeler grubunun para politikasından sorumlu kurumdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Devlet_b%C3%BCt%C3%A7esi) · CC BY-SA 4.0 — Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
 
@@ -108,7 +124,13 @@ Günümüzde birçok gelişmiş ülkenin, siyasi müdahaleleri engelleyen yasala
 
 **Maddenin ana başlıkları:** Faaliyet ve sorumluluklar · Politika araçları · Banka düzenleme ve diğer faaliyetler · Bağımsızlık · Tarihçe · Adlandırma
 
-**Komşu kavramlar:** [Banka](https://tr.wikipedia.org/wiki/Banka) · [Para](https://tr.wikipedia.org/wiki/Para) · [Para politikası](https://tr.wikipedia.org/wiki/Para_politikas%C4%B1) · [Para arzı](https://tr.wikipedia.org/wiki/Para_arz%C4%B1) · [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Para](https://tr.wikipedia.org/wiki/Para) — Para, mal ve hizmetlerin değiş-tokuşu için kullanılan araçlardan en yaygın olanı.
+- [Para politikası](https://tr.wikipedia.org/wiki/Para_politikas%C4%B1) — Para politikası, hükûmetin, merkez bankasının ya da para otoritesinin, ekonomiye, para arzı yönetimi ya da döviz piyasası işlemlerini kullanmak yoluyla yön vermesidir.
+- [Para arzı](https://tr.wikipedia.org/wiki/Para_arz%C4%B1) — Makroekonomide, para arzı veya para stoğu, belirli bir zaman aralığında ekonomi genelinde dönen toplam paranın değeridir.
+- [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1) · CC BY-SA 4.0 — Görsel: Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg)*
 

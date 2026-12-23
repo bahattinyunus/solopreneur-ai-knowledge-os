@@ -60,7 +60,12 @@ Often there are compromises between preserving appearance, maintaining original 
 
 **Maddenin ana başlıkları:** Definition · History and science · Ethics · Practice · Sustainable conservation · Country by country look · Training · Associations and professional organizations
 
-**Komşu kavramlar:** [Cultural property](https://en.wikipedia.org/wiki/Cultural_property) · [Archaeology](https://en.wikipedia.org/wiki/Archaeology) · [Museum](https://en.wikipedia.org/wiki/Museum) · [Curator](https://en.wikipedia.org/wiki/Curator)
+**Komşu kavramlar:**
+
+- [Cultural property](https://en.wikipedia.org/wiki/Cultural_property) — Cultural property, also known as cultural patrimony, comprises the physical items that are part of the cultural heritage of a group or society, as opposed to less tangible cultural expressions.
+- [Archaeology](https://en.wikipedia.org/wiki/Archaeology) — Archaeology or archeology is the study of human activity through the recovery and analysis of material culture.
+- [Museum](https://en.wikipedia.org/wiki/Museum) — A museum is an institution dedicated to displaying and preserving culturally or scientifically significant objects.
+- [Curator](https://en.wikipedia.org/wiki/Curator) — A curator (from Latin cura 'to take care') is a manager or overseer.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Conservation_and_restoration_of_cultural_property) · CC BY-SA 4.0 — Görsel: Sven 1919 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Craquel%C3%A9_3.jpg)*
 
@@ -82,7 +87,10 @@ Fresklerin uygulandığı yüzeyler, uygulama teknikleri ve kullanılan boyalar 
 
 **Maddenin ana başlıkları:** Özellikler · Fresklerde meydana gelen bozulmalar
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim) · [İtalyan Rönesansı](https://tr.wikipedia.org/wiki/%C4%B0talyan_R%C3%B6nesans%C4%B1)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [İtalyan Rönesansı](https://tr.wikipedia.org/wiki/%C4%B0talyan_R%C3%B6nesans%C4%B1) — İtalyan Rönesansı (İtalyanca: Rinascimento), Avrupa'da genel olarak Rönesans'ı başlatan, İtalya'da 14. yüzyılda başlayıp 17. yüzyıla dek hüküm süren kültürel değişim ve ilerleme süreci.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fresk) · CC BY-SA 4.0 — Görsel: Michelangelo · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1n_(Miguel_%C3%81ngel).jpg)*
 
@@ -104,7 +112,11 @@ Mozaiğe çok farklı zamanlarda ve çok farklı kültürlerde rastlanmasına ra
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Yöntemler
 
-**Komşu kavramlar:** [Kakmacılık](https://tr.wikipedia.org/wiki/Kakmac%C4%B1l%C4%B1k) · [Gaziantep Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/Gaziantep_Arkeoloji_M%C3%BCzesi) · [Zeugma](https://tr.wikipedia.org/wiki/Zeugma)
+**Komşu kavramlar:**
+
+- [Kakmacılık](https://tr.wikipedia.org/wiki/Kakmac%C4%B1l%C4%B1k) — Kakmacılık, maden, ahşap, fildişi, bağa, mermer gibi bir maddenin bazı kısımlarını oyarak, buraya genellikle daha kıymetli bir başka madenden veya maddeden parçalar kesip gömmek sûretiyle yapılan süsleme sanatıdır.
+- [Gaziantep Arkeoloji Müzesi](https://tr.wikipedia.org/wiki/Gaziantep_Arkeoloji_M%C3%BCzesi) — Gaziantep Arkeoloji Müzesi, Gaziantep ili ve çevresinde bulunan tarihi eserlerin sergilendiği müzedir.
+- [Zeugma](https://tr.wikipedia.org/wiki/Zeugma) — Zeugma, Gaziantep'in Nizip ilçesine bağlı Belkıs köyünde bulunan antik yerleşim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mozaik) · CC BY-SA 4.0 — Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MosaicEpiphany-of-Dionysus.jpg)*
 
@@ -132,7 +144,13 @@ Efes, Vahiy Kitabı'nda adı geçen Asya'nın yedi kilisesinden biriydi. Yuhanna
 
 **Maddenin ana başlıkları:** Tarihçe · Mimari eserler
 
-**Komşu kavramlar:** [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) · [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [İzmir](https://tr.wikipedia.org/wiki/%C4%B0zmir) · [Selçuk](https://tr.wikipedia.org/wiki/Sel%C3%A7uk)
+**Komşu kavramlar:**
+
+- [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) — Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tunç Çağı'nda Anadolu'da yaşamış Hititlerin veya dillerinde kendilerine verdikleri isimleri ile Neşalıların konuşmuş olduğu, Hint-Avrupa dillerinin…
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [İzmir](https://tr.wikipedia.org/wiki/%C4%B0zmir) — İzmir, Türkiye'de Ege Bölgesi'nde yer alan İzmir ilinin merkezi olan şehirdir.
+- [Selçuk](https://tr.wikipedia.org/wiki/Sel%C3%A7uk) — Selçuk, Türkiye'nin İzmir ilinin bir ilçesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Efes) · CC BY-SA 4.0 — Görsel: Benh LIEU SONG · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg)*
 

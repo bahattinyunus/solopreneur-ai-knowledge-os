@@ -54,7 +54,13 @@ Protezleri vücuda tutturmak için şu yollar izlenebilir:
 
 **Maddenin ana başlıkları:** Tarih · Protez türleri
 
-**Komşu kavramlar:** [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) · [Uzuv](https://tr.wikipedia.org/wiki/Uzuv) · [El](https://tr.wikipedia.org/wiki/El) · [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) · [Kangren](https://tr.wikipedia.org/wiki/Kangren)
+**Komşu kavramlar:**
+
+- [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) — İnsan vücudu bir insanın tüm yapısıdır. Birlikte dokular ve ardından organları ve sonra organ sistemlerini oluşturan birçok farklı hücre türünden oluşur.
+- [Uzuv](https://tr.wikipedia.org/wiki/Uzuv) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [El](https://tr.wikipedia.org/wiki/El) — El, şempanze, maki ve insan gibi primatlarda birden fazla parmağı barındıran, kolun bilekten parmak uçlarına kadar olan bölümünü tanımlar.
+- [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) — Tümör (ur; neoplasm; tumor) tanımı önceleri vücuttaki herhangi bir şişlik ya da kitle için kullanılırdı (yangıda, ödem ve şişlik nedeniyle oluşan doku büyümesi için bile “tumor” nitelemesi yapılmıştı). Sonraları…
+- [Kangren](https://tr.wikipedia.org/wiki/Kangren) — Kangren veya gangren, dokuların kendilerini besleyen atardamarların herhangi bir sebeple, tamamen yetersiz hale gelmesi sonucunda hayatiyetini kaybetmesi durumu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Protez) · CC BY-SA 4.0 — Görsel: The U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg)*
 
@@ -76,7 +82,11 @@ The transition from an orthosis to a prosthesis can be fluid. An example is comp
 
 **Maddenin ana başlıkları:** Classification · Orthotist · Prescription and manufacturing · Lower limb orthoses · Upper limb orthoses · Head orthoses
 
-**Komşu kavramlar:** [Medical specialty](https://en.wikipedia.org/wiki/Medical_specialty) · [Orthotist](https://en.wikipedia.org/wiki/Orthotist) · [Orthotists](https://en.wikipedia.org/wiki/Orthotists)
+**Komşu kavramlar:**
+
+- [Medical specialty](https://en.wikipedia.org/wiki/Medical_specialty) — A medical specialty is a branch of medical practice that is focused on a defined group of patients, diseases, skills, or philosophy.
+- [Orthotist](https://en.wikipedia.org/wiki/Orthotist) — An orthotist is a healthcare professional who specializes in the provision of orthoses including braces and other orthotic devices.
+- [Orthotists](https://en.wikipedia.org/wiki/Orthotists) — An orthotist is a healthcare professional who specializes in the provision of orthoses including braces and other orthotic devices.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Orthotics) · CC BY-SA 4.0 — Görsel: Pagemaker787 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pair_of_custom_made_AFO_braces_in_zebra_print.jpg)*
 
@@ -102,7 +112,13 @@ Protezleri vücuda tutturmak için şu yollar izlenebilir:
 
 **Maddenin ana başlıkları:** Tarih · Protez türleri
 
-**Komşu kavramlar:** [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) · [Uzuv](https://tr.wikipedia.org/wiki/Uzuv) · [El](https://tr.wikipedia.org/wiki/El) · [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) · [Kangren](https://tr.wikipedia.org/wiki/Kangren)
+**Komşu kavramlar:**
+
+- [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) — İnsan vücudu bir insanın tüm yapısıdır. Birlikte dokular ve ardından organları ve sonra organ sistemlerini oluşturan birçok farklı hücre türünden oluşur.
+- [Uzuv](https://tr.wikipedia.org/wiki/Uzuv) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [El](https://tr.wikipedia.org/wiki/El) — El, şempanze, maki ve insan gibi primatlarda birden fazla parmağı barındıran, kolun bilekten parmak uçlarına kadar olan bölümünü tanımlar.
+- [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) — Tümör (ur; neoplasm; tumor) tanımı önceleri vücuttaki herhangi bir şişlik ya da kitle için kullanılırdı (yangıda, ödem ve şişlik nedeniyle oluşan doku büyümesi için bile “tumor” nitelemesi yapılmıştı). Sonraları…
+- [Kangren](https://tr.wikipedia.org/wiki/Kangren) — Kangren veya gangren, dokuların kendilerini besleyen atardamarların herhangi bir sebeple, tamamen yetersiz hale gelmesi sonucunda hayatiyetini kaybetmesi durumu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Protez) · CC BY-SA 4.0 — Görsel: The U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg)*
 
@@ -124,7 +140,10 @@ Bazı kalça kasları omurga eklemleri veya diz ekleminde de etki gösterebilmek
 
 **Maddenin ana başlıkları:** Anatomi
 
-**Komşu kavramlar:** [İnsan vücudu](https://tr.wikipedia.org/wiki/%C4%B0nsan_v%C3%BCcudu) · [Bacak](https://tr.wikipedia.org/wiki/Bacak)
+**Komşu kavramlar:**
+
+- [İnsan vücudu](https://tr.wikipedia.org/wiki/%C4%B0nsan_v%C3%BCcudu) — İnsan vücudu bir insanın tüm yapısıdır. Birlikte dokular ve ardından organları ve sonra organ sistemlerini oluşturan birçok farklı hücre türünden oluşur.
+- [Bacak](https://tr.wikipedia.org/wiki/Bacak) — Bacak, omurgalılarda alt üyelerin her birine verilen ad.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_baca%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Matthew Bowden www.digitallyrefreshing.com · Attribution · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legs.jpg)*
 

@@ -52,7 +52,13 @@ The initial development of science teaching was slowed by the lack of qualified 
 
 **Maddenin ana başlıkları:** Historical background · Fields of science education · Pedagogy · Research · By country
 
-**Komşu kavramlar:** [Science](https://en.wikipedia.org/wiki/Science) · [Education](https://en.wikipedia.org/wiki/Education) · [Teaching](https://en.wikipedia.org/wiki/Teaching) · [Learning](https://en.wikipedia.org/wiki/Learning) · [Scientific method](https://en.wikipedia.org/wiki/Scientific_method)
+**Komşu kavramlar:**
+
+- [Science](https://en.wikipedia.org/wiki/Science) — Science is the systematic discipline that builds and organises knowledge in the form of testable explanations about nature and society.
+- [Education](https://en.wikipedia.org/wiki/Education) — Education is the transmission of knowledge and skills and the development of character traits.
+- [Teaching](https://en.wikipedia.org/wiki/Teaching) — Teaching is the practice implemented by a teacher aimed at transmitting skills (knowledge, know-how, and interpersonal skills) to a learner, a student, or any other audience of an educational institution.
+- [Learning](https://en.wikipedia.org/wiki/Learning) — Learning is the process of acquiring new understanding, knowledge, behavior, skills, values, attitudes, and preferences.
+- [Scientific method](https://en.wikipedia.org/wiki/Scientific_method) — The scientific method is an empirical method for acquiring knowledge through careful observation, rigorous skepticism, hypothesis testing, and experimental validation.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Science_education) · CC BY-SA 4.0 — Görsel: MiguelS1981 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LABORATORIO_FLEPP.jpg)*
 
@@ -74,7 +80,13 @@ Genel olarak mikroskop iki büyük kısma ayrılarak incelenir: mekanik kısım 
 
 **Maddenin ana başlıkları:** Stereoskopik mikroskoplar · İnterferens mikroskobu · Mikroskobun kullanım talimatları[5] · Mikroskobun mekanik parçaları · Mikroskop resimleri galerisi
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Mercek](https://tr.wikipedia.org/wiki/Mercek) · [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) · [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) · [Kriminalistik](https://tr.wikipedia.org/wiki/Kriminalistik)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Mercek](https://tr.wikipedia.org/wiki/Mercek) — Mercek ya da lens ışığın yönünü değiştiren (kıran), ışık ışınlarını birbirine yaklaştıran ya da uzaklaştıran optik alet.
+- [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
+- [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) — Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını (eser, alet, yapı, anıt, bitki ve hayvan kalıntıları, insan iskeleti vb.) bilimsel yöntemlerle ortaya çıkararak; tarih, sosyoloji, coğrafya,…
+- [Kriminalistik](https://tr.wikipedia.org/wiki/Kriminalistik) — Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla suçların ve hukuki uyuşmazlıkların çözümüne çalışılan bilimler demeti.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikroskop) · CC BY-SA 4.0 — Görsel: Ann 2000 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_(cropped).jpg)*
 
@@ -90,7 +102,13 @@ Laboratuvarlar, hastane ve tıbbi merkezler, sanayi ve imalat tesisleri, enstit�
 
 **Maddenin ana başlıkları:** Laboratuvar türleri
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma) · [Deney](https://tr.wikipedia.org/wiki/Deney) · [Tesis](https://tr.wikipedia.org/wiki/Tesis)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Araştırma](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma) — Araştırma, en genel tanımıyla, birtakım olguların ortaya çıkarılması ve bilgi birikiminin arttırılması için yapılan her türlü sistematik çalışmayı içeren çok yönlü incelemedir.
+- [Deney](https://tr.wikipedia.org/wiki/Deney) — Bilimsel yönteme göre yapılan bir kuramın testi.
+- [Tesis](https://tr.wikipedia.org/wiki/Tesis) — Tesis, bir şeyin yapıldığı veya bir aktivitenin kolaylaştırıldığı yerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Laboratuvar) · CC BY-SA 4.0 — Görsel: Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg)*
 
@@ -108,7 +126,13 @@ Güneş'ten olan uzaklıklarına göre gezegenler sırasıyla Merkür, Venüs, D
 
 **Maddenin ana başlıkları:** Terimler · Yapısı · Ölçek ve mesafe · Oluşumu ve evrimi · Tablolu Güneş Sistemi özeti · Güneş · İç Güneş Sistemi · Dış Güneş Sistemi
 
-**Komşu kavramlar:** [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) · [Kütleçekim](https://tr.wikipedia.org/wiki/K%C3%BCtle%C3%A7ekim) · [Gezegen](https://tr.wikipedia.org/wiki/Gezegen) · [Cüce gezegen](https://tr.wikipedia.org/wiki/C%C3%BCce_gezegen) · [Plüton](https://tr.wikipedia.org/wiki/Pl%C3%BCton)
+**Komşu kavramlar:**
+
+- [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) — Güneş, Güneş Sistemi'nin merkezinde yer alan bir yıldızdır.
+- [Kütleçekim](https://tr.wikipedia.org/wiki/K%C3%BCtle%C3%A7ekim) — Kütleçekim ya da çekim kuvveti, kütleli her şeyin gezegenler, yıldızlar ve galaksiler de dahil olmak üzere birbirine doğru hareket ettiği (ya da birbirine doğru çekildiği) doğal bir fenomendir.
+- [Gezegen](https://tr.wikipedia.org/wiki/Gezegen) — Gezegen; genellikle bir yıldız, yıldız kalıntısı ya da kahverengi cücenin yörüngesinde bulunan, yuvarlak hâle gelmiş bir astronomik cisimdir.
+- [Cüce gezegen](https://tr.wikipedia.org/wiki/C%C3%BCce_gezegen) — Cüce gezegen, doğrudan Güneş etrafında hareket ettiği bir yörüngede bulunan, bu nedenle başka bir cismin doğal uydusu olmayan, kütleçekimsel olarak yuvarlak olacak kadar büyük, ancak Güneş Sistemi'nin sekiz klasik…
+- [Plüton](https://tr.wikipedia.org/wiki/Pl%C3%BCton) — Plüton (küçük gezegen tanımı: 134340 Pluto; sembolleri: veya ), Kuiper Kuşağı'nda bulunan bir cüce gezegendir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi) · CC BY-SA 4.0 — Görsel: Omarius257 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Solar_System_True_Color_EN.png)*
 

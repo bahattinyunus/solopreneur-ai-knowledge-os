@@ -46,7 +46,13 @@ Fizyoterapide amaç, bireylerin yaşamsal faktörleri sağlıklı olarak yerine 
 
 **Maddenin ana başlıkları:** Genel bakış · Tarihçe · Yöntemler · Uzmanlık alanları · Fizyoterapist-hasta işbirliği ilişkisi · Etkinlik · Telerehabilitasyon
 
-**Komşu kavramlar:** [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Fizyoterapist](https://tr.wikipedia.org/wiki/Fizyoterapist) · [Geriatri](https://tr.wikipedia.org/wiki/Geriatri) · [Nöroloji](https://tr.wikipedia.org/wiki/N%C3%B6roloji) · [Fitness](https://tr.wikipedia.org/wiki/Fitness)
+**Komşu kavramlar:**
+
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Fizyoterapist](https://tr.wikipedia.org/wiki/Fizyoterapist) — Fizyoterapist, fizyoterapi ve rehabilitasyon alanında lisans eğitimi veren fizik tedavi ve rehabilitasyon fakültesi veya sağlık bilimleri fakültesinden mezun sağlık profesyonelidir.
+- [Geriatri](https://tr.wikipedia.org/wiki/Geriatri) — Yaşlılık hekimliği ya da geriatri hekimliği, yaşlılık dönemindeki sağlık sorunları ve bu sorunların tedavileriyle ilgilenen tıp dalıdır.
+- [Nöroloji](https://tr.wikipedia.org/wiki/N%C3%B6roloji) — Nöroloji ya da sinir bilimi, genel olarak beyin, beyin sapı, omurilik ve çevresel sinir sistemiyle kasların hastalıklarını inceleyen, cerrahi dışındaki tedavi uygulamalarını içeren tıp bilimi dalıdır.
+- [Fitness](https://tr.wikipedia.org/wiki/Fitness) — Fitness ([ˈfɪtnəs]), fiziksel uygunluk anlamına gelen, günlük hayatta daha çok zindelik ve fiziksel uygunluk için yapılan egzersizlerin bütünü için kullanılan terim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fizik_tedavi) · CC BY-SA 4.0 — Görsel: USNavy100723-N-7214P-020Machinist'sMateFiremanGeorgeF.Avingerpractices… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physical_Therapists_at_work.jpg)*
 
@@ -62,7 +68,13 @@ Kas hücresi "sarkolemma" adı verilen hücre zarı ile çevrilidir. Her kas hü
 
 Kas hücrelerinde sarkoplazma vardır. Bu sarkoplazma içerisinde asılı halde bulunan yüzlerce miyofibril vardır. Miyofibriller protein yapısındaki ince ve kalın miyofilamentlerden oluşmuştur. Bunlardan ince olanı ağırlıklı olarak aktin olmak üzere troponin ve tropomiyozin moleküllerinden, kalın olan ise miyozin moleküllerinden oluşmuştur. Bu nedenle ince ve kalın filamentler sırasıyla aktin ve miyozin filamentleri olarak da tanımlanırlar. Miyozin filamentleri orta bölgeleri dışında, çapraz köprüler içerirler. Çapraz köprülerin başlarında miyozin ATPaz enzimi yer alır. Bu enzim ATP'yi parçalayarak ADP+P+enerji oluşturur.
 
-**Komşu kavramlar:** [Kas](https://tr.wikipedia.org/wiki/Kas) · [Kas dokusu](https://tr.wikipedia.org/wiki/Kas_dokusu) · [Çizgili kas](https://tr.wikipedia.org/wiki/%C3%87izgili_kas) · [Somatik sinir sistemi](https://tr.wikipedia.org/wiki/Somatik_sinir_sistemi) · [Kemik](https://tr.wikipedia.org/wiki/Kemik)
+**Komşu kavramlar:**
+
+- [Kas](https://tr.wikipedia.org/wiki/Kas) — Kas, yumuşak bir doku olup, dört temel hayvan doku türünden biridir.
+- [Kas dokusu](https://tr.wikipedia.org/wiki/Kas_dokusu) — Kas, yumuşak bir doku olup, dört temel hayvan doku türünden biridir.
+- [Çizgili kas](https://tr.wikipedia.org/wiki/%C3%87izgili_kas) — Çizgili kas, diğer kas türü olan düz kasın aksine, tekrarlayan işlevsel birimler olan sarkomerler içeren kas dokusu türü.
+- [Somatik sinir sistemi](https://tr.wikipedia.org/wiki/Somatik_sinir_sistemi) — Somatik sinir sistemi (SSS), çevresel sinir sisteminin bir bölümüdür.
+- [Kemik](https://tr.wikipedia.org/wiki/Kemik) — Kemik veya süyek, iskelet sistemini oluşturan, mineral ve kollajen bakımından zengin, sert ve dayanıklı bir bağ dokusundan meydana gelen canlı bir yapıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0skelet_kas%C4%B1) · CC BY-SA 4.0 — Görsel: BruceBlaus. When using this image in external sources it can be cited… · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0801_SkeletalMuscle.png)*
 
@@ -84,7 +96,13 @@ Yan bağlar dizin iç ve dış yanlarında bulunur ve dizin her iki yana açılm
 
 Dizin tüm bu anatomik yapıları boyunca kaslar uzanır ve birlikte çalışarak dizin koşmak, yürümek gibi hareketlerini yönetirler.
 
-**Komşu kavramlar:** [Femur](https://tr.wikipedia.org/wiki/Femur) · [Kaval kemiği](https://tr.wikipedia.org/wiki/Kaval_kemi%C4%9Fi) · [Diz kapağı](https://tr.wikipedia.org/wiki/Diz_kapa%C4%9F%C4%B1) · [Kemik](https://tr.wikipedia.org/wiki/Kemik) · [Yüz](https://tr.wikipedia.org/wiki/Y%C3%BCz)
+**Komşu kavramlar:**
+
+- [Femur](https://tr.wikipedia.org/wiki/Femur) — Femur veya uyluk kemiği, memelilerin vücutlarındaki en uzun, en hacimli ve en güçlü kemiktir.
+- [Kaval kemiği](https://tr.wikipedia.org/wiki/Kaval_kemi%C4%9Fi) — Kaval kemiği (veya tibia), omurgalıların bacaklarında dizin altındaki iki kemikten (diğeri fibula) daha iri ve dayanıklı olanıdır ve dizi ayak bileğine bağlar.
+- [Diz kapağı](https://tr.wikipedia.org/wiki/Diz_kapa%C4%9F%C4%B1) — Diz kapağı veya patella, diz bölgesinde bulunan bir kemiktir.
+- [Kemik](https://tr.wikipedia.org/wiki/Kemik) — Kemik veya süyek, iskelet sistemini oluşturan, mineral ve kollajen bakımından zengin, sert ve dayanıklı bir bağ dokusundan meydana gelen canlı bir yapıdır.
+- [Yüz](https://tr.wikipedia.org/wiki/Y%C3%BCz) — Yüz veya surat, canlıların başlarının ön bölümüne verilen isimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diz) · CC BY-SA 4.0 — Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_knees.jpg)*
 
@@ -112,7 +130,11 @@ Esneme: Kasların esnekliğini ve/veya eklemlerin hareket aralığını artırma
 
 **Maddenin ana başlıkları:** Egzersiz Çeşitleri
 
-**Komşu kavramlar:** [Kalp krizi](https://tr.wikipedia.org/wiki/Kalp_krizi) · [Kanser](https://tr.wikipedia.org/wiki/Kanser) · [Kardiyovasküler](https://tr.wikipedia.org/wiki/Kardiyovask%C3%BCler)
+**Komşu kavramlar:**
+
+- [Kalp krizi](https://tr.wikipedia.org/wiki/Kalp_krizi) — Kalp krizi, kalp enfarktüsü ya da akut miyokard enfarktüsü (Sıklıkla MI (miyokard enfarktüsü) veya AMI (akut miyokard enfarktüsü) şeklinde kısaltılır), kan akımının azalması veya durması sonucunda koroner arterlerden…
+- [Kanser](https://tr.wikipedia.org/wiki/Kanser) — Kanserler (Habis tümörler, Malign tümörler), genellikle sürekli ve hızlı büyüyen tümörlerdir.
+- [Kardiyovasküler](https://tr.wikipedia.org/wiki/Kardiyovask%C3%BCler) — Dolaşım sistemi veya kardiyovasküler sistem maddelerin vücuttaki dolaşımını sağlayan organ sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fiziksel_egzersiz) · CC BY-SA 4.0 — Görsel: Marc van Woudenberg · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cycling_in_Amsterdam_(893).jpg)*
 

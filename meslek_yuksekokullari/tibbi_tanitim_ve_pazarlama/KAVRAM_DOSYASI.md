@@ -36,7 +36,13 @@ flowchart LR
 
 İlaç endüstrisi, hastalıkları iyileştirmek, önlemek veya semptomları hafifletmek amacıyla hastalara uygulanacak ilaç olarak kullanılmak üzere farmasötik ilaçları keşfeden, geliştiren, üreten ve pazarlayan bir tıp endüstrisidir. İlaç şirketleri jenerik veya markalı ilaçlar ve tıbbi cihazlarla uğraşabilir. İlaçların patentlenmesini, test edilmesini, güvenliğini, ilaç testi kullanımının etkinliğini ve pazarlanmasını düzenleyen çeşitli yasa ve düzenlemelere tabidirler.
 
-**Komşu kavramlar:** [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) · [Endüstri](https://tr.wikipedia.org/wiki/End%C3%BCstri) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Semptom](https://tr.wikipedia.org/wiki/Semptom) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p)
+**Komşu kavramlar:**
+
+- [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) — İlaç, canlı hücre üzerinde oluşturduğu etki ile bir hastalığın tanısını, iyileştirilmesi veya semptomlarının azaltılması amacıyla tedavisini veya bu hastalıktan korunmayı mümkün kılan, canlılara değişik uygulama…
+- [Endüstri](https://tr.wikipedia.org/wiki/End%C3%BCstri) — Sanayi, endüstri veya işleyim; devamlı veya belli zamanlarda, makine ve benzeri araçlar kullanarak bir madde veya gücün niteliğini veya biçimini değiştirerek toplu üretimde bulunan faaliyet dalı ve ekonominin ana…
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
+- [Semptom](https://tr.wikipedia.org/wiki/Semptom) — Belirti ve semptomlar, bir hastalık, yaralanma veya durumun gözlenen veya tespit edilebilen belirtileri ve yaşanan semptomlarıdır.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi) · CC BY-SA 4.0 — Görsel: The U.S. Food and Drug Administration · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inspecting_a_Drug_Manufacturer_(FDA034)_(6982162417).jpg)*
 
@@ -50,7 +56,13 @@ flowchart LR
 
 İlaç keşfi ve ilaç geliştirme, ilaç endüstrisi şirketleri, akademik bilim adamları ve hükûmetler tarafından üstlenilen çabalardır.
 
-**Komşu kavramlar:** [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Farmakoterapi](https://tr.wikipedia.org/wiki/Farmakoterapi) · [Farmakoloji](https://tr.wikipedia.org/wiki/Farmakoloji) · [Eczacılık](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) — İlaç, canlı hücre üzerinde oluşturduğu etki ile bir hastalığın tanısını, iyileştirilmesi veya semptomlarının azaltılması amacıyla tedavisini veya bu hastalıktan korunmayı mümkün kılan, canlılara değişik uygulama…
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Farmakoterapi](https://tr.wikipedia.org/wiki/Farmakoterapi) — Farmakoterapi, farmakolojik tedavi ya da ilaç tedavisi bir veya daha fazla ilacın semptom yönetimi, tedavi ya da hastalığın önlenmesi (profilaksi) amacıyla kullanılması olarak tanımlanır.
+- [Farmakoloji](https://tr.wikipedia.org/wiki/Farmakoloji) — Farmakoloji ya da eczabilim (Antik Yunancada: farmakon (φάρμακον) ilaç; logos (λόγος) bilim demektir) günümüzdeki anlamıyla canlı organizmadaki (deney hayvanı ve insan) ilaç etkilerini ve canlı organizmaya alınan…
+- [Eczacılık](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k) — Eczacılık; hastalık teşhisi, önlenmesi, tedavi edilmesi ve semptomların azaltılmasında kullanılan her türlü madde ve ilacın; keşfi, üretimi, geliştirilmesi, imha edilmesi, güvenli ve etkin kullanımı ve kontrolü ile…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_tedavisi) · CC BY-SA 4.0 — Görsel: Ralf Roletschek · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:12-08-18-tilidin-retard.jpg)*
 
@@ -66,7 +78,13 @@ Tıbbi cihaz, üreticisi tarafından özellikle teşhis veya terapötik amaçlı
 
 **Maddenin ana başlıkları:** Tıbbi cihaz ve aletler
 
-**Komşu kavramlar:** [Cihaz](https://tr.wikipedia.org/wiki/Cihaz) · [Tıbbi yazılım](https://tr.wikipedia.org/wiki/T%C4%B1bbi_yaz%C4%B1l%C4%B1m) · [Alet](https://tr.wikipedia.org/wiki/Alet) · [Materyal](https://tr.wikipedia.org/wiki/Materyal) · [Tıp dalları](https://tr.wikipedia.org/wiki/T%C4%B1p_dallar%C4%B1)
+**Komşu kavramlar:**
+
+- [Cihaz](https://tr.wikipedia.org/wiki/Cihaz) — Cihaz ya da aygıt şu anlamlara gelebilir:
+- [Tıbbi yazılım](https://tr.wikipedia.org/wiki/T%C4%B1bbi_yaz%C4%B1l%C4%B1m) — Tıbbi yazılım; hastalıkların teşhisi, tedavisi, takibi ve sağlık verilerinin yönetimi amacıyla tasarlanan program ve dijital sistemlerdir.
+- [Alet](https://tr.wikipedia.org/wiki/Alet) — Alet, belirli bir işi yapmak için özel olarak üretilmiş, iş sürecinde kullanılan ancak tüketilmeyen nesnedir.
+- [Materyal](https://tr.wikipedia.org/wiki/Materyal) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
+- [Tıp dalları](https://tr.wikipedia.org/wiki/T%C4%B1p_dallar%C4%B1) — Tıp, Türkiye'de üç ana akademik bölüm altında gruplandırılmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C4%B1bbi_cihaz) · CC BY-SA 4.0 — Görsel: Welleschik · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mundspatel.jpg)*
 

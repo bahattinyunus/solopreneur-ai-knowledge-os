@@ -47,7 +47,13 @@ Atığın doğru yönetimi, sürdürülebilir ve yaşanabilir şehirler inşa et
 
 **Maddenin ana başlıkları:** Konu ile ilgili sivil toplum örgütleri ve kuruluşlar
 
-**Komşu kavramlar:** [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) · [Atık bertarafı](https://tr.wikipedia.org/wiki/At%C4%B1k_bertaraf%C4%B1) · [Radyoaktif atık](https://tr.wikipedia.org/wiki/Radyoaktif_at%C4%B1k) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k)
+**Komşu kavramlar:**
+
+- [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) — Atık, kullanılmış, artık istenmeyen ve çevre için zarar oluşturan her türlü maddedir.
+- [Atık bertarafı](https://tr.wikipedia.org/wiki/At%C4%B1k_bertaraf%C4%B1) — Atık yönetimi veya atık bertarafı, atığın oluşumundan nihai bertarafına kadar geçen süreçteki tüm işlemleri ve eylemleri kapsar.
+- [Radyoaktif atık](https://tr.wikipedia.org/wiki/Radyoaktif_at%C4%B1k) — Radyoaktif atıklar, serbestleştirme sınırlarının üzerinde aktivite konsantrasyonu içeren ve bir daha kullanılması düşünülmeyen nükleer ve radyoaktif maddeler ile radyoaktif madde bulaşmış ya da radyoaktif olmuş yapı,…
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/At%C4%B1k_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Holger.Ellgaard · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soph%C3%A4mtning_2010.jpg)*
 
@@ -65,7 +71,13 @@ Atık malzemelerin ham madde olarak kullanılması çevre kirliliğinin engellen
 
 **Maddenin ana başlıkları:** Geri dönüşümün tarihçesi · Geri dönüşebilen maddeler · Geri dönüşüm sembolleri ve kodları · Geri dönüştürme metotları · Tüketici atıklarının geri dönüştürülmesi · Endüstriyel atıkların geri dönüşümü · Ürünlere göre geri dönüşüm
 
-**Komşu kavramlar:** [Geri Dönüşüm](https://tr.wikipedia.org/wiki/Geri_D%C3%B6n%C3%BC%C5%9F%C3%BCm) · [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) · [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) · [Su](https://tr.wikipedia.org/wiki/Su) · [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa)
+**Komşu kavramlar:**
+
+- [Geri Dönüşüm](https://tr.wikipedia.org/wiki/Geri_D%C3%B6n%C3%BC%C5%9F%C3%BCm) — Geri Dönüşüm albümü 9 Mart 2010'da çıkarılmıştır.
+- [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) — Atık, kullanılmış, artık istenmeyen ve çevre için zarar oluşturan her türlü maddedir.
+- [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) — Doğa (Türkçe doğ- fiilinden türetilmiştir, "Tabiat"), i&lt;nsan yapımı dışında kalan, sürekli değişen ve dönüşen tüm fiziki evren veya onun kendiliğinden işleyişi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Geri_d%C3%B6n%C3%BC%C5%9F%C3%BCm) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RecyclingSymbolGreen.png)*
 
@@ -107,7 +119,9 @@ Bunun üzerine Eyalet, Evsel Atıkları tüketicinin evlerinde kompost'a nasıl 
 
 **Maddenin ana başlıkları:** Yapımı · Tarımda kırmızı Kaliforniya solucanının faydaları
 
-**Komşu kavramlar:** [Solucan](https://tr.wikipedia.org/wiki/Solucan)
+**Komşu kavramlar:**
+
+- [Solucan](https://tr.wikipedia.org/wiki/Solucan) — Solucanlar, polifiletik omurgasız türlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kompost) · CC BY-SA 4.0 — Görsel: Crystalclear · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG)*
 

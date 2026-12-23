@@ -46,7 +46,13 @@ Shakespeare, bilinen eserlerinin çoğunu 1589 ile 1613 yılları arasında üre
 
 **Maddenin ana başlıkları:** Yaşamı · Oyunları · Şiirleri
 
-**Komşu kavramlar:** [Vaftiz](https://tr.wikipedia.org/wiki/Vaftiz) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Oyun yazarı](https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1) · [Oyuncu](https://tr.wikipedia.org/wiki/Oyuncu) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Vaftiz](https://tr.wikipedia.org/wiki/Vaftiz) — Vaftiz, kişinin alnını ıslatmak veya tüm vücudunu suya batırmak şeklinde icra edilen bir dinî "arınma" ve "yeniden doğma" törenidir.
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Oyun yazarı](https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1) — Oyun yazarı, özellikle tiyatroda sahnelenmesi için eserler yazan kişidir.
+- [Oyuncu](https://tr.wikipedia.org/wiki/Oyuncu) — Oyuncu (aktör veya aktris), dramatik bir yapımda rol alan ve sinema, televizyon, tiyatro veya radyoda bir karakteri canlandıran sanatçı.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/William_Shakespeare) · CC BY-SA 4.0 — Görsel: Attributed to John Taylor · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg)*
 
@@ -60,7 +66,13 @@ Shakespeare, bilinen eserlerinin çoğunu 1589 ile 1613 yılları arasında üre
 
 **Maddenin ana başlıkları:** Eski İngilizce · Orta Çağ İngiliz Edebiyatı · Rönesans Dönemi · Erken Modern Dönem · I. James Dönemi Edebiyatı · I. Charles ve Cromwell Dönemi Edebiyatı (Restorasyon Dönemi Edebiyatı) · Augustan edebiyatı · Romantizm
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Edebiyat](https://tr.wikipedia.org/wiki/Edebiyat) · [Joseph Conrad](https://tr.wikipedia.org/wiki/Joseph_Conrad) · [Robert Burns](https://tr.wikipedia.org/wiki/Robert_Burns) · [James Joyce](https://tr.wikipedia.org/wiki/James_Joyce)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Edebiyat](https://tr.wikipedia.org/wiki/Edebiyat) — Edebiyat, yazın veya literatür, dil aracılığıyla; duygu, düşünce, hayal, olay, durum veya herhangi bir olgunun edebî bir tarzda ve etkili bir şekilde yazılı veya sözlü anlatımını gerçekleştiren; malzemesi söz ve ses;…
+- [Joseph Conrad](https://tr.wikipedia.org/wiki/Joseph_Conrad) — Joseph Conrad (d. adı Józef Teodor Konrad Korzeniowski; 3 Aralık 1857 - 3 Ağustos 1924), Polonya asıllı İngiliz yazardır.
+- [Robert Burns](https://tr.wikipedia.org/wiki/Robert_Burns) — Robert Burns (d. 25 Ocak 1759 - ö. 21 Temmuz 1796), İskoç şair.
+- [James Joyce](https://tr.wikipedia.org/wiki/James_Joyce) — James Augustine Aloysius Joyce (2 Şubat 1882 - 13 Ocak 1941) İrlandalı yazar, şair, öğretmen ve edebiyat eleştirmeni.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0ngilizce_edebiyat) · CC BY-SA 4.0 — Görsel: Mike Gifford · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ottawa_Public_Library.jpg)*
 
@@ -80,7 +92,11 @@ Metin, Shakespeare'in iki aktör ve arkadaşı John Heminge ve Henry Condell tar
 
 Heminge ve Condell, oyunları komediler, trajediler ve tarihler olarak ayırdılar.Mümkün olduğunca güvenilir bir metin üretmek için, onu iyi dörtlüklerden ve yazara ait adil kopya ve çalışma taslakları gibi (şimdi kayıp) el yazmalarından derlediler.
 
-**Komşu kavramlar:** [William Shakespeare](https://tr.wikipedia.org/wiki/William_Shakespeare) · [Hırçın Kız](https://tr.wikipedia.org/wiki/H%C4%B1r%C3%A7%C4%B1n_K%C4%B1z) · [Richard Burbage](https://tr.wikipedia.org/wiki/Richard_Burbage)
+**Komşu kavramlar:**
+
+- [William Shakespeare](https://tr.wikipedia.org/wiki/William_Shakespeare) — William Shakespeare (26 Nisan 1564 (vaftiz) – 23 Nisan 1616), İngiliz şair, oyun yazarı ve oyuncudur.
+- [Hırçın Kız](https://tr.wikipedia.org/wiki/H%C4%B1r%C3%A7%C4%B1n_K%C4%B1z) — Hırçın Kız (İngilizce özgün adı: The Taming of the Shrew), William Shakespeare'in yazdığı komedi türünde oyun.
+- [Richard Burbage](https://tr.wikipedia.org/wiki/Richard_Burbage) — Richard Burbage (d. 6 Ocak 1568 – ö. 13 Mart 1619), İngiliz oyuncudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0lk_Folyo) · CC BY-SA 4.0 — Görsel: William Shakespeare · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_Shakespeare_-_First_Folio_1623.jpg)*
 
@@ -94,7 +110,13 @@ Globe Tiyatrosu (İngilizce: Globe Theatre) 1599 yılında Shakespeare'in oyuncu
 
 1997 yılında II. Elizabeth'in Globe Tiyatrosu'na modern bir yorum arayışı altında Shakespeare's Globe inşa edildi. Shakespeare's Globe esas tiyatronun bulunduğu yerden yaklaşık 230 metre uzakta bulunmaktadır. Günümüzde halen daha geçmiş geleneklere saygı çerçevesi altında kapalı gişe oynamaktadır.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Thames Nehri](https://tr.wikipedia.org/wiki/Thames_Nehri) · [Southwark](https://tr.wikipedia.org/wiki/Southwark) · [Londra](https://tr.wikipedia.org/wiki/Londra) · [Ben Jonson](https://tr.wikipedia.org/wiki/Ben_Jonson)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Thames Nehri](https://tr.wikipedia.org/wiki/Thames_Nehri) — Thames Nehri (İngilizce telaffuz: [tɛmz] ( dinle)), İngiltere'nin güneyinde nehir.
+- [Southwark](https://tr.wikipedia.org/wiki/Southwark) — Southwark Birleşik Krallık'ın başkenti Londra'da bulunan bir semttir.
+- [Londra](https://tr.wikipedia.org/wiki/Londra) — Londra, İngiltere'nin ve Birleşik Krallık'ın başkenti ve en büyük şehridir.
+- [Ben Jonson](https://tr.wikipedia.org/wiki/Ben_Jonson) — Jonson Ben, (gerçek ismi Benjamin Jonson) (11 Haziran 1572 - 6 Ağustos 1637), 17. yüzyıl İngiliz oyun yazarı, şair, oyuncu ve eleştirmen.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Globe_Tiyatrosu) · CC BY-SA 4.0 — Görsel: en:Wenceslaus Hollar · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png)*
 

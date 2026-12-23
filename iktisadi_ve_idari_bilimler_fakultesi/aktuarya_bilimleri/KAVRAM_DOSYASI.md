@@ -45,7 +45,13 @@ Many universities have undergraduate and graduate degree programs in actuarial s
 
 **Maddenin ana başlıkları:** Subfields · History
 
-**Komşu kavramlar:** [Insurance](https://en.wikipedia.org/wiki/Insurance) · [Pension](https://en.wikipedia.org/wiki/Pension) · [Finance](https://en.wikipedia.org/wiki/Finance) · [Psychology](https://en.wikipedia.org/wiki/Psychology) · [Medicine](https://en.wikipedia.org/wiki/Medicine)
+**Komşu kavramlar:**
+
+- [Insurance](https://en.wikipedia.org/wiki/Insurance) — Insurance is a means of protection from financial loss in which, in exchange for a fee, a party agrees to compensate another party in the event of a certain loss, damage, or injury.
+- [Pension](https://en.wikipedia.org/wiki/Pension) — A pension (; from Latin pensiō 'payment') is a fund or pay-as-you-go scheme into which amounts are paid regularly during an individual's working career, and from which periodic payments are made to support the person's…
+- [Finance](https://en.wikipedia.org/wiki/Finance) — Finance refers to the management, movement, investment, and raising of money.
+- [Psychology](https://en.wikipedia.org/wiki/Psychology) — Psychology is the scientific study of the mind and behavior.
+- [Medicine](https://en.wikipedia.org/wiki/Medicine) — Medicine is the science and practice of caring for patients, managing the diagnosis, prognosis, prevention, treatment and palliation of their injury or disease, while promoting their health.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Actuarial_science) · CC BY-SA 4.0 — Görsel: NellyF · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Historicka_VaR.png)*
 
@@ -61,7 +67,9 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 
 **Maddenin ana başlıkları:** Sigortanın işleyişi · Tarihçe · Konservasyon
 
-**Komşu kavramlar:** [Risk](https://tr.wikipedia.org/wiki/Risk)
+**Komşu kavramlar:**
+
+- [Risk](https://tr.wikipedia.org/wiki/Risk) — Risk veya riziko, bir olayın gerçekleşme olasılığı ve olaydan etkilenme olanağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sigorta) · CC BY-SA 4.0 — Görsel: Internet Archive Book Images · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg)*
 
@@ -77,7 +85,10 @@ Risk algısı, bir riskin olasılığı ve şiddeti hakkında insanların aldı�
 
 **Maddenin ana başlıkları:** Tanımlar · Uygulama Alanları · Risk değerlendirme ve analizi · Endişe, risk ve karar alma · Denetim riski · Bibliyografi
 
-**Komşu kavramlar:** [Toplumsal statü](https://tr.wikipedia.org/wiki/Toplumsal_stat%C3%BC) · [Risk algısı](https://tr.wikipedia.org/wiki/Risk_alg%C4%B1s%C4%B1)
+**Komşu kavramlar:**
+
+- [Toplumsal statü](https://tr.wikipedia.org/wiki/Toplumsal_stat%C3%BC) — Sosyal statü veya toplumsal konum, bir bireyin belirli bir toplum ve kültür içindeki konumu.
+- [Risk algısı](https://tr.wikipedia.org/wiki/Risk_alg%C4%B1s%C4%B1) — Risk algısı insanların riskin özellikleri ve şiddeti hakkında yaptıkları öznel bir yargı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Risk) · CC BY-SA 4.0 — Görsel: Keener, Jo L. · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_Alarm_Building_Fire.jpg)*
 

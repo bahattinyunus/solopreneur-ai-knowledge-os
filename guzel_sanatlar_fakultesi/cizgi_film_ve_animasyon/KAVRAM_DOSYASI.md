@@ -46,7 +46,13 @@ Günümüzde bilgisayar teknolojisi hem vektör hem de piksel tabanlı animasyon
 
 **Maddenin ana başlıkları:** Teknikler · Animasyon türleri
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim) · [Animatör](https://tr.wikipedia.org/wiki/Animat%C3%B6r) · [Geleneksel animasyon](https://tr.wikipedia.org/wiki/Geleneksel_animasyon) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Bilgisayar üretimli imgeleme](https://tr.wikipedia.org/wiki/Bilgisayar_%C3%BCretimli_imgeleme)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Animatör](https://tr.wikipedia.org/wiki/Animat%C3%B6r) — Animatör, canlandırıcı ya da canlandırmacı, hızlı şekilde gösterildiğinde animasyon olarak bilinen bir devinim yanılsaması oluşturan görseller yaratan sanatçıdır.
+- [Geleneksel animasyon](https://tr.wikipedia.org/wiki/Geleneksel_animasyon) — Geleneksel animasyon veya cel animasyon, her karenin elle çizildiği bir animasyon tekniğidir.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Bilgisayar üretimli imgeleme](https://tr.wikipedia.org/wiki/Bilgisayar_%C3%BCretimli_imgeleme) — Bilgisayar üretimli imgeleme, kısaca CGI (İngilizce: Computer-generated imagery), görsel oluşturmayı sağlayan bir bilgisayar grafikleri uygulaması.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Animasyon) · CC BY-SA 4.0 — Görsel: Stansberry from Cali · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:World_of_Color_overview.jpg)*
 
@@ -58,7 +64,13 @@ Günümüzde bilgisayar teknolojisi hem vektör hem de piksel tabanlı animasyon
 
 Hikâye çizimi, bir grafik çizim türüdür. Bir illüstrasyon, animasyon, hareketli grafik, resimlerden veya görüntülerden oluşur. Karikatür öykü, film, sinema, roman, tiyatro, etkileşimli medyada uygulanır. Bugün bilinen şekliyle hikâye oluşturma süreci, 1930'ların başlarında Walt Disney Animation Studios'ta geliştirildi. Daha sonra diğer animasyon stüdyolarında benzer işlemler uygulandı. En bilinen örneklerinden biri Japon çizgi romanları olan Manga'dır. Hikâye çizimi hareketli grafik kullanılarak genellikle kitap veya dergilerde basılmaktadır. Günümüzde birçok hikâye çizimi çizgi film ve sinemaya aktarılmaktadır.
 
-**Komşu kavramlar:** [Çizim](https://tr.wikipedia.org/wiki/%C3%87izim) · [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) · [Karikatür öykü](https://tr.wikipedia.org/wiki/Karikat%C3%BCr_%C3%B6yk%C3%BC) · [Film](https://tr.wikipedia.org/wiki/Film) · [Sinema](https://tr.wikipedia.org/wiki/Sinema)
+**Komşu kavramlar:**
+
+- [Çizim](https://tr.wikipedia.org/wiki/%C3%87izim) — Çizim ya da desen, pek çok farklı araçla çeşitli yüzeylerin üstüne yapılan iki boyutlu biçimlemeleri içeren görsel sanattır.
+- [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür.
+- [Karikatür öykü](https://tr.wikipedia.org/wiki/Karikat%C3%BCr_%C3%B6yk%C3%BC) — Karikatür öykü bir dergi türüdür. Bireysel sahneleri temsil eden sıralı, yan yana oluşan paneller şeklinde çizgi roman sanatından oluşur.
+- [Film](https://tr.wikipedia.org/wiki/Film) — Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir yapıttır.
+- [Sinema](https://tr.wikipedia.org/wiki/Sinema) — Sinema veya Sinema sanatı, kamera aracılığı ile elde edilmiş görüntülerin bir ışık aracılığı ile beyaz renkte bir perdeye yansıtılarak film adı verilen sesli veya sessiz hareketli videolar elde edilmesi işidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hik%C3%A2ye_%C3%A7izimi) · CC BY-SA 4.0 — Görsel: https://www.flickr.com/photos/tmray02/ · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg)*
 
@@ -74,7 +86,13 @@ Tim Burton ve Will Vinton gibi yönetmenler bu tekniği kullanmışlardır.
 
 **Maddenin ana başlıkları:** Tarihçe · Stop motion filmler · Stop motion dizileri
 
-**Komşu kavramlar:** [3 boyutlu](https://tr.wikipedia.org/wiki/3_boyutlu) · [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) · [Kukla](https://tr.wikipedia.org/wiki/Kukla) · [Oyun hamuru](https://tr.wikipedia.org/wiki/Oyun_hamuru) · [Film](https://tr.wikipedia.org/wiki/Film)
+**Komşu kavramlar:**
+
+- [3 boyutlu](https://tr.wikipedia.org/wiki/3_boyutlu) — Üç boyutlu uzay (3D); en, boy ve derinlik algılarının hepsinin birden var olduğu ortam.
+- [Animasyon](https://tr.wikipedia.org/wiki/Animasyon) — Animasyon, birden çok resmin arka arkaya hızlı bir şekilde gösterilmesiyle elde edilen hareketli görüntüdür.
+- [Kukla](https://tr.wikipedia.org/wiki/Kukla) — Kukla, tek aktörlü, üç boyutlu, taklit ve söze, karşılıklı konuşmaya dayalı geleneksel seyirlik oyunu.
+- [Oyun hamuru](https://tr.wikipedia.org/wiki/Oyun_hamuru) — Oyun hamuru (italyanca. plastilina, yunanca. πλαστός — sıva kalıplama) kil modelleme türüdür.
+- [Film](https://tr.wikipedia.org/wiki/Film) — Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir yapıttır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stop_motion) · CC BY-SA 4.0 — Görsel: User Janke on en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claychick.jpg)*
 
@@ -88,7 +106,11 @@ Zoetrop, durağan resimleri deviniyormuş gibi gösteren bir aygıttır. Zoetrop
 
 Yanlarında küçük delikler bulunan bir silindirden oluşur. İç kısmı resimlerle kaplı olan bu silindir döndürüldüğünde hareketli bir görüntü meydana gelir.
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Silindir](https://tr.wikipedia.org/wiki/Silindir)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Silindir](https://tr.wikipedia.org/wiki/Silindir) — Silindir veya üstüvane (Antik Yunanca κύλινδρος, kúlindros); eğimli yüzeye sahip, üç boyutlu bir cisimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Zoetrop) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zoetrope.jpg)*
 

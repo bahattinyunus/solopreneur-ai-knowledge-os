@@ -42,7 +42,10 @@ Yerel yönetimler, ulusal sınırlar içerisindeki değişik büyüklüklerdeki 
 
 Yerel yönetimler, belli bir coğrafi alan üzerinde yaşayan yerel topluluk üyelerinin kendi ihtiyaçlarını karşılamak amacıyla ekonomik, sosyal, kültürel zenginliğe ve refaha ilişikin yerel hizmetleri genel yetkiyle, kendi sorumluluğu doğrultusunda yerine getiren, işleyişinde açıklığı, şeffaflığı çoğulcu ve katılımcı demokrasi ilkelerini hayata geçiren, yetkilerin yerel halka en yakın yönetim birimince kullanıldığı, kamu tüzel kişiliğine sahip, özerk, demokratik kuruluşlardır. Belediyeler ve İl Özel İdareleri bu kuruluşlara örnek olarak gösterilebilir.
 
-**Komşu kavramlar:** [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) · [Demokrasi](https://tr.wikipedia.org/wiki/Demokrasi)
+**Komşu kavramlar:**
+
+- [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) — Anayasa, ülke üzerindeki egemenlik haklarının kullanım yetkisinin içeriğinde belirtildiği şekliyle devlete verildiğini belirleyen toplumsal sözleşmelerdir.
+- [Demokrasi](https://tr.wikipedia.org/wiki/Demokrasi) — Demokrasi veya el erki, halkın yasaları müzakere etme ve yasal düzenlemelere karar verme yetkisine (doğrudan demokrasi) veya bunu yapmak için yönetim görevlilerini seçme yetkisine (temsili demokrasi) sahip olduğu bir…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yerel_y%C3%B6netim) · CC BY-SA 4.0 — Görsel: Calwatch · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fullerton_City_Council.jpg)*
 
@@ -62,7 +65,13 @@ Yerel yönetimin sembolleri olarak, şehir ve kasaba belediye binaları kendiler
 
 **Maddenin ana başlıkları:** Terim · Tarihçe · Dil · Daha fazlası için
 
-**Komşu kavramlar:** [Belediye](https://tr.wikipedia.org/wiki/Belediye) · [Kasaba](https://tr.wikipedia.org/wiki/Kasaba) · [Şehir](https://tr.wikipedia.org/wiki/%C5%9Eehir) · [Noel](https://tr.wikipedia.org/wiki/Noel) · [Finlandiya](https://tr.wikipedia.org/wiki/Finlandiya)
+**Komşu kavramlar:**
+
+- [Belediye](https://tr.wikipedia.org/wiki/Belediye) — Belediye, kurumsal bir yapısı ile bölgesel ya da ulusal kanunlar tarafından kendisini yönetme hakkı tanınan idari bölünüştür.
+- [Kasaba](https://tr.wikipedia.org/wiki/Kasaba) — Kasaba, köyden büyük şehirden küçük yerleşim yeri.
+- [Şehir](https://tr.wikipedia.org/wiki/%C5%9Eehir) — Şehir veya kent, en büyük yerleşim birimidir.
+- [Noel](https://tr.wikipedia.org/wiki/Noel) — Noel (Fransızca "noël"den alıntı, anlamı: Doğuş), her yıl çoğunlukla 25 Aralık tarihinde İsa'nın doğumunun kutlandığı bir Hristiyan bayramıdır.
+- [Finlandiya](https://tr.wikipedia.org/wiki/Finlandiya) — Finlandiya (Fince: Suomi, İsveççe: Finland), resmî adıyla Finlandiya Cumhuriyeti, Kuzey Avrupa'daki bir Nordik ülkesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Belediye_binas%C4%B1) · CC BY-SA 4.0 — Görsel: Suicasmo · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Musei_Capitolini_20150812.jpg)*
 
@@ -80,7 +89,13 @@ Belediyelerin yetkileri sanal özerklikten devlete tamamen bağlı olmaya kadar 
 
 **Maddenin ana başlıkları:** Siyasi güçler
 
-**Komşu kavramlar:** [Şehir](https://tr.wikipedia.org/wiki/%C5%9Eehir) · [Veterinerlik](https://tr.wikipedia.org/wiki/Veterinerlik) · [Aydınlatma](https://tr.wikipedia.org/wiki/Ayd%C4%B1nlatma) · [Su](https://tr.wikipedia.org/wiki/Su) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik)
+**Komşu kavramlar:**
+
+- [Şehir](https://tr.wikipedia.org/wiki/%C5%9Eehir) — Şehir veya kent, en büyük yerleşim birimidir.
+- [Veterinerlik](https://tr.wikipedia.org/wiki/Veterinerlik) — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve…
+- [Aydınlatma](https://tr.wikipedia.org/wiki/Ayd%C4%B1nlatma) — Aydınlatma veya ışıklandırma; tiyatro, dans, opera gibi sahne sanatlarında kullanılan aydınlatma yöntemi.
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Belediye) · CC BY-SA 4.0 — Görsel: User:Mtmelendez · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ponce_City_Hall.JPG)*
 
@@ -98,7 +113,13 @@ Toplu ulaşım veya kamu ulaşımı, bir ülkede her kullanıcı için erişileb
 
 **Maddenin ana başlıkları:** Özellikleri
 
-**Komşu kavramlar:** [Ulaşım](https://tr.wikipedia.org/wiki/Ula%C5%9F%C4%B1m) · [Yük taşımacılığı](https://tr.wikipedia.org/wiki/Y%C3%BCk_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Yol](https://tr.wikipedia.org/wiki/Yol) · [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) · [Taşıt](https://tr.wikipedia.org/wiki/Ta%C5%9F%C4%B1t)
+**Komşu kavramlar:**
+
+- [Ulaşım](https://tr.wikipedia.org/wiki/Ula%C5%9F%C4%B1m) — Ulaşım, bir yük veya kişinin bulunduğu yerden farklı bir yere taşınması faaliyetidir.
+- [Yük taşımacılığı](https://tr.wikipedia.org/wiki/Y%C3%BCk_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1) — Yük taşımacılığı, ticari malların ve kargoların taşınmasının fiziksel sürecidir.
+- [Yol](https://tr.wikipedia.org/wiki/Yol) — Yol; ulaşımda kullanılan, uzun bir şerit şeklindeki sert yüzey.
+- [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) — Telekomünikasyon, birden fazla kişinin teknolojiyi kullanarak bilgi alışverişinde bulunmasına denir.
+- [Taşıt](https://tr.wikipedia.org/wiki/Ta%C5%9F%C4%B1t) — Taşıt, ulaşım aracı veya vasıta, yük ve yolcu taşımaya yarayan araçların genel adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Toplu_ula%C5%9F%C4%B1m) · CC BY-SA 4.0 — Görsel: MaedaAkihiko · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Series-E235-0_9.jpg)*
 

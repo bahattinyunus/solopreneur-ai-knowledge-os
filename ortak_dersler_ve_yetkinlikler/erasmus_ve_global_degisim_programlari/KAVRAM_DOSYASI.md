@@ -46,7 +46,10 @@ Avrupa Birliği EU2020 Stratejisi ile birlikte eğitim ve öğretime daha çok �
 
 **Maddenin ana başlıkları:** Katılımcı ülkeler · Popüler kültürde
 
-**Komşu kavramlar:** [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) · [Avrupa Birliği Eğitim ve Gençlik Programları Merkezi Başkanlığı](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi_E%C4%9Fitim_ve_Gen%C3%A7lik_Programlar%C4%B1_Merkezi_Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
+- [Avrupa Birliği Eğitim ve Gençlik Programları Merkezi Başkanlığı](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi_E%C4%9Fitim_ve_Gen%C3%A7lik_Programlar%C4%B1_Merkezi_Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1) — Avrupa Birliği Başkanlığı, Dışişleri Bakanlığı'na bağlı bulunan, Türkiye'nin Avrupa Birliği (AB) ile müzakere ve AB'ye katılım sürecini belirlemenin yanı sıra devlete bağlı çeşitli resmî kurum ve kuruluşların Avrupa…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Erasmus_Program%C4%B1) · CC BY-SA 4.0 — Görsel: Fobos92 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Programa_Erasmus.png)*
 
@@ -66,7 +69,13 @@ Papalığın düşünceler üzerinde kurduğu hegemonyaya karşı çıkarak, ger
 
 **Maddenin ana başlıkları:** Yaşamı · Düşünce yapısı ve eserleri
 
-**Komşu kavramlar:** [Rotterdam](https://tr.wikipedia.org/wiki/Rotterdam) · [Basel](https://tr.wikipedia.org/wiki/Basel) · [Kuzey Avrupa](https://tr.wikipedia.org/wiki/Kuzey_Avrupa) · [Rönesans](https://tr.wikipedia.org/wiki/R%C3%B6nesans) · [Felemenk](https://tr.wikipedia.org/wiki/Felemenk)
+**Komşu kavramlar:**
+
+- [Rotterdam](https://tr.wikipedia.org/wiki/Rotterdam) — Rotterdam (Felemenkçe telaffuz: [ˌrɔtərˈdɑm]), Hollanda'nın Güney Hollanda eyaletinde, başkent Amsterdam'dan sonra ülkenin en büyük ikinci şehridir.
+- [Basel](https://tr.wikipedia.org/wiki/Basel) — Basel (Almanca: Basel, Fransızca: Bâle, İtalyanca: Basilea), İsviçre'nin kuzeybatısında, Ren Nehri üzerinde (Yüksek Ren'den Yukarı Ren'e geçiş noktasında) yer alan bir şehirdir.
+- [Kuzey Avrupa](https://tr.wikipedia.org/wiki/Kuzey_Avrupa) — Kuzey Avrupa, Avrupa'nın kuzey bölgesine verilen addır.
+- [Rönesans](https://tr.wikipedia.org/wiki/R%C3%B6nesans) — Rönesans, Orta Çağ ve Reform arasındaki tarihsel dönem olarak bilinir.
+- [Felemenk](https://tr.wikipedia.org/wiki/Felemenk) — Felemenk (Osmanlıca: فلمنك, Orta Felemenkçe ve Yüksek Almanca: Vlaming, Fransızca: Pays Bas) veya Flandre, Kuzeybatı Avrupa'da Ren Irmağı deltası çevresindeki Alçak Ülkeler veya Aşağı Ülkeler (Low Countries) denilen…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Desiderius_Erasmus) · CC BY-SA 4.0 — Görsel: Hans Holbein the Younger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg)*
 
@@ -82,7 +91,11 @@ Papalığın düşünceler üzerinde kurduğu hegemonyaya karşı çıkarak, ger
 
 **Maddenin ana başlıkları:** K-12 Kurumlarında Uygulanan Öğrenci Değişim Programları · Yüksek Öğretim Kurumlarında Uygulanan Öğrenci Değişim Programları
 
-**Komşu kavramlar:** [Öğrenci](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci) · [Okul](https://tr.wikipedia.org/wiki/Okul) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim)
+**Komşu kavramlar:**
+
+- [Öğrenci](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci) — Öğrenci, bir okul veya kurstaki derslere katılarak eğitim-öğretim alan kişi.
+- [Okul](https://tr.wikipedia.org/wiki/Okul) — Okul, eğitim-öğretim verilen kurum ve bu faaliyetlerin gerçekleştirildiği eğitim kurumu ve diğer tesislerdir.
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenci_de%C4%9Fi%C5%9Fim_program%C4%B1) · CC BY-SA 4.0 — Görsel: Rajsingam · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AGSEP(J).jpg)*
 
@@ -102,7 +115,13 @@ Bologna Üniversitesi, üniversite diploması alan ve bir üniversitede öğretm
 
 **Maddenin ana başlıkları:** Tarih · Organizasyon · Diğer kurumlar · Önemli kişiler · Sıralama ve itibar
 
-**Komşu kavramlar:** [Bologna](https://tr.wikipedia.org/wiki/Bologna) · [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) · [Alma mater](https://tr.wikipedia.org/wiki/Alma_mater) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Bologna](https://tr.wikipedia.org/wiki/Bologna) — Bologna veya Bolonya (Bologna lehçesi: Bulåggna), Kuzey İtalya'daki Emilia-Romagna bölgesinin başkenti ve en büyük şehridir.
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) — İtalyanca (italiano ya da lingua italiana), çoğunluğu İtalya ve İsviçre'nin güneyindeki Ticino kantonunda yaşayan 61 milyon kişi tarafından konuşulan Hint-Avrupa dil ailesine mensup bir Latin dilidir.
+- [Alma mater](https://tr.wikipedia.org/wiki/Alma_mater) — Alma mater, eski öğrenci eğitim kurumlarına (üniversite) verilen gayri resmî isim.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bologna_%C3%9Cniversitesi) · CC BY-SA 4.0 — Görsel: Vectorized by User:Nandhp · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seal_of_the_University_of_Bologna.svg)*
 

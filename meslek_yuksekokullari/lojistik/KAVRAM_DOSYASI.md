@@ -46,7 +46,13 @@ Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanı
 
 **Maddenin ana başlıkları:** Meslek eğitimi · (3PL) 3. parti lojistik · Lojistiğin alanları
 
-**Komşu kavramlar:** [Nakliye](https://tr.wikipedia.org/wiki/Nakliye) · [Envanter](https://tr.wikipedia.org/wiki/Envanter) · [Depolama](https://tr.wikipedia.org/wiki/Depolama) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Ham madde](https://tr.wikipedia.org/wiki/Ham_madde)
+**Komşu kavramlar:**
+
+- [Nakliye](https://tr.wikipedia.org/wiki/Nakliye) — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
+- [Envanter](https://tr.wikipedia.org/wiki/Envanter) — Envanter, belirli bir tarihe ilişkin borç, alacak ve varlıkların miktarlarının ve değerlerinin, sayım, kontrol ve düzeltme yaparak saptanmasıdır.
+- [Depolama](https://tr.wikipedia.org/wiki/Depolama) — Depolama; belirli nokta/noktalardan gelen ürünlerin/yüklerin teslim alınıp, belirli bir süre korunup, belirli nokta/noktalara gönderilmek üzere hazırlanmasıdır.
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Ham madde](https://tr.wikipedia.org/wiki/Ham_madde) — Hammadde, endüstride bir ürün ya da yapının elde edilmesinde kullanılan gerekli bileşenlerin işlenip elde edilmesinden önceki durumudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lojistik) · CC BY-SA 4.0 — Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
 
@@ -62,7 +68,13 @@ Genellikle ahşap malzemeden üretilen paletler, daha dayanıklı olması için 
 
 **Maddenin ana başlıkları:** Palet türleri · Palet Standartları
 
-**Komşu kavramlar:** [Palet](https://tr.wikipedia.org/wiki/Palet) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Forklift](https://tr.wikipedia.org/wiki/Forklift) · [Transpalet](https://tr.wikipedia.org/wiki/Transpalet) · [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap)
+**Komşu kavramlar:**
+
+- [Palet](https://tr.wikipedia.org/wiki/Palet) — Palet (ambalaj), ürünlerin dış ambalajlarında kullanılan ve taşımada kolaylık sağlayan araç
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Forklift](https://tr.wikipedia.org/wiki/Forklift) — Forklift, kısa mesafelerde malzeme kaldırmak ve taşımak için kullanılan motorlu bir endüstriyel araçtır.
+- [Transpalet](https://tr.wikipedia.org/wiki/Transpalet) — Transpalet, Palet-taşıyan veya Palet-taşıyıcı; insan kontrollü, yaya (manuel transpalet) veya motor (motorlu transpalet) gücüyle çalışan paletlere yüklenmiş yükleri hidrolik pompa gücüyle kaldırarak yatay olarak…
+- [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap) — Ahşap, ağaçtan elde edilen doğal ve organik bir malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Palet_%28ambalaj%29) · CC BY-SA 4.0 — Görsel: Dbenbenn · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wooden_pallet_with_glove.jpg)*
 
@@ -74,7 +86,13 @@ Genellikle ahşap malzemeden üretilen paletler, daha dayanıklı olması için 
 
 Yarı römork kamyon bir kamyon türüdür. Bir ya da daha fazla yük taşıma amaçlı bir yarı römorkun birleşimidir. Treyler veya yarı treyler, araca çeki demiri ve beşinci teker bağlantısı ile bağlanır.
 
-**Komşu kavramlar:** [Kamyon](https://tr.wikipedia.org/wiki/Kamyon) · [Treyler](https://tr.wikipedia.org/wiki/Treyler) · [Yarı treyler](https://tr.wikipedia.org/wiki/Yar%C4%B1_treyler) · [Çeki demiri](https://tr.wikipedia.org/wiki/%C3%87eki_demiri) · [Beşinci teker bağlantısı](https://tr.wikipedia.org/wiki/Be%C5%9Finci_teker_ba%C4%9Flant%C4%B1s%C4%B1)
+**Komşu kavramlar:**
+
+- [Kamyon](https://tr.wikipedia.org/wiki/Kamyon) — Kamyon, ağır yük taşımaya yarayan motorlu araçtır.
+- [Treyler](https://tr.wikipedia.org/wiki/Treyler) — Treyler, römork veya dorse; motorlu bir taşıt tarafından çekilen ve taşıyacağı yükün özelliklerine has bir şekilde tasarlanıp imal edilen en az bir dingili ve çekildiği taşıta çeki oku, döner tabla, kanca v.b adlarla…
+- [Yarı treyler](https://tr.wikipedia.org/wiki/Yar%C4%B1_treyler) — Yarı treyler veya yarı römork, aksı arkadan bulunan ve genellikle bir tır veya kamyon ile çekilen treylerdir.
+- [Çeki demiri](https://tr.wikipedia.org/wiki/%C3%87eki_demiri) — Çeki demiri, çekme için bir aracın şasisine takılı bir alettir.
+- [Beşinci teker bağlantısı](https://tr.wikipedia.org/wiki/Be%C5%9Finci_teker_ba%C4%9Flant%C4%B1s%C4%B1) — Beşinci tekerlek bağlantısı, yarı römork ile çekici kamyon, çekici ünite veya araba arasındaki bağlantıyı sağlar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yar%C4%B1_r%C3%B6mork_kamyon) · CC BY-SA 4.0 — Görsel: AlfvanBeem · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peterbilt_359_Classic_(1977)_pic2.JPG)*
 
@@ -88,7 +106,13 @@ Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla y
 
 **Maddenin ana başlıkları:** Depolama ve nakliye sistemleri
 
-**Komşu kavramlar:** [Mal](https://tr.wikipedia.org/wiki/Mal) · [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) · [Forklift](https://tr.wikipedia.org/wiki/Forklift) · [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7)
+**Komşu kavramlar:**
+
+- [Mal](https://tr.wikipedia.org/wiki/Mal) — Mal veya emtia, ekonomide insan gereksinimlerini ve isteklerini gidermek amacıyla alınıp satılan somut araçlar.
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) — Vinç, genellikle bir halat, tel halat veya zincirlerle donatılmış, malzemeleri hem kaldırmak hem indirmek hem de yatay olarak hareket ettirmek için kullanılabilen bir makine türüdür.
+- [Forklift](https://tr.wikipedia.org/wiki/Forklift) — Forklift, kısa mesafelerde malzeme kaldırmak ve taşımak için kullanılan motorlu bir endüstriyel araçtır.
+- [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Depo) · CC BY-SA 4.0 — Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
 

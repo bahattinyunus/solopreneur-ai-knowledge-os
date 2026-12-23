@@ -42,7 +42,13 @@ Genel olarak Abraham Ortelius'un Theatrum Orbis Terrarum adlı yapıtı ilk mode
 
 "Atlas" adını ilk olarak 16. yüzyıl'da Gerardus Mercator, haritaların bir araya getirdiği ve kapağına dünyayı omuzlarında taşıyan Atlas'ın resmini koyduğu kitabı için kullanmıştır.
 
-**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · [Harita](https://tr.wikipedia.org/wiki/Harita) · [Bitki örtüsü](https://tr.wikipedia.org/wiki/Bitki_%C3%B6rt%C3%BCs%C3%BC) · [Nüfus](https://tr.wikipedia.org/wiki/N%C3%BCfus)
+**Komşu kavramlar:**
+
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Harita](https://tr.wikipedia.org/wiki/Harita) — Harita, yeryüzünün tümünün ya da bir parçasının belirli oranlarda küçültülmüş bir şekilde bir düzlem üzerinde gösterimidir.
+- [Bitki örtüsü](https://tr.wikipedia.org/wiki/Bitki_%C3%B6rt%C3%BCs%C3%BC) — Bitki örtüsü, bir bölgede bitki türlerinin bir araya gelerek oluşturduğu örtüdür.
+- [Nüfus](https://tr.wikipedia.org/wiki/N%C3%BCfus) — Dünya nüfusu ya da dünya insan nüfusu, dünya üzerinde yaşayan insan sayısını belirtmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Atlas_%28harita%29) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercator_-_Atlas_-_1595.png)*
 
@@ -60,7 +66,13 @@ Tarihsel Gelişimi, vatandaşlık kavramının tarihine baktığımızda, kavram
 
 **Maddenin ana başlıkları:** Kavramlar · Türkiye'de vatandaşlık
 
-**Komşu kavramlar:** [Ülke](https://tr.wikipedia.org/wiki/%C3%9Clke) · [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) · [Kişi](https://tr.wikipedia.org/wiki/Ki%C5%9Fi) · [Milliyet](https://tr.wikipedia.org/wiki/Milliyet) · [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr)
+**Komşu kavramlar:**
+
+- [Ülke](https://tr.wikipedia.org/wiki/%C3%9Clke) — Ülke, devlet, ulus veya diğer siyasi oluşumlar gibi dünyanın farklı bir parçasıdır.
+- [Anayasa](https://tr.wikipedia.org/wiki/Anayasa) — Anayasa, ülke üzerindeki egemenlik haklarının kullanım yetkisinin içeriğinde belirtildiği şekliyle devlete verildiğini belirleyen toplumsal sözleşmelerdir.
+- [Kişi](https://tr.wikipedia.org/wiki/Ki%C5%9Fi) — Kişi ya da şahıs; akıl, ahlak, bilinç gibi özellikleri olan ve akrabalık, mülkiyet, yasal sorumluluk gibi kültürel temelli sosyal ilişkilere sahip insani varlıktır.
+- [Milliyet](https://tr.wikipedia.org/wiki/Milliyet) — Milliyet veya uyruk, bir millete bağlı olma durumudur.
+- [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) — Kültür veya ekin, toplumların kendilerine özgü olan ve gelecek nesillere aktardıkları maddi veya manevi her şeydir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vatanda%C5%9Fl%C4%B1k) · CC BY-SA 4.0 — Görsel: Commonwealth of Australia · CC BY 3.0 au · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peter_Dutton_at_Australian_Citizenship_Ceremony,_2017.jpg)*
 
@@ -84,7 +96,13 @@ Anadolu Medeniyetleri Müzesinde yer alan ve MÖ 6200 yıllarına tarihlenen Ça
 
 **Maddenin ana başlıkları:** Harita bilgileri
 
-**Komşu kavramlar:** [Topografya](https://tr.wikipedia.org/wiki/Topografya) · [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) · [Jeomorfoloji](https://tr.wikipedia.org/wiki/Jeomorfoloji) · [Batlamyus](https://tr.wikipedia.org/wiki/Batlamyus) · [Kartograf](https://tr.wikipedia.org/wiki/Kartograf)
+**Komşu kavramlar:**
+
+- [Topografya](https://tr.wikipedia.org/wiki/Topografya) — Topoğrafya veya yerbetim, bir kara parçasının doğal engebe ve özelliklerini kâğıt üzerinde çizgilerle gösterme işi.
+- [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
+- [Jeomorfoloji](https://tr.wikipedia.org/wiki/Jeomorfoloji) — Jeomorfoloji veya yüzey bilimi, anabilim dalı yer bilimi olan ve yerin yüzey şekillerinin tanımlanmasını ve oluşum süreçlerinin açıklanmasını konu edinen bilim dalıdır.
+- [Batlamyus](https://tr.wikipedia.org/wiki/Batlamyus) — Klaudios Ptolemaios (Grekçe: Κλαύδιος Πτολεμαίος) veya Arapçalaşmış haliyle Batlamyus, İskenderiyeli Yunan matematikçi, coğrafyacı, astronom ve müzik teorisyeniydi ve üçü daha sonra Bizans, İslam ve Batı Avrupa bilimi…
+- [Kartograf](https://tr.wikipedia.org/wiki/Kartograf) — Kartografya ya da haritacılık, harita yapımı ve kullanımı bilim, sanat ve teknolojisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Harita) · CC BY-SA 4.0 — Görsel: Gerard van Schagen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG)*
 

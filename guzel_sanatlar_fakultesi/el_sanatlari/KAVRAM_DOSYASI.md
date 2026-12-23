@@ -42,7 +42,13 @@ El sanatları, kişinin kendi elleriyle üretimde bulunduğu hobi ve faaliyetler
 
 El sanatları insanoğlu var olduğundan beri tabiat şartlarına bağlı olarak ortaya çıkmıştır. İnsanların ihtiyaçlarını karşılamak, giyinmek ve korunmak amacı ile ilk örneklerini vermiştir. Daha sonra gelişerek çevre şartlarına göre değişimler gösteren el sanatları, ortaya çıktığı toplumun duygularını, sanatsal beğenilerini ve kültürel özelliklerini yansıtır hale gelerek "geleneksel" vasfı kazanmıştır.
 
-**Komşu kavramlar:** [Sanat](https://tr.wikipedia.org/wiki/Sanat) · [Hobi](https://tr.wikipedia.org/wiki/Hobi) · [Halk sanatı](https://tr.wikipedia.org/wiki/Halk_sanat%C4%B1) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Cam](https://tr.wikipedia.org/wiki/Cam)
+**Komşu kavramlar:**
+
+- [Sanat](https://tr.wikipedia.org/wiki/Sanat) — Sanat, en genel anlamıyla yaratıcılığın ve hayal gücünün ifadesi olarak anlaşılır.
+- [Hobi](https://tr.wikipedia.org/wiki/Hobi) — Hobi veya uğraşı, kişinin boş zamanlarında kendini memnun etmek için yaptığı, bir beceri geliştirici veya bilgi kazandırıcı faaliyetlere denebilir.
+- [Halk sanatı](https://tr.wikipedia.org/wiki/Halk_sanat%C4%B1) — Halk sanatı, folklor ve halk kültürü bağlamında yapılmış her türlü görsel sanatları kapsar.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/El_sanatlar%C4%B1) · CC BY-SA 4.0 — Görsel: Stephen Kennedy · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Women_Making_Batik,_Ketelan_crop.jpg)*
 
@@ -76,7 +82,13 @@ Geleneksel Türk dokumaları, ev, çarşı, saray dokumaları olarak sınıfland
 
 **Maddenin ana başlıkları:** Dokumacılık · Dokumacılık türleri
 
-**Komşu kavramlar:** [Dikey açı](https://tr.wikipedia.org/wiki/Dikey_a%C3%A7%C4%B1) · [Yüzey](https://tr.wikipedia.org/wiki/Y%C3%BCzey) · [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Mekik](https://tr.wikipedia.org/wiki/Mekik) · [Dokuma tezgâhı](https://tr.wikipedia.org/wiki/Dokuma_tezg%C3%A2h%C4%B1)
+**Komşu kavramlar:**
+
+- [Dikey açı](https://tr.wikipedia.org/wiki/Dikey_a%C3%A7%C4%B1) — Geometri ve trigonometride, bir dik açı, bir çeyrek dönüşe tam olarak 90° (derece) bir açıdır.
+- [Yüzey](https://tr.wikipedia.org/wiki/Y%C3%BCzey) — Yüzey, matematikte ve özellikle topolojide iki boyutlu çokkatlı.
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Mekik](https://tr.wikipedia.org/wiki/Mekik) — Mekik karın kaslarını güçlendirmek, sıkılaştırmak ve şekillendirmek için yapılan bir dayanıklılık antrenmanı egzersizidir.
+- [Dokuma tezgâhı](https://tr.wikipedia.org/wiki/Dokuma_tezg%C3%A2h%C4%B1) — Dokuma tezgâhı, dokumacılıkta kullanılan bir alettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dokuma) · CC BY-SA 4.0 — Görsel: Infrogmation · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GuatemalaWeavings79.jpg)*
 
@@ -104,7 +116,12 @@ Günümüzde modern teknolojinin sınırsız avantajlarını kullanan halı sekt
 
 **Maddenin ana başlıkları:** Temizlik ve yıkama
 
-**Komşu kavramlar:** [Kilim](https://tr.wikipedia.org/wiki/Kilim) · [Orta Asya](https://tr.wikipedia.org/wiki/Orta_Asya) · [Türkler](https://tr.wikipedia.org/wiki/T%C3%BCrkler) · [Pazırık Halısı](https://tr.wikipedia.org/wiki/Paz%C4%B1r%C4%B1k_Hal%C4%B1s%C4%B1)
+**Komşu kavramlar:**
+
+- [Kilim](https://tr.wikipedia.org/wiki/Kilim) — Kilim, iki iplik sistemine dayanılarak yapılan, tersi ve düzü bulunmayan havsız bir dokuma.
+- [Orta Asya](https://tr.wikipedia.org/wiki/Orta_Asya) — Orta Asya, dar anlamıyla geçmişte Sovyetler Birliği'nin parçası olan beş ülkeyi (Kazakistan, Özbekistan, Kırgızistan, Türkmenistan ve Tacikistan) tanımlar.
+- [Türkler](https://tr.wikipedia.org/wiki/T%C3%BCrkler) — Türkler veya Türkiye Türkleri, Türkiye ve Kuzey Kıbrıs'ta çoğunluğu oluşturan Türk dilinin farklı ağızlarını konuşan, sayıca en kalabalık Türk halkıdır.
+- [Pazırık Halısı](https://tr.wikipedia.org/wiki/Paz%C4%B1r%C4%B1k_Hal%C4%B1s%C4%B1) — Pazırık halısı, Altaylar'ın Pazırık bölgesinde keşfedilen ve Pazırık Kurganı bölgesinde yapılmış, tarihin bilinen eski halılarındandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hal%C4%B1) · CC BY-SA 4.0 — Görsel: Ryj · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wollteppich_1.jpg)*
 
@@ -124,7 +141,13 @@ Bulunma şekli ne olursa olsun, çömlekçiliğin gelişmesi, göçebe kavimleri
 
 Günümüzde Anadolu'nun pek çok yerleşim yerinde çömlek yapılmaktadır. Hatta çağdaş tekniklerle günümüzden binlerce yıl önce uygulanan teknikler, aynı zamanda, birbirine yakın mekanlarda süregelmektedir. Örneğin Eskişehir'in Mihalıççık ilçesi Sorkun mahallesinde kadınlar, Neolitik dönemde uygulanan teknikle çamuru şekillendiriyor, topraktan çeşitli eşyalar yapıyor ve aynı dönemin yöntemiyle çömleklerini açıkta pişiriyorlar. Manisa'nın Salihli ilçesine bağlı Gökeyüp mahallesindeki kadınlar da aynı şekilde çömlek üretiyorlar.
 
-**Komşu kavramlar:** [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) · [Çömlekçi](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [Neolitik](https://tr.wikipedia.org/wiki/Neolitik) · [Fırın](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1n)
+**Komşu kavramlar:**
+
+- [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) — Çömlek, genellikle killi, yumuşak topraktan yapılıp bir fırında pişirilmek suretiyle üretilen mutfak aracı ya da pişirme kabı.
+- [Çömlekçi](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i)
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [Neolitik](https://tr.wikipedia.org/wiki/Neolitik) — Cilalı Taş Devri veya bilimsel adıyla Neolitik Çağ (Yeni Taş Devri), Mezopotamya, Asya, Avrupa ve Afrika'da Taş Devri'nin son bölümü olan arkeolojik dönemdir (MÖ 10.000 - MÖ 2.000 civarı). Neolitik Çağ veya Yeni Taş…
+- [Fırın](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1n) — Fırın, malzemeleri sıcak bir ortama maruz bırakmak için kullanılan bir araçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7ilik) · CC BY-SA 4.0 — Görsel: Chukwukajustice · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_(Ikpu_ite)_19.jpg)*
 

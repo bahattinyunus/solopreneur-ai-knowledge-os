@@ -64,7 +64,13 @@ The engine room is usually located near the bottom, at the rear or aft end of th
 
 **Maddenin ana başlıkları:** Equipment · Engine Control Room · Safety · History
 
-**Komşu kavramlar:** [Ship](https://en.wikipedia.org/wiki/Ship) · [Marine propulsion](https://en.wikipedia.org/wiki/Marine_propulsion) · [Diesel engine](https://en.wikipedia.org/wiki/Diesel_engine) · [Steam turbine](https://en.wikipedia.org/wiki/Steam_turbine) · [Diesel-electric](https://en.wikipedia.org/wiki/Diesel-electric)
+**Komşu kavramlar:**
+
+- [Ship](https://en.wikipedia.org/wiki/Ship) — A ship is a large watercraft designed for travel across the surface of a body of water, carrying cargo or passengers, or in support of specialized tasks such as warfare, oceanography and fishing.
+- [Marine propulsion](https://en.wikipedia.org/wiki/Marine_propulsion) — Marine propulsion is the mechanism or system used to generate thrust to move a watercraft through water.
+- [Diesel engine](https://en.wikipedia.org/wiki/Diesel_engine) — A diesel engine is an internal combustion engine in which ignition of diesel fuel is caused by the elevated temperature of the air in the cylinder due to mechanical compression; thus, the diesel engine is also called a…
+- [Steam turbine](https://en.wikipedia.org/wiki/Steam_turbine) — A steam turbine or steam turbine engine is a machine or heat engine that extracts thermal energy from pressurized steam and uses it to do mechanical work utilising a rotating output shaft.
+- [Diesel-electric](https://en.wikipedia.org/wiki/Diesel-electric) — A diesel–electric transmission, or diesel–electric powertrain, is a transmission system powered by diesel engines which generate electricity to power electric motors on vehicles in road, rail, and marine transport.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Engine_room) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Clipper assumed (based on… · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSCF0443.JPG)*
 
@@ -90,7 +96,11 @@ Tork Bükme Kuvveti: Pervane dönüşüyle ters yönde oluşan ve pervaneyi aksi
 
 **Maddenin ana başlıkları:** Uçak pervanesi
 
-**Komşu kavramlar:** [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik) · [Hidrodinamik](https://tr.wikipedia.org/wiki/Hidrodinamik) · [Pala](https://tr.wikipedia.org/wiki/Pala)
+**Komşu kavramlar:**
+
+- [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik) — Aerodinamik, hareket eden katı kütlelerin havayla etkileşimlerini inceleyen bilim dalıdır.
+- [Hidrodinamik](https://tr.wikipedia.org/wiki/Hidrodinamik) — Fizik, fiziksel kimya ve mühendislikte akışkanlar dinamiği, akışkanların (sıvılar ve gazlar) akışını tanımlayan akışkanlar mekaniğinin bir alt disiplinidir.
+- [Pala](https://tr.wikipedia.org/wiki/Pala) — Pala, sivri uçlu, tek ağızlı ağız kısmı enli yapıda, kabzasından ortasına doğru genişleyen ve sonra ucuna doğru daralan, hafif kıvrık, kalın, kısa ve ağır namluya sahip bir tür kılıçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pervane) · CC BY-SA 4.0 — Görsel: US gov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ship-propeller_2000.jpg)*
 

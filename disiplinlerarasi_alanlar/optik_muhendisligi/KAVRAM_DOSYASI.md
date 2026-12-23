@@ -48,7 +48,13 @@ Bir bilim ve fizik dalı olarak optik, astronomi, mühendislik, fotoğrafçılı
 
 **Maddenin ana başlıkları:** Tarihçe · Klasik optik · Modern optik
 
-**Komşu kavramlar:** [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) · [Morötesi](https://tr.wikipedia.org/wiki/Mor%C3%B6tesi) · [Kızılötesi](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C3%B6tesi) · [Mikrodalga](https://tr.wikipedia.org/wiki/Mikrodalga) · [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1)
+**Komşu kavramlar:**
+
+- [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) — Göz, göz çukurunda bulunan, iri bir bilye büyüklüğünde, görmeyi sağlayan küremsi bir organdır.
+- [Morötesi](https://tr.wikipedia.org/wiki/Mor%C3%B6tesi) — Ultraviyole (UV) veya morötesi; dalga boyu görünür ışıktan kısa, ancak X-ışınlarından uzun olan bir elektromanyetik radyasyon şeklidir.
+- [Kızılötesi](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C3%B6tesi) — Kızılötesi (IR; bazen kızılötesi ışın olarak da adlandırılır), görünür ışıktan daha uzun ancak mikrodalgalardan daha kısa dalga boylarına sahip elektromanyetik radyasyondur (EMR). Kızılötesi spektral bant, kırmızı…
+- [Mikrodalga](https://tr.wikipedia.org/wiki/Mikrodalga) — Mikrodalga, 1 metre ile 1 milimetre arasında değişen dalga boyları ile bir elektromanyetik radyasyon biçimidir.
+- [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) — Radyo dalgaları, radyo frekansı ile gerçekleşen elektromanyetik dalgalardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Optik) · CC BY-SA 4.0 — Görsel: D-Kuru · CC BY-SA 3.0 at · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg)*
 
@@ -64,7 +70,13 @@ Basit mercek tek bir optik elemanın kullanıldığı, bileşik mercek ise iki o
 
 **Maddenin ana başlıkları:** Tarihi · Terimler · Çeşitleri · Sapınç · Kullanıldığı alanlar
 
-**Komşu kavramlar:** [Lens](https://tr.wikipedia.org/wiki/Lens) · [Optik](https://tr.wikipedia.org/wiki/Optik) · [Sapınç](https://tr.wikipedia.org/wiki/Sap%C4%B1n%C3%A7) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik)
+**Komşu kavramlar:**
+
+- [Lens](https://tr.wikipedia.org/wiki/Lens) — Lens (fotoğrafçılık), fotoğraf makinesi objektifi
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
+- [Sapınç](https://tr.wikipedia.org/wiki/Sap%C4%B1n%C3%A7) — Sapınç veya aberasyon, gerçek görüntünün, basit bir teorinin tahminlerinden olan farklılıklarına denir.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mercek) · CC BY-SA 4.0 — Görsel: Daderot · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus,_Ehrenfried_Walther_von_Tschirnhaus,_Kieslingswalde_(today_Slawonice,_Poland),_c._1690_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08133.JPG)*
 
@@ -82,7 +94,13 @@ Prizmalar, optik aletlerde ve spektrometrelerde kullanılır. Spektrometreler, �
 
 **Maddenin ana başlıkları:** Prizma imalatı
 
-**Komşu kavramlar:** [Optik](https://tr.wikipedia.org/wiki/Optik) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Üçgen](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7gen) · [Beyaz](https://tr.wikipedia.org/wiki/Beyaz)
+**Komşu kavramlar:**
+
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Üçgen](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7gen) — Bir üçgen düzlemde birbirine doğrusal olmayan üç noktayı birleştiren üç doğru parçasının birleşimidir.
+- [Beyaz](https://tr.wikipedia.org/wiki/Beyaz) — Beyaz veya ak, görülebilir dalga boylarındaki tüm renkleri kapsayan renk.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Prizma) · CC BY-SA 4.0 — Görsel: Kelvinsong · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dispersive_prism.png)*
 
@@ -100,7 +118,13 @@ Fiberoptik kabloları birbirine eklemek elektrik tellerini ya da kablolarını e
 
 **Maddenin ana başlıkları:** Tarihi · Plastik fiberler · Elektrik güç transferi · Preform · Türleri
 
-**Komşu kavramlar:** [Optik](https://tr.wikipedia.org/wiki/Optik) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Lif](https://tr.wikipedia.org/wiki/Lif) · [Kablo](https://tr.wikipedia.org/wiki/Kablo)
+**Komşu kavramlar:**
+
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Lif](https://tr.wikipedia.org/wiki/Lif) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [Kablo](https://tr.wikipedia.org/wiki/Kablo) — Kablo, elektrik akımı iletiminde kullanılan üzeri yalıtkan bir madde ile kaplı metalik bir iletken tel.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Optik_fiber) · CC BY-SA 4.0 — Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg)*
 

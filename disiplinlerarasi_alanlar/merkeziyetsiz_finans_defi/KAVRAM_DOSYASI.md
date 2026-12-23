@@ -44,7 +44,13 @@ DeFi, başta Ethereum olmak üzere herkese açık blok zincirlerindeki finansal 
 
 **Maddenin ana başlıkları:** Merkeziyetsiz finansın önemi · Avantajları · Dezavantajları · Verilen hizmetler
 
-**Komşu kavramlar:** [Finans](https://tr.wikipedia.org/wiki/Finans) · [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) · [Ethereum](https://tr.wikipedia.org/wiki/Ethereum) · [Finansal hizmetler](https://tr.wikipedia.org/wiki/Finansal_hizmetler) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet)
+**Komşu kavramlar:**
+
+- [Finans](https://tr.wikipedia.org/wiki/Finans) — Finans, para, döviz ve sermaye varlıklarının incelenmesi ve disiplinidir.
+- [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) — Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit. "gizlenmiş, şifreli"), bir değişim aracı olarak çalışmak üzere, işlemleri güvence altına almak için matematiğin bir dalı olan kriptografi…
+- [Ethereum](https://tr.wikipedia.org/wiki/Ethereum) — Ethereum, ERC-20 kod sistemi sayesinde birçok kripto para biriminin altyapısını oluşturan merkeziyetsiz ve açık kaynak kodlu bir blok zinciridir.
+- [Finansal hizmetler](https://tr.wikipedia.org/wiki/Finansal_hizmetler) — Finansal hizmetler, finans sektörünün sağladığı ekonomik hizmetlerdir.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Merkeziyetsiz_finans) · CC BY-SA 4.0 — Görsel: Dennis Consorte · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SXSW_2022_-_Larry_Sharpe_at_Radix_booth_(decentralized_finance).jpg)*
 
@@ -58,7 +64,12 @@ Akıllı sözleşmeler (İngilizce: Smart contract) anonim taraflar arasındaki 
 
 **Maddenin ana başlıkları:** Tarihçe · Akıllı sözleşmelerin yasal durumu · Çalışma prensibi · Uygulama alanları · Güvenlik sorunları · Akıllı yasal sözleşmelerden farkı
 
-**Komşu kavramlar:** [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) · [Nick Szabo](https://tr.wikipedia.org/wiki/Nick_Szabo) · [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) · [Ethereum](https://tr.wikipedia.org/wiki/Ethereum)
+**Komşu kavramlar:**
+
+- [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) — Blok zinciri, blokzincir ya da özgün İngilizce tabiriyle blockchain, kriptografi kullanılarak bağlanan ve güvenli hale getirilen, bloklar adı verilen, sürekli büyüyen bir kayıt listesidir.
+- [Nick Szabo](https://tr.wikipedia.org/wiki/Nick_Szabo) — Nick Szabo bilgisayar bilimcisi, yazar ve George Washington Üniversitesi'nde eski hukuk profesörüdür.
+- [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) — Bitcoin, Satoshi Nakamoto adını kullanmış bilinmeyen bir kişi veya grup tarafından 2008'de icat edilmiş bir kripto paradır.
+- [Ethereum](https://tr.wikipedia.org/wiki/Ethereum) — Ethereum, ERC-20 kod sistemi sayesinde birçok kripto para biriminin altyapısını oluşturan merkeziyetsiz ve açık kaynak kodlu bir blok zinciridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_s%C3%B6zle%C5%9Fme) · CC BY-SA 4.0 — Görsel: Davidstankiewicz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blockchain_Illustration_4.jpg)*
 
@@ -80,7 +91,13 @@ Ocak 2016 itibarıyla, Ethereum protokolü saniyede 25 işlem yapabilir hale gel
 
 **Maddenin ana başlıkları:** Etimoloji · Tarih · Ether · Akıllı sözleşmeler · Ethereum forkları
 
-**Komşu kavramlar:** [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) · [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) · [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) · [Vitalik Buterin](https://tr.wikipedia.org/wiki/Vitalik_Buterin) · [Ethereum Classic](https://tr.wikipedia.org/wiki/Ethereum_Classic)
+**Komşu kavramlar:**
+
+- [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) — Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit. "gizlenmiş, şifreli"), bir değişim aracı olarak çalışmak üzere, işlemleri güvence altına almak için matematiğin bir dalı olan kriptografi…
+- [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) — Blok zinciri, blokzincir ya da özgün İngilizce tabiriyle blockchain, kriptografi kullanılarak bağlanan ve güvenli hale getirilen, bloklar adı verilen, sürekli büyüyen bir kayıt listesidir.
+- [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) — Bitcoin, Satoshi Nakamoto adını kullanmış bilinmeyen bir kişi veya grup tarafından 2008'de icat edilmiş bir kripto paradır.
+- [Vitalik Buterin](https://tr.wikipedia.org/wiki/Vitalik_Buterin) — Vitaly Dmitriyevich "Vitalik" Buterin (Rusça: Виталий Дмитриевич Бутерин) Ethereum'un ve Bitcoin Magazine'in kurucu ortağı olan Rus asıllı Kanadalı bilgisayar programcısı, girişimci ve kripto-hayırsever.
+- [Ethereum Classic](https://tr.wikipedia.org/wiki/Ethereum_Classic) — Ethereum Classic, akıllı sözleşme işlevselliğine sahip açık kaynaklı, blok zinciri tabanlı dağıtılmış bir bilgi işlem platformudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ethereum) · CC BY-SA 4.0 — Görsel: Ethereum Foundation · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eth-diamond-(color).svg)*
 
@@ -96,7 +113,13 @@ Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit
 
 **Maddenin ana başlıkları:** Özellikleri · Tarihi · Eleştiri
 
-**Komşu kavramlar:** [Antik Yunanca](https://tr.wikipedia.org/wiki/Antik_Yunanca) · [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) · [Elektronik para](https://tr.wikipedia.org/wiki/Elektronik_para) · [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) · [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri)
+**Komşu kavramlar:**
+
+- [Antik Yunanca](https://tr.wikipedia.org/wiki/Antik_Yunanca) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) — Kriptografi, kriptoloji ya da şifreleme (Eski Yunancadan: κρυπτός, romanlaştırılmış: kryptós "gizli, saklı" ve γράφειν graphein, "yazma" veya -λογία -logia, "çalışma"), okunabilir durumdaki bir verinin içerdiği…
+- [Elektronik para](https://tr.wikipedia.org/wiki/Elektronik_para) — Elektronik para (dijital para, dijital döviz veya elektronik döviz), geleneksel kağıt para ya da madeni para gibi değerlilik, kabul edilirlik, ticaret, biriktirme ve borç verme işlerine yarayan ama gene de bazı…
+- [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) — Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlardır.
+- [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) — Blok zinciri, blokzincir ya da özgün İngilizce tabiriyle blockchain, kriptografi kullanılarak bağlanan ve güvenli hale getirilen, bloklar adı verilen, sürekli büyüyen bir kayıt listesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kripto_para) · CC BY-SA 4.0 — Görsel: Alexandr Gromov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg)*
 

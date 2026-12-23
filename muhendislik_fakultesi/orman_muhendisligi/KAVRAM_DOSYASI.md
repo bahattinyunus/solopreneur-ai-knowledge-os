@@ -42,7 +42,13 @@ Ormancılığın en fazla etkileşim içinde olduğu bilim dalı, yeni orman tes
 
 Modern ormancılığın ilgi alanı olarak; ahşap sanayi için odun hammaddesi üretimi, kimya, gıda ve ilaç sanayi için sığla yağı, defne yaprağı, ıhlamur, keçiboynuzu, mantar vb. tali ürünler üretimi, yaban hayatı, kaliteli içme suyu temini, doğal peyzajın korunması, rekreasyon, biyolojik çeşitlilik yönetimi, havza amenajmanı, erozyon kontrolü ve atmosferik karbondioksitin depolanması gibi konular sayılabilir.
 
-**Komşu kavramlar:** [Orman](https://tr.wikipedia.org/wiki/Orman) · [Sürdürülebilir](https://tr.wikipedia.org/wiki/S%C3%BCrd%C3%BCr%C3%BClebilir) · [Silvikültür](https://tr.wikipedia.org/wiki/Silvik%C3%BClt%C3%BCr) · [Sığla](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9Fla) · [Defne](https://tr.wikipedia.org/wiki/Defne)
+**Komşu kavramlar:**
+
+- [Orman](https://tr.wikipedia.org/wiki/Orman) — Orman, belirli yükseklikteki ve büyüklükteki çeşitli ağaçlar, çalılar, otsu bitkiler, mantarlar, mikroorganizmalar, böcekler ve hayvanlar bütününü içeren, topraklı alanda genellikle doğal yollardan oluşmuş bir kara…
+- [Sürdürülebilir](https://tr.wikipedia.org/wiki/S%C3%BCrd%C3%BCr%C3%BClebilir) — Sürdürülebilirlik daimi olma yeteneği olarak adlandırılabilir.
+- [Silvikültür](https://tr.wikipedia.org/wiki/Silvik%C3%BClt%C3%BCr) — Silvikültür, planlı ormancılık yaklaşımına dayalı biçimde yeni ormanların kurulması, bu ormanlarla birlikte tabii olarak yetişmiş ormanların gençleştirilmesi ve bakımı ile, orman alanlarının ekosistemin ve toplumun çok…
+- [Sığla](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9Fla) — Sığla ağacı, Altingiaceae familyasından günümüzde sadece Anadolu, Amerika ve Çin'de doğal olarak yayılış gösteren Liquidambar cinsine ait türlerin ortak adıdır.
+- [Defne](https://tr.wikipedia.org/wiki/Defne) — Defne, Defnegiller (Lauraceae) familyasının Laurus cinsini oluşturan her dem yeşil ağaç veya ağaççık görünümündeki bitki türlerinin ortak adı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ormanc%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Heikki Valve (user 16valve) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TJ_harvesteri.jpg)*
 
@@ -64,7 +70,13 @@ Büyük çoğunluğu, her dem yeşil ağaçlardan meydana gelen tropik yağmur o
 
 **Maddenin ana başlıkları:** Orman çeşitleri · Ormanların yararları
 
-**Komşu kavramlar:** [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) · [Çalı](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1) · [Otsu bitki](https://tr.wikipedia.org/wiki/Otsu_bitki) · [Mantarlar](https://tr.wikipedia.org/wiki/Mantarlar) · [Mikroorganizma](https://tr.wikipedia.org/wiki/Mikroorganizma)
+**Komşu kavramlar:**
+
+- [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
+- [Çalı](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1) — Çalılık, ormanların tahribi ile meydana gelen 1-2 metre boyundaki ağaçcıkların oluşturduğu bitki formasyonuna denir.
+- [Otsu bitki](https://tr.wikipedia.org/wiki/Otsu_bitki) — Otsu bitki (herbacea), ağaçsı bitkilerin aksine gövdesi sert olmayan, bir yıllık, iki yıllık ya da çok yıllık olabilen basit bitkiler.
+- [Mantarlar](https://tr.wikipedia.org/wiki/Mantarlar) — Mantar (çoğul hâli: fungi, tekil hâli: fungus), çok sayıda çok hücreli ve tek hücreli ökaryotik canlıyı kapsayan bir biyolojik âlemin adıdır.
+- [Mikroorganizma](https://tr.wikipedia.org/wiki/Mikroorganizma) — Bir mikroorganizma (Yunanca mikrós; "küçük" ve ὀργανισμός, organismós; canlı "organizma"'dan gelmektedir.) veya mikrop (genellikle çıplak gözle görülemeyecek kadar küçük anlamında) mikroskobik bir organizmadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Orman) · CC BY-SA 4.0 — Görsel: lubasi · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Amazon_Rainforest.jpg)*
 
@@ -78,7 +90,10 @@ Kütük, kalın ve kabaca kesilmiş ağaç gövdesine denir. Ormanların gençle
 
 Kütükler kesildikten sonra bütün dal, ur ve şişkinliklerden temizlenir, kabukları soyulur ve istenilen boylara bölünür. Bu şekilde temizlenmiş kütüklere tomruk denir.
 
-**Komşu kavramlar:** [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) · [Orman](https://tr.wikipedia.org/wiki/Orman)
+**Komşu kavramlar:**
+
+- [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
+- [Orman](https://tr.wikipedia.org/wiki/Orman) — Orman, belirli yükseklikteki ve büyüklükteki çeşitli ağaçlar, çalılar, otsu bitkiler, mantarlar, mikroorganizmalar, böcekler ve hayvanlar bütününü içeren, topraklı alanda genellikle doğal yollardan oluşmuş bir kara…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCk_%28a%C4%9Fa%C3%A7%29) · CC BY-SA 4.0 — Görsel: Charles Kerry or Kerry and Co. via Tyrrell Photographic Collection,… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felling_a_gumtree_c1884-1917_Powerhouse_Museum.jpg)*
 

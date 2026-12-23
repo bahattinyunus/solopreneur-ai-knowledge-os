@@ -50,7 +50,10 @@ Madenlerin çıkarılması genel olarak açık ocak madenciliği ve Madencilik d
 
 **Maddenin ana başlıkları:** Dalları · Çalışma alanları
 
-**Komşu kavramlar:** [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Açık ocak madenciliği](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_ocak_madencili%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Açık ocak madenciliği](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_ocak_madencili%C4%9Fi) — Açık ocak madenciliği; yer altında bulunduğu saptanmış ya da mostra vermiş madenin ekonomik olarak, yer altına inilmeden üzerindeki örtü tabakasının kaldırılarak kazanılması işlemini anlatan madencilik yöntemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Maden_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Stephen Codrington · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kalgoorlie_open_cast_mine.jpg)*
 
@@ -74,7 +77,11 @@ Open-cast mines are dug on benches, which describe vertical levels of the hole. 
 
 **Maddenin ana başlıkları:** Extraction · After closure · Impacts · Hydrology in mining · Untopping · Rehabilitation · Typical open cut grades
 
-**Komşu kavramlar:** [Surface mining](https://en.wikipedia.org/wiki/Surface_mining) · [Minerals](https://en.wikipedia.org/wiki/Minerals) · [Overburden](https://en.wikipedia.org/wiki/Overburden)
+**Komşu kavramlar:**
+
+- [Surface mining](https://en.wikipedia.org/wiki/Surface_mining) — Surface mining, including strip mining, open-pit mining and mountaintop removal mining, is a broad category of mining in which soil and rock overlying the mineral deposit (the overburden) are removed, in contrast to…
+- [Minerals](https://en.wikipedia.org/wiki/Minerals) — In geology and mineralogy, a mineral or mineral species is, broadly speaking, a solid substance with a fairly well-defined chemical composition and a specific crystal structure that occurs naturally in pure form.
+- [Overburden](https://en.wikipedia.org/wiki/Overburden) — In mining, overburden (also called waste or spoil) is the material that lies above an area that lends itself to economical exploitation, such as the rock, soil, and ecosystem that lies above a coal seam or ore body.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Open-pit_mining) · CC BY-SA 4.0 — Görsel: Geomartin · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Twincreeksblast.jpg)*
 
@@ -100,7 +107,13 @@ Declines are often started from the side of the high wall of an open cut mine wh
 
 **Maddenin ana başlıkları:** Mine access · Development mining vs. production mining · Ventilation · Ground support · Stope and retreat vs. stope and fill · Methods · Ore removal · Deepest mines
 
-**Komşu kavramlar:** [Mining](https://en.wikipedia.org/wiki/Mining) · [Mineral](https://en.wikipedia.org/wiki/Mineral) · [Metal](https://en.wikipedia.org/wiki/Metal) · [Ore](https://en.wikipedia.org/wiki/Ore) · [Gold](https://en.wikipedia.org/wiki/Gold)
+**Komşu kavramlar:**
+
+- [Mining](https://en.wikipedia.org/wiki/Mining) — Mining is the extraction of geological materials and minerals from Earth's surface.
+- [Mineral](https://en.wikipedia.org/wiki/Mineral) — In geology and mineralogy, a mineral or mineral species is, broadly speaking, a solid substance with a fairly well-defined chemical composition and a specific crystal structure that occurs naturally in pure form.
+- [Metal](https://en.wikipedia.org/wiki/Metal) — A metal (from Ancient Greek μέταλλον (métallon) 'mine, quarry, metal') is a material that, when polished or fractured, shows a lustrous appearance, and conducts electricity and heat relatively well.
+- [Ore](https://en.wikipedia.org/wiki/Ore) — Ore is natural rock or sediment that contains one or more valuable minerals, typically including metals, concentrated above background levels, and that is economically viable to mine and process.
+- [Gold](https://en.wikipedia.org/wiki/Gold) — Gold is a chemical element; its chemical symbol is Au (from Latin aurum) and atomic number 79. In its pure form, it is a bright-metallic-yellow, dense, soft, malleable, and ductile metal.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Underground_hard-rock_mining) · CC BY-SA 4.0 — Görsel: Kelapstick · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Underground_3D_model.jpg)*
 
@@ -120,7 +133,11 @@ Orta ölçekli olanlar hidrolik yürüyüş takımlarıyla hareket ederken, daha
 
 **Maddenin ana başlıkları:** Çalışma şekli · Boyut
 
-**Komşu kavramlar:** [Ekskavatör](https://tr.wikipedia.org/wiki/Ekskavat%C3%B6r) · [Madencilik](https://tr.wikipedia.org/wiki/Madencilik) · [İnşaat](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat)
+**Komşu kavramlar:**
+
+- [Ekskavatör](https://tr.wikipedia.org/wiki/Ekskavat%C3%B6r) — Ekskavatör (kazaratar, kazmaç), toprak işlerinde kullanılan bir iş makinesidir.
+- [Madencilik](https://tr.wikipedia.org/wiki/Madencilik) — Madencilik, yeraltındaki maden cevherlerinin araştırılması, çıkarılması ve işletilmesiyle ilgili teknik ve yöntemlerin bütünüdür.
+- [İnşaat](https://tr.wikipedia.org/wiki/%C4%B0n%C5%9Faat) — İnşaat ya da yapım, bina, altyapı, endüstriyel sanayi yapıları gibi insan ihtiyaçlarına karşılık gelen, üretime dayalı her çeşit yapının amacına uygun inşa edilme sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%B6ner_kep%C3%A7eli_ekskavat%C3%B6r) · CC BY-SA 4.0 — Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garzweiler_Tagebau-1230.jpg)*
 

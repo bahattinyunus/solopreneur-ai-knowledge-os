@@ -46,7 +46,13 @@ Gerontolojinin bu konuma gelişinin başlıca sebebi, sürekli uzayan yaşam sü
 
 Ayrıca gerontoloji bölümünü okumuş uzmanlara da gerontolog ünvanı verilir.
 
-**Komşu kavramlar:** [Antik Yunanca](https://tr.wikipedia.org/wiki/Antik_Yunanca) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Nobel Ödülü](https://tr.wikipedia.org/wiki/Nobel_%C3%96d%C3%BCl%C3%BC) · [İlya Meçnikov](https://tr.wikipedia.org/wiki/%C4%B0lya_Me%C3%A7nikov) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa)
+**Komşu kavramlar:**
+
+- [Antik Yunanca](https://tr.wikipedia.org/wiki/Antik_Yunanca) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Nobel Ödülü](https://tr.wikipedia.org/wiki/Nobel_%C3%96d%C3%BCl%C3%BC) — Nobel Ödülü, 27 Kasım 1895 tarihli ve 30 Aralık 1896 tarihinde Stockholm'de açıklanan vasiyetnamesiyle Alfred Nobel tarafından kurulan derneğin verdiği, insanlığa hizmet edenleri ödüllendirmek amacını taşıyan prestijli…
+- [İlya Meçnikov](https://tr.wikipedia.org/wiki/%C4%B0lya_Me%C3%A7nikov) — İlya Meçnikov (Rusça: Илья Ильич Мечников, İngilizce: Elie Metchnikoff olarak bilinir) (d. 16 Mayıs 1845 – ö. 15 Temmuz 1916), bağışıklık sistemi araştırmalarına öncülük etmesiyle tanınan Ukrayna asıllı mikrobiyologtur.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gerontoloji) · CC BY-SA 4.0 — Görsel: Mericaktar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FIDELITY.jpg)*
 
@@ -64,7 +70,13 @@ Yaşlanmanın nedenini araştıran bilim dalı gerontolojidir. Yaşlanan bireyle
 
 **Maddenin ana başlıkları:** İnsanlarda Yaşlanma[1][2][3]
 
-**Komşu kavramlar:** [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) · [Ölüm](https://tr.wikipedia.org/wiki/%C3%96l%C3%BCm) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) · [Hayvanlar](https://tr.wikipedia.org/wiki/Hayvanlar)
+**Komşu kavramlar:**
+
+- [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir.
+- [Ölüm](https://tr.wikipedia.org/wiki/%C3%96l%C3%BCm) — Ölüm, bir organizmayı ayakta tutan tüm biyolojik işlevlerin geri döndürülemez bir şekilde sona ermesidir.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
+- [Hayvanlar](https://tr.wikipedia.org/wiki/Hayvanlar) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma) · CC BY-SA 4.0 — Görsel: Pompeo Batoni · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pompeo_Girolamo_Batoni_-_Time_orders_Old_Age_to_destroy_Beauty.jpg)*
 
@@ -80,7 +92,10 @@ Nüfus piramitleri, bir toplumun yaş yapısını görselleştirmek ve demografi
 
 Nüfus piramitleri, ülkelerin demografik yapıları hakkında önemli bilgiler verir. Gelişmiş, gelişmekte olan ve gelişmemiş ülkelerde doğum oranı, ölüm oranı ve ortalama yaşam süresi farklı olduğu için nüfus piramitlerinin şekilleri de değişiklik göstermektedir. Aşağıdaki örnekler farklı gelişmişlik düzeylerine sahip ülkelerin nüfus yapılarının karşılaştırılmasını göstermektedir.
 
-**Komşu kavramlar:** [Piramit](https://tr.wikipedia.org/wiki/Piramit) · [Ekoloji](https://tr.wikipedia.org/wiki/Ekoloji)
+**Komşu kavramlar:**
+
+- [Piramit](https://tr.wikipedia.org/wiki/Piramit) — Piramit (Yunancada: πυραμίς 'pyramís') dış yüzeyleri üçgen olan ve üstte tek bir noktada birleşen ve şekli geometrik anlamda kabaca bir piramit halindeki bir yapıdır.
+- [Ekoloji](https://tr.wikipedia.org/wiki/Ekoloji) — Ekoloji (Yunanca: Οίκος - ev, Yunanca: Λόγος - bilim) ya da doğa bilimi, canlıların hem kendi aralarında hem de fiziksel çevreleri ile olan ilişkileri inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ya%C5%9F_piramidi) · CC BY-SA 4.0 — Görsel: Max Roser from OurWorldinData.org · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Global_Population-Pyramid-1950-to-2100.jpg)*
 
@@ -102,7 +117,13 @@ Olası bir tanı, diğer olası nedenleri dışlamak için tıbbi görüntüleme
 
 **Maddenin ana başlıkları:** Belirtiler ve semptomlar · Etiyolojisi · Nedenler · Patofizyoloji · Teşhis · Önleme
 
-**Komşu kavramlar:** [Demans](https://tr.wikipedia.org/wiki/Demans) · [Tanı](https://tr.wikipedia.org/wiki/Tan%C4%B1) · [Genetik](https://tr.wikipedia.org/wiki/Genetik) · [Risk faktörü](https://tr.wikipedia.org/wiki/Risk_fakt%C3%B6r%C3%BC) · [Apolipoprotein E](https://tr.wikipedia.org/wiki/Apolipoprotein_E)
+**Komşu kavramlar:**
+
+- [Demans](https://tr.wikipedia.org/wiki/Demans) — Demans (Latince de- "uzak" + mens (masdar mentis) "mantık"), düşünce bozukluğudur.
+- [Tanı](https://tr.wikipedia.org/wiki/Tan%C4%B1) — Tanı, teşhis veya diyagnoz (Dx ya da DS olarak kısaltılabilir), bir kişinin sahip olduğu belirti ve semptomlara dayanarak kişinin hastalık ya da durumunun belirlenmesini içeren tıbbi işlem.
+- [Genetik](https://tr.wikipedia.org/wiki/Genetik) — Genetik ya da kalıtım bilimi, biyolojinin organizmalardaki kalıtım ve genetik varyasyonu inceleyen bir dalıdır.
+- [Risk faktörü](https://tr.wikipedia.org/wiki/Risk_fakt%C3%B6r%C3%BC) — Epidemiyoloji (sağlık analizi) risk faktörü sağlık ve enfeksiyonun (hastalık kapma) yüksek riskli hastalık /enfeksiyonla birleştirildiğinde değişkendir.
+- [Apolipoprotein E](https://tr.wikipedia.org/wiki/Apolipoprotein_E) — Apolipoprotein E (apoE), kandaki lipoproteinlerde bulunan belli başlı apolipoproteinlerden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Alzheimer_hastal%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Vertenflow · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain-ALZH.svg)*
 

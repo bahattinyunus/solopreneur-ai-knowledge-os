@@ -42,7 +42,13 @@ Deri, hayvan derisinin çürümesini önlemek için tabaklanarak veya kimyasal i
 
 **Maddenin ana başlıkları:** Türleri
 
-**Komşu kavramlar:** [Deri](https://tr.wikipedia.org/wiki/Deri) · [Sığır](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) · [Koyun](https://tr.wikipedia.org/wiki/Koyun) · [Keçi](https://tr.wikipedia.org/wiki/Ke%C3%A7i) · [At](https://tr.wikipedia.org/wiki/At)
+**Komşu kavramlar:**
+
+- [Deri](https://tr.wikipedia.org/wiki/Deri) — Deri, cilt veya ten, bazı hayvanların vücutlarını kaplayan en üst katman olup, altında barındırdığı kas ve organları koruyan doku tabakalarından oluşan bir örtü sistemi organıdır.
+- [Sığır](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) — Sığır (Latince: Bos primigenius taurus veya Bos taurus), memeliler (Mammalia) sınıfının, çift toynaklılar (Artiodactyla) takımının, boynuzlugiller (Bovidae) familyasının sığırlar (Bovinae) alt familyasından evcil…
+- [Koyun](https://tr.wikipedia.org/wiki/Koyun) — Koyun (Ovis), keçiler ile birlikte Caprinae alt familyası içerisinde yer alan bir memeli cinsi.
+- [Keçi](https://tr.wikipedia.org/wiki/Ke%C3%A7i) — Keçi ya da evcil keçi (Capra aegagrus hircus), boynuzlugiller (Bovidae) familyasının Caprinae alt familyasından Capra aegagrus hircus alt türünü oluşturan çift toynaklılara verilen ad. Evcil keçiler, Doğu Avrupa ve…
+- [At](https://tr.wikipedia.org/wiki/At) — At (Equus ferus caballus), atgiller (Equidae) ailesine (familya) ait otobur bir toynaklı memeli.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Deri_%28malzeme%29) · CC BY-SA 4.0 — Görsel: Scott Bauer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leathertools.jpg)*
 
@@ -58,7 +64,13 @@ Deri yapısının bozunabilirliği kullanımında ciddi problemlere yol açarken
 
 **Maddenin ana başlıkları:** Sepi şerbeti · Sepilenmiş atıklar · Krom sepileme
 
-**Komşu kavramlar:** [Tabak](https://tr.wikipedia.org/wiki/Tabak) · [Deri](https://tr.wikipedia.org/wiki/Deri) · [Mikroorganizmalar](https://tr.wikipedia.org/wiki/Mikroorganizmalar) · [Karboksil](https://tr.wikipedia.org/wiki/Karboksil) · [Mineral](https://tr.wikipedia.org/wiki/Mineral)
+**Komşu kavramlar:**
+
+- [Tabak](https://tr.wikipedia.org/wiki/Tabak) — Tabak: İçine yiyecek koymaya yarayan az derin kap.
+- [Deri](https://tr.wikipedia.org/wiki/Deri) — Deri, cilt veya ten, bazı hayvanların vücutlarını kaplayan en üst katman olup, altında barındırdığı kas ve organları koruyan doku tabakalarından oluşan bir örtü sistemi organıdır.
+- [Mikroorganizmalar](https://tr.wikipedia.org/wiki/Mikroorganizmalar) — Bir mikroorganizma (Yunanca mikrós; "küçük" ve ὀργανισμός, organismós; canlı "organizma"'dan gelmektedir.) veya mikrop (genellikle çıplak gözle görülemeyecek kadar küçük anlamında) mikroskobik bir organizmadır.
+- [Karboksil](https://tr.wikipedia.org/wiki/Karboksil) — Karboksilik asitler karboksil grubu olan organik asitlerdir, -C(=O)OH formülüne sahiptirler, bu genelde -COOH veya CO2H olarak da yazılır.
+- [Mineral](https://tr.wikipedia.org/wiki/Mineral) — Mineral, doğal şekilde oluşan, homojen, belirli kimyasal bileşime sahip inorganik kristalleşmiş katı bir maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tabaklama) · CC BY-SA 4.0 — Görsel: Alexarosatti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JBS_Tannery.jpg)*
 
@@ -74,7 +86,13 @@ Deri yapısının bozunabilirliği kullanımında ciddi problemlere yol açarken
 
 **Maddenin ana başlıkları:** Sepi şerbeti · Sepilenmiş atıklar · Krom sepileme
 
-**Komşu kavramlar:** [Tabak](https://tr.wikipedia.org/wiki/Tabak) · [Deri](https://tr.wikipedia.org/wiki/Deri) · [Mikroorganizmalar](https://tr.wikipedia.org/wiki/Mikroorganizmalar) · [Karboksil](https://tr.wikipedia.org/wiki/Karboksil) · [Mineral](https://tr.wikipedia.org/wiki/Mineral)
+**Komşu kavramlar:**
+
+- [Tabak](https://tr.wikipedia.org/wiki/Tabak) — Tabak: İçine yiyecek koymaya yarayan az derin kap.
+- [Deri](https://tr.wikipedia.org/wiki/Deri) — Deri, cilt veya ten, bazı hayvanların vücutlarını kaplayan en üst katman olup, altında barındırdığı kas ve organları koruyan doku tabakalarından oluşan bir örtü sistemi organıdır.
+- [Mikroorganizmalar](https://tr.wikipedia.org/wiki/Mikroorganizmalar) — Bir mikroorganizma (Yunanca mikrós; "küçük" ve ὀργανισμός, organismós; canlı "organizma"'dan gelmektedir.) veya mikrop (genellikle çıplak gözle görülemeyecek kadar küçük anlamında) mikroskobik bir organizmadır.
+- [Karboksil](https://tr.wikipedia.org/wiki/Karboksil) — Karboksilik asitler karboksil grubu olan organik asitlerdir, -C(=O)OH formülüne sahiptirler, bu genelde -COOH veya CO2H olarak da yazılır.
+- [Mineral](https://tr.wikipedia.org/wiki/Mineral) — Mineral, doğal şekilde oluşan, homojen, belirli kimyasal bileşime sahip inorganik kristalleşmiş katı bir maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tabaklama) · CC BY-SA 4.0 — Görsel: Alexarosatti · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JBS_Tannery.jpg)*
 
@@ -90,7 +108,13 @@ Dericilik çok eski bir sanat dalıdır. Tarihin en eski çağlarından beri ins
 
 **Maddenin ana başlıkları:** Derinin kimyasal yapısı · Derinin biyolojik yapısı · Önemli salamura çeşitleri · Ham deriden gelen hatalar · Deri teknolojisi işlem basamakları
 
-**Komşu kavramlar:** [Deri](https://tr.wikipedia.org/wiki/Deri) · [Ayakkabı](https://tr.wikipedia.org/wiki/Ayakkab%C4%B1) · [Terlik](https://tr.wikipedia.org/wiki/Terlik) · [Elbise](https://tr.wikipedia.org/wiki/Elbise) · [II. Mahmud](https://tr.wikipedia.org/wiki/II._Mahmud)
+**Komşu kavramlar:**
+
+- [Deri](https://tr.wikipedia.org/wiki/Deri) — Deri, cilt veya ten, bazı hayvanların vücutlarını kaplayan en üst katman olup, altında barındırdığı kas ve organları koruyan doku tabakalarından oluşan bir örtü sistemi organıdır.
+- [Ayakkabı](https://tr.wikipedia.org/wiki/Ayakkab%C4%B1) — Ayakkabı; ayakların yere değmemesini sağlayarak yerdeki yabancı maddelerden zarar görmelerini ve aşırı sıcak veya aşırı soğuk hava koşullarından olumsuz etkilenmelerini önleyen ve şık görünmeyi sağlayan her türlü ayak…
+- [Terlik](https://tr.wikipedia.org/wiki/Terlik) — Terlik, farklı biçimlerde olabilen, özellikle evde giyilen, arkası açık ayakkabı çeşididir.
+- [Elbise](https://tr.wikipedia.org/wiki/Elbise) — Elbise insanların üzerlerine giymiş oldukları, genellikle kumaştan yapılan parçadır.
+- [II. Mahmud](https://tr.wikipedia.org/wiki/II._Mahmud) — II. Mahmud (Osmanlıca: محمود ثانى, romanize: Mahmud-u sānī; 20 Temmuz 1785 - 1 Temmuz 1839), mahlasıyla Adlî (Osmanlıca: محمود عدلى, romanize: Mahmud-u Âdlî) veya unvanıyla Büyük Mahmud, 30. Osmanlı padişahı ve 109.…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dericilik) · CC BY-SA 4.0 — Görsel: Trougnouf (Benoit Brummer), Les cuirs d'Agathe · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leather_working_tools_(DSC08329).jpg)*
 

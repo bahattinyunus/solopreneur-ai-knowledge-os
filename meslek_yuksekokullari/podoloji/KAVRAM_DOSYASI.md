@@ -45,7 +45,13 @@ Podiatry is practiced as a specialty in many countries. In Australia, graduates 
 
 **Maddenin ana başlıkları:** History · Specific country practices · Professional societies and organizations
 
-**Komşu kavramlar:** [Medicine](https://en.wikipedia.org/wiki/Medicine) · [Foot](https://en.wikipedia.org/wiki/Foot) · [Ankle](https://en.wikipedia.org/wiki/Ankle) · [Podiatrist](https://en.wikipedia.org/wiki/Podiatrist) · [Sports medicine](https://en.wikipedia.org/wiki/Sports_medicine)
+**Komşu kavramlar:**
+
+- [Medicine](https://en.wikipedia.org/wiki/Medicine) — Medicine is the science and practice of caring for patients, managing the diagnosis, prognosis, prevention, treatment and palliation of their injury or disease, while promoting their health.
+- [Foot](https://en.wikipedia.org/wiki/Foot) — The foot (pl.: feet) is an anatomical structure found in many vertebrates.
+- [Ankle](https://en.wikipedia.org/wiki/Ankle) — The ankle or the talocrural region is the area where the foot and the leg meet.
+- [Podiatrist](https://en.wikipedia.org/wiki/Podiatrist) — A podiatrist ( poh-DY-ə-trist) is a medical professional devoted to the treatment of disorders of the foot, ankle, and related structures of the leg.
+- [Sports medicine](https://en.wikipedia.org/wiki/Sports_medicine) — Sports medicine is a branch of medicine that deals with physical fitness and the treatment and prevention of injuries related to sports and exercise.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Podiatry) · CC BY-SA 4.0 — Görsel: BestInPlastics · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dr_Kamran_Jamshidinia_Performing_Bunion_Surgery.jpg)*
 
@@ -69,7 +75,9 @@ Orta ayakın beş düzensiz kemiği, küboid, naviküler ve üç küneiform kemi
 
 **Maddenin ana başlıkları:** Yapı · Klinik önem · Pronasyon · Toplum ve kültür · İnançlar
 
-**Komşu kavramlar:** [Anatomik](https://tr.wikipedia.org/wiki/Anatomik)
+**Komşu kavramlar:**
+
+- [Anatomik](https://tr.wikipedia.org/wiki/Anatomik) — Anatomi (Eski Yunanca ἀνατομή (anatomḗ) 'diseksiyon'), organizmaların ve parçalarının yapısının incelenmesi ile ilgili biyoloji dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ayak) · CC BY-SA 4.0 — Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foot_on_white_background.jpg)*
 
@@ -127,7 +135,13 @@ Its weakest part (i.e., the part most liable to yield from overpressure) is the 
 
 **Maddenin ana başlıkları:** Structure · Function · Clinical significance · Evolution and other animals
 
-**Komşu kavramlar:** [Arch](https://en.wikipedia.org/wiki/Arch) · [Foot](https://en.wikipedia.org/wiki/Foot) · [Metatarsal](https://en.wikipedia.org/wiki/Metatarsal) · [Ligaments](https://en.wikipedia.org/wiki/Ligaments) · [Tendons](https://en.wikipedia.org/wiki/Tendons)
+**Komşu kavramlar:**
+
+- [Arch](https://en.wikipedia.org/wiki/Arch) — An arch is a curved vertical structure spanning an open space underneath it. Arches may support the load above them, or they may perform a purely decorative role.
+- [Foot](https://en.wikipedia.org/wiki/Foot) — The foot (pl.: feet) is an anatomical structure found in many vertebrates.
+- [Metatarsal](https://en.wikipedia.org/wiki/Metatarsal) — The metatarsal bones, collectively the metatarsus (pl.: metatarsi), are a group of five long bones in the midfoot, located between the tarsal bones (which form the heel and the ankle) and the phalanges (toes). Lacking…
+- [Ligaments](https://en.wikipedia.org/wiki/Ligaments) — A ligament is a type of fibrous connective tissue in the body that connects bones to other bones.
+- [Tendons](https://en.wikipedia.org/wiki/Tendons) — A tendon or sinew is a tough band of dense fibrous connective tissue that connects muscle to bone.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Arches_of_the_foot) · CC BY-SA 4.0 — Görsel: Mann, William Leake; Folsom, Spencer Augustus (both of the US Navy) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foot_care_and_shoe_fitting-Fig5_Cross_section_of_feet_showing_metatarsal_bones_forming_anterior_arch.png)*
 

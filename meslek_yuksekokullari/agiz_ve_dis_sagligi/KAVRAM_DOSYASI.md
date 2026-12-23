@@ -49,7 +49,13 @@ The importance of the role of the oral microbiome in dental health has been incr
 
 **Maddenin ana başlıkları:** Tooth cleaning and decay · Sources of problems · Preventive care · Food and drink · Other · Mouthwash · Appliances care · Education
 
-**Komşu kavramlar:** [Disease](https://en.wikipedia.org/wiki/Disease) · [Bad breath](https://en.wikipedia.org/wiki/Bad_breath) · [Tooth decay](https://en.wikipedia.org/wiki/Tooth_decay) · [Gingivitis](https://en.wikipedia.org/wiki/Gingivitis) · [Periodontitis](https://en.wikipedia.org/wiki/Periodontitis)
+**Komşu kavramlar:**
+
+- [Disease](https://en.wikipedia.org/wiki/Disease) — A disease is a particular abnormal condition that adversely affects the structure or function of all or part of an organism and is not immediately due to any external injury.
+- [Bad breath](https://en.wikipedia.org/wiki/Bad_breath) — Bad breath, also known as halitosis, fetor oris, oral malodour and putrid breath, is a symptom in which a noticeably unpleasant breath odour is present.
+- [Tooth decay](https://en.wikipedia.org/wiki/Tooth_decay) — Tooth decay, also known as caries (lit. 'rottenness', from Latin), is the breakdown of teeth due to acids produced by bacteria.
+- [Gingivitis](https://en.wikipedia.org/wiki/Gingivitis) — Gingivitis, also known as ulitis, is a non-destructive disease that causes inflammation of the gums.
+- [Periodontitis](https://en.wikipedia.org/wiki/Periodontitis) — Periodontal disease, also known as gum disease, is a set of inflammatory conditions affecting the tissues surrounding the teeth.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Oral_hygiene) · CC BY-SA 4.0 — Görsel: Thegreenj · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg)*
 
@@ -69,7 +75,13 @@ Dental hygienists work in a range of dental settings, from independent, private,
 
 **Maddenin ana başlıkları:** Job description and duties · Occupational hazards · Timeline of dental hygienists · Training · Direct access to care with a dental hygienist · Notable dental hygienists
 
-**Komşu kavramlar:** [Hygiene](https://en.wikipedia.org/wiki/Hygiene) · [Dentist](https://en.wikipedia.org/wiki/Dentist) · [Periodontal charting](https://en.wikipedia.org/wiki/Periodontal_charting) · [Scaling and root planing](https://en.wikipedia.org/wiki/Scaling_and_root_planing) · [Periodontal disease](https://en.wikipedia.org/wiki/Periodontal_disease)
+**Komşu kavramlar:**
+
+- [Hygiene](https://en.wikipedia.org/wiki/Hygiene) — Hygiene is a set of practices performed to preserve health.
+- [Dentist](https://en.wikipedia.org/wiki/Dentist) — A dentist, also known as a dental doctor, dental physician, or dental surgeon, is a health care professional who specializes in dentistry, the branch of medicine focused on the teeth, gums, and mouth.
+- [Periodontal charting](https://en.wikipedia.org/wiki/Periodontal_charting) — Periodontal charting refers to a chart utilized by a dental care professional (periodontist, dentist, registered dental hygienist) to write and record gingival and overall oral conditions relating to oral and…
+- [Scaling and root planing](https://en.wikipedia.org/wiki/Scaling_and_root_planing) — Scaling and root planing, also known as conventional periodontal therapy, non-surgical periodontal therapy or deep cleaning, is a procedure involving removal of dental plaque and calculus (scaling or debridement) and…
+- [Periodontal disease](https://en.wikipedia.org/wiki/Periodontal_disease) — Periodontal disease, also known as gum disease, is a set of inflammatory conditions affecting the tissues surrounding the teeth.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Dental_hygienist) · CC BY-SA 4.0 — Görsel: Jeff Crawley · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dental_Hygienist.jpg)*
 
@@ -87,7 +99,9 @@ Bugünün diş fırçasını andıran ilk diş fırçası, 1498 yılında Çin'd
 
 **Maddenin ana başlıkları:** Tarihçe · Diş arası fırçalar
 
-**Komşu kavramlar:** [Fırça](https://tr.wikipedia.org/wiki/F%C4%B1r%C3%A7a)
+**Komşu kavramlar:**
+
+- [Fırça](https://tr.wikipedia.org/wiki/F%C4%B1r%C3%A7a) — Fırça birbirine koşut biçimde dizilmiş kıl topakları ile bunlara bağlanan bir saptan oluşan alettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Di%C5%9F_f%C4%B1r%C3%A7as%C4%B1) · CC BY-SA 4.0 — Görsel: Jonas Bergsten · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg)*
 
@@ -109,7 +123,13 @@ Oral hygiene is important as dental biofilms may become acidic causing demineral
 
 **Maddenin ana başlıkları:** Plaque formation · Components of plaque · Dental plaque as a biofilm · Environment · Consequences of plaque build-up · Detection of plaque build-up · Treatments · Dental plaque in dogs and cats
 
-**Komşu kavramlar:** [Biofilm](https://en.wikipedia.org/wiki/Biofilm) · [Microorganism](https://en.wikipedia.org/wiki/Microorganism) · [Bacteria](https://en.wikipedia.org/wiki/Bacteria) · [Fungi](https://en.wikipedia.org/wiki/Fungi) · [Mouth](https://en.wikipedia.org/wiki/Mouth)
+**Komşu kavramlar:**
+
+- [Biofilm](https://en.wikipedia.org/wiki/Biofilm) — A biofilm is a syntrophic community of microorganisms in which cells stick to each other and often also to a surface.
+- [Microorganism](https://en.wikipedia.org/wiki/Microorganism) — A microorganism, or microbe, is an organism of microscopic size, which may exist in its single-celled form or as a colony of cells.
+- [Bacteria](https://en.wikipedia.org/wiki/Bacteria) — Bacteria are ubiquitous, mostly free-living organisms often consisting of one biological cell.
+- [Fungi](https://en.wikipedia.org/wiki/Fungi) — A fungus (pl.: fungi or funguses) is any member of the group of eukaryotic organisms that includes yeasts, molds, and mushrooms.
+- [Mouth](https://en.wikipedia.org/wiki/Mouth) — A mouth, also referred to as the oral, is the body orifice through which many animals ingest food and vocalize.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Dental_plaque) · CC BY-SA 4.0 — Görsel: Themolarbear · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plaque_Disclosing_Tablets.jpg)*
 

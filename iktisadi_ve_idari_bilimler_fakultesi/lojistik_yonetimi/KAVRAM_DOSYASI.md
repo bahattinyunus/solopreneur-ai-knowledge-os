@@ -44,7 +44,13 @@ Lojistik, doğru zamanda doğru fiyatla, doğru miktara sahip olmak olarak tanı
 
 **Maddenin ana başlıkları:** Meslek eğitimi · (3PL) 3. parti lojistik · Lojistiğin alanları
 
-**Komşu kavramlar:** [Nakliye](https://tr.wikipedia.org/wiki/Nakliye) · [Envanter](https://tr.wikipedia.org/wiki/Envanter) · [Depolama](https://tr.wikipedia.org/wiki/Depolama) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Ham madde](https://tr.wikipedia.org/wiki/Ham_madde)
+**Komşu kavramlar:**
+
+- [Nakliye](https://tr.wikipedia.org/wiki/Nakliye) — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
+- [Envanter](https://tr.wikipedia.org/wiki/Envanter) — Envanter, belirli bir tarihe ilişkin borç, alacak ve varlıkların miktarlarının ve değerlerinin, sayım, kontrol ve düzeltme yaparak saptanmasıdır.
+- [Depolama](https://tr.wikipedia.org/wiki/Depolama) — Depolama; belirli nokta/noktalardan gelen ürünlerin/yüklerin teslim alınıp, belirli bir süre korunup, belirli nokta/noktalara gönderilmek üzere hazırlanmasıdır.
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Ham madde](https://tr.wikipedia.org/wiki/Ham_madde) — Hammadde, endüstride bir ürün ya da yapının elde edilmesinde kullanılan gerekli bileşenlerin işlenip elde edilmesinden önceki durumudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lojistik) · CC BY-SA 4.0 — Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
 
@@ -58,7 +64,13 @@ Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla y
 
 **Maddenin ana başlıkları:** Depolama ve nakliye sistemleri
 
-**Komşu kavramlar:** [Mal](https://tr.wikipedia.org/wiki/Mal) · [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) · [Forklift](https://tr.wikipedia.org/wiki/Forklift) · [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7)
+**Komşu kavramlar:**
+
+- [Mal](https://tr.wikipedia.org/wiki/Mal) — Mal veya emtia, ekonomide insan gereksinimlerini ve isteklerini gidermek amacıyla alınıp satılan somut araçlar.
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Vinç](https://tr.wikipedia.org/wiki/Vin%C3%A7) — Vinç, genellikle bir halat, tel halat veya zincirlerle donatılmış, malzemeleri hem kaldırmak hem indirmek hem de yatay olarak hareket ettirmek için kullanılabilen bir makine türüdür.
+- [Forklift](https://tr.wikipedia.org/wiki/Forklift) — Forklift, kısa mesafelerde malzeme kaldırmak ve taşımak için kullanılan motorlu bir endüstriyel araçtır.
+- [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Depo) · CC BY-SA 4.0 — Görsel: Tomwsulcer · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg)*
 
@@ -88,7 +100,13 @@ Birinci Dünya Savaşı sırasında, İngiltere'de Ransomes, Sims & Jefferies (I
 
 Dağıtım merkezi, ürünlerin nihai tüketicilere ulaştırılmadan önce depolandığı ve idare edildiği lojistik merkezidir. Ambar, depo, antrepo türünde olabilir. Dağıtım merkezleri; mal kabulünden depolamaya, sipariş işleme ve sevkiyata kadar bütün lojistik faaliyetlerini içermektedir. Dağıtım merkezleri, üreticiler, imalatçılar, ithalatçılar, ihracatçılar, toptancılar, perakendeciler, nakliye işletmeleri vb. tarafından kullanılır. Hammadde, mamul mal, ara mal, yedek parça, yardımcı malzeme, diğer stok ve rezervler dağıtım merkezlerinde bulunabilir.
 
-**Komşu kavramlar:** [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) · [Depo](https://tr.wikipedia.org/wiki/Depo) · [Lojistik](https://tr.wikipedia.org/wiki/Lojistik) · [Ambar](https://tr.wikipedia.org/wiki/Ambar) · [Antrepo](https://tr.wikipedia.org/wiki/Antrepo)
+**Komşu kavramlar:**
+
+- [Ürün](https://tr.wikipedia.org/wiki/%C3%9Cr%C3%BCn) — Ürün, doğadan elde edilen, üretilen yararlı şey, emtia, mahsul.
+- [Depo](https://tr.wikipedia.org/wiki/Depo) — Depo ya da ambar, Ticari değeri olan mal ve ürünlerin muhafazası amacıyla yapılmış özel yapılardır.
+- [Lojistik](https://tr.wikipedia.org/wiki/Lojistik) — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
+- [Ambar](https://tr.wikipedia.org/wiki/Ambar) — Bir ambar (Ulahça: ambare, Bulgarca: хамбар, romanlaştırılmış: hambar, Macarca: hombár, Rumence: pătul, Rusça: амбар, romanlaştırılmış: ambar, Sırpça: амбар veya чардак, romanlaştırılmış: ambar veya čardak) bir mısır…
+- [Antrepo](https://tr.wikipedia.org/wiki/Antrepo) — Antrepo ya da ardiye, gümrük vergisine konu olup da henüz vergi ve resimleri ödenmemiş envanter ve diğer malların korunduğu, gerekiyorsa küçük tamamlayıcı işlemlerin yapıldığı gümrük binalarına yakın olan bir tür…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1t%C4%B1m_merkezi) · CC BY-SA 4.0 — Görsel: Nick Saltmarsh · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg)*
 

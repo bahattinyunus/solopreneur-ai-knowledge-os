@@ -44,7 +44,13 @@ Aynı şekilde, birçok eczane artık tasarım olarak daha çok süpermarkete be
 
 **Maddenin ana başlıkları:** Türkiye'de
 
-**Komşu kavramlar:** [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Evrim](https://tr.wikipedia.org/wiki/Evrim) · [Eczacı](https://tr.wikipedia.org/wiki/Eczac%C4%B1)
+**Komşu kavramlar:**
+
+- [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) — Türk Dil Kurumu (TDK), Türkiye'nin başkenti Ankara'da bulunan, Türk dili üzerine çalışmalar yapan ve eserler yayımlayan bir devlet bilim kurumudur.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Evrim](https://tr.wikipedia.org/wiki/Evrim) — Evrim, popülasyondaki gen ve özellik dağılımının nesiller içerisinde seçilim baskısıyla değişmesidir.
+- [Eczacı](https://tr.wikipedia.org/wiki/Eczac%C4%B1) — Eczacı, ilaçların bileşenleri, etkileri, etki mekanizmaları, uygun ve etkili kullanımları konusunda uzmanlaşmış sağlık profesyonelidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Eczane) · CC BY-SA 4.0 — Görsel: Daniel Stockman · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pharmacie,_Paris_2010.jpg)*
 
@@ -56,7 +62,10 @@ Aynı şekilde, birçok eczane artık tasarım olarak daha çok süpermarkete be
 
 Eczane teknisyeni veya yaygın Türkçe adıyla eczacı kalfası, eczanelerde çalışan meslek grubudur. Eczanelerde reçete karşılama, kurum reçetelerini faturalandırma gibi işlevleri yerine getirirler.
 
-**Komşu kavramlar:** [Eczane](https://tr.wikipedia.org/wiki/Eczane) · [Reçete](https://tr.wikipedia.org/wiki/Re%C3%A7ete)
+**Komşu kavramlar:**
+
+- [Eczane](https://tr.wikipedia.org/wiki/Eczane) — Eczane, Türk Dil Kurumunun sözlüğünde ilaçların yapıldığı ve satıldığı yer olarak tanımlanmaktadır.
+- [Reçete](https://tr.wikipedia.org/wiki/Re%C3%A7ete) — Reçete, doktor, diş hekimi veya veteriner hekim tarafından tedavi amaçlı yazılan ve üzerinde hastaya tavsiye edilen ya da uygun görülen ilaç isimleri yazılı olduğu belgedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Eczane_teknisyeni) · CC BY-SA 4.0 — Görsel: Tech. Sgt. Rose Reynolds · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Airman_first_Class_(A1C)_George_Brown,_left,_and_A1C_Kevin_Johnson,_pharmacy_technicians,_fill_prescriptions_using_the_Composite_Health_Care_System_(CHCS),_a_computer_network_that_links_various_medical_F-3006-SPT-93-000001-XX-0049.jpg)*
 
@@ -70,7 +79,13 @@ Eczane teknisyeni veya yaygın Türkçe adıyla eczacı kalfası, eczanelerde ç
 
 İlaç keşfi ve ilaç geliştirme, ilaç endüstrisi şirketleri, akademik bilim adamları ve hükûmetler tarafından üstlenilen çabalardır.
 
-**Komşu kavramlar:** [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Farmakoterapi](https://tr.wikipedia.org/wiki/Farmakoterapi) · [Farmakoloji](https://tr.wikipedia.org/wiki/Farmakoloji) · [Eczacılık](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) — İlaç, canlı hücre üzerinde oluşturduğu etki ile bir hastalığın tanısını, iyileştirilmesi veya semptomlarının azaltılması amacıyla tedavisini veya bu hastalıktan korunmayı mümkün kılan, canlılara değişik uygulama…
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Farmakoterapi](https://tr.wikipedia.org/wiki/Farmakoterapi) — Farmakoterapi, farmakolojik tedavi ya da ilaç tedavisi bir veya daha fazla ilacın semptom yönetimi, tedavi ya da hastalığın önlenmesi (profilaksi) amacıyla kullanılması olarak tanımlanır.
+- [Farmakoloji](https://tr.wikipedia.org/wiki/Farmakoloji) — Farmakoloji ya da eczabilim (Antik Yunancada: farmakon (φάρμακον) ilaç; logos (λόγος) bilim demektir) günümüzdeki anlamıyla canlı organizmadaki (deney hayvanı ve insan) ilaç etkilerini ve canlı organizmaya alınan…
+- [Eczacılık](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k) — Eczacılık; hastalık teşhisi, önlenmesi, tedavi edilmesi ve semptomların azaltılmasında kullanılan her türlü madde ve ilacın; keşfi, üretimi, geliştirilmesi, imha edilmesi, güvenli ve etkin kullanımı ve kontrolü ile…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_tedavisi) · CC BY-SA 4.0 — Görsel: Ralf Roletschek · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:12-08-18-tilidin-retard.jpg)*
 
@@ -102,7 +117,13 @@ Doktorların kötü el yazısının özel bir durum olmadığı, bunun yerine he
 
 **Maddenin ana başlıkları:** Reçete düzenlenmesi · Tarihçe · El yazısı reçetelerinin okunabilirliği
 
-**Komşu kavramlar:** [Diş hekimi](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimi) · [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) · [Eczacı](https://tr.wikipedia.org/wiki/Eczac%C4%B1) · [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) · [Sigmund Freud](https://tr.wikipedia.org/wiki/Sigmund_Freud)
+**Komşu kavramlar:**
+
+- [Diş hekimi](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimi) — Diş hekimi, diş doktoru veya diş tabibi, diş hekimliği mesleğini icra eden, ağız, diş ve dudaklardan oluşan ağız boşluğu ve çevre dokularının hekimidir.
+- [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve…
+- [Eczacı](https://tr.wikipedia.org/wiki/Eczac%C4%B1) — Eczacı, ilaçların bileşenleri, etkileri, etki mekanizmaları, uygun ve etkili kullanımları konusunda uzmanlaşmış sağlık profesyonelidir.
+- [İlaç](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7) — İlaç, canlı hücre üzerinde oluşturduğu etki ile bir hastalığın tanısını, iyileştirilmesi veya semptomlarının azaltılması amacıyla tedavisini veya bu hastalıktan korunmayı mümkün kılan, canlılara değişik uygulama…
+- [Sigmund Freud](https://tr.wikipedia.org/wiki/Sigmund_Freud) — Sigma Freud (Almanca telaffuz: [ˈziːkmʊnt ˈfʁɔʏt]; 6 Mayıs 1856-23 Eylül 1939) veya doğum adıyla Sigismund Schlomo Freud, psikolojinin en önemli alt dallarından biri olan psikanaliz biliminin kurucusu olan Avusturya…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Re%C3%A7ete) · CC BY-SA 4.0 — Görsel: Psiĥedelisto · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg)*
 

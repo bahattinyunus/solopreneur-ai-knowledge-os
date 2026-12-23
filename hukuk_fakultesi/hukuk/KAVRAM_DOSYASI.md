@@ -46,7 +46,13 @@ Hukuk; felsefe, maliye, sosyoloji ve hukuk tarihi gibi derslerde kaynak olarak k
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Hukuk kuralları ve özellikleri · Hukukun dayanağı · Hukukun unsurları · Hukukun işlevleri · Hukuk sistemleri · Uluslararası hukuk
 
-**Komşu kavramlar:** [Birey](https://tr.wikipedia.org/wiki/Birey) · [Toplum](https://tr.wikipedia.org/wiki/Toplum) · [Devlet](https://tr.wikipedia.org/wiki/Devlet) · [Düşünce](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce) · [Adalet](https://tr.wikipedia.org/wiki/Adalet)
+**Komşu kavramlar:**
+
+- [Birey](https://tr.wikipedia.org/wiki/Birey) — Birey, günlük konuşma dilinde genellikle bir tek kişiyi tanımlamak için kullanılan kelimedir.
+- [Toplum](https://tr.wikipedia.org/wiki/Toplum) — Toplum ya da cemiyet, bir arada yaşayan canlıların oluşturduğu topluluktur.
+- [Devlet](https://tr.wikipedia.org/wiki/Devlet) — Devlet, toprak bütünlüğüne bağlı olarak siyasal bakımdan örgütlenmiş millet veya milletler topluluğunun oluşturduğu tüzel varlıktır.
+- [Düşünce](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce) — Düşünce ya da fikir; dünya modellerinin var oluşuna izin veren, bireyin amaçlarına, planlarına ve arzularına bağlı olan zihinsel bir uğraştır.
+- [Adalet](https://tr.wikipedia.org/wiki/Adalet) — Adalet, en geniş bağlamda, hem adil olanın sağlanmasını hem de felsefi açıdan neyin adil olduğunun tartışmasını içerir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hukuk) · CC BY-SA 4.0 — Görsel: HTGS · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Justice_scale_silhouette,_medium.svg)*
 
@@ -60,7 +66,13 @@ Justitia, Roma mitolojisinde adalet tanrıçasıdır. Yunan mitolojisinde Themis
 
 Rönesans'tan beri Justitia, bir elinde kılıç diğer elinde terazi bulunan bir kadın olarak tasvir edilmektedir. Kadının gözleri bir göz bağı ile bağlanmış vaziyettedir.
 
-**Komşu kavramlar:** [Yunan mitolojisi](https://tr.wikipedia.org/wiki/Yunan_mitolojisi) · [Themis](https://tr.wikipedia.org/wiki/Themis) · [Mısır mitolojisi](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_mitolojisi) · [Ma'at](https://tr.wikipedia.org/wiki/Ma%27at) · [Rönesans](https://tr.wikipedia.org/wiki/R%C3%B6nesans)
+**Komşu kavramlar:**
+
+- [Yunan mitolojisi](https://tr.wikipedia.org/wiki/Yunan_mitolojisi) — Yunan mitolojisi, Antik Yunanlar tarafından anlatılan mitlerin bütününü ve antik Yunan folklorunun bir türünü ifade eder.
+- [Themis](https://tr.wikipedia.org/wiki/Themis) — Themis, Yunan mitolojisinde Uranüs ve Gaia'nın kızı olan adalet ve düzen tanrıçasıdır.
+- [Mısır mitolojisi](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_mitolojisi) — Mısır mitolojisi, Antik Mısır kültürünün inanç yapısını ifade etmek için kullanılır.
+- [Ma'at](https://tr.wikipedia.org/wiki/Ma%27at) — Ma'at veya Maat, Mısır'ın doğruluk ve adalet tanrıçası.
+- [Rönesans](https://tr.wikipedia.org/wiki/R%C3%B6nesans) — Rönesans, Orta Çağ ve Reform arasındaki tarihsel dönem olarak bilinir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Justitia) · CC BY-SA 4.0 — Görsel: www.Gernot-Keller.com (User: Gernot Keller), London · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2007-09-01_Germany_Heidelberg_AlteBruecke_Justitia.jpg)*
 
@@ -78,7 +90,13 @@ Arkeolog Jean Vincent Scheil'in 1901'de Susa, Elam'da bulduğu (bugünkü Huzist
 
 **Maddenin ana başlıkları:** Bazı maddeler
 
-**Komşu kavramlar:** [Hammurabi](https://tr.wikipedia.org/wiki/Hammurabi) · [Mezopotamya](https://tr.wikipedia.org/wiki/Mezopotamya) · [Babil](https://tr.wikipedia.org/wiki/Babil) · [Yasa](https://tr.wikipedia.org/wiki/Yasa) · [Ur-Nammu](https://tr.wikipedia.org/wiki/Ur-Nammu)
+**Komşu kavramlar:**
+
+- [Hammurabi](https://tr.wikipedia.org/wiki/Hammurabi) — Hammurabi (y. MÖ 1810 – y. MÖ 1750), Amori kökenli Birinci Babil Hanedanlığı'nın altıncı kralıdır.
+- [Mezopotamya](https://tr.wikipedia.org/wiki/Mezopotamya) — Mezopotamya (Antik Yunanca: Μεσοποταμία Mesopotamia: iki ırmak arasındaki bölge, Süryanice: ܒܹܝܬܼ ܢܲܗܪ̈ܝܼܢ Beyt Nahrin: nehirler ülkesi, Arapça: بين النهرين Beynü'l-Nehreyn: iki nehir arası), Orta Doğu'da, Dicle ve…
+- [Babil](https://tr.wikipedia.org/wiki/Babil) — Babil, Mezopotamya'da adını aldığı Babil kenti etrafında MÖ 1894 yılında kurulmuş, Sümer ve Akad topraklarını kapsayan bir imparatorluktur.
+- [Yasa](https://tr.wikipedia.org/wiki/Yasa) — Yasa ya da diğer adıyla kanun (Grekçe kanōn κανων 1. kargı, çıta, cetvel, 2. kural&lt; EYun kánna κάννα kamış, kargı = Aram ḳanyā קניא) anayasal hukuk sisteminde, yetkili organlarca meydana getirilen hukuk kurallarıdır.
+- [Ur-Nammu](https://tr.wikipedia.org/wiki/Ur-Nammu) — Ur-Nammu (ya da Ur-Namma, Ur-Engur, Ur-Gur, Sümerce: 𒌨𒀭𒇉, saltanatı y. MÖ 2112-2095 ya da muhtemelen y. MÖ 2047–2030), birkaç yüzyıllık Akad ve Guti egemenliğinin ardından Güney Mezopotamya'da Üçüncü Ur Hanedanı'nı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hammurabi_Kanunlar%C4%B1) · CC BY-SA 4.0 — Görsel: Mbzt · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG)*
 
@@ -100,7 +118,10 @@ Irish legal tradition is inherited from English tradition and so an Irish courtr
 
 **Maddenin ana başlıkları:** Ancient history · By country
 
-**Komşu kavramlar:** [Courthouse](https://en.wikipedia.org/wiki/Courthouse) · [Testimony](https://en.wikipedia.org/wiki/Testimony)
+**Komşu kavramlar:**
+
+- [Courthouse](https://en.wikipedia.org/wiki/Courthouse) — A courthouse or court house is a structure which houses judicial functions for a governmental entity such as a state, region, province, county, prefecture, regency, or similar governmental unit.
+- [Testimony](https://en.wikipedia.org/wiki/Testimony) — Testimony is a solemn attestation as to the truth of a situation.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Courtroom) · CC BY-SA 4.0 — Görsel: Adrian Grycuk · CC BY-SA 3.0 pl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG)*
 

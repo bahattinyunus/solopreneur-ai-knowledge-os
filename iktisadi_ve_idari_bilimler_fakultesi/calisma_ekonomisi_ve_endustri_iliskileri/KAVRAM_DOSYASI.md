@@ -40,7 +40,10 @@ flowchart LR
 
 Çalışma ekonomisi, ücretli işçi pazarının etkinliğiyle dinamiğini anlamaya çalışan iktisat dalıdır. Emek pazarları işçilerle işverenlerin karşılıklı etkinliğiyle çalışır. Emek pazarının talep yanını işverenler, arz yanını işçiler oluşturur.
 
-**Komşu kavramlar:** [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Ekonometri](https://tr.wikipedia.org/wiki/Ekonometri)
+**Komşu kavramlar:**
+
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Ekonometri](https://tr.wikipedia.org/wiki/Ekonometri) — Ekonometri, iki veya daha fazla verinin, birbirleri arasındaki ilişkiyi ve bu ilişkiden yola çıkarak, matematik, istatistik ve bilgisayar bilimi aracılığıyla ekonomik ilişkilerin ampirik bir biçimde değerlendirilerek,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1%C5%9Fma_ekonomisi) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author or not provided · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%22Emergency_-_Your_help_is_Needed_to_Can_the_Crops%22_-_NARA_-_513835.tif)*
 
@@ -56,7 +59,13 @@ Sendikalar sanayi devrimi sonrası ortaya çıkan çalışanlarla işverenler ar
 
 Sendikal yapı, iş yeri temsilcilikleri temelinde şekillenmektedir. Şube ya da bölge merkezleri çatısı altında birleşen bu birimler en üstte Genel Merkez çatısı altında toplanmaktadır.
 
-**Komşu kavramlar:** [İşçi](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i) · [Sendika](https://tr.wikipedia.org/wiki/Sendika) · [Siyasi parti](https://tr.wikipedia.org/wiki/Siyasi_parti) · [Sanayi devrimi](https://tr.wikipedia.org/wiki/Sanayi_devrimi) · [Grev](https://tr.wikipedia.org/wiki/Grev)
+**Komşu kavramlar:**
+
+- [İşçi](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i) — İşçi veya emekçi, TDK'ye göre tanımı başkasının yararına bedenini, kafa gücünü veya el becerisini kullanarak ücretle çalışan kimse.
+- [Sendika](https://tr.wikipedia.org/wiki/Sendika) — Sendika, belirli bir işi yürütmek, ortak bir menfaati takip etmek veya teşvik etmek için kurulan bireyler, şirketler, kurumlar veya kuruluşlardan oluşan kendi kendini organize eden bir gruptur.
+- [Siyasi parti](https://tr.wikipedia.org/wiki/Siyasi_parti) — Siyasi parti, belirli bir ülkenin seçimlerinde yarışacak adayları koordine eden bir örgütlenmedir.
+- [Sanayi devrimi](https://tr.wikipedia.org/wiki/Sanayi_devrimi) — Sanayi Devrimi veya Endüstri Devrimi, insanlık tarihinin Tarım Devrimi'nden sonraki en köklü dönüşümlerinden biri olarak kabul edilen; üretim süreçlerinin daha yaygın, verimli ve mekanikleşmiş bir yapıya evrilmesiyle…
+- [Grev](https://tr.wikipedia.org/wiki/Grev) — Grev; çalışanların, yaptıkları işi toplu reddedişinden kaynaklanan iş durdurma eylemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F%C3%A7i_sendikas%C4%B1) · CC BY-SA 4.0 — Görsel: Ralph Chaplin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_hand_that_will_rule_the_world.jpg)*
 
@@ -70,7 +79,10 @@ Grev; çalışanların, yaptıkları işi toplu reddedişinden kaynaklanan iş d
 
 **Maddenin ana başlıkları:** Resim galerisi
 
-**Komşu kavramlar:** [Fabrika](https://tr.wikipedia.org/wiki/Fabrika) · [Sanayi Devrimi](https://tr.wikipedia.org/wiki/Sanayi_Devrimi)
+**Komşu kavramlar:**
+
+- [Fabrika](https://tr.wikipedia.org/wiki/Fabrika) — Fabrika, üretimevi ya da imalathane, içerisinde işlenmemiş veya yarı işlenmiş ürünün işçiler tarafından, makine, araç ve aygıtlar yardımıyla işlenerek tüketime hazır duruma getirildiği sanayi kuruluşu.
+- [Sanayi Devrimi](https://tr.wikipedia.org/wiki/Sanayi_Devrimi) — Sanayi Devrimi veya Endüstri Devrimi, insanlık tarihinin Tarım Devrimi'nden sonraki en köklü dönüşümlerinden biri olarak kabul edilen; üretim süreçlerinin daha yaygın, verimli ve mekanikleşmiş bir yapıya evrilmesiyle…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grev) · CC BY-SA 4.0 — Görsel: Mihály Munkácsy · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG)*
 
@@ -88,7 +100,13 @@ Sanayi Devrimi sürecinde, başlangıçtaki teknolojik ve mimari yeniliklerin ç
 
 **Maddenin ana başlıkları:** Nedenleri · İngiltere'de Sanayi Devrimi · Teknolojik gelişmeler · Sonuçları
 
-**Komşu kavramlar:** [Tarım devrimi](https://tr.wikipedia.org/wiki/Tar%C4%B1m_devrimi) · [Büyük Britanya](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Britanya) · [Kıta Avrupası](https://tr.wikipedia.org/wiki/K%C4%B1ta_Avrupas%C4%B1) · [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) · [Makine](https://tr.wikipedia.org/wiki/Makine)
+**Komşu kavramlar:**
+
+- [Tarım devrimi](https://tr.wikipedia.org/wiki/Tar%C4%B1m_devrimi) — Tarım devrimi ya da neolitik devrim, insan topluluklarının ilk kez tarım yapmasıyla gerçekleşen ve bu toplumların sosyo-ekonomik yapılarında devrimsel dönüşümler yaratan süreçtir.
+- [Büyük Britanya](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Britanya) — Büyük Britanya, İrlanda adasının doğusunda yer alan, üzerinde İngiltere, Galler ve İskoçya devletlerinin bulunduğu ve Birleşik Krallık devleti idarî sınırlarına bağlı adadır.
+- [Kıta Avrupası](https://tr.wikipedia.org/wiki/K%C4%B1ta_Avrupas%C4%B1) — Kıta Avrupası, adalar ve bazı durumlarda da yarımadalar hariç Avrupa kıtası anlamına gelir.
+- [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) — Amerika Birleşik Devletleri (ABD), daha yaygın kullanılan adıyla Amerika veya Birleşik Devletler, Kuzey Amerika kıtasında Kanada ve Meksika arasında bulunan bir ülkedir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanayi_Devrimi) · CC BY-SA 4.0 — Görsel: Illustrator T. Allom, Engraver J. Tingle · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg)*
 

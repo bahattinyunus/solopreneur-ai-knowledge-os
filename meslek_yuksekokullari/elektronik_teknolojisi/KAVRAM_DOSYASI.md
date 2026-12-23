@@ -45,7 +45,13 @@ Elektronik cihazların temel yapı taşlarında silisyum, germanyum ve galyum gi
 
 **Maddenin ana başlıkları:** Elektronik devre türleri · Kullanım alanları
 
-**Komşu kavramlar:** [Elektron](https://tr.wikipedia.org/wiki/Elektron) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) · [Diyot](https://tr.wikipedia.org/wiki/Diyot)
+**Komşu kavramlar:**
+
+- [Elektron](https://tr.wikipedia.org/wiki/Elektron) — Elektron (e- veya β- simgeleri ile gösterilir), eksi bir temel elektrik yüküne sahip bir atomaltı parçacıktır.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) — Transistör veya geçirgeç girişine uygulanan sinyali yükselterek gerilim ve akım kazancı sağlayan, gerektiğinde anahtarlama elemanı olarak kullanılan yarı iletken bir elektronik devre elemanıdır.
+- [Diyot](https://tr.wikipedia.org/wiki/Diyot) — Diyot, yalnızca bir yönde akım geçiren devre elemanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektronik) · CC BY-SA 4.0 — Görsel: DustyDingo · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_ftdi_chip-1.jpg)*
 
@@ -73,7 +79,9 @@ En yaygın lehim alaşımları kalay/kurşun karışımlarıdır:
 
 **Maddenin ana başlıkları:** Uygulama alanları · Kullanılan malzeme ve araçlar · Lehim tekniği · Lehimi çözmek · Dış Kaynaklar
 
-**Komşu kavramlar:** [Metal](https://tr.wikipedia.org/wiki/Metal)
+**Komşu kavramlar:**
+
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lehimleme) · CC BY-SA 4.0 — Görsel: U.S. Air Force photo by Airman Jessica Struble · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Desoldering.jpg)*
 
@@ -89,7 +97,11 @@ Katot Işınlı Tüp (Cathode Ray Tube) elektron üreten flaman ile elektron dem
 
 **Maddenin ana başlıkları:** Sinyal görüntüleme · Ne Ölçer? · Osiloskobun Parçaları · Osiloskopta Bulunan Fonksiyonlar ve Tuşlarının Görevleri · Osiloskop Ölçümleri
 
-**Komşu kavramlar:** [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Frekans](https://tr.wikipedia.org/wiki/Frekans) · [Sinyal](https://tr.wikipedia.org/wiki/Sinyal)
+**Komşu kavramlar:**
+
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Frekans](https://tr.wikipedia.org/wiki/Frekans) — Frekans, sıklık veya titreşim sayısı bir olayın birim zaman (genel olarak 1 saniye) içinde hangi sıklıkla, kaç defa tekrarlandığının ölçümüdür, matematiksel ifadeyle çarpmaya göre tersi ise "periyot" olarak adlandırılır.
+- [Sinyal](https://tr.wikipedia.org/wiki/Sinyal) — Sinyal (işaret), fiziksel değişkenlerin durumu hakkında bilgi taşıyan ve matematiksel olarak fonksiyon (İşlev) biçiminde gösterilen kavrama denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Osiloskop) · CC BY-SA 4.0 — Görsel: Pittigrilli · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tektronix_Oscilloscope_475A.jpg)*
 
@@ -109,7 +121,13 @@ Compared to more permanent circuit connection methods, modern breadboards have h
 
 **Maddenin ana başlıkları:** History · Design · Uses · Limitations · Alternatives
 
-**Komşu kavramlar:** [Electronic circuit](https://en.wikipedia.org/wiki/Electronic_circuit) · [Perfboard](https://en.wikipedia.org/wiki/Perfboard) · [Stripboard](https://en.wikipedia.org/wiki/Stripboard) · [Soldering](https://en.wikipedia.org/wiki/Soldering) · [Central processing unit](https://en.wikipedia.org/wiki/Central_processing_unit)
+**Komşu kavramlar:**
+
+- [Electronic circuit](https://en.wikipedia.org/wiki/Electronic_circuit) — An electronic circuit is composed of individual electronic components, such as resistors, transistors, capacitors, inductors and diodes, connected by conductive wires or traces through which electric current can flow.
+- [Perfboard](https://en.wikipedia.org/wiki/Perfboard) — Perfboard is a material for prototyping electronic circuits.
+- [Stripboard](https://en.wikipedia.org/wiki/Stripboard) — Stripboard is the generic name for a widely used type of electronics prototyping material for circuit boards characterized by a pre-formed 0.1 inches (2.54 mm) regular (rectangular) grid of holes, with wide parallel…
+- [Soldering](https://en.wikipedia.org/wiki/Soldering) — Soldering (US:; UK: ) joins two metal surfaces using a filler metal called solder.
+- [Central processing unit](https://en.wikipedia.org/wiki/Central_processing_unit) — A central processing unit (CPU), also known as a central processor, main processor, or simply processor, is the primary processor in a computer.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Breadboard) · CC BY-SA 4.0 — Görsel: Guhuru · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breadboard.png)*
 

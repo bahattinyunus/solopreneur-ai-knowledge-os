@@ -44,7 +44,12 @@ Hortikültüristler gerek gıda gerkse gıda dışı tüketim amacıyla ürettik
 
 **Maddenin ana başlıkları:** Etimoloji · Kapsam · Organizasyonlar · Okuma listesi
 
-**Komşu kavramlar:** [Bahçecilik](https://tr.wikipedia.org/wiki/Bah%C3%A7ecilik) · [Bahçıvan](https://tr.wikipedia.org/wiki/Bah%C3%A7%C4%B1van) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Hayvancılık](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Bahçecilik](https://tr.wikipedia.org/wiki/Bah%C3%A7ecilik) — Bahçecilik, hortikültürün bir parçası olarak bitki yetiştiriciliği ve ıslahı uygulamasıdır.
+- [Bahçıvan](https://tr.wikipedia.org/wiki/Bah%C3%A7%C4%B1van) — Bahçıvan, bahçeler ve parklardaki bitkileri büyüten ve bitkilerin gelişimiyle ilgilenen meslek grubudur.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Hayvancılık](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k) — Hayvansal üretim ya da yaygın adı ile hayvancılık; ürünleri ve güçleri ile insanlara yararlı evcil hayvanların bakımı, beslenmesi, üretimi ve yetiştirilmesini kapsayan çiftlik ve tarım koludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hortik%C3%BClt%C3%BCr) · CC BY-SA 4.0 — Görsel: MBart0525 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Young_S._lycopersicum.jpg)*
 
@@ -58,7 +63,13 @@ Bostan (Farsça: بوستان Būstān), sebze, meyve, meyve ağacı, çalı ya 
 
 Bahçe ya da bostan, sulanabilir veya sulanmayan arazilere kurulabilir. Bahçe kurulurken, içine dikileceği bitkilerin zamanında gelişip büyüyebilmeleri için, önce toprak işlenir. Daha sonra da bahçenin etrafı, içindekiler zarar görmesin diye duvar, ağaç ya da tel çitlerle çevrilir. Bahçeler genellkile su altı arazilere kurulur. Su altı olmayan, diğer bir ifade ile, kurak arazilere kurulanlara ise "deşduvan" denmektedir. Deşduvanlarda yetişen sebze ve meyveler sulak alanlarda yetişenlere göre biraz küçük olur ancak yetştirilireken sebze ve meyve bitkilerine hiçbir kimyasal gübre ve ilaç verilmeden kendiliğinden yetiştiğinden daha lezzetli olduğu söylenir. Ayrıca bazı yörelerde "Bostan" halk arasında "Karpuz" anlamına da gelir.
 
-**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Sebze](https://tr.wikipedia.org/wiki/Sebze) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Meyve ağacı](https://tr.wikipedia.org/wiki/Meyve_a%C4%9Fac%C4%B1) · [Çalı](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1)
+**Komşu kavramlar:**
+
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Sebze](https://tr.wikipedia.org/wiki/Sebze) — Sebze, bitkilerin insanlar veya diğer hayvanlar tarafından yenen kısımlarına verilen isimdir.
+- [Meyve](https://tr.wikipedia.org/wiki/Meyve) — Botanikte meyve çiçeklenmeden sonra yumurtalıktan oluşan, çiçekli bitkilerde (anjiyosperm olarak da bilinir) tohum taşıyan yapıdır.
+- [Meyve ağacı](https://tr.wikipedia.org/wiki/Meyve_a%C4%9Fac%C4%B1) — Meyve ağacı, hayvanlar ve insanlar tarafından tüketilen meyveler veren ağaçlardır.
+- [Çalı](https://tr.wikipedia.org/wiki/%C3%87al%C4%B1) — Çalılık, ormanların tahribi ile meydana gelen 1-2 metre boyundaki ağaçcıkların oluşturduğu bitki formasyonuna denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bostan) · CC BY-SA 4.0 — Görsel: Evansella · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orchard_Lanes.jpg)*
 
@@ -76,7 +87,12 @@ Bağ-bahçe tarımında kullanılan birçok aşılama biçimi vardır. Bunlardan
 
 **Maddenin ana başlıkları:** Tarihi · Göz aşıları · Kalem aşıları
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Dal](https://tr.wikipedia.org/wiki/Dal) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Dal](https://tr.wikipedia.org/wiki/Dal) — Derinlemesine Araştırma Laboratuvarı (DAL): 12 Eylül Darbesi sonrası dönemde Ankara Emniyet Müdürlüğü içinde "D Grubu" olarak anılan siyasi şube
+- [Meyve](https://tr.wikipedia.org/wiki/Meyve) — Botanikte meyve çiçeklenmeden sonra yumurtalıktan oluşan, çiçekli bitkilerde (anjiyosperm olarak da bilinir) tohum taşıyan yapıdır.
+- [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_%28botanik%29) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Kobako assumed (based on… · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zweij%C3%A4hrige-Gei%C3%9Ffu%C3%9Fveredelu.jpg)*
 
@@ -94,7 +110,13 @@ Ilıman iklimin hüküm sürdüğü yerlerde sebze ve meyve yetiştiriciliği, g
 
 **Maddenin ana başlıkları:** Seraların faydaları · Seralarda sağlanan yapay koşullar · Sera çeşitleri
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) · [Materyal](https://tr.wikipedia.org/wiki/Materyal)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) — Cam elyafı (fiberglas), çok ince cam telciklerinden üretilen bir maddedir.
+- [Materyal](https://tr.wikipedia.org/wiki/Materyal) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sera) · CC BY-SA 4.0 — Görsel: User:Владимир Иванов · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg)*
 

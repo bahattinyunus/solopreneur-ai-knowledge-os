@@ -45,7 +45,13 @@ Algılayabilen, ölçebilen, karar verebilen ve bu karar yönünde hareket edebi
 
 **Maddenin ana başlıkları:** Mekatroniğin ilgi alanları
 
-**Komşu kavramlar:** [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Algılayıcı](https://tr.wikipedia.org/wiki/Alg%C4%B1lay%C4%B1c%C4%B1)
+**Komşu kavramlar:**
+
+- [Mekanik](https://tr.wikipedia.org/wiki/Mekanik) — Mekanik (Grekçe: μηχανική), fiziğin fiziksel nesnelerin hareketleriyle, özellikle kuvvet, madde ve hareket arasındaki ilişkilerle ilgili alanıdır.
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Algılayıcı](https://tr.wikipedia.org/wiki/Alg%C4%B1lay%C4%B1c%C4%B1) — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mekatronik) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_worker.jpg)*
 
@@ -63,7 +69,12 @@ Switched reluctance motors are very large stepping motors with a reduced pole co
 
 **Maddenin ana başlıkları:** Mechanism · Types · Phases · Driver circuits · Phase current waveforms · Theory · Ratings and specifications · Applications
 
-**Komşu kavramlar:** [Brushless DC electric motor](https://en.wikipedia.org/wiki/Brushless_DC_electric_motor) · [Feedback](https://en.wikipedia.org/wiki/Feedback) · [Torque](https://en.wikipedia.org/wiki/Torque) · [Switched reluctance motor](https://en.wikipedia.org/wiki/Switched_reluctance_motor)
+**Komşu kavramlar:**
+
+- [Brushless DC electric motor](https://en.wikipedia.org/wiki/Brushless_DC_electric_motor) — A brushless DC electric motor (BLDC), also known as an electronically commutated motor, is a synchronous motor using a direct current (DC) electric power supply.
+- [Feedback](https://en.wikipedia.org/wiki/Feedback) — Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause and effect that forms a circuit or loop.
+- [Torque](https://en.wikipedia.org/wiki/Torque) — In classical mechanics, torque is the rotational correspondent of linear force.
+- [Switched reluctance motor](https://en.wikipedia.org/wiki/Switched_reluctance_motor) — The switched reluctance motor (SRM) is a type of reluctance motor.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Stepper_motor) · CC BY-SA 4.0 — Görsel: Nicolas Kruse · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schrittmotorfoto.jpg)*
 
@@ -89,7 +100,13 @@ Malzemelerin, kırılma indisi ölçen optik sensörler, viskozite ölçümü i�
 
 **Maddenin ana başlıkları:** Ölçüm hatalarının sınıflandırılması · Sensör tipleri · Sensör çeşitleri
 
-**Komşu kavramlar:** [Nem](https://tr.wikipedia.org/wiki/Nem) · [Ses](https://tr.wikipedia.org/wiki/Ses) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) · [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik)
+**Komşu kavramlar:**
+
+- [Nem](https://tr.wikipedia.org/wiki/Nem) — Nem ölçümlerinde; mutlak nem, bağıl nem ve spesifik nem gibi türler hesaplanır.
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) — Basınç, bir yüzey üzerine etkide bulunan dik kuvvetin, birim alana düşen miktarıdır.
+- [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) — Fizik disiplininde, kuvvet bir cismin hızını değiştirmeye zorlayabilen, yani ivmelenmeye sebebiyet verebilen — hızında veya yönünde bir değişiklik oluşturabilen — bir etki olarak tanımlanır; bu etki diğer kuvvetlerle…
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sens%C3%B6r) · CC BY-SA 4.0 — Görsel: www.robotplatform.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Infrared_Transceiver_Circuit.jpg)*
 
@@ -105,7 +122,9 @@ Farklı bir tanım olarak da "yararlı bir iş yapabilmek için sıkıştırılm
 
 **Maddenin ana başlıkları:** Tarihçe · Pnömatik Sistemlerde Kullanılan Gazlar · Hidrolik Sistemlerle Karşılaştırma
 
-**Komşu kavramlar:** [Vakum](https://tr.wikipedia.org/wiki/Vakum)
+**Komşu kavramlar:**
+
+- [Vakum](https://tr.wikipedia.org/wiki/Vakum) — Vakum, içinde hiç atom ya da molekül bulunmayan boşluk.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pn%C3%B6matik) · CC BY-SA 4.0 — Görsel: User:Wikibofh · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0-4-0-engine.JPG)*
 

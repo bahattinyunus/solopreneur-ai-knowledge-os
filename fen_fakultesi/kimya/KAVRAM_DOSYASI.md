@@ -48,7 +48,13 @@ Kimyanın bilinen tarihi Antik Mısır döneminde başlamıştır. MÖ 2000'li y
 
 **Maddenin ana başlıkları:** Kimya sözcüğünün kökeni · Tarihi · Temel kavramlar ve konular · Kimyanın temel kanunları · Kimyanın ana bilim dalları
 
-**Komşu kavramlar:** [Madde](https://tr.wikipedia.org/wiki/Madde) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Bilim dalı](https://tr.wikipedia.org/wiki/Bilim_dal%C4%B1) · [Atom](https://tr.wikipedia.org/wiki/Atom) · [Atom teorisi](https://tr.wikipedia.org/wiki/Atom_teorisi)
+**Komşu kavramlar:**
+
+- [Madde](https://tr.wikipedia.org/wiki/Madde) — Madde ya da özdek, uzayda yer kaplayan hacmi ve kütlesi olan tanecikli yapılara denir.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Bilim dalı](https://tr.wikipedia.org/wiki/Bilim_dal%C4%B1) — Bilim dalları, genellikle dört ana gruba ayrılır:
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Atom teorisi](https://tr.wikipedia.org/wiki/Atom_teorisi) — Kimya ve fizik biliminde atom teorisi; maddenin atom adı verilen süreksiz ve ayrık yapılardan oluştuğunu belirten, maddenin doğası üzerine bir bilimsel teoridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kimya) · CC BY-SA 4.0 — Görsel: Grasso Luigi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reaction_Coordinate_Diagram.svg)*
 
@@ -66,7 +72,12 @@ Standart periyodik tabloda elementler, atom numarası az olandan çok olana doğ
 
 **Maddenin ana başlıkları:** Yapısı · Farklı gösterimleri · Periyodik eğilimler · Tarihi · Grup, periyot ve bloklar
 
-**Komşu kavramlar:** [Element](https://tr.wikipedia.org/wiki/Element) · [Proton](https://tr.wikipedia.org/wiki/Proton) · [Dmitri Mendeleyev](https://tr.wikipedia.org/wiki/Dmitri_Mendeleyev) · [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1)
+**Komşu kavramlar:**
+
+- [Element](https://tr.wikipedia.org/wiki/Element) — Element, aynı cins atomlardan oluşan ve kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere verilen isimdir.
+- [Proton](https://tr.wikipedia.org/wiki/Proton) — Proton, atom çekirdeğinde bulunan artı yüklü atomaltı parçacıktır.
+- [Dmitri Mendeleyev](https://tr.wikipedia.org/wiki/Dmitri_Mendeleyev) — Dmitri İvanoviç Mendeleyev (Rusça: Дми́трий Ива́нович Менделе́ев; 8 Şubat 1834, Tobolsk - 2 Şubat 1907, St. Petersburg), Rus kimyager ve mucittir.
+- [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1) — Kimyasal elementlerin atom numarası (sembolü Z), o elementin her atomunun çekirdeğinde bulunan proton sayısıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Periyodik_tablo) · CC BY-SA 4.0 — Görsel: Lekritz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colour_18-col_PT_with_labels.svg)*
 
@@ -86,7 +97,12 @@ Glassware improved once again during the 14th–16th century, with the skill and
 
 **Maddenin ana başlıkları:** History · Laboratory glassware selection · Examples
 
-**Komşu kavramlar:** [Laboratory](https://en.wikipedia.org/wiki/Laboratory) · [Glass](https://en.wikipedia.org/wiki/Glass) · [Chemistry](https://en.wikipedia.org/wiki/Chemistry) · [Biology](https://en.wikipedia.org/wiki/Biology)
+**Komşu kavramlar:**
+
+- [Laboratory](https://en.wikipedia.org/wiki/Laboratory) — A laboratory (UK:; US:; colloquially lab) is a facility that provides controlled conditions in which scientific or technological research, experiments, and measurement may be performed.
+- [Glass](https://en.wikipedia.org/wiki/Glass) — Glass (UK:, US: ) is an amorphous (non-crystalline) solid.
+- [Chemistry](https://en.wikipedia.org/wiki/Chemistry) — Chemistry is the scientific study of the properties and behavior of matter.
+- [Biology](https://en.wikipedia.org/wiki/Biology) — Biology is the scientific study of life and living organisms.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Laboratory_glassware) · CC BY-SA 4.0 — Görsel: Tweenk · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg)*
 
@@ -118,7 +134,13 @@ Bir kimyasal tepkimede bütün maddeleri aynı sıcaklıkta tutabilmek için tep
 
 **Maddenin ana başlıkları:** Özellikleri · Kimyasal tepkimelerde değiştirilebilen özellikler · Kimyasal tepkime çeşitleri · Tepkime kabı · Tepkime ısısı
 
-**Komşu kavramlar:** [Madde](https://tr.wikipedia.org/wiki/Madde) · [Kavram](https://tr.wikipedia.org/wiki/Kavram) · [Eşanlamlı](https://tr.wikipedia.org/wiki/E%C5%9Fanlaml%C4%B1) · [Periyodik tablo](https://tr.wikipedia.org/wiki/Periyodik_tablo) · [Asit](https://tr.wikipedia.org/wiki/Asit)
+**Komşu kavramlar:**
+
+- [Madde](https://tr.wikipedia.org/wiki/Madde) — Madde ya da özdek, uzayda yer kaplayan hacmi ve kütlesi olan tanecikli yapılara denir.
+- [Kavram](https://tr.wikipedia.org/wiki/Kavram) — Kavram, nesnelerin ya da olayların ortak özelliklerini kapsayan ve bir ortak ad altında toplayan genel tasarımdır.
+- [Eşanlamlı](https://tr.wikipedia.org/wiki/E%C5%9Fanlaml%C4%B1) — Eş anlamlı, anlamdaş, müteradif veya sinonim; yazılışları farklı olduğu hâlde anlamları aynı veya çok yakın olan sözcükler.
+- [Periyodik tablo](https://tr.wikipedia.org/wiki/Periyodik_tablo) — Periyodik tablo, periyodik cetvel ya da Mendeleyev cetveli, kimyasal elementlerin sınıflandırılması için geliştirilmiş tablodur.
+- [Asit](https://tr.wikipedia.org/wiki/Asit) — Asit, pH derecesi 7'den düşük olup, değişen oranlarda yakıcı ve/veya aşındırıcı özelliğe sahip olan ve oldukça geniş kullanım alanına sahip kimyasal maddelere verilen isimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kimyasal_reaksiyon) · CC BY-SA 4.0 — Görsel: User:Nikthestunned (Wikipedia) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ThermiteReaction.jpg)*
 

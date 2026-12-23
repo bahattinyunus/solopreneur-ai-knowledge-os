@@ -46,7 +46,13 @@ Mücevher, arkeolojik eserlerin en eski türlerinden biridir; Nassarius kabuklar
 
 Mücevherler çok çeşitli malzemelerden yapılabilir. Değerli taşlar ve kehribar ve mercan gibi benzer malzemeler, değerli metaller, boncuklar ve deniz kabukları yaygın olarak kullanılmış ve mine sıklıkla önemli olmuştur. Çoğu kültürde mücevher, maddi özellikleri, desenleri veya anlamlı sembolleri nedeniyle bir statü sembolü olarak anlaşılabilir. Mücevherler, saç tokalarından ayak yüzüklerine ve hatta genital mücevherlere kadar neredeyse her vücut parçasını süslemek için yapılmıştır. Modern Avrupa kültüründe yetişkin erkeklerin taktığı miktar, diğer kültürlere ve Avrupa kültürünün diğer dönemlerine kıyasla nispeten düşüktür.
 
-**Komşu kavramlar:** [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) · [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) · [Elmas](https://tr.wikipedia.org/wiki/Elmas) · [Zümrüt](https://tr.wikipedia.org/wiki/Z%C3%BCmr%C3%BCt) · [Değerli taş](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F)
+**Komşu kavramlar:**
+
+- [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) — Altın, kimyasal bir elementtir; kimyasal sembolü Au (Latince aurum'dan), atom numarası 79'dur.
+- [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) — Gümüş, elementlerin periyodik tablosunda simgesi Ag (Ag sembolü Latince argentum kelimesinden gelir) olan, beyaz, parlak, değerli bir metalik element.
+- [Elmas](https://tr.wikipedia.org/wiki/Elmas) — Elmas, bilinen en sert maddelerden biridir ve değerli bir taştır.
+- [Zümrüt](https://tr.wikipedia.org/wiki/Z%C3%BCmr%C3%BCt) — Zümrüt (Be3Al2SiO6), beril mineralinin bir türü.
+- [Değerli taş](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F) — Değerli taş (mücevher, kıymetli taş, yarı kıymetli taş veya sadece mücevher de denir), kesildiğinde veya parlatıldığında mücevher veya diğer süs eşyaları yapmak için kullanılan mineral kristal parçasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCcevher) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pectoral_and_Necklace_of_Sithathoryunet_with_the_Name_of_Senwosret_II_MET_DT531.jpg)*
 
@@ -58,7 +64,12 @@ Mücevherler çok çeşitli malzemelerden yapılabilir. Değerli taşlar ve kehr
 
 Kuyumculuk, altın başta olmak üzere değerli metal ve taşların işlenerek takı ve yatırım aracı olarak kullanılan (devlet altınları gibi) eserlere (kuyum) dönüştürülmesi sanatıdır. Bu eserlerin ticareti de kuyumculuk olarak adlandırılır.
 
-**Komşu kavramlar:** [Kuyum](https://tr.wikipedia.org/wiki/Kuyum) · [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) · [Metal](https://tr.wikipedia.org/wiki/Metal) · [Değerli taş](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F)
+**Komşu kavramlar:**
+
+- [Kuyum](https://tr.wikipedia.org/wiki/Kuyum) — Altın, gümüş, platin, bronz gibi cevherleri ham halden işlenmiş hale getirme işlemine kuyum denir.
+- [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) — Altın, kimyasal bir elementtir; kimyasal sembolü Au (Latince aurum'dan), atom numarası 79'dur.
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
+- [Değerli taş](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F) — Değerli taş (mücevher, kıymetli taş, yarı kıymetli taş veya sadece mücevher de denir), kesildiğinde veya parlatıldığında mücevher veya diğer süs eşyaları yapmak için kullanılan mineral kristal parçasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuyumculuk) · CC BY-SA 4.0 — Görsel: Kamal-ol-molk · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goldworker_in_Baghdad.jpg)*
 
@@ -78,7 +89,13 @@ Orta Çağ'a gelindiğindeyse yüzük işçiliği çok büyük değişmeler gös
 
 **Maddenin ana başlıkları:** Nişan yüzüğü · Alyans · Mesleğin bir işareti olarak yüzükler · Diğer yüzük çeşitleri
 
-**Komşu kavramlar:** [Nişan](https://tr.wikipedia.org/wiki/Ni%C5%9Fan) · [Evlilik](https://tr.wikipedia.org/wiki/Evlilik) · [Takı](https://tr.wikipedia.org/wiki/Tak%C4%B1) · [Tunç Çağı](https://tr.wikipedia.org/wiki/Tun%C3%A7_%C3%87a%C4%9F%C4%B1) · [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n)
+**Komşu kavramlar:**
+
+- [Nişan](https://tr.wikipedia.org/wiki/Ni%C5%9Fan) — Nişan, evlenme yaşına gelmiş kız ve erkeklerin aileleri ve yakın dostları tarafından yörenin örf ve âdetleri doğrultusunda evleneceklerine ilişkin bir çeşit söz vermedir.
+- [Evlilik](https://tr.wikipedia.org/wiki/Evlilik) — Evlilik, hemen hemen tüm kültürlerde evrensel olarak yer edinmiş, evli çift ile sahip olabilecekleri çocuklar arasında haklar ve yükümlülükler içeren; ve yasalar, kurallar, gelenekler, inançlar ve tutumlarla…
+- [Takı](https://tr.wikipedia.org/wiki/Tak%C4%B1) — Mücevher; altın, gümüş gibi değerli madenler ve elmas, zümrüt gibi değerli taşlar kullanılarak yapılan; genellikle vücuda veya elbiselere takılan; kolye, küpe, yüzük vb. süs eşyasıdır.
+- [Tunç Çağı](https://tr.wikipedia.org/wiki/Tun%C3%A7_%C3%87a%C4%9F%C4%B1) — Tunç Çağı veya Bronz Çağı, bölgeden bölgeye fark etmekle birlikte yaklaşık olarak MÖ 3300'den MÖ 1200'e kadar süren, bronz kullanımı, bazı bölgelerde yazı'nın varlığı ve diğer erken kentsel uygarlığın özellikleriyle…
+- [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) — Altın, kimyasal bir elementtir; kimyasal sembolü Au (Latince aurum'dan), atom numarası 79'dur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%BCz%C3%BCk) · CC BY-SA 4.0 — Görsel: Anonymous (Category:Roman Empire)Unknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roman_-_Crouching_Venus_-_Walters_421007_-_Three_Quarter.jpg)*
 
@@ -96,7 +113,13 @@ Küçük bronz heykellerin dökümünde kullanılan adımlar oldukça standartla
 
 **Maddenin ana başlıkları:** İşlemler
 
-**Komşu kavramlar:** [Balmumu](https://tr.wikipedia.org/wiki/Balmumu) · [Döküm](https://tr.wikipedia.org/wiki/D%C3%B6k%C3%BCm) · [Hassas döküm](https://tr.wikipedia.org/wiki/Hassas_d%C3%B6k%C3%BCm) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F)
+**Komşu kavramlar:**
+
+- [Balmumu](https://tr.wikipedia.org/wiki/Balmumu) — Bal mumu, arıların peteklerini yapmak için karın halkalarında (segmentlerde) bulunan balmumu bezlerinden salgıladıkları yumuşak sarı veya daha koyu madde.
+- [Döküm](https://tr.wikipedia.org/wiki/D%C3%B6k%C3%BCm) — Döküm, metal işçiliği ve mücevher yapımında, sıvı bir metalin (genellikle bir pota ile) amaçlanan şeklin negatif bir izlenimini (yani, 3 boyutlu negatif görüntü) içeren bir kalıba döküldüğü ve metalurji ve malzeme…
+- [Hassas döküm](https://tr.wikipedia.org/wiki/Hassas_d%C3%B6k%C3%BCm) — Hassas döküm tekniği binlerce yıl geriye uzanır.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) — Gümüş, elementlerin periyodik tablosunda simgesi Ag (Ag sembolü Latince argentum kelimesinden gelir) olan, beyaz, parlak, değerli bir metalik element.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Balmumu_d%C3%B6k%C3%BCm_tekni%C4%9Fi) · CC BY-SA 4.0 — Görsel: originally User:Jonkerr, redone by User:H Padleckas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bronze_casting_by_the_Lost_Wax_Method.png)*
 

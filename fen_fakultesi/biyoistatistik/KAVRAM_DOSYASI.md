@@ -42,7 +42,12 @@ Biyoistatistik, biyolojik araştırmalarda nedensellik varsayımlarının geçer
 
 Biyolojik bilimlerle ilgili araştırmalarda öngörülen varsayımın geçerliliğinin bilimsel kabulü için "gerçeklemenin (doğruluğu kanıtlama işleminin)" biyoistatistik yaklaşımlar ve değerlendirmelerle yapılmış olması gerekir. Tıp bilimlerinde böylesi bir "kabul" için araştırmanın "hata payının" en fazla %5 (p &lt; 0.05) olması gerekmektedir.
 
-**Komşu kavramlar:** [Varsayım](https://tr.wikipedia.org/wiki/Varsay%C4%B1m) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Hata payı](https://tr.wikipedia.org/wiki/Hata_pay%C4%B1) · [İstatistik](https://tr.wikipedia.org/wiki/%C4%B0statistik)
+**Komşu kavramlar:**
+
+- [Varsayım](https://tr.wikipedia.org/wiki/Varsay%C4%B1m) — Hipotez ya da varsayım, bilimsel yöntemde olaylar arasında ilişkiler kurmak ve olayları bir nedene bağlamak üzere tasarlanan ve geçerli sayılan bir önermedir.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Hata payı](https://tr.wikipedia.org/wiki/Hata_pay%C4%B1) — Hata marjı ya da hata payı bir anketin sonuçlarındaki rastgele örnekleme hatası miktarını ifade eden bir istatistiktir.
+- [İstatistik](https://tr.wikipedia.org/wiki/%C4%B0statistik) — İstatistik veya sayım bilimi, belirli bir amaç için veri toplama, tablo ve grafiklerle özetleme, sonuçları yorumlama, sonuçların güven derecelerini açıklama, örneklerden elde edilen sonuçları kitle için genelleme,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Biyoistatistik) · CC BY-SA 4.0 — Görsel: Eyoungstrom · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arlene_substance_use_nomogram_example.png)*
 
@@ -64,7 +69,13 @@ Normal dağılım istatistik biliminin birçok alanında kullanılmaktadır. Ör
 
 **Maddenin ana başlıkları:** Tarihçe · Karakteristikler · Özellikleri · İlişkili dağılımlar · Betimsel ve çıkarımsal istatistikler
 
-**Komşu kavramlar:** [Olasılık](https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k) · [Ortalama](https://tr.wikipedia.org/wiki/Ortalama) · [Aritmetik ortalama](https://tr.wikipedia.org/wiki/Aritmetik_ortalama) · [Varyans](https://tr.wikipedia.org/wiki/Varyans) · [Standart normal dağılım](https://tr.wikipedia.org/wiki/Standart_normal_da%C4%9F%C4%B1l%C4%B1m)
+**Komşu kavramlar:**
+
+- [Olasılık](https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k) — Olasılık ya da ihtimaliyet, bir şeyin olmasının veya olmamasının matematiksel değeri veya olabilirlik yüzdesi, değeridir.
+- [Ortalama](https://tr.wikipedia.org/wiki/Ortalama) — Ortalama veya merkezsel konum ölçüleri, istatistik bilim dalında ve veri analizinde kullanılan bir veri dizisinin orta konumunu, tek bir sayı ile ifade eden betimsel istatistik ölçüsüdür.
+- [Aritmetik ortalama](https://tr.wikipedia.org/wiki/Aritmetik_ortalama) — Aritmetik ortalama, bir sayı dizisindeki elemanların toplamının eleman sayısına bölünmesi ile elde edilir.
+- [Varyans](https://tr.wikipedia.org/wiki/Varyans) — Olasılık kuramı ve istatistik bilim dallarında varyans bir rassal değişken, bir olasılık dağılımı veya örneklem için istatistiksel yayılımın, mümkün bütün değerlerin beklenen değer veya ortalamadan uzaklıklarının…
+- [Standart normal dağılım](https://tr.wikipedia.org/wiki/Standart_normal_da%C4%9F%C4%B1l%C4%B1m) — Normal dağılım kullanılarak bazı olasılık değerlerini hesaplamak zor ve zahmetli olabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Normal_da%C4%9F%C4%B1l%C4%B1m) · CC BY-SA 4.0 — Görsel: Inductiveload · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg)*
 
@@ -84,7 +95,13 @@ with ti a time when at least one event happened, di the number of events (e.g., 
 
 **Maddenin ana başlıkları:** Basic concepts · Problem definition · Derivation of the Kaplan–Meier estimator · Benefits and limitations · Statistical considerations · Software
 
-**Komşu kavramlar:** [Estimator](https://en.wikipedia.org/wiki/Estimator) · [Statistic](https://en.wikipedia.org/wiki/Statistic) · [Survival function](https://en.wikipedia.org/wiki/Survival_function) · [Frugivore](https://en.wikipedia.org/wiki/Frugivore) · [Edward L. Kaplan](https://en.wikipedia.org/wiki/Edward_L._Kaplan)
+**Komşu kavramlar:**
+
+- [Estimator](https://en.wikipedia.org/wiki/Estimator) — In statistics, an estimator is a rule for calculating an estimate of a given quantity based on observed data: thus the rule (the estimator), the quantity of interest (the estimand) and its result (the estimate) are…
+- [Statistic](https://en.wikipedia.org/wiki/Statistic) — A statistic is any quantity computed from values in a sample which is considered for a statistical purpose.
+- [Survival function](https://en.wikipedia.org/wiki/Survival_function) — The survival function is a function that gives the probability that a patient, device, or other object of interest will survive past a certain time.
+- [Frugivore](https://en.wikipedia.org/wiki/Frugivore) — A frugivore ( FROO-jih-vor) is an animal that thrives mostly on fruits.
+- [Edward L. Kaplan](https://en.wikipedia.org/wiki/Edward_L._Kaplan) — Edward Lynn Kaplan (May 11, 1920 – September 26, 2006) was a mathematician most famous for the Kaplan–Meier estimator, developed together with Paul Meier.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Kaplan%E2%80%93Meier_estimator) · CC BY-SA 4.0 — Görsel: Bpmcneilly · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaplan-Meier_Plot.svg)*
 
@@ -102,7 +119,13 @@ Klinik çalışmaların maliyetleri onaylanan ilaç başına milyarlarca dolar a
 
 **Maddenin ana başlıkları:** Genel bakış · Tarihçe · Türler · Çalışma tasarımı · Yönetim · Analiz · Etik konular · Güvenlik
 
-**Komşu kavramlar:** [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Tıbbi cihaz](https://tr.wikipedia.org/wiki/T%C4%B1bbi_cihaz) · [Klinik çalışma tasarımı](https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma_tasar%C4%B1m%C4%B1) · [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) · [İlaç endüstrisi](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi)
+**Komşu kavramlar:**
+
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Tıbbi cihaz](https://tr.wikipedia.org/wiki/T%C4%B1bbi_cihaz) — Tıbbi cihaz, üreticisi tarafından özellikle teşhis veya terapötik amaçlı kullanılmak üzere tasarlanan ve doğru uygulanması için gerekli olan tıbbi yazılım da dahil olmak üzere, tek başına veya kombinasyon halinde…
+- [Klinik çalışma tasarımı](https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma_tasar%C4%B1m%C4%B1) — Klinik çalışma tasarımı, insan üzerinde tıbbi, klinik ve diğer araştırma türlerinde (örneğin epidemiyolojik) gözlemsel çalışmaların yanı sıra deneme ve deneylerin biçimlendirilmesidir.
+- [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) — Biyoteknoloji; hücre ve doku biyolojisi kültürü, moleküler biyoloji, mikrobiyoloji, genetik, fizyoloji ve biyokimya gibi doğa bilimlerinin yanı sıra makine mühendisliği, elektrik-elektronik mühendisliği ve bilgisayar…
+- [İlaç endüstrisi](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi) — İlaç endüstrisi, hastalıkları iyileştirmek, önlemek veya semptomları hafifletmek amacıyla hastalara uygulanacak ilaç olarak kullanılmak üzere farmasötik ilaçları keşfeden, geliştiren, üreten ve pazarlayan bir tıp…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Klinik_%C3%A7al%C4%B1%C5%9Fma) · CC BY-SA 4.0 — Görsel: NIAID · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg)*
 

@@ -44,7 +44,13 @@ Boğa damızlık olarak, öküz ise iş ve besi hayvanı olarak kullanılır. Or
 
 **Maddenin ana başlıkları:** İsimlendirme · Evcilleştirilme
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [At](https://tr.wikipedia.org/wiki/At) · [Memeliler](https://tr.wikipedia.org/wiki/Memeliler) · [Çift toynaklılar](https://tr.wikipedia.org/wiki/%C3%87ift_toynakl%C4%B1lar) · [Artiodactyla](https://tr.wikipedia.org/wiki/Artiodactyla)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [At](https://tr.wikipedia.org/wiki/At) — At (Equus ferus caballus), atgiller (Equidae) ailesine (familya) ait otobur bir toynaklı memeli.
+- [Memeliler](https://tr.wikipedia.org/wiki/Memeliler) — Memeliler (Latince: Mammalia), hayvanlar aleminin insanların da dâhil olduğu, dişilerinde bulunan meme bezleri ve hem dişi hem erkek bireylerinde bulunan ter bezleri, kıl, işitmede kullanılan üç orta kulak kemiği ve…
+- [Çift toynaklılar](https://tr.wikipedia.org/wiki/%C3%87ift_toynakl%C4%B1lar) — Çift toynaklılar (Latince: Artiodactyla veya Cetartiodactyla), memelilerin eteneliler (Placentalia) infra sınıfına ait bir takım.
+- [Artiodactyla](https://tr.wikipedia.org/wiki/Artiodactyla) — Çift toynaklılar (Latince: Artiodactyla veya Cetartiodactyla), memelilerin eteneliler (Placentalia) infra sınıfına ait bir takım.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) · CC BY-SA 4.0 — Görsel: Kim Hansen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg)*
 
@@ -58,7 +64,13 @@ Süt çiftliği, uzun vadeli süt ve süt ürünleri üretimi için kurulan bir 
 
 Süt çiftlikleri tipik olarak yüksek verimli sağmal ineklerden oluşur. Ticari süt hayvancılığında kullanılan diğer hayvanlar arasında keçiler, koyunlar, marallar, mandalar ve develer bulunur. İtalya'da eşek mandıraları, bebekler için alternatif bir süt kaynağı üretir.
 
-**Komşu kavramlar:** [Süt](https://tr.wikipedia.org/wiki/S%C3%BCt) · [Süt ürünleri](https://tr.wikipedia.org/wiki/S%C3%BCt_%C3%BCr%C3%BCnleri) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Sağım](https://tr.wikipedia.org/wiki/Sa%C4%9F%C4%B1m) · [Keçi](https://tr.wikipedia.org/wiki/Ke%C3%A7i)
+**Komşu kavramlar:**
+
+- [Süt](https://tr.wikipedia.org/wiki/S%C3%BCt) — Süt, memelilerin meme bezleri tarafından üretilen beyaz sıvı bir besindir.
+- [Süt ürünleri](https://tr.wikipedia.org/wiki/S%C3%BCt_%C3%BCr%C3%BCnleri) — Bu liste, farklı ülke ve bölgelerin yaygın süt ve süt ürünleri listesidir.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Sağım](https://tr.wikipedia.org/wiki/Sa%C4%9F%C4%B1m) — Sağım, sığır, manda, insan, keçi, koyun ve daha nadiren deve, at ve eşeklerin meme bezlerinden sütün çıkarılması eylemidir.
+- [Keçi](https://tr.wikipedia.org/wiki/Ke%C3%A7i) — Keçi ya da evcil keçi (Capra aegagrus hircus), boynuzlugiller (Bovidae) familyasının Caprinae alt familyasından Capra aegagrus hircus alt türünü oluşturan çift toynaklılara verilen ad. Evcil keçiler, Doğu Avrupa ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C3%BCt_%C3%A7iftli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Quentin Melson · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:5F9A4124.jpg)*
 
@@ -72,7 +84,12 @@ Holstein olarak da bilinen siyah alaca, Hollanda kökenli bir süt ineği ırkı
 
 Canlı ağırlığı, bakım ve besleme şartlarına bağlı olarak değişmekle birlikte ineklerde 500-700, boğalarda ise 800–1000 kg'dır. Vasat işletme koşullarında %3.5 yağlı 4 ton dolayında laktasyon verimine sahiptir. İnce, yumuşak ve elastiki bir deriye sahiptir. Baş uzun, dar ve kuru görünüşlüdür.
 
-**Komşu kavramlar:** [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) · [Süt ineği](https://tr.wikipedia.org/wiki/S%C3%BCt_ine%C4%9Fi) · [Besleme](https://tr.wikipedia.org/wiki/Besleme) · [Laktasyon](https://tr.wikipedia.org/wiki/Laktasyon)
+**Komşu kavramlar:**
+
+- [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) — Hollanda (Felemenkçe: ), Karayipler'de denizaşırı toprakları olan Kuzeybatı Avrupa'da bir ülkedir.
+- [Süt ineği](https://tr.wikipedia.org/wiki/S%C3%BCt_ine%C4%9Fi) — Süt sığırı veya sütlük inekler süt üretimi ve yavru (buzağı) doğurması için yetiştirilen sığırlardır.
+- [Besleme](https://tr.wikipedia.org/wiki/Besleme) — RSS, genellikle haber sağlayıcıları, bloglar ve podcastlar tarafından kullanılan, yeni eklenen içeriğin kolaylıkla takip edilmesini sağlayan bir web sayfası bildirimcisidir.
+- [Laktasyon](https://tr.wikipedia.org/wiki/Laktasyon) — Dişi memelilerin tamamına yakını doğurduktan sonra meme bezlerinden süt salgılayarak yavrularını beslerler.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Siyah_alaca) · CC BY-SA 4.0 — Görsel: Hayden Soloviev · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee,_Quebec.jpg)*
 
@@ -84,7 +101,13 @@ Canlı ağırlığı, bakım ve besleme şartlarına bağlı olarak değişmekle
 
 Etçi sığır et (sığır eti ve dana eti) üretimi, damızlık ve dölleme için yetiştirilen sığırlardır. Dünyada en eski ve en yaygın hayvancılık kollarından biridir. Özellikle boğa ve öküz ırkları et endüstrisinde fazla tercih edilir. Etçi sığırlar, köylüler tarafından veya ticari çiftliklerde beslenilebilir.
 
-**Komşu kavramlar:** [Et](https://tr.wikipedia.org/wiki/Et) · [Sığır](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) · [Sığır eti](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r_eti) · [Dana eti](https://tr.wikipedia.org/wiki/Dana_eti) · [Dölleme](https://tr.wikipedia.org/wiki/D%C3%B6lleme)
+**Komşu kavramlar:**
+
+- [Et](https://tr.wikipedia.org/wiki/Et) — Et, hayvanlarda deri ile kemik arasındaki kas ve yağdan oluşan tabakaya, kasaplıkta ise hayvanlardan sağlanan kaslardan oluşmuş besin maddesine denir.
+- [Sığır](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) — Sığır (Latince: Bos primigenius taurus veya Bos taurus), memeliler (Mammalia) sınıfının, çift toynaklılar (Artiodactyla) takımının, boynuzlugiller (Bovidae) familyasının sığırlar (Bovinae) alt familyasından evcil…
+- [Sığır eti](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r_eti) — Sığır eti, sığırlardan (Bovinae), özellikle de etçi sığır ve diğer sığırlardan elde edilen ettir.
+- [Dana eti](https://tr.wikipedia.org/wiki/Dana_eti) — Dana eti, sığırların yavrusu olan danalardan elde edilen et. Avrupa, Amerika ve Avustralya'da yemeklerde en çok tercih edilen et cinsidir.
+- [Dölleme](https://tr.wikipedia.org/wiki/D%C3%B6lleme) — Dölleme ya da tohumlama eşeyli üreyen canlılarda üremek ya da dişiyi döllemek amacıyla, spermin dişi üreme sistemine girişi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Et%C3%A7i_s%C4%B1%C4%9F%C4%B1r) · CC BY-SA 4.0 — Görsel: agriflanders · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WhiteBull.jpg)*
 

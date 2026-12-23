@@ -43,7 +43,11 @@ Tekniğin Türkiye'de tanınmasını ve Türkçeye girmesini sağlayan ilk eser 
 
 Zihin haritaları sadece not tutma sistemi olarak değil, düşünceleri oluşturmak, görselleştirmek, tasarlamak ve sınıflandırmak ile birlikte, eğitim alanında, organizasyonda, problem çözümünde ve karar alma süreçlerinde de etkin olarak kullanılmaktadır.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Tony Buzan](https://tr.wikipedia.org/wiki/Tony_Buzan) · [Memoriad](https://tr.wikipedia.org/wiki/Memoriad)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Tony Buzan](https://tr.wikipedia.org/wiki/Tony_Buzan) — Anthony Peter Buzan (2 Haziran 1942 – 13 Nisan 2019), İngiliz yazar, klinik psikolog ve yayımcıdır.
+- [Memoriad](https://tr.wikipedia.org/wiki/Memoriad) — Memoriad, hafıza ve beyin sporcularının "hafıza", "zihinsel matematik" ve "hızlı okuma" gibi üç ayrı kategoride yarıştıkları kâr amacı gütmeyen bir beyin sporları organizasyondur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Zihin_haritas%C4%B1) · CC BY-SA 4.0 — Görsel: Maen K. Househ · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cubital_Fossa2.png)*
 
@@ -61,7 +65,10 @@ R bellekte tutma, S belleğin göreli kuvvetli ve t zamandır.
 
 **Maddenin ana başlıkları:** Tarih
 
-**Komşu kavramlar:** [Bellek](https://tr.wikipedia.org/wiki/Bellek) · [İnsan beyni](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni)
+**Komşu kavramlar:**
+
+- [Bellek](https://tr.wikipedia.org/wiki/Bellek) — Bellek ya da hafıza, yaşananları, öğrenilen konuları, bunların geçmişle ilişkisini bilinçli olarak zihinde saklama gücüdür.
+- [İnsan beyni](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) — İnsan beyni, insan sinir sisteminin merkezi organıdır ve omurilikle birlikte merkezi sinir sistemini oluşturur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Unutma_e%C4%9Frisi) · CC BY-SA 4.0 — Görsel: Minja Klarić · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Krivulja_zaboravljanja_(tipi%C4%8Dna)-bs.png)*
 
@@ -87,7 +94,9 @@ Yıllar boyunca, bellek zorlukları yaşayan bireylerin daha iyi yardımcı olma
 
 **Maddenin ana başlıkları:** Aralıklı tekrarlama ile unutma eğrileri · Algoritmalar · Tarih
 
-**Komşu kavramlar:** [Öğrenme](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme)
+**Komşu kavramlar:**
+
+- [Öğrenme](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme) — Öğrenme, bireyin yaşantılar sonucu davranışlarda meydana gelen oldukça uzun süreli değişmelerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Aral%C4%B1kl%C4%B1_tekrarlama) · CC BY-SA 4.0 — Görsel: Ali00ABC · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anki_2.1.6_screenshot.png)*
 
@@ -107,7 +116,13 @@ Flashcards are an application of the testing effect, the finding that long-term 
 
 **Maddenin ana başlıkları:** Format · Psychology · History
 
-**Komşu kavramlar:** [Information](https://en.wikipedia.org/wiki/Information) · [Memorization](https://en.wikipedia.org/wiki/Memorization) · [Vocabulary](https://en.wikipedia.org/wiki/Vocabulary) · [Testing effect](https://en.wikipedia.org/wiki/Testing_effect) · [Long-term memory](https://en.wikipedia.org/wiki/Long-term_memory)
+**Komşu kavramlar:**
+
+- [Information](https://en.wikipedia.org/wiki/Information) — Information is an abstract concept that refers to something which has the power to inform.
+- [Memorization](https://en.wikipedia.org/wiki/Memorization) — Memorization (British English: memorisation) is the process of committing something to memory.
+- [Vocabulary](https://en.wikipedia.org/wiki/Vocabulary) — A vocabulary (also known as a lexicon) is a set of words, typically the set in a language or the set known to an individual.
+- [Testing effect](https://en.wikipedia.org/wiki/Testing_effect) — The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the learning period is devoted to retrieving…
+- [Long-term memory](https://en.wikipedia.org/wiki/Long-term_memory) — Long-term memory (LTM) is the stage of the Atkinson–Shiffrin memory model in which informative knowledge is held indefinitely.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Flashcard) · CC BY-SA 4.0 — Görsel: bfishadow · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flash_cards_for_language_learning.jpg)*
 

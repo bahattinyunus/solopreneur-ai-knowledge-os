@@ -46,7 +46,13 @@ Geological engineers are also concerned with the analysis of past and future gro
 
 **Maddenin ana başlıkları:** History · Education · Specializations · Job responsibilities · Professional associations and licensing · Professional Societies · Distinction from engineering geology
 
-**Komşu kavramlar:** [Engineering](https://en.wikipedia.org/wiki/Engineering) · [Civil engineering](https://en.wikipedia.org/wiki/Civil_engineering) · [Mining](https://en.wikipedia.org/wiki/Mining) · [Environmental engineering](https://en.wikipedia.org/wiki/Environmental_engineering) · [Forestry](https://en.wikipedia.org/wiki/Forestry)
+**Komşu kavramlar:**
+
+- [Engineering](https://en.wikipedia.org/wiki/Engineering) — Engineering is the practice of systematically applying natural science and mathematics to design and improve systems, devices, or processes that solve problems under constraints.
+- [Civil engineering](https://en.wikipedia.org/wiki/Civil_engineering) — Civil engineering is a professional engineering discipline that deals with the design, construction, and maintenance of the physical and naturally built environment, including public works such as roads, bridges,…
+- [Mining](https://en.wikipedia.org/wiki/Mining) — Mining is the extraction of geological materials and minerals from Earth's surface.
+- [Environmental engineering](https://en.wikipedia.org/wiki/Environmental_engineering) — Environmental engineering is a professional engineering discipline related to environmental science.
+- [Forestry](https://en.wikipedia.org/wiki/Forestry) — Forestry is the science and craft of creating, managing, planting, using, conserving and repairing forests and woodlands for associated resources for human and environmental benefits.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Geological_engineering) · CC BY-SA 4.0 — Görsel: RockDocDrDay · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rock_tunnel_and_rockfall_fence.jpg)*
 
@@ -58,7 +64,9 @@ Geological engineers are also concerned with the analysis of past and future gro
 
 Çekirdek numunesi, belirli makinelerin yardımıyla yer kabuğunun delinmesi ile alınan bir numunedir. Jeolojik araştırmalarda kullanılmaktadır.
 
-**Komşu kavramlar:** [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji)
+**Komşu kavramlar:**
+
+- [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ekirdek_numunesi) · CC BY-SA 4.0 — Görsel: Blastcube · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diamond_Core.jpeg)*
 
@@ -80,7 +88,9 @@ Eğim atımlı faylarda hareket fay düzleminin eğimi boyunca aşağıya ve yuk
 
 **Maddenin ana başlıkları:** Fayların ortak özellikleri · Fay tipleri · Eğim atımlı faylar · Doğrultu atımlı faylar · Oblik atımlı faylar · Resimler
 
-**Komşu kavramlar:** [Deprem](https://tr.wikipedia.org/wiki/Deprem)
+**Komşu kavramlar:**
+
+- [Deprem](https://tr.wikipedia.org/wiki/Deprem) — Deprem, yer sarsıntısı, seizma veya zelzele, yer kabuğunda beklenmedik bir anda ortaya çıkan enerji sonucunda meydana gelen sismik dalgalanmalar ve bu dalgaların yeryüzünü sarsması olayıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fay) · CC BY-SA 4.0 — Görsel: NASA Earth Observatory images by Robert Simmon and Jesse Allen, using… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piqiang_Fault,_China_detail.jpg)*
 
@@ -98,7 +108,13 @@ Eğimlerin fazla olduğu sahalarda heyelan riski artmaktadır. Bazı sahalarda f
 
 **Maddenin ana başlıkları:** Görülüş nedenleri · Türler · Genel olarak heyelan tipleri · Tsunami Nedenleri · İlgili Fenomenler · Heyelan Analiz Haritalama · Tarih Öncesi Heyelanlar · Tarihi Heyelanlar
 
-**Komşu kavramlar:** [Toprak](https://tr.wikipedia.org/wiki/Toprak) · [Su](https://tr.wikipedia.org/wiki/Su) · [Topoğrafya](https://tr.wikipedia.org/wiki/Topo%C4%9Frafya) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Karadeniz Bölgesi](https://tr.wikipedia.org/wiki/Karadeniz_B%C3%B6lgesi)
+**Komşu kavramlar:**
+
+- [Toprak](https://tr.wikipedia.org/wiki/Toprak) — Toprak, bitki örtüsünün beslendiği kaynakların ana deposudur.
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Topoğrafya](https://tr.wikipedia.org/wiki/Topo%C4%9Frafya) — Topoğrafya veya yerbetim, bir kara parçasının doğal engebe ve özelliklerini kâğıt üzerinde çizgilerle gösterme işi.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Karadeniz Bölgesi](https://tr.wikipedia.org/wiki/Karadeniz_B%C3%B6lgesi) — Karadeniz Bölgesi, ismini Karadeniz'den alan, Sakarya Ovası'nın doğusundan Gürcistan sınırına kadar uzanan Türkiye'nin yedi coğrafi bölgesinden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Heyelan) · CC BY-SA 4.0 — Görsel: Galeria del Ministerio de Defensa del Perú · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landslide_in_Cusco,_Peru_-_2018.jpg)*
 

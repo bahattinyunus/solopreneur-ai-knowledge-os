@@ -46,7 +46,13 @@ Kore alfabesi temelde 14 ünsüz, 10 ünlüden oluşur. Ayrıca 11 tane yarı ü
 
 **Maddenin ana başlıkları:** Yazışma çizelgesi · Hangıl'ın yazımı
 
-**Komşu kavramlar:** [Kore](https://tr.wikipedia.org/wiki/Kore) · [Korece](https://tr.wikipedia.org/wiki/Korece) · [Sejong](https://tr.wikipedia.org/wiki/Sejong) · [Koreliler](https://tr.wikipedia.org/wiki/Koreliler) · [15. yüzyıl](https://tr.wikipedia.org/wiki/15._y%C3%BCzy%C4%B1l)
+**Komşu kavramlar:**
+
+- [Kore](https://tr.wikipedia.org/wiki/Kore) — Kore, Doğu Asya'da bir bölge. 1945'ten beri iki ayrı bağımsız devlete bölünmüş durumdadır: Kuzey Kore (resmen "Kore Demokratik Halk Cumhuriyeti") ve Güney Kore (resmen "Kore Cumhuriyeti").
+- [Korece](https://tr.wikipedia.org/wiki/Korece) — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili.
+- [Sejong](https://tr.wikipedia.org/wiki/Sejong) — Sejong (Korece: 세종; Hanja: 世宗; 15 Mayıs 1397 – 30 Mart 1450), kişisel adıyla Yi To (이도; 李祹), yaygın olarak Büyük Sejong (세종대왕; 世宗大王), Kore'nin Joseon Hanedanı'nın dördüncü hükümdarıdır ve Kore tarihinin en önemli…
+- [Koreliler](https://tr.wikipedia.org/wiki/Koreliler) — Koreliler, Kore ve Güneybatı Mançurya kökenli Doğu Asyalı bir etnik gruptur.
+- [15. yüzyıl](https://tr.wikipedia.org/wiki/15._y%C3%BCzy%C4%B1l) — 15. yüzyıl, Jülyen takvimine göre 1 Ocak 1401'den 31 Aralık 1500'e kadar olan dönemi kapsayan yüzyıldır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hang%C4%B1l) · CC BY-SA 4.0 — Görsel: metalslick · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hangul_chosongul_fontembed.svg)*
 
@@ -66,7 +72,13 @@ Kore'nin Konfüçyüsçü ve Neokonfüçyüsçü politikalarını güçlendirdi 
 
 **Maddenin ana başlıkları:** Tahta geçişi · Reformlar · Ailesi
 
-**Komşu kavramlar:** [Korece](https://tr.wikipedia.org/wiki/Korece) · [Hunmin Congım](https://tr.wikipedia.org/wiki/Hunmin_Cong%C4%B1m) · [Hangıl](https://tr.wikipedia.org/wiki/Hang%C4%B1l) · [Taejong](https://tr.wikipedia.org/wiki/Taejong) · [Tsushima Adası](https://tr.wikipedia.org/wiki/Tsushima_Adas%C4%B1)
+**Komşu kavramlar:**
+
+- [Korece](https://tr.wikipedia.org/wiki/Korece) — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili.
+- [Hunmin Congım](https://tr.wikipedia.org/wiki/Hunmin_Cong%C4%B1m) — Hunmin Congım, Kore yazı sistemi Hangıl'ın Coson Hanedanlığı zamanında Kral Secong tarafından halka tanıtılması için yazılan kitap.
+- [Hangıl](https://tr.wikipedia.org/wiki/Hang%C4%B1l) — Hangıl, Kore alfabesidir. Hangıl, Korecede "h-a-n-g-ı-l" [한글] harflerine tekabül eden Kore harfleriyle yazılır.
+- [Taejong](https://tr.wikipedia.org/wiki/Taejong) — Taejong (Korece: 태종, 太宗; 13 Haziran 1367-30 Mayıs 1422), Joseon Krallığı'nın üçüncü kralıdır.
+- [Tsushima Adası](https://tr.wikipedia.org/wiki/Tsushima_Adas%C4%B1) — Tsushima Adası (Japonca: 対馬 Tsushima), Kore Boğazı'nda Japonya'ya ait bir adadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sejong) · CC BY-SA 4.0 — Görsel: Bank of Korea · South Korean currency · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10000_won_banknote_(cropped).jpg)*
 
@@ -88,7 +100,13 @@ Koreliler tarih boyunca Hanja adını verdikleri Çince yazı karakterlerini kul
 
 **Maddenin ana başlıkları:** Sınıflandırma · Yazı sistemi · Fonoloji
 
-**Komşu kavramlar:** [Kore](https://tr.wikipedia.org/wiki/Kore) · [Güney Kore](https://tr.wikipedia.org/wiki/G%C3%BCney_Kore) · [한국어](https://tr.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4) · [Kuzey Kore](https://tr.wikipedia.org/wiki/Kuzey_Kore) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in)
+**Komşu kavramlar:**
+
+- [Kore](https://tr.wikipedia.org/wiki/Kore) — Kore, Doğu Asya'da bir bölge. 1945'ten beri iki ayrı bağımsız devlete bölünmüş durumdadır: Kuzey Kore (resmen "Kore Demokratik Halk Cumhuriyeti") ve Güney Kore (resmen "Kore Cumhuriyeti").
+- [Güney Kore](https://tr.wikipedia.org/wiki/G%C3%BCney_Kore) — Güney Kore, resmî adıyla Kore Cumhuriyeti (KC) (Korece: 대한민국, Daehan Mingug), Doğu Asya'da bir ülkedir.
+- [한국어](https://tr.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4) — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili.
+- [Kuzey Kore](https://tr.wikipedia.org/wiki/Kuzey_Kore) — Kuzey Kore (Korece: 조선; Choseon veya 북조선; Pukchoseon), resmî adıyla Kore Demokratik Halk Cumhuriyeti (KDHC) (Korece: 조선민주주의인민공화국; Hança: 朝鮮民主主義人民共和國; Çoson Mincucûi İnmin Konghuaguk), Doğu Asya'da bir ülkedir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Korece) · CC BY-SA 4.0 — Görsel: Great Brightstar · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hangugeo-Chosono.svg)*
 
@@ -102,7 +120,12 @@ Hunmin Congım, Kore yazı sistemi Hangıl'ın Coson Hanedanlığı zamanında K
 
 Halen 9 Ekim Güney Kore'de Hangıl Günü olarak kutlanmaktadır.
 
-**Komşu kavramlar:** [Kore](https://tr.wikipedia.org/wiki/Kore) · [Hangıl](https://tr.wikipedia.org/wiki/Hang%C4%B1l) · [Güney Kore](https://tr.wikipedia.org/wiki/G%C3%BCney_Kore) · [Sejong](https://tr.wikipedia.org/wiki/Sejong)
+**Komşu kavramlar:**
+
+- [Kore](https://tr.wikipedia.org/wiki/Kore) — Kore, Doğu Asya'da bir bölge. 1945'ten beri iki ayrı bağımsız devlete bölünmüş durumdadır: Kuzey Kore (resmen "Kore Demokratik Halk Cumhuriyeti") ve Güney Kore (resmen "Kore Cumhuriyeti").
+- [Hangıl](https://tr.wikipedia.org/wiki/Hang%C4%B1l) — Hangıl, Kore alfabesidir. Hangıl, Korecede "h-a-n-g-ı-l" [한글] harflerine tekabül eden Kore harfleriyle yazılır.
+- [Güney Kore](https://tr.wikipedia.org/wiki/G%C3%BCney_Kore) — Güney Kore, resmî adıyla Kore Cumhuriyeti (KC) (Korece: 대한민국, Daehan Mingug), Doğu Asya'da bir ülkedir.
+- [Sejong](https://tr.wikipedia.org/wiki/Sejong) — Sejong (Korece: 세종; Hanja: 世宗; 15 Mayıs 1397 – 30 Mart 1450), kişisel adıyla Yi To (이도; 李祹), yaygın olarak Büyük Sejong (세종대왕; 世宗大王), Kore'nin Joseon Hanedanı'nın dördüncü hükümdarıdır ve Kore tarihinin en önemli…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hunmin_Cong%C4%B1m) · CC BY-SA 4.0 — Görsel: Sejong the Great of Joseon · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hunminjeongum.jpg)*
 

@@ -46,7 +46,13 @@ A candidate who successfully completes the program and meets other professional 
 
 **Maddenin ana başlıkları:** History · CFA Charter · Curriculum · Efficacy of the CFA program · Global regulatory and legal recognition · Trademark disputes · List of CFA charterholders
 
-**Komşu kavramlar:** [Professional certification](https://en.wikipedia.org/wiki/Professional_certification) · [CFA Institute](https://en.wikipedia.org/wiki/CFA_Institute) · [Investment management](https://en.wikipedia.org/wiki/Investment_management) · [Business analysis](https://en.wikipedia.org/wiki/Business_analysis) · [Statistics](https://en.wikipedia.org/wiki/Statistics)
+**Komşu kavramlar:**
+
+- [Professional certification](https://en.wikipedia.org/wiki/Professional_certification) — Professional certification, trade certification, or professional designation, often called simply certification or qualification, is a designation earned by a person to assure qualification to perform a job or task.
+- [CFA Institute](https://en.wikipedia.org/wiki/CFA_Institute) — CFA Institute is an American, not-for-profit professional organization that provides finance education to investment professionals.
+- [Investment management](https://en.wikipedia.org/wiki/Investment_management) — Investment management (sometimes referred to more generally as financial asset management) is the professional asset management of various securities, including shareholdings, bonds, and other assets, such as real…
+- [Business analysis](https://en.wikipedia.org/wiki/Business_analysis) — Business analysis is a professional discipline focused on identifying business needs and determining solutions to business problems.
+- [Statistics](https://en.wikipedia.org/wiki/Statistics) — Statistics (from German: Statistik, orig. "description of a state, a country") is the discipline that concerns the collection, organization, analysis, interpretation, and presentation of data.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Chartered_Financial_Analyst) · CC BY-SA 4.0 — Görsel: Yeo123 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012_CFA_Level_3_curriculum.jpg)*
 
@@ -64,7 +70,13 @@ Wall Street bölgesi, toplam piyasa değeri bakımından dünyanın en büyük b
 
 **Maddenin ana başlıkları:** Popüler kültürde önemi
 
-**Komşu kavramlar:** [New York](https://tr.wikipedia.org/wiki/New_York) · [Broadway](https://tr.wikipedia.org/wiki/Broadway) · [East River](https://tr.wikipedia.org/wiki/East_River) · [Finans teknolojisi](https://tr.wikipedia.org/wiki/Finans_teknolojisi) · [Finans merkezi](https://tr.wikipedia.org/wiki/Finans_merkezi)
+**Komşu kavramlar:**
+
+- [New York](https://tr.wikipedia.org/wiki/New_York) — New York, genellikle New York City (NYC) olarak anılır, Amerika Birleşik Devletleri'nin en kalabalık şehridir.
+- [Broadway](https://tr.wikipedia.org/wiki/Broadway) — Broadway, New York eyaletinde bulunan bir cadde ve ana arterdir.
+- [East River](https://tr.wikipedia.org/wiki/East_River) — East River, Amerika Birleşik Devletleri'nin New York kentinden geçen bir haliçtir.
+- [Finans teknolojisi](https://tr.wikipedia.org/wiki/Finans_teknolojisi) — Finans teknolojisi, fintech veya fintek, finansal hizmetlerin sunumunda geleneksel finansal yöntemlerle rekabet etmeyi amaçlayan bir teknoloji ve yeniliktir.
+- [Finans merkezi](https://tr.wikipedia.org/wiki/Finans_merkezi) — Finans merkezi, bankalar, yatırım yöneticileri veya borsalar gibi ulusal veya uluslararası önemli finansal hizmet sağlayıcılarının bulunduğu bir merkezdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Wall_Street) · CC BY-SA 4.0 — Görsel: Ajay Suresh · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg)*
 
@@ -80,7 +92,10 @@ Tahvil, anonim şirketlerin kaynak bulmak amacıyla, ticaret ya da sermaye piyas
 
 **Maddenin ana başlıkları:** Genel bakış · Türkiye'de
 
-**Komşu kavramlar:** [Anonim şirket](https://tr.wikipedia.org/wiki/Anonim_%C5%9Firket) · [Sermaye piyasası](https://tr.wikipedia.org/wiki/Sermaye_piyasas%C4%B1)
+**Komşu kavramlar:**
+
+- [Anonim şirket](https://tr.wikipedia.org/wiki/Anonim_%C5%9Firket) — Anonim şirket (AŞ) ya da anonim ortaklık (AO); sermayesi ortak tarafından taahhüt edilmiş ve paylara bölünmüş olan, tüzel kişiliği haiz, borçlarından dolayı kendi mal varlığıyla sorumlu bulunan şirkettir.
+- [Sermaye piyasası](https://tr.wikipedia.org/wiki/Sermaye_piyasas%C4%B1) — Sermaye piyasası, uzun vadeli borçların (bir yıldan fazla) veya hisse senedi destekli menkul kıymetlerin alınıp satıldığı finansal bir piyasadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tahvil) · CC BY-SA 4.0 — Görsel: Jacob Cornelisz. van Neck (Necq) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg)*
 
@@ -100,7 +115,13 @@ Candlestick charts are most often used in technical analysis of equity and curre
 
 **Maddenin ana başlıkları:** History · Description · Usage · Heikin-Ashi candlesticks
 
-**Komşu kavramlar:** [Candle](https://en.wikipedia.org/wiki/Candle) · [Currency](https://en.wikipedia.org/wiki/Currency) · [Candle wick](https://en.wikipedia.org/wiki/Candle_wick) · [Technical analysis](https://en.wikipedia.org/wiki/Technical_analysis) · [Box plot](https://en.wikipedia.org/wiki/Box_plot)
+**Komşu kavramlar:**
+
+- [Candle](https://en.wikipedia.org/wiki/Candle) — A candle is an ignitable wick embedded in wax, or another flammable solid substance such as tallow, that provides light, and in some cases, a fragrance.
+- [Currency](https://en.wikipedia.org/wiki/Currency) — A currency is a standardized form of money used as a medium of exchange.
+- [Candle wick](https://en.wikipedia.org/wiki/Candle_wick) — A candle wick or lamp wick is usually made of braided cotton that holds the flame of a candle or oil lamp.
+- [Technical analysis](https://en.wikipedia.org/wiki/Technical_analysis) — In finance, technical analysis is an analysis methodology for analysing and forecasting the direction of prices through the study of past market data, primarily price and volume.
+- [Box plot](https://en.wikipedia.org/wiki/Box_plot) — In descriptive statistics, a box plot or boxplot is a method for demonstrating graphically the locality, spread and skewness groups of numerical data through their quartiles.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Candlestick_chart) · CC BY-SA 4.0 — Görsel: Probe-meteo.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Candlestick_chart_scheme_01-en.svg)*
 

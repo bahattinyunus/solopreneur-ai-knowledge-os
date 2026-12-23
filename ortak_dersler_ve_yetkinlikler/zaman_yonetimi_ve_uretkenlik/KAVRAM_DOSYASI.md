@@ -54,7 +54,10 @@ Seans bittiğinde, bir pomodoro'yu işaretlemek ve tamamlanan görevi kaydetmek
 
 Dört pomodoro'dan sonra 15-30 dakikalık uzun bir ara vermek.
 
-**Komşu kavramlar:** [Zaman yönetimi](https://tr.wikipedia.org/wiki/Zaman_y%C3%B6netimi) · [Zamanlayıcı](https://tr.wikipedia.org/wiki/Zamanlay%C4%B1c%C4%B1)
+**Komşu kavramlar:**
+
+- [Zaman yönetimi](https://tr.wikipedia.org/wiki/Zaman_y%C3%B6netimi) — Zaman yönetimi; üreticiliği ve verimliliği artırmak amaçlı olarak, belirli aktiviteler üzerinde harcanan zamanı bilinçli bir şekilde kontrol etme yöntemidir.
+- [Zamanlayıcı](https://tr.wikipedia.org/wiki/Zamanlay%C4%B1c%C4%B1) — Zamanlayıcı, zaman aralığını ölçmek için kullanılan özel bir saat türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pomodoro_Tekni%C4%9Fi) · CC BY-SA 4.0 — Görsel: The original uploader was Erato at Italian Wikinews. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg)*
 
@@ -72,7 +75,13 @@ Akış hızının sabit olmayıp, işlemin toplam süresinin sabit oluşu bu saa
 
 Soğuk iklimlerde su saatine göre daha yaygın kullanımı olduğu halde, kum saati gün boyunca zaman ölçümü için çok uygun bir gereç değildi. Bunun için, ya çok büyük yapılması ya da başında her an birinin beklemesi gerekiyordu. Bazı kum saatlerinde bulunan kadrandaki gösterge, saatin her baş aşağı edilişinde bir saat ileri alınıyordu. Yine de kum saati uzun bir dönem boyunca küçük zaman aralıklarının ölçülmesinde başarıyla kullanılmıştır.
 
-**Komşu kavramlar:** [Kum](https://tr.wikipedia.org/wiki/Kum) · [Saat](https://tr.wikipedia.org/wiki/Saat) · [Zaman](https://tr.wikipedia.org/wiki/Zaman) · [Pudra](https://tr.wikipedia.org/wiki/Pudra) · [Cıva](https://tr.wikipedia.org/wiki/C%C4%B1va)
+**Komşu kavramlar:**
+
+- [Kum](https://tr.wikipedia.org/wiki/Kum) — Kum; bölünmüş kaya ve mineral parçacıklarından oluşan granül bir malzemedir.
+- [Saat](https://tr.wikipedia.org/wiki/Saat) — Saat, zamanı ölçmeye yarayan alettir. İki farklı zaman arasındaki farkı insanlar tarafından oluşturulan ölçüler dahilinde ölçmeyi sağlar.
+- [Zaman](https://tr.wikipedia.org/wiki/Zaman) — Zaman veya vakit, ölçülmüş veya ölçülebilen bir dönem, uzaysal boyutu olmayan bir süreklilik.
+- [Pudra](https://tr.wikipedia.org/wiki/Pudra) — Pudra, makyaj malzemesi olarak kullanılan bir çeşit kozmetik ürün.
+- [Cıva](https://tr.wikipedia.org/wiki/C%C4%B1va) — Cıva sembolü "Hg" ve atom numarası 80 olan kimyasal element. "Hg" sembolü, Latincedeki hydrargyrum (sulu/sıvı gümüş) sözcüğünden gelir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kum_saati) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg)*
 

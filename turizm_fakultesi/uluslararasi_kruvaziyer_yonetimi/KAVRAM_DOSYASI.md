@@ -40,7 +40,13 @@ Deniz, Güneş'e ve kum bağlı klasik turizmden bıkan insanların alternatif a
 
 **Maddenin ana başlıkları:** Tarihçe · Gemi organizasyonu · Güvenlik · Çevresel etki
 
-**Komşu kavramlar:** [Turist](https://tr.wikipedia.org/wiki/Turist) · [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) · [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Casino](https://tr.wikipedia.org/wiki/Casino) · [Restoran](https://tr.wikipedia.org/wiki/Restoran)
+**Komşu kavramlar:**
+
+- [Turist](https://tr.wikipedia.org/wiki/Turist) — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) — Güneş, Güneş Sistemi'nin merkezinde yer alan bir yıldızdır.
+- [Turizm](https://tr.wikipedia.org/wiki/Turizm) — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- [Casino](https://tr.wikipedia.org/wiki/Casino) — Kumarhane ya da kasino, çok sayıda oyuncunun aynı anda kumar oynayabildiği, oyun makineleri ve masaları bulunan yapı.
+- [Restoran](https://tr.wikipedia.org/wiki/Restoran) — Restoran veya lokanta, ücret karşılığında müşterilere yemek ve içecek hazırlanıp servis edilen yer.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kruvaziyer) · CC BY-SA 4.0 — Görsel: W. Bulach · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0_7842_Oslo_-_F%C3%A4hrhafen.jpg)*
 
@@ -64,7 +70,13 @@ A common practice in the cruise industry in listing cruise ship transfers and or
 
 **Maddenin ana başlıkları:** Cruise lines · History · Regional industries · Overtourism
 
-**Komşu kavramlar:** [Cruise ships](https://en.wikipedia.org/wiki/Cruise_ships) · [Ports](https://en.wikipedia.org/wiki/Ports) · [Resorts](https://en.wikipedia.org/wiki/Resorts) · [Tour operators](https://en.wikipedia.org/wiki/Tour_operators) · [Holland America Line](https://en.wikipedia.org/wiki/Holland_America_Line)
+**Komşu kavramlar:**
+
+- [Cruise ships](https://en.wikipedia.org/wiki/Cruise_ships) — Cruise ships are large passenger ships used mainly for vacationing.
+- [Ports](https://en.wikipedia.org/wiki/Ports) — A port is a maritime facility comprising one or more wharves or loading areas, where ships load and discharge cargo and passengers.
+- [Resorts](https://en.wikipedia.org/wiki/Resorts) — A resort (in North American English) is a self-contained commercial establishment that aims to provide most of a vacationer's needs on the premises.
+- [Tour operators](https://en.wikipedia.org/wiki/Tour_operators) — A tour operator is a business that typically combines and organizes accommodations, meals, sightseeing and transportation components, in order to create a package tour.
+- [Holland America Line](https://en.wikipedia.org/wiki/Holland_America_Line) — Holland America Line N.V. (HAL) is an American cruise line.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cruise_industry) · CC BY-SA 4.0 — Görsel: RCraig09 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990-_Cruise_ship_passenger_count_-_annually.svg)*
 
@@ -76,7 +88,12 @@ A common practice in the cruise industry in listing cruise ship transfers and or
 
 Okyanus gemisi, Atlas Okyanusu'nu aşarak Avrupa ve Amerika arasında sefer yapan yolcu gemisi türüdür.
 
-**Komşu kavramlar:** [Atlas Okyanusu](https://tr.wikipedia.org/wiki/Atlas_Okyanusu) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Amerika](https://tr.wikipedia.org/wiki/Amerika) · [Yolcu gemisi](https://tr.wikipedia.org/wiki/Yolcu_gemisi)
+**Komşu kavramlar:**
+
+- [Atlas Okyanusu](https://tr.wikipedia.org/wiki/Atlas_Okyanusu) — IAtlas Okyanusu veya Atlantik Okyanusu, 106.460.000 km2 yüzölçümü ile Dünya'nın en büyük ikinci okyanusudur.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Amerika](https://tr.wikipedia.org/wiki/Amerika) — Amerika (İngilizce: Americas; İspanyolca ve Portekizce: América; Fransızca: Amérique) veya Amerika kıtası, Batı Yarımküre'de Yeni Dünya olarak adlandırılan bölgede, Kuzey Amerika, Orta Amerika, Güney Amerika ve bunlara…
+- [Yolcu gemisi](https://tr.wikipedia.org/wiki/Yolcu_gemisi) — Yolcu gemisi, birincil işlevi denizde yolcu taşımak olan bir ticaret gemisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okyanus_gemisi) · CC BY-SA 4.0 — Görsel: Thcipriani · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary.jpg)*
 

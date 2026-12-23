@@ -42,7 +42,10 @@ Kadastro, bir bölgedeki özel arsaların kaydıdır; bu arsalar sistematik şek
 
 **Maddenin ana başlıkları:** Etimoloji · Amaç · Tarih · Kadastral harita · Tapu kayıtları ile ilişki
 
-**Komşu kavramlar:** [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) · [Tapu sicili](https://tr.wikipedia.org/wiki/Tapu_sicili)
+**Komşu kavramlar:**
+
+- [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) — Türk Dil Kurumu (TDK), Türkiye'nin başkenti Ankara'da bulunan, Türk dili üzerine çalışmalar yapan ve eserler yayımlayan bir devlet bilim kurumudur.
+- [Tapu sicili](https://tr.wikipedia.org/wiki/Tapu_sicili) — Tapu; bir taşınmaz malın yüzölçümünü, numarasını (pafta, ada ve parsel olarak), mahallesini ve sahibini gösterir belgedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kadastro) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FR_schloss_kinsky.jpg)*
 
@@ -62,7 +65,10 @@ Teodolitler hassas araçlar oldukları için hesapladıkları ölçü değerleri
 
 Teodolitlerle ölçüm yapmak için yardımcı bir takım elemanlar gerekir. Bunlar mira, şakül, teodolit sehpası, gibi araçlardır.
 
-**Komşu kavramlar:** [Cam](https://tr.wikipedia.org/wiki/Cam) · [Fotoğraf](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf)
+**Komşu kavramlar:**
+
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Fotoğraf](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf) — Fotoğraf (Eski Yunanca Yunanca: φῶς (fos), Yunanca: φωτός (fotos)), “ışık (gök cisimlerinin)“, “aydınlık“ ve Yunanca: γράφειν (grafein), “çizmek“, “kazımak“, “resim yapmak“, "yazmak" kelimeleri birleştirilerek…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Teodolit) · CC BY-SA 4.0 — Görsel: en:User:Rolypolyman - Photo taken and uploaded by contributor. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SovietTheodolite.jpg)*
 
@@ -76,7 +82,12 @@ Yerölçüm, yeryüzünün büyüklüğü, biçimi, yerçekim alanları ve üzer
 
 Uygulamada en yaygın kullanımı, yeryüzü üzerinde varsayilan noktalar ağı ve yükseklikler aracılığı ile nesnelerin yerlerinin saptanmasıdır. Yerölçüm bu ve öteki uygulamalarında, matematik, gökbilim ve fizik ilkelerini çağdaş teknolojinin olanakları ile birleştirir.
 
-**Komşu kavramlar:** [Yeryüzü](https://tr.wikipedia.org/wiki/Yery%C3%BCz%C3%BC) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Gökbilim](https://tr.wikipedia.org/wiki/G%C3%B6kbilim) · [Fizik](https://tr.wikipedia.org/wiki/Fizik)
+**Komşu kavramlar:**
+
+- [Yeryüzü](https://tr.wikipedia.org/wiki/Yery%C3%BCz%C3%BC) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Gökbilim](https://tr.wikipedia.org/wiki/G%C3%B6kbilim) — Astronomi veya gök bilimi, gök cisimlerini ve evrende meydana gelen fiziksel olguları inceleyen bir doğa bilimidir.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yer%C3%B6l%C3%A7%C3%BCm) · CC BY-SA 4.0 — Görsel: Bureau of Land Management Derivative Work by TBP25 (Cropped) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:-BLMcareers_(21678771368)_crop.jpg)*
 
@@ -98,7 +109,13 @@ Coğrafi bilgi sistemleri (CBS), İngilizce Geographical Information Systems (GI
 
 **Maddenin ana başlıkları:** Kullanım alanları · Tarihi
 
-**Komşu kavramlar:** [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) · [Bilgi Sistemi](https://tr.wikipedia.org/wiki/Bilgi_Sistemi) · [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [CBS](https://tr.wikipedia.org/wiki/CBS) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya)
+**Komşu kavramlar:**
+
+- [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Bilgi Sistemi](https://tr.wikipedia.org/wiki/Bilgi_Sistemi) — Bilgi sistemi; bilgiyi toplamak, işlemek, depolamak ve dağıtmak için tasarlanmış biçimsel, sosyoteknik ve örgütsel bir sistemdir.
+- [Sistem](https://tr.wikipedia.org/wiki/Sistem) — Dizge ya da sistem, birbiriyle etkileşen veya ilişkili olan, bir bütün oluşturan cisim veya varlıkların bileşkesidir.
+- [CBS](https://tr.wikipedia.org/wiki/CBS) — Columbia Brodcasting System, Inc. (CBS) Amerikalı bir televizyon ve radyo kuruluşudur.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Co%C4%9Frafi_bilgi_sistemi) · CC BY-SA 4.0 — Görsel: original image: Geo arbo vectorization: Own work · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fig_4.4.svg)*
 

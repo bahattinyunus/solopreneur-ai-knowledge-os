@@ -46,7 +46,13 @@ GPS sistemi, var olan sistem üzerinde teknoloji ilerlemeleriyle ve yeni taleple
 
 **Maddenin ana başlıkları:** Tarihi · Temel GPS kavramı · Yapısı · Uygulama alanları · İletişim
 
-**Komşu kavramlar:** [ABD Savunma Bakanlığı](https://tr.wikipedia.org/wiki/ABD_Savunma_Bakanl%C4%B1%C4%9F%C4%B1) · [Beyaz Saray](https://tr.wikipedia.org/wiki/Beyaz_Saray) · [Al Gore](https://tr.wikipedia.org/wiki/Al_Gore) · [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) · [Küresel uydu seyrüsefer sistemi](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi)
+**Komşu kavramlar:**
+
+- [ABD Savunma Bakanlığı](https://tr.wikipedia.org/wiki/ABD_Savunma_Bakanl%C4%B1%C4%9F%C4%B1) — Savunma Bakanlığı (İngilizce: Department of Defense, USDOD, DOD, DoD) ya da ikincil adıyla Savaş Bakanlığı, Amerika Birleşik Devletleri Silahlı Kuvvetlerinden sorumlu olan Amerika Birleşik Devletleri hükûmetinin bir…
+- [Beyaz Saray](https://tr.wikipedia.org/wiki/Beyaz_Saray) — Beyaz Saray (İngilizce: The White House), Amerika Birleşik Devletleri başkanının resmî konutu ve çalışma yeridir.
+- [Al Gore](https://tr.wikipedia.org/wiki/Al_Gore) — Albert Arnold Gore Jr. (Albert A. Gore, Jr. veya kısaca Al Gore) (d. 31 Mart 1948, Washington, DC), Amerikalı siyaset adamı, iş insanı, belgesel film yapımcısı ve Nobel Barış Ödülü sahibi.
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
+- [Küresel uydu seyrüsefer sistemi](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi) — Küresel Konum Belirleme Sistemi (KKBS, İng.: Global Navigation Satellite Systems - GNSS), uydu konum belirleme sistemleri için kullanılan bir terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/GPS) · CC BY-SA 4.0 — Görsel: U.S. Air Force · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg)*
 
@@ -68,7 +74,13 @@ Coğrafi bilgi sistemleri (CBS), İngilizce Geographical Information Systems (GI
 
 **Maddenin ana başlıkları:** Kullanım alanları · Tarihi
 
-**Komşu kavramlar:** [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) · [Bilgi Sistemi](https://tr.wikipedia.org/wiki/Bilgi_Sistemi) · [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [CBS](https://tr.wikipedia.org/wiki/CBS) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya)
+**Komşu kavramlar:**
+
+- [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Bilgi Sistemi](https://tr.wikipedia.org/wiki/Bilgi_Sistemi) — Bilgi sistemi; bilgiyi toplamak, işlemek, depolamak ve dağıtmak için tasarlanmış biçimsel, sosyoteknik ve örgütsel bir sistemdir.
+- [Sistem](https://tr.wikipedia.org/wiki/Sistem) — Dizge ya da sistem, birbiriyle etkileşen veya ilişkili olan, bir bütün oluşturan cisim veya varlıkların bileşkesidir.
+- [CBS](https://tr.wikipedia.org/wiki/CBS) — Columbia Brodcasting System, Inc. (CBS) Amerikalı bir televizyon ve radyo kuruluşudur.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Co%C4%9Frafi_bilgi_sistemi) · CC BY-SA 4.0 — Görsel: original image: Geo arbo vectorization: Own work · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fig_4.4.svg)*
 
@@ -90,7 +102,13 @@ Küresel konum belirleme sistemlerinin askeri, sivil ve bilimsel amaçlı kullan
 
 **Maddenin ana başlıkları:** Küresel uydu navigasyon sistemleri
 
-**Komşu kavramlar:** [İng.](https://tr.wikipedia.org/wiki/%C4%B0ng.) · [Enlem](https://tr.wikipedia.org/wiki/Enlem) · [Boylam](https://tr.wikipedia.org/wiki/Boylam) · [Yerel saat](https://tr.wikipedia.org/wiki/Yerel_saat) · [Harita Genel Müdürlüğü](https://tr.wikipedia.org/wiki/Harita_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC)
+**Komşu kavramlar:**
+
+- [İng.](https://tr.wikipedia.org/wiki/%C4%B0ng.) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Enlem](https://tr.wikipedia.org/wiki/Enlem) — Enlem, Ekvator'un kuzeyindeki veya güneyindeki herhangi bir noktanın Ekvator'a olan açısal mesafesi.
+- [Boylam](https://tr.wikipedia.org/wiki/Boylam) — Boylam, başlangıç meridyeninin doğusundaki veya batısındaki herhangi bir noktanın açısal mesafesi.
+- [Yerel saat](https://tr.wikipedia.org/wiki/Yerel_saat) — Yerel saat ya da askerî terminolojiyle mahalli vasati zaman, herhangi bir meridyen üzerindeki gözlemcinin gözlediği güneş zamanı.
+- [Harita Genel Müdürlüğü](https://tr.wikipedia.org/wiki/Harita_Genel_M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC) — Harita Genel Müdürlüğü, Millî Savunma Bakanlığı'na bağlı kuruluş olarak asli görevi yurt savunması için gerekli tüm harita ve planların yapılması olan askeri bir birim iken, 2/7/2018 tarihli 703 sayılı KHK'nin 73 üncü…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi) · CC BY-SA 4.0 — Görsel: U.S. Air Force · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg)*
 
@@ -110,7 +128,10 @@ Uzaktan algılamanın gerçekleşebilmesi için 7 şartın yerine gelmesi gerekm
 
 **Maddenin ana başlıkları:** Özellikleri · Algılama · Algılayıcılar · Tarihçe · Kullanım alanları
 
-**Komşu kavramlar:** [Enerji](https://tr.wikipedia.org/wiki/Enerji) · [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z)
+**Komşu kavramlar:**
+
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
+- [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) — Göz, göz çukurunda bulunan, iri bir bilye büyüklüğünde, görmeyi sağlayan küremsi bir organdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uzaktan_alg%C4%B1lama) · CC BY-SA 4.0 — Görsel: NASA/JPL · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Death-valley-sar.jpg)*
 

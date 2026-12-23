@@ -45,7 +45,13 @@ Tipik olarak, nesnelerden yansıyan veya yayılan ışığı, zamanlanmış bir 
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Türler · Terimler · İşlev
 
-**Komşu kavramlar:** [Fotoğrafçı](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf%C3%A7%C4%B1) · [Fotoğraf makinesi](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi) · [Video kamera](https://tr.wikipedia.org/wiki/Video_kamera) · [Lens](https://tr.wikipedia.org/wiki/Lens) · [Estetik](https://tr.wikipedia.org/wiki/Estetik)
+**Komşu kavramlar:**
+
+- [Fotoğrafçı](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf%C3%A7%C4%B1) — Bir fotoğrafçı, bir kamera ile fotoğraf çekimi konusunda yetenekli birisidir.
+- [Fotoğraf makinesi](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi) — Fotoğraf makinesi ışık ile resim çizmeye yarayan cihazdır.
+- [Video kamera](https://tr.wikipedia.org/wiki/Video_kamera) — Kamera video veya film olarak gösterilmek üzere hareketli görüntü yakalayan optik bir araçtır.
+- [Lens](https://tr.wikipedia.org/wiki/Lens) — Lens (fotoğrafçılık), fotoğraf makinesi objektifi
+- [Estetik](https://tr.wikipedia.org/wiki/Estetik) — Estetik, güzel duygu ya da bedii, güzelliği ve güzelliğin insan belleğindeki ve duygularındaki etkilerini konu olarak ele alan felsefe dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Noah Wulf · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photographer_Photographing_Nevada_Mountains.jpg)*
 
@@ -63,7 +69,9 @@ Fotoğraf makinesi, fotoğraf sanatının ana aracıdır. Yakalanan görüntüle
 
 **Maddenin ana başlıkları:** Fotoğraf makinesinin çalışma prensibi · Fotoğraf makinesini oluşturan ana birimler · Diğer sınıflamalar · Tarihçe · Dipnot
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf_makinesi) · CC BY-SA 4.0 — Görsel: Kameraprojekt Graz 2015 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LEI0440_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_Blitzsynchron_front_view-6531_hf-.jpg)*
 
@@ -79,7 +87,13 @@ Fotoğrafın çekilebilmesi için çok uzun bir pozlama süresi gerekiyordu. Gü
 
 **Maddenin ana başlıkları:** Tarihçe · Yeniden Ortaya Çıkış · Bilimsel analiz ve koruma
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Nicéphore Niépce](https://tr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [Saint-Loup-de-Varennes](https://tr.wikipedia.org/wiki/Saint-Loup-de-Varennes) · [Bitüm](https://tr.wikipedia.org/wiki/Bit%C3%BCm)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Nicéphore Niépce](https://tr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce) — Joseph Nicéphore Niépce (Fransızca telaffuz: [nisefɔʁ njɛps]; 7 Mart 1765 – 5 Temmuz 1833), Fransız bir mucit ve fotoğrafçılığın öncülerinden biridir.
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [Saint-Loup-de-Varennes](https://tr.wikipedia.org/wiki/Saint-Loup-de-Varennes) — Saint-Loup-de-Varennes, Fransa'nın Burgonya-Franche-Comté bölgesine bağlı Saône-et-Loire ilinde bulunan bir komündür.
+- [Bitüm](https://tr.wikipedia.org/wiki/Bit%C3%BCm) — Bitüm, petrol ayrışması ürünüdür. Hidrokarbonlar ve bunların azotlu, oksijenli, kükürtlü ve metal içeren türevlerinin bir karışımıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Le_Gras%27daki_Pencereden_Manzara) · CC BY-SA 4.0 — Görsel: Nicéphore Niépce · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Untitled_(point_de_vue),_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_(cropped).jpg)*
 

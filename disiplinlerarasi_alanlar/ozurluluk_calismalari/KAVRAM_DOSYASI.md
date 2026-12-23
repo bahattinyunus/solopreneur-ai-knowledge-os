@@ -44,7 +44,13 @@ Engellilik farklı topluluklarda farklı anlamlara gelebilecek tartışmalı bir
 
 **Maddenin ana başlıkları:** Tanımlama · Sosyal boyut · Çeşitleri · Engelli statüsü sınıflandırması
 
-**Komşu kavramlar:** [Duyu](https://tr.wikipedia.org/wiki/Duyu) · [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) · [İşlevsellik, Yetiyitimi ve Sağlığın Uluslararası Sınıflandırması](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Flevsellik%2C_Yetiyitimi_ve_Sa%C4%9Fl%C4%B1%C4%9F%C4%B1n_Uluslararas%C4%B1_S%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1) · [Ayrımcılık](https://tr.wikipedia.org/wiki/Ayr%C4%B1mc%C4%B1l%C4%B1k) · [Önyargı](https://tr.wikipedia.org/wiki/%C3%96nyarg%C4%B1)
+**Komşu kavramlar:**
+
+- [Duyu](https://tr.wikipedia.org/wiki/Duyu) — Duyu, duyulama etkinliğinin farkına varan içsel bir güçtür.
+- [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) — Dünya Sağlık Örgütü (DSÖ), (İngilizce: World Health Organization, WHO), Birleşmiş Milletler'in uluslararası halk sağlığından sorumlu uzmanlaşmış bir kuruluşudur.
+- [İşlevsellik, Yetiyitimi ve Sağlığın Uluslararası Sınıflandırması](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Flevsellik%2C_Yetiyitimi_ve_Sa%C4%9Fl%C4%B1%C4%9F%C4%B1n_Uluslararas%C4%B1_S%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1) — 22 Mayıs 2001'de Dünya Sağlık Örgütünün koordine ettiği dokuz yıllık bir yeniden düzenleme süreci sonucunda Dünya Sağlık Asamblesi, "ICF" kısaltmasıyla kullanılmak üzere İşlevselik, Yetiyitimi ve Sağlığın Uluslararası…
+- [Ayrımcılık](https://tr.wikipedia.org/wiki/Ayr%C4%B1mc%C4%B1l%C4%B1k) — Ayrımcılık, bir kişiye ya da gruba, belli özelliklerinden dolayı önyargılı davranmaya denir.
+- [Önyargı](https://tr.wikipedia.org/wiki/%C3%96nyarg%C4%B1) — Önyargı ya da ön yargı, bir kimse veya bir şeyle ilgili olarak belirli şart, olay ve görüntülere dayanarak önceden edinilmiş olumlu veya olumsuz yargı, peşin yargı, peşin hüküm, peşin fikir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Engellilik) · CC BY-SA 4.0 — Görsel: Ltljltlj (talk · contribs) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MUTCD_D9-6.svg)*
 
@@ -62,7 +68,10 @@ Tekerlekli sandalye ile yapılan onlarca spor dalı bulunmaktadır ve her spor d
 
 **Maddenin ana başlıkları:** Tipleri
 
-**Komşu kavramlar:** [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) · [Akü](https://tr.wikipedia.org/wiki/Ak%C3%BC)
+**Komşu kavramlar:**
+
+- [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) — Tekerlek ya da teker; daire veya çember şeklinde, bir eksen etrafında dönen ve çoğunlukla taşımacılıkta kullanılan araç.
+- [Akü](https://tr.wikipedia.org/wiki/Ak%C3%BC) — Akümülatör, Akü, Akımtoplar, Batarya ya da Biriktireç, elektrik enerjisini kimyasal enerji olarak depo eden, istenildiğinde bunu elektrik enerjisi olarak veren cihaz, araçlarda bulunan elektrik enerjisi kaynağı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tekerlekli_sandalye) · CC BY-SA 4.0 — Görsel: File:Man in wheelchair with AFO braces and crutches.jpg: Pagemaker787… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg)*
 
@@ -88,7 +97,13 @@ Mekanlar ve ürünler, farklı boyutlara ve uzamsal ihtiyaçlara uyum sağlayaca
 
 **Maddenin ana başlıkları:** Evrensel Tasarım İlkeleri
 
-**Komşu kavramlar:** [Ronald Mace](https://tr.wikipedia.org/wiki/Ronald_Mace) · [Dil ve konuşma patolojisi](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) · [Engellilik](https://tr.wikipedia.org/wiki/Engellilik) · [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) · [Fizik tedavi](https://tr.wikipedia.org/wiki/Fizik_tedavi)
+**Komşu kavramlar:**
+
+- [Ronald Mace](https://tr.wikipedia.org/wiki/Ronald_Mace) — Ronald Lawrence Mace (1942-1998), evrensel tasarım kavramını ortaya atan Amerikalı bir mimar ve tasarımcıdır.
+- [Dil ve konuşma patolojisi](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) — Konuşma dili patolojisi veya logopedi, odyoloji, optometri, ergoterapi, rehabilitasyon psikolojisi, fiziksel tıp ve rehabilitasyon, davranışçılık ve diğerleri ile beraber "profesyonel sağlık mesleği"'dir.
+- [Engellilik](https://tr.wikipedia.org/wiki/Engellilik) — Engelli, yaralanma ya da fiziksel veya zihinsel bir rahatsızlık nedeniyle bazı hareketleri, duyuları veya işlevleri kısıtlanan kişidir.
+- [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir.
+- [Fizik tedavi](https://tr.wikipedia.org/wiki/Fizik_tedavi) — Fizik tedavi veya fizyoterapi, yaralanma, hastalık, travma ya da yaşlılık gibi nedenlerle eksilme gösteren fonksiyonel hareketleri geri kazandırma amaçlı yapılan; elektrik akımı, sıcak ya da soğuk uygulaması,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Evrensel_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Tdorante10 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Center_Blvd_48th_Av_td_(2019-04-14)_06.jpg)*
 
@@ -110,7 +125,12 @@ Braille sistemi aslında Charles Barbier'nin Napolyon'un talebi doğrultusunda, 
 
 **Maddenin ana başlıkları:** Braille alfabesi · Harfler ve sayılar · Diğer imler · Türk Braille alfabesi · Latin alfabesinde olmayan harfler · Latin alfabesi kullanmayan diller · Braille'den önce · Braille Günü
 
-**Komşu kavramlar:** [L](https://tr.wikipedia.org/wiki/L) · [Louis Braille](https://tr.wikipedia.org/wiki/Louis_Braille) · [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) · [C](https://tr.wikipedia.org/wiki/C)
+**Komşu kavramlar:**
+
+- [L](https://tr.wikipedia.org/wiki/L) — Ll, Türk alfabesinin 15. harfi olup harfin kullanım sıklığı %5,75'tir.
+- [Louis Braille](https://tr.wikipedia.org/wiki/Louis_Braille) — Louis Braille (/breɪl/ brayl; 4 Ocak 1809 – 6 Ocak 1852), Fransız eğitimci ve görme engelli insanlar tarafından kullanılmak üzere kendi adıyla anılan Braille okuma ve yazma sisteminin mucididir.
+- [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) — Dikdörtgen, karşılıklı kenarları birbirine eşit, dik ve paralel olan dörtgene denir.
+- [C](https://tr.wikipedia.org/wiki/C) — C, c, ISO temel Latin alfabesi ve Türk alfabesinin üçüncü harfidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Braille_alfabesi) · CC BY-SA 4.0 — Görsel: Stefan Malmesjö · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg)*
 

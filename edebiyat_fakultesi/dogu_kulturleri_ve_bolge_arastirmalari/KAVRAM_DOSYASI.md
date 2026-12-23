@@ -50,7 +50,13 @@ Doğudan batıya doğru gelişen bu ticari harekette daha önceki çağlardan be
 
 **Maddenin ana başlıkları:** Ortaya çıkışı ve tarihi · Ticaret · İpek Yolu'nun günümüzdeki önemi · Batlamyus'un listesi
 
-**Komşu kavramlar:** [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a)
+**Komşu kavramlar:**
+
+- [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) — İpek, ipekböceğinin ürettiği yumuşak, parlak bir liftir.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) · CC BY-SA 4.0 — Görsel: User:Kelvin Case User:Turkish Flame User:SmallJarsWithGreenLabels · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silk_road_Kazakhstan.svg)*
 
@@ -64,7 +70,13 @@ Oryantalizm veya Şarkiyatçılık, Yakın Doğu ve Uzak Doğu toplumlarının, 
 
 **Maddenin ana başlıkları:** Arka tarihsel süreç · Avrupa mimarisinde ve tasarımında · Oryantalist sanat · Edebiyat ve müzik · Din · Batı'nın Doğu bakışı ve Doğu'nun Batı bakışı · Kitaplar
 
-**Komşu kavramlar:** [Yakın Doğu](https://tr.wikipedia.org/wiki/Yak%C4%B1n_Do%C4%9Fu) · [Uzak Doğu](https://tr.wikipedia.org/wiki/Uzak_Do%C4%9Fu) · [Sanat tarihi](https://tr.wikipedia.org/wiki/Sanat_tarihi) · [Doğu dünyası](https://tr.wikipedia.org/wiki/Do%C4%9Fu_d%C3%BCnyas%C4%B1) · [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu)
+**Komşu kavramlar:**
+
+- [Yakın Doğu](https://tr.wikipedia.org/wiki/Yak%C4%B1n_Do%C4%9Fu) — Yakın Doğu, Hindistan ve Akdeniz arasındaki güneybatı Asya ülkelerini tanımlamakta kullanılan tabir.
+- [Uzak Doğu](https://tr.wikipedia.org/wiki/Uzak_Do%C4%9Fu) — Uzak Doğu, Avrupa merkezli yaklaşımda Asya'nın doğusu ve güneydoğusundaki ülkeler.
+- [Sanat tarihi](https://tr.wikipedia.org/wiki/Sanat_tarihi) — Sanatın tarihi, insanlar tarafından yapılmış herhangi bir sayıda olabilen manevi, anlatısal, felsefi, sembolik, kavramsal, belgesel, dekoratif, işlevsel vs. amaçlar için yapılan ve görsel estetiğin ön planda olduğu…
+- [Doğu dünyası](https://tr.wikipedia.org/wiki/Do%C4%9Fu_d%C3%BCnyas%C4%B1) — Doğu dünyası veya Doğu medeniyeti, Avrupa'nın doğusunda kalan ve Batı dünyası ile farklılık gösteren Asya'daki çeşitli kültürel, sosyal ve felsefi sistemleri tanımlamak için kullanılan terim.
+- [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) — Orta Doğu, Afrika-Avrasya'da genellikle Batı Asya'yı (Güney Kafkasya hariç), tüm Mısır'ı (çoğunlukla Kuzey Afrika'da) ve Türkiye'yi (kısmen Balkanlar'da) kapsayan kıtalararası bir bölgedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oryantalizm) · CC BY-SA 4.0 — Görsel: Follower of Gentile Bellini · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anonymous_Venetian_orientalist_painting,_The_Reception_of_the_Ambassadors_in_Damascus%27,_1511,_the_Louvre.jpg)*
 
@@ -80,7 +92,13 @@ M.Ö 6. yüzyılda Persler tarafından kurularak Soğdiana bölgesinin merkezi h
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Coğrafya · İklim · Ulaşım · Eğitim · Ekonomi · Nüfus yapısı ve dil
 
-**Komşu kavramlar:** [Özbekistan](https://tr.wikipedia.org/wiki/%C3%96zbekistan) · [Zerefşan](https://tr.wikipedia.org/wiki/Zeref%C5%9Fan) · [Taşkent](https://tr.wikipedia.org/wiki/Ta%C5%9Fkent) · [İpek Yolu](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) · [İskender](https://tr.wikipedia.org/wiki/%C4%B0skender)
+**Komşu kavramlar:**
+
+- [Özbekistan](https://tr.wikipedia.org/wiki/%C3%96zbekistan) — Özbekistan, resmî adıyla Özbekistan Cumhuriyeti (Özbekçe: Özbekiston Respublikasi), Orta Asya'da bir ülkedir.
+- [Zerefşan](https://tr.wikipedia.org/wiki/Zeref%C5%9Fan) — Zerefşan Nehri (Türkçe: Zerefşan, Farsçada "Altın Saçan", Tacikçe: Дарёи Зарафшон), Orta Asya'da bulunan önemli bir nehirdir.
+- [Taşkent](https://tr.wikipedia.org/wiki/Ta%C5%9Fkent) — Taşkent (Özbekçe: Toshkent), Özbekistan'ın başkenti ve en büyük şehridir.
+- [İpek Yolu](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) — İpek Yolu (Arapça: طريق الحرير: Çince: 丝绸之路; Farsça: جاده ابریشم; Rusça: Великий Шёлковый Путь; Kırgızca: Cibek Colu), Çin'den başlayarak Anadolu ve Akdeniz aracılığıyla Avrupa'ya kadar uzanan ve dünyaca ünlü ticaret…
+- [İskender](https://tr.wikipedia.org/wiki/%C4%B0skender) — III. Aleksandros (Grekçe: Ἀλέξανδρος ὁ Μέγας, romanize: Aléxandros ho Mégas; Latince: Alexander Magnus; MÖ 20/21 Temmuz 356, Pella – MÖ 10/11 Haziran 323, Babil), bilinen adıyla Büyük İskender veya kısaca İskender,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Semerkant) · CC BY-SA 4.0 — Görsel: Registan-Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative… · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg)*
 
@@ -98,7 +116,12 @@ Savunmaya destek olması için Çin Seddi; gözetleme kuleleri, asker kışlalar
 
 **Maddenin ana başlıkları:** Yapılış amacı
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Tahkimat](https://tr.wikipedia.org/wiki/Tahkimat) · [İpek Yolu](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) · [Dünya Mirası](https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Tahkimat](https://tr.wikipedia.org/wiki/Tahkimat) — Tahkimat veya istihkâm, savaşlarda kullanılmak üzere savunma amaçlı inşa edilmiş askerî yapılar ve binaları tanımlar.
+- [İpek Yolu](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) — İpek Yolu (Arapça: طريق الحرير: Çince: 丝绸之路; Farsça: جاده ابریشم; Rusça: Великий Шёлковый Путь; Kırgızca: Cibek Colu), Çin'den başlayarak Anadolu ve Akdeniz aracılığıyla Avrupa'ya kadar uzanan ve dünyaca ünlü ticaret…
+- [Dünya Mirası](https://tr.wikipedia.org/wiki/D%C3%BCnya_Miras%C4%B1) — Dünya Mirası, UNESCO tarafından listelenen, özel kültürel veya fiziksel öneme sahip yerlerden (orman, dağ, göl, ada, çöl, anıt, kompleks veya şehir gibi) her birine verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_Seddi) · CC BY-SA 4.0 — Görsel: Severin.stalder · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg)*
 

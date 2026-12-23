@@ -40,7 +40,13 @@ Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kull
 
 **Maddenin ana başlıkları:** Tarihçe · Kütüphane türleri · Görseller
 
-**Komşu kavramlar:** [Kitap](https://tr.wikipedia.org/wiki/Kitap) · [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Arşiv](https://tr.wikipedia.org/wiki/Ar%C5%9Fiv)
+**Komşu kavramlar:**
+
+- [Kitap](https://tr.wikipedia.org/wiki/Kitap) — Kitap ya da betik, bir kenarından birleştirilerek dışına kapak takılmış, yani ciltlenmiş kâğıt, parşömen, vb. malzemeden üretilmiş üzeri baskılı sayfaların bir araya gelmesiyle oluşan okumalıktır.
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) — Bilgi, genellikle geçerliliği veya doğruluğu varsayılacak şekilde mümkün olan en yüksek kesinlik derecesi ile karakterize edilen, kişiler veya gruplar için mevcut olan bir dizi gerçek.
+- [Arşiv](https://tr.wikipedia.org/wiki/Ar%C5%9Fiv) — Arşiv ya da belgelik, bütün dünyada kurumların gerçek ve tüzel kişilerin faaliyetleri sonucunda meydana gelen, idari, hukuksal, tanıklık, kurumsal değeri olan ya da tekrar kullanılmak üzere üretilen her türlü görsel,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) · CC BY-SA 4.0 — Görsel: Joe Crawford from Moorpark, California, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg)*
 
@@ -78,7 +84,13 @@ Kart kataloğu nesiller boyunca kütüphane kullanıcıları için tanıdık bir
 
 Dünyadaki en büyük uluslararası kütüphane kataloğu, kâr amacı gütmeyen kütüphane kooperatifi OCLC tarafından yönetilen WorldCat birleşik kataloğudur. Ocak 2021'de, WorldCat 500.000.000'den fazla katalog kaydına ve 3 milyardan fazla kitaplığa sahipti.
 
-**Komşu kavramlar:** [Kütüphane](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) · [Bibliyografi](https://tr.wikipedia.org/wiki/Bibliyografi) · [Katalog](https://tr.wikipedia.org/wiki/Katalog) · [Çevrimiçi genel erişim kataloğu](https://tr.wikipedia.org/wiki/%C3%87evrimi%C3%A7i_genel_eri%C5%9Fim_katalo%C4%9Fu) · [OCLC](https://tr.wikipedia.org/wiki/OCLC)
+**Komşu kavramlar:**
+
+- [Kütüphane](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) — Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kullanılan ‘bibliothek’ kelimesinin aslı Eski Yunancadır ve biblion kitap, baskılı ürünlerin saklandığı yer demektir.
+- [Bibliyografi](https://tr.wikipedia.org/wiki/Bibliyografi) — Bibliyografya veya bibliyografi, bir konu hakkındaki yayınların bir kısmını ve tamamını sunan liste.
+- [Katalog](https://tr.wikipedia.org/wiki/Katalog) — Katalog, Yunanca κατάλογος, Latince catalogus sözcüğünden gelir.
+- [Çevrimiçi genel erişim kataloğu](https://tr.wikipedia.org/wiki/%C3%87evrimi%C3%A7i_genel_eri%C5%9Fim_katalo%C4%9Fu) — Çevrimiçi genel erişim kataloğu (İngilizce: Online public access catalog (OPAC)), bir kütüphane veya kütüphane grubu tarafından tutulan çevrimiçi materyal veritabanıdır.
+- [OCLC](https://tr.wikipedia.org/wiki/OCLC) — OCLC Online Computer Library Center, Inc. (OCLC) (Türkçe: Çevrimiçi Bilgisayar Kütüphanesi Merkezi), kâr amacı gütmeyen, üyelikli bir bilgisayar kütüphanesi hizmeti ve dünyadaki daha fazla bilgiye daha ucuza ulaşmayı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane_katalo%C4%9Fu) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Ragesoss assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yale_card_catalog.jpg)*
 
@@ -92,7 +104,13 @@ Büyük İskenderiye Kütüphanesi, Antik Dünya'nın en büyük ve en önemli k
 
 **Maddenin ana başlıkları:** Tarihçe · Kütüphanenin yakılışı · Yeni kütüphane · Popüler kültürde İskenderiye Kütüphanesi
 
-**Komşu kavramlar:** [İskenderiye](https://tr.wikipedia.org/wiki/%C4%B0skenderiye) · [Müzler](https://tr.wikipedia.org/wiki/M%C3%BCzler) · [I. Ptolemaios Soter](https://tr.wikipedia.org/wiki/I._Ptolemaios_Soter) · [II. Ptolemaios](https://tr.wikipedia.org/wiki/II._Ptolemaios) · [Parşömen](https://tr.wikipedia.org/wiki/Par%C5%9F%C3%B6men)
+**Komşu kavramlar:**
+
+- [İskenderiye](https://tr.wikipedia.org/wiki/%C4%B0skenderiye) — İskenderiye veya Aleksandria (Arapça: الإسكندرية, al-ʾIskandarīyah; Mısır Arapçası: اسكندرية, Eskendereyya; Yunanca: Αλεξάνδρεια, Alexándria; Kıptîce: ⲣⲁⲕⲟϯ, Rakodī), Mısır'ın önemli bir şehridir.
+- [Müzler](https://tr.wikipedia.org/wiki/M%C3%BCzler) — İlham perileri, Musalar veya Müzler (Grekçe: Μοῦσαι, romanize: Mousai, Latince: Musa), Yunan mitolojisinde kardeş tanrıçalardır.
+- [I. Ptolemaios Soter](https://tr.wikipedia.org/wiki/I._Ptolemaios_Soter) — I. Ptolemaios Soter veya Batlamyus (Yunanca: Πτολεμαίος Σωτήρ, Ptolemaios Soter; d. MÖ 367 - ö. MÖ 283), Büyük İskender'in bir generali olup onun ölümünden sonra Diadokhlar mücadelesinde öne çıktı ve Mısır satrapı oldu.
+- [II. Ptolemaios](https://tr.wikipedia.org/wiki/II._Ptolemaios) — II. Ptolemaios Filedelfos (Yunanca: Πτολεμαῖος Φιλάδελφος, Ptolemaîos Philádelphos), MÖ 309–246), MÖ 283 yılından MÖ 246 yılına kadar Mısır'a hükmeden Ptolemaios kralıdır.
+- [Parşömen](https://tr.wikipedia.org/wiki/Par%C5%9F%C3%B6men) — Parşömen, üzerine yazı yazmak veya resim yapmak için kullanılan özel hazırlanmış hayvan derisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0skenderiye_K%C3%BCt%C3%BCphanesi) · CC BY-SA 4.0 — Görsel: O. Von Corven · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg)*
 

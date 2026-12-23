@@ -40,7 +40,13 @@ flowchart LR
 
 Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî disiplindir. Askerî istihbarat, komutanların görev gereksinimlerine yönelik veya bir takım harekât planlamada sorulara yanıt veren bir dizi kaynaktan gelen verilerin değerlendirilmesini sağlayarak sağlanır.
 
-**Komşu kavramlar:** [Askerî tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) · [Askerî teknoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) · [Komuta ve kontrol](https://tr.wikipedia.org/wiki/Komuta_ve_kontrol) · [Lojistik](https://tr.wikipedia.org/wiki/Lojistik) · [Nükleer caydırıcılık](https://tr.wikipedia.org/wiki/N%C3%BCkleer_cayd%C4%B1r%C4%B1c%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Askerî tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) — Askerî tedarik zinciri yönetimi, askeriyede tedarik zinciri yönetimidir.
+- [Askerî teknoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_teknoloji) — Askerî teknoloji, savaş hâlinde kullanılan teknoloji tatbikatı.
+- [Komuta ve kontrol](https://tr.wikipedia.org/wiki/Komuta_ve_kontrol) — Komuta ve kontrol, askerî bir örgütte görevlerin yerine getirilmesi için görevlendirilen kuvvetlerin bir komutan tarafından emir ve talimatların verilmesidir.
+- [Lojistik](https://tr.wikipedia.org/wiki/Lojistik) — Lojistik ya da nakliye; ürün, hizmet ve insan gibi kaynakların, ihtiyaç duyulan yerde ve istenen zamanda temin edilmesi için bir araç olarak tanımlanabilir.
+- [Nükleer caydırıcılık](https://tr.wikipedia.org/wiki/N%C3%BCkleer_cayd%C4%B1r%C4%B1c%C4%B1l%C4%B1k) — Nükleer caydırıcılık, Soğuk Savaş döneminde nükleer silahların kullanımı ile ilgili bir askerî stratejidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asker%C3%AE_istihbarat) · CC BY-SA 4.0 — Görsel: Marines from Arlington, VA, United States · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marines_gather_intelligence_from_Afghans_(4618090367)_(cropped).jpg)*
 
@@ -52,7 +58,13 @@ Askerî istihbarat, istihbarat ve analiz yaklaşımları kullanılan bir askerî
 
 Havadan keşif, stratejik amaçlı bir askerî keşiftir. Keşif uçakları ile yapılmaktadır. Keşif rolü, topçu gözlemcisi, görüntü istihbaratı toplama ve düşman manevralarının gözlemlenmesi dahil olmak üzere çeşitli gereksinimleri karşılayabilir. Ayrıca askerî coğrafya, askerî jeoloji, askerî inşaat, topoğrafik harita'ların yapılması zamanı da uyğulanır. Hava fotoğrafçılığı ve videosu da yapılabilir.
 
-**Komşu kavramlar:** [Askerî coğrafya](https://tr.wikipedia.org/wiki/Asker%C3%AE_co%C4%9Frafya) · [Askerî jeoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_jeoloji) · [Askerî inşaat](https://tr.wikipedia.org/wiki/Asker%C3%AE_in%C5%9Faat) · [Topoğrafik harita](https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita) · [Hava fotoğrafçılığı](https://tr.wikipedia.org/wiki/Hava_foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Askerî coğrafya](https://tr.wikipedia.org/wiki/Asker%C3%AE_co%C4%9Frafya) — Askerî coğrafya, askeriye, akademisyenler ve politikacılar tarafından askeri bakış açısıyla inceleme için kullanılan bir coğrafya alt dalıdır.
+- [Askerî jeoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_jeoloji) — Askeri jeoloji - askerî bilim ve askerî coğrafya altdalıdır.
+- [Askerî inşaat](https://tr.wikipedia.org/wiki/Asker%C3%AE_in%C5%9Faat) — Askeri inşaat - askerî bilim altdalıdır. Askeri sistem için çeşitli istihkâm ve tahkimatların, askerî üs ve askeri tesislerin, hava alanlarının, askeri yolların ve köprülerin kurulmasını ifade eder.
+- [Topoğrafik harita](https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita) — Topoğrafik harita, yeryüzünün veya bir parçasının morfolojik yapısının belli bir ölçekte eşyükselti eğrileri
+- [Hava fotoğrafçılığı](https://tr.wikipedia.org/wiki/Hava_foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1) — Hava fotoğrafçılığı (veya havadan görüntü) bir uçaktan veya uçan bir nesneden fotoğraf çekilmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havadan_ke%C5%9Fif) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown authorThe original uploader was Signaleer at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lockheed_F-5_Lightning.jpg)*
 
@@ -64,7 +76,13 @@ Havadan keşif, stratejik amaçlı bir askerî keşiftir. Keşif uçakları ile 
 
 Sinyal istihbaratı (İngilizce: Signals Intelligence, akronimiyle SIGINT), modern ve yüksek teknolojinin etkin kullanımına dayalı bir bilgi toplama yöntemidir. Bu faaliyet düşman veya potansiyel tehdit unsurları tarafından kullanılan haberleşme aygıtları ve diğer elektronik cihazların yaydığı radyo dalgalarıyla veya kablo üzerinde taşınan analog ve dijital aktarımın çeşitli yöntemlerle yakalanıp analizi sonucu gizli bilgilerin elde edilmesini kapsar. Sinyal istihbaratı; İletişim istihbaratı (COMINT), Elektronik istihbarat (ELINT) ve Yabancı Enstrümantasyon Sinyalleri istihbaratı (FISINT) olmak üzere üç ana disiplinden oluşur.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) · [Analog](https://tr.wikipedia.org/wiki/Analog)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme) — İletişim, iletilmek istenen bilginin hem gönderici hem de alıcı tarafından anlaşıldığı ortamda, bilginin bir göndericiden bir alıcıya aktarılma sürecidir.
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) — Radyo dalgaları, radyo frekansı ile gerçekleşen elektromanyetik dalgalardır.
+- [Analog](https://tr.wikipedia.org/wiki/Analog) — Analog veri: giriş sinyalinin bazı başka sinyaller ile toplama, çarpma veya faz farkı gibi elektriksel işlemler geçirilerek değiştirilmesi ile elde edilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sinyal_istihbarat%C4%B1) · CC BY-SA 4.0 — Görsel: Matt Crypto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menwith-hill-radomes.jpg)*
 
@@ -78,7 +96,13 @@ Bletchley Park, Milton Keynes - İngiltere'de Bletchley kasabasındadır. II. D�
 
 **Maddenin ana başlıkları:** İstasyon X · Bletchley Park'ta çalışanlar · Orijinal kaynakça
 
-**Komşu kavramlar:** [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [Birleşik Krallık](https://tr.wikipedia.org/wiki/Birle%C5%9Fik_Krall%C4%B1k) · [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) · [Nazi Almanyası](https://tr.wikipedia.org/wiki/Nazi_Almanyas%C4%B1)
+**Komşu kavramlar:**
+
+- [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) — İngiltere (İngilizce: England İngilizce telaffuz: [ˈɪŋɡlənd] ( dinle)), Birleşik Krallık'ı meydana getiren dört ülkeden biridir.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
+- [Birleşik Krallık](https://tr.wikipedia.org/wiki/Birle%C5%9Fik_Krall%C4%B1k) — Birleşik Krallık, resmî adıyla Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı, Avrupa anakarasının kuzeybatı kıyılarında, Kuzeybatı Avrupa'da egemen bir ülkedir.
+- [Şifre](https://tr.wikipedia.org/wiki/%C5%9Eifre) — Kriptografide, bir şifre (İngilizce: cipher veya cypher) şifreleme veya şifre çözme—bir prosedür olarak izlenebilen bir dizi iyi tanımlanmış adım gerçekleştirmek için bir algoritmadır.
+- [Nazi Almanyası](https://tr.wikipedia.org/wiki/Nazi_Almanyas%C4%B1) — Nazi Almanyası, 1933 ile 1945 yılları arasında Adolf Hitler ve Nasyonal Sosyalist Alman İşçi Partisi'nin iktidarı altında totaliter bir diktatörlüğe dönüşen Alman devletiydi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bletchley_Park) · CC BY-SA 4.0 — Görsel: DeFacto · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg)*
 

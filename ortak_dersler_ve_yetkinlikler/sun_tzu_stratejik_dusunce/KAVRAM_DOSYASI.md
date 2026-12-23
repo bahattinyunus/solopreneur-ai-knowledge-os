@@ -46,7 +46,13 @@ Sunzi, strateji anlayışının merkezine yıkımı değil aklı koyar ve "gerç
 
 Doğum ve ölüm tarihleri kesin olarak bilinmeyen Sunzi'nin tarihsel sahneye çıkışı Savaşan Beylikler Dönemi’ne denk gelir. Köklü bir yazılı geleneğe sahip olan Çin tarihinde bilge figürlerin yaşam sonlarına dair belirsizliklerin temel nedeni, bu kişilerin ölümlerine yakın dönemlerde dünyevi unvanlarını terk ederek inzivaya çekilmeleri ve izlerini kaybettirmeleridir.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Doğu Zhou Hanedanı](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Zhou_Hanedan%C4%B1) · [Savaş Sanatı](https://tr.wikipedia.org/wiki/Sava%C5%9F_Sanat%C4%B1) · [Antik Çin](https://tr.wikipedia.org/wiki/Antik_%C3%87in)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Doğu Zhou Hanedanı](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Zhou_Hanedan%C4%B1) — Doğu Zhou Hanedanı (Çince: 東周; pinyin: Dōngzhōu), Çin'in Zhou Hanedanı'nın ikinci yarıydı.
+- [Savaş Sanatı](https://tr.wikipedia.org/wiki/Sava%C5%9F_Sanat%C4%B1) — Savaş Sanatı veya Bingfa (Çince: 孙子兵法, Pinyin: Sūnzĭ Bīngfǎ) Sun Zi tarafından MÖ 6. yüzyılda yazılmış, silahlı kuvvetlerin temel ilkelerini ortaya koyan antik Çince bir kitaptır.
+- [Antik Çin](https://tr.wikipedia.org/wiki/Antik_%C3%87in) — Antik Çin, MÖ 2100'de Xia Hanedanı ile başlayıp MÖ 221 yılında Çin İmparatorluğu'nun kuruluşu ile sona eren Çin tarihi dönemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sun_Tzu) · CC BY-SA 4.0 — Görsel: 663highland · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enchoen27n3200.jpg)*
 
@@ -62,7 +68,10 @@ Bing Fa, Çin'in Yedi Askeri Klasik'i arasında en önemlisi olarak kabul görme
 
 **Maddenin ana başlıkları:** Kitabın Bölümleri · Kitaptan Vecizeler · Harp Sanatı · Kitabın Yorumcuları
 
-**Komşu kavramlar:** [Sunzi](https://tr.wikipedia.org/wiki/Sunzi) · [Sun Tzu](https://tr.wikipedia.org/wiki/Sun_Tzu)
+**Komşu kavramlar:**
+
+- [Sunzi](https://tr.wikipedia.org/wiki/Sunzi) — Sun Tzu (Çince: 孫子; Pinyin: Sūn Zǐ; diğer yazımlarıyla Sun Zi veya Sun Tse), MÖ 500’lü yıllarda Doğu Zhou Hanedanı döneminde yaşamış ünlü Çinli komutan, filozof ve askeri stratejisttir.Savaşan beylikler döneminde savaş…
+- [Sun Tzu](https://tr.wikipedia.org/wiki/Sun_Tzu) — Sun Tzu (Çince: 孫子; Pinyin: Sūn Zǐ; diğer yazımlarıyla Sun Zi veya Sun Tse), MÖ 500’lü yıllarda Doğu Zhou Hanedanı döneminde yaşamış ünlü Çinli komutan, filozof ve askeri stratejisttir.Savaşan beylikler döneminde savaş…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sava%C5%9F_Sanat%C4%B1) · CC BY-SA 4.0 — Görsel: vlasta2, bluefootedbooby on flickr.com · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bamboo_book_-_unfolded_-_UCR.jpg)*
 
@@ -76,7 +85,13 @@ Go (Japonca: 囲碁, igo; Çince: 圍棋 / 围棋, wéiqí; Korece: 바둑, badu
 
 **Maddenin ana başlıkları:** Oyunun Amacı ve Yapısı · Geçmişi · Go'nun Japonya'daki Tarihi · Go ve Felsefe · Go ve Bilgisayarlar · Türkiye'de Go Oyunu · Seviyelendirme · Dipnot ve kaynakça
 
-**Komşu kavramlar:** [Japonca](https://tr.wikipedia.org/wiki/Japonca) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Korece](https://tr.wikipedia.org/wiki/Korece) · [Strateji](https://tr.wikipedia.org/wiki/Strateji)
+**Komşu kavramlar:**
+
+- [Japonca](https://tr.wikipedia.org/wiki/Japonca) — Japonca (日本語, Nihongo), Japonlar tarafından konuşulan Japon dil ailesine bağlı bir dildir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Korece](https://tr.wikipedia.org/wiki/Korece) — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili.
+- [Strateji](https://tr.wikipedia.org/wiki/Strateji) — Strateji (Fransızca stratégie) ya da izlem, bir ulusun veya uluslar topluluğunun, barış ve savaşta benimsenen politikalara destek vermek amacıyla politik, ekonomik, psikolojik ve askerî güçleri bir arada kullanma…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Go) · CC BY-SA 4.0 — Görsel: Goban1 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FloorGoban.JPG)*
 
@@ -96,7 +111,11 @@ Boyları 183-195 santimetre arasında değişen bu heykel askerlerin her birinin
 
 Qin Shihuang Mezarı ve Terra Cotta Ordusu, 1987 yılında UNESCO tarafından Dünya Kültür Mirasları Listesi'ne alınmıştır.
 
-**Komşu kavramlar:** [Terrakotta](https://tr.wikipedia.org/wiki/Terrakotta) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin)
+**Komşu kavramlar:**
+
+- [Terrakotta](https://tr.wikipedia.org/wiki/Terrakotta) — Terakota, terrakotta veya pişmiş toprak, pişmiş kil bazlı, kahverengimsi kızıl renkli, mat seramik.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Toprak_Askerler) · CC BY-SA 4.0 — Görsel: xiquinhosilva · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg)*
 

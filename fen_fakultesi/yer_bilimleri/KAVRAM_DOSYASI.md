@@ -46,7 +46,13 @@ Yer bilimleri, jeoloji, litosfer ve büyük ölçekli Dünya iç yapısının ya
 
 **Maddenin ana başlıkları:** Dünya'nın küreleri
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Atmosfer](https://tr.wikipedia.org/wiki/Atmosfer) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Sel](https://tr.wikipedia.org/wiki/Sel)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Atmosfer](https://tr.wikipedia.org/wiki/Atmosfer) — Atmosfer, gaz yuvarı veya hava yuvarı, herhangi bir gök cisminin etrafını saran ve gaz ile buhardan oluşan tabaka.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Sel](https://tr.wikipedia.org/wiki/Sel) — Sel, genellikle kuru olan araziyi sular altında bırakan bir su taşkını olayıdır. "Akma halinde olan su" anlamına gelen kelime, gelgitin içeri akışına da uygulanabilmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yer_bilimleri) · CC BY-SA 4.0 — Görsel: DirkvdM · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DirkvdM_rocks.jpg)*
 
@@ -68,7 +74,11 @@ dalgalarının içinden geçmesine izin vermezken, seyahat hızı (sismik hız) 
 
 **Maddenin ana başlıkları:** Kütlesi · Yapısı
 
-**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Astenosfer](https://tr.wikipedia.org/wiki/Astenosfer) · [Yerçekimi](https://tr.wikipedia.org/wiki/Yer%C3%A7ekimi)
+**Komşu kavramlar:**
+
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Astenosfer](https://tr.wikipedia.org/wiki/Astenosfer) — Astenosfer kelimesinin kökeni Antik Yunan'dan gelmektedir.
+- [Yerçekimi](https://tr.wikipedia.org/wiki/Yer%C3%A7ekimi) — Yerçekimi (g ile gösterilir), kütleçekim (Dünya içindeki kütle dağılımından) ve merkezkaç kuvvetinin (Dünya'nın dönüşünden) birleşik etkisi nedeniyle nesnelere aktarılan net ivmedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%BCnya%27n%C4%B1n_yap%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: CharlesC · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Earth_cutaway.png)*
 
@@ -86,7 +96,13 @@ Genel olarak deprem sözcüğü herhangi bir sismik olayın ürettiği (doğal b
 
 **Maddenin ana başlıkları:** Doğal depremler · Yapay depremler · Büyüklüğü ve gerçekleşme sıklığı · Ölçümü ve yerlerinin belirlenmesi · Sonuçları · Başlıca depremler · Tahmin · Depreme hazırlık
 
-**Komşu kavramlar:** [Yer kabuğu](https://tr.wikipedia.org/wiki/Yer_kabu%C4%9Fu) · [Enerji](https://tr.wikipedia.org/wiki/Enerji) · [Sismik dalga](https://tr.wikipedia.org/wiki/Sismik_dalga) · [Yeryüzü](https://tr.wikipedia.org/wiki/Yery%C3%BCz%C3%BC) · [Frekans](https://tr.wikipedia.org/wiki/Frekans)
+**Komşu kavramlar:**
+
+- [Yer kabuğu](https://tr.wikipedia.org/wiki/Yer_kabu%C4%9Fu) — Yer kabuğu, taş küre veya litosfer, Yerküre'nin en dış kısmında bulunan yapıdır.
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
+- [Sismik dalga](https://tr.wikipedia.org/wiki/Sismik_dalga) — Sismik dalga, Dünya veya başka gezegen gibi bir cisim içinden geçen akustik enerji dalga'sıdır.
+- [Yeryüzü](https://tr.wikipedia.org/wiki/Yery%C3%BCz%C3%BC) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Frekans](https://tr.wikipedia.org/wiki/Frekans) — Frekans, sıklık veya titreşim sayısı bir olayın birim zaman (genel olarak 1 saniye) içinde hangi sıklıkla, kaç defa tekrarlandığının ölçümüdür, matematiksel ifadeyle çarpmaya göre tersi ise "periyot" olarak adlandırılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Deprem) · CC BY-SA 4.0 — Görsel: NASA, DTAM project team · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98.png)*
 
@@ -102,7 +118,13 @@ Yer altındaki magmanın soğumasıyla oluşan magmatik kayaçlar, yer kabuğund
 
 **Maddenin ana başlıkları:** Kayaç türleri · Kayaç döngüsünü yönlendiren kuvvetler
 
-**Komşu kavramlar:** [Kayaç](https://tr.wikipedia.org/wiki/Kaya%C3%A7) · [Magma](https://tr.wikipedia.org/wiki/Magma) · [Magmatik kayaçlar](https://tr.wikipedia.org/wiki/Magmatik_kaya%C3%A7lar) · [Tortul kayaçlar](https://tr.wikipedia.org/wiki/Tortul_kaya%C3%A7lar) · [Başkalaşım kayaçları](https://tr.wikipedia.org/wiki/Ba%C5%9Fkala%C5%9F%C4%B1m_kaya%C3%A7lar%C4%B1)
+**Komşu kavramlar:**
+
+- [Kayaç](https://tr.wikipedia.org/wiki/Kaya%C3%A7) — Kayaç, çeşitli minerallerin veya mineral ve taş parçacıklarının bir araya gelmesinden ya da bir mineralin çok miktarda birikmesinden meydana gelen katı birikintilerdir.
+- [Magma](https://tr.wikipedia.org/wiki/Magma) — Magma, yeraltında bulunan, erimiş haldeki kayaçlar.
+- [Magmatik kayaçlar](https://tr.wikipedia.org/wiki/Magmatik_kaya%C3%A7lar) — Magmatik kayaçlar, magmanın yükselerek yer kabuğunun içerisine girip veya yeryüzüne ulaşıp soğuyarak katılaşması sonucu oluşan kayaç türüdür.
+- [Tortul kayaçlar](https://tr.wikipedia.org/wiki/Tortul_kaya%C3%A7lar) — Üç ana kayaç türünden (diğerleri; magmatik kayaçlar, metomorfik kayaçlar ya da başkalaşım kayaçları) biri olan tortul kayaçlar, yeryüzünde en çok görülen kayaç türüdür.
+- [Başkalaşım kayaçları](https://tr.wikipedia.org/wiki/Ba%C5%9Fkala%C5%9F%C4%B1m_kaya%C3%A7lar%C4%B1) — Başkalaşım kayaçları ya da metamorfik kayaçlar, magmatik ve tortul kayaçların çeşitli etkilerle (örneğin basınç, sıcaklık) değişime uğraması sonucu oluşurlar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kaya%C3%A7_d%C3%B6ng%C3%BCs%C3%BC) · CC BY-SA 4.0 — Görsel: Emily Haddad · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rock_cycle_diagram.png)*
 

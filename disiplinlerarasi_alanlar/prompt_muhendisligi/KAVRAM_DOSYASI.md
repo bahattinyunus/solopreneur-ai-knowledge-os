@@ -40,7 +40,13 @@ GPT-2 ve GPT-3 dil modelleri, istem mühendisliğinde önemli adımlar olmuştur
 
 2022 yılında, hem DALL-E hem de Stable Diffusion makine öğrenimi modelleri son kullanıcılara metinsel istemleri kullanarak görüntü oluşturma olanağı sağlamıştır.
 
-**Komşu kavramlar:** [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) · [Doğal dil işleme](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme) · [GPT-2](https://tr.wikipedia.org/wiki/GPT-2) · [GPT-3](https://tr.wikipedia.org/wiki/GPT-3) · [DALL-E](https://tr.wikipedia.org/wiki/DALL-E)
+**Komşu kavramlar:**
+
+- [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) — Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.
+- [Doğal dil işleme](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme) — Doğal Dil İşleme, yaygın olarak NLP (Natural Language Processing) olarak bilinen yapay zekâ ve dilbilim alt kategorisidir.
+- [GPT-2](https://tr.wikipedia.org/wiki/GPT-2) — GPT-2, OpenAI'nin GPT serisindeki 2. büyük bir dil modelidir.
+- [GPT-3](https://tr.wikipedia.org/wiki/GPT-3) — Generative Pre-trained Transformer 3 (Türkçe: Üretken Ön İşlemeli Dönüştürücü 3) kısaca GPT-3, insanların yazdığı metinlere benzer içerik üretmek için derin öğrenmeyi kullanan özbağlanımlı dil modelidir.
+- [DALL-E](https://tr.wikipedia.org/wiki/DALL-E) — DALL-E (ya da DALL·E), 5 Ocak 2021'de OpenAI tarafından piyasa sürülen, metinsel tanımlardan görüntü oluşturan bir yapay zekâ sanatı, metinden videoya model, metinden resme model ve yapay zeka programıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0stem_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: YiVal · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Animal_Story_Generation_Example.png)*
 
@@ -56,7 +62,13 @@ BDM'ler özbağlanımlı dil modelleri olarak, bir giriş metnini alıp bir sonr
 
 **Maddenin ana başlıkları:** Uygulama alanları · Etik ve eleştiriler · Gelecek perspektifi
 
-**Komşu kavramlar:** [Dil modeli](https://tr.wikipedia.org/wiki/Dil_modeli) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yapay sinir ağları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) · [GPT-3](https://tr.wikipedia.org/wiki/GPT-3) · [Sözdizimi](https://tr.wikipedia.org/wiki/S%C3%B6zdizimi)
+**Komşu kavramlar:**
+
+- [Dil modeli](https://tr.wikipedia.org/wiki/Dil_modeli) — Dil modeli, kelimelerin dizileri üzerinde bir olasılık dağılımıdır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yapay sinir ağları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) — Yapay sinir ağları (YSA), insan beyninin bilgi işleme tekniğinden esinlenerek geliştirilmiş bir sinir ağı ve bilgi işlem teknolojisidir.
+- [GPT-3](https://tr.wikipedia.org/wiki/GPT-3) — Generative Pre-trained Transformer 3 (Türkçe: Üretken Ön İşlemeli Dönüştürücü 3) kısaca GPT-3, insanların yazdığı metinlere benzer içerik üretmek için derin öğrenmeyi kullanan özbağlanımlı dil modelidir.
+- [Sözdizimi](https://tr.wikipedia.org/wiki/S%C3%B6zdizimi) — Sözdizim, söz dizimi ya da Fransızcadan ödünçleme biçimiyle sentaks, doğal dillerdeki cümle kurma ilke ve kurallarını inceleyen ve bu dildeki cümlelerin esnekliğini inceleyen dilbilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_dil_modeli) · CC BY-SA 4.0 — Görsel: Original: Alisneaky Vector: Zirguezi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kernel_Machine.svg)*
 
@@ -78,7 +90,13 @@ Gelecekte, konuşma sentezleyiciler ve konuşma anlama alanındaki gelişmeler v
 
 **Maddenin ana başlıkları:** Uzman Sistemler ve Doğal Dil İşleme · Yapay Zekâ ve Doğal Dil İşleme · Dilin Matematik Modeli · Fonetik ve fonoloji · Dilin morfolojisi · Yapay konuşma
 
-**Komşu kavramlar:** [Doğal dil](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil) · [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) · [Dilbilim](https://tr.wikipedia.org/wiki/Dilbilim) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Doğal dil](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil) — Dil bilimi, dil felsefesi ve nöropsikolojide, doğal dil veya tabii dil, kullanıcılar tarafından bilinçli bir plânlama olmaksızın tekrar edilerek evrilmiş dildir.
+- [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) — Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.
+- [Dilbilim](https://tr.wikipedia.org/wiki/Dilbilim) — Dilbilim, dil bilimi, lengüistik ya da lisaniyat; dilleri dilbilgisi, sözdizim (sentaks), ses bilgisi (fonetik), sesbilim (fonoloji), biçimbilim (morfoloji) ve edimbilim (pragmatik) gibi çeşitli yönlerden yapısal,…
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme) · CC BY-SA 4.0 — Görsel: Siobhán Grayson · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T-SNE_visualisation_of_word_embeddings_generated_using_19th_century_literature.png)*
 

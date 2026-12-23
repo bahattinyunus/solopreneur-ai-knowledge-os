@@ -46,7 +46,13 @@ Eğitim teknolojisi bir bilim dalının adı olmakla birlikte hem bu bilim dalı
 
 Eğitim Teknolojisi bilim dalını ifade etmek için öğretim teknolojisi ifadesi de kullanılabilmektedir. Ancak, öğretim teknolojisi eğitim teknolojisinin kapsadığı başka bir bilim dalıdır. Bizatihi kendisi değildir. Eğitim teknolojisi tüm öğrenmeleri hedef almakta iken öğretim teknolojisi kurumsal, tasarlanmış, müfredatlandırılmış ve istendik öğrenmeleri hedef almaktadır.
 
-**Komşu kavramlar:** [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Eğitim bilimleri](https://tr.wikipedia.org/wiki/E%C4%9Fitim_bilimleri) · [Bilgisayar bilimleri](https://tr.wikipedia.org/wiki/Bilgisayar_bilimleri) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Toplumbilim](https://tr.wikipedia.org/wiki/Toplumbilim)
+**Komşu kavramlar:**
+
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Eğitim bilimleri](https://tr.wikipedia.org/wiki/E%C4%9Fitim_bilimleri) — Eğitim bilimleri, eğitimi inceleyen bilim dallarının tamamına verilen addır.
+- [Bilgisayar bilimleri](https://tr.wikipedia.org/wiki/Bilgisayar_bilimleri) — Bilgisayar bilimi, bilgisayarların tasarımı ve kullanımı için temel oluşturan teori, deney ve mühendislik çalışmasıdır.
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Toplumbilim](https://tr.wikipedia.org/wiki/Toplumbilim) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/E%C4%9Fitim_teknolojisi) · CC BY-SA 4.0 — Görsel: svonog · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interactive_whiteboard_at_CeBIT_2007.jpg)*
 
@@ -64,7 +70,10 @@ Akıllı sınıflarda kullanılan akıllı tahtaya eğitmen tarafından yazılan
 
 **Maddenin ana başlıkları:** Tarihçe · Uygulamalar · Donanımı · Faydaları · Kullanım Amaçları · Mevcut Yapıda Yaşanan Problemler
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yüksek teknoloji](https://tr.wikipedia.org/wiki/Y%C3%BCksek_teknoloji)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yüksek teknoloji](https://tr.wikipedia.org/wiki/Y%C3%BCksek_teknoloji) — Yüksek teknoloji, mevcut en gelişmiş ve ileri teknoloji için kullanılan bir tanımdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Etkile%C5%9Fimli_tahta) · CC BY-SA 4.0 — Görsel: svonog · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interactive_whiteboard_at_CeBIT_2007.jpg)*
 
@@ -82,7 +91,13 @@ Renkli bir arayüze sahip olduğu için çocukları yaratıcılığa teşvik ede
 
 **Maddenin ana başlıkları:** Topluluk · Sürümler · Eğitimdeki Yeri ve Pedagojik Yaklaşım
 
-**Komşu kavramlar:** [Massachusetts Teknoloji Enstitüsü](https://tr.wikipedia.org/wiki/Massachusetts_Teknoloji_Enstit%C3%BCs%C3%BC) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) · [Python](https://tr.wikipedia.org/wiki/Python) · [PHP](https://tr.wikipedia.org/wiki/PHP) · [Visual Basic](https://tr.wikipedia.org/wiki/Visual_Basic)
+**Komşu kavramlar:**
+
+- [Massachusetts Teknoloji Enstitüsü](https://tr.wikipedia.org/wiki/Massachusetts_Teknoloji_Enstit%C3%BCs%C3%BC) — Massachusetts Teknoloji Enstitüsü (İngilizce: Massachusetts Institute of Technology, MIT, [ˈɛm ˈaɪ ˈtiː]), Cambridge, Massachusetts'te bulunan özel bir araştırma üniversitesi.
+- [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
+- [Python](https://tr.wikipedia.org/wiki/Python) — Python, nesne yönelimli, yorumlamalı, birimsel (modüler) ve etkileşimli yüksek seviyeli bir programlama dilidir.
+- [PHP](https://tr.wikipedia.org/wiki/PHP) — PHP, açılımıyla Hypertext Preprocessor (çev. 'Üstünyazı Önişlemcisi') ya da eski açılımıyla Personal Home Page (çev. 'Kişisel Ana Sayfa'), internet için üretilmiş, sunucu taraflı, çok geniş kullanımlı, genel amaçlı,…
+- [Visual Basic](https://tr.wikipedia.org/wiki/Visual_Basic) — Visual Basic, Microsoft tarafından, Basic programlama dili üzerinde geliştirilmiş, olay yönlendirmeli, üst seviye, nesne tabanlı ve görsel bir programlama dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Scratch_%28programlama_dili%29) · CC BY-SA 4.0 — Görsel: MouseCursor · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scratch_editor_screenshot.png)*
 
@@ -94,7 +109,13 @@ Renkli bir arayüze sahip olduğu için çocukları yaratıcılığa teşvik ede
 
 Bilgisayar laboratuvarı, kütüphaneler, okullar, hükümet binaları, fen laboratuvarları, toplum merkezleri gibi kamuya açık alanlarda yer alan bir odanın internete bağlı bilgisayarlarla dekore edilerek, kişilerin bilgisayar üzerinden çalışma ve işlem yapmalarını sağlayan odalardır. Bu odalar İnternet kafelerden farklıdır. Bu odalar genellikle ücretsiz olup, bazıları yalnızca bazı kurum üyeleri tarafından kullanılabilmektedir. Bir bilgisayar birden fazla kullanıcı tarafından kullanıldığından, birçok bilgisayarda güvenlik programları kurulur. Bu program ile bazı programları kullanma, değiştirme ve bilgisayara sürekli olarak kaydetme gibi aktivitelerin bazıları kullanıcılar için engellenir. Okullarda bilgisayar laboratuvarlarında öğrencilerin bilgisayarı, öğretmen bilgisayarı tarafından yönetilmektedir. Bu sayede öğretmen tarafından öğrencilerin bilgisayar aktiviteleri kontrol edilmiş olur.
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) · [Kütüphane](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) · [Okul](https://tr.wikipedia.org/wiki/Okul) · [Hükümet](https://tr.wikipedia.org/wiki/H%C3%BCk%C3%BCmet)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir.
+- [Kütüphane](https://tr.wikipedia.org/wiki/K%C3%BCt%C3%BCphane) — Kütüphane anlamına gelen ve genellikle Batı dünyasında yaygın olarak kullanılan ‘bibliothek’ kelimesinin aslı Eski Yunancadır ve biblion kitap, baskılı ürünlerin saklandığı yer demektir.
+- [Okul](https://tr.wikipedia.org/wiki/Okul) — Okul, eğitim-öğretim verilen kurum ve bu faaliyetlerin gerçekleştirildiği eğitim kurumu ve diğer tesislerdir.
+- [Hükümet](https://tr.wikipedia.org/wiki/H%C3%BCk%C3%BCmet) — Hükûmet, bir devleti yöneten sistem veya insan grubudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_laboratuvar%C4%B1) · CC BY-SA 4.0 — Görsel: PurchY0 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Contemporary_Computer_Lab.jpg)*
 

@@ -48,7 +48,13 @@ Hemşireler, hasta bakımına yaklaşım, eğitim ve uygulama kapsamı bakımın
 
 **Maddenin ana başlıkları:** Kelime kökeni · Tarihsel gelişim · Tanım · Hemşirelik mesleği · Hemşirelik uzmanlık ve çalışma alanları
 
-**Komşu kavramlar:** [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Klinik](https://tr.wikipedia.org/wiki/Klinik) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Fizyoterapist](https://tr.wikipedia.org/wiki/Fizyoterapist)
+**Komşu kavramlar:**
+
+- [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) — Bir sağlık profesyoneli, sağlık çalışanı, sağlık uygulayıcısı veya sağlık hizmeti sağlayıcısı insanlara ailelere veya topluluklara sistematik bir şekilde önleyici, iyileştirici, tanıtım veya rahabilite edici sağlık…
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Klinik](https://tr.wikipedia.org/wiki/Klinik) — Klinik (İngilizce: Clinic), sağlık için kurulan küçük hastanedir.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Fizyoterapist](https://tr.wikipedia.org/wiki/Fizyoterapist) — Fizyoterapist, fizyoterapi ve rehabilitasyon alanında lisans eğitimi veren fizik tedavi ve rehabilitasyon fakültesi veya sağlık bilimleri fakültesinden mezun sağlık profesyonelidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik) · CC BY-SA 4.0 — Görsel: Linda Bartlett (Photographer) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg)*
 
@@ -62,7 +68,13 @@ Florence Nightingale (İngilizce telaffuz: [ˈflɒrəns_ˈnaɪtɨŋɡeɪl]; 12 M
 
 Bazı yorumcular Nightingale'in Kırım Savaşı'ndaki başarılarının medya tarafından abartıldığını, halkın bir kahramana olan ihtiyacının karşılandığını iddia etmiştir. Bununla birlikte, eleştirmenler Nightingale'in başarılarının profesyonelleştirici hemşirelik rollerini belirleyici nitelikte olduğunu kabul etmiştir. 1860 yılında Nightingale, Londra'da St. Thomas' Hospital'da kendi hemşirelik okulunun kurulmasıyla profesyonel hemşirelik vakfının temellerini atmıştır. Dünyada ilk modern sivil hemşire okulu olmuştur ve şu anda King's College London'ın parçasıdır. Yeni hemşireler tarafından alınan Nightingale Andı ile adı onurlandırılmıştır. Doğum günü her yıl "Uluslararası Hemşireler Günü" olarak kutlanmaktadır. Sosyal reformları İngiliz toplumunun tüm kesimlerine yönelik sağlık hizmetlerinin iyileştirilmesi, Hindistan'daki açlık yardımını savunmak, kadınlara aşırı sert olarak gördüğü fuhuş yasalarını ortadan kaldırma ve kadınların iş gücüne katılımını kabul ettirme şekillerini genişletme çalışmaları olmuştur.
 
-**Komşu kavramlar:** [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire) · [Kırım Savaşı](https://tr.wikipedia.org/wiki/K%C4%B1r%C4%B1m_Sava%C5%9F%C4%B1) · [Hemşirelik](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik) · [Londra](https://tr.wikipedia.org/wiki/Londra) · [King's College London](https://tr.wikipedia.org/wiki/King%27s_College_London)
+**Komşu kavramlar:**
+
+- [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire) — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir.
+- [Kırım Savaşı](https://tr.wikipedia.org/wiki/K%C4%B1r%C4%B1m_Sava%C5%9F%C4%B1) — Kırım Savaşı, 4 Ekim 1853-30 Mart 1856 tarihleri arasındaki Osmanlı-Rus savaşıdır.
+- [Hemşirelik](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik) — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir.
+- [Londra](https://tr.wikipedia.org/wiki/Londra) — Londra, İngiltere'nin ve Birleşik Krallık'ın başkenti ve en büyük şehridir.
+- [King's College London](https://tr.wikipedia.org/wiki/King%27s_College_London) — Londra Kraliyet Koleji (İngilizce: King's College London (KCL)), Londra Üniversitesi'ni oluşturan ilk iki kolejinden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Florence_Nightingale) · CC BY-SA 4.0 — Görsel: Henry Hering (1814-1893) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg)*
 
@@ -82,7 +94,13 @@ Patients may be referred directly from an emergency department or from a ward if
 
 **Maddenin ana başlıkları:** History · Types · Equipment and systems · Quality of care · Operational logistics · Remote collaboration systems
 
-**Komşu kavramlar:** [Intensive care medicine](https://en.wikipedia.org/wiki/Intensive_care_medicine) · [Critically ill](https://en.wikipedia.org/wiki/Critically_ill) · [Patient](https://en.wikipedia.org/wiki/Patient) · [Nursing care](https://en.wikipedia.org/wiki/Nursing_care) · [Organ support](https://en.wikipedia.org/wiki/Organ_support)
+**Komşu kavramlar:**
+
+- [Intensive care medicine](https://en.wikipedia.org/wiki/Intensive_care_medicine) — Intensive care medicine, usually called critical care medicine, is a medical specialty that deals with seriously or critically ill patients who have, are at risk of, or are recovering from conditions that may be…
+- [Critically ill](https://en.wikipedia.org/wiki/Critically_ill) — Intensive care medicine, usually called critical care medicine, is a medical specialty that deals with seriously or critically ill patients who have, are at risk of, or are recovering from conditions that may be…
+- [Patient](https://en.wikipedia.org/wiki/Patient) — A patient is any recipient of health care services that are performed by healthcare professionals.
+- [Nursing care](https://en.wikipedia.org/wiki/Nursing_care) — Nursing is a health care profession that "integrates the art and science of caring and focuses on the protection, promotion, and optimization of health and human functioning; prevention of illness and injury;…
+- [Organ support](https://en.wikipedia.org/wiki/Organ_support) — Life support comprises the treatments and techniques performed in an emergency in order to support life after the failure of one or more vital organs.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Intensive_care_unit) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Mass Communication Specialist 3rd Class Jake… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_090814-N-6326B-001_A_mock_set-up_of_the_new_pod_design_in_the_Neonatal_Intensive_Care_Unit_(NICU)_at_Naval_Medical_Center_San_Diego_(NMCSD)_is_on_display_during_an_open_house.jpg)*
 
@@ -106,7 +124,13 @@ Stetoskop ile vücuttaki sesleri dinleme işine oskültasyon (auscultation) deni
 
 **Maddenin ana başlıkları:** Tarihçe · Elektronik stetoskoplar
 
-**Komşu kavramlar:** [Çan](https://tr.wikipedia.org/wiki/%C3%87an) · [Diyafram](https://tr.wikipedia.org/wiki/Diyafram) · [Koni](https://tr.wikipedia.org/wiki/Koni) · [Zar](https://tr.wikipedia.org/wiki/Zar) · [Kan basıncı](https://tr.wikipedia.org/wiki/Kan_bas%C4%B1nc%C4%B1)
+**Komşu kavramlar:**
+
+- [Çan](https://tr.wikipedia.org/wiki/%C3%87an) — Çan, kökü tarih öncesi zamanlara dayanan bir çalgıdır.
+- [Diyafram](https://tr.wikipedia.org/wiki/Diyafram)
+- [Koni](https://tr.wikipedia.org/wiki/Koni) — Koni, matematik ve geometride, bir düzlem içindeki dairenin her noktasını, düzlem dışındaki bir noktaya birleştiren doğru parçalarının meydana getirdiği geometrik şekil.
+- [Zar](https://tr.wikipedia.org/wiki/Zar) — Zar; çoğunlukla küp şeklinde, her bir yüzünde 1-6 arası rakamlardan birini temsil eden sayıda nokta bulunan, rastgele sayı üretmeye yarayan araç.
+- [Kan basıncı](https://tr.wikipedia.org/wiki/Kan_bas%C4%B1nc%C4%B1) — Kan basıncı veya tansiyon, dolaşım sistemi atardamarları içindeki kanın basıncıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stetoskop) · CC BY-SA 4.0 — Görsel: this version: Sonarpulse. origenal:Huji · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stethoscope-2.png)*
 

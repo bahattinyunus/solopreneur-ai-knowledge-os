@@ -36,7 +36,13 @@ Sadece su kullanarak yapılan sembolik el yıkama, Bahailik, Hinduizm ve Yahudil
 
 **Maddenin ana başlıkları:** Halk sağlığı · Kullanılan maddeler · Teknikler · Tıbbi el yıkama · Gelişmekte olan ülkeler · Toplum ve kültür
 
-**Komşu kavramlar:** [Sabun](https://tr.wikipedia.org/wiki/Sabun) · [Amerika Birleşik Devletleri Hastalık Kontrol ve Korunma Merkezleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri_Hastal%C4%B1k_Kontrol_ve_Korunma_Merkezleri) · [İmpetigo](https://tr.wikipedia.org/wiki/%C4%B0mpetigo) · [Hinduizm](https://tr.wikipedia.org/wiki/Hinduizm) · [Ritüel](https://tr.wikipedia.org/wiki/Rit%C3%BCel)
+**Komşu kavramlar:**
+
+- [Sabun](https://tr.wikipedia.org/wiki/Sabun) — Sabun, uzun zincirli organik yağ asitlerinin sodyum veya potasyum tuzlarıdır.
+- [Amerika Birleşik Devletleri Hastalık Kontrol ve Korunma Merkezleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri_Hastal%C4%B1k_Kontrol_ve_Korunma_Merkezleri) — ABD Hastalık Kontrol ve Korunma Merkezleri (İngilizce: Centers for Disease Control and Prevention, CDC) Amerika Birleşik Devletleri Sağlık ve Sosyal Hizmetler Bakanlığı'na bağlı, kamu sağlığı ve kamu güvenliğinin…
+- [İmpetigo](https://tr.wikipedia.org/wiki/%C4%B0mpetigo) — İmpetigo, derinin yüzeyel tabakalarında kabuklu püstüllerin oluşumu ile karakterizedir.
+- [Hinduizm](https://tr.wikipedia.org/wiki/Hinduizm) — Hinduizm (Sanātana Dharma - सनातन धर्म, "Ezeli-Ebedi Töre" veya Vaidika-Dharma - वैदिक धर्म, "Vedik Töre"), çok kapsamlı inanç ve yaşam felsefesinin toplamıdır.
+- [Ritüel](https://tr.wikipedia.org/wiki/Rit%C3%BCel) — Ayin ya da ritüel; bilinçli anlayış, duygusal bağlam veya sembolik anlam ne olursa olsun, bir bireyin, grubun veya çevrenin iç veya dış durumunu değiştiren tekrarlanan, yapılandırılmış bir eylem veya davranış dizisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/El_y%C4%B1kama) · CC BY-SA 4.0 — Görsel: Lars Klintwall Malmqvist (Larsklintwallmalmqvist) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg)*
 

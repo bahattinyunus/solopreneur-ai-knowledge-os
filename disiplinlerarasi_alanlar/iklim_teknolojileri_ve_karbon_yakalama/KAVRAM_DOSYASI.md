@@ -42,7 +42,10 @@ CO2 emisyonunun temel kaynakları arasında fosil yakıt kullanılan termik sant
 
 **Maddenin ana başlıkları:** Türkiye’ de CO2 için jeolojik depolama sahaları var mıdır? · CO2’nin jeolojik depolanması · Depolama potansiyelinin örnekleri · Depolama kapasitesi
 
-**Komşu kavramlar:** [Fosil yakıt](https://tr.wikipedia.org/wiki/Fosil_yak%C4%B1t) · [Termik santral](https://tr.wikipedia.org/wiki/Termik_santral)
+**Komşu kavramlar:**
+
+- [Fosil yakıt](https://tr.wikipedia.org/wiki/Fosil_yak%C4%B1t) — Fosil yakıt veya mineral yakıt, hidrokarbon ve yüksek oranlarda karbon içeren doğal enerji kaynağı.
+- [Termik santral](https://tr.wikipedia.org/wiki/Termik_santral) — Termik santral, ana işletici makinesi buhar gücüyle çalışan güç santralıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Karbondioksitin_jeolojik_depolanmas%C4%B1) · CC BY-SA 4.0 — Görsel: Congressional Budget Office, U.S. Federal Government · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CBO-how-carbon-capture-works.png)*
 
@@ -64,7 +67,13 @@ DAC was suggested in 1999 and is still in development. Several commercial plants
 
 **Maddenin ana başlıkları:** Methods of capture · Environmental impact · Applications · Operational/developing DAC facilities · Cost · Development · Political discourse · Direct air capture shortcomings
 
-**Komşu kavramlar:** [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) · [Carbon dioxide removal](https://en.wikipedia.org/wiki/Carbon_dioxide_removal) · [Carbon capture and storage](https://en.wikipedia.org/wiki/Carbon_capture_and_storage) · [Cement](https://en.wikipedia.org/wiki/Cement) · [Bioenergy](https://en.wikipedia.org/wiki/Bioenergy)
+**Komşu kavramlar:**
+
+- [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) — Carbon dioxide is a chemical compound with the chemical formula CO2. It is made up of molecules that each have one carbon atom covalently double bonded to two oxygen atoms.
+- [Carbon dioxide removal](https://en.wikipedia.org/wiki/Carbon_dioxide_removal) — Carbon dioxide removal (CDR) is a process in which carbon dioxide (CO2) is removed from Earth's atmosphere by deliberate human activities and durably stored in geological, terrestrial, or marine reservoirs, or in…
+- [Carbon capture and storage](https://en.wikipedia.org/wiki/Carbon_capture_and_storage) — Carbon capture and storage (CCS) is a process by which carbon dioxide (CO2) from industrial installations or natural sources is separated before it is released into the atmosphere, then transported to a long-term…
+- [Cement](https://en.wikipedia.org/wiki/Cement) — A cement is a binder used for construction that sets, hardens, and adheres to other materials to bind them together.
+- [Bioenergy](https://en.wikipedia.org/wiki/Bioenergy) — Bioenergy is the renewable energy obtained by using biomass as fuel.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Direct_air_capture) · CC BY-SA 4.0 — Görsel: StevenGandhi · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Direct_Air_Capture.jpg)*
 
@@ -82,7 +91,13 @@ Keeling's measurements showed the first significant evidence of rapidly increasi
 
 **Maddenin ana başlıkları:** Background · Mauna Loa measurements · Results and interpretation · Legacy · Keeling Plot
 
-**Komşu kavramlar:** [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) · [Mauna Loa Observatory](https://en.wikipedia.org/wiki/Mauna_Loa_Observatory) · [Hawaii](https://en.wikipedia.org/wiki/Hawaii) · [Charles David Keeling](https://en.wikipedia.org/wiki/Charles_David_Keeling) · [Naomi Oreskes](https://en.wikipedia.org/wiki/Naomi_Oreskes)
+**Komşu kavramlar:**
+
+- [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) — Carbon dioxide is a chemical compound with the chemical formula CO2. It is made up of molecules that each have one carbon atom covalently double bonded to two oxygen atoms.
+- [Mauna Loa Observatory](https://en.wikipedia.org/wiki/Mauna_Loa_Observatory) — Mauna Loa Observatory (MLO) is an atmospheric baseline station on Mauna Loa on the island of Hawaiʻi, located in the US state of Hawaii.
+- [Hawaii](https://en.wikipedia.org/wiki/Hawaii) — Hawaii (, hə-WY-ee; Hawaiian: Hawaiʻi [həˈʋɐjʔi, həˈwɐjʔi]) is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland.
+- [Charles David Keeling](https://en.wikipedia.org/wiki/Charles_David_Keeling) — Charles David Keeling (April 20, 1928 – June 20, 2005) was an American scientist whose recording of atmospheric carbon dioxide at the Mauna Loa Observatory confirmed Svante Arrhenius's proposition (1896) of the…
+- [Naomi Oreskes](https://en.wikipedia.org/wiki/Naomi_Oreskes) — Naomi Oreskes (; born November 25, 1958) is an American historian of science.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Keeling_Curve) · CC BY-SA 4.0 — Görsel: Oeneis · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mauna_Loa_CO2_monthly_mean_concentration.svg)*
 
@@ -100,7 +115,13 @@ Etki azaltma örnekleri arasında enerji verimliliğini artırarak enerji talebi
 
 **Maddenin ana başlıkları:** Sera gazı konsantrasyonları ve stabilizasyonu · Güç kaynaklarının enerji tüketimi · Yöntemler ve araçlar · Sektör bazında · Maliyetler ve faydalar · Hükûmet ve hükûmetler arası eylem · Sivil toplum yaklaşımları
 
-**Komşu kavramlar:** [Sera gazı](https://tr.wikipedia.org/wiki/Sera_gaz%C4%B1) · [Ağaçlandırma](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7land%C4%B1rma) · [Uluslararası işbirliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_i%C5%9Fbirli%C4%9Fi) · [Emisyon ticareti](https://tr.wikipedia.org/wiki/Emisyon_ticareti) · [Enerji verimliliği](https://tr.wikipedia.org/wiki/Enerji_verimlili%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Sera gazı](https://tr.wikipedia.org/wiki/Sera_gaz%C4%B1) — Sera gazları, Dünya'nın yüzeyi, atmosferi ve bulutları tarafından yayılan kızılötesi radyasyon spektrumu dahilinde belirli dalga boylarındaki radyasyonu emen ve yayan, atmosferin hem doğal hem de antropojenik gaz…
+- [Ağaçlandırma](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7land%C4%B1rma) — Ağaçlandırma, yangın, zararlı biyolojik etkiler, kuraklık gibi doğal veya yanlış uygulamalar sebebiyle insan eliyle bozulan doğal orman alanlarında gerçekleştirilen suni ormancılık faaliyetidir.
+- [Uluslararası işbirliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_i%C5%9Fbirli%C4%9Fi) — Uluslararası işbirliği, ortak bir veya birçok hedefi paylaşan devletlerin ittifakını ifade eder.
+- [Emisyon ticareti](https://tr.wikipedia.org/wiki/Emisyon_ticareti) — Emisyon ticareti, çevre kirliliğini kontrol altına almak amacıyla kirletici salımını azaltanlara ekonomik avantajlar sağlayan piyasa temelli bir sistemdir.
+- [Enerji verimliliği](https://tr.wikipedia.org/wiki/Enerji_verimlili%C4%9Fi) — Enerji verimliliği, ürün ve hizmetlerin sağlanması için gereken enerji miktarını azaltma hedefidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0klim_de%C4%9Fi%C5%9Fikli%C4%9Fini_hafifletme) · CC BY-SA 4.0 — Görsel: MrRenewables Westmill Solar Co-operative Neil Maw · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Westmill_Solar_2.jpg)*
 

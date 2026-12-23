@@ -46,7 +46,11 @@ Halk bilimi veya folklor, bir ülkede veya bölgede yaşayan halkın kültür ü
 
 **Maddenin ana başlıkları:** Halkbilim Kuramları · Kavramın gelişmesi · Folklore ilişkin bazı eserler
 
-**Komşu kavramlar:** [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca)
+**Komşu kavramlar:**
+
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Folklor) · CC BY-SA 4.0 — Görsel: Arthur Rackham · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hansel-and-gretel-rackham.jpg)*
 
@@ -62,7 +66,13 @@ Bu iki karakterin gerçekten yaşayıp yaşamadığı, yaşadıysa nerede nasıl
 
 **Maddenin ana başlıkları:** Kökeni · Tipler · Bölümleri · Karagöz gereçleri ve tekniği · Karagöz oyunları · Karagöz'ün konuları · Musiki · Diğer ülkelerde Karagöz
 
-**Komşu kavramlar:** [Karagöz](https://tr.wikipedia.org/wiki/Karag%C3%B6z) · [Hacivat](https://tr.wikipedia.org/wiki/Hacivat) · [Tasvir](https://tr.wikipedia.org/wiki/Tasvir) · [Gölge oyunu](https://tr.wikipedia.org/wiki/G%C3%B6lge_oyunu) · [Gayda](https://tr.wikipedia.org/wiki/Gayda)
+**Komşu kavramlar:**
+
+- [Karagöz](https://tr.wikipedia.org/wiki/Karag%C3%B6z) — Karagöz ve Hacivat, taklide ve karşılıklı konuşmaya dayanan, iki boyutlu tasvirlerle bir perdede oynatılan gölge oyunudur.
+- [Hacivat](https://tr.wikipedia.org/wiki/Hacivat) — Karagöz ve Hacivat, taklide ve karşılıklı konuşmaya dayanan, iki boyutlu tasvirlerle bir perdede oynatılan gölge oyunudur.
+- [Tasvir](https://tr.wikipedia.org/wiki/Tasvir) — Betimleme veya tasvir, kelimelerle resim çizme sanatıdır.
+- [Gölge oyunu](https://tr.wikipedia.org/wiki/G%C3%B6lge_oyunu) — Gölge oyunu, geleneksel olarak hayvan derilerinden kesilerek hazırlanmış insan, hayvan, eşya gibi figürlerin bir ışık kaynağı önünde oynatılarak, gölgelerinin gerdirilmiş, beyaz bir perdeye düşürüldüğü gösteri sanatıdır.
+- [Gayda](https://tr.wikipedia.org/wiki/Gayda) — Gayda, kamıştan yapılmış çift düdük ve tulumdan oluşan, tiz sesli, nefesli bir çalgı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Karag%C3%B6z_ve_Hacivat) · CC BY-SA 4.0 — Görsel: Francesco Bini · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_karag%C3%B6z_e_hacivat_(protagonista_e_antagonista)_02.jpg)*
 
@@ -82,7 +92,13 @@ Masallar, genellikle "masal anaları" tarafından, dinlemeye hazır gruplara anl
 
 **Maddenin ana başlıkları:** Etimoloji · Masalların kaynağı · Masalların sınıflandırılması · Masalların hedef kitlesi · Masalın özellikleri · Masalların Kökenleri ve Evrimi · Farklı Kültürlerde Masal Geleneği · Masalların Toplumsal ve Psikolojik Etkileri
 
-**Komşu kavramlar:** [Külkedisi](https://tr.wikipedia.org/wiki/K%C3%BClkedisi) · [Ali Baba ve Kırk Haramiler](https://tr.wikipedia.org/wiki/Ali_Baba_ve_K%C4%B1rk_Haramiler) · [Keloğlan](https://tr.wikipedia.org/wiki/Kelo%C4%9Flan) · [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) · [Binbir Gece Masalları](https://tr.wikipedia.org/wiki/Binbir_Gece_Masallar%C4%B1)
+**Komşu kavramlar:**
+
+- [Külkedisi](https://tr.wikipedia.org/wiki/K%C3%BClkedisi) — Külkedisi (Fransızca: Cendrillon, İngilizce: Cinderella, Almanca: Aschenbrödel ya da Aschenputtel, Rusça: Золушка -Zoluşka), ünlü bir Avrupa halk masalının baş kahramanı genç kızın adıdır.
+- [Ali Baba ve Kırk Haramiler](https://tr.wikipedia.org/wiki/Ali_Baba_ve_K%C4%B1rk_Haramiler) — Ali Baba ve Kırk Haramiler (Arapça: علي بابا والأربعون لصا), Binbir Gece Masalları'nın birçok versiyonunda bulunan bir masaldır.
+- [Keloğlan](https://tr.wikipedia.org/wiki/Kelo%C4%9Flan) — Keloğlan, özellikle Türk ve Altay mitolojisinde, masal, fıkra ve benzer halk anlatılarında adı geçen saçsız masal kahramanıdır.
+- [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) — Yazı, belirli işaretler kullanılarak kişiler arasında görsel tabanlı iletişim kurulmasını sağlayan bir araçtır.
+- [Binbir Gece Masalları](https://tr.wikipedia.org/wiki/Binbir_Gece_Masallar%C4%B1) — Binbir Gece Masalları (kısaca Binbir Gece; Arapça: كتاب ألف ليلة وليلة, Kitāb 'Alf Layla wa-Layla; Farsça: هزار و یک شب, Hazâr-o Yak Šab), Orta Çağ'da kaleme alınmış olan Orta Doğu kökenli edebi eserdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Masal) · CC BY-SA 4.0 — Görsel: Carl Larsson · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carl_Larsson_-_Little_Red_Riding_Hood_1881.jpg)*
 
@@ -96,7 +112,13 @@ Halk dansı veya folk dansı, belirli bir ülke veya bölge halkının yaşamın
 
 Halk dansı doğal ortamında icra edilir ve her bölge için geleneksel olan belirli hareketler, ritimler, kostümler ve benzer şeyler vardır.
 
-**Komşu kavramlar:** [Dans](https://tr.wikipedia.org/wiki/Dans) · [Halk sanatı](https://tr.wikipedia.org/wiki/Halk_sanat%C4%B1) · [Halk müziği](https://tr.wikipedia.org/wiki/Halk_m%C3%BCzi%C4%9Fi) · [Halk kostümü](https://tr.wikipedia.org/wiki/Halk_kost%C3%BCm%C3%BC) · [Art brut](https://tr.wikipedia.org/wiki/Art_brut)
+**Komşu kavramlar:**
+
+- [Dans](https://tr.wikipedia.org/wiki/Dans) — Dans (Fransızca: danse) ya da raks (Arapça: رَقْص), tüm vücudun bir müzik ritmi eşliğinde estetikle birlikte çalıştırılabildiği bir gelenek, sanat, bir tedavi şekli veya sadece bir ifade şekli olabilir.
+- [Halk sanatı](https://tr.wikipedia.org/wiki/Halk_sanat%C4%B1) — Halk sanatı, folklor ve halk kültürü bağlamında yapılmış her türlü görsel sanatları kapsar.
+- [Halk müziği](https://tr.wikipedia.org/wiki/Halk_m%C3%BCzi%C4%9Fi) — Halk müziği, bir yörenin yerleşik insanları tarafından üretilen, insandan insana aktarılarak yaşayan, sürekliliği bulunan, yüzyıllar boyunca toplumların kendi öz kültürleri ile bezenen, halk tarafından genel kabul…
+- [Halk kostümü](https://tr.wikipedia.org/wiki/Halk_kost%C3%BCm%C3%BC) — Folk kostümü veya halk kostümü, genellikle bir millet ve devlete ait tarihsel giyimlerdir.
+- [Art brut](https://tr.wikipedia.org/wiki/Art_brut) — Fransızca bir terim olan art brutun tam karşılığı "ham sanat"tır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Halk_dans%C4%B1) · CC BY-SA 4.0 — Görsel: Andrés Marín Jarque · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dansa_tradicional_valenciana_-_Museu_Valenci%C3%A0_d%27Etnologia.jpg)*
 

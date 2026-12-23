@@ -57,7 +57,11 @@ Atık su karakteri: Bu, kirleticinin askıda, koloidal veya çözünmüş, biyol
 
 Herhangi atık su arıtma problemi için mevcut yer ve maliyet: İstenen arıtma verimine çoğu zaman bir veya daha fazla arıtım kombinasyonu ile ulaşılabilir. Ancak bu seçeneklerden yalnızca bir tanesi en ekonomiktir. Bu nedenle proses tasarımına geçemeden önce detaylı bir fizibilite analizi yapılmalıdır.
 
-**Komşu kavramlar:** [Su](https://tr.wikipedia.org/wiki/Su) · [Endüstriyel](https://tr.wikipedia.org/wiki/End%C3%BCstriyel) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji)
+**Komşu kavramlar:**
+
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Endüstriyel](https://tr.wikipedia.org/wiki/End%C3%BCstriyel) — Sanayi Devrimi, 19. yüzyılda endüstrinin oluşumu ile sonuçlanan bir ekonomik devrim.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1t%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: A.Savin · FAL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moscow_Kuryanovo_wastewater_plant_asv2018-08.jpg)*
 
@@ -77,7 +81,9 @@ Herhangi atık su arıtma problemi için mevcut yer ve maliyet: İstenen arıtma
 
 **Maddenin ana başlıkları:** Çevre Mühendisi Kimdir? · Çevreci ve Çevre Mühendisi arasındaki fark nedir? · Çevre Mühendisleri Hangi Eğitimleri Alır?[1] · Çevre Mühendisleri Hangi Alanlarda Çalışabilir?[1]
 
-**Komşu kavramlar:** [Çevre sorunları](https://tr.wikipedia.org/wiki/%C3%87evre_sorunlar%C4%B1)
+**Komşu kavramlar:**
+
+- [Çevre sorunları](https://tr.wikipedia.org/wiki/%C3%87evre_sorunlar%C4%B1) — Çevre sorunları, insan aktivitelerinin biyolojik ve fiziksel çevre üzerindeki zararlı etkilerinin toplamına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87evre_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Dietmar Rabich · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1271.jpg)*
 
@@ -95,7 +101,12 @@ Dünya Sağlık Örgütü (DSÖ) verilerine göre, dış ortam ve ev içi hava k
 
 **Maddenin ana başlıkları:** Isınmadan kaynaklanan hava  kirliliği · Motorlu taşıtlardan kaynaklanan hava kirliliği · Sanayiden kaynaklanan hava kirliliği · Hava kirliliğinin sonuçları
 
-**Komşu kavramlar:** [Ekoloji](https://tr.wikipedia.org/wiki/Ekoloji) · [Atmosfer](https://tr.wikipedia.org/wiki/Atmosfer) · [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) · [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC)
+**Komşu kavramlar:**
+
+- [Ekoloji](https://tr.wikipedia.org/wiki/Ekoloji) — Ekoloji (Yunanca: Οίκος - ev, Yunanca: Λόγος - bilim) ya da doğa bilimi, canlıların hem kendi aralarında hem de fiziksel çevreleri ile olan ilişkileri inceleyen bilim dalıdır.
+- [Atmosfer](https://tr.wikipedia.org/wiki/Atmosfer) — Atmosfer, gaz yuvarı veya hava yuvarı, herhangi bir gök cisminin etrafını saran ve gaz ile buhardan oluşan tabaka.
+- [Atık](https://tr.wikipedia.org/wiki/At%C4%B1k) — Atık, kullanılmış, artık istenmeyen ve çevre için zarar oluşturan her türlü maddedir.
+- [Dünya Sağlık Örgütü](https://tr.wikipedia.org/wiki/D%C3%BCnya_Sa%C4%9Fl%C4%B1k_%C3%96rg%C3%BCt%C3%BC) — Dünya Sağlık Örgütü (DSÖ), (İngilizce: World Health Organization, WHO), Birleşmiş Milletler'in uluslararası halk sağlığından sorumlu uzmanlaşmış bir kuruluşudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hava_kirlili%C4%9Fi) · CC BY-SA 4.0 — Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Power_plant_Burshtyn_TES,_Ukraine-6057a.jpg)*
 
@@ -109,7 +120,13 @@ Dünya Sağlık Örgütü (DSÖ) verilerine göre, dış ortam ve ev içi hava k
 
 Çöp depolama alanlarında biriktirilen, katı atıklar biyolojik, kimyasal ve fiziksel değişimlere uğrar. Bu değişimler olumlu veya olumsuz olabilir: Örneğin, biriken çöp suları yer altı su kaynaklarına karışarak çevre kirliliğine yol açabileceği gibi, çöplerin oluşturduğu metan gazı elektrik üretiminde kullanılabilir.
 
-**Komşu kavramlar:** [Çöp](https://tr.wikipedia.org/wiki/%C3%87%C3%B6p) · [Kompost](https://tr.wikipedia.org/wiki/Kompost) · [Metan gazı](https://tr.wikipedia.org/wiki/Metan_gaz%C4%B1) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Atık su arıtımı](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1t%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [Çöp](https://tr.wikipedia.org/wiki/%C3%87%C3%B6p) — Çöp, işlevini yitirmiş ve kullanılamaz her türlü materyale verilen genel addır.
+- [Kompost](https://tr.wikipedia.org/wiki/Kompost) — Kompost, bitkisel ve hayvansal atıkların nemli-oksijenli ortamda bozunarak dönüştüğü organik gübredir.
+- [Metan gazı](https://tr.wikipedia.org/wiki/Metan_gaz%C4%B1) — Metan, kimyasal formülü CH4 (Karbon ve 4 Hidrojen atomu) olan bileşiktir.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Atık su arıtımı](https://tr.wikipedia.org/wiki/At%C4%B1k_su_ar%C4%B1t%C4%B1m%C4%B1) — Atık su arıtma, gün geçtikçe hızlı bir şekilde kirlenmekte olan temel yaşam kaynağı olan suyun evsel veya endüstriyel amaçlarla kullanıldıktan sonra arıtılması işidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87%C3%B6pl%C3%BCk) · CC BY-SA 4.0 — Görsel: Michelle Arseneault · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landfill.jpg)*
 

@@ -44,7 +44,13 @@ Biyolojik sistemlerde öğrenme, nöronlar arasındaki sinaptik bağlantıların
 
 **Maddenin ana başlıkları:** Nörobilgisayar
 
-**Komşu kavramlar:** [Bilgi işlem](https://tr.wikipedia.org/wiki/Bilgi_i%C5%9Flem) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [Ajan tabanlı modelleme](https://tr.wikipedia.org/wiki/Ajan_tabanl%C4%B1_modelleme) · [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Bilgi işlem](https://tr.wikipedia.org/wiki/Bilgi_i%C5%9Flem) — Bilgi işlem, bir kurumun verilerini ve bilgisini saklayan, işleyen ve ayrıştıran bölümüne denir.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Beyin](https://tr.wikipedia.org/wiki/Beyin) — Beyin (Eski Türkçede meñi, Orta Türkçede mengi ya da meyin), sinir sisteminin merkezi olarak hizmet eden bir organıdır.
+- [Ajan tabanlı modelleme](https://tr.wikipedia.org/wiki/Ajan_tabanl%C4%B1_modelleme) — Bir ajan tabanlı modelleme (Agent-based model, ABM), sistem üzerindeki etkilerini bir bütün olarak değerlendirmek amacıyla özerk temsilcilerin (kuruluşlar veya gruplar gibi bireysel veya toplu varlıklar) eylemlerini ve…
+- [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) — Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgisayarların ve/veya iletişim cihazını iletişim hatları aracılığıyla birbirine bağlandığı, dolayısıyla bilgi ve sistem kaynaklarının farklı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) · CC BY-SA 4.0 — Görsel: Glosser.ca · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg)*
 
@@ -66,7 +72,13 @@ Makine öğrenimi araştırmalarının odaklandığı konu bilgisayarlara karma�
 
 **Maddenin ana başlıkları:** Özet · Tarihçe · Diğer alanlarla ilişkiler · Teori · Uygulamalar · İnsan etkileşimi · Öğrenme yaklaşımları
 
-**Komşu kavramlar:** [Veri](https://tr.wikipedia.org/wiki/Veri) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) · [Yapay sinir ağları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) · [Doğal dil işleme](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme)
+**Komşu kavramlar:**
+
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) — Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.
+- [Yapay sinir ağları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) — Yapay sinir ağları (YSA), insan beyninin bilgi işleme tekniğinden esinlenerek geliştirilmiş bir sinir ağı ve bilgi işlem teknolojisidir.
+- [Doğal dil işleme](https://tr.wikipedia.org/wiki/Do%C4%9Fal_dil_i%C5%9Fleme) — Doğal Dil İşleme, yaygın olarak NLP (Natural Language Processing) olarak bilinen yapay zekâ ve dilbilim alt kategorisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Makine_%C3%B6%C4%9Frenimi) · CC BY-SA 4.0 — Görsel: Original: Alisneaky Vector: Zirguezi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kernel_Machine.svg)*
 
@@ -82,7 +94,13 @@ Sayısal görüntü işleme ve bilgisayar grafiklerini hızlandırmak için tasa
 
 **Maddenin ana başlıkları:** Grafik hızlandırıcılar · Özel grafik kartları
 
-**Komşu kavramlar:** [Grafik](https://tr.wikipedia.org/wiki/Grafik) · [GPU](https://tr.wikipedia.org/wiki/GPU) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Kişisel bilgisayar](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar) · [Bilgisayar grafikleri](https://tr.wikipedia.org/wiki/Bilgisayar_grafikleri)
+**Komşu kavramlar:**
+
+- [Grafik](https://tr.wikipedia.org/wiki/Grafik) — Grafik veya çizge, görüntünün bir yüzey üzerinde temsil edilmesidir.
+- [GPU](https://tr.wikipedia.org/wiki/GPU) — Grafik işlemci birimi ya da kısaca GPU (İngilizce'de Graphics Processing Unit kelimelerin kısaltılmışı), kişisel bilgisayar, iş istasyonları veya oyun konsollarında grafik yaratımı için kullanılan aygıttır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Kişisel bilgisayar](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar) — Kişisel bilgisayar veya PC (İngilizce: personal computer), şahsi kullanıma yönelik özel olarak tasarlanmış, herhangi bir uzman veya operatörün yardımı olmadan kişilerin kendi başlarına kullanabileceği bilgisayar türüdür.
+- [Bilgisayar grafikleri](https://tr.wikipedia.org/wiki/Bilgisayar_grafikleri) — Bilgisayar grafikleri, bilgisayarların ve özel bir grafik donanımı ve yazılımının yardımıyla bir bilgisayar tarafından görüntü verisinin temsilini kullanarak oluşturulmuş grafiklerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grafik_i%C5%9Flem_birimi) · CC BY-SA 4.0 — Görsel: ScotXW · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg)*
 
@@ -104,7 +122,13 @@ Yapay sinir ağlarının biyolojik beyinlerden çeşitli farklılıkları vardı
 
 **Maddenin ana başlıkları:** Tarihçe · Derin Öğrenme Modelleri ve Teknikleri · Uygulama Alanları
 
-**Komşu kavramlar:** [Yapay sinir ağları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [YSA](https://tr.wikipedia.org/wiki/YSA) · [Pekiştirmeli öğrenme](https://tr.wikipedia.org/wiki/Peki%C5%9Ftirmeli_%C3%B6%C4%9Frenme) · [Bilgisayarlı görü](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_g%C3%B6r%C3%BC)
+**Komşu kavramlar:**
+
+- [Yapay sinir ağları](https://tr.wikipedia.org/wiki/Yapay_sinir_a%C4%9Flar%C4%B1) — Yapay sinir ağları (YSA), insan beyninin bilgi işleme tekniğinden esinlenerek geliştirilmiş bir sinir ağı ve bilgi işlem teknolojisidir.
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [YSA](https://tr.wikipedia.org/wiki/YSA) — Yapay sinir ağları (YSA), insan beyninin bilgi işleme tekniğinden esinlenerek geliştirilmiş bir sinir ağı ve bilgi işlem teknolojisidir.
+- [Pekiştirmeli öğrenme](https://tr.wikipedia.org/wiki/Peki%C5%9Ftirmeli_%C3%B6%C4%9Frenme) — Pekiştirmeli öğrenme, davranışçılıktan esinlenen, öznelerin bir ortamda en yüksek ödül miktarına ulaşabilmesi için hangi eylemleri yapması gerektiğiyle ilgilenen bir makine öğrenmesi yaklaşımıdır.
+- [Bilgisayarlı görü](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_g%C3%B6r%C3%BC) — Bilgisayarlı görü, bilgisayarların dijital görüntülerden veya videolardan nasıl bir anlam çıkarabileceğiyle ilgilenen disiplinler arası bilimsel bir alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Derin_%C3%B6%C4%9Frenme) · CC BY-SA 4.0 — Görsel: Sven Behnke · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg)*
 

@@ -53,7 +53,13 @@ Coğrafyanın bu değişik yönleri arasındaki etkileşim, onu tanımlama amaç
 
 **Maddenin ana başlıkları:** Coğrafyanın dalları · Coğrafi bilgi · Araştırma dalları · Coğrafyada temel paradigmalar · Coğrafyanın tarihsel gelişimi · Coğrafi yer şekilleri · Coğrafi olaylar · Yerleşim birimleri
 
-**Komşu kavramlar:** [Dağ](https://tr.wikipedia.org/wiki/Da%C4%9F) · [Dağılış ilkesi](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1l%C4%B1%C5%9F_ilkesi) · [Gaia](https://tr.wikipedia.org/wiki/Gaia) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) · [Eratosthenes](https://tr.wikipedia.org/wiki/Eratosthenes)
+**Komşu kavramlar:**
+
+- [Dağ](https://tr.wikipedia.org/wiki/Da%C4%9F) — Dağ, çevresindeki karasal alanlardan daha yüksek olan kara kütlelerine verilen addır. "Dağlık" sıfatı, dağlarla ilişkili ve kaplı alanları tanımlamak için kullanılır.
+- [Dağılış ilkesi](https://tr.wikipedia.org/wiki/Da%C4%9F%C4%B1l%C4%B1%C5%9F_ilkesi) — Dağılış ilkesi, diğer adıyla yayılma ilkesi, coğrafyayı diğer bilim dallarından ayıran temel ilkedir.
+- [Gaia](https://tr.wikipedia.org/wiki/Gaia) — Gaia, Gaea ya da Ge, Yunan mitolojisinde yeryüzünün kozmik bir varlık olarak kişileştirilmiş halidir.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
+- [Eratosthenes](https://tr.wikipedia.org/wiki/Eratosthenes) — Eratosthenes (Eratosten; Grekçe: Ἐρατοσθένης, MÖ 276 - MÖ 194), Yunan matematikçi, coğrafyacı, astronom ve filozoftur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · CC BY-SA 4.0 — Görsel: Tom Patterson · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Equal-Earth-Map-0-EN_B.jpg)*
 
@@ -65,7 +71,12 @@ Coğrafyanın bu değişik yönleri arasındaki etkileşim, onu tanımlama amaç
 
 Yer küresi veya dünya küresi; Dünya'nın, başka bir gök cisminin ya da gök küresinin küresel bir modelidir. Küreler haritalara benzer amaçlara hizmet eder; ancak haritaların aksine, yalnızca ölçeğini küçültmek dışında gösterdikleri yüzeyi çarpıtmazlar. Dünya'nın model küresine yer küresi denir. Gök küresinin model küresine ise göksel küre denir.
 
-**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Gök küre](https://tr.wikipedia.org/wiki/G%C3%B6k_k%C3%BCre) · [Harita](https://tr.wikipedia.org/wiki/Harita) · [Göksel küre](https://tr.wikipedia.org/wiki/G%C3%B6ksel_k%C3%BCre)
+**Komşu kavramlar:**
+
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Gök küre](https://tr.wikipedia.org/wiki/G%C3%B6k_k%C3%BCre) — Gökküre, Gökbilim ve seyrüseferde kullanılan, Dünya'yla eşmerkezli ve eşeksenli, devasa çaplı varsayımsal bir küredir.
+- [Harita](https://tr.wikipedia.org/wiki/Harita) — Harita, yeryüzünün tümünün ya da bir parçasının belirli oranlarda küçültülmüş bir şekilde bir düzlem üzerinde gösterimidir.
+- [Göksel küre](https://tr.wikipedia.org/wiki/G%C3%B6ksel_k%C3%BCre) — Göksel küre, gökyüzündeki yıldızların görünen konumlarını gösteren bir alettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yer_k%C3%BCresi) · CC BY-SA 4.0 — Görsel: David Keddie · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Globe,_Guyot_Hall,_Princeton_University.jpg)*
 
@@ -87,7 +98,13 @@ Orta ölçekli topoğrafik haritalar – 1/600.000 ile 1/75.000 arası
 
 Büyük ölçekli topoğrafik haritalar – 1/75.000 ve daha büyük
 
-**Komşu kavramlar:** [Morfolojik](https://tr.wikipedia.org/wiki/Morfolojik) · [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) · [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · [Yerbilimleri](https://tr.wikipedia.org/wiki/Yerbilimleri) · [Madencilik](https://tr.wikipedia.org/wiki/Madencilik)
+**Komşu kavramlar:**
+
+- [Morfolojik](https://tr.wikipedia.org/wiki/Morfolojik) — Morfolojinin farklı anlamları ve kullanımları şunlardır:
+- [Coğrafi](https://tr.wikipedia.org/wiki/Co%C4%9Frafi) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- [Yerbilimleri](https://tr.wikipedia.org/wiki/Yerbilimleri) — Yer bilimleri, Dünya'nın ve atmosferinin fiziksel ve kimyasal yapısıyla uğraşan bir bilim dalı olup, Dünya gezegenine ait bütün doğa bilimi alanlarını kapsar.
+- [Madencilik](https://tr.wikipedia.org/wiki/Madencilik) — Madencilik, yeraltındaki maden cevherlerinin araştırılması, çıkarılması ve işletilmesiyle ilgili teknik ve yöntemlerin bütünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Topo%C4%9Frafik_harita) · CC BY-SA 4.0 — Görsel: USGS · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topographic_map_example.png)*
 
@@ -103,7 +120,9 @@ Köppen iklim sınıflandırması, iklimleri beş ana gruba ayırmıştır. Bu g
 
 **Maddenin ana başlıkları:** İklim ɓölgeleri · Grup B: Kuru (çöl ve yarı kurak ) İklimler · GRUP C: Ilıman / mezotermal iklimler · Grup D: Kıtasal / Mikrotermal İklimler · Grup E: Kutupsal iklimler · Diğer Köppen iklim haritaları · İklim Kayıtları
 
-**Komşu kavramlar:** [Wladimir Köppen](https://tr.wikipedia.org/wiki/Wladimir_K%C3%B6ppen)
+**Komşu kavramlar:**
+
+- [Wladimir Köppen](https://tr.wikipedia.org/wiki/Wladimir_K%C3%B6ppen) — Wladimir Köppen (7 Ekim 1846 - 22 Haziran 1940), Rus-Alman coğrafyacı, meteorolog ve botanikçidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%B6ppen_iklim_s%C4%B1n%C4%B1fland%C4%B1rmas%C4%B1) · CC BY-SA 4.0 — Görsel: Beck, H.E., McVicar, T.R., Vergopolan, N., Alexis, B., Lutsko, N.J.,… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koppen-Geiger_Map_v2_World_1991%E2%80%932020.svg)*
 

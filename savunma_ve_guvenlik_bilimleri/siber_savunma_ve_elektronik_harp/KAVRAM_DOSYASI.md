@@ -42,7 +42,13 @@ Elektronik savaş veya elektronik harp, askerî terminolojiye radyo dalgaların�
 
 **Maddenin ana başlıkları:** Elektronik destek · Elektronik saldırı · Elektronik savunma
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) · [Asker](https://tr.wikipedia.org/wiki/Asker) · [Askerî terminoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_terminoloji) · [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Savaş](https://tr.wikipedia.org/wiki/Sava%C5%9F) — Savaş veya harp; ülkeler, hükûmetler, bloklar ya da bir ülke içerisindeki toplumlar, isyancılar veya milisler gibi büyük gruplar arasında gerçekleşen silahlı çatışmaya denir.
+- [Asker](https://tr.wikipedia.org/wiki/Asker) — Asker; orduda görevli, erden mareşale kadar rütbeye sahip kişi.
+- [Askerî terminoloji](https://tr.wikipedia.org/wiki/Asker%C3%AE_terminoloji) — Askerî terminoloji, askerî örgüt ve çeşitli ordu mensupları tarafından kullanılan kelimeler ve kısaltmalardır.
+- [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) — Radyo dalgaları, radyo frekansı ile gerçekleşen elektromanyetik dalgalardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektronik_harp) · CC BY-SA 4.0 — Görsel: U.S. Space Force photo by Tech. Sgt. Luke Kitterman · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_(7426228).jpeg)*
 
@@ -66,7 +72,10 @@ Radar, elektromanyetik enerji darbelerini yandaki şekilde görüldüğü gibi s
 
 **Maddenin ana başlıkları:** Tarihçe · Çalışma prensibi · Havacılıkta kullanımı
 
-**Komşu kavramlar:** [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) · [Kerteriz](https://tr.wikipedia.org/wiki/Kerteriz)
+**Komşu kavramlar:**
+
+- [Radyo dalgaları](https://tr.wikipedia.org/wiki/Radyo_dalgalar%C4%B1) — Radyo dalgaları, radyo frekansı ile gerçekleşen elektromanyetik dalgalardır.
+- [Kerteriz](https://tr.wikipedia.org/wiki/Kerteriz) — Kerteriz, herhangi bir cismin yönü ile esas alınan yön arasındaki açıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Radar) · CC BY-SA 4.0 — Görsel: US Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radar_antenna.jpg)*
 
@@ -94,7 +103,10 @@ Amerika Birleşik Devletleri'nin siber güvenlikle ilgilenen kurumları şunlard
 
 **Maddenin ana başlıkları:** Saldırı türleri · Ülkelerin kabiliyetleri · Siber savaşta olabilecekler
 
-**Komşu kavramlar:** [Bilgisayar güvenliği](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) · [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1)
+**Komşu kavramlar:**
+
+- [Bilgisayar güvenliği](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) — Bilgisayar güvenliği, bilgisayar sistemlerinin ve bu sistemlerde işlenen bilgilerin yetkisiz erişim, kullanım, değiştirme, ifşa, kesinti ve yok edilmeye karşı korunmasıyla ilgili önlem ve süreçleri kapsar.
+- [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) — Güvenlik duvarı veya ateş duvarı, (İngilizce: Firewall), güvenlik duvarı yazılımı, bir kural kümesi temelinde ağa gelen giden paket trafiğini kontrol eden donanım tabanlı ağ güvenliği sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F) · CC BY-SA 4.0 — Görsel: U.S. Army Cyber Command · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cyber_support_to_1st_Cavalry_Division_at_National_Training_Center_(47019434371).jpg)*
 
@@ -114,7 +126,13 @@ Various Electronic counter-countermeasures (ECCMs) can sometimes help radar oper
 
 **Maddenin ana başlıkları:** Mechanical jamming · Electronic jamming · Inadvertent jamming · Countermeasures · Stealth · Interference · Jamming police radar · Jamming in nature
 
-**Komşu kavramlar:** [Radar](https://en.wikipedia.org/wiki/Radar) · [Electronic countermeasure](https://en.wikipedia.org/wiki/Electronic_countermeasure) · [Radio](https://en.wikipedia.org/wiki/Radio) · [Frequency](https://en.wikipedia.org/wiki/Frequency) · [Radar lock-on](https://en.wikipedia.org/wiki/Radar_lock-on)
+**Komşu kavramlar:**
+
+- [Radar](https://en.wikipedia.org/wiki/Radar) — Radar is a system that uses radio waves to determine the distance (ranging), direction (azimuth and elevation angles), and radial velocity of objects relative to the site.
+- [Electronic countermeasure](https://en.wikipedia.org/wiki/Electronic_countermeasure) — An electronic countermeasure (ECM) is an electrical or electronic device designed to trick or deceive radar, sonar, or other detection systems, like infrared (IR) or lasers.
+- [Radio](https://en.wikipedia.org/wiki/Radio) — Radio is the technology of communicating using radio waves.
+- [Frequency](https://en.wikipedia.org/wiki/Frequency) — Frequency is the number of occurrences of a repeating event per unit of time.
+- [Radar lock-on](https://en.wikipedia.org/wiki/Radar_lock-on) — Lock-on is a feature of many radar systems that allow it to automatically follow a selected target.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Radar_jamming_and_deception) · CC BY-SA 4.0 — Görsel: U.S. Air Force · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AGM-88_and_AIM-9_on_Tornado.jpg)*
 

@@ -38,7 +38,11 @@ Kuantum kriptografi, kriptografik görevleri gerçekleştirmek için kuantum mek
 
 **Maddenin ana başlıkları:** Giriş · Kuantum mekaniği · Kuantum bilgisayarlar · Foton telepatisi · Kuantum kriptografi · BB84 protokolü · Günümüzde kuantum şifreleme uygulamaları · Sonuç
 
-**Komşu kavramlar:** [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Kuantum durumu](https://tr.wikipedia.org/wiki/Kuantum_durumu)
+**Komşu kavramlar:**
+
+- [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) — Kriptografi, kriptoloji ya da şifreleme (Eski Yunancadan: κρυπτός, romanlaştırılmış: kryptós "gizli, saklı" ve γράφειν graphein, "yazma" veya -λογία -logia, "çalışma"), okunabilir durumdaki bir verinin içerdiği…
+- [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) — Kuantum mekaniği veya kuantum fiziği, atom altı parçacıkları inceleyen temel bir fizik dalıdır.
+- [Kuantum durumu](https://tr.wikipedia.org/wiki/Kuantum_durumu) — Kuantum durumu ya da kuantum hâli, kuantum mekaniğinde, izole edilmiş bir kuantum sistemini ifade etmek için kullanılan terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuantum_kriptografi) · CC BY-SA 4.0 — Görsel: Gauntman1 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_stage_quantum_cryptography_protocol.png)*
 
@@ -56,7 +60,13 @@ An important and unique property of QKD is the ability of the two communicating 
 
 **Maddenin ana başlıkları:** Quantum key exchange · Information reconciliation and privacy amplification · Implementations · Attacks and security proofs · Quantum hacking · Counterfactual quantum key distribution · History · Challenges
 
-**Komşu kavramlar:** [Secure communication](https://en.wikipedia.org/wiki/Secure_communication) · [Cryptographic protocol](https://en.wikipedia.org/wiki/Cryptographic_protocol) · [Quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) · [Quantum entanglement](https://en.wikipedia.org/wiki/Quantum_entanglement) · [Messages](https://en.wikipedia.org/wiki/Messages)
+**Komşu kavramlar:**
+
+- [Secure communication](https://en.wikipedia.org/wiki/Secure_communication) — Secure communication is when two entities are communicating and do not want a third party to listen in. For this to be the case, the entities need to communicate in a way that is unsusceptible to eavesdropping or…
+- [Cryptographic protocol](https://en.wikipedia.org/wiki/Cryptographic_protocol) — A cryptographic protocol is an abstract or concrete protocol that performs a security-related function and applies cryptographic methods, often as sequences of cryptographic primitives.
+- [Quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) — Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms, and have…
+- [Quantum entanglement](https://en.wikipedia.org/wiki/Quantum_entanglement) — Quantum entanglement is the phenomenon in which the quantum state of each particle in a group cannot be described independently of the state of the others, even when the particles are separated by a large distance.
+- [Messages](https://en.wikipedia.org/wiki/Messages) — A message is a unit of communication that conveys information from a sender to a receiver.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Quantum_key_distribution) · CC BY-SA 4.0 — Görsel: Gpkp · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg)*
 
@@ -74,7 +84,13 @@ Bu tür fenomenler, Albert Einstein, Boris Podolsky ve Nathan Rosen tarafından 
 
 **Maddenin ana başlıkları:** Geçmiş · Konsept · Yerel olmama ve dolanıklık · Kuantum mekanik çerçeve · Kuantum alan teorisi · Uygulamalar · Moleküler Kuantum Dolanıklığı · Doğal olarak dolanık sistemler
 
-**Komşu kavramlar:** [Parçacık](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k) · [Kuantum durumu](https://tr.wikipedia.org/wiki/Kuantum_durumu) · [Kuantum fiziği](https://tr.wikipedia.org/wiki/Kuantum_fizi%C4%9Fi) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Momentum](https://tr.wikipedia.org/wiki/Momentum)
+**Komşu kavramlar:**
+
+- [Parçacık](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k) — Fiziksel bilimlerde parçacık çeşitli hacim ya da kütle gibi fiziksel ya da kimyasal özellikler yüklenmiş küçük yerelleştirilmiş nesnedir.
+- [Kuantum durumu](https://tr.wikipedia.org/wiki/Kuantum_durumu) — Kuantum durumu ya da kuantum hâli, kuantum mekaniğinde, izole edilmiş bir kuantum sistemini ifade etmek için kullanılan terimdir.
+- [Kuantum fiziği](https://tr.wikipedia.org/wiki/Kuantum_fizi%C4%9Fi) — Kuantum mekaniği veya kuantum fiziği, atom altı parçacıkları inceleyen temel bir fizik dalıdır.
+- [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) — Kuantum mekaniği veya kuantum fiziği, atom altı parçacıkları inceleyen temel bir fizik dalıdır.
+- [Momentum](https://tr.wikipedia.org/wiki/Momentum) — Klasik mekanikte momentum ya da devinirlik (çoğul momenta; SI birimi kg·m/s ya da eşdeğer olarak, N·s), bir nesnenin kütlesi ve hızının çarpımıdır; (p = mv). Hız gibi, momentum da vektörel bir niceliktir, yani…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuantum_dolan%C4%B1kl%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: J-Wiki at English Wikipedia · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SPDC_figure.png)*
 

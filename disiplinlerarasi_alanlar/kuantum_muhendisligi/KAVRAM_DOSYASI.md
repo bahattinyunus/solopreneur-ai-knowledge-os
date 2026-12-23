@@ -42,7 +42,11 @@ Kuantum bilgisayarı, süperpozisyon ve kuantum dolanıklığı durumlarını ku
 
 Kuantum hesaplamada bilginin temel birimi olan qubit (ya da "kuantum bit"), sıradan yani "klasik" hesaplamadaki bit ile aynı işlevi görür. Ancak bir klasik bit yalnızca iki durumdan birinde (ikili/binary) bulunabilirken, bir qubit kuantum süperpozisyonu olarak bilinen iki durumun doğrusal birleşimi hâlinde var olabilir. Bir qubit'in ölçüm sonucu, olasılıksal bir kurala göre bu iki durumdan biri olur.
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Kuantum dolanıklığı](https://tr.wikipedia.org/wiki/Kuantum_dolan%C4%B1kl%C4%B1%C4%9F%C4%B1) · [Doğrusal birleşim](https://tr.wikipedia.org/wiki/Do%C4%9Frusal_birle%C5%9Fim)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Kuantum dolanıklığı](https://tr.wikipedia.org/wiki/Kuantum_dolan%C4%B1kl%C4%B1%C4%9F%C4%B1) — Kuantum dolanıklığı, bir parçacık grubu oluşturulduğunda, etkileşime girdiğinde veya uzamsal yakınlığı paylaştığında, grubun her bir parçacığının kuantum durumunun, parçacıkların büyük bir mesafe ile ayrıldığı durumlar…
+- [Doğrusal birleşim](https://tr.wikipedia.org/wiki/Do%C4%9Frusal_birle%C5%9Fim) — Doğrusal birleşim, doğrusal bileşim ya da lineer kombinasyon, matematikte bir kümenin her elemanının birer sabitle çarpılarak sonuca eklendiği ifadedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuantum_hesaplama) · CC BY-SA 4.0 — Görsel: Dev Jadiya · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg)*
 
@@ -56,7 +60,11 @@ Kübit (kuantum biti), kuantum hesaplamada kuantum bilgisinin temel birimidir. K
 
 **Maddenin ana başlıkları:** Bit ile Kübitin Karşılaştırılması · Standart Gösterim · Kübit durumları · Dolaşıklık · Kuantum yazmacı · Kübit çeşitlemeleri · Kübit depolama
 
-**Komşu kavramlar:** [Kuantum](https://tr.wikipedia.org/wiki/Kuantum) · [Elektron](https://tr.wikipedia.org/wiki/Elektron) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e)
+**Komşu kavramlar:**
+
+- [Kuantum](https://tr.wikipedia.org/wiki/Kuantum) — Kuantum veya nicem, bir etkileşime dahil olan herhangi bir fiziksel varlığın (fiziksel özellik) minimum miktarıdır.
+- [Elektron](https://tr.wikipedia.org/wiki/Elektron) — Elektron (e- veya β- simgeleri ile gösterilir), eksi bir temel elektrik yüküne sahip bir atomaltı parçacıktır.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BCbit) · CC BY-SA 4.0 — Görsel: Clemens Adolphs · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simple_qubits.svg)*
 
@@ -76,7 +84,13 @@ The Bloch sphere is a unit 2-sphere, with antipodal points corresponding to a pa
 
 **Maddenin ana başlıkları:** Definition · u, v, w representation · Pure states · Cylindrical coordinates and Born probabilities · Density operators · Rotations
 
-**Komşu kavramlar:** [Quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) · [Pure state](https://en.wikipedia.org/wiki/Pure_state) · [Qubit](https://en.wikipedia.org/wiki/Qubit) · [Felix Bloch](https://en.wikipedia.org/wiki/Felix_Bloch) · [Hilbert space](https://en.wikipedia.org/wiki/Hilbert_space)
+**Komşu kavramlar:**
+
+- [Quantum mechanics](https://en.wikipedia.org/wiki/Quantum_mechanics) — Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms, and have…
+- [Pure state](https://en.wikipedia.org/wiki/Pure_state) — In quantum physics, a quantum state is a mathematical entity that represents a physical system.
+- [Qubit](https://en.wikipedia.org/wiki/Qubit) — In quantum computing, a qubit  or quantum bit is a basic unit of quantum information, the quantum version of the classic binary bit.
+- [Felix Bloch](https://en.wikipedia.org/wiki/Felix_Bloch) — Felix Bloch (23 October 1905 – 10 September 1983) was a Swiss–American theoretical physicist who shared the 1952 Nobel Prize in Physics with Edward Mills Purcell "for their development of new methods for nuclear…
+- [Hilbert space](https://en.wikipedia.org/wiki/Hilbert_space) — The mathematical concept of a Hilbert space generalizes the notion of Euclidean space.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Bloch_sphere) · CC BY-SA 4.0 — Görsel: Kilohn limahn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagramme_sph%C3%A8re_de_Poincar%C3%A9_avec_exemples.jpg)*
 
@@ -98,7 +112,13 @@ In the classic dilution refrigerator (known as a wet dilution refrigerator), the
 
 **Maddenin ana başlıkları:** Theory of operation · Cooling power · Limitations
 
-**Komşu kavramlar:** [Heat of mixing](https://en.wikipedia.org/wiki/Heat_of_mixing) · [Helium-3](https://en.wikipedia.org/wiki/Helium-3) · [Helium-4](https://en.wikipedia.org/wiki/Helium-4) · [Heinz London](https://en.wikipedia.org/wiki/Heinz_London) · [Leiden University](https://en.wikipedia.org/wiki/Leiden_University)
+**Komşu kavramlar:**
+
+- [Heat of mixing](https://en.wikipedia.org/wiki/Heat_of_mixing) — In thermodynamics, the enthalpy of mixing (also heat of mixing and excess enthalpy) is the enthalpy liberated or absorbed from a substance upon mixing.
+- [Helium-3](https://en.wikipedia.org/wiki/Helium-3) — Helium-3 (3He) is a light, stable isotope of helium with two protons and one neutron in a nucleus called a helion.
+- [Helium-4](https://en.wikipedia.org/wiki/Helium-4) — Helium-4 (4He) is a stable isotope of the element helium.
+- [Heinz London](https://en.wikipedia.org/wiki/Heinz_London) — Heinz London (7 November 1907 – 3 August 1970) was a German-British physicist.
+- [Leiden University](https://en.wikipedia.org/wiki/Leiden_University) — Leiden University (abbreviated as LEI; Dutch: Universiteit Leiden) is a public research university in Leiden, Netherlands.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Dilution_refrigerator) · CC BY-SA 4.0 — Görsel: Mets501 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Helium_phase_diagram.svg)*
 

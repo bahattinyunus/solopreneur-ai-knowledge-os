@@ -44,7 +44,13 @@ Tüm dünyada okulların büyük bir kısmı devlet okulu'dur. Özel okullar ola
 
 **Maddenin ana başlıkları:** Etimoloji · Eğitim-öğretim · Bina ve tesisler · Butik okul
 
-**Komşu kavramlar:** [Eğitim-öğretim](https://tr.wikipedia.org/wiki/E%C4%9Fitim-%C3%B6%C4%9Fretim) · [Eğitim kurumu](https://tr.wikipedia.org/wiki/E%C4%9Fitim_kurumu) · [Ortaokul](https://tr.wikipedia.org/wiki/Ortaokul) · [Lise](https://tr.wikipedia.org/wiki/Lise) · [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite)
+**Komşu kavramlar:**
+
+- [Eğitim-öğretim](https://tr.wikipedia.org/wiki/E%C4%9Fitim-%C3%B6%C4%9Fretim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Eğitim kurumu](https://tr.wikipedia.org/wiki/E%C4%9Fitim_kurumu) — Eğitim kurumu, eğitim ve öğretim faaliyetleri yürüten ve bu amaçla öğrencilere çeşitli eğitim programları sunan bir kurumdur.
+- [Ortaokul](https://tr.wikipedia.org/wiki/Ortaokul) — Ortaokul, ilkokulu takip eden eğitim dönemine verilen isimdir.
+- [Lise](https://tr.wikipedia.org/wiki/Lise) — Lise, başta Avrupa olmak üzere birçok ülkenin eğitim sistemi içinde tanımlanan bir eğitim kurumu kategorisidir.
+- [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okul) · CC BY-SA 4.0 — Görsel: S. Kleinmichel · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_%E2%84%962_%D0%B3._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.jpg)*
 
@@ -60,7 +66,13 @@ Tüm dünyada okulların büyük bir kısmı devlet okulu'dur. Özel okullar ola
 
 **Maddenin ana başlıkları:** Tanım · Etimoloji · Tarihi · Dünyada üniversiteler · Üniversite veya kolej türleri
 
-**Komşu kavramlar:** [Doğa bilimleri](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimleri) · [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) · [Lisansüstü](https://tr.wikipedia.org/wiki/Lisans%C3%BCst%C3%BC) · [Akademisyen](https://tr.wikipedia.org/wiki/Akademisyen) · [Akademik disiplin](https://tr.wikipedia.org/wiki/Akademik_disiplin)
+**Komşu kavramlar:**
+
+- [Doğa bilimleri](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimleri) — Doğa bilimleri veya tabii ilimler, gözlem ve deneylerden elde edilen ampirik kanıtlara dayalı olarak doğal olayların tanımlanması, anlaşılması ve tahmin edilmesiyle ilgilenen bilim dallarından biridir.
+- [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) — Sosyal bilimler, toplumsal bilimler veya toplum bilimleri; insanın muhatabı olan her şey ile ilişkisini araştıran, olayları incelerken merkeze insanı ve insanların oluşturduğu toplumu koyan akademik disiplinler…
+- [Lisansüstü](https://tr.wikipedia.org/wiki/Lisans%C3%BCst%C3%BC) — Lisansüstü, üniversite enstitülerinde dört yıllık lisans eğitiminin ardından yapılan ve uzmanlaşmaya yönelik eğitimdir.
+- [Akademisyen](https://tr.wikipedia.org/wiki/Akademisyen) — Akademisyen, bir sanat, edebiyat, mühendislik veya bilim akademisinin asil üyesi olan kişilere denir.
+- [Akademik disiplin](https://tr.wikipedia.org/wiki/Akademik_disiplin) — Akademik disiplin, akademik eğitimde, özellikle de yüksekokul, meslek yüksekokulu, üniversite gibi yükseköğretim kurumlarında icrâ edilen bilimsel çalışma ve araştırma alanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%9Cniversite) · CC BY-SA 4.0 — Görsel: Another Believer · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Columbia_University,_NYC_(June_2014)_-_09.JPG)*
 
@@ -76,7 +88,12 @@ Bir sınıf, okul odası veya ders odası, hem çocukların hem de yetişkinleri
 
 **Maddenin ana başlıkları:** Sınıf türleri · Dekor ve tasarım · Sınıftaki zorluklar · Daha çok ayrıntı
 
-**Komşu kavramlar:** [Sınıf](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f) · [Öğrenme alanı](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme_alan%C4%B1) · [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) · [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim)
+**Komşu kavramlar:**
+
+- [Sınıf](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f) — Sınıf kavramı, aşağıdaki anlamlara gelebilir:
+- [Öğrenme alanı](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme_alan%C4%B1) — Öğrenme alanı veya öğrenme ortamı, öğretme ve öğrenmenin gerçekleştiği bir yeri ifade eder.
+- [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır.
+- [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) — Okul öncesi eğitim veya kreş, çocuğun doğumundan başlayarak ilköğretim'e başladığı döneme kadar geçirdiği süreç olarak tanımlanabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_%28e%C4%9Fitim%29) · CC BY-SA 4.0 — Görsel: Liz · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg)*
 

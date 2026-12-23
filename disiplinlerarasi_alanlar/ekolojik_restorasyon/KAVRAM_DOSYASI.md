@@ -48,7 +48,13 @@ Scientists estimate that the current species extinction rate, or the rate of the
 
 **Maddenin ana başlıkları:** Definition · Rationale · Theoretical foundations · Applications · Challenges · Contrasting restoration ecology and conservation biology · International Principles &amp; Standards for the Practice of Ecological Restoration · Implementation by country/region
 
-**Komşu kavramlar:** [Ecosystem](https://en.wikipedia.org/wiki/Ecosystem) · [Biodiversity](https://en.wikipedia.org/wiki/Biodiversity) · [Biodiversity loss](https://en.wikipedia.org/wiki/Biodiversity_loss) · [Climate change](https://en.wikipedia.org/wiki/Climate_change) · [Ecosystem service](https://en.wikipedia.org/wiki/Ecosystem_service)
+**Komşu kavramlar:**
+
+- [Ecosystem](https://en.wikipedia.org/wiki/Ecosystem) — An ecosystem (or ecological system) is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are linked together through nutrient cycles and energy flows.
+- [Biodiversity](https://en.wikipedia.org/wiki/Biodiversity) — Biodiversity is the variability of life on Earth.
+- [Biodiversity loss](https://en.wikipedia.org/wiki/Biodiversity_loss) — Biodiversity loss happens when species disappear completely from Earth (extinction) or when there is a decrease or disappearance of species in a specific area.
+- [Climate change](https://en.wikipedia.org/wiki/Climate_change) — Present-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system.
+- [Ecosystem service](https://en.wikipedia.org/wiki/Ecosystem_service) — Ecosystem services are the various benefits that humans derive from ecosystems.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Ecological_restoration) · CC BY-SA 4.0 — Görsel: Nick carson at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wetland_restoration_in_Australia.jpg)*
 
@@ -64,7 +70,13 @@ Ağaçlandırma, ormansızlaşmanın etkilerini düzeltmek veya havadaki kirlili
 
 **Maddenin ana başlıkları:** Yönetim · Hasat için · İklim değişikliğinin azaltılması için · Yöntemler · Uygulama · İlgili kavramlar · Eleştiriler
 
-**Komşu kavramlar:** [Ağaçlandırma](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7land%C4%B1rma) · [Orman](https://tr.wikipedia.org/wiki/Orman) · [Ormansızlaşma](https://tr.wikipedia.org/wiki/Ormans%C4%B1zla%C5%9Fma) · [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) · [Karbondioksit](https://tr.wikipedia.org/wiki/Karbondioksit)
+**Komşu kavramlar:**
+
+- [Ağaçlandırma](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7land%C4%B1rma) — Ağaçlandırma, yangın, zararlı biyolojik etkiler, kuraklık gibi doğal veya yanlış uygulamalar sebebiyle insan eliyle bozulan doğal orman alanlarında gerçekleştirilen suni ormancılık faaliyetidir.
+- [Orman](https://tr.wikipedia.org/wiki/Orman) — Orman, belirli yükseklikteki ve büyüklükteki çeşitli ağaçlar, çalılar, otsu bitkiler, mantarlar, mikroorganizmalar, böcekler ve hayvanlar bütününü içeren, topraklı alanda genellikle doğal yollardan oluşmuş bir kara…
+- [Ormansızlaşma](https://tr.wikipedia.org/wiki/Ormans%C4%B1zla%C5%9Fma) — Ormansızlaşma, ormanların veya dikili alanların tahrip olarak ormansız alanlara dönüşmesidir.
+- [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) — Ekosistem, belirli bir kısımda bulunan canlılar ile bunları saran cansız çevrelerinin karşılıklı ilişkileri ile meydana gelen ve süreklilik arz eden ekolojik sistemlerdir.
+- [Karbondioksit](https://tr.wikipedia.org/wiki/Karbondioksit) — Karbon dioksit, kovalent bağlı bir karbon ve iki oksijen atomundan oluşan moleküle sahip, normal koşullarda gaz hâlinde bulunan bileşiğin adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yeniden_a%C4%9Fa%C3%A7land%C4%B1rma) · CC BY-SA 4.0 — Görsel: Arnofk · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reforestation_6_year.JPG)*
 
@@ -82,7 +94,11 @@ Sulak alanlar, tropik ormanlardan sonra biyolojik çeşitliliğin en yüksek old
 
 Sulak alanlar yeryüzünün sadece yüzde 6'sını kaplamaktadır. Buna karşın bitki ve hayvanların yüzde 40'ı bu alanlarda bulunmakta, üremektedir. Kıyılardaki sulak alanlar tropik ormanlara oranla karbon emilimini yüzde 55 daha hızlı gerçekleştirmektedir. Yeryüzünde 3,5 milyar kişi sulak alanlarda pirinçle beslenmektedir. Buna karşın sulak alanlar tropik ormanlardan üç kat hızlı yok olmaktadır. 1970'ten bu yana tüm sulak alanların yüzde 35'i haritadan silinmiştir.
 
-**Komşu kavramlar:** [Sulak](https://tr.wikipedia.org/wiki/Sulak) · [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) · [Birleşmiş Milletler Genel Kurulu](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Genel_Kurulu)
+**Komşu kavramlar:**
+
+- [Sulak](https://tr.wikipedia.org/wiki/Sulak)
+- [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) — Ekosistem, belirli bir kısımda bulunan canlılar ile bunları saran cansız çevrelerinin karşılıklı ilişkileri ile meydana gelen ve süreklilik arz eden ekolojik sistemlerdir.
+- [Birleşmiş Milletler Genel Kurulu](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Genel_Kurulu) — Birleşmiş Milletler Genel Kurulu, Birleşmiş Milletlerin (BM) altı ana organından biridir ve tüm üye ülkelerin eşit olarak temsil edildiği tek organdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sulak_alan) · CC BY-SA 4.0 — Görsel: Douglas A. Wilcox, Todd A. Thompson, Robert K. Booth, and J.R.… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coastal_marsh_profile.png)*
 
@@ -102,7 +118,13 @@ While rewilding initiatives can be controversial, the United Nations has listed 
 
 **Maddenin ana başlıkları:** Origin · History · Guiding principles · Rewilding and climate change · Types of rewilding · Elements · Criticism · Rewilding in different locations
 
-**Komşu kavramlar:** [Ecological restoration](https://en.wikipedia.org/wiki/Ecological_restoration) · [Biodiversity](https://en.wikipedia.org/wiki/Biodiversity) · [Habitat](https://en.wikipedia.org/wiki/Habitat) · [Conservation biology](https://en.wikipedia.org/wiki/Conservation_biology) · [United Nations](https://en.wikipedia.org/wiki/United_Nations)
+**Komşu kavramlar:**
+
+- [Ecological restoration](https://en.wikipedia.org/wiki/Ecological_restoration) — Ecological restoration, or ecosystem restoration, is the process of assisting the recovery of an ecosystem that has been degraded, damaged, destroyed or transformed.
+- [Biodiversity](https://en.wikipedia.org/wiki/Biodiversity) — Biodiversity is the variability of life on Earth.
+- [Habitat](https://en.wikipedia.org/wiki/Habitat) — In ecology, habitat refers to the array of resources and biotic factors that are present in an area, such as to support the survival and reproduction of a particular species.
+- [Conservation biology](https://en.wikipedia.org/wiki/Conservation_biology) — Conservation biology is the study of the conservation of nature and of Earth's biodiversity with the aim of protecting species, their habitats, and ecosystems from excessive rates of extinction and the erosion of…
+- [United Nations](https://en.wikipedia.org/wiki/United_Nations) — The United Nations (UN) is an international intergovernmental organization established by the signing of the Charter of the United Nations on 26 June 1945 with the articulated mission of maintaining international peace…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Rewilding) · CC BY-SA 4.0 — Görsel: PeterEastern · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longhorn_cattle_freeranging_at_Knepp_Wildland.jpg)*
 

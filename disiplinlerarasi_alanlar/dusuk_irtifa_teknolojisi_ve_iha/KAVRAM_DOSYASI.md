@@ -48,7 +48,13 @@ Ayrıca bu araçlar jet motoru veya iki zamanlı motor yardımıyla uçar. Bunun
 
 **Maddenin ana başlıkları:** Tarihi · İHA sınıflandırması · İHA görevleri · Tasarım ve geliştirme konuları · Sivil ölümler · Kullanımdaki İHA'lar · Diğer bilgiler
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Sivil](https://tr.wikipedia.org/wiki/Sivil) · [Yangın söndürme](https://tr.wikipedia.org/wiki/Yang%C4%B1n_s%C3%B6nd%C3%BCrme) · [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Sivil](https://tr.wikipedia.org/wiki/Sivil) — Sivil, uluslararası hukukta herhangi bir ülkenin silahlı kuvvetlerine veya diğer silahlı gruplara mensup olmayan kişi.
+- [Yangın söndürme](https://tr.wikipedia.org/wiki/Yang%C4%B1n_s%C3%B6nd%C3%BCrme) — Yangın musluğu, yangın anında itfaiye tarafından hortum bağlanarak kullanılmak amacıyla yerleşim yerlerinin ve binaların değişik yerlerine yerleştirilmiş bir çeşit su vanasıdır.
+- [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) — Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sıkıştırıp jet yakıtıyla yakarak ısıtan havacılık motorudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1) · CC BY-SA 4.0 — Görsel: Lt. Col. Leslie Pratt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg)*
 
@@ -62,7 +68,11 @@ Kuadkopter veya kuadrotor, dört pervaneye sahip bir helikopter veya multicopter
 
 Her ne kadar dört rotorlu helikopterler ve dönebilir kanatlı uçaklar uzun süredir deneysel olarak uçurulsa da, konfigürasyonu, modern insansız hava aracı veya insansız hava aracının gelişine kadar bir merak konusu olarak kaldı. Dronların küçük boyutu ve düşük ataleti, özellikle basit bir uçuş kontrol sisteminin kullanılmasına olanak tanır ve bu da, bu uygulamada küçük kuadrotorun pratikliğini büyük ölçüde artırmıştır.
 
-**Komşu kavramlar:** [Helikopter](https://tr.wikipedia.org/wiki/Helikopter) · [Multicopter](https://tr.wikipedia.org/wiki/Multicopter) · [İnsansız hava aracı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1)
+**Komşu kavramlar:**
+
+- [Helikopter](https://tr.wikipedia.org/wiki/Helikopter) — Helikopter, dikey kalkış ve iniş yapabilen döner kanatlı bir hava taşıtıdır.
+- [Multicopter](https://tr.wikipedia.org/wiki/Multicopter) — Multicopter ya da multirotor en az iki motoru olan helikopter türüdür.
+- [İnsansız hava aracı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1) — İnsansız hava aracı (İHA) veya dron (bazen orijinal İngilizce kökenli ismiyle drone, Türkçe telaffuz: [dˑɯron]), fiziksel olarak içinde insan bulunmayan bir tür uçan araçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kuadkopter) · CC BY-SA 4.0 — Görsel: Josh Sorenson · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg)*
 
@@ -74,7 +84,13 @@ Her ne kadar dört rotorlu helikopterler ve dönebilir kanatlı uçaklar uzun s�
 
 Teslimat dronu, teslimat amacıyla kullanılan insansız hava aracıdır. Teslimat dronları tipik olarak otonom ve elektriklidir. COVID-19 pandemisi zamanında teslimat dronları yaygın olarak posta, yemek teslimi ve paket teslimi'nde, ayrıca kan ürünleri, aşılar, ilaçlar, tıbbi numuneler ve tıbbi ürünleri taşımak için kullanıldı.
 
-**Komşu kavramlar:** [COVID-19 pandemisi](https://tr.wikipedia.org/wiki/COVID-19_pandemisi) · [Posta](https://tr.wikipedia.org/wiki/Posta) · [Yemek teslimi](https://tr.wikipedia.org/wiki/Yemek_teslimi) · [Paket teslimi](https://tr.wikipedia.org/wiki/Paket_teslimi) · [İnsansız hava aracı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1)
+**Komşu kavramlar:**
+
+- [COVID-19 pandemisi](https://tr.wikipedia.org/wiki/COVID-19_pandemisi) — COVID-19 pandemisi veya Koronavirüs pandemisi, 17 Kasım 2019 tarihinde Çin'in Hubei bölgesinin başkenti olan Vuhan'da ortaya çıkan virüs salgınıdır.
+- [Posta](https://tr.wikipedia.org/wiki/Posta) — Posta, bir yere gelen veya bir yere gönderilen mektup, kargo, zarf, paket, dosya vb. emanetlerin tümüdür.
+- [Yemek teslimi](https://tr.wikipedia.org/wiki/Yemek_teslimi) — Yemek teslimatı, bir kurye hizmeti ve yemek dağıtım hizmetidir.
+- [Paket teslimi](https://tr.wikipedia.org/wiki/Paket_teslimi) — Paket teslimatı veya kargo teslimatı, kargo ve paketlerin, yüksek değerli postaların tek gönderi olarak teslim edilmesidir.
+- [İnsansız hava aracı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1) — İnsansız hava aracı (İHA) veya dron (bazen orijinal İngilizce kökenli ismiyle drone, Türkçe telaffuz: [dˑɯron]), fiziksel olarak içinde insan bulunmayan bir tür uçan araçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Teslimat_dronu) · CC BY-SA 4.0 — Görsel: Roksenhorn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zipline-package-drop.jpg)*
 
@@ -88,7 +104,13 @@ eVTOL, çeşitli VTOL (dikey kalkış ve iniş) uçaklarıdır. İlk eVTOL uça�
 
 Orijinal eVTOL uçak tasarımları, Airbus, Boeing, Embraer, Honda, Hyundai ve Toyota gibi eski üreticileri içeren orijinal ekipman üreticileri (OEM'ler) tarafından geliştiriliyor. Archer Aviation, EHang, Joby Aviation, Overair ve Volocopter gibi girişim şirketleri de eVTOL geliştirir.
 
-**Komşu kavramlar:** [VTOL](https://tr.wikipedia.org/wiki/VTOL) · [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Airbus](https://tr.wikipedia.org/wiki/Airbus) · [Boeing](https://tr.wikipedia.org/wiki/Boeing) · [Embraer](https://tr.wikipedia.org/wiki/Embraer)
+**Komşu kavramlar:**
+
+- [VTOL](https://tr.wikipedia.org/wiki/VTOL) — VTOL, Dikey Kalkış ve İniş (İngilizce: Vertical Take-Off and Landing) sözcüklerinin kısaltmasıdır.
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Airbus](https://tr.wikipedia.org/wiki/Airbus) — Airbus SE, Avrupa merkezli çok uluslu bir havacılık şirketidir.
+- [Boeing](https://tr.wikipedia.org/wiki/Boeing) — The Boeing Company ya da kısaca Boeing (/ˈboʊɪŋ/ BO-ing), uçak, helikopter, roket, uydu ve füze tasarlayan, üreten ve satan bir Amerikan çok uluslu şirketidir.
+- [Embraer](https://tr.wikipedia.org/wiki/Embraer) — Embraer SA (Portekizce telaffuzu: [ẽmbɾaˈɛɾ]) ticari, askeri, idari ve tarımsal üretim amaçlı kullanılan uçakları üreten ve havacılık hizmetleri sunan Brezilya merkezli bir havacılık konglomeratıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/EVTOL) · CC BY-SA 4.0 — Görsel: Harlan Huntington · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emerging_Technologies_Integrated_Test_Force_Takes_Delivery_of_First_eVTOL_Aircraft_(2003314784).jpg)*
 

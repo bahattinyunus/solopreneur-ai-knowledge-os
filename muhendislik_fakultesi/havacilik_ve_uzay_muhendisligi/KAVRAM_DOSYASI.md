@@ -44,7 +44,13 @@ Havacılık ve uzay mühendisliği, insanlı ve insansız hava ve uzay araçlar�
 
 Uçuş taşıtları, araç bileşenlerine uygulanan yapısal yükler ile atmosfer basıncı ve sıcaklıktaki değişikliklerin neden olduğu zorlu koşullara maruz kalmaktadır. Bundan dolayı hava ve uzay taşıtları; aerodinamik, tahrik, aviyonik, malzeme bilimi, yapı statiği ve imalat gibi çok çeşitli teknolojilerin ve mühendislik alanlarının katkılarıyla üretilebilmektedir. Bu teknolojiler arasındaki etkileşim, havacılık ve uzay mühendisliği olarak bilinir. Havacılık ve uzay mühendisliği, ilgili disiplinlerin karmaşıklığı ve artan sayısı nedeniyle her biri kendi uzmanlık alanına sahip mühendis ekipleri tarafından yürütülür.
 
-**Komşu kavramlar:** [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) · [Havacılık ve uzay](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay) · [Uzay](https://tr.wikipedia.org/wiki/Uzay) · [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik)
+**Komşu kavramlar:**
+
+- [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) — Havacılık, insanlar tarafından üretilmiş hava taşıtlarıyla uçmak ya da uçmak için gerekli olan makinelerin tasarımıyla veya bakımlarıyla uğraşmak demektir.
+- [Havacılık ve uzay](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay) — Havacılık ve uzay, tüm hava taşıt ve platformlarını kapsayan bir bilim dalı ve sektördür.
+- [Uzay](https://tr.wikipedia.org/wiki/Uzay) — Uzay veya dış uzay (Arapçadan geçtiği haliyle feza), Dünya atmosferinin ötesinde ve gök cisimleri arasında var olan genişliktir.
+- [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) — Mühendisler, mühendisliğin uygulayıcıları olarak, işlevsel hedefleri ve gereksinimleri yerine getirmek için makineler, karmaşık sistemler, yapılar, aletler ve malzemeler icat eden, tasarlayan, analiz eden, inşa eden ve…
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k_ve_uzay_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_13_Mailbox_at_Mission_Control.jpg)*
 
@@ -62,7 +68,11 @@ Eskiden yalnızca uçak gövdelerinin aerodinamik biçimlerinin denetiminde kull
 
 **Maddenin ana başlıkları:** Tarihçe · Tipleri
 
-**Komşu kavramlar:** [Katı cisim](https://tr.wikipedia.org/wiki/Kat%C4%B1_cisim) · [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik) · [Radar](https://tr.wikipedia.org/wiki/Radar)
+**Komşu kavramlar:**
+
+- [Katı cisim](https://tr.wikipedia.org/wiki/Kat%C4%B1_cisim) — Katı, maddenin atomları arasındaki boşluğun en az olduğu halidir. "Katı" olarak adlandırılan bu haldeki maddelerin kütlesi, hacmi ve şekli belirlidir.
+- [Aerodinamik](https://tr.wikipedia.org/wiki/Aerodinamik) — Aerodinamik, hareket eden katı kütlelerin havayla etkileşimlerini inceleyen bilim dalıdır.
+- [Radar](https://tr.wikipedia.org/wiki/Radar) — Radar, radyo dalgalarının yansıması yardımıyla uzaktaki nesneleri ve bu nesnelerin hız, kerteriz ve mesafesini tespit eden cihazdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCneli) · CC BY-SA 4.0 — Görsel: NASA on The Commons · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:8-Foot_Transonic_Pressure_Tunnel_(9443013405).jpg)*
 
@@ -78,7 +88,12 @@ Diğer jet motoru türleriyle karşılaştırıldığında, roket motorları en 
 
 **Maddenin ana başlıkları:** Terimler · Çalışma prensibi · Tam performans · Soğuma · Mekanik sorunlar · Akustik problemler · Deneme · Güvenlik
 
-**Komşu kavramlar:** [Yükseltgen](https://tr.wikipedia.org/wiki/Y%C3%BCkseltgen) · [Balistik füze](https://tr.wikipedia.org/wiki/Balistik_f%C3%BCze) · [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) · [Hidrojen](https://tr.wikipedia.org/wiki/Hidrojen)
+**Komşu kavramlar:**
+
+- [Yükseltgen](https://tr.wikipedia.org/wiki/Y%C3%BCkseltgen) — Yükseltgen madde (diğer bir adla oksitleyici madde, oksitleyen veya oksidan) bir yükseltgenme-indirgenme (redoks) reaksiyonunda başka bir türden bir elektron alan element ya da bileşiktir.
+- [Balistik füze](https://tr.wikipedia.org/wiki/Balistik_f%C3%BCze) — Balistik füze, balistik bir yörünge izleyen ve yalnızca kısa bir ilk aşamada güçle çalışan bir füze türüdür.
+- [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) — Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sıkıştırıp jet yakıtıyla yakarak ısıtan havacılık motorudur.
+- [Hidrojen](https://tr.wikipedia.org/wiki/Hidrojen) — Hidrojen, sembolü H, atom numarası 1 olan kimyasal bir element.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Roket_motoru) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RS-68_rocket_engine_test.jpg)*
 
@@ -96,7 +111,13 @@ Uluslararası Uzay İstasyonu, deneyler için uzay ve düşük yer çekimi ortam
 
 **Maddenin ana başlıkları:** Amaç
 
-**Komşu kavramlar:** [Ay](https://tr.wikipedia.org/wiki/Ay) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Uzay istasyonu](https://tr.wikipedia.org/wiki/Uzay_istasyonu) · [Alçak Dünya yörüngesi](https://tr.wikipedia.org/wiki/Al%C3%A7ak_D%C3%BCnya_y%C3%B6r%C3%BCngesi)
+**Komşu kavramlar:**
+
+- [Ay](https://tr.wikipedia.org/wiki/Ay) — Ay, Dünya'nın tek doğal uydusu ve Güneş Sistemi içindeki beşinci büyük doğal uydudur.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) — Rusça, Hint-Avrupa dil ailesinin Slav dilleri koluna bağlı bir dil.
+- [Uzay istasyonu](https://tr.wikipedia.org/wiki/Uzay_istasyonu) — Uzay istasyonu, uzay boşluğunda insanların konaklaması ve çalışması için hazırlanan platformdur.
+- [Alçak Dünya yörüngesi](https://tr.wikipedia.org/wiki/Al%C3%A7ak_D%C3%BCnya_y%C3%B6r%C3%BCngesi) — Alçak Dünya yörüngesi (ADY), Dünya'nın etrafında (Yörünge süresi 88 dakika olan) 160 km (99 mi) yüksekliğinden (Yörünge süresi 127 dakika olan) 2000 km (1200 mi) yüksekliğine kadar olan aralığa denk gelen bir yörüngedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Uzay_%C4%B0stasyonu) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg)*
 

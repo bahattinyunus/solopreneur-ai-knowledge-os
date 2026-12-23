@@ -47,7 +47,13 @@ Karasal iklimi tercih eder. Buğday; un, yem üretilmesinde kullanılan temel bi
 
 **Maddenin ana başlıkları:** Sınıflandırma · Taksonomi · Buğday üretimi
 
-**Komşu kavramlar:** [Triticum](https://tr.wikipedia.org/wiki/Triticum) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) · [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) · [Temel gıda](https://tr.wikipedia.org/wiki/Temel_g%C4%B1da)
+**Komşu kavramlar:**
+
+- [Triticum](https://tr.wikipedia.org/wiki/Triticum) — Triticum, Poaceae familyasına bağlı bir bitki cinsidir.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
+- [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) — Tahıl ya da hububat genellikle buğdaygillerden hasat edilen ürünlere ve onların tohumlarına verilen addır.
+- [Temel gıda](https://tr.wikipedia.org/wiki/Temel_g%C4%B1da) — Temel gıda, insan beslenmesi ve insan hayatında önemli role sahip gıdalardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) · CC BY-SA 4.0 — Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg)*
 
@@ -67,7 +73,13 @@ Mısırın kökeni bilim insanları tarafından uzun zamandır tartışılan bir
 
 **Maddenin ana başlıkları:** Etimoloji · Kökeni · Alt türler
 
-**Komşu kavramlar:** [Zea](https://tr.wikipedia.org/wiki/Zea) · [Nem](https://tr.wikipedia.org/wiki/Nem) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Meksika](https://tr.wikipedia.org/wiki/Meksika)
+**Komşu kavramlar:**
+
+- [Zea](https://tr.wikipedia.org/wiki/Zea) — Zea, Poaceae familyasına bağlı bir bitki cinsidir.
+- [Nem](https://tr.wikipedia.org/wiki/Nem) — Nem ölçümlerinde; mutlak nem, bağıl nem ve spesifik nem gibi türler hesaplanır.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Meksika](https://tr.wikipedia.org/wiki/Meksika) — Meksika, resmî adıyla Birleşik Meksika Devletleri, Kuzey Amerika'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C4%B1s%C4%B1r_%28bitki%29) · CC BY-SA 4.0 — Görsel: Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg)*
 
@@ -85,7 +97,9 @@ Bazı bitki türleri uzun yıllar arka arkaya aynı tarlaya ekildiğinde verimle
 
 **Maddenin ana başlıkları:** Kavramlar · Tarihi · Gerekçeler · Faydaları · Örnek uygulamalar
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekim_n%C3%B6beti) · CC BY-SA 4.0 — Görsel: Lesław Zimny · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plodozmian.jpg)*
 
@@ -99,7 +113,13 @@ Tarla tarımı, gıda, yakıt, elyaf ve arazi ıslahı için bitkiler üreten ve
 
 **Maddenin ana başlıkları:** Bitki ıslahı · Biyoteknoloji · Toprak Bilimi · Tarım Ekolojisi · Teorik modelleme
 
-**Komşu kavramlar:** [Elyaf](https://tr.wikipedia.org/wiki/Elyaf) · [Arazi ıslahı](https://tr.wikipedia.org/wiki/Arazi_%C4%B1slah%C4%B1) · [Bitki fizyolojisi](https://tr.wikipedia.org/wiki/Bitki_fizyolojisi) · [Meteoroloji](https://tr.wikipedia.org/wiki/Meteoroloji) · [Ekoloji](https://tr.wikipedia.org/wiki/Ekoloji)
+**Komşu kavramlar:**
+
+- [Elyaf](https://tr.wikipedia.org/wiki/Elyaf) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [Arazi ıslahı](https://tr.wikipedia.org/wiki/Arazi_%C4%B1slah%C4%B1) — Toprak ıslahı, okyanus ile nehir ya da göl yataklarında yeni bir toprak arazi oluşturma sürecidir.
+- [Bitki fizyolojisi](https://tr.wikipedia.org/wiki/Bitki_fizyolojisi) — Bitki fizyolojisi, bitkilerin fizyolojik yapısını incelen botanik ve fizyoloji altdalıdır.
+- [Meteoroloji](https://tr.wikipedia.org/wiki/Meteoroloji) — Meteoroloji, atmosferde meydana gelen hava olaylarının oluşumunu, gelişimini ve değişimini nedenleri ile inceleyen ve bu hava olaylarının canlılar ve dünya açısından doğuracağı sonuçları araştıran bir bilim dalıdır.
+- [Ekoloji](https://tr.wikipedia.org/wiki/Ekoloji) — Ekoloji (Yunanca: Οίκος - ev, Yunanca: Λόγος - bilim) ya da doğa bilimi, canlıların hem kendi aralarında hem de fiziksel çevreleri ile olan ilişkileri inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tarla_tar%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: Michael Gäbler · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Unload_wheat_by_the_combine_Claas_Lexion_584.jpg)*
 

@@ -46,7 +46,13 @@ En yaygın tiyatro türlerine amatör tiyatro, uyumsuz tiyatro, epik tiyatro, En
 
 **Maddenin ana başlıkları:** Tarihi · Türleri
 
-**Komşu kavramlar:** [Sahne](https://tr.wikipedia.org/wiki/Sahne) · [Seyirci](https://tr.wikipedia.org/wiki/Seyirci) · [Oyuncu](https://tr.wikipedia.org/wiki/Oyuncu) · [Jest](https://tr.wikipedia.org/wiki/Jest) · [Shakespeare](https://tr.wikipedia.org/wiki/Shakespeare)
+**Komşu kavramlar:**
+
+- [Sahne](https://tr.wikipedia.org/wiki/Sahne) — Sahne veyahut oyunluk, tiyatro, müzik gibi eserlerin sergilenmesi için ayrılmış olan alanı veya bir tiyatro oyununun ve filmin bölümlerinden her birini ifade eder.
+- [Seyirci](https://tr.wikipedia.org/wiki/Seyirci) — Seyirciler (Latince: publicus), edebiyat, tiyatro, müzik veya herhangi bir ortamda yapılan gösteriye izleyici olarak katılan insan grubu.
+- [Oyuncu](https://tr.wikipedia.org/wiki/Oyuncu) — Oyuncu (aktör veya aktris), dramatik bir yapımda rol alan ve sinema, televizyon, tiyatro veya radyoda bir karakteri canlandıran sanatçı.
+- [Jest](https://tr.wikipedia.org/wiki/Jest) — Tiyatro sahnesinde, sanatçıların bütün el, kol, ayak ve beden hareketlerine verilen addır.
+- [Shakespeare](https://tr.wikipedia.org/wiki/Shakespeare) — William Shakespeare (26 Nisan 1564 (vaftiz) – 23 Nisan 1616), İngiliz şair, oyun yazarı ve oyuncudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tiyatro) · CC BY-SA 4.0 — Görsel: Lafayette Photo, London · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg)*
 
@@ -60,7 +66,13 @@ Motion capture, motion tracking, mocap veya Türkçesiyle Hareket Yakalama, daha
 
 2000 yılında yapılan "Sinbad: Beyond the Veil of Mists" "hareket yakalama" tekniğinin ağırlıklı olarak kullanıldığı ilk uzun metrajlı film olmuştur. Türkiye'de ise Esin Orhan'ın yönettiği 2011 tarihli Allah'ın Sadık Kulu adlı film performans yakalama tekniği ile yapılmış ilk uzun metraj 3D animasyon olma unvanını taşımaktadır.
 
-**Komşu kavramlar:** [3 boyutlu](https://tr.wikipedia.org/wiki/3_boyutlu) · [Model](https://tr.wikipedia.org/wiki/Model) · [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Dijital ortam](https://tr.wikipedia.org/wiki/Dijital_ortam)
+**Komşu kavramlar:**
+
+- [3 boyutlu](https://tr.wikipedia.org/wiki/3_boyutlu) — Üç boyutlu uzay (3D); en, boy ve derinlik algılarının hepsinin birden var olduğu ortam.
+- [Model](https://tr.wikipedia.org/wiki/Model) — Model, bir nesnenin, kişinin veya sistemin bilgilendirici bir temsilidir.
+- [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Dijital ortam](https://tr.wikipedia.org/wiki/Dijital_ortam) — Dijital ortam, verilerin üzerine kaydedilip dijital bir şekilde saklandığı ortamların genel adı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hareket_yakalama) · CC BY-SA 4.0 — Görsel: Raíssa Ruschel · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg)*
 
@@ -84,7 +96,11 @@ Bizans İmparatorluğu'nda, I. Justinianus dönemindeki gösterilerde renkli cam
 
 **Maddenin ana başlıkları:** Tarihçe · Işığın denetimi · Katkıda bulunan sanatçılar · Sahne ışığının amaçları
 
-**Komşu kavramlar:** [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) · [Dans](https://tr.wikipedia.org/wiki/Dans) · [Opera](https://tr.wikipedia.org/wiki/Opera)
+**Komşu kavramlar:**
+
+- [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir.
+- [Dans](https://tr.wikipedia.org/wiki/Dans) — Dans (Fransızca: danse) ya da raks (Arapça: رَقْص), tüm vücudun bir müzik ritmi eşliğinde estetikle birlikte çalıştırılabildiği bir gelenek, sanat, bir tedavi şekli veya sadece bir ifade şekli olabilir.
+- [Opera](https://tr.wikipedia.org/wiki/Opera) — Opera, genellikle konusunu tarihten, mitolojiden, efsanelerden veya güncel olaylardan alan, sözlerinin tümü veya birçoğu müzikle bestelenmiş, içinde güzel sanatların tümünü barındırabilen (Dans, Dekor, Kostüm, Işık…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sahne_%C4%B1%C5%9F%C4%B1kland%C4%B1rmas%C4%B1) · CC BY-SA 4.0 — Görsel: fir0002 flagstaffotos at gmail.com Canon 20D + Tamron 28-75mm f/2.8 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classical_spectacular10.jpg)*
 

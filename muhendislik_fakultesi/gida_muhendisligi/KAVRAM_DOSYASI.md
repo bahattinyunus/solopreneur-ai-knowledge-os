@@ -48,7 +48,10 @@ Gıda mühendisliği bölümlerinin eğitim süresi 4 veya 5 (hazırlık sınıf
 
 **Maddenin ana başlıkları:** Gıda mühendisliği bölümünün bilim dalları · Belli başlı dersler · Kullanım alanları · Tarihi · Gereken nitelikler · Kazandıkları unvan ve yaptıkları işler
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C4%B1da_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: KUKA Roboter GmbH, Bachmann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg)*
 
@@ -64,7 +67,13 @@ Bakterilerin ölüm eğrisi canlının bulunduğu asitlik yüzdesi ve uygulanan 
 
 Et ve etsular pastörize edilemez, faydası çok kısa süreli olur. Bu yöntemin yaygın olarak uygulandığı gıdaların başında süt gelir. Ayrıca meyve suları, bira ve şarap gibi içeceklerle bazı katı yiyecekler için de bu yöntem kullanılır. Isıl işlemin 101 ve üstündeki derecelerinde basınç da uygulanması gerekir ve buna sterilizasyon denir.
 
-**Komşu kavramlar:** [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) · [Louis Pasteur](https://tr.wikipedia.org/wiki/Louis_Pasteur) · [Bakteri](https://tr.wikipedia.org/wiki/Bakteri) · [Buzdolabı](https://tr.wikipedia.org/wiki/Buzdolab%C4%B1) · [Süt](https://tr.wikipedia.org/wiki/S%C3%BCt)
+**Komşu kavramlar:**
+
+- [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Louis Pasteur](https://tr.wikipedia.org/wiki/Louis_Pasteur) — Louis Pasteur (27 Aralık 1822, Dole, Fransa - 28 Eylül 1895 Saint-Cloud, Fransa), aşılama, mikrobiyal fermantasyon ve kendi adıyla anılan pastörizasyon ilkelerine ilişkin keşifleriyle tanınan Fransız kimyager, eczacı…
+- [Bakteri](https://tr.wikipedia.org/wiki/Bakteri) — Bakteri (İngilizce telaffuz: [bækˈtɪəriə] ( dinle); tekil isim: bacterium), tek hücreli mikroorganizma grubudur.
+- [Buzdolabı](https://tr.wikipedia.org/wiki/Buzdolab%C4%B1) — Buzdolabı veya dondurucu; yaygın olarak buhar sıkıştırma çevrimine göre çalışan, gıdaların soğuk tutularak uzun zaman muhafaza edilmesini sağlayan beyaz eşya, dondurma ve soğutma makinesidir.
+- [Süt](https://tr.wikipedia.org/wiki/S%C3%BCt) — Süt, memelilerin meme bezleri tarafından üretilen beyaz sıvı bir besindir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Past%C3%B6rizasyon) · CC BY-SA 4.0 — Görsel: Chicago Department of Health artist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Give_The_Bottle-Fed_Baby_a_Chance_For_It%27s_Life_poster.jpg)*
 
@@ -78,7 +87,13 @@ Gıda işleme, tarımsal veya hayvani besin hammaddelerinin gıdaya ya da daha e
 
 **Maddenin ana başlıkları:** Sınıflandırma · Yararları ve Sakıncaları · Sodyum eklenmesi · Eklenen şekerler · Besin kaybı · Trans yağlar · Diğer olası dezavantajlar · Gıda işleme için performans parametreleri
 
-**Komşu kavramlar:** [Besin](https://tr.wikipedia.org/wiki/Besin) · [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) · [Hasat](https://tr.wikipedia.org/wiki/Hasat) · [Hayvansal ürün](https://tr.wikipedia.org/wiki/Hayvansal_%C3%BCr%C3%BCn) · [Hayvan yemi](https://tr.wikipedia.org/wiki/Hayvan_yemi)
+**Komşu kavramlar:**
+
+- [Besin](https://tr.wikipedia.org/wiki/Besin) — Besin ya da gıda, yaşamı sürdürmek için gereksinim duyulan inorganik ve organik kimyasal maddeleri topluca belirten terim.
+- [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) — Tahıl ya da hububat genellikle buğdaygillerden hasat edilen ürünlere ve onların tohumlarına verilen addır.
+- [Hasat](https://tr.wikipedia.org/wiki/Hasat) — Hasat; bostan, sera ve tarladan ekin toplama işine verilen genel ad. Orak ve tırpan gibi el aletleriyle yapılabilen hasat işleminde makineleşme süreci sonrasında traktör ve biçerdöver gibi araçlar da kullanılmaya…
+- [Hayvansal ürün](https://tr.wikipedia.org/wiki/Hayvansal_%C3%BCr%C3%BCn) — Hayvansal ürün, bir hayvanın vücudundan elde edilen herhangi bir malzemedir.
+- [Hayvan yemi](https://tr.wikipedia.org/wiki/Hayvan_yemi) — Hayvan yemi, hayvancılık döneminde çiftlik hayvanları ve evcil hayvanlara verilen yemektir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C4%B1da_i%C5%9Fleme) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. MatthiasKabel assumed (based on… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Production_of_cheese_1.jpg)*
 
@@ -90,7 +105,13 @@ Gıda işleme, tarımsal veya hayvani besin hammaddelerinin gıdaya ya da daha e
 
 Gıda ambalajı gıda ve içecek türleri için özel olarak tasarlanmış bir ambalaj sistemidir. Gıda ambalajının temel amacı, gıda ürünlerinin taşınması, korunması ve kullanılmasını sağlamaktır. En yaygın gıda ambalajları paket, torba, kutu, teneke, poşet, çuval, kova, sepet, şişe, kavanoz, tub ve diğerleridir. Gıda ambalajları üretiminde polimer, plastik, plastik film, seramik, porselen, cam, metal, ahşap, kağıt, karton, tekstil, kompozit malzemelergibi malzemeler kullanılır.
 
-**Komşu kavramlar:** [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) · [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) · [Paket](https://tr.wikipedia.org/wiki/Paket) · [Torba](https://tr.wikipedia.org/wiki/Torba) · [Kutu](https://tr.wikipedia.org/wiki/Kutu)
+**Komşu kavramlar:**
+
+- [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Ambalaj](https://tr.wikipedia.org/wiki/Ambalaj) — Ambalaj, ürünlerin, tüketiciye ulaştırılması aşamasında, taşınması, korunması, saklanması ve satışa sunulması için kullanılan herhangi bir malzemeden yapılmış ürünlerdir.
+- [Paket](https://tr.wikipedia.org/wiki/Paket)
+- [Torba](https://tr.wikipedia.org/wiki/Torba) — Torba, küçük malları taşımak için kullanılan çanta.
+- [Kutu](https://tr.wikipedia.org/wiki/Kutu) — Kutu; çoğunlukla düz bir tabanı ve kapağı bulunan; genellikle küp veya dikdörtgenler prizması şeklinde üretilmiş kap.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C4%B1da_ambalaj%C4%B1) · CC BY-SA 4.0 — Görsel: Photo by Peggy Greb. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Testing_MAP_for_carrots.jpg)*
 

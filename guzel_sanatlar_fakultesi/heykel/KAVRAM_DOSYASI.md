@@ -44,7 +44,13 @@ Genellikle insan, hayvan ya da nesnelerin heykelleri yapılır. Taş ve ahşap g
 
 **Maddenin ana başlıkları:** Heykelin tarihçesi · Mısır heykel sanatı · Antik Yunan heykel sanatı · Roma heykel sanatı · Heykelcilikte yöntem ve teknikler · Günümüzde heykel ve heykelcilik · Türkiye'de heykel ve heykelcilik
 
-**Komşu kavramlar:** [Yontu](https://tr.wikipedia.org/wiki/Yontu) · [Kil](https://tr.wikipedia.org/wiki/Kil) · [Seramik](https://tr.wikipedia.org/wiki/Seramik) · [Lif](https://tr.wikipedia.org/wiki/Lif) · [Cam](https://tr.wikipedia.org/wiki/Cam)
+**Komşu kavramlar:**
+
+- [Yontu](https://tr.wikipedia.org/wiki/Yontu) — Yontu, bir ya da daha fazla insanı veya hayvanı temsil eden, kendi başına ayakta duran, gerçek boyutlarında veya ona yakın boyutlarda olan bir heykel türüdür.
+- [Kil](https://tr.wikipedia.org/wiki/Kil) — Kil, doğada bol miktarda bulunan bir malzemedir.
+- [Seramik](https://tr.wikipedia.org/wiki/Seramik) — Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin, çömlekçilik", κέραμος – kéramos, "çömlekçi kili") iyonik veya kovalent bağlara sahip metal (veya metaloid) ve metal olmayan inorganik bileşik içeren katı…
+- [Lif](https://tr.wikipedia.org/wiki/Lif) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Heykel) · CC BY-SA 4.0 — Görsel: antmoose · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dying_gaul.jpg)*
 
@@ -60,7 +66,13 @@ Davut, 1501 ile 1504 yılları arasında Michelangelo tarafından yapılan, İta
 
 **Maddenin ana başlıkları:** Tarihi
 
-**Komşu kavramlar:** [Michelangelo](https://tr.wikipedia.org/wiki/Michelangelo) · [Şaheser](https://tr.wikipedia.org/wiki/%C5%9Eaheser) · [Yüksek Rönesans](https://tr.wikipedia.org/wiki/Y%C3%BCksek_R%C3%B6nesans) · [Klasik Antik Çağ](https://tr.wikipedia.org/wiki/Klasik_Antik_%C3%87a%C4%9F) · [Floransa](https://tr.wikipedia.org/wiki/Floransa)
+**Komşu kavramlar:**
+
+- [Michelangelo](https://tr.wikipedia.org/wiki/Michelangelo) — Michelangelo di Lodovico Buonarroti Simoni (6 Mart 1475 - 18 Şubat 1564) veya kısaca Michelangelo, Yüksek Rönesans döneminin İtalyan heykeltıraşı, ressamı, mimarı ve şairidir.
+- [Şaheser](https://tr.wikipedia.org/wiki/%C5%9Eaheser) — Şaheser ya da başyapıt (Latince: Magnum opus, İngilizce: Masterpiece), yoğun eleştirel övgü alan; özellikle bir kişinin kariyerindeki en büyük eser ya da yaratıcılık, ustalık, derinlik ve işçilik açısından olağanüstü…
+- [Yüksek Rönesans](https://tr.wikipedia.org/wiki/Y%C3%BCksek_R%C3%B6nesans) — Yüksek Rönesans, İtalyan Rönesansı'nın 16. yüzyıldaki bilhassa Papalık Devleti'nın başkenti Roma ve Floransa'daki en olgun dönemi.
+- [Klasik Antik Çağ](https://tr.wikipedia.org/wiki/Klasik_Antik_%C3%87a%C4%9F) — Klasik antik çağ, MÖ 8. yüzyıl ile MS 5. yüzyıl arasındaki Greko-Romen dünyası denen, Antik Yunanistan ve Antik Roma'nın iç içe geçmiş uygarlıklarını kapsayan, Akdeniz merkezli kültürel tarih dönemidir.
+- [Floransa](https://tr.wikipedia.org/wiki/Floransa) — Floransa (İtalyanca: Firenze), 2025 yılı itibarıyla 362.353 nüfusuyla İtalya'nın Toskana bölgesinin başkenti ve en kalabalık şehridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Davut_%28Michelangelo%29) · CC BY-SA 4.0 — Görsel: Jörg Bittner Unna · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg)*
 
@@ -80,7 +92,12 @@ Dünyanın çeşitli yerlerindeki birçok önemli yapıda kopyaları bulunur. T�
 
 **Maddenin ana başlıkları:** Geçmişi · Kopyalarının bulunduğu yerler · İstanbul'da "Düşünen Adam"
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Auguste Rodin](https://tr.wikipedia.org/wiki/Auguste_Rodin) · [Paris](https://tr.wikipedia.org/wiki/Paris) · [Bakırköy Ruh ve Sinir Hastalıkları Hastanesi](https://tr.wikipedia.org/wiki/Bak%C4%B1rk%C3%B6y_Ruh_ve_Sinir_Hastal%C4%B1klar%C4%B1_Hastanesi)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Auguste Rodin](https://tr.wikipedia.org/wiki/Auguste_Rodin) — François-Auguste Rodin (d. 12 Kasım 1840, Paris - ö. 17 Kasım 1917, Meudon), Fransız heykeltıraştır.
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
+- [Bakırköy Ruh ve Sinir Hastalıkları Hastanesi](https://tr.wikipedia.org/wiki/Bak%C4%B1rk%C3%B6y_Ruh_ve_Sinir_Hastal%C4%B1klar%C4%B1_Hastanesi) — Bakırköy Prof. Dr. Mazhar Osman Ruh Sağlığı ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi, Sağlık Bakanlığına bağlı Türkiye'nin ilk modern ruh sağlığı ve sinir hastalıkları kurumu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnen_Adam) · CC BY-SA 4.0 — Görsel: Kaisching · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG)*
 
@@ -94,7 +111,13 @@ Tunç, heykel sanatının en sık kullanılan yapıtaşlarından biridir.
 
 Tunç alaşımları katılaşmadan hemen önce genişleme ve böylece yapıdaki küçük boşlukları kapatma özelliğine sahiptir. Sağlam ve pürüzsüz bir yapıya sahip olan bu alaşımlar ayrıntıların ön planda olduğu yapıtların oluşturulması için seramik ve mermere göre daha elverişli bir ortam hazırlamaktadır.
 
-**Komşu kavramlar:** [Tunç](https://tr.wikipedia.org/wiki/Tun%C3%A7) · [Heykel](https://tr.wikipedia.org/wiki/Heykel) · [Alaşım](https://tr.wikipedia.org/wiki/Ala%C5%9F%C4%B1m) · [Seramik](https://tr.wikipedia.org/wiki/Seramik) · [Mermer](https://tr.wikipedia.org/wiki/Mermer)
+**Komşu kavramlar:**
+
+- [Tunç](https://tr.wikipedia.org/wiki/Tun%C3%A7) — Tunç ya da bronz, bakırın önemli bir alaşımıdır.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
+- [Alaşım](https://tr.wikipedia.org/wiki/Ala%C5%9F%C4%B1m) — Alaşım, bir metal elementin en az bir başka element (metal, ametal) ile birleşmesiyle oluşan homojen karışımıdır.
+- [Seramik](https://tr.wikipedia.org/wiki/Seramik) — Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin, çömlekçilik", κέραμος – kéramos, "çömlekçi kili") iyonik veya kovalent bağlara sahip metal (veya metaloid) ve metal olmayan inorganik bileşik içeren katı…
+- [Mermer](https://tr.wikipedia.org/wiki/Mermer) — Mermer, metomorfizma olayı sonucunda kalker ve dolomitik kalkerlerin yeniden kristalleşmesiyle meydana gelmiş bileşimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tun%C3%A7_heykel) · CC BY-SA 4.0 — Görsel: J. Paul Getty Museum · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Statue_of_a_Victorious_Youth,_front_-_Getty_Museum_(77.AB.30).jpg)*
 

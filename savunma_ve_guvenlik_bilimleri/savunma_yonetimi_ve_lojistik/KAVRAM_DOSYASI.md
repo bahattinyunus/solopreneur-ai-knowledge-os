@@ -49,7 +49,9 @@ Yapı satın alma, tesislerin bakım, işletme ve bertarafı.
 
 Hizmetleri bulundurmak ve teslimini sağlamak.
 
-**Komşu kavramlar:** [Muharebe](https://tr.wikipedia.org/wiki/Muharebe)
+**Komşu kavramlar:**
+
+- [Muharebe](https://tr.wikipedia.org/wiki/Muharebe) — Muharebe, iki veya daha fazla sayıda ordunun birbirlerine askerî açıdan üstün gelmek üzere belirli bir süre ve askerî güç kullanarak yaptıkları çatışma.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ula%C5%9Ft%C4%B1rma_%28asker%C3%AE%29) · CC BY-SA 4.0 — Görsel: Sgt. Anthony Ortiz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U.S._Marines_from_Combat_Logistics_Battalion_8,_Transportation_Support_Company,_work_together_with_Navy_personnel_from_Beach_Master_Unit_2_off-loading_ISO_containers_off_a_Landing_Craft_Utility_during_120615-M-KS710-039.jpg)*
 
@@ -63,7 +65,13 @@ Askerî tedarik zinciri yönetimi, askeriyede tedarik zinciri yönetimidir. Bu, 
 
 Sağlama, tedariklerin türü ve miktarının belirlenmesi, tedariklerin depolanması ve kurtarılması, tedariki, dağıtımı, bakımıdır. Bir askerî tedarik aşaması, tedarik programlarının belirlenmesinden bitmiş malzemelerin askerlik hizmeti tarafından kabul edilmesine kadar uzanır.
 
-**Komşu kavramlar:** [Tedarik](https://tr.wikipedia.org/wiki/Tedarik) · [Tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Tedarik_zinciri_y%C3%B6netimi) · [Fonlama](https://tr.wikipedia.org/wiki/Fonlama) · [Askerî lojistik](https://tr.wikipedia.org/wiki/Asker%C3%AE_lojistik) · [Askerlik hizmeti](https://tr.wikipedia.org/wiki/Askerlik_hizmeti)
+**Komşu kavramlar:**
+
+- [Tedarik](https://tr.wikipedia.org/wiki/Tedarik) — Tedarik, bir kurum için ihtiyaç duyulan bir şeyin dış kaynaklardan uygun şartlarla elde edilmesi ve sağlanması sürecidir.
+- [Tedarik zinciri yönetimi](https://tr.wikipedia.org/wiki/Tedarik_zinciri_y%C3%B6netimi) — Tedarik Zinciri Yönetimi (İng: Supply Chain Management, SCM) müşteriye, doğru ürünün, doğru zamanda, doğru yerde, doğru fiyata tüm tedarik zinciri için mümkün olan en düşük maliyetle ulaşmasını sağlayan malzeme, bilgi…
+- [Fonlama](https://tr.wikipedia.org/wiki/Fonlama) — Fonlama (İngilizce: financing), finans jargonunda özkaynaklarını kullanarak kaynak sağlama yöntemidir.
+- [Askerî lojistik](https://tr.wikipedia.org/wiki/Asker%C3%AE_lojistik) — Askerî lojistik, silahlı kuvvetlerin harekât, tedarik ve bakımının planlanması ve yürütülmesi bilim dalıdır.
+- [Askerlik hizmeti](https://tr.wikipedia.org/wiki/Askerlik_hizmeti) — Askerlik hizmeti, herhangi bir ülkede belirli bir yaşa gelen vatandaşların, zorunlu olarak, belirli bir süre orduda görev yapması veya anlaşmalı oldukları bir süre boyunca meslek olarak icra etmesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asker%C3%AE_tedarik_zinciri_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Navy Petty Officer 2nd Class Damon Grosvenor · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Navy_Petty_Officer_fires_a_line_to_the_USNS_Supply_in_the_Baltic_Sea.jpg)*
 
@@ -79,7 +87,13 @@ C-130, 1956 yılında ABD'de hizmete girdi ve kısa süre sonra Avustralya başt
 
 **Maddenin ana başlıkları:** Geliştirilmesi · Üretimi · Türk Hava Kuvvetlerinde C-130 Hercules · Kullanıcılar · Teknik özellikler (C-130H Hercules)
 
-**Komşu kavramlar:** [Lockheed](https://tr.wikipedia.org/wiki/Lockheed) · [Lockheed Martin](https://tr.wikipedia.org/wiki/Lockheed_Martin) · [Turboprop](https://tr.wikipedia.org/wiki/Turboprop) · [Askerî nakliye uçağı](https://tr.wikipedia.org/wiki/Asker%C3%AE_nakliye_u%C3%A7a%C4%9F%C4%B1) · [Tıbbi tahliye](https://tr.wikipedia.org/wiki/T%C4%B1bbi_tahliye)
+**Komşu kavramlar:**
+
+- [Lockheed](https://tr.wikipedia.org/wiki/Lockheed) — Lockheed Corporation, ilk olarak Loughead Aircraft Manufacturing Company (Loughead Havaaracı Üretim Şirketi) olarak kurulmuş olan Amerikan havacılık şirketi idi.
+- [Lockheed Martin](https://tr.wikipedia.org/wiki/Lockheed_Martin) — Lockheed Martin çok uluslu, 1995 yılında Lockheed Corporation ve Martin Marietta iştiraki olarak kurulmuş ileri teknoloji ve havacılık şirketidir.
+- [Turboprop](https://tr.wikipedia.org/wiki/Turboprop) — Turboprop, arkasında çalışan bir turbojet motorundan aldığı güçle bir pervaneyi çeviren motor türüdür.
+- [Askerî nakliye uçağı](https://tr.wikipedia.org/wiki/Asker%C3%AE_nakliye_u%C3%A7a%C4%9F%C4%B1) — Askerî nakliye uçağı veya askerî taşıma uçağı, askerleri, silahları ve diğer askerî teçhizatı birçok yöntem ile herhangi bir askerî harekâtın olduğu yere (ki genellikle ticari uçuş yolları dışında kontrolsüz hava…
+- [Tıbbi tahliye](https://tr.wikipedia.org/wiki/T%C4%B1bbi_tahliye) — Genellikle tıbbi tahliye, savaş alanından tahliye edilen yaralılara sıhhiyeciler tarafından sağlanan zamanında verimli hareket ve yolda bakımdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lockheed_C-130_Hercules) · CC BY-SA 4.0 — Görsel: U.S. Air Force photo by Tech. Sgt. Howard Blair · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg)*
 
@@ -91,7 +105,10 @@ C-130, 1956 yılında ABD'de hizmete girdi ve kısa süre sonra Avustralya başt
 
 Konvoy, karşılıklı destek ve koruma için birlikte seyahat eden, genellikle motorlu taşıt veya gemilerden oluşan bir grup araçtır. Genellikle silahlı savunma desteğiyle bir konvoy düzenlenir. Ayrıca, uzak bölgelerden geçerken örneğin askeri olmayan bir anlamda da kullanılabilir.
 
-**Komşu kavramlar:** [Motorlu taşıt](https://tr.wikipedia.org/wiki/Motorlu_ta%C5%9F%C4%B1t) · [Gemi](https://tr.wikipedia.org/wiki/Gemi)
+**Komşu kavramlar:**
+
+- [Motorlu taşıt](https://tr.wikipedia.org/wiki/Motorlu_ta%C5%9F%C4%B1t) — Motorlu taşıt veya otomotiv taşıtı olarak da bilinen motorlu taşıt kendinden tahrikli bir araç olup genellikle tekerlekli, demiryolu üzerinde çalışmayan (tren veya tramvay gibi) ve insan veya kargo taşımacılığı için…
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konvoy_%28ta%C5%9F%C4%B1t%29) · CC BY-SA 4.0 — Görsel: The U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Convoy_Operations.jpg)*
 

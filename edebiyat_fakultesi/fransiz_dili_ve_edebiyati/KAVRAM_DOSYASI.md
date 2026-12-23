@@ -47,7 +47,13 @@ Her ne kadar akılcılık Fransız edebiyatında hayatî bir rol oynadıysa da, 
 
 **Maddenin ana başlıkları:** Erken Fransız Edebiyatı · Rönesans · Klasik Çağ · Felsefi Çağ (Aydınlanma) · Romantizm · Gerçekçilik (Realizm) · Sembolizm · 1900'ler
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Klasizm](https://tr.wikipedia.org/wiki/Klasizm) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Sembolizm](https://tr.wikipedia.org/wiki/Sembolizm) · [Gerçeküstücülük](https://tr.wikipedia.org/wiki/Ger%C3%A7ek%C3%BCst%C3%BCc%C3%BCl%C3%BCk)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Klasizm](https://tr.wikipedia.org/wiki/Klasizm) — Klasisizm, Antik Yunan ve Roma sanatını temel alan tarihselci yaklaşım ve estetik tutumdur. "1660 ekolü" olarak da bilinir.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Sembolizm](https://tr.wikipedia.org/wiki/Sembolizm) — Sembolizm ya da simgecilik, en genel anlamıyla farklı anlamlara gelen ya da farklı öğeleri simgeleyen çeşitli sembollerin kullanımıdır.
+- [Gerçeküstücülük](https://tr.wikipedia.org/wiki/Ger%C3%A7ek%C3%BCst%C3%BCc%C3%BCl%C3%BCk) — Gerçeküstücülük ya da sürrealizm, Avrupa'da birinci ve ikinci dünya savaşları arasında gelişmiştir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Frans%C4%B1z_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: FrogsLegs71 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_book_in_France.jpg)*
 
@@ -63,7 +69,13 @@ Gençliğinde şiddetli bir kral yanlısı olsa da, görüşü yıllar içinde d
 
 **Maddenin ana başlıkları:** Kişisel hayatı · Yazarlık · Siyasi Hayatı ve Sürgün · Ölümü · Eserleri
 
-**Komşu kavramlar:** [Besançon](https://tr.wikipedia.org/wiki/Besan%C3%A7on) · [Paris](https://tr.wikipedia.org/wiki/Paris) · [Romantizm](https://tr.wikipedia.org/wiki/Romantizm) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [Sefiller](https://tr.wikipedia.org/wiki/Sefiller)
+**Komşu kavramlar:**
+
+- [Besançon](https://tr.wikipedia.org/wiki/Besan%C3%A7on) — Besançon ([bəzɑ̃ˈsõ]) (Almanca: Bisanz, Latince: Vesontio,İtalyanca:Bisanzona), Fransa'nın doğusunda bir komündür.
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
+- [Romantizm](https://tr.wikipedia.org/wiki/Romantizm) — Romantizm (Fr. romantisme) veya Coşumculuk, 1800 ve 1850 yılları arasında Avrupa'da edebiyatı, müziği, felsefeyi ve sanatı etkileyen entelektüel bir akımdı.
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [Sefiller](https://tr.wikipedia.org/wiki/Sefiller) — Sefiller (Fransızca: Les Misérables; Fransızca telaffuz: [le mizeʁabl(ə)]), Victor Hugo tarafından yazılan tarihi romandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Victor_Hugo) · CC BY-SA 4.0 — Görsel: Étienne Carjat · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg)*
 
@@ -81,7 +93,9 @@ Haziran 1643'te Moliere 21 yaşında iken birden babasının işini bırakmaya v
 
 **Maddenin ana başlıkları:** Yaşamı · Eserlerinin hazırlaması · Değerlendirme · Eserleri
 
-**Komşu kavramlar:** [Paris](https://tr.wikipedia.org/wiki/Paris)
+**Komşu kavramlar:**
+
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Moli%C3%A8re) · CC BY-SA 4.0 — Görsel: Pierre Mignard I · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg)*
 
@@ -97,7 +111,13 @@ Akademi, les immortels ("ölümsüzler") olarak bilinen toplam kırk üyeden olu
 
 **Maddenin ana başlıkları:** Tarihçe · Üyelik · Bölgesel dillere karşı muhalefet · Mevcut üyeleri
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [XIII. Louis](https://tr.wikipedia.org/wiki/XIII._Louis) · [Kardinal Richelieu](https://tr.wikipedia.org/wiki/Kardinal_Richelieu) · [Fransız Devrimi](https://tr.wikipedia.org/wiki/Frans%C4%B1z_Devrimi)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [XIII. Louis](https://tr.wikipedia.org/wiki/XIII._Louis) — XIII. Louis (d. 27 Eylül 1601 – ö. 14 Mayıs 1643) Bourbon hanedanı mensubu Fransa kralıdır.
+- [Kardinal Richelieu](https://tr.wikipedia.org/wiki/Kardinal_Richelieu) — Armand Jean du Plessis de Richelieu, Cardinal-Duc de Richelieu (d. 9 Eylül 1585 – ö. 4 Aralık 1642), genellikle kullanılan ismiyle Kardinal Richelieu, Fransız bir din adamı, asilzade ve siyasetçidir.
+- [Fransız Devrimi](https://tr.wikipedia.org/wiki/Frans%C4%B1z_Devrimi) — Fransız İhtilali veya Fransız Devrimi (1789-1799), Fransa'daki mutlak monarşinin devrilip yerine cumhuriyetin kurulması ve Katolik Kilisesi'nin ciddi reformlara gitmeye zorlanmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Frans%C4%B1z_Akademisi) · CC BY-SA 4.0 — Görsel: Dennis G. Jarvis · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:French_Institute,_Paris_2014_002.jpg)*
 

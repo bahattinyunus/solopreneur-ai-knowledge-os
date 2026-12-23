@@ -44,7 +44,12 @@ Cevher hazırlama genel olarak dört aşamadan oluşur. Boyut küçültme, sın�
 
 **Maddenin ana başlıkları:** Cevher hazırlama aşamaları
 
-**Komşu kavramlar:** [Cevher](https://tr.wikipedia.org/wiki/Cevher) · [Mineral](https://tr.wikipedia.org/wiki/Mineral) · [Fiziksel](https://tr.wikipedia.org/wiki/Fiziksel) · [Kimyasal](https://tr.wikipedia.org/wiki/Kimyasal)
+**Komşu kavramlar:**
+
+- [Cevher](https://tr.wikipedia.org/wiki/Cevher) — Cevher sözcüğü ile şunlardan biri kastedilmiş olabilir:
+- [Mineral](https://tr.wikipedia.org/wiki/Mineral) — Mineral, doğal şekilde oluşan, homojen, belirli kimyasal bileşime sahip inorganik kristalleşmiş katı bir maddedir.
+- [Fiziksel](https://tr.wikipedia.org/wiki/Fiziksel) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Kimyasal](https://tr.wikipedia.org/wiki/Kimyasal) — Kimyasal madde, kimyevî madde veya kısaca kimyasal, sabit bir kimyasal bileşimi ve karakteristik özelliklere sahip bir madde türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Cevher_haz%C4%B1rlama) · CC BY-SA 4.0 — Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EB1911_-_Ore-dressing_Fig_10.png)*
 
@@ -70,7 +75,13 @@ Flotasyon sıvısı, yüzey gerilimini aktif yapan maddeler içermelidir.
 
 **Maddenin ana başlıkları:** Hidrofobi ve Hidrofili · Flotasyon Reaktifleri · Kolon Flotasyonu
 
-**Komşu kavramlar:** [Su](https://tr.wikipedia.org/wiki/Su) · [Hidrofili](https://tr.wikipedia.org/wiki/Hidrofili) · [Hidrofobi](https://tr.wikipedia.org/wiki/Hidrofobi) · [Sıvı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1) · [Sülfür](https://tr.wikipedia.org/wiki/S%C3%BClf%C3%BCr)
+**Komşu kavramlar:**
+
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Hidrofili](https://tr.wikipedia.org/wiki/Hidrofili) — Hidrofili, bir molekülün hidrojen bağları kurarak suya bağlanabilme özelliğidir.
+- [Hidrofobi](https://tr.wikipedia.org/wiki/Hidrofobi) — Kimyada hidrofobi, bir molekülün sudan kaçınma özelliğidir.
+- [Sıvı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1) — Sıvı, maddenin ana hâllerinden biridir. Sıvılar, belli bir şekli olmayan maddelerdir; içine konuldukları kabın şeklini alır, akışkandırlar.
+- [Sülfür](https://tr.wikipedia.org/wiki/S%C3%BClf%C3%BCr) — Kimyada, sülfür terimi -2 yükseltgenme seviyesinde kükürt içeren kimyasal bileşiklerin birkaç tipi için kullanılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Flotasyon) · CC BY-SA 4.0 — Görsel: Dhatfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flotation_cell.jpg)*
 
@@ -90,7 +101,13 @@ The general idea behind the ball mill is an ancient one, but it was not until th
 
 **Maddenin ana başlıkları:** Working · Applications · Description · Advantages of the ball mill · Varieties
 
-**Komşu kavramlar:** [Mineral dressing](https://en.wikipedia.org/wiki/Mineral_dressing) · [Selective laser sintering](https://en.wikipedia.org/wiki/Selective_laser_sintering) · [Chrome steel](https://en.wikipedia.org/wiki/Chrome_steel) · [Industrial Revolution](https://en.wikipedia.org/wiki/Industrial_Revolution) · [Steam power](https://en.wikipedia.org/wiki/Steam_power)
+**Komşu kavramlar:**
+
+- [Mineral dressing](https://en.wikipedia.org/wiki/Mineral_dressing) — Mineral processing is the process of separating commercially valuable minerals from their ores in the field of extractive metallurgy.
+- [Selective laser sintering](https://en.wikipedia.org/wiki/Selective_laser_sintering) — Selective laser sintering (SLS) is an additive manufacturing (AM)(3D printing) technique that uses a laser as the power and heat source to sinter powdered material (typically nylon or polyamide), aiming the laser…
+- [Chrome steel](https://en.wikipedia.org/wiki/Chrome_steel) — Chrome steel is the name for any one of a class of non-stainless steels such as AISI 52100, SUJ2, 100Cr6, En31, 100C6, and DIN 5401 which are used for applications such as bearings, tools, drills and utensils.
+- [Industrial Revolution](https://en.wikipedia.org/wiki/Industrial_Revolution) — The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient…
+- [Steam power](https://en.wikipedia.org/wiki/Steam_power) — A steam engine is a heat engine that performs mechanical work using steam as its working fluid.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Ball_mill) · CC BY-SA 4.0 — Görsel: Rusch, Heather, creator · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcy_Ball_Mill_-_Shenandoah-Dives_Mill,_135_County_Road_2,_Silverton,_San_Juan_County,_CO_HAER_CO-91_(sheet_21_of_27)_(cropped).png)*
 
@@ -102,7 +119,13 @@ The general idea behind the ball mill is an ancient one, but it was not until th
 
 Kırıcı, madenlerde ortaya çıkan ürünün işlenmesinde ilk aşama sayılır. Açık maden işletmeciliğinde alınan taşlar belli oranlarda küçültülmek için kullanılır. Çeneli kırıcı, paletli kırıcı, çekiçli kırıcı gibi modelleri vardır. Madencilikte ve inşaatlarda beton kırma amaçlı kullanılmaktadır.
 
-**Komşu kavramlar:** [Maden](https://tr.wikipedia.org/wiki/Maden) · [Çeneli kırıcı](https://tr.wikipedia.org/wiki/%C3%87eneli_k%C4%B1r%C4%B1c%C4%B1) · [Madencilik](https://tr.wikipedia.org/wiki/Madencilik) · [Açık ocak madenciliği](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_ocak_madencili%C4%9Fi) · [Cevher hazırlama](https://tr.wikipedia.org/wiki/Cevher_haz%C4%B1rlama)
+**Komşu kavramlar:**
+
+- [Maden](https://tr.wikipedia.org/wiki/Maden) — Maden cevheri ya da kısaca maden ya da cevher, yer kabuğunda iç ve dış doğal etkenlerle oluşan, ekonomik yönden değer taşıyan minerallere verilen ad. Her mineral cevher değeri taşımaz.
+- [Çeneli kırıcı](https://tr.wikipedia.org/wiki/%C3%87eneli_k%C4%B1r%C4%B1c%C4%B1) — Çeneli kırıcı, Madencilik ve inşaat sektöründe kayaları ve büyük malzemeleri daha küçük parçalara ezmek için kullanılan bir tür mekanik ekipmandır.
+- [Madencilik](https://tr.wikipedia.org/wiki/Madencilik) — Madencilik, yeraltındaki maden cevherlerinin araştırılması, çıkarılması ve işletilmesiyle ilgili teknik ve yöntemlerin bütünüdür.
+- [Açık ocak madenciliği](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_ocak_madencili%C4%9Fi) — Açık ocak madenciliği; yer altında bulunduğu saptanmış ya da mostra vermiş madenin ekonomik olarak, yer altına inilmeden üzerindeki örtü tabakasının kaldırılarak kazanılması işlemini anlatan madencilik yöntemidir.
+- [Cevher hazırlama](https://tr.wikipedia.org/wiki/Cevher_haz%C4%B1rlama) — Cevher hazırlama, temel olarak, kıymetli mineralleri cevherden ayırma işlemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C4%B1r%C4%B1c%C4%B1) · CC BY-SA 4.0 — Görsel: Steve Ford Elliott · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rock_crusher_jaws.jpg)*
 

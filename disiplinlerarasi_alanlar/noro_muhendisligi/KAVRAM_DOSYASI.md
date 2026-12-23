@@ -39,7 +39,9 @@ flowchart LR
 
 Nöromühendislik, biyomedikal mühendislik alanı içinde bir alt disiplindir ve nöral sistemlerin anlaşılması, onarımı, yenilenmesi ve geliştirilmesi için mühendislik tekniklerini kullanmaya dayanır.
 
-**Komşu kavramlar:** [Biyomedikal mühendislik](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendislik)
+**Komşu kavramlar:**
+
+- [Biyomedikal mühendislik](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendislik) — Biyomedikal mühendisliği, geleneksel mühendisliğin analitik deneyimlerinden yararlanarak, biyoloji ve tıpta karşılaşılan problemlerin çözümü için çalışan ve teşhis, izleme ve tedavi dahil olmak üzere sağlık bakımı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%B6rom%C3%BChendislik) · CC BY-SA 4.0 — Görsel: Sailko · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electric_catfish_in_Mastaba_of_Ti_bas-relief_colour.jpg)*
 
@@ -53,7 +55,13 @@ Derin beyin stimülasyonu (DBS) (İngilizce: deep brain stimulation), beynin spe
 
 Bu cerrahi yöntem, Parkinson hastalığı ile alakalı şiddetli esansiyel tremor ve tremor, rijitide ve bradikinezi (yavaş hareket) için kullanılmakla birlikte distoni ve diğer durumlarda da kullanılmıştır. Beyin uyarıcılarının kullanımı FDA tarafından 1997'de epilepsi (bu tedavi yöntemi vagus siniri stimülasyonu olarak adlandırılmaktadır), Parkinson hastalığı ve esansiyel tremor tedavisi için onaylanmıştır; Nisan 2003'te de primer distoni için. Mart 2005'te de basılan bir Kanada kökenli çalışma sonuçları DBS'in tedaviye dirençli klinik depresyon semptomlarını azalttığını göstermiştir.
 
-**Komşu kavramlar:** [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Parkinson hastalığı](https://tr.wikipedia.org/wiki/Parkinson_hastal%C4%B1%C4%9F%C4%B1) · [Tremor](https://tr.wikipedia.org/wiki/Tremor) · [Bradikinezi](https://tr.wikipedia.org/wiki/Bradikinezi)
+**Komşu kavramlar:**
+
+- [Beyin](https://tr.wikipedia.org/wiki/Beyin) — Beyin (Eski Türkçede meñi, Orta Türkçede mengi ya da meyin), sinir sisteminin merkezi olarak hizmet eden bir organıdır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Parkinson hastalığı](https://tr.wikipedia.org/wiki/Parkinson_hastal%C4%B1%C4%9F%C4%B1) — Parkinson hastalığı (PH) veya kısaca Parkinson, başlıca merkezî sinir sisteminin etkilendiği, uzun süreli bir nörodejeneratif hastalıktır ve hem motor hem de motor olmayan sistemleri etkiler.
+- [Tremor](https://tr.wikipedia.org/wiki/Tremor) — Tremor, irade dışı titremelere verilen addır.
+- [Bradikinezi](https://tr.wikipedia.org/wiki/Bradikinezi) — Bradikinezi, yavaş hareket ve vücudun komut üzerine hızla hareket etme yeteneğinin bozulmasıyla tanımlanır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Derin_beyin_stim%C3%BClasyonu) · CC BY-SA 4.0 — Görsel: Hellerhoff · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_ap.jpg)*
 
@@ -71,7 +79,13 @@ Bu implante edilebilir cihazlar, nörobilimcilerin beyni ve işleyişini daha iy
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Protez](https://tr.wikipedia.org/wiki/Protez) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Biyomedikal mühendisliği](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Beyin](https://tr.wikipedia.org/wiki/Beyin)
+**Komşu kavramlar:**
+
+- [Protez](https://tr.wikipedia.org/wiki/Protez) — Protez, eksik olan vücut uzuvlarını taklit edecek şekilde yapılmış aygıtların genel adıdır.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Biyomedikal mühendisliği](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi) — Biyomedikal mühendisliği, geleneksel mühendisliğin analitik deneyimlerinden yararlanarak, biyoloji ve tıpta karşılaşılan problemlerin çözümü için çalışan ve teşhis, izleme ve tedavi dahil olmak üzere sağlık bakımı…
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Beyin](https://tr.wikipedia.org/wiki/Beyin) — Beyin (Eski Türkçede meñi, Orta Türkçede mengi ya da meyin), sinir sisteminin merkezi olarak hizmet eden bir organıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%B6roprotez) · CC BY-SA 4.0 — Görsel: PaulWicks at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BrainGate.jpg)*
 
@@ -91,7 +105,13 @@ Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini
 
 **Maddenin ana başlıkları:** Yapı · Metabolizma · İşlev · Evrim
 
-**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Omurilik](https://tr.wikipedia.org/wiki/Omurilik) · [Kraniyal sinirler](https://tr.wikipedia.org/wiki/Kraniyal_sinirler) · [Merkezî sinir sistemi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi) · [Çevresel sinir sistemi](https://tr.wikipedia.org/wiki/%C3%87evresel_sinir_sistemi)
+**Komşu kavramlar:**
+
+- [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) — Sinir sistemi veya sinir ağı, canlıların içsel ve dışsal çevresini algılamasına yol açan, bilgi elde eden ve elde edilen bilgiyi işleyen, vücut içerisinde hücreler ağı sayesinde sinyallerin farklı bölgelere iletimini…
+- [Omurilik](https://tr.wikipedia.org/wiki/Omurilik) — Omurilik, omurga denilen kemik bir yapının içinde boyundan kuyruk sokumuna kadar uzanan ve ortasında yine boydan boya bir kanal içeren merkezî sinir sisteminin bir parçasıdır.
+- [Kraniyal sinirler](https://tr.wikipedia.org/wiki/Kraniyal_sinirler) — Kraniyal sinirler, kafa çiftleri veya kafatası sinirleri (Latince: nervi craniales), merkezî sinir sisteminden çıkarak çevreye dağılan, çevresel sinir sisteminin beyinden çıkan (encephalic) bölümüdür.
+- [Merkezî sinir sistemi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi) — Merkezî sinir sistemi (MSS, zaman zaman İngilizce kısaltmasıyla: CNS yani "Central nervous system") sinir sisteminin en büyük bölümünü teşkil eder.
+- [Çevresel sinir sistemi](https://tr.wikipedia.org/wiki/%C3%87evresel_sinir_sistemi) — Çevresel sinir sistemi (ÇSS), beyin ve omurilik haricindeki sinirler ve gangliyondan oluşur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) · CC BY-SA 4.0 — Görsel: Jensflorian · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg)*
 

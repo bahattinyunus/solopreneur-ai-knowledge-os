@@ -48,7 +48,13 @@ Kahve sözcüğü, Türkçeye Arapçadaki kahve (قهوة) sözcüğünden geçm
 
 **Maddenin ana başlıkları:** Niteliği · Etimoloji · Tarihçe · Kahve ağacı · Tarım · Kahve çeşitleri · Ticaret · Tıbbi etkileri
 
-**Komşu kavramlar:** [Kökboyasıgiller](https://tr.wikipedia.org/wiki/K%C3%B6kboyas%C4%B1giller) · [Familya](https://tr.wikipedia.org/wiki/Familya) · [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Su](https://tr.wikipedia.org/wiki/Su)
+**Komşu kavramlar:**
+
+- [Kökboyasıgiller](https://tr.wikipedia.org/wiki/K%C3%B6kboyas%C4%B1giller) — Rubiaceae, Gentianales takımına bağlı bir familyadır.
+- [Familya](https://tr.wikipedia.org/wiki/Familya) — Familya (Latince:familia, çoğul: Latince: familiae), Linnaean taksonomisindeki dokuz büyük hiyerarşik taksonomik seviyeden biridir.
+- [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
+- [Meyve](https://tr.wikipedia.org/wiki/Meyve) — Botanikte meyve çiçeklenmeden sonra yumurtalıktan oluşan, çiçekli bitkilerde (anjiyosperm olarak da bilinir) tohum taşıyan yapıdır.
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kahve) · CC BY-SA 4.0 — Görsel: Bex Walton · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg)*
 
@@ -66,7 +72,13 @@ Coffee tends to be roasted close to where it will be consumed, as green coffee i
 
 **Maddenin ana başlıkları:** History · Process · Equipment · Roasts · Home roasting · Packaging · Emissions and control
 
-**Komşu kavramlar:** [Coffee](https://en.wikipedia.org/wiki/Coffee) · [Coffee bean](https://en.wikipedia.org/wiki/Coffee_bean) · [Acid](https://en.wikipedia.org/wiki/Acid) · [Protein](https://en.wikipedia.org/wiki/Protein) · [Caffeine](https://en.wikipedia.org/wiki/Caffeine)
+**Komşu kavramlar:**
+
+- [Coffee](https://en.wikipedia.org/wiki/Coffee) — Coffee is a beverage brewed from roasted, ground coffee beans.
+- [Coffee bean](https://en.wikipedia.org/wiki/Coffee_bean) — A coffee bean is a seed from the Coffea plant and the source for coffee.
+- [Acid](https://en.wikipedia.org/wiki/Acid) — An acid is a molecule or ion capable of either donating a proton (i.e. hydrogen cation, H+), known as a Brønsted–Lowry acid, or forming a covalent bond with an electron pair, known as a Lewis acid.
+- [Protein](https://en.wikipedia.org/wiki/Protein) — Proteins are large biomolecules and macromolecules that comprise one or more long chains of amino acid residues.
+- [Caffeine](https://en.wikipedia.org/wiki/Caffeine) — Caffeine is a central nervous system (CNS) stimulant of the methylxanthine class and is the most commonly consumed psychoactive drug globally.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Coffee_roasting) · CC BY-SA 4.0 — Görsel: Matti Blume · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Miele,_IFA_2018,_Berlin_(P1070083).jpg)*
 
@@ -98,7 +110,13 @@ Kahve bitkisinin ekonomik açıdan en önemli iki çeşidi Arabica ve Robusta'd�
 
 Arabica çekirdekleri, daha yumuşak lezzet profilleri ve daha yüksek şeker ve yağ içeriği ile bilinen bir tür olarak, kuru ağırlık bazında tipik olarak %0,8 ila %1,4 oranında kafein içerirler. Bu nispeten düşük kafein seviyesi, Arabica bitkisinin genellikle daha yüksek irtifalarda, daha serin iklimlerde yetişmesi ve böcek zararlılarına karşı daha az kimyasal savunmaya (kafeine) ihtiyaç duymasından kaynaklanır. Buna karşılık, Coffea canephora olarak da bilinen Robusta çekirdeklerinde bu oran, Arabica'dan 2 ila 3 kat daha yüksek bir seviye olan %1,7 ila %4,0 arasında değişmektedir.
 
-**Komşu kavramlar:** [Kahve](https://tr.wikipedia.org/wiki/Kahve) · [Coffea](https://tr.wikipedia.org/wiki/Coffea) · [Brezilya fındığı](https://tr.wikipedia.org/wiki/Brezilya_f%C4%B1nd%C4%B1%C4%9F%C4%B1) · [Endosperm](https://tr.wikipedia.org/wiki/Endosperm) · [Kafein](https://tr.wikipedia.org/wiki/Kafein)
+**Komşu kavramlar:**
+
+- [Kahve](https://tr.wikipedia.org/wiki/Kahve) — Kahve, kökboyasıgiller (Rubiaceae) familyasının Coffea cinsinde yer alan bir ağaç ve bu ağacın meyve çekirdeklerinin kavrulup öğütülmesi ile elde edilen tozun su ya da süt ile karıştırılmasıyla yapılan içecektir.
+- [Coffea](https://tr.wikipedia.org/wiki/Coffea) — Coffea, Rubiaceae familyasına bağlı bir bitki cinsidir.
+- [Brezilya fındığı](https://tr.wikipedia.org/wiki/Brezilya_f%C4%B1nd%C4%B1%C4%9F%C4%B1) — Brezilya fındığı veya Brezilya cevizi (Bertholletia excelsa), Lecythidaceae familyasından bir Güney Amerika ağacına ve ağacın ticari olarak hasat edilen yenilebilir tohumlarına verilen addır.
+- [Endosperm](https://tr.wikipedia.org/wiki/Endosperm) — Endosperm ya da besidoku çoğu çiçekli bitkinin tohumlarında bulunan bir besin dokusudur.
+- [Kafein](https://tr.wikipedia.org/wiki/Kafein) — Kafein, matein veya guaranin ya da bilimsel ismi ile 1,3,7-Trimetilksantin veya 3,7-dihidro-1,3,7-trimetil-1H-purin-2,6-dion olarak da bilinen, merkezî sinir sistemi (MSS) uyarıcısı, psikoaktif ve metilksantin sınıfına…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kahve_%C3%A7ekirde%C4%9Fi) · CC BY-SA 4.0 — Görsel: MarkSweep · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg)*
 

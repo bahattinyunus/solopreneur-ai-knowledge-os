@@ -46,7 +46,13 @@ Belirli bir amaç için verilerin toplanması, sınıflandırılması, çözüml
 
 **Maddenin ana başlıkları:** İstatistiğin tarihçesi · Kavramsal Bakış · İstatistiksel yöntemler · İstatiksel değerlendirme
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Deney](https://tr.wikipedia.org/wiki/Deney) · [Doğa bilimleri](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimleri) · [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) · [Betimsel istatistik](https://tr.wikipedia.org/wiki/Betimsel_istatistik)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Deney](https://tr.wikipedia.org/wiki/Deney) — Bilimsel yönteme göre yapılan bir kuramın testi.
+- [Doğa bilimleri](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimleri) — Doğa bilimleri veya tabii ilimler, gözlem ve deneylerden elde edilen ampirik kanıtlara dayalı olarak doğal olayların tanımlanması, anlaşılması ve tahmin edilmesiyle ilgilenen bilim dallarından biridir.
+- [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) — Sosyal bilimler, toplumsal bilimler veya toplum bilimleri; insanın muhatabı olan her şey ile ilişkisini araştıran, olayları incelerken merkeze insanı ve insanların oluşturduğu toplumu koyan akademik disiplinler…
+- [Betimsel istatistik](https://tr.wikipedia.org/wiki/Betimsel_istatistik) — Betimsel istatistik veya betimsel sayımlama istatistik bilim alanında üç temel kısmından biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0statistik) · CC BY-SA 4.0 — Görsel: Д.Ильин: vectorization · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Standard_Normal_Distribution-en.svg)*
 
@@ -68,7 +74,13 @@ Normal dağılım istatistik biliminin birçok alanında kullanılmaktadır. Ör
 
 **Maddenin ana başlıkları:** Tarihçe · Karakteristikler · Özellikleri · İlişkili dağılımlar · Betimsel ve çıkarımsal istatistikler
 
-**Komşu kavramlar:** [Olasılık](https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k) · [Ortalama](https://tr.wikipedia.org/wiki/Ortalama) · [Aritmetik ortalama](https://tr.wikipedia.org/wiki/Aritmetik_ortalama) · [Varyans](https://tr.wikipedia.org/wiki/Varyans) · [Standart normal dağılım](https://tr.wikipedia.org/wiki/Standart_normal_da%C4%9F%C4%B1l%C4%B1m)
+**Komşu kavramlar:**
+
+- [Olasılık](https://tr.wikipedia.org/wiki/Olas%C4%B1l%C4%B1k) — Olasılık ya da ihtimaliyet, bir şeyin olmasının veya olmamasının matematiksel değeri veya olabilirlik yüzdesi, değeridir.
+- [Ortalama](https://tr.wikipedia.org/wiki/Ortalama) — Ortalama veya merkezsel konum ölçüleri, istatistik bilim dalında ve veri analizinde kullanılan bir veri dizisinin orta konumunu, tek bir sayı ile ifade eden betimsel istatistik ölçüsüdür.
+- [Aritmetik ortalama](https://tr.wikipedia.org/wiki/Aritmetik_ortalama) — Aritmetik ortalama, bir sayı dizisindeki elemanların toplamının eleman sayısına bölünmesi ile elde edilir.
+- [Varyans](https://tr.wikipedia.org/wiki/Varyans) — Olasılık kuramı ve istatistik bilim dallarında varyans bir rassal değişken, bir olasılık dağılımı veya örneklem için istatistiksel yayılımın, mümkün bütün değerlerin beklenen değer veya ortalamadan uzaklıklarının…
+- [Standart normal dağılım](https://tr.wikipedia.org/wiki/Standart_normal_da%C4%9F%C4%B1l%C4%B1m) — Normal dağılım kullanılarak bazı olasılık değerlerini hesaplamak zor ve zahmetli olabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Normal_da%C4%9F%C4%B1l%C4%B1m) · CC BY-SA 4.0 — Görsel: Inductiveload · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg)*
 

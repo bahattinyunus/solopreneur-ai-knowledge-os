@@ -49,7 +49,13 @@ Aircraft maintenance in civil aviation generally organized using a maintenance c
 
 **Maddenin ana başlıkları:** Regulation · Aircraft maintenance organization · Maintenance personnel · Market
 
-**Komşu kavramlar:** [Aircraft](https://en.wikipedia.org/wiki/Aircraft) · [Airworthiness](https://en.wikipedia.org/wiki/Airworthiness) · [Aircraft part](https://en.wikipedia.org/wiki/Aircraft_part) · [Airworthiness directive](https://en.wikipedia.org/wiki/Airworthiness_directive) · [Repair](https://en.wikipedia.org/wiki/Repair)
+**Komşu kavramlar:**
+
+- [Aircraft](https://en.wikipedia.org/wiki/Aircraft) — An aircraft or aerial vehicle is a vehicle that can fly by gaining support from the air.
+- [Airworthiness](https://en.wikipedia.org/wiki/Airworthiness) — In aviation, airworthiness is the measure of an aircraft's suitability for safe flight.
+- [Aircraft part](https://en.wikipedia.org/wiki/Aircraft_part) — An aircraft part is an article or component approved for installation on a type-certificated aircraft.
+- [Airworthiness directive](https://en.wikipedia.org/wiki/Airworthiness_directive) — An airworthiness directive (commonly abbreviated as AD) is a notification to owners and operators of certified aircraft that a known safety deficiency with a particular model of aircraft, engine, avionics or other…
+- [Repair](https://en.wikipedia.org/wiki/Repair) — Corrective maintenance or repair is the act of fixing something that is damaged or broken.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Aircraft_maintenance) · CC BY-SA 4.0 — Görsel: Curimedia · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Airbus_A321-211Iberia_EC-IGK_(5567789129).jpg)*
 
@@ -61,7 +67,9 @@ Aircraft maintenance in civil aviation generally organized using a maintenance c
 
 Hangar, uçak veya uzay araçlarını barındırmak için kullanılan kapalı bir yapıdır. Hangarlar, metal, ahşap ve betondan yapılmakta olup hava taşıtlarını hava ve doğrudan güneş ışığından korumak ile onarım, imalat, montaj ve barındırmak için kullanılır.
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hangar) · CC BY-SA 4.0 — Görsel: Hangar.jpeg: created by NASA / derivative work: Malyszkz · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hangar.svg)*
 
@@ -85,7 +93,11 @@ Turbofan motorlar iki ana kategoriye ayrılabilir: düşük baypaslı motorlar v
 
 **Maddenin ana başlıkları:** Genel Prensipler[1][2] · Tarihi[3] · Yaygın tipler[2] · Üreticiler · Kullanılan araçlar
 
-**Komşu kavramlar:** [Egzoz](https://tr.wikipedia.org/wiki/Egzoz) · [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) · [Yolcu uçağı](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Egzoz](https://tr.wikipedia.org/wiki/Egzoz) — Egzoz, içten yanmalı motorlarda yanan gazın boşaltılmasına yarayan tertibata verilen addır.
+- [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) — Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sıkıştırıp jet yakıtıyla yakarak ısıtan havacılık motorudur.
+- [Yolcu uçağı](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1) — Yolcu uçağı, genel anlamda sadece yolcu taşıma amacına yönelik olarak üretilmiş uçak.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Turbofan) · CC BY-SA 4.0 — Görsel: K. Aainsqatsi · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turbofan_operation.svg)*
 
@@ -101,7 +113,11 @@ Havacılıkta iniş takımları, uçağın zemin üzerinde taxi yapmasını, kal
 
 **Maddenin ana başlıkları:** Genel bakış
 
-**Komşu kavramlar:** [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) · [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) · [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak)
+**Komşu kavramlar:**
+
+- [Havacılık](https://tr.wikipedia.org/wiki/Havac%C4%B1l%C4%B1k) — Havacılık, insanlar tarafından üretilmiş hava taşıtlarıyla uçmak ya da uçmak için gerekli olan makinelerin tasarımıyla veya bakımlarıyla uğraşmak demektir.
+- [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) — Tekerlek ya da teker; daire veya çember şeklinde, bir eksen etrafında dönen ve çoğunlukla taşımacılıkta kullanılan araç.
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0ni%C5%9F_tak%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: Olivier Cleynen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Main_landing_gear_of_747-8F.jpg)*
 

@@ -46,7 +46,13 @@ Overall, Art education focuses on students creating art, on learning to criticiz
 
 **Maddenin ana başlıkları:** Approaches · By country · Special education · Current trends in theory and scholarship
 
-**Komşu kavramlar:** [Drawing](https://en.wikipedia.org/wiki/Drawing) · [Painting](https://en.wikipedia.org/wiki/Painting) · [Sculpture](https://en.wikipedia.org/wiki/Sculpture) · [Printmaking](https://en.wikipedia.org/wiki/Printmaking) · [Design](https://en.wikipedia.org/wiki/Design)
+**Komşu kavramlar:**
+
+- [Drawing](https://en.wikipedia.org/wiki/Drawing) — Drawing is a visual art that uses an instrument to mark paper or another two-dimensional surface, or a digital representation of such.
+- [Painting](https://en.wikipedia.org/wiki/Painting) — Painting is a visual art, characterized by the practice of applying paint, pigment, color, or other medium to a solid surface.
+- [Sculpture](https://en.wikipedia.org/wiki/Sculpture) — Sculpture is the branch of the visual arts that operates in three dimensions.
+- [Printmaking](https://en.wikipedia.org/wiki/Printmaking) — Printmaking is the process of creating artworks by printing, normally on paper, but also on fabric, wood, metal, and other surfaces. "Traditional printmaking" normally covers only the process of creating prints using a…
+- [Design](https://en.wikipedia.org/wiki/Design) — A design is the concept or proposal for an object, process, or system.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Visual_arts_education) · CC BY-SA 4.0 — Görsel: Marie Bashkirtseva · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bashkirtseff_-_In_the_Studio.jpg)*
 
@@ -60,7 +66,13 @@ Overall, Art education focuses on students creating art, on learning to criticiz
 
 Çizimle uğraşan sanatçılar çizer, çizimci ya da teknik ressam olarak adlandırılır. Çizimcilerin kullandıkları araçlar arasında kurşun kalem, dolma kalem, tükenmez kalem, mürekkep, yağlıboya, suluboya, guaj, tempera, pastel boya, mum boyası, akrilik boya, pigment, airbrush, palet, kanvas, çizim sehpası vb. çizim araçları bulunabilir.
 
-**Komşu kavramlar:** [Çizgi](https://tr.wikipedia.org/wiki/%C3%87izgi) · [Resim](https://tr.wikipedia.org/wiki/Resim) · [Kurşun kalem](https://tr.wikipedia.org/wiki/Kur%C5%9Fun_kalem) · [Dolma kalem](https://tr.wikipedia.org/wiki/Dolma_kalem) · [Tükenmez kalem](https://tr.wikipedia.org/wiki/T%C3%BCkenmez_kalem)
+**Komşu kavramlar:**
+
+- [Çizgi](https://tr.wikipedia.org/wiki/%C3%87izgi) — Çizgi, uzunluk, kullanım ve yükseklik bakımından birbirine farklılık gösteren bir noktalama işaretidir.
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Kurşun kalem](https://tr.wikipedia.org/wiki/Kur%C5%9Fun_kalem) — Kurşun kalem, kâğıt üzerine yazı veya çizim için kullanılan, yazıcı kısmı çoğunlukla kil ve grafitten üretilen kalem.
+- [Dolma kalem](https://tr.wikipedia.org/wiki/Dolma_kalem) — Dolma kalem, su bazlı mürekkep haznesi olan uçlu bir kalem olup halefi divite (hokkadaki mürekkebe batırılarak yazı yazan) benzer, ancak ondan farklı olarak mürekkep haznesine sahiptir ve mürekkebe batırılması gerekmez.
+- [Tükenmez kalem](https://tr.wikipedia.org/wiki/T%C3%BCkenmez_kalem) — Tükenmez kalem ya da kısaca tükenmez, içindeki borucuktaki özel ve koyu kıvamdaki mürekkebi, ucunda bulunan bilye sayesinde yüzeye aktaran modern bir yazım aracı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87izim) · CC BY-SA 4.0 — Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg)*
 
@@ -78,7 +90,13 @@ Some sources use the terms color wheel and color circle interchangeably; however
 
 **Maddenin ana başlıkları:** History · Colors of the color wheel · The color circle and color vision · Color wheels and paint color mixing · Color schemes
 
-**Komşu kavramlar:** [Color](https://en.wikipedia.org/wiki/Color) · [Hue](https://en.wikipedia.org/wiki/Hue) · [Primary color](https://en.wikipedia.org/wiki/Primary_color) · [Secondary color](https://en.wikipedia.org/wiki/Secondary_color) · [Tertiary color](https://en.wikipedia.org/wiki/Tertiary_color)
+**Komşu kavramlar:**
+
+- [Color](https://en.wikipedia.org/wiki/Color) — Color (or colour in Commonwealth English) is the visual perception produced by the activation of the different types of cone cells in the eye caused by light.
+- [Hue](https://en.wikipedia.org/wiki/Hue) — In color theory, hue is one of the properties (called color appearance parameters) of a color, defined in the CIECAM02 model as "the degree to which a stimulus can be described as similar to or different from stimuli…
+- [Primary color](https://en.wikipedia.org/wiki/Primary_color) — Primary colors are colorants or colored lights that can be mixed in varying amounts to produce a gamut of colors.
+- [Secondary color](https://en.wikipedia.org/wiki/Secondary_color) — A secondary color is a color made by mixing two primary colors of a given color model in even proportions.
+- [Tertiary color](https://en.wikipedia.org/wiki/Tertiary_color) — A secondary color is a color made by mixing two primary colors of a given color model in even proportions.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Color_wheel) · CC BY-SA 4.0 — Görsel: 8-leaf clover · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linear_RGB_color_wheel.png)*
 
@@ -102,7 +120,13 @@ Sulu boya resim, diğer tekniklere göre daha çabuk çalışmayı gerektirir.
 
 **Maddenin ana başlıkları:** Sulu boya resimde kullanılan araç-gereçler
 
-**Komşu kavramlar:** [Boya](https://tr.wikipedia.org/wiki/Boya) · [Resim](https://tr.wikipedia.org/wiki/Resim) · [Pigment](https://tr.wikipedia.org/wiki/Pigment) · [Fırça](https://tr.wikipedia.org/wiki/F%C4%B1r%C3%A7a) · [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t)
+**Komşu kavramlar:**
+
+- [Boya](https://tr.wikipedia.org/wiki/Boya) — Boya, herhangi bir nesneye renk vermek amacıyla yalıtım ve koruma sağlamak için uygulanan bir kaplamadır.
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Pigment](https://tr.wikipedia.org/wiki/Pigment) — Pigment ya da boyar madde, suda tamamen veya hemen hemen çözünmeyen renkli bir malzemedir.
+- [Fırça](https://tr.wikipedia.org/wiki/F%C4%B1r%C3%A7a) — Fırça birbirine koşut biçimde dizilmiş kıl topakları ile bunlara bağlanan bir saptan oluşan alettir.
+- [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) — Kâğıt, çoğunlukla yazma işlemlerinde kullanılan, üzerine baskı ya da çizim yapılabilen veya ambalaj amacıyla kullanılan ince malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Suluboya) · CC BY-SA 4.0 — Görsel: Dongio · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolceacqua43_-_Artista_locale_mentre_dipinge_un_acquarello.jpg)*
 

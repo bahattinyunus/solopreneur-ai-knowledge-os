@@ -41,7 +41,13 @@ Telekomünikasyon ya da haberleşme mühendisliği, her türlü haberleşme sist
 
 Temelde telekomünikasyon, işaret işleme ve elektromanyetik uygulamalarıyla ilgili bir mühendislik disiplinidir. GSM, 3G, LTE gibi haberleşme teknolojileriyle ilgilenen haberleşme mühendisleri telekomünikasyon sektöründe çalışmalarına devam etmektedirler. İşaret işleme ise daha çok matematikle ilgili bir konu olup, elektriksel işaretlerin yorumlanıp belirli algoritmalarla işlevsel hale getirilmesiyle ilgili bir alt disiplindir. Elektromanyetik alanı ise antenler ve tıp elektroniğiyle ilgili daha çok matematik ve fizikle ilgili bir bilim alanıdır.
 
-**Komşu kavramlar:** [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme) · [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [GSM](https://tr.wikipedia.org/wiki/GSM) · [3G](https://tr.wikipedia.org/wiki/3G)
+**Komşu kavramlar:**
+
+- [Haberleşme](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme) — İletişim, iletilmek istenen bilginin hem gönderici hem de alıcı tarafından anlaşıldığı ortamda, bilginin bir göndericiden bir alıcıya aktarılma sürecidir.
+- [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) — Üretim; insan ihtiyaçlarını karşılamak için mal ve hizmetlerin miktarını ya da faydalarını artırmaya yönelik çabalar olarak tanımlanabilir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [GSM](https://tr.wikipedia.org/wiki/GSM) — Global System for Mobile Communications veya kısaca GSM (Türkçe: Mobil İletişim İçin Küresel Sistem), bir cep telefonu iletişim protokolüdür.
+- [3G](https://tr.wikipedia.org/wiki/3G) — Uluslararası Telekomünikasyon Birliği-2000 (International Mobile Telecommunications-2000) (IMT-2000) ya da daha bilinen adıyla 3G (orijinal açılımı 3rd Generation), 3N ya da 3. Nesil, Uluslararası Telekomünikasyon…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Ministry of Information Photo Division Photographer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Telephone_Service_Carries_On,_London,_January_1942_D6437.jpg)*
 
@@ -59,7 +65,13 @@ Tarihte antenler ilk kez 1888 yılında Alman fizikçi Heinrich Hertz tarafında
 
 **Maddenin ana başlıkları:** Antenlerin özellikleri · Anten tipleri
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Elektromanyetik dalga](https://tr.wikipedia.org/wiki/Elektromanyetik_dalga) · [Elektrik akımı](https://tr.wikipedia.org/wiki/Elektrik_ak%C4%B1m%C4%B1) · [Amplifikatör](https://tr.wikipedia.org/wiki/Amplifikat%C3%B6r) · [Radyo](https://tr.wikipedia.org/wiki/Radyo)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Elektromanyetik dalga](https://tr.wikipedia.org/wiki/Elektromanyetik_dalga) — Elektromanyetik radyasyon, elektromanyetik ışınım, elektromanyetik dalga ya da elektromıknatıssal ışın (genellikle EM radyasyon veya EMR olarak kısaltılır) bir vakum veya maddede kendi kendine yayılan dalgalar formunu…
+- [Elektrik akımı](https://tr.wikipedia.org/wiki/Elektrik_ak%C4%B1m%C4%B1) — Elektrik akımı, elektriksel akım veya cereyan, en kısa tanımıyla elektriksel yük taşıyan parçacıkların hareketidir.
+- [Amplifikatör](https://tr.wikipedia.org/wiki/Amplifikat%C3%B6r) — Amplifikatör veya yükselteç, elektronik sinyalleri artırmak için kullanılan elektronik cihazlardır.
+- [Radyo](https://tr.wikipedia.org/wiki/Radyo) — Radyo, elektromanyetik radyo dalgalarındaki ses modülasyonunu önce elektronik ortama sonra da sese çeviren elektronik alet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anten_%28elektronik%29) · CC BY-SA 4.0 — Görsel: Adityamadhav83 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG)*
 
@@ -77,7 +89,13 @@ Fiberoptik kabloları birbirine eklemek elektrik tellerini ya da kablolarını e
 
 **Maddenin ana başlıkları:** Tarihi · Plastik fiberler · Elektrik güç transferi · Preform · Türleri
 
-**Komşu kavramlar:** [Optik](https://tr.wikipedia.org/wiki/Optik) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Lif](https://tr.wikipedia.org/wiki/Lif) · [Kablo](https://tr.wikipedia.org/wiki/Kablo)
+**Komşu kavramlar:**
+
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Lif](https://tr.wikipedia.org/wiki/Lif) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [Kablo](https://tr.wikipedia.org/wiki/Kablo) — Kablo, elektrik akımı iletiminde kullanılan üzeri yalıtkan bir madde ile kaplı metalik bir iletken tel.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Optik_fiber) · CC BY-SA 4.0 — Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg)*
 
@@ -105,7 +123,9 @@ Türksat 1B (1994) (Türksat 1A nın Talihsiz kazası sırasında tasarlanan 2.u
 
 **Maddenin ana başlıkları:** Tarihçe · Türkiye Tarafından Fırlatılan Haberleşme Uyduları · Türkiye Tarafından Fırlatılan Haberleşme Uyduları-Kaynakça
 
-**Komşu kavramlar:** [Suni uydu](https://tr.wikipedia.org/wiki/Suni_uydu)
+**Komşu kavramlar:**
+
+- [Suni uydu](https://tr.wikipedia.org/wiki/Suni_uydu) — Yapay uydular, insanoğlunun geliştirip Dünya'nın veya başka gezegenlerin yörüngesine yerleştirdiği uydulardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Haberle%C5%9Fme_uydusu) · CC BY-SA 4.0 — Görsel: Flickr user ideonexus · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg)*
 

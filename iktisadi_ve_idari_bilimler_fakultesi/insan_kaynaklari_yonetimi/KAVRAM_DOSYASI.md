@@ -52,7 +52,12 @@ Bu açıdan baktığımızda insan kaynakları yönetiminin iki temel amacı old
 
 **Maddenin ana başlıkları:** Kapsam ve amaç · İnsan kaynakları yönetimi sistemleri
 
-**Komşu kavramlar:** [İnsan kaynakları](https://tr.wikipedia.org/wiki/%C4%B0nsan_kaynaklar%C4%B1) · [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) · [Akademik](https://tr.wikipedia.org/wiki/Akademik) · [İş](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F)
+**Komşu kavramlar:**
+
+- [İnsan kaynakları](https://tr.wikipedia.org/wiki/%C4%B0nsan_kaynaklar%C4%B1) — İnsan kaynakları; bir işletme veya kurumun ürün ve hizmet yaratmak amaçlı kullandığı kaynaklardan biridir.
+- [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) — Kuruluş, kurum, organizasyon veya teşkilat; ortak bir amaç çerçevesinde kurulmuş, ortak bir çalışma düzenine sahip, kendi verimini yönetebilen toplumsal bir düzendir.
+- [Akademik](https://tr.wikipedia.org/wiki/Akademik) — Akademi (Attika Grekçesi: Ἀκαδήμεια; Koini Grekçesi: Ἀκαδημία), bilimsel bir cemiyeti ifade eder ve ayrıca en geniş anlamıyla kamu kaynaklarıyla ve/veya özel sermayeyle desteklenen araştırma, eğitim ve öğretim…
+- [İş](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F) — İş kelimesi, aşağıdaki anlamlara geliyor olabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_kaynaklar%C4%B1_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: Vikaschuahan · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_Resource_Management.jpg)*
 
@@ -70,7 +75,12 @@ Mülâkatlar yapısal açıdan üç gruba ayrılır:
 
 **Maddenin ana başlıkları:** Serbest mülâkat · Yapılandırılmış mülâkat · Durumsal mülâkat · Dipnot
 
-**Komşu kavramlar:** [İş](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F) · [Mülâkat](https://tr.wikipedia.org/wiki/M%C3%BCl%C3%A2kat) · [Videotelefon](https://tr.wikipedia.org/wiki/Videotelefon) · [İşe alım](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m)
+**Komşu kavramlar:**
+
+- [İş](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F) — İş kelimesi, aşağıdaki anlamlara geliyor olabilir.
+- [Mülâkat](https://tr.wikipedia.org/wiki/M%C3%BCl%C3%A2kat) — Mülakat, herhangi bir sosyal konu ya da sorunun üzerinde, uzman kişi ya da kişilerle yapılmış konuşmaları yansıtan yazı türüdür.
+- [Videotelefon](https://tr.wikipedia.org/wiki/Videotelefon) — Videotelefon (video çağrı, video sohbet, video konuşma olarak da bilinir), gerçek zamanlı olarak insanlar arasındaki iletişim için farklı konumlardaki kullanıcılar tarafından ses sinyali-video sinyallerinin alınması ve…
+- [İşe alım](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m) — İşe alım, bir organizasyondaki işler için (kalıcı veya geçici) uygun adayların belirlenmesi, cezbedilmesi, taranması, kısa listeye alınması ve mülakata alınmasına ilişkin genel süreci ifade eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi) · CC BY-SA 4.0 — Görsel: Alan Cleaver from Whitehaven, United Kingdom · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Job_interview.jpg)*
 
@@ -92,7 +102,10 @@ There is no accepted form for making organization charts other than putting the 
 
 **Maddenin ana başlıkları:** Overview · History · Limitations · Examples
 
-**Komşu kavramlar:** [Organization](https://en.wikipedia.org/wiki/Organization) · [Diagram](https://en.wikipedia.org/wiki/Diagram)
+**Komşu kavramlar:**
+
+- [Organization](https://en.wikipedia.org/wiki/Organization) — An organization or organisation (Commonwealth English; see spelling differences) is an entity—such as a company, or corporation or an institution (formal organization), or an association—comprising one or more people…
+- [Diagram](https://en.wikipedia.org/wiki/Diagram) — A diagram is a symbolic representation of information using visualization techniques.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Organizational_chart) · CC BY-SA 4.0 — Görsel: S.s.kulkarni9090 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Departments_in_advertising_agencies.jpg)*
 
@@ -110,7 +123,12 @@ Kaynak bulma, adayları çekme veya tanımlama sürecidir.
 
 **Maddenin ana başlıkları:** İşlem
 
-**Komşu kavramlar:** [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) · [Yönetici](https://tr.wikipedia.org/wiki/Y%C3%B6netici) · [LinkedIn](https://tr.wikipedia.org/wiki/LinkedIn) · [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F)
+**Komşu kavramlar:**
+
+- [Organizasyon](https://tr.wikipedia.org/wiki/Organizasyon) — Kuruluş, kurum, organizasyon veya teşkilat; ortak bir amaç çerçevesinde kurulmuş, ortak bir çalışma düzenine sahip, kendi verimini yönetebilen toplumsal bir düzendir.
+- [Yönetici](https://tr.wikipedia.org/wiki/Y%C3%B6netici) — Yönetici; mal ve hizmet üretimi için üretim faktörlerinin bir araya getirilmesini yöneten kişidir.
+- [LinkedIn](https://tr.wikipedia.org/wiki/LinkedIn) — LinkedIn, iş dünyasındaki kişilerin diğer kişilerle iletişim kurmasını ve bilgi alışverişi yapmasını amaçlayan profesyonel sosyal iş ağı ve sosyal paylaşım platformudur.
+- [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) — Sosyal ağ kavramını ilk kez 1954 yılında Barnes, kişinin çevredeki diğer insanlarla olan ilişkilerini tanımlamak amacıyla kullanmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m) · CC BY-SA 4.0 — Görsel: A. Erhardt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg)*
 

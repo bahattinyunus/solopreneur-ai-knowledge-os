@@ -40,7 +40,13 @@ Kayıt tutma, temel olarak finansal muhasebenin kayıt tutma yönlerini ifade ed
 
 Muhasebeci kitapları deneme dengesi aşamasına getirir: bir muhasebeci, genel muhasebeci tarafından hazırlanan deneme dengesi ve defterlerini kullanarak gelir tablosu ve bilançoyu hazırlayabilir.
 
-**Komşu kavramlar:** [Muhasebe](https://tr.wikipedia.org/wiki/Muhasebe) · [Defter](https://tr.wikipedia.org/wiki/Defter) · [Muhasebeci](https://tr.wikipedia.org/wiki/Muhasebeci) · [Gelir](https://tr.wikipedia.org/wiki/Gelir) · [Gelir tablosu](https://tr.wikipedia.org/wiki/Gelir_tablosu)
+**Komşu kavramlar:**
+
+- [Muhasebe](https://tr.wikipedia.org/wiki/Muhasebe) — Muhasebe, bir işletmenin varlıkları ve kaynakları üzerindeki mali nitelikteki bilgileri kayıt, sınıflandırma, özetleme, analiz etme ve yorumlama gibi fonksiyonlar ile takip eden bilimsel bir sistemdir.
+- [Defter](https://tr.wikipedia.org/wiki/Defter) — Defter, üzerinde yazı veya çizim yapılması amacıyla boş kâğıtların birleştirilmesiyle meydana getirilen bir nesnedir.
+- [Muhasebeci](https://tr.wikipedia.org/wiki/Muhasebeci) — Bir muhasebeci, yöneticilerin, yatırımcıların, vergi otoritelerinin ve diğerlerinin kaynak tahsisi konusunda karar vermelerine yardımcı olan finansal bilgilerin güvenliğinin ölçülmesi, açıklanması veya temin edilmesi…
+- [Gelir](https://tr.wikipedia.org/wiki/Gelir) — Gelir, kişinin dönem başındaki servetinin dönem sonundaki servetine eşit olması koşuluyla, o dönem içinde tüketebileceği mal ve hizmet miktarı toplamıdır.
+- [Gelir tablosu](https://tr.wikipedia.org/wiki/Gelir_tablosu) — Gelir tablosu, işletmenin belirli bir dönemde elde ettiği tüm gelirler ile bu gelirlerin elde edilmesi için katlandığı giderleri ve bunların sonucunda oluşan kâr veya zararı gösteren bir mâlî tablodur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kay%C4%B1t_tutma) · CC BY-SA 4.0 — Görsel: Narziss Renner · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuggerkontor.jpg)*
 
@@ -62,7 +68,13 @@ Faturanın numarası (genellikle bu numaranın satıcı tarafından belirlenemem
 
 **Maddenin ana başlıkları:** Tarihçe · Fatura yerine geçen belgeler · Fatura benzeri (karıştırılan) belgeler · Türkiye'de fatura
 
-**Komşu kavramlar:** [Satıcı](https://tr.wikipedia.org/wiki/Sat%C4%B1c%C4%B1) · [Alıcı](https://tr.wikipedia.org/wiki/Al%C4%B1c%C4%B1) · [Katma değer vergisi](https://tr.wikipedia.org/wiki/Katma_de%C4%9Fer_vergisi) · [Bilgisayar programı](https://tr.wikipedia.org/wiki/Bilgisayar_program%C4%B1) · [Muhasebe](https://tr.wikipedia.org/wiki/Muhasebe)
+**Komşu kavramlar:**
+
+- [Satıcı](https://tr.wikipedia.org/wiki/Sat%C4%B1c%C4%B1) — Satış, belirli bir zaman diliminde satılan mal veya hizmet sayısı ile ilgili faaliyetlerdir.
+- [Alıcı](https://tr.wikipedia.org/wiki/Al%C4%B1c%C4%B1) — Alıcı bir soyadıdır ve şu anlamlara gelebilir:
+- [Katma değer vergisi](https://tr.wikipedia.org/wiki/Katma_de%C4%9Fer_vergisi) — Katma değer vergisi veya kısaca KDV, yapılan mal ve hizmet teslimlerinde, mal ve hizmeti teslim edenin ödediği ancak teslim alana yüklenen bir harcama vergisidir. %1'den %20'ye kadar değişmektedir.
+- [Bilgisayar programı](https://tr.wikipedia.org/wiki/Bilgisayar_program%C4%B1) — Bilgisayar programı, bilgisayara belirli bir işlemi ya da işlemleri gerçekleştirebilmesi için verilen komut ya da komutlar bütünüdür.
+- [Muhasebe](https://tr.wikipedia.org/wiki/Muhasebe) — Muhasebe, bir işletmenin varlıkları ve kaynakları üzerindeki mali nitelikteki bilgileri kayıt, sınıflandırma, özetleme, analiz etme ve yorumlama gibi fonksiyonlar ile takip eden bilimsel bir sistemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fatura) · CC BY-SA 4.0 — Görsel: G. Courveille 1925 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G._Courveille_Facture_de_1925.jpg)*
 

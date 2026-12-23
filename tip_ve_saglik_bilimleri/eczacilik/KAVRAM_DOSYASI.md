@@ -45,7 +45,13 @@ Eczacıların, bitkisel veya kimyasal kaynaklı içeriklerin araştırılması k
 
 **Maddenin ana başlıkları:** Bilim dalları · Meslek sahipleri · Eczane destek personelleri · Eğitim · Tarih
 
-**Komşu kavramlar:** [Eczacı](https://tr.wikipedia.org/wiki/Eczac%C4%B1) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Teşhis](https://tr.wikipedia.org/wiki/Te%C5%9Fhis) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Semptom](https://tr.wikipedia.org/wiki/Semptom)
+**Komşu kavramlar:**
+
+- [Eczacı](https://tr.wikipedia.org/wiki/Eczac%C4%B1) — Eczacı, ilaçların bileşenleri, etkileri, etki mekanizmaları, uygun ve etkili kullanımları konusunda uzmanlaşmış sağlık profesyonelidir.
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
+- [Teşhis](https://tr.wikipedia.org/wiki/Te%C5%9Fhis) — Tanı, teşhis veya diyagnoz (Dx ya da DS olarak kısaltılabilir), bir kişinin sahip olduğu belirti ve semptomlara dayanarak kişinin hastalık ya da durumunun belirlenmesini içeren tıbbi işlem.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Semptom](https://tr.wikipedia.org/wiki/Semptom) — Belirti ve semptomlar, bir hastalık, yaralanma veya durumun gözlenen veya tespit edilebilen belirtileri ve yaşanan semptomlarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Eczac%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PharmacistsMortar.svg)*
 
@@ -59,7 +65,13 @@ Havan ve tokmağı, Taş Devri'nden günümüze mutfakta, laboratuvarda ve eczan
 
 Tarih öncesinden beri yemek pişirmede havan ve tokmaklar kullanılmıştır. Günümüzde ilaç hazırlamadaki tarihsel kullanımları nedeniyle tipik olarak eczacılık mesleği ile ilişkilendirilirler. Pigmentleri, bağlayıcıları ve diğer maddeleri toz haline getirmek için sanat ve kozmetikte, içki yapmak için seramikte ve duvarcılıkta ve toz haline getirilmiş malzeme gerektiren diğer inşaat türlerinde olmak üzere küçük miktarlarda kimyasalların toz haline getirilmesi için kimya ortamlarında kullanılırlar. Yemek pişirirken, tipik olarak baharatları ezmek, pesto yapmak ve mojito gibi belirli kokteyller yapmak için kullanılırlar.
 
-**Komşu kavramlar:** [Taş Devri](https://tr.wikipedia.org/wiki/Ta%C5%9F_Devri) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) · [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) · [Eczane](https://tr.wikipedia.org/wiki/Eczane) · [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap)
+**Komşu kavramlar:**
+
+- [Taş Devri](https://tr.wikipedia.org/wiki/Ta%C5%9F_Devri) — Taş Devri, insansıların taştan araçlar yapmasından başlayarak kalkolitiğin sonuna kadar geçen tarih öncesi dönemdir.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
+- [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir.
+- [Eczane](https://tr.wikipedia.org/wiki/Eczane) — Eczane, Türk Dil Kurumunun sözlüğünde ilaçların yapıldığı ve satıldığı yer olarak tanımlanmaktadır.
+- [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap) — Ahşap, ağaçtan elde edilen doğal ve organik bir malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havan_tokma%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Evan-Amos · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White-Mortar-and-Pestle.jpg)*
 
@@ -77,7 +89,9 @@ Tabletleri yutmak genellikle zor olmuştur ve kolay yutulmalarını sağlamak i�
 
 **Maddenin ana başlıkları:** Tablet formülasyonu · Tablet Kaplama
 
-**Komşu kavramlar:** [Blister paketi](https://tr.wikipedia.org/wiki/Blister_paketi)
+**Komşu kavramlar:**
+
+- [Blister paketi](https://tr.wikipedia.org/wiki/Blister_paketi) — Blister, tablet veya kapsüllerin korunmasını sağlayan bir ambalaj çeşididir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tablet_%28ila%C3%A7%29) · CC BY-SA 4.0 — Görsel: David Richfield · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg)*
 
@@ -91,7 +105,13 @@ Farmakoloji ya da eczabilim (Antik Yunancada: farmakon (φάρμακον) ilaç;
 
 **Maddenin ana başlıkları:** Tarihi · Farmakoloji alt dalları · Farmakolojiye yardımcı bilim dalları · Farmakoloji ile ilgili temel eserler
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Organizma](https://tr.wikipedia.org/wiki/Organizma) · [Biyolojik](https://tr.wikipedia.org/wiki/Biyolojik)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Organizma](https://tr.wikipedia.org/wiki/Organizma) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Biyolojik](https://tr.wikipedia.org/wiki/Biyolojik) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Farmakoloji) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constant_tempertature_bath_for_isolated_organs_Wellcome_M0013241.jpg)*
 

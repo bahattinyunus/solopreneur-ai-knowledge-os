@@ -42,7 +42,13 @@ Biyomedikal mühendisliği, geleneksel mühendisliğin analitik deneyimlerinden 
 
 Biyomedikal mühendisi, doktor, hemşire, terapist, tekniker ve teknisyen gibi tıbbın diğer profesyonelleriyle bir arada çalışır. Biyomedikal mühendislerinin çalışma konuları, cihazların ve yazılımların tasarımından, pek çok teknik kaynaklardan bilgileri derleyip yeni prosedürler geliştirmeye ve klinik problemleri çözme amacıyla araştırmalar yapmaya kadar geniş bir alana yay teşhis ve tedavi amacıyla kullanılan mekanik ve elektronik cihaz ve sistemlerin tasarım, üretim, geliştirme, teknik işletme ve bakım-onarım faaliyetleri de yer alır. Bilgisayarlı tomografi, manyetik rezonans, nükleer tıp ve ultrasonik görüntüleme sistemleri, pet görüntüleme, renkli ultrasonik fiber endeskoplar, çeşitli tipte lazer cihazları, defibrilatör, EKG, EEG ve EMG bu alanda kullanılan örnek cihazlardandır.
 
-**Komşu kavramlar:** [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire) · [Teknisyen](https://tr.wikipedia.org/wiki/Teknisyen)
+**Komşu kavramlar:**
+
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Hemşire](https://tr.wikipedia.org/wiki/Hem%C5%9Fire) — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir.
+- [Teknisyen](https://tr.wikipedia.org/wiki/Teknisyen) — Teknisyen, ilgili okullardan mezun olup teknisyen unvanını alan kişidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Biyomedikal_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Дмитрий Кошелев · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F._%D0%A4%D0%A6%D0%9D_(%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C)_01.JPG)*
 
@@ -62,7 +68,13 @@ Klinik ve araştırma MRI'larında hidrojen atomları çoğunlukla incelenen nes
 
 **Maddenin ana başlıkları:** Mekanizma · Manyetik rezonans görüntülemeler · Teşhis · Kontrast maddeleri
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Nükleer manyetik rezonans](https://tr.wikipedia.org/wiki/N%C3%BCkleer_manyetik_rezonans) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Manyetizma](https://tr.wikipedia.org/wiki/Manyetizma) · [Bilgisayarlı tomografi](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_tomografi)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Nükleer manyetik rezonans](https://tr.wikipedia.org/wiki/N%C3%BCkleer_manyetik_rezonans) — Nükleer manyetik rezonans (NMR) atom çekirdeklerinin manyetik özelliklerine bağlı bir fiziksel olgudur.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Manyetizma](https://tr.wikipedia.org/wiki/Manyetizma) — Manyetizma, manyetik alanların aracılık ettiği fiziksel olguların genel adıdır.
+- [Bilgisayarlı tomografi](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_tomografi) — Bilgisayarlı tomografi (BT, İngilizce: computed tomography (CT)), 1963 yılında Allan McLeod Cormack ve Godfrey Hounsfield tarafından teorize edilmiş ve radyolojide yeni bir çığır açmış kesitsel görüntüleme yöntemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Manyetik_rezonans_g%C3%B6r%C3%BCnt%C3%BCleme) · CC BY-SA 4.0 — Görsel: Tomáš Vendiš · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Petmr.jpg)*
 
@@ -88,7 +100,13 @@ Protezleri vücuda tutturmak için şu yollar izlenebilir:
 
 **Maddenin ana başlıkları:** Tarih · Protez türleri
 
-**Komşu kavramlar:** [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) · [Uzuv](https://tr.wikipedia.org/wiki/Uzuv) · [El](https://tr.wikipedia.org/wiki/El) · [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) · [Kangren](https://tr.wikipedia.org/wiki/Kangren)
+**Komşu kavramlar:**
+
+- [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) — İnsan vücudu bir insanın tüm yapısıdır. Birlikte dokular ve ardından organları ve sonra organ sistemlerini oluşturan birçok farklı hücre türünden oluşur.
+- [Uzuv](https://tr.wikipedia.org/wiki/Uzuv) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [El](https://tr.wikipedia.org/wiki/El) — El, şempanze, maki ve insan gibi primatlarda birden fazla parmağı barındıran, kolun bilekten parmak uçlarına kadar olan bölümünü tanımlar.
+- [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) — Tümör (ur; neoplasm; tumor) tanımı önceleri vücuttaki herhangi bir şişlik ya da kitle için kullanılırdı (yangıda, ödem ve şişlik nedeniyle oluşan doku büyümesi için bile “tumor” nitelemesi yapılmıştı). Sonraları…
+- [Kangren](https://tr.wikipedia.org/wiki/Kangren) — Kangren veya gangren, dokuların kendilerini besleyen atardamarların herhangi bir sebeple, tamamen yetersiz hale gelmesi sonucunda hayatiyetini kaybetmesi durumu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Protez) · CC BY-SA 4.0 — Görsel: The U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg)*
 
@@ -112,7 +130,10 @@ Kalp Pilleri elektriksel uyarı üretici bir jeneratör ve üretilen bu elektrik
 
 **Maddenin ana başlıkları:** Mekanizması ve kullanımı · Türkiye'de kalıcı kalp pili implantasyonu
 
-**Komşu kavramlar:** [Kalp](https://tr.wikipedia.org/wiki/Kalp) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik)
+**Komşu kavramlar:**
+
+- [Kalp](https://tr.wikipedia.org/wiki/Kalp) — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalp_pili) · CC BY-SA 4.0 — Görsel: Steven Fruitsmaak · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:St_Jude_Medical_pacemaker_with_ruler.jpg)*
 

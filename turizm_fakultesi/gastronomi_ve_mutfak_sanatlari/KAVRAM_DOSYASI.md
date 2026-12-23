@@ -41,7 +41,9 @@ Gastronomi, eski Yunanca γαστήρ -τρός "mide" ve -νομία "-kural" s
 
 **Maddenin ana başlıkları:** Tarih · Gastronomi üzerine yazılar
 
-**Komşu kavramlar:** [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr)
+**Komşu kavramlar:**
+
+- [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) — Kültür veya ekin, toplumların kendilerine özgü olan ve gelecek nesillere aktardıkları maddi veya manevi her şeydir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gastronomi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produits_r%C3%A9gionaux_-_photo_CPPR.jpg)*
 
@@ -59,7 +61,13 @@ Bölümü başarı ile tamamlayan bireyler yiyecek içecek profesyoneli olarak s
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Yükseköğretim](https://tr.wikipedia.org/wiki/Y%C3%BCksek%C3%B6%C4%9Fretim) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Gastronomi](https://tr.wikipedia.org/wiki/Gastronomi) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1)
+**Komşu kavramlar:**
+
+- [Yükseköğretim](https://tr.wikipedia.org/wiki/Y%C3%BCksek%C3%B6%C4%9Fretim) — Yükseköğretim, yüksekokullar ve üniversitelerde yapılan öğretim.
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Gastronomi](https://tr.wikipedia.org/wiki/Gastronomi) — Gastronomi, eski Yunanca γαστήρ -τρός "mide" ve -νομία "-kural" sözcüklerinden türetilen bileşik bir kelimedir.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) — Aşçı restoranlar gibi ortamlarda gıda endüstrisinde tüketime yiyecek hazırlayan bireyler için bir meslektir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gastronomi_ve_mutfak_sanatlar%C4%B1) · CC BY-SA 4.0 — Görsel: U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20150319-OC-LSC-0194_(16682627630).jpg)*
 
@@ -75,7 +83,13 @@ Başlık olarak şef kelimesini kullanan ve belirli yemek hazırlama alanlarıyl
 
 **Maddenin ana başlıkları:** Etimoloji · Unvanlar · Mutfak asistanı
 
-**Komşu kavramlar:** [Şef](https://tr.wikipedia.org/wiki/%C5%9Eef) · [Yemek](https://tr.wikipedia.org/wiki/Yemek) · [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) · [Çıraklık](https://tr.wikipedia.org/wiki/%C3%87%C4%B1rakl%C4%B1k) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+**Komşu kavramlar:**
+
+- [Şef](https://tr.wikipedia.org/wiki/%C5%9Eef) — Şef - Çeşitli alanlarda yetki ve sorumlulukları olan kimselere verilen isim.
+- [Yemek](https://tr.wikipedia.org/wiki/Yemek) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) — Aşçı restoranlar gibi ortamlarda gıda endüstrisinde tüketime yiyecek hazırlayan bireyler için bir meslektir.
+- [Çıraklık](https://tr.wikipedia.org/wiki/%C3%87%C4%B1rakl%C4%B1k) — Çıraklık, mesleğe yönelik eğitim ve çoğu zaman eşlik eden bir çalışma (sınıf çalışması ve okuma) ile birlikte bir ticaretin veya mesleğin yeni nesil meslek erbabı uygulayıcılarının staj ve eğitim sistemidir.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eef_%28a%C5%9F%C3%A7%C4%B1%29) · CC BY-SA 4.0 — Görsel: Augustin Théodule Ribot · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ribot_Theodule_The_Cook_And_The_Cat-1.jpg)*
 
@@ -91,7 +105,12 @@ Yöreden yöreye farklılaşan lezzetleri barındıran yeme-içme biçimleri, ö
 
 **Maddenin ana başlıkları:** Çorbalar · Et yemekleri · Sebze yemekleri · Hamur işleri · İçecekler · Tatlılar · Bayram Sofrası · Türk yöresel mutfakları
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Cumhuriyet Dönemi Türk Mutfağı](https://tr.wikipedia.org/wiki/Cumhuriyet_D%C3%B6nemi_T%C3%BCrk_Mutfa%C4%9F%C4%B1) · [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) · [Türk edebiyatı](https://tr.wikipedia.org/wiki/T%C3%BCrk_edebiyat%C4%B1)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Cumhuriyet Dönemi Türk Mutfağı](https://tr.wikipedia.org/wiki/Cumhuriyet_D%C3%B6nemi_T%C3%BCrk_Mutfa%C4%9F%C4%B1) — Cumhuriyet Dönemi Türk Mutfağı, 1923 yılından günümüze kadar uzanan Türk mutfağıdır.
+- [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) — Orta Doğu, Afrika-Avrasya'da genellikle Batı Asya'yı (Güney Kafkasya hariç), tüm Mısır'ı (çoğunlukla Kuzey Afrika'da) ve Türkiye'yi (kısmen Balkanlar'da) kapsayan kıtalararası bir bölgedir.
+- [Türk edebiyatı](https://tr.wikipedia.org/wiki/T%C3%BCrk_edebiyat%C4%B1) — Türk edebiyatı, Türk yazını veya Türk literatürü; Türkçe olarak üretilmiş sözlü ve yazılı metinlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C3%BCrk_mutfa%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Garrett Ziegler · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sigara_B%C3%B6rek.jpg)*
 

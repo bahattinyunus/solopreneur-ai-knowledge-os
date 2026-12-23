@@ -46,7 +46,13 @@ While the field (much like its parent field of international relations) is often
 
 **Maddenin ana başlıkları:** History · Book series · Journals
 
-**Komşu kavramlar:** [International security](https://en.wikipedia.org/wiki/International_security) · [National security](https://en.wikipedia.org/wiki/National_security) · [International relations](https://en.wikipedia.org/wiki/International_relations) · [Think tanks](https://en.wikipedia.org/wiki/Think_tanks) · [Consulting](https://en.wikipedia.org/wiki/Consulting)
+**Komşu kavramlar:**
+
+- [International security](https://en.wikipedia.org/wiki/International_security) — International security is a term which refers to the measures taken by states and international organizations, such as the United Nations, European Union, and others, to ensure mutual survival and safety.
+- [National security](https://en.wikipedia.org/wiki/National_security) — National security, or national defense (national defence in British English), is the security and defence of a sovereign state, including its citizens, economy, and institutions, which is regarded as a duty of…
+- [International relations](https://en.wikipedia.org/wiki/International_relations) — International relations (IR, and also referred to as international studies, international politics, or international affairs) is an academic discipline.
+- [Think tanks](https://en.wikipedia.org/wiki/Think_tanks) — A think tank (or public policy institute) is an organization that performs research and advocacy concerning topics such as social policy, political strategy, economics, military, technology, and culture.
+- [Consulting](https://en.wikipedia.org/wiki/Consulting) — A consultant (from Latin: consultare "to deliberate") is a professional (also known as expert, specialist, see variations of meaning below) who provides advice or services in an area of specialization (generally to…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Security_studies) · CC BY-SA 4.0 — Görsel: Jdforrester · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg)*
 
@@ -70,7 +76,11 @@ Clausewitz'in en ünlü eseri Savaş Üzerine'dir. Ona göre, "Savaş siyasetin 
 
 **Maddenin ana başlıkları:** Hayatı · Eseri · Etkisi
 
-**Komşu kavramlar:** [Prusya](https://tr.wikipedia.org/wiki/Prusya) · [Napolyon Savaşları](https://tr.wikipedia.org/wiki/Napolyon_Sava%C5%9Flar%C4%B1) · [Prusya Krallığı](https://tr.wikipedia.org/wiki/Prusya_Krall%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Prusya](https://tr.wikipedia.org/wiki/Prusya) — Prusya (Almanca: Preußen), tarihin farklı dönemlerinde farklı anlamlarda kullanılmış bir isim olmakla birlikte en çok 1713-1867 yılları arasında kendine Prusya Krallığı adını veren ve Orta Avrupa'da hüküm süren Alman…
+- [Napolyon Savaşları](https://tr.wikipedia.org/wiki/Napolyon_Sava%C5%9Flar%C4%B1) — Napolyon Savaşları, Fransız Devrim Savaşları'nın ardından Napolyon önderliğindeki Fransa ile Avrupa'nın diğer güçlü devletlerinin oluşturduğu koalisyon arasında gerçekleşen savaş dönemi.
+- [Prusya Krallığı](https://tr.wikipedia.org/wiki/Prusya_Krall%C4%B1%C4%9F%C4%B1) — Prusya Krallığı (Almanca: Königreich Preußen, Almanca telaffuz: [ˈkøːnɪkʁaɪç ˈpʁɔʏsn̩]), 1701 ile 1918 yılları arasında Alman İmparatorluğu'nun Prusya eyaletini oluşturan bir krallıktı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Carl_von_Clausewitz) · CC BY-SA 4.0 — Görsel: Wilhelm Wach · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clausewitz.jpg)*
 
@@ -82,7 +92,10 @@ Clausewitz'in en ünlü eseri Savaş Üzerine'dir. Ona göre, "Savaş siyasetin 
 
 Nükleer caydırıcılık, Soğuk Savaş döneminde nükleer silahların kullanımı ile ilgili bir askerî stratejidir. Nükleer silahların yüksek yıkıcı gücünden dolayı bu nükleer silaha sahip bir güç sürpriz bir saldırıyla yok olmasına karşı korunması koşuluyla daha güçlü bir düşmanı caydırabilmektedir.
 
-**Komşu kavramlar:** [Soğuk Savaş](https://tr.wikipedia.org/wiki/So%C4%9Fuk_Sava%C5%9F) · [Nükleer silah](https://tr.wikipedia.org/wiki/N%C3%BCkleer_silah)
+**Komşu kavramlar:**
+
+- [Soğuk Savaş](https://tr.wikipedia.org/wiki/So%C4%9Fuk_Sava%C5%9F) — Soğuk Savaş (İngilizce: Cold War; Rusça: Холодная война), ABD liderliğindeki Batı Bloku ile Sovyetler Birliği önderliğindeki Doğu Blok'u arasında Truman Doktrini'nin ilanıyla başlayıp (1947) SSCB'nin dağılmasına (1991)…
+- [Nükleer silah](https://tr.wikipedia.org/wiki/N%C3%BCkleer_silah) — Nükleer silah, nükleer reaksiyon ve nükleer füzyon birlikte kullanılmasıyla ya da çok daha kuvvetli bir füzyonla elde edilen yüksek yok etme gücüne sahip silahtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%BCkleer_cayd%C4%B1r%C4%B1c%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Frank Trevino; Department of Defense. American Forces Information… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pershing_II_missiles_(single_stage_versions)_at_McGregor_Range.jpg)*
 
@@ -100,7 +113,13 @@ NATO, Kore Savaşı üye ülkeleri harekete geçirene ve yüksek rütbeli iki Am
 
 **Maddenin ana başlıkları:** Tarihçe · Askerî operasyonlar · Katılımcı ülkeler · Yapılar
 
-**Komşu kavramlar:** [Kuzey Atlantik Antlaşması](https://tr.wikipedia.org/wiki/Kuzey_Atlantik_Antla%C5%9Fmas%C4%B1) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Belçika](https://tr.wikipedia.org/wiki/Bel%C3%A7ika) · [Kanada](https://tr.wikipedia.org/wiki/Kanada)
+**Komşu kavramlar:**
+
+- [Kuzey Atlantik Antlaşması](https://tr.wikipedia.org/wiki/Kuzey_Atlantik_Antla%C5%9Fmas%C4%B1) — Kuzey Atlantik Antlaşması, 4 Nisan 1949'da Washington'da imzalanan ve Kuzey Atlantik Antlaşması Örgütü'nü (NATO) kuran antlaşmadır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Belçika](https://tr.wikipedia.org/wiki/Bel%C3%A7ika) — Belçika (Felemenkçe: België, Felemenkçe telaffuz: [ˈbɛlɣijə] ( dinle)), resmî adıyla Belçika Krallığı (Felemenkçe: Koninkrijk België, Felemenkçe telaffuz: [ˈkoːnɪŋkˌrɛik ˈbɛlɣijə]), Kuzeybatı Avrupa'da yer alan bir…
+- [Kanada](https://tr.wikipedia.org/wiki/Kanada) — Kanada (İngilizce:; Fransızca: ), Kuzey Amerika'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/NATO) · CC BY-SA 4.0 — Görsel: Влада на Република Северна Македонија · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%90%D0%A2%D0%9E_%D0%A1%D0%B0%D0%BC%D0%B8%D1%82_2021_NATO_Summit_2021_-14.06.2021-_(51245988182).jpg)*
 

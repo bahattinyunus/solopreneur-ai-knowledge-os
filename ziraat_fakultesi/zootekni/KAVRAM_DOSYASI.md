@@ -62,7 +62,12 @@ Kümes hayvancılığı; tavukçuluk, hindicilik, kaz ve ördek yetiştiriciliğ
 
 **Maddenin ana başlıkları:** Büyükbaş hayvancılık · Küçükbaş hayvancılığı · Su ürünleri yetiştiriciliği · Kümes hayvancılığı · Arıcılık · İpek böcekçiliği
 
-**Komşu kavramlar:** [Evcil hayvan](https://tr.wikipedia.org/wiki/Evcil_hayvan) · [Çiftlik](https://tr.wikipedia.org/wiki/%C3%87iftlik) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji)
+**Komşu kavramlar:**
+
+- [Evcil hayvan](https://tr.wikipedia.org/wiki/Evcil_hayvan) — Evcil hayvan veya refakatçi hayvan, bir çalışan hayvan veya laboratuvar hayvanı olmaktan ziyade kişilerce arkadaşlık amacıyla evde bakılan hayvandır.
+- [Çiftlik](https://tr.wikipedia.org/wiki/%C3%87iftlik) — Çiftlik, insanların kırsal alan'da bitki ve hayvanları yetiştirip yararlandıkları işletme.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) — Biyoteknoloji; hücre ve doku biyolojisi kültürü, moleküler biyoloji, mikrobiyoloji, genetik, fizyoloji ve biyokimya gibi doğa bilimlerinin yanı sıra makine mühendisliği, elektrik-elektronik mühendisliği ve bilgisayar…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: CattleFeedlotnearRockyFord,COIMG5651.JPG: Billy Hathorn derivative… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cattle_Feedlot_near_Rocky_Ford,_CO_IMG_5651-2.jpg)*
 
@@ -78,7 +83,13 @@ Boğa damızlık olarak, öküz ise iş ve besi hayvanı olarak kullanılır. Or
 
 **Maddenin ana başlıkları:** İsimlendirme · Evcilleştirilme
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [At](https://tr.wikipedia.org/wiki/At) · [Memeliler](https://tr.wikipedia.org/wiki/Memeliler) · [Çift toynaklılar](https://tr.wikipedia.org/wiki/%C3%87ift_toynakl%C4%B1lar) · [Artiodactyla](https://tr.wikipedia.org/wiki/Artiodactyla)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [At](https://tr.wikipedia.org/wiki/At) — At (Equus ferus caballus), atgiller (Equidae) ailesine (familya) ait otobur bir toynaklı memeli.
+- [Memeliler](https://tr.wikipedia.org/wiki/Memeliler) — Memeliler (Latince: Mammalia), hayvanlar aleminin insanların da dâhil olduğu, dişilerinde bulunan meme bezleri ve hem dişi hem erkek bireylerinde bulunan ter bezleri, kıl, işitmede kullanılan üç orta kulak kemiği ve…
+- [Çift toynaklılar](https://tr.wikipedia.org/wiki/%C3%87ift_toynakl%C4%B1lar) — Çift toynaklılar (Latince: Artiodactyla veya Cetartiodactyla), memelilerin eteneliler (Placentalia) infra sınıfına ait bir takım.
+- [Artiodactyla](https://tr.wikipedia.org/wiki/Artiodactyla) — Çift toynaklılar (Latince: Artiodactyla veya Cetartiodactyla), memelilerin eteneliler (Placentalia) infra sınıfına ait bir takım.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1r) · CC BY-SA 4.0 — Görsel: Kim Hansen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg)*
 
@@ -94,7 +105,13 @@ Sütü, yünü ve eti için yetiştirilen türün burun kısımları çıplak ve
 
 **Maddenin ana başlıkları:** Etimoloji
 
-**Komşu kavramlar:** [Ovis](https://tr.wikipedia.org/wiki/Ovis) · [Kuzey Amerika](https://tr.wikipedia.org/wiki/Kuzey_Amerika) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Asya](https://tr.wikipedia.org/wiki/Asya) · [Afrika](https://tr.wikipedia.org/wiki/Afrika)
+**Komşu kavramlar:**
+
+- [Ovis](https://tr.wikipedia.org/wiki/Ovis) — Koyun (Ovis), keçiler ile birlikte Caprinae alt familyası içerisinde yer alan bir memeli cinsi.
+- [Kuzey Amerika](https://tr.wikipedia.org/wiki/Kuzey_Amerika) — Kuzey Amerika, kuzey yarım kürede bulunan, kuzeyde Arktik Okyanusu, doğuda Atlas Okyanusu, güneyde Karayip Denizi ve kuzeybatıda Büyük Okyanus ile çevrili olan kıtadır.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Asya](https://tr.wikipedia.org/wiki/Asya) — Asya, Avrupa'nın doğusunda, Büyük Okyanus'un batısında, Okyanusya'nın kuzeyinde ve Arktik Okyanus'un güneyinde bulunan kıta, yüz ölçümü olarak Dünya'nın en büyük kıtası, aynı zamanda nüfus açısından en kalabalık…
+- [Afrika](https://tr.wikipedia.org/wiki/Afrika) — Afrika (İngilizce: Africa, Fransızca: Afrique, Arapça: أفريقيا), yüzölçümü ve nüfus yoğunluğu açısından Dünya'nın en büyük ikinci kıtasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ovis_aries) · CC BY-SA 4.0 — Görsel: Keith Weller · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg)*
 
@@ -114,7 +131,13 @@ Tavuk eti beyaz et türüdür, protein içeriği kırmızı et ile aynı seviyel
 
 **Maddenin ana başlıkları:** Yetiştirme Şekilleri
 
-**Komşu kavramlar:** [Tavuk](https://tr.wikipedia.org/wiki/Tavuk) · [Et](https://tr.wikipedia.org/wiki/Et) · [Et endüstrisi](https://tr.wikipedia.org/wiki/Et_end%C3%BCstrisi) · [Yumurta](https://tr.wikipedia.org/wiki/Yumurta) · [Hayvancılık](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Tavuk](https://tr.wikipedia.org/wiki/Tavuk) — Tavuk (Latince: Gallus gallus domesticus), sülüngiller familyasından evcilleştirilebilir bir kuş alt türüdür ve genelde çiftliklerde yetiştirilir.
+- [Et](https://tr.wikipedia.org/wiki/Et) — Et, hayvanlarda deri ile kemik arasındaki kas ve yağdan oluşan tabakaya, kasaplıkta ise hayvanlardan sağlanan kaslardan oluşmuş besin maddesine denir.
+- [Et endüstrisi](https://tr.wikipedia.org/wiki/Et_end%C3%BCstrisi) — Et endüstrisi, gıda endüstrisi'nin en önemli dallarından biridir.
+- [Yumurta](https://tr.wikipedia.org/wiki/Yumurta) — Yumurta, bir dişinin vücudunda oluşan, yumurtlama ve döllenmeden sonra aynı türden bir canlı oluşturan hücredir.
+- [Hayvancılık](https://tr.wikipedia.org/wiki/Hayvanc%C4%B1l%C4%B1k) — Hayvansal üretim ya da yaygın adı ile hayvancılık; ürünleri ve güçleri ile insanlara yararlı evcil hayvanların bakımı, beslenmesi, üretimi ve yetiştirilmesini kapsayan çiftlik ve tarım koludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tavuk%C3%A7uluk) · CC BY-SA 4.0 — Görsel: Our World In Data · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chicken_meat_production,_World,_2023_(cropped).svg)*
 

@@ -48,7 +48,12 @@ Kore’de, 1377'de Goryeo Hanedanlığı döneminde basılmış ve hareketli met
 
 **Maddenin ana başlıkları:** Tarihi · Baskı türleri · Teknikler · Modern matbaacılıkta iş akışı
 
-**Komşu kavramlar:** [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) · [Baskı makinesi](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi) · [Ofset baskı](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) · [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1)
+**Komşu kavramlar:**
+
+- [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) — Kâğıt, çoğunlukla yazma işlemlerinde kullanılan, üzerine baskı ya da çizim yapılabilen veya ambalaj amacıyla kullanılan ince malzemedir.
+- [Baskı makinesi](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi) — Baskı makinası kâğıt ya da kumaş gibi bir yüzey üzerine, boya taşıyan bir başka yüzey ile mekanik baskı uygulayarak görüntüyü aktaran, matbaacılığın temel aracıdır.
+- [Ofset baskı](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) — Ofset baskı, dolaylı bir düz baskı işlemi olup kitap, gazete, reklam ve ambalaj baskısında en yaygın kullanılan baskı tekniğidir.
+- [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Esquivalience · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Collage_of_printing.png)*
 
@@ -72,7 +77,13 @@ Ofset sistemi aslında taş baskı sistemine benzer, ancak kalıp üzerindeki y�
 
 **Maddenin ana başlıkları:** Uygulanması
 
-**Komşu kavramlar:** [Baskı](https://tr.wikipedia.org/wiki/Bask%C4%B1) · [Mürekkep](https://tr.wikipedia.org/wiki/M%C3%BCrekkep) · [Taş baskı](https://tr.wikipedia.org/wiki/Ta%C5%9F_bask%C4%B1) · [Baskı makinesi](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi) · [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Baskı](https://tr.wikipedia.org/wiki/Bask%C4%B1) — Baskı, en genel anlamda, bireylerin kişisel özgürlüklerini engelleyen, onları kendi iradeleri ve istekleri hilafına düşünmeye ve davranmaya itmeyi hedefleyen bir fiil ve suç unsurudur.
+- [Mürekkep](https://tr.wikipedia.org/wiki/M%C3%BCrekkep) — Mürekkep çeşitli renklendirici ya da boyalar kullanılarak üretilmiş akışkan bir maddedir.
+- [Taş baskı](https://tr.wikipedia.org/wiki/Ta%C5%9F_bask%C4%B1) — Taş baskı ya da litografi/litografya, kireç taşı üzerine yağlı mürekkeple çizilmiş şekil ve yazıların basım sanatı.
+- [Baskı makinesi](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi) — Baskı makinası kâğıt ya da kumaş gibi bir yüzey üzerine, boya taşıyan bir başka yüzey ile mekanik baskı uygulayarak görüntüyü aktaran, matbaacılığın temel aracıdır.
+- [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) — Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt gibi yüzeyler üzerine basılarak çoğaltılma işidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) · CC BY-SA 4.0 — Görsel: Sven Teschke · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DE-Zeitungsrollenoffsetdruck_by_Steschke.jpg)*
 
@@ -84,7 +95,11 @@ Ofset sistemi aslında taş baskı sistemine benzer, ancak kalıp üzerindeki y�
 
 Baskı makinası kâğıt ya da kumaş gibi bir yüzey üzerine, boya taşıyan bir başka yüzey ile mekanik baskı uygulayarak görüntüyü aktaran, matbaacılığın temel aracıdır.
 
-**Komşu kavramlar:** [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) · [Ofset baskı](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) · [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1)
+**Komşu kavramlar:**
+
+- [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) — Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt gibi yüzeyler üzerine basılarak çoğaltılma işidir.
+- [Ofset baskı](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) — Ofset baskı, dolaylı bir düz baskı işlemi olup kitap, gazete, reklam ve ambalaj baskısında en yaygın kullanılan baskı tekniğidir.
+- [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi) · CC BY-SA 4.0 — Görsel: International Printing Museum · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gutenberg_press.png)*
 
@@ -106,7 +121,13 @@ Around 1450, German goldsmith Johannes Gutenberg invented the metal movable-type
 
 **Maddenin ana başlıkları:** Overview · Precursors to movable type · History · Type-founding · Typesetting · Metal type combined with other methods
 
-**Komşu kavramlar:** [Movable Type](https://en.wikipedia.org/wiki/Movable_Type) · [Technology](https://en.wikipedia.org/wiki/Technology) · [Printing](https://en.wikipedia.org/wiki/Printing) · [Typography](https://en.wikipedia.org/wiki/Typography) · [Alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumeric_characters)
+**Komşu kavramlar:**
+
+- [Movable Type](https://en.wikipedia.org/wiki/Movable_Type) — Movable Type is a weblog publishing system developed by the company Six Apart.
+- [Technology](https://en.wikipedia.org/wiki/Technology) — Technology is the application of conceptual knowledge to achieve practical goals, especially in a reproducible way.
+- [Printing](https://en.wikipedia.org/wiki/Printing) — Printing is a process for mass reproducing text and images using a master form or template.
+- [Typography](https://en.wikipedia.org/wiki/Typography) — Typography is the art and technique of arranging type to make written language legible and readable when displayed.
+- [Alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumeric_characters) — Alphanumeric characters or alphanumerics are characters belonging to the English alphabet or Arabic numerals.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Movable_type) · CC BY-SA 4.0 — Görsel: Willi Heidelbach · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg)*
 

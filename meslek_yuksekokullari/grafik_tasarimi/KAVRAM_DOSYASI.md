@@ -40,7 +40,13 @@ Grafiker, Almanca Graphiker kelimesinin karşılığı, Grafik Tasarımcı ise �
 
 **Maddenin ana başlıkları:** Tarih · Aletler · Meslekler · Grafik tasarım ile ilgili alanlar · Grafik Tasarım ile ilişkili diğer disiplinler · Konular
 
-**Komşu kavramlar:** [Hareket](https://tr.wikipedia.org/wiki/Hareket) · [Grafik sanatı](https://tr.wikipedia.org/wiki/Grafik_sanat%C4%B1) · [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) · [Denge](https://tr.wikipedia.org/wiki/Denge) · [Vurgulama](https://tr.wikipedia.org/wiki/Vurgulama)
+**Komşu kavramlar:**
+
+- [Hareket](https://tr.wikipedia.org/wiki/Hareket) — Hareket (fizik), sıfırdan büyük kütleli herhangi bir cismin sabit bir noktaya göre pozisyonunun zaman fonksiyonuyla değişmesini ifade eden kavram.
+- [Grafik sanatı](https://tr.wikipedia.org/wiki/Grafik_sanat%C4%B1) — Grafik sanatı veya Grafik sanatları, geniş bir kapsamda ele alınabilecek bir sanat türüdür.
+- [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) — Görsel sanatlar göze hitap eden ürünler çıkaran sanatlardır.
+- [Denge](https://tr.wikipedia.org/wiki/Denge)
+- [Vurgulama](https://tr.wikipedia.org/wiki/Vurgulama) — Dilbiliminde vurgu, bir sözcükteki belli bir hecede ya da bir tümcedeki belli bir sözcükte bulunan göreceli belirginliğe denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Dintrex · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graphic-designer-application-projects-collage-2.0.jpg)*
 
@@ -60,7 +66,13 @@ Her yazı tipi, her biri ayrı bir harf, sayı, noktalama işareti veya başka b
 
 **Maddenin ana başlıkları:** Terminoloji · Yazım Anatomisi
 
-**Komşu kavramlar:** [Tipografi](https://tr.wikipedia.org/wiki/Tipografi) · [Yazı tipi](https://tr.wikipedia.org/wiki/Yaz%C4%B1_tipi) · [Glif](https://tr.wikipedia.org/wiki/Glif) · [Dökümhane](https://tr.wikipedia.org/wiki/D%C3%B6k%C3%BCmhane) · [Latin alfabesi](https://tr.wikipedia.org/wiki/Latin_alfabesi)
+**Komşu kavramlar:**
+
+- [Tipografi](https://tr.wikipedia.org/wiki/Tipografi) — Tipografi, (Eski Yunanca: τύπος, týpos, "etki, baskı, şekil, tip" ve -graphy veya -grafie, "yazmak, çizmek") birden fazla anlamı olan bir terimdir: geleneksel anlamıyla yazılı ve basılı malzemenin tasarımını ifade eder.
+- [Yazı tipi](https://tr.wikipedia.org/wiki/Yaz%C4%B1_tipi) — Yazı tipi, harf karakterin belirli bir boyut, ağırlık ve stilidir.
+- [Glif](https://tr.wikipedia.org/wiki/Glif) — Tipografide glif, karakterleri yazı içinde temsil ve diğer karakterlerden ayırt eden simgelere verilen addır.
+- [Dökümhane](https://tr.wikipedia.org/wiki/D%C3%B6k%C3%BCmhane) — Bu maddede metal dökümhaneleri anlatılmaktadır.
+- [Latin alfabesi](https://tr.wikipedia.org/wiki/Latin_alfabesi) — Latin alfabesi, antik Roma tarafından Eski Latince yazmak için kullanılan Latin harfleri tabanlı alfabedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yaz%C4%B1_y%C3%BCz%C3%BC) · CC BY-SA 4.0 — Görsel: William Caslon · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Specimen_by_William_Caslon.jpg)*
 
@@ -80,7 +92,13 @@ Manet, Gavarni, Daumier, Toulouse Lautrec gibi sanatçılar, afişin gelişmesin
 
 **Maddenin ana başlıkları:** Türkiye'de afiş · Propaganda Afişi
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) · [Taşbaskı](https://tr.wikipedia.org/wiki/Ta%C5%9Fbask%C4%B1) · [Modern sanat](https://tr.wikipedia.org/wiki/Modern_sanat) · [Jules Chéret](https://tr.wikipedia.org/wiki/Jules_Ch%C3%A9ret)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) — Türk Dil Kurumu (TDK), Türkiye'nin başkenti Ankara'da bulunan, Türk dili üzerine çalışmalar yapan ve eserler yayımlayan bir devlet bilim kurumudur.
+- [Taşbaskı](https://tr.wikipedia.org/wiki/Ta%C5%9Fbask%C4%B1) — Taş baskı ya da litografi/litografya, kireç taşı üzerine yağlı mürekkeple çizilmiş şekil ve yazıların basım sanatı.
+- [Modern sanat](https://tr.wikipedia.org/wiki/Modern_sanat) — Modern sanat ya da İngilizce karşılığı modern art, 20. yüzyılın avangart sanat eserlerini tanımlamak için kullanılan bir ifadedir.
+- [Jules Chéret](https://tr.wikipedia.org/wiki/Jules_Ch%C3%A9ret) — Jules Chéret (d. 31 Mayıs 1836, Paris - ö. 23 Eylül 1932, Nice), Belle Époque afiş sanatının ustası olan Fransız ressam ve litograf.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Afi%C5%9F) · CC BY-SA 4.0 — Görsel: Louis Tauzin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vichy-Louis_Tauzin.jpg)*
 

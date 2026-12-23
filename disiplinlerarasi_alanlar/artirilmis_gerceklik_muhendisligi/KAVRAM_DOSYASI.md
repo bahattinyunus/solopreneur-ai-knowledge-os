@@ -44,7 +44,11 @@ Zenginleştirme gerçek zamanlı gerçekleşir ve çevredeki ögeler ile etkile�
 
 **Maddenin ana başlıkları:** Artırılmış gerçeklik uygulama örnekleri · Artırılmış gerçeklik ve eğitim
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [GPS](https://tr.wikipedia.org/wiki/GPS) · [Microsoft HoloLens](https://tr.wikipedia.org/wiki/Microsoft_HoloLens)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [GPS](https://tr.wikipedia.org/wiki/GPS) — Global Positioning System (kısaca GPS veya Türkçe karşılığıyla Küresel Konumlama Sistemi), ABD hükümetine ait ve ABD Uzay Kuvvetleri tarafından yönetilen uydu tabanlı radyonavigasyon sistemidir.
+- [Microsoft HoloLens](https://tr.wikipedia.org/wiki/Microsoft_HoloLens) — Microsoft HoloLens, Microsoft şirketi tarafından tanıtılan birinci nesil Sanal gerçeklik başa takılı akıllı gözlüktür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) · CC BY-SA 4.0 — Görsel: ChristinaC. · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augmented_Reality_for_eCommerce.jpg)*
 
@@ -56,7 +60,12 @@ Zenginleştirme gerçek zamanlı gerçekleşir ve çevredeki ögeler ile etkile�
 
 Başa takılı ekran (HMD) kullanıcı için sanal gerçeklik ve artırılmış gerçeklik sağlayan bir cihazdır. Kafa ya da bir kaskın bir parçası olarak giyilir. Önünde küçük bir ekran optik (monoküler veya binoküler HMD) bulunuyor. Ayrıca optik başa takılı ekran (OHMD) türü de vardır. Bu, yansıtılan görüntüleri yansıtabilir ve kullanıcının bunu görmesini sağlar. Tipik bir HMD, bir veya iki küçük ekrana, lensler ve gözlüklerin içine yerleştirilmiş yarı saydam aynalara sahiptir.
 
-**Komşu kavramlar:** [Sanal gerçeklik](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik) · [Artırılmış gerçeklik](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) · [Kask](https://tr.wikipedia.org/wiki/Kask) · [Optik başa takılı ekran](https://tr.wikipedia.org/wiki/Optik_ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran)
+**Komşu kavramlar:**
+
+- [Sanal gerçeklik](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik) — Sanal gerçeklik (İngilizce: virtual reality; VR), teknoloji kullanılarak oluşturulan kurgular ile gerçek ve hayalin birleştirilmesidir.
+- [Artırılmış gerçeklik](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) — Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen; ses, görüntü, grafik ve GPS verileriyle zenginleştirilerek meydana getirilen canlı…
+- [Kask](https://tr.wikipedia.org/wiki/Kask) — Kask; başı yaralanmalara karşı koruyan başlık.
+- [Optik başa takılı ekran](https://tr.wikipedia.org/wiki/Optik_ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran) — Optik başa takılı ekran (OHMD) kullanıcı için optik teknoloji sağlayan bir başa takılı ekran türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran) · CC BY-SA 4.0 — Görsel: Sergeant Rupert Frere RLC · OGL v1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soldier_Using_Virtual_Reality_Headset_MOD_45158483.jpg)*
 
@@ -70,7 +79,13 @@ Microsoft HoloLens, Microsoft şirketi tarafından tanıtılan birinci nesil San
 
 **Maddenin ana başlıkları:** Resim galerisi
 
-**Komşu kavramlar:** [Microsoft](https://tr.wikipedia.org/wiki/Microsoft) · [Sanal gerçeklik](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik) · [Akıllı gözlük](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_g%C3%B6zl%C3%BCk) · [Windows 10](https://tr.wikipedia.org/wiki/Windows_10) · [Windows Karma Gerçeklik](https://tr.wikipedia.org/wiki/Windows_Karma_Ger%C3%A7eklik)
+**Komşu kavramlar:**
+
+- [Microsoft](https://tr.wikipedia.org/wiki/Microsoft) — Microsoft Corporation, ABD merkezli çok uluslu teknoloji şirketidir.
+- [Sanal gerçeklik](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik) — Sanal gerçeklik (İngilizce: virtual reality; VR), teknoloji kullanılarak oluşturulan kurgular ile gerçek ve hayalin birleştirilmesidir.
+- [Akıllı gözlük](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_g%C3%B6zl%C3%BCk) — Akıllı gözlük akıllı bir giyilebilir bilgisayar türüdür.
+- [Windows 10](https://tr.wikipedia.org/wiki/Windows_10) — Windows 10 (Başlangıçtaki kod adı: Threshold), Microsoft tarafından geliştirilen, Windows NT ailesi bir işletim sistemidir.
+- [Windows Karma Gerçeklik](https://tr.wikipedia.org/wiki/Windows_Karma_Ger%C3%A7eklik) — Windows Karma Gerçeklik ya da özgün adıyla Windows Mixed Reality, Microsoft tarafından geliştirilen karma gerçeklik platformudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Microsoft_HoloLens) · CC BY-SA 4.0 — Görsel: Kai Kowalewski · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MicrosoftHoloLensBloomGesture.JPG)*
 
@@ -86,7 +101,11 @@ Zenginleştirme gerçek zamanlı gerçekleşir ve çevredeki ögeler ile etkile�
 
 **Maddenin ana başlıkları:** Artırılmış gerçeklik uygulama örnekleri · Artırılmış gerçeklik ve eğitim
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [GPS](https://tr.wikipedia.org/wiki/GPS) · [Microsoft HoloLens](https://tr.wikipedia.org/wiki/Microsoft_HoloLens)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [GPS](https://tr.wikipedia.org/wiki/GPS) — Global Positioning System (kısaca GPS veya Türkçe karşılığıyla Küresel Konumlama Sistemi), ABD hükümetine ait ve ABD Uzay Kuvvetleri tarafından yönetilen uydu tabanlı radyonavigasyon sistemidir.
+- [Microsoft HoloLens](https://tr.wikipedia.org/wiki/Microsoft_HoloLens) — Microsoft HoloLens, Microsoft şirketi tarafından tanıtılan birinci nesil Sanal gerçeklik başa takılı akıllı gözlüktür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) · CC BY-SA 4.0 — Görsel: ChristinaC. · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augmented_Reality_for_eCommerce.jpg)*
 

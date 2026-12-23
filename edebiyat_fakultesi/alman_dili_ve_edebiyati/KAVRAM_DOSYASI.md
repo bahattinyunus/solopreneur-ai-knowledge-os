@@ -46,7 +46,13 @@ Değeri, ölümünden sonra azalmaya başladığı sıralarda, Goethe, 1871 yıl
 
 **Maddenin ana başlıkları:** Hayatı · Edebiyat ve müziğe etkisi · Doğa bilimci olarak alımlanışı ve kabulü · Eserleri (seçme) · Doğa bilimi çalışmaları · Goethe soyu · Değeri ve ilgi görmesi · Eserleri
 
-**Komşu kavramlar:** [Frankfurt](https://tr.wikipedia.org/wiki/Frankfurt) · [Weimar](https://tr.wikipedia.org/wiki/Weimar) · [Hezarfen](https://tr.wikipedia.org/wiki/Hezarfen) · [Edebiyatçı](https://tr.wikipedia.org/wiki/Edebiyat%C3%A7%C4%B1) · [Siyasetçi](https://tr.wikipedia.org/wiki/Siyaset%C3%A7i)
+**Komşu kavramlar:**
+
+- [Frankfurt](https://tr.wikipedia.org/wiki/Frankfurt) — Frankfurt am Main, genellikle kısaltılmış haliyle Frankfurt, Almanya'nın Hessen eyaletinin en kalabalık şehridir.
+- [Weimar](https://tr.wikipedia.org/wiki/Weimar) — Weimar, yaklaşık 65.000 nüfuslu Türingiya eyaletinin kültürel miraslarıyla ünlü şehridir.
+- [Hezarfen](https://tr.wikipedia.org/wiki/Hezarfen) — Hezârfen ya da polimat, pek çok farklı disiplinde engin bilgiye sahip olan kişidir.
+- [Edebiyatçı](https://tr.wikipedia.org/wiki/Edebiyat%C3%A7%C4%B1) — Edebiyat, yazın veya literatür, dil aracılığıyla; duygu, düşünce, hayal, olay, durum veya herhangi bir olgunun edebî bir tarzda ve etkili bir şekilde yazılı veya sözlü anlatımını gerçekleştiren; malzemesi söz ve ses;…
+- [Siyasetçi](https://tr.wikipedia.org/wiki/Siyaset%C3%A7i) — Siyasetçi veya politikacı, parti politikasında etkin olan bir kişi ya da hükûmette herhangi bir görevi elinde bulunduran bir kişi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) · CC BY-SA 4.0 — Görsel: Joseph Karl Stieler · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg)*
 
@@ -66,7 +72,13 @@ MÖ. 1000 yıllarda Germen kabileleri şimdiki Almanya'ya kuzey Avrupa üzerinde
 
 **Maddenin ana başlıkları:** Alman Edebiyatı'nın Yapısı ve Özellikleri · Erken Alman Edebiyatı · 1830'dan 1880'e Alman Edebiyatı · 1890'dan 1945'e kadar Alman Edebiyatı · Savaş Sonrası Alman Edebiyatı (1945-1990) · Günümüz Alman Edebiyatı
 
-**Komşu kavramlar:** [Orta Avrupa](https://tr.wikipedia.org/wiki/Orta_Avrupa) · [Almanca](https://tr.wikipedia.org/wiki/Almanca) · [Almanya](https://tr.wikipedia.org/wiki/Almanya) · [Avusturya](https://tr.wikipedia.org/wiki/Avusturya) · [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re)
+**Komşu kavramlar:**
+
+- [Orta Avrupa](https://tr.wikipedia.org/wiki/Orta_Avrupa) — Orta Avrupa, Avrupa'nın Doğu, Güney, Batı ve Kuzey bölgeleri arasında yer alan coğrafi bir bölgedir.
+- [Almanca](https://tr.wikipedia.org/wiki/Almanca) — Almanca (Deutsch; Almanca telaffuz: [dɔʏtʃ]), Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
+- [Avusturya](https://tr.wikipedia.org/wiki/Avusturya) — Avusturya (Almanca: ), resmî adıyla Avusturya Cumhuriyeti (Almanca: ), Orta Avrupa'da denize kıyısı olmayan, dokuz eyaletten oluşan ülke.
+- [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re) — İsviçre, resmî adıyla İsviçre Konfederasyonu, Batı, Orta ve Güney Avrupa'nın kesişme noktasında bulunan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Alman_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: Lienhard Schulz · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Printing3_Walk_of_Ideas_Berlin.JPG)*
 
@@ -84,7 +96,11 @@ Bugün dünyanın her yerinde tanınan ve dinlenen bu masallar, Alman dilinin b�
 
 **Maddenin ana başlıkları:** Çocuklukları · Eserlerinden bazıları
 
-**Komşu kavramlar:** [Jacob Grimm](https://tr.wikipedia.org/wiki/Jacob_Grimm) · [Wilhelm Grimm](https://tr.wikipedia.org/wiki/Wilhelm_Grimm) · [Çocuk ve Yuva Masalları](https://tr.wikipedia.org/wiki/%C3%87ocuk_ve_Yuva_Masallar%C4%B1)
+**Komşu kavramlar:**
+
+- [Jacob Grimm](https://tr.wikipedia.org/wiki/Jacob_Grimm) — Jacob Ludwig Karl Grimm (d. 4 Ocak 1785; Hanau, Hessen - ö. 20 Eylül 1863), Berlin), Alman dilbilimci, filolog, hukukçu ve halk bilimci.
+- [Wilhelm Grimm](https://tr.wikipedia.org/wiki/Wilhelm_Grimm) — Wilhelm Karl Grimm (d. 24 Şubat 1786, Hanau - ö. 16 Aralık 1859, Berlin), Alman edebiyatçı.
+- [Çocuk ve Yuva Masalları](https://tr.wikipedia.org/wiki/%C3%87ocuk_ve_Yuva_Masallar%C4%B1) — Grimm Masalları, (Almanca: Grimms Märchen), Alman Grimm Kardeşler tarafından derlenen masal derlemesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grimm_Karde%C5%9Fler) · CC BY-SA 4.0 — Görsel: Elisabeth Baumann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grimm.jpg)*
 
@@ -98,7 +114,13 @@ Gutenberg Kutsal Kitabı, 42 satırlık Kutsal Kitap veya Mazarin Kutsal Kitabı
 
 1450'lerde, günümüzde Almanya'da yer alan Mainz şehrinde Johannes Gutenberg tarafından basılan Kutsal Kitap, Latince Vulgate'nin bir sürümüdür. Basılan kopyalardan 49'u, tam veya bazı kısımları eksik bir şekilde günümüze ulaşmıştır. 1978'den beri bütün bir kopya satılmamış olmasına rağmen, dünyanın en değerli kitapları arasında oldukları düşünülmektedir. Mart 1455'te, daha sonra Papa olacak II. Pius, Gutenberg Kutsal Kitabı'nı tanıtmak için Frankfurt'ta sergilenen kitabın sayfalarını görmüş olduğunu yazmıştır. Kaç kopya basıldığı bilinmemekle birlikte, 1455'te yazılmış mektup, 158 veya 180 kopya olduğunu belirtmektedir. Matbaayla basılmış ikinci Kutsal Kitap olduğu söylenen 36 satırlık Kutsal Kitap, bazen Gutenberg Kutsal Kitabı olarak da adlandırılır, ancak başka bir matbaacının basımı da olabilir.
 
-**Komşu kavramlar:** [Kutsal Kitap](https://tr.wikipedia.org/wiki/Kutsal_Kitap) · [Matbaa](https://tr.wikipedia.org/wiki/Matbaa) · [Almanya](https://tr.wikipedia.org/wiki/Almanya) · [Mainz](https://tr.wikipedia.org/wiki/Mainz) · [Johannes Gutenberg](https://tr.wikipedia.org/wiki/Johannes_Gutenberg)
+**Komşu kavramlar:**
+
+- [Kutsal Kitap](https://tr.wikipedia.org/wiki/Kutsal_Kitap) — Kitâb-ı Mukaddes, Mukaddes Kitap veya Kutsal Kitap, Hristiyanlık ile Yahudiliğin merkezinde yer alan ve İslam gibi diğer İbrahimi dinlerde de saygı gören dinî metinler bütünüdür.
+- [Matbaa](https://tr.wikipedia.org/wiki/Matbaa) — Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt gibi yüzeyler üzerine basılarak çoğaltılma işidir.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
+- [Mainz](https://tr.wikipedia.org/wiki/Mainz) — Gutenberg Kenti Mainz, Almanya Federal Cumhuriyeti'nin iç kesimlerinde, Ren Nehri kıyısında yer alır.
+- [Johannes Gutenberg](https://tr.wikipedia.org/wiki/Johannes_Gutenberg) — Johannes Gutenberg (Johannes Gensfleisch zur Laden zum Gutenberg) (1398 - 3 Şubat 1468), 1447 yılında hareketli parçalar ile yazı baskısını Avrupa'da başlatan Alman kuyumcu, matbaacı ve yayıncıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gutenberg_Kutsal_Kitab%C4%B1) · CC BY-SA 4.0 — Görsel: NYC Wanderer (Kevin Eng) · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg)*
 

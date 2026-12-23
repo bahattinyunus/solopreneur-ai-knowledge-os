@@ -45,7 +45,13 @@ Sezgisel yaratıcılığı veya hesaplanmış bilimsel karar almayı vurgulayabi
 
 **Maddenin ana başlıkları:** Endüstriyel tasarımın gelişimi · The Arts &amp; Crafts Hareketi: El Yapımı Sanatçılık · Art Nouveau: Yeni Sanat · De Stijl &amp; The Modern Hareketi: Tasarımda 19. yüzyıl etkileri · Bauhaus: Açıklık ve şeffaflık · Art Deco: Şık ama ucuz · 1960'lar ve pop · Postmodernizm: “Yaratıcı kargaşa”
 
-**Komşu kavramlar:** [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) · [Ergonomi](https://tr.wikipedia.org/wiki/Ergonomi) · [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) · [Türk Patent ve Marka Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Patent_ve_Marka_Kurumu) · [Uygulamalı sanat](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_sanat)
+**Komşu kavramlar:**
+
+- [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) — Yaratıcılık, yeni ve kullanışlı ürünler ve çözümler geliştirmeye yarayan bir bilişsel yetenektir.
+- [Ergonomi](https://tr.wikipedia.org/wiki/Ergonomi) — Ergonomi; insanın fiziksel ve psikolojik özelliklerini inceleyerek insanın makine ve çevre ile olan uyumunu doğal ve teknik olarak araştırma ve geliştirme çalışmaları topluluğudur.
+- [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
+- [Türk Patent ve Marka Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Patent_ve_Marka_Kurumu) — Türk Patent ve Marka Kurumu, Sanayi ve Teknoloji Bakanlığı'na bağlı, özel bütçeli, bağımsız yasal bir kuruluştur.
+- [Uygulamalı sanat](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_sanat) — Doğuştan gelen yetenek, sanatsal yetenek ve yaratıcılık yoluyla canlı hayal gücünü ifade etme becerisi olan uygulamalı sanat, bir meslek olarak ele alınabilecek bir zanaattır. 'Uygulamalı sanatların' tek amacı,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Lurelle Guild · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lurelle_Guild._Vacuum_Cleaner,_ca._1937..jpg)*
 
@@ -65,7 +71,13 @@ Pazar istatistiklerine göre Autodesk, Dassault Systems, Siemens PLM Software ve
 
 **Maddenin ana başlıkları:** Geçmiş · Yazılım
 
-**Komşu kavramlar:** [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Dokümantasyon](https://tr.wikipedia.org/wiki/Dok%C3%BCmantasyon) · [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1)
+**Komşu kavramlar:**
+
+- [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) — Tasarım, bir nesne, süreç veya sistem için kavram veya öneridir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Dokümantasyon](https://tr.wikipedia.org/wiki/Dok%C3%BCmantasyon) — Belgeleme veya dokümantasyon, ses bandı veya CD'ler gibi dijital ya da analog medyaların olduğu kağıt üzerinde saklanan biçimidir.
+- [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) — Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_destekli_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Thorsten Hartmann · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schneckengetriebe.png)*
 
@@ -81,7 +93,13 @@ Prototip, yeni bir ürün geliştirme sürecinin önemli adımlarından biridir.
 
 **Maddenin ana başlıkları:** Prototiplerin Faydaları[2] · Prototip Türleri[3]
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Terminoloji](https://tr.wikipedia.org/wiki/Terminoloji) · [Semantik](https://tr.wikipedia.org/wiki/Semantik) · [Kategori](https://tr.wikipedia.org/wiki/Kategori) · [Nesne](https://tr.wikipedia.org/wiki/Nesne)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Terminoloji](https://tr.wikipedia.org/wiki/Terminoloji) — Terminoloji ya da terimbilim, genel anlamda terimler ve onların kullanımıyla ilgili bir bilim dalıdır ki, bu terimler araştırmaya dayalı özellikli (spesifik) metinlerde geçen (basit) sözcükler veya birleşik sözcükler…
+- [Semantik](https://tr.wikipedia.org/wiki/Semantik) — Anlambilim, anlam bilimi, anlam bilgisi ya da semantik, anlamları inceleyen bilimdir.
+- [Kategori](https://tr.wikipedia.org/wiki/Kategori) — Kategori ya da ulam, felsefi anlamda genel olarak öznitelik ya da bir nesneye yüklenen nitelik olarak anlaşılır.
+- [Nesne](https://tr.wikipedia.org/wiki/Nesne) — Nesne ile şu maddeler kastedilmiş olabilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Prototip) · CC BY-SA 4.0 — Görsel: Watty62 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prototype_circuit.jpg)*
 
@@ -101,7 +119,9 @@ ham madde dökülerek üst üste gelecek şekilde basılmasına dayanır.
 
 **Maddenin ana başlıkları:** Tarihçe · Genel ilkeler · Kullanım alanları
 
-**Komşu kavramlar:** [Üç boyutlu yazıcı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_yaz%C4%B1c%C4%B1)
+**Komşu kavramlar:**
+
+- [Üç boyutlu yazıcı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_yaz%C4%B1c%C4%B1) — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) · CC BY-SA 4.0 — Görsel: RepRapPro · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robot_3D_print_timelapse_on_RepRapPro_Fisher.webm)*
 

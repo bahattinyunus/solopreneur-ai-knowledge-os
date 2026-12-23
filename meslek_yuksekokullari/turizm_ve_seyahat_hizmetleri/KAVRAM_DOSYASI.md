@@ -42,7 +42,13 @@ Seyahat acentesi, özel bir satıcı veya kamu hizmetidir. Seyahat ve turizmle i
 
 **Maddenin ana başlıkları:** Kökenleri ve tarihçesi · Operasyonlar · Ajans geliri · Ajans türleri · Konsolidatör · Online seyahat acenteleri · Kariyer
 
-**Komşu kavramlar:** [Seyahat](https://tr.wikipedia.org/wiki/Seyahat) · [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) · [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Vize](https://tr.wikipedia.org/wiki/Vize) · [Hava yolu](https://tr.wikipedia.org/wiki/Hava_yolu)
+**Komşu kavramlar:**
+
+- [Seyahat](https://tr.wikipedia.org/wiki/Seyahat) — Seyahat ya da yolculuk, kişi ya da nesnelerin (uçak, bot, tren, vb.) uzak yerler arasında gerçekleştirdiği devinimdir.
+- [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) — Kamu hizmeti, bir hükûmet tarafından kamu kurumu aracılığı ile yetki alanlarında yaşayan kişilere doğrudan sağlanabilen (kamu sektörü aracılığıyla) veya hizmet sunumunun finansmanıyla sağlanan bir hizmettir.
+- [Turizm](https://tr.wikipedia.org/wiki/Turizm) — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- [Vize](https://tr.wikipedia.org/wiki/Vize) — Vize, bir ülkeye girmek veya bir ülkeden çıkmak için yetkili makamlardan alınması gereken izin.
+- [Hava yolu](https://tr.wikipedia.org/wiki/Hava_yolu) — Havayolu ya da hava yolu, hava taşıtlarıyla (büyük oranda uçaklarla), insan ve yük taşımacılığı yapan ticari şirket.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Seyahat_acentesi) · CC BY-SA 4.0 — Görsel: Jean-François Gornet from Paris, France · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Allamanda_Voyages,_3_Impasse_de_la_Gait%C3%A9,_75014_Paris_2014.jpg)*
 
@@ -56,7 +62,13 @@ Bir uçak bileti, bir kişinin uçakta uçuşta koltuk hakkına sahip olduğunu 
 
 Her iki şekilde de bilet, havaalanında check-in sırasında biniş kartı almak zorundadır. Sonra biniş kartı ve ekli bilet ile yolcu uçağa binebilir.
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Havayolu](https://tr.wikipedia.org/wiki/Havayolu) · [Seyahat acentası](https://tr.wikipedia.org/wiki/Seyahat_acentas%C4%B1) · [Makbuz](https://tr.wikipedia.org/wiki/Makbuz) · [Elektronik bilet](https://tr.wikipedia.org/wiki/Elektronik_bilet)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Havayolu](https://tr.wikipedia.org/wiki/Havayolu) — Hava yolu, seyrüsefer yardımcıları arasında oluşturulmuş, koridor şeklinde kontrollü hava sahası.
+- [Seyahat acentası](https://tr.wikipedia.org/wiki/Seyahat_acentas%C4%B1) — Seyahat acentesi, özel bir satıcı veya kamu hizmetidir.
+- [Makbuz](https://tr.wikipedia.org/wiki/Makbuz) — Makbuz alıcının satıcılardan aldığı ürün ya da hizmetin kayıtlara geçmesini sağlayan bir belgedir.
+- [Elektronik bilet](https://tr.wikipedia.org/wiki/Elektronik_bilet) — Genellikle dijital bilet veya e-bilet olarak da adlandırılan bir elektronik bilet, bir kağıt biletin dijital versiyonudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/U%C3%A7ak_bileti) · CC BY-SA 4.0 — Görsel: Austrian Airlines · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Austrian_Airlines_air_ticket_cover.jpg)*
 
@@ -68,7 +80,13 @@ Her iki şekilde de bilet, havaalanında check-in sırasında biniş kartı alma
 
 Turistik cazibe merkezi, turistlere önemli özellikler sunan merkezlerdir. Turistler bir yeri, genellikle güzel doğa, doğal ve kültürel değer, tarihî mekân, dinlenme ve eğlence olanakları nedeniyle ziyaret ederler. Ayrıca parklar, oteller, müzeler, restoranlar, kültür, tedavi, spor, aktivite ve eğlence merkezleri de yaygındır.
 
-**Komşu kavramlar:** [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) · [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) · [Tarihî mekân](https://tr.wikipedia.org/wiki/Tarih%C3%AE_mek%C3%A2n) · [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) · [Park](https://tr.wikipedia.org/wiki/Park)
+**Komşu kavramlar:**
+
+- [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) — Doğa (Türkçe doğ- fiilinden türetilmiştir, "Tabiat"), i&lt;nsan yapımı dışında kalan, sürekli değişen ve dönüşen tüm fiziki evren veya onun kendiliğinden işleyişi.
+- [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) — Kültür veya ekin, toplumların kendilerine özgü olan ve gelecek nesillere aktardıkları maddi veya manevi her şeydir.
+- [Tarihî mekân](https://tr.wikipedia.org/wiki/Tarih%C3%AE_mek%C3%A2n) — Tarihî mekan, bir şehirin tarihî kısmıdır. Kültürel miras değerleri nedeniyle siyasi, askerî, kültürel veya sosyal tarihin parçaları korunmuştur.
+- [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) — Eğlence, insanların boş vakitlerini keyifli şekilde geçirmek için yaptığı çeşitli faaliyetler.
+- [Park](https://tr.wikipedia.org/wiki/Park) — Park, doğal yaşamı korumak için veya insanların gezmesi, eğlenmesi veya dinlenmesi amacıyla kullanılmak üzere ayrılmış arazi parçası.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Turistik_cazibe_merkezi) · CC BY-SA 4.0 — Görsel: chensiyuan · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_times_square_night_2013.jpg)*
 
@@ -92,7 +110,13 @@ sınırlardan giriş ve çıkışlarda kanıt oluşturan damgaların üzerine vu
 
 **Maddenin ana başlıkları:** Türkiye'de pasaport türleri · Başka pasaport türleri
 
-**Komşu kavramlar:** [Yabancı](https://tr.wikipedia.org/wiki/Yabanc%C4%B1) · [Kimlik](https://tr.wikipedia.org/wiki/Kimlik) · [Belge](https://tr.wikipedia.org/wiki/Belge) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Konsolosluk](https://tr.wikipedia.org/wiki/Konsolosluk)
+**Komşu kavramlar:**
+
+- [Yabancı](https://tr.wikipedia.org/wiki/Yabanc%C4%B1)
+- [Kimlik](https://tr.wikipedia.org/wiki/Kimlik) — Kimlik, bir kişiyi veya bir grubu karakterize eden nitelikler, inançlar, kişilik özellikleri, görünüm veya ifadeler bütünüdür.
+- [Belge](https://tr.wikipedia.org/wiki/Belge) — Belge, aşağıdaki anlamlara geliyor olabilir.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Konsolosluk](https://tr.wikipedia.org/wiki/Konsolosluk) — Konsolosluk, yabancı ülkelerde, kendi vatandaşlarının işlemlerine bakan, ülkesinin ticarî menfaatlerini koruyan ve diplomatik olmayan çeşitli resmî görevleri yerine getiren resmî dairelere verilen isim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pasaport) · CC BY-SA 4.0 — Görsel: Normadic at English Wikipedia, User:Quistnix, बिजय पोख्रेल, and the… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg)*
 

@@ -38,7 +38,13 @@ flowchart LR
 
 Balık işleme, balıkçılık endüstrisi'nde en önemli işlemlerden biridir. Balık ve balık ürünleri ile ilgili süreçleri ifade eder. Terim özel olarak balıklara atıfta bulunmasına rağmen, pratikte ticari amaçlarla hasat edilen deniz ürünleri ve tüm su ekosistemi'ni kapsayacak şekilde genişletilmiştir. Vahşi balıkçılıkta yakalanmış, kültür balıkçılığı veya balık yetiştiriciliğinden hasat edilen balıklar da dahildir. Daha büyük balık işleme şirketleri genellikle kendi balıkçılık filosu veya çiftçilik faaliyetlerini yürütür. Balık işleme, zanaatkar balıkçılık yapanlar tarafından, balık işleme gemisi, balıkçı gemisi veya balık işleme tesislerinde gerçekleştirilir.
 
-**Komşu kavramlar:** [Balık](https://tr.wikipedia.org/wiki/Bal%C4%B1k) · [Balıkçılık endüstrisi](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k_end%C3%BCstrisi) · [Deniz ürünleri](https://tr.wikipedia.org/wiki/Deniz_%C3%BCr%C3%BCnleri) · [Su ekosistemi](https://tr.wikipedia.org/wiki/Su_ekosistemi) · [Kültür balıkçılığı](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Balık](https://tr.wikipedia.org/wiki/Bal%C4%B1k) — Balıklar (Latince: pisces) poikloterm olan, neredeyse sadece suda yaşayan ve solungaçları ile solunum yapan, soğuk kanlı, yürekleri çift gözlü, çoğunun vücudu pullu, genellikle yumurta ile üreyen omurgalı hayvanlardır.
+- [Balıkçılık endüstrisi](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k_end%C3%BCstrisi) — Balıkçılık endüstrisi, et endüstrisi'nin en önemli dallarından biridir.
+- [Deniz ürünleri](https://tr.wikipedia.org/wiki/Deniz_%C3%BCr%C3%BCnleri) — Su ürünleri, denizden veya tatlı sudan elde edilen her türlü gıda maddesine verilen ortak addır.
+- [Su ekosistemi](https://tr.wikipedia.org/wiki/Su_ekosistemi) — Su ekosistemi, karasal ekosistemlerin aksine, bir su kütlesinin çevrelenmesiyle oluşan bir ekosistemdir.
+- [Kültür balıkçılığı](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_bal%C4%B1k%C3%A7%C4%B1l%C4%B1%C4%9F%C4%B1) — Kültür balıkçılığı (Akuakültür, su ürünleri yetiştiriciliği, akvakültür), okyanus ve deniz sularında gıda veya diğer amaçlar için balıklar, kabuklular, yumuşakçalar, algler, su bitkileri gibi sucul organizmalarının…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k_i%C5%9Fleme) · CC BY-SA 4.0 — Görsel: Bartolomeo Passarotti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_-_The_fish_stall.jpg)*
 
@@ -52,7 +58,13 @@ Balık pazarı veya balık hali, balık ve su ürünlerinin satıldığı bir pa
 
 Balık pazarlarının boyutları, küçük balık tezgahlarından, yılda yaklaşık 660.000 ton ciro yapan Tokyo'daki Büyük Tsukiji Balık Pazarı gibi büyük tezgahlara kadar değişir.
 
-**Komşu kavramlar:** [Balık](https://tr.wikipedia.org/wiki/Bal%C4%B1k) · [Su ürünleri](https://tr.wikipedia.org/wiki/Su_%C3%BCr%C3%BCnleri) · [Balıkçı](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1) · [Tokyo](https://tr.wikipedia.org/wiki/Tokyo) · [Tsukiji Balık Pazarı](https://tr.wikipedia.org/wiki/Tsukiji_Bal%C4%B1k_Pazar%C4%B1)
+**Komşu kavramlar:**
+
+- [Balık](https://tr.wikipedia.org/wiki/Bal%C4%B1k) — Balıklar (Latince: pisces) poikloterm olan, neredeyse sadece suda yaşayan ve solungaçları ile solunum yapan, soğuk kanlı, yürekleri çift gözlü, çoğunun vücudu pullu, genellikle yumurta ile üreyen omurgalı hayvanlardır.
+- [Su ürünleri](https://tr.wikipedia.org/wiki/Su_%C3%BCr%C3%BCnleri) — Su ürünleri, denizden veya tatlı sudan elde edilen her türlü gıda maddesine verilen ortak addır.
+- [Balıkçı](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1) — Balıkçı, Pazar - Rize ili Pazar ilçesine bağlı köy
+- [Tokyo](https://tr.wikipedia.org/wiki/Tokyo) — Tokyo (Japonca: 東京都), Japonya'nın başkenti ve en kalabalık şehridir.
+- [Tsukiji Balık Pazarı](https://tr.wikipedia.org/wiki/Tsukiji_Bal%C4%B1k_Pazar%C4%B1) — Tsukiji Balık Pazarı (Japonca: 築地市場 Tsukiji shijō), Tokyo'nun Chūō semtine bağlı Tsukiji'de yer alan bir balık pazarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bal%C4%B1k_pazar%C4%B1) · CC BY-SA 4.0 — Görsel: Chris 73 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tsukiji.FrozenTuna.jpg)*
 
@@ -72,7 +84,11 @@ Trawling can be contrasted with trolling. While trawling involves a net and is t
 
 **Maddenin ana başlıkları:** Types · Net structure · Environmental effects · Studies on population and trawling · Bycatch · Anti-trawling devices
 
-**Komşu kavramlar:** [Fishing](https://en.wikipedia.org/wiki/Fishing) · [Fishing net](https://en.wikipedia.org/wiki/Fishing_net) · [Pair trawling](https://en.wikipedia.org/wiki/Pair_trawling)
+**Komşu kavramlar:**
+
+- [Fishing](https://en.wikipedia.org/wiki/Fishing) — Fishing is the activity of trying to catch fish that are in water.
+- [Fishing net](https://en.wikipedia.org/wiki/Fishing_net) — A fishing net or fish net is a net used for fishing.
+- [Pair trawling](https://en.wikipedia.org/wiki/Pair_trawling) — Pair trawling is a fishing activity carried out by two boats, with one towing each warp (the towing cables). As the mouth of the net is kept open by the lateral pull of the individual vessels, otter boards are not…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Trawling) · CC BY-SA 4.0 — Görsel: David Csepp, NOAA/NMFS/AKFSC/Auke Bay Lab · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Setting_a_trawl_in_Stephens_Passage_,_Alaska.jpg)*
 

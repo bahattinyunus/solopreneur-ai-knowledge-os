@@ -48,7 +48,13 @@ Kongzi (Konfüçyüs), kendinden önceki Çin klasik metinlerinin içerdiği dao
 
 **Maddenin ana başlıkları:** İsminin tarihçesi · Hayatı · Etkileri · Eserler · Öğretisi
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Wade–Giles](https://tr.wikipedia.org/wiki/Wade%E2%80%93Giles)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Wade–Giles](https://tr.wikipedia.org/wiki/Wade%E2%80%93Giles) — Wade-Giles (Çince (basitleştirilmiş): 威妥玛拼音 veya 韦氏拼音; Çince (geleneksel): 威妥瑪拼音; pinyin: wēituǒmǎ pīnyīn), Pekin'de kullanılan Mandarin formu üzerinde kurulu Çince romanizasyon sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs) · CC BY-SA 4.0 — Görsel: Anonymous Chinese painter of the Western Han period · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China.jpg)*
 
@@ -64,7 +70,13 @@ Geç Song Hanedanı döneminde kitabın bir felsefe çalışması olarak önemi 
 
 Konfüçyüs, bir ülkenin refahının, ulusun liderliğinden başlayarak, halkının ahlaki gelişimine bağlı olduğuna inanıyordu. Bireylerin ren aracılığıyla her şeyi kapsayan bir erdem duygusu geliştirmeye başlayabileceklerine ve ren geliştirmenin en temel adımının ebeveynlerine ve büyük kardeşlerine bağlılık olduğuna inanıyordu. Kişinin bireysel arzularının bastırılmasına gerek olmadığını, insanların başkalarına saygılarını ve toplumdaki sorumlu rollerini gösterebilecekleri ritüeller ve uygunluk biçimleri aracılığıyla arzularını uzlaştırmak için eğitilmesi gerektiğini öğretti.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Konfüçyüs](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs) · [Savaşan Devletler Çağı](https://tr.wikipedia.org/wiki/Sava%C5%9Fan_Devletler_%C3%87a%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Konfüçyüs](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs) — Konfüçyüs (Çince: 孔夫子; pinyin: Kǒng Fūzǐ yani "Üstad Kong"; Latince: Confucius) ya da Kongzi (Çince: 孔子; pinyin: Kǒng Zǐ; Wade–Giles: K’ung-tzǔ), (MÖ 28 Eylül 551 - MÖ 479), Çinli filozof, eğitimci ve yazardır.
+- [Savaşan Devletler Çağı](https://tr.wikipedia.org/wiki/Sava%C5%9Fan_Devletler_%C3%87a%C4%9F%C4%B1) — Muharip Devletler Dönemi veya Savaşan Devletler Dönemi (Çince (basitleştirilmiş): 战国时代; Çince (geleneksel): 戰國時代; pinyin: Zhànguó Shídài) İlk çağ Çin târihinde MÖ 5. yüzyıla Çin İmparatorluğu'nun kuruluşuna kadar (MÖ…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Se%C3%A7meler) · CC BY-SA 4.0 — Görsel: Confucius and his disciples, · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rongo_Analects_02.jpg)*
 
@@ -82,7 +94,12 @@ Beş Klasik (五經 wǔjīng), geleneksel Konfüçyüs kanonunun bir parçasın�
 
 **Maddenin ana başlıkları:** Dört Kitap · Beş Klasik
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Konfüçyüsçülük](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs%C3%A7%C3%BCl%C3%BCk)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Konfüçyüsçülük](https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs%C3%A7%C3%BCl%C3%BCk) — Konfüçyüsçülük, Ruizm veya Ru klasisizmi olarak da bilinir, Antik Çin'de ortaya çıkan bir düşünce ve davranış sistemidir ve çeşitli şekillerde bir gelenek, felsefe (hümanist veya akılcı), din, hükûmet teorisi veya…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%B6rt_Kitap_ve_Be%C5%9F_Klasik) · CC BY-SA 4.0 — Görsel: Aethelwolf Emsworth. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E9%90%B8_---_Confucian_wooden-clapper_bell.svg)*
 
@@ -98,7 +115,13 @@ Farklı bilginler tarafından MÖ 1250 veya MÖ 1200'e tarihlenen Wu Ding'den ba
 
 Geç dönem Shang kehanet kemiği yazıları, bronz dökümden farklı bir stilde kabaca çağdaş birkaç yazıtla birlikte, Çin yazısının en eski önemli külliyatını oluşturur. Shang yazısı, bronz eşya yazısından önce gelen Çin yazı ailesinin bilinen en eski üyesi ve atası olduğundan, yazı Çin etimolojisi çalışması için çok önemlidir.
 
-**Komşu kavramlar:** [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Kaplumbağa](https://tr.wikipedia.org/wiki/Kaplumba%C4%9Fa) · [Yazıt](https://tr.wikipedia.org/wiki/Yaz%C4%B1t) · [Henan](https://tr.wikipedia.org/wiki/Henan) · [Yinxu](https://tr.wikipedia.org/wiki/Yinxu)
+**Komşu kavramlar:**
+
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Kaplumbağa](https://tr.wikipedia.org/wiki/Kaplumba%C4%9Fa) — Kaplumbağalar, Testudines takımını oluşturan çok sert ve kemiksi bir kabuk içinde yaşayan, ağır yürüyüşlü, dört ayaklı sürüngenlerdir.
+- [Yazıt](https://tr.wikipedia.org/wiki/Yaz%C4%B1t) — Yazıt ya da kitabe, genelde anıtsal bir eserin üzerine tanıtım ve bilgilendirme amaçlı yazıdır.
+- [Henan](https://tr.wikipedia.org/wiki/Henan) — Henan (Çince: 河南; pinyin: Hénán), Çin'in Orta Çin bölgesinin doğusunda bulunan bir eyalet.
+- [Yinxu](https://tr.wikipedia.org/wiki/Yinxu) — Yinxu (Çince: 殷墟; "Yin'in kalıntıları"), Çin'in antik ve büyük tarihi başkentlerinden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kehanet_kemi%C4%9Fi_yaz%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shang_Inscribed_Ox_Scapula_(for_divination).jpg)*
 

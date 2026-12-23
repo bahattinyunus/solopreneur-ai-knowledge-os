@@ -48,7 +48,13 @@ Türkiye'de gemi inşaatı ve gemi makineleri mühendisliği programında alınm
 
 **Maddenin ana başlıkları:** Çalışma alanları · Gereken nitelikler · Eğitim
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Gemi inşaatı](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1) · [Gemi makineleri](https://tr.wikipedia.org/wiki/Gemi_makineleri) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Sivil](https://tr.wikipedia.org/wiki/Sivil)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Gemi inşaatı](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1) — Gemi inşaatı, bir geminin tasarımına başlanmasından işletmeye alınmasında kadar olan süreçtir.
+- [Gemi makineleri](https://tr.wikipedia.org/wiki/Gemi_makineleri) — Gemi makineleri, bir geminin ilerlemesini sağlayan gücü ve ihtiyaç duyulan elektriği, suyu, buharı üreten; kullanılan, ihtiyaç duyulan ya da atık olan her türlü akışkanın dolaşımını, ısı değişimini, arıtılmasını ve…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Sivil](https://tr.wikipedia.org/wiki/Sivil) — Sivil, uluslararası hukukta herhangi bir ülkenin silahlı kuvvetlerine veya diğer silahlı gruplara mensup olmayan kişi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gemi_in%C5%9Faat%C4%B1_ve_gemi_makineleri_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Wappen-Reederei GmbH & Co. KG; Johannisbollwerk 20; 20459 Hamburg · CC BY-SA 2.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scot8000_Querschnitt.jpg)*
 
@@ -82,7 +88,10 @@ Halk arasında veya isminden dolayı bazen deniz biyolojisi veya oşinografi ile
 
 Gövde, bir gemi veya teknenin alt bölümünü oluşturan su geçirmez kısımdır. Gövde yapısı gemi tipine göre değişmektedir.
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Tekne](https://tr.wikipedia.org/wiki/Tekne)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6vde_%28su_ta%C5%9F%C4%B1t%C4%B1%29) · CC BY-SA 4.0 — Görsel: SpantenundWasserlinienriss.svg: Seebeer. The original uploader was… · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plano_formas.jpg)*
 

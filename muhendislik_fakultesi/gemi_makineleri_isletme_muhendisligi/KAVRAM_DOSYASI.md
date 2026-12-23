@@ -40,7 +40,13 @@ The engine room is usually located near the bottom, at the rear or aft end of th
 
 **Maddenin ana başlıkları:** Equipment · Engine Control Room · Safety · History
 
-**Komşu kavramlar:** [Ship](https://en.wikipedia.org/wiki/Ship) · [Marine propulsion](https://en.wikipedia.org/wiki/Marine_propulsion) · [Diesel engine](https://en.wikipedia.org/wiki/Diesel_engine) · [Steam turbine](https://en.wikipedia.org/wiki/Steam_turbine) · [Diesel-electric](https://en.wikipedia.org/wiki/Diesel-electric)
+**Komşu kavramlar:**
+
+- [Ship](https://en.wikipedia.org/wiki/Ship) — A ship is a large watercraft designed for travel across the surface of a body of water, carrying cargo or passengers, or in support of specialized tasks such as warfare, oceanography and fishing.
+- [Marine propulsion](https://en.wikipedia.org/wiki/Marine_propulsion) — Marine propulsion is the mechanism or system used to generate thrust to move a watercraft through water.
+- [Diesel engine](https://en.wikipedia.org/wiki/Diesel_engine) — A diesel engine is an internal combustion engine in which ignition of diesel fuel is caused by the elevated temperature of the air in the cylinder due to mechanical compression; thus, the diesel engine is also called a…
+- [Steam turbine](https://en.wikipedia.org/wiki/Steam_turbine) — A steam turbine or steam turbine engine is a machine or heat engine that extracts thermal energy from pressurized steam and uses it to do mechanical work utilising a rotating output shaft.
+- [Diesel-electric](https://en.wikipedia.org/wiki/Diesel-electric) — A diesel–electric transmission, or diesel–electric powertrain, is a transmission system powered by diesel engines which generate electricity to power electric motors on vehicles in road, rail, and marine transport.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Engine_room) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Clipper assumed (based on… · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSCF0443.JPG)*
 
@@ -80,7 +86,13 @@ Dizel motor, içten yanmalı bir motor tipidir. Daha özel bir tanımla, dizel m
 
 **Maddenin ana başlıkları:** Çalışma prensipleri · Enjeksiyon tipleri · Emisyon Kontrolü
 
-**Komşu kavramlar:** [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) · [Benzinli motor](https://tr.wikipedia.org/wiki/Benzinli_motor) · [Rudolf Diesel](https://tr.wikipedia.org/wiki/Rudolf_Diesel) · [Diesel](https://tr.wikipedia.org/wiki/Diesel)
+**Komşu kavramlar:**
+
+- [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) — Oksijen atom numarası 8 olan ve O harfi ile simgelenen kimyasal elementtir.
+- [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) — Basınç, bir yüzey üzerine etkide bulunan dik kuvvetin, birim alana düşen miktarıdır.
+- [Benzinli motor](https://tr.wikipedia.org/wiki/Benzinli_motor) — Benzinli motor, bir tür içten yanmalı motordur.
+- [Rudolf Diesel](https://tr.wikipedia.org/wiki/Rudolf_Diesel) — Rudolf Christian Karl Diesel (18 Mart 1858, Paris - 29 Eylül 1913, Manş Denizi), dizel motorun mucidi Alman mühendisidir.
+- [Diesel](https://tr.wikipedia.org/wiki/Diesel) — Diesel S.p.A (kısaca Diesel), İtalyan tasarımcı giyim firmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dizel_motor) · CC BY-SA 4.0 — Görsel: High Contrast · CC BY 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MAN_TGX_V8_engine.JPG)*
 

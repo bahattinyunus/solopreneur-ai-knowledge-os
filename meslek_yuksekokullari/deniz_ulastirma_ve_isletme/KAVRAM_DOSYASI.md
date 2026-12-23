@@ -48,7 +48,13 @@ Containerization revolutionized maritime transport starting in the 1970s. "Gener
 
 **Maddenin ana başlıkları:** Description · History · Professional mariners · Infrastructure · Environmental impact · Innovation and development
 
-**Komşu kavramlar:** [Transport](https://en.wikipedia.org/wiki/Transport) · [Ore](https://en.wikipedia.org/wiki/Ore) · [Car](https://en.wikipedia.org/wiki/Car) · [Waterways](https://en.wikipedia.org/wiki/Waterways) · [Freight transport](https://en.wikipedia.org/wiki/Freight_transport)
+**Komşu kavramlar:**
+
+- [Transport](https://en.wikipedia.org/wiki/Transport) — Transport (in British English) or transportation (in American English) is the intentional movement of humans, animals, and goods from one location to another.
+- [Ore](https://en.wikipedia.org/wiki/Ore) — Ore is natural rock or sediment that contains one or more valuable minerals, typically including metals, concentrated above background levels, and that is economically viable to mine and process.
+- [Car](https://en.wikipedia.org/wiki/Car) — A car, or an automobile, is a motor vehicle with wheels.
+- [Waterways](https://en.wikipedia.org/wiki/Waterways) — A waterway is any navigable body of water. Broad distinctions are useful to avoid ambiguity, and disambiguation will be of varying importance depending on the nuance of the equivalent word in other ways.
+- [Freight transport](https://en.wikipedia.org/wiki/Freight_transport) — Freight transport, also referred to as freight forwarding, is the physical process of transporting commercial products and merchandise goods and cargo.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Maritime_transport) · CC BY-SA 4.0 — Görsel: AlfvanBeem · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nyk_Aphrodite_p2_approaching_Port_of_Rotterdam,_Holland_09-Apr-2007.jpg)*
 
@@ -72,7 +78,13 @@ Daha büyük kargo gemileri genellikle nakliye hatlarınca işletilir: genellikl
 
 **Maddenin ana başlıkları:** Tanımlar
 
-**Komşu kavramlar:** [Kargo](https://tr.wikipedia.org/wiki/Kargo) · [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Liman](https://tr.wikipedia.org/wiki/Liman) · [Tekne](https://tr.wikipedia.org/wiki/Tekne) · [Uluslararası ticaret](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret)
+**Komşu kavramlar:**
+
+- [Kargo](https://tr.wikipedia.org/wiki/Kargo) — Yük, herhangi bir araç veya yük hayvanı ile, genellikle kazanç elde etmek amacıyla taşınan emtia ve mal.
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Liman](https://tr.wikipedia.org/wiki/Liman) — Liman; gemi, tekne gibi deniz araçlarının park yeri, gemilerin konteyner ve kargolarını boşaltıp yüklediği ticaret merkezi, vinç barındıran ve genellikle gümrük de bulunduran mekanlardır.
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
+- [Uluslararası ticaret](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret) — Uluslararası ticaret; sermaye, mal ve hizmetlerin uluslararası sınırlar veya bölgeler arasında değişimidir çünkü bu mallara veya hizmetlere ihtiyaç veya istek vardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kargo_gemisi) · CC BY-SA 4.0 — Görsel: Luis Alfredo Romero · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cargo_Ship_Puerto_Cortes.jpg)*
 
@@ -92,7 +104,13 @@ Limanların yerel ekolojiler ve su yolları üzerinde, en önemlisi de su kalite
 
 **Maddenin ana başlıkları:** Bazı antik limanlar
 
-**Komşu kavramlar:** [Gemi](https://tr.wikipedia.org/wiki/Gemi) · [Tekne](https://tr.wikipedia.org/wiki/Tekne) · [Deniz](https://tr.wikipedia.org/wiki/Deniz) · [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) · [Kargo](https://tr.wikipedia.org/wiki/Kargo)
+**Komşu kavramlar:**
+
+- [Gemi](https://tr.wikipedia.org/wiki/Gemi) — Gemi; dünya denizlerini, okyanuslarını, nehir, göl ve diğer yeterince derin su yollarını dolaşan, mal ve yolcu taşıyan veya savunma, araştırma ve balıkçılık gibi özel görevleri yapan büyük bir deniz taşıtıdır.
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
+- [Deniz](https://tr.wikipedia.org/wiki/Deniz) — Deniz, bir okyanus ile bağı olan ve büyük bir alanı kaplayan ve genellikle tuzlu olan su kütlesi.
+- [Konteyner](https://tr.wikipedia.org/wiki/Konteyner) — Konteyner, uluslararası standartlara sahip taşımacılık sistemi içinde verimli, güvenli ve hasarsız bir şekilde malzeme taşıması için üretilmiş, yeniden kullanılabilir çelik kutu şeklinde yapılardır.
+- [Kargo](https://tr.wikipedia.org/wiki/Kargo) — Yük, herhangi bir araç veya yük hayvanı ile, genellikle kazanç elde etmek amacıyla taşınan emtia ve mal.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Liman) · CC BY-SA 4.0 — Görsel: Maureen from Buffalo, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan.jpg)*
 
@@ -108,7 +126,13 @@ A ship's wheel or boat's wheel is a device used aboard a ship, boat, submarine, 
 
 **Maddenin ana başlıkları:** History · Design · Mechanism
 
-**Komşu kavramlar:** [Ship](https://en.wikipedia.org/wiki/Ship) · [Boat](https://en.wikipedia.org/wiki/Boat) · [Submarine](https://en.wikipedia.org/wiki/Submarine) · [Airship](https://en.wikipedia.org/wiki/Airship) · [Helmsman](https://en.wikipedia.org/wiki/Helmsman)
+**Komşu kavramlar:**
+
+- [Ship](https://en.wikipedia.org/wiki/Ship) — A ship is a large watercraft designed for travel across the surface of a body of water, carrying cargo or passengers, or in support of specialized tasks such as warfare, oceanography and fishing.
+- [Boat](https://en.wikipedia.org/wiki/Boat) — A boat is a watercraft of a large range of types and sizes, but generally smaller than a ship, which is distinguished by its larger size or capacity, its shape, or its ability to carry boats.
+- [Submarine](https://en.wikipedia.org/wiki/Submarine) — A submarine (often shortened to sub) is a watercraft capable of independent operation underwater. (It differs from a submersible, which has more limited underwater capability.) The term "submarine" is also sometimes…
+- [Airship](https://en.wikipedia.org/wiki/Airship) — An airship, dirigible balloon or dirigible is a type of aerostat (lighter-than-air) aircraft that can navigate through the air flying under its own power.
+- [Helmsman](https://en.wikipedia.org/wiki/Helmsman) — A helmsman or helm (sometimes driver or steersman) is a person who steers a ship, sailboat, submarine, other type of maritime vessel, airship, or spacecraft.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Ship%27s_wheel) · CC BY-SA 4.0 — Görsel: Paul Keleher from Mass, US · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gloucester_MA_-_Fisherman%27s_Memorial.jpg)*
 

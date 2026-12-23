@@ -50,7 +50,13 @@ Esas olarak ölçüm ve görüntü üretmek için tasarlanmamış, elektroensefa
 
 **Maddenin ana başlıkları:** Hamilelikte Görüntüleme · Riskler ve güvenlik sorunları · Tıbbi görüntüleme yöntemleri · Okuma listesi
 
-**Komşu kavramlar:** [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) · [Organ](https://tr.wikipedia.org/wiki/Organ) · [Doku](https://tr.wikipedia.org/wiki/Doku) · [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k)
+**Komşu kavramlar:**
+
+- [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) — Görüntü veya imge, bir şeyin görsel temsilidir.
+- [Organ](https://tr.wikipedia.org/wiki/Organ) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [Doku](https://tr.wikipedia.org/wiki/Doku) — Doku, bitki, hayvan ve insan organlarını meydana getiren, şekil ve yapı bakımından benzer olup, aynı vazifeyi gören, birbirleriyle sıkı alâkaları olan aynı kökten gelen hücrelerin topluluğu.
+- [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) — Fizyoloji (işlevbilim), canlıların mekanik, fiziksel ve biyokimyasal fonksiyonlarını ve sistemlerinin işleyişini inceleyen bilim dalıdır.
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C4%B1bbi_g%C3%B6r%C3%BCnt%C3%BCleme) · CC BY-SA 4.0 — Görsel: Ptrump16 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CT_Scan_General_Illustration.jpg)*
 
@@ -68,7 +74,13 @@ X ışınları elektromanyetik dalga kimliğinde oldukları ve kutuplanma özell
 
 **Maddenin ana başlıkları:** Tarihçe · Özellikleri · X-ışınlarının Madde ile Etkileşimi · X-ışınlarının Oluşumu ve Üretimi · Kullanım Alanları
 
-**Komşu kavramlar:** [Röntgen](https://tr.wikipedia.org/wiki/R%C3%B6ntgen) · [Dalgaboyu](https://tr.wikipedia.org/wiki/Dalgaboyu) · [Nm](https://tr.wikipedia.org/wiki/Nm) · [Elektromanyetik dalga](https://tr.wikipedia.org/wiki/Elektromanyetik_dalga) · [Foton](https://tr.wikipedia.org/wiki/Foton)
+**Komşu kavramlar:**
+
+- [Röntgen](https://tr.wikipedia.org/wiki/R%C3%B6ntgen) — Radyografi: X-ışını kullanılan radyolojik görüntüleme yöntemi
+- [Dalgaboyu](https://tr.wikipedia.org/wiki/Dalgaboyu) — Dalga boyu, bir dalga örüntüsünün tekrarlanan birimleri arasındaki mesafedir.
+- [Nm](https://tr.wikipedia.org/wiki/Nm) — Numara Metrik (Nm) Tekstil ölçü Uzunluk Sistemi
+- [Elektromanyetik dalga](https://tr.wikipedia.org/wiki/Elektromanyetik_dalga) — Elektromanyetik radyasyon, elektromanyetik ışınım, elektromanyetik dalga ya da elektromıknatıssal ışın (genellikle EM radyasyon veya EMR olarak kısaltılır) bir vakum veya maddede kendi kendine yayılan dalgalar formunu…
+- [Foton](https://tr.wikipedia.org/wiki/Foton) — Foton, (Grekçe: φῶς, φωτός (phôs, phōtós) 'ışık') Modern Fizikte ışık, radyo dalgaları gibi elektromanyetik radyasyonu içeren Elektromanyetik Alan kuantumu yani ışığın temel birimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/X_%C4%B1%C5%9F%C4%B1n%C4%B1) · CC BY-SA 4.0 — Görsel: NickSpiker · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Color_X-ray_photogram.jpg)*
 
@@ -84,7 +96,13 @@ Bilgisayarlı tomografi (BT, İngilizce: computed tomography (CT)), 1963 yılın
 
 Allan McLeod Cormack ve Godfrey Hounsfield, X-ışını temelli BT üzerine yaptıkları çalışmalar nedeniyle 1979 yılı Nobel Fizyoloji veya Tıp Ödülü'nü paylaşmışlardır.
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Tomografi](https://tr.wikipedia.org/wiki/Tomografi) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Allan McLeod Cormack](https://tr.wikipedia.org/wiki/Allan_McLeod_Cormack) · [Godfrey Hounsfield](https://tr.wikipedia.org/wiki/Godfrey_Hounsfield)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Tomografi](https://tr.wikipedia.org/wiki/Tomografi) — Tomografi, radyolojik teşhis yöntemidir. 1915 yılında Fransız hekim ve fizikçi André Bocage tarafından icat edilmiştir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Allan McLeod Cormack](https://tr.wikipedia.org/wiki/Allan_McLeod_Cormack) — Allan MacLeod Cormack (23 Şubat 1924 - 7 Mayıs 1998), Güney Afrika Cumhuriyeti doğumlu Amerikalı fizikçi.
+- [Godfrey Hounsfield](https://tr.wikipedia.org/wiki/Godfrey_Hounsfield) — Sir Godfrey Newbold Hounsfield, CBE, FRS, (28 Ağustos 1919 – 12 Ağustos 2004), İngiliz elektrik mühendisi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_tomografi) · CC BY-SA 4.0 — Görsel: Tomáš Vendiš · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Modern%C3%AD_v%C3%BDpo%C4%8Detn%C3%AD_tomografie_s_p%C5%99%C3%ADmo_digit%C3%A1ln%C3%AD_detekc%C3%AD_rentgenov%C3%A9ho_z%C3%A1%C5%99en%C3%AD.jpg)*
 
@@ -104,7 +122,13 @@ Uçaklarda metal yaşlanmasını tespit için de aynı teknik kullanılır.
 
 **Maddenin ana başlıkları:** Ultrasonografi yöntemleri
 
-**Komşu kavramlar:** [Ultrason](https://tr.wikipedia.org/wiki/Ultrason) · [Tıbbi görüntüleme](https://tr.wikipedia.org/wiki/T%C4%B1bbi_g%C3%B6r%C3%BCnt%C3%BCleme) · [Tıbbi prosedür](https://tr.wikipedia.org/wiki/T%C4%B1bbi_prosed%C3%BCr) · [Kükürt hekzaflorür](https://tr.wikipedia.org/wiki/K%C3%BCk%C3%BCrt_hekzaflor%C3%BCr) · [Kontrast madde](https://tr.wikipedia.org/wiki/Kontrast_madde)
+**Komşu kavramlar:**
+
+- [Ultrason](https://tr.wikipedia.org/wiki/Ultrason) — Ultrason, 20 kilohertz'den daha yüksek frekanslara sahip sestir.
+- [Tıbbi görüntüleme](https://tr.wikipedia.org/wiki/T%C4%B1bbi_g%C3%B6r%C3%BCnt%C3%BCleme) — Tıbbi görüntüleme, tıbbi analiz ve müdahale için vücudun iç kısımlarının görsel temsillerini oluşturmak veya bazı organ veya dokuların işlevinin (fizyoloji) görsel tasvirlerini yaratmak için kullanılan teknikler ve…
+- [Tıbbi prosedür](https://tr.wikipedia.org/wiki/T%C4%B1bbi_prosed%C3%BCr) — Tıbbi prosedür, sağlık hizmetlerinin sunumunda bir sonuca ulaşmayı amaçlayan eylem planıdır.
+- [Kükürt hekzaflorür](https://tr.wikipedia.org/wiki/K%C3%BCk%C3%BCrt_hekzaflor%C3%BCr) — Kükürt hekzaflorür (SF6), inorganik, renksiz, kokusuz ve yanmaz bir sera gazıdır.
+- [Kontrast madde](https://tr.wikipedia.org/wiki/Kontrast_madde) — Kontrast madde, tıbbi görüntülemede vücuttaki yapıların veya sıvıların kontrastını artırmak için kullanılan maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ultrasonografi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonographer_doing_pediatric_echocardiography.JPG)*
 

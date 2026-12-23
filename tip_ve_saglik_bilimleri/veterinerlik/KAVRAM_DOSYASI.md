@@ -48,7 +48,13 @@ Veteriner tıp bilimi zoonoz hastalıklar (insanlara hayvanlardan bulaşan hasta
 
 **Maddenin ana başlıkları:** Tarih · Veteriner tıp çalışanları
 
-**Komşu kavramlar:** [Gıda güvenliği](https://tr.wikipedia.org/wiki/G%C4%B1da_g%C3%BCvenli%C4%9Fi) · [Anatomi](https://tr.wikipedia.org/wiki/Anatomi) · [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) · [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) · [Zoonoz hastalıklar](https://tr.wikipedia.org/wiki/Zoonoz_hastal%C4%B1klar)
+**Komşu kavramlar:**
+
+- [Gıda güvenliği](https://tr.wikipedia.org/wiki/G%C4%B1da_g%C3%BCvenli%C4%9Fi) — Gıda güvenliği, gıda kaynaklı hastalıkları engelleyerek, gıdaların işlenmesi ve depolanmasını ele alan bilimsel bir disiplin.
+- [Anatomi](https://tr.wikipedia.org/wiki/Anatomi) — Anatomi (Eski Yunanca ἀνατομή (anatomḗ) 'diseksiyon'), organizmaların ve parçalarının yapısının incelenmesi ile ilgili biyoloji dalıdır.
+- [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) — Fizyoloji (işlevbilim), canlıların mekanik, fiziksel ve biyokimyasal fonksiyonlarını ve sistemlerinin işleyişini inceleyen bilim dalıdır.
+- [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve…
+- [Zoonoz hastalıklar](https://tr.wikipedia.org/wiki/Zoonoz_hastal%C4%B1klar) — Zoonoz omurgalı hayvanlardan insanlara geçen (zooantroponoz) ve insanlardan omurgalı hayvanlara geçen (antropozoonoz) herhangi bir enfeksiyon hastalığını tanımlayan terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p) · CC BY-SA 4.0 — Görsel: US Army Africa · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Veterinary_Outreach_Hawaye_Kebele_Ethiopia.jpg)*
 
@@ -64,7 +70,13 @@ Türkiye'de 6343 Sayılı Veteriner Hekimliği Mesleğinin İcrasına, Türk Vet
 
 **Maddenin ana başlıkları:** Tanım · Etimoloji ve isimlendirme · Tarihi · Roller ve sorumluluklar · Hizmet · Eğitim ve düzenlemeler · İnsan tıbbına ve sağlığına etkileri · Popüler kültürdeki yansımaları
 
-**Komşu kavramlar:** [Veteriner tıp](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Hayvanlar](https://tr.wikipedia.org/wiki/Hayvanlar) · [Veteriner fakültesi](https://tr.wikipedia.org/wiki/Veteriner_fak%C3%BCltesi) · [Diyetisyen](https://tr.wikipedia.org/wiki/Diyetisyen)
+**Komşu kavramlar:**
+
+- [Veteriner tıp](https://tr.wikipedia.org/wiki/Veteriner_t%C4%B1p) — Veteriner tıp; hayvan hastalıkları, bozuklukları ve yaralanmalarının önlenmesi, teşhisi ve tedavisi uygulamalarının yanı sıra hayvan besleme, genetik ıslah, hijyen ve gıda güvenliği, salgın hastalıkların önlenmesi,…
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Hayvanlar](https://tr.wikipedia.org/wiki/Hayvanlar) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
+- [Veteriner fakültesi](https://tr.wikipedia.org/wiki/Veteriner_fak%C3%BCltesi) — Veteriner fakültesi: Veteriner hekimlerin mezun olduğu ve veteriner hekimlik eğitimi veren fakültedir.
+- [Diyetisyen](https://tr.wikipedia.org/wiki/Diyetisyen) — Diyetisyen, sağlık bilimleri beslenme ve diyetetik eğitim ve öğretim programını en az dört yılda (bir yıl hazırlık ile 5 yılda) tamamlayarak Beslenme ve Diyetetik Lisans Diploması alarak diyetisyen unvanını kazanıp;…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veteriner_hekim) · CC BY-SA 4.0 — Görsel: rawpixel.com · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surgery_performed_on_a_domestic_cat.jpg)*
 
@@ -84,7 +96,13 @@ At, cesur ve atılgan olduğu gibi sahibine son derece itaatkârdır. Sahibi dil
 
 **Maddenin ana başlıkları:** Özellikler · Taksonomi ve Evrim · Irklar · Atın rengi (don) · Atın tarihçesi · Fotoğraf galerisi · Kitap
 
-**Komşu kavramlar:** [Equus](https://tr.wikipedia.org/wiki/Equus) · [Atgiller](https://tr.wikipedia.org/wiki/Atgiller) · [Familya](https://tr.wikipedia.org/wiki/Familya) · [Otobur](https://tr.wikipedia.org/wiki/Otobur) · [Toynaklı](https://tr.wikipedia.org/wiki/Toynakl%C4%B1)
+**Komşu kavramlar:**
+
+- [Equus](https://tr.wikipedia.org/wiki/Equus) — Atgiller (Equidae), at ve benzeri memelileri içeren, Tek toynaklılar takımına ait bir familyadır.
+- [Atgiller](https://tr.wikipedia.org/wiki/Atgiller) — Atgiller (Equidae), at ve benzeri memelileri içeren, Tek toynaklılar takımına ait bir familyadır.
+- [Familya](https://tr.wikipedia.org/wiki/Familya) — Familya (Latince:familia, çoğul: Latince: familiae), Linnaean taksonomisindeki dokuz büyük hiyerarşik taksonomik seviyeden biridir.
+- [Otobur](https://tr.wikipedia.org/wiki/Otobur) — Otoburlar ya da herbivor bitkisel organizmaları besin olarak kullanan hayvanlardır.
+- [Toynaklı](https://tr.wikipedia.org/wiki/Toynakl%C4%B1) — Toynaklılar (Latince: Ungulata), memelilerin Ferungulata grubundan, pençelerini toynak biçiminde geliştirmiş bir memeli üst takımıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/At) · CC BY-SA 4.0 — Görsel: NokotaHorses.jpg: François Marchal derivative work: Dana boomer (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg)*
 
@@ -100,7 +118,13 @@ Veteriner cerrahinin amacı evcil hayvanlarda ve çiftlik hayvanlarında oldukç
 
 **Maddenin ana başlıkları:** Cerrahide uzmanlık · Veteriner anestezisi
 
-**Komşu kavramlar:** [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) · [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) · [Ortopedi](https://tr.wikipedia.org/wiki/Ortopedi) · [Kardiyovasküler](https://tr.wikipedia.org/wiki/Kardiyovask%C3%BCler) · [Kısırlaştırma](https://tr.wikipedia.org/wiki/K%C4%B1s%C4%B1rla%C5%9Ft%C4%B1rma)
+**Komşu kavramlar:**
+
+- [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır.
+- [Veteriner hekim](https://tr.wikipedia.org/wiki/Veteriner_hekim) — Veteriner hekim ya da eski adıyla baytar, veteriner tıp uygulamalarını uzmanlıkla yapan ve insan harici hayvanların üremelerinin engellenmesi veya arttırılmasına, beslenmelerine, hastalıklarına, rahatsızlıklarına ve…
+- [Ortopedi](https://tr.wikipedia.org/wiki/Ortopedi) — Ortopedi ve Travmatoloji, kas iskelet sistemini ve sorunlarını inceleyen ve tedavisiyle ilgilenen cerrahi bilim dalıdır.
+- [Kardiyovasküler](https://tr.wikipedia.org/wiki/Kardiyovask%C3%BCler) — Dolaşım sistemi veya kardiyovasküler sistem maddelerin vücuttaki dolaşımını sağlayan organ sistemidir.
+- [Kısırlaştırma](https://tr.wikipedia.org/wiki/K%C4%B1s%C4%B1rla%C5%9Ft%C4%B1rma) — Kısırlaştırma, hayvanın cinsel organının tamamı veya önemli ölçüde büyük bir kısmının çıkarılmasıdır. "Kısırlaştırma" genellikle yalnızca erkek hayvanları ifade etmek için yanlış kullanılır ancak terim her iki cinsiyet…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veteriner_cerrahi) · CC BY-SA 4.0 — Görsel: Joel Mills · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spay_1.JPG)*
 

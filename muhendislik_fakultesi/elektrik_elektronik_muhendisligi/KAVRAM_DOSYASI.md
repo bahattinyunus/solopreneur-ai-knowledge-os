@@ -46,7 +46,13 @@ transistörün icadı, mikroişlemcilerin ve bilgisayarların gelişimi ile daha
 
 **Maddenin ana başlıkları:** Tarihi · Alt dallar · Eğitimi · Elektrik-Elektronik Mühendisinin Çalışma Alanları
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Elektromanyetizma](https://tr.wikipedia.org/wiki/Elektromanyetizma) · [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken) · [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) · [Mikroişlemci](https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Elektromanyetizma](https://tr.wikipedia.org/wiki/Elektromanyetizma) — Elektromanyetizma, elektrikle yüklü parçacıklar arasındaki etkileşime neden olan fiziksel kuvvet'tir.
+- [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken) — Yarı iletken üzerine yapılan mekanik işin etkisiyle iletken özelliği kazanabilen, normal şartlar altında yalıtkan olan maddelerdir.
+- [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) — Transistör veya geçirgeç girişine uygulanan sinyali yükselterek gerilim ve akım kazancı sağlayan, gerektiğinde anahtarlama elemanı olarak kullanılan yarı iletken bir elektronik devre elemanıdır.
+- [Mikroişlemci](https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci) — Mikroişlemci (genellikle kısaltma olarak µP kullanılır), bir merkezî işlem biriminin (CPU) tüm mantıksal ve aritmetik işlevlerini tek bir yarı iletken tümleşik devrede (entegre devre / IC) toplayan programlanabilir…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektrik_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Ikar.us · CC BY 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Umspannwerk-Pulverdingen_380kV-Trennschalter.jpg)*
 
@@ -62,7 +68,12 @@ Transformatör, elektrik enerjisini bir elektrik devresinden başka bir devreye 
 
 **Maddenin ana başlıkları:** Genel bakış · Kullanım amacı · Prensipler · Tarihçe
 
-**Komşu kavramlar:** [Elektromanyetik indüksiyon](https://tr.wikipedia.org/wiki/Elektromanyetik_ind%C3%BCksiyon) · [Bobin](https://tr.wikipedia.org/wiki/Bobin) · [Manyetik akı](https://tr.wikipedia.org/wiki/Manyetik_ak%C4%B1) · [Elektromotor kuvvet](https://tr.wikipedia.org/wiki/Elektromotor_kuvvet)
+**Komşu kavramlar:**
+
+- [Elektromanyetik indüksiyon](https://tr.wikipedia.org/wiki/Elektromanyetik_ind%C3%BCksiyon) — Elektromanyetik indüksiyon, değişen bir alana maruz kalmış bir iletkenin üzerindeki potansiyel fark (voltaj) üretimidir.
+- [Bobin](https://tr.wikipedia.org/wiki/Bobin) — Bobin ya da makara, içinden elektrik akımı geçebilen, yalıtılmış tel ile bu telin sarılı bulunduğu silindirden oluşan aygıt.
+- [Manyetik akı](https://tr.wikipedia.org/wiki/Manyetik_ak%C4%B1) — Φ harfiyle gösterilen Manyetik akı, toplam manyetizmanın ölçüsüdür ve bu yönüyle elektrik yükün manyetik karşılığıdır.
+- [Elektromotor kuvvet](https://tr.wikipedia.org/wiki/Elektromotor_kuvvet) — Elektromanyetizma ve elektronikte, elektromotor kuvvet (emf, ℰ ile gösterilir ve birimi volttur), elektriksel olmayan bir kaynak tarafından üretilen elektriksel eylemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Transformat%C3%B6r) · CC BY-SA 4.0 — Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philips_N4422_without_background.png)*
 
@@ -82,7 +93,13 @@ Fiber vb malzemelerin üzerine ince film tabakası halinde bakır yapıştırıl
 
 **Maddenin ana başlıkları:** Malzemeler
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Bakır](https://tr.wikipedia.org/wiki/Bak%C4%B1r) · [Yüzey montaj teknolojisi](https://tr.wikipedia.org/wiki/Y%C3%BCzey_montaj_teknolojisi) · [Kondansatör](https://tr.wikipedia.org/wiki/Kondansat%C3%B6r) · [Entegre devre](https://tr.wikipedia.org/wiki/Entegre_devre)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Bakır](https://tr.wikipedia.org/wiki/Bak%C4%B1r) — Bakır, Cu sembollü ve 29 atom sayılı bir kimyasal elementtir.
+- [Yüzey montaj teknolojisi](https://tr.wikipedia.org/wiki/Y%C3%BCzey_montaj_teknolojisi) — Yüzey montaj teknolojisi (YMT)(İngilizce SMT = surface-mount technology).
+- [Kondansatör](https://tr.wikipedia.org/wiki/Kondansat%C3%B6r) — Kondansatör (bugünkü İngilizcede capacitor, "kapasitör") ya da sığaç veya yoğunlaç, elektronların kutuplanıp elektriksel yükü elektrik alanın içerisinde depolayabilme özelliklerinden faydalanılarak bir yalıtkan…
+- [Entegre devre](https://tr.wikipedia.org/wiki/Entegre_devre) — Tümleşik devre (entegre devre ya da tümdevre olarak da bilinir; İngilizce: integrated circuit, IC), transistörlerin, dirençlerin, kondansatörlerin ve bunlar arasındaki bağlantıların tamamının aynı yarı iletken malzeme…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1) · CC BY-SA 4.0 — Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEG_DVD_430_-_Printed_circuit_board-4276.jpg)*
 
@@ -102,7 +119,11 @@ Stator, rotoru çevreler ve genellikle elektromıknatıslar (ferromanyetik bir d
 
 **Maddenin ana başlıkları:** Bileşenler · Üretimi · Elektrik motorlarının çeşitleri · EX-PROOF motorlar
 
-**Komşu kavramlar:** [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) · [Rotor](https://tr.wikipedia.org/wiki/Rotor) · [Vida](https://tr.wikipedia.org/wiki/Vida)
+**Komşu kavramlar:**
+
+- [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) — Elektrik enerjisi, elektriksel potansiyel enerjiden yeniden türetilen enerjidir.
+- [Rotor](https://tr.wikipedia.org/wiki/Rotor) — Rotor kelimesi, makinelerin dönen bölümlerini tanımlamakta kullanılır.
+- [Vida](https://tr.wikipedia.org/wiki/Vida) — Vida, bir tutturucu türü. silindirik bir mil üzerine vida profili adı verilen diş şeklinin, helis eğrisi boyunca sarılması ile meydana gelir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektrik_motoru) · CC BY-SA 4.0 — Görsel: VEM motors GmbH · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VEM_motor_Wernigerode.png)*
 

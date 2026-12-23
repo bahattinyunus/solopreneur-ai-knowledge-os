@@ -45,7 +45,13 @@ Bankalar tarafından üstlenilen faaliyetler arasında para basımı, kişisel b
 
 **Maddenin ana başlıkları:** Anlamı · Tarihi · Türkiye'de bankacılık · İşlevleri · Banka türleri · Merkez Bankası · Kur Politikası · Para politikası
 
-**Komşu kavramlar:** [Faiz](https://tr.wikipedia.org/wiki/Faiz) · [Para](https://tr.wikipedia.org/wiki/Para) · [Kredi](https://tr.wikipedia.org/wiki/Kredi) · [Kambiyo](https://tr.wikipedia.org/wiki/Kambiyo) · [Kasa](https://tr.wikipedia.org/wiki/Kasa)
+**Komşu kavramlar:**
+
+- [Faiz](https://tr.wikipedia.org/wiki/Faiz) — Faiz, ekonomi biliminde iki anlamda kullanılmaktadır.
+- [Para](https://tr.wikipedia.org/wiki/Para) — Para, mal ve hizmetlerin değiş-tokuşu için kullanılan araçlardan en yaygın olanı.
+- [Kredi](https://tr.wikipedia.org/wiki/Kredi) — Kredi, bir tarafın diğer tarafa para veya kaynak sağlamasına izin veren ve ikinci tarafın birinci tarafa hemen geri ödeme yapmadığı borç ve güvendir.
+- [Kambiyo](https://tr.wikipedia.org/wiki/Kambiyo) — Kambiyo senedi, ticaret hukukunda, kıymetli evrakın bir alt türü olarak incelenen hak doğurucu niteliğe sahip senetlerdir.
+- [Kasa](https://tr.wikipedia.org/wiki/Kasa) — Kasa, genellikle büyük, ağır eşyaları taşımak veya depolamak için kullanılan bir nakliye konteyneridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Banka) · CC BY-SA 4.0 — Görsel: Adrian Pingstone · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg)*
 
@@ -61,7 +67,13 @@ Makinenin tasarımcısı, Osmanlı İmparatorluğu doğumlu ABD vatandaşı Erme
 
 Çoğunlukla üzerinde manyetik bir banda sahip plastik kartlar ile işlem yapılabilen bankamatiklerde işlemlere başlanmadan önce kullanıcıdan karta ait şifre talep edilerek güvenli giriş temin edilmektedir. Zaman içinde, bankamatik cihazlarına kartsız işlem menüleri de dahil edilmiştir.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Banka](https://tr.wikipedia.org/wiki/Banka) · [Fatura](https://tr.wikipedia.org/wiki/Fatura) · [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) · [Luther Simciyan](https://tr.wikipedia.org/wiki/Luther_Simciyan)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Fatura](https://tr.wikipedia.org/wiki/Fatura) — Fatura, satıcı firma tarafından alıcı firma adına tanzim edilen, mal veya hizmetin satıldığını gösteren bir belgedir.
+- [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) — Osmanlı İmparatorluğu ya da Türk İmparatorluğu, 13. yüzyılda Anadolu'ya yerleşmiş bir Türkmen boyuna mensup Osman Gazi'nin kurduğu, Osmanlı Hanedanı'nın hükümdarlığında Orta Çağ'dan Yakın Çağ'a kadar varlığını…
+- [Luther Simciyan](https://tr.wikipedia.org/wiki/Luther_Simciyan) — Luther George Simciyan (28 Ocak 1905 - 23 Ekim 1997), Ermeni-Amerikalı mucit ve girişimcidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/ATM_%28makine%29) · CC BY-SA 4.0 — Görsel: photo taken by: de:User:Stahlkocher · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fr%C3%BCher_Bankautomat_von_Nixdorf.jpg)*
 
@@ -79,7 +91,13 @@ Banknot, para birimi yasasından sonra yetkili bankalar tarafından tedavüle ç
 
 **Maddenin ana başlıkları:** Banknotun tarihi · Materyal · Güvenlik · Banknotla ilgili kitaplar
 
-**Komşu kavramlar:** [Faiz](https://tr.wikipedia.org/wiki/Faiz) · [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) · [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) · [Döviz](https://tr.wikipedia.org/wiki/D%C3%B6viz) · [17. yüzyıl](https://tr.wikipedia.org/wiki/17._y%C3%BCzy%C4%B1l)
+**Komşu kavramlar:**
+
+- [Faiz](https://tr.wikipedia.org/wiki/Faiz) — Faiz, ekonomi biliminde iki anlamda kullanılmaktadır.
+- [Altın](https://tr.wikipedia.org/wiki/Alt%C4%B1n) — Altın, kimyasal bir elementtir; kimyasal sembolü Au (Latince aurum'dan), atom numarası 79'dur.
+- [Gümüş](https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F) — Gümüş, elementlerin periyodik tablosunda simgesi Ag (Ag sembolü Latince argentum kelimesinden gelir) olan, beyaz, parlak, değerli bir metalik element.
+- [Döviz](https://tr.wikipedia.org/wiki/D%C3%B6viz) — Döviz, dar anlamda (çek, poliçe gibi) yabancı parayı temsil eden belgeler.
+- [17. yüzyıl](https://tr.wikipedia.org/wiki/17._y%C3%BCzy%C4%B1l) — 17. yüzyıl, milâdî takvime göre 1 Ocak 1601 ile 31 Aralık 1700 günleri arasındaki zaman dilimi olarak kabul edilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Banknot) · CC BY-SA 4.0 — Görsel: Jacob Cornelisz. van Neck (Necq) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg)*
 
@@ -95,7 +113,9 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 
 **Maddenin ana başlıkları:** Sigortanın işleyişi · Tarihçe · Konservasyon
 
-**Komşu kavramlar:** [Risk](https://tr.wikipedia.org/wiki/Risk)
+**Komşu kavramlar:**
+
+- [Risk](https://tr.wikipedia.org/wiki/Risk) — Risk veya riziko, bir olayın gerçekleşme olasılığı ve olaydan etkilenme olanağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sigorta) · CC BY-SA 4.0 — Görsel: Internet Archive Book Images · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg)*
 

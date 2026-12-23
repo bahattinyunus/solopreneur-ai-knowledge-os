@@ -42,7 +42,13 @@ Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tas
 
 **Maddenin ana başlıkları:** Tarihi · Uygulama · Hukuki Konular · 1950'den Sonraki Tarihi · Algoritmalara eleştirel yaklaşımlar · Önemli algoritma türleri
 
-**Komşu kavramlar:** [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) · [Programlama](https://tr.wikipedia.org/wiki/Programlama) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili)
+**Komşu kavramlar:**
+
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) — Bilgisayar bilimi, bilgisayarların tasarımı ve kullanımı için temel oluşturan teori, deney ve mühendislik çalışmasıdır.
+- [Programlama](https://tr.wikipedia.org/wiki/Programlama) — Programlama ya da diğer adı ile yazılımlama (İngilizce: programming), bilgisayarın donanıma nasıl davranacağını anlatan, bilgisayara yön veren komutlar, kelimeler, aritmetik işlemlerdir.
+- [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Algoritma) · CC BY-SA 4.0 — Görsel: Arthur Baelde · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GCD_through_successive_subtractions.svg)*
 
@@ -56,7 +62,13 @@ Algokrasi (Algoritma ile yönetim), özellikle yapay zeka ve blok zinciri gibi t
 
 Algoritma ile yönetim, e-devlet literatüründe ve geleneksel kamu yönetimi uygulamalarında yer almayan yeni zorluklar ortaya çıkarmaktadır. Bazı kaynaklar, bilginin etkin kullanımıyla hükmeden varsayımsal bir hükûmet biçimi olan siberokrasi ile algoritmik yönetim arasında bir ilişki kurar, ancak algoritmalar bilgiyi işlemenin tek yolu değildir. Nello Cristianini ve Teresa Scantamburlo, bir insan toplumu ile belirli düzenleme algoritmalarının (itibara dayalı puanlama gibi) birleşiminin bir sosyal makine oluşturduğunu savunur.
 
-**Komşu kavramlar:** [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Yönetim](https://tr.wikipedia.org/wiki/Y%C3%B6netim) · [Yapay zeka](https://tr.wikipedia.org/wiki/Yapay_zeka) · [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) · [Yargı](https://tr.wikipedia.org/wiki/Yarg%C4%B1)
+**Komşu kavramlar:**
+
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [Yönetim](https://tr.wikipedia.org/wiki/Y%C3%B6netim) — Bir devletin yönetimi, devleti kontrol eden idari bürokrasi içinde yer alan yasamacılar, idareciler ve hakimlere karşılık gelir.
+- [Yapay zeka](https://tr.wikipedia.org/wiki/Yapay_zeka) — Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.
+- [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) — Blok zinciri, blokzincir ya da özgün İngilizce tabiriyle blockchain, kriptografi kullanılarak bağlanan ve güvenli hale getirilen, bloklar adı verilen, sürekli büyüyen bir kayıt listesidir.
+- [Yargı](https://tr.wikipedia.org/wiki/Yarg%C4%B1) — Yargı (yargı kolu veya yargı sistemi olarak da bilinir), yasal anlaşmazlıkları/uyuşmazlıkları karara bağlayan ve yasal davalarda yasayı yorumlayan, savunan ve uygulayan mahkemeler sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Algokrasi) · CC BY-SA 4.0 — Görsel: Geysirhead · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AlgorithmicGovernance.svg)*
 
@@ -72,7 +84,9 @@ Süreç akışını belgelemek için oluşturulan ilk metot olan "akış süreç
 
 **Maddenin ana başlıkları:** Tarihi
 
-**Komşu kavramlar:** [Algoritma](https://tr.wikipedia.org/wiki/Algoritma)
+**Komşu kavramlar:**
+
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9F_%C5%9Femas%C4%B1) · CC BY-SA 4.0 — Görsel: ImYourTurboLover · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Total_Eclipse_of_the_Heart_flowchart_lyrics.png)*
 
@@ -90,7 +104,9 @@ E-Devlet, bilgi ve iletişim teknolojileri aracılığıyla ayakta duracak olan 
 
 **Maddenin ana başlıkları:** Kavramın yazımı · Kavramın ana kategorileri · İyimser ve kötümser yaklaşımlar
 
-**Komşu kavramlar:** [Kamu yönetimi](https://tr.wikipedia.org/wiki/Kamu_y%C3%B6netimi)
+**Komşu kavramlar:**
+
+- [Kamu yönetimi](https://tr.wikipedia.org/wiki/Kamu_y%C3%B6netimi) — Kamu yönetimi, işlevsel anlamda kamu politikaları belirleme ve uygulama, yapısal anlamda ise devletin örgütsel yapısını ifade eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/E-devlet) · CC BY-SA 4.0 — Görsel: Ahmed aboelfotoh22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Egyptian_E-government_portal.png)*
 

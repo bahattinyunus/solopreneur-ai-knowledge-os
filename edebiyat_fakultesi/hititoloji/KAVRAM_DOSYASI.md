@@ -44,7 +44,13 @@ MÖ 3000 yıllarında pek iyi bilinmeyen nedenlerden ötürü Karadeniz'in kuzey
 
 **Maddenin ana başlıkları:** Etimoloji · Keşfi · Tarihçe · Sanat · Dil ve yazı · Kanunlar · Din · Eski Ahit ve Hititler
 
-**Komşu kavramlar:** [Batı Asya](https://tr.wikipedia.org/wiki/Bat%C4%B1_Asya) · [Tunç Çağı](https://tr.wikipedia.org/wiki/Tun%C3%A7_%C3%87a%C4%9F%C4%B1) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [Karadeniz](https://tr.wikipedia.org/wiki/Karadeniz) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye)
+**Komşu kavramlar:**
+
+- [Batı Asya](https://tr.wikipedia.org/wiki/Bat%C4%B1_Asya) — Batı Asya, Asya'nın en batıdaki bölgesidir. Anadolu, Arap Yarımadası, İran, Mezopotamya, Levant bölgesi, Kıbrıs adası, Sina Yarımadası ve Transkafkasya'yı (kısmen) kapsamaktadır.
+- [Tunç Çağı](https://tr.wikipedia.org/wiki/Tun%C3%A7_%C3%87a%C4%9F%C4%B1) — Tunç Çağı veya Bronz Çağı, bölgeden bölgeye fark etmekle birlikte yaklaşık olarak MÖ 3300'den MÖ 1200'e kadar süren, bronz kullanımı, bazı bölgelerde yazı'nın varlığı ve diğer erken kentsel uygarlığın özellikleriyle…
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [Karadeniz](https://tr.wikipedia.org/wiki/Karadeniz) — Karadeniz (Bulgarca: Черно море (Çerno more); Rumence: Marea Neagră; Rusça: Чёрное море (Çyornoye more); Ukraynaca: Чорне море (Çorne more); Gürcüce: შავი ზღვა (Şavi Zğva); Abhazca: Амшын Еиқәа (Amşın Eyk'wa);…
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hititler) · CC BY-SA 4.0 — Görsel: Ennomus · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Empire_of_the_Hitties.png)*
 
@@ -64,7 +70,13 @@ Kent yaklaşık olarak 2 kilometrekarelik dağlık bir arazide inşa edilmiştir
 
 **Maddenin ana başlıkları:** Hattuşaş Antik Kenti · Hattuşaş'ta Ortaya Çıkarılan Şehir Katmanları · Aşağı Şehir · Yukarı Şehir · Büyük Kale · Yazılıkaya · Hattuşaş'ta Tapınaklardan Ele Geçirilen Antik Eserler
 
-**Komşu kavramlar:** [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) · [Hititler](https://tr.wikipedia.org/wiki/Hititler) · [Geç Tunç Çağı](https://tr.wikipedia.org/wiki/Ge%C3%A7_Tun%C3%A7_%C3%87a%C4%9F%C4%B1) · [Boğazkale](https://tr.wikipedia.org/wiki/Bo%C4%9Fazkale) · [Yerleşim yeri](https://tr.wikipedia.org/wiki/Yerle%C5%9Fim_yeri)
+**Komşu kavramlar:**
+
+- [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) — Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tunç Çağı'nda Anadolu'da yaşamış Hititlerin veya dillerinde kendilerine verdikleri isimleri ile Neşalıların konuşmuş olduğu, Hint-Avrupa dillerinin…
+- [Hititler](https://tr.wikipedia.org/wiki/Hititler) — Hititler veya Etiler, Batı Asya'da Tunç Çağı'nın ilk büyük medeniyetlerinden birini kuran Anadolulu, Hint-Avrupa halkıdır.
+- [Geç Tunç Çağı](https://tr.wikipedia.org/wiki/Ge%C3%A7_Tun%C3%A7_%C3%87a%C4%9F%C4%B1) — Geç Tunç Çağı, MÖ 1550 ve 1200 arası döneme verilen ad.
+- [Boğazkale](https://tr.wikipedia.org/wiki/Bo%C4%9Fazkale) — Boğazkale, Çorum ilinin bir ilçesidir ancak İç Anadolu Bölgesi'nde yer alır.
+- [Yerleşim yeri](https://tr.wikipedia.org/wiki/Yerle%C5%9Fim_yeri) — Yerleşim yeri, coğrafya, istatistik ve arkeolojide insanların içinde yaşadığı bir topluluktur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hattu%C5%9Fa) · CC BY-SA 4.0 — Görsel: Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lion_Gate,_Hattusa_13_(cropped).jpg)*
 
@@ -82,7 +94,13 @@ Dil, Çek bilim insanı Bedřich Hrozný'nin çalışmaları sonunda çözümlen
 
 **Maddenin ana başlıkları:** Dilin çözülmesi · Yazı sistemi
 
-**Komşu kavramlar:** [Tunç Çağı](https://tr.wikipedia.org/wiki/Tun%C3%A7_%C3%87a%C4%9F%C4%B1) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [Hititler](https://tr.wikipedia.org/wiki/Hititler) · [Hint-Avrupa dilleri](https://tr.wikipedia.org/wiki/Hint-Avrupa_dilleri) · [Ölü dil](https://tr.wikipedia.org/wiki/%C3%96l%C3%BC_dil)
+**Komşu kavramlar:**
+
+- [Tunç Çağı](https://tr.wikipedia.org/wiki/Tun%C3%A7_%C3%87a%C4%9F%C4%B1) — Tunç Çağı veya Bronz Çağı, bölgeden bölgeye fark etmekle birlikte yaklaşık olarak MÖ 3300'den MÖ 1200'e kadar süren, bronz kullanımı, bazı bölgelerde yazı'nın varlığı ve diğer erken kentsel uygarlığın özellikleriyle…
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [Hititler](https://tr.wikipedia.org/wiki/Hititler) — Hititler veya Etiler, Batı Asya'da Tunç Çağı'nın ilk büyük medeniyetlerinden birini kuran Anadolulu, Hint-Avrupa halkıdır.
+- [Hint-Avrupa dilleri](https://tr.wikipedia.org/wiki/Hint-Avrupa_dilleri) — Hint-Avrupa dil ailesi, yüzlerce dil ve lehçe içeren dünyanın en büyük dil ailesi.
+- [Ölü dil](https://tr.wikipedia.org/wiki/%C3%96l%C3%BC_dil) — Ölü dil, daha önce konuşulmuş olup artık konuşanı kalmayan dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) · CC BY-SA 4.0 — Görsel: Mx. Granger · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hittite_Cuneiform_Tablet-_Legal_Deposition(%3F).jpg)*
 
@@ -106,7 +124,13 @@ Hitit versiyonu, şu anda Türkiye'de bulunan Hitit başkenti Hattuşa'da bulunm
 
 **Maddenin ana başlıkları:** Öncesi · İçeriği · Analiz ve teoriler · Antlaşmanın amacı · Sonuçları ve önemi
 
-**Komşu kavramlar:** [Antik Yakın Doğu](https://tr.wikipedia.org/wiki/Antik_Yak%C4%B1n_Do%C4%9Fu) · [II. Ramses](https://tr.wikipedia.org/wiki/II._Ramses) · [III. Hattuşili](https://tr.wikipedia.org/wiki/III._Hattu%C5%9Fili) · [Teb](https://tr.wikipedia.org/wiki/Teb) · [Ramesseum](https://tr.wikipedia.org/wiki/Ramesseum)
+**Komşu kavramlar:**
+
+- [Antik Yakın Doğu](https://tr.wikipedia.org/wiki/Antik_Yak%C4%B1n_Do%C4%9Fu) — Antik Yakın Doğu, modern Orta Doğu, Mezopotamya (modern Irak, Türkiye'nin güneydoğusu ile Suriye'nin kuzeydoğusu), antik Mısır, antik İran (Elam, Medya, Fars Eyaleti, Part İmparatorluğu ve Anadolu) ve Levant (modern…
+- [II. Ramses](https://tr.wikipedia.org/wiki/II._Ramses) — II. Ramses (MÖ 1303 – MÖ 1212), Mısır'ın 19. Hanedanının üçüncü firavunuydu.
+- [III. Hattuşili](https://tr.wikipedia.org/wiki/III._Hattu%C5%9Fili) — III. Hattuşili (Hattušili), yaklaşık MÖ 1267-1237 tarihleri arasında hüküm sürmüş Hitit kralıdır.
+- [Teb](https://tr.wikipedia.org/wiki/Teb) — Teb, Thebes, Thebai (Grekçe: Θῆβαι, romanize: Thēbai) veya Mısır dildeki adıyla Waset, Nil Nehrinin kıyılarına kurulmuş ve Akdeniz'in yaklaşık olarak 800 km güneyinde yer alan Antik Mısır'ın önemli şehirlerinden biridir.
+- [Ramesseum](https://tr.wikipedia.org/wiki/Ramesseum) — Ramesseum, firavun II. Ramses'in anıt tapınağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kade%C5%9F_Antla%C5%9Fmas%C4%B1) · CC BY-SA 4.0 — Görsel: Olaf Tausch · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karnak_%C3%84gyptisch-Hethitischer_Friedensvertrag_06.jpg)*
 

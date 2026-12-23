@@ -40,7 +40,13 @@ Kur'an'ın, Müslümanlar tarafından Tanrı'nın gerçek ve nihai sözü olduğ
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · İçeriği ve yorumlanması · Bilimlerle ilgisi · İslam toplumundaki yeri · Metin ve düzenlemeler · Edebî eser olarak özellikleri · En eski Kur'an'lar
 
-**Komşu kavramlar:** [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Müslüman](https://tr.wikipedia.org/wiki/M%C3%BCsl%C3%BCman) · [Allah](https://tr.wikipedia.org/wiki/Allah) · [Cebrâil](https://tr.wikipedia.org/wiki/Cebr%C3%A2il) · [Melek](https://tr.wikipedia.org/wiki/Melek)
+**Komşu kavramlar:**
+
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Müslüman](https://tr.wikipedia.org/wiki/M%C3%BCsl%C3%BCman) — Müslüman, İslam dinine mensup kişi demektir.
+- [Allah](https://tr.wikipedia.org/wiki/Allah) — Allah (Arapça: الله, romanize: İbrahimî dinlerin kitaplarında Tanrı kişileştirilmiş bir yaratıcıdır.
+- [Cebrâil](https://tr.wikipedia.org/wiki/Cebr%C3%A2il) — Cebrâil (Arapça: جبرائيل, romanize: Jibrāʾīl) veya Gabriel, İbrahimî dinlerde Tanrı'nın mesaj ve emirlerini vahiy yoluyla peygamberlere ulaştıran ve ilk olarak Tanah'da tanımlanmış bir başmelektir.
+- [Melek](https://tr.wikipedia.org/wiki/Melek) — Melek (Arapça: ملاك, İbranice: מלאך, Latince: Angelus, Yunanca: Άγγελος), dinî bir terim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kur%27an) · CC BY-SA 4.0 — Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg)*
 
@@ -58,7 +64,13 @@ Etik farklı disiplinlerdeki pek çok konuyu ve tartışmayı da kapsar. Antropo
 
 **Maddenin ana başlıkları:** Tarihsel gelişimi ve farklı ahlak anlayışları · Uygulamalı etik · Dinî etik · Erdemler etiği · Felsefe açısından etik · Etik felsefesinde temel teoriler
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Ethos](https://tr.wikipedia.org/wiki/Ethos) · [Antropoloji](https://tr.wikipedia.org/wiki/Antropoloji) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Ethos](https://tr.wikipedia.org/wiki/Ethos) — Ethos (Yunanca: ἔθος yahut ἦθος "Alışkanlık, gelenek, örf, adet, karakter"), bir toplum ya da bir kişinin geleneksel anlamdaki eğilimi ve duruşu.
+- [Antropoloji](https://tr.wikipedia.org/wiki/Antropoloji) — Antropoloji ya da insan bilimi, geçmiş ve günümüz topluluklarında yaşayan insanların çeşitli yönlerini inceleyen bilim dalı.
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Etik) · CC BY-SA 4.0 — Görsel: Edal Anton Lefterov · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rage-and-anger-fresco.jpg)*
 
@@ -80,7 +92,13 @@ Osmanlıda sultanlar adına yaptırılan büyük camilere selatin camileri denir
 
 **Maddenin ana başlıkları:** Etimoloji · Tarih · İlk camiler · Cami terimleri · Cami özellikleri · Cami mühendisliği · Türkiye'de camiler · Resimler
 
-**Komşu kavramlar:** [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) · [Mescit](https://tr.wikipedia.org/wiki/Mescit) · [Kur'an](https://tr.wikipedia.org/wiki/Kur%27an) · [Namaz](https://tr.wikipedia.org/wiki/Namaz) · [Hadis](https://tr.wikipedia.org/wiki/Hadis)
+**Komşu kavramlar:**
+
+- [İslam](https://tr.wikipedia.org/wiki/%C4%B0slam) — İslam (Arapça: اَلْإِسْلَامُ, romanize: İslam inancına göre İslam'ın kutsal kitabı olan Kur'an'ı oluşturan ayetler ve sureler, Cebrâil isimli melek aracılığıyla, ilki 610 yılında olmak üzere sözlü olarak Muhammed'e…
+- [Mescit](https://tr.wikipedia.org/wiki/Mescit) — Mescit (Arapça: مسجد‎), namaz kılınan küçük cami veya namaz kılma yeridir.
+- [Kur'an](https://tr.wikipedia.org/wiki/Kur%27an) — Kur'an (Arapça: القرآن) veya Müslümanlarca kullanılan adıyla Kur'an-ı Kerim (Arapça: قُرْآنِ کَرٖیمْ), Müslüman inancına göre, yaklaşık 23 yıllık bir süreçte âyetleri Allah tarafından Cebrâil adındaki melek…
+- [Namaz](https://tr.wikipedia.org/wiki/Namaz) — Namaz (Arapça: صلاة, romanize: salah aynı zamanda salat olarakta telaffuz edilir), İslâm'ın şartlarından biri olarak kabul edilen bir ibadettir.
+- [Hadis](https://tr.wikipedia.org/wiki/Hadis) — Hadis (Arapça: حَدِيث), Muhammed'e atfedilen ve onun sözleri, fiilleri, onaylamaları ve sıfatlarını içeren bilgilerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Cami) · CC BY-SA 4.0 — Görsel: King Eliot · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Masjid_e_Nabawi_Interior_2.jpg)*
 

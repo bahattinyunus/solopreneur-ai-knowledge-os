@@ -44,7 +44,13 @@ Dao Kozmogonisi'ni temel alan GÇT'nin kökleri şamanik, göçebe, Avcı-Toplay
 
 **Maddenin ana başlıkları:** Çin Tıbbı'nda Kuramlar, İlkeler ve Yöntemler · Çin Tıbbı ve Modern Bilim/Tıp Tartışmaları · Tarihçe · Akupunktur ve moksibüsyon
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Sinosfer](https://tr.wikipedia.org/wiki/Sinosfer) · [Akupunktur](https://tr.wikipedia.org/wiki/Akupunktur) · [Çigong](https://tr.wikipedia.org/wiki/%C3%87igong)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Sinosfer](https://tr.wikipedia.org/wiki/Sinosfer) — Sinosfer veya Doğu Asya kültürel alanı, Doğu ve Güneydoğu Asya'daki edebi gelenekler ve dinler de dahil olmak üzere tarihsel olarak Çin kültüründen etkilenen uluslardır.
+- [Akupunktur](https://tr.wikipedia.org/wiki/Akupunktur) — Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalları üzerinde yer alan özel gözelerin yine GÇT kuramları doğrultusunda iğne, moksa veya masaj yöntemleriyle uyarılarak ilgili organlardaki…
+- [Çigong](https://tr.wikipedia.org/wiki/%C3%87igong) — Çigong veya Çikung (Pinyin: Qìgōng, Geleneksel Çince: 氣功) belirli fiziksel duruşlar ve beden hareketlerini, dikkat ve nefes ile birlikte kullanarak Çin Tıbbı'na göre tanımlanmış beden organ ve kanallarında enerji…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1) · CC BY-SA 4.0 — Görsel: Félix An · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NanningTianchiShanPharmacy.jpg)*
 
@@ -60,7 +66,13 @@ Bitki bilimi terimi, açık ara farkla en yaygın olarak kullanılan maddeler bi
 
 Geleneksel Çin bitkisel tedavisinin etkinliğine ilişkin araştırmalar düşük kalitededir ve çoğu zaman çok az veya hiç kesin etkinlik kanıtı olmaksızın önyargı ile lekelenmiştir. Bir dizi potansiyel olarak toksik Çin bitkisi hakkında endişeler bulunmaktadır.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Geleneksel Çin tıbbı](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1) · [Bitkisel tedavi](https://tr.wikipedia.org/wiki/Bitkisel_tedavi)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Geleneksel Çin tıbbı](https://tr.wikipedia.org/wiki/Geleneksel_%C3%87in_t%C4%B1bb%C4%B1) — Geleneksel Çin Tıbbı (GÇT), (Klasik Çin Tıbbı veya Çin Tıbbı da denir) (Çince (basitleştirilmiş): 中医学; Çince (geleneksel): 中醫學; pinyin: Zhōngyī xué), Antik Çin'de ortaya çıkıp günümüze dek süregelen ve Doğu Asya'da…
+- [Bitkisel tedavi](https://tr.wikipedia.org/wiki/Bitkisel_tedavi) — Fitoterapi, bitkilerle doğal tedavi anlamına gelmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_bitki_bilimi) · CC BY-SA 4.0 — Görsel: Vberger · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_traditionnal_medecine_market_(20).JPG)*
 
@@ -80,7 +92,13 @@ Li's work contained errors and mistakes due to his limited scientific knowledge 
 
 **Maddenin ana başlıkları:** Name · History · Contents · Errors · Evaluation · Translations
 
-**Komşu kavramlar:** [Materia medica](https://en.wikipedia.org/wiki/Materia_medica) · [Chinese herbology](https://en.wikipedia.org/wiki/Chinese_herbology) · [Li Shizhen](https://en.wikipedia.org/wiki/Li_Shizhen) · [Ming dynasty](https://en.wikipedia.org/wiki/Ming_dynasty) · [Nanjing](https://en.wikipedia.org/wiki/Nanjing)
+**Komşu kavramlar:**
+
+- [Materia medica](https://en.wikipedia.org/wiki/Materia_medica) — Materia medica (lit.: 'medical material/substance') is a Latin term from the history of pharmacy for the body of collected knowledge about the therapeutic properties of any substance used for healing (i.e.,…
+- [Chinese herbology](https://en.wikipedia.org/wiki/Chinese_herbology) — Chinese herbology or Chinese materia medica (traditional Chinese: 中藥學; simplified Chinese: 中药学; pinyin: zhōngyào xué; lit. 'Chinese medication study') is the theory of traditional Chinese pharmacotherapy, which…
+- [Li Shizhen](https://en.wikipedia.org/wiki/Li_Shizhen) — Li Shizhen (3 July 1518 – 1593), courtesy name Dongbi, was a Chinese acupuncturist, herbalist, naturalist, pharmacologist, physician, and writer of the Ming dynasty.
+- [Ming dynasty](https://en.wikipedia.org/wiki/Ming_dynasty) — The Ming dynasty, officially the Great Ming, was an imperial dynasty of China that ruled from 1368 to 1644, following the collapse of the Mongol-led Yuan dynasty.
+- [Nanjing](https://en.wikipedia.org/wiki/Nanjing) — Nanjing is the capital of Jiangsu province in China.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Bencao_Gangmu) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bencao_Gangmu0_33-36.jpg)*
 
@@ -96,7 +114,13 @@ Kullanımı tarım öncesi toplumlara kadar uzandığı bilinen kuramın yazıl�
 
 **Maddenin ana başlıkları:** Her kutup birbirine karşıttır · Kutuplar birbirine bağımlıdır ve birbirine dönüşürler · Kutuplar karşılıklı olarak üreten-tüketen veya destekleyen-kısıtlayan ilişkisi içindedir · Kutuplar karşıtını kesin olarak kendi içinde barındırır · Kutuplar kendi içlerinde de sonsuz alt kutupları barındırır · Yin-Yang imgesinin anlamı
 
-**Komşu kavramlar:** [Yin ile Yang](https://tr.wikipedia.org/wiki/Yin_ile_Yang) · [Klasik Çince](https://tr.wikipedia.org/wiki/Klasik_%C3%87ince) · [Avcı-toplayıcı](https://tr.wikipedia.org/wiki/Avc%C4%B1-toplay%C4%B1c%C4%B1) · [Yi Çing](https://tr.wikipedia.org/wiki/Yi_%C3%87ing) · [Çin tıbbı](https://tr.wikipedia.org/wiki/%C3%87in_t%C4%B1bb%C4%B1)
+**Komşu kavramlar:**
+
+- [Yin ile Yang](https://tr.wikipedia.org/wiki/Yin_ile_Yang) — Yin ile yang, yin ve yang ya da yin-yang (Basitleştirilmiş Çince'de: 阴阳, Klasik Çince'de 陰陽) kuramı ve ilkeleri, bütün evrenin işleyişini ve hareketini açıklar.
+- [Klasik Çince](https://tr.wikipedia.org/wiki/Klasik_%C3%87ince) — Klasik Çince ya da Edebî Çince (Çince: 文言文; pinyin: Wényánwén, "edebî dil yazısı"), İlkbahar ve Sonbahar Dönemi'nin sonundan Han Hanedanı'nın sonuna kadar yazılan klasik edebiyatın dilidir.
+- [Avcı-toplayıcı](https://tr.wikipedia.org/wiki/Avc%C4%B1-toplay%C4%B1c%C4%B1) — Avcı ve toplayıcı, kültüre alınmış bitkilerin tarımını yapan ya da evcilleştirilmiş hayvanları yetiştiren toplumların aksine, tarım ve hayvancılıkla uğraşmayan, yabani bitkileri toplayıp yabani hayvanları avlayan…
+- [Yi Çing](https://tr.wikipedia.org/wiki/Yi_%C3%87ing) — Yi Jing, (Çince: 易經, Pinyin: Yì Jīng; Wade–Giles: I Ching) Değişimler Kitabı/Klasiği, en eski antik Çin klasik metinlerinden biridir.
+- [Çin tıbbı](https://tr.wikipedia.org/wiki/%C3%87in_t%C4%B1bb%C4%B1) — Geleneksel Çin Tıbbı (GÇT), (Klasik Çin Tıbbı veya Çin Tıbbı da denir) (Çince (basitleştirilmiş): 中医学; Çince (geleneksel): 中醫學; pinyin: Zhōngyī xué), Antik Çin'de ortaya çıkıp günümüze dek süregelen ve Doğu Asya'da…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yin_ile_yang) · CC BY-SA 4.0 — Görsel: Klem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yin_and_Yang_symbol.svg)*
 

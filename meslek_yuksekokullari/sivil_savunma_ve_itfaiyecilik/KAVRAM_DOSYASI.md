@@ -46,7 +46,11 @@ Yangınlar üç bileşenin bir araya gelip ateşin oluşması ve bu ateşin kont
 
 **Maddenin ana başlıkları:** Görevleri
 
-**Komşu kavramlar:** [Acil durum](https://tr.wikipedia.org/wiki/Acil_durum) · [Arama-kurtarma](https://tr.wikipedia.org/wiki/Arama-kurtarma) · [Kamu güvenliği](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Acil durum](https://tr.wikipedia.org/wiki/Acil_durum) — Acil durum, hemen müdahale ya da reaksiyon gerektiren, beklenmeyen ve ciddi olay ya da durum.
+- [Arama-kurtarma](https://tr.wikipedia.org/wiki/Arama-kurtarma) — Arama-kurtarma, herhangi bir doğal ya da insan kaynaklı acil durum veya afet esnasında, acil yardıma ihtiyacı olan kimselerin yerini tespit etme, gerekirse ilk yardım uygulama ve daha kapsamlı yardım alabilecekleri…
+- [Kamu güvenliği](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi) — Kamu güvenliği, vatandaşların, örgütlerin ve kurumların refahını tehditlere karşı korunmasını sağlayan bir hükûmet işlevidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0tfaiyeci) · CC BY-SA 4.0 — Görsel: DallasPenner · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FiremenFightBurningBarn.jpg)*
 
@@ -60,7 +64,12 @@ Yangınlar üç bileşenin bir araya gelip ateşin oluşması ve bu ateşin kont
 
 Birçok itfaiye aracı, yangın söndürme gereksinimleri için daha da yükseltilen ve özelleştirilen ticari araç şasisine dayanmaktadır. Normalde sirenler, acil durum araç aydınlatması ile iki yönlü telsizler ve mobil bilgisayar teknolojisi gibi iletişim ekipmanlarıyla donatılmıştır.
 
-**Komşu kavramlar:** [İtfaiye](https://tr.wikipedia.org/wiki/%C4%B0tfaiye) · [Kamyon](https://tr.wikipedia.org/wiki/Kamyon) · [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar)
+**Komşu kavramlar:**
+
+- [İtfaiye](https://tr.wikipedia.org/wiki/%C4%B0tfaiye) — İtfaiye, yangın söndürme işlemi ve bu işlemi yapan kuruluşa verilen genel addır.
+- [Kamyon](https://tr.wikipedia.org/wiki/Kamyon) — Kamyon, ağır yük taşımaya yarayan motorlu araçtır.
+- [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) — Yangın, maddenin ısı ve oksijenle birleşmesi sonucu oluşan yanma reaksiyonlarının kontrol dışına çıkması durumudur.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0tfaiye_arac%C4%B1) · CC BY-SA 4.0 — Görsel: William Murphy · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg)*
 
@@ -78,7 +87,11 @@ Barış zamanında da doğal afetlerle, büyük yangınlara karşı halkın can 
 
 Sivil koruma, (İngilizce: civil protection) bir ülkenin nüfusunu ve temel altyapısını, olağanüstü durumlarda (her türlü doğal afetler, savaş ve büyük çaplı acil durumlar) karşısında korumak amacıyla organize edilen kapsamlı ve çok disiplinli sistemin adıdır. Sivil koruma, sadece müdahale değil; aynı zamanda risk önleme, hazırlık, müdahale ve iyileştirme süreçlerini de içerir. Bu sistemin temel amacı; can kayıplarını ve maddi zararları en aza indirmek, halkı doğru ve zamanında bilgilendirmek, gerekli tahliye ve kurtarma faaliyetlerini koordine etmek ve olay sonrası toparlanma sürecini hızlandırmaktır.
 
-**Komşu kavramlar:** [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) — I. Dünya Savaşı, 28 Temmuz 1914 tarihinde başlayıp 11 Kasım 1918 tarihinde sona eren Avrupa merkezli küresel bir savaştır.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sivil_savunma) · CC BY-SA 4.0 — Görsel: Shorepine · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:International_distinctive_sign_of_Civil_Defense_(roundel).svg)*
 
@@ -94,7 +107,11 @@ Yangın söndürücü, genellikle acil durumlarda küçük yangınları söndür
 
 Bilinen ilk yangın söndürücü, 1723'te İngiltere'de Ambrose Godfrey tarafından patentlendi.
 
-**Komşu kavramlar:** [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) · [Basınçlı kazan](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7l%C4%B1_kazan) · [Nitrojen](https://tr.wikipedia.org/wiki/Nitrojen)
+**Komşu kavramlar:**
+
+- [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) — Yangın, maddenin ısı ve oksijenle birleşmesi sonucu oluşan yanma reaksiyonlarının kontrol dışına çıkması durumudur.
+- [Basınçlı kazan](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7l%C4%B1_kazan) — Basınçlı kap, içinde ortam basıncından farklı bir basınçta sıvı veya gaz madde tutmak için tasarlanmış bir tanktır.
+- [Nitrojen](https://tr.wikipedia.org/wiki/Nitrojen) — Azot ya da nitrojen, simgesi N olan bir element olup atom numarası 7'dir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yang%C4%B1n_s%C3%B6nd%C3%BCr%C3%BCc%C3%BC) · CC BY-SA 4.0 — Görsel: z22 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wheeled_fire_extinguisher.jpg)*
 

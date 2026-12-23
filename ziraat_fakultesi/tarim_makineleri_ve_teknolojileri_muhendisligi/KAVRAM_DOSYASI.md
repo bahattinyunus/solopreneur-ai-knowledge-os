@@ -44,7 +44,13 @@ Traktör, tarla, bahçe, bağlarda ve şehirlerin parklarında kullanılan tarı
 
 Çalışma ilkesi otomobillerden pek farklı olmamasına karşın yine de karakteristik özellikleri vardır. Yerden oldukça yüksek dingillere oturtulmuş dar kesitli karoser, ön tekerlere oranla çok büyük derin yivleri olan arka tekerlekler en belirgin özellikleridir. Arka tekerleklerin bu şekli aracın her türlü arazi koşulunda ve yumuşak zeminde patinaj yapmadan ve devrilmeden çalışmasını sağlar. Bazı özel şartlara göre paletli traktörler de vardır. Paletler traktörün ağırlığını daha geniş bir alana yaydıklarından üzerinden geçtiği toprağın sıkışıp kalmasını önler ve traktörün toprağı daha iyi kavramasına yardımcı olur.
 
-**Komşu kavramlar:** [Tarla](https://tr.wikipedia.org/wiki/Tarla) · [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e) · [Pulluk](https://tr.wikipedia.org/wiki/Pulluk) · [Orak](https://tr.wikipedia.org/wiki/Orak) · [Mibzer](https://tr.wikipedia.org/wiki/Mibzer)
+**Komşu kavramlar:**
+
+- [Tarla](https://tr.wikipedia.org/wiki/Tarla) — Tarla, ekin yetiştirmek veya hayvancılık için kullanılan arazi alanıdır.
+- [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
+- [Pulluk](https://tr.wikipedia.org/wiki/Pulluk) — Saban, tarımda yararlanılan tarlayı ekme öncesi toprağı havalandırmakta kullanılan bir alettir.
+- [Orak](https://tr.wikipedia.org/wiki/Orak) — Orak, özellikle tarımda kullanılan yarım çember biçiminde yassı, ensiz ve keskin metal bir bıçakla, buna bağlı bir saptan oluşan ekin biçme aracıdır.
+- [Mibzer](https://tr.wikipedia.org/wiki/Mibzer) — Mibzer veya tohum ekici (Ayrıca çapa matkabı ve ekim makinesi de denir), tohum atmak için kullanılan bir tarım aletidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Trakt%C3%B6r) · CC BY-SA 4.0 — Görsel: Mulad · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ford_8N.jpg)*
 
@@ -66,7 +72,13 @@ Biçerdöverlerin icadı tarımın köklü bir biçimde değişmesini sağlamı�
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) · [Claas](https://tr.wikipedia.org/wiki/Claas) · [John Deere](https://tr.wikipedia.org/wiki/John_Deere) · [Massey Ferguson](https://tr.wikipedia.org/wiki/Massey_Ferguson) · [Fendt](https://tr.wikipedia.org/wiki/Fendt)
+**Komşu kavramlar:**
+
+- [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) — Tahıl ya da hububat genellikle buğdaygillerden hasat edilen ürünlere ve onların tohumlarına verilen addır.
+- [Claas](https://tr.wikipedia.org/wiki/Claas) — CLAAS KGaA mbH, Almanya merkezli bir tarım makineleri üreticisidir.
+- [John Deere](https://tr.wikipedia.org/wiki/John_Deere) — John Deere (7 Şubat 1804 - 17 Mayıs 1886) Amerikan traktör üreticisi Deere & Company markasının kurucusudur.
+- [Massey Ferguson](https://tr.wikipedia.org/wiki/Massey_Ferguson) — Massey Ferguson, 1847 yılında Daniel Massey tarafından Newcastle Ontario, Kanada'da “Massey Manufacturing Company” adıyla basit bir tarım aletleri tamir atölyesi olarak kurulan ve Alanson Harris tarafından kurulan “A.
+- [Fendt](https://tr.wikipedia.org/wiki/Fendt) — Fendt, genel merkezi Marktoberdorf, Almanya’da olan, ürün yelpazesinde traktör, biçerdöver, balya makinaları, teleskopik yükleyiciler ve sıralı ekim makinası bulunan 1930 yılında Xaver Fendt tarafından Almanya’nın…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver) · CC BY-SA 4.0 — Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corn_combine_harvest_with_grain_cart-4.jpg)*
 
@@ -84,7 +96,13 @@ Industry of Machinery and Tractors (IMT)
 
 **Maddenin ana başlıkları:** Tarihçe · En büyük üreticiler
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Çiftlik](https://tr.wikipedia.org/wiki/%C3%87iftlik) · [Traktör](https://tr.wikipedia.org/wiki/Trakt%C3%B6r) · [Biçerdöver](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver) · [Patoz](https://tr.wikipedia.org/wiki/Patoz)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Çiftlik](https://tr.wikipedia.org/wiki/%C3%87iftlik) — Çiftlik, insanların kırsal alan'da bitki ve hayvanları yetiştirip yararlandıkları işletme.
+- [Traktör](https://tr.wikipedia.org/wiki/Trakt%C3%B6r) — Traktör, tarla, bahçe, bağlarda ve şehirlerin parklarında kullanılan tarım aletlerine (pulluk, orak makinesi, mibzer, pülverizatör, ekin biçme makinesi vb.) çekicilik yapan kendinden itimli motoru olan kara taşıtıdır.
+- [Biçerdöver](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver) — Biçerdöver, tahıl hasadında kullanılan ve hasat ve harman işlerini aynı anda yapan bir tarım makinesidir.
+- [Patoz](https://tr.wikipedia.org/wiki/Patoz) — Patoz, tahılı döven, tohumları sap ve kabuğundan ayıran, tarım aletidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tar%C4%B1m_makineleri) · CC BY-SA 4.0 — Görsel: Bob Nichols · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agricultural_machinery.jpg)*
 
@@ -100,7 +118,12 @@ Saban, basit olarak kazma veya bahçıvan beline benzer bir alettir. Sabanlar, i
 
 **Maddenin ana başlıkları:** Pulluk
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Alet](https://tr.wikipedia.org/wiki/Alet) · [Kazma](https://tr.wikipedia.org/wiki/Kazma) · [Traktör](https://tr.wikipedia.org/wiki/Trakt%C3%B6r)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Alet](https://tr.wikipedia.org/wiki/Alet) — Alet, belirli bir işi yapmak için özel olarak üretilmiş, iş sürecinde kullanılan ancak tüketilmeyen nesnedir.
+- [Kazma](https://tr.wikipedia.org/wiki/Kazma) — Kazma, genellikle kazı yapmak için kullanılan T şeklinde bir el aletidir.
+- [Traktör](https://tr.wikipedia.org/wiki/Trakt%C3%B6r) — Traktör, tarla, bahçe, bağlarda ve şehirlerin parklarında kullanılan tarım aletlerine (pulluk, orak makinesi, mibzer, pülverizatör, ekin biçme makinesi vb.) çekicilik yapan kendinden itimli motoru olan kara taşıtıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Saban) · CC BY-SA 4.0 — Görsel: Ralf Roletschek · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:04-09-12-Schaupfl%C3%BCgen-Fahrenwalde-RalfR-IMG_1232.jpg)*
 

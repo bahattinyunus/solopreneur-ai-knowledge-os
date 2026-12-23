@@ -48,7 +48,13 @@ Adlandırmada iki ayrım öne çıkar. Birincisi, halk adı (English/İngiliz) i
 
 **Maddenin ana başlıkları:** Etimoloji ve adlandırma · Sınıflandırma · Tarihçe · Coğrafi dağılım · Fonoloji ve sesbilgisi · Lehçeler, aksanlar ve çeşitleri · Örnek yazı
 
-**Komşu kavramlar:** [Ana dili](https://tr.wikipedia.org/wiki/Ana_dili) · [Britanya Adaları](https://tr.wikipedia.org/wiki/Britanya_Adalar%C4%B1) · [Britanya İmparatorluğu](https://tr.wikipedia.org/wiki/Britanya_%C4%B0mparatorlu%C4%9Fu) · [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Ana dili](https://tr.wikipedia.org/wiki/Ana_dili) — Anadili, ilk dil, birinci dil, arter-dili veya kısaca L1, bir kişinin doğumundan itibaren maruz kaldığı ilk dil.
+- [Britanya Adaları](https://tr.wikipedia.org/wiki/Britanya_Adalar%C4%B1) — Britanya adaları, kıta Avrupasının kuzeybatısında Büyük Britanya, İrlanda ve altı binden fazla küçük adadan oluşan takımadadır.
+- [Britanya İmparatorluğu](https://tr.wikipedia.org/wiki/Britanya_%C4%B0mparatorlu%C4%9Fu) — Britanya İmparatorluğu (İngilizce: British Empire), Birleşik Krallık veya öncül devletleri tarafından yönetilen dominyonlar, sömürgeler, himayeler ve mandalar ile diğer bağımlı bölgelerden oluşmuş olan imparatorluktur.
+- [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) — Amerika Birleşik Devletleri (ABD), daha yaygın kullanılan adıyla Amerika veya Birleşik Devletler, Kuzey Amerika kıtasında Kanada ve Meksika arasında bulunan bir ülkedir.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · CC BY-SA 4.0 — Görsel: Source file: Canuckguy This file: Svenskbygderna (talk) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_language_distribution.svg)*
 
@@ -66,7 +72,13 @@ Cambridge 31 bağlı kolej ve 100'ü aşkın akademik departmanın altı okulda 
 
 **Maddenin ana başlıkları:** Tanınmışlık · Organizasyon ve yönetim · Önemli mezunlar
 
-**Komşu kavramlar:** [Cambridge](https://tr.wikipedia.org/wiki/Cambridge) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Birleşik Krallık](https://tr.wikipedia.org/wiki/Birle%C5%9Fik_Krall%C4%B1k) · [Oxford Üniversitesi](https://tr.wikipedia.org/wiki/Oxford_%C3%9Cniversitesi) · [Oxbridge](https://tr.wikipedia.org/wiki/Oxbridge)
+**Komşu kavramlar:**
+
+- [Cambridge](https://tr.wikipedia.org/wiki/Cambridge) — Cambridge, İngiltere'de bir şehirdir. Özellikle dünyanın en iyi beş üniversitesinden biri olan Cambridge Üniversitesi ile bilinir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Birleşik Krallık](https://tr.wikipedia.org/wiki/Birle%C5%9Fik_Krall%C4%B1k) — Birleşik Krallık, resmî adıyla Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı, Avrupa anakarasının kuzeybatı kıyılarında, Kuzeybatı Avrupa'da egemen bir ülkedir.
+- [Oxford Üniversitesi](https://tr.wikipedia.org/wiki/Oxford_%C3%9Cniversitesi) — Oxford Üniversitesi (İngilizce: University of Oxford), Birleşik Krallık'ta İngiltere'nin Oxford kentinde bulunan bir üniversitedir.
+- [Oxbridge](https://tr.wikipedia.org/wiki/Oxbridge) — Oxbridge, İngiltere'deki Oxford Üniversitesi ve Cambridge Üniversitesi için kullanılan ortak bir kelimedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Cambridge_%C3%9Cniversitesi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_University_of_Cambridge.svg)*
 
@@ -78,7 +90,10 @@ Cambridge 31 bağlı kolej ve 100'ü aşkın akademik departmanın altı okulda 
 
 Standart test, test türüdür. Standart bir biçimde yönetilir ve puanlanır. Standartlaştırılmış testlerin zaman sınırlı testler, çoktan seçmeli testler, akademik testler veya çok sayıda sınav katılımcısına verilen testler olması gerekmez. Birçok ülkelerin eğitim sistemlerinde uygulanmaktadır.
 
-**Komşu kavramlar:** [Test](https://tr.wikipedia.org/wiki/Test) · [Çoktan seçmeli](https://tr.wikipedia.org/wiki/%C3%87oktan_se%C3%A7meli)
+**Komşu kavramlar:**
+
+- [Test](https://tr.wikipedia.org/wiki/Test) — Test, bir kişi ya da öbeğin bilgi birikimi ve diğer becerilerini ölçmeye yarayan araç
+- [Çoktan seçmeli](https://tr.wikipedia.org/wiki/%C3%87oktan_se%C3%A7meli) — Çoktan seçmeli, objektif bir eğitimsel değerlendirme şeklidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Standart_test) · CC BY-SA 4.0 — Görsel: The original uploader was Marcin Otorowski at Polish Wikipedia. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Matura2005_ILOSzczecin.jpg)*
 
@@ -92,7 +107,11 @@ Oxford English Dictionary (OED), İngilizceden İngilizceye açıklamalı sözl�
 
 1998 yılında Oxford University Press tarafından yayımlanmaya başlayan the New Oxford Dictionary of English (sonradan sadece the Oxford Dictionary of English; ODE), OED'yi baz almaz ve aynı serinin devamı değildir. Bununla birlikte OED 350 binden fazla sözcük ile günümüzdeki en kapsamlı İngilizce sözlüktür.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Clarendon Press](https://tr.wikipedia.org/wiki/Clarendon_Press) · [Oxford University Press](https://tr.wikipedia.org/wiki/Oxford_University_Press)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Clarendon Press](https://tr.wikipedia.org/wiki/Clarendon_Press) — Oxford University Press (OUP), üniversite basını dünyasının en büyük ve ikinci en eski yayımcısıdır.
+- [Oxford University Press](https://tr.wikipedia.org/wiki/Oxford_University_Press) — Oxford University Press (OUP), üniversite basını dünyasının en büyük ve ikinci en eski yayımcısıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oxford_English_Dictionary) · CC BY-SA 4.0 — Görsel: Dan (mrpolyonymous on Flickr) · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg)*
 

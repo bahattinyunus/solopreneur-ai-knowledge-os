@@ -41,7 +41,9 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 
 **Maddenin ana başlıkları:** Sigortanın işleyişi · Tarihçe · Konservasyon
 
-**Komşu kavramlar:** [Risk](https://tr.wikipedia.org/wiki/Risk)
+**Komşu kavramlar:**
+
+- [Risk](https://tr.wikipedia.org/wiki/Risk) — Risk veya riziko, bir olayın gerçekleşme olasılığı ve olaydan etkilenme olanağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sigorta) · CC BY-SA 4.0 — Görsel: Internet Archive Book Images · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg)*
 
@@ -53,7 +55,13 @@ Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için
 
 Lloyd of London, genellikle kısaca Lloyd olarak bilinen bir Londra merkezli sigorta ve reasürans şirketi. Sektördeki çoğu rakiplerinin aksine bir sigorta şirketi değildir; Lloyd's, Lloyd's Act 1871 ve müteakip Parlamento Kararları ile yönetilen kurumsal bir organdır. Sendikalarda gruplanmış birden çok finansal destekçinin bir araya gelerek riski havuzlayarak ve yaymak için bir araya geldiği, kısmen karşılıklı bir piyasa olarak çalışır.
 
-**Komşu kavramlar:** [Londra](https://tr.wikipedia.org/wiki/Londra) · [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) · [Reasürans](https://tr.wikipedia.org/wiki/Reas%C3%BCrans) · [Sendika](https://tr.wikipedia.org/wiki/Sendika) · [Risk](https://tr.wikipedia.org/wiki/Risk)
+**Komşu kavramlar:**
+
+- [Londra](https://tr.wikipedia.org/wiki/Londra) — Londra, İngiltere'nin ve Birleşik Krallık'ın başkenti ve en büyük şehridir.
+- [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) — Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için kullanılan mali araçtır.
+- [Reasürans](https://tr.wikipedia.org/wiki/Reas%C3%BCrans) — Reasürans, sigorta şirketlerinin üstlerindeki riskleri tekrar sigortalatarak kendilerini güvence altına alması.
+- [Sendika](https://tr.wikipedia.org/wiki/Sendika) — Sendika, belirli bir işi yürütmek, ortak bir menfaati takip etmek veya teşvik etmek için kurulan bireyler, şirketler, kurumlar veya kuruluşlardan oluşan kendi kendini organize eden bir gruptur.
+- [Risk](https://tr.wikipedia.org/wiki/Risk) — Risk veya riziko, bir olayın gerçekleşme olasılığı ve olaydan etkilenme olanağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lloyd%27s_of_London) · CC BY-SA 4.0 — Görsel: Lloyd's of London · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lloyd%27s_insurance_exterior_at_night.jpg)*
 
@@ -99,7 +107,13 @@ Zorunlu reasürans anlaşmalarında sigortacı üstlendiği her riski anlaşma k
 
 **Maddenin ana başlıkları:** Reasürans tekniği · Türkiye'de reasürans
 
-**Komşu kavramlar:** [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) · [Banka](https://tr.wikipedia.org/wiki/Banka) · [Hisse senedi piyasası](https://tr.wikipedia.org/wiki/Hisse_senedi_piyasas%C4%B1) · [Maliye](https://tr.wikipedia.org/wiki/Maliye) · [Menkul kıymetler borsası](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1)
+**Komşu kavramlar:**
+
+- [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) — Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için kullanılan mali araçtır.
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Hisse senedi piyasası](https://tr.wikipedia.org/wiki/Hisse_senedi_piyasas%C4%B1) — Hisse senedi piyasası, işletmeler üzerindeki sahiplik iddialarını temsil eden ve stok alışverişi yapan alıcı ve satıcıların toplamasıdır.
+- [Maliye](https://tr.wikipedia.org/wiki/Maliye) — Maliye, kamu maliyesi veya kamu ekonomisi, devletin mali faaliyetlerini inceleyen ve bu faaliyetlerin neden ve sonuçlarını araştıran bilim dalıdır.
+- [Menkul kıymetler borsası](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1) — Menkul kıymetler borsası, hisse senedi komisyoncuları ve tüccarların hisse senedi, tahvil ve diğer menkul kıymetleri satın alıp satabildiği borsalardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Reas%C3%BCrans) · CC BY-SA 4.0 — Görsel: Rufus46 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koeniginstr._107_Muenchen-8.jpg)*
 

@@ -48,7 +48,13 @@ Power semiconductors are found in systems delivering as little as a few tens of 
 
 **Maddenin ana başlıkları:** History · Common devices · Solid-state devices · Classifications · Parameters · Research and development · Notes and references
 
-**Komşu kavramlar:** [Semiconductor device](https://en.wikipedia.org/wiki/Semiconductor_device) · [Switch](https://en.wikipedia.org/wiki/Switch) · [Rectifier](https://en.wikipedia.org/wiki/Rectifier) · [Power electronics](https://en.wikipedia.org/wiki/Power_electronics) · [Switched-mode power supply](https://en.wikipedia.org/wiki/Switched-mode_power_supply)
+**Komşu kavramlar:**
+
+- [Semiconductor device](https://en.wikipedia.org/wiki/Semiconductor_device) — A semiconductor device is an electronic component that relies on the electronic properties of a semiconductor material (e.g., silicon, germanium, gallium arsenide, and organic semiconductors) for its function.
+- [Switch](https://en.wikipedia.org/wiki/Switch) — In electrical engineering, a switch is an electrical component that can disconnect or connect the conducting path in an electrical circuit, interrupting the electric current or diverting it from one conductor to another.
+- [Rectifier](https://en.wikipedia.org/wiki/Rectifier) — A rectifier is an electrical device that converts alternating current (AC), which periodically reverses direction, to direct current (DC), which flows in only one direction.
+- [Power electronics](https://en.wikipedia.org/wiki/Power_electronics) — Power electronics is the application of electronics and circuit theory to the control, conversion and conditioning of electric power.
+- [Switched-mode power supply](https://en.wikipedia.org/wiki/Switched-mode_power_supply) — A switched-mode power supply (SMPS), also called switching-mode power supply, switch-mode power supply, switched power supply, or simply switcher, is an electronic power supply that incorporates a switching regulator…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Power_semiconductor_device) · CC BY-SA 4.0 — Görsel: Raimond Spekking · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dell_PowerEdge_2800_-_system_board_-_Lattice_ispMACH_LC4128V-8712.jpg)*
 
@@ -60,7 +66,12 @@ Power semiconductors are found in systems delivering as little as a few tens of 
 
 Silisyum karbür, silisyum dioksitin (SiO2) kok kömürü (grafit) ile elektrikli fırında indirgenmesi sonucunda gerçekleşen, saf olarak silisyum eldesi sırasında gerekenden daha fazla karbon kullanılması durumunda oluşan bileşiktir (SiC). Genellikle aşınmayı önleyici olarak kullanılır. Mucidi Edward Goodrich Acheson'dır.
 
-**Komşu kavramlar:** [Silisyum](https://tr.wikipedia.org/wiki/Silisyum) · [Kok kömürü](https://tr.wikipedia.org/wiki/Kok_k%C3%B6m%C3%BCr%C3%BC) · [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Edward Goodrich Acheson](https://tr.wikipedia.org/wiki/Edward_Goodrich_Acheson)
+**Komşu kavramlar:**
+
+- [Silisyum](https://tr.wikipedia.org/wiki/Silisyum) — Silisyum, yeryüzünde en çok bulunan elementlerden biridir.
+- [Kok kömürü](https://tr.wikipedia.org/wiki/Kok_k%C3%B6m%C3%BCr%C3%BC) — Kok kömürü, bazı yağlı taşkömürlerinin havasız ortamda tüm uçucu bileşenleri uzaklaştırılana kadar ısıtılmasından sonra kalan katı artıktır.
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Edward Goodrich Acheson](https://tr.wikipedia.org/wiki/Edward_Goodrich_Acheson) — Edward Goodrich Acheson (9 Mart 1856 – 6 Haziran 1931), Amerikalı kimyacı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Silisyum_karb%C3%BCr) · CC BY-SA 4.0 — Görsel: David Monniaux · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SiC_p1390066.jpg)*
 
@@ -74,7 +85,13 @@ IGBT(Açılımı: insulated-gate bipolar transistor), elektronik devre elemanın
 
 Bir devre yardımıyla açıp kapatabileceğiniz bir diyot gibi, gate ucu ile kontrol edebileceğiniz triak gibi ya da yine gate ile kontrol edebileceğiniz bir mosfet transistor gibi kullanabilirsiniz.
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [MOSFET](https://tr.wikipedia.org/wiki/MOSFET) · [Mosfet](https://tr.wikipedia.org/wiki/Mosfet) · [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) · [Diyot](https://tr.wikipedia.org/wiki/Diyot)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [MOSFET](https://tr.wikipedia.org/wiki/MOSFET) — Metal oksit yarı iletken alan etkili transistör (MOSFET, MOS-FET ya da MOS FET), kapısı kanaldan ince bir yalıtkanla ayrılmış alan etkili transistör türüdür.
+- [Mosfet](https://tr.wikipedia.org/wiki/Mosfet) — Metal oksit yarı iletken alan etkili transistör (MOSFET, MOS-FET ya da MOS FET), kapısı kanaldan ince bir yalıtkanla ayrılmış alan etkili transistör türüdür.
+- [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) — Transistör veya geçirgeç girişine uygulanan sinyali yükselterek gerilim ve akım kazancı sağlayan, gerektiğinde anahtarlama elemanı olarak kullanılan yarı iletken bir elektronik devre elemanıdır.
+- [Diyot](https://tr.wikipedia.org/wiki/Diyot) — Diyot, yalnızca bir yönde akım geçiren devre elemanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/IGBT) · CC BY-SA 4.0 — Görsel: User:ArséniureDeGallium (2005) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IGBT_3300V_1200A_Mitsubishi.jpg)*
 
@@ -94,7 +111,13 @@ Because GaN transistors can operate at much higher temperatures and work at much
 
 **Maddenin ana başlıkları:** Physical properties · Developments · Applications · Synthesis · Safety
 
-**Komşu kavramlar:** [Gallium](https://en.wikipedia.org/wiki/Gallium) · [Nitride](https://en.wikipedia.org/wiki/Nitride) · [Direct bandgap](https://en.wikipedia.org/wiki/Direct_bandgap) · [Semiconductor](https://en.wikipedia.org/wiki/Semiconductor) · [Light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode)
+**Komşu kavramlar:**
+
+- [Gallium](https://en.wikipedia.org/wiki/Gallium) — Gallium is a chemical element; it has symbol Ga and atomic number 31. Discovered by the French chemist Paul-Émile Lecoq de Boisbaudran in Paris, France, 1875,
+- [Nitride](https://en.wikipedia.org/wiki/Nitride) — In chemistry, a nitride is a chemical compound of nitrogen.
+- [Direct bandgap](https://en.wikipedia.org/wiki/Direct_bandgap) — In semiconductors, the band gap of a semiconductor can be of two basic types, a direct band gap or an indirect band gap.
+- [Semiconductor](https://en.wikipedia.org/wiki/Semiconductor) — A semiconductor is a material with electrical conductivity between that of a conductor and an insulator.
+- [Light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode) — A light-emitting diode (LED) is an electronic component that uses a semiconductor to emit light when current flows through it. LEDs are transducers of electricity into light.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Gallium_nitride) · CC BY-SA 4.0 — Görsel: https://commons.wikimedia.org/wiki/User:SolidState · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GaN_Wurtzite_polyhedra.png)*
 

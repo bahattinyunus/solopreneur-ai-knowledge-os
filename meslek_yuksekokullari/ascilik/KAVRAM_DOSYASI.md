@@ -48,7 +48,13 @@ Aşçılık bir gerekliliktir, ama yalnızca gereklilikten dolayı yapılmaz. Pe
 
 **Maddenin ana başlıkları:** Eskiçağlarda aşçılık · Yunan ve Roma mutfakları · Ortaçağ dönemi · Fransız mutfağının önemi · Avrupa'ya yeni besinlerin getirilmesi · Yenidünya'nın yemek pişirme biçimleri · Türk mutfağı · Doğu mutfağı
 
-**Komşu kavramlar:** [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) · [Yardımcı şef](https://tr.wikipedia.org/wiki/Yard%C4%B1mc%C4%B1_%C5%9Fef) · [Pasta şefi](https://tr.wikipedia.org/wiki/Pasta_%C5%9Fefi) · [Mutfak şefi](https://tr.wikipedia.org/wiki/Mutfak_%C5%9Fefi) · [Fırıncı](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1nc%C4%B1)
+**Komşu kavramlar:**
+
+- [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) — Aşçı restoranlar gibi ortamlarda gıda endüstrisinde tüketime yiyecek hazırlayan bireyler için bir meslektir.
+- [Yardımcı şef](https://tr.wikipedia.org/wiki/Yard%C4%B1mc%C4%B1_%C5%9Fef) — Yardımcı şef, mutfak şefinden sonra mutfak yönetiminde ikinci gelen aşçıdır.
+- [Pasta şefi](https://tr.wikipedia.org/wiki/Pasta_%C5%9Fefi) — Pasta şefi veya pâtissier hamur işi, tatlılar, ekmekler ve diğer unlu mamullerin yapımında usta, profesyonel bir mutfakta istasyon şefi ve aşçıdır.
+- [Mutfak şefi](https://tr.wikipedia.org/wiki/Mutfak_%C5%9Fefi) — Mutfak şefi, bir restoran ya da otel mutfağını idare eden en üst yetkili aşçıdır.
+- [Fırıncı](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1nc%C4%B1) — Fırıncı, geleneksel usullerle ya da modern tekniklerle çalışan, hazırlanan ekmeklerin pişirilmesi ve piyasaya sunulması ile uğraşan mesleği icra edenlere verilen ad. Fırın bu anlamda yiyeceklerin pişirilmesi için…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Rosino · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agdz-rosino-05.jpg)*
 
@@ -64,7 +70,13 @@ Başlık olarak şef kelimesini kullanan ve belirli yemek hazırlama alanlarıyl
 
 **Maddenin ana başlıkları:** Etimoloji · Unvanlar · Mutfak asistanı
 
-**Komşu kavramlar:** [Şef](https://tr.wikipedia.org/wiki/%C5%9Eef) · [Yemek](https://tr.wikipedia.org/wiki/Yemek) · [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) · [Çıraklık](https://tr.wikipedia.org/wiki/%C3%87%C4%B1rakl%C4%B1k) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+**Komşu kavramlar:**
+
+- [Şef](https://tr.wikipedia.org/wiki/%C5%9Eef) — Şef - Çeşitli alanlarda yetki ve sorumlulukları olan kimselere verilen isim.
+- [Yemek](https://tr.wikipedia.org/wiki/Yemek) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Aşçı](https://tr.wikipedia.org/wiki/A%C5%9F%C3%A7%C4%B1) — Aşçı restoranlar gibi ortamlarda gıda endüstrisinde tüketime yiyecek hazırlayan bireyler için bir meslektir.
+- [Çıraklık](https://tr.wikipedia.org/wiki/%C3%87%C4%B1rakl%C4%B1k) — Çıraklık, mesleğe yönelik eğitim ve çoğu zaman eşlik eden bir çalışma (sınıf çalışması ve okuma) ile birlikte bir ticaretin veya mesleğin yeni nesil meslek erbabı uygulayıcılarının staj ve eğitim sistemidir.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eef_%28a%C5%9F%C3%A7%C4%B1%29) · CC BY-SA 4.0 — Görsel: Augustin Théodule Ribot · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ribot_Theodule_The_Cook_And_The_Cat-1.jpg)*
 
@@ -76,7 +88,10 @@ Başlık olarak şef kelimesini kullanan ve belirli yemek hazırlama alanlarıyl
 
 Mutfak bıçağı, yiyecek hazırlamada kullanılmak üzere tasarlanmış herhangi bir bıçaktır. Bu işin çoğu birkaç genel amaçlı bıçakla gerçekleştirilebilirken, özellikle büyük bir şef bıçağı, sert bir satır, küçük bir soyma bıçağı ve bir çeşit tırtıklı bıçak, belirli görevler için tasarlanmış birçok özel bıçak da bulunmaktadır. Mutfak bıçakları birkaç farklı malzemeden yapılabilir.
 
-**Komşu kavramlar:** [Yiyecek](https://tr.wikipedia.org/wiki/Yiyecek) · [Bıçak](https://tr.wikipedia.org/wiki/B%C4%B1%C3%A7ak)
+**Komşu kavramlar:**
+
+- [Yiyecek](https://tr.wikipedia.org/wiki/Yiyecek) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Bıçak](https://tr.wikipedia.org/wiki/B%C4%B1%C3%A7ak) — Bıçak, keskin ağızlı el aletidir. İşlevine, icrasında kullanıldığı iş ya da hobiye göre farklı biçimleri bulunmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mutfak_b%C4%B1%C3%A7a%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Kagor · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cucina_012.jpg)*
 
@@ -94,7 +109,13 @@ Ticari mutfaklar, restoran, kantin, otel, hastane, ofis ve iş yeri tesisleri, a
 
 **Maddenin ana başlıkları:** Mutfağın evrimi · Diğer mutfak çeşitleri
 
-**Komşu kavramlar:** [Mikrodalga fırın](https://tr.wikipedia.org/wiki/Mikrodalga_f%C4%B1r%C4%B1n) · [Oda](https://tr.wikipedia.org/wiki/Oda) · [Bulaşık makinesi](https://tr.wikipedia.org/wiki/Bula%C5%9F%C4%B1k_makinesi) · [Kiler](https://tr.wikipedia.org/wiki/Kiler) · [Mutfak dolabı](https://tr.wikipedia.org/wiki/Mutfak_dolab%C4%B1)
+**Komşu kavramlar:**
+
+- [Mikrodalga fırın](https://tr.wikipedia.org/wiki/Mikrodalga_f%C4%B1r%C4%B1n) — Mikrodalga fırın (MD), yiyeceği ısıtmak için mikrodalgaları, yani radyo dalgalarını kullanan bir fırın çeşididir.
+- [Oda](https://tr.wikipedia.org/wiki/Oda) — Oda, evin veya herhangi bir yapının oturma, çalışma, yatma gibi işlere yarayan; banyo, salon, giriş vb. dışında kalan, bir veya birden fazla çıkışı olan bölmesi.
+- [Bulaşık makinesi](https://tr.wikipedia.org/wiki/Bula%C5%9F%C4%B1k_makinesi) — Bulaşık makinesi, evlerde sofra takımı, çatal-bıçak takımı, kap kacak diğer araçları daha hızlı ve ekonomik olarak yıkamak, yaşam standardını artırmak için üretilmiş bir makinedir.
+- [Kiler](https://tr.wikipedia.org/wiki/Kiler) — Kiler, evlerde ya da çiftliklerde erzak depolamaya yarayan bölme.
+- [Mutfak dolabı](https://tr.wikipedia.org/wiki/Mutfak_dolab%C4%B1) — Mutfak dolabı, birçok mutfaklarda yiyecek depolamak, pişirme ekipmanları, sofra servisi için çatal-bıçak takımı ve bulaşıklar için yerleştirilmiş mobilyalardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mutfak) · CC BY-SA 4.0 — Görsel: RadioFan (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg)*
 

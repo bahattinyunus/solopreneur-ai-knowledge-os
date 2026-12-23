@@ -36,7 +36,13 @@ Sosyal hizmet, belirli bir disiplin içerisinde birey, aile, grup ve toplum içi
 
 Sosyal işlevsellik 19. yüzyıldaki gönüllü hayırseverlik ve halk örgütlenmesinde kökleri olan sosyal çalışmaları kapsar. Bununla birlikte daha önceki tarihsel dönemlerde toplumsal ihtiyaçlara cevap verme eylemi özellikle özel hayır kurumlarından ve dini örgütlerden çok önce var olmuştur. Sanayi Devrimi'nin ve 1929 Dünya Ekonomik Bunalımı'nın etkileri, sosyal hizmet üzerine daha sıkı bir disiplin uygulanmasına neden oldu.
 
-**Komşu kavramlar:** [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) · [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) · [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler)
+**Komşu kavramlar:**
+
+- [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Siyaset bilimi](https://tr.wikipedia.org/wiki/Siyaset_bilimi) — Siyaset bilimi, politika bilimi ya da politoloji, siyasi teorileri ve siyasi teorilerin pratiklerini inceleyen, siyasi sistemler ve siyasi davranışlar alanıyla ilgilenen bir sosyal bilim alanıdır.
+- [Hukuk](https://tr.wikipedia.org/wiki/Hukuk) — Hukuk ya da tüze birey, toplum ve devletin hareketlerini, birbirleriyle olan ilişkilerini; yetkili organlar tarafından usulüne uygun olarak çıkarılan, kamu gücüyle desteklenen, muhatabına genel olarak nasıl davranması…
+- [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) — Sosyal bilimler, toplumsal bilimler veya toplum bilimleri; insanın muhatabı olan her şey ile ilişkisini araştıran, olayları incelerken merkeze insanı ve insanların oluşturduğu toplumu koyan akademik disiplinler…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sosyal_hizmet) · CC BY-SA 4.0 — Görsel: Lovelyn Obiakor · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Benue_mission_field.jpg)*
 
@@ -80,7 +86,12 @@ Gönüllülerin eylemleri, ilgili taraflara fayda sağlamanın yanı sıra toplu
 
 **Maddenin ana başlıkları:** Etimoloji · Tanımlamalar · Gönüllülüğün tarihi · Gönüllülük türleri · Tanınmaları
 
-**Komşu kavramlar:** [Topluluk](https://tr.wikipedia.org/wiki/Topluluk) · [Gönüllülük](https://tr.wikipedia.org/wiki/G%C3%B6n%C3%BCll%C3%BCl%C3%BCk) · [Vikipedi](https://tr.wikipedia.org/wiki/Vikipedi) · [LÖSEV](https://tr.wikipedia.org/wiki/L%C3%96SEV)
+**Komşu kavramlar:**
+
+- [Topluluk](https://tr.wikipedia.org/wiki/Topluluk) — Topluluk, ortak değerleri paylaşma, aynı mekânda yaşama, benzer yaşama deneyimlerine, ortak çıkarlara sahip olma gibi ortaklıklara sahip insanların (ya da canlıların) meydana getirdiği sosyal birimleridir.
+- [Gönüllülük](https://tr.wikipedia.org/wiki/G%C3%B6n%C3%BCll%C3%BCl%C3%BCk) — Gönüllü, içinde bulunduğu toplulukta herhangi bir karşılık ya da çıkar beklemeksizin bir işi yapmayı kendiliğinden üstlenen kişidir.
+- [Vikipedi](https://tr.wikipedia.org/wiki/Vikipedi) — Vikipedi (İngilizce: Wikipedia), kullanıcıları tarafından ortaklaşa olarak birçok dilde hazırlanan; özgür, bağımsız, ücretsiz, reklamsız ve kâr amacı gütmeyen bir internet ansiklopedisidir.
+- [LÖSEV](https://tr.wikipedia.org/wiki/L%C3%96SEV) — Lösemili Çocuklar Sağlık ve Eğitim Vakfı (LÖSEV), 1998 yılında Pediatrik Hematolog, Onkolog Dr. Üstün Ezer tarafından Ankara'da kurulan, lösemili ve kanser hastası çocuk ve yetişkinlere yardımda bulunan ve birçok…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6n%C3%BCll%C3%BC) · CC BY-SA 4.0 — Görsel: Augustas Didžgalvis · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vilnius_Marathon_2015_volunteers_by_Augustas_Didzgalvis.jpg)*
 

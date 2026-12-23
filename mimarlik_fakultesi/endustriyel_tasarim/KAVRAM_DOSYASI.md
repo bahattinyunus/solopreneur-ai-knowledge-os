@@ -46,7 +46,13 @@ Sezgisel yaratıcılığı veya hesaplanmış bilimsel karar almayı vurgulayabi
 
 **Maddenin ana başlıkları:** Endüstriyel tasarımın gelişimi · The Arts &amp; Crafts Hareketi: El Yapımı Sanatçılık · Art Nouveau: Yeni Sanat · De Stijl &amp; The Modern Hareketi: Tasarımda 19. yüzyıl etkileri · Bauhaus: Açıklık ve şeffaflık · Art Deco: Şık ama ucuz · 1960'lar ve pop · Postmodernizm: “Yaratıcı kargaşa”
 
-**Komşu kavramlar:** [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) · [Ergonomi](https://tr.wikipedia.org/wiki/Ergonomi) · [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) · [Türk Patent ve Marka Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Patent_ve_Marka_Kurumu) · [Uygulamalı sanat](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_sanat)
+**Komşu kavramlar:**
+
+- [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) — Yaratıcılık, yeni ve kullanışlı ürünler ve çözümler geliştirmeye yarayan bir bilişsel yetenektir.
+- [Ergonomi](https://tr.wikipedia.org/wiki/Ergonomi) — Ergonomi; insanın fiziksel ve psikolojik özelliklerini inceleyerek insanın makine ve çevre ile olan uyumunu doğal ve teknik olarak araştırma ve geliştirme çalışmaları topluluğudur.
+- [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
+- [Türk Patent ve Marka Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Patent_ve_Marka_Kurumu) — Türk Patent ve Marka Kurumu, Sanayi ve Teknoloji Bakanlığı'na bağlı, özel bütçeli, bağımsız yasal bir kuruluştur.
+- [Uygulamalı sanat](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_sanat) — Doğuştan gelen yetenek, sanatsal yetenek ve yaratıcılık yoluyla canlı hayal gücünü ifade etme becerisi olan uygulamalı sanat, bir meslek olarak ele alınabilecek bir zanaattır. 'Uygulamalı sanatların' tek amacı,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Lurelle Guild · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lurelle_Guild._Vacuum_Cleaner,_ca._1937..jpg)*
 
@@ -76,7 +82,13 @@ Bauhaus Sanat ve Tasarım Okulu mimar Walter Gropius tarafından kurulmuş olan 
 
 **Maddenin ana başlıkları:** Tanım · Sanat ve Tasarım Okulu · Mimarlık · Sanat · Atölyeler
 
-**Komşu kavramlar:** [Mimar](https://tr.wikipedia.org/wiki/Mimar) · [Sanatçı](https://tr.wikipedia.org/wiki/Sanat%C3%A7%C4%B1) · [Berlin](https://tr.wikipedia.org/wiki/Berlin) · [Münih](https://tr.wikipedia.org/wiki/M%C3%BCnih) · [Almanya](https://tr.wikipedia.org/wiki/Almanya)
+**Komşu kavramlar:**
+
+- [Mimar](https://tr.wikipedia.org/wiki/Mimar) — Mimar veya arkitekt, yapıları mimari ilkeler (sağlamlık, işlevsellik, estetik) doğrultusunda dizayn eden, bunu yaparken kullanıcı isteklerini göz önünde bulunduran ve genellikle yapım sürecini de kontrol eden,…
+- [Sanatçı](https://tr.wikipedia.org/wiki/Sanat%C3%A7%C4%B1) — Artist, sanatçı veya sanatkâr, hayatını sanatına göre şekillendiren; sanat ile uğraşan kişi.
+- [Berlin](https://tr.wikipedia.org/wiki/Berlin) — Berlin, hem yüzölçümü hem de nüfus bakımından Almanya'nın başkenti ve en büyük şehridir.
+- [Münih](https://tr.wikipedia.org/wiki/M%C3%BCnih) — Münih (Almanca: München), Almanya'nın Bavyera eyaletinin başkenti ve en kalabalık şehridir.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bauhaus) · CC BY-SA 4.0 — Görsel: Spyrosdrakopoulos · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:6265_Dessau.JPG)*
 
@@ -94,7 +106,11 @@ Dieter Rams, bir marangoz olan büyükbabasının varlığından fazlasıyla etk
 
 **Maddenin ana başlıkları:** Yaşam ve kariyer · "İyi tasarım" ilkeleri · Ödüller ve başarılar · Miras · Eser Galerisi
 
-**Komşu kavramlar:** [Wiesbaden](https://tr.wikipedia.org/wiki/Wiesbaden) · [Hessen](https://tr.wikipedia.org/wiki/Hessen) · [Endüstriyel tasarım](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m)
+**Komşu kavramlar:**
+
+- [Wiesbaden](https://tr.wikipedia.org/wiki/Wiesbaden) — Wiesbaden, Almanya'nın Hessen eyâletinin başkentidir.
+- [Hessen](https://tr.wikipedia.org/wiki/Hessen) — Hessen (Almanca telaffuz: [ˈhɛsn̩] ( dinle)), Almanya Federal Cumhuriyeti'nin ortasında yer alan bir eyalettir.
+- [Endüstriyel tasarım](https://tr.wikipedia.org/wiki/End%C3%BCstriyel_tasar%C4%B1m) — Endüstri ürünleri tasarımı veya endüstriyel tasarım seri üretim için tüketici ihtiyaç ve sorunlarına yönelik, estetik, yaratıcılık, teknik avantaj, işlevsellik, ergonomi, malzeme bilgisi, pazarlanabilirlik, üretim…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dieter_Rams) · CC BY-SA 4.0 — Görsel: Vitsœ at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Designer-Dieter_Rams.jpg)*
 
@@ -114,7 +130,10 @@ Sonuç olarak, doğru sandalyeyi seçmek, özellikle fazla kilolu insanlar ve en
 
 **Maddenin ana başlıkları:** Yapı ve fonksiyon · Sandalye çeşitleri
 
-**Komşu kavramlar:** [Masa](https://tr.wikipedia.org/wiki/Masa) · [Çocuk](https://tr.wikipedia.org/wiki/%C3%87ocuk)
+**Komşu kavramlar:**
+
+- [Masa](https://tr.wikipedia.org/wiki/Masa) — Masa, ayaklar veya bir destek üzerine oturtulmuş tabladan oluşan bir mobilyadır.
+- [Çocuk](https://tr.wikipedia.org/wiki/%C3%87ocuk) — Çocuk, bebeklik ve ergenlik çağları arasındaki insan.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sandalye) · CC BY-SA 4.0 — Görsel: Thomas Chippendale · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg)*
 

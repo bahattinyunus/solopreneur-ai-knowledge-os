@@ -50,7 +50,13 @@ Yeterli miktarda fisyon reaksiyonu verebilen maddenin, uygun biçimde yerleştir
 
 **Maddenin ana başlıkları:** Terminoloji · Tarih
 
-**Komşu kavramlar:** [Nükleer enerji](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji) · [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) · [Santral](https://tr.wikipedia.org/wiki/Santral) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [Japonya](https://tr.wikipedia.org/wiki/Japonya)
+**Komşu kavramlar:**
+
+- [Nükleer enerji](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji) — Nükleer enerji, atomun çekirdeğinden elde edilen bir enerji türüdür.
+- [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) — Elektrik enerjisi, elektriksel potansiyel enerjiden yeniden türetilen enerjidir.
+- [Santral](https://tr.wikipedia.org/wiki/Santral) — Elektrik santrali, elektrik üretilen tesis
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [Japonya](https://tr.wikipedia.org/wiki/Japonya) — Japonya, Doğu Asya'da yer alan bir ada ülkesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%BCkleer_reakt%C3%B6r) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author or not provided · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Time,_3-22_p.m,_December_2,_1942._Place,_Racquets_Court_under_West_Stands_of_Stagg_Field,_University_of_Chicago...._-_NARA_-_542144.tif)*
 
@@ -70,7 +76,13 @@ Nükleer enerjinin karbon ayak izi, güneş enerjisi santrali ve rüzgar enerjis
 
 **Maddenin ana başlıkları:** Tarihçe · Temel bileşenler · Dünya işletme durumu · Güvenlik sistemleri · Fiziksel temeller · Radyasyon
 
-**Komşu kavramlar:** [Nükleer fisyon](https://tr.wikipedia.org/wiki/N%C3%BCkleer_fisyon) · [Buhar](https://tr.wikipedia.org/wiki/Buhar) · [Jeneratör](https://tr.wikipedia.org/wiki/Jenerat%C3%B6r) · [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) · [Uluslararası Atom Enerjisi Kurumu](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Atom_Enerjisi_Kurumu)
+**Komşu kavramlar:**
+
+- [Nükleer fisyon](https://tr.wikipedia.org/wiki/N%C3%BCkleer_fisyon) — Fisyon, kütle numarası çok büyük bir atom çekirdeğinin parçalanarak kütle numarası küçük iki veya daha fazla çekirdeğe dönüşmesi olayıdır.
+- [Buhar](https://tr.wikipedia.org/wiki/Buhar) — Buhar, bir maddenin, kritik noktasından düşük bir sıcaklıktaki gaz fazıdır.
+- [Jeneratör](https://tr.wikipedia.org/wiki/Jenerat%C3%B6r) — Elektrik üretiminde jeneratör, harekete dayalı gücü (potansiyel ve kinetik enerji) veya yakıta dayalı gücü (kimyasal enerji) harici bir devrede kullanılmak üzere elektrik gücüne dönüştüren bir cihazdır.
+- [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) — Elektrik enerjisi, elektriksel potansiyel enerjiden yeniden türetilen enerjidir.
+- [Uluslararası Atom Enerjisi Kurumu](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Atom_Enerjisi_Kurumu) — Uluslararası Atom Enerjisi Kurumu (UAEK) veya Uluslararası Atom Enerjisi Ajansı (İngilizce: International Atomic Energy Agency; IAEA), 175 ülkenin yer aldığı, Birleşmiş Milletler bünyesinde faaliyet gösteren bağımsız,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji_santrali) · CC BY-SA 4.0 — Görsel: Pilat.Oueb · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg)*
 
@@ -88,7 +100,13 @@ Mesela Uranyum-235 nötron bombardımanına tutulur. Bombardımanda uranyum bir 
 
 **Maddenin ana başlıkları:** Ayırca bakınız
 
-**Komşu kavramlar:** [Kütle numarası](https://tr.wikipedia.org/wiki/K%C3%BCtle_numaras%C4%B1) · [Atom çekirdeği](https://tr.wikipedia.org/wiki/Atom_%C3%A7ekirde%C4%9Fi) · [Enerji](https://tr.wikipedia.org/wiki/Enerji) · [Aktiflenme enerjisi](https://tr.wikipedia.org/wiki/Aktiflenme_enerjisi) · [Nötron](https://tr.wikipedia.org/wiki/N%C3%B6tron)
+**Komşu kavramlar:**
+
+- [Kütle numarası](https://tr.wikipedia.org/wiki/K%C3%BCtle_numaras%C4%B1) — Kütle numarası, atom çekirdeğindeki proton ve nötron sayılarının toplamına, o atomun kütle numarası denir. "A" harfi ile gösterilir.
+- [Atom çekirdeği](https://tr.wikipedia.org/wiki/Atom_%C3%A7ekirde%C4%9Fi) — Atom çekirdeği, atomun merkezinde yer alan, proton ve nötronlardan oluşan küçük ve yoğun bir bölgedir.
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
+- [Aktiflenme enerjisi](https://tr.wikipedia.org/wiki/Aktiflenme_enerjisi) — Aktivasyon enerjisi, kimyasal bir tepkimenin gerçekleşebilmesi için aşılması gereken enerji değeri.
+- [Nötron](https://tr.wikipedia.org/wiki/N%C3%B6tron) — Nötron, sembolü n veya n⁰ olan, bir atomaltı ve nötr bir parçacıktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%BCkleer_fisyon) · CC BY-SA 4.0 — Görsel: Created by Fastfission in Illustrator. The SVG code is valid. This… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nuclear_fission.svg)*
 
@@ -108,7 +126,13 @@ Nükleer reaktörlerdeki suda saçılan elektronun hızı, ışığın sudaki ba
 
 P.A.Cherenkov 1934 yılında yaptığı gözlemde saydam bir ortam içindeki yayılma hızlarından büyük olan yüklü taneciklerin ortamda görünür bir ışık meydana getirdiğini söylemiştir. Bu olay radyoaktif bir kaynaktan çıkan yüksek enerjili taneciklerin, örneğin B-ışınları, cam veya mika gibi bir ortamdan geçmesinde rastlanabilir. I.M.FRANK ve I.E.
 
-**Komşu kavramlar:** [Radyasyon](https://tr.wikipedia.org/wiki/Radyasyon) · [Yalıtkan](https://tr.wikipedia.org/wiki/Yal%C4%B1tkan) · [Vakum](https://tr.wikipedia.org/wiki/Vakum) · [Nükleer reaktör](https://tr.wikipedia.org/wiki/N%C3%BCkleer_reakt%C3%B6r) · [Ses duvarı](https://tr.wikipedia.org/wiki/Ses_duvar%C4%B1)
+**Komşu kavramlar:**
+
+- [Radyasyon](https://tr.wikipedia.org/wiki/Radyasyon) — Radyasyon veya ışınım, elektromanyetik dalgalar veya parçacıklar biçimindeki enerji yayımı ya da aktarımıdır. "Radyoaktif maddelerin alfa, beta, gama gibi ışınları yaymasına" veya "Uzayda yayılan herhangi bir…
+- [Yalıtkan](https://tr.wikipedia.org/wiki/Yal%C4%B1tkan) — Dielektrik, bir elektrik akımı taşıyabilecek serbest elektronları olmayan, bir elektrik alanıyla kutuplanma özelliği taşıyan, elektrik iletkenliği sıfır veya çok zayıf olan cisim veya madde.
+- [Vakum](https://tr.wikipedia.org/wiki/Vakum) — Vakum, içinde hiç atom ya da molekül bulunmayan boşluk.
+- [Nükleer reaktör](https://tr.wikipedia.org/wiki/N%C3%BCkleer_reakt%C3%B6r) — Nükleer reaktör, zincirleme çekirdek tepkimesinin başlatılıp sürekli ve denetimli bir biçimde sürdürüldüğü aygıtlardır.
+- [Ses duvarı](https://tr.wikipedia.org/wiki/Ses_duvar%C4%B1) — Ses duvarı (İngilizce: sound barrier veya sonic barrier), aerodinamik sürtünmedeki ani artış ve ses hızına yaklaşıldığında bir uçak veya başka bir nesnenin yaşadığı istenmeyen etkilerdendir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87erenkov_radyasyonu) · CC BY-SA 4.0 — Görsel: Argonne National Laboratory · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Advanced_Test_Reactor.jpg)*
 

@@ -50,7 +50,13 @@ Ekonomi alanında, girişimci terimi, buluşları veya teknolojileri ürün ve h
 
 **Maddenin ana başlıkları:** Girişimciliğe bakış açıları · Öğeler · Girişimcilik fırsatları · Tarihçe · Girişimciliğin İçeriği · Girişimci davranışlar
 
-**Komşu kavramlar:** [Ekonomik değer](https://tr.wikipedia.org/wiki/Ekonomik_de%C4%9Fer) · [Buluş](https://tr.wikipedia.org/wiki/Bulu%C5%9F) · [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Girişim şirketi](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi) · [İnovasyon](https://tr.wikipedia.org/wiki/%C4%B0novasyon)
+**Komşu kavramlar:**
+
+- [Ekonomik değer](https://tr.wikipedia.org/wiki/Ekonomik_de%C4%9Fer) — Ekonomide ekonomik değer, bir mal veya hizmetin ekonomik aktöre sağladığı faydanın bir ölçüsüdür ve paranın değeri, bu tür bir faydayı güvence altına almak için finansal veya diğer kaynakların etkili bir şekilde…
+- [Buluş](https://tr.wikipedia.org/wiki/Bulu%C5%9F) — Buluş ya da icat, daha önce bulunmayan bir şeyin insan çabasıyla oluşturulmasıdır.
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Girişim şirketi](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi) — Girişim (startup veya girişim şirketi) bir pazar ihtiyacını giderme amacı taşıyan yenilikçi bir ürün, süreç veya servis sunan, genel olarak yeni kurulmuş ve hızlı büyüme gösteren bir müessesedir.
+- [İnovasyon](https://tr.wikipedia.org/wiki/%C4%B0novasyon) — İnovasyon (günlük dilde yenilik), yeni yaratıcı fikirlerin veya buluşların ticaret, endüstri ve hizmet gibi ekonomik alanlara uygun hale getirilip uygulanmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Giri%C5%9Fimcilik) · CC BY-SA 4.0 — Görsel: Joi Ito from Inbamura, Japan · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schmidt-Brin-Page-20080520.jpg)*
 
@@ -64,7 +70,11 @@ Girişim (startup veya girişim şirketi) bir pazar ihtiyacını giderme amacı 
 
 **Maddenin ana başlıkları:** Tanım · Gelişim · İş ortaklığı · Kültür · Kurucu ortaklar · Girişim yatırımı · Kurum içi girişimcilik · Sürekli girişimciler
 
-**Komşu kavramlar:** [E-ticaret](https://tr.wikipedia.org/wiki/E-ticaret) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon)
+**Komşu kavramlar:**
+
+- [E-ticaret](https://tr.wikipedia.org/wiki/E-ticaret) — Elektronik ticaret ya da kısaca e-ticaret, 1995 yılından sonra İnternet kullanımının artmasıyla ortaya çıkan, ticaretin elektronik ortamda yapılması kavramıdır.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) — Telekomünikasyon, birden fazla kişinin teknolojiyi kullanarak bilgi alışverişinde bulunmasına denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi) · CC BY-SA 4.0 — Görsel: AN kabushiki · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nick_Barua_at_Rwanda_Startup_Company_Pitch_Event_in_KOBE.jpg)*
 
@@ -82,7 +92,13 @@ The nine "building blocks" of the business model design template that came to be
 
 **Maddenin ana başlıkları:** Description · Application · Alternative forms · Criticism
 
-**Komşu kavramlar:** [Business model](https://en.wikipedia.org/wiki/Business_model) · [Strategic management](https://en.wikipedia.org/wiki/Strategic_management) · [Value proposition](https://en.wikipedia.org/wiki/Value_proposition) · [Alexander Osterwalder](https://en.wikipedia.org/wiki/Alexander_Osterwalder) · [Yves Pigneur](https://en.wikipedia.org/wiki/Yves_Pigneur)
+**Komşu kavramlar:**
+
+- [Business model](https://en.wikipedia.org/wiki/Business_model) — A business model describes how a business organization creates, delivers, and captures value, in economic, social, cultural or other contexts.
+- [Strategic management](https://en.wikipedia.org/wiki/Strategic_management) — In the field of management, strategic management involves the formulation and implementation of the major goals and initiatives taken by an organization's managers on behalf of stakeholders, based on consideration of…
+- [Value proposition](https://en.wikipedia.org/wiki/Value_proposition) — In marketing, a value proposition is the economic value that a company or product delivers to its market segment of customers.
+- [Alexander Osterwalder](https://en.wikipedia.org/wiki/Alexander_Osterwalder) — Alexander Osterwalder (born 1974) is a Swiss business theorist, author, speaker, consultant, and entrepreneur, known for his work on business modeling and the development of the Business Model Canvas.
+- [Yves Pigneur](https://en.wikipedia.org/wiki/Yves_Pigneur) — Yves Pigneur (born 1954) is a Belgian computer scientist, and Professor of Management Information Systems at the University of Lausanne since 1984, known for his work on the business model canvas with Alexander…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Business_model_canvas) · CC BY-SA 4.0 — Görsel: Business Model Alchemist and pharma industry · CC BY-SA 1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Business_Model_Canvas.png)*
 
@@ -96,7 +112,13 @@ Girişim sermayesi veya risk sermayesi (İngilizce venture capital kökenli yayg
 
 **Maddenin ana başlıkları:** Popüler kültür
 
-**Komşu kavramlar:** [Özel sermaye](https://tr.wikipedia.org/wiki/%C3%96zel_sermaye) · [Bilgi teknolojisi](https://tr.wikipedia.org/wiki/Bilgi_teknolojisi) · [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) · [Yüksek teknoloji](https://tr.wikipedia.org/wiki/Y%C3%BCksek_teknoloji) · [Girişim şirketi](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi)
+**Komşu kavramlar:**
+
+- [Özel sermaye](https://tr.wikipedia.org/wiki/%C3%96zel_sermaye) — Özel sermaye kamu sektörlerinden farklı olarak bireysel kâr amacı güden sermaye türüdür.
+- [Bilgi teknolojisi](https://tr.wikipedia.org/wiki/Bilgi_teknolojisi) — Bilgi teknolojisi (IT), genellikle bir işletme veya başka bir girişim bağlamında veri veya bilgi depolamak, almak, iletmek, çalışmak ve işlemek için bilgisayarların kullanılmasıdır.
+- [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) — Biyoteknoloji; hücre ve doku biyolojisi kültürü, moleküler biyoloji, mikrobiyoloji, genetik, fizyoloji ve biyokimya gibi doğa bilimlerinin yanı sıra makine mühendisliği, elektrik-elektronik mühendisliği ve bilgisayar…
+- [Yüksek teknoloji](https://tr.wikipedia.org/wiki/Y%C3%BCksek_teknoloji) — Yüksek teknoloji, mevcut en gelişmiş ve ileri teknoloji için kullanılan bir tanımdır.
+- [Girişim şirketi](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_%C5%9Firketi) — Girişim (startup veya girişim şirketi) bir pazar ihtiyacını giderme amacı taşıyan yenilikçi bir ürün, süreç veya servis sunan, genel olarak yeni kurulmuş ve hızlı büyüme gösteren bir müessesedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Giri%C5%9Fim_sermayesi) · CC BY-SA 4.0 — Görsel: Wikideas1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Capital_Raised_by_the_Venture_Capital_Industry_in_Israel_in_the_1990%E2%80%99s.webp)*
 

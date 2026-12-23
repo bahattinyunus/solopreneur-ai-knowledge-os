@@ -48,7 +48,13 @@ Gazetecilik için uygun rol ülkeden ülkeye değiştiği gibi, mesleğe ilişki
 
 **Maddenin ana başlıkları:** Genel bakış · Gazetecilik türleri · Gazetecilik etiği · Gazetecilik alanları
 
-**Komşu kavramlar:** [Gazete](https://tr.wikipedia.org/wiki/Gazete) · [Gazeteci](https://tr.wikipedia.org/wiki/Gazeteci) · [Toplum](https://tr.wikipedia.org/wiki/Toplum) · [Rapor](https://tr.wikipedia.org/wiki/Rapor) · [Haber](https://tr.wikipedia.org/wiki/Haber)
+**Komşu kavramlar:**
+
+- [Gazete](https://tr.wikipedia.org/wiki/Gazete) — Gazete, haber, bilgi, bulmaca ve reklam içeren, genellikle düşük maliyetli kâğıt kullanılarak basılan ve dağıtımı yapılan bir yayım olup, halka güncel olaylara ilişkin bilgi verme amacı gütmektedir.
+- [Gazeteci](https://tr.wikipedia.org/wiki/Gazeteci) — Gazeteci, gazetecilik mesleğini icra eden; güncel olaylar, akımlar, konular ve kişiler hakkında veri toplayıp, araştırıp, arşivleyip olabildiğince tarafsız bir şekilde yayımlamaya gayret gösteren kişidir.
+- [Toplum](https://tr.wikipedia.org/wiki/Toplum) — Toplum ya da cemiyet, bir arada yaşayan canlıların oluşturduğu topluluktur.
+- [Rapor](https://tr.wikipedia.org/wiki/Rapor) — Rapor ya da yazanak, hazırlandığı konuda eğitimli olan bir kimse tarafından araştırılıp sonuç ve nedenlerinin ortaya konmasına denir.
+- [Haber](https://tr.wikipedia.org/wiki/Haber) — Haber ya da sava, güncel ve ilginç bir olayın olduğunca nesnel ve gerçeğe uygun bir biçimde sunulmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gazetecilik) · CC BY-SA 4.0 — Görsel: Conrad Poirier · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CBC_journalists_in_Montreal.jpg)*
 
@@ -62,7 +68,13 @@ Gazete, haber, bilgi, bulmaca ve reklam içeren, genellikle düşük maliyetli k
 
 **Maddenin ana başlıkları:** Gazetenin tarihi · Gazete tipleri · Basım · Gazete formatları
 
-**Komşu kavramlar:** [Haber](https://tr.wikipedia.org/wiki/Haber) · [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Bulmaca](https://tr.wikipedia.org/wiki/Bulmaca) · [Reklam](https://tr.wikipedia.org/wiki/Reklam) · [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t)
+**Komşu kavramlar:**
+
+- [Haber](https://tr.wikipedia.org/wiki/Haber) — Haber ya da sava, güncel ve ilginç bir olayın olduğunca nesnel ve gerçeğe uygun bir biçimde sunulmasıdır.
+- [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) — Bilgi, genellikle geçerliliği veya doğruluğu varsayılacak şekilde mümkün olan en yüksek kesinlik derecesi ile karakterize edilen, kişiler veya gruplar için mevcut olan bir dizi gerçek.
+- [Bulmaca](https://tr.wikipedia.org/wiki/Bulmaca) — Bulmaca; oyuncuların zeka, mantık, dikkat ve hafıza gibi zihinsel yeteneklerini kullanarak çözdükleri; yazılı, sözlü veya mekanik formatlardaki problemlerden oluşan genellikle tek kişilik oyun.
+- [Reklam](https://tr.wikipedia.org/wiki/Reklam) — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin…
+- [Kâğıt](https://tr.wikipedia.org/wiki/K%C3%A2%C4%9F%C4%B1t) — Kâğıt, çoğunlukla yazma işlemlerinde kullanılan, üzerine baskı ya da çizim yapılabilen veya ambalaj amacıyla kullanılan ince malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gazete) · CC BY-SA 4.0 — Görsel: Charles Ransom Miller · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg)*
 
@@ -74,7 +86,11 @@ Gazete, haber, bilgi, bulmaca ve reklam içeren, genellikle düşük maliyetli k
 
 Baskı makinası kâğıt ya da kumaş gibi bir yüzey üzerine, boya taşıyan bir başka yüzey ile mekanik baskı uygulayarak görüntüyü aktaran, matbaacılığın temel aracıdır.
 
-**Komşu kavramlar:** [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) · [Ofset baskı](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) · [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1)
+**Komşu kavramlar:**
+
+- [Matbaacılık](https://tr.wikipedia.org/wiki/Matbaac%C4%B1l%C4%B1k) — Matbaacılık ya da basımcılık, metin ve görüntülerin genellikle kâğıt gibi yüzeyler üzerine basılarak çoğaltılma işidir.
+- [Ofset baskı](https://tr.wikipedia.org/wiki/Ofset_bask%C4%B1) — Ofset baskı, dolaylı bir düz baskı işlemi olup kitap, gazete, reklam ve ambalaj baskısında en yaygın kullanılan baskı tekniğidir.
+- [Üç boyutlu baskı](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7_boyutlu_bask%C4%B1) — Üç boyutlu baskı; sanal ortamda tasarlanmış bir nesnenin polimer, kompozit veya reçine gibi malzemeler kullanılarak, ısıl ya da kimyasal yöntemlerle katı bir forma dönüştürülmesi sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bask%C4%B1_makinesi) · CC BY-SA 4.0 — Görsel: International Printing Museum · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gutenberg_press.png)*
 
@@ -94,7 +110,13 @@ Once finished, editors write a headline for the story and begin to lay it out (s
 
 **Maddenin ana başlıkları:** Print publication newsrooms · Changes in newsrooms · Broadcast newsrooms · Newsroom Computer Systems (NRCS) · Newsrooms in popular culture
 
-**Komşu kavramlar:** [News](https://en.wikipedia.org/wiki/News) · [Journalist](https://en.wikipedia.org/wiki/Journalist) · [Report](https://en.wikipedia.org/wiki/Report) · [Published](https://en.wikipedia.org/wiki/Published) · [Newspaper](https://en.wikipedia.org/wiki/Newspaper)
+**Komşu kavramlar:**
+
+- [News](https://en.wikipedia.org/wiki/News) — News is information about current events. This may be provided through many different media: word of mouth, printing, postal systems, broadcasting, electronic communication, or through the testimony of observers and…
+- [Journalist](https://en.wikipedia.org/wiki/Journalist) — A journalist is a person who gathers information in the form of text, audio or pictures, processes it into a newsworthy form and disseminates it to the public.
+- [Report](https://en.wikipedia.org/wiki/Report) — A report is a document or a statement that presents information in an organized format for a specific audience and purpose.
+- [Published](https://en.wikipedia.org/wiki/Published) — Publishing is the process of making information, literature, music, software, and other content, whether in physical or digital form, available to the public for sale or free of charge.
+- [Newspaper](https://en.wikipedia.org/wiki/Newspaper) — A newspaper is a periodical publication containing written information about current events and is often typed in black ink with a white or gray background.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Newsroom) · CC BY-SA 4.0 — Görsel: שי אפשטיין (Shai Epstein) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D7%93%D7%A1%D7%A7_%D7%9B%D7%90%D7%9F_%D7%97%D7%93%D7%A9%D7%95%D7%AA_I.jpg)*
 

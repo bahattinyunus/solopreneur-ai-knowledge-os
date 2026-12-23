@@ -52,7 +52,13 @@ Fizik mühendisliği her şeye bu sistematik mekanizma ile bakar. Malzemenin nü
 
 **Maddenin ana başlıkları:** Eğitim · Anabilim dalları · Çalışma alanları
 
-**Komşu kavramlar:** [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) · [Atom](https://tr.wikipedia.org/wiki/Atom) · [Nükleer](https://tr.wikipedia.org/wiki/N%C3%BCkleer) · [Kuantum](https://tr.wikipedia.org/wiki/Kuantum)
+**Komşu kavramlar:**
+
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Doğa](https://tr.wikipedia.org/wiki/Do%C4%9Fa) — Doğa (Türkçe doğ- fiilinden türetilmiştir, "Tabiat"), i&lt;nsan yapımı dışında kalan, sürekli değişen ve dönüşen tüm fiziki evren veya onun kendiliğinden işleyişi.
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Nükleer](https://tr.wikipedia.org/wiki/N%C3%BCkleer) — Nükleer enerji, atomun çekirdeğinden elde edilen bir enerji türüdür.
+- [Kuantum](https://tr.wikipedia.org/wiki/Kuantum) — Kuantum veya nicem, bir etkileşime dahil olan herhangi bir fiziksel varlığın (fiziksel özellik) minimum miktarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fizik_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Jpbowen · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Departments_of_Engineering_Science_and_Physics,_University_of_Oxford_-_DSC02773.jpg)*
 
@@ -70,7 +76,13 @@ Lazerin ana çalışma prensibini oluşturan uyarılmış ışıma konsepti ilk 
 
 **Maddenin ana başlıkları:** Terminoloji · Çalışma prensibi · Tarihi · Lazer ışınının yönü · Kullanım alanları · Lazer türleri
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Optik](https://tr.wikipedia.org/wiki/Optik) · [Theodore Maiman](https://tr.wikipedia.org/wiki/Theodore_Maiman) · [Charles Townes](https://tr.wikipedia.org/wiki/Charles_Townes) · [Arthur L. Schawlow](https://tr.wikipedia.org/wiki/Arthur_L._Schawlow)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
+- [Theodore Maiman](https://tr.wikipedia.org/wiki/Theodore_Maiman) — Theodore Harold Maiman (11 Temmuz 1927 - 5 Mayıs 2007), Amerikalı fizikçi.
+- [Charles Townes](https://tr.wikipedia.org/wiki/Charles_Townes) — Charles Hard Townes (d. 28 Temmuz 1915 - ö. 27 Ocak 2015), Amerikan Nobel Ödüllü fizikçi ve eğitimci.
+- [Arthur L. Schawlow](https://tr.wikipedia.org/wiki/Arthur_L._Schawlow) — Arthur Leonard Schawlow (5 Mayıs 1921 - 28 Nisan 1999 ) Amerikalı fizikçi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lazer) · CC BY-SA 4.0 — Görsel: ESO/A. Ghizzi Panizza (www.albertoghizzipanizza.com) · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guiding_the_Milky_Way_(potw2222a).jpg)*
 
@@ -88,7 +100,13 @@ Parçacık hızlandırıcı, yüklü parçacıkları yüksek hızlara çıkarmak
 
 **Maddenin ana başlıkları:** Kullanım alanları · Elektrostatik Parçacık Hızlandırıcıları · Salınımlı Alan Parçacık Hızlandırıcıları · Doğrusal Parçacık Hızlandırıcılar
 
-**Komşu kavramlar:** [Yüklü parçacık](https://tr.wikipedia.org/wiki/Y%C3%BCkl%C3%BC_par%C3%A7ac%C4%B1k) · [Elektromanyetik alan](https://tr.wikipedia.org/wiki/Elektromanyetik_alan) · [Parçacık fiziği](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_fizi%C4%9Fi) · [Çarpıştırıcı](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1) · [CERN](https://tr.wikipedia.org/wiki/CERN)
+**Komşu kavramlar:**
+
+- [Yüklü parçacık](https://tr.wikipedia.org/wiki/Y%C3%BCkl%C3%BC_par%C3%A7ac%C4%B1k) — Pozitif ve negatif elektrik yük miktarının dengede olmadığı parçacıklara denir.
+- [Elektromanyetik alan](https://tr.wikipedia.org/wiki/Elektromanyetik_alan) — Elektromanyetik alan, Elektrik alanı'ndan ve Manyetik alan'dan meydana gelir.
+- [Parçacık fiziği](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_fizi%C4%9Fi) — Parçacık fiziği (yüksek enerji fiziği olarak da bilinir), maddeyi ve ışınımı oluşturan parçacıkların doğasını araştıran bir fizik dalıdır.
+- [Çarpıştırıcı](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Ft%C4%B1r%C4%B1c%C4%B1) — Çarpıştırıcı, yönlendirilmiş parçacık ışınlarını içeren bir tür parçacık hızlandırıcıdır.
+- [CERN](https://tr.wikipedia.org/wiki/CERN) — Avrupa Nükleer Araştırma Merkezi veya Fransızca adı olan Conseil Européen pour la Recherche Nucléaire'in kısaltmasıyla CERN, İsviçre ve Fransa sınırında yer alan, dünyanın en büyük parçacık fiziği laboratuvarını…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1) · CC BY-SA 4.0 — Görsel: Fermilab, Reidar Hahn · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fermilab.jpg)*
 
@@ -106,7 +124,13 @@ Sıcaklığı düşürülen metal bir iletken sıcaklık düşüşüyle orantıl
 
 **Maddenin ana başlıkları:** Sınıflandırma · Süperiletkenlerin Genel Özellikleri · Süperiletkenliğin Tarihi · Yüksek Isılı Süperiletkenler · Kullanım Alanları · Süperiletkenlikte Nobel Ödülleri · Daha fazla bilgi · Cooper çifti
 
-**Komşu kavramlar:** [Heike Kamerlingh Onnes](https://tr.wikipedia.org/wiki/Heike_Kamerlingh_Onnes) · [Ferromanyetizma](https://tr.wikipedia.org/wiki/Ferromanyetizma) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Metal](https://tr.wikipedia.org/wiki/Metal) · [BCS teorisi](https://tr.wikipedia.org/wiki/BCS_teorisi)
+**Komşu kavramlar:**
+
+- [Heike Kamerlingh Onnes](https://tr.wikipedia.org/wiki/Heike_Kamerlingh_Onnes) — Heike Kamerlingh Onnes (Felemenkçe telaffuz: [ɦɛi̯.kə ˈkaː.mər.lɪŋ ˈɔ.nəs]; d. 21 Eylül 1853, Groningen - ö. 21 Şubat 1926, Leiden), Nobel ödüllü Hollandalı fizikçidir.
+- [Ferromanyetizma](https://tr.wikipedia.org/wiki/Ferromanyetizma) — Ferromanyetik maddeler, bağıl manyetik geçirgenlikleri 1'den çok büyük olan maddelerdir.
+- [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) — Kuantum mekaniği veya kuantum fiziği, atom altı parçacıkları inceleyen temel bir fizik dalıdır.
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
+- [BCS teorisi](https://tr.wikipedia.org/wiki/BCS_teorisi) — BCS Teorisi 1911'de süperiletkenliğin bulunmasından beri süperiletkenliğin ilk mikroskopik teorisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C3%BCperiletkenlik) · CC BY-SA 4.0 — Görsel: Henry Mühlpfordt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stickstoff_gek%C3%BChlter_Supraleiter_schwebt_%C3%BCber_Dauermagneten_2009-06-21.jpg)*
 

@@ -46,7 +46,13 @@ Aristokrat bir ailede doğan Tolstoy, yirmili yaşlarında, yarı otobiyografik 
 
 **Maddenin ana başlıkları:** Hayatı · Felsefi görüşleri · Eserlerinin etkisi · Kişisel yaşam · Romanları · Öyküleri · Masalları · Günlük ve mektupları
 
-**Komşu kavramlar:** [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Yazar](https://tr.wikipedia.org/wiki/Yazar) · [Asker](https://tr.wikipedia.org/wiki/Asker) · [Nobel Edebiyat Ödülü](https://tr.wikipedia.org/wiki/Nobel_Edebiyat_%C3%96d%C3%BCl%C3%BC) · [Nobel Barış Ödülü](https://tr.wikipedia.org/wiki/Nobel_Bar%C4%B1%C5%9F_%C3%96d%C3%BCl%C3%BC)
+**Komşu kavramlar:**
+
+- [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) — Rusça, Hint-Avrupa dil ailesinin Slav dilleri koluna bağlı bir dil.
+- [Yazar](https://tr.wikipedia.org/wiki/Yazar) — Yazar, fikirleri iletmek, hisleri ve duyguları uyandırmak veya eğlendirmek için farklı yazı stilleri, türleri ve teknikleriyle yazılı kelimeler kullanan kişidir.
+- [Asker](https://tr.wikipedia.org/wiki/Asker) — Asker; orduda görevli, erden mareşale kadar rütbeye sahip kişi.
+- [Nobel Edebiyat Ödülü](https://tr.wikipedia.org/wiki/Nobel_Edebiyat_%C3%96d%C3%BCl%C3%BC) — Nobel Edebiyat ödülleri, Nobel Ödülleri'nin bir parçası olarak, her yıl Alfred Nobel'in sözleri ile "bir idealist eğilimi en farklı şekilde ifade eden yazara" verilmektedir.
+- [Nobel Barış Ödülü](https://tr.wikipedia.org/wiki/Nobel_Bar%C4%B1%C5%9F_%C3%96d%C3%BCl%C3%BC) — Nobel Barış Ödülü, Alfred Nobel'in vasiyeti uyarınca; her yıl ulusların ve halkların kardeşliği, silah ve orduların azaltılması ve barış kongreleri düzenlemek için en çok çaba sarf eden kişi, kişiler veya kuruluşlara…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lev_Tolstoy) · CC BY-SA 4.0 — Görsel: Sergei Prokudin-Gorskii · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg)*
 
@@ -64,7 +70,13 @@ Sankt-Peterburg'a döndükten sonra Ezilenler (1861) ve Ölüler Evinden Anılar
 
 **Maddenin ana başlıkları:** Yaşamı · Temalar · Eserleri
 
-**Komşu kavramlar:** [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Sankt-Peterburg](https://tr.wikipedia.org/wiki/Sankt-Peterburg) · [İnsancıklar](https://tr.wikipedia.org/wiki/%C4%B0nsanc%C4%B1klar) · [Politika](https://tr.wikipedia.org/wiki/Politika) · [Sibirya](https://tr.wikipedia.org/wiki/Sibirya)
+**Komşu kavramlar:**
+
+- [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) — Rusça, Hint-Avrupa dil ailesinin Slav dilleri koluna bağlı bir dil.
+- [Sankt-Peterburg](https://tr.wikipedia.org/wiki/Sankt-Peterburg) — Sankt-Peterburg veya Saint Petersburg, eski adıyla Petrograd (Петроград) ve daha sonra Leningrad (Ленинград), Rusya'nın başkenti Moskova'dan sonra ikinci büyük şehridir.
+- [İnsancıklar](https://tr.wikipedia.org/wiki/%C4%B0nsanc%C4%B1klar) — İnsancıklar (Rusça: Бедные люди; Bednye Lyudi), 19. yüzyıl Rus yazarlarından Dostoyevski'nin ilk romanı (1846). İlk Rus toplumsal romanı sayılır.
+- [Politika](https://tr.wikipedia.org/wiki/Politika) — Siyaset veya politika, gruplar arasında kararların alındığı veya bireyler arasındaki güç ilişkilerinin, kaynakların dağıtımı veya statü gibi diğer etkileşim biçimlerinin ilişkilendirildiği bir dizi faaliyeti ifade eder.
+- [Sibirya](https://tr.wikipedia.org/wiki/Sibirya) — Sibirya, Rusya'nın, Ural Dağları'ndan Büyük Okyanus'a kadar uzanan topraklarına verilen ad. Sibirya, Kazakistan ve Orta Asya'yı meydana getiren diğer cumhuriyetleri de ihtiva eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fyodor_Dostoyevski) · CC BY-SA 4.0 — Görsel: Vasily Perov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg)*
 
@@ -80,7 +92,13 @@ Rus edebiyatının kökleri, Eski Kilise Slavcasının litürjik dil olarak kull
 
 **Maddenin ana başlıkları:** Orta Çağ ve erken modern dönem · Aydınlanma Çağı, 18. yüzyıl · Altın Çağ · Gümüş Çağ · Sovyet dönemi · Bronz Çağı · Edebiyat dalında Rus Nobel Ödülü sahipleri
 
-**Komşu kavramlar:** [Rusya](https://tr.wikipedia.org/wiki/Rusya) · [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Cengiz Aytmatov](https://tr.wikipedia.org/wiki/Cengiz_Aytmatov) · [Resul Hamzatov](https://tr.wikipedia.org/wiki/Resul_Hamzatov) · [Eski Kilise Slavcası](https://tr.wikipedia.org/wiki/Eski_Kilise_Slavcas%C4%B1)
+**Komşu kavramlar:**
+
+- [Rusya](https://tr.wikipedia.org/wiki/Rusya) — Rusya, resmî adıyla Rusya Federasyonu (Rusça: Росси́йская Федера́ция, romanize: Rossiyskaya Federatsiya), Kuzey Avrasya'da bulunan, federal yarı başkanlık tipi cumhuriyetle yönetilen bir ülkedir.
+- [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) — Rusça, Hint-Avrupa dil ailesinin Slav dilleri koluna bağlı bir dil.
+- [Cengiz Aytmatov](https://tr.wikipedia.org/wiki/Cengiz_Aytmatov) — Cengiz Törekoloviç Aytmatov (d. 12 Aralık 1928, SSCB - ö. 10 Haziran 2008, Almanya), Kırgız edebiyatçı, gazeteci, çevirmen, diplomat ve siyasetçi.
+- [Resul Hamzatov](https://tr.wikipedia.org/wiki/Resul_Hamzatov) — Rasul Hamzatoviç Hamzatov (Avarca: ХIамзатил Расул ya da Расул ХIамзатов; Rusça: Расу́л Гамза́тович Гамза́тов) (d. 8 Eylül 1923; Dağıstan ÖSSC, SSCB - ö. 3 Kasım 2003; Moskova, Rusya), Avarca yazan en tanınmış yazardır.
+- [Eski Kilise Slavcası](https://tr.wikipedia.org/wiki/Eski_Kilise_Slavcas%C4%B1) — Eski Kilise Slavcası (словѣ́ньскъ ѩзꙑ́къ, slověnĭskŭ językŭ) ilk Slav yazı dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rus_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: Sergenko, Petr Alekseevič · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tolstoy_and_chekhov.jpg)*
 
@@ -100,7 +118,13 @@ Puşkin, on iki yaşına geldiğinde, aristokrat aile çocuklarına yönetime ha
 
 **Maddenin ana başlıkları:** Yaşamı · Eserleri
 
-**Komşu kavramlar:** [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Yazar](https://tr.wikipedia.org/wiki/Yazar) · [Rus edebiyatı](https://tr.wikipedia.org/wiki/Rus_edebiyat%C4%B1) · [Moskova](https://tr.wikipedia.org/wiki/Moskova)
+**Komşu kavramlar:**
+
+- [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) — Rusça, Hint-Avrupa dil ailesinin Slav dilleri koluna bağlı bir dil.
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Yazar](https://tr.wikipedia.org/wiki/Yazar) — Yazar, fikirleri iletmek, hisleri ve duyguları uyandırmak veya eğlendirmek için farklı yazı stilleri, türleri ve teknikleriyle yazılı kelimeler kullanan kişidir.
+- [Rus edebiyatı](https://tr.wikipedia.org/wiki/Rus_edebiyat%C4%B1) — Rus edebiyatı, Rusya’nın, Rus diasporası ve Rusça yazılmış edebiyatın tümünü kapsar.
+- [Moskova](https://tr.wikipedia.org/wiki/Moskova) — Moskova (Rusça: Москва, romanize: Moskva), Rusya'nın başkenti ve en büyük şehri olup, Orta Rusya'da Moskova Nehri üzerinde yer almaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Aleksandr_Pu%C5%9Fkin) · CC BY-SA 4.0 — Görsel: Orest Kiprensky · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg)*
 

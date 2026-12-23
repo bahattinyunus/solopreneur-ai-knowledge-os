@@ -63,7 +63,9 @@ Bunun üzerine Eyalet, Evsel Atıkları tüketicinin evlerinde kompost'a nasıl 
 
 **Maddenin ana başlıkları:** Yapımı · Tarımda kırmızı Kaliforniya solucanının faydaları
 
-**Komşu kavramlar:** [Solucan](https://tr.wikipedia.org/wiki/Solucan)
+**Komşu kavramlar:**
+
+- [Solucan](https://tr.wikipedia.org/wiki/Solucan) — Solucanlar, polifiletik omurgasız türlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kompost) · CC BY-SA 4.0 — Görsel: Crystalclear · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Compost_site_germany.JPG)*
 
@@ -79,7 +81,13 @@ In agriculture, cover crops are plants that are planted to cover the soil rather
 
 **Maddenin ana başlıkları:** Soil erosion · Soil fertility management · Soil quality management · Water management · Weed management · Disease management · Pest management · Biodiversity and wildlife
 
-**Komşu kavramlar:** [Agriculture](https://en.wikipedia.org/wiki/Agriculture) · [Harvest](https://en.wikipedia.org/wiki/Harvest) · [Erosion](https://en.wikipedia.org/wiki/Erosion) · [Soil fertility](https://en.wikipedia.org/wiki/Soil_fertility) · [Soil quality](https://en.wikipedia.org/wiki/Soil_quality)
+**Komşu kavramlar:**
+
+- [Agriculture](https://en.wikipedia.org/wiki/Agriculture) — Agriculture is the practice of cultivating the soil, planting, raising, and harvesting both food and non-food crops, as well as livestock production.
+- [Harvest](https://en.wikipedia.org/wiki/Harvest) — Harvesting is the process of collecting plants, animals, or fish (as well as fungi) as food, especially the process of gathering mature crops, and "the harvest" also refers to the collected crops.
+- [Erosion](https://en.wikipedia.org/wiki/Erosion) — Erosion is the action of surface processes (such as water flow or wind) that removes soil, rock, or dissolved material from one location on the Earth's crust and then transports it to another location where it is…
+- [Soil fertility](https://en.wikipedia.org/wiki/Soil_fertility) — Soil fertility refers to the ability of soil to sustain agricultural plant growth, i.e. to provide plant habitat and result in sustained and consistent yields of high quality (see also soil health). A fertile soil has…
+- [Soil quality](https://en.wikipedia.org/wiki/Soil_quality) — Soil quality refers to the condition of soil based on its capacity to perform ecosystem services that meet the needs of human and non-human life.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cover_crop) · CC BY-SA 4.0 — Görsel: Ethanstuckey · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_cover_crop_of_Tillage_Radish_in_early_November.jpg)*
 
@@ -91,7 +99,13 @@ In agriculture, cover crops are plants that are planted to cover the soil rather
 
 Çiftçi marketi veya çiftçi pazarı, gıdaları doğrudan çiftçiler tarafından tüketicilere satmayı amaçlayan perakende pazar alanıdır. Çiftçi pazarları kapalı mekânda veya açık alanda olabilir. Çiftçi pazarları dünya çapında birçok ülkede bulunmakta olup yerel kültür ve ekonomiyi yansıtmaktadır. Çiftçi pazarlarında en yaygın satılan ürünler meyve, sebze, et, balık, mandıra ürünü, bal, kuru yemiş, içecekler, baharat gibi ürünlerdir.
 
-**Komşu kavramlar:** [Çiftçi](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i) · [Et](https://tr.wikipedia.org/wiki/Et) · [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) · [Tüketici](https://tr.wikipedia.org/wiki/T%C3%BCketici) · [Perakende](https://tr.wikipedia.org/wiki/Perakende)
+**Komşu kavramlar:**
+
+- [Çiftçi](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i) — Çiftçi, yiyecek ya da hammadde elde etmek için hayvan yetiştiren veya tarımla uğraşan kişidir.
+- [Et](https://tr.wikipedia.org/wiki/Et) — Et, hayvanlarda deri ile kemik arasındaki kas ve yağdan oluşan tabakaya, kasaplıkta ise hayvanlardan sağlanan kaslardan oluşmuş besin maddesine denir.
+- [Gıda](https://tr.wikipedia.org/wiki/G%C4%B1da) — Gıda veya yemek, bir organizmanın besin desteği için tükettiği herhangi bir maddedir.
+- [Tüketici](https://tr.wikipedia.org/wiki/T%C3%BCketici) — Tüketici, iktisadi mal ve hizmetleri belirli bir bedel karşılığında satın alarak kullanan kişidir.
+- [Perakende](https://tr.wikipedia.org/wiki/Perakende) — Perakende satış, son tüketicilere veya alım amacı ticari kâr sağlamak olmayan kuruluşlara yapılan ürün veya hizmet satışıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ift%C3%A7i_pazar%C4%B1) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Sstevenson24 assumed (based on… · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmers_and_Artisans_Market_at_Farmington_-_Michigan.jpg)*
 

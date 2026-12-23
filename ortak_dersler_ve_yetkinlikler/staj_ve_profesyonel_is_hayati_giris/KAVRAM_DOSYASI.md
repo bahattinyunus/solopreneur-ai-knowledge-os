@@ -46,7 +46,13 @@ Okulda edinilen bilgiler genellikle teoriden öteye geçmez. Öğrenciler belli 
 
 **Maddenin ana başlıkları:** Türkiye'de staj uygulamaları · Stajın faydaları
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Meslek](https://tr.wikipedia.org/wiki/Meslek) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) · [Endüstriyel](https://tr.wikipedia.org/wiki/End%C3%BCstriyel)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Meslek](https://tr.wikipedia.org/wiki/Meslek) — Meslek, insan yaşamını sürdürebilmek için yaptığı ve genellikle yoğun bir eğitim, çalışmayı gerektiren sürecin sonunda kişilerin kazandığı unvanın adıdır.
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir.
+- [Endüstriyel](https://tr.wikipedia.org/wiki/End%C3%BCstriyel) — Sanayi Devrimi, 19. yüzyılda endüstrinin oluşumu ile sonuçlanan bir ekonomik devrim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Staj) · CC BY-SA 4.0 — Görsel: Золоторёв Павел · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KhRPH_%E2%84%961_(internship).jpg)*
 
@@ -62,7 +68,11 @@ Genelde İş görüşmesine girmek için adaylar tarafından yazılır ve bazen 
 
 **Maddenin ana başlıkları:** Tarihçe · Öz Geçmiş Türleri · Dijital Dönüşüm ve ATS
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [İş görüşmesi](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi) · [Ön mektup](https://tr.wikipedia.org/wiki/%C3%96n_mektup)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [İş görüşmesi](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi) — İş görüşmesi veya mülâkat; işveren ile potansiyel çalışan arasında gerçekleşen, iş başvurusu yapan kişinin o işe uygun olup olmadığının değerlendirildiği ciddî görüşme.
+- [Ön mektup](https://tr.wikipedia.org/wiki/%C3%96n_mektup) — Ön mektup, ön yazı ya da kapak mektubu, öz geçmiş metninin yanında sizin amaçlarınızı, beklentilerinizi ortaya saçtığınız, niteliklerinizi vurguladığınız metindir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%96z_ge%C3%A7mi%C5%9F) · CC BY-SA 4.0 — Görsel: Ayzit23 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%96rnek_%C3%96z_ge%C3%A7mi%C5%9F.png)*
 
@@ -80,7 +90,12 @@ Mülâkatlar yapısal açıdan üç gruba ayrılır:
 
 **Maddenin ana başlıkları:** Serbest mülâkat · Yapılandırılmış mülâkat · Durumsal mülâkat · Dipnot
 
-**Komşu kavramlar:** [İş](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F) · [Mülâkat](https://tr.wikipedia.org/wiki/M%C3%BCl%C3%A2kat) · [Videotelefon](https://tr.wikipedia.org/wiki/Videotelefon) · [İşe alım](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m)
+**Komşu kavramlar:**
+
+- [İş](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F) — İş kelimesi, aşağıdaki anlamlara geliyor olabilir.
+- [Mülâkat](https://tr.wikipedia.org/wiki/M%C3%BCl%C3%A2kat) — Mülakat, herhangi bir sosyal konu ya da sorunun üzerinde, uzman kişi ya da kişilerle yapılmış konuşmaları yansıtan yazı türüdür.
+- [Videotelefon](https://tr.wikipedia.org/wiki/Videotelefon) — Videotelefon (video çağrı, video sohbet, video konuşma olarak da bilinir), gerçek zamanlı olarak insanlar arasındaki iletişim için farklı konumlardaki kullanıcılar tarafından ses sinyali-video sinyallerinin alınması ve…
+- [İşe alım](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Fe_al%C4%B1m) — İşe alım, bir organizasyondaki işler için (kalıcı veya geçici) uygun adayların belirlenmesi, cezbedilmesi, taranması, kısa listeye alınması ve mülakata alınmasına ilişkin genel süreci ifade eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_g%C3%B6r%C3%BC%C5%9Fmesi) · CC BY-SA 4.0 — Görsel: Alan Cleaver from Whitehaven, United Kingdom · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Job_interview.jpg)*
 
@@ -96,7 +111,13 @@ Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel
 
 **Maddenin ana başlıkları:** Sınıflandırma
 
-**Komşu kavramlar:** [Departman](https://tr.wikipedia.org/wiki/Departman) · [Konferans odası](https://tr.wikipedia.org/wiki/Konferans_odas%C4%B1) · [Mutfak dolabı](https://tr.wikipedia.org/wiki/Mutfak_dolab%C4%B1) · [Kantin](https://tr.wikipedia.org/wiki/Kantin) · [Beyaz yakalı işçi](https://tr.wikipedia.org/wiki/Beyaz_yakal%C4%B1_i%C5%9F%C3%A7i)
+**Komşu kavramlar:**
+
+- [Departman](https://tr.wikipedia.org/wiki/Departman) — Departman (Fransızca: département; İspanyolca: departamento), Fransızca ve İspanyolca konuşan bazı ülkelerdeki idari yapıların her biridir.
+- [Konferans odası](https://tr.wikipedia.org/wiki/Konferans_odas%C4%B1) — Konferans salonu veya konferans odası, iş konferansları ve toplantılar gibi özel etkinlikler için sağlanan bir odadır.
+- [Mutfak dolabı](https://tr.wikipedia.org/wiki/Mutfak_dolab%C4%B1) — Mutfak dolabı, birçok mutfaklarda yiyecek depolamak, pişirme ekipmanları, sofra servisi için çatal-bıçak takımı ve bulaşıklar için yerleştirilmiş mobilyalardır.
+- [Kantin](https://tr.wikipedia.org/wiki/Kantin) — Bazen ABD dışında kantin olarak adlandırılan bir kafeterya, bir tür yemek servisi yeridir.
+- [Beyaz yakalı işçi](https://tr.wikipedia.org/wiki/Beyaz_yakal%C4%B1_i%C5%9F%C3%A7i) — Beyaz yakalı işçi (İngilizce: white-collar worker), toplumsal sınıf olarak profesyonel, yönetsel veya idari işler yapan kişidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ofis) · CC BY-SA 4.0 — Görsel: Rhododendrites · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg)*
 

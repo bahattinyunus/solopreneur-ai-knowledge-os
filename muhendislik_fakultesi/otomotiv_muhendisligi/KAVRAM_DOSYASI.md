@@ -56,7 +56,13 @@ Servis Mühendisi, Araçların nasıl servis olacağını ve serviste servisin t
 
 **Maddenin ana başlıkları:** Alanları · Diğer Otomotiv Mühendisliği Dalları
 
-**Komşu kavramlar:** [Makine mühendisliği](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi) · [Elektrik mühendisliği](https://tr.wikipedia.org/wiki/Elektrik_m%C3%BChendisli%C4%9Fi) · [Elektronik mühendisliği](https://tr.wikipedia.org/wiki/Elektronik_m%C3%BChendisli%C4%9Fi) · [Yazılım mühendisliği](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_m%C3%BChendisli%C4%9Fi) · [Motosiklet](https://tr.wikipedia.org/wiki/Motosiklet)
+**Komşu kavramlar:**
+
+- [Makine mühendisliği](https://tr.wikipedia.org/wiki/Makine_m%C3%BChendisli%C4%9Fi) — Makine mühendisliği, mekanik sistemlerin tasarım, analiz, imalat ve bakımı için mühendislik fiziği ve mühendislik matematiği ilkelerini malzeme bilimi ile birleştiren bir mühendislik dalıdır.
+- [Elektrik mühendisliği](https://tr.wikipedia.org/wiki/Elektrik_m%C3%BChendisli%C4%9Fi) — Dünyada Elektrik mühendisliği; genellikle elektrik, elektronikle ilgili tüm mühendislik disiplinlerinin genel adı olarak kullanılır. bu madde Elektrik-Elektronik Mühendisliği ile ilgilidir.
+- [Elektronik mühendisliği](https://tr.wikipedia.org/wiki/Elektronik_m%C3%BChendisli%C4%9Fi) — Elektronik mühendisliği, zayıf elektrik akımlarının karakteristikleri, haberleşme teknolojileri, elektromanyetik ve sinyal işleme teknolojilerini inceleyen mühendislik dalıdır.
+- [Yazılım mühendisliği](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_m%C3%BChendisli%C4%9Fi) — Yazılım mühendisliği, yazılım geliştirme ile ilgilenen mühendislik dalıdır.
+- [Motosiklet](https://tr.wikipedia.org/wiki/Motosiklet) — Motosiklet, iki ya da üç tekerlekli, bisiklet benzeri, içten yanmalı motora sahip bir ya da iki kişilik ulaşım aracıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Otomotiv_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Brady Holt · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IIHS_Hyundai_Tucson_crash_test.jpg)*
 
@@ -74,7 +80,13 @@ Genel olarak otomobiller içten yanmalı motorlarla ve dört lastiğin dönmesiy
 
 **Maddenin ana başlıkları:** Kelimenin kökeni · Otomobillerin teknolojik gelişim kronolojisi · Binek taşıtlarında karoseri yapı çeşitleri · Otomobil tekniği · Otomobillerin gelişmesine katkıda bulunan kişiler · Tüm zamanların dünyada en çok satan otomobilleri · Otomobil markaları · Otomobil hakkında yayınlar
 
-**Komşu kavramlar:** [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) · [Taşıt](https://tr.wikipedia.org/wiki/Ta%C5%9F%C4%B1t) · [Araba](https://tr.wikipedia.org/wiki/Araba) · [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) · [İçten yanmalı motor](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7ten_yanmal%C4%B1_motor)
+**Komşu kavramlar:**
+
+- [Tekerlek](https://tr.wikipedia.org/wiki/Tekerlek) — Tekerlek ya da teker; daire veya çember şeklinde, bir eksen etrafında dönen ve çoğunlukla taşımacılıkta kullanılan araç.
+- [Taşıt](https://tr.wikipedia.org/wiki/Ta%C5%9F%C4%B1t) — Taşıt, ulaşım aracı veya vasıta, yük ve yolcu taşımaya yarayan araçların genel adıdır.
+- [Araba](https://tr.wikipedia.org/wiki/Araba) — Araba (tekerlekli taşıt), yolcu ve yük taşımaya uygun tekerlekli, motorlu veya motorsuz hareket edebilen her türlü kara ulaşım taşıtı.
+- [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) — Amerika Birleşik Devletleri (ABD), daha yaygın kullanılan adıyla Amerika veya Birleşik Devletler, Kuzey Amerika kıtasında Kanada ve Meksika arasında bulunan bir ülkedir.
+- [İçten yanmalı motor](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7ten_yanmal%C4%B1_motor) — İçten yanmalı motorlar, yakıtın motor içinde yanma odası adı verilen sınırlı bir alan içinde yakılması ile oluşan basıncın, piston denen parçayı hareket ettirmesi ile oluşan makinelerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Otomobil) · CC BY-SA 4.0 — Görsel: Daniel Lu (User:dllu) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg)*
 
@@ -86,7 +98,11 @@ Genel olarak otomobiller içten yanmalı motorlarla ve dört lastiğin dönmesiy
 
 Çarpışma testi, yıkıcı bir test biçimi ve ürün testi türüdür. Otomobil güvenliği için önemli testtir. Genellikle çeşitli nakliye modları için çarpışmaya dayanıklılık ve çarpışma uyumluluğunda güvenli tasarım standartlarını sağlamak için gerçekleştirilir. En önemli testler Insurance Institute for Highway Safety (IIHS), EuroNCAP, Avustralya Yeni Araba Değerlendirme Programı (ANCAP) ve ASEAN NCAP tarafından yapılır.
 
-**Komşu kavramlar:** [Test](https://tr.wikipedia.org/wiki/Test) · [Insurance Institute for Highway Safety](https://tr.wikipedia.org/wiki/Insurance_Institute_for_Highway_Safety) · [EuroNCAP](https://tr.wikipedia.org/wiki/EuroNCAP)
+**Komşu kavramlar:**
+
+- [Test](https://tr.wikipedia.org/wiki/Test) — Test, bir kişi ya da öbeğin bilgi birikimi ve diğer becerilerini ölçmeye yarayan araç
+- [Insurance Institute for Highway Safety](https://tr.wikipedia.org/wiki/Insurance_Institute_for_Highway_Safety) — Yol Güvenliği Sigorta Enstitüsü (İngilizce: Insurance Institute for Highway Safety (IIHS)) ABD'de 1959 yılında kurulan ve kâr amacı gütmeyen bir kuruluştur.
+- [EuroNCAP](https://tr.wikipedia.org/wiki/EuroNCAP) — Euro NCAP, (İngilizce: European New Car Assessment Programme, Türkçe: Avrupa Yeni Otomobil Değerlendirme Programı) Avrupa pazarındaki otomobillerin güvenlik ve performanslarının değerlendirildiği bir düzenlemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87arp%C4%B1%C5%9Fma_testi) · CC BY-SA 4.0 — Görsel: NASA photo (ID: EC84-31805) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CID_Array.jpg)*
 
@@ -106,7 +122,13 @@ Kabulü artırmak için devlet teşvikleri ilk kez 2000'lerin sonlarında, Ameri
 
 **Maddenin ana başlıkları:** Elektrik kaynakları · Batarya ve Enerji · Teknoloji · Çevrecilik ve Eleştiriler · Uygulamalar · İlgili ulaşım araçları · Şarj türleri ve standartları · Konu
 
-**Komşu kavramlar:** [Elektrik motoru](https://tr.wikipedia.org/wiki/Elektrik_motoru) · [Pil](https://tr.wikipedia.org/wiki/Pil) · [Elektrikli uçak](https://tr.wikipedia.org/wiki/Elektrikli_u%C3%A7ak) · [Elektrikli araç aküsü](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7_ak%C3%BCs%C3%BC) · [Elektrikli araç şarj istasyonu](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7_%C5%9Farj_istasyonu)
+**Komşu kavramlar:**
+
+- [Elektrik motoru](https://tr.wikipedia.org/wiki/Elektrik_motoru) — Elektrik motoru, elektrik enerjisini mekanik enerjiye dönüştüren aygıttır.
+- [Pil](https://tr.wikipedia.org/wiki/Pil) — Pil, kimyasal enerjinin depolanabilmesi ve elektriksel bir forma dönüştürülebilmesi için kullanılan bir aygıttır.
+- [Elektrikli uçak](https://tr.wikipedia.org/wiki/Elektrikli_u%C3%A7ak) — Elektrikli uçak, elektrik enerjisiyle çalışan bir uçaktır.
+- [Elektrikli araç aküsü](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7_ak%C3%BCs%C3%BC) — Elektrikli araç aküsü elektrikli araç (EV) veya hibrit elektrikli aracın (HEV) elektrik motorlarına güç sağlayan şarj edilebilir bir bataryadır.
+- [Elektrikli araç şarj istasyonu](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7_%C5%9Farj_istasyonu) — Elektrikli araç şarj istasyonu (Elektrikli araç şarj noktası veya EVSE) tüm tam elektrikli (BEV) ve plug-in hibrit (PHEV) araçları şarj etmek için elektrik enerjisini kullanan cihazlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektrikli_ara%C3%A7) · CC BY-SA 4.0 — Görsel: Model S charging at a Tesla station.jpg: Jakob Härter derivative… · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model_S_charging_at_a_Tesla_station_cropped.jpg)*
 

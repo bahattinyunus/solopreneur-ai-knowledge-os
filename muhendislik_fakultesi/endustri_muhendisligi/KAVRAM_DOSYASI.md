@@ -46,7 +46,10 @@ Endüstri mühendisliği diğer mühendislik dallarından farklı bir yapıya ve
 
 **Maddenin ana başlıkları:** Tarihçe · Dersler · Endüstri mühendisliği ilgi alanları
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Enerji](https://tr.wikipedia.org/wiki/Enerji)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Enerji](https://tr.wikipedia.org/wiki/Enerji) — Fizikte enerji (Antik Yunanca ἐνέργεια (enérgeia) 'aktivite'den gelir), bir cisime veya fiziksel bir sisteme aktarılan, işin performansında ve ısı ve ışık biçiminde tanınabilen niceliksel özelliktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/End%C3%BCstri_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: vicwag · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Industrial_Engineer_Working.jpg)*
 
@@ -68,7 +71,10 @@ Montaj hatti dengeleme problemi, sanayide oldukça çok rastlanan ve akademi tar
 
 Montaj hattı ve imalat hattı terimleri işlev ve yapı bakımından benzerlik gösterdikleri için günümüzde ikisi için de montaj hattı ifadesi kullanılmaktadır.
 
-**Komşu kavramlar:** [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e)
+**Komşu kavramlar:**
+
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Montaj_hatt%C4%B1) · CC BY-SA 4.0 — Görsel: DearEdward from New York, NY, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A321_final_assembly_(9351765668).jpg)*
 
@@ -88,7 +94,13 @@ Bir noktada, bir sonraki süreç, iş merkezi 2 tarafından üretilen parçalar�
 
 **Maddenin ana başlıkları:** Kanban kuralları · Kanban kart sayısı
 
-**Komşu kavramlar:** [Tam Zamanında](https://tr.wikipedia.org/wiki/Tam_Zaman%C4%B1nda) · [Tam zamanında](https://tr.wikipedia.org/wiki/Tam_zaman%C4%B1nda) · [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) · [Çizelgeleme](https://tr.wikipedia.org/wiki/%C3%87izelgeleme) · [Toyota](https://tr.wikipedia.org/wiki/Toyota)
+**Komşu kavramlar:**
+
+- [Tam Zamanında](https://tr.wikipedia.org/wiki/Tam_Zaman%C4%B1nda) — Tam Zamanında (İngilizce: just-in-time veya kısaca: JIT), üretimi ve verimliliği artırmak için geliştirilen envanter stratejisidir.
+- [Tam zamanında](https://tr.wikipedia.org/wiki/Tam_zaman%C4%B1nda) — Tam Zamanında (İngilizce: just-in-time veya kısaca: JIT), üretimi ve verimliliği artırmak için geliştirilen envanter stratejisidir.
+- [Malzeme](https://tr.wikipedia.org/wiki/Malzeme) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
+- [Çizelgeleme](https://tr.wikipedia.org/wiki/%C3%87izelgeleme) — Çizelgeleme (İng. İngilizce: schedule), eldeki işlerin bir grup kaynağa atanmasıdır.
+- [Toyota](https://tr.wikipedia.org/wiki/Toyota) — Toyota Motor Corporation, değişen alanlarda üretim yapan ve büyük bir model yelpazesine sahip olan, 2016 verilerine göre dünyanın en büyük otomotiv şirketidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kanban) · CC BY-SA 4.0 — Görsel: Kanbanprinciples.jpg: Jean-Baptiste Waldner derivative work: Jbarta · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanban_principles.svg)*
 
@@ -102,7 +114,10 @@ Gantt çizelgesi, Henry Gantt tarafından tasarlanan, iş yönetiminde planlıl�
 
 **Maddenin ana başlıkları:** İşlevleri ve yapısı · Proje çizelgesi · Avantajlar ve sınırlamalar
 
-**Komşu kavramlar:** [Çizelge](https://tr.wikipedia.org/wiki/%C3%87izelge) · [Henry Gantt](https://tr.wikipedia.org/wiki/Henry_Gantt)
+**Komşu kavramlar:**
+
+- [Çizelge](https://tr.wikipedia.org/wiki/%C3%87izelge) — Çizelge, birbirine bağlanan düz çizgi parçalarının veri noktaları serisinin bilgisini gösteren bir tür çizimdir.
+- [Henry Gantt](https://tr.wikipedia.org/wiki/Henry_Gantt) — Henry Laurence Gantt (Türkçe söyleyiş: Hânri Lôvrens Gent), (1861 - 23 Kasım 1919), Amerikan makine mühendisi ve yönetim danışmanı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gantt_%C3%A7izelgesi) · CC BY-SA 4.0 — Görsel: GanttChartAnatomy.png: Original uploader was Garrybooker at… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GanttChartAnatomy.svg)*
 

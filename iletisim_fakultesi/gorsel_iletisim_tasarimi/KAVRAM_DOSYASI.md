@@ -40,7 +40,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Genel bakış · Eğitim · Alt disiplinler
 
-**Komşu kavramlar:** [Zanaat](https://tr.wikipedia.org/wiki/Zanaat) · [Medya](https://tr.wikipedia.org/wiki/Medya) · [Mesaj](https://tr.wikipedia.org/wiki/Mesaj) · [Estetik](https://tr.wikipedia.org/wiki/Estetik) · [Grafik tasarım](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m)
+**Komşu kavramlar:**
+
+- [Zanaat](https://tr.wikipedia.org/wiki/Zanaat) — Zanaat, varlık amacı yararlı olmak olan ve ürettiği eserlerden maddi kazanç sağlayan, günlük ihtiyaçları karşılamaya yarayan ürünler meydana getiren meslektir.
+- [Medya](https://tr.wikipedia.org/wiki/Medya) — Medya, Latincede ortam, araç anlamına gelen medium kelimesinin çoğulundan gelmiştir.
+- [Mesaj](https://tr.wikipedia.org/wiki/Mesaj) — Mesaj ya da ileti, alıcıların bazılarına alıcı veya grup tarafından tüketilmek üzere kaynak tarafından tasarlanan bir iletişim ayrık birimidir.
+- [Estetik](https://tr.wikipedia.org/wiki/Estetik) — Estetik, güzel duygu ya da bedii, güzelliği ve güzelliğin insan belleğindeki ve duygularındaki etkilerini konu olarak ele alan felsefe dalıdır.
+- [Grafik tasarım](https://tr.wikipedia.org/wiki/Grafik_tasar%C4%B1m) — Grafik tasarım bir mesajı iletmek, bir görseli geliştirmek veya bir düşünceyi görselleştirmek için metnin ve görsellerin algılanabilir ve görülebilir bir düzlemde, iki boyutlu, üç boyut ve dört boyut olarak organize…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0leti%C5%9Fim_tasar%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: Photographer: Basile Morin Product designer: Annie Tribel · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Table-banquette_by_Annie_Tribel_1968_-_Design_Museum_Brussels_Belgium.jpg)*
 
@@ -86,7 +92,10 @@ Hedeflere en etkin biçimde ulaşmanın önündeki makineden veya insandan kayna
 
 **Maddenin ana başlıkları:** Kullanıcı arayüzü çeşitleri
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Etkileşim tasarımı](https://tr.wikipedia.org/wiki/Etkile%C5%9Fim_tasar%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Etkileşim tasarımı](https://tr.wikipedia.org/wiki/Etkile%C5%9Fim_tasar%C4%B1m%C4%B1) — Etkileşim tasarımı, etkileşimli dijital ürünler, ortamlar, sistemler ve hizmetler tasarlama pratiğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1_aray%C3%BCz%C3%BC_tasar%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: ScotXW · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg)*
 

@@ -42,7 +42,13 @@ Bilgisayar kuramcıları tarafından İnternet'in geleceğinin bulut bilişimden
 
 **Maddenin ana başlıkları:** Genel değerlendirme · Tarihçe · Benzer sistemler ve kavramlar · Özellikler · Hizmet modelleri · Bulut istemcileri · Yerleştirme modelleri · Mimari
 
-**Komşu kavramlar:** [Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [TTNET](https://tr.wikipedia.org/wiki/TTNET)
+**Komşu kavramlar:**
+
+- [Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim) — Bilişim, bilişim bilimi ya da bilgisayar bilimi, bilgi ve hesaplamanın kuramsal temellerini ve bunların bilgisayar sistemlerinde uygulanabilmeleri sağlayan pratik teknikleri araştıran bir yapısal bilim dalıdır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [TTNET](https://tr.wikipedia.org/wiki/TTNET) — TTNET, Türkiye'de internet sağlayıcısı iletişim ve teknoloji şirketi olarak 26 Nisan 2006 tarihinde Türk Telekom Grubunun bir üyesi olarak kurulmuştur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim) · CC BY-SA 4.0 — Görsel: Sam Johnston · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cloud_computing.svg)*
 
@@ -56,7 +62,13 @@ Sanallaştırma (İngilizce: Virtualization) bilgisayar kaynaklarının (İngili
 
 **Maddenin ana başlıkları:** Yazılım bazlı sanallaştırma · Donanım bazlı sanallaştırma · Anabilgisayar kökenleri · x86 sistemleri · Güvenlik uygulamaları · Dış bağlanlatılar
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Sanal makine](https://tr.wikipedia.org/wiki/Sanal_makine) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Bellenim](https://tr.wikipedia.org/wiki/Bellenim) · [Donanım](https://tr.wikipedia.org/wiki/Donan%C4%B1m)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Sanal makine](https://tr.wikipedia.org/wiki/Sanal_makine) — Sanal makine, bilgisayar biliminde programları gerçek bir bilgisayar sistemindeki gibi çalıştıran mekanizmaların yazılım uyarlamasıdır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Bellenim](https://tr.wikipedia.org/wiki/Bellenim) — Donanım yazılımı (İngilizce: firmware), bir elektronik aygıtın donanımını en alt düzeyde denetleyen ve aygıtın kalıcı belleğinde saklanan yazılımdır.
+- [Donanım](https://tr.wikipedia.org/wiki/Donan%C4%B1m) — Ağ donanımı: Bilgisayar ağının elemanları arasında iletişim için gerekli aygıtlar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanalla%C5%9Ft%C4%B1rma_%28bili%C5%9Fim%29) · CC BY-SA 4.0 — Görsel: Software: The OpenIndiana Project, KDE developers, MATE developers,… · CDDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:QEMU_6.2_screenshot.png)*
 
@@ -68,7 +80,12 @@ Sanallaştırma (İngilizce: Virtualization) bilgisayar kaynaklarının (İngili
 
 Sunucu çiftliği, genellikle tek bir makinenin kapasitesinin çok ötesinde sunucu işlevselliği sağlamak için bir kuruluş tarafından tutulan bir bilgisayar sunucuları koleksiyonudur. Sunucu çiftlikleri genellikle çalıştırmak ve serin tutmak için büyük miktarda güç gerektiren binlerce bilgisayardan oluşur. Optimum performans düzeyinde, bir sunucu çiftliğinin kendisiyle ilişkili çok büyük maliyetlere sahiptir. Sunucu çiftliklerinde genellikle, birincil sunucu arızası durumunda birincil sunucuların işlevini devralabilen yedekleme sunucuları bulunur. Sunucu çiftlikleri genellikle, kümenin farklı bölümleri ile kümenin kullanıcıları arasında iletişimi sağlayan ağ anahtarları veya yönlendiricilerle aynı yerde bulunur. Sunucu çiftlikleri, genellikle bilgisayarları, yönlendiricileri, güç kaynaklarını ve ilgili elektronik cihazları bir sunucu odası veya veri merkezindeki 19 inç raflara monte edilir.
 
-**Komşu kavramlar:** [Yönlendirici](https://tr.wikipedia.org/wiki/Y%C3%B6nlendirici) · [Veri merkezi](https://tr.wikipedia.org/wiki/Veri_merkezi) · [19 inç raf](https://tr.wikipedia.org/wiki/19_in%C3%A7_raf) · [Ağ anahtarı](https://tr.wikipedia.org/wiki/A%C4%9F_anahtar%C4%B1)
+**Komşu kavramlar:**
+
+- [Yönlendirici](https://tr.wikipedia.org/wiki/Y%C3%B6nlendirici) — Yönlendirici (İngilizce: router), aynı ağ iletişim kurallarını kullanan iki bilgisayar ağı arasında veri çerçevelerinin iletimini sağlayan ağ donanımıdır.
+- [Veri merkezi](https://tr.wikipedia.org/wiki/Veri_merkezi) — Veri merkezi (İngilizce: data center), bilgisayar sistemleri ile telekomünikasyon ve veri ambarı sistemleri gibi ek sistemleri barındıran bir tesistir.
+- [19 inç raf](https://tr.wikipedia.org/wiki/19_in%C3%A7_raf) — 19 inç raf, birden çok elektronik ekipman modülünün montajı için standartlaştırılmış bir çerçeve veya raftır.
+- [Ağ anahtarı](https://tr.wikipedia.org/wiki/A%C4%9F_anahtar%C4%B1) — Dağıtıcı (İngilizce: switch), bilgisayarların ve diğer ağ öğelerinin birbirlerine bağlanmasına olanak veren ağ donanımlarından biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sunucu_%C3%A7iftli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikimedia-servers-Sept04.jpg)*
 

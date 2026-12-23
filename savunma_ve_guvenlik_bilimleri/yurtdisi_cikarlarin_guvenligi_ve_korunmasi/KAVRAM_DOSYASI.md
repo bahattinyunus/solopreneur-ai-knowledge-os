@@ -42,7 +42,12 @@ Dış temsilcilik, bir devletin veya uluslararası bir örgütün başka bir dev
 
 İranlılar, yabancı ülkelerin temsilcileri için bir büyükelçilik kuran dünyada ilk milletti. Dünyanın ilk büyükelçiliği, MÖ 445'te Susa'da I. Artaserhas'in emriyle Yunanlar için inşa edildi.
 
-**Komşu kavramlar:** [Devlet](https://tr.wikipedia.org/wiki/Devlet) · [Büyükelçilik](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCkel%C3%A7ilik) · [Konsolosluk](https://tr.wikipedia.org/wiki/Konsolosluk) · [I. Artaserhas](https://tr.wikipedia.org/wiki/I._Artaserhas)
+**Komşu kavramlar:**
+
+- [Devlet](https://tr.wikipedia.org/wiki/Devlet) — Devlet, toprak bütünlüğüne bağlı olarak siyasal bakımdan örgütlenmiş millet veya milletler topluluğunun oluşturduğu tüzel varlıktır.
+- [Büyükelçilik](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCkel%C3%A7ilik) — Dış temsilcilik, bir devletin veya uluslararası bir örgütün başka bir devletteki temsilciliğidir.
+- [Konsolosluk](https://tr.wikipedia.org/wiki/Konsolosluk) — Konsolosluk, yabancı ülkelerde, kendi vatandaşlarının işlemlerine bakan, ülkesinin ticarî menfaatlerini koruyan ve diplomatik olmayan çeşitli resmî görevleri yerine getiren resmî dairelere verilen isim.
+- [I. Artaserhas](https://tr.wikipedia.org/wiki/I._Artaserhas) — I. Artaserhas (Farsça: اردشیر یکم) (Antik İranca: Artaxšaça (anlamı: Hükümdarlığı Gerçeklere Dayanan). Bu ismin antik Grek formu babasının I. Serhas ismini taşımasından ortaya çıkartılmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_temsilcilik) · CC BY-SA 4.0 — Görsel: John Jason Junior · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Besenval_garden_fa%C3%A7ade_IV.jpg)*
 
@@ -64,7 +69,13 @@ Under international law, peacekeepers are non-combatants due to their neutral st
 
 **Maddenin ana başlıkları:** Definitions and types of peacekeeping operations · Brief history · Composition of peacekeeping forces · Theoretical basis for peacekeeping · Effectiveness of peacekeeping missions · Impacts of peacekeeping on participating forces · Criticism · Proposed reform
 
-**Komşu kavramlar:** [Peace](https://en.wikipedia.org/wiki/Peace) · [Military](https://en.wikipedia.org/wiki/Military) · [United Nations](https://en.wikipedia.org/wiki/United_Nations) · [Nation state](https://en.wikipedia.org/wiki/Nation_state) · [Organizations](https://en.wikipedia.org/wiki/Organizations)
+**Komşu kavramlar:**
+
+- [Peace](https://en.wikipedia.org/wiki/Peace) — Peace is a state of harmony in the absence of hostility and violence.
+- [Military](https://en.wikipedia.org/wiki/Military) — A military, also known collectively as armed forces, is a heavily armed, highly organized force primarily intended for warfare.
+- [United Nations](https://en.wikipedia.org/wiki/United_Nations) — The United Nations (UN) is an international intergovernmental organization established by the signing of the Charter of the United Nations on 26 June 1945 with the articulated mission of maintaining international peace…
+- [Nation state](https://en.wikipedia.org/wiki/Nation_state) — A nation state, or nation-state, is a political entity in which the state (a centralized political organization ruling over a population within a territory) and the nation (a community based on a common identity) are…
+- [Organizations](https://en.wikipedia.org/wiki/Organizations) — An organization or organisation (Commonwealth English; see spelling differences) is an entity—such as a company, or corporation or an institution (formal organization), or an association—comprising one or more people…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Peacekeeping) · CC BY-SA 4.0 — Görsel: Italian Army Photographer · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Italian_Soldier_UNIFIL_2_Lebanon_2007.jpg)*
 
@@ -84,7 +95,13 @@ Hava yıl boyunca kuru ve sıcaktır. Temmuz ve ağustos ayları özellikle en s
 
 **Maddenin ana başlıkları:** Deniz trafiği · Ticari değeri · Jeopolitik durumu
 
-**Komşu kavramlar:** [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Umman](https://tr.wikipedia.org/wiki/Umman) · [Umman Körfezi](https://tr.wikipedia.org/wiki/Umman_K%C3%B6rfezi) · [Basra Körfezi](https://tr.wikipedia.org/wiki/Basra_K%C3%B6rfezi)
+**Komşu kavramlar:**
+
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Umman](https://tr.wikipedia.org/wiki/Umman) — Umman (Arapça: عُمَان, romanize: Uman; Arapça telaffuz: [ʕʊˈmaːn]), resmî adıyla Umman Sultanlığı (Arapça: سلْطنةُ عُمان, romanize: Salṭanatü ʿUmān), Batı Asya'da Arap Yarımadası'nın güneydoğusunda yer alan bir ülkedir.
+- [Umman Körfezi](https://tr.wikipedia.org/wiki/Umman_K%C3%B6rfezi) — Umman Körfezi (Arapça: خليج عمان), Basra Körfezi ile Umman Denizi arasında kalan bölgedir.
+- [Basra Körfezi](https://tr.wikipedia.org/wiki/Basra_K%C3%B6rfezi) — Basra Körfezi (Farsça: خليج فارس, romanize: Halîc-î Fars; Arapça: الخليج العربي, romanize: al-Halîc al-Arabî), Arap Yarımadası'nın kuzeydoğusu ile İran'ın güneybatısı arasında kalan Hint Okyanusu'na bağlı körfez.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/H%C3%BCrm%C3%BCz_Bo%C4%9Faz%C4%B1) · CC BY-SA 4.0 — Görsel: MODIS Land Rapid Response Team, NASA GSFC · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg)*
 
@@ -96,7 +113,13 @@ Hava yıl boyunca kuru ve sıcaktır. Temmuz ve ağustos ayları özellikle en s
 
 Somali'de korsanlık, Somali kıyılarında gerçekleşen ve Somali İç Savaşı'nın 21. yüzyılın başındaki ikinci aşamasından beri uluslararası gemi ticaretini tehdit eden etkinlikler. Uluslararası Denizcilik Örgütü ve Dünya Gıda Programı gibi uluslararası kuruluşlar, 2005'ten beri artan korsanlık eylemlerinden duyulan rahatsızlığı dile getirmiştir. Korsanlık eylemleri nedeniyle gemi ticareti etkilenmiş ve masraflarda yıllık yaklaşık \$6,6 milyar artışa neden olmuştur.
 
-**Komşu kavramlar:** [Somali](https://tr.wikipedia.org/wiki/Somali) · [Korsanlık](https://tr.wikipedia.org/wiki/Korsanl%C4%B1k) · [Somali İç Savaşı](https://tr.wikipedia.org/wiki/Somali_%C4%B0%C3%A7_Sava%C5%9F%C4%B1) · [Uluslararası Denizcilik Örgütü](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Denizcilik_%C3%96rg%C3%BCt%C3%BC) · [Dünya Gıda Programı](https://tr.wikipedia.org/wiki/D%C3%BCnya_G%C4%B1da_Program%C4%B1)
+**Komşu kavramlar:**
+
+- [Somali](https://tr.wikipedia.org/wiki/Somali) — Somali (Somalice: Soomaaliya; Arapça: الصومال), resmî olarak Somali Federal Cumhuriyeti (Somalice: Jamhuuriyadda Federaalka Soomaaliya, Arapça: جمهورية الصومال الفيدرالية Jumhūriyyat aṣ-Ṣūmāl al-fidraliyyah) ve…
+- [Korsanlık](https://tr.wikipedia.org/wiki/Korsanl%C4%B1k) — Korsan, deniz taşıtlarına saldıran, yağmalayan haydut.
+- [Somali İç Savaşı](https://tr.wikipedia.org/wiki/Somali_%C4%B0%C3%A7_Sava%C5%9F%C4%B1) — Somali İç Savaşı Somali'de 1988'den bu yana sürmekte olan bir silahlı çatışmadır.
+- [Uluslararası Denizcilik Örgütü](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Denizcilik_%C3%96rg%C3%BCt%C3%BC) — Uluslararası Denizcilik Örgütü (İngilizce: International Maritime Organization; IMO), 1948 yılında Birleşmiş Milletler denizcilik konferansında kurulması öngörülen ve on yıl sonra Hükûmetler Arası Deniz Danışma Örgütü…
+- [Dünya Gıda Programı](https://tr.wikipedia.org/wiki/D%C3%BCnya_G%C4%B1da_Program%C4%B1) — Dünya Gıda Programı (World Food Programme, WFP), Birleşmiş Milletler'in gıda yardım programı ve açlıkla mücadele ile gıda güvenliği alanında dünyanın en büyük insani yardım kuruluşudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Somali%27de_korsanl%C4%B1k) · CC BY-SA 4.0 — Görsel: Mass communication Specialist 2nd Class Jason R. Zalasky · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Somali_Pirates.jpg)*
 

@@ -56,7 +56,13 @@ Dante doğduğu sıralarda yönetim Ghibellinolar'daydı ve Ghibellinolar Guelfo
 
 **Maddenin ana başlıkları:** Yaşamı · Eserleri
 
-**Komşu kavramlar:** [Floransa](https://tr.wikipedia.org/wiki/Floransa) · [Ravenna](https://tr.wikipedia.org/wiki/Ravenna) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Siyasetçi](https://tr.wikipedia.org/wiki/Siyaset%C3%A7i) · [Ahiret](https://tr.wikipedia.org/wiki/Ahiret)
+**Komşu kavramlar:**
+
+- [Floransa](https://tr.wikipedia.org/wiki/Floransa) — Floransa (İtalyanca: Firenze), 2025 yılı itibarıyla 362.353 nüfusuyla İtalya'nın Toskana bölgesinin başkenti ve en kalabalık şehridir.
+- [Ravenna](https://tr.wikipedia.org/wiki/Ravenna) — Ravenna, İtalya'da Emilia-Romagna bölgesinde bulunan ve aynı ismi taşıyan Ravenna ili merkezi olan bir kenttir.
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Siyasetçi](https://tr.wikipedia.org/wiki/Siyaset%C3%A7i) — Siyasetçi veya politikacı, parti politikasında etkin olan bir kişi ya da hükûmette herhangi bir görevi elinde bulunduran bir kişi.
+- [Ahiret](https://tr.wikipedia.org/wiki/Ahiret) — Ahiret (Arapça: الآخرة, romanize: al-Ākhirah) veya ahret, İslâm terminolojisinde ölümden sonra gidilecek yere verilen bir isim.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dante) · CC BY-SA 4.0 — Görsel: Antonio Cotti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antonio_Cotti_-_Dante_a_Verona.jpg)*
 
@@ -72,7 +78,13 @@ Dante doğduğu sıralarda yönetim Ghibellinolar'daydı ve Ghibellinolar Guelfo
 
 **Maddenin ana başlıkları:** Arka planı ve yapısı · İçeriği · I. Bölüm: Inferno (Cehennem) · Kral Minos · Segui il tuo corso, e lascia dir le genti · Video oyunu uyarlaması
 
-**Komşu kavramlar:** [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) · [Dante](https://tr.wikipedia.org/wiki/Dante) · [Dante Alighieri](https://tr.wikipedia.org/wiki/Dante_Alighieri) · [Araf](https://tr.wikipedia.org/wiki/Araf)
+**Komşu kavramlar:**
+
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) — İtalyanca (italiano ya da lingua italiana), çoğunluğu İtalya ve İsviçre'nin güneyindeki Ticino kantonunda yaşayan 61 milyon kişi tarafından konuşulan Hint-Avrupa dil ailesine mensup bir Latin dilidir.
+- [Dante](https://tr.wikipedia.org/wiki/Dante) — Dante Alighieri (Mayıs-Haziran 1265, Floransa - 14 Eylül 1321, Ravenna), İtalyan şair ve siyasetçidir.
+- [Dante Alighieri](https://tr.wikipedia.org/wiki/Dante_Alighieri) — Dante Alighieri (Mayıs-Haziran 1265, Floransa - 14 Eylül 1321, Ravenna), İtalyan şair ve siyasetçidir.
+- [Araf](https://tr.wikipedia.org/wiki/Araf) — Araf, bazı din ve inançların ahiret kavramlarında yer alan, kötüler ve iyilerin sınıfına sokulamayan, inançlı günahkarların veya günah ve sevapları eşit olanların gideceği geçici arınma yeri, nihai ahiret mekanları…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0lahi_Komedya) · CC BY-SA 4.0 — Görsel: Domenico di Michelino / After Alesso Baldovinetti · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dante_Domenico_di_Michelino.jpg)*
 
@@ -90,7 +102,13 @@ Assisili Francesco'nun ölçülü düzyazıyla Umbria lehçesinde kaleme aldığ
 
 **Maddenin ana başlıkları:** 14. yüzyıl · Rönesans · 17. ve 18. yüzyıllar · 19. yüzyıl · Çağdaş Dönem
 
-**Komşu kavramlar:** [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) · [Katolik Kilisesi](https://tr.wikipedia.org/wiki/Katolik_Kilisesi) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa)
+**Komşu kavramlar:**
+
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) — İtalyanca (italiano ya da lingua italiana), çoğunluğu İtalya ve İsviçre'nin güneyindeki Ticino kantonunda yaşayan 61 milyon kişi tarafından konuşulan Hint-Avrupa dil ailesine mensup bir Latin dilidir.
+- [Katolik Kilisesi](https://tr.wikipedia.org/wiki/Katolik_Kilisesi) — Katolik Kilisesi (Latince: Ecclesia Catholica), 2025 itibarıyla dünya çapında 1,27 ila 1,41 milyar vaftiz edilmiş Katolik ile en büyük Hristiyan kilisesidir.
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0talyan_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: Giorgio Vasari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giorgio_Vasari_-_Six_Tuscan_Poets_-_Google_Art_Project.jpg)*
 
@@ -106,7 +124,13 @@ Petrarca, 20 Temmuz 1304'te, Arezzo'da dünyaya gelir. Babası Noter Petracco di
 
 **Maddenin ana başlıkları:** Yaşamı · İtalyanca yapıtları · Başlıca Latince yapıtları · Türkçede Petrarca · Kaynakça}
 
-**Komşu kavramlar:** [Arezzo](https://tr.wikipedia.org/wiki/Arezzo) · [Arquà Petrarca](https://tr.wikipedia.org/wiki/Arqu%C3%A0_Petrarca) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Montpellier Üniversitesi](https://tr.wikipedia.org/wiki/Montpellier_%C3%9Cniversitesi) · [Triumphi](https://tr.wikipedia.org/wiki/Triumphi)
+**Komşu kavramlar:**
+
+- [Arezzo](https://tr.wikipedia.org/wiki/Arezzo) — Arezzo (Latince: Arretium), İtalya'nın orta-kuzey kesiminde, Toskana yönetim bölgesindeki Arezzo ilinin merkezi olan bir komündür.
+- [Arquà Petrarca](https://tr.wikipedia.org/wiki/Arqu%C3%A0_Petrarca) — Arquà Petrarca İtalya'nın kuzeydoğu kesiminde, Veneto bölgesinde, Padova ilinde, nüfusu (30.6.2010 tahminiyle) 1.870 kişi olan bir kasaba ve komündür.
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Montpellier Üniversitesi](https://tr.wikipedia.org/wiki/Montpellier_%C3%9Cniversitesi) — Montpellier Üniversitesi (Fransızca: Université de Montpellier), Fransa'nın Montpellier kentinde kuruludur.
+- [Triumphi](https://tr.wikipedia.org/wiki/Triumphi) — Triumphi ya da İtalyanca başlığıyla I Trionfi, Francesco Petrarca'nın alegorik bir şiiri olup, İtalyanca yazdığı iki yapıttan biridir (öteki Canzoniere). Türkçeye Utku Şiirleri başlığıyla çevrilmiştir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Petrarca) · CC BY-SA 4.0 — Görsel: Altichiero · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Altichiero,_ritratto_di_Francesco_Petrarca.jpg)*
 

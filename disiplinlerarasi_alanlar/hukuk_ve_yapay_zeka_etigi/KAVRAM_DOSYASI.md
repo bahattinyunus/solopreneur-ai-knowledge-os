@@ -44,7 +44,11 @@ Biçimlendirilmiş etik ikilemler içeren tramvay problemi orijinal olarak iki m
 
 **Maddenin ana başlıkları:** Doctrine Of Double Effect · Şişman Adam · Eleştiriler · İnsansız araçlar
 
-**Komşu kavramlar:** [Düşünce deneyi](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce_deneyi) · [Philippa Foot](https://tr.wikipedia.org/wiki/Philippa_Foot) · [Kürtaj](https://tr.wikipedia.org/wiki/K%C3%BCrtaj)
+**Komşu kavramlar:**
+
+- [Düşünce deneyi](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnce_deneyi) — Düşünce deneyi; bir deneyde, varsayım ya da kuramı aydınlatacak önermeye verilen addır.
+- [Philippa Foot](https://tr.wikipedia.org/wiki/Philippa_Foot) — Philippa Ruth Foot (3 Ekim 1920, Owston Ferry, Lincolnshire - 3 Ekim 2010, Oxford), İngiliz filozoftur ve Aristoteles'in etiğinden esinlenerek çağdaş erdem etiğinin kurucularındandır.
+- [Kürtaj](https://tr.wikipedia.org/wiki/K%C3%BCrtaj) — Kürtaj, hamilelikte rahim içerisindeki ceninin tıbbi müdahale ile alınmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tramvay_problemi) · CC BY-SA 4.0 — Görsel: Original: McGeddon Vector: Zapyon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg)*
 
@@ -64,7 +68,13 @@ Otomatik araçların trafik akışını arttırması beklenirken; çocuklar, ya�
 
 **Maddenin ana başlıkları:** Otonom araba örnekleri · Daha fazlası için
 
-**Komşu kavramlar:** [Otomobil](https://tr.wikipedia.org/wiki/Otomobil) · [Bilgi teknolojisi](https://tr.wikipedia.org/wiki/Bilgi_teknolojisi) · [Ortak girişim](https://tr.wikipedia.org/wiki/Ortak_giri%C5%9Fim) · [Radar](https://tr.wikipedia.org/wiki/Radar) · [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2)
+**Komşu kavramlar:**
+
+- [Otomobil](https://tr.wikipedia.org/wiki/Otomobil) — Otomobil, yolcu veya yük taşımak üzere tasarlanmış, motorlu ve tekerlekli kara ulaşım aracı.
+- [Bilgi teknolojisi](https://tr.wikipedia.org/wiki/Bilgi_teknolojisi) — Bilgi teknolojisi (IT), genellikle bir işletme veya başka bir girişim bağlamında veri veya bilgi depolamak, almak, iletmek, çalışmak ve işlemek için bilgisayarların kullanılmasıdır.
+- [Ortak girişim](https://tr.wikipedia.org/wiki/Ortak_giri%C5%9Fim) — Ortak girişim (İngilizce: joint venture (JV)), genellikle ortak sahiplik, ortak getiri ve riskler ve ortak yönetişim ile karakterize edilen iki veya daha fazla tarafın oluşturduğu bir ticari varlıktır.
+- [Radar](https://tr.wikipedia.org/wiki/Radar) — Radar, radyo dalgalarının yansıması yardımıyla uzaktaki nesneleri ve bu nesnelerin hız, kerteriz ve mesafesini tespit eden cihazdır.
+- [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) — Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Otonom_araba) · CC BY-SA 4.0 — Görsel: Phillip Pessar · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg)*
 
@@ -84,7 +94,13 @@ Yüz tanıma, Biyometri kişilerin fiziksel ve davranışsal özelliklerini göz
 
 **Maddenin ana başlıkları:** Yüz tanıma sisteminin ana yapıtaşları
 
-**Komşu kavramlar:** [Yüz](https://tr.wikipedia.org/wiki/Y%C3%BCz) · [Biyometri](https://tr.wikipedia.org/wiki/Biyometri) · [El](https://tr.wikipedia.org/wiki/El) · [Kimlik](https://tr.wikipedia.org/wiki/Kimlik) · [Retina](https://tr.wikipedia.org/wiki/Retina)
+**Komşu kavramlar:**
+
+- [Yüz](https://tr.wikipedia.org/wiki/Y%C3%BCz) — Yüz veya surat, canlıların başlarının ön bölümüne verilen isimdir.
+- [Biyometri](https://tr.wikipedia.org/wiki/Biyometri) — Biyometri, yaşayan organizmaların ölçümlerine verilen genel isimdir.
+- [El](https://tr.wikipedia.org/wiki/El) — El, şempanze, maki ve insan gibi primatlarda birden fazla parmağı barındıran, kolun bilekten parmak uçlarına kadar olan bölümünü tanımlar.
+- [Kimlik](https://tr.wikipedia.org/wiki/Kimlik) — Kimlik, bir kişiyi veya bir grubu karakterize eden nitelikler, inançlar, kişilik özellikleri, görünüm veya ifadeler bütünüdür.
+- [Retina](https://tr.wikipedia.org/wiki/Retina) — Retina (latince:rete) ya da ağkatman çoğu omurgalı ve bazı yumuşakçaların gözünün en içindeki görmeyi sağlayan ışığa ve renge duyarlı hücrelerin bulunduğu göz doku tabakasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%BCz_tan%C4%B1ma_sistemi) · CC BY-SA 4.0 — Görsel: Delta News Hub · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Customer_cleared_to_board_flight_(46092017161).jpg)*
 

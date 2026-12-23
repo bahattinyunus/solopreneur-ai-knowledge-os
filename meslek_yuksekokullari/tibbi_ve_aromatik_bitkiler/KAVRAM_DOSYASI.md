@@ -44,7 +44,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Tarihçe · Hazırlanışı
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Vitamin](https://tr.wikipedia.org/wiki/Vitamin) · [Siyatik](https://tr.wikipedia.org/wiki/Siyatik) · [Eklem ağrısı](https://tr.wikipedia.org/wiki/Eklem_a%C4%9Fr%C4%B1s%C4%B1) · [Kas](https://tr.wikipedia.org/wiki/Kas)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Vitamin](https://tr.wikipedia.org/wiki/Vitamin) — Vitamin, bir canlının metabolizmasının düzgün çalışması için küçük miktarlarda ihtiyaç duyduğu temel bir mikro besin olan organik bir moleküldür (veya kimyasal olarak yakından ilişkili bir molekül grubudur, yani…
+- [Siyatik](https://tr.wikipedia.org/wiki/Siyatik) — Siyatik (sinir): Canlıların vücutlarındaki sinirlerden biri.
+- [Eklem ağrısı](https://tr.wikipedia.org/wiki/Eklem_a%C4%9Fr%C4%B1s%C4%B1) — Artralji, eklem ağrısıdır. Bu ağrı enflamatuvar (iltihabi) ya da non-enflamatuvar (iltihabi olmayan) koşullardan kaynaklanabilir.
+- [Kas](https://tr.wikipedia.org/wiki/Kas) — Kas, yumuşak bir doku olup, dört temel hayvan doku türünden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eifal%C4%B1_bitki) · CC BY-SA 4.0 — Görsel: Willow · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salix_alba_004.jpg)*
 
@@ -62,7 +68,13 @@ Kurutularak dolaplara konan çiçekleri giysileri böceklerden korur. Yaklaşık
 
 **Maddenin ana başlıkları:** Türler · Yetiştirme · Lavanta yağı · Mutfak kullanımı · Diğer kullanımları · Tarih ve kültürde · Otsu ilaçlar, Herboloji
 
-**Komşu kavramlar:** [Ballıbabagiller](https://tr.wikipedia.org/wiki/Ball%C4%B1babagiller) · [Lamiaceae](https://tr.wikipedia.org/wiki/Lamiaceae) · [Akdeniz](https://tr.wikipedia.org/wiki/Akdeniz) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr)
+**Komşu kavramlar:**
+
+- [Ballıbabagiller](https://tr.wikipedia.org/wiki/Ball%C4%B1babagiller) — Lamiaceae, Labiatae veya Türkçe adıyla Ballıbabagiller, 236 cins ve 7.280 tür ile temsil edilir ve dünya çapında özellikle ılıman kuşakta yayılış gösteren bir bitki familyasıdır.
+- [Lamiaceae](https://tr.wikipedia.org/wiki/Lamiaceae) — Lamiaceae, Labiatae veya Türkçe adıyla Ballıbabagiller, 236 cins ve 7.280 tür ile temsil edilir ve dünya çapında özellikle ılıman kuşakta yayılış gösteren bir bitki familyasıdır.
+- [Akdeniz](https://tr.wikipedia.org/wiki/Akdeniz) — Akdeniz (Latince: Mediterraneus), Avrupa, Asya ve Afrika arasında yer alan kıtalararası bir denizdir.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lavanta) · CC BY-SA 4.0 — Görsel: User:Fir0002 · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Single_lavender_flower02.jpg)*
 
@@ -84,7 +96,13 @@ Tıbbi amaçlar için kullanılacak olan hidrosolün organik veya sertifikalı o
 
 **Maddenin ana başlıkları:** Üretim
 
-**Komşu kavramlar:** [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Özsu](https://tr.wikipedia.org/wiki/%C3%96zsu) · [Distile](https://tr.wikipedia.org/wiki/Distile) · [Damıtma](https://tr.wikipedia.org/wiki/Dam%C4%B1tma)
+**Komşu kavramlar:**
+
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Özsu](https://tr.wikipedia.org/wiki/%C3%96zsu) — Özsu bitkinin odun, soymuk ve kalburlu borularında (damar elemanları) taşınan sıvı.
+- [Distile](https://tr.wikipedia.org/wiki/Distile) — Damıtma ya da destilasyon, iki veya daha fazla bileşen içeren bir karışımın ısıtılıp, buhar ve sıvı faz oluşturmak suretiyle daha uçucu bileşence zengin karışımların elde edilmesini sağlayan ayırma işlemidir.
+- [Damıtma](https://tr.wikipedia.org/wiki/Dam%C4%B1tma) — Damıtma ya da destilasyon, iki veya daha fazla bileşen içeren bir karışımın ısıtılıp, buhar ve sıvı faz oluşturmak suretiyle daha uçucu bileşence zengin karışımların elde edilmesini sağlayan ayırma işlemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/U%C3%A7ucu_ya%C4%9F) · CC BY-SA 4.0 — Görsel: Itineranttrader · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SandalwoodEssOil.png)*
 
@@ -102,7 +120,13 @@ Günümüzde fitoterapinin en çok geliştiği ülke Almanya'dır.
 
 **Maddenin ana başlıkları:** Tarihçe · Bazı ilaç ve etkileşimleri · Sosyal durum · Yasal durum · Türkiye'de fitoterapi ve araştırmalar · Dış okuma
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Farmakognozi](https://tr.wikipedia.org/wiki/Farmakognozi) · [Almanya](https://tr.wikipedia.org/wiki/Almanya)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
+- [Farmakognozi](https://tr.wikipedia.org/wiki/Farmakognozi) — Farmakognozi, tıbbi bitkilerin ve diğer doğal maddelerin olası bir ilaç kaynağı olarak incelenmesidir.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fitoterapi) · CC BY-SA 4.0 — Görsel: Øyvind Holmstad · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Et_assortert_utvalg_urtemedisiner_fra_apoteket_%C3%98rnen_ved_Glomdalsmuseet.jpg)*
 

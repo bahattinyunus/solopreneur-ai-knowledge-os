@@ -48,7 +48,13 @@ Mezopotamya'da yaşayan birçok farklı kavimden ilk öne çıkan ve daha sonrak
 
 **Maddenin ana başlıkları:** İsim · Kökeni · Şehir devletleri · Tarihçe · Sümer Kralları · Kültür · Türk edebiyatında Sümerler
 
-**Komşu kavramlar:** [Sümerce](https://tr.wikipedia.org/wiki/S%C3%BCmerce) · [Irak](https://tr.wikipedia.org/wiki/Irak) · [Mezopotamya](https://tr.wikipedia.org/wiki/Mezopotamya) · [Uygarlık](https://tr.wikipedia.org/wiki/Uygarl%C4%B1k) · [Erken Tunç Çağı](https://tr.wikipedia.org/wiki/Erken_Tun%C3%A7_%C3%87a%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Sümerce](https://tr.wikipedia.org/wiki/S%C3%BCmerce) — Sümerce (𒅴𒂠), Sümerlerin ana dili. Güney Mezopotamya'da MÖ 4000 yılında konuşuluyordu.
+- [Irak](https://tr.wikipedia.org/wiki/Irak) — Irak (Arapça: العراق, romanize: el-‘Irāk; Kürtçe: عێراق, romanize: Êraq), resmî adıyla Irak Cumhuriyeti (Arapça: جمهورية العـراق, romanize: el-Cumhūrīyyetü'l-‘Irākīyye; Kürtçe: كۆماريى عێراق, romanize: Komarî Êraq),…
+- [Mezopotamya](https://tr.wikipedia.org/wiki/Mezopotamya) — Mezopotamya (Antik Yunanca: Μεσοποταμία Mesopotamia: iki ırmak arasındaki bölge, Süryanice: ܒܹܝܬܼ ܢܲܗܪ̈ܝܼܢ Beyt Nahrin: nehirler ülkesi, Arapça: بين النهرين Beynü'l-Nehreyn: iki nehir arası), Orta Doğu'da, Dicle ve…
+- [Uygarlık](https://tr.wikipedia.org/wiki/Uygarl%C4%B1k) — Bir uygarlık veya medeniyet; kentsel gelişme, kültürel seçkin sınıf tarafından empoze edilen sosyal sınıflaşma, iletişimle ilgili sembolik sistemler ve doğal çevreden ayrı olma ve üzerinde hükmetme algısı ile…
+- [Erken Tunç Çağı](https://tr.wikipedia.org/wiki/Erken_Tun%C3%A7_%C3%87a%C4%9F%C4%B1) — Anadolu ve Trakya'da yaklaşık MÖ 3000-2000 yılları arasına tarihlendirilen Erken Tunç Çağı (İlk Tunç Çağı), genel karakteri ile üzerinde tapınak ve idari binaların da bulunduğu organize, tahkimli, bağımsız şehir…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/S%C3%BCmerler) · CC BY-SA 4.0 — Görsel: NASA Overlay: पाटलिपुत्र (talk) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sumer_satellite_map.jpg)*
 
@@ -66,7 +72,13 @@ Sonra bunu gören kişilerin resimsel özelliklerine aldanıp, "Dağın suyu iç
 
 **Maddenin ana başlıkları:** Genel bakış · Diğer erken dönem buluntu merkezleri · İletişim araçları ve fikir yazıları · Örnek
 
-**Komşu kavramlar:** [Kil](https://tr.wikipedia.org/wiki/Kil) · [Harf](https://tr.wikipedia.org/wiki/Harf) · [Ses](https://tr.wikipedia.org/wiki/Ses) · [Sembol](https://tr.wikipedia.org/wiki/Sembol) · [Papirüs](https://tr.wikipedia.org/wiki/Papir%C3%BCs)
+**Komşu kavramlar:**
+
+- [Kil](https://tr.wikipedia.org/wiki/Kil) — Kil, doğada bol miktarda bulunan bir malzemedir.
+- [Harf](https://tr.wikipedia.org/wiki/Harf) — Harf, yazı yazmak için kullanılan semboldür.
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Sembol](https://tr.wikipedia.org/wiki/Sembol) — Sembol veya simge, kavramın uzlaşımsal olarak betimlendiği gösterge türü.
+- [Papirüs](https://tr.wikipedia.org/wiki/Papir%C3%BCs) — Papirüs, eski zamanlarda yazı yüzeyi olarak kullanılan kalın kağıda benzer bir malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ivi_yaz%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Bjørn Christian Tørrissen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG)*
 
@@ -82,7 +94,13 @@ Kalıntıları 1920'lerde ve 1930'larda Leonard Woolley tarafından kazıldı. 1
 
 **Maddenin ana başlıkları:** Sümer zigguratı · Yeni Babil restorasyonu · Kazı ve koruma
 
-**Komşu kavramlar:** [Ziggurat](https://tr.wikipedia.org/wiki/Ziggurat) · [Sümerce](https://tr.wikipedia.org/wiki/S%C3%BCmerce) · [Tapınak](https://tr.wikipedia.org/wiki/Tap%C4%B1nak) · [Irak](https://tr.wikipedia.org/wiki/Irak) · [Zi Kar](https://tr.wikipedia.org/wiki/Zi_Kar)
+**Komşu kavramlar:**
+
+- [Ziggurat](https://tr.wikipedia.org/wiki/Ziggurat) — Ziggurat (Akadca: ziqqurratum, zaqā "yükselmiş yere kurmak"), Antik Mezopotamya vadisinde ve İran'da terası bulunan piramitlere benzeyen tapınak kulesidir.
+- [Sümerce](https://tr.wikipedia.org/wiki/S%C3%BCmerce) — Sümerce (𒅴𒂠), Sümerlerin ana dili. Güney Mezopotamya'da MÖ 4000 yılında konuşuluyordu.
+- [Tapınak](https://tr.wikipedia.org/wiki/Tap%C4%B1nak) — Tapınak (Latince: templum), ibadet yeri, dua ve kurban gibi manevi ayinler ve aktiviteler için kullanılan bir yapıdır.
+- [Irak](https://tr.wikipedia.org/wiki/Irak) — Irak (Arapça: العراق, romanize: el-‘Irāk; Kürtçe: عێراق, romanize: Êraq), resmî adıyla Irak Cumhuriyeti (Arapça: جمهورية العـراق, romanize: el-Cumhūrīyyetü'l-‘Irākīyye; Kürtçe: كۆماريى عێراق, romanize: Komarî Êraq),…
+- [Zi Kar](https://tr.wikipedia.org/wiki/Zi_Kar) — Zi Kar İli (Arapça:ذي قار Dhī Qār‎) Irak'ın güneyinde bir il. İlin başkenti Nasiriye şehridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ur_Ziggurat%C4%B1) · CC BY-SA 4.0 — Görsel: Tla2006 at English Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg)*
 
@@ -98,7 +116,13 @@ Hikâyenin ilk yarısında Uruk'un kralı Gılgamış ile tanrılar tarafından 
 
 **Maddenin ana başlıkları:** Geçmişi · Yorumları
 
-**Komşu kavramlar:** [Gılgamış](https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F) · [Destan](https://tr.wikipedia.org/wiki/Destan) · [Mezopotamya](https://tr.wikipedia.org/wiki/Mezopotamya) · [Piramit metinleri](https://tr.wikipedia.org/wiki/Piramit_metinleri) · [Uruk](https://tr.wikipedia.org/wiki/Uruk)
+**Komşu kavramlar:**
+
+- [Gılgamış](https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F) — Gılgamış (/ˈɡɪlɡəmɛʃ/, /ɡɪlˈɡɑːmɛʃ/; Akadca: 𒀭𒄑𒂆𒈦); orijinal Sümerce: 𒀭𒄑𒉋𒂵𒎌), Sümer şehir devleti Uruk'un tarihî kralı, antik Mezopotamya mitolojisinin önemli bir kahramanı ve MÖ 2. binyılın sonlarında Akadca yazılan…
+- [Destan](https://tr.wikipedia.org/wiki/Destan) — Destanların nazım şekli ve türünü, hem halk edebiyatı hem de âşık edebiyatı bünyesinde bulmak mümkündür.
+- [Mezopotamya](https://tr.wikipedia.org/wiki/Mezopotamya) — Mezopotamya (Antik Yunanca: Μεσοποταμία Mesopotamia: iki ırmak arasındaki bölge, Süryanice: ܒܹܝܬܼ ܢܲܗܪ̈ܝܼܢ Beyt Nahrin: nehirler ülkesi, Arapça: بين النهرين Beynü'l-Nehreyn: iki nehir arası), Orta Doğu'da, Dicle ve…
+- [Piramit metinleri](https://tr.wikipedia.org/wiki/Piramit_metinleri) — Piramit metinleri, Eski Krallık dönemi 5., 6. ve 8. hanedana ait firavunların inşa ettirdiği piramitlerin iç duvarlarına yazılmış dini içeriğe sahip özlü sözlerdir.
+- [Uruk](https://tr.wikipedia.org/wiki/Uruk) — Uruk, antik bir Sümer şehridir. Günümüzde Tel el-Varka adıyla bilinir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C4%B1lgam%C4%B1%C5%9F_Destan%C4%B1) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg)*
 

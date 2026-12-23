@@ -45,7 +45,13 @@ Birleşmiş Milletler Çocuk Hakları Bildirgesi'nin 7. maddesinde “Çocuk, e�
 
 Dünyada okul öncesi dönemde uygulanan farklı eğitim yaklaşım türleri bulunmaktadır. Bunlar Montessori, Reggio Emilia, Waldorf ve High Scope'tur.
 
-**Komşu kavramlar:** [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Kreş](https://tr.wikipedia.org/wiki/Kre%C5%9F) · [İlköğretim](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Yuva](https://tr.wikipedia.org/wiki/Yuva)
+**Komşu kavramlar:**
+
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Kreş](https://tr.wikipedia.org/wiki/Kre%C5%9F) — Kreş, çocuklar için okul öncesi eğitim ve bakım kuruluşu
+- [İlköğretim](https://tr.wikipedia.org/wiki/%C4%B0lk%C3%B6%C4%9Fretim) — İlköğretim, eğitimin ilk aşamasıdır. Okul öncesi eğitimin ardından gerçekleştirilir.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Yuva](https://tr.wikipedia.org/wiki/Yuva) — Yuva, hayvanların yumurtalarını tutmak ve/veya yavrularını yetiştirmek için inşa ettikleri yerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) · CC BY-SA 4.0 — Görsel: CEphoto, Uwe Aranas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tawau_Sabah_Tadika-Holy-Trinity-22.jpg)*
 
@@ -61,7 +67,13 @@ Anaokulu öncesi'nde çocuklar için oyun özellikle önemlidir, çünkü onlar 
 
 **Maddenin ana başlıkları:** Anaokulu programları · Okulöncesi eğitimin tarihi · Günümüzde anaokulları
 
-**Komşu kavramlar:** [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) · [Öğretmen](https://tr.wikipedia.org/wiki/%C3%96%C4%9Fretmen) · [Kahvaltı](https://tr.wikipedia.org/wiki/Kahvalt%C4%B1) · [Atıştırmalık](https://tr.wikipedia.org/wiki/At%C4%B1%C5%9Ft%C4%B1rmal%C4%B1k)
+**Komşu kavramlar:**
+
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Okul öncesi eğitim](https://tr.wikipedia.org/wiki/Okul_%C3%B6ncesi_e%C4%9Fitim) — Okul öncesi eğitim veya kreş, çocuğun doğumundan başlayarak ilköğretim'e başladığı döneme kadar geçirdiği süreç olarak tanımlanabilir.
+- [Öğretmen](https://tr.wikipedia.org/wiki/%C3%96%C4%9Fretmen) — Öğretmen veya eğitmen, eğitim kurumlarında önceden belirlenmiş hedefler doğrultusunda öğretim etkinliklerini planlı ve programlı bir biçimde düzenleyerek yürüten uzman eğitmendir.
+- [Kahvaltı](https://tr.wikipedia.org/wiki/Kahvalt%C4%B1) — Kahvaltı, öğle yemeği ve akşam yemeği gibi bir öğündür.
+- [Atıştırmalık](https://tr.wikipedia.org/wiki/At%C4%B1%C5%9Ft%C4%B1rmal%C4%B1k) — Ara öğün, genellikle öğün aralarında yenen ve düzenli yemekten daha küçük bir gıda öğünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anaokulu) · CC BY-SA 4.0 — Görsel: woodleywonderworks · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kindergarten_is_fun_(2908834379).jpg)*
 
@@ -81,7 +93,9 @@ Maria Montessori Città di Castello'dan Alice ve Leopoldo Franchetti (Barones & 
 
 **Maddenin ana başlıkları:** Tarih · Yöntemler · Eğitim uygulamaları · Montessori felsefesi · Çalışmalar · Marka
 
-**Komşu kavramlar:** [Maria Montessori](https://tr.wikipedia.org/wiki/Maria_Montessori)
+**Komşu kavramlar:**
+
+- [Maria Montessori](https://tr.wikipedia.org/wiki/Maria_Montessori) — Maria Montessori (31 Ağustos 1870, Chiaravalle - 6 Mayıs 1952, Noordwijk), İtalyan bilim insanı ve eğitimci.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Montessori_e%C4%9Fitim_y%C3%B6ntemi) · CC BY-SA 4.0 — Görsel: Nixdorf · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Traditional_Montessori_educational_materials.jpg)*
 
@@ -93,7 +107,11 @@ Maria Montessori Città di Castello'dan Alice ve Leopoldo Franchetti (Barones & 
 
 Oyun, genellikle, eğlence amaçlı yapılan bir dizi motivasyonlu aktivitedir. Oyun yaşamın herhangi bir aşamasında ve özellikle insanlar, memeliler, kuşlar ve diğer hayvanlar arasında da oynanabilir.
 
-**Komşu kavramlar:** [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) · [Aktivite](https://tr.wikipedia.org/wiki/Aktivite) · [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam)
+**Komşu kavramlar:**
+
+- [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) — Eğlence, insanların boş vakitlerini keyifli şekilde geçirmek için yaptığı çeşitli faaliyetler.
+- [Aktivite](https://tr.wikipedia.org/wiki/Aktivite)
+- [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam) — Yaşam veya hayat, sinyalizasyon ve kendi kendini idame ettirme süreçleri gibi biyolojik süreçlere sahip olan maddeyi, bu özelliklere sahip olmayan maddeden ayıran bir niteliktir ve büyüme, uyaranlara tepki verme,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oyun_%28aktivite%29) · CC BY-SA 4.0 — Görsel: Paul Manship, sculptor. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Playfulness_by_Paul_Manship,_1912-1914_-_DSC03107.JPG)*
 

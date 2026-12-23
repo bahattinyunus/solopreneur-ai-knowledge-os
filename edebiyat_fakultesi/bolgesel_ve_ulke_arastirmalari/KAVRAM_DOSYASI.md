@@ -42,7 +42,13 @@ Alan çalışmaları (bölgesel çalışmalar olarak da bilinir), belirli coğra
 
 **Maddenin ana başlıkları:** Tarih · Alan içi ihtilaflar · Alanlar · Enstitüler
 
-**Komşu kavramlar:** [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) · [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) · [Beşeri bilimler](https://tr.wikipedia.org/wiki/Be%C5%9Feri_bilimler) · [Uluslararası ilişkiler](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) · [Tarih](https://tr.wikipedia.org/wiki/Tarih)
+**Komşu kavramlar:**
+
+- [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) — Kültür veya ekin, toplumların kendilerine özgü olan ve gelecek nesillere aktardıkları maddi veya manevi her şeydir.
+- [Sosyal bilimler](https://tr.wikipedia.org/wiki/Sosyal_bilimler) — Sosyal bilimler, toplumsal bilimler veya toplum bilimleri; insanın muhatabı olan her şey ile ilişkisini araştıran, olayları incelerken merkeze insanı ve insanların oluşturduğu toplumu koyan akademik disiplinler…
+- [Beşeri bilimler](https://tr.wikipedia.org/wiki/Be%C5%9Feri_bilimler) — Beşerî bilimler, doğal ve sosyal bilimlerin temel ampirik yöntemlerinden ayrılan, büyük oranda analitik, eleştirel veya spekülatif yöntemler kullanarak insan durumunu inceleyen disiplinlerdir.
+- [Uluslararası ilişkiler](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ili%C5%9Fkiler) — Uluslararası ilişkiler, siyaset biliminin bir dalıdır ve "uluslararası sistem" içindeki aktörlerin, özellikle de uluslararası ilişkilerin temel aktörü olarak kabul edilen devletlerin, diğer devletlerle,…
+- [Tarih](https://tr.wikipedia.org/wiki/Tarih) — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Alan_%C3%A7al%C4%B1%C5%9Fmalar%C4%B1) · CC BY-SA 4.0 — Görsel: NASA Goddard Space Flight Center Image by Reto Stöckli (land surface,… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Land_ocean_ice_2048.jpg)*
 
@@ -60,7 +66,12 @@ Bir projeksiyon kullanarak dünya yüzeyini resmeden haritalar, aslında üç bo
 
 **Maddenin ana başlıkları:** Projeksiyonlar
 
-**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Harita](https://tr.wikipedia.org/wiki/Harita) · [Harita projeksiyonu](https://tr.wikipedia.org/wiki/Harita_projeksiyonu) · [Merkatör projeksiyonu](https://tr.wikipedia.org/wiki/Merkat%C3%B6r_projeksiyonu)
+**Komşu kavramlar:**
+
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Harita](https://tr.wikipedia.org/wiki/Harita) — Harita, yeryüzünün tümünün ya da bir parçasının belirli oranlarda küçültülmüş bir şekilde bir düzlem üzerinde gösterimidir.
+- [Harita projeksiyonu](https://tr.wikipedia.org/wiki/Harita_projeksiyonu) — Harita projeksiyonu, 3 boyutlu yeryüzünün (küre ya da elipsoit) matematiksel transformasyon ile iki boyutlu düzlemde (harita düzlemi) temsil edilmesi işlemine denir.
+- [Merkatör projeksiyonu](https://tr.wikipedia.org/wiki/Merkat%C3%B6r_projeksiyonu) — Merkatör projeksiyonu, Ekvator etrafında bir siferoide teğet olan ve bir silindir üzerine matematik olarak teşkil edilen bir silindirik harita projeksiyonu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%BCnya_haritas%C4%B1) · CC BY-SA 4.0 — Görsel: Tom Patterson · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Equal-Earth-Physical-No-Type_(cropped).jpg)*
 
@@ -82,7 +93,13 @@ Doğudan batıya doğru gelişen bu ticari harekette daha önceki çağlardan be
 
 **Maddenin ana başlıkları:** Ortaya çıkışı ve tarihi · Ticaret · İpek Yolu'nun günümüzdeki önemi · Batlamyus'un listesi
 
-**Komşu kavramlar:** [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a)
+**Komşu kavramlar:**
+
+- [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) — İpek, ipekböceğinin ürettiği yumuşak, parlak bir liftir.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0pek_Yolu) · CC BY-SA 4.0 — Görsel: User:Kelvin Case User:Turkish Flame User:SmallJarsWithGreenLabels · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silk_road_Kazakhstan.svg)*
 
@@ -100,7 +117,13 @@ Avrupa Birliği, devletler arası ve çok uluslu bir oluşumdur. Birlik içinde 
 
 **Maddenin ana başlıkları:** Tarihçe · Üye devletler · Coğrafya · Yönetim · Politika · Adalet, özgürlük ve güvenlik · Dış ilişkiler · Ekonomi
 
-**Komşu kavramlar:** [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Maastricht Antlaşması](https://tr.wikipedia.org/wiki/Maastricht_Antla%C5%9Fmas%C4%B1) · [Avrupa Ekonomik Topluluğu](https://tr.wikipedia.org/wiki/Avrupa_Ekonomik_Toplulu%C4%9Fu) · [Gayrisafi yurt içi hasıla](https://tr.wikipedia.org/wiki/Gayrisafi_yurt_i%C3%A7i_has%C4%B1la) · [Ortak pazar](https://tr.wikipedia.org/wiki/Ortak_pazar)
+**Komşu kavramlar:**
+
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Maastricht Antlaşması](https://tr.wikipedia.org/wiki/Maastricht_Antla%C5%9Fmas%C4%B1)
+- [Avrupa Ekonomik Topluluğu](https://tr.wikipedia.org/wiki/Avrupa_Ekonomik_Toplulu%C4%9Fu) — Avrupa Ekonomik Topluluğu (AET) (İngilizce: European Economic Community), üyelerinin ekonomik entegrasyonunu hedefleyen bölgesel bir kuruluş.
+- [Gayrisafi yurt içi hasıla](https://tr.wikipedia.org/wiki/Gayrisafi_yurt_i%C3%A7i_has%C4%B1la) — Gayrisafi yurtiçi hasıla (GSYİH), bir ülke veya ülkeler tarafından belirli bir zaman diliminde üretilen ve satılan tüm nihai malların ve hizmetlerin piyasa değerinin parasal bir ölçüsüdür.
+- [Ortak pazar](https://tr.wikipedia.org/wiki/Ortak_pazar) — Ortak pazar, ürün düzenlemeleri ve üretim faktörleri (sermaye, işgücü ve yatırımcılık) üzerine birtakım ortak politikalarla dolaşım serbestliği getirilmesini sağlayan bir tür gümrük birliğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Etienne Baudon · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:European_Convention_Center_Luxembourg,_external,_1_June_2019_1.jpg)*
 

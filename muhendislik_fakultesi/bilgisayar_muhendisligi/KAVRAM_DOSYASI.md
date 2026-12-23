@@ -42,7 +42,13 @@ Bilgisayar mühendisleri, programlama dilleri, yazılım tasarımı ve yazılım
 
 **Maddenin ana başlıkları:** Eğitimi · Tarihçe · Alanları · İlgili dallar
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Yazılım tasarımı](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_tasar%C4%B1m%C4%B1) · [Hesaplanabilirlik](https://tr.wikipedia.org/wiki/Hesaplanabilirlik)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Yazılım tasarımı](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_tasar%C4%B1m%C4%B1) — Yazılım tasarımı, bir sorunun yazılım çözümü için, sorun giderme ve planlama aşamasıdır.
+- [Hesaplanabilirlik](https://tr.wikipedia.org/wiki/Hesaplanabilirlik) — Hesaplanabilirlik bir sorunun verimli bir biçimde çözülebilmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: ZeptoBars · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:STM32F100C4T6B-HD.jpg)*
 
@@ -60,7 +66,13 @@ Mikroişlemcilerin performansı ve bileşen yoğunluğu, uzun yıllar boyunca Mo
 
 **Maddenin ana başlıkları:** Tarihçe · Sınıflandırma
 
-**Komşu kavramlar:** [Merkezî işlem birimi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_i%C5%9Flem_birimi) · [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken) · [Tümleşik devre](https://tr.wikipedia.org/wiki/T%C3%BCmle%C5%9Fik_devre) · [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) · [Moore yasası](https://tr.wikipedia.org/wiki/Moore_yasas%C4%B1)
+**Komşu kavramlar:**
+
+- [Merkezî işlem birimi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_i%C5%9Flem_birimi) — Merkezî işlem birimi (Türkçe kısaltması MİB, İngilizce: central processing unit ya da kısaca CPU), dijital bilgisayarların veri işleyen ve yazılım komutlarını gerçekleştiren bölümüdür.
+- [Yarı iletken](https://tr.wikipedia.org/wiki/Yar%C4%B1_iletken) — Yarı iletken üzerine yapılan mekanik işin etkisiyle iletken özelliği kazanabilen, normal şartlar altında yalıtkan olan maddelerdir.
+- [Tümleşik devre](https://tr.wikipedia.org/wiki/T%C3%BCmle%C5%9Fik_devre) — Tümleşik devre (entegre devre ya da tümdevre olarak da bilinir; İngilizce: integrated circuit, IC), transistörlerin, dirençlerin, kondansatörlerin ve bunlar arasındaki bağlantıların tamamının aynı yarı iletken malzeme…
+- [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) — Transistör veya geçirgeç girişine uygulanan sinyali yükselterek gerilim ve akım kazancı sağlayan, gerektiğinde anahtarlama elemanı olarak kullanılan yarı iletken bir elektronik devre elemanıdır.
+- [Moore yasası](https://tr.wikipedia.org/wiki/Moore_yasas%C4%B1) — Moore yasası, bir tümleşik devreye sığdırılabilen bileşen sayısının, bugün çoğunlukla da transistör sayısının, düzenli aralıklarla iki katına çıktığını söyleyen gözlemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikroi%C5%9Flemci) · CC BY-SA 4.0 — Görsel: Peter1912 at German Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg)*
 
@@ -76,7 +88,13 @@ Anakart (İngilizce: mainboard, motherboard, baseboard, system board veya planar
 
 **Maddenin ana başlıkları:** Tanım ve görev · Adlandırma · Tarihçe · Bileşenler · Tasarım ve üretim · Sıcaklık, soğutma ve güvenilirlik · Kart türleri · Boyut standartları
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Baskılı devre kartı](https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1) · [Apple](https://tr.wikipedia.org/wiki/Apple)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Baskılı devre kartı](https://tr.wikipedia.org/wiki/Bask%C4%B1l%C4%B1_devre_kart%C4%B1) — Baskılı devre kartı (kısaca BDK, İngilizce kısaltması PCB), elektronik devre elemanlarını monte etmek için yüzeyinde iletken (örneğin bakır) yollar ve adalar, yüzeyler arasında ise içi lehim kaplı delikler içeren…
+- [Apple](https://tr.wikipedia.org/wiki/Apple) — Apple Inc. ya da eski adıyla Apple Computer Inc., merkezi Cupertino'da bulunan; tüketici elektroniği, bilgisayar yazılımı ve kişisel bilgisayar tasarlayan, geliştiren ve satan Amerikan çok uluslu şirket.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Anakart) · CC BY-SA 4.0 — Görsel: jnftech · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xbox_360E_Winchester_Top_View.png)*
 

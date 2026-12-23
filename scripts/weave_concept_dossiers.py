@@ -90,7 +90,8 @@ def questions(concepts: list[dict]) -> list[str]:
     return out
 
 
-def dept_page(dept: dict, concepts: list[dict], pulse: dict[str, int], generated: str, has_research: bool) -> str:
+def dept_page(dept: dict, concepts: list[dict], pulse: dict[str, int], generated: str, has_research: bool,
+              neighbours: dict[str, dict[str, str]] | None = None) -> str:
     """Bölümün kavram dosyası. `concepts`: manifest + dossier alanları birleşmiş sözlükler."""
     folder = ROOT / dept["path"]
     page = folder / PAGE
@@ -126,7 +127,10 @@ def dept_page(dept: dict, concepts: list[dict], pulse: dict[str, int], generated
         if c["sections"]:
             rows += ["**Maddenin ana başlıkları:** " + " · ".join(prose(s) for s in c["sections"]), ""]
         if c["related"]:
-            rows += ["**Komşu kavramlar:** " + " · ".join(f"[{prose(n)}]({u})" for n, u in c["related"]), ""]
+            known = (neighbours or {}).get(c["lang"], {})
+            rows += ["**Komşu kavramlar:**", ""]
+            rows += [f"- [{prose(n)}]({u})" + (f" — {prose(known[n])}" if n in known else "") for n, u in c["related"]]
+            rows.append("")
         rows += [f"*Metin: [{WIKI.get(c['lang'], 'Vikipedi')} katkıcıları]({c['page']}) · CC BY-SA 4.0 — "
                  f"Görsel: {c['artist']} · {c['license']} · [Wikimedia Commons]({c['source']})*", ""]
     rows += ["---", "", "## 📝 Çalışma Soruları", ""]
@@ -218,7 +222,7 @@ def main() -> int:
             for slug in manifest["departments"][dept["path"]]:
                 if slug in entries:
                     users.setdefault(slug, []).append((dept["name"], dept["path"]))
-        write(folder / PAGE, dept_page(dept, concepts, pulse, dossier["generated"], research is not None) if concepts else None)
+        write(folder / PAGE, dept_page(dept, concepts, pulse, dossier["generated"], research is not None, dossier.get("neighbours")) if concepts else None)
         readme = folder / "README.md"
         if readme.exists():
             write(readme, weave_readme(readme.read_text(encoding="utf-8"), summary_block(concepts) if concepts else None))

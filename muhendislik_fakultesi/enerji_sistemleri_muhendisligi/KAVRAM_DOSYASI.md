@@ -48,7 +48,13 @@ Kaldırma kuvveti ise, akış yönüne dik olarak oluşan kuvvettir. Uçakların
 
 **Maddenin ana başlıkları:** Tarihçe · Rüzgar gücü yoğunluğu · Verimlilik · Türler · Uçan rüzgâr türbini · Tasarım ve yapım · Küçük rüzgâr türbinleri · Rüzgâr gücünün hesaplanması
 
-**Komşu kavramlar:** [Rüzgâr](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r) · [Kinetik enerji](https://tr.wikipedia.org/wiki/Kinetik_enerji) · [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) · [Yenilenebilir enerji](https://tr.wikipedia.org/wiki/Yenilenebilir_enerji) · [Rotor](https://tr.wikipedia.org/wiki/Rotor)
+**Komşu kavramlar:**
+
+- [Rüzgâr](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r) — Rüzgâr ya da yel, hava veya diğer gazların gezegen yüzeyine göre doğal hareketidir.
+- [Kinetik enerji](https://tr.wikipedia.org/wiki/Kinetik_enerji) — Kinetik enerji, fiziksel bir cismin hareketinden dolayı sahip olduğu enerjidir.
+- [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) — Elektrik enerjisi, elektriksel potansiyel enerjiden yeniden türetilen enerjidir.
+- [Yenilenebilir enerji](https://tr.wikipedia.org/wiki/Yenilenebilir_enerji) — Yenilenebilir enerji, güneş ışığı, rüzgar, yağmur, gelgitler, dalgalar ve jeotermal ısı gibi doğal süreçlerle sürekli yenilenen ve insan zaman ölçeğinde tükenmeyen enerji kaynaklarından elde edilen enerjidir.
+- [Rotor](https://tr.wikipedia.org/wiki/Rotor) — Rotor kelimesi, makinelerin dönen bölümlerini tanımlamakta kullanılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r_t%C3%BCrbini) · CC BY-SA 4.0 — Görsel: Hans Hillewaert · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Windmills_D1-D4_(Thornton_Bank).jpg)*
 
@@ -70,7 +76,13 @@ Solar panel power production depends on the availability and intensity of sunlig
 
 **Maddenin ana başlıkları:** History · Solar cell Technology · Construction and interconnection theory · Efficiency · Performance and degradation · Mounting and tracking · Maintenance · Waste and recycling
 
-**Komşu kavramlar:** [Sunlight](https://en.wikipedia.org/wiki/Sunlight) · [Electricity](https://en.wikipedia.org/wiki/Electricity) · [Solar cell](https://en.wikipedia.org/wiki/Solar_cell) · [Electrons](https://en.wikipedia.org/wiki/Electrons) · [Direct current](https://en.wikipedia.org/wiki/Direct_current)
+**Komşu kavramlar:**
+
+- [Sunlight](https://en.wikipedia.org/wiki/Sunlight) — Sunlight is the portion of the electromagnetic radiation which is emitted by the Sun (i.e. solar radiation) and received by the Earth, in particular the visible light perceptible to the human eye as well as invisible…
+- [Electricity](https://en.wikipedia.org/wiki/Electricity) — Electricity is physical phenomena associated with the presence and motion of electrically charged matter.
+- [Solar cell](https://en.wikipedia.org/wiki/Solar_cell) — A solar cell, also known as a photovoltaic cell (PV cell), is an electronic device that converts the energy of light (sunlight or artificial) directly into electricity using the photovoltaic effect.
+- [Electrons](https://en.wikipedia.org/wiki/Electrons) — The electron (e−, or β− in nuclear reactions) is a subatomic particle whose electric charge is negative one elementary charge.
+- [Direct current](https://en.wikipedia.org/wiki/Direct_current) — Direct current (DC) is one-directional flow of electric charge.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Solar_panel) · CC BY-SA 4.0 — Görsel: Wikipedeon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg)*
 
@@ -84,7 +96,13 @@ Hidroelektrik, hidrolik güç'den (su gücü) üretilen elektriktir. Hidroelektr
 
 Hidroelektrik, talep üzerine büyük miktarlarda düşük karbonlu elektrik sağlayabilir. Barajı ve rezervuarı olan bir hidroelektrik santrali esnek bir kaynaktır.
 
-**Komşu kavramlar:** [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Hidrolik güç](https://tr.wikipedia.org/wiki/Hidrolik_g%C3%BC%C3%A7) · [Nükleer enerji](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji) · [Baraj](https://tr.wikipedia.org/wiki/Baraj) · [Rezervuar](https://tr.wikipedia.org/wiki/Rezervuar)
+**Komşu kavramlar:**
+
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Hidrolik güç](https://tr.wikipedia.org/wiki/Hidrolik_g%C3%BC%C3%A7) — Hidrolik güç ya da su gücü (Yunanca: hydro→su) düşen veya hızlı akan suyun enerjisinden elde edilen, faydalı bir amaç için kullanılabilecek güçtür.
+- [Nükleer enerji](https://tr.wikipedia.org/wiki/N%C3%BCkleer_enerji) — Nükleer enerji, atomun çekirdeğinden elde edilen bir enerji türüdür.
+- [Baraj](https://tr.wikipedia.org/wiki/Baraj) — Baraj, eski zamanlardan beri insanlığın su ihtiyacını karşılamak ve tarımsal alanların sulanması amacıyla inşa edilen su yapılarıdır.
+- [Rezervuar](https://tr.wikipedia.org/wiki/Rezervuar) — Rezervuar, tuvaletlerde işlem bittikten sonra, klozet, helataşı ya da pisuvarları temizleme amacıyla kullanılan tanktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hidroelektrik) · CC BY-SA 4.0 — Görsel: Source file: Le Grand Portage Derivative work: Rehman · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg)*
 

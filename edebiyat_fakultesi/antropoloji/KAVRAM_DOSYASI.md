@@ -40,7 +40,13 @@ Antropoloji ya da insan bilimi, geçmiş ve günümüz topluluklarında yaşayan
 
 **Maddenin ana başlıkları:** Tarihi ve kurumsal bağlam · Alt dalları
 
-**Komşu kavramlar:** [Bilim dalı](https://tr.wikipedia.org/wiki/Bilim_dal%C4%B1) · [Kültürel görelilik](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_g%C3%B6relilik) · [Nitel metotlar](https://tr.wikipedia.org/wiki/Nitel_metotlar) · [Etnografi](https://tr.wikipedia.org/wiki/Etnografi) · [Tıbbî antropoloji](https://tr.wikipedia.org/wiki/T%C4%B1bb%C3%AE_antropoloji)
+**Komşu kavramlar:**
+
+- [Bilim dalı](https://tr.wikipedia.org/wiki/Bilim_dal%C4%B1) — Bilim dalları, genellikle dört ana gruba ayrılır:
+- [Kültürel görelilik](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCrel_g%C3%B6relilik) — Kültürel görelilik, görecilik ya da kültürel rölativizm bir kişinin inanç ve aktivitelerinin, o kişinin kültüründe yaşayan başka kişiler aracılığıyla, bu kişilerin gözlemlenmesi ile anlaşılması gerektiğini öne süren…
+- [Nitel metotlar](https://tr.wikipedia.org/wiki/Nitel_metotlar) — Nitel araştırma metotları ya da bazen sadece nitel metotlar, nitel araştırmada olayların ve algıların laboratuvar ortamı dışında tümel bir biçimde anlamlarını bulmaya yönelik çalışma- kullanılan yöntem.
+- [Etnografi](https://tr.wikipedia.org/wiki/Etnografi) — Etnografya (budun betimi, kavmiyat), kavimleri karşılaştırarak inceleyen, kültür oluşumlarını araştıran, kültür bilimidir.
+- [Tıbbî antropoloji](https://tr.wikipedia.org/wiki/T%C4%B1bb%C3%AE_antropoloji) — Tıbbî antropoloji (uygulamalı) antropolojinin alt dallarındandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Antropoloji) · CC BY-SA 4.0 — Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portale_Leonardo_da_Vinci.png)*
 
@@ -60,7 +66,13 @@ Bu keşifler sonucunda bu buluş dünya çapında çok büyük bir üne sahip ol
 
 **Maddenin ana başlıkları:** Keşif
 
-**Komşu kavramlar:** [Paleontolog](https://tr.wikipedia.org/wiki/Paleontolog) · [Doğu Afrika](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Afrika) · [Etiyopya](https://tr.wikipedia.org/wiki/Etiyopya) · [Hadar](https://tr.wikipedia.org/wiki/Hadar) · [Australopithecus](https://tr.wikipedia.org/wiki/Australopithecus)
+**Komşu kavramlar:**
+
+- [Paleontolog](https://tr.wikipedia.org/wiki/Paleontolog) — Paleontoloji, palaeontoloji yahut taşıl bilim, fosilleri veri olarak kullanarak dünyada yaşamın tarihini inceleyen bilim dalıdır.
+- [Doğu Afrika](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Afrika) — Doğu Afrika, Afrika kıtasının doğusunda, Cibuti, Eritre, Etiyopya, Kenya, Somali, Tanzanya ve Uganda'yı içine alan bölge.
+- [Etiyopya](https://tr.wikipedia.org/wiki/Etiyopya) — Etiyopya, resmî adıyla Etiyopya Federal Demokratik Cumhuriyeti (Amharca: Ityopp'ya Federalawi Demokrasiyawi Ripeblik), Doğu Afrika'nın Afrika Boynuzu bölgesinde yer alan, denize kıyısı olmayan bir ülkedir.
+- [Hadar](https://tr.wikipedia.org/wiki/Hadar) — Beta Centauri, Erboğa takımyıldızının güneyinde bulunan bir üçlü yıldız sistemidir.
+- [Australopithecus](https://tr.wikipedia.org/wiki/Australopithecus) — Australopithecus, Australopitekus ya da Australopitek (Yunanca: güney maymunu), yaklaşık 4.2 milyon yıl öncesinden 1.2 milyon yıl öncesine dek Afrika'da yaşamış, insan benzeri iki ayaklı insansı cinsi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lucy_%28fosil%29) · CC BY-SA 4.0 — Görsel: 120 · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg)*
 
@@ -72,7 +84,12 @@ Bu keşifler sonucunda bu buluş dünya çapında çok büyük bir üne sahip ol
 
 Mağara ressamlığı, yaklaşık 40.000 yıl önce çoğunlukla tarih öncesi kökenli mağara duvarlarında boyanmış çizimlerdir. Paleolitik mağara resimlerinin kesin amacı bilinmemektedir. Kanıtlar, bulundukları mağaraların devam eden izleri bulunmadığından, sadece yaşayan alanların süslemeleri olmadığını göstermektedir. Ayrıca genellikle kolayca erişilemeyen mağaralarda bulunurlar. Bazı teoriler, mağara tablolarının başkalarıyla iletişim kurmanın bir yolu olabileceğini ve diğer teorilerinde bunların dini veya törensel bir amaç sunduğunu kabul edilmektedir.
 
-**Komşu kavramlar:** [Mağara](https://tr.wikipedia.org/wiki/Ma%C4%9Fara) · [Tarih öncesi](https://tr.wikipedia.org/wiki/Tarih_%C3%B6ncesi) · [Çizim](https://tr.wikipedia.org/wiki/%C3%87izim) · [Paleolitik](https://tr.wikipedia.org/wiki/Paleolitik)
+**Komşu kavramlar:**
+
+- [Mağara](https://tr.wikipedia.org/wiki/Ma%C4%9Fara) — Mağara, yüzeyle bağlantısı olan ve gün ışığı ile bağlantısı kaybolacak derinliğe ve en az bir insanın sürünerek girebilmesine olanak verecek genişlik ve yüksekliğe sahip olan yeraltı boşluklarıdır.
+- [Tarih öncesi](https://tr.wikipedia.org/wiki/Tarih_%C3%B6ncesi) — Tarih öncesi veya Prehistorya (Latince, præ = önce + Yunanca, ιστορία = tarih), insanlığın yazının bulunmasından önceki dönemidir.
+- [Çizim](https://tr.wikipedia.org/wiki/%C3%87izim) — Çizim ya da desen, pek çok farklı araçla çeşitli yüzeylerin üstüne yapılan iki boyutlu biçimlemeleri içeren görsel sanattır.
+- [Paleolitik](https://tr.wikipedia.org/wiki/Paleolitik) — Kaba Taş Devri, Yontma Taş Devri veya bilimsel adıyla Paleolitik Çağ olarak tanımlanan Eski Taş Çağı günümüzden yaklaşık 2 milyon yıl önce başlamış ve 12.000 yıl önce son bulmuştur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ma%C4%9Fara_ressaml%C4%B1%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Mariano · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg)*
 

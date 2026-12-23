@@ -56,7 +56,13 @@ Ernst von Glasersfeld'e göre, Jean Piaget "yapılandırmacı yaklaşımın büy
 
 **Maddenin ana başlıkları:** Yaşamı · Teorik çalışmaları · Temel eserleri
 
-**Komşu kavramlar:** [Çocuk gelişimi](https://tr.wikipedia.org/wiki/%C3%87ocuk_geli%C5%9Fimi) · [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re) · [Psikolog](https://tr.wikipedia.org/wiki/Psikolog) · [Ernst von Glasersfeld](https://tr.wikipedia.org/wiki/Ernst_von_Glasersfeld) · [Gelişim psikolojisi](https://tr.wikipedia.org/wiki/Geli%C5%9Fim_psikolojisi)
+**Komşu kavramlar:**
+
+- [Çocuk gelişimi](https://tr.wikipedia.org/wiki/%C3%87ocuk_geli%C5%9Fimi) — Çocuk gelişimi, doğumdan ergenliğin sona ermesine kadar insanlarda meydana gelen biyolojik, psikolojik ve duygusal değişiklikleri içerir.
+- [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re) — İsviçre, resmî adıyla İsviçre Konfederasyonu, Batı, Orta ve Güney Avrupa'nın kesişme noktasında bulunan bir ülkedir.
+- [Psikolog](https://tr.wikipedia.org/wiki/Psikolog) — Psikolog, insan davranışları, düşünce süreçleri, duygular ve zihinsel işleyiş üzerine bilimsel araştırmalar yapan ve bu bilgileri çeşitli alanlarda uygulayan uzmandır.
+- [Ernst von Glasersfeld](https://tr.wikipedia.org/wiki/Ernst_von_Glasersfeld) — Ernst Von Glasersfeld (8 Mart 1917 Münih - 12 Kasım 2010 Massachusetts), radikal yapılandırmacılık kuramının en önemli temsilcilerinden biri olan Alman filozof.
+- [Gelişim psikolojisi](https://tr.wikipedia.org/wiki/Geli%C5%9Fim_psikolojisi) — Gelişim psikolojisi, bireyin kronolojik yaşıyla onun davranışının türü arasındaki ilişkiyi inceler.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jean_Piaget) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · PDM-owner · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Standard_Jean_Piaget.jpg)*
 
@@ -68,7 +74,11 @@ Ernst von Glasersfeld'e göre, Jean Piaget "yapılandırmacı yaklaşımın büy
 
 Oyun, genellikle, eğlence amaçlı yapılan bir dizi motivasyonlu aktivitedir. Oyun yaşamın herhangi bir aşamasında ve özellikle insanlar, memeliler, kuşlar ve diğer hayvanlar arasında da oynanabilir.
 
-**Komşu kavramlar:** [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) · [Aktivite](https://tr.wikipedia.org/wiki/Aktivite) · [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam)
+**Komşu kavramlar:**
+
+- [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) — Eğlence, insanların boş vakitlerini keyifli şekilde geçirmek için yaptığı çeşitli faaliyetler.
+- [Aktivite](https://tr.wikipedia.org/wiki/Aktivite)
+- [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam) — Yaşam veya hayat, sinyalizasyon ve kendi kendini idame ettirme süreçleri gibi biyolojik süreçlere sahip olan maddeyi, bu özelliklere sahip olmayan maddeden ayıran bir niteliktir ve büyüme, uyaranlara tepki verme,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oyun_%28aktivite%29) · CC BY-SA 4.0 — Görsel: Paul Manship, sculptor. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Playfulness_by_Paul_Manship,_1912-1914_-_DSC03107.JPG)*
 
@@ -86,7 +96,13 @@ Yeni doğmuş olan bir bebek her açıdan anne ve babasına muhtaçtır. Sağlı
 
 **Maddenin ana başlıkları:** Bebek ve beslenme · Bebek ve uyku · Aşılar
 
-**Komşu kavramlar:** [Doğum](https://tr.wikipedia.org/wiki/Do%C4%9Fum) · [Anne](https://tr.wikipedia.org/wiki/Anne) · [Baba](https://tr.wikipedia.org/wiki/Baba) · [Yaşlanma](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma) · [Çocuk doğurma](https://tr.wikipedia.org/wiki/%C3%87ocuk_do%C4%9Furma)
+**Komşu kavramlar:**
+
+- [Doğum](https://tr.wikipedia.org/wiki/Do%C4%9Fum) — Doğum (çiftlik hayvanları ve diğer bazı hayvanlarda buzağılama, etçil memelilerde yavrulama), türe özgü normal gebelik süresi sonunda yavrunun dünyaya geliş sürecidir.
+- [Anne](https://tr.wikipedia.org/wiki/Anne) — Anne ya da ana, bir çocuğu doğuran, bakımını üstlenen veya kendi doğurmadığı bir çocuğu evlat edinen ve bakımını üstlenen kadın.
+- [Baba](https://tr.wikipedia.org/wiki/Baba) — Baba, çocuğun erkek ebeveynidir. Genlerin yarısı babadan gelir.
+- [Yaşlanma](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma) — Her canlının belirli bir yaşam süresi vardır.
+- [Çocuk doğurma](https://tr.wikipedia.org/wiki/%C3%87ocuk_do%C4%9Furma) — Çocuk doğurma, bir veya birden fazla bebeğin gebeliğin sonunda anne rahminden vajinal yoldan veya sezaryen ile dışarıya çıkmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bebek) · CC BY-SA 4.0 — Görsel: Kimberly Vardeman · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_newborn_baby_in_men.jpg)*
 

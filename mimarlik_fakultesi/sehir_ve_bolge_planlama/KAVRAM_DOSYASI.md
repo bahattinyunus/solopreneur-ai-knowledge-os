@@ -56,7 +56,13 @@ Tarihsel olarak, şehir sakinleri genel olarak insanlığın küçük bir kısm�
 
 **Maddenin ana başlıkları:** Etimolojik kökeni · Tanım · Kent sosyolojisi · Kentleşme
 
-**Komşu kavramlar:** [Emlak](https://tr.wikipedia.org/wiki/Emlak) · [Sanitasyon](https://tr.wikipedia.org/wiki/Sanitasyon) · [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Temel kamu hizmetleri](https://tr.wikipedia.org/wiki/Temel_kamu_hizmetleri)
+**Komşu kavramlar:**
+
+- [Emlak](https://tr.wikipedia.org/wiki/Emlak) — Emlak veya gayrimenkul, arsa ve üzerinde bulunan gayrimenkuldan, binadan, fabrikadan, işletme tesisinden, konutdan, evden, villadan, apartmandan, bahçeden veya su yolu gibi doğal kaynaklardan oluşan, taşınamaz mülktür.
+- [Sanitasyon](https://tr.wikipedia.org/wiki/Sanitasyon) — Sanitasyon temiz içme suyu, atık su ve kanalizasyonunun yeterli arıtımı ve bertarafı ile ilgili halk sağlığı koşullarını ifade eder.
+- [Kamu hizmeti](https://tr.wikipedia.org/wiki/Kamu_hizmeti) — Kamu hizmeti, bir hükûmet tarafından kamu kurumu aracılığı ile yetki alanlarında yaşayan kişilere doğrudan sağlanabilen (kamu sektörü aracılığıyla) veya hizmet sunumunun finansmanıyla sağlanan bir hizmettir.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Temel kamu hizmetleri](https://tr.wikipedia.org/wiki/Temel_kamu_hizmetleri) — Temel kamu hizmetleri (veya sadece hizmet programı), bir kamu hizmeti altyapısını koruyan ve genellikle bu altyapıyı kullanarak hizmet veren bir organizasyondur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eehir) · CC BY-SA 4.0 — Görsel: Camille Pissarro · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_Spring_-_Google_Art_Project.jpg)*
 
@@ -74,7 +80,12 @@ Zoning is the most common regulatory urban planning method used by local governm
 
 **Maddenin ana başlıkları:** History · Types · Effectiveness and criticism · Alternatives · By country
 
-**Komşu kavramlar:** [Urban planning](https://en.wikipedia.org/wiki/Urban_planning) · [Municipality](https://en.wikipedia.org/wiki/Municipality) · [Government](https://en.wikipedia.org/wiki/Government) · [Houston](https://en.wikipedia.org/wiki/Houston)
+**Komşu kavramlar:**
+
+- [Urban planning](https://en.wikipedia.org/wiki/Urban_planning) — Urban planning (also called city planning or town planning in some contexts) is the process of developing and designing plans for land use and the built environment, including air, water, and the infrastructure passing…
+- [Municipality](https://en.wikipedia.org/wiki/Municipality) — A municipality is usually a single administrative division having corporate status and powers of self-government or jurisdiction as granted by national and regional laws to which it is subordinate.
+- [Government](https://en.wikipedia.org/wiki/Government) — A government is the system or group of people which lead a state.
+- [Houston](https://en.wikipedia.org/wiki/Houston) — Houston ( HEW-stən) is the most populous city in the U.S. state of Texas and the Southern United States.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Zoning) · CC BY-SA 4.0 — Görsel: City of Skopje · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GUP_Skopje_2002_mal.jpg)*
 
@@ -86,7 +97,13 @@ Zoning is the most common regulatory urban planning method used by local governm
 
 Bahçeşehir (İngilizce: Garden city), ilk olarak 1898 yılında Birleşik Krallık'ta Ebenezer Howard tarafından başlatılan bir kentsel planlama yöntemidir. Bahçeşehirler, orantılı alanlarda konut, endüstri ve tarım alanlarını içeren yeşil kuşak ile çevrili, kendi kendine yeten topluluklar için planlanmaktaydı. Letchworth ve Welwyn Garden City şehirleri ilk örneklerinden biridir.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Birleşik Krallık](https://tr.wikipedia.org/wiki/Birle%C5%9Fik_Krall%C4%B1k) · [Kentsel planlama](https://tr.wikipedia.org/wiki/Kentsel_planlama) · [Yeşil kuşak](https://tr.wikipedia.org/wiki/Ye%C5%9Fil_ku%C5%9Fak) · [Letchworth](https://tr.wikipedia.org/wiki/Letchworth)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Birleşik Krallık](https://tr.wikipedia.org/wiki/Birle%C5%9Fik_Krall%C4%B1k) — Birleşik Krallık, resmî adıyla Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı, Avrupa anakarasının kuzeybatı kıyılarında, Kuzeybatı Avrupa'da egemen bir ülkedir.
+- [Kentsel planlama](https://tr.wikipedia.org/wiki/Kentsel_planlama) — Şehir planlaması, bir şehrin ve insan ihtiyaçlarını karşılayan alt alanlarının gelecekte arzu edilen koşullarda geliştirilmesi ve bu istikamette uygulanmasıyla ilgilenen bilimsel disiplindir.
+- [Yeşil kuşak](https://tr.wikipedia.org/wiki/Ye%C5%9Fil_ku%C5%9Fak) — Yeşil kuşak (İngilizce: Green belt), büyük ölçüde gelişmemiş, vahşi veya tarım arazilerini çevreleyen veya komşu kentsel alanların alanlarını korumak için arazi kullanım planlamasında kullanılan bir politika ve tanımdır.
+- [Letchworth](https://tr.wikipedia.org/wiki/Letchworth) — Letchworth veya resmî adıyla Letchworth Garden City, İngiltere'nin Hertfordshire kontluğunda bulunan bir kenttir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bah%C3%A7e%C5%9Fehir) · CC BY-SA 4.0 — Görsel: The original uploader was Marnanel at English Wikipedia. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Howard-three-magnets.png)*
 

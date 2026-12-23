@@ -70,7 +70,13 @@ Efes, Vahiy Kitabı'nda adı geçen Asya'nın yedi kilisesinden biriydi. Yuhanna
 
 **Maddenin ana başlıkları:** Tarihçe · Mimari eserler
 
-**Komşu kavramlar:** [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) · [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) · [İzmir](https://tr.wikipedia.org/wiki/%C4%B0zmir) · [Selçuk](https://tr.wikipedia.org/wiki/Sel%C3%A7uk)
+**Komşu kavramlar:**
+
+- [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) — Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tunç Çağı'nda Anadolu'da yaşamış Hititlerin veya dillerinde kendilerine verdikleri isimleri ile Neşalıların konuşmuş olduğu, Hint-Avrupa dillerinin…
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
+- [İzmir](https://tr.wikipedia.org/wiki/%C4%B0zmir) — İzmir, Türkiye'de Ege Bölgesi'nde yer alan İzmir ilinin merkezi olan şehirdir.
+- [Selçuk](https://tr.wikipedia.org/wiki/Sel%C3%A7uk) — Selçuk, Türkiye'nin İzmir ilinin bir ilçesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Efes) · CC BY-SA 4.0 — Görsel: Benh LIEU SONG · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg)*
 
@@ -84,7 +90,13 @@ Kültür turizmi ziyaretçilerin kültürel cazibe merkezlerini öğrendiği, ke
 
 **Maddenin ana başlıkları:** Kültürel turizm türleri
 
-**Komşu kavramlar:** [Turizm](https://tr.wikipedia.org/wiki/Turizm) · [Mimari](https://tr.wikipedia.org/wiki/Mimari) · [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) · [Tarihi mekan](https://tr.wikipedia.org/wiki/Tarihi_mekan) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+**Komşu kavramlar:**
+
+- [Turizm](https://tr.wikipedia.org/wiki/Turizm) — Turizm; dinlenmek, eğlenmek, görmek ve tanımak gibi amaçlarla yapılan geziler ve bir ülkeye veya bir bölgeye turist çekmek için alınan ekonomik, kültürel, teknik önlemlerin, yapılan çalışmaların tümüdür.
+- [Mimari](https://tr.wikipedia.org/wiki/Mimari) — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) — Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını (eser, alet, yapı, anıt, bitki ve hayvan kalıntıları, insan iskeleti vb.) bilimsel yöntemlerle ortaya çıkararak; tarih, sosyoloji, coğrafya,…
+- [Tarihi mekan](https://tr.wikipedia.org/wiki/Tarihi_mekan) — Tarihî mekan, bir şehirin tarihî kısmıdır. Kültürel miras değerleri nedeniyle siyasi, askerî, kültürel veya sosyal tarihin parçaları korunmuştur.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr_turizmi) · CC BY-SA 4.0 — Görsel: Nationaal Archief · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Touristen_in_Egypte_-_Tourists_in_Egypt.jpg)*
 
@@ -104,7 +116,13 @@ Topkapı Sarayı'nın ilk defa, adeta bir müze gibi ziyarete açılması Abdül
 
 **Maddenin ana başlıkları:** Topkapı Sarayı'nın bölümleri · Saray-ı Hümayun ve İç Saray
 
-**Komşu kavramlar:** [Osmanlı Türkçesi](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_T%C3%BCrk%C3%A7esi) · [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) · [Sarayburnu](https://tr.wikipedia.org/wiki/Sarayburnu) · [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) · [Top Kapısı Sahilsarayı](https://tr.wikipedia.org/wiki/Top_Kap%C4%B1s%C4%B1_Sahilsaray%C4%B1)
+**Komşu kavramlar:**
+
+- [Osmanlı Türkçesi](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_T%C3%BCrk%C3%A7esi) — Osmanlıca veya Osmanlı Türkçesi, Osmanlı İmparatorluğu'nun ilk anayasası olan 1876 tarihli Kânûn-ı Esâsî'de geçtiği hâliyle Türkçe (Osmanlıca: لسان توركى, romanize: Lisân-ı Türkî; توركى, romanize: Türkî; توركجه,…
+- [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) — İstanbul, Türkiye'nin ekonomik, kültürel ve tarihî merkezini oluşturan en kalabalık şehridir.
+- [Sarayburnu](https://tr.wikipedia.org/wiki/Sarayburnu) — Sarayburnu, İstanbul'un güneybatı köşesinde, Haliç yalısını Marmara Denizi kıyısından ayıran burun.
+- [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) — Osmanlı İmparatorluğu ya da Türk İmparatorluğu, 13. yüzyılda Anadolu'ya yerleşmiş bir Türkmen boyuna mensup Osman Gazi'nin kurduğu, Osmanlı Hanedanı'nın hükümdarlığında Orta Çağ'dan Yakın Çağ'a kadar varlığını…
+- [Top Kapısı Sahilsarayı](https://tr.wikipedia.org/wiki/Top_Kap%C4%B1s%C4%B1_Sahilsaray%C4%B1) — Top Kapısı Sahilsarayı veya Topkapusu Sahilsarayı, İstanbul'da Sarayburnu'nda Marmara Denizi kıyısında yer alan ve günümüze ulaşmamış bir Osmanlı sahilsarayı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Topkap%C4%B1_Saray%C4%B1) · CC BY-SA 4.0 — Görsel: Carlos Delgado · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg)*
 

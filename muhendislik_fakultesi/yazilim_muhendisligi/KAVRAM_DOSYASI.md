@@ -44,7 +44,13 @@ Yazılım mühendisliği belirli aşamalardan oluşmaktadır. Yazılım gelişti
 
 **Maddenin ana başlıkları:** Geçmiş · Yazılım geliştirme aşamaları
 
-**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Yazılım geliştirme](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_geli%C5%9Ftirme) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Friedrich L. Bauer](https://tr.wikipedia.org/wiki/Friedrich_L._Bauer) · [Almanya](https://tr.wikipedia.org/wiki/Almanya)
+**Komşu kavramlar:**
+
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Yazılım geliştirme](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_geli%C5%9Ftirme) — Yazılım geliştirme süreci (en:Software development process) yazılım ürünü geliştirme yapısının yürürlüğe konmasıdır.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Friedrich L. Bauer](https://tr.wikipedia.org/wiki/Friedrich_L._Bauer) — Friedrich Ludwig "Fritz" Bauer (10 Haziran 1924 – 26 Mart 2015), Alman bilgisayar bilimi öncüsü ve Münih Teknik Üniversitesi'nde profesördü.
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Aflafla1 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iterative_development_model.svg)*
 
@@ -60,7 +66,13 @@ Kaynak kodu (İngilizce: source code), yazılımı oluşturan yazıdır. Kaynak 
 
 **Maddenin ana başlıkları:** Örnekler
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Makine dili](https://tr.wikipedia.org/wiki/Makine_dili) · [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yazı](https://tr.wikipedia.org/wiki/Yaz%C4%B1) — Yazı, belirli işaretler kullanılarak kişiler arasında görsel tabanlı iletişim kurulmasını sağlayan bir araçtır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Makine dili](https://tr.wikipedia.org/wiki/Makine_dili) — Makine dili (İngilizce: machine code ya da machine language), bir işlemcinin doğrudan yürütebildiği ikilik (bit) dizilerinden oluşan en alt düzey programlama dilidir.
+- [Programlama dili](https://tr.wikipedia.org/wiki/Programlama_dili) — Programlama dili, yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kaynak_kodu) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Tysto assumed (based on… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Html-source-code.png)*
 
@@ -78,7 +90,13 @@ Bir IT sisteminde sınıflar arasındaki ilişkileri vurgulamak için iletişim 
 
 UML'in faaliyet diyagramları ile yazılım hâline getirilmek istenen süreçler herkesin anlayabileceği şekilde görüntülenebilir. Bu açıdan faaliyet diyagramları hem yazılımcı hem de yazılımı kullanacak olan kişiler için net bir bakış imkânı sağlar.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Yazılım geliştirici](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_geli%C5%9Ftirici) · [Paket diyagramı](https://tr.wikipedia.org/wiki/Paket_diyagram%C4%B1) · [Sınıf diyagramı](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_diyagram%C4%B1)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Yazılım geliştirici](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_geli%C5%9Ftirici) — Yazılım geliştirici, yazılım geliştiren kişilere denir.
+- [Paket diyagramı](https://tr.wikipedia.org/wiki/Paket_diyagram%C4%B1) — Paket Diyagramı ("package diagram") yazılım ve diğer sistemlerin modellenmesinde kullanılan Unified Modeling Language'in (UML), on üç çeşit diyagramından biridir.
+- [Sınıf diyagramı](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1f_diyagram%C4%B1) — Sınıf diyagramı UML 'in en sık kullanılan diyagramlardan biri olup nesne yönelimli analiz, tasarım ve programlamadaki sınıfları net ve anlaşılabilir şekilde temsil etmeyi amaçlar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/UML) · CC BY-SA 4.0 — Görsel: Luchi2022 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ADA-Esquemaresumen.png)*
 
@@ -96,7 +114,13 @@ Git'in şu anki yazılım bakıcılığını, Junio Hamano üstlenmiş durumdad�
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım · Tasarım · Kısaca Git kavramları ve işlemleri · Yaygınlaşması · İsmin kökeni
 
-**Komşu kavramlar:** [Yazılım geliştirme](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_geli%C5%9Ftirme) · [Linux çekirdeği](https://tr.wikipedia.org/wiki/Linux_%C3%A7ekirde%C4%9Fi) · [Linus Torvalds](https://tr.wikipedia.org/wiki/Linus_Torvalds) · [Sürüm Kontrol Sistemi](https://tr.wikipedia.org/wiki/S%C3%BCr%C3%BCm_Kontrol_Sistemi) · [Sürüm kontrol sistemi](https://tr.wikipedia.org/wiki/S%C3%BCr%C3%BCm_kontrol_sistemi)
+**Komşu kavramlar:**
+
+- [Yazılım geliştirme](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m_geli%C5%9Ftirme) — Yazılım geliştirme süreci (en:Software development process) yazılım ürünü geliştirme yapısının yürürlüğe konmasıdır.
+- [Linux çekirdeği](https://tr.wikipedia.org/wiki/Linux_%C3%A7ekirde%C4%9Fi) — Linux çekirdeği, Unix benzeri açık kaynak bir monolitik işletim sistemi çekirdeğidir.
+- [Linus Torvalds](https://tr.wikipedia.org/wiki/Linus_Torvalds) — Linus Benedict Torvalds (d. 28 Aralık 1969, Helsinki, Finlandiya) Finlandiya asıllı Amerikalı bir bilgisayar bilimci ve yazılım mühendisidir.
+- [Sürüm Kontrol Sistemi](https://tr.wikipedia.org/wiki/S%C3%BCr%C3%BCm_Kontrol_Sistemi) — Sürüm kontrol sistemi (Version Control System - VCS), birçok belgeden oluşan, içerikleri, sayıları ve birbirlerine olan ilişkileri sürekli değiştirilen, gene de bir arada gelişen bir bütün oluşturan belge kümesinin…
+- [Sürüm kontrol sistemi](https://tr.wikipedia.org/wiki/S%C3%BCr%C3%BCm_kontrol_sistemi) — Sürüm kontrol sistemi (Version Control System - VCS), birçok belgeden oluşan, içerikleri, sayıları ve birbirlerine olan ilişkileri sürekli değiştirilen, gene de bir arada gelişen bir bütün oluşturan belge kümesinin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Git_%28yaz%C4%B1l%C4%B1m%29) · CC BY-SA 4.0 — Görsel: Git Open Source · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Git_gui.png)*
 

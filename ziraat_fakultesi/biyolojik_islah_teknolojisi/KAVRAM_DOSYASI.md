@@ -48,7 +48,10 @@ Tohum ıslahının yapımı çeşitli aşamalardan geçer. İlk olarak erkek bit
 
 **Maddenin ana başlıkları:** Tohum Islahı
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bitki_%C4%B1slah%C4%B1) · CC BY-SA 4.0 — Görsel: Rosyaraur (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adelport_270.jpg)*
 
@@ -66,7 +69,13 @@ Mendel'in çalışmalarının derin önemi, yasalarının yeniden keşfedilmesiy
 
 **Maddenin ana başlıkları:** Erken dönemi ve eğitimi · Akademik kariyer
 
-**Komşu kavramlar:** [Avusturya](https://tr.wikipedia.org/wiki/Avusturya) · [Meteorolog](https://tr.wikipedia.org/wiki/Meteorolog) · [Brno](https://tr.wikipedia.org/wiki/Brno) · [Moravya Margravlığı](https://tr.wikipedia.org/wiki/Moravya_Margravl%C4%B1%C4%9F%C4%B1) · [Avusturya İmparatorluğu](https://tr.wikipedia.org/wiki/Avusturya_%C4%B0mparatorlu%C4%9Fu)
+**Komşu kavramlar:**
+
+- [Avusturya](https://tr.wikipedia.org/wiki/Avusturya) — Avusturya (Almanca: ), resmî adıyla Avusturya Cumhuriyeti (Almanca: ), Orta Avrupa'da denize kıyısı olmayan, dokuz eyaletten oluşan ülke.
+- [Meteorolog](https://tr.wikipedia.org/wiki/Meteorolog) — Meteorolog, atmosfer ve atmosfer olayları üzerinde çalışan kişilere verilen ünvandır.
+- [Brno](https://tr.wikipedia.org/wiki/Brno) — Brno (Almanca: Brünn), Çekya'nın en büyük ikinci kentidir.
+- [Moravya Margravlığı](https://tr.wikipedia.org/wiki/Moravya_Margravl%C4%B1%C4%9F%C4%B1) — Moravya Margravlığı (Çekçe: Markrabství moravské; Almanca: Markgrafschaft Mähren), 1182'den 1918'e kadar var olan Kutsal Roma İmparatorluğu'ndaki Bohemya Tacı Toprakları'ndan biriydi.
+- [Avusturya İmparatorluğu](https://tr.wikipedia.org/wiki/Avusturya_%C4%B0mparatorlu%C4%9Fu) — Avusturya İmparatorluğu, 1804-1867 yılları arasında Habsburg Hanedanı tarafından yönetilen Orta Avrupa topraklarına verilen isimdi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gregor_Mendel) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg)*
 
@@ -84,7 +93,10 @@ Yapay seçilim bilinçsiz bir şekilde meydana gelebilir; yabani bitkilerin ilk 
 
 **Maddenin ana başlıkları:** Tarihçe · Doğal seçilimle karşılaştırma · Laboratuvarda kullanımı
 
-**Komşu kavramlar:** [Charles Darwin](https://tr.wikipedia.org/wiki/Charles_Darwin) · [Doğal seçilim](https://tr.wikipedia.org/wiki/Do%C4%9Fal_se%C3%A7ilim)
+**Komşu kavramlar:**
+
+- [Charles Darwin](https://tr.wikipedia.org/wiki/Charles_Darwin) — Charles Robert Darwin (12 Şubat 1809 - 19 Nisan 1882), evrimsel biyolojiye yaptığı katkılarla tanınan İngiliz doğa bilimci, jeolog ve biyologdur.
+- [Doğal seçilim](https://tr.wikipedia.org/wiki/Do%C4%9Fal_se%C3%A7ilim) — Doğal seçilim, canlıların fenotiplerindeki farklılıklardan ötürü hayatta kalma şansının ve üreme başarısının değişkenlik göstermesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yapay_se%C3%A7ilim) · CC BY-SA 4.0 — Görsel: Elembis · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mutation_and_selection_diagram_(2).svg)*
 
@@ -100,7 +112,13 @@ Aynı cinsin iki türün arasında oluşan bir melez için (x) işareti türleri
 
 (×) işareti cins adından önce yer alırsa, iki ayrı cinsin türleri arasındaki melezliği ifade etmektedir. Örneğin: × Cupressocyparis leylandii melezliği: Cupressus macrocarpa × Chamaecyparis nootkatensis adlı iki cinsin türleri arasında oluşmuştur.
 
-**Komşu kavramlar:** [Hibrid](https://tr.wikipedia.org/wiki/Hibrid) · [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) · [Cins](https://tr.wikipedia.org/wiki/Cins)
+**Komşu kavramlar:**
+
+- [Hibrid](https://tr.wikipedia.org/wiki/Hibrid) — Hybrid, Hibrid veya Melez aşağıdaki anlamlara gelebilir
+- [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
+- [Cins](https://tr.wikipedia.org/wiki/Cins) — Cins, birbirine benzeyen ve ortak birçok karakterleri olan türler topluluğu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Melez_%28biyoloji%29) · CC BY-SA 4.0 — Görsel: w:User:Dario u / User:Dario urruty · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juancito.jpg)*
 

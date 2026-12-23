@@ -46,7 +46,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Üretim · Sınıflandırma · Tıbbi etkileri ve besin değeri
 
-**Komşu kavramlar:** [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) · [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) · [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) · [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) · [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde)
+**Komşu kavramlar:**
+
+- [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) — Çay, genellikle sıcak içilen bitkisel içeceklerin çoğuna genel olarak verilen ad.
+- [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) — Yaprak, bitkilerde fotosentez, transpirasyon ve solunumun gerçekleştiği temel organlardır.
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
+- [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) — Kök, kara hayatına uymuş olan gelişmiş bitkilerde, genel olarak toprak içerisine doğru büyüyen ama nadiren toprak üstünde de bulunan bir organdır.
+- [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde) — Gövde kelimesi ile şunlardan biri kastedilmiş olabilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29) · CC BY-SA 4.0 — Görsel: Difference engine · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg)*
 
@@ -64,7 +70,13 @@ Anavatanı Güney ve Güneydoğu Asya olmasına karşın dünya üzerinde tropik
 
 **Maddenin ana başlıkları:** Morfolojik özellikleri · Üretim · Ekilmesi · Ekolojik özellikleri · Tıbbi kullanımı
 
-**Komşu kavramlar:** [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) · [Camellia](https://tr.wikipedia.org/wiki/Camellia) · [Çaygiller](https://tr.wikipedia.org/wiki/%C3%87aygiller) · [Theaceae](https://tr.wikipedia.org/wiki/Theaceae) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m)
+**Komşu kavramlar:**
+
+- [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) — Çay, genellikle sıcak içilen bitkisel içeceklerin çoğuna genel olarak verilen ad.
+- [Camellia](https://tr.wikipedia.org/wiki/Camellia) — Kamelya, (Japonca: 椿; romaji: Tsubaki) çaygiller (Theaceae) familyasından Camellia cinsine mensup çiçek açan bitki türlerinin ortak adı.
+- [Çaygiller](https://tr.wikipedia.org/wiki/%C3%87aygiller) — Çaygiller (Theaceae), Theales takımına ait bir familyadır.
+- [Theaceae](https://tr.wikipedia.org/wiki/Theaceae) — Çaygiller (Theaceae), Theales takımına ait bir familyadır.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ay_%28bitki%29) · CC BY-SA 4.0 — Görsel: AxelBoldt at en.wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Csinensis.jpg)*
 
@@ -84,7 +96,11 @@ The innate flavor of the dried tea leaves is determined by the type of cultivar 
 
 **Maddenin ana başlıkları:** History · Procedure
 
-**Komşu kavramlar:** [Tea](https://en.wikipedia.org/wiki/Tea) · [Camellia sinensis](https://en.wikipedia.org/wiki/Camellia_sinensis) · [Oolong](https://en.wikipedia.org/wiki/Oolong)
+**Komşu kavramlar:**
+
+- [Tea](https://en.wikipedia.org/wiki/Tea) — Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern…
+- [Camellia sinensis](https://en.wikipedia.org/wiki/Camellia_sinensis) — Camellia sinensis, commonly known as tea plant, tea shrub, and tea tree, is a species of evergreen shrub in the flowering plant family Theaceae.
+- [Oolong](https://en.wikipedia.org/wiki/Oolong) — Oolong (UK:, US:; simplified Chinese: 乌龙茶; traditional Chinese: 烏龍茶; pinyin: wūlóngchá; Jyutping: wu1lung4 caa4; Pe̍h-ōe-jī: o͘-liông tê, 'black dragon' tea) is a traditional semi-oxidized Chinese tea (Camellia…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Tea_processing) · CC BY-SA 4.0 — Görsel: Sjschen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teaprocessing.svg)*
 
@@ -102,7 +118,13 @@ The innate flavor of the dried tea leaves is determined by the type of cultivar 
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Üretim · Sınıflandırma · Tıbbi etkileri ve besin değeri
 
-**Komşu kavramlar:** [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) · [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) · [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) · [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) · [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde)
+**Komşu kavramlar:**
+
+- [Çay](https://tr.wikipedia.org/wiki/%C3%87ay) — Çay, genellikle sıcak içilen bitkisel içeceklerin çoğuna genel olarak verilen ad.
+- [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) — Yaprak, bitkilerde fotosentez, transpirasyon ve solunumun gerçekleştiği temel organlardır.
+- [Çiçek](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ek) — Çiçek bitkilerde üremeyi sağlayan organları taşıyan yapı.
+- [Kök](https://tr.wikipedia.org/wiki/K%C3%B6k) — Kök, kara hayatına uymuş olan gelişmiş bitkilerde, genel olarak toprak içerisine doğru büyüyen ama nadiren toprak üstünde de bulunan bir organdır.
+- [Gövde](https://tr.wikipedia.org/wiki/G%C3%B6vde) — Gövde kelimesi ile şunlardan biri kastedilmiş olabilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ay_%28i%C3%A7ecek%29) · CC BY-SA 4.0 — Görsel: Difference engine · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg)*
 

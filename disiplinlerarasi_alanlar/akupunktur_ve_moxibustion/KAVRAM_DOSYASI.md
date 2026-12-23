@@ -41,7 +41,9 @@ Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalla
 
 **Maddenin ana başlıkları:** Tarihçe · Bilgi dayanağı · Etkileri · Bağlantılar · Savunmalar · Eleştiriler
 
-**Komşu kavramlar:** [Sözdebilim](https://tr.wikipedia.org/wiki/S%C3%B6zdebilim)
+**Komşu kavramlar:**
+
+- [Sözdebilim](https://tr.wikipedia.org/wiki/S%C3%B6zdebilim) — Sözdebilim veya sahte bilim, bilimsel argümanlar kullanılarak ileri sürülen; ancak bilimsel çalışmaların gerektirdiği materyal, yöntem ve doğrulanabilirlik gibi temel ölçütleri karşılamayan ya da yeterli bilimsel…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Akupunktur) · CC BY-SA 4.0 — Görsel: Kyle Hunter (= original uploader Kphunter at en.wikipedia) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acupuncture1-1.jpg)*
 
@@ -53,7 +55,13 @@ Akupunktur, Geleneksel Çin Tıbbı (GÇT)'na göre vücudu saran Enerji Kanalla
 
 Yakı/Moksibüsyon (Çince: 灸; pinyin: jiǔ), kurutulmuş pelin otundan hazırlanan ve uygulamaya uygun akupunktur yuvalarına farklı yöntemlerle ısı vererek sağlığın kazanılmasını sağlayan çok eski bir tedavi yöntemidir. Çin, Tibet, Japonya, Kore, Vietnam ve Moğolistan'ın geleneksel tıbbi sistemlerinde önemli bir rol oynamaktadır. Anadolu'da da benzeri yakı yöntemleri tedavi amaçlı kullanılır. Çubuk halinde kalem gibi veya ham haliyle pirinç tanesi büyüklüğünde hazırlanılarak kullanılır. Dolaylı ve doğrudan uygulama yöntemleri kullanılabilir. Çin Tıbbı teşhis yöntemlerine göre saptanan "Yang Seyrelmesi" veya "Soğuk Etkenli Rahatsızlıklar" en sık kullanıldığı koşullardır. Yine aynı teşhis yöntemine göre "Yin Seyrelmesi" durumunda kullanılması uygun görülmez.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Pelin otu](https://tr.wikipedia.org/wiki/Pelin_otu) · [Tibet](https://tr.wikipedia.org/wiki/Tibet)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Pelin otu](https://tr.wikipedia.org/wiki/Pelin_otu) — Pelin otu (Artemisia absinthium), papatyagiller (Asteraceae) familyasından bir yavşan türü.
+- [Tibet](https://tr.wikipedia.org/wiki/Tibet) — Tibet (Tibetçe: བོད་ bod; Çince: 西藏; pinyin: Xīzàng, Köktürkçe: 𐱅𐰇𐰯𐰇𐱅 Töpüt, Tüpüt) Orta Asya'da Tibet halkının anavatanı olan, Tibet Platosunun çoğunluğunu kaplayan 1.200.000 kilometrekarelik bölgedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Moksib%C3%BCsyon) · CC BY-SA 4.0 — Görsel: Li Tang 李唐 b. ca. 1070 - d. after 1150 · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moxibustion_by_Li_Tang.jpg)*
 
@@ -71,7 +79,12 @@ Scientists have found no evidence that supports their existence. One historian o
 
 **Maddenin ana başlıkları:** History · Main concepts · Scientific view of meridian theory
 
-**Komşu kavramlar:** [Pinyin](https://en.wikipedia.org/wiki/Pinyin) · [Pseudoscientific](https://en.wikipedia.org/wiki/Pseudoscientific) · [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) · [Qi](https://en.wikipedia.org/wiki/Qi)
+**Komşu kavramlar:**
+
+- [Pinyin](https://en.wikipedia.org/wiki/Pinyin) — The Chinese Phonetic Alphabet, commonly called Hanyu Pinyin or simply pinyin (pīnyīn), is the most common romanization system for Standard Chinese.
+- [Pseudoscientific](https://en.wikipedia.org/wiki/Pseudoscientific) — Pseudoscience consists of statements, beliefs, or practices that claim to be scientific but are inherently incompatible with the scientific method.
+- [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) — Traditional Chinese medicine (TCM) is an alternative medical practice drawn from traditional medicine in China.
+- [Qi](https://en.wikipedia.org/wiki/Qi) — In the Sinosphere and Chinese philosophy, qi ( CHEE; simplified Chinese: 气; traditional Chinese: 氣; pinyin: qì) sometimes spelled chi in older texts, is a vital force traditionally believed to constitute all living…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Meridian_%28Chinese_medicine%29) · CC BY-SA 4.0 — Görsel: KVDP · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chinese_meridians.JPG)*
 
@@ -89,7 +102,13 @@ Uygulayıcıların, kupa tedavisinin faydalı olduğunu iddia ettiği sayısız 
 
 **Maddenin ana başlıkları:** Yöntemler
 
-**Komşu kavramlar:** [Alternatif tıp](https://tr.wikipedia.org/wiki/Alternatif_t%C4%B1p) · [Asya](https://tr.wikipedia.org/wiki/Asya) · [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) · [Latin Amerika](https://tr.wikipedia.org/wiki/Latin_Amerika) · [Hacamat](https://tr.wikipedia.org/wiki/Hacamat)
+**Komşu kavramlar:**
+
+- [Alternatif tıp](https://tr.wikipedia.org/wiki/Alternatif_t%C4%B1p) — Alternatif tıp, biyolojik akla yakınlık, test edilebilirlik, tekrarlanabilirlik veya klinik deneylerden elde edilen kanıtlara sahip olmamasına rağmen tıbbın iyileştirici etkilerini elde etmeyi amaçlayan uygulamalara…
+- [Asya](https://tr.wikipedia.org/wiki/Asya) — Asya, Avrupa'nın doğusunda, Büyük Okyanus'un batısında, Okyanusya'nın kuzeyinde ve Arktik Okyanus'un güneyinde bulunan kıta, yüz ölçümü olarak Dünya'nın en büyük kıtası, aynı zamanda nüfus açısından en kalabalık…
+- [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) — Orta Doğu, Afrika-Avrasya'da genellikle Batı Asya'yı (Güney Kafkasya hariç), tüm Mısır'ı (çoğunlukla Kuzey Afrika'da) ve Türkiye'yi (kısmen Balkanlar'da) kapsayan kıtalararası bir bölgedir.
+- [Latin Amerika](https://tr.wikipedia.org/wiki/Latin_Amerika) — Latin Amerika, Latin dilleri konuşan Amerika ülkelerine ve çevresine işaret eder.
+- [Hacamat](https://tr.wikipedia.org/wiki/Hacamat) — Kupa tedavisi, bardak çekme ya da kupa çekme, ısıtılmış kapların uygulanmasıyla ciltte lokal bir emme oluşturulduğu bir alternatif tıp şeklidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kupa_tedavisi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cupping_set,_London,_England_Wellcome_L0057395.jpg)*
 

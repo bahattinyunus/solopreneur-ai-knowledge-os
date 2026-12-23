@@ -38,7 +38,10 @@ Fitopatoloji (İngilizce: phytopathology) bitki hastalıkları ile ilgilenen bil
 
 Bitkilerde hastalığa neden olan faktörleri, oluşumunu, etmenlerini, bitkilerin birbirleri ile ilişkilerini, koruma ve tedavi yöntemlerini araştırır. Bitki koruma içinde yer alan ana bilim dallarından biridir.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Bitki](https://tr.wikipedia.org/wiki/Bitki)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fitopatoloji) · CC BY-SA 4.0 — Görsel: USDAgov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8411846933).jpg)*
 
@@ -54,7 +57,13 @@ Yaklaşık olarak 10 familyada 4000 çeşit yaprak biti bilinmekte; ve bunların
 
 Önemli doğal düşmanları uğurböcekleri (Coleoptera: Coccinellidae), süprüntü sinekleri (Diptera: Syrphidae) ve sinir kanatlılar (Neuroptera: Chrysopidae) ve Lecanicillium lecanii gibi entomopathogenic mantarlar ve uçan mantarlar (Entomophthorales) dır.
 
-**Komşu kavramlar:** [Böcek](https://tr.wikipedia.org/wiki/B%C3%B6cek) · [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Orman](https://tr.wikipedia.org/wiki/Orman) · [Coleoptera](https://tr.wikipedia.org/wiki/Coleoptera)
+**Komşu kavramlar:**
+
+- [Böcek](https://tr.wikipedia.org/wiki/B%C3%B6cek) — Böcekler (Latince: insectum) eklem bacaklılar (Arthropoda) şubesinin sınıfı ve tür ve takson bakımından en kalabalık hayvan sınıfıdır.
+- [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Orman](https://tr.wikipedia.org/wiki/Orman) — Orman, belirli yükseklikteki ve büyüklükteki çeşitli ağaçlar, çalılar, otsu bitkiler, mantarlar, mikroorganizmalar, böcekler ve hayvanlar bütününü içeren, topraklı alanda genellikle doğal yollardan oluşmuş bir kara…
+- [Coleoptera](https://tr.wikipedia.org/wiki/Coleoptera) — Coleoptera veya Kın kanatlılar, Holometabola üsttakımına bağlı boyları 1 mm - 15 cm arası olan bir böcek takımıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yaprak_biti) · CC BY-SA 4.0 — Görsel: Alvesgaspar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aphids_September_2008-1.jpg)*
 
@@ -80,7 +89,13 @@ Biyolojik mücadele etmenleri olarak da bilinen, zararlı böceklerin doğal dü
 
 **Maddenin ana başlıkları:** Tarihçe · Biyolojik Mücadele Türleri · Biyolojik mücadele etmenleri · Zorluklar
 
-**Komşu kavramlar:** [Böcek](https://tr.wikipedia.org/wiki/B%C3%B6cek) · [Patojen](https://tr.wikipedia.org/wiki/Patojen) · [Mayt](https://tr.wikipedia.org/wiki/Mayt) · [Parazitoit](https://tr.wikipedia.org/wiki/Parazitoit) · [Fitopatoloji](https://tr.wikipedia.org/wiki/Fitopatoloji)
+**Komşu kavramlar:**
+
+- [Böcek](https://tr.wikipedia.org/wiki/B%C3%B6cek) — Böcekler (Latince: insectum) eklem bacaklılar (Arthropoda) şubesinin sınıfı ve tür ve takson bakımından en kalabalık hayvan sınıfıdır.
+- [Patojen](https://tr.wikipedia.org/wiki/Patojen) — Patojen, hastalığa neden olan her türlü organizma ve madde.
+- [Mayt](https://tr.wikipedia.org/wiki/Mayt) — Akar Mite, Mayt tarihsel olarak Acari ya da Acarina, örümceğimsiler (Arachnida) alt sınıfından küçük eklembacaklıları kapsayan, parafiletik bir grup.
+- [Parazitoit](https://tr.wikipedia.org/wiki/Parazitoit) — Parazitoitler, olgunlaşmamış hallerinin bir konak canlı ile beslendiği ve sonunda ise genellikle konağını öldüren canlılardır.
+- [Fitopatoloji](https://tr.wikipedia.org/wiki/Fitopatoloji) — Fitopatoloji (İngilizce: phytopathology) bitki hastalıkları ile ilgilenen bilim dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Biyolojik_tar%C4%B1msal_m%C3%BCcadele) · CC BY-SA 4.0 — Görsel: Beatriz Moisset · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Syrphid.maggot3554.5.13.08cw.jpg)*
 

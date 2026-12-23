@@ -38,7 +38,13 @@ Göz takibi bakış açısını ölçme sürecidir ve gözün kafaya göre harek
 
 **Maddenin ana başlıkları:** Göz takib teknoloji şirketleri
 
-**Komşu kavramlar:** [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) · [Göz hareketi](https://tr.wikipedia.org/wiki/G%C3%B6z_hareketi) · [Görme sistemi](https://tr.wikipedia.org/wiki/G%C3%B6rme_sistemi) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Psikodilbilim](https://tr.wikipedia.org/wiki/Psikodilbilim)
+**Komşu kavramlar:**
+
+- [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) — Göz, göz çukurunda bulunan, iri bir bilye büyüklüğünde, görmeyi sağlayan küremsi bir organdır.
+- [Göz hareketi](https://tr.wikipedia.org/wiki/G%C3%B6z_hareketi) — Göz hareketi, gözlerin bir uyarıcıyı takip etmek amacıyla istençli ya da istençdışı hareket ettirilmesi ve takip işleminin sonunda sabitlenmesine verilen addır.
+- [Görme sistemi](https://tr.wikipedia.org/wiki/G%C3%B6rme_sistemi) — Görme sistemi (Vizüel sistem) organizmaların görmesini sağlayan merkezi sinir sistemi parçasıdır.
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Psikodilbilim](https://tr.wikipedia.org/wiki/Psikodilbilim) — Psikodilbilim veya ruhdilbilim, psikolojik süreçlerle dilsel etkenler arasındaki iletişimi çalışan disiplindir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6z_takibi) · CC BY-SA 4.0 — Görsel: Z22 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EYE-SYNC_eye-tracking_analyzer.JPG)*
 
@@ -54,7 +60,11 @@ Akademik olarak nöropazarlama, "pazarlama stratejilerini geliştirmek için bey
 
 **Maddenin ana başlıkları:** Tarihçe · Teknik ve yöntemler · Eğitim
 
-**Komşu kavramlar:** [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) · [Nörobilim](https://tr.wikipedia.org/wiki/N%C3%B6robilim) · [Marka](https://tr.wikipedia.org/wiki/Marka)
+**Komşu kavramlar:**
+
+- [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) — Pazarlama firmaların veya şirketlerin, herhangi ürün veya hizmet'lerin müşterilerinin ilgisini çekeceğini tayin etmeleri ve satış, hizmet, ticaret, reklam, iletişim ve işletme idaresi geliştirmeleri için stratejileri…
+- [Nörobilim](https://tr.wikipedia.org/wiki/N%C3%B6robilim) — Nörobilim (diğer adıyla sinirbilim veya nörobiyoloji), sinir sistemini inceleyen disiplinlerarası bir bilim dalıdır.
+- [Marka](https://tr.wikipedia.org/wiki/Marka) — Marka, bir işletmenin mal veya hizmetlerini bir başka işletmenin mal veya hizmetlerinden ayırt etmeyi sağlaması koşuluyla kişi adları dahil, özellikle sözcükler, şekiller, harfler, sayılar, malların biçimi veya…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/N%C3%B6ropazarlama) · CC BY-SA 4.0 — Görsel: Alanmkg · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Outil_Eye_tracking_fixe.jpeg)*
 
@@ -72,7 +82,13 @@ The primary form of fMRI uses the blood-oxygen-level dependent (BOLD) contrast, 
 
 **Maddenin ana başlıkları:** Overview · BOLD hemodynamic response · Matching neural activity to the BOLD signal · Medical use · Animal research · Analyzing the data · Combining with other methods · Issues in fMRI
 
-**Komşu kavramlar:** [Brain](https://en.wikipedia.org/wiki/Brain) · [Blood flow](https://en.wikipedia.org/wiki/Blood_flow) · [Neuron](https://en.wikipedia.org/wiki/Neuron) · [Blood-oxygen-level dependent](https://en.wikipedia.org/wiki/Blood-oxygen-level_dependent) · [Seiji Ogawa](https://en.wikipedia.org/wiki/Seiji_Ogawa)
+**Komşu kavramlar:**
+
+- [Brain](https://en.wikipedia.org/wiki/Brain) — The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals.
+- [Blood flow](https://en.wikipedia.org/wiki/Blood_flow) — Hemodynamics or haemodynamics are the dynamics of blood flow as well as a branch of biofluid dynamics.
+- [Neuron](https://en.wikipedia.org/wiki/Neuron) — A neuron (American English), neurone (British English), or nerve cell, is an electrically excitable cell that communicates with other cells by firing electric signals called action potentials.
+- [Blood-oxygen-level dependent](https://en.wikipedia.org/wiki/Blood-oxygen-level_dependent) — Blood-oxygenation-level–dependent imaging, or BOLD-contrast imaging, is a method used in functional magnetic resonance imaging (fMRI) to observe the Blood-oxygenation-level in different areas of the brain or other…
+- [Seiji Ogawa](https://en.wikipedia.org/wiki/Seiji_Ogawa) — Seiji Ogawa (Japanese: 小川 誠二, Hepburn: Ogawa Seiji; born January 19, 1934) is a Japanese biophysicist and neuroscientist known for discovering the technique that underlies Functional Magnetic Resonance Imaging (fMRI).…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) · CC BY-SA 4.0 — Görsel: OpenStax · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1206_FMRI.jpg)*
 

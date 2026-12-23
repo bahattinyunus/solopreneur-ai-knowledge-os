@@ -48,7 +48,13 @@ Toplum bilimi geniş çerçeveli bir disiplin olduğu için profesyonel toplum b
 
 **Maddenin ana başlıkları:** Tarihçe · Sosyolojinin özellikleri · Sosyolojik bakış açısı · Sosyal teori · Bilim ve matematik · Araştırma yöntemleri · Diğer toplum bilimleri · Yaklaşımlar ve yöntemler
 
-**Komşu kavramlar:** [Toplum](https://tr.wikipedia.org/wiki/Toplum) · [Birey](https://tr.wikipedia.org/wiki/Birey) · [Birlik](https://tr.wikipedia.org/wiki/Birlik) · [Kurum](https://tr.wikipedia.org/wiki/Kurum) · [Akademik disiplin](https://tr.wikipedia.org/wiki/Akademik_disiplin)
+**Komşu kavramlar:**
+
+- [Toplum](https://tr.wikipedia.org/wiki/Toplum) — Toplum ya da cemiyet, bir arada yaşayan canlıların oluşturduğu topluluktur.
+- [Birey](https://tr.wikipedia.org/wiki/Birey) — Birey, günlük konuşma dilinde genellikle bir tek kişiyi tanımlamak için kullanılan kelimedir.
+- [Birlik](https://tr.wikipedia.org/wiki/Birlik) — Matematikte birlik ya da monoid, (iki yönlü) birim öğesi olan bir yarı öbektir (yarıgrup).
+- [Kurum](https://tr.wikipedia.org/wiki/Kurum) — Kurum ya da siyah karbon, hidrokarbonların eksik yanmasıyla ortaya çıkan ve saf olmayan karbon parçacıklarından oluşan kütledir.
+- [Akademik disiplin](https://tr.wikipedia.org/wiki/Akademik_disiplin) — Akademik disiplin, akademik eğitimde, özellikle de yüksekokul, meslek yüksekokulu, üniversite gibi yükseköğretim kurumlarında icrâ edilen bilimsel çalışma ve araştırma alanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sosyoloji) · CC BY-SA 4.0 — Görsel: Original: DarwinPeacock SVG-Conversation: Maklaan · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Social_Network_Diagram_(segment).svg)*
 
@@ -74,7 +80,13 @@ Durkheim'e göre toplumsal düzen ve dayanışma her şeyden önce gelmektedir. 
 
 **Maddenin ana başlıkları:** Hayatı · Toplum teorisi · Başlıca eserleri · Not listesi
 
-**Komşu kavramlar:** [Épinal](https://tr.wikipedia.org/wiki/%C3%89pinal) · [Paris](https://tr.wikipedia.org/wiki/Paris) · [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) · [Sosyolog](https://tr.wikipedia.org/wiki/Sosyolog) · [August Comte](https://tr.wikipedia.org/wiki/August_Comte)
+**Komşu kavramlar:**
+
+- [Épinal](https://tr.wikipedia.org/wiki/%C3%89pinal) — Épinal, Fransa'nın Grand Est bölgesine bağlı Vosges ilinde bulunan bir komündür.
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
+- [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [Sosyolog](https://tr.wikipedia.org/wiki/Sosyolog) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [August Comte](https://tr.wikipedia.org/wiki/August_Comte) — Isidore Marie Auguste François Xavier Comte (19 Ocak 1798 - 5 Eylül 1857), pozitivizm doktrinini formüle eden Fransız filozof, matematikçi ve yazardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%89mile_Durkheim) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg)*
 
@@ -94,7 +106,13 @@ Weber aynı zamanda devleti şiddet tekelinde tanımlayan ve sosyal otoriteyi ka
 
 **Maddenin ana başlıkları:** Hayatı · Weber'in düşüncesi · Otorite (Meşru İktidar) Tipolojisi · Eserleri
 
-**Komşu kavramlar:** [Düşünür](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCn%C3%BCr) · [Sosyolog](https://tr.wikipedia.org/wiki/Sosyolog) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Uzman](https://tr.wikipedia.org/wiki/Uzman) · [Antipozitivistik](https://tr.wikipedia.org/wiki/Antipozitivistik)
+**Komşu kavramlar:**
+
+- [Düşünür](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCn%C3%BCr) — Filozof, felsefe ile uğraşan kişidir. Filozof kelimesi Antik Yunanca bilgelik aşığı anlamına gelen φιλόσοφος (filosofos) kelimesinden gelir.
+- [Sosyolog](https://tr.wikipedia.org/wiki/Sosyolog) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Uzman](https://tr.wikipedia.org/wiki/Uzman) — Uzman, belirli bir konuda ileri teknik ya da beceriye sahip kişidir.
+- [Antipozitivistik](https://tr.wikipedia.org/wiki/Antipozitivistik) — Sosyal bilimlerde, antipositivizm (aynı zamanda yorumlayıcılık, negativizm veya antinaturalizm)sosyal alemin doğa bilimleri içinde kullanılan bilimsel araştırma yöntemi ile çalışılamayacağını ve sosyal alemin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Max_Weber) · CC BY-SA 4.0 — Görsel: Ernst Gottmann · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg)*
 
@@ -114,7 +132,13 @@ Günümüzde bazı popüler sosyal ağ siteleri şunlardır:
 
 **Maddenin ana başlıkları:** Sosyal ağ kullanımı · Sosyal ağ bağımlılığı · Sosyal ağ analizi · Kaynakça ve atıflar
 
-**Komşu kavramlar:** [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Jest](https://tr.wikipedia.org/wiki/Jest) · [Mimik](https://tr.wikipedia.org/wiki/Mimik) · [Facebook](https://tr.wikipedia.org/wiki/Facebook) · [Instagram](https://tr.wikipedia.org/wiki/Instagram)
+**Komşu kavramlar:**
+
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
+- [Jest](https://tr.wikipedia.org/wiki/Jest) — Tiyatro sahnesinde, sanatçıların bütün el, kol, ayak ve beden hareketlerine verilen addır.
+- [Mimik](https://tr.wikipedia.org/wiki/Mimik) — Mimik, bir duygu ve düşüncenin kaş, göz, ağız, yüz hareketleriyle anlatılmasıdır.
+- [Facebook](https://tr.wikipedia.org/wiki/Facebook) — Facebook, insanların başka insanlarla iletişim kurmasını ve bilgi alışverişi yapmasını amaçlayan bir sosyal ağ. 4 Şubat 2004 tarihinde Harvard Üniversitesi 2006 devresi öğrencisi Mark Zuckerberg tarafından kurulan…
+- [Instagram](https://tr.wikipedia.org/wiki/Instagram) — Instagram, sosyal medyada ücretsiz fotoğraf ve video paylaşma uygulamasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) · CC BY-SA 4.0 — Görsel: Martin Grandjean · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moreno_Sociogram_2nd_Grade.png)*
 

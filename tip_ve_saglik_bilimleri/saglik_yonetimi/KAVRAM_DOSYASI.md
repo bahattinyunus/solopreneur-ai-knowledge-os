@@ -48,7 +48,13 @@ Sağlık sistemleri yönetimi, bir sağlık tesisindeki bölümlerin sorunsuz bi
 
 **Maddenin ana başlıkları:** Eğitim · Terminoloji · Hastane yöneticileri · Eğitim ve organizasyonlar · Sistem süreçleri · Araştırma · Tarih
 
-**Komşu kavramlar:** [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Yönetim](https://tr.wikipedia.org/wiki/Y%C3%B6netim) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Toplum](https://tr.wikipedia.org/wiki/Toplum)
+**Komşu kavramlar:**
+
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
+- [Yönetim](https://tr.wikipedia.org/wiki/Y%C3%B6netim) — Bir devletin yönetimi, devleti kontrol eden idari bürokrasi içinde yer alan yasamacılar, idareciler ve hakimlere karşılık gelir.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Toplum](https://tr.wikipedia.org/wiki/Toplum) — Toplum ya da cemiyet, bir arada yaşayan canlıların oluşturduğu topluluktur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: William Simpson (artist, 1823–1899) E. Walker (lithographer, lifespan… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration,_cropped.jpg)*
 
@@ -68,7 +74,13 @@ Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakı
 
 **Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
 
-**Komşu kavramlar:** [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) · [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2)
+**Komşu kavramlar:**
+
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) — Acil sağlık hizmetleri, ciddi hastalık ve yaralanmalar için hastane öncesi acil tedavi ve stabilizasyon ve kesin bakıma nakil sağlayan acil servislerdir.
+- [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) — Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2) — Darüşşifa; kökeni arapça dilinden gelmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hastane) · CC BY-SA 4.0 — Görsel: H501zalc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg)*
 
@@ -90,7 +102,10 @@ As with other social institutional structures, health systems are likely to refl
 
 **Maddenin ana başlıkları:** Goals · Definition · Health system frameworks · Financial resources · Information resources · Management · Health systems performance · Spending
 
-**Komşu kavramlar:** [Organizational structure](https://en.wikipedia.org/wiki/Organizational_structure) · [Public health](https://en.wikipedia.org/wiki/Public_health)
+**Komşu kavramlar:**
+
+- [Organizational structure](https://en.wikipedia.org/wiki/Organizational_structure) — An organizational structure defines how activities such as task allocation, coordination, and supervision are directed toward the achievement of organizational aims.
+- [Public health](https://en.wikipedia.org/wiki/Public_health) — Public health is "the science of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private, communities and individuals".…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Health_system) · CC BY-SA 4.0 — Görsel: Max Roser · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Life_expectancy_vs_healthcare_spending.jpg)*
 
@@ -110,7 +125,13 @@ EHR systems are designed to store data accurately and to capture a patient's sta
 
 **Maddenin ana başlıkları:** Terminology · Comparison with paper-based records · Patient access to electronic health records · Use in research and development · Emergency medical services · Technical features · Philosophical views · Implementation
 
-**Komşu kavramlar:** [Health care](https://en.wikipedia.org/wiki/Health_care) · [Information system](https://en.wikipedia.org/wiki/Information_system) · [Demographics](https://en.wikipedia.org/wiki/Demographics) · [Medication](https://en.wikipedia.org/wiki/Medication) · [Immunization](https://en.wikipedia.org/wiki/Immunization)
+**Komşu kavramlar:**
+
+- [Health care](https://en.wikipedia.org/wiki/Health_care) — Health care or healthcare, is the improvement or maintenance of health via the prevention, diagnosis, treatment, amelioration or cure of disease, illness, injury, and other physical and mental impairments in people.
+- [Information system](https://en.wikipedia.org/wiki/Information_system) — An information system (IS) is a formal, sociotechnical, and organizational system designed to collect, process, store, and distribute information.
+- [Demographics](https://en.wikipedia.org/wiki/Demographics) — Demography (from Ancient Greek δῆμος (dêmos) 'people, society' and -γραφία (-graphía) 'writing, drawing, description') is the statistical study of human populations: their size, composition (e.g., ethnic group, age),…
+- [Medication](https://en.wikipedia.org/wiki/Medication) — Medication (also called medicament, medicine, pharmaceutical drug, medicinal product, medicinal drug, or simply drug) is a drug used to diagnose, cure, treat, or prevent disease.
+- [Immunization](https://en.wikipedia.org/wiki/Immunization) — Immunization, or immunisation, is the process by which an individual's immune system becomes fortified against an infectious agent (known as the immunogen). When this system is exposed to molecules that are foreign to…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Electronic_health_record) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electronic_medical_record.jpg)*
 

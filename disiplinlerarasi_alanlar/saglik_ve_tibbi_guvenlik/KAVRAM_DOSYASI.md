@@ -38,7 +38,13 @@ Cerrahi maske, aynı zamanda prosedür maskesi, tıbbi maske veya basitçe yüz 
 
 Cerrahi maskeler; Çin, Japonya ve Güney Kore gibi Doğu Asya ülkelerinde diğer insanlara hava yolu ile hastalık bulaştırma riskini düşürmek ve kendilerini hava kirliliğinden dolayı oluşan toz partiküllerini solumaktan korumak için genel halk tarafından sıklıkla kullanılmaktadır.Ek olarak, cerrahi maskeler, özellikle Doğu Asya gençlik kültürü üzerinde büyük etkisi olan Japon ve Kore pop kültüründeki popülaritesi ile çağdaş Doğu Asya kültüründe bir moda ifadesi haline gelmiştir. Cerrahi maske kıtlığı devam eden COVID-19 pandemisinin ana sorunudur.
 
-**Komşu kavramlar:** [Ameliyat](https://tr.wikipedia.org/wiki/Ameliyat) · [Aerosol](https://tr.wikipedia.org/wiki/Aerosol) · [Bakteri](https://tr.wikipedia.org/wiki/Bakteri) · [Virüs](https://tr.wikipedia.org/wiki/Vir%C3%BCs) · [Japonya](https://tr.wikipedia.org/wiki/Japonya)
+**Komşu kavramlar:**
+
+- [Ameliyat](https://tr.wikipedia.org/wiki/Ameliyat) — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır.
+- [Aerosol](https://tr.wikipedia.org/wiki/Aerosol) — Aerosol, bir katının veya bir sıvının gaz ortamı içerisinde dağılmasıdır.
+- [Bakteri](https://tr.wikipedia.org/wiki/Bakteri) — Bakteri (İngilizce telaffuz: [bækˈtɪəriə] ( dinle); tekil isim: bacterium), tek hücreli mikroorganizma grubudur.
+- [Virüs](https://tr.wikipedia.org/wiki/Vir%C3%BCs) — Virüs, canlı hücreleri enfekte edebilen ve böylece kendi kendine çoğalabilen mikroskobik büyüklükte ve hastalıklara yol açan biyolojik yaratıkların genel adıdır.
+- [Japonya](https://tr.wikipedia.org/wiki/Japonya) — Japonya, Doğu Asya'da yer alan bir ada ülkesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Cerrahi_maske) · CC BY-SA 4.0 — Görsel: NurseTogether · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surgical_face_mask.jpg)*
 
@@ -56,7 +62,13 @@ At the lowest level of biosafety, precautions may consist of regular hand-washin
 
 **Maddenin ana başlıkları:** History · Levels · Safety concerns · Global Growth of BSL-3 and BSL-4 facilities
 
-**Komşu kavramlar:** [Biosafety](https://en.wikipedia.org/wiki/Biosafety) · [Biocontainment](https://en.wikipedia.org/wiki/Biocontainment) · [Biological agent](https://en.wikipedia.org/wiki/Biological_agent) · [Centers for Disease Control and Prevention](https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention) · [European Union](https://en.wikipedia.org/wiki/European_Union)
+**Komşu kavramlar:**
+
+- [Biosafety](https://en.wikipedia.org/wiki/Biosafety) — Biosafety is the prevention of large-scale loss of biological integrity, focusing both on ecology and human health.
+- [Biocontainment](https://en.wikipedia.org/wiki/Biocontainment) — One use of the concept of biocontainment is related to laboratory biosafety and pertains to microbiology laboratories in which the physical containment of pathogenic organisms or agents (bacteria, viruses, and toxins)…
+- [Biological agent](https://en.wikipedia.org/wiki/Biological_agent) — Biological agents, also known as biological weapons or bioweapons, are pathogens used as weapons.
+- [Centers for Disease Control and Prevention](https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention) — The Centers for Disease Control and Prevention (CDC) is the national public health agency of the United States.
+- [European Union](https://en.wikipedia.org/wiki/European_Union) — The European Union (EU) is a political and economic union of 27 member states that are located primarily in Europe.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Biosafety_level) · CC BY-SA 4.0 — Görsel: National Institute of Allergy and Infectious Diseases · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Structure_of_NIAID_Integrated_Research_Facility.jpg)*
 
@@ -88,7 +100,10 @@ Kolera - 19. yüzyıl boyunca tam altı kez pandemi ilan edilmiştir.
 
 **Maddenin ana başlıkları:** Etimoloji · Tanım · Devam eden pandemiler · Tarihi pandemi ve epidemiler
 
-**Komşu kavramlar:** [Salgın](https://tr.wikipedia.org/wiki/Salg%C4%B1n) · [Epidemi](https://tr.wikipedia.org/wiki/Epidemi)
+**Komşu kavramlar:**
+
+- [Salgın](https://tr.wikipedia.org/wiki/Salg%C4%B1n) — Epidemiyolojide, salgın (Yunanca epi- üzerinde + demos halk) belli bir insan popülasyonunda, belli bir periyotta, yeni vakalar gibi görülen ancak önceki tecrübelere göre beklenenden fazla etki gösteren hastalıktır,…
+- [Epidemi](https://tr.wikipedia.org/wiki/Epidemi) — Epidemi (Yunanca epi "üzerinde" ve demos "insanlar"), bir bulaşıcı hastalığın, belirli bir popülasyondaki çok sayıda insana, kısa bir süre içinde hızla yayılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pandemi) · CC BY-SA 4.0 — Görsel: Maryland GovPics · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Field_Hospital_Visit_(49746816753).jpg)*
 

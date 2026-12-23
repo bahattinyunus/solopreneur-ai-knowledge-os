@@ -52,7 +52,13 @@ Canlıların beslenme biçimleri yönünden ototrof ve heterotrof olarak ayrım�
 
 **Maddenin ana başlıkları:** Ototrof canlılar (Üretici canlılar) · Heterotrof canlılar (Tüketici canlılar) · Besin · Beslenme tıbbı · Tarihçe
 
-**Komşu kavramlar:** [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Heterotrof](https://tr.wikipedia.org/wiki/Heterotrof) · [Metabolizma](https://tr.wikipedia.org/wiki/Metabolizma) · [Ototrof](https://tr.wikipedia.org/wiki/Ototrof) · [Organizma](https://tr.wikipedia.org/wiki/Organizma)
+**Komşu kavramlar:**
+
+- [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Heterotrof](https://tr.wikipedia.org/wiki/Heterotrof) — Dışbeslenen, dışbeslek, ardıbeslek ya da heterotrof (Yunan. heterone = (bir)başka ve trophe = beslenme) canlılar; besinlerini kendi kendilerine sentezleyemeyen canlılardır.
+- [Metabolizma](https://tr.wikipedia.org/wiki/Metabolizma) — Metabolizma (yapım-yıkım) veya istiklâp, canlıda yaşamın sürdürülmesi sırasında gerçekleşen tüm kimyasal tepkimelerdir.
+- [Ototrof](https://tr.wikipedia.org/wiki/Ototrof) — Bir ototrof, karbondioksit gibi basit maddelerden karbon kullanarak, genellikle ışıktan (fotosentez) veya inorganik kimyasal reaksiyonlardan (kemosentez) gelen enerjiyi kullanarak karmaşık organik bileşikler…
+- [Organizma](https://tr.wikipedia.org/wiki/Organizma) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Beslenme) · CC BY-SA 4.0 — Görsel: Anitava Roy · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Close_wing_posture_of_Amblypodia_anita_(Hewitson,_1862)_-_Purple_Leaf_Blue_(Male)_gathering_nutrients_from_bird_dropping_WLB.jpg)*
 
@@ -70,7 +76,13 @@ Beslenme ve diyet uzmanı; diyetisyen unvanını diploma ile aldıktan sonra bes
 
 **Maddenin ana başlıkları:** Dünya Sağlık Örgütü sınıflandırması · Diyetisyenlerin çalışma alanları
 
-**Komşu kavramlar:** [Diyet](https://tr.wikipedia.org/wiki/Diyet) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Beslenme](https://tr.wikipedia.org/wiki/Beslenme) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Diploma](https://tr.wikipedia.org/wiki/Diploma)
+**Komşu kavramlar:**
+
+- [Diyet](https://tr.wikipedia.org/wiki/Diyet) — Diyet, temelde bir insan ya da başka bir organizma tarafından tüketilen veya tüketilmeyen yiyeceklerin toplamıdır.
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
+- [Beslenme](https://tr.wikipedia.org/wiki/Beslenme) — Beslenme, canlılığın gereklerini yerine getirmek için gerekli olan maddeleri, canlı dışı ortamdan edinme faaliyetine verilen isimdir.
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Diploma](https://tr.wikipedia.org/wiki/Diploma) — Diploma birinin belirli bir dersi başarıyla tamamladığını gösteren, kolej veya üniversite gibi bir eğitim kurumu tarafından verilen bir sertifika veya belgedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Diyetisyen) · CC BY-SA 4.0 — Görsel: USDAgov · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8423828231).jpg)*
 
@@ -86,7 +98,13 @@ Tüm vitaminler 1913 ile 1948 arasında keşfedildi (tanımlandı). Tarihsel ola
 
 **Maddenin ana başlıkları:** Kökenbilim
 
-**Komşu kavramlar:** [Metabolizma](https://tr.wikipedia.org/wiki/Metabolizma) · [Besin](https://tr.wikipedia.org/wiki/Besin) · [Vitamer](https://tr.wikipedia.org/wiki/Vitamer) · [C vitamini](https://tr.wikipedia.org/wiki/C_vitamini) · [Un](https://tr.wikipedia.org/wiki/Un)
+**Komşu kavramlar:**
+
+- [Metabolizma](https://tr.wikipedia.org/wiki/Metabolizma) — Metabolizma (yapım-yıkım) veya istiklâp, canlıda yaşamın sürdürülmesi sırasında gerçekleşen tüm kimyasal tepkimelerdir.
+- [Besin](https://tr.wikipedia.org/wiki/Besin) — Besin ya da gıda, yaşamı sürdürmek için gereksinim duyulan inorganik ve organik kimyasal maddeleri topluca belirten terim.
+- [Vitamer](https://tr.wikipedia.org/wiki/Vitamer) — Vitamer, belirli bir vitaminin, her biri benzer bir moleküler yapıya sahip olan, vitamin bakımından yetersiz biyolojik sistemlerde vitamin aktivitesi gösteren, bir dizi kimyasal bileşiğin herhangi birisidir.
+- [C vitamini](https://tr.wikipedia.org/wiki/C_vitamini) — C vitamini veya askorbik asit, suda çözünebilen ve birçok görevi olan vitamin.
+- [Un](https://tr.wikipedia.org/wiki/Un) — Un, tahılların öğütülmesiyle elde edilen ince toza verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vitamin) · CC BY-SA 4.0 — Görsel: Ragesoss · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg)*
 
@@ -104,7 +122,11 @@ Akdeniz diyeti, gözlemsel çalışmalarda tüm nedenlere bağlı ölüm oranlar
 
 **Maddenin ana başlıkları:** Sağlığa etkileri · Diyet bileşenleri · Çevreye etkisi · Tarihçe ve araştırmalar
 
-**Komşu kavramlar:** [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) · [Güney İtalya](https://tr.wikipedia.org/wiki/G%C3%BCney_%C4%B0talya) · [Girit](https://tr.wikipedia.org/wiki/Girit)
+**Komşu kavramlar:**
+
+- [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) — İspanya, resmî adıyla İspanya Krallığı, Avrupa'nın güneybatısında yer alan ve Kuzey Afrika'da da bazı topraklara sahip olan bir ülkedir.
+- [Güney İtalya](https://tr.wikipedia.org/wiki/G%C3%BCney_%C4%B0talya) — Güney İtalya veya Mezzogiorno (İtalyanca telaffuz: [ˌmɛddzoˈdʒorno], kelime anlamı "günortası"), geleneksel olarak eski Sicilyateyn Kraliyeti'nin (İtalya Yarımadası'nın güneyi ve Sicilya ile çoğunlukla Sardinya adası…
+- [Girit](https://tr.wikipedia.org/wiki/Girit) — Girit (Grekçe: Κρήτη (Krḗtē), Yunanca: Κρήτη (Kríti), Osmanlıca: كرید (girid)), Yunanistan'ın en büyük, Akdeniz'in beşinci büyük adasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Akdeniz_diyeti) · CC BY-SA 4.0 — Görsel: G.steph.rocket · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DIETA_MEDITERRANEA_ITALIA.JPG)*
 

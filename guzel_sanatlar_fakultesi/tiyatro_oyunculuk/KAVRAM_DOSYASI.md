@@ -42,7 +42,13 @@ Oyunculuk ve acting bir hikayenin bir aktör tarafından canlandırılması ve a
 
 Oyunculuk, iyi gelişmiş bir hayal gücü, duygusal yetenek, fiziksel ifade, ses projeksiyonu, konuşma netliği ve drama yorumlama yeteneği de dahil olmak üzere geniş bir beceri yelpazesini içerir. Oyunculuk ayrıca lehçeleri, aksanları, doğaçlamayı, gözlem ve öykünmeyi, mim ve sahne dövüşünü kullanma yeteneğini de gerektirir.
 
-**Komşu kavramlar:** [Hikaye](https://tr.wikipedia.org/wiki/Hikaye) · [Aktör](https://tr.wikipedia.org/wiki/Akt%C3%B6r) · [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) · [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) · [Film](https://tr.wikipedia.org/wiki/Film)
+**Komşu kavramlar:**
+
+- [Hikaye](https://tr.wikipedia.org/wiki/Hikaye) — Hikâye ya da öykü, gerçek ya da gerçeğe yakın bir olayı aktaran kısa, düzyazı şeklindeki anlatıdır.
+- [Aktör](https://tr.wikipedia.org/wiki/Akt%C3%B6r) — Oyuncu (aktör veya aktris), dramatik bir yapımda rol alan ve sinema, televizyon, tiyatro veya radyoda bir karakteri canlandıran sanatçı.
+- [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir.
+- [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) — Televizyon veya kısaca TV, bir vericiden elektromanyetik dalga hâlinde yayımlanan görüntü ve seslerin, ekranlı ve hoparlörlü elektronik alıcılar sayesinde yeniden görüntü ve sese çevrilmesini sağlayan haberleşme…
+- [Film](https://tr.wikipedia.org/wiki/Film) — Film, hareketli resimlerin seri şekilde gösterilmesi ile ortaya çıkan bir yapıttır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oyunculuk) · CC BY-SA 4.0 — Görsel: Geert Van Handenhove · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Contios_en_de_Nachtvorst_-_GVH_(81).jpg)*
 
@@ -62,7 +68,13 @@ En yaygın tiyatro türlerine amatör tiyatro, uyumsuz tiyatro, epik tiyatro, En
 
 **Maddenin ana başlıkları:** Tarihi · Türleri
 
-**Komşu kavramlar:** [Sahne](https://tr.wikipedia.org/wiki/Sahne) · [Seyirci](https://tr.wikipedia.org/wiki/Seyirci) · [Oyuncu](https://tr.wikipedia.org/wiki/Oyuncu) · [Jest](https://tr.wikipedia.org/wiki/Jest) · [Shakespeare](https://tr.wikipedia.org/wiki/Shakespeare)
+**Komşu kavramlar:**
+
+- [Sahne](https://tr.wikipedia.org/wiki/Sahne) — Sahne veyahut oyunluk, tiyatro, müzik gibi eserlerin sergilenmesi için ayrılmış olan alanı veya bir tiyatro oyununun ve filmin bölümlerinden her birini ifade eder.
+- [Seyirci](https://tr.wikipedia.org/wiki/Seyirci) — Seyirciler (Latince: publicus), edebiyat, tiyatro, müzik veya herhangi bir ortamda yapılan gösteriye izleyici olarak katılan insan grubu.
+- [Oyuncu](https://tr.wikipedia.org/wiki/Oyuncu) — Oyuncu (aktör veya aktris), dramatik bir yapımda rol alan ve sinema, televizyon, tiyatro veya radyoda bir karakteri canlandıran sanatçı.
+- [Jest](https://tr.wikipedia.org/wiki/Jest) — Tiyatro sahnesinde, sanatçıların bütün el, kol, ayak ve beden hareketlerine verilen addır.
+- [Shakespeare](https://tr.wikipedia.org/wiki/Shakespeare) — William Shakespeare (26 Nisan 1564 (vaftiz) – 23 Nisan 1616), İngiliz şair, oyun yazarı ve oyuncudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tiyatro) · CC BY-SA 4.0 — Görsel: Lafayette Photo, London · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg)*
 
@@ -82,7 +94,10 @@ Nemirovic Dancenko ile birlikte kurdukları "Moskova Sanat Tiyatrosu"; Rus tiyat
 
 **Maddenin ana başlıkları:** Hayatı · Türkçeye çevrilmiş kitapları
 
-**Komşu kavramlar:** [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) · [Moskova](https://tr.wikipedia.org/wiki/Moskova)
+**Komşu kavramlar:**
+
+- [Rusça](https://tr.wikipedia.org/wiki/Rus%C3%A7a) — Rusça, Hint-Avrupa dil ailesinin Slav dilleri koluna bağlı bir dil.
+- [Moskova](https://tr.wikipedia.org/wiki/Moskova) — Moskova (Rusça: Москва, romanize: Moskva), Rusya'nın başkenti ve en büyük şehri olup, Orta Rusya'da Moskova Nehri üzerinde yer almaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konstantin_Stanislavski) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Constantin_Stanislavski.jpg)*
 
@@ -98,7 +113,13 @@ Antik Yunan tragedyasının tanımını ilk kez MÖ320 yıllarında Poetika adl�
 
 Batı tiyatrosunun kökenleri antik Yunanistan'da bulunmaktadır. Antik Yunan tiyatrosu şarap tanrısı Dionysus'u onurlandırmak için yapılan devlet festivallerinden doğdu.
 
-**Komşu kavramlar:** [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) · [MÖ 220](https://tr.wikipedia.org/wiki/M%C3%96_220) · [Antik Yunanistan](https://tr.wikipedia.org/wiki/Antik_Yunanistan) · [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan) · [Atina](https://tr.wikipedia.org/wiki/Atina)
+**Komşu kavramlar:**
+
+- [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir.
+- [MÖ 220](https://tr.wikipedia.org/wiki/M%C3%96_220)
+- [Antik Yunanistan](https://tr.wikipedia.org/wiki/Antik_Yunanistan) — Antik Yunanistan, bugünkü Yunanistan toprakları ile Küçük Asya'da (Anadolu) yaşayan toplumların kurduğu devlet ve uygarlıkların, MÖ 756 (Arkaik dönem) ile MÖ 146 (Roma işgali) tarihleri arasında hüküm sürdükleri…
+- [Yunanistan](https://tr.wikipedia.org/wiki/Yunanistan) — Yunanistan, resmî adıyla Helen Cumhuriyeti, Güneydoğu Avrupa'da yer alan bir ülkedir.
+- [Atina](https://tr.wikipedia.org/wiki/Atina) — Atina (Yunanca: Αθήνα Athína, Grekçe: Ἀθῆναι Athênai), Yunanistan'ın başkenti ve yaklaşık 4 milyon kişilik nüfusuyla en büyük, Avrupa Birliği'nin yedinci büyük şehri.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Antik_Yunan_tiyatrosu) · CC BY-SA 4.0 — Görsel: Anonymous (Greece)Unknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Greek_-_Actor_-_Walters_541067.jpg)*
 

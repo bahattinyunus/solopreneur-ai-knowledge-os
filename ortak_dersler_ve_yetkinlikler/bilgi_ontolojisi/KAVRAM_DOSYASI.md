@@ -46,7 +46,13 @@ Google, Bilgi Grafiği (Knowledge Graph) girişimini başlattığından beri bil
 
 Günümüzde dijital veri ve kavramlar ile daha alakalı olan bu tanım aslen varlık felsefesi ile kökten bağlıdır ve felsefe tabanından doğmuştur. Başlıca örneklerden Sosyal Ontoloji veya Sanat Ontolojisi gösterilebilir.
 
-**Komşu kavramlar:** [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) · [Bilgi bilimi](https://tr.wikipedia.org/wiki/Bilgi_bilimi) · [Kavram](https://tr.wikipedia.org/wiki/Kavram) · [Veri](https://tr.wikipedia.org/wiki/Veri)
+**Komşu kavramlar:**
+
+- [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) — Bilgi, genellikle geçerliliği veya doğruluğu varsayılacak şekilde mümkün olan en yüksek kesinlik derecesi ile karakterize edilen, kişiler veya gruplar için mevcut olan bir dizi gerçek.
+- [Bilgisayar bilimi](https://tr.wikipedia.org/wiki/Bilgisayar_bilimi) — Bilgisayar bilimi, bilgisayarların tasarımı ve kullanımı için temel oluşturan teori, deney ve mühendislik çalışmasıdır.
+- [Bilgi bilimi](https://tr.wikipedia.org/wiki/Bilgi_bilimi) — Bilgi bilimi, bilgi kullanıcıları ve bu kullanıcıların bilgiye erişip kullanabilmelerini, bilgiyi ve bilginin süreçlerini inceleyen bilim dalıdır.
+- [Kavram](https://tr.wikipedia.org/wiki/Kavram) — Kavram, nesnelerin ya da olayların ortak özelliklerini kapsayan ve bir ortak ad altında toplayan genel tasarımdır.
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ontoloji_%28bilgi_bilimi%29) · CC BY-SA 4.0 — Görsel: Peter Shames & Joseph Skipper. NASA, JPL. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MBED_Top_Level_Ontology.jpg)*
 
@@ -64,7 +70,13 @@ Semantic networks are used in natural language processing applications such as s
 
 **Maddenin ana başlıkları:** History · Basics of semantic networks · Examples · Software tools
 
-**Komşu kavramlar:** [Knowledge base](https://en.wikipedia.org/wiki/Knowledge_base) · [Concept](https://en.wikipedia.org/wiki/Concept) · [Undirected graph](https://en.wikipedia.org/wiki/Undirected_graph) · [Directed graph](https://en.wikipedia.org/wiki/Directed_graph) · [Semantic field](https://en.wikipedia.org/wiki/Semantic_field)
+**Komşu kavramlar:**
+
+- [Knowledge base](https://en.wikipedia.org/wiki/Knowledge_base) — In computer science, a knowledge base (KB) is a set of sentences, each sentence given in a knowledge representation language, with interfaces to tell new sentences and to ask questions about what is known, where either…
+- [Concept](https://en.wikipedia.org/wiki/Concept) — A concept is a fundamental unit of cognition that classifies things and captures features they share.
+- [Undirected graph](https://en.wikipedia.org/wiki/Undirected_graph) — In discrete mathematics, particularly in graph theory, a graph is a structure consisting of a set of objects where some pairs of the objects are in some sense "related". The objects are represented by abstractions…
+- [Directed graph](https://en.wikipedia.org/wiki/Directed_graph) — In mathematics, and more specifically in graph theory, a directed graph (or digraph) is a graph that is made up of a set of vertices connected by directed edges, often called arcs.
+- [Semantic field](https://en.wikipedia.org/wiki/Semantic_field) — In linguistics, a semantic field is a related set of words grouped semantically (by meaning) that refers to a specific subject.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Semantic_network) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Semantic_Net.svg)*
 
@@ -84,7 +96,13 @@ Porphyry's Isagoge was originally written in Greek, but was translated into Lati
 
 **Maddenin ana başlıkları:** History · Example
 
-**Komşu kavramlar:** [Philosophy](https://en.wikipedia.org/wiki/Philosophy) · [Theory of categories](https://en.wikipedia.org/wiki/Theory_of_categories) · [Logic](https://en.wikipedia.org/wiki/Logic) · [Boethius](https://en.wikipedia.org/wiki/Boethius) · [Isagoge](https://en.wikipedia.org/wiki/Isagoge)
+**Komşu kavramlar:**
+
+- [Philosophy](https://en.wikipedia.org/wiki/Philosophy) — Philosophy (from Ancient Greek philosophía, lit. 'love of wisdom') is a systematic study of general and fundamental questions concerning topics like existence, knowledge, mind, reason, language, and value.
+- [Theory of categories](https://en.wikipedia.org/wiki/Theory_of_categories) — In ontology, the theory of categories concerns itself with the categories of being: the highest genera or kinds of entities.
+- [Logic](https://en.wikipedia.org/wiki/Logic) — Logic is the study of correct reasoning. It includes both formal and informal logic.
+- [Boethius](https://en.wikipedia.org/wiki/Boethius) — Anicius Manlius Severinus Boethius, commonly known simply as Boethius (; Latin: Boetius; c. 480 – 524 AD), was a Roman senator, consul, magister officiorum, polymath, historian, and philosopher of the Early Middle Ages.
+- [Isagoge](https://en.wikipedia.org/wiki/Isagoge) — The Isagoge (Greek: Εἰσαγωγή, Eisagōgḗ; ) or "Introduction to Aristotle's Categories", written by Porphyry in Greek and translated into Latin by Boethius, was the standard textbook on logic for at least a millennium…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Porphyrian_tree) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porphyrian_Trees_Gallery.png)*
 
@@ -102,7 +120,12 @@ Her konu 10 küçük, daha spesifik kategoriye ayrılmıştır.
 
 **Maddenin ana başlıkları:** Dünyada Yaygın Olan Diğer Bilgi sınıflama Sistemleri
 
-**Komşu kavramlar:** [Tarih](https://tr.wikipedia.org/wiki/Tarih) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe)
+**Komşu kavramlar:**
+
+- [Tarih](https://tr.wikipedia.org/wiki/Tarih) — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) — Felsefe veya düşünbilim; varlık, bilgi, değerler, gerçek, doğruluk, zihin ve dil gibi konularla ilgili soyut, genel ve temel problemlere ilişkin yapılan sistematik çalışmalardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dewey_Onlu_S%C4%B1n%C4%B1flama_Sistemi) · CC BY-SA 4.0 — Görsel: Skwanem · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Library_Inside_Bookcase_a.jpg)*
 

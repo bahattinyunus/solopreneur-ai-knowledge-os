@@ -3,7 +3,7 @@
 
 `assets/lessons/manifest.json` her bölüm için dört kavram sayar. Bu betik her
 kavramın Vikipedi maddesinden giriş paragraflarını, maddenin ana başlıklarını ve
-benzer maddeleri alır; sonucu `assets/concepts/dossier.json` dosyasına yazar.
+komşu kavramları (ve onların tek cümlelik tanımlarını) alır; sonucu `assets/concepts/dossier.json` dosyasına yazar.
 Daha önce derlenen kavramlar atlanır; `--refresh` hepsini yeniden derler.
 
     python scripts/fetch_concept_dossiers.py
@@ -173,6 +173,7 @@ def main() -> int:
     topics = json.loads(MANIFEST.read_text(encoding="utf-8"))["topics"]
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() and not args.refresh else {"topics": {}}
     done: dict[str, dict] = {k: v for k, v in old["topics"].items() if k in topics}
+    neighbours: dict[str, dict[str, str]] = old.get("neighbours", {})
     todo = [slug for slug in sorted(topics) if slug not in done]
     if args.limit:
         todo = todo[: args.limit]
@@ -190,7 +191,8 @@ def main() -> int:
     def save() -> None:
         OUT.parent.mkdir(parents=True, exist_ok=True)
         payload = {"generated": datetime.date.today().isoformat(), "source": "Wikipedia (CC BY-SA 4.0)",
-                   "topics": dict(sorted(done.items()))}
+                   "topics": dict(sorted(done.items())),
+                   "neighbours": {lang: dict(sorted(names.items())) for lang, names in sorted(neighbours.items())}}
         OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     def work(slug: str) -> tuple[str, dict | None]:
@@ -208,7 +210,21 @@ def main() -> int:
                 save()
                 print(f"{i}/{len(found)}", flush=True)
 
-    if todo or not OUT.exists():
+    # Komşu kavramların tek cümlelik tanımları: dil -> ad -> cümle.
+    from weave_concept_dossiers import first_sentence
+    wanted: dict[str, set[str]] = {}
+    for entry in done.values():
+        for name, _url in entry["related"]:
+            if name not in neighbours.get(entry["lang"], {}):
+                wanted.setdefault(entry["lang"], set()).add(name)
+    for lang, names in sorted(wanted.items()):
+        for name, (_real, extract) in intros(lang, sorted(names)).items():
+            paragraphs = clean_paragraphs(extract, 600)
+            if paragraphs:
+                neighbours.setdefault(lang, {})[name] = first_sentence(paragraphs[0])
+        print(f"{lang}: {len(neighbours.get(lang, {}))} komşu kavram tanımı", flush=True)
+
+    if todo or wanted or not OUT.exists():
         save()
     print(f"{len(done)} kavram dosyası, {len(topics) - len(done)} eksik")
     return 0

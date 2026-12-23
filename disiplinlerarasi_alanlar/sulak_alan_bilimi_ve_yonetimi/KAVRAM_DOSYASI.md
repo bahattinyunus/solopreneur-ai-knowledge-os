@@ -45,7 +45,11 @@ Sulak alanlar, tropik ormanlardan sonra biyolojik çeşitliliğin en yüksek old
 
 Sulak alanlar yeryüzünün sadece yüzde 6'sını kaplamaktadır. Buna karşın bitki ve hayvanların yüzde 40'ı bu alanlarda bulunmakta, üremektedir. Kıyılardaki sulak alanlar tropik ormanlara oranla karbon emilimini yüzde 55 daha hızlı gerçekleştirmektedir. Yeryüzünde 3,5 milyar kişi sulak alanlarda pirinçle beslenmektedir. Buna karşın sulak alanlar tropik ormanlardan üç kat hızlı yok olmaktadır. 1970'ten bu yana tüm sulak alanların yüzde 35'i haritadan silinmiştir.
 
-**Komşu kavramlar:** [Sulak](https://tr.wikipedia.org/wiki/Sulak) · [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) · [Birleşmiş Milletler Genel Kurulu](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Genel_Kurulu)
+**Komşu kavramlar:**
+
+- [Sulak](https://tr.wikipedia.org/wiki/Sulak)
+- [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) — Ekosistem, belirli bir kısımda bulunan canlılar ile bunları saran cansız çevrelerinin karşılıklı ilişkileri ile meydana gelen ve süreklilik arz eden ekolojik sistemlerdir.
+- [Birleşmiş Milletler Genel Kurulu](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_Genel_Kurulu) — Birleşmiş Milletler Genel Kurulu, Birleşmiş Milletlerin (BM) altı ana organından biridir ve tüm üye ülkelerin eşit olarak temsil edildiği tek organdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sulak_alan) · CC BY-SA 4.0 — Görsel: Douglas A. Wilcox, Todd A. Thompson, Robert K. Booth, and J.R.… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coastal_marsh_profile.png)*
 
@@ -65,7 +69,13 @@ Marshes provide habitats for many kinds of invertebrates, fish, amphibians, wate
 
 **Maddenin ana başlıkları:** Basic information · Values and ecosystem services · Types of marshes · Restoration
 
-**Komşu kavramlar:** [Ecology](https://en.wikipedia.org/wiki/Ecology) · [Wetland](https://en.wikipedia.org/wiki/Wetland) · [Herbaceous plant](https://en.wikipedia.org/wiki/Herbaceous_plant) · [Woody plant](https://en.wikipedia.org/wiki/Woody_plant) · [Meadows](https://en.wikipedia.org/wiki/Meadows)
+**Komşu kavramlar:**
+
+- [Ecology](https://en.wikipedia.org/wiki/Ecology) — Ecology (from Ancient Greek οἶκος (oîkos) 'house' and -λογία (-logía) 'study of') is the natural science which studies the interactions between organisms and their environments.
+- [Wetland](https://en.wikipedia.org/wiki/Wetland) — A wetland is a distinct semi-aquatic ecosystem whose groundcovers are flooded or saturated in water, either permanently, for years or decades, or only seasonally.
+- [Herbaceous plant](https://en.wikipedia.org/wiki/Herbaceous_plant) — Herbaceous plants are vascular plants that have no persistent woody stems above ground.
+- [Woody plant](https://en.wikipedia.org/wiki/Woody_plant) — A woody plant is a plant that produces wood as its structural tissue and thus has a hard stem.
+- [Meadows](https://en.wikipedia.org/wiki/Meadows) — A meadow ( MED-oh) is an open habitat or field, vegetated by grasses, herbs, and other non-woody plants.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Marsh) · CC BY-SA 4.0 — Görsel: Photograph by Eric Koppel. User:EKoppel · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meadowlands_Lyndhurst.jpg)*
 
@@ -79,7 +89,9 @@ Ramsar Sözleşmesi (Özellikle Su Kuşları Yaşama Ortamı Olarak Uluslararas�
 
 Sözleşme adını 2 Şubat 1971 tarihinde İran'da imzalandığı şehir olan Ramsar şehrinden almaktadır.
 
-**Komşu kavramlar:** [İran](https://tr.wikipedia.org/wiki/%C4%B0ran)
+**Komşu kavramlar:**
+
+- [İran](https://tr.wikipedia.org/wiki/%C4%B0ran) — İran (Farsça: ایران), resmî adıyla İran İslam Cumhuriyeti (Farsça: جمهوری اسلامی ایران), Batı Asya'da yer alan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ramsar_S%C3%B6zle%C5%9Fmesi) · CC BY-SA 4.0 — Görsel: Powell.Ramsar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Archipel_Bolama-Bijagos_Ramsar_Site_in_Guinea-Bissau.jpg)*
 
@@ -105,7 +117,13 @@ Mangallar (Mangrov ağaç toplulukları) genellikle yüksek organik içerikli in
 
 **Maddenin ana başlıkları:** Ekolojisi · Biyolojisi
 
-**Komşu kavramlar:** [Bataklık](https://tr.wikipedia.org/wiki/Batakl%C4%B1k) · [Rhizophoraceae](https://tr.wikipedia.org/wiki/Rhizophoraceae) · [Arecaceae](https://tr.wikipedia.org/wiki/Arecaceae) · [Sonneratiaceae](https://tr.wikipedia.org/wiki/Sonneratiaceae) · [Lentisel](https://tr.wikipedia.org/wiki/Lentisel)
+**Komşu kavramlar:**
+
+- [Bataklık](https://tr.wikipedia.org/wiki/Batakl%C4%B1k) — Bataklık, yer altı sularının çok yüksek olduğu, çoğu zaman yüzeye çıktığı, toprağı aşırı ıslak olduğu, su göllenmelerinin görüldüğü yerlerdir.
+- [Rhizophoraceae](https://tr.wikipedia.org/wiki/Rhizophoraceae) — Rhizophoraceae Malpighiales takımına bağlı bir familyadır.
+- [Arecaceae](https://tr.wikipedia.org/wiki/Arecaceae) — Palmiye, palmiyegiller (Arecaceae, Palmae) familyasını oluşturan tropik iklimlerde yetişen türlerin ortak adı.
+- [Sonneratiaceae](https://tr.wikipedia.org/wiki/Sonneratiaceae) — Lythraceae Myrtales takımına bağlı bir bitki familyasıdır.
+- [Lentisel](https://tr.wikipedia.org/wiki/Lentisel) — Lentisel (kovucuk), odunsu bitkilerin sürgün ve gövdelerini dıştan koruyan genç kabukları üzerinde, dairesel veya iğ biçimli açık veya koyu renkli kabartılar veya noktalar halinde görülen, kloroplast bulundurmayan,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mangrov) · CC BY-SA 4.0 — Görsel: Ariefrahman · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonneratia_alba_-_Manado_(2).JPG)*
 

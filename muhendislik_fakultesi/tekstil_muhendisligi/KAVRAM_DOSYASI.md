@@ -48,7 +48,11 @@ Dokumacılık sektörü 2 ana başlığa ayrılmaktadır.
 
 **Maddenin ana başlıkları:** Hazır giyim · Ev dokumacılığı
 
-**Komşu kavramlar:** [Lif](https://tr.wikipedia.org/wiki/Lif) · [Kumaş](https://tr.wikipedia.org/wiki/Kuma%C5%9F) · [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e)
+**Komşu kavramlar:**
+
+- [Lif](https://tr.wikipedia.org/wiki/Lif) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [Kumaş](https://tr.wikipedia.org/wiki/Kuma%C5%9F) — Kumaş, ipliklerin, çeşitli yöntemlerle bir araya getirilerek oluşturduğu kaplayıcı yüzeylerdir.
+- [Türkçe](https://tr.wikipedia.org/wiki/T%C3%BCrk%C3%A7e) — Türkçe ya da Türkiye Türkçesi, Güneydoğu Avrupa ve Batı Asya'da konuşulan, Türk dilleri dil ailesine ait sondan eklemeli bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tekstil) · CC BY-SA 4.0 — Görsel: John Hritz from Ann Arbor, MI, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warp_in_Progress.jpg)*
 
@@ -60,7 +64,11 @@ Dokumacılık sektörü 2 ana başlığa ayrılmaktadır.
 
 Dokuma tezgâhı, dokumacılıkta kullanılan bir alettir. Dokuma tezgâhlarının temel amacı, atkı ve çözgü ipliklerinin dikey açı yapacak şekilde, birbirinin altından üstünden geçirilmesini kolaylaştırmaktır. Tezgâhların şekli ve mekaniği farklı olabilmekle birlikte temel işlevleri aynıdır.
 
-**Komşu kavramlar:** [Dokumacılık](https://tr.wikipedia.org/wiki/Dokumac%C4%B1l%C4%B1k) · [Alet](https://tr.wikipedia.org/wiki/Alet) · [Tekstil](https://tr.wikipedia.org/wiki/Tekstil)
+**Komşu kavramlar:**
+
+- [Dokumacılık](https://tr.wikipedia.org/wiki/Dokumac%C4%B1l%C4%B1k) — Tekstil veya dokumacılık, hayvansal, bitkisel veya kimyasal lifli kullanım ürünleridir.
+- [Alet](https://tr.wikipedia.org/wiki/Alet) — Alet, belirli bir işi yapmak için özel olarak üretilmiş, iş sürecinde kullanılan ancak tüketilmeyen nesnedir.
+- [Tekstil](https://tr.wikipedia.org/wiki/Tekstil) — Tekstil veya dokumacılık, hayvansal, bitkisel veya kimyasal lifli kullanım ürünleridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dokuma_tezg%C3%A2h%C4%B1) · CC BY-SA 4.0 — Görsel: G-Lignum · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Loom_2,_Lesbos_(Skala_Sykamias).jpg)*
 
@@ -76,7 +84,13 @@ Spinning is a twisting technique to form yarn from fibers. The fiber intended is
 
 **Maddenin ana başlıkları:** Process · Types of fibre · Methods · History and economics
 
-**Komşu kavramlar:** [Yarn](https://en.wikipedia.org/wiki/Yarn) · [Fiber](https://en.wikipedia.org/wiki/Fiber) · [Bobbin](https://en.wikipedia.org/wiki/Bobbin) · [Cotton](https://en.wikipedia.org/wiki/Cotton) · [Viscose](https://en.wikipedia.org/wiki/Viscose)
+**Komşu kavramlar:**
+
+- [Yarn](https://en.wikipedia.org/wiki/Yarn) — Yarn is a long continuous length of interlocked fibres, used in sewing, crocheting, knitting, weaving, embroidery, ropemaking, and the production of textiles.
+- [Fiber](https://en.wikipedia.org/wiki/Fiber) — Fiber (spelled fibre in British English; from Latin: fibra) is a natural or artificial substance that is significantly longer than it is wide.
+- [Bobbin](https://en.wikipedia.org/wiki/Bobbin) — A bobbin or spool is a spindle or cylinder, with or without flanges, on which yarn, thread, wire, tape or film is wound.
+- [Cotton](https://en.wikipedia.org/wiki/Cotton) — Cotton is a soft, fluffy staple fiber that grows in a boll, or protective case, around the seeds of the cotton plants of the genus Gossypium in the mallow family Malvaceae.
+- [Viscose](https://en.wikipedia.org/wiki/Viscose) — Rayon, also called viscose, is a semi-synthetic fiber made from natural sources of regenerated cellulose, such as wood and related agricultural products.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Spinning_%28textiles%29) · CC BY-SA 4.0 — Görsel: George Walker · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spinning_and_carding_wool_-_The_costume_of_Yorkshire_(1814),_plate_XXIX,_opposite_69_-_BL.jpg)*
 
@@ -92,7 +106,12 @@ Aynı işlemi yapan ipliklerin bir araya toplanması anlamına gelmektedir. Sade
 
 **Maddenin ana başlıkları:** Teknikler
 
-**Komşu kavramlar:** [Lif](https://tr.wikipedia.org/wiki/Lif) · [Giysi](https://tr.wikipedia.org/wiki/Giysi) · [Endüstri](https://tr.wikipedia.org/wiki/End%C3%BCstri) · [İplik](https://tr.wikipedia.org/wiki/%C4%B0plik)
+**Komşu kavramlar:**
+
+- [Lif](https://tr.wikipedia.org/wiki/Lif) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [Giysi](https://tr.wikipedia.org/wiki/Giysi) — Giyim, vücudun bir kısmını veya tamamını kapsayan her türlü kıyafet ve aksesuar.
+- [Endüstri](https://tr.wikipedia.org/wiki/End%C3%BCstri) — Sanayi, endüstri veya işleyim; devamlı veya belli zamanlarda, makine ve benzeri araçlar kullanarak bir madde veya gücün niteliğini veya biçimini değiştirerek toplu üretimde bulunan faaliyet dalı ve ekonominin ana…
+- [İplik](https://tr.wikipedia.org/wiki/%C4%B0plik) — İplik, dokuma maddelerinin (pamuk, keten, yün, ipek, naylon vb.) uzun ince lifleri her birinden bükülmüş ve çekilmiş durumu olup, tekstil, dikiş, kroşe, örgü, dokuma, nakış ve halat üretimi için uygun hale getirilmesi…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tekstil_%C3%BCretimi) · CC BY-SA 4.0 — Görsel: Museokeskus Vapriikki · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Finlaysonin_kutojia_vuonna_1951._Kuva_Veikko_Kanninen,_Vapriikin_kuva-arkisto._(16248493129).jpg)*
 

@@ -44,7 +44,13 @@ Bilim olarak oşinografi oldukça genç bir bilim gibi gözükse de kökeni insa
 
 Oşinografide geleneksel olarak dört alt çalışma alanı vardır: fiziksel, kimyasal, jeolojik ve biyolojik oşinografi. Zaten doğası gereği disiplinlerarası olan bu bilim, bu dört alanın ötesine de taşmış durumdadır. Uzaktan algılama sistemleri ve moleküler çalışmalar da buna eklenebilir.
 
-**Komşu kavramlar:** [Okyanus](https://tr.wikipedia.org/wiki/Okyanus) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Deniz](https://tr.wikipedia.org/wiki/Deniz) · [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) · [Kimya](https://tr.wikipedia.org/wiki/Kimya)
+**Komşu kavramlar:**
+
+- [Okyanus](https://tr.wikipedia.org/wiki/Okyanus) — Okyanus (Eski Yunanca: Ὠκεανός, trans. Okeanós), bir gezegenin hidrosferinin çoğunu oluşturan bir su kütlesidir.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Deniz](https://tr.wikipedia.org/wiki/Deniz) — Deniz, bir okyanus ile bağı olan ve büyük bir alanı kaplayan ve genellikle tuzlu olan su kütlesi.
+- [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) — Ekosistem, belirli bir kısımda bulunan canlılar ile bunları saran cansız çevrelerinin karşılıklı ilişkileri ile meydana gelen ve süreklilik arz eden ekolojik sistemlerdir.
+- [Kimya](https://tr.wikipedia.org/wiki/Kimya) — Kimya, maddelerin yapısını, özelliklerini, birleşimlerini, etkileşimlerini, tepkimelerini araştıran ve uygulayan bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okyanus_bilimi) · CC BY-SA 4.0 — Görsel: Robert Simmon, NASA. Minor modifications by Robert A. Rohde also… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thermohaline_Circulation_2.png)*
 
@@ -64,7 +70,13 @@ Bazen denizin yağmur ormanları olarak adlandırılan sığ mercan kayalıklar�
 
 **Maddenin ana başlıkları:** Formasyon · Tipleri · Bölgeler · Mekanlar · Mercan
 
-**Komşu kavramlar:** [Mercan](https://tr.wikipedia.org/wiki/Mercan) · [Aragonit](https://tr.wikipedia.org/wiki/Aragonit) · [Kalsiyum karbonat](https://tr.wikipedia.org/wiki/Kalsiyum_karbonat) · [Dış iskelet](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_iskelet) · [Sölenter](https://tr.wikipedia.org/wiki/S%C3%B6lenter)
+**Komşu kavramlar:**
+
+- [Mercan](https://tr.wikipedia.org/wiki/Mercan) — Mercanlar (Anthozoa), omurgasız hayvanların Knidliler şubesinin denizlerde yaşayan bir sınıfıdır.
+- [Aragonit](https://tr.wikipedia.org/wiki/Aragonit) — Aragonit (CaCO₃), kalsiyum karbonatın en yaygın üç kristal formundan biri olan bir karbonat mineralidir.
+- [Kalsiyum karbonat](https://tr.wikipedia.org/wiki/Kalsiyum_karbonat) — Kalsiyum karbonat, halk arasında kireç taşı olarak bilinen bir tür kimyasal bileşiktir.
+- [Dış iskelet](https://tr.wikipedia.org/wiki/D%C4%B1%C5%9F_iskelet) — Dış iskelet, omurgasız hayvanlardan eklembacaklılar ve yumuşakçalarda görülen iskelet türü.
+- [Sölenter](https://tr.wikipedia.org/wiki/S%C3%B6lenter) — Knidliler, Sölenterler veya Haşlamlılar (Cnidaria /nɪˈdɛəriə, naɪ-/), hem tatlı su hem de deniz ortamlarında bulunan 11.000'den fazla tür içeren Animalia krallığı altındaki bir filumdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mercan_resifi) · CC BY-SA 4.0 — Görsel: Richard Ling wikipedia@rling.com · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG)*
 
@@ -86,7 +98,13 @@ Araştırma gemisi, denizde araştırma yapmak için özel olarak dizayn edilmi�
 
 Okyanus akıntısı, dalga kırılması, rüzgâr, Coriolis etkisi, gelgitler, sıcaklık ve tuzluluk farklılıkları gibi ortalama akışa etki eden kuvvetlerin yönlendirdiği deniz suyu hareketidir. Derinlik konturları, kıyı şeridi konfigürasyonları ve diğer akımlarla olan etkileşimler bir akımın yönünü ve gücünü etkilemektedir. Bu nedenle, okyanus akıntıları öncelikle yatay su hareketleridir.
 
-**Komşu kavramlar:** [Dalga kırılması](https://tr.wikipedia.org/wiki/Dalga_k%C4%B1r%C4%B1lmas%C4%B1) · [Rüzgâr](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r) · [Coriolis etkisi](https://tr.wikipedia.org/wiki/Coriolis_etkisi) · [Gelgit](https://tr.wikipedia.org/wiki/Gelgit) · [Sıcaklık](https://tr.wikipedia.org/wiki/S%C4%B1cakl%C4%B1k)
+**Komşu kavramlar:**
+
+- [Dalga kırılması](https://tr.wikipedia.org/wiki/Dalga_k%C4%B1r%C4%B1lmas%C4%B1) — Dalgaların derinlikleri farklı bir ortamdan diğerine geçerken doğrultu değiştirmesine kırılma denir.
+- [Rüzgâr](https://tr.wikipedia.org/wiki/R%C3%BCzg%C3%A2r) — Rüzgâr ya da yel, hava veya diğer gazların gezegen yüzeyine göre doğal hareketidir.
+- [Coriolis etkisi](https://tr.wikipedia.org/wiki/Coriolis_etkisi) — Coriolis kuvveti, dönen bir platformun merkezinden karşı tarafına yürümeye çalışan biri tarafından anlaşılabilir.
+- [Gelgit](https://tr.wikipedia.org/wiki/Gelgit) — Gelgit veya med cezir, bir gök cisminin başka bir gök cismine uyguladığı kütleçekimi nedeniyle her iki cisimde meydana gelen şekil bozulmaları.
+- [Sıcaklık](https://tr.wikipedia.org/wiki/S%C4%B1cakl%C4%B1k) — Sıcaklık ya da suhunet, bir cismin sıcaklığının ya da soğukluğunun bir ölçüsüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Okyanus_ak%C4%B1nt%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Dr. Michael Pidwirny (see http://www.physicalgeography.net) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corrientes-oceanicas.png)*
 

@@ -42,7 +42,13 @@ Psikanaliz kuramını oluştururken Freud, serbest çağrışımın kullanılmas
 
 **Maddenin ana başlıkları:** Hayatı · Eserleri · Hayat kronolojisi
 
-**Komşu kavramlar:** [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Psikanaliz](https://tr.wikipedia.org/wiki/Psikanaliz) · [Diyalog](https://tr.wikipedia.org/wiki/Diyalog) · [Psikopatoloji](https://tr.wikipedia.org/wiki/Psikopatoloji) · [Bilinç dışı](https://tr.wikipedia.org/wiki/Bilin%C3%A7_d%C4%B1%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Psikanaliz](https://tr.wikipedia.org/wiki/Psikanaliz) — Psikanaliz, kısmen bilinçdışı zihinle ilgilenen ve birlikte zihinsel bozukluklar için bir tedavi yöntemi oluşturan bir dizi teori ve terapötik tekniktir.
+- [Diyalog](https://tr.wikipedia.org/wiki/Diyalog) — Diyalog iki ya da daha çok kişinin karşılıklı konuşmasına denir.
+- [Psikopatoloji](https://tr.wikipedia.org/wiki/Psikopatoloji) — Psikopatoloji, duygu, düşünce ve davranış bozukluğu, ruhsal bunalım, anormal/uyumsuz davranış üzerine araştırma dalıdır.
+- [Bilinç dışı](https://tr.wikipedia.org/wiki/Bilin%C3%A7_d%C4%B1%C5%9F%C4%B1) — Bilinç dışı, Sigmund Freud'un psikanaliz kuramında geliştirilmiş bir kavramdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sigmund_Freud) · CC BY-SA 4.0 — Görsel: Max Halberstadt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg)*
 
@@ -62,7 +68,13 @@ Beyin, serebrum, beyinsapı ve beyincikten oluşur. Vücudun çoğu aktivitesini
 
 **Maddenin ana başlıkları:** Yapı · Metabolizma · İşlev · Evrim
 
-**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Omurilik](https://tr.wikipedia.org/wiki/Omurilik) · [Kraniyal sinirler](https://tr.wikipedia.org/wiki/Kraniyal_sinirler) · [Merkezî sinir sistemi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi) · [Çevresel sinir sistemi](https://tr.wikipedia.org/wiki/%C3%87evresel_sinir_sistemi)
+**Komşu kavramlar:**
+
+- [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) — Sinir sistemi veya sinir ağı, canlıların içsel ve dışsal çevresini algılamasına yol açan, bilgi elde eden ve elde edilen bilgiyi işleyen, vücut içerisinde hücreler ağı sayesinde sinyallerin farklı bölgelere iletimini…
+- [Omurilik](https://tr.wikipedia.org/wiki/Omurilik) — Omurilik, omurga denilen kemik bir yapının içinde boyundan kuyruk sokumuna kadar uzanan ve ortasında yine boydan boya bir kanal içeren merkezî sinir sisteminin bir parçasıdır.
+- [Kraniyal sinirler](https://tr.wikipedia.org/wiki/Kraniyal_sinirler) — Kraniyal sinirler, kafa çiftleri veya kafatası sinirleri (Latince: nervi craniales), merkezî sinir sisteminden çıkarak çevreye dağılan, çevresel sinir sisteminin beyinden çıkan (encephalic) bölümüdür.
+- [Merkezî sinir sistemi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_sinir_sistemi) — Merkezî sinir sistemi (MSS, zaman zaman İngilizce kısaltmasıyla: CNS yani "Central nervous system") sinir sisteminin en büyük bölümünü teşkil eder.
+- [Çevresel sinir sistemi](https://tr.wikipedia.org/wiki/%C3%87evresel_sinir_sistemi) — Çevresel sinir sistemi (ÇSS), beyin ve omurilik haricindeki sinirler ve gangliyondan oluşur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_beyni) · CC BY-SA 4.0 — Görsel: Jensflorian · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg)*
 
@@ -78,7 +90,11 @@ Klasik koşullanma ile deney grubuna ödül veya ceza verilmez. Deney grubunda i
 
 **Maddenin ana başlıkları:** Ivan Pavlov'un deneyi
 
-**Komşu kavramlar:** [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [İvan Pavlov](https://tr.wikipedia.org/wiki/%C4%B0van_Pavlov) · [John B. Watson](https://tr.wikipedia.org/wiki/John_B._Watson)
+**Komşu kavramlar:**
+
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [İvan Pavlov](https://tr.wikipedia.org/wiki/%C4%B0van_Pavlov) — Farklı kişi ve kavramlar için bakınız: Yakov Pavlov ve Pavlov'un Evi
+- [John B. Watson](https://tr.wikipedia.org/wiki/John_B._Watson) — John Broadus Watson (9 Ocak 1878 – 25 Eylül 1958), psikolojide davranışçılık ekolüne yaptığı katkılarla tanınan Amerikalı psikologdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Klasik_ko%C5%9Fullanma) · CC BY-SA 4.0 — Görsel: Elf (Ellen Levy Finch) at en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dog_clicker_training.jpg)*
 

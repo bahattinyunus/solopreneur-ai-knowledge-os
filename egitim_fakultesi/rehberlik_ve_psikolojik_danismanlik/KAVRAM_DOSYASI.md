@@ -49,7 +49,10 @@ School counselor interventions include individual and group counseling for some 
 
 **Maddenin ana başlıkları:** Purpose · Types of school counselors · Global overview of school counselling · Practice by country · School counseling associations · Education, certification, training and accreditation · Notable school counselors
 
-**Komşu kavramlar:** [School](https://en.wikipedia.org/wiki/School) · [Science education](https://en.wikipedia.org/wiki/Science_education)
+**Komşu kavramlar:**
+
+- [School](https://en.wikipedia.org/wiki/School) — A school is an educational institution (and, in the case of in-person learning, the building) designed to provide learning environments for the teaching of students, usually under the direction of teachers.
+- [Science education](https://en.wikipedia.org/wiki/Science_education) — Science education is the teaching and learning of science to school children, college students, or adults within the general public.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/School_counselor) · CC BY-SA 4.0 — Görsel: Published by Screven-Jenkins Regional Library System, Sylvania,… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photograph_of_a_group_of_high_school_students_meeting_with_a_guidance_counselor,_Sylvania,_Georgia,_1951_-_DPLA_-_fee04b6291e73d07edf175ee45fe6582.jpeg)*
 
@@ -65,7 +68,9 @@ Maslow teorisi, insanların belirli kategorilerdeki ihtiyaçlarını karşılama
 
 **Maddenin ana başlıkları:** Kategoriler
 
-**Komşu kavramlar:** [Abraham Maslow](https://tr.wikipedia.org/wiki/Abraham_Maslow)
+**Komşu kavramlar:**
+
+- [Abraham Maslow](https://tr.wikipedia.org/wiki/Abraham_Maslow) — Abraham Harold Maslow (d. 1 Nisan 1908, New York, ABD - ö. 8 Haziran 1970, Kaliforniya, ABD), Amerikalı psikologdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Maslow_teorisi) · CC BY-SA 4.0 — Görsel: Hamish.croker · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maslow%27s_Hierarchy_of_Needs_Diagram.png)*
 
@@ -85,7 +90,13 @@ Psikoterapi sürecinde terapist ile danışan arasında kurulan ilişki temel al
 
 **Maddenin ana başlıkları:** Kelime anlamı · Tedavi ve süreç hakkında · Psikoterapi türleri · Psikoterapi için önerilen farklı tanımlar
 
-**Komşu kavramlar:** [Birey](https://tr.wikipedia.org/wiki/Birey) · [Duygu](https://tr.wikipedia.org/wiki/Duygu) · [Ruh](https://tr.wikipedia.org/wiki/Ruh) · [Aile](https://tr.wikipedia.org/wiki/Aile) · [Psikolojik](https://tr.wikipedia.org/wiki/Psikolojik)
+**Komşu kavramlar:**
+
+- [Birey](https://tr.wikipedia.org/wiki/Birey) — Birey, günlük konuşma dilinde genellikle bir tek kişiyi tanımlamak için kullanılan kelimedir.
+- [Duygu](https://tr.wikipedia.org/wiki/Duygu) — Duygu, bireyin ruh hâlinde biyokimyasal (içsel) ve çevresel faktörlerle etkileşimden doğan karmaşık psikofizyolojik bir değişimdir.
+- [Ruh](https://tr.wikipedia.org/wiki/Ruh) — Ruh, can ya da tin; din ve felsefede, insan varlığının fiziksel olmayan yönü ya da özü olarak tanımlanır ve genellikle bireysellikle eşanlamlı olarak ele alınır.
+- [Aile](https://tr.wikipedia.org/wiki/Aile) — Aile, toplumun en küçük birimi olarak kabul edilen sosyal bir yapı.
+- [Psikolojik](https://tr.wikipedia.org/wiki/Psikolojik) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Psikoterapi) · CC BY-SA 4.0 — Görsel: U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180927-RD-LSC-0048_(44259432605).jpg)*
 
@@ -105,7 +116,10 @@ Historically, career counseling developed from early forms of vocational guidanc
 
 **Maddenin ana başlıkları:** Terminology and scope · History · Aims and activities · Theoretical approaches · Assessment and career information · Evidence, benefits, and challenges · Training and professional roles · Delivery settings and modes
 
-**Komşu kavramlar:** [Career guidance](https://en.wikipedia.org/wiki/Career_guidance) · [Vocational guidance](https://en.wikipedia.org/wiki/Vocational_guidance)
+**Komşu kavramlar:**
+
+- [Career guidance](https://en.wikipedia.org/wiki/Career_guidance) — Career counseling or career counselling is a professional process that supports people in addressing questions about work, learning, career development, occupational choice, employment, transitions, and participation…
+- [Vocational guidance](https://en.wikipedia.org/wiki/Vocational_guidance) — Career counseling or career counselling is a professional process that supports people in addressing questions about work, learning, career development, occupational choice, employment, transitions, and participation…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Career_counseling) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:USMC-05317.jpg)*
 

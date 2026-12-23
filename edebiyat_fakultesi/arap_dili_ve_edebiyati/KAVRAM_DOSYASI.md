@@ -44,7 +44,13 @@ Arapça kendi içerisinde çeşitli değişkelere ayrılır. Bu değişkeler bir
 
 **Maddenin ana başlıkları:** Sınıflandırma · Coğrafî dağılım · Tarih · Arap alfabesi · Lehçeleri · Dilbilgisi · Söz varlığı ve diğer dillerle etkileşimleri
 
-**Komşu kavramlar:** [Dil](https://tr.wikipedia.org/wiki/Dil) · [Umman Denizi](https://tr.wikipedia.org/wiki/Umman_Denizi) · [Akdeniz](https://tr.wikipedia.org/wiki/Akdeniz) · [Afrika Boynuzu](https://tr.wikipedia.org/wiki/Afrika_Boynuzu) · [Hint Okyanusu](https://tr.wikipedia.org/wiki/Hint_Okyanusu)
+**Komşu kavramlar:**
+
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
+- [Umman Denizi](https://tr.wikipedia.org/wiki/Umman_Denizi) — Umman Denizi, Hint Okyanusu'nun bir bölümüne verilen addır.
+- [Akdeniz](https://tr.wikipedia.org/wiki/Akdeniz) — Akdeniz (Latince: Mediterraneus), Avrupa, Asya ve Afrika arasında yer alan kıtalararası bir denizdir.
+- [Afrika Boynuzu](https://tr.wikipedia.org/wiki/Afrika_Boynuzu) — Afrika Boynuzu (Somalice: Geeska Afrika, Oromca: Gaaffaa Afriikaa, Amharca: የአፍሪካ ቀንድ yäafrika qänd, Arapça: القرن الأفريقي al-qarn al-'afrīqī, Tigrinya dili: ቀርኒ ኣፍሪቃ) Afrika'nın kuzeydoğusunda bir yarımada.
+- [Hint Okyanusu](https://tr.wikipedia.org/wiki/Hint_Okyanusu) — Hint Okyanusu, kuzeyde Asya, batıda Afrika ve Arabistan Yarımadası, doğuda Malay Yarımadası, Sunda Adaları ve Okyanusya tarafından çevrilen, dünyanın üçüncü büyük okyanusudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arabic_speaking_world.svg)*
 
@@ -56,7 +62,11 @@ Arapça kendi içerisinde çeşitli değişkelere ayrılır. Bu değişkeler bir
 
 Arap kaligrafisi, Arap alfabesine dayalı el yazısı ve hat sanatının sanatsal uygulamasıdır. 'Çizgi', 'tasarım' veya 'yapı' anlamına gelen Arapça hat (Arapça: خَطّ) kelimelerinden türetilmiştir. Kufi, Arap yazısının en eski biçimidir.
 
-**Komşu kavramlar:** [Kaligrafi](https://tr.wikipedia.org/wiki/Kaligrafi) · [Arap alfabesi](https://tr.wikipedia.org/wiki/Arap_alfabesi) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a)
+**Komşu kavramlar:**
+
+- [Kaligrafi](https://tr.wikipedia.org/wiki/Kaligrafi) — Kaligrafi (Yunanca: κάλλος, kállos - "güzellik" + γραφή, grafí - "yazı"); yazı karakter ve unsurları kullanılarak geliştirilen, sıklıkla dekoratif amaçla kullanılan, bir el sanatı çeşidi.
+- [Arap alfabesi](https://tr.wikipedia.org/wiki/Arap_alfabesi) — Arap alfabesi (Arapça: الأبجدية العربية), Arapçayı yazmak için kullanılan alfabedir.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arap_kaligrafisi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ibn_al-Bawwab_-_Qur%CA%BEan_f._278v-279r.jpg)*
 
@@ -76,7 +86,13 @@ Binbir Gece Masalları, Arap edebiyatının en güzel eserlerinden biri olarak g
 
 **Maddenin ana başlıkları:** Tarihçe · Konusu · Farklı basımları · Uyarlamalar
 
-**Komşu kavramlar:** [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) · [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F) · [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) · [Şehrazad](https://tr.wikipedia.org/wiki/%C5%9Eehrazad)
+**Komşu kavramlar:**
+
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Farsça](https://tr.wikipedia.org/wiki/Fars%C3%A7a) — Farsça veya Persçe (فارسی: Fârsi; پارسی: Pârsi Farsça telaffuz: [fɒːɾˈsiː]), Hint-Avrupa dillerinin İran dilleri koluna ait bir batı İran dilidir.
+- [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F) — Orta Çağ, tarihçiler tarafından 5. yüzyılın sonlarından 15. yüzyılın sonlarına kadar sürdüğü söylenen tarihî dönemi ifade eden kavramdır.
+- [Orta Doğu](https://tr.wikipedia.org/wiki/Orta_Do%C4%9Fu) — Orta Doğu, Afrika-Avrasya'da genellikle Batı Asya'yı (Güney Kafkasya hariç), tüm Mısır'ı (çoğunlukla Kuzey Afrika'da) ve Türkiye'yi (kısmen Balkanlar'da) kapsayan kıtalararası bir bölgedir.
+- [Şehrazad](https://tr.wikipedia.org/wiki/%C5%9Eehrazad) — Şehrâzâd, efsanevî Fars prensesi ve Binbir Gece Masalları'nın anlatıcısıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Binbir_Gece_Masallar%C4%B1) · CC BY-SA 4.0 — Görsel: Maxfield Parrish · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cassim.jpg)*
 
@@ -92,7 +108,13 @@ Arap alfabesinin tarihi 3. yüzyıla dayanır.
 
 **Maddenin ana başlıkları:** Alfabe · Tarihçe
 
-**Komşu kavramlar:** [Alfabe](https://tr.wikipedia.org/wiki/Alfabe) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) · [Harf](https://tr.wikipedia.org/wiki/Harf) · [Ünsüz alfabesi](https://tr.wikipedia.org/wiki/%C3%9Cns%C3%BCz_alfabesi) · [Latin harfleri](https://tr.wikipedia.org/wiki/Latin_harfleri)
+**Komşu kavramlar:**
+
+- [Alfabe](https://tr.wikipedia.org/wiki/Alfabe) — Alfabe veya abece, her biri dildeki bir sese karşılık gelen harfler dizisidir. "Abece" kelimesi, Türkçedeki ilk üç harfin okunuşundan oluşur.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
+- [Harf](https://tr.wikipedia.org/wiki/Harf) — Harf, yazı yazmak için kullanılan semboldür.
+- [Ünsüz alfabesi](https://tr.wikipedia.org/wiki/%C3%9Cns%C3%BCz_alfabesi) — Ünsüz alfabesi veya Ebced (Arapça: ابجد), her bir sesbirimin bir sembolle temsil edildiği hakiki alfabelerden, her sembolün bir heceyi gösterdiği hece yazıları ile abugidalardan ve her sembolün bir morfeme karşılık…
+- [Latin harfleri](https://tr.wikipedia.org/wiki/Latin_harfleri) — Latin veya Romen harfleri, kökeni antik Roma tarafından Eski Latinceyi yazmak için kullanılan Latin alfabesine dayanan bir yazı sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arap_alfabesi) · CC BY-SA 4.0 — Görsel: AnonMoos (earlier versions by Indolences) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arabic_Language.svg)*
 

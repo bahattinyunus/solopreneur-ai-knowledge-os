@@ -44,7 +44,13 @@ Seramik (Antik Yunanca: κεραμικός – keramikós, "çömleğe ilişkin,
 
 **Maddenin ana başlıkları:** Etimoloji · Malzemeler · Seramiklerin ticari sınıflandırılması · Türleri · Üretimi · Bezeme Teknikleri · Bileşikleri · Sağlık gereçleri
 
-**Komşu kavramlar:** [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) · [Kil](https://tr.wikipedia.org/wiki/Kil) · [Porselen](https://tr.wikipedia.org/wiki/Porselen) · [Tuğla](https://tr.wikipedia.org/wiki/Tu%C4%9Fla) · [Bulaşık](https://tr.wikipedia.org/wiki/Bula%C5%9F%C4%B1k)
+**Komşu kavramlar:**
+
+- [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) — Çömlek, genellikle killi, yumuşak topraktan yapılıp bir fırında pişirilmek suretiyle üretilen mutfak aracı ya da pişirme kabı.
+- [Kil](https://tr.wikipedia.org/wiki/Kil) — Kil, doğada bol miktarda bulunan bir malzemedir.
+- [Porselen](https://tr.wikipedia.org/wiki/Porselen) — Porselen, sadece doğal kaynaklı ham maddelerden üretilen bir maddedir.
+- [Tuğla](https://tr.wikipedia.org/wiki/Tu%C4%9Fla) — Tuğla, harç gibi karışımlar ile birbirine tutturulan, pişmiş veya kurutulmuş kil bazlı topraktan elde edilen, ses ve ısı yalıtımı sağlayan ana yapı malzemesidir.
+- [Bulaşık](https://tr.wikipedia.org/wiki/Bula%C5%9F%C4%B1k) — Bulaşık, sofra kurmak, yemek servisi yapmak ve yemek yemek için kullanılan gereçlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Seramik) · CC BY-SA 4.0 — Görsel: Rictor Norton · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ishtar_Gate_at_Berlin_Museum.jpg)*
 
@@ -66,7 +72,13 @@ Rasmussen, E.F. (1988). Dry Kiln Operators Manual. Forest Products Laboratory, U
 
 **Maddenin ana başlıkları:** Ek okuma
 
-**Komşu kavramlar:** [Ocak](https://tr.wikipedia.org/wiki/Ocak) · [Kil](https://tr.wikipedia.org/wiki/Kil) · [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) · [Fayans](https://tr.wikipedia.org/wiki/Fayans) · [Tuğla](https://tr.wikipedia.org/wiki/Tu%C4%9Fla)
+**Komşu kavramlar:**
+
+- [Ocak](https://tr.wikipedia.org/wiki/Ocak) — Ocak ayı Gregoryen ve Jülyen takvimlerinde yılın ilk ayıdır.
+- [Kil](https://tr.wikipedia.org/wiki/Kil) — Kil, doğada bol miktarda bulunan bir malzemedir.
+- [Çömlek](https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek) — Çömlek, genellikle killi, yumuşak topraktan yapılıp bir fırında pişirilmek suretiyle üretilen mutfak aracı ya da pişirme kabı.
+- [Fayans](https://tr.wikipedia.org/wiki/Fayans) — Fayans adını İtalya'nın seramikleri ile ünlü olan şehri Faenza'dan almıştır.
+- [Tuğla](https://tr.wikipedia.org/wiki/Tu%C4%9Fla) — Tuğla, harç gibi karışımlar ile birbirine tutturulan, pişmiş veya kurutulmuş kil bazlı topraktan elde edilen, ses ve ısı yalıtımı sağlayan ana yapı malzemesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kire%C3%A7_oca%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: Mav at English Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charcoal_Kilns,_California.JPG)*
 
@@ -84,7 +96,13 @@ Porselen; tümü killi topraktan yapılmış veya daha açık bir deyimle kil ih
 
 **Maddenin ana başlıkları:** Ham maddeleri · Porselenin diş hekimliğinde kullanımı · Porselen ve seramik arasındaki farklar
 
-**Komşu kavramlar:** [Sofra takımı](https://tr.wikipedia.org/wiki/Sofra_tak%C4%B1m%C4%B1) · [Vazo](https://tr.wikipedia.org/wiki/Vazo) · [Heykel](https://tr.wikipedia.org/wiki/Heykel) · [Karo](https://tr.wikipedia.org/wiki/Karo) · [Mutfak](https://tr.wikipedia.org/wiki/Mutfak)
+**Komşu kavramlar:**
+
+- [Sofra takımı](https://tr.wikipedia.org/wiki/Sofra_tak%C4%B1m%C4%B1) — Bulaşık, sofra kurmak, yemek servisi yapmak ve yemek yemek için kullanılan gereçlerdir.
+- [Vazo](https://tr.wikipedia.org/wiki/Vazo) — Vazo, genellikle çiçek koymak için kullanılan, cam, porselen, ahşap, toprak, kristal, gibi farklı malzemelerden, türlü boyut ve şekillerde yapılabilen açık bir kaptır.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
+- [Karo](https://tr.wikipedia.org/wiki/Karo) — Karo; kiremit, seramik, doğal taş, metal ya da cam gibi sert malzemelerden üretilmiş parçalardır.
+- [Mutfak](https://tr.wikipedia.org/wiki/Mutfak) — Mutfak ya da ocaklık, yemek hazırlamak için kullanılan alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Porselen) · CC BY-SA 4.0 — Görsel: anonymous · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B1%9D%E7%AA%AF_%E9%9D%92%E7%93%B7%E8%86%BD%E7%93%B6.png)*
 
@@ -104,7 +122,12 @@ Seramik mühendisliği, malzeme mühendisliği ve biliminin inorganik, metalik o
 
 **Maddenin ana başlıkları:** Tarihçe · Eğitim · Çalışma alanları · İlgili Üniversiteler
 
-**Komşu kavramlar:** [Seramik malzemeler](https://tr.wikipedia.org/wiki/Seramik_malzemeler) · [Polimer](https://tr.wikipedia.org/wiki/Polimer) · [Dalga boyu](https://tr.wikipedia.org/wiki/Dalga_boyu) · [Fizik](https://tr.wikipedia.org/wiki/Fizik)
+**Komşu kavramlar:**
+
+- [Seramik malzemeler](https://tr.wikipedia.org/wiki/Seramik_malzemeler) — Seramik malzemeler metal ve metal dışı bileşenlerden elde edilen inorganik metalik olmayan malzemelerdir.
+- [Polimer](https://tr.wikipedia.org/wiki/Polimer) — Polimer, bir veya daha çok monomer türünden türetilen birçok tekrarlayan alt birimden oluşan çok büyük moleküllerden veya makromoleküllerden oluşan bir madde veya malzemedir.
+- [Dalga boyu](https://tr.wikipedia.org/wiki/Dalga_boyu) — Dalga boyu, bir dalga örüntüsünün tekrarlanan birimleri arasındaki mesafedir.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Seramik_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: User:Astrowikizhang at en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stsheat.jpg)*
 

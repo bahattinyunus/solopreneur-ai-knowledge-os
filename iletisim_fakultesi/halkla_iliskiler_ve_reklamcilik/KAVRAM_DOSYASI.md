@@ -46,7 +46,13 @@ Ancak modern reklamcılığın ve bugün geçerli olan pazarlama ilkelerinin 192
 
 **Maddenin ana başlıkları:** Özellikleri · Reklamın inandırıcılığı · Reklamın ticari yönü · Reklamda 5M · İnternet reklam paketi uygulama şekilleri
 
-**Komşu kavramlar:** [Papirüs](https://tr.wikipedia.org/wiki/Papir%C3%BCs) · [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) · [Sokak reklamı](https://tr.wikipedia.org/wiki/Sokak_reklam%C4%B1) · [Kurumsal reklam](https://tr.wikipedia.org/wiki/Kurumsal_reklam) · [Radyo reklamı](https://tr.wikipedia.org/wiki/Radyo_reklam%C4%B1)
+**Komşu kavramlar:**
+
+- [Papirüs](https://tr.wikipedia.org/wiki/Papir%C3%BCs) — Papirüs, eski zamanlarda yazı yüzeyi olarak kullanılan kalın kağıda benzer bir malzemedir.
+- [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) — Pazarlama firmaların veya şirketlerin, herhangi ürün veya hizmet'lerin müşterilerinin ilgisini çekeceğini tayin etmeleri ve satış, hizmet, ticaret, reklam, iletişim ve işletme idaresi geliştirmeleri için stratejileri…
+- [Sokak reklamı](https://tr.wikipedia.org/wiki/Sokak_reklam%C4%B1) — Sokak reklamı, sokak, iç mekan ve kamusal alan'larda verilen reklam türüdür.
+- [Kurumsal reklam](https://tr.wikipedia.org/wiki/Kurumsal_reklam) — Kurumla ilgili bir haberin kitle iletişim araçlarında yer satın alınarak yayımlanmasıdır.
+- [Radyo reklamı](https://tr.wikipedia.org/wiki/Radyo_reklam%C4%B1) — Radyo reklamı, radyo'larda verilen reklam türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Reklam) · CC BY-SA 4.0 — Görsel: DanielMichaelPerry · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg)*
 
@@ -66,7 +72,12 @@ Halkla ilişkiler uzmanları örgüt yönetimine halkın düşünce ve tutumlar�
 
 **Maddenin ana başlıkları:** Yapay Zekâ ve Üretken Motor Optimizasyonu (GEO) · Tanımı · Tarihçe · Halkla ilişkiler modelleri
 
-**Komşu kavramlar:** [Kampanya](https://tr.wikipedia.org/wiki/Kampanya) · [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) · [Propaganda](https://tr.wikipedia.org/wiki/Propaganda) · [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F)
+**Komşu kavramlar:**
+
+- [Kampanya](https://tr.wikipedia.org/wiki/Kampanya) — Bir amacı, bir işi veya bir çalışmayı gerçekleştirmek için belirli bir süreyi içine alan her türlü siyasi, sosyal ve ekonomik girişimdir.
+- [Pazarlama](https://tr.wikipedia.org/wiki/Pazarlama) — Pazarlama firmaların veya şirketlerin, herhangi ürün veya hizmet'lerin müşterilerinin ilgisini çekeceğini tayin etmeleri ve satış, hizmet, ticaret, reklam, iletişim ve işletme idaresi geliştirmeleri için stratejileri…
+- [Propaganda](https://tr.wikipedia.org/wiki/Propaganda) — Propaganda ya da yaymaca, çok sayıda insanın düşünce ve davranışlarını etkilemek amacını taşıyan önceden planlanmış bir mesajlar bütünüdür.
+- [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) — Sosyal ağ kavramını ilk kez 1954 yılında Barnes, kişinin çevredeki diğer insanlarla olan ilişkilerini tanımlamak amacıyla kullanmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Halkla_ili%C5%9Fkiler) · CC BY-SA 4.0 — Görsel: Richard O'Reilly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FEMA_-_42468_-_Participants_at_Joint_Field_Office_News_Media_Conference.jpg)*
 
@@ -82,7 +93,13 @@ Reklam panoları, 20. yüzyılın başlarında Amerika Birleşik Devletleri'nde 
 
 **Maddenin ana başlıkları:** Üretim · Çeşitleri
 
-**Komşu kavramlar:** [Reklam](https://tr.wikipedia.org/wiki/Reklam) · [Sokak reklamı](https://tr.wikipedia.org/wiki/Sokak_reklam%C4%B1) · [Slogan](https://tr.wikipedia.org/wiki/Slogan) · [Otoyol](https://tr.wikipedia.org/wiki/Otoyol) · [Otoban](https://tr.wikipedia.org/wiki/Otoban)
+**Komşu kavramlar:**
+
+- [Reklam](https://tr.wikipedia.org/wiki/Reklam) — Reklam, "insanları gönüllü olarak belli bir davranışta bulunmaya ikna etmek, belirli bir düşünceye yöneltmek, dikkatlerini bir ürüne, hizmete, fikir ve kuruluşa çekmeye çalışmak, onunla ilgili bilgi vermek, ona ilişkin…
+- [Sokak reklamı](https://tr.wikipedia.org/wiki/Sokak_reklam%C4%B1) — Sokak reklamı, sokak, iç mekan ve kamusal alan'larda verilen reklam türüdür.
+- [Slogan](https://tr.wikipedia.org/wiki/Slogan) — Slogan, bir fikir ya da amacı ifade etmek için kullanılan, akılda kalıcı bir motto ya da sözdür.
+- [Otoyol](https://tr.wikipedia.org/wiki/Otoyol) — Otoyol ya da otoban (Almanca: Autobahn), hızlı trafik akımı sağlamak için yapılan, çok şeritli ve çift yönlü geniş karayoludur.
+- [Otoban](https://tr.wikipedia.org/wiki/Otoban) — Otoyol ya da otoban (Almanca: Autobahn), hızlı trafik akımı sağlamak için yapılan, çok şeritli ve çift yönlü geniş karayoludur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Reklam_panosu) · CC BY-SA 4.0 — Görsel: Magpieturtle · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pelican_hot_tubs_sale_billboard_reading_%E2%80%9CPelican_beat_the_tariffs!%E2%80%9D.jpg)*
 
@@ -104,7 +121,10 @@ Bir basın toplantısında önce konuşmacı veya konuşmacılar, konu hakkında
 
 **Maddenin ana başlıkları:** Etkinlik
 
-**Komşu kavramlar:** [Gazeteci](https://tr.wikipedia.org/wiki/Gazeteci) · [Medya etkinliği](https://tr.wikipedia.org/wiki/Medya_etkinli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Gazeteci](https://tr.wikipedia.org/wiki/Gazeteci) — Gazeteci, gazetecilik mesleğini icra eden; güncel olaylar, akımlar, konular ve kişiler hakkında veri toplayıp, araştırıp, arşivleyip olabildiğince tarafsız bir şekilde yayımlamaya gayret gösteren kişidir.
+- [Medya etkinliği](https://tr.wikipedia.org/wiki/Medya_etkinli%C4%9Fi) — Medya etkinliği medya tanıtımı amacıyla yürütülen bir olay veya etkinliktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bas%C4%B1n_toplant%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Valter Campanato · CC BY 3.0 br · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coletiva_de_Impresa_voo_447.jpg)*
 

@@ -46,7 +46,13 @@ Günümüzde geleneksel tıp veya halk tıbbı olarak bilinen bilimsel tıp önc
 
 **Maddenin ana başlıkları:** Etimoloji · Klinik uygulama · Kurumlar · Dallar · Eğitim ve yasal kontroller · Tıp etiği · Tarih · Kalite, verimlilik ve erişim
 
-**Komşu kavramlar:** [Prognoz](https://tr.wikipedia.org/wiki/Prognoz) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k)
+**Komşu kavramlar:**
+
+- [Prognoz](https://tr.wikipedia.org/wiki/Prognoz) — Prognoz ya da öngörü, bir hastalığın seyri hakkında tahmini ve iyileşme şansı olup olmadığı anlamında kullanılan tıbbi bir terimdir.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C4%B1p) · CC BY-SA 4.0 — Görsel: Luke Fildes · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg)*
 
@@ -64,7 +70,13 @@ Elimizi göğsümüzün sol tarafına koyduğumuzda, kalbimizden gelen sesin ned
 
 **Maddenin ana başlıkları:** Köken bilim · Yapı · Fizyoloji
 
-**Komşu kavramlar:** [Dolaşım sistemi](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi) · [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) · [Göğüs](https://tr.wikipedia.org/wiki/G%C3%B6%C4%9F%C3%BCs) · [Sternum](https://tr.wikipedia.org/wiki/Sternum) · [Stetoskop](https://tr.wikipedia.org/wiki/Stetoskop)
+**Komşu kavramlar:**
+
+- [Dolaşım sistemi](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi) — Dolaşım sistemi veya kardiyovasküler sistem maddelerin vücuttaki dolaşımını sağlayan organ sistemidir.
+- [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) — Hava soluyan omurgalılardaki temel solunum organıdır.
+- [Göğüs](https://tr.wikipedia.org/wiki/G%C3%B6%C4%9F%C3%BCs) — Göğüs ya da toraks, insan ve çeşitli diğer hayvanların anatomik bir parçasıdır.
+- [Sternum](https://tr.wikipedia.org/wiki/Sternum) — Sternum veya göğüs kemiği, sağ ve sol kaburga kemiklerini bir arada tutan göğüs kafesi kemiği.
+- [Stetoskop](https://tr.wikipedia.org/wiki/Stetoskop) — Stetoskop, vücut içinde oluşan sesleri dinlemek için kullanılan tıbbi bir cihazdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalp) · CC BY-SA 4.0 — Görsel: Jerm · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png)*
 
@@ -82,7 +94,13 @@ Ameliyat yapma eylemine cerrahi prosedür veya ameliyat ya da kısaca "ameliyat"
 
 **Maddenin ana başlıkları:** Tarihçe · Cerrahi branşları
 
-**Komşu kavramlar:** [Cerrah](https://tr.wikipedia.org/wiki/Cerrah) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Yaralanma](https://tr.wikipedia.org/wiki/Yaralanma)
+**Komşu kavramlar:**
+
+- [Cerrah](https://tr.wikipedia.org/wiki/Cerrah) — Tıpta cerrah, ameliyat yapan bir tıp doktorudur.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
+- [Yaralanma](https://tr.wikipedia.org/wiki/Yaralanma) — Yaralanma, zararlı bir fiziksel etki sonucu biyolojik bir organizmanın hasar görmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Cerrahi) · CC BY-SA 4.0 — Görsel: Pfree2014 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg)*
 
@@ -106,7 +124,13 @@ Stetoskop ile vücuttaki sesleri dinleme işine oskültasyon (auscultation) deni
 
 **Maddenin ana başlıkları:** Tarihçe · Elektronik stetoskoplar
 
-**Komşu kavramlar:** [Çan](https://tr.wikipedia.org/wiki/%C3%87an) · [Diyafram](https://tr.wikipedia.org/wiki/Diyafram) · [Koni](https://tr.wikipedia.org/wiki/Koni) · [Zar](https://tr.wikipedia.org/wiki/Zar) · [Kan basıncı](https://tr.wikipedia.org/wiki/Kan_bas%C4%B1nc%C4%B1)
+**Komşu kavramlar:**
+
+- [Çan](https://tr.wikipedia.org/wiki/%C3%87an) — Çan, kökü tarih öncesi zamanlara dayanan bir çalgıdır.
+- [Diyafram](https://tr.wikipedia.org/wiki/Diyafram)
+- [Koni](https://tr.wikipedia.org/wiki/Koni) — Koni, matematik ve geometride, bir düzlem içindeki dairenin her noktasını, düzlem dışındaki bir noktaya birleştiren doğru parçalarının meydana getirdiği geometrik şekil.
+- [Zar](https://tr.wikipedia.org/wiki/Zar) — Zar; çoğunlukla küp şeklinde, her bir yüzünde 1-6 arası rakamlardan birini temsil eden sayıda nokta bulunan, rastgele sayı üretmeye yarayan araç.
+- [Kan basıncı](https://tr.wikipedia.org/wiki/Kan_bas%C4%B1nc%C4%B1) — Kan basıncı veya tansiyon, dolaşım sistemi atardamarları içindeki kanın basıncıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stetoskop) · CC BY-SA 4.0 — Görsel: this version: Sonarpulse. origenal:Huji · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stethoscope-2.png)*
 

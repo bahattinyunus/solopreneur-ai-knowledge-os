@@ -46,7 +46,13 @@ Radyoterapi esnasında, uygulanan bölgeye x veya gama ışınları veya hızlan
 
 **Maddenin ana başlıkları:** Uygulama · Gama Işını ve Kobalt Terapi Sistemleri · Radyoterapi tedavisinin planlanması · Radyoterapi süresince yapılması gerekenler
 
-**Komşu kavramlar:** [Kanser](https://tr.wikipedia.org/wiki/Kanser) · [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) · [Doku](https://tr.wikipedia.org/wiki/Doku) · [Radyobiyoloji](https://tr.wikipedia.org/wiki/Radyobiyoloji) · [Kemoterapi](https://tr.wikipedia.org/wiki/Kemoterapi)
+**Komşu kavramlar:**
+
+- [Kanser](https://tr.wikipedia.org/wiki/Kanser) — Kanserler (Habis tümörler, Malign tümörler), genellikle sürekli ve hızlı büyüyen tümörlerdir.
+- [Tümör](https://tr.wikipedia.org/wiki/T%C3%BCm%C3%B6r) — Tümör (ur; neoplasm; tumor) tanımı önceleri vücuttaki herhangi bir şişlik ya da kitle için kullanılırdı (yangıda, ödem ve şişlik nedeniyle oluşan doku büyümesi için bile “tumor” nitelemesi yapılmıştı). Sonraları…
+- [Doku](https://tr.wikipedia.org/wiki/Doku) — Doku, bitki, hayvan ve insan organlarını meydana getiren, şekil ve yapı bakımından benzer olup, aynı vazifeyi gören, birbirleriyle sıkı alâkaları olan aynı kökten gelen hücrelerin topluluğu.
+- [Radyobiyoloji](https://tr.wikipedia.org/wiki/Radyobiyoloji) — Radyobiyoloji ya da radyasyon biyolojisi, radyasyonun canlı organizmalar üzerindeki etkilerini inceleyen bilim dalıdır.
+- [Kemoterapi](https://tr.wikipedia.org/wiki/Kemoterapi) — Kemoterapi, "ilaçla (Sitotoksik) tedavi" anlamına gelmekle birlikte, daha çok kanser hücrelerini etkileyen kanser ilaçları kullanılarak yapılan tedavi için kullanılan terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Radyoterapi) · CC BY-SA 4.0 — Görsel: Dina Wakulchik from Indianapolis, Indiana, USA · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiation_therapy.jpg)*
 
@@ -58,7 +64,13 @@ Radyoterapi esnasında, uygulanan bölgeye x veya gama ışınları veya hızlan
 
 Doğrusal parçacık hızlandırıcı, yüklü atomaltı parçacıkları ya da iyonları, doğrusal bir ışın hattı boyunca uygulanan birtakım salınımlı elektrik potansiyelleriyle hızlandıran bir tür parçacık hızlandırıcıdır. Böyle bir aracın ilkelerine dair ilk fikirler 1924'te Gustav Ising tarafından ortaya atılmış, çalışan ilk doğrusal parçacık hızlandırıcı ise 1928'de Rolf Widerøe tarafından RWTH Aachen'de inşa edilmiştir. Radyoterapide gereken X ışınları ve yüksek enerjili elektronlar üretme, daha yüksek enerjili parçacık hızlandırıcılar için parçacık enjektörü olarak faaliyet gösterme ve görece hafif parçacıklar için en yüksek kinetik enerjiyi elde etme amaçlarıyla kullanılırlar.
 
-**Komşu kavramlar:** [Parçacık hızlandırıcı](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1) · [Atomaltı parçacık](https://tr.wikipedia.org/wiki/Atomalt%C4%B1_par%C3%A7ac%C4%B1k) · [Salınım](https://tr.wikipedia.org/wiki/Sal%C4%B1n%C4%B1m) · [RWTH Aachen](https://tr.wikipedia.org/wiki/RWTH_Aachen) · [Radyoterapi](https://tr.wikipedia.org/wiki/Radyoterapi)
+**Komşu kavramlar:**
+
+- [Parçacık hızlandırıcı](https://tr.wikipedia.org/wiki/Par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1) — Parçacık hızlandırıcı, yüklü parçacıkları yüksek hızlara çıkarmak ve demet halinde bir arada tutmak için elektromanyetik alanları kullanan araçların genel adıdır.
+- [Atomaltı parçacık](https://tr.wikipedia.org/wiki/Atomalt%C4%B1_par%C3%A7ac%C4%B1k) — Atomdan küçük, atomu da oluşturan maddeler. En çok bilinenleri, alt parçacıklardan (kuarklardan) oluşan proton ve nötron; lepton olan elektrondur.
+- [Salınım](https://tr.wikipedia.org/wiki/Sal%C4%B1n%C4%B1m) — Salınım, merkezi bir değere (çoğunlukla bir denge noktasına) ilişkin veya iki veya daha fazla farklı durum arasındaki bazı ölçümlerin genellikle zamanla tekrarlayan veya periyodik değişimidir.
+- [RWTH Aachen](https://tr.wikipedia.org/wiki/RWTH_Aachen) — RWTH Aachen Üniversitesi (Almanca: RWTH Aachen veya Rheinisch-Westfälische Technische Hochschule Aachen), Almanya'nın Kuzey Ren-Vestfalya eyaletinin Aachen kentinde bulunan bir üniversitedir.
+- [Radyoterapi](https://tr.wikipedia.org/wiki/Radyoterapi) — Radyoterapi, iyonlaştırıcı ışın kullanarak kanser hastalığının tedavisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Do%C4%9Frusal_par%C3%A7ac%C4%B1k_h%C4%B1zland%C4%B1r%C4%B1c%C4%B1) · CC BY-SA 4.0 — Görsel: jjron · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aust.-Synchrotron,-Linac,-14.06.2007.jpg)*
 
@@ -72,7 +84,12 @@ Brakiterapi, radyoterapinin bir tipi olup; radyoaktif kaynak, tedavi gerektiren 
 
 Brakiterapi sıklıkla; lokalize prostat kanseri, serviks kanseri, baş ve boyun kanserlerini tedavi etmek amacıyla kullanılır.
 
-**Komşu kavramlar:** [Radyoterapi](https://tr.wikipedia.org/wiki/Radyoterapi) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Prostat kanseri](https://tr.wikipedia.org/wiki/Prostat_kanseri) · [Serviks kanseri](https://tr.wikipedia.org/wiki/Serviks_kanseri)
+**Komşu kavramlar:**
+
+- [Radyoterapi](https://tr.wikipedia.org/wiki/Radyoterapi) — Radyoterapi, iyonlaştırıcı ışın kullanarak kanser hastalığının tedavisidir.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Prostat kanseri](https://tr.wikipedia.org/wiki/Prostat_kanseri) — Prostat kanseri eril üreme sisteminde yer alan bir bez olan prostatta gelişen bir kanserdir.
+- [Serviks kanseri](https://tr.wikipedia.org/wiki/Serviks_kanseri) — Serviks kanseri, servikal kanser ya da rahim ağzı kanseri, rahim ağzının (servikal alanın) malign (kötücül) kanseridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Brakiterapi) · CC BY-SA 4.0 — Görsel: James Heilman, MD · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brachytherapybeads.png)*
 
@@ -88,7 +105,11 @@ Medikal fizik ya da tıbbi fizik, genellikle fizik konu, teori ve yöntemlerinin
 
 **Maddenin ana başlıkları:** Medikal fizikçilerin görevleri · Medikal Biyofizik ve Biyomedikal fizik · Özel Alanlar · Eğitim · Kurumlar
 
-**Komşu kavramlar:** [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [İlaç endüstrisi](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi)
+**Komşu kavramlar:**
+
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
+- [İlaç endüstrisi](https://tr.wikipedia.org/wiki/%C4%B0la%C3%A7_end%C3%BCstrisi) — İlaç endüstrisi, hastalıkları iyileştirmek, önlemek veya semptomları hafifletmek amacıyla hastalara uygulanacak ilaç olarak kullanılmak üzere farmasötik ilaçları keşfeden, geliştiren, üreten ve pazarlayan bir tıp…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Medikal_fizik) · CC BY-SA 4.0 — Görsel: Nightryder84 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2015_Medical_Physicist_salaries_in_US_(Persian).jpg)*
 

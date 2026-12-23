@@ -75,6 +75,9 @@ class TestWeaving(unittest.TestCase):
         self.assertIn("Fiyatı 5\\$ değildir.", page)
         self.assertIn("**Maddenin ana başlıkları:** Tarihçe · Uygulamalar", page)
         self.assertIn("CC BY-SA 4.0", page)
+        self.assertIn("- [Bell eşitsizliği](https://tr.wikipedia.org/wiki/Bell_e%C5%9Fitsizli%C4%9Fi)\n", page)
+        defined = dept_page(DEPT, [CONCEPT], {}, "2026-12-23", False, {"tr": {"Bell eşitsizliği": "Yerel gizli değişkenleri sınar."}})
+        self.assertIn("Bell_e%C5%9Fitsizli%C4%9Fi) — Yerel gizli değişkenleri sınar.", defined)
         self.assertIn("[Araştırma Gündemi](ARASTIRMA_GUNDEMI.md)", page)
         self.assertEqual(len(questions([CONCEPT])), 3)
 

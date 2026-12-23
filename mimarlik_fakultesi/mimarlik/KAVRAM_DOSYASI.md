@@ -42,7 +42,13 @@ Bu çevre kırsal veya kentsel olabileceği gibi, yapıları veya mekanları ku�
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Mimari disiplin · Mimari türler
 
-**Komşu kavramlar:** [Sanat](https://tr.wikipedia.org/wiki/Sanat) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Estetik](https://tr.wikipedia.org/wiki/Estetik) · [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) · [Mekan](https://tr.wikipedia.org/wiki/Mekan)
+**Komşu kavramlar:**
+
+- [Sanat](https://tr.wikipedia.org/wiki/Sanat) — Sanat, en genel anlamıyla yaratıcılığın ve hayal gücünün ifadesi olarak anlaşılır.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Estetik](https://tr.wikipedia.org/wiki/Estetik) — Estetik, güzel duygu ya da bedii, güzelliği ve güzelliğin insan belleğindeki ve duygularındaki etkilerini konu olarak ele alan felsefe dalıdır.
+- [Yaratıcılık](https://tr.wikipedia.org/wiki/Yarat%C4%B1c%C4%B1l%C4%B1k) — Yaratıcılık, yeni ve kullanışlı ürünler ve çözümler geliştirmeye yarayan bir bilişsel yetenektir.
+- [Mekan](https://tr.wikipedia.org/wiki/Mekan) — Mekân veya yer, çeşitli yaklaşımlarca farklı ele alınmakla beraber geniş bir çerçeve ile 'insanı çevreden belli bir ölçüde ayıran ve içinde eylemlerini sürdürmesine elverişli olan boşluk' ve 'sınırları gözlemci(ler)…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · CC BY-SA 4.0 — Görsel: Bruce Stokes on Flickr · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_Santa_Maria_del_Fiore_in_Florence.jpg)*
 
@@ -58,7 +64,13 @@ Bir taş ustasının oğlu olan Sinan, 1511'de Yavuz Sultan Selim döneminde Yen
 
 **Maddenin ana başlıkları:** Yaşamı · Eserleri · Popüler kültürde yeri · Vasiyeti
 
-**Komşu kavramlar:** [Mimar](https://tr.wikipedia.org/wiki/Mimar) · [Osmanlıca](https://tr.wikipedia.org/wiki/Osmanl%C4%B1ca) · [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) · [II. Selim](https://tr.wikipedia.org/wiki/II._Selim) · [I. Selim](https://tr.wikipedia.org/wiki/I._Selim)
+**Komşu kavramlar:**
+
+- [Mimar](https://tr.wikipedia.org/wiki/Mimar) — Mimar veya arkitekt, yapıları mimari ilkeler (sağlamlık, işlevsellik, estetik) doğrultusunda dizayn eden, bunu yaparken kullanıcı isteklerini göz önünde bulunduran ve genellikle yapım sürecini de kontrol eden,…
+- [Osmanlıca](https://tr.wikipedia.org/wiki/Osmanl%C4%B1ca) — Osmanlıca veya Osmanlı Türkçesi, Osmanlı İmparatorluğu'nun ilk anayasası olan 1876 tarihli Kânûn-ı Esâsî'de geçtiği hâliyle Türkçe (Osmanlıca: لسان توركى, romanize: Lisân-ı Türkî; توركى, romanize: Türkî; توركجه,…
+- [Osmanlı İmparatorluğu](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu) — Osmanlı İmparatorluğu ya da Türk İmparatorluğu, 13. yüzyılda Anadolu'ya yerleşmiş bir Türkmen boyuna mensup Osman Gazi'nin kurduğu, Osmanlı Hanedanı'nın hükümdarlığında Orta Çağ'dan Yakın Çağ'a kadar varlığını…
+- [II. Selim](https://tr.wikipedia.org/wiki/II._Selim) — II. Selim (Osmanlıca: سليم ثانى Selīm-i sānī, divan edebiyatındaki mahlasıyla Selîmî ve Tâlibî), Sarı Selim veya Sarhoş Selim (28 Mayıs 1524, İstanbul - 15 Aralık 1574, İstanbul), 11. Osmanlı padişahı ve 90. İslâm…
+- [I. Selim](https://tr.wikipedia.org/wiki/I._Selim) — I. Selim (Osmanlıca: سلطان سليم اول, romanize: Sultan I. Selim) veya bilinen adıyla Yavuz Sultan Selim, divan edebiyatındaki mahlasıyla Selîmî (d. 10 Ekim 1470 - ö. 22 Eylül 1520), Osmanlı İmparatorluğu'nun 9. padişahı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mimar_Sinan) · CC BY-SA 4.0 — Görsel: Sitomon · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mimar_Sinan5.jpg)*
 
@@ -88,7 +100,11 @@ Sonuçları hem Kaufmann’ı hem de Mimarlar Camiasını şok etmiştir. 1935't
 
 **Maddenin ana başlıkları:** Konum · Tarihçe · Mimari
 
-**Komşu kavramlar:** [Frank Lloyd Wright](https://tr.wikipedia.org/wiki/Frank_Lloyd_Wright) · [Villa Tugendhat](https://tr.wikipedia.org/wiki/Villa_Tugendhat) · [Villa Savoye](https://tr.wikipedia.org/wiki/Villa_Savoye)
+**Komşu kavramlar:**
+
+- [Frank Lloyd Wright](https://tr.wikipedia.org/wiki/Frank_Lloyd_Wright) — Frank Lloyd Wright (8 Haziran 1867, Wisconsin - 9 Nisan 1959, Phoenix, Arizona), Amerikalı mimar, yazar, eğitimci.
+- [Villa Tugendhat](https://tr.wikipedia.org/wiki/Villa_Tugendhat) — Villa Tugendhat, Çekya'nın Brno kentindeki Černá Pole semtinde yer alan tarihi bir binadır.
+- [Villa Savoye](https://tr.wikipedia.org/wiki/Villa_Savoye) — Villa Savoye İsviçre ve Fransa kökenli bir mimar olan Le Corbusier'in en önemli eserlerinden birisi olarak kabul edilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C5%9Eelale_Evi) · CC BY-SA 4.0 — Görsel: lachrimae72 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg)*
 

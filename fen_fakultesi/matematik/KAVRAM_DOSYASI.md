@@ -46,7 +46,13 @@ Matematikçiler örüntüleri araştırır ve bunları yeni konjektürler formü
 
 **Maddenin ana başlıkları:** Kökeni · Matematik eğitimi · Matematiğin alanları · Matematiğin konuları · Matematik yazılımları
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Sayı](https://tr.wikipedia.org/wiki/Say%C4%B1) · [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Matematikçi](https://tr.wikipedia.org/wiki/Matematik%C3%A7i)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Sayı](https://tr.wikipedia.org/wiki/Say%C4%B1) — Sayı, sayma, ölçme ve etiketleme için kullanılan bir matematiksel nesnedir.
+- [Felsefe](https://tr.wikipedia.org/wiki/Felsefe) — Felsefe veya düşünbilim; varlık, bilgi, değerler, gerçek, doğruluk, zihin ve dil gibi konularla ilgili soyut, genel ve temel problemlere ilişkin yapılan sistematik çalışmalardır.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Matematikçi](https://tr.wikipedia.org/wiki/Matematik%C3%A7i) — Bir matematikçi, genellikle matematik problemlerini çözmek için çalışmalarında kapsamlı bir matematik bilgisini kullanan kişidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Matematik) · CC BY-SA 4.0 — Görsel: Attributed to Meliacin Master · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg)*
 
@@ -78,7 +84,11 @@ Mandelbrot kümesi, ikinci derece polinomlarının dinamikleri için bir paramet
 
 **Maddenin ana başlıkları:** Tanım · Temel özellikler · Sanat ve Mandelbrot Seti
 
-**Komşu kavramlar:** [Benoit Mandelbrot](https://tr.wikipedia.org/wiki/Benoit_Mandelbrot) · [Polinom](https://tr.wikipedia.org/wiki/Polinom) · [Fraktal](https://tr.wikipedia.org/wiki/Fraktal)
+**Komşu kavramlar:**
+
+- [Benoit Mandelbrot](https://tr.wikipedia.org/wiki/Benoit_Mandelbrot) — Benoit B. Mandelbrot (20 Kasım 1924, Varşova - 14 Ekim 2010, Cambridge, Massachusetts), Polonya doğumlu Fransız ve Amerikalı bilim insanı ve matematikçi.
+- [Polinom](https://tr.wikipedia.org/wiki/Polinom) — Matematikte, bir polinom belirli sayıda bağımsız değişken ve sabit sayıdan oluşan bir ifadedir.
+- [Fraktal](https://tr.wikipedia.org/wiki/Fraktal) — Fraktal; matematikte, çoğunlukla kendine benzeme veya oransal kırılma özelliği gösteren karmaşık geometrik şekillerin ortak adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mandelbrot_k%C3%BCmesi) · CC BY-SA 4.0 — Görsel: Created by Wolfgang Beyer with the program Ultra Fractal 3. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mandel_zoom_00_mandelbrot_set.jpg)*
 
@@ -96,7 +106,13 @@ Bu teorem, birçok matematiksel teoremin ispatlanmasını sağlamıştır. Binle
 
 **Maddenin ana başlıkları:** Yeniden düzenleme ispatı · Teoremin diğer biçimleri · Teoremin diğer ispatları · Sayısal örnekler
 
-**Komşu kavramlar:** [Pisagor](https://tr.wikipedia.org/wiki/Pisagor) · [Teorem](https://tr.wikipedia.org/wiki/Teorem) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Öklid](https://tr.wikipedia.org/wiki/%C3%96klid) · [Öklid geometrisi](https://tr.wikipedia.org/wiki/%C3%96klid_geometrisi)
+**Komşu kavramlar:**
+
+- [Pisagor](https://tr.wikipedia.org/wiki/Pisagor) — Sisamlı Pisagor (Pythagóras ho Sámios; MÖ 570 – MÖ 495), Antik İyonya'nın en ünlü düşünürlerinden birisidir.
+- [Teorem](https://tr.wikipedia.org/wiki/Teorem) — Teorem, matematik ve mantıkta kanıtlanmış yani ispat edilmiş sav, önerme; kanıtsav. yükseklik
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Öklid](https://tr.wikipedia.org/wiki/%C3%96klid) — Öklid (Grekçe: Εὐκλείδης Eukleídēs; MÖ 330 - 275 yılları arasında yaşamış, İskenderiyeli bir matematikçidir.
+- [Öklid geometrisi](https://tr.wikipedia.org/wiki/%C3%96klid_geometrisi) — Öklid geometrisi, İskenderiyeli Yunan matematikçi Öklid’e atfedilen matematiksel bir sistemdir ve onun Elementler adlı geometri üzerine ders kitabında tarif edilmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pisagor_teoremi) · CC BY-SA 4.0 — Görsel: en:User:Wapcaplet · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pythagorean.svg)*
 
@@ -114,7 +130,13 @@ Elementler, her kitabında belitler ve tanımlar seti ile başlar. Sonra bu beli
 
 **Maddenin ana başlıkları:** İçerik · Basımlar · Versiyonlar
 
-**Komşu kavramlar:** [Öklid](https://tr.wikipedia.org/wiki/%C3%96klid) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [İskenderiye](https://tr.wikipedia.org/wiki/%C4%B0skenderiye) · [Aksiyom](https://tr.wikipedia.org/wiki/Aksiyom) · [Önerme](https://tr.wikipedia.org/wiki/%C3%96nerme)
+**Komşu kavramlar:**
+
+- [Öklid](https://tr.wikipedia.org/wiki/%C3%96klid) — Öklid (Grekçe: Εὐκλείδης Eukleídēs; MÖ 330 - 275 yılları arasında yaşamış, İskenderiyeli bir matematikçidir.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [İskenderiye](https://tr.wikipedia.org/wiki/%C4%B0skenderiye) — İskenderiye veya Aleksandria (Arapça: الإسكندرية, al-ʾIskandarīyah; Mısır Arapçası: اسكندرية, Eskendereyya; Yunanca: Αλεξάνδρεια, Alexándria; Kıptîce: ⲣⲁⲕⲟϯ, Rakodī), Mısır'ın önemli bir şehridir.
+- [Aksiyom](https://tr.wikipedia.org/wiki/Aksiyom) — Aksiyom veya belit, diğer önermelerin temeli ve ön dayanağı niteliğindeki önermelerdir.
+- [Önerme](https://tr.wikipedia.org/wiki/%C3%96nerme) — Mantıkta, doğrulanabilir ya da yanlışlanabilir olmak zorunda olan ifadelere önerme denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%96klid%27in_Elementleri) · CC BY-SA 4.0 — Görsel: University of Pennsylvania Museum of Archaeology and Anthropology · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P.Penn._Museum_inv._E02748_Euclid%27s_Elements_2.5.jpg)*
 

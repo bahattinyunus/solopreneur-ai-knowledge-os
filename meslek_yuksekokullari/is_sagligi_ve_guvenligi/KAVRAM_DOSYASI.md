@@ -42,7 +42,12 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Tanım · Tarihçe · İşyeri tehlikeleri · Sektörel · Mesleki roller ve sorumluluklar · Dünya İş Sağlığı ve Güvenliği Günü
 
-**Komşu kavramlar:** [Gayri safi yurt içi hasıla](https://tr.wikipedia.org/wiki/Gayri_safi_yurt_i%C3%A7i_has%C4%B1la) · [Ortak hukuk](https://tr.wikipedia.org/wiki/Ortak_hukuk) · [Grev](https://tr.wikipedia.org/wiki/Grev) · [Torna tezgâhı](https://tr.wikipedia.org/wiki/Torna_tezg%C3%A2h%C4%B1)
+**Komşu kavramlar:**
+
+- [Gayri safi yurt içi hasıla](https://tr.wikipedia.org/wiki/Gayri_safi_yurt_i%C3%A7i_has%C4%B1la) — Gayrisafi yurtiçi hasıla (GSYİH), bir ülke veya ülkeler tarafından belirli bir zaman diliminde üretilen ve satılan tüm nihai malların ve hizmetlerin piyasa değerinin parasal bir ölçüsüdür.
+- [Ortak hukuk](https://tr.wikipedia.org/wiki/Ortak_hukuk) — Anglo-Sakson sistemi, (İngilizce: common law), özellikle tarihinde Birleşik Krallık sömürgesi olan birçok ülkenin hukuki temellerini oluşturur.
+- [Grev](https://tr.wikipedia.org/wiki/Grev) — Grev; çalışanların, yaptıkları işi toplu reddedişinden kaynaklanan iş durdurma eylemidir.
+- [Torna tezgâhı](https://tr.wikipedia.org/wiki/Torna_tezg%C3%A2h%C4%B1) — Torna, (en. lathe) kendi ekseni etrafında dönmekte olan metal bir iş parçası üzerinden doğrusal hareket eden bir kesici takım yardımıyla talaş kaldırma işlemine tornalama, bu işin yapıldığı tezgâha ise torna tezgâhı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9F_sa%C4%9Fl%C4%B1%C4%9F%C4%B1_ve_g%C3%BCvenli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Frobles · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prevencionderiesgoslaborales.jpg)*
 
@@ -54,7 +59,13 @@ flowchart LR
 
 Kişisel koruyucu ekipman, koruyucu giysi, kask, koruma gözlüğü veya kullanıcının vücudunu yaralanma ve enfeksiyon gibi dış tehlikelere karşı koruyacak şekilde tasarlanmış diğer giysi veya ekipmandır. Kişisel koruyucu ekipmanın amacı, mühendislik ve idari kontrollerin bu riskleri kabul edilebilir seviyelere düşürmek için mümkün veya etkili olmadığı durumlarda çalışanların maruz kalabileceği tehlikeleri azaltmaktır.
 
-**Komşu kavramlar:** [Giysi](https://tr.wikipedia.org/wiki/Giysi) · [Kask](https://tr.wikipedia.org/wiki/Kask) · [Koruma gözlüğü](https://tr.wikipedia.org/wiki/Koruma_g%C3%B6zl%C3%BC%C4%9F%C3%BC) · [Yaralanma](https://tr.wikipedia.org/wiki/Yaralanma) · [Enfeksiyon](https://tr.wikipedia.org/wiki/Enfeksiyon)
+**Komşu kavramlar:**
+
+- [Giysi](https://tr.wikipedia.org/wiki/Giysi) — Giyim, vücudun bir kısmını veya tamamını kapsayan her türlü kıyafet ve aksesuar.
+- [Kask](https://tr.wikipedia.org/wiki/Kask) — Kask; başı yaralanmalara karşı koruyan başlık.
+- [Koruma gözlüğü](https://tr.wikipedia.org/wiki/Koruma_g%C3%B6zl%C3%BC%C4%9F%C3%BC) — Koruma gözlüğü ya da koruyucu gözlük, güneş ışıkları, rüzgâr, su ya da buna benzer dış etkilerden gözleri korumak amacıyla kullanılan gözlük.
+- [Yaralanma](https://tr.wikipedia.org/wiki/Yaralanma) — Yaralanma, zararlı bir fiziksel etki sonucu biyolojik bir organizmanın hasar görmesidir.
+- [Enfeksiyon](https://tr.wikipedia.org/wiki/Enfeksiyon) — Enfeksiyon, patojenlerin dokuları istila etmesi, çoğalması ve konak dokuların enfeksiyöz ajana ve ürettikleri toksinlere tepki vermesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_koruyucu_ekipman) · CC BY-SA 4.0 — Görsel: Mstyslav Chernov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:COVID-19_patient_wearing_scuba_mask_in_absence_of_available_artificial_lung_ventilation._Chernivtsi,_Ukraine.jpg)*
 
@@ -68,7 +79,13 @@ Baret bir tür kasktır. Ağırlıklı olarak endüstriyel veya inşaat alanlar�
 
 1997'de ANSI, kullanıcıları serin tutmak için havalandırmalı bir baret geliştirilmesine izin verdi. Yüksek görünürlüklü giyim, yüz koruyucu maskeler, güneş siperliği, işçi tulumu, kafa feneri, kulak tıkaçı ve ter emici astar bezleri gibi aksesuarlar da kullanılabilir. Bugün, Walkie-talkie, çağrı cihazı ve kameralar da bulunmaktadır.
 
-**Komşu kavramlar:** [Kask](https://tr.wikipedia.org/wiki/Kask) · [OHS](https://tr.wikipedia.org/wiki/OHS) · [EHS](https://tr.wikipedia.org/wiki/EHS) · [ANSI](https://tr.wikipedia.org/wiki/ANSI) · [Yüksek görünürlüklü giyim](https://tr.wikipedia.org/wiki/Y%C3%BCksek_g%C3%B6r%C3%BCn%C3%BCrl%C3%BCkl%C3%BC_giyim)
+**Komşu kavramlar:**
+
+- [Kask](https://tr.wikipedia.org/wiki/Kask) — Kask; başı yaralanmalara karşı koruyan başlık.
+- [OHS](https://tr.wikipedia.org/wiki/OHS) — İş sağlığı ve güvenliği, insanların iş yerinde güvenliği, sağlığı ve refahı ile ilgilenen bir alandır.
+- [EHS](https://tr.wikipedia.org/wiki/EHS) — Çevre (E), iş sağlığı (H) ve güvenlik (S) (birlikte EHS) bir disiplin ve uzmanlıktır.
+- [ANSI](https://tr.wikipedia.org/wiki/ANSI) — ANSI (İngilizce: American National Standards Institute, Türkçe: Amerikan Ulusal Standartlar Enstitüsü), ABD'de endüstriyel standartları hazırlayan ve yayınlayan bir özel şirkettir.
+- [Yüksek görünürlüklü giyim](https://tr.wikipedia.org/wiki/Y%C3%BCksek_g%C3%B6r%C3%BCn%C3%BCrl%C3%BCkl%C3%BC_giyim) — Bazen "hi-viz" olarak da bilinen yüksek görünürlüklü giysiler, doğal mat özelliği veya rengi açısından oldukça parlak olan herhangi bir giyimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Baret) · CC BY-SA 4.0 — Görsel: CEphoto, Uwe Aranas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg)*
 
@@ -96,7 +113,13 @@ In the 1980s, American National Standards Institute formed a committee to update
 
 **Maddenin ana başlıkları:** History · Sign design and layout · Portable signage · Effectiveness of safety signs · Technical standards
 
-**Komşu kavramlar:** [Sign](https://en.wikipedia.org/wiki/Sign) · [Personal protective equipment](https://en.wikipedia.org/wiki/Personal_protective_equipment) · [Firefighting](https://en.wikipedia.org/wiki/Firefighting) · [Electrical pylon](https://en.wikipedia.org/wiki/Electrical_pylon) · [Electrical substation](https://en.wikipedia.org/wiki/Electrical_substation)
+**Komşu kavramlar:**
+
+- [Sign](https://en.wikipedia.org/wiki/Sign) — A sign is an object, quality, event, or entity whose presence or occurrence indicates the probable presence or occurrence of something else.
+- [Personal protective equipment](https://en.wikipedia.org/wiki/Personal_protective_equipment) — Personal protective equipment (PPE) is protective clothing, helmets, goggles, or other garments or equipment designed to protect the wearer's body from injury or infection.
+- [Firefighting](https://en.wikipedia.org/wiki/Firefighting) — Firefighting is a profession aimed at controlling and extinguishing fire.
+- [Electrical pylon](https://en.wikipedia.org/wiki/Electrical_pylon) — A transmission tower (also known as an electricity pylon, hydro tower, or pylon) is a tall structure used to support an overhead power line.
+- [Electrical substation](https://en.wikipedia.org/wiki/Electrical_substation) — A substation is a part of an electrical generation, transmission, and distribution system.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Safety_sign) · CC BY-SA 4.0 — Görsel: iyoupapa · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FOD%E7%82%B9%E6%A4%9C_%E7%A2%BA%E5%AE%9F%E3%81%AB%E5%AE%9F%E6%96%BD%E3%81%9B%E3%82%88%EF%BC%81_(9456300297).jpg)*
 

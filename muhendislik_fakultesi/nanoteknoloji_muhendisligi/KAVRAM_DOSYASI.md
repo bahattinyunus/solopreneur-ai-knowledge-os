@@ -46,7 +46,13 @@ Nanoteknoloji büyüklükle tanımlandığı için yer bilimi, organik kimya, mo
 
 **Maddenin ana başlıkları:** Tarihi · Temel kavramlar · Güncel araştırma · Araçlar ve teknikler · Uygulamalar · Sonuçlar · Sağlık ve çevre endişeleri · Düzenleme
 
-**Komşu kavramlar:** [Atom](https://tr.wikipedia.org/wiki/Atom) · [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) · [Moleküler nanoteknoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_nanoteknoloji) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) — Molekül, birbirine bağlı gruplar halindeki atomların oluşturduğu kimyasal bileşiklerin en küçük temel yapısına verilen addır.
+- [Moleküler nanoteknoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_nanoteknoloji) — Moleküler nanoteknoloji (MNT) mekanosentez yoluyla atomik özellikli, kompleks yapılar yapabilen bir teknolojidir.
+- [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) — Kuantum mekaniği veya kuantum fiziği, atom altı parçacıkları inceleyen temel bir fizik dalıdır.
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nanoteknoloji) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fullerene_Nanogears_-_GPN-2000-001535.jpg)*
 
@@ -58,7 +64,12 @@ Nanoteknoloji büyüklükle tanımlandığı için yer bilimi, organik kimya, mo
 
 Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu. Bu oran başka herhangi bir malzemenin sahip olabileceğinden daha büyüktür. Tek katmanlı (tek duvarlı) ya da çok katmanlı (çoklu duvarlı) karbon nanotüpler mevcuttur. Karbon nanotüplerin yapısını açıklayabilecek en basit model tek duvarlı bir tüp için şu şekildedir: Tek sıra karbon atomundan oluşan bir grafen katmanının, silindir şeklinde bükülerek uçlarının birleştirildiği ve grafen içerisindeki bağların aynısından oluşturulduğu düşünülürse bu yapı tek duvarlı bir karbon nanotüple aynı yapı olur. Nanoteknolojide karbon elementinin allotropu olan grafitten yapay olarak üretilir.
 
-**Komşu kavramlar:** [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Allotrop](https://tr.wikipedia.org/wiki/Allotrop) · [Grafen](https://tr.wikipedia.org/wiki/Grafen) · [Nanopartikül](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl)
+**Komşu kavramlar:**
+
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Allotrop](https://tr.wikipedia.org/wiki/Allotrop) — Allotrop (Yunanca'da "diğer" anlamına gelen ἄλλος (allos) sözcüğü ile biçim anlamına gelen τρόπος (tropos) sözcüklerininden oluşur), aynı elementin uzayda farklı şekilde dizilerek farklı geometrik şekillerdeki…
+- [Grafen](https://tr.wikipedia.org/wiki/Grafen) — Grafen, karbon atomunun bal peteği örgülü yapılarından bir tanesine verilen isimdir.
+- [Nanopartikül](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl) — Nanopartikül veya nanoparçacık, bir maddenin boyutları 100 nanometre ve altında kalan toz parçalarına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp) · CC BY-SA 4.0 — Görsel: User Mstroeck on en.wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Types_of_Carbon_Nanotubes.png)*
 
@@ -70,7 +81,12 @@ Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu.
 
 Taramalı tünelleme mikroskobu, yüzeyleri atomik düzeyde görüntülemek için kullanılan alettir. 1981'de, Gerd Binnig ve Heinrich Rohrer tarafından icat edilmiş olup, kendileri 1986 yılında bu icatla Nobel Fizik Ödülü'nü kazanmışlardır.
 
-**Komşu kavramlar:** [Atom](https://tr.wikipedia.org/wiki/Atom) · [Gerd Binnig](https://tr.wikipedia.org/wiki/Gerd_Binnig) · [Heinrich Rohrer](https://tr.wikipedia.org/wiki/Heinrich_Rohrer) · [Nobel Fizik Ödülü](https://tr.wikipedia.org/wiki/Nobel_Fizik_%C3%96d%C3%BCl%C3%BC)
+**Komşu kavramlar:**
+
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Gerd Binnig](https://tr.wikipedia.org/wiki/Gerd_Binnig) — Gerd Binning (d. 20 Temmmuz 1947) Frankfurt doğumlu Alman fizikçi.
+- [Heinrich Rohrer](https://tr.wikipedia.org/wiki/Heinrich_Rohrer) — Heinrich Rohrer (6 Haziran 1933 - 16 Mayıs 2013), Gerd Binnig ile taramalı tünelleme mikroskobunu tasarlayıp 1986 Nobel Fizik Ödülü'nü paylaşan İsviçreli bilim insanı.
+- [Nobel Fizik Ödülü](https://tr.wikipedia.org/wiki/Nobel_Fizik_%C3%96d%C3%BCl%C3%BC) — Nobel Fizik Ödülü, İsveç Kraliyet Bilimler Akademisi tarafından her yıl Stokholm'de Alfred Nobel'in ölüm günü olan 10 Aralık'ta verilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Taramal%C4%B1_t%C3%BCnelleme_mikroskobu) · CC BY-SA 4.0 — Görsel: Erwinrossen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atomic_resolution_Au100.JPG)*
 
@@ -86,7 +102,13 @@ Karbonun grafit (kurşun kalem, katı yağlayıcılar vb.) ve elmas gibi gündel
 
 **Maddenin ana başlıkları:** Tanım · Sentezlenmesi · Atomik Yapısı · Elektronik Yapı · Grafen Nanoşeritler · Kullanım alanları · Özellikler
 
-**Komşu kavramlar:** [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Grafit](https://tr.wikipedia.org/wiki/Grafit) · [Elmas](https://tr.wikipedia.org/wiki/Elmas) · [Fulleren](https://tr.wikipedia.org/wiki/Fulleren) · [Karbon nanotüpler](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCpler)
+**Komşu kavramlar:**
+
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Grafit](https://tr.wikipedia.org/wiki/Grafit) — Grafit ya da karataş yumuşak, yağlı, kâğıt üzerinde iz bırakan, gri-siyah renkli katı bir maddedir.
+- [Elmas](https://tr.wikipedia.org/wiki/Elmas) — Elmas, bilinen en sert maddelerden biridir ve değerli bir taştır.
+- [Fulleren](https://tr.wikipedia.org/wiki/Fulleren) — Fulleren, Fransa'nın Grand Est bölgesine bağlı Haut-Rhin ilinde bulunan bir komündür.
+- [Karbon nanotüpler](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCpler) — Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Grafen) · CC BY-SA 4.0 — Görsel: AlexanderAlUS · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graphen.jpg)*
 

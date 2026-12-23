@@ -48,7 +48,11 @@ ITIL, servis yönetimi ve sağlama süreçleri için en uygun başvuru kaynağı
 
 Yardım masası, genellikle elektronik veya bilgisayar sorunları için yardım ve bilgi sağlayan bir bölüm veya kişidir. Yardım masası yazılımı, kurumsal yazılım ve iş yazılımı kullanılır. Büyük yardım masalarında, gelen istekleri yönetmekten sorumlu ekip bulunur. Sanal yardım masası, teknik sorunlar yaşayan bir bilgisayar kullanıcısını desteklemek için BT teknisyenlerini sanal olarak dağıtmalarına olanak tanır.
 
-**Komşu kavramlar:** [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Kurumsal yazılım](https://tr.wikipedia.org/wiki/Kurumsal_yaz%C4%B1l%C4%B1m)
+**Komşu kavramlar:**
+
+- [Elektronik](https://tr.wikipedia.org/wiki/Elektronik) — Elektronik, elektronları ve diğer elektrik yüklü parçacıkları yönlendiren cihazları tasarlamak, oluşturmak ve çalıştırmak için fizik prensiplerini inceleyen ve uygulayan bir bilim ve mühendislik disiplinidir.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Kurumsal yazılım](https://tr.wikipedia.org/wiki/Kurumsal_yaz%C4%B1l%C4%B1m) — Kurumsal yazılım kamu kurumu, işletmeler, hastaneler, okullar, kullanıcı grupları, kulüpler, hayır kurumları tarafından kullanılan yazılımlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yard%C4%B1m_masas%C4%B1) · CC BY-SA 4.0 — Görsel: Teaching and Learning with Technology · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ITS_Help_Desk.jpg)*
 
@@ -74,7 +78,10 @@ In telecommunication environments, NOCs are responsible for monitoring power fai
 
 **Maddenin ana başlıkları:** History · Purpose · Networking environments · Design · Personnel
 
-**Komşu kavramlar:** [Network management](https://en.wikipedia.org/wiki/Network_management) · [Network monitoring](https://en.wikipedia.org/wiki/Network_monitoring)
+**Komşu kavramlar:**
+
+- [Network management](https://en.wikipedia.org/wiki/Network_management) — Network management is the process of administering and managing computer networks.
+- [Network monitoring](https://en.wikipedia.org/wiki/Network_monitoring) — Network monitoring is the use of a system that constantly monitors a computer network for slow or failing components and that notifies the network administrator (via email, SMS or other alarms) in case of outages or…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Network_operations_center) · CC BY-SA 4.0 — Görsel: Alan Levine from United States · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NOC-IUPUI.jpg)*
 

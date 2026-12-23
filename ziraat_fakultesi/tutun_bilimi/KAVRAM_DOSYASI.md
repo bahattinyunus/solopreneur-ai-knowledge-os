@@ -46,7 +46,13 @@ Tütün, yüksek derecede bağımlılık yapan uyarıcı alkaloid nikotinin yan�
 
 **Maddenin ana başlıkları:** Tütün kullanım türleri · Tütün ekimi
 
-**Komşu kavramlar:** [Solanaceae](https://tr.wikipedia.org/wiki/Solanaceae) · [Nicotiana](https://tr.wikipedia.org/wiki/Nicotiana) · [Nicotiana tabacum](https://tr.wikipedia.org/wiki/Nicotiana_tabacum) · [Nicotiana rustica](https://tr.wikipedia.org/wiki/Nicotiana_rustica) · [Sigara](https://tr.wikipedia.org/wiki/Sigara)
+**Komşu kavramlar:**
+
+- [Solanaceae](https://tr.wikipedia.org/wiki/Solanaceae) — Patlıcangiller (Latince: Solanaceae), Solanales takımına bağlı bir bitki familyasıdır.
+- [Nicotiana](https://tr.wikipedia.org/wiki/Nicotiana) — Nicotiana, Solanaceae familyasına bağlı bir bitki cinsidir.
+- [Nicotiana tabacum](https://tr.wikipedia.org/wiki/Nicotiana_tabacum) — Nicotiana tabacum, Nicotiana cinsine bağlı bir bitki türüdür.
+- [Nicotiana rustica](https://tr.wikipedia.org/wiki/Nicotiana_rustica) — Nicotiana rustica, Nicotiana cinsine bağlı bir bitki türüdür.
+- [Sigara](https://tr.wikipedia.org/wiki/Sigara) — Sigara, kıyılmış tütünün kağıda sarılmasıyla üretilen, ucunun yakılıp dumanı çekilerek tüketilen bir nesnedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C3%BCt%C3%BCn) · CC BY-SA 4.0 — Görsel: Pollinator · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ripe_tobacco_leaf_3037.JPG)*
 
@@ -58,7 +64,11 @@ Tütün, yüksek derecede bağımlılık yapan uyarıcı alkaloid nikotinin yan�
 
 Nicotiana tabacum, Nicotiana cinsine bağlı bir bitki türüdür.
 
-**Komşu kavramlar:** [Nicotiana](https://tr.wikipedia.org/wiki/Nicotiana) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr)
+**Komşu kavramlar:**
+
+- [Nicotiana](https://tr.wikipedia.org/wiki/Nicotiana) — Nicotiana, Solanaceae familyasına bağlı bir bitki cinsidir.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nicotiana_tabacum) · CC BY-SA 4.0 — Görsel: Jom / Joachim Müllerchen · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tabak_P9290021.JPG)*
 
@@ -80,7 +90,13 @@ In Asia, Oceania, and the Indian subcontinent, the tobacco cutworm (Spodoptera l
 
 **Maddenin ana başlıkları:** Sowing and growth · Harvest · Global production
 
-**Komşu kavramlar:** [Tobacco](https://en.wikipedia.org/wiki/Tobacco) · [Cold frame](https://en.wikipedia.org/wiki/Cold_frame) · [Soil](https://en.wikipedia.org/wiki/Soil) · [Hectare](https://en.wikipedia.org/wiki/Hectare) · [Curing of tobacco](https://en.wikipedia.org/wiki/Curing_of_tobacco)
+**Komşu kavramlar:**
+
+- [Tobacco](https://en.wikipedia.org/wiki/Tobacco) — Tobacco is the common name of several plants in the genus Nicotiana of the family Solanaceae, and the general term for any product prepared from the cured leaves of these plants.
+- [Cold frame](https://en.wikipedia.org/wiki/Cold_frame) — In agriculture and gardening, a cold frame is a transparent-roofed enclosure, built low to the ground, used to protect plants from adverse weather, primarily excessive cold or wet.
+- [Soil](https://en.wikipedia.org/wiki/Soil) — Soil, also commonly referred to as earth, is a mixture of organic matter, minerals, gases, water and organisms that together form the substrate that support the life of plants, macrofungi and various other soil…
+- [Hectare](https://en.wikipedia.org/wiki/Hectare) — The hectare (; SI symbol: ha) is a non-SI metric unit of area equal to a square with 100-metre sides, that is, 10,000 square metres (10,000 m2), and is primarily used in the measurement of land.
+- [Curing of tobacco](https://en.wikipedia.org/wiki/Curing_of_tobacco) — Tobacco is cured to dry and age it in preparation for human consumption.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cultivation_of_tobacco) · CC BY-SA 4.0 — Görsel: Photo by and (c)2006 Derek Ramsey (Ram-Man) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patch_of_Tobacco_(Nicotiana_tabacum_)_in_a_field_in_Intercourse,_Pennsylvania..jpg)*
 
@@ -104,7 +120,11 @@ After tobacco is cured, it is moved from the curing barn into a storage area for
 
 **Maddenin ana başlıkları:** History · Processes · Methods
 
-**Komşu kavramlar:** [Tobacco](https://en.wikipedia.org/wiki/Tobacco) · [Smoking](https://en.wikipedia.org/wiki/Smoking) · [Nicotiana tabacum](https://en.wikipedia.org/wiki/Nicotiana_tabacum)
+**Komşu kavramlar:**
+
+- [Tobacco](https://en.wikipedia.org/wiki/Tobacco) — Tobacco is the common name of several plants in the genus Nicotiana of the family Solanaceae, and the general term for any product prepared from the cured leaves of these plants.
+- [Smoking](https://en.wikipedia.org/wiki/Smoking) — Smoking is the combustion of a substance, usually plant material, and the inhalation of resulting fumes.
+- [Nicotiana tabacum](https://en.wikipedia.org/wiki/Nicotiana_tabacum) — Nicotiana tabacum, or cultivated tobacco, is an annually grown herbaceous plant of the genus Nicotiana.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Curing_of_tobacco) · CC BY-SA 4.0 — Görsel: Sjschen (Sjschen) · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DunhillEarlyMorningPipeMurrays.jpg)*
 

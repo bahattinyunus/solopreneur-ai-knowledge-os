@@ -44,7 +44,13 @@ Romanın konusu, La Mancha'da yaşayan ve alt tabaka soylu olan Alonso Quijano'n
 
 **Maddenin ana başlıkları:** Yazılış aşaması · Hiciv yönü · Ana karakterler · Konu · Türkçe baskısı
 
-**Komşu kavramlar:** [İspanyolca](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) · [Miguel de Cervantes](https://tr.wikipedia.org/wiki/Miguel_de_Cervantes) · [Roman](https://tr.wikipedia.org/wiki/Roman) · [Batı edebiyatı](https://tr.wikipedia.org/wiki/Bat%C4%B1_edebiyat%C4%B1) · [Alonso Quijano](https://tr.wikipedia.org/wiki/Alonso_Quijano)
+**Komşu kavramlar:**
+
+- [İspanyolca](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) — İspanyolca (español) veya Kastilyaca (castellano), Latin dillerinden biri.
+- [Miguel de Cervantes](https://tr.wikipedia.org/wiki/Miguel_de_Cervantes) — Miguel de Cervantes Saavedra (29 Eylül 1547 - 22 Nisan 1616), İspanyol romancı, şair ve oyun yazarıdır.
+- [Roman](https://tr.wikipedia.org/wiki/Roman) — Roman, genellikle düzyazı biçiminde yazılan, kurgusal, görece uzun, insanın (ya da insan özellikleri atfedilen varlıkların) deneyimlerini bir olay örgüsü içinde aktaran ve genellikle kitap halinde basılan bir edebî tür.
+- [Batı edebiyatı](https://tr.wikipedia.org/wiki/Bat%C4%B1_edebiyat%C4%B1) — Batı edebiyatlarının temelini Yunan ve Latin edebiyatı oluşturur.
+- [Alonso Quijano](https://tr.wikipedia.org/wiki/Alonso_Quijano) — Alonso Quijano Cervantes'in ünlü romanı Don Kişot'taki ana karakter Don Kişot'un adını değiştirmeden önceki adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Don_Ki%C5%9Fot) · CC BY-SA 4.0 — Görsel: Juan de la Cuesta · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg)*
 
@@ -64,7 +70,13 @@ Genç yaşta başladığı edebiyat hayatında denemeleri ve tiyatro eserleri il
 
 Yaşamının sonlarına doğru ünlü eseri Don Quijote (Don Kişot)'u hapishanede kaleme almıştır ve bu eseri sayesinde tüm dünyada tanınmıştır. Eserde yazarın kendi hayatıyla alay ettiği ve kahramanla aralarında çokça benzerlikler olduğu görülür. Don Kişot dünyanın en çok okunan eserlerinden biridir ve 38 dile çevrilmiştir. Bu eser hâlâ dünyanın en çok okunan romanları arasındadır.
 
-**Komşu kavramlar:** [Roma](https://tr.wikipedia.org/wiki/Roma) · [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) · [Oyun yazarı](https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1) · [Yazar](https://tr.wikipedia.org/wiki/Yazar) · [Başyapıt](https://tr.wikipedia.org/wiki/Ba%C5%9Fyap%C4%B1t)
+**Komşu kavramlar:**
+
+- [Roma](https://tr.wikipedia.org/wiki/Roma) — Roma (Latince: Rōma) veya Roma komünü, İtalya'nın başkenti ve en kalabalık belediyesidir.
+- [Şair](https://tr.wikipedia.org/wiki/%C5%9Eair) — Şair ya da ozan, şiir yazan veya söyleyen kimsedir.
+- [Oyun yazarı](https://tr.wikipedia.org/wiki/Oyun_yazar%C4%B1) — Oyun yazarı, özellikle tiyatroda sahnelenmesi için eserler yazan kişidir.
+- [Yazar](https://tr.wikipedia.org/wiki/Yazar) — Yazar, fikirleri iletmek, hisleri ve duyguları uyandırmak veya eğlendirmek için farklı yazı stilleri, türleri ve teknikleriyle yazılı kelimeler kullanan kişidir.
+- [Başyapıt](https://tr.wikipedia.org/wiki/Ba%C5%9Fyap%C4%B1t) — Şaheser ya da başyapıt (Latince: Magnum opus, İngilizce: Masterpiece), yoğun eleştirel övgü alan; özellikle bir kişinin kariyerindeki en büyük eser ya da yaratıcılık, ustalık, derinlik ve işçilik açısından olağanüstü…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Miguel_de_Cervantes) · CC BY-SA 4.0 — Görsel: Attributed to Juan de Jáuregui · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg)*
 
@@ -80,7 +92,13 @@ MS 711'de başlayan Arap istilası sonrasında, İber Yarımadası'nda konuşula
 
 **Maddenin ana başlıkları:** Orta Çağ · Altın Çağ · 18. ve 19. yüzyıllar · Çağdaş Dönem
 
-**Komşu kavramlar:** [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) · [Kastilya](https://tr.wikipedia.org/wiki/Kastilya) · [İber Yarımadası](https://tr.wikipedia.org/wiki/%C4%B0ber_Yar%C4%B1madas%C4%B1) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Burgos](https://tr.wikipedia.org/wiki/Burgos)
+**Komşu kavramlar:**
+
+- [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) — İspanya, resmî adıyla İspanya Krallığı, Avrupa'nın güneybatısında yer alan ve Kuzey Afrika'da da bazı topraklara sahip olan bir ülkedir.
+- [Kastilya](https://tr.wikipedia.org/wiki/Kastilya) — Kastilya (İspanyolca: Castilla IPA: [kas'tiʝa]; Arapça: قشتالة), İspanya'da tarihi bölge.
+- [İber Yarımadası](https://tr.wikipedia.org/wiki/%C4%B0ber_Yar%C4%B1madas%C4%B1) — İber Yarımadası ya da İberya, Avrupa kıtasının Akdeniz'e uzanan üç yarımadasından biridir.
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Burgos](https://tr.wikipedia.org/wiki/Burgos) — Burgos, İspanya'nın kuzeybatısında Kastilya ve Leon Özerk Bölgesinde şehir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0spanyol_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: Miguel de Cervantes · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Miguel_de_Cervantes_(1605)_El_ingenioso_hidalgo_Don_Quixote_de_la_Mancha.png)*
 
@@ -104,7 +122,13 @@ Amerika Birleşik Devletleri'nin anayasası bir resmî dil tanımlamamakla birli
 
 **Maddenin ana başlıkları:** Konuşulduğu coğrafya · İspanik dünyası · İspanyol Kraliyet Akademisi · İspanyol Dili Akademileri Birliği · Kastilyaca · Alfabe · Dilin yapısı ve dilbilgisi · İspanyolca bazı ifadeler
 
-**Komşu kavramlar:** [Kastilya](https://tr.wikipedia.org/wiki/Kastilya) · [Latin dilleri](https://tr.wikipedia.org/wiki/Latin_dilleri) · [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Kastilya](https://tr.wikipedia.org/wiki/Kastilya) — Kastilya (İspanyolca: Castilla IPA: [kas'tiʝa]; Arapça: قشتالة), İspanya'da tarihi bölge.
+- [Latin dilleri](https://tr.wikipedia.org/wiki/Latin_dilleri) — Latin veya Romen dilleri, kökeni Roma İmparatorluğu'nda konuşulmuş Latince lehçelerine dayanan, Hint-Avrupa dil ailesinin İtalik koluna mensup bir dil grubudur.
+- [İspanya](https://tr.wikipedia.org/wiki/%C4%B0spanya) — İspanya, resmî adıyla İspanya Krallığı, Avrupa'nın güneybatısında yer alan ve Kuzey Afrika'da da bazı topraklara sahip olan bir ülkedir.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) · CC BY-SA 4.0 — Görsel: Salvabl · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map-Hispanophone_World.svg)*
 

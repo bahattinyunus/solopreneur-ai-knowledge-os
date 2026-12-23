@@ -50,7 +50,13 @@ Bu dansta bütün sporcular önceden belirlenmiş bir koreografi üzerinde aynı
 
 **Maddenin ana başlıkları:** Tarihi gelişim · Buz dansı programları · Teknik elemanlar
 
-**Komşu kavramlar:** [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) · [Dünya Artistik Patinaj Şampiyonaları](https://tr.wikipedia.org/wiki/D%C3%BCnya_Artistik_Patinaj_%C5%9Eampiyonalar%C4%B1) · [Kış Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/K%C4%B1%C5%9F_Olimpiyat_Oyunlar%C4%B1) · [Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1) · [Uluslararası Paten Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Paten_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) — Buz pateni, buz zeminde altı kızaklı patenle kayarak yapılan, estetik yönü de bulunan spordur.
+- [Dünya Artistik Patinaj Şampiyonaları](https://tr.wikipedia.org/wiki/D%C3%BCnya_Artistik_Patinaj_%C5%9Eampiyonalar%C4%B1) — Dünya Artistik Patinaj Şampiyonaları 1896 yılından beri düzenlenen şampiyona.
+- [Kış Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/K%C4%B1%C5%9F_Olimpiyat_Oyunlar%C4%B1) — Kış Olimpiyatları, Uluslararası Olimpiyat Komitesi (UOK) tarafından organize edilen ve 4 yılda bir önceden seçilen bir şehirde yapılan spor oyunları organizasyonudur.
+- [Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1) — Olimpiyat Oyunları veya kısaca Olimpiyatlar, Yaz ve Kış Olimpiyat Oyunları olmak üzere iki ayrı kategoride, dört yılda bir düzenlenen uluslararası çok sporlu etkinlik.
+- [Uluslararası Paten Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Paten_Birli%C4%9Fi) — Uluslararası Buz Pateni Federasyonu (kısaca ISU) buz pateni disiplinleri olan artistik buz pateni, senkronize kayma, sürat pateni ve kısa kulvar sürat pateninde uluslararası yönetim organıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Buz_dans%C4%B1) · CC BY-SA 4.0 — Görsel: Hans Peters for Anefo · CC BY-SA 3.0 nl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minenkov_and_Moiseeva_1976.jpg)*
 
@@ -66,7 +72,13 @@ Olimpiyatlar düzeyinde yarışmalar Buz Dansı, Çiftler, Tekler disiplinlerind
 
 **Maddenin ana başlıkları:** Disiplinler · Temel teknik elemanlar · Puanlama Sistemi
 
-**Komşu kavramlar:** [Buz](https://tr.wikipedia.org/wiki/Buz) · [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) · [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) · [Dans](https://tr.wikipedia.org/wiki/Dans) · [Uluslararası Paten Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Paten_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Buz](https://tr.wikipedia.org/wiki/Buz) — Buz, suyun donmuş haline verilen addır. Oda koşullarında 0 °C ve altında bulunur.
+- [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) — Buz pateni, buz zeminde altı kızaklı patenle kayarak yapılan, estetik yönü de bulunan spordur.
+- [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) — Müzik, insanın doğaya eklediği uyumlu seslerdir.
+- [Dans](https://tr.wikipedia.org/wiki/Dans) — Dans (Fransızca: danse) ya da raks (Arapça: رَقْص), tüm vücudun bir müzik ritmi eşliğinde estetikle birlikte çalıştırılabildiği bir gelenek, sanat, bir tedavi şekli veya sadece bir ifade şekli olabilir.
+- [Uluslararası Paten Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Paten_Birli%C4%9Fi) — Uluslararası Buz Pateni Federasyonu (kısaca ISU) buz pateni disiplinleri olan artistik buz pateni, senkronize kayma, sürat pateni ve kısa kulvar sürat pateninde uluslararası yönetim organıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Artistik_buz_pateni) · CC BY-SA 4.0 — Görsel: Caroline Paré · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabelle_Delobel_%26_Olivier_Schoenfelder_EX_Lift_-_2007_Europeans.jpg)*
 
@@ -80,7 +92,13 @@ Buz pateni pisti ya da buz pisti, insanların kış sporları veya buz pateni ya
 
 Yaygın kullanım olarak doğal ve suni olmak üzere iki tür buz pateni pisti bulunmaktadır. Doğal buz pistlerinde, pistin tabanında bulunan su, yine bu tabanın altında bulunan soğuk hava üreten cihazlar ile ortam sıcaklığı düşürülerek soğutulur ve dondurulur. Suni buz pateni pistlerinde ise su yerine mekanik olarak donmuş veya sudan daha çabuk donan kimyasallar kullanılır.
 
-**Komşu kavramlar:** [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) · [Bandy](https://tr.wikipedia.org/wiki/Bandy) · [Buz hokeyi](https://tr.wikipedia.org/wiki/Buz_hokeyi) · [Sürat pateni](https://tr.wikipedia.org/wiki/S%C3%BCrat_pateni) · [Artistik patinaj](https://tr.wikipedia.org/wiki/Artistik_patinaj)
+**Komşu kavramlar:**
+
+- [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) — Buz pateni, buz zeminde altı kızaklı patenle kayarak yapılan, estetik yönü de bulunan spordur.
+- [Bandy](https://tr.wikipedia.org/wiki/Bandy) — Bandy, on birer oyuncudan oluşan 45 dakikalık 2 yarı boyunca küçük bir topu karşı kaleye sokmaya dayanan spordur.
+- [Buz hokeyi](https://tr.wikipedia.org/wiki/Buz_hokeyi) — Buz hokeyi, buzun üzerinde iki takımla oynanan bir hokey sporu veya oyundur.
+- [Sürat pateni](https://tr.wikipedia.org/wiki/S%C3%BCrat_pateni) — Sürat pateni; oval, buzdan bir pistte, viraj ve düzlüklerde ritmik kayma biçiminde sergilenen bir spordur.
+- [Artistik patinaj](https://tr.wikipedia.org/wiki/Artistik_patinaj) — Artistik buz pateni bireysel, çift ya da grup olarak buz üstünde dönüş, atlayış, kaldırış, adım dizisi gibi hareketlerin yapıldığı bir buz pateni sporudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Buz_pateni_pisti) · CC BY-SA 4.0 — Görsel: Bruin from Columbus, Ohio, U.S.A. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rockefeller-ice.jpg)*
 
@@ -92,7 +110,10 @@ Yaygın kullanım olarak doğal ve suni olmak üzere iki tür buz pateni pisti b
 
 Figür pateni, artistik patenciler tarafından kullanılan bir buz pateni türüdür. Patenler, bir bot ve botun tabanına vidalarla tutturulmuş bir bıçaktan oluşur. Eğlence patencileri için ucuz setler mevcuttur, ancak çoğu patenci bot ve bıçakları ayrı olarak satın alır ve bıçakları profesyonel bir paten teknisyeni tarafından monte edilir.
 
-**Komşu kavramlar:** [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) · [Artistik buz pateni](https://tr.wikipedia.org/wiki/Artistik_buz_pateni)
+**Komşu kavramlar:**
+
+- [Buz pateni](https://tr.wikipedia.org/wiki/Buz_pateni) — Buz pateni, buz zeminde altı kızaklı patenle kayarak yapılan, estetik yönü de bulunan spordur.
+- [Artistik buz pateni](https://tr.wikipedia.org/wiki/Artistik_buz_pateni) — Artistik buz pateni bireysel, çift ya da grup olarak buz üstünde dönüş, atlayış, kaldırış, adım dizisi gibi hareketlerin yapıldığı bir buz pateni sporudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fig%C3%BCr_pateni) · CC BY-SA 4.0 — Görsel: en:User:Dr.frog · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Figure-skates-1.jpg)*
 

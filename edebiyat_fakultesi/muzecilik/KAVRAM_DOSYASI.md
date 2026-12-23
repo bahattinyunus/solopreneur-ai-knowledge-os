@@ -50,7 +50,13 @@ Müze ziyaretçileri, sergilenen nesnelerin anlam ve önemi konusunda müze rehb
 
 **Maddenin ana başlıkları:** Müze tanımları · Kelimenin kökeni · Tarihçe · Müzelerin işlevleri · Müzecilik · Müze türleri
 
-**Komşu kavramlar:** [Somut olmayan kültürel miras](https://tr.wikipedia.org/wiki/Somut_olmayan_k%C3%BClt%C3%BCrel_miras) · [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) · [Eksponat](https://tr.wikipedia.org/wiki/Eksponat) · [Ekspozisyon](https://tr.wikipedia.org/wiki/Ekspozisyon) · [Eşya](https://tr.wikipedia.org/wiki/E%C5%9Fya)
+**Komşu kavramlar:**
+
+- [Somut olmayan kültürel miras](https://tr.wikipedia.org/wiki/Somut_olmayan_k%C3%BClt%C3%BCrel_miras) — Somut olmayan kültürel miras veya yaşayan kültürel miras, bir topluluğun veya bireyin kendi kültürel mirasının bir parçası olarak gördüğü her türlü bilgi, beceri, uygulama, ifade ve bunlarla ilişkili araç, gereç ve…
+- [Kültür](https://tr.wikipedia.org/wiki/K%C3%BClt%C3%BCr) — Kültür veya ekin, toplumların kendilerine özgü olan ve gelecek nesillere aktardıkları maddi veya manevi her şeydir.
+- [Eksponat](https://tr.wikipedia.org/wiki/Eksponat) — Eksponat (Latince: exponatus – sergilenmiş, sunulmuş), müzelerde, sergilerde, fuarlarda veya diğer halka açık yerlerde halkın beğenisine sunulmak üzere özel olarak yerleştirilmiş, maddi veya manevi değeri olan bir…
+- [Ekspozisyon](https://tr.wikipedia.org/wiki/Ekspozisyon) — Ekspozisyon (sergi) — sanat eserlerinin "gösterilmesi" süreci.
+- [Eşya](https://tr.wikipedia.org/wiki/E%C5%9Fya) — Nesne ile şu maddeler kastedilmiş olabilir:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCze) · CC BY-SA 4.0 — Görsel: LuisCG11 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg)*
 
@@ -66,7 +72,13 @@ Sadece içeriğiyle değil, içine kurulmuş olduğu tarihî yapıyla da oldukç
 
 **Maddenin ana başlıkları:** Tarihçe · Bölümleri · Koleksiyon · Uydu müzeler · Tartışmalar
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [Paris](https://tr.wikipedia.org/wiki/Paris) · [Sen Nehri](https://tr.wikipedia.org/wiki/Sen_Nehri) · [II. Philippe](https://tr.wikipedia.org/wiki/II._Philippe)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
+- [Sen Nehri](https://tr.wikipedia.org/wiki/Sen_Nehri) — Sen Nehri, (Fransızca: La Seine) kuzeybatı Fransa'da önemli bir akarsu.
+- [II. Philippe](https://tr.wikipedia.org/wiki/II._Philippe) — II. Philippe Augustus (Fransızca: Philippe Auguste; 21 Ağustos 1165 – 14 Temmuz 1223), 1180 yılından ölümüne kadar Fransa Kralı idi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Louvre_M%C3%BCzesi) · CC BY-SA 4.0 — Görsel: Benh LIEU SONG (Flickr) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg)*
 
@@ -80,7 +92,13 @@ Müzeoloji veya müzebilim, müzelerin düzenlenmesi, barındırdıkları eserle
 
 Müzelerdeki eserlerin korunması ve sergilenmesinde akıl ve bilimin temel alınması amaçlayan ilk araştırmalar Fransa'da XVII. yy. sonunda Angiviller kontunun önclüğünde başlamıştır. Louvre'deki Büyük Galeri'de bulunan krallık koleksiyonun eserlerini halka sunulması isteniyordu. Devrim sonrasında ortam müzebilim konusundaki çalışmalara olumlu etki yapmıştır. Bu çalışmalar İmparatorluk döneminde gelişmiştir ve daha sonra Avrupa'ya yayılmıştır. Napeleon Müzesi yöneticisi Vivant Denon bu çalışmaları birleştirerek eşgüdüm sağlamıştır. XIX. yüzyılın ikinci yarısında ise müzebilim konusundaki en kapsamlı araştırmalar Almanya'da yapılmıştır. Berlin Müzeleri müdürlüğü görevinde bulunan ve 1903 yılında Kaiser Friedrich Museum'u kuran Wilhelm von Bode yapılan araştırmaları daha da hızlandırmıştır. 19. yüzyılın sonları ile 20. yüzyılın başlarında Amerika'da yeni müzelerin inşa edilmesi sonucunda yapılan araştırmalar belirli bir teknik sisteme oturtuldu. Müzebilim konusundaki araştırma ve yöntemlerde birliktelik sağlanması I. Dünya Savaşı sonrasında kurulan Uluslararası Müzeler Dairesi'nce gerçekleştirildi. Bu daire Milletler Cemiyeti'nden doğmuş olan Entelektüel İşbirliği Enstitüsü'ne bağlı olarak faaliyet gösteriyordu ve Fransızca olarak Mouseion adlı bir uzmanlık dergisi çıkarmaktaydı. II. Dünya Savaşı'ndan sonra ise müzelerdeki profesyonel insanları bir araya getiren İnternational Council of Museum (İCOM) adlı bir dernek kurulmuştur. UNESCO tarafından da tanınan bu dernek ilk toplantısını Paris'te yapmıştır.
 
-**Komşu kavramlar:** [Müze](https://tr.wikipedia.org/wiki/M%C3%BCze) · [Wilhelm von Bode](https://tr.wikipedia.org/wiki/Wilhelm_von_Bode) · [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) · [Milletler Cemiyeti](https://tr.wikipedia.org/wiki/Milletler_Cemiyeti) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Müze](https://tr.wikipedia.org/wiki/M%C3%BCze) — Müze, somut ve somut olmayan kültürel mirası araştıran, ilgili nesneleri toplayan, muhafaza edip sergileyen kurumlar ve sergileme mekanlarıdır.
+- [Wilhelm von Bode](https://tr.wikipedia.org/wiki/Wilhelm_von_Bode) — Wilhelm von Bode (10 Aralık 1845, Calvörde - 1 Mart 1929 Berlin), Alman sanat tarihçisi ve müzecidir.
+- [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) — I. Dünya Savaşı, 28 Temmuz 1914 tarihinde başlayıp 11 Kasım 1918 tarihinde sona eren Avrupa merkezli küresel bir savaştır.
+- [Milletler Cemiyeti](https://tr.wikipedia.org/wiki/Milletler_Cemiyeti) — Milletler Cemiyeti (Cemiyet-i Akvam olarak da bilinir), günümüzdeki Birleşmiş Milletler'in temeli sayılabilecek bir organizasyondu.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCzeoloji) · CC BY-SA 4.0 — Görsel: Xicotencatl · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Museum_of_Anthropology_at_UBC_11.JPG)*
 
@@ -98,7 +116,10 @@ British Museum, hekim ve doğabilimci Sir Hans Sloane'un (1660-1753) biriktirdi�
 
 **Maddenin ana başlıkları:** Kuruluşu · Koleksiyonlar
 
-**Komşu kavramlar:** [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) · [Londra](https://tr.wikipedia.org/wiki/Londra)
+**Komşu kavramlar:**
+
+- [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) — İngiltere (İngilizce: England İngilizce telaffuz: [ˈɪŋɡlənd] ( dinle)), Birleşik Krallık'ı meydana getiren dört ülkeden biridir.
+- [Londra](https://tr.wikipedia.org/wiki/Londra) — Londra, İngiltere'nin ve Birleşik Krallık'ın başkenti ve en büyük şehridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/British_Museum) · CC BY-SA 4.0 — Görsel: Ham · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG)*
 

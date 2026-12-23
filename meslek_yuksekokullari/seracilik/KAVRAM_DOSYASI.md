@@ -46,7 +46,13 @@ Ilıman iklimin hüküm sürdüğü yerlerde sebze ve meyve yetiştiriciliği, g
 
 **Maddenin ana başlıkları:** Seraların faydaları · Seralarda sağlanan yapay koşullar · Sera çeşitleri
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) · [Materyal](https://tr.wikipedia.org/wiki/Materyal)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) — Cam elyafı (fiberglas), çok ince cam telciklerinden üretilen bir maddedir.
+- [Materyal](https://tr.wikipedia.org/wiki/Materyal) — Malzeme, kullanılabilir cisimler yapmak amacı ile doğal veya yapay olarak kullanılan her türlü maddelere "malzeme" denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sera) · CC BY-SA 4.0 — Görsel: User:Владимир Иванов · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg)*
 
@@ -72,7 +78,13 @@ Her ortam için başlıca iki çeşit vardır: alttan sulama ve üstten sulama. 
 
 **Maddenin ana başlıkları:** Avantajları [kaynak belirtilmeli] · Teknikler · Aeroponik
 
-**Komşu kavramlar:** [Besin](https://tr.wikipedia.org/wiki/Besin) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Hidrokültür](https://tr.wikipedia.org/wiki/Hidrok%C3%BClt%C3%BCr) · [Perlit](https://tr.wikipedia.org/wiki/Perlit) · [Çakıl](https://tr.wikipedia.org/wiki/%C3%87ak%C4%B1l)
+**Komşu kavramlar:**
+
+- [Besin](https://tr.wikipedia.org/wiki/Besin) — Besin ya da gıda, yaşamı sürdürmek için gereksinim duyulan inorganik ve organik kimyasal maddeleri topluca belirten terim.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Hidrokültür](https://tr.wikipedia.org/wiki/Hidrok%C3%BClt%C3%BCr) — Hidrokültür, bir su ortamıdır. Bitki besin maddeleri su ile dağıtılır. "Hidro" kelimesi adını ὕδωρ (hudōr) anlamındaki su kelimesinden alır.
+- [Perlit](https://tr.wikipedia.org/wiki/Perlit) — Perlit, petrografide soğumaya bağlı olarak meydana gelen uzamanın, gözle veya mikroskopla görülebilecek konsantrik yapı ya da kırılmasının meydana getirdiği özel bir volkanik camsı kayaç türünü ifade eder.
+- [Çakıl](https://tr.wikipedia.org/wiki/%C3%87ak%C4%B1l) — Çakıl taşı ya da çakıl, deniz kıyılarında ve derelerde suyun aşındırması sonucu sivrilikleri kaybolmuş, yuvarlak biçimindeki ufak bir taş türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hidroponik) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hydroponic_onions,_NASA_--_17_June_2004.jpg)*
 
@@ -90,7 +102,13 @@ ABD'de 1893 yılında mahkeme sebzelerle birlikte saklanıp yenildiğinden onu s
 
 **Maddenin ana başlıkları:** Morfolojik özellikleri · Tarihçe · Üretim · Türkiye'de çeşitleri · Resimler
 
-**Komşu kavramlar:** [Solanum](https://tr.wikipedia.org/wiki/Solanum) · [Patlıcangiller](https://tr.wikipedia.org/wiki/Patl%C4%B1cangiller) · [Solanaceae](https://tr.wikipedia.org/wiki/Solanaceae) · [Orta Amerika](https://tr.wikipedia.org/wiki/Orta_Amerika) · [Bitki](https://tr.wikipedia.org/wiki/Bitki)
+**Komşu kavramlar:**
+
+- [Solanum](https://tr.wikipedia.org/wiki/Solanum) — Solanum, Solanaceae familyasına bağlı bir bitki cinsidir.
+- [Patlıcangiller](https://tr.wikipedia.org/wiki/Patl%C4%B1cangiller) — Patlıcangiller (Latince: Solanaceae), Solanales takımına bağlı bir bitki familyasıdır.
+- [Solanaceae](https://tr.wikipedia.org/wiki/Solanaceae) — Patlıcangiller (Latince: Solanaceae), Solanales takımına bağlı bir bitki familyasıdır.
+- [Orta Amerika](https://tr.wikipedia.org/wiki/Orta_Amerika) — Orta Amerika, Kuzey Amerika kıtasının güneyinde yer alan bir bölgedir.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Domates) · CC BY-SA 4.0 — Görsel: Softeis · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tomato_je.jpg)*
 
@@ -108,7 +126,13 @@ Polytunnels can be used to provide a higher temperature and/or humidity than tha
 
 **Maddenin ana başlıkları:** Usage · Development
 
-**Komşu kavramlar:** [Greenhouse](https://en.wikipedia.org/wiki/Greenhouse) · [Polyethylene](https://en.wikipedia.org/wiki/Polyethylene) · [Solar radiation](https://en.wikipedia.org/wiki/Solar_radiation) · [Temperature](https://en.wikipedia.org/wiki/Temperature) · [Humidity](https://en.wikipedia.org/wiki/Humidity)
+**Komşu kavramlar:**
+
+- [Greenhouse](https://en.wikipedia.org/wiki/Greenhouse) — In horticulture, a greenhouse a structure designed to regulate the temperature and humidity of the environment inside it with a view to growing plants
+- [Polyethylene](https://en.wikipedia.org/wiki/Polyethylene) — Polyethylene or polythene (abbreviated PE; IUPAC name polyethene or poly(methylene)) is the most commonly produced plastic.
+- [Solar radiation](https://en.wikipedia.org/wiki/Solar_radiation) — Sunlight is the portion of the electromagnetic radiation which is emitted by the Sun (i.e. solar radiation) and received by the Earth, in particular the visible light perceptible to the human eye as well as invisible…
+- [Temperature](https://en.wikipedia.org/wiki/Temperature) — In classical thermodynamics and kinetic theory, temperature is a macroscopic state variable which reflects the average kinetic energy of the particles in a system, providing a quantitative measure of how energy is…
+- [Humidity](https://en.wikipedia.org/wiki/Humidity) — Humidity is the concentration of water vapor present in the air.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Polytunnel) · CC BY-SA 4.0 — Görsel: Val Vannet · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Polytunnel_Balhungie.jpg)*
 

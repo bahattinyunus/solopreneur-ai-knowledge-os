@@ -48,7 +48,13 @@ Bir bölge hastanesi, yoğun bakım için birçok yatağı ve uzun süreli bakı
 
 **Maddenin ana başlıkları:** İlk hastaneler · Mimari · Hastane türleri · Hastane ve teknoloji
 
-**Komşu kavramlar:** [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) · [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2)
+**Komşu kavramlar:**
+
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) — Acil sağlık hizmetleri, ciddi hastalık ve yaralanmalar için hastane öncesi acil tedavi ve stabilizasyon ve kesin bakıma nakil sağlayan acil servislerdir.
+- [Sağlık hizmetleri](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) — Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Dârüşşifâ](https://tr.wikipedia.org/wiki/D%C3%A2r%C3%BC%C5%9F%C5%9Fif%C3%A2) — Darüşşifa; kökeni arapça dilinden gelmektedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hastane) · CC BY-SA 4.0 — Görsel: H501zalc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg)*
 
@@ -64,7 +70,13 @@ Sağlık hizmetlerine erişim, sosyal ve ekonomik koşulların yanı sıra sağl
 
 **Maddenin ana başlıkları:** Erişim · İlgili sektörler
 
-**Komşu kavramlar:** [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Sağlık hizmeti](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmeti) · [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Diş hekimliği](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
+- [Sağlık hizmeti](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmeti) — Sağlık, sağlık hizmetleri veya sağlık hizmeti, insanlarda hastalık, rahatsızlık, yaralanma ve diğer fiziksel ve zihinsel bozuklukların önlenmesi, teşhisi, tedavisi yoluyla sağlığın korunması veya iyileştirilmesidir.
+- [Hastalık](https://tr.wikipedia.org/wiki/Hastal%C4%B1k) — Hastalık, bir organizmanın tamamının veya bir kısmının yapısını veya işlevini olumsuz yönde etkileyen ve hemen herhangi bir dış yaralanmaya bağlı olmayan belirli bir anormal durumdur.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Diş hekimliği](https://tr.wikipedia.org/wiki/Di%C5%9F_hekimli%C4%9Fi) — Diş hekimliği ağız boşluğunun dentisyonu ve oral mukozasının yanı sıra başta maksillofasiyal (çene ve yüze ait) bölge olmak üzere çevresindeki ve ilişkili dokuların ve yapıların hastalıklarını, rahatsızlıklarını ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_hizmetleri) · CC BY-SA 4.0 — Görsel: Infographic: Our World in DataData: World Health Organization (Global… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physicians-per-1000-people.svg)*
 
@@ -84,7 +96,13 @@ Kliniklerde genel olarak sorumlu asistan doktor, hemşireler, hasta bakıcılar,
 
 **Maddenin ana başlıkları:** Etimoloji · Poliklinik
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Poliklinik](https://tr.wikipedia.org/wiki/Poliklinik)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Sağlık](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k) — Yaygın kullanımda ve tıpta sağlık, Dünya Sağlık Örgütüne göre, "yalnızca hastalık ve sakatlığın olmaması değil, fiziksel, zihinsel ve sosyal açıdan tam bir iyilik halidir". Zaman içinde farklı amaçlar için çeşitli…
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Hastane](https://tr.wikipedia.org/wiki/Hastane) — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu.
+- [Poliklinik](https://tr.wikipedia.org/wiki/Poliklinik) — Ayakta tedavi edilme yeri veya poliklinik, tedavi için hastaneyi ziyaret eden ve sağlık sorunları olan insanlar için bir klinik ve hastane bölümünün bir parçasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Klinik) · CC BY-SA 4.0 — Görsel: Wiesław Z. · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legionowo,_Poliklinika_Wojskowa_-_fotopolska.eu_(343207).jpg)*
 
@@ -100,7 +118,13 @@ Sağlık sigortası sistemleri ülkeden ülkeye farklı finansman modelleri üze
 
 **Maddenin ana başlıkları:** Finansman modelleri
 
-**Komşu kavramlar:** [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) · [Halk sağlığı](https://tr.wikipedia.org/wiki/Halk_sa%C4%9Fl%C4%B1%C4%9F%C4%B1) · [Reçete](https://tr.wikipedia.org/wiki/Re%C3%A7ete) · [Klinik](https://tr.wikipedia.org/wiki/Klinik) · [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi)
+**Komşu kavramlar:**
+
+- [Sigorta](https://tr.wikipedia.org/wiki/Sigorta) — Sigorta, risklerin gerçekleşmesi sonucu doğabilecek zararları gidermek için kullanılan mali araçtır.
+- [Halk sağlığı](https://tr.wikipedia.org/wiki/Halk_sa%C4%9Fl%C4%B1%C4%9F%C4%B1) — Halk sağlığı, toplumun, kuruluşların, toplulukların ve bireylerin organize çabaları ile bilinçli seçimleri sonucunda hastalıkların önlenmesini, yaşam süresinin uzatılmasını ve yaşam kalitesinin artırılmasını amaçlayan;…
+- [Reçete](https://tr.wikipedia.org/wiki/Re%C3%A7ete) — Reçete, doktor, diş hekimi veya veteriner hekim tarafından tedavi amaçlı yazılan ve üzerinde hastaya tavsiye edilen ya da uygun görülen ilaç isimleri yazılı olduğu belgedir.
+- [Klinik](https://tr.wikipedia.org/wiki/Klinik) — Klinik (İngilizce: Clinic), sağlık için kurulan küçük hastanedir.
+- [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_sigortas%C4%B1) · CC BY-SA 4.0 — Görsel: Infographic: Our World in DataData: Council of Economic Advisers and… · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Percentage-of-persons-without-health-insurance-coverage-us.svg)*
 

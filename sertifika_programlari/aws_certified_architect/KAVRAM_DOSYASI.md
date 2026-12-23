@@ -45,7 +45,13 @@ Bilgisayar kuramcıları tarafından İnternet'in geleceğinin bulut bilişimden
 
 **Maddenin ana başlıkları:** Genel değerlendirme · Tarihçe · Benzer sistemler ve kavramlar · Özellikler · Hizmet modelleri · Bulut istemcileri · Yerleştirme modelleri · Mimari
 
-**Komşu kavramlar:** [Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [TTNET](https://tr.wikipedia.org/wiki/TTNET)
+**Komşu kavramlar:**
+
+- [Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim) — Bilişim, bilişim bilimi ya da bilgisayar bilimi, bilgi ve hesaplamanın kuramsal temellerini ve bunların bilgisayar sistemlerinde uygulanabilmeleri sağlayan pratik teknikleri araştıran bir yapısal bilim dalıdır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [TTNET](https://tr.wikipedia.org/wiki/TTNET) — TTNET, Türkiye'de internet sağlayıcısı iletişim ve teknoloji şirketi olarak 26 Nisan 2006 tarihinde Türk Telekom Grubunun bir üyesi olarak kurulmuştur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim) · CC BY-SA 4.0 — Görsel: Sam Johnston · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cloud_computing.svg)*
 
@@ -61,7 +67,13 @@ AWS teknolojisi, dünya genelindeki sunucu çiftliklerinde uygulanır ve Amazon 
 
 Amazon, AWS'yi abonelere gerçek bir fiziksel sunucu grubu oluşturmaktan daha hızlı ve daha ucuz bir şekilde büyük ölçekli bilgi işlem kapasitesi elde etmenin bir yolu olarak pazarlamaktadır. Tüm hizmetler kullanıma göre faturalandırılır, ancak her hizmet kullanımı çeşitli şekillerde ölçer. Synergy Group'a göre, 2025 yılının 2. çeyreği itibarıyla AWS tüm bulutların (IaaS, PaaS) %30'una sahipken, diğer iki rakibi olan Microsoft Azure, Google Cloud ve sırasıyla %20 ve %13'üne sahiptir.
 
-**Komşu kavramlar:** [Bulut bilişim](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim) · [Yan kuruluş](https://tr.wikipedia.org/wiki/Yan_kurulu%C5%9F) · [Kuzey Amerika](https://tr.wikipedia.org/wiki/Kuzey_Amerika) · [Microsoft Azure](https://tr.wikipedia.org/wiki/Microsoft_Azure) · [Google Cloud](https://tr.wikipedia.org/wiki/Google_Cloud)
+**Komşu kavramlar:**
+
+- [Bulut bilişim](https://tr.wikipedia.org/wiki/Bulut_bili%C5%9Fim) — Bulut bilişim (İngilizce: cloud computing), bilgisayarlar ve diğer cihazlar için, istendiği zaman kullanılabilen ve kullanıcılar arasında paylaşılan bilgisayar kaynakları sağlayan, internet tabanlı bilişim…
+- [Yan kuruluş](https://tr.wikipedia.org/wiki/Yan_kurulu%C5%9F) — Alt şirket, başka bir şirkete ait veya bu şirket tarafından yönetilen bir şirket veya kuruluştur.
+- [Kuzey Amerika](https://tr.wikipedia.org/wiki/Kuzey_Amerika) — Kuzey Amerika, kuzey yarım kürede bulunan, kuzeyde Arktik Okyanusu, doğuda Atlas Okyanusu, güneyde Karayip Denizi ve kuzeybatıda Büyük Okyanus ile çevrili olan kıtadır.
+- [Microsoft Azure](https://tr.wikipedia.org/wiki/Microsoft_Azure) — Microsoft Azure (daha önce bilinen adıyla Windows Azure) hem açık çevre ortamlarından hem de İnternet'ten (kendisi açık çevre için hazır hâle getirilmeyen platform olsa da) tüketilebilen çok çeşitli İnternet hizmetini…
+- [Google Cloud](https://tr.wikipedia.org/wiki/Google_Cloud) — Google Cloud, Google firmasının Google arama motoru ve Youtube gibi sitelerin de kullandığı sunucu altyapı hizmetlerini son kullanıcıya sunduğu bir bulut bilgi platformudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Amazon_Web_Services) · CC BY-SA 4.0 — Görsel: Amazon.com, Inc. and Koto · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg)*
 
@@ -77,7 +89,13 @@ Veri merkezlerinde işlenen ve saklanan verinin önem derecesine göre elektrik,
 
 **Maddenin ana başlıkları:** Tarihçe · Veri Merkezi için Gereklilikler · Ağ Bağımsız Veri Merkezleri · Veri Merkezi Kullanılabilirlik Seviyeleri · Tasarımda Değerlendirilmesi Gereken Konular · Enerji Kullanımı · Ağ Altyapısı · Veri Merkezi Altyapı Yönetimi
 
-**Komşu kavramlar:** [Veri](https://tr.wikipedia.org/wiki/Veri) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) · [Veri ambarı](https://tr.wikipedia.org/wiki/Veri_ambar%C4%B1) · [Sunucu odası](https://tr.wikipedia.org/wiki/Sunucu_odas%C4%B1)
+**Komşu kavramlar:**
+
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) — Telekomünikasyon, birden fazla kişinin teknolojiyi kullanarak bilgi alışverişinde bulunmasına denir.
+- [Veri ambarı](https://tr.wikipedia.org/wiki/Veri_ambar%C4%B1) — Veri ambarı, ilişkili verilerin sorgulandığı ve analizlerinin yapılabildiği bir depodur.
+- [Sunucu odası](https://tr.wikipedia.org/wiki/Sunucu_odas%C4%B1) — Sunucu odası, bilgisayar sunucularının kesintisiz bir şekilde çalışması için ayrılmış ve genellikle klimalı olan bir odadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veri_merkezi) · CC BY-SA 4.0 — Görsel: Swilsonmc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg)*
 
@@ -97,7 +115,9 @@ Yük dengeleme genellikle bilgisayar grupları (computer cluster) arasındaki i�
 
 **Maddenin ana başlıkları:** İnternet servisleri
 
-**Komşu kavramlar:** [DNS](https://tr.wikipedia.org/wiki/DNS)
+**Komşu kavramlar:**
+
+- [DNS](https://tr.wikipedia.org/wiki/DNS) — DNS (İngilizce: Domain Name System, Türkçe: Alan Adı Sistemi), internet uzayını bölümlemeye, bölümleri adlandırmaya ve bölümler arası iletişimi organize etmeye yarayan, bilgisayar, servis, internet veya özel bir ağa…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%BCk_dengeleme) · CC BY-SA 4.0 — Görsel: ^demon · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Elasticsearch_Cluster_August_2014.png)*
 

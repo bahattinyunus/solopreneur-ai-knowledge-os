@@ -40,7 +40,13 @@ flowchart LR
 
 İç tasarım bir binanın, mekânın içini güzelleştirme ve tasarım yapma sanatıdır. Mimari, otomotiv endüstrisi ve birçok alanlarla ilişkilidir. Dış tasarımda olduğu gibi iç tasarımda da pek çok farklı tarz bulunuyor. Avangart, art deco, ampir üslup, Art Nouveau, postmodernist, klasisizm, yüksek teknoloji, fütürist gibi tarzlar yaygındır.
 
-**Komşu kavramlar:** [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [Mekân](https://tr.wikipedia.org/wiki/Mek%C3%A2n) · [Mimari](https://tr.wikipedia.org/wiki/Mimari) · [Otomotiv endüstrisi](https://tr.wikipedia.org/wiki/Otomotiv_end%C3%BCstrisi) · [Avangart](https://tr.wikipedia.org/wiki/Avangart)
+**Komşu kavramlar:**
+
+- [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) — Tasarım, bir nesne, süreç veya sistem için kavram veya öneridir.
+- [Mekân](https://tr.wikipedia.org/wiki/Mek%C3%A2n) — Mekân veya yer, çeşitli yaklaşımlarca farklı ele alınmakla beraber geniş bir çerçeve ile 'insanı çevreden belli bir ölçüde ayıran ve içinde eylemlerini sürdürmesine elverişli olan boşluk' ve 'sınırları gözlemci(ler)…
+- [Mimari](https://tr.wikipedia.org/wiki/Mimari) — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- [Otomotiv endüstrisi](https://tr.wikipedia.org/wiki/Otomotiv_end%C3%BCstrisi) — Otomotiv endüstrisi, terim anlamı olarak, motorlu taşıtları tasarlayan, geliştiren, üreten ve pazarlayan iş sektörüdür.
+- [Avangart](https://tr.wikipedia.org/wiki/Avangart) — Avangart (Fransızca: avant-garde), Fransızca askeri bir terim olan öncü birlik sözcüğünden gelir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_tasar%C4%B1m) · CC BY-SA 4.0 — Görsel: Dough4872 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg)*
 
@@ -60,7 +66,13 @@ Mekân tasarımının ilk aşamalarından, etütlerden, uygulamaların bitimine 
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · [Mekân](https://tr.wikipedia.org/wiki/Mek%C3%A2n) · [Estetik](https://tr.wikipedia.org/wiki/Estetik) · [Güzel sanatlar](https://tr.wikipedia.org/wiki/G%C3%BCzel_sanatlar) · [Bina](https://tr.wikipedia.org/wiki/Bina)
+**Komşu kavramlar:**
+
+- [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- [Mekân](https://tr.wikipedia.org/wiki/Mek%C3%A2n) — Mekân veya yer, çeşitli yaklaşımlarca farklı ele alınmakla beraber geniş bir çerçeve ile 'insanı çevreden belli bir ölçüde ayıran ve içinde eylemlerini sürdürmesine elverişli olan boşluk' ve 'sınırları gözlemci(ler)…
+- [Estetik](https://tr.wikipedia.org/wiki/Estetik) — Estetik, güzel duygu ya da bedii, güzelliği ve güzelliğin insan belleğindeki ve duygularındaki etkilerini konu olarak ele alan felsefe dalıdır.
+- [Güzel sanatlar](https://tr.wikipedia.org/wiki/G%C3%BCzel_sanatlar) — Güzel sanatlar, güzellik ve zevkle ilgilenen sanatlar için kullanılan bir ifadedir.
+- [Bina](https://tr.wikipedia.org/wiki/Bina) — Bina; içinde barınmak veya başka amaçlarla kullanmak üzere dayanıklı malzemelerden inşa edilen, kapalı ve genellikle çok bölmeli yapı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C3%A7_mimarl%C4%B1k) · CC BY-SA 4.0 — Görsel: Charles Rennie Mackintosh · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_Rennie_Mackintosh_-_Music_Room_1901.jpg)*
 
@@ -80,7 +92,13 @@ Dünyanın ilk taş ve toprak tan mobilyaları Çatal höyük' de bulumuştur. �
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihi · Yaşamdaki yeri · Mobilya mekanizmaları · Sürgülü mobilya mekanizmaları · Menteşeli mobilya mekanizması
 
-**Komşu kavramlar:** [Masa](https://tr.wikipedia.org/wiki/Masa) · [Sandalye](https://tr.wikipedia.org/wiki/Sandalye) · [Koltuk](https://tr.wikipedia.org/wiki/Koltuk) · [Dolap](https://tr.wikipedia.org/wiki/Dolap) · [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik)
+**Komşu kavramlar:**
+
+- [Masa](https://tr.wikipedia.org/wiki/Masa) — Masa, ayaklar veya bir destek üzerine oturtulmuş tabladan oluşan bir mobilyadır.
+- [Sandalye](https://tr.wikipedia.org/wiki/Sandalye) — Sandalye, üzerine oturmak için kullanılan bir eşyadır.
+- [Koltuk](https://tr.wikipedia.org/wiki/Koltuk) — Koltuk, insanların üzerine oturup rahatlaması ve yorgunluğunu dindirmesi, ayaklarını rahatlatması ve kollarını kolluklara koyarak sakinleşmesi için tasarlanmış bir eşyadır.
+- [Dolap](https://tr.wikipedia.org/wiki/Dolap) — Dolap, genellikle tahtadan yapılmış, bölme veya çekmelerine eşya konulan kapaklı mobilya.
+- [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mobilya) · CC BY-SA 4.0 — Görsel: Artist Unknown · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:8th_Century_BCE_Assyrian_Plaque_from_Fort_Shalmaneser._in_Nimrud.jpg)*
 
@@ -102,7 +120,13 @@ The Professional Lighting and Sound Association (PLASA) focuses on the event and
 
 **Maddenin ana başlıkları:** Architectural lighting · Set, stage, and theatrical lighting
 
-**Komşu kavramlar:** [Illuminance](https://en.wikipedia.org/wiki/Illuminance) · [Architectural lighting design](https://en.wikipedia.org/wiki/Architectural_lighting_design) · [Stage lighting](https://en.wikipedia.org/wiki/Stage_lighting) · [International Association of Lighting Designers](https://en.wikipedia.org/wiki/International_Association_of_Lighting_Designers) · [Professional Lighting and Sound Association](https://en.wikipedia.org/wiki/Professional_Lighting_and_Sound_Association)
+**Komşu kavramlar:**
+
+- [Illuminance](https://en.wikipedia.org/wiki/Illuminance) — In photometry, illuminance is the total luminous flux incident on a surface, per unit area.
+- [Architectural lighting design](https://en.wikipedia.org/wiki/Architectural_lighting_design) — Architectural lighting design is a field of work or study concerned with the design of lighting systems within the built environment, both interior and exterior.
+- [Stage lighting](https://en.wikipedia.org/wiki/Stage_lighting) — Stage lighting is the craft of lighting as it applies to the production of theater, dance, opera, and other performing arts.
+- [International Association of Lighting Designers](https://en.wikipedia.org/wiki/International_Association_of_Lighting_Designers) — The International Association of Lighting Designers (IALD) is a learned society of architectural lighting designers founded in 1969 and based in Chicago.
+- [Professional Lighting and Sound Association](https://en.wikipedia.org/wiki/Professional_Lighting_and_Sound_Association) — The Professional Lighting and Sound Association (PLASA) is a trade association headquartered in Eastbourne, United Kingdom.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Lighting_design) · CC BY-SA 4.0 — Görsel: Rossi101 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sangshad_inside.jpg)*
 

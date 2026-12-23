@@ -48,7 +48,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Çin karakterinin tarihsel gelişimi · Zamirler
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Japonca](https://tr.wikipedia.org/wiki/Japonca) · [Kore](https://tr.wikipedia.org/wiki/Kore) · [Korece](https://tr.wikipedia.org/wiki/Korece)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Japonca](https://tr.wikipedia.org/wiki/Japonca) — Japonca (日本語, Nihongo), Japonlar tarafından konuşulan Japon dil ailesine bağlı bir dildir.
+- [Kore](https://tr.wikipedia.org/wiki/Kore) — Kore, Doğu Asya'da bir bölge. 1945'ten beri iki ayrı bağımsız devlete bölünmüş durumdadır: Kuzey Kore (resmen "Kore Demokratik Halk Cumhuriyeti") ve Güney Kore (resmen "Kore Cumhuriyeti").
+- [Korece](https://tr.wikipedia.org/wiki/Korece) — Korece (Güney Kore: 한국어/韓國語 hangukô; Kuzey Kore: 조선말/朝鮮말 çosônmal), Kore yarımadasında ve komşusu Çin'e bağlı Yanbian Kore Özerk İli'nde yaygın olarak kullanılan bir Kore dili.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_karakterleri) · CC BY-SA 4.0 — Görsel: User:Kjoonlee, User:Tomchen1989 · APL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanzi.svg)*
 
@@ -60,7 +66,13 @@ flowchart LR
 
 Çin kaligrafisi (Çince: 書法; pinyin: shūfǎ), Çince karakterlerin tamamen görsel sanatı ve edebi anlamın yorumunu birleştiren bir sanat formu olarak yazılmasıdır. Çin kaligrafisi, Çin'de yaygın olarak uygulandı ve genellikle Doğu Asya'da yüksek itibar gördü. Kaligrafi, eski Çin edebiyatçılarının en çok aranan dört beceri ve hobisinden biri olarak kabul edilir. Bu gelenekte çeşitli hat üsluplarının bazı genel standartlaştırmaları vardır. Çin kaligrafisi ile lavi birbiriyle yakından ilişkili olup benzer araçlar ve teknikler kullanılarak gerçekleştirilirler ve uzun bir ortak sanat geçmişine sahiptirler. Çin ressamlığı ve kaligrafisinin ayırt edici özellikleri arasında dinamik yaşamla yüklü harekete yapılan vurgu yer almaktadır. Stanley-Baker'a göre, "Kaligrafi, ipek veya kağıt üzerinde izler olarak kaydedilen, hareket halindeki enerjiyle deneyimlenen, ana bileşenlerini değiştiren uzayda zaman ve ritimle deneyimlenen saf yaşamdır." Kaligrafi ayrıca Çin'de mühür oymacılığı, süslü kağıt ağırlıkları ve mürekkep taşları da dahil olmak üzere birçok sanat türünün gelişmesine yol açmıştır.
 
-**Komşu kavramlar:** [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Görsel sanat](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanat) · [Doğu Asya](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Asya)
+**Komşu kavramlar:**
+
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Görsel sanat](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanat) — Görsel sanatlar göze hitap eden ürünler çıkaran sanatlardır.
+- [Doğu Asya](https://tr.wikipedia.org/wiki/Do%C4%9Fu_Asya) — Doğu Asya, Asya'nın jeokültürel bir bölgesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_kaligrafisi) · CC BY-SA 4.0 — Görsel: Wang Xianzhi（344–386） · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wang_Xianzhi_Imitation_by_Tang_Dynasty.jpg)*
 
@@ -80,7 +92,13 @@ Bazı bilim insanları kitabın döneminde dejenere Çin devletini hicvettiğini
 
 **Maddenin ana başlıkları:** Ana karakterler · Kaynakça ve notlar
 
-**Komşu kavramlar:** [Hanyu Pinyin](https://tr.wikipedia.org/wiki/Hanyu_Pinyin) · [Çin edebiyatı](https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1) · [1590'lar](https://tr.wikipedia.org/wiki/1590%27lar) · [Ming Hanedanlığı](https://tr.wikipedia.org/wiki/Ming_Hanedanl%C4%B1%C4%9F%C4%B1) · [Tang Hanedanlığı](https://tr.wikipedia.org/wiki/Tang_Hanedanl%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Hanyu Pinyin](https://tr.wikipedia.org/wiki/Hanyu_Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Çin edebiyatı](https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1) — Çin edebiyatı, hem geçmişte hem de günümüzde toplumun ve yaşamın yansıması olmanın yanı sıra tek başına bir siyasi meseledir.
+- [1590'lar](https://tr.wikipedia.org/wiki/1590%27lar) — 1590'lar, 1 Ocak 1590 günü başlayıp 31 Aralık 1599 günü sona eren onyıldır.
+- [Ming Hanedanlığı](https://tr.wikipedia.org/wiki/Ming_Hanedanl%C4%B1%C4%9F%C4%B1) — Míng Hanedanı (Çince: 明朝, Hanyu Pinyin: Míng Cháo), 1368-1644 yılları arasında Çin'e egemen olmuş hanedandır.
+- [Tang Hanedanlığı](https://tr.wikipedia.org/wiki/Tang_Hanedanl%C4%B1%C4%9F%C4%B1) — Tang Hanedanı (Çince: 唐朝; Pinyin: Tángcháo) (18 Haziran 618 - 4 Haziran 907), Sui Hanedanı'nın ardından Çin'e hüküm sürmüş hanedandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bat%C4%B1%27ya_Yolculuk) · CC BY-SA 4.0 — Görsel: AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xiyou.PNG)*
 
@@ -96,7 +114,13 @@ Zamanın geçmesiyle dilin değişmesi edebiyatı etkilemiştir. Sadece sözcük
 
 Bunun dışında Çin edebiyatı, başta Kore, Japonya ve Vietnam olmak üzere Çin'i çevreleyen farklı bölgeleri etkilemiştir. Aynı zamanda birçok çeşitli yabancı etki benimsemiştir. Li Bai gibi birçok önemli edebiyatçı Çin'in dışında dünyaya gelmiştir. Çin edebiyatındaki temel dürtüler özellikle hem İpek Yolu üzerinde karşılaştığı Batılı halklarla hem de güneydeki halklarla bulunduğu irtibatlarla bağlanabilir.
 
-**Komşu kavramlar:** [Çin felsefesi](https://tr.wikipedia.org/wiki/%C3%87in_felsefesi) · [Çin Hanedanı](https://tr.wikipedia.org/wiki/%C3%87in_Hanedan%C4%B1) · [Kore](https://tr.wikipedia.org/wiki/Kore) · [Japonya](https://tr.wikipedia.org/wiki/Japonya) · [Vietnam](https://tr.wikipedia.org/wiki/Vietnam)
+**Komşu kavramlar:**
+
+- [Çin felsefesi](https://tr.wikipedia.org/wiki/%C3%87in_felsefesi) — Çin felsefesi (Çince (basitleştirilmiş): 中国哲学; Çince (geleneksel): 中國哲學; pinyin: Zhōngguó zhéxué), İlkbahar ve Sonbahar Dönemi ile Savaşan Devletler Çağı'nda, düşünsel ve kültürel gelişmelerle karakterize edilen "Yüz…
+- [Çin Hanedanı](https://tr.wikipedia.org/wiki/%C3%87in_Hanedan%C4%B1) — Çin Hanedanı (Çince:秦朝, Pinyin: Qín Cháo), MÖ 221 - MÖ 206 yılları arasında Çin'i yönetmiş ilk hanedandır.
+- [Kore](https://tr.wikipedia.org/wiki/Kore) — Kore, Doğu Asya'da bir bölge. 1945'ten beri iki ayrı bağımsız devlete bölünmüş durumdadır: Kuzey Kore (resmen "Kore Demokratik Halk Cumhuriyeti") ve Güney Kore (resmen "Kore Cumhuriyeti").
+- [Japonya](https://tr.wikipedia.org/wiki/Japonya) — Japonya, Doğu Asya'da yer alan bir ada ülkesidir.
+- [Vietnam](https://tr.wikipedia.org/wiki/Vietnam) — Vietnam resmî adıyla Vietnam Sosyalist Cumhuriyeti, Güneydoğu Asya anakarasının doğu ucunda yer alan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_edebiyat%C4%B1) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LiBai-Kalligraphie.jpg)*
 

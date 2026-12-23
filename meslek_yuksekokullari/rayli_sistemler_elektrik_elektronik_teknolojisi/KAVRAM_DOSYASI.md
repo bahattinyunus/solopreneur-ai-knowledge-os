@@ -50,7 +50,11 @@ Basit katener sistemi, temas telinin doğrudan taşıyıcı tel tarafından dest
 
 **Maddenin ana başlıkları:** Yapısı · Çalışma prensibi · Kataner türleri · Rijit katener
 
-**Komşu kavramlar:** [Metro](https://tr.wikipedia.org/wiki/Metro) · [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) · [Pantograf](https://tr.wikipedia.org/wiki/Pantograf)
+**Komşu kavramlar:**
+
+- [Metro](https://tr.wikipedia.org/wiki/Metro) — Metro, genellikle kentsel alanlarda bulunan yüksek kapasiteli toplu taşıma türüdür.
+- [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) — Tramvay, genel olarak yerleşim yerleri içerisinde insan taşımacılığında kullanılan, kara yolunda tekerlekleri raylar üzerinde hareket eden toplu ulaşım aracıdır.
+- [Pantograf](https://tr.wikipedia.org/wiki/Pantograf) — Pantograf (Yunanca παντ- 'tümü' and γραφ- 'yazmak'), ölçekli çizimde daha büyük veya daha küçük ölçekte numune çıkarmak için elle kullanılan maket ölçeklendirme aracıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Katener) · CC BY-SA 4.0 — Görsel: XoMEoX · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electricity_(12308463104).jpg)*
 
@@ -68,7 +72,13 @@ Dizel motorlu trenlere kıyaslandığında, elektrikli demiryolları önemli öl
 
 **Maddenin ana başlıkları:** Tarihçe · Sınıflandırılması · Doğru akım · Alternatif akım · Karşılaştırma
 
-**Komşu kavramlar:** [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) · [Üçüncü ray](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7%C3%BCnc%C3%BC_ray) · [Elektrik iletim hattı](https://tr.wikipedia.org/wiki/Elektrik_iletim_hatt%C4%B1) · [Hidroelektrik](https://tr.wikipedia.org/wiki/Hidroelektrik)
+**Komşu kavramlar:**
+
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) — Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya da bir motorla çalışan makinedir.
+- [Üçüncü ray](https://tr.wikipedia.org/wiki/%C3%9C%C3%A7%C3%BCnc%C3%BC_ray) — Üçüncü ray, bir demiryolu hattının rayları arasında veya yanına yerleştirilen yarı-sürekli bir katı iletken vasıtasıyla raylı taşıtlara elektrik enerjisi sağlayan bir raydır.
+- [Elektrik iletim hattı](https://tr.wikipedia.org/wiki/Elektrik_iletim_hatt%C4%B1) — Elektrik iletim hattı (kısaca EİH), elektrik santralinde kontrollü ve planlı olarak elde edilmiş elektrik enerjisinin, santrallerden dağıtım hatlarına iletilmesini sağlayan hatlardır.
+- [Hidroelektrik](https://tr.wikipedia.org/wiki/Hidroelektrik) — Hidroelektrik, hidrolik güç'den (su gücü) üretilen elektriktir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Demiryolu_elektrifikasyon_sistemi) · CC BY-SA 4.0 — Görsel: Bras Cyril, · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catenaire_25_kv_Caen_Paris.JPG)*
 
@@ -80,7 +90,13 @@ Dizel motorlu trenlere kıyaslandığında, elektrikli demiryolları önemli öl
 
 Pantograf, bir elektrikli tren, tramvay veya troleybüs çatısına monte edilen, üst katener telle temas yoluyla elektrik enerjisi toplamak için kullanılan bir cihazdır. Genellikle tek bir tel kullanılır ve geri dönüş akımı parça boyunca akmaktadır.
 
-**Komşu kavramlar:** [Tren](https://tr.wikipedia.org/wiki/Tren) · [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) · [Troleybüs](https://tr.wikipedia.org/wiki/Troleyb%C3%BCs) · [Katener](https://tr.wikipedia.org/wiki/Katener) · [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi)
+**Komşu kavramlar:**
+
+- [Tren](https://tr.wikipedia.org/wiki/Tren) — Tren, raylar üzerinde bir ya da birkaç lokomotif tarafından çekilen veya itilen vagonlardan oluşan ulaşım aracı.
+- [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) — Tramvay, genel olarak yerleşim yerleri içerisinde insan taşımacılığında kullanılan, kara yolunda tekerlekleri raylar üzerinde hareket eden toplu ulaşım aracıdır.
+- [Troleybüs](https://tr.wikipedia.org/wiki/Troleyb%C3%BCs) — Troleybüs, gücünü genellikle yol boyunca asılı olan bir elektrik hattındaki iki kablodan alan elektrikli otobüs.
+- [Katener](https://tr.wikipedia.org/wiki/Katener) — Katener, elektrikli demiryolu, metro ve tramvay araçlarına elektrik enerjisinin hareket hâlindeyken aktarılmasını sağlayan havai temas hattı sistemidir.
+- [Elektrik enerjisi](https://tr.wikipedia.org/wiki/Elektrik_enerjisi) — Elektrik enerjisi, elektriksel potansiyel enerjiden yeniden türetilen enerjidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pantograf_%28ula%C5%9F%C4%B1m%29) · CC BY-SA 4.0 — Görsel: Audrius Meskauskas (Audriusa) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schynige_Platte_diamond_pantograph.jpg)*
 
@@ -92,7 +108,10 @@ Pantograf, bir elektrikli tren, tramvay veya troleybüs çatısına monte edilen
 
 Demiryolu sinyalizasyonu, demiryolu hattının yanında, makinistlere ilerideki hattın durumuyla ilgili bilgi vermek amacıyla kurulan mekanik veya elektrikli cihazlardan oluşan sistemdir. Genellikle, makiniste trenin güvenli bir şekilde ilerleyebileceği hızı veya makiniste durmasını bildirebilir.
 
-**Komşu kavramlar:** [Demiryolu hattı](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1) · [Tren](https://tr.wikipedia.org/wiki/Tren)
+**Komşu kavramlar:**
+
+- [Demiryolu hattı](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1) — Demiryolu hattı, raylar, bağlantı elemanları, traversler ve balast ile alttaki alt kattan oluşan bir yapıdır.
+- [Tren](https://tr.wikipedia.org/wiki/Tren) — Tren, raylar üzerinde bir ya da birkaç lokomotif tarafından çekilen veya itilen vagonlardan oluşan ulaşım aracı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Demiryolu_sinyalizasyonu) · CC BY-SA 4.0 — Görsel: Schermuuser · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BhfEpfenhofen_Ausfahrsignale_Talaufwaerts_II.JPG)*
 

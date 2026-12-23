@@ -46,7 +46,13 @@ Fransızca 29 ülkede resmî dildir. La Francophonie denilen Frankofon Fransızc
 
 **Maddenin ana başlıkları:** Dağılım · Sınıflama · Dilbilgisi · Diğer dillerle karşılaştırma · Metin örneği
 
-**Komşu kavramlar:** [Hint-Avrupa dil ailesi](https://tr.wikipedia.org/wiki/Hint-Avrupa_dil_ailesi) · [Dil ailesi](https://tr.wikipedia.org/wiki/Dil_ailesi) · [Roma İmparatorluğu](https://tr.wikipedia.org/wiki/Roma_%C4%B0mparatorlu%C4%9Fu) · [Halk Latincesi](https://tr.wikipedia.org/wiki/Halk_Latincesi) · [Latince](https://tr.wikipedia.org/wiki/Latince)
+**Komşu kavramlar:**
+
+- [Hint-Avrupa dil ailesi](https://tr.wikipedia.org/wiki/Hint-Avrupa_dil_ailesi) — Hint-Avrupa dil ailesi, yüzlerce dil ve lehçe içeren dünyanın en büyük dil ailesi.
+- [Dil ailesi](https://tr.wikipedia.org/wiki/Dil_ailesi) — Dil ailesi, birbiriyle aynı kökten gelen ve soysal açıdan akraba dil topluluğuna verilen ad. Aynı dil ailesine mensup dillerin, ortak bir proto dilden türediği kabul edilir.
+- [Roma İmparatorluğu](https://tr.wikipedia.org/wiki/Roma_%C4%B0mparatorlu%C4%9Fu) — Roma İmparatorluğu, Roma Cumhuriyeti döneminde, Augustus'un cumhuriyeti tek başına yönetebilecek yetkiler alması ve cumhuriyet döneminde kimseye verilmemiş haklara sahip olmasıyla oluşan Antik Roma dönemidir.
+- [Halk Latincesi](https://tr.wikipedia.org/wiki/Halk_Latincesi) — Halk Latincesi (Latince: sermo vulgaris, Konuşulan Latince), Latin dilinin halk lehçelerinin ve sosyolektlerini kapsayan bir genel terimdir.
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · CC BY-SA 4.0 — Görsel: aaker (original PNG file:… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map-Francophone_World.svg)*
 
@@ -60,7 +66,13 @@ Frankofon (Fransızca: la francophonie), Fransızca konuşan kimse için veya ç
 
 Ayrıca Uluslararası Frankofoni Örgütü (Fransızca: Organisation internationale de la francophonie) adında Fransızca konuşan ülkelerin oluşturduğu uluslararası bir birlik vardır. Batı Afrika ülkelerinin birçoğu, Belçika, İsviçre, Kanada, Yunanistan, Ermenistan, Romanya, Avusturya, Macaristan, Ukrayna gibi birçok ülke bu birliğin üyesidir.
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Uluslararası Frankofoni Örgütü](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Frankofoni_%C3%96rg%C3%BCt%C3%BC) · [Batı Afrika](https://tr.wikipedia.org/wiki/Bat%C4%B1_Afrika) · [Belçika](https://tr.wikipedia.org/wiki/Bel%C3%A7ika) · [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Uluslararası Frankofoni Örgütü](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Frankofoni_%C3%96rg%C3%BCt%C3%BC) — Uluslararası Frankofoni Örgütü (Fransızca: Organisation internationale de la Francophonie, kısaltma: OIF), Fransızcanın geçer dil olduğu, nüfusunun önemli bir bölümünün frankofon olduğu ya da Fransız kültürüne belli…
+- [Batı Afrika](https://tr.wikipedia.org/wiki/Bat%C4%B1_Afrika) — Batı Afrika, Afrika Kıtası'nın batısındadır.
+- [Belçika](https://tr.wikipedia.org/wiki/Bel%C3%A7ika) — Belçika (Felemenkçe: België, Felemenkçe telaffuz: [ˈbɛlɣijə] ( dinle)), resmî adıyla Belçika Krallığı (Felemenkçe: Koninkrijk België, Felemenkçe telaffuz: [ˈkoːnɪŋkˌrɛik ˈbɛlɣijə]), Kuzeybatı Avrupa'da yer alan bir…
+- [İsviçre](https://tr.wikipedia.org/wiki/%C4%B0svi%C3%A7re) — İsviçre, resmî adıyla İsviçre Konfederasyonu, Batı, Orta ve Güney Avrupa'nın kesişme noktasında bulunan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Frankofon) · CC BY-SA 4.0 — Görsel: aaker (original PNG file:… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map-Francophone_World.svg)*
 
@@ -76,7 +88,13 @@ Sorbonne Üniversitesi; Fransa, Avrupa ve Fransızca konuşulan ülkelerden öğ
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Paris](https://tr.wikipedia.org/wiki/Paris) · [Araştırma üniversitesi](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_%C3%BCniversitesi) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Paris Üniversitesi](https://tr.wikipedia.org/wiki/Paris_%C3%9Cniversitesi)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
+- [Araştırma üniversitesi](https://tr.wikipedia.org/wiki/Ara%C5%9Ft%C4%B1rma_%C3%BCniversitesi) — Araştırma üniversiteleri, 21. yüzyıl bilgi ekonomisinin merkezi kurumları olarak görülmekte ve değerlendirilmektedir.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Paris Üniversitesi](https://tr.wikipedia.org/wiki/Paris_%C3%9Cniversitesi) — Paris Üniversitesi, (Fransızca: Université de Paris), Fransa'nın başkenti Paris'teki başlıca akademik öğretim kurumlarının toplandığı bilim ve araştırma kurumudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sorbonne_%C3%9Cniversitesi) · CC BY-SA 4.0 — Görsel: Moonik · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapelle_Sainte-Ursule_de_la_Sorbonne,_Paris_001.jpg)*
 

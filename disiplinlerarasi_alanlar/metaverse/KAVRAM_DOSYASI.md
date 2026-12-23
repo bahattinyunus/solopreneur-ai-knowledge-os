@@ -43,7 +43,13 @@ Bugün dünyadaki en önemli metaverse yatırımcılarının başında sanal ger
 
 **Maddenin ana başlıkları:** Metaverse terimleri[11] · Gelişim · Yatırımlar · Hayal ürünü
 
-**Komşu kavramlar:** [Kişisel bilgisayar](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar) · [Artırılmış gerçeklik](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Android](https://tr.wikipedia.org/wiki/Android) · [Facebook](https://tr.wikipedia.org/wiki/Facebook)
+**Komşu kavramlar:**
+
+- [Kişisel bilgisayar](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar) — Kişisel bilgisayar veya PC (İngilizce: personal computer), şahsi kullanıma yönelik özel olarak tasarlanmış, herhangi bir uzman veya operatörün yardımı olmadan kişilerin kendi başlarına kullanabileceği bilgisayar türüdür.
+- [Artırılmış gerçeklik](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) — Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen; ses, görüntü, grafik ve GPS verileriyle zenginleştirilerek meydana getirilen canlı…
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
+- [Android](https://tr.wikipedia.org/wiki/Android) — Android, Google ve Open Handset Alliance tarafından, cep telefonları, tabletler ve televizyonlar için geliştirilmekte olan, Linux tabanlı, özgür ve ücretsiz bir işletim sistemidir.
+- [Facebook](https://tr.wikipedia.org/wiki/Facebook) — Facebook, insanların başka insanlarla iletişim kurmasını ve bilgi alışverişi yapmasını amaçlayan bir sosyal ağ. 4 Şubat 2004 tarihinde Harvard Üniversitesi 2006 devresi öğrencisi Mark Zuckerberg tarafından kurulan…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Metaverse) · CC BY-SA 4.0 — Görsel: HyacintheLuynes · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Second_Life_11th_Birthday_Live_Drax_Files_Radio_Hour.jpg)*
 
@@ -61,7 +67,9 @@ Sanal gerçeklik teknolojisi kullanılan donanım özelliklerine göre farklıl�
 
 **Maddenin ana başlıkları:** Bilgisayar tabanlı sanal gerçeklik başlıkları · Mobil tabanlı sanal gerçeklik başlıkları · Bağımsız sanal gerçeklik başlıkları · Sanallık felsefesi · Psikoloji ve Sanal Gerçeklik
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanal_ger%C3%A7eklik) · CC BY-SA 4.0 — Görsel: European Space Agency · CC BY-SA 3.0 igo · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reality_check_ESA384313.jpg)*
 
@@ -77,7 +85,13 @@ Oyunun bir diğer avantajı ise sahip olduğunuz avatar sayesinde sanal dünyada
 
 Gerçek hayatta bir bilgisayar programcısı olan Nathan Keir ise Second Life'ın içinde oynanabilen Tetris benzeri Tringo adlı bir oyun icat ediyor.
 
-**Komşu kavramlar:** [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Gayrimenkul](https://tr.wikipedia.org/wiki/Gayrimenkul) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Para birimi](https://tr.wikipedia.org/wiki/Para_birimi) · [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F)
+**Komşu kavramlar:**
+
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Gayrimenkul](https://tr.wikipedia.org/wiki/Gayrimenkul) — Türk Dil Kurumu sözlüğünde Arapça kökenli olan gayrimenkul kelime anlamı taşınmaz olarak ifade edilmektedir.
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Para birimi](https://tr.wikipedia.org/wiki/Para_birimi) — Döviz, dar anlamda (çek, poliçe gibi) yabancı parayı temsil eden belgeler.
+- [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) — Sosyal ağ kavramını ilk kez 1954 yılında Barnes, kişinin çevredeki diğer insanlarla olan ilişkilerini tanımlamak amacıyla kullanmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Second_Life) · CC BY-SA 4.0 — Görsel: HyacintheLuynes · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Second_Life_11th_Birthday_Live_Drax_Files_Radio_Hour.jpg)*
 
@@ -91,7 +105,13 @@ Sanal yaşam ortamı kullanıcıların çevrimiçi olarak 3 boyutlu modellenmiş
 
 Kullanıcıların belirledikleri karakterlerle sokaklarda gezebilmelerini, gerçek alışveriş yapabilmelerini, sanal ortamlarda ders ya da etüt alabilmelerini, otellerde konaklama ya da reklam yapabilmelerini sağlayan ve genellikle oyun amacı ile ortaya çıkmış ortamlardır. Bu ortamlar web tarayıcı ya da bir program aracılığı ile çalışmakta olup internet olan her laptop ya da PC'de kullanılabilmektedir. karakterler gerçek oldukları için etkileşim de birebirdir. Bu yüzden bir sınıf içinde ders anlatımı bunun gibi ortamlarda çok uygundur.
 
-**Komşu kavramlar:** [Çevrimiçi](https://tr.wikipedia.org/wiki/%C3%87evrimi%C3%A7i) · [Web tarayıcı](https://tr.wikipedia.org/wiki/Web_taray%C4%B1c%C4%B1) · [Artırılmış gerçeklik](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) · [Başa takılı ekran](https://tr.wikipedia.org/wiki/Ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran) · [Hareket yakalama](https://tr.wikipedia.org/wiki/Hareket_yakalama)
+**Komşu kavramlar:**
+
+- [Çevrimiçi](https://tr.wikipedia.org/wiki/%C3%87evrimi%C3%A7i) — Bilgisayar teknolojisi ve telekomünikasyonda çevrimiçi, bağlantının durumunu, çevrimdışı ise bağlantının kopmuş olduğunu belirtir.
+- [Web tarayıcı](https://tr.wikipedia.org/wiki/Web_taray%C4%B1c%C4%B1) — Web tarayıcısı veya Ağ tarayıcısı (İngilizce: Web browser), kullanıcıların World Wide Web (WWW) üzerinde bulunan bilgi kaynaklarını edinmeye ve görüntülemeye yarayan yazılımların genel adıdır.
+- [Artırılmış gerçeklik](https://tr.wikipedia.org/wiki/Art%C4%B1r%C4%B1lm%C4%B1%C5%9F_ger%C3%A7eklik) — Artırılmış gerçeklik (İngilizce: Augmented reality; AR), gerçek dünyadaki çevrenin ve içindekilerin, bilgisayar tarafından üretilen; ses, görüntü, grafik ve GPS verileriyle zenginleştirilerek meydana getirilen canlı…
+- [Başa takılı ekran](https://tr.wikipedia.org/wiki/Ba%C5%9Fa_tak%C4%B1l%C4%B1_ekran) — Başa takılı ekran (HMD) kullanıcı için sanal gerçeklik ve artırılmış gerçeklik sağlayan bir cihazdır.
+- [Hareket yakalama](https://tr.wikipedia.org/wiki/Hareket_yakalama) — Motion capture, motion tracking, mocap veya Türkçesiyle Hareket Yakalama, daha gerçekçi bir 3 boyutlu modelleme için insan, hayvan veya bitkilerin üzerine hareketi sırasında kayıt yapabilme özelliğine sahip cihazların…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanal_d%C3%BCnya) · CC BY-SA 4.0 — Görsel: Walt Faulds · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SL_Motorbike.jpg)*
 

@@ -42,7 +42,13 @@ Ekmek, doğada kendiliğinden bulunan mikroorganizmalarla (örneğin ekşi maya)
 
 **Maddenin ana başlıkları:** Tarihçe · Türleri · Üretim
 
-**Komşu kavramlar:** [Buğday](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) · [Un](https://tr.wikipedia.org/wiki/Un) · [Su](https://tr.wikipedia.org/wiki/Su) · [Hamur](https://tr.wikipedia.org/wiki/Hamur) · [Ekmek mayası](https://tr.wikipedia.org/wiki/Ekmek_mayas%C4%B1)
+**Komşu kavramlar:**
+
+- [Buğday](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) — Buğday (Triticum aestivum), Triticum cinsine bağlı bütün dünyada ıslahı yapılmış tek yıllık otsu bitki türüdür.
+- [Un](https://tr.wikipedia.org/wiki/Un) — Un, tahılların öğütülmesiyle elde edilen ince toza verilen addır.
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Hamur](https://tr.wikipedia.org/wiki/Hamur) — Hamur, tahıl veya baklagillerden üretilen yoğrulabilir, bazen elastik bir besin maddesidir.
+- [Ekmek mayası](https://tr.wikipedia.org/wiki/Ekmek_mayas%C4%B1) — Ekmek mayası, ekmek ve diğer hamur işi ürünlerinde yaygın olarak kullanılan maya türlerinin genel adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekmek) · CC BY-SA 4.0 — Görsel: 3268zauber · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG)*
 
@@ -62,7 +68,13 @@ CDC, çiğ un hamurları veya hamurları yememeniz konusunda uyardı. Çiğ un, 
 
 **Maddenin ana başlıkları:** Tarihçe · Kompozisyon · Türler · Tehlikeler · Undan yapılan ürünler
 
-**Komşu kavramlar:** [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) · [Buğday](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) · [Arpa](https://tr.wikipedia.org/wiki/Arpa) · [Yulaf](https://tr.wikipedia.org/wiki/Yulaf) · [Çavdar](https://tr.wikipedia.org/wiki/%C3%87avdar)
+**Komşu kavramlar:**
+
+- [Tahıl](https://tr.wikipedia.org/wiki/Tah%C4%B1l) — Tahıl ya da hububat genellikle buğdaygillerden hasat edilen ürünlere ve onların tohumlarına verilen addır.
+- [Buğday](https://tr.wikipedia.org/wiki/Bu%C4%9Fday) — Buğday (Triticum aestivum), Triticum cinsine bağlı bütün dünyada ıslahı yapılmış tek yıllık otsu bitki türüdür.
+- [Arpa](https://tr.wikipedia.org/wiki/Arpa) — Arpa (Hordeum vulgare L.) buğdaygillerden taneleri malt ve yem olarak kullanılan önemli bir tahıl bitkisidir.
+- [Yulaf](https://tr.wikipedia.org/wiki/Yulaf) — Yulaf (Avena), bol nişastalı taneleri (tohumları) için yetiştirilen bir tarım bitkisi.
+- [Çavdar](https://tr.wikipedia.org/wiki/%C3%87avdar) — Çavdar (Secale cereale), Poaceae (buğdaygiller) familyasından bir tahıl bitkisi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Un) · CC BY-SA 4.0 — Görsel: Tiia Monto · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soy_powder.jpg)*
 
@@ -76,7 +88,13 @@ Ekmek fırını, (İngilizce: bakery,Fransızca: boulangerie, Portekizce: padari
 
 Ekmek üretiminde geleneksel olarak kara fırın kullanılır. Ancak teknolojinin gelişmesiyle akaryakıt veya elektrik enerjisi ile çalışan fırınlar yaygınlaşmıştır.
 
-**Komşu kavramlar:** [Ekmek](https://tr.wikipedia.org/wiki/Ekmek) · [Fırın](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1n) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Pide](https://tr.wikipedia.org/wiki/Pide)
+**Komşu kavramlar:**
+
+- [Ekmek](https://tr.wikipedia.org/wiki/Ekmek) — Ekmek, genellikle buğday, un ve su ile hazırlanan hamurun pişirilmesiyle elde edilen temel bir besindir.
+- [Fırın](https://tr.wikipedia.org/wiki/F%C4%B1r%C4%B1n) — Fırın, malzemeleri sıcak bir ortama maruz bırakmak için kullanılan bir araçtır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Pide](https://tr.wikipedia.org/wiki/Pide) — Pide, Türk ve Orta Doğu mutfaklarında yaygın olan, Balkan mutfaklarında da görülebilen yassı bir ekmek çeşididir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ekmek_f%C4%B1r%C4%B1n%C4%B1) · CC BY-SA 4.0 — Görsel: Bryan Ledgard · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg)*
 

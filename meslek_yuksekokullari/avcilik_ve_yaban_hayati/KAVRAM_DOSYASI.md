@@ -48,7 +48,13 @@ Gamekeeping is the management or control of wildlife for the well-being of game 
 
 **Maddenin ana başlıkları:** History · Types of wildlife management · Hunting limitations · Predator control · Impact on ecosystems · Opposition
 
-**Komşu kavramlar:** [Wildlife](https://en.wikipedia.org/wiki/Wildlife) · [Habitat](https://en.wikipedia.org/wiki/Habitat) · [Wildlife conservation](https://en.wikipedia.org/wiki/Wildlife_conservation) · [Population control](https://en.wikipedia.org/wiki/Population_control) · [Gamekeeping](https://en.wikipedia.org/wiki/Gamekeeping)
+**Komşu kavramlar:**
+
+- [Wildlife](https://en.wikipedia.org/wiki/Wildlife) — Wildlife refers to undomesticated animals and uncultivated plant species which can exist in their natural habitat, but has come to include all organisms that grow or live wild in an area without being introduced by…
+- [Habitat](https://en.wikipedia.org/wiki/Habitat) — In ecology, habitat refers to the array of resources and biotic factors that are present in an area, such as to support the survival and reproduction of a particular species.
+- [Wildlife conservation](https://en.wikipedia.org/wiki/Wildlife_conservation) — Wildlife conservation refers to the practice of protecting wild species and their habitats in order to maintain healthy wildlife species or populations and to restore, protect or enhance natural ecosystems.
+- [Population control](https://en.wikipedia.org/wiki/Population_control) — Population control is the practice of artificially maintaining the size of any population.
+- [Gamekeeping](https://en.wikipedia.org/wiki/Gamekeeping) — Wildlife management is the management process influencing interactions among and between wildlife, its habitats and people to achieve predefined impacts.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Wildlife_management) · CC BY-SA 4.0 — Görsel: Daniel J. Decker, Shawn J. Riley, William F. Siemer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wildlife_management_triad_-_management_environment,_wildlife,_habitat,_humans_-_%22Human_Dimensions_of_Wildlife_Management%22_(2012)_ISBN_9781421406541_p._4.png)*
 
@@ -66,7 +72,13 @@ Yaban hayatı tüm ekosistemde bulunabilir: çöller, ormanlar, yağmur ormanlar
 
 Dünya Doğayı Koruma Vakfının bir raporuna göre, 1970 ve 2014 yılları arasında küresel yaban hayatı popülasyonu %52 oranında azalma göstermiştir.
 
-**Komşu kavramlar:** [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Mantarlar](https://tr.wikipedia.org/wiki/Mantarlar) · [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) · [Çöl](https://tr.wikipedia.org/wiki/%C3%87%C3%B6l)
+**Komşu kavramlar:**
+
+- [Tür](https://tr.wikipedia.org/wiki/T%C3%BCr) — Tür, ortak özellikler taşıyan ve çiftleştiğinde verimli döller verebilen, aynı veya yakın gen havuzunda bulunan biyolojik gruptur.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Mantarlar](https://tr.wikipedia.org/wiki/Mantarlar) — Mantar (çoğul hâli: fungi, tekil hâli: fungus), çok sayıda çok hücreli ve tek hücreli ökaryotik canlıyı kapsayan bir biyolojik âlemin adıdır.
+- [Ekosistem](https://tr.wikipedia.org/wiki/Ekosistem) — Ekosistem, belirli bir kısımda bulunan canlılar ile bunları saran cansız çevrelerinin karşılıklı ilişkileri ile meydana gelen ve süreklilik arz eden ekolojik sistemlerdir.
+- [Çöl](https://tr.wikipedia.org/wiki/%C3%87%C3%B6l) — Çöl, Yerküre'de yer alan ana biyom tiplerinden birisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Vah%C5%9Fi_ya%C5%9Fam) · CC BY-SA 4.0 — Görsel: Superbsic · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wildlife_at_Maasai_Mara_(Lion).jpg)*
 
@@ -82,7 +94,13 @@ Fotokapanlar, iz kamera olarak da bilinirler, mümkün olduğunca az insan karı
 
 **Maddenin ana başlıkları:** Uygulama · Kamera türleri · Hava ve çevre etkileri · Yerleştirme teknikleri · İleri araştırma
 
-**Komşu kavramlar:** [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) · [Kızılötesi](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C3%B6tesi) · [Tetikleyici](https://tr.wikipedia.org/wiki/Tetikleyici) · [Kamera](https://tr.wikipedia.org/wiki/Kamera) · [Hayvanlar](https://tr.wikipedia.org/wiki/Hayvanlar)
+**Komşu kavramlar:**
+
+- [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
+- [Kızılötesi](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C3%B6tesi) — Kızılötesi (IR; bazen kızılötesi ışın olarak da adlandırılır), görünür ışıktan daha uzun ancak mikrodalgalardan daha kısa dalga boylarına sahip elektromanyetik radyasyondur (EMR). Kızılötesi spektral bant, kırmızı…
+- [Tetikleyici](https://tr.wikipedia.org/wiki/Tetikleyici) — Trigger yani tetikleyici, ilişkisel veritabanı yönetim sistemlerinde bir tabloda belirli olaylar meydana geldiği zaman yani ekleme, güncelleme, silme işlemlerinden biri gerçekleşmeden önce veya sonra çalışan ve belirli…
+- [Kamera](https://tr.wikipedia.org/wiki/Kamera) — Kamera video veya film olarak gösterilmek üzere hareketli görüntü yakalayan optik bir araçtır.
+- [Hayvanlar](https://tr.wikipedia.org/wiki/Hayvanlar) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fotokapan) · CC BY-SA 4.0 — Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camera_trap.jpg)*
 
@@ -98,7 +116,13 @@ Kızıl geyik Avrupa'nın çoğu kısmında, Kafkas Dağları bölgesinde ve Haz
 
 **Maddenin ana başlıkları:** Alt türleri
 
-**Komşu kavramlar:** [Geyik](https://tr.wikipedia.org/wiki/Geyik) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [Kafkas Dağları](https://tr.wikipedia.org/wiki/Kafkas_Da%C4%9Flar%C4%B1) · [Hazar Denizi](https://tr.wikipedia.org/wiki/Hazar_Denizi) · [Anadolu](https://tr.wikipedia.org/wiki/Anadolu)
+**Komşu kavramlar:**
+
+- [Geyik](https://tr.wikipedia.org/wiki/Geyik) — Geyik, geyikgiller (Latince: Cervidae) familyasında geviş getiren otobur memeli hayvanların ortak adıdır.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [Kafkas Dağları](https://tr.wikipedia.org/wiki/Kafkas_Da%C4%9Flar%C4%B1) — Kafkas Dağları, Kafkas Sıradağları Kafkasya'da Karadeniz ve Azak Denizi ile Hazar Denizi arasında, kuzeybatı ve güneydoğu doğrultusunda uzanan sıradağlar ve dağ sistemi.
+- [Hazar Denizi](https://tr.wikipedia.org/wiki/Hazar_Denizi) — Hazar Denizi, dünyanın en büyük gölü veya eksiksiz bir deniz olarak sınıflandırılan dünyanın en büyük iç su kütlesidir.
+- [Anadolu](https://tr.wikipedia.org/wiki/Anadolu) — Anadolu (Grekçe: Ἀνατολή, romanize: Anatolḗ), Anadolu Yarımadası (Yunanca: Χερσόνησος τῆς Ἀνατολίας, Chersónisos tis Anatolías) veya coğrafi olarak Asya Kıtası'nın tüm özelliklerini içerdiğinden Küçük Asya (Yunanca:…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l_geyik) · CC BY-SA 4.0 — Görsel: Lviatour · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg)*
 

@@ -44,7 +44,13 @@ Finans mühendisliği, bir bankanın müşteri odaklı türevler işinde kilit b
 
 Bugün daha az yaygın olan "finansal mühendislik" teriminin daha eski bir kullanımı, şirket bilançolarının agresif bir şekilde yeniden yapılandırılmasıdır. Finansal matematik, matematiğin finansa uygulanmasıdır. Hesaplamalı finans, bilgisayar bilimlerinde de bir alandır ve finansal modellemede ortaya çıkan veriler ve algoritmalarla ilgilenir.
 
-**Komşu kavramlar:** [Finans](https://tr.wikipedia.org/wiki/Finans) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Programlama](https://tr.wikipedia.org/wiki/Programlama) · [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik)
+**Komşu kavramlar:**
+
+- [Finans](https://tr.wikipedia.org/wiki/Finans) — Finans, para, döviz ve sermaye varlıklarının incelenmesi ve disiplinidir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Programlama](https://tr.wikipedia.org/wiki/Programlama) — Programlama ya da diğer adı ile yazılımlama (İngilizce: programming), bilgisayarın donanıma nasıl davranacağını anlatan, bilgisayara yön veren komutlar, kelimeler, aritmetik işlemlerdir.
+- [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik) — Finansal matematik ya da yabancı dillerdeki yaygınlaşmış adıyla matematiksel finans, finans problemlerinin matematiksel modellenmesiyle ilgilenen uygulamalı matematiğin ve finansın ortak bir alt dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Finans_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Amazingloong · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shenzhen_School_of_Financial_Engineering,_Nankai_University.jpg)*
 
@@ -62,7 +68,13 @@ Robert Merton'un modelde çözülemeyen bir bölümü çözmesinden sonra, model
 
 **Maddenin ana başlıkları:** Varsayımlar · Black-Scholes formülü · Risk hassasiyetleri (Yunanlar)
 
-**Komşu kavramlar:** [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik) · [Fischer Black](https://tr.wikipedia.org/wiki/Fischer_Black) · [Myron Scholes](https://tr.wikipedia.org/wiki/Myron_Scholes) · [Black-Scholes formülü](https://tr.wikipedia.org/wiki/Black-Scholes_form%C3%BCl%C3%BC) · [Brown hareketi](https://tr.wikipedia.org/wiki/Brown_hareketi)
+**Komşu kavramlar:**
+
+- [Finansal matematik](https://tr.wikipedia.org/wiki/Finansal_matematik) — Finansal matematik ya da yabancı dillerdeki yaygınlaşmış adıyla matematiksel finans, finans problemlerinin matematiksel modellenmesiyle ilgilenen uygulamalı matematiğin ve finansın ortak bir alt dalıdır.
+- [Fischer Black](https://tr.wikipedia.org/wiki/Fischer_Black) — Fischer Sheffey Black, (d. 11 Ocak 1938 - ö. 30 Ağustos 1995), Amerikalı ekonomist.
+- [Myron Scholes](https://tr.wikipedia.org/wiki/Myron_Scholes) — Myron Samuel Scholes (d. 1 Temmuz 1941), Amerikalı-Kanadalı ekonomisttir.
+- [Black-Scholes formülü](https://tr.wikipedia.org/wiki/Black-Scholes_form%C3%BCl%C3%BC) — Black-Scholes modeli, finansal matematikte bir opsiyon fiyatlama modelidir.
+- [Brown hareketi](https://tr.wikipedia.org/wiki/Brown_hareketi) — Brown hareketi (botanikçi Robert Brown'ın onuruna) iki kavrama işaret eder:
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Black-Scholes_modeli) · CC BY-SA 4.0 — Görsel: Roberto Croce · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stockpricesimulation.jpg)*
 
@@ -82,7 +94,13 @@ Genellikle borsanın kendisi aracılığıyla hisse senedi ihraç etme zorunlulu
 
 **Maddenin ana başlıkları:** Tarihçe · Roller
 
-**Komşu kavramlar:** [Menkul kıymet](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymet) · [Borsa](https://tr.wikipedia.org/wiki/Borsa) · [Hisse senedi](https://tr.wikipedia.org/wiki/Hisse_senedi) · [Tahvil](https://tr.wikipedia.org/wiki/Tahvil) · [Maliye](https://tr.wikipedia.org/wiki/Maliye)
+**Komşu kavramlar:**
+
+- [Menkul kıymet](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymet) — Varlığa dayalı menkul kıymet ya da kısa adıyla menkul kıymet, değiş tokuş edilebilir, devredebilir finansal değer taşıyan enstrümanlara verilen genel ad.
+- [Borsa](https://tr.wikipedia.org/wiki/Borsa) — Borsa, alınıp satılabilir menkul kıymetler, stok, hisse senedi, emtialar, döviz, istikraz, vadeli kontratlar ve opsiyon sözleşmelerinin halka açık satıldığı veya satın alındığı organize bir piyasadır.
+- [Hisse senedi](https://tr.wikipedia.org/wiki/Hisse_senedi) — Finans piyasalarında hisse, bir şirketin sermaye stoku içindeki özkaynak sahipliği birimidir ve yatırım fonu, limited ortaklık ve gayrimenkul yatırım ortaklığı birimlerine atıfta bulunabilir.
+- [Tahvil](https://tr.wikipedia.org/wiki/Tahvil) — Tahvil, anonim şirketlerin kaynak bulmak amacıyla, ticaret ya da sermaye piyasası kanunlarına göre, itibarî kıymetleri eşit ve ibareleri aynı olmak üzere çıkardıkları, vadesi bir yıldan uzun borç senedidir.
+- [Maliye](https://tr.wikipedia.org/wiki/Maliye) — Maliye, kamu maliyesi veya kamu ekonomisi, devletin mali faaliyetlerini inceleyen ve bu faaliyetlerin neden ve sonuçlarını araştıran bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Menkul_k%C4%B1ymetler_borsas%C4%B1) · CC BY-SA 4.0 — Görsel: TomasEE · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_(2).jpg)*
 
@@ -100,7 +118,13 @@ Yukarıdaki modellerde tahminler yapabilmek için; Rastgele sayı üretilir, bun
 
 Programlama: Temel düzeyde Monte Carlo programları öğrenildikten sonra, Monte Carlo üreteçlerini oluşturabilmek gerekmektedir. Teorik eğitimin yanında örneğin C, C++ gibi bilimsel çalışmalarda sıklıkla kullanılan programları iyi derecede bilmek gerekmektedir.
 
-**Komşu kavramlar:** [Benzetim](https://tr.wikipedia.org/wiki/Benzetim) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Stokastik](https://tr.wikipedia.org/wiki/Stokastik) · [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [Sayısal analiz](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz)
+**Komşu kavramlar:**
+
+- [Benzetim](https://tr.wikipedia.org/wiki/Benzetim) — Simülasyon veya benzetim, teknik olmayan anlamda bir şeyin benzeri veya sahtesi anlamında kullanılır.
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [Stokastik](https://tr.wikipedia.org/wiki/Stokastik) — Stokastik, değişken, rastlantısal anlamına gelen sıfat.
+- [Sistem](https://tr.wikipedia.org/wiki/Sistem) — Dizge ya da sistem, birbiriyle etkileşen veya ilişkili olan, bir bütün oluşturan cisim veya varlıkların bileşkesidir.
+- [Sayısal analiz](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz) — Sayısal analiz, diğer adıyla numerik analiz veya sayısal çözümleme, matematiksel analiz problemlerinin yaklaşık çözümlerinde kullanılan algoritmaları inceler.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Monte_Carlo_y%C3%B6ntemi) · CC BY-SA 4.0 — Görsel: Zureks · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monte-Carlo_method_(errors).png)*
 

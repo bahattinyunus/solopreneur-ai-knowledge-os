@@ -42,7 +42,13 @@ Tıbbi laboratuvar ve klinik laboratuvar, bir laboratuvar türüdür. Bir hastan
 
 **Maddenin ana başlıkları:** Tıbbi laboratuvar bölümleri
 
-**Komşu kavramlar:** [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Tıbbi test](https://tr.wikipedia.org/wiki/T%C4%B1bbi_test) · [Uygulamalı bilimler](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_bilimler) · [Mobil laboratuvar](https://tr.wikipedia.org/wiki/Mobil_laboratuvar)
+**Komşu kavramlar:**
+
+- [Laboratuvar](https://tr.wikipedia.org/wiki/Laboratuvar) — Laboratuvar (halk dilinde lab), bilimsel veya teknolojik araştırmaların, deneylerin ve ölçümlerin kontrollü koşullarda gerçekleştirilmesini sağlayan tesistir.
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Tıbbi test](https://tr.wikipedia.org/wiki/T%C4%B1bbi_test) — Tıbbi test; hastalıkları, hastalık süreçlerini, kişinin duyarlılığını saptamak, teşhis ve muayene etmek, izlemek veya bir tedavi sürecini belirlemek için yapılan tıbbi prosedürdür.
+- [Uygulamalı bilimler](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_bilimler) — Uygulamalı bilimler, bir ya da daha fazla doğa bilimi alanındaki bilimsel bilginin uygulamada yaşanan sorunların çözümünde kullanılmasına verilen isimdir.
+- [Mobil laboratuvar](https://tr.wikipedia.org/wiki/Mobil_laboratuvar) — Mobil laboratuvar bir laboratuvar türüdür. Dönüştürülmüş bir otobüs, karavan veya çekici-römork şeklinde taşınabilir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/T%C4%B1bbi_laboratuvar) · CC BY-SA 4.0 — Görsel: Bobjgalindo · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LabMachines.jpg)*
 
@@ -54,7 +60,11 @@ Tıbbi laboratuvar ve klinik laboratuvar, bir laboratuvar türüdür. Bir hastan
 
 Kan testi, genellikle bir enjektör kullanılarak koldaki bir toplardamardan alınan kan örneği üzerinde yapılan laboratuvar analizidir. Bazı durumlarda parmak ucundan veya bir arterden de kan örneği alınabilmektedir. Kan testi hastalıkları tespit etmek için; mineral içeriği, ilaç etkinliği, organ fonksiyonu vb. parametreleri gibi fizyolojik ve biyokimyasal durumlarını belirlemek için kullanılır. Ayrıca ilaç testleri için de kullanılır.
 
-**Komşu kavramlar:** [Kan](https://tr.wikipedia.org/wiki/Kan) · [Toplardamar](https://tr.wikipedia.org/wiki/Toplardamar) · [Arter](https://tr.wikipedia.org/wiki/Arter)
+**Komşu kavramlar:**
+
+- [Kan](https://tr.wikipedia.org/wiki/Kan) — Kan, atardamar, toplardamar ve kılcal damarlardan oluşan damar ağının içinde dolaşan; akıcı plazma ve hücrelerden (alyuvar, akyuvar ve kan pulcukları) meydana gelmiş kırmızı renkli hayati sıvıdır.
+- [Toplardamar](https://tr.wikipedia.org/wiki/Toplardamar) — Venler veya toplardamarlar kanı kalbe taşıyan kan damarlarıdır.
+- [Arter](https://tr.wikipedia.org/wiki/Arter) — Atardamar veya diğer adıyla arter, kalpten vücuda kan taşıyan damarlardandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kan_tahlili) · CC BY-SA 4.0 — Görsel: Mahmood Jawdat · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hematology_.jpg)*
 
@@ -76,7 +86,13 @@ Genel olarak mikroskop iki büyük kısma ayrılarak incelenir: mekanik kısım 
 
 **Maddenin ana başlıkları:** Stereoskopik mikroskoplar · İnterferens mikroskobu · Mikroskobun kullanım talimatları[5] · Mikroskobun mekanik parçaları · Mikroskop resimleri galerisi
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Mercek](https://tr.wikipedia.org/wiki/Mercek) · [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) · [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) · [Kriminalistik](https://tr.wikipedia.org/wiki/Kriminalistik)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Mercek](https://tr.wikipedia.org/wiki/Mercek) — Mercek ya da lens ışığın yönünü değiştiren (kıran), ışık ışınlarını birbirine yaklaştıran ya da uzaklaştıran optik alet.
+- [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
+- [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) — Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını (eser, alet, yapı, anıt, bitki ve hayvan kalıntıları, insan iskeleti vb.) bilimsel yöntemlerle ortaya çıkararak; tarih, sosyoloji, coğrafya,…
+- [Kriminalistik](https://tr.wikipedia.org/wiki/Kriminalistik) — Adli bilimler veya kriminalistik, maddi gerçeğin ortaya çıkarılmasıyla suçların ve hukuki uyuşmazlıkların çözümüne çalışılan bilimler demeti.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikroskop) · CC BY-SA 4.0 — Görsel: Ann 2000 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_(cropped).jpg)*
 
@@ -94,7 +110,13 @@ Petri kapları içerisine genellikle kültür bakterileri koyulur.
 
 **Maddenin ana başlıkları:** Mikrobiyoloji · Diğer kullanım alanları
 
-**Komşu kavramlar:** [Biyolog](https://tr.wikipedia.org/wiki/Biyolog) · [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik) · [Silindir](https://tr.wikipedia.org/wiki/Silindir)
+**Komşu kavramlar:**
+
+- [Biyolog](https://tr.wikipedia.org/wiki/Biyolog) — Biyolog, biyoloji alanında araştırma yapan bir bilim insanıdır.
+- [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
+- [Silindir](https://tr.wikipedia.org/wiki/Silindir) — Silindir veya üstüvane (Antik Yunanca κύλινδρος, kúlindros); eğimli yüzeye sahip, üç boyutlu bir cisimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Petri_kab%C4%B1) · CC BY-SA 4.0 — Görsel: Ufficio Comunicazione, Azienda Ospedaliera SS. Antonio e Biagio e… · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antonio_e_Biagio_e_Cesare_Arrigo_Petri_dish.jpg)*
 

@@ -48,7 +48,13 @@ Dünya üzerinde 3,7 milyar yıldan daha uzun bir süre önce ortaya çıkan ya�
 
 **Maddenin ana başlıkları:** Etimoloji · Tarih · Kimyasal temel · Hücreler · Genetik · Evrim · Çeşitlilik · Ekoloji
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam) · [Gen](https://tr.wikipedia.org/wiki/Gen) · [Nesil](https://tr.wikipedia.org/wiki/Nesil) · [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Yaşam](https://tr.wikipedia.org/wiki/Ya%C5%9Fam) — Yaşam veya hayat, sinyalizasyon ve kendi kendini idame ettirme süreçleri gibi biyolojik süreçlere sahip olan maddeyi, bu özelliklere sahip olmayan maddeden ayıran bir niteliktir ve büyüme, uyaranlara tepki verme,…
+- [Gen](https://tr.wikipedia.org/wiki/Gen) — Gen, bir kalıtım birimidir. Bir DNA'nın belirli bir kısmını oluşturan nükleotid dizisidir.
+- [Nesil](https://tr.wikipedia.org/wiki/Nesil) — Nesil ya da kuşak, yaklaşık olarak aynı zamanda doğan ve yaşayan tüm insanları ifade eder.
+- [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Biyoloji) · CC BY-SA 4.0 — Görsel: Alvesgaspar · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spider_and_fly_July_2008-1.jpg)*
 
@@ -70,7 +76,11 @@ Hücreler, basit bir tanımla zar içerisindeki sitoplazma ve genetik bilgiyi ç
 
 **Maddenin ana başlıkları:** Tarihçe · Yapısı · Hücre çeşitleri · Hücre zarı (Plazma zarı) · Sitoplazma · Çekirdek · Organeller · Hücrelerdeki farklı ve benzer yapılar
 
-**Komşu kavramlar:** [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Robert Hooke](https://tr.wikipedia.org/wiki/Robert_Hooke)
+**Komşu kavramlar:**
+
+- [Canlı](https://tr.wikipedia.org/wiki/Canl%C4%B1) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Robert Hooke](https://tr.wikipedia.org/wiki/Robert_Hooke) — Robert Hooke (18 Temmuz 1635 - 3 Mart 1703), teorik ve pratik açıdan yaptığı çalışmalarla bilimsel rönesansta büyük rol oynamış bir İngiliz hezârfen, doğa felsefecisi, mimar, mühendis, filozof ve bilim insanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/H%C3%BCcre) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Typical_human_cell.tif)*
 
@@ -88,7 +98,13 @@ Hücrelerde DNA, kromozom olarak adlandırılan yapıların içinde yer alır. H
 
 **Maddenin ana başlıkları:** Özellikler · Kimyasal değişimler · Biyolojik işlevleri · Proteinler ile etkileşim · Genetik Rekombinasyon · DNA metabolizmasının evrimi · Teknolojide kullanım · DNA araştırmasının tarihçesi
 
-**Komşu kavramlar:** [Nükleik asit](https://tr.wikipedia.org/wiki/N%C3%BCkleik_asit) · [Organizma](https://tr.wikipedia.org/wiki/Organizma) · [Virüs](https://tr.wikipedia.org/wiki/Vir%C3%BCs) · [Gen](https://tr.wikipedia.org/wiki/Gen) · [Genetik](https://tr.wikipedia.org/wiki/Genetik)
+**Komşu kavramlar:**
+
+- [Nükleik asit](https://tr.wikipedia.org/wiki/N%C3%BCkleik_asit) — Nükleik asitler, bütün canlı hücrelerde ve virüslerde bulunan, nükleotid birimlerden oluşmuş polimerlerdir.
+- [Organizma](https://tr.wikipedia.org/wiki/Organizma) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Virüs](https://tr.wikipedia.org/wiki/Vir%C3%BCs) — Virüs, canlı hücreleri enfekte edebilen ve böylece kendi kendine çoğalabilen mikroskobik büyüklükte ve hastalıklara yol açan biyolojik yaratıkların genel adıdır.
+- [Gen](https://tr.wikipedia.org/wiki/Gen) — Gen, bir kalıtım birimidir. Bir DNA'nın belirli bir kısmını oluşturan nükleotid dizisidir.
+- [Genetik](https://tr.wikipedia.org/wiki/Genetik) — Genetik ya da kalıtım bilimi, biyolojinin organizmalardaki kalıtım ve genetik varyasyonu inceleyen bir dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/DNA) · CC BY-SA 4.0 — Görsel: Zephyris · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png)*
 
@@ -106,7 +122,13 @@ Dünya'daki canlı türlerinden henüz sadece 2 milyondan biraz fazlası tanıml
 
 **Maddenin ana başlıkları:** Tarihçe · Kalıtım · Genetik varyasyonların oluşumu · Evrimi oluşturan süreçler · Evrimin canlılar üzerindeki etki ve sonuçları · Yaşamın evrimsel tarihi · Bilimsel statüsü · Uygulama alanları
 
-**Komşu kavramlar:** [Gen](https://tr.wikipedia.org/wiki/Gen) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Kimyasal evrim](https://tr.wikipedia.org/wiki/Kimyasal_evrim) · [Kavram](https://tr.wikipedia.org/wiki/Kavram) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji)
+**Komşu kavramlar:**
+
+- [Gen](https://tr.wikipedia.org/wiki/Gen) — Gen, bir kalıtım birimidir. Bir DNA'nın belirli bir kısmını oluşturan nükleotid dizisidir.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Kimyasal evrim](https://tr.wikipedia.org/wiki/Kimyasal_evrim) — Kimyasal evrim iki anlam ve kullanıma sahiptir.
+- [Kavram](https://tr.wikipedia.org/wiki/Kavram) — Kavram, nesnelerin ya da olayların ortak özelliklerini kapsayan ve bir ortak ad altında toplayan genel tasarımdır.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Evrim) · CC BY-SA 4.0 — Görsel: Charles Darwin · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png)*
 

@@ -47,7 +47,13 @@ Gözlük, plastik ya da metal vb. bir çerçeve içine oturtulmuş, cam, plastik
 
 **Maddenin ana başlıkları:** Tarihçe · Bazı gözlük çeşitleri
 
-**Komşu kavramlar:** [Mercek](https://tr.wikipedia.org/wiki/Mercek) · [Lens](https://tr.wikipedia.org/wiki/Lens) · [Aksesuar](https://tr.wikipedia.org/wiki/Aksesuar) · [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) · [Hipermetrop](https://tr.wikipedia.org/wiki/Hipermetrop)
+**Komşu kavramlar:**
+
+- [Mercek](https://tr.wikipedia.org/wiki/Mercek) — Mercek ya da lens ışığın yönünü değiştiren (kıran), ışık ışınlarını birbirine yaklaştıran ya da uzaklaştıran optik alet.
+- [Lens](https://tr.wikipedia.org/wiki/Lens) — Lens (fotoğrafçılık), fotoğraf makinesi objektifi
+- [Aksesuar](https://tr.wikipedia.org/wiki/Aksesuar)
+- [Türk Dil Kurumu](https://tr.wikipedia.org/wiki/T%C3%BCrk_Dil_Kurumu) — Türk Dil Kurumu (TDK), Türkiye'nin başkenti Ankara'da bulunan, Türk dili üzerine çalışmalar yapan ve eserler yayımlayan bir devlet bilim kurumudur.
+- [Hipermetrop](https://tr.wikipedia.org/wiki/Hipermetrop) — Hipermetropi, kelime köken anlamı, aşırı görme olan bir göz kusurudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6zl%C3%BCk) · CC BY-SA 4.0 — Görsel: Jacek Halicki · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg)*
 
@@ -79,7 +85,9 @@ SGK ile anlaşmalı olan optisyenler her ay fatura edeceği reçeteleri düzenle
 
 **Maddenin ana başlıkları:** Türkiye'de optisyenlik · Optisyenlik kapsamı · Optisyenliğin Gereksinimleri
 
-**Komşu kavramlar:** [Kontakt lens](https://tr.wikipedia.org/wiki/Kontakt_lens)
+**Komşu kavramlar:**
+
+- [Kontakt lens](https://tr.wikipedia.org/wiki/Kontakt_lens) — Kontak lens, göz bozukluklarında, özellikle ileri derece miyoplarda göz camının çok fazla kalınlaşmasından dolayı kullanımı tercih edilen optik mercek.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Optisyen) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Photographer's Mate 1st Class William R. Goodwin. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_021029-N-3228G-001_Adjusting_a_customer%27s_eyeglasses.jpg)*
 
@@ -95,7 +103,13 @@ Basit mercek tek bir optik elemanın kullanıldığı, bileşik mercek ise iki o
 
 **Maddenin ana başlıkları:** Tarihi · Terimler · Çeşitleri · Sapınç · Kullanıldığı alanlar
 
-**Komşu kavramlar:** [Lens](https://tr.wikipedia.org/wiki/Lens) · [Optik](https://tr.wikipedia.org/wiki/Optik) · [Sapınç](https://tr.wikipedia.org/wiki/Sap%C4%B1n%C3%A7) · [Cam](https://tr.wikipedia.org/wiki/Cam) · [Plastik](https://tr.wikipedia.org/wiki/Plastik)
+**Komşu kavramlar:**
+
+- [Lens](https://tr.wikipedia.org/wiki/Lens) — Lens (fotoğrafçılık), fotoğraf makinesi objektifi
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
+- [Sapınç](https://tr.wikipedia.org/wiki/Sap%C4%B1n%C3%A7) — Sapınç veya aberasyon, gerçek görüntünün, basit bir teorinin tahminlerinden olan farklılıklarına denir.
+- [Cam](https://tr.wikipedia.org/wiki/Cam) — Cam ya da sırça, saydam veya yarı saydam, sert, kırılgan olan ve sıvıların muhafazasına imkân veren, inorganik amorf yapıda katı bir malzemedir.
+- [Plastik](https://tr.wikipedia.org/wiki/Plastik) — Plastik; karbon (C), hidrojen (H), oksijen (O), azot (N) ve diğer organik ya da inorganik elementlerin oluşturduğu monomer adı verilen; basit yapıdaki moleküllü gruplardaki bağın koparılarak polimer adı verilen uzun ve…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mercek) · CC BY-SA 4.0 — Görsel: Daderot · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus,_Ehrenfried_Walther_von_Tschirnhaus,_Kieslingswalde_(today_Slawonice,_Poland),_c._1690_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08133.JPG)*
 
@@ -117,7 +131,13 @@ Retinadaki üç tip hücre, ışık enerjisini sinir sistemi tarafından kullan�
 
 **Maddenin ana başlıkları:** Yapı · Görüş · Hareket · Yakın tepki · Tıp · Pigmentasyon
 
-**Komşu kavramlar:** [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) · [Görme](https://tr.wikipedia.org/wiki/G%C3%B6rme) · [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Organ](https://tr.wikipedia.org/wiki/Organ) · [Optik](https://tr.wikipedia.org/wiki/Optik)
+**Komşu kavramlar:**
+
+- [Göz](https://tr.wikipedia.org/wiki/G%C3%B6z) — Göz, göz çukurunda bulunan, iri bir bilye büyüklüğünde, görmeyi sağlayan küremsi bir organdır.
+- [Görme](https://tr.wikipedia.org/wiki/G%C3%B6rme) — Görsel algı çevredeki objelerin görülebilir spektruma yansıttığı ışığı kullanarak çevreyi yorumlayabilme yeteneğidir.
+- [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) — Sinir sistemi veya sinir ağı, canlıların içsel ve dışsal çevresini algılamasına yol açan, bilgi elde eden ve elde edilen bilgiyi işleyen, vücut içerisinde hücreler ağı sayesinde sinyallerin farklı bölgelere iletimini…
+- [Organ](https://tr.wikipedia.org/wiki/Organ) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
+- [Optik](https://tr.wikipedia.org/wiki/Optik) — Optik, ışık hareketlerini, özelliklerini, ışığın diğer maddelerle etkileşimini inceleyen; fiziğin ışığın ölçümünü ve sınıflandırması ile uğraşan bir alt dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0nsan_g%C3%B6z%C3%BC) · CC BY-SA 4.0 — Görsel: ROTFLOLEB · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg)*
 

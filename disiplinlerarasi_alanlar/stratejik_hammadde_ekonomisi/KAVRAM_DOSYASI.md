@@ -50,7 +50,10 @@ Nadir toprak elementleri nabit halde bulunmazlar. Prometyum hariç tamamı bile�
 
 **Maddenin ana başlıkları:** Tarihçe · Mineralojisi · Elementler · Mineralleri · Rezerv ve üretim · Kullanım alanları
 
-**Komşu kavramlar:** [Lantanit](https://tr.wikipedia.org/wiki/Lantanit) · [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1)
+**Komşu kavramlar:**
+
+- [Lantanit](https://tr.wikipedia.org/wiki/Lantanit) — Lantanitler, geçiş metallerinin bir alt serisini oluştururlar.
+- [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1) — Kimyasal elementlerin atom numarası (sembolü Z), o elementin her atomunun çekirdeğinde bulunan proton sayısıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nadir_toprak_elementi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RareEarthOreUSGOV.jpg)*
 
@@ -64,7 +67,13 @@ Lityum, sembolü Li atom numarası 3 olan kimyasal elementtir. Periyodik tabloda
 
 **Maddenin ana başlıkları:** Genel özellikleri · Tarihçe · Üretim · Uygulamalar
 
-**Komşu kavramlar:** [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1) · [Kimyasal element](https://tr.wikipedia.org/wiki/Kimyasal_element) · [Periyodik tablo](https://tr.wikipedia.org/wiki/Periyodik_tablo) · [Alkali metal](https://tr.wikipedia.org/wiki/Alkali_metal) · [Metal](https://tr.wikipedia.org/wiki/Metal)
+**Komşu kavramlar:**
+
+- [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1) — Kimyasal elementlerin atom numarası (sembolü Z), o elementin her atomunun çekirdeğinde bulunan proton sayısıdır.
+- [Kimyasal element](https://tr.wikipedia.org/wiki/Kimyasal_element) — Element, aynı cins atomlardan oluşan ve kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere verilen isimdir.
+- [Periyodik tablo](https://tr.wikipedia.org/wiki/Periyodik_tablo) — Periyodik tablo, periyodik cetvel ya da Mendeleyev cetveli, kimyasal elementlerin sınıflandırılması için geliştirilmiş tablodur.
+- [Alkali metal](https://tr.wikipedia.org/wiki/Alkali_metal) — Alkali metaller (Arapça: el–kali = "bitki külünden") periyodik tablonun birinci grubunda yer alan metallerdir.
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lityum) · CC BY-SA 4.0 — Görsel: AdvancedTinkering · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon,_dark_background.png)*
 
@@ -88,7 +97,13 @@ Kobalt öncelikle Lityum iyon pil'lerde ve manyetik, aşınmaya dayanıklı ve y
 
 **Maddenin ana başlıkları:** Özellikler · Bileşikler · Uygulamalar · Tarihçe · Üretim
 
-**Komşu kavramlar:** [Element](https://tr.wikipedia.org/wiki/Element) · [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1) · [Nikel](https://tr.wikipedia.org/wiki/Nikel) · [Demir](https://tr.wikipedia.org/wiki/Demir) · [Alaşım](https://tr.wikipedia.org/wiki/Ala%C5%9F%C4%B1m)
+**Komşu kavramlar:**
+
+- [Element](https://tr.wikipedia.org/wiki/Element) — Element, aynı cins atomlardan oluşan ve kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere verilen isimdir.
+- [Atom numarası](https://tr.wikipedia.org/wiki/Atom_numaras%C4%B1) — Kimyasal elementlerin atom numarası (sembolü Z), o elementin her atomunun çekirdeğinde bulunan proton sayısıdır.
+- [Nikel](https://tr.wikipedia.org/wiki/Nikel) — Nikel, atom numarası 28 olan ve simgesi Ni olan kimyasal bir elementtir.
+- [Demir](https://tr.wikipedia.org/wiki/Demir) — Demir, simgesi Fe (Latince Ferrum'dan) ve atom numarası 26 olan kimyasal bir elementtir.
+- [Alaşım](https://tr.wikipedia.org/wiki/Ala%C5%9F%C4%B1m) — Alaşım, bir metal elementin en az bir başka element (metal, ametal) ile birleşmesiyle oluşan homojen karışımıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kobalt) · CC BY-SA 4.0 — Görsel: Alchemist-hp (talk) (www.pse-mendelejew.de) · FAL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kobalt_electrolytic_and_1cm3_cube.jpg)*
 
@@ -106,7 +121,13 @@ Critical raw materials usually include technology-critical elements, rare-earth 
 
 **Maddenin ana başlıkları:** History and background · Terminology · National and regional actions · Geopolitical risk · International agreements
 
-**Komşu kavramlar:** [Raw material](https://en.wikipedia.org/wiki/Raw_material) · [National security](https://en.wikipedia.org/wiki/National_security) · [Supply chain](https://en.wikipedia.org/wiki/Supply_chain) · [Energy transition](https://en.wikipedia.org/wiki/Energy_transition) · [Technology-critical element](https://en.wikipedia.org/wiki/Technology-critical_element)
+**Komşu kavramlar:**
+
+- [Raw material](https://en.wikipedia.org/wiki/Raw_material) — A raw material, also known as a feedstock, unprocessed material, or primary commodity, is a basic material that is used to produce goods, finished goods, energy, or intermediate materials / intermediate goods that are…
+- [National security](https://en.wikipedia.org/wiki/National_security) — National security, or national defense (national defence in British English), is the security and defence of a sovereign state, including its citizens, economy, and institutions, which is regarded as a duty of…
+- [Supply chain](https://en.wikipedia.org/wiki/Supply_chain) — A supply chain is a complex logistics system that consists of facilities that convert raw materials into finished products and distribute them to end consumers or end customers, while supply chain management focuses on…
+- [Energy transition](https://en.wikipedia.org/wiki/Energy_transition) — An energy transition (or energy system transformation) is a major structural change to energy supply and consumption in an energy system.
+- [Technology-critical element](https://en.wikipedia.org/wiki/Technology-critical_element) — A technology-critical element (TCE) is a chemical element that is a critical raw material for modern and emerging technologies, resulting in a striking increase in their usage.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Critical_raw_materials) · CC BY-SA 4.0 — Görsel: International Energy Agency · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Price-developments-of-minerals-and-metals-by-category-january-2020-april-2024_with-legend.png)*
 

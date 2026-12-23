@@ -47,7 +47,9 @@ Mimari, resim, heykel ve süsleme sanatlarının doğuşundan günümüze değin
 
 **Maddenin ana başlıkları:** Tanım · Metodoloji · Yardımcı bilim dalları
 
-**Komşu kavramlar:** [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar)
+**Komşu kavramlar:**
+
+- [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) — Görsel sanatlar göze hitap eden ürünler çıkaran sanatlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanat_tarihi_%28bilim%29) · CC BY-SA 4.0 — Görsel: Edward Hopper · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soir_Bleu,_by_Edward_Hopper.jpg)*
 
@@ -61,7 +63,13 @@ Mona Lisa, İtalya'nın Floransa şehrindeki Rönesans sırasında Leonardo da V
 
 **Maddenin ana başlıkları:** Geçmişi · Konusu · Estetik
 
-**Komşu kavramlar:** [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [Floransa](https://tr.wikipedia.org/wiki/Floransa) · [Leonardo da Vinci](https://tr.wikipedia.org/wiki/Leonardo_da_Vinci) · [Sfumato](https://tr.wikipedia.org/wiki/Sfumato) · [Portre](https://tr.wikipedia.org/wiki/Portre)
+**Komşu kavramlar:**
+
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [Floransa](https://tr.wikipedia.org/wiki/Floransa) — Floransa (İtalyanca: Firenze), 2025 yılı itibarıyla 362.353 nüfusuyla İtalya'nın Toskana bölgesinin başkenti ve en kalabalık şehridir.
+- [Leonardo da Vinci](https://tr.wikipedia.org/wiki/Leonardo_da_Vinci)
+- [Sfumato](https://tr.wikipedia.org/wiki/Sfumato) — Sfumato, Rönesans döneminde kullanılan dört kanonik resim modlarından biridir.
+- [Portre](https://tr.wikipedia.org/wiki/Portre) — Portre, resim, fotoğraf, heykel ve benzeri sanat türlerinde bir kişinin yüzünün ve yüz ifadesinin betimlenmesi ile oluşturulan eserdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mona_Lisa) · CC BY-SA 4.0 — Görsel: Leonardo da Vinci · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)*
 
@@ -79,7 +87,13 @@ Ayasofya adındaki "Aya" sözcüğü "kutsal" anlamına gelir. "Sofya" sözcüğ
 
 **Maddenin ana başlıkları:** Tarihçe · Mimarisi
 
-**Komşu kavramlar:** [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) · [Fatih](https://tr.wikipedia.org/wiki/Fatih) · [Kilise](https://tr.wikipedia.org/wiki/Kilise) · [Cami](https://tr.wikipedia.org/wiki/Cami) · [I. Justinianus](https://tr.wikipedia.org/wiki/I._Justinianus)
+**Komşu kavramlar:**
+
+- [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) — İstanbul, Türkiye'nin ekonomik, kültürel ve tarihî merkezini oluşturan en kalabalık şehridir.
+- [Fatih](https://tr.wikipedia.org/wiki/Fatih) — Fatih veya tarihî yarımada, İstanbul şehrinin kurulup geliştiği bölgenin tamamını kaplayan ve şu anda İstanbul ilinin merkez ilçesidir.
+- [Kilise](https://tr.wikipedia.org/wiki/Kilise) — Hristiyanlıktaki mezhepler için Kilise (örgüt) maddesine bakınız.
+- [Cami](https://tr.wikipedia.org/wiki/Cami) — Cami, İslam dininin ibadet mekânıdır. Genellikle minaresiz küçük camilere veya bazı kurum ve kuruluşlarda ibadet için ayrılmış ufak mekânlara ise mescit denir.
+- [I. Justinianus](https://tr.wikipedia.org/wiki/I._Justinianus) — I. Justinianus (Latince: Flavius Petrus Sabbatius Iustinianus; Grekçe: Ἰουστινιανός Ioustinianos; 482 – 14 Kasım 565), ayrıca Büyük Jüstinyen olarak da bilinir, 527 ile 565 yılları arasında Bizans imparatorudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ayasofya) · CC BY-SA 4.0 — Görsel: Adli Wahid · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg)*
 
@@ -101,7 +115,13 @@ Daha sonra Van Gogh mektubunda bir kez daha Yıldızlı Gece'ye atıfta bulunur;
 
 **Maddenin ana başlıkları:** Hikayesi
 
-**Komşu kavramlar:** [Felemenkçe](https://tr.wikipedia.org/wiki/Felemenk%C3%A7e) · [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) · [Vincent van Gogh](https://tr.wikipedia.org/wiki/Vincent_van_Gogh) · [Sanatoryum](https://tr.wikipedia.org/wiki/Sanatoryum) · [Saint-Rémy-de-Provence](https://tr.wikipedia.org/wiki/Saint-R%C3%A9my-de-Provence)
+**Komşu kavramlar:**
+
+- [Felemenkçe](https://tr.wikipedia.org/wiki/Felemenk%C3%A7e) — Felemenkçe, Hint-Avrupa dil ailesinin Cermen dilleri grubundan dil.
+- [Hollanda](https://tr.wikipedia.org/wiki/Hollanda) — Hollanda (Felemenkçe: ), Karayipler'de denizaşırı toprakları olan Kuzeybatı Avrupa'da bir ülkedir.
+- [Vincent van Gogh](https://tr.wikipedia.org/wiki/Vincent_van_Gogh) — Vincent Willem van Gogh (telaffuz: Üst orta sınıf bir aileye doğan Van Gogh çocukken ciddi, sessiz ve saygılıydı ayrıca resim de yapmaktaydı.
+- [Sanatoryum](https://tr.wikipedia.org/wiki/Sanatoryum) — Sanatoryum, uzun dönemli tedavi gerektiren hastalıklara sahip - özellikle verem - hastaların iyileştirilmesi için kurulmuş sağlık kuruluşları.
+- [Saint-Rémy-de-Provence](https://tr.wikipedia.org/wiki/Saint-R%C3%A9my-de-Provence) — Saint-Rémy-de-Provence, Fransa'nın güneyinde Bouches-du-Rhône ilinde yer alan bir belediyedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C4%B1ld%C4%B1zl%C4%B1_Gece) · CC BY-SA 4.0 — Görsel: Vincent van Gogh · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg)*
 

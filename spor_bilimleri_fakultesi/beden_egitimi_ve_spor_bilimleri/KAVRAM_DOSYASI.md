@@ -42,7 +42,13 @@ Spor bilimi, spor türleri ile ilgili bir bilim'dir. Spor bilimi çalışmaları
 
 **Maddenin ana başlıkları:** Spor bilimi alanları
 
-**Komşu kavramlar:** [Spor](https://tr.wikipedia.org/wiki/Spor) · [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) · [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) · [Anatomi](https://tr.wikipedia.org/wiki/Anatomi)
+**Komşu kavramlar:**
+
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Fizyoloji](https://tr.wikipedia.org/wiki/Fizyoloji) — Fizyoloji (işlevbilim), canlıların mekanik, fiziksel ve biyokimyasal fonksiyonlarını ve sistemlerinin işleyişini inceleyen bilim dalıdır.
+- [Psikoloji](https://tr.wikipedia.org/wiki/Psikoloji) — Psikoloji veya ruh bilimi, davranışları ve zihinsel süreçleri inceleyen bilimdir.
+- [Anatomi](https://tr.wikipedia.org/wiki/Anatomi) — Anatomi (Eski Yunanca ἀνατομή (anatomḗ) 'diseksiyon'), organizmaların ve parçalarının yapısının incelenmesi ile ilgili biyoloji dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Spor_bilimi) · CC BY-SA 4.0 — Görsel: Abasaa · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Japan_Institute_of_Sports_Sciences.JPG)*
 
@@ -62,7 +68,13 @@ Exercise physiologists study the effect of exercise on pathology, and the mechan
 
 **Maddenin ana başlıkları:** History · Energy expenditure · Metabolic changes · Brain · Fatigue · Cardiac biomarkers · Human adaptations · Selective breeding experiments with rodents
 
-**Komşu kavramlar:** [Physiology](https://en.wikipedia.org/wiki/Physiology) · [Physical exercise](https://en.wikipedia.org/wiki/Physical_exercise) · [Allied health professions](https://en.wikipedia.org/wiki/Allied_health_professions) · [Muscular](https://en.wikipedia.org/wiki/Muscular) · [Cardiovascular](https://en.wikipedia.org/wiki/Cardiovascular)
+**Komşu kavramlar:**
+
+- [Physiology](https://en.wikipedia.org/wiki/Physiology) — Physiology (; from Ancient Greek φύσις (phúsis) 'nature, origin' and -λογία (-logía) 'study of') is the scientific study of functions and mechanisms in a living system.
+- [Physical exercise](https://en.wikipedia.org/wiki/Physical_exercise) — Exercise or working out is physical activity that enhances or maintains fitness and overall health.
+- [Allied health professions](https://en.wikipedia.org/wiki/Allied_health_professions) — Allied health professionals (AHPs) are a category of health professionals that provide a range of diagnostic, preventive, therapeutic, and rehabilitative services in connection with health care.
+- [Muscular](https://en.wikipedia.org/wiki/Muscular) — Skeletal muscle (commonly referred to as muscle) is one of the three types of vertebrate muscle tissue, the others being cardiac muscle and smooth muscle.
+- [Cardiovascular](https://en.wikipedia.org/wiki/Cardiovascular) — In vertebrates, the circulatory system is a system of organs that includes the heart, the vascular network (i.e., all blood vessels), and blood which is circulated throughout the body.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Exercise_physiology) · CC BY-SA 4.0 — Görsel: DarkSideX · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MatteoTosatto2.jpg)*
 
@@ -76,7 +88,13 @@ Biyomekanik, insan dokularının özellikleri ve mekanik streslere dokuların ya
 
 Biyomekanik, mühendislikle bağlantılıdır, çünkü biyolojik sistemleri analiz etmek için genellikle mühendislik bilimlerinden yararlanılır. Newton Mekaniği'nin ve malzeme biliminin genel uygulamaları, biyolojik sistemlerin mekaniğini oluşturur.
 
-**Komşu kavramlar:** [Biyom](https://tr.wikipedia.org/wiki/Biyom) · [Doku](https://tr.wikipedia.org/wiki/Doku) · [Su](https://tr.wikipedia.org/wiki/Su) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Bilim](https://tr.wikipedia.org/wiki/Bilim)
+**Komşu kavramlar:**
+
+- [Biyom](https://tr.wikipedia.org/wiki/Biyom) — Biyom, bulundukları fiziksel çevreye ve ortak bir bölgesel iklime tepki olarak oluşmuş biyolojik bir topluluktan oluşan biyocoğrafik bir birimdir.
+- [Doku](https://tr.wikipedia.org/wiki/Doku) — Doku, bitki, hayvan ve insan organlarını meydana getiren, şekil ve yapı bakımından benzer olup, aynı vazifeyi gören, birbirleriyle sıkı alâkaları olan aynı kökten gelen hücrelerin topluluğu.
+- [Su](https://tr.wikipedia.org/wiki/Su) — Su, Dünya üzerinde bol miktarda bulunan ve tüm canlıların yaşaması için vazgeçilmez olan, kokusuz ve tatsız bir kimyasal bileşiktir.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Biyomekanik) · CC BY-SA 4.0 — Görsel: El gato Tito · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Biomechanics_human_model_in_MOCAP_system.png)*
 
@@ -94,7 +112,13 @@ Olimpiyat Oyunları kapsamında, toplamda 13.000'in üzerinde sporcu 400'den faz
 
 **Maddenin ana başlıkları:** Antik Olimpiyatlar · Modern Olimpiyatlar · Uluslararası Olimpiyat Komitesi · Olimpiyatların maliyeti · Semboller · Törenler · Olumsuzluklar · Olimpik sporlar
 
-**Komşu kavramlar:** [Kış Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/K%C4%B1%C5%9F_Olimpiyat_Oyunlar%C4%B1) · [Çok sporlu etkinlik](https://tr.wikipedia.org/wiki/%C3%87ok_sporlu_etkinlik) · [Pierre de Coubertin](https://tr.wikipedia.org/wiki/Pierre_de_Coubertin) · [Uluslararası Olimpiyat Komitesi](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Olimpiyat_Komitesi) · [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Kış Olimpiyat Oyunları](https://tr.wikipedia.org/wiki/K%C4%B1%C5%9F_Olimpiyat_Oyunlar%C4%B1) — Kış Olimpiyatları, Uluslararası Olimpiyat Komitesi (UOK) tarafından organize edilen ve 4 yılda bir önceden seçilen bir şehirde yapılan spor oyunları organizasyonudur.
+- [Çok sporlu etkinlik](https://tr.wikipedia.org/wiki/%C3%87ok_sporlu_etkinlik) — Çok sporlu etkinlik, genellikle birden fazla günde düzenlenen, çeşitli spor dallarında yarışan genellikle farklı milletlerden bireysel veya takımlı sporcuların katıldığı birçok müsabakanın yapıldığı spor etkinliğidir.
+- [Pierre de Coubertin](https://tr.wikipedia.org/wiki/Pierre_de_Coubertin) — Pierre de Coubertin (d. 1 Ocak 1863, Paris - ö. 2 Eylül 1937, Cenevre), Fransız pedagog, tarihçi ve sporcu.
+- [Uluslararası Olimpiyat Komitesi](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Olimpiyat_Komitesi) — Uluslararası Olimpiyat Komitesi (İngilizceː International Olympic Committee, IOC, Fransızca: Comité international olympique, CIO), 23 Haziran 1894 günü Pierre de Coubertin'in önderliğinde kurulmuş olan ve Olimpiyat…
+- [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) — I. Dünya Savaşı, 28 Temmuz 1914 tarihinde başlayıp 11 Kasım 1918 tarihinde sona eren Avrupa merkezli küresel bir savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Olimpiyat_Oyunlar%C4%B1) · CC BY-SA 4.0 — Görsel: Original author: Pierre de Coubertin (1863-1937) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg)*
 

@@ -40,7 +40,13 @@ Moleküler biyoloji, canlılardaki olayları moleküler seviyede inceleyen biyol
 
 Moleküler biyoloji son yıllarda önem kazanan genetik, biyokimya, hücre biyolojisi ve biyofizik gibi dalların gelişmesiyle ortaya çıktı. Canlı organizmada hayati önemleri oldukça fazla olan nükleik asitler, proteinler ve enzimlerin yapılarının tamamen aydınlatılması moleküler biyolojinin ilgi alanıdır. Bu maksatla X ışınları difraksiyonu ve elektron mikroskobu gibi ileri tekniklerden faydalanılırdı. İnsan ve diğer canlıların genomlari aydınlanmaya başladıktan sonra moleküler biyolojinin genel ilgi alanı canlılardaki proteinleri ve onlarin üstlendikleri görevleri ve birbirleriyle olan etkileşimleri anlamaya yönlenmiştir.
 
-**Komşu kavramlar:** [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Ökaryot](https://tr.wikipedia.org/wiki/%C3%96karyot) · [Yapı](https://tr.wikipedia.org/wiki/Yap%C4%B1) · [Makromolekül](https://tr.wikipedia.org/wiki/Makromolek%C3%BCl) · [DNA](https://tr.wikipedia.org/wiki/DNA)
+**Komşu kavramlar:**
+
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Ökaryot](https://tr.wikipedia.org/wiki/%C3%96karyot) — Ökaryotlar (Latince: Eukaryota), hücrelerinde bir çekirdek ve genellikle de organeller içeren bir canlılar grubu olup bilimsel sınıflandırmada arkeler ve bakterilerle beraber tüm canlıları kapsayan üç ana gruptan…
+- [Yapı](https://tr.wikipedia.org/wiki/Yap%C4%B1) — Yapı, maddi bir nesne veya sistemdeki birbiriyle ilişkili unsurların düzenlenmesi ve organizasyonu veya bu şekilde organize edilmiş nesne veya sistemdir.
+- [Makromolekül](https://tr.wikipedia.org/wiki/Makromolek%C3%BCl) — Makromolekül, küçük yapıtaşlarının yani monomerlerin polimerleşmesiyle (kovalent bağ ile bağlanmasıyla) oluşmuş çok büyük moleküler yapılardır.Örneğin amino asitlerin polimerleşmesiyle proteinler; şeker, fosfat asidi…
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Molek%C3%BCler_biyoloji) · CC BY-SA 4.0 — Görsel: David S. Goodsell & Keren Lasker · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Caulobacter-polar-microdomain.tif)*
 
@@ -60,7 +66,13 @@ PCR yöntemine dayalı olarak birçok primer olarak adlandırılan başlatıcı 
 
 **Maddenin ana başlıkları:** Aşamalar · Çeşitler
 
-**Komşu kavramlar:** [Tepkime](https://tr.wikipedia.org/wiki/Tepkime) · [DNA](https://tr.wikipedia.org/wiki/DNA) · [Enzim](https://tr.wikipedia.org/wiki/Enzim) · [Nükleik asit](https://tr.wikipedia.org/wiki/N%C3%BCkleik_asit) · [Denatürasyon](https://tr.wikipedia.org/wiki/Denat%C3%BCrasyon)
+**Komşu kavramlar:**
+
+- [Tepkime](https://tr.wikipedia.org/wiki/Tepkime) — Kimyasal tepkime ya da kimyasal reaksiyon, iki veya daha fazla maddenin birbiri ile etkileşmesi sonucu kendi özelliklerini kaybederek yeni özellikte maddeler oluşturmasıdır.
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
+- [Enzim](https://tr.wikipedia.org/wiki/Enzim) — Enzimler, kataliz yapan (yani kimyasal tepkimelerin hızını artıran) biyomoleküllerdir.
+- [Nükleik asit](https://tr.wikipedia.org/wiki/N%C3%BCkleik_asit) — Nükleik asitler, bütün canlı hücrelerde ve virüslerde bulunan, nükleotid birimlerden oluşmuş polimerlerdir.
+- [Denatürasyon](https://tr.wikipedia.org/wiki/Denat%C3%BCrasyon) — Denatürasyon, protein veya nükleik asitlerin doğal yapısında mevcut olan sekonder, tersiyer ve kuaterner yapılarının bazı fiziksel (yüksek sıcaklık, radyasyon) ve kimyasal (kuvvetli asit veya baz, organik çözücüler…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Polimeraz_zincir_reaksiyonu) · CC BY-SA 4.0 — Görsel: explorebiology · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Polymerase_Chain_Reaction.png)*
 
@@ -76,7 +88,13 @@ Hücre, bitkisel ya da hayvansal her türlü yaşam biçiminin en küçük birim
 
 **Maddenin ana başlıkları:** Oluşum · İnsan Kromozomları
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [DNA](https://tr.wikipedia.org/wiki/DNA) · [Histon](https://tr.wikipedia.org/wiki/Histon) · [Protein](https://tr.wikipedia.org/wiki/Protein) · [Kalıtım](https://tr.wikipedia.org/wiki/Kal%C4%B1t%C4%B1m)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [DNA](https://tr.wikipedia.org/wiki/DNA) — Deoksiribonükleik asit veya kısaca DNA, tüm organizmaların ve bazı virüslerin canlılık işlevleri ve biyolojik gelişmeleri için gerekli olan genetik talimatları taşıyan bir nükleik asittir.
+- [Histon](https://tr.wikipedia.org/wiki/Histon) — Histonlar, çoğunlukla ökaryotik hücrelerde bulunan, küçük molekül ağırlıklı, bazik proteinlerdir.
+- [Protein](https://tr.wikipedia.org/wiki/Protein) — Proteinler, bir veya daha fazla uzun amino asit artık zincirini içeren büyük biyomoleküller ve makromolekül'lerdir.
+- [Kalıtım](https://tr.wikipedia.org/wiki/Kal%C4%B1t%C4%B1m) — Kalıtım (soyaçekim veya irsiyet olarak da adlandırılır), fenotipik özelliklerin ebeveynlerden yavrulara aktarılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kromozom) · CC BY-SA 4.0 — Görsel: Thomas Shafee · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chromosome_DNA_Gene_unannotated.svg)*
 

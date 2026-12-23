@@ -46,7 +46,13 @@ Eldercare includes a broad range of practices and institutions, as there is a wi
 
 **Maddenin ana başlıkları:** Cultural and geographic differences · Issues in elder care · Elder abuse · Shared-decision making · Promoting independence · Improving physical mobility · Improving personal mobility
 
-**Komşu kavramlar:** [Assisted living](https://en.wikipedia.org/wiki/Assisted_living) · [Long-term care](https://en.wikipedia.org/wiki/Long-term_care) · [Nursing home](https://en.wikipedia.org/wiki/Nursing_home) · [Residential care](https://en.wikipedia.org/wiki/Residential_care) · [Hospice care](https://en.wikipedia.org/wiki/Hospice_care)
+**Komşu kavramlar:**
+
+- [Assisted living](https://en.wikipedia.org/wiki/Assisted_living) — An assisted living residence or assisted living facility (ALF) is a housing facility for people with disabilities or for adults who cannot or who choose not to live independently.
+- [Long-term care](https://en.wikipedia.org/wiki/Long-term_care) — Long-term care (LTC) is a variety of services that help meet both the medical and non-medical needs of people with a chronic illness or disability who cannot care for themselves for long periods.
+- [Nursing home](https://en.wikipedia.org/wiki/Nursing_home) — A nursing home is a facility for the residential care of older people, senior citizens, or disabled people.
+- [Residential care](https://en.wikipedia.org/wiki/Residential_care) — Residential care refers to long-term care given to adults or children who stay in an institutional or semi-institutional residential setting rather than in their own home or family home.
+- [Hospice care](https://en.wikipedia.org/wiki/Hospice_care) — Hospice care is a type of health care that focuses on the palliation (providing relief of pain) of a terminally ill patient's pain and symptoms and attending to their emotional and spiritual needs at the end of life.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Elderly_care) · CC BY-SA 4.0 — Görsel: Thomas Bjørkan · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nursing_home.JPG)*
 
@@ -58,7 +64,11 @@ Eldercare includes a broad range of practices and institutions, as there is a wi
 
 Huzurevi; belli bir yaşın üzerinde hayatını tek başına idame ettirmekte zorlanan yaşlıların 24 saat ve yaşam boyu bakımlarının yapıldığı, sosyal bir yaşam sunan ve çoğu zaman ücretli bakım merkezidir. Çoğunlukla yardımlı yaşam, yaşlı bakımı, bakıcı'lar, hemşirelik bakımı ve acil tıp bakım hizmetleri ile sağlanırlar. Huzurevleri, genellikle Alzheimer hastaları için hafıza bakımı hizmetleri de sunabilir.
 
-**Komşu kavramlar:** [Hemşirelik](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik) · [Acil tıp](https://tr.wikipedia.org/wiki/Acil_t%C4%B1p) · [Alzheimer hastalığı](https://tr.wikipedia.org/wiki/Alzheimer_hastal%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Hemşirelik](https://tr.wikipedia.org/wiki/Hem%C5%9Firelik) — Hemşirelik; birey, aile ve toplumun sağlığını koruma ve geliştirmeye odaklanan, ideal sağlık düzeyine ve yaşam kalitesine ulaştırmayı hedefleyen bir sağlık profesyonelidir.
+- [Acil tıp](https://tr.wikipedia.org/wiki/Acil_t%C4%B1p) — Acil tıp, insan sağlığının hayati derecede etkilendiği durumlardan en hızlı şekilde normale dönme amacıyla tanı, tedavi ve yönetimiyle ilgilenen tıp dalıdır.
+- [Alzheimer hastalığı](https://tr.wikipedia.org/wiki/Alzheimer_hastal%C4%B1%C4%9F%C4%B1) — Alzheimer hastalığı (AH), genellikle yavaş yavaş başlayan ve giderek kötüleşen nörodejeneratif bir hastalıktır ve demans vakalarının %60-70'inin nedenidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Huzurevi) · CC BY-SA 4.0 — Görsel: Jacek Halicki · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_%C5%9Acinawka_Dolna,_Dom_Pomocy_Spo%C5%82ecznej_(1).jpg)*
 
@@ -92,7 +102,13 @@ Yaşamın bu döneminde hastalıkların yoğunlaşmasıyla birlikte koruyucu hek
 
 **Maddenin ana başlıkları:** Geriatri Eğitimi
 
-**Komşu kavramlar:** [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Yaşlanma](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma) · [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) · [Doku](https://tr.wikipedia.org/wiki/Doku) · [Organ](https://tr.wikipedia.org/wiki/Organ)
+**Komşu kavramlar:**
+
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Yaşlanma](https://tr.wikipedia.org/wiki/Ya%C5%9Flanma) — Her canlının belirli bir yaşam süresi vardır.
+- [Hücre](https://tr.wikipedia.org/wiki/H%C3%BCcre) — Hücre bir canlının yapısal ve işlevsel özellikler gösterebilen en küçük birimidir.
+- [Doku](https://tr.wikipedia.org/wiki/Doku) — Doku, bitki, hayvan ve insan organlarını meydana getiren, şekil ve yapı bakımından benzer olup, aynı vazifeyi gören, birbirleriyle sıkı alâkaları olan aynı kökten gelen hücrelerin topluluğu.
+- [Organ](https://tr.wikipedia.org/wiki/Organ) — Organ, biyolojide belirli bir görevi veya görevler bütününü yapan doku grubudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ya%C5%9Fl%C4%B1l%C4%B1k_hekimli%C4%9Fi) · CC BY-SA 4.0 — Görsel: I Craig from Glasgow, Scotland · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nurse_in_geriatry.jpg)*
 

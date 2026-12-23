@@ -42,7 +42,13 @@ Veri merkezlerinde işlenen ve saklanan verinin önem derecesine göre elektrik,
 
 **Maddenin ana başlıkları:** Tarihçe · Veri Merkezi için Gereklilikler · Ağ Bağımsız Veri Merkezleri · Veri Merkezi Kullanılabilirlik Seviyeleri · Tasarımda Değerlendirilmesi Gereken Konular · Enerji Kullanımı · Ağ Altyapısı · Veri Merkezi Altyapı Yönetimi
 
-**Komşu kavramlar:** [Veri](https://tr.wikipedia.org/wiki/Veri) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) · [Veri ambarı](https://tr.wikipedia.org/wiki/Veri_ambar%C4%B1) · [Sunucu odası](https://tr.wikipedia.org/wiki/Sunucu_odas%C4%B1)
+**Komşu kavramlar:**
+
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Telekomünikasyon](https://tr.wikipedia.org/wiki/Telekom%C3%BCnikasyon) — Telekomünikasyon, birden fazla kişinin teknolojiyi kullanarak bilgi alışverişinde bulunmasına denir.
+- [Veri ambarı](https://tr.wikipedia.org/wiki/Veri_ambar%C4%B1) — Veri ambarı, ilişkili verilerin sorgulandığı ve analizlerinin yapılabildiği bir depodur.
+- [Sunucu odası](https://tr.wikipedia.org/wiki/Sunucu_odas%C4%B1) — Sunucu odası, bilgisayar sunucularının kesintisiz bir şekilde çalışması için ayrılmış ve genellikle klimalı olan bir odadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veri_merkezi) · CC BY-SA 4.0 — Görsel: Swilsonmc · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg)*
 
@@ -74,7 +80,13 @@ Sunucu (İngilizce: server), bilişim alanında "istemci" denilen diğer program
 
 **Maddenin ana başlıkları:** İşletim sistemleri · Donanım · Sunucu kontrol panelleri · Sunucuların enerji tüketimi · Sunucu türleri
 
-**Komşu kavramlar:** [Sunucu](https://tr.wikipedia.org/wiki/Sunucu) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [İstemci](https://tr.wikipedia.org/wiki/%C4%B0stemci) · [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) · [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Sunucu](https://tr.wikipedia.org/wiki/Sunucu)
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [İstemci](https://tr.wikipedia.org/wiki/%C4%B0stemci) — İstemci (İngilizce client), Bir ağ üzerinde, sunucu bilgisayarlardan hizmet alan kullanıcı bilgisayarlarıdır.
+- [Veritabanı](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) — Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlardır.
+- [Bilgisayar ağı](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) — Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgisayarların ve/veya iletişim cihazını iletişim hatları aracılığıyla birbirine bağlandığı, dolayısıyla bilgi ve sistem kaynaklarının farklı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sunucu_%28bili%C5%9Fim%29) · CC BY-SA 4.0 — Görsel: Gnome-fs-client.svg: David Vignoni Gnome-fs-server.svg: David Vignoni… · LGPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Client-server-model.svg)*
 
@@ -90,7 +102,13 @@ Bilgisayar ağı, küçük bir alan içerisindeki veya uzak mesafelerdeki bilgis
 
 **Maddenin ana başlıkları:** Tarihçe · Kablosuz Teknoloji · Amaçları · Ağ Paketi · Ağ Topolojileri · Bilgisayar Ağı Türleri · Ağ katmanı (OSI Modeli'nde katman 3)
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Ağ](https://tr.wikipedia.org/wiki/A%C4%9F) · [LAN](https://tr.wikipedia.org/wiki/LAN) · [Ethernet](https://tr.wikipedia.org/wiki/Ethernet) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Ağ](https://tr.wikipedia.org/wiki/A%C4%9F) — Ağ, ağ iletişimi ve ağ bağlantılı şu anlamlara gelebilir:
+- [LAN](https://tr.wikipedia.org/wiki/LAN) — Yerel alan ağı (İngilizcesi: local area network), ev, okul, laboratuvar, iş binaları gibi sınırlı coğrafi alanda bilgisayarları ve araçları birbirine bağlayan bir bilgisayar ağıdır.
+- [Ethernet](https://tr.wikipedia.org/wiki/Ethernet) — Ethernet, kablolu veri ağları için yazılım (protokoller, vb.) ve donanım (kablolar, dağıtıcılar, ağ kartları, vb.) belirleyen, başlangıçta yerel alan ağları (LAN'lar) için tasarlanmış olan ve bu nedenle LAN teknolojisi…
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_a%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: The Opte Project · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg)*
 

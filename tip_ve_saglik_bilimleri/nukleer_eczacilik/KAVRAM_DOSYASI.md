@@ -44,7 +44,13 @@ Nuclear pharmacy, also known as radiopharmacy, involves preparation of radioacti
 
 **Maddenin ana başlıkları:** History · Operation · Training and regulation
 
-**Komşu kavramlar:** [Radioactive](https://en.wikipedia.org/wiki/Radioactive) · [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) · [Radionuclide](https://en.wikipedia.org/wiki/Radionuclide) · [Radiopharmaceutical](https://en.wikipedia.org/wiki/Radiopharmaceutical) · [Radiation exposure](https://en.wikipedia.org/wiki/Radiation_exposure)
+**Komşu kavramlar:**
+
+- [Radioactive](https://en.wikipedia.org/wiki/Radioactive) — Radioactive decay (also known as nuclear decay, radioactivity, radioactive disintegration, or nuclear disintegration) is the process by which an unstable atomic nucleus loses energy by radiation.
+- [Nuclear medicine](https://en.wikipedia.org/wiki/Nuclear_medicine) — Nuclear medicine (nuclear radiology) is a medical specialty involving the application of radioactive substances in the diagnosis and treatment of disease.
+- [Radionuclide](https://en.wikipedia.org/wiki/Radionuclide) — A radionuclide (radioactive nuclide, radioisotope, radioactive isotope, or unstable isotope) is a nuclide that is unstable and known to undergo radioactive decay into a different nuclide, which may be another…
+- [Radiopharmaceutical](https://en.wikipedia.org/wiki/Radiopharmaceutical) — Radiopharmaceuticals, or medicinal radiocompounds, are a group of pharmaceutical drugs containing radioactive isotopes.
+- [Radiation exposure](https://en.wikipedia.org/wiki/Radiation_exposure) — Radiation exposure is a measure of the ionization of air due to ionizing radiation from photons.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Nuclear_pharmacy) · CC BY-SA 4.0 — Görsel: Sahehco · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiopharmaceutical.jpg)*
 
@@ -66,7 +72,13 @@ Alternatif tıbbi görüntüleme yöntemleri arasında tek foton emisyonlu bilgi
 
 **Maddenin ana başlıkları:** Kullanımlar · Pozitron emisyon tomografisi terimleri
 
-**Komşu kavramlar:** [Pozitron](https://tr.wikipedia.org/wiki/Pozitron) · [Tomografi](https://tr.wikipedia.org/wiki/Tomografi) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Sintigrafi](https://tr.wikipedia.org/wiki/Sintigrafi) · [Nükleer tıp](https://tr.wikipedia.org/wiki/N%C3%BCkleer_t%C4%B1p)
+**Komşu kavramlar:**
+
+- [Pozitron](https://tr.wikipedia.org/wiki/Pozitron) — Pozitron, elektronun karşı parçacığı olan artı yüklü leptondur.
+- [Tomografi](https://tr.wikipedia.org/wiki/Tomografi) — Tomografi, radyolojik teşhis yöntemidir. 1915 yılında Fransız hekim ve fizikçi André Bocage tarafından icat edilmiştir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Sintigrafi](https://tr.wikipedia.org/wiki/Sintigrafi) — Sintigrafi veya gamma taraması, nükleer tıpta kullanılan bir diyagnostik testtir.
+- [Nükleer tıp](https://tr.wikipedia.org/wiki/N%C3%BCkleer_t%C4%B1p) — Nükleer tıp, canlılara verilen ışın etkin (radyoaktif) maddelerin yaydıkları ışınların özel yöntemler veya aygıtlarla dışarıdan sayımı (parıltı sayımı) ya da görüntü olarak izlenmesi ya da tanımlanması ile tanı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pozitron_emisyon_tomografisi) · CC BY-SA 4.0 — Görsel: Spacecoastcreative · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Positron_emission_tomography.png)*
 
@@ -86,7 +98,13 @@ Technetium-99m was discovered as a product of cyclotron bombardment of molybdenu
 
 **Maddenin ana başlıkları:** History · Nuclear properties · Production · Medical uses
 
-**Komşu kavramlar:** [Technetium](https://en.wikipedia.org/wiki/Technetium) · [Technetium-99](https://en.wikipedia.org/wiki/Technetium-99) · [Metastable](https://en.wikipedia.org/wiki/Metastable) · [Nuclear isomer](https://en.wikipedia.org/wiki/Nuclear_isomer) · [Isotope](https://en.wikipedia.org/wiki/Isotope)
+**Komşu kavramlar:**
+
+- [Technetium](https://en.wikipedia.org/wiki/Technetium) — Technetium is a generally synthetic chemical element; it has symbol Tc and atomic number 43. It is the lightest element whose isotopes are all radioactive.
+- [Technetium-99](https://en.wikipedia.org/wiki/Technetium-99) — Technetium-99 (99Tc) is an isotope of technetium that decays with a half-life of 211,000 years to stable ruthenium-99, emitting beta particles, but effectively no gamma rays.
+- [Metastable](https://en.wikipedia.org/wiki/Metastable) — In chemistry and physics, metastability is an intermediate energetic state within a dynamical system other than the system's state of least energy.
+- [Nuclear isomer](https://en.wikipedia.org/wiki/Nuclear_isomer) — A nuclear isomer is a metastable state of an atomic nucleus in which one or more nucleons (protons or neutrons) occupy excited state levels (higher energy levels). "Metastable" describes nuclei whose excited states…
+- [Isotope](https://en.wikipedia.org/wiki/Isotope) — Isotopes are distinct nuclear species (or nuclides) of the same chemical element.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Technetium-99m) · CC BY-SA 4.0 — Görsel: Brookhaven National Laboratory. · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_technetium-99m_generator_-_1958.jpg)*
 
@@ -104,7 +122,13 @@ Diğer farmasötik ilaçlarda olduğu gibi, çeşitli standartlar bir arada bulu
 
 **Maddenin ana başlıkları:** İlaç isimlendirme
 
-**Komşu kavramlar:** [Teşhis](https://tr.wikipedia.org/wiki/Te%C5%9Fhis) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Elektromanyetizma](https://tr.wikipedia.org/wiki/Elektromanyetizma) · [Ultrason](https://tr.wikipedia.org/wiki/Ultrason) · [Kontrast madde](https://tr.wikipedia.org/wiki/Kontrast_madde)
+**Komşu kavramlar:**
+
+- [Teşhis](https://tr.wikipedia.org/wiki/Te%C5%9Fhis) — Tanı, teşhis veya diyagnoz (Dx ya da DS olarak kısaltılabilir), bir kişinin sahip olduğu belirti ve semptomlara dayanarak kişinin hastalık ya da durumunun belirlenmesini içeren tıbbi işlem.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Elektromanyetizma](https://tr.wikipedia.org/wiki/Elektromanyetizma) — Elektromanyetizma, elektrikle yüklü parçacıklar arasındaki etkileşime neden olan fiziksel kuvvet'tir.
+- [Ultrason](https://tr.wikipedia.org/wiki/Ultrason) — Ultrason, 20 kilohertz'den daha yüksek frekanslara sahip sestir.
+- [Kontrast madde](https://tr.wikipedia.org/wiki/Kontrast_madde) — Kontrast madde, tıbbi görüntülemede vücuttaki yapıların veya sıvıların kontrastını artırmak için kullanılan maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Radyofarmas%C3%B6tik) · CC BY-SA 4.0 — Görsel: Sahehco · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radiopharmaceutical.jpg)*
 

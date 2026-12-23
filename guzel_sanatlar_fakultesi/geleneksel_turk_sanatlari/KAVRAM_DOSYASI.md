@@ -38,7 +38,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** İznik Çinisi yapım aşamaları
 
-**Komşu kavramlar:** [İznik](https://tr.wikipedia.org/wiki/%C4%B0znik) · [Çini](https://tr.wikipedia.org/wiki/%C3%87ini) · [15. yüzyıl](https://tr.wikipedia.org/wiki/15._y%C3%BCzy%C4%B1l) · [Bursa](https://tr.wikipedia.org/wiki/Bursa) · [Cami](https://tr.wikipedia.org/wiki/Cami)
+**Komşu kavramlar:**
+
+- [İznik](https://tr.wikipedia.org/wiki/%C4%B0znik) — İznik (Grekçe: Νίκαια Níkaia), Türkiye'nin Bursa ilinin bir ilçesi ve ilçenin merkezi olan şehir.
+- [Çini](https://tr.wikipedia.org/wiki/%C3%87ini) — Çini, bir yüzü sırlı, su geçirmez bir tabaka veya cam ile seramiğin ateşle birbirine kaynaştırılması sonucu ortaya çıkan levhadır.
+- [15. yüzyıl](https://tr.wikipedia.org/wiki/15._y%C3%BCzy%C4%B1l) — 15. yüzyıl, Jülyen takvimine göre 1 Ocak 1401'den 31 Aralık 1500'e kadar olan dönemi kapsayan yüzyıldır.
+- [Bursa](https://tr.wikipedia.org/wiki/Bursa) — Bursa, Türkiye'nin nüfus bakımından dördüncü büyük ili olan Bursa ilinin merkezidir.
+- [Cami](https://tr.wikipedia.org/wiki/Cami) — Cami, İslam dininin ibadet mekânıdır. Genellikle minaresiz küçük camilere veya bazı kurum ve kuruluşlarda ibadet için ayrılmış ufak mekânlara ise mescit denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0znik_%C3%A7inisi) · CC BY-SA 4.0 — Görsel: Turkey; Iznik · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Turkey;_Iznik_-_Two_Tiles_-_Google_Art_Project.jpg)*
 
@@ -58,7 +64,13 @@ Osmanlı devletinde süslü el yazma üretiminin ana kaynağı Osmanlı İmparat
 
 **Maddenin ana başlıkları:** Gelişim ve tarihçe · Diğer kaynaklar · Ek kaynaklar
 
-**Komşu kavramlar:** [Minyatür](https://tr.wikipedia.org/wiki/Minyat%C3%BCr) · [Padişah](https://tr.wikipedia.org/wiki/Padi%C5%9Fah) · [Resim sanatı](https://tr.wikipedia.org/wiki/Resim_sanat%C4%B1) · [İslam dünyası](https://tr.wikipedia.org/wiki/%C4%B0slam_d%C3%BCnyas%C4%B1) · [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F)
+**Komşu kavramlar:**
+
+- [Minyatür](https://tr.wikipedia.org/wiki/Minyat%C3%BCr) — Minyatür, kendine has bir biçimi olan resim çeşididir.
+- [Padişah](https://tr.wikipedia.org/wiki/Padi%C5%9Fah) — Padişah (Farsça: پادشاه), bazı İslam hükümdarları tarafından kullanılan ve yücelik belirten ünvan.
+- [Resim sanatı](https://tr.wikipedia.org/wiki/Resim_sanat%C4%B1) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [İslam dünyası](https://tr.wikipedia.org/wiki/%C4%B0slam_d%C3%BCnyas%C4%B1) — İslam dünyası veya Müslüman dünyası, İslamî bir devlet yapısına sahip ülkeler ile birlikte nüfusunun çoğunluğu Müslüman olan ülkelerin tümünü ifade eden bir kavramdır.
+- [Orta Çağ](https://tr.wikipedia.org/wiki/Orta_%C3%87a%C4%9F) — Orta Çağ, tarihçiler tarafından 5. yüzyılın sonlarından 15. yüzyılın sonlarına kadar sürdüğü söylenen tarihî dönemi ifade eden kavramdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Osmanl%C4%B1_minyat%C3%BCr%C3%BC) · CC BY-SA 4.0 — Görsel: Ottoman miniature painter · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ottoman_miniature_painters.jpg)*
 
@@ -76,7 +88,11 @@ denir. bunlar dışında Tâlik, Tomar, Divâni, Sümbüli, İcaze ve Gubarî gi
 
 **Maddenin ana başlıkları:** Hat türleri
 
-**Komşu kavramlar:** [Ali](https://tr.wikipedia.org/wiki/Ali) · [Sülüs](https://tr.wikipedia.org/wiki/S%C3%BCl%C3%BCs) · [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a)
+**Komşu kavramlar:**
+
+- [Ali](https://tr.wikipedia.org/wiki/Ali) — Ali bin Ebu Talib (Arapça: علي بن أبو طالب‎; 21 Mart 599 veya 600, Mekke - 28 Ocak 661, Kufe), İslam Devleti'nin 656-661 yılları arasındaki halifesi.
+- [Sülüs](https://tr.wikipedia.org/wiki/S%C3%BCl%C3%BCs) — Sülüs, (Arapça: ثلث, "üçte bir") Arap alfabesiyle yazılan bir tür süslü yazı veya Hicrî IV. yüzyıl sonlarında ortaya çıkan, nesihe benzer, kalınca bir yazı türüne verilen ad olarak tanımlanır.
+- [Arapça](https://tr.wikipedia.org/wiki/Arap%C3%A7a) — Arapça (اللغة العربية, el- lugat'ul ʿarabiyye ya da sadece عَرَبِيّ,ʿarabī), Afroasya dilleri ailesinin Sami koluna mensup bir dildir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/H%C3%BCsn-i_hat) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Folios_1b-2a_from_Part_15_of_a_30-part_Qur%E2%80%99an_copied_by_Ya%27qut_al-Musta%27simi_in_Baghdad_1282-1283_AD_(681_AH)_(cropped).jpg)*
 

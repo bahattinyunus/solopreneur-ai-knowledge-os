@@ -44,7 +44,13 @@ Müzakere bütün alternatif uyuşmazlık çözümü yollarının temelini oluş
 
 Müzakere edebilmek için en az iki taraf gerekir. Müzakerenin tarafları gerçek ve tüzel kişiler, gruplar, devletler olabilir. Müzakerenin esaslı unsurları ise diğer tarafı etkilemek ve ikna etmektir. Bunun için bilinçli ya da bilinçsiz duygusal veya hesaplanmış birçok iletişim yöntemi kullanılır. Tarafların birbirlerini etkileyen menfaatleri ve ihtiyaçları vardır. Tarafların menfaat ve ihtiyaçlarının kesişmesinin yarattığı sorunları çözüme kavuşturmak için müzakere etmeye ihtiyaçları vardır. Müzakere karşılıklı etkileşim ve bilgi alışverişi nedeniyle, dinamik bir süreçtir. Müzakere tarafları, ikna çabalarının sonunda kendi isteklerine en yakın uzlaşmaya varmayı amaçlarlar. Müzakere, tarafların gönüllü olarak katıldığı bir süreçtir ve başarılı olması için gerçek bir çaba gerektirir.
 
-**Komşu kavramlar:** [Devlet](https://tr.wikipedia.org/wiki/Devlet) · [Alternatif uyuşmazlık çözümü](https://tr.wikipedia.org/wiki/Alternatif_uyu%C5%9Fmazl%C4%B1k_%C3%A7%C3%B6z%C3%BCm%C3%BC) · [Arabulucu](https://tr.wikipedia.org/wiki/Arabulucu) · [Tarafsız ön değerlendirme](https://tr.wikipedia.org/wiki/Tarafs%C4%B1z_%C3%B6n_de%C4%9Ferlendirme) · [Tüzel kişi](https://tr.wikipedia.org/wiki/T%C3%BCzel_ki%C5%9Fi)
+**Komşu kavramlar:**
+
+- [Devlet](https://tr.wikipedia.org/wiki/Devlet) — Devlet, toprak bütünlüğüne bağlı olarak siyasal bakımdan örgütlenmiş millet veya milletler topluluğunun oluşturduğu tüzel varlıktır.
+- [Alternatif uyuşmazlık çözümü](https://tr.wikipedia.org/wiki/Alternatif_uyu%C5%9Fmazl%C4%B1k_%C3%A7%C3%B6z%C3%BCm%C3%BC) — Alternatif uyuşmazlık çözümü, uyuşmazlıkların mahkeme dışı çözüm yollarıyla etkin, hızlı ve daha düşük maliyetle çözüme kavuşturulması için düşünülen çözüm yollarına verilen genel addır.
+- [Arabulucu](https://tr.wikipedia.org/wiki/Arabulucu) — Arabulucu, ara bulan kişi anlamında kulanılan bir kelimedir.
+- [Tarafsız ön değerlendirme](https://tr.wikipedia.org/wiki/Tarafs%C4%B1z_%C3%B6n_de%C4%9Ferlendirme) — Tarafsız ön değerlendirme (early neutral evaluation, ENE), tarafsız bir üçüncü kişi tarafından, tarafların içinde bulundukları uyuşmazlığın daha ilk safhalarında, uyuşmazlığın nasıl çıktığı, ne şekilde geliştiği ve…
+- [Tüzel kişi](https://tr.wikipedia.org/wiki/T%C3%BCzel_ki%C5%9Fi) — Tüzel kişi, hukuk bakımından birçok kişinin veya malın topluluğundan doğan ve tek bir kişi sayılan oluşum.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCzakere) · CC BY-SA 4.0 — Görsel: United States Department of State · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg)*
 
@@ -60,7 +66,13 @@ Retorik felsefede, edebiyatta, siyasette, hukukta, doğal dilde, bilim dışı a
 
 **Maddenin ana başlıkları:** Unsurları · Boyutları · Tarihçe · Atina dönemi · Sicilya söylevi / Koraks-Teisias · Sofistler · İsokrates · Platon
 
-**Komşu kavramlar:** [Konuşma](https://tr.wikipedia.org/wiki/Konu%C5%9Fma) · [Sanat](https://tr.wikipedia.org/wiki/Sanat) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Antik Yunanistan](https://tr.wikipedia.org/wiki/Antik_Yunanistan) · [MÖ 5. yüzyıl](https://tr.wikipedia.org/wiki/M%C3%96_5._y%C3%BCzy%C4%B1l)
+**Komşu kavramlar:**
+
+- [Konuşma](https://tr.wikipedia.org/wiki/Konu%C5%9Fma) — Konuşma, kendi içinde bir düzeni ve bütünlüğü olan, sözeylemlerden oluşabilen ve kişiler arası iletişimin temelini oluşturan çok yönlü bir edimdir.
+- [Sanat](https://tr.wikipedia.org/wiki/Sanat) — Sanat, en genel anlamıyla yaratıcılığın ve hayal gücünün ifadesi olarak anlaşılır.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Antik Yunanistan](https://tr.wikipedia.org/wiki/Antik_Yunanistan) — Antik Yunanistan, bugünkü Yunanistan toprakları ile Küçük Asya'da (Anadolu) yaşayan toplumların kurduğu devlet ve uygarlıkların, MÖ 756 (Arkaik dönem) ile MÖ 146 (Roma işgali) tarihleri arasında hüküm sürdükleri…
+- [MÖ 5. yüzyıl](https://tr.wikipedia.org/wiki/M%C3%96_5._y%C3%BCzy%C4%B1l) — MÖ 5. yüzyıl MÖ 490 yıllarında başlar ve MÖ 400 yıllarında sona erer.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Retorik) · CC BY-SA 4.0 — Görsel: Cesare Maccari · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png)*
 
@@ -84,7 +96,10 @@ The handshake is commonly done upon meeting, greeting, parting, offering congrat
 
 **Maddenin ana başlıkları:** History · Modern customs · Germ spreading · Chemosignaling · World records
 
-**Komşu kavramlar:** [Greeting](https://en.wikipedia.org/wiki/Greeting) · [Parting tradition](https://en.wikipedia.org/wiki/Parting_tradition)
+**Komşu kavramlar:**
+
+- [Greeting](https://en.wikipedia.org/wiki/Greeting) — Greeting is an act of communication in which human beings intentionally make their presence known to each other, to show attention to, and to suggest a type of relationship (usually cordial) or social status (formal or…
+- [Parting tradition](https://en.wikipedia.org/wiki/Parting_tradition) — Parting traditions or parting customs are various traditions, customs, and habits used by people to acknowledge the parting of individuals or groups of people from each other.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Handshake) · CC BY-SA 4.0 — Görsel: Rufino · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg)*
 
@@ -100,7 +115,13 @@ Usta bir hatip ve başarılı bir hukukçu olmasına rağmen Cicero, en büyük 
 
 **Maddenin ana başlıkları:** Hayatı · Çalışmaları
 
-**Komşu kavramlar:** [Latince](https://tr.wikipedia.org/wiki/Latince) · [Avukat](https://tr.wikipedia.org/wiki/Avukat) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Hatip](https://tr.wikipedia.org/wiki/Hatip) · [Yazar](https://tr.wikipedia.org/wiki/Yazar)
+**Komşu kavramlar:**
+
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Avukat](https://tr.wikipedia.org/wiki/Avukat) — Avukat, hukuk hakkında tavsiyelerde bulunma, hukuki belgeler hazırlama veya hukuki konularda bireyleri temsil etme yetkisine sahip kişidir.
+- [Filozof](https://tr.wikipedia.org/wiki/Filozof) — Filozof, felsefe ile uğraşan kişidir. Filozof kelimesi Antik Yunanca bilgelik aşığı anlamına gelen φιλόσοφος (filosofos) kelimesinden gelir.
+- [Hatip](https://tr.wikipedia.org/wiki/Hatip) — Hatip, topluluk karşısında etkili konuşma becerisine sahip kişi.
+- [Yazar](https://tr.wikipedia.org/wiki/Yazar) — Yazar, fikirleri iletmek, hisleri ve duyguları uyandırmak veya eğlendirmek için farklı yazı stilleri, türleri ve teknikleriyle yazılı kelimeler kullanan kişidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Cicero) · CC BY-SA 4.0 — Görsel: José Luiz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg)*
 

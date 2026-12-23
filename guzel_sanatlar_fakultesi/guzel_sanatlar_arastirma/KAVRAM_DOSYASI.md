@@ -48,7 +48,13 @@ Günümüzde güzel sanatlar daha çok, klasik veya akademik sanatla bağlantıl
 
 **Maddenin ana başlıkları:** Sınıflandırma
 
-**Komşu kavramlar:** [Resim](https://tr.wikipedia.org/wiki/Resim) · [Heykel](https://tr.wikipedia.org/wiki/Heykel) · [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) · [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) · [Şiir](https://tr.wikipedia.org/wiki/%C5%9Eiir)
+**Komşu kavramlar:**
+
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
+- [Mimarlık](https://tr.wikipedia.org/wiki/Mimarl%C4%B1k) — Mimarlık, mimari veya arkitektür, binaları ve diğer fiziki yapıları tasarlama ve kurma sanatı ve bilimidir.
+- [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) — Müzik, insanın doğaya eklediği uyumlu seslerdir.
+- [Şiir](https://tr.wikipedia.org/wiki/%C5%9Eiir) — Şiir, sözcüklerin düz anlamlarına ek olmak üzere ya da bunların yerine başka anlamlar oluşturmak için dilin ses estetiği veya ses sembolizmi ve ölçü gibi estetik ve ritmik özelliklerini kullanan bir edebiyat türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCzel_sanatlar) · CC BY-SA 4.0 — Görsel: Rembrandt · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Kenwood).jpg)*
 
@@ -64,7 +70,13 @@ Sanat müzeleri kamu kuruluşları olabildikleri gibi özel kuruluşlar veya vak
 
 **Maddenin ana başlıkları:** Terminoloji
 
-**Komşu kavramlar:** [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) · [Sanat sergisi](https://tr.wikipedia.org/wiki/Sanat_sergisi) · [Sanat eserleri](https://tr.wikipedia.org/wiki/Sanat_eserleri) · [Resim](https://tr.wikipedia.org/wiki/Resim) · [Heykel](https://tr.wikipedia.org/wiki/Heykel)
+**Komşu kavramlar:**
+
+- [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) — Görsel sanatlar göze hitap eden ürünler çıkaran sanatlardır.
+- [Sanat sergisi](https://tr.wikipedia.org/wiki/Sanat_sergisi) — Sanat sergisi, geleneksel olarak sanat objelerinin bir kitleyle buluştuğu alandır.
+- [Sanat eserleri](https://tr.wikipedia.org/wiki/Sanat_eserleri) — Sanat eseri, insanın duyularına hitap eden, öncelikli olarak amacı estetik haz uyandırmak olan, çeşitli malzemeler ile sanatçı tarafından meydana getirilen özgün üründür.
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzesi) · CC BY-SA 4.0 — Görsel: User:Gloumouth1 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Louvre_-_Aile_Richelieu.jpg)*
 
@@ -88,7 +100,13 @@ There are many different variables that determine judgment of art such as aesthe
 
 **Maddenin ana başlıkları:** Definition · Methodology · History · Today
 
-**Komşu kavramlar:** [Visual art](https://en.wikipedia.org/wiki/Visual_art) · [Art critics](https://en.wikipedia.org/wiki/Art_critics) · [Aesthetics](https://en.wikipedia.org/wiki/Aesthetics) · [Art history](https://en.wikipedia.org/wiki/Art_history) · [Impressionists](https://en.wikipedia.org/wiki/Impressionists)
+**Komşu kavramlar:**
+
+- [Visual art](https://en.wikipedia.org/wiki/Visual_art) — The visual arts are art forms such as painting, drawing, printmaking, sculpture, ceramics, photography, video, image, filmmaking, design, crafts, and architecture.
+- [Art critics](https://en.wikipedia.org/wiki/Art_critics) — An art critic is a person who is specialized in analyzing, interpreting, and evaluating art.
+- [Aesthetics](https://en.wikipedia.org/wiki/Aesthetics) — Aesthetics is the branch of philosophy that studies beauty, taste, and related phenomena.
+- [Art history](https://en.wikipedia.org/wiki/Art_history) — Art history is an academic discipline devoted to the study of artistic production and visual culture throughout human history.
+- [Impressionists](https://en.wikipedia.org/wiki/Impressionists) — Impressionism was a 19th-century art movement characterised by visible brush strokes, open composition, emphasis on accurate depiction of light in its changing qualities (often accentuating the effects of the passage…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Art_criticism) · CC BY-SA 4.0 — Görsel: Gabriel von Max · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gabriel_Cornelius_von_Max,_1840-1915,_Monkeys_as_Judges_of_Art,_1889.jpg)*
 
@@ -108,7 +126,13 @@ Silüetleri aynaya yansıyan iki kişi, dönemin İspanya Kralı IV. Felipe ve e
 
 **Maddenin ana başlıkları:** İçeriği · Yorumlar · Etkileri
 
-**Komşu kavramlar:** [İspanyolca](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) · [Geç Orta Çağ](https://tr.wikipedia.org/wiki/Ge%C3%A7_Orta_%C3%87a%C4%9F) · [Madrid](https://tr.wikipedia.org/wiki/Madrid) · [Prado Müzesi](https://tr.wikipedia.org/wiki/Prado_M%C3%BCzesi) · [Yağlıboya](https://tr.wikipedia.org/wiki/Ya%C4%9Fl%C4%B1boya)
+**Komşu kavramlar:**
+
+- [İspanyolca](https://tr.wikipedia.org/wiki/%C4%B0spanyolca) — İspanyolca (español) veya Kastilyaca (castellano), Latin dillerinden biri.
+- [Geç Orta Çağ](https://tr.wikipedia.org/wiki/Ge%C3%A7_Orta_%C3%87a%C4%9F) — Geç Orta Çağ, Avrupa tarihinin 1250-1500 yılları arasında devam ettiği dönemdir.
+- [Madrid](https://tr.wikipedia.org/wiki/Madrid) — Madrid (İspanyolca telaffuz: [maˈð̞ɾið̞]), İspanya'nın başkenti ve en kalabalık şehridir.
+- [Prado Müzesi](https://tr.wikipedia.org/wiki/Prado_M%C3%BCzesi) — Prado Müzesi (İspanyolca: Museo del Prado), İspanya'nın başkenti Madrid'de yer alan bir müze ve sanat galerisidir.
+- [Yağlıboya](https://tr.wikipedia.org/wiki/Ya%C4%9Fl%C4%B1boya) — Yağlıboya, resim sanatında yaygın olarak kullanılan boyama tekniği.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nedimeler_%28tablo%29) · CC BY-SA 4.0 — Görsel: Diego Velázquez · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg)*
 

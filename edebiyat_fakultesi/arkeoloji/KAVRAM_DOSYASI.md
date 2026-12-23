@@ -44,7 +44,13 @@ Arkeoloji kelimesi Yunanca ἀρχé (arkhe: eski, eskiden kalma) veya ἀρχα
 
 **Maddenin ana başlıkları:** Yöntem ve kapsam · Yerleşim türleri · Alt dallar · Arkeolojinin gelişimi · Tarihler ve çağlar · Arkeolojinin amacı · Günümüzde arkeoloji
 
-**Komşu kavramlar:** [Bilim](https://tr.wikipedia.org/wiki/Bilim) · [Bilimsel yöntem](https://tr.wikipedia.org/wiki/Bilimsel_y%C3%B6ntem) · [Tarih](https://tr.wikipedia.org/wiki/Tarih) · [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya)
+**Komşu kavramlar:**
+
+- [Bilim](https://tr.wikipedia.org/wiki/Bilim) — Bilim veya ilim, nedensellik, merak ve amaç besleyen, olguları ve iddiaları deney, gözlem ve düşünce aracılığıyla sistematik bir şekilde inceleyen entelektüel ve uygulamalı disiplinler bütünüdür.
+- [Bilimsel yöntem](https://tr.wikipedia.org/wiki/Bilimsel_y%C3%B6ntem) — Doğa bilimlerinde, bilimsel yöntem yeni bir bilgi edinmek için kullanılan deneyci yaklaşıma sahip bir yöntemdir.
+- [Tarih](https://tr.wikipedia.org/wiki/Tarih) — Tarih, geçmiş zamanın incelenmesi bilimidir. "Tarih", geçmişte yaşanan olayların incelenmesinin yanı sıra, bu olaylarla ilgili bilgilerin keşfi, toplanması, organizasyonu, sunumu ve yorumlanması ile ilgilenen…
+- [Sosyoloji](https://tr.wikipedia.org/wiki/Sosyoloji) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arkeoloji) · CC BY-SA 4.0 — Görsel: Mario Modesto Mata · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolina-Pano-3_(cropped).jpg)*
 
@@ -60,7 +66,13 @@ Söz konusu motifler, yer yer bir süsleme olmayacak kadar yoğun olarak kullan�
 
 **Maddenin ana başlıkları:** Konum ve çevre · Keşfediliş, araştırma ve kazılar · Tabakalanma · Buluntular · Değerlendirmeler ve yorumlar · Düzenleme ve koruma · Taş tepeler
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Güneydoğu Anadolu Bölgesi](https://tr.wikipedia.org/wiki/G%C3%BCneydo%C4%9Fu_Anadolu_B%C3%B6lgesi) · [Şanlıurfa](https://tr.wikipedia.org/wiki/%C5%9Eanl%C4%B1urfa) · [Haliliye](https://tr.wikipedia.org/wiki/Haliliye) · [Neolitik](https://tr.wikipedia.org/wiki/Neolitik)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Güneydoğu Anadolu Bölgesi](https://tr.wikipedia.org/wiki/G%C3%BCneydo%C4%9Fu_Anadolu_B%C3%B6lgesi) — Güneydoğu Anadolu Bölgesi, Türkiye'nin yedi coğrafi bölgesinden biridir.
+- [Şanlıurfa](https://tr.wikipedia.org/wiki/%C5%9Eanl%C4%B1urfa) — Şanlıurfa (eski adıyla: Ruha, Kürtçe: Riha, Arapça: الرها (El-Ruhâ)), halk arasındaki kısa adıyla Urfa veya eski çağlarda bilinen adıyla Edessa, Türkiye'nin Şanlıurfa ilinin merkezi olan şehirdir.
+- [Haliliye](https://tr.wikipedia.org/wiki/Haliliye) — Haliliye, Şanlıurfa iline bağlı bir merkez ilçedir.
+- [Neolitik](https://tr.wikipedia.org/wiki/Neolitik) — Cilalı Taş Devri veya bilimsel adıyla Neolitik Çağ (Yeni Taş Devri), Mezopotamya, Asya, Avrupa ve Afrika'da Taş Devri'nin son bölümü olan arkeolojik dönemdir (MÖ 10.000 - MÖ 2.000 civarı). Neolitik Çağ veya Yeni Taş…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6beklitepe) · CC BY-SA 4.0 — Görsel: Teomancimit · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg)*
 
@@ -80,7 +92,13 @@ Kazı sırasında arkeologlar genellikle sit alanının evrelerini birer katman 
 
 **Maddenin ana başlıkları:** Tarihçe · Motivasyon · Türler · Kavramlar · Yöntemler · Araçlar ve teknikler · Kaydetme · Buluntuları işleme
 
-**Komşu kavramlar:** [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) · [Sit](https://tr.wikipedia.org/wiki/Sit) · [Arkeolojik sit](https://tr.wikipedia.org/wiki/Arkeolojik_sit) · [Yeraltı radarı](https://tr.wikipedia.org/wiki/Yeralt%C4%B1_radar%C4%B1) · [Uzaktan algılama](https://tr.wikipedia.org/wiki/Uzaktan_alg%C4%B1lama)
+**Komşu kavramlar:**
+
+- [Arkeoloji](https://tr.wikipedia.org/wiki/Arkeoloji) — Arkeoloji, geçmişteki insan topluluklarının maddi kültür kalıntılarını (eser, alet, yapı, anıt, bitki ve hayvan kalıntıları, insan iskeleti vb.) bilimsel yöntemlerle ortaya çıkararak; tarih, sosyoloji, coğrafya,…
+- [Sit](https://tr.wikipedia.org/wiki/Sit) — Arkeolojik sit, geçmişten bugüne (tarihöncesi ya da tarihsel dönemlere ait) izler taşıyan ve arkeolojinin ilgi alanına giren yer ya da yerlerin genel adı.
+- [Arkeolojik sit](https://tr.wikipedia.org/wiki/Arkeolojik_sit) — Arkeolojik sit, geçmişten bugüne (tarihöncesi ya da tarihsel dönemlere ait) izler taşıyan ve arkeolojinin ilgi alanına giren yer ya da yerlerin genel adı.
+- [Yeraltı radarı](https://tr.wikipedia.org/wiki/Yeralt%C4%B1_radar%C4%B1) — Yeraltı Radarı ya da genel adıyla GPR (Ground Penetrating Radar), yeraltının sığ tabakalarının (ilk 0-40 metre) araştırılmasında kullanılan jeofizik bilimi tabanlı bir ölçüm cihazıdır.
+- [Uzaktan algılama](https://tr.wikipedia.org/wiki/Uzaktan_alg%C4%B1lama) — Uzaktan algılama, yeryüzünün ve yer kaynaklarının incelenmesinde onlarla fiziksel bağlantı kurmadan kaydetme ve inceleme tekniğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arkeolojik_kaz%C4%B1) · CC BY-SA 4.0 — Görsel: Tadeusz Biniewski · CC BY-SA 3.0 pl · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Excavations_at_Faras_049.jpg)*
 
@@ -98,7 +116,13 @@ Troya veya Truva (Yunanca: Τροία Troia veya Ίλιον İlion, Latince: Tro
 
 **Maddenin ana başlıkları:** Etimoloji · Troya kent mevkii · Tarihçe · Troya katmanları · Kazılar · Mitolojide Troya · Troya ve Türkler · Popüler kültürde
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Latince](https://tr.wikipedia.org/wiki/Latince) · [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) · [Kaz Dağı](https://tr.wikipedia.org/wiki/Kaz_Da%C4%9F%C4%B1) · [Çanakkale](https://tr.wikipedia.org/wiki/%C3%87anakkale)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Latince](https://tr.wikipedia.org/wiki/Latince) — Latince (lingua Latina veya Latinum), Hint-Avrupa dillerinin İtalik koluna ait klasik bir dildir.
+- [Hititçe](https://tr.wikipedia.org/wiki/Hitit%C3%A7e) — Hititçe veya Hitit dili (Hititçe: 𒉈𒅆𒇷; nešili veya nešaumnili), Tunç Çağı'nda Anadolu'da yaşamış Hititlerin veya dillerinde kendilerine verdikleri isimleri ile Neşalıların konuşmuş olduğu, Hint-Avrupa dillerinin…
+- [Kaz Dağı](https://tr.wikipedia.org/wiki/Kaz_Da%C4%9F%C4%B1) — Kaz Dağı ya da İda Dağı, Edremit Körfezi'nin kuzeyinde Çanakkale ve Balıkesir illeri arasında yer alan bir dağ.
+- [Çanakkale](https://tr.wikipedia.org/wiki/%C3%87anakkale) — Çanakkale, Türkiye'nin Çanakkale ilinin merkezi olan şehirdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Troya) · CC BY-SA 4.0 — Görsel: CherryX · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg)*
 

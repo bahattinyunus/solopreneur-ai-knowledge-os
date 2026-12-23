@@ -40,7 +40,13 @@ Sanat müzeleri kamu kuruluşları olabildikleri gibi özel kuruluşlar veya vak
 
 **Maddenin ana başlıkları:** Terminoloji
 
-**Komşu kavramlar:** [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) · [Sanat sergisi](https://tr.wikipedia.org/wiki/Sanat_sergisi) · [Sanat eserleri](https://tr.wikipedia.org/wiki/Sanat_eserleri) · [Resim](https://tr.wikipedia.org/wiki/Resim) · [Heykel](https://tr.wikipedia.org/wiki/Heykel)
+**Komşu kavramlar:**
+
+- [Görsel sanatlar](https://tr.wikipedia.org/wiki/G%C3%B6rsel_sanatlar) — Görsel sanatlar göze hitap eden ürünler çıkaran sanatlardır.
+- [Sanat sergisi](https://tr.wikipedia.org/wiki/Sanat_sergisi) — Sanat sergisi, geleneksel olarak sanat objelerinin bir kitleyle buluştuğu alandır.
+- [Sanat eserleri](https://tr.wikipedia.org/wiki/Sanat_eserleri) — Sanat eseri, insanın duyularına hitap eden, öncelikli olarak amacı estetik haz uyandırmak olan, çeşitli malzemeler ile sanatçı tarafından meydana getirilen özgün üründür.
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzesi) · CC BY-SA 4.0 — Görsel: User:Gloumouth1 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Louvre_-_Aile_Richelieu.jpg)*
 
@@ -56,7 +62,13 @@ Sanat müzayedesi veya güzel sanat müzayedesi, müzayede evinde sanat eserleri
 
 En iyi bilinen müzayede evlerinden bazı örnekler Christie's ve Sotheby's'dir. En eski müzayede evi 1674 yılında İsveç'te kurulmuş olan Stockholm Müzayede Evi'dir (Stockholms Auktionsverk).
 
-**Komşu kavramlar:** [Müzayede](https://tr.wikipedia.org/wiki/M%C3%BCzayede) · [Sanat eserleri](https://tr.wikipedia.org/wiki/Sanat_eserleri) · [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) · [John Evelyn](https://tr.wikipedia.org/wiki/John_Evelyn) · [Banqueting House, Whitehall](https://tr.wikipedia.org/wiki/Banqueting_House%2C_Whitehall)
+**Komşu kavramlar:**
+
+- [Müzayede](https://tr.wikipedia.org/wiki/M%C3%BCzayede) — Müzayede, mezat ya da açık artırma, taşınır ya da taşınmaz malların en yüksek meblağı teklif eden kişiye satıldığı bir satış yöntemi.
+- [Sanat eserleri](https://tr.wikipedia.org/wiki/Sanat_eserleri) — Sanat eseri, insanın duyularına hitap eden, öncelikli olarak amacı estetik haz uyandırmak olan, çeşitli malzemeler ile sanatçı tarafından meydana getirilen özgün üründür.
+- [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) — İngiltere (İngilizce: England İngilizce telaffuz: [ˈɪŋɡlənd] ( dinle)), Birleşik Krallık'ı meydana getiren dört ülkeden biridir.
+- [John Evelyn](https://tr.wikipedia.org/wiki/John_Evelyn) — John Evelyn (d. 31 Ekim 1620 - ö. 27 Şubat 1706), bir İngiliz günlük yazarı ve bahçıvandır.
+- [Banqueting House, Whitehall](https://tr.wikipedia.org/wiki/Banqueting_House%2C_Whitehall) — Banqueting House, Whitehall, Londra şehrinde yer alan Şölen Evi (İngilizcesi: Banqueting House) tarzının, döneminin en tanınan günümüze gelmiş örneği olup, aynı zamanda Whitehall Sarayı'ndan geriye kalan tek yapıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanat_m%C3%BCzayedesi) · CC BY-SA 4.0 — Görsel: Jim.henderson · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sotheby_York_Av_jeh.JPG)*
 
@@ -72,7 +84,13 @@ Bu tür sergiler resimler, çizimler, heykeller, video, ses, performans, interak
 
 Sanat eserleri müzelerde, sanat salonlarında, sanat kulüplerinde, özel sanat galerilerinde veya kahvehane gibi sanatın sergilenmesi veya satışı olmayan bir yerde sunulabilir. Ticari galerilerdeki sergiler genellikle tamamen satılık ürünlerden oluşur, ancak diğer öğeler de olabilir. Bazen sergiler doğum günü, yıldönümü, ölüm yıldönümü veya anma gibi belirli bir olaylarda organize edilir.
 
-**Komşu kavramlar:** [Sanat](https://tr.wikipedia.org/wiki/Sanat) · [Resim](https://tr.wikipedia.org/wiki/Resim) · [Çizim](https://tr.wikipedia.org/wiki/%C3%87izim) · [Heykel](https://tr.wikipedia.org/wiki/Heykel) · [Yeni medya sanatı](https://tr.wikipedia.org/wiki/Yeni_medya_sanat%C4%B1)
+**Komşu kavramlar:**
+
+- [Sanat](https://tr.wikipedia.org/wiki/Sanat) — Sanat, en genel anlamıyla yaratıcılığın ve hayal gücünün ifadesi olarak anlaşılır.
+- [Resim](https://tr.wikipedia.org/wiki/Resim) — Resim, herhangi bir yüzey üzerine çizgi ve renklerle yapılan, günümüzde kavramsal bir boyutta ele alınması açısından hemen her tür malzemenin kullanılabildiği bir anlatım tekniğidir.
+- [Çizim](https://tr.wikipedia.org/wiki/%C3%87izim) — Çizim ya da desen, pek çok farklı araçla çeşitli yüzeylerin üstüne yapılan iki boyutlu biçimlemeleri içeren görsel sanattır.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
+- [Yeni medya sanatı](https://tr.wikipedia.org/wiki/Yeni_medya_sanat%C4%B1) — Yeni medya sanatı; dijital sanat, bilgisayar grafikleri, yeni medya teknolojileri, bilgisayar animasyonları, sanal sanat, İnternet sanatı, interaktif sanat, video oyunları, robotbilimi ve bioteknolojik sanat…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanat_sergisi) · CC BY-SA 4.0 — Görsel: HonysTorresArt · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gallery_view_during_United_ART_Z%C3%BCrich_DELUXE_2024_14.jpg)*
 

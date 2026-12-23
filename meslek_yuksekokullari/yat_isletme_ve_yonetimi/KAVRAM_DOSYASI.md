@@ -54,7 +54,13 @@ D yatları, korunaklı kıyı sularında, koylarda, göllerde ve nehirlerde kar�
 
 **Maddenin ana başlıkları:** Sınıflandırma
 
-**Komşu kavramlar:** [Lifli Polimer](https://tr.wikipedia.org/wiki/Lifli_Polimer) · [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) · [Kompozit](https://tr.wikipedia.org/wiki/Kompozit) · [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap) · [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik)
+**Komşu kavramlar:**
+
+- [Lifli Polimer](https://tr.wikipedia.org/wiki/Lifli_Polimer) — Lif takviyeli polimer ya da lif takviyeli plastik; karbon, cam ya da aramid lifleriyle güçlendirilmiş malzemeleri temel alınarak üretilen bir yapı malzemesidir.
+- [Fiberglas](https://tr.wikipedia.org/wiki/Fiberglas) — Cam elyafı (fiberglas), çok ince cam telciklerinden üretilen bir maddedir.
+- [Kompozit](https://tr.wikipedia.org/wiki/Kompozit) — Kompozit malzeme (aynı zamanda bileşim malzemesi olarak da adlandırılır), önemli ölçüde farklı fiziksel veya kimyasal özelliklere sahip iki veya daha fazla bileşen malzemeden yapılan ve birleştirildiğinde öncekinden…
+- [Ahşap](https://tr.wikipedia.org/wiki/Ah%C5%9Fap) — Ahşap, ağaçtan elde edilen doğal ve organik bir malzemedir.
+- [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yat) · CC BY-SA 4.0 — Görsel: Justin Leighton · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bavaria_Cruiser_45.jpg)*
 
@@ -70,7 +76,13 @@ Marina, küçük teknelerin ve yatların barınabilmeleri için özel bir mendir
 
 Wikimedia Commons'ta marina ile ilgili çoklu ortam belgeleri bulunur
 
-**Komşu kavramlar:** [Tekne](https://tr.wikipedia.org/wiki/Tekne) · [Yat](https://tr.wikipedia.org/wiki/Yat) · [Mendirek](https://tr.wikipedia.org/wiki/Mendirek) · [Liman](https://tr.wikipedia.org/wiki/Liman) · [Wikimedia Commons](https://tr.wikipedia.org/wiki/Wikimedia_Commons)
+**Komşu kavramlar:**
+
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
+- [Yat](https://tr.wikipedia.org/wiki/Yat) — Yat, deniz seyahatlerinde genelde gezi ve iş amaçlı kullanılan lüks teknelerdır.
+- [Mendirek](https://tr.wikipedia.org/wiki/Mendirek) — Mendirek, bir limanın denizden ve dalgaların yıpratıcı etkisinden korunmasını sağlayan, bu haliyle açık tarafında bir dalgakıran kapalı tarafında ise bir iskele işlevi gören, kısmen su altında inşa edilmiş yapılara…
+- [Liman](https://tr.wikipedia.org/wiki/Liman) — Liman; gemi, tekne gibi deniz araçlarının park yeri, gemilerin konteyner ve kargolarını boşaltıp yüklediği ticaret merkezi, vinç barındıran ve genellikle gümrük de bulunduran mekanlardır.
+- [Wikimedia Commons](https://tr.wikipedia.org/wiki/Wikimedia_Commons) — Wikimedia Commons, kullanımı serbest olan resim, ses ve diğer çoklu ortam belgeleri deposudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Marina) · CC BY-SA 4.0 — Görsel: Donatas Dabravolskas · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guarda-corpo_da_Avenida_Portugal_-_Rio_de_Janeiro_-_20220923024517.jpg)*
 
@@ -84,7 +96,10 @@ Yelken veya yelkencilik, yelken kullanarak, su üzerinde tekne ile yol alma yön
 
 Uluslararası çaptaki en üst düzey yönetim organı Uluslararası Yelken Federasyonu (kısaca ISAF)'tır.
 
-**Komşu kavramlar:** [Yelken](https://tr.wikipedia.org/wiki/Yelken) · [Tekne](https://tr.wikipedia.org/wiki/Tekne)
+**Komşu kavramlar:**
+
+- [Yelken](https://tr.wikipedia.org/wiki/Yelken) — Yelken, rüzgâr gücünden yararlanarak geniş yüzey oluşturacak biçimde yan yana dikilen ve teknenin direğine uygun biçimde takılarak onu hareket ettiren kumaş veya şeritlerin tümü.
+- [Tekne](https://tr.wikipedia.org/wiki/Tekne) — Tekne ya da bot, su üzerinde kalmak ve hareket etmek amacıyla inşa edilen araçlara verilen genel addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yelkencilik) · CC BY-SA 4.0 — Görsel: RThiele · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Regattafeld_vor_Laboe.jpg)*
 
@@ -106,7 +121,13 @@ Charter companies may also provide skippered charters, which include a skipper, 
 
 **Maddenin ana başlıkları:** Types · Crewed charter · Skippered charter · Bareboat charter
 
-**Komşu kavramlar:** [Yacht](https://en.wikipedia.org/wiki/Yacht) · [Sailboat](https://en.wikipedia.org/wiki/Sailboat) · [Crew](https://en.wikipedia.org/wiki/Crew) · [Bareboat charter](https://en.wikipedia.org/wiki/Bareboat_charter) · [International Certificate of Competence](https://en.wikipedia.org/wiki/International_Certificate_of_Competence)
+**Komşu kavramlar:**
+
+- [Yacht](https://en.wikipedia.org/wiki/Yacht) — A yacht  is a sail- or motor-propelled watercraft made for pleasure, cruising, or racing.
+- [Sailboat](https://en.wikipedia.org/wiki/Sailboat) — A sailboat or sailing boat is a boat propelled partly or entirely by sails and is smaller than a sailing ship.
+- [Crew](https://en.wikipedia.org/wiki/Crew) — A crew is a body or a group of people who work at a common activity, generally in a structured or hierarchical organization.
+- [Bareboat charter](https://en.wikipedia.org/wiki/Bareboat_charter) — A bareboat charter, or demise charter, is an arrangement for the chartering or hiring of a ship or boat for which no crew or provisions are included as part of the agreement.
+- [International Certificate of Competence](https://en.wikipedia.org/wiki/International_Certificate_of_Competence) — An International Certificate for Operators of Pleasure Craft (ICC), informally referred to as an International Certificate of Competence (ICC), is a certificate issued under United Nations Economic Commission for…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Yacht_charter) · CC BY-SA 4.0 — Görsel: RickY09A · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yacht-Charter-Bay-420121.jpg)*
 

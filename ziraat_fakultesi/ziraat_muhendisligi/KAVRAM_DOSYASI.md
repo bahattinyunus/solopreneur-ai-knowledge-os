@@ -46,7 +46,13 @@ Tarım, iki temel üretim dalından oluşur. Bunlar bitkisel üretim ve hayvansa
 
 **Maddenin ana başlıkları:** Uygulamalar · Tarihi · Üretim · Hayvancılık · Çevresel etki · Tarım ve petrol · Tarım türleri
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) · [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) · [Koruma](https://tr.wikipedia.org/wiki/Koruma) · [Balıkçılık](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
+- [Ekonomi](https://tr.wikipedia.org/wiki/Ekonomi) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Koruma](https://tr.wikipedia.org/wiki/Koruma) — Koruma veya fedai, bir kimseyi herhangi bir tehdide karşı, yakın mesafeden korumakla görevlendirilmiş özel eğitimli kişi.
+- [Balıkçılık](https://tr.wikipedia.org/wiki/Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k) — Balıkçılık, insanlar tarafıdan yerleşik hayata geçilmeden önce bile yapılan, insanlık tarihi kadar eski bir faaliyettir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · CC BY-SA 4.0 — Görsel: Laura Wilson farm , USDA Natural Resources Conservation Service · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG)*
 
@@ -80,7 +86,13 @@ Mahsul üretim modellemesiyle ilgili teorik üretim ekolojisi
 
 **Maddenin ana başlıkları:** Tarım, tarımsal bilim ve tarım alanı · Gübre · Yerel bir bilim · Tarım bilimleri tarihi · Önemli tarım bilimcileri · Tarımsal bilim ve tarım krizi · Daha Fazla Bilgi
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) · [Hammadde](https://tr.wikipedia.org/wiki/Hammadde) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Tarım ekonomisi](https://tr.wikipedia.org/wiki/Tar%C4%B1m_ekonomisi)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Hayvan](https://tr.wikipedia.org/wiki/Hayvan) — Hayvan, canlılar dünyasının ökaryotlar üst âlemindeki hayvanlar âleminde sınıflanan canlıların ortak adıdır.
+- [Hammadde](https://tr.wikipedia.org/wiki/Hammadde) — Hammadde, endüstride bir ürün ya da yapının elde edilmesinde kullanılan gerekli bileşenlerin işlenip elde edilmesinden önceki durumudur.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Tarım ekonomisi](https://tr.wikipedia.org/wiki/Tar%C4%B1m_ekonomisi) — Tarım iktisadı, temel amacı iktisat biliminin temel ilkelerini kullanarak tarım sektöründeki sorunlara çözümler üretmeye çalışmak olan iktisat dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tar%C4%B1m_bilimi) · CC BY-SA 4.0 — Görsel: Painter of the burial chamber of Sennedjem · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg)*
 
@@ -92,7 +104,13 @@ Mahsul üretim modellemesiyle ilgili teorik üretim ekolojisi
 
 Hasat; bostan, sera ve tarladan ekin toplama işine verilen genel ad. Orak ve tırpan gibi el aletleriyle yapılabilen hasat işleminde makineleşme süreci sonrasında traktör ve biçerdöver gibi araçlar da kullanılmaya başlamıştır. Hasat mevsiminin başlangıcı genellikle şenliklerle kutlanmaktadır.
 
-**Komşu kavramlar:** [Bostan](https://tr.wikipedia.org/wiki/Bostan) · [Sera](https://tr.wikipedia.org/wiki/Sera) · [Tarla](https://tr.wikipedia.org/wiki/Tarla) · [Ekin](https://tr.wikipedia.org/wiki/Ekin) · [Orak](https://tr.wikipedia.org/wiki/Orak)
+**Komşu kavramlar:**
+
+- [Bostan](https://tr.wikipedia.org/wiki/Bostan) — Bostan (Farsça: بوستان Būstān), sebze, meyve, meyve ağacı, çalı ya da çiçek bitkileri yetiştirilen yerlere verilen isimdir.
+- [Sera](https://tr.wikipedia.org/wiki/Sera) — Sera, bitkilerin yetişmesine uygun şartların sağlanması amacı ile çevre şartları kontrol edilebilen veya düzenlenebilen cam, plastik, fiberglas gibi ışığı geçiren materyallerle örtülü yapı.
+- [Tarla](https://tr.wikipedia.org/wiki/Tarla) — Tarla, ekin yetiştirmek veya hayvancılık için kullanılan arazi alanıdır.
+- [Ekin](https://tr.wikipedia.org/wiki/Ekin) — Ekin, gıda, giyim, hayvancılık yemi, biyoyakıt, tıp ya da diğer kullanımlar için hasatı yapılan herhangi bir tarım bitkisidir.
+- [Orak](https://tr.wikipedia.org/wiki/Orak) — Orak, özellikle tarımda kullanılan yarım çember biçiminde yassı, ensiz ve keskin metal bir bıçakla, buna bağlı bir saptan oluşan ekin biçme aracıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hasat) · CC BY-SA 4.0 — Görsel: администрация Волгоградской области · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agriculture_in_Volgograd_Oblast_002.JPG)*
 
@@ -108,7 +126,13 @@ Bu sistemin en iyi uygıulayıcılarından biri İnkalardır. İnkalar bu konunu
 
 Wikimedia Commons'ta Teras (tarım) ile ilgili çoklu ortam belgeleri bulunur.
 
-**Komşu kavramlar:** [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Wikimedia Commons](https://tr.wikipedia.org/wiki/Wikimedia_Commons) · [Dokuma](https://tr.wikipedia.org/wiki/Dokuma) · [Havan tokmağı](https://tr.wikipedia.org/wiki/Havan_tokma%C4%9F%C4%B1) · [Heykel](https://tr.wikipedia.org/wiki/Heykel)
+**Komşu kavramlar:**
+
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Wikimedia Commons](https://tr.wikipedia.org/wiki/Wikimedia_Commons) — Wikimedia Commons, kullanımı serbest olan resim, ses ve diğer çoklu ortam belgeleri deposudur.
+- [Dokuma](https://tr.wikipedia.org/wiki/Dokuma) — Dokuma, atkı ve çözgü ipliklerinin dikey açı yapacak şekilde, birbirinin altından, üstünden geçirilmesiyle ortaya çıkan düz yüzeyli üründür.
+- [Havan tokmağı](https://tr.wikipedia.org/wiki/Havan_tokma%C4%9F%C4%B1) — Havan ve tokmağı, Taş Devri'nden günümüze mutfakta, laboratuvarda ve eczanede malzemeleri veya maddeleri ezip ince bir macun veya toz halinde öğüterek hazırlamak için kullanılan iki basit araçtan oluşan bir settir.
+- [Heykel](https://tr.wikipedia.org/wiki/Heykel) — Heykel, yontu veya skülptür, sanatsal bakış açısıyla meydana getirilmiş üç boyutlu formlara denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Teras_%28tar%C4%B1m%29) · CC BY-SA 4.0 — Görsel: Roberto Faccenda from Canale CN, Italy · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jatiluwih_paddy_fields,_Bali;_August_2014.jpg)*
 

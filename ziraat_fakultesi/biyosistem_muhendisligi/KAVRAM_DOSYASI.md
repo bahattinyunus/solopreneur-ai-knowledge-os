@@ -60,7 +60,12 @@ Yukarıda belirtilen konularda çiftçileri eğitmek vb. görev ve işlemleri ye
 
 **Maddenin ana başlıkları:** Bitkisel üretim · Tarım teknolojisi · Görevleri · Çalışma ortamları · Etkinlik alanları
 
-**Komşu kavramlar:** [Zootekni](https://tr.wikipedia.org/wiki/Zootekni) · [Arıcılık](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k) · [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) · [Peyzaj mimarlığı](https://tr.wikipedia.org/wiki/Peyzaj_mimarl%C4%B1%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Zootekni](https://tr.wikipedia.org/wiki/Zootekni) — Zootekni, hayvanların ıslahı, üretilmesi, bakımı, beslenmesi, hayvan refahı gibi konular da dahil olmak üzere evcil, tutsak veya laboratuvar hayvanlarını yönetme sanatıdır.
+- [Arıcılık](https://tr.wikipedia.org/wiki/Ar%C4%B1c%C4%B1l%C4%B1k) — Arıcılık, bal arısı kolonilerinin beslenmesi ve bakımı ile arı ürünleri elde edilerek zirai kazanç sağlanan meslektir.
+- [Biyoteknoloji](https://tr.wikipedia.org/wiki/Biyoteknoloji) — Biyoteknoloji; hücre ve doku biyolojisi kültürü, moleküler biyoloji, mikrobiyoloji, genetik, fizyoloji ve biyokimya gibi doğa bilimlerinin yanı sıra makine mühendisliği, elektrik-elektronik mühendisliği ve bilgisayar…
+- [Peyzaj mimarlığı](https://tr.wikipedia.org/wiki/Peyzaj_mimarl%C4%B1%C4%9F%C4%B1) — Peyzaj mimarlığı, doğal ve kültürel kaynakları ve fiziksel çevreyi insan yararı, mutluluğu, güvenliği, sağlığı ve konforu için estetik ve bilimsel ilkeler çerçevesinde ele alan, mekan ve yaşam ortamı oluşturan,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ziraat_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: U.S. Navy photo by Javier Chagoya · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_060427-N-1825C-001_Combat_Systems_Sciences_and_Technology_Program_Naval_Postgraduate_student_Ensign_Tom_Dunbar,_works_with_an_autonomous_robot_originally_designed_to_maneuver_in_agricultural_settings.jpg)*
 
@@ -76,7 +81,13 @@ Bitkilere suyun nasıl verildiğine göre farklılık gösteren çeşitli sulama
 
 **Maddenin ana başlıkları:** Tarih · Günümüz Uyarlaması · Sulamanın Avantajları · Sulama türleri · Su Kaynakları · Verim · Teknik zorluklar · Toplum üzerindeki etkisi
 
-**Komşu kavramlar:** [Çimen](https://tr.wikipedia.org/wiki/%C3%87imen) · [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) · [Yabani ot](https://tr.wikipedia.org/wiki/Yabani_ot) · [Kanal](https://tr.wikipedia.org/wiki/Kanal) · [Kanalizasyon](https://tr.wikipedia.org/wiki/Kanalizasyon)
+**Komşu kavramlar:**
+
+- [Çimen](https://tr.wikipedia.org/wiki/%C3%87imen) — Çimen, üzerinde otların büyüdüğü ve ziraat amaçlı kullanılmayan bir alandır.
+- [Tarım](https://tr.wikipedia.org/wiki/Tar%C4%B1m) — Tarım veya ziraat, bitkisel ve hayvansal ürünlerin üretilmesi, bunların kalite ve verimlerinin yükseltilmesi, bu ürünlerin uygun koşullarda muhafazası, işlenip değerlendirilmesi ve pazarlanmasını ele alan bilim dalıdır.
+- [Yabani ot](https://tr.wikipedia.org/wiki/Yabani_ot) — Yabani ot veya esrar, belirli bir durumda istenmeyen kabul edilen; insanların tercihleri, ihtiyaçları ya da amaçlarıyla çatışacak şekilde yetişen bitkidir.
+- [Kanal](https://tr.wikipedia.org/wiki/Kanal) — Kanal veya Ark, insan eliyle yapılmış, sulama ya da ulaşım amacı ile kullanılan su yoludur.
+- [Kanalizasyon](https://tr.wikipedia.org/wiki/Kanalizasyon) — Kanalizasyon ya da lağım döşemi, pis ve atık suların özel kanallar aracılığıyla toplanıp atılmasını sağlayan altyapı sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sulama) · CC BY-SA 4.0 — Görsel: kallerna · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fields_SW_from_Sevilla.jpg)*
 
@@ -94,7 +105,13 @@ Hassas tarım uygulamaları, GPS (Küresel Konum Belirleme Sistemi) ve GNSS (Kü
 
 Hassas tarım, nispeten ucuz olan ve acemi pilotlar tarafından kullanılabilen insansız hava araçları sayesinde de mümkün olmuştur.
 
-**Komşu kavramlar:** [Karar destek sistemi](https://tr.wikipedia.org/wiki/Karar_destek_sistemi) · [Jeomorfoloji](https://tr.wikipedia.org/wiki/Jeomorfoloji) · [GPS](https://tr.wikipedia.org/wiki/GPS) · [Küresel uydu seyrüsefer sistemi](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi) · [Biçerdöver](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver)
+**Komşu kavramlar:**
+
+- [Karar destek sistemi](https://tr.wikipedia.org/wiki/Karar_destek_sistemi) — Karar destek sistemi, iş veya kurumsal karar verme faaliyetlerini destekleyen, genellikle sıralama, sıralama veya alternatifler arasından seçim yapmaya dayanan bir bilgisayara dayalı bilgi sistemidir.
+- [Jeomorfoloji](https://tr.wikipedia.org/wiki/Jeomorfoloji) — Jeomorfoloji veya yüzey bilimi, anabilim dalı yer bilimi olan ve yerin yüzey şekillerinin tanımlanmasını ve oluşum süreçlerinin açıklanmasını konu edinen bilim dalıdır.
+- [GPS](https://tr.wikipedia.org/wiki/GPS) — Global Positioning System (kısaca GPS veya Türkçe karşılığıyla Küresel Konumlama Sistemi), ABD hükümetine ait ve ABD Uzay Kuvvetleri tarafından yönetilen uydu tabanlı radyonavigasyon sistemidir.
+- [Küresel uydu seyrüsefer sistemi](https://tr.wikipedia.org/wiki/K%C3%BCresel_uydu_seyr%C3%BCsefer_sistemi) — Küresel Konum Belirleme Sistemi (KKBS, İng.: Global Navigation Satellite Systems - GNSS), uydu konum belirleme sistemleri için kullanılan bir terimdir.
+- [Biçerdöver](https://tr.wikipedia.org/wiki/Bi%C3%A7erd%C3%B6ver) — Biçerdöver, tahıl hasadında kullanılan ve hasat ve harman işlerini aynı anda yapan bir tarım makinesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hassas_tar%C4%B1m) · CC BY-SA 4.0 — Görsel: Susan Moran, Landsat 7 Science Team and USDA Agricultural Research… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daedelus_comparison,_remote_sensing_in_precision_farming.jpg)*
 
@@ -112,7 +129,11 @@ As of 2023, 3% of the world's farmers use drip irrigation, mostly for row crops,
 
 **Maddenin ana başlıkları:** History · Significance · Current developments · Global reach and market leaders · Components and operation · Advantages and disadvantages · Drip tape · Uses
 
-**Komşu kavramlar:** [Micro-irrigation](https://en.wikipedia.org/wiki/Micro-irrigation) · [Valve](https://en.wikipedia.org/wiki/Valve) · [Surface irrigation](https://en.wikipedia.org/wiki/Surface_irrigation)
+**Komşu kavramlar:**
+
+- [Micro-irrigation](https://en.wikipedia.org/wiki/Micro-irrigation) — Micro-irrigation, also called Micro-spray,localized, low-volume, low-flow, or trickle irrigation, is an irrigation method with lower water pressure and flow than a traditional sprinkler system.
+- [Valve](https://en.wikipedia.org/wiki/Valve) — A valve is a device or natural object that regulates, directs or controls the flow of a fluid (gases, liquids, fluidized solids, or slurries) by opening, closing, or partially obstructing various passageways.
+- [Surface irrigation](https://en.wikipedia.org/wiki/Surface_irrigation) — Surface irrigation is where water is applied and distributed over the soil surface by gravity.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Drip_irrigation) · CC BY-SA 4.0 — Görsel: Borisshin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Button_dripper.JPG)*
 

@@ -40,7 +40,13 @@ Jeofizik, Yerküre ve onun etrafındaki uzay çevresinin fiziksel özellikleri v
 
 **Maddenin ana başlıkları:** Jeofizik sözcüğünün doğuşu · Jeofizik dalları · Uygulama alanları · Kullanılan başlıca yöntemler
 
-**Komşu kavramlar:** [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Hidrosfer](https://tr.wikipedia.org/wiki/Hidrosfer) · [Atmosfer](https://tr.wikipedia.org/wiki/Atmosfer) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Yer bilimleri](https://tr.wikipedia.org/wiki/Yer_bilimleri)
+**Komşu kavramlar:**
+
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Hidrosfer](https://tr.wikipedia.org/wiki/Hidrosfer) — Hidrosfer (Yunanca ōρ hydōr, "su" ve σφαῖρα sphaira, "küre"), su küre demektir.
+- [Atmosfer](https://tr.wikipedia.org/wiki/Atmosfer) — Atmosfer, gaz yuvarı veya hava yuvarı, herhangi bir gök cisminin etrafını saran ve gaz ile buhardan oluşan tabaka.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Yer bilimleri](https://tr.wikipedia.org/wiki/Yer_bilimleri) — Yer bilimleri, Dünya'nın ve atmosferinin fiziksel ve kimyasal yapısıyla uğraşan bir bilim dalı olup, Dünya gezegenine ait bütün doğa bilimi alanlarını kapsar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jeofizik) · CC BY-SA 4.0 — Görsel: CharlesC · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Earth_cutaway.png)*
 
@@ -58,7 +64,13 @@ En basit türü bir ucu dayanaklı, öbür ucunda bir kayıt kalemi bulunan, yay
 
 **Maddenin ana başlıkları:** Sismoskop · Modern aletler
 
-**Komşu kavramlar:** [Deprem](https://tr.wikipedia.org/wiki/Deprem) · [Volkanik patlama](https://tr.wikipedia.org/wiki/Volkanik_patlama) · [Patlama](https://tr.wikipedia.org/wiki/Patlama) · [Sismograf](https://tr.wikipedia.org/wiki/Sismograf) · [Saat](https://tr.wikipedia.org/wiki/Saat)
+**Komşu kavramlar:**
+
+- [Deprem](https://tr.wikipedia.org/wiki/Deprem) — Deprem, yer sarsıntısı, seizma veya zelzele, yer kabuğunda beklenmedik bir anda ortaya çıkan enerji sonucunda meydana gelen sismik dalgalanmalar ve bu dalgaların yeryüzünü sarsması olayıdır.
+- [Volkanik patlama](https://tr.wikipedia.org/wiki/Volkanik_patlama) — Volkanik patlama; lav, tefra (kül, lapilli, volkanik bombalar ve volkanik bloklar) ve çeşitli volkanik gazların volkanik bir baca veya yarıktan dışarı atıldığı volkanologlar tarafından ayırt edilmiştir.
+- [Patlama](https://tr.wikipedia.org/wiki/Patlama) — Patlama, genellikle ani ısı yükselmesi ve gaz salınımı ile oluşan, çok yüksek bir sesle birlikte gerçekleşen hızlı hacim artışı ve aşırı yüksek enerjinin açığa çıkmasına sebep olan kimyasal olaydır.
+- [Sismograf](https://tr.wikipedia.org/wiki/Sismograf) — Sismometre; depremler, volkanik patlamalar ve patlamaların neden olduğu yer değiştirmelerine ve sarsıntılara tepki veren bir ölçüm cihazıdır.
+- [Saat](https://tr.wikipedia.org/wiki/Saat) — Saat, zamanı ölçmeye yarayan alettir. İki farklı zaman arasındaki farkı insanlar tarafından oluşturulan ölçüler dahilinde ölçmeyi sağlar.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sismometre) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kinemetrics_seismograph.jpg)*
 
@@ -74,7 +86,10 @@ Kuzey ve Güney manyetik kutuplar jeolojik zaman aralıkları arasında değişi
 
 **Maddenin ana başlıkları:** Önemi · Ana özellikleri · Manyetosfer · Zaman bağımlılığı · Fiziksel kökeni · Ölçümü ve analizi · Biomanyetizma
 
-**Komşu kavramlar:** [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) · [Levha hareketleri](https://tr.wikipedia.org/wiki/Levha_hareketleri)
+**Komşu kavramlar:**
+
+- [Güneş](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F) — Güneş, Güneş Sistemi'nin merkezinde yer alan bir yıldızdır.
+- [Levha hareketleri](https://tr.wikipedia.org/wiki/Levha_hareketleri) — Levha tektoniği (Yunanca: Tekton, τεκτονικός, binayla ilgili anlamında), Dünya'nın litosferinin yaklaşık 3,4 milyar yıl öncesinden beri yavaş hareket eden birçok büyük tektonik levha içerdiği düşünülen genel kabul…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%BCnya%27n%C4%B1n_manyetik_alan%C4%B1) · CC BY-SA 4.0 — Görsel: http://www.ngdc.noaa.gov/seg/geomag/operobs.shtml · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Total_Magnetic_Field_for_2000.jpg)*
 

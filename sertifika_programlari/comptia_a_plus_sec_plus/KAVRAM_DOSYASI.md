@@ -46,7 +46,13 @@ Kişisel bilgisayarlarda en yaygın olarak kullanılan mikroişlemciler x64-uyum
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Masaüstü bilgisayar](https://tr.wikipedia.org/wiki/Masa%C3%BCst%C3%BC_bilgisayar) · [Laptop](https://tr.wikipedia.org/wiki/Laptop) · [Tablet bilgisayar](https://tr.wikipedia.org/wiki/Tablet_bilgisayar)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Masaüstü bilgisayar](https://tr.wikipedia.org/wiki/Masa%C3%BCst%C3%BC_bilgisayar) — Masaüstü bilgisayar (İngilizce: Desktop computer), sabit bir konsol veya masa üzerine uygun yapıda tasarlanan kişisel bilgisayar türüdür.
+- [Laptop](https://tr.wikipedia.org/wiki/Laptop) — Dizüstü bilgisayar ya da laptop, taşınabilir türden, genellikle ekran ve klavye olmak üzere iki parçadan oluşan kişisel bilgisayarlardır.
+- [Tablet bilgisayar](https://tr.wikipedia.org/wiki/Tablet_bilgisayar) — Tablet bilgisayar veya sadece tablet, tek bir ünitede ekran devresi ve batarya bulunan bir mobil bilgisayardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_bilgisayar) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg)*
 
@@ -62,7 +68,13 @@ Yazılım donanımla buyruk kümesi mimarisi adı verilen bir söz dağarcığı
 
 **Maddenin ana başlıkları:** Tarihçe · Donanım ve yazılım · Mimari düzeyler · Temel bileşenler · Hızlandırıcılar · Bilgisayar türleri · Güç, enerji ve ölçekleme sınırları · Güvenilirlik ve donanım güvenliği
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Anakart](https://tr.wikipedia.org/wiki/Anakart) · [Merkezî işlem birimi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_i%C5%9Flem_birimi) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [RAM](https://tr.wikipedia.org/wiki/RAM)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Anakart](https://tr.wikipedia.org/wiki/Anakart) — Anakart (İngilizce: mainboard, motherboard, baseboard, system board veya planar board), çağdaş bir bilgisayar gibi karmaşık bir elektronik sistemin birincil ve en merkezî baskılı devre kartıdır.
+- [Merkezî işlem birimi](https://tr.wikipedia.org/wiki/Merkez%C3%AE_i%C5%9Flem_birimi) — Merkezî işlem birimi (Türkçe kısaltması MİB, İngilizce: central processing unit ya da kısaca CPU), dijital bilgisayarların veri işleyen ve yazılım komutlarını gerçekleştiren bölümüdür.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [RAM](https://tr.wikipedia.org/wiki/RAM) — Rastgele erişimli bellek (İngilizce: random-access memory, RAM), adres konumlarından herhangi birine istenen sırayla ve her konum için benzer bir erişim süresiyle ulaşılabilen bellektir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_donan%C4%B1m%C4%B1) · CC BY-SA 4.0 — Görsel: Retro-Computing Society of Rhode Island · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PDP-11-M7270.jpg)*
 
@@ -80,7 +92,13 @@ Bilgisayarların ilk yıllarında ana bellek olarak gecikme hatları, katot ış
 
 **Maddenin ana başlıkları:** Tarihçe · Bellek hücresi ve dizi yapısı · RAM türleri · Bellek hiyerarşisindeki yeri · Bellek modülleri · Güvenilirlik · Bellek duvarı · Güvenlik
 
-**Komşu kavramlar:** [JEDEC](https://tr.wikipedia.org/wiki/JEDEC) · [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) · [Massachusetts Teknoloji Enstitüsü](https://tr.wikipedia.org/wiki/Massachusetts_Teknoloji_Enstit%C3%BCs%C3%BC) · [Manyetik çekirdek bellek](https://tr.wikipedia.org/wiki/Manyetik_%C3%A7ekirdek_bellek) · [Anakart](https://tr.wikipedia.org/wiki/Anakart)
+**Komşu kavramlar:**
+
+- [JEDEC](https://tr.wikipedia.org/wiki/JEDEC) — JEDEC ya da tam adıyla JEDEC Yarı İletken Standartları Birliği (İngilizce: JEDEC Solid State Technology Association), mikroelektronik sanayisi için açık standartlar geliştiren ve merkezi Arlington'da olan bağımsız bir…
+- [Transistör](https://tr.wikipedia.org/wiki/Transist%C3%B6r) — Transistör veya geçirgeç girişine uygulanan sinyali yükselterek gerilim ve akım kazancı sağlayan, gerektiğinde anahtarlama elemanı olarak kullanılan yarı iletken bir elektronik devre elemanıdır.
+- [Massachusetts Teknoloji Enstitüsü](https://tr.wikipedia.org/wiki/Massachusetts_Teknoloji_Enstit%C3%BCs%C3%BC) — Massachusetts Teknoloji Enstitüsü (İngilizce: Massachusetts Institute of Technology, MIT, [ˈɛm ˈaɪ ˈtiː]), Cambridge, Massachusetts'te bulunan özel bir araştırma üniversitesi.
+- [Manyetik çekirdek bellek](https://tr.wikipedia.org/wiki/Manyetik_%C3%A7ekirdek_bellek) — Manyetik çekirdek bellek (Magnetic Core Memory) iyi derecede Ferromanyetik maddelerin ortamdaki manyetik alan kuvvet çizgilerinin yönelimine uygun olarak mıknatıslanmaları ve bu mıknatıslanmalarını koruyabilmelerinden…
+- [Anakart](https://tr.wikipedia.org/wiki/Anakart) — Anakart (İngilizce: mainboard, motherboard, baseboard, system board veya planar board), çağdaş bir bilgisayar gibi karmaşık bir elektronik sistemin birincil ve en merkezî baskılı devre kartıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/RAM) · CC BY-SA 4.0 — Görsel: An-d · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg)*
 
@@ -118,7 +136,11 @@ Bilgisayar teknolojilerinde yer alan bilgisayar güvenliğinin amacı ise: "Kiş
 
 **Maddenin ana başlıkları:** Temel ilkeler · Bilgisayar güvenlik mimarisi · Risk yönetimi
 
-**Komşu kavramlar:** [Kimlik doğrulama](https://tr.wikipedia.org/wiki/Kimlik_do%C4%9Frulama) · [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) · [Siber savaş](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F)
+**Komşu kavramlar:**
+
+- [Kimlik doğrulama](https://tr.wikipedia.org/wiki/Kimlik_do%C4%9Frulama) — Kimlik doğrulama (Yunanca: αὐθεντικός authentikos, "gerçek, hakiki", αὐθέντης authentes, "yazar"), bir varlığın (kurum, kişi ya da sistem) doğruladığı bir veri parçasının doğruluğunun teyit edilmesidir.
+- [Güvenlik duvarı](https://tr.wikipedia.org/wiki/G%C3%BCvenlik_duvar%C4%B1) — Güvenlik duvarı veya ateş duvarı, (İngilizce: Firewall), güvenlik duvarı yazılımı, bir kural kümesi temelinde ağa gelen giden paket trafiğini kontrol eden donanım tabanlı ağ güvenliği sistemidir.
+- [Siber savaş](https://tr.wikipedia.org/wiki/Siber_sava%C5%9F) — Siber savaş, bir devletin, başka bir devletin bilgisayar sistemlerine veya ağlarına hasar vermek ya da kesinti yaratmak üzere gerçekleştirilen sızma faaliyetleridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayar_g%C3%BCvenli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Golftheman · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg)*
 

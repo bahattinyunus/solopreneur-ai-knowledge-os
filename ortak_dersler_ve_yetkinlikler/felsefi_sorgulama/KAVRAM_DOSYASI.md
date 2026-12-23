@@ -44,7 +44,13 @@ Platon'un diyalogları, Sokrates'in Antik Çağ'dan günümüze ulaşan en kapsa
 
 **Maddenin ana başlıkları:** Sokrates'in felsefi yaşamı · Sokrates’in diyalektik uslamlama yöntemi · Sokratesçi okullar
 
-**Komşu kavramlar:** [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) · [Batı felsefesi](https://tr.wikipedia.org/wiki/Bat%C4%B1_felsefesi) · [Atina](https://tr.wikipedia.org/wiki/Atina) · [Platon](https://tr.wikipedia.org/wiki/Platon) · [Ksenofon](https://tr.wikipedia.org/wiki/Ksenofon)
+**Komşu kavramlar:**
+
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
+- [Batı felsefesi](https://tr.wikipedia.org/wiki/Bat%C4%B1_felsefesi) — Batı felsefesi, Antik Yunan'dan başlayıp günümüze kadar gelen Batılı felsefe tarihi anlayışı.
+- [Atina](https://tr.wikipedia.org/wiki/Atina) — Atina (Yunanca: Αθήνα Athína, Grekçe: Ἀθῆναι Athênai), Yunanistan'ın başkenti ve yaklaşık 4 milyon kişilik nüfusuyla en büyük, Avrupa Birliği'nin yedinci büyük şehri.
+- [Platon](https://tr.wikipedia.org/wiki/Platon) — Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 – 348/347), Antik Yunan filozofu ve bilgesi.
+- [Ksenofon](https://tr.wikipedia.org/wiki/Ksenofon) — Ksenofon (Yunanca: Ξενοφῶν, y. MÖ 431 - y. MÖ 354), Sokrates'in öğrencisi olan Yunan filozof, yazar, tarihçi ve askerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sokrates) · CC BY-SA 4.0 — Görsel: Copy of Lysippos (?) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg)*
 
@@ -62,7 +68,13 @@ Bu olayı tasvir eden başka bir tablo İtalyan sanatçı Giambettino Cignaroli 
 
 Son olarak Sokrates'in ölümünün başka bir tasviri ise Fransız sanatçı Jacques-Philip-Joseph de Saint-Quentin tarafından yapılmıştır. Çalışma, şu anda Paris Fransa'da École Nationale Supérieure des Beaux-Arts'da bulunmaktadır, 1738 civarlarında yapılmıştır.
 
-**Komşu kavramlar:** [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) · [Jacques-Louis David](https://tr.wikipedia.org/wiki/Jacques-Louis_David) · [Platon](https://tr.wikipedia.org/wiki/Platon) · [Raphael](https://tr.wikipedia.org/wiki/Raphael) · [Atina Okulu](https://tr.wikipedia.org/wiki/Atina_Okulu)
+**Komşu kavramlar:**
+
+- [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) — Sokrates (Grekçe telaffuz: /sɔː.krá.tɛːs/, Orta Çağ Yunancası telaffuz: [soˈkra.tis]; Grekçe: Σωκράτης, romanize: Sōkrátēs), Batı felsefesinin kurucularından biri olarak kabul edilen ve ahlaki düşünce geleneğine…
+- [Jacques-Louis David](https://tr.wikipedia.org/wiki/Jacques-Louis_David) — Jacques-Louis David (30 Ağustos 1748 – 29 Aralık 1825), dönemin önde gelen ressamlarından biri olarak kabul edilen, resimlerini Neoklasik tarzda çizmiş bir Fransız ressamdır.
+- [Platon](https://tr.wikipedia.org/wiki/Platon) — Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 – 348/347), Antik Yunan filozofu ve bilgesi.
+- [Raphael](https://tr.wikipedia.org/wiki/Raphael) — Raffaello Sanzio da Urbino (28 Mart / 6 Nisan 1483 - 6 Nisan 1520), kısaca Rafael olarak bilinen Rönesans döneminin İtalyan ressamı ve mimarıdır.
+- [Atina Okulu](https://tr.wikipedia.org/wiki/Atina_Okulu) — Atina Okulu (ya da İtalyanca: Scuola di Atene), İtalyan ressam Raffaello Sanzio tarafından 1509-1511 yılları arasında yapılmış fresk.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sokrates%27in_%C3%96l%C3%BCm%C3%BC) · CC BY-SA 4.0 — Görsel: Jacques-Louis David · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg)*
 
@@ -80,7 +92,13 @@ Sokratik yöntem 3 aşamalı olarak gerçekleşmektedir. İlk aşamada karşıda
 
 Bu yöntem günümüzde aktif öğretim yöntemlerinden birisi olarak da kullanılmaktadır.
 
-**Komşu kavramlar:** [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) · [Attika](https://tr.wikipedia.org/wiki/Attika) · [Atina](https://tr.wikipedia.org/wiki/Atina) · [Menon](https://tr.wikipedia.org/wiki/Menon) · [Modern](https://tr.wikipedia.org/wiki/Modern)
+**Komşu kavramlar:**
+
+- [Sokrates](https://tr.wikipedia.org/wiki/Sokrates) — Sokrates (Grekçe telaffuz: /sɔː.krá.tɛːs/, Orta Çağ Yunancası telaffuz: [soˈkra.tis]; Grekçe: Σωκράτης, romanize: Sōkrátēs), Batı felsefesinin kurucularından biri olarak kabul edilen ve ahlaki düşünce geleneğine…
+- [Attika](https://tr.wikipedia.org/wiki/Attika) — Attika (Yunanca: Αττική, romanize: Attiki; Osmanlıca: Attike), Yunanistan'ın başkenti Atina ve çevresini kapsayan bir tarihi bölgedir.
+- [Atina](https://tr.wikipedia.org/wiki/Atina) — Atina (Yunanca: Αθήνα Athína, Grekçe: Ἀθῆναι Athênai), Yunanistan'ın başkenti ve yaklaşık 4 milyon kişilik nüfusuyla en büyük, Avrupa Birliği'nin yedinci büyük şehri.
+- [Menon](https://tr.wikipedia.org/wiki/Menon) — Meno (Antik Yunanca: Μένων, Ménōn), Platon tarafından MÖ 385 civarında yazılmış bir Sokratik diyalogdur, ancak olaylar MÖ 402 civarında geçmektedir.
+- [Modern](https://tr.wikipedia.org/wiki/Modern) — Modern (Fransızca), Çağdaş (Türkçe), genellikle bir şeyin "yeni" ve "güncel olduğunu belirtmek için kullanılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sokratik_y%C3%B6ntem) · CC BY-SA 4.0 — Görsel: Marcello Bacciarelli · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg)*
 
@@ -100,7 +118,12 @@ Dünyanın çeşitli yerlerindeki birçok önemli yapıda kopyaları bulunur. T�
 
 **Maddenin ana başlıkları:** Geçmişi · Kopyalarının bulunduğu yerler · İstanbul'da "Düşünen Adam"
 
-**Komşu kavramlar:** [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) · [Auguste Rodin](https://tr.wikipedia.org/wiki/Auguste_Rodin) · [Paris](https://tr.wikipedia.org/wiki/Paris) · [Bakırköy Ruh ve Sinir Hastalıkları Hastanesi](https://tr.wikipedia.org/wiki/Bak%C4%B1rk%C3%B6y_Ruh_ve_Sinir_Hastal%C4%B1klar%C4%B1_Hastanesi)
+**Komşu kavramlar:**
+
+- [Fransızca](https://tr.wikipedia.org/wiki/Frans%C4%B1zca) — Fransızca (français [fʁɑ̃sɛ] veya langue française [lɑ̃ɡ fʁɑ̃sɛ:z]), Hint-Avrupa dil ailesinin bir Romen dilidir.
+- [Auguste Rodin](https://tr.wikipedia.org/wiki/Auguste_Rodin) — François-Auguste Rodin (d. 12 Kasım 1840, Paris - ö. 17 Kasım 1917, Meudon), Fransız heykeltıraştır.
+- [Paris](https://tr.wikipedia.org/wiki/Paris) — Paris, 105,4 km² alana sahip tahmini 2,04 milyonluk şehir nüfusu ve Ocak 2026 itibarıyla 13,2 milyonluk metropol nüfusuyla Fransa'nın başkenti ve en büyük şehridir. Île-de-France bölgesinin merkezinde, Sen Nehri…
+- [Bakırköy Ruh ve Sinir Hastalıkları Hastanesi](https://tr.wikipedia.org/wiki/Bak%C4%B1rk%C3%B6y_Ruh_ve_Sinir_Hastal%C4%B1klar%C4%B1_Hastanesi) — Bakırköy Prof. Dr. Mazhar Osman Ruh Sağlığı ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi, Sağlık Bakanlığına bağlı Türkiye'nin ilk modern ruh sağlığı ve sinir hastalıkları kurumu.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/D%C3%BC%C5%9F%C3%BCnen_Adam) · CC BY-SA 4.0 — Görsel: Kaisching · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG)*
 

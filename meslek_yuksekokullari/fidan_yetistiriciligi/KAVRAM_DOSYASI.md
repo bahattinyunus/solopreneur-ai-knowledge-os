@@ -40,7 +40,13 @@ flowchart LR
 
 Fidanlık, fidan, fide, bitkilerin çoğaltıldığı ve yetiştirildiği bir yerdir. Fidanlıklar güneş ışığı ve su kaynağına, besin maddeleri ile zengin topraklara sahip ve rüzgardan korunmuş alanlarda kurulmalıdır.
 
-**Komşu kavramlar:** [Fidan](https://tr.wikipedia.org/wiki/Fidan) · [Fide](https://tr.wikipedia.org/wiki/Fide) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Güneş ışığı](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1) · [Su kaynağı](https://tr.wikipedia.org/wiki/Su_kayna%C4%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Fidan](https://tr.wikipedia.org/wiki/Fidan) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
+- [Fide](https://tr.wikipedia.org/wiki/Fide) — Fide tohumdan bitki embriyosundan gelişen genç bir sporofittir.
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Güneş ışığı](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_%C4%B1%C5%9F%C4%B1%C4%9F%C4%B1) — Güneş ışığı ya da Güneş ışını, Güneş'ten gelen toplam elektromanyetik ışınımdır.
+- [Su kaynağı](https://tr.wikipedia.org/wiki/Su_kayna%C4%9F%C4%B1) — Su kaynağı, örneğin içme suyu veya sulama suyu kaynağı olarak insanlar için yararlı olabilecek doğal su kaynaklarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fidanl%C4%B1k) · CC BY-SA 4.0 — Görsel: C. G. P. Grey · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cutchogue_-_Oregon_Road_-_Plant_Nursery.jpg)*
 
@@ -54,7 +60,13 @@ Fide tohumdan bitki embriyosundan gelişen genç bir sporofittir. Fide gelişimi
 
 Açık tohumlular daha çeşitlidir. Örneğin, çam fidelerinde sekiz taneye kadar kotiledon bulunur. Bazı çiçekli bitkilerin fidelerinde kotiledon yoktur. Bunların akotiledon olduğu söyleniyor.
 
-**Komşu kavramlar:** [Tohum](https://tr.wikipedia.org/wiki/Tohum) · [Sporofit](https://tr.wikipedia.org/wiki/Sporofit) · [Çimlenme](https://tr.wikipedia.org/wiki/%C3%87imlenme) · [Kapalı tohumlular](https://tr.wikipedia.org/wiki/Kapal%C4%B1_tohumlular) · [Açık tohumlular](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_tohumlular)
+**Komşu kavramlar:**
+
+- [Tohum](https://tr.wikipedia.org/wiki/Tohum) — Tohum, koruyucu bir dış kaplama içine alınmış bir embriyonik bitkidir.
+- [Sporofit](https://tr.wikipedia.org/wiki/Sporofit) — Bir sporofitPloitlik, bitki veya alglerin yaşam döngüsünde diploid çok hücreli bir evreleridir.
+- [Çimlenme](https://tr.wikipedia.org/wiki/%C3%87imlenme) — Çimlenme, tohumda bulunan embriyonun uygun şartlar bulunca gelişerek ana bitkiye benzer bitkiyi vermek üzere tohumdan çıkarak serbest hale geçmesine denir.
+- [Kapalı tohumlular](https://tr.wikipedia.org/wiki/Kapal%C4%B1_tohumlular) — Kapalı tohumlular, çiçekli bitkiler, anjiyospermler veya bilimsel ismiyle angiospermae ya da magnoliophyta; 64 takım, 416 familya ve bilinen yaklaşık 13,000 cins ve 300,000 tür ile kara bitkilerinin en çeşitli grubunu…
+- [Açık tohumlular](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_tohumlular) — Açık tohumlular (Gymnospermae), çoğunlukla ağaç ya da ağaççık, seyrek de olsa çalı biçiminde olan bitkileri kapsayan taksonomik grup.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fide) · CC BY-SA 4.0 — Görsel: Amphis · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quercus_robur_-_sprouting_acorn.jpg)*
 
@@ -72,7 +84,12 @@ Bağ-bahçe tarımında kullanılan birçok aşılama biçimi vardır. Bunlardan
 
 **Maddenin ana başlıkları:** Tarihi · Göz aşıları · Kalem aşıları
 
-**Komşu kavramlar:** [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Dal](https://tr.wikipedia.org/wiki/Dal) · [Meyve](https://tr.wikipedia.org/wiki/Meyve) · [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
+**Komşu kavramlar:**
+
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Dal](https://tr.wikipedia.org/wiki/Dal) — Derinlemesine Araştırma Laboratuvarı (DAL): 12 Eylül Darbesi sonrası dönemde Ankara Emniyet Müdürlüğü içinde "D Grubu" olarak anılan siyasi şube
+- [Meyve](https://tr.wikipedia.org/wiki/Meyve) — Botanikte meyve çiçeklenmeden sonra yumurtalıktan oluşan, çiçekli bitkilerde (anjiyosperm olarak da bilinir) tohum taşıyan yapıdır.
+- [Bahçe](https://tr.wikipedia.org/wiki/Bah%C3%A7e)
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C5%9F%C4%B1_%28botanik%29) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Kobako assumed (based on… · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zweij%C3%A4hrige-Gei%C3%9Ffu%C3%9Fveredelu.jpg)*
 
@@ -84,7 +101,13 @@ Bağ-bahçe tarımında kullanılan birçok aşılama biçimi vardır. Bunlardan
 
 Ağaç dikimi, genellikle arborikültür, odun üretimi, toprak ıslahı veya peyzaj amacıyla ağaç fidelerinin dikilmesi işlemidir. Ağaçlar, hava kalitesini, iklimi iyileştirerek, suyu muhafaza ederek, toprağı koruyarak ve yaban hayatını destekleyerek uzun süreler boyunca çevrelerine katkıda bulunur. Fotosentez işlemi sırasında ağaçlar karbondioksit alır ve oksijen üretir.
 
-**Komşu kavramlar:** [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) · [Odun](https://tr.wikipedia.org/wiki/Odun) · [Toprak ıslahı](https://tr.wikipedia.org/wiki/Toprak_%C4%B1slah%C4%B1) · [Peyzaj](https://tr.wikipedia.org/wiki/Peyzaj) · [Fide](https://tr.wikipedia.org/wiki/Fide)
+**Komşu kavramlar:**
+
+- [Ağaç](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7) — Ağaç, genellikle odunsu bir gövdeye sahip, çok yıllık bir bitkidir.
+- [Odun](https://tr.wikipedia.org/wiki/Odun) — Odun, ağaçlardan yakıt için toplanan ve kullanılan herhangi bir ahşap malzemedir.
+- [Toprak ıslahı](https://tr.wikipedia.org/wiki/Toprak_%C4%B1slah%C4%B1) — Toprak ıslahı, okyanus ile nehir ya da göl yataklarında yeni bir toprak arazi oluşturma sürecidir.
+- [Peyzaj](https://tr.wikipedia.org/wiki/Peyzaj) — Peyzaj, belirli bir coğrafi alanın doğal ve insan faaliyetleri sonucunda oluşmuş özelliklerinin bir arada meydana getirdiği çevresel bütündür.
+- [Fide](https://tr.wikipedia.org/wiki/Fide) — Fide tohumdan bitki embriyosundan gelişen genç bir sporofittir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/A%C4%9Fa%C3%A7_dikimi) · CC BY-SA 4.0 — Görsel: Dewi · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tree_planting_-_geograph.org.uk_-_389349.jpg)*
 

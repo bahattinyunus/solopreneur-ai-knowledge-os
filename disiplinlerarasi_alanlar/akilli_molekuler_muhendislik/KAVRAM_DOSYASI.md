@@ -48,7 +48,13 @@ Molecular engineering is a dynamic and evolving field with complex target proble
 
 **Maddenin ana başlıkları:** History · Applications · Techniques and instruments used · Research / Education
 
-**Komşu kavramlar:** [Engineering](https://en.wikipedia.org/wiki/Engineering) · [Cheminformatics](https://en.wikipedia.org/wiki/Cheminformatics) · [Computational science](https://en.wikipedia.org/wiki/Computational_science) · [Chemical engineering](https://en.wikipedia.org/wiki/Chemical_engineering) · [Materials science](https://en.wikipedia.org/wiki/Materials_science)
+**Komşu kavramlar:**
+
+- [Engineering](https://en.wikipedia.org/wiki/Engineering) — Engineering is the practice of systematically applying natural science and mathematics to design and improve systems, devices, or processes that solve problems under constraints.
+- [Cheminformatics](https://en.wikipedia.org/wiki/Cheminformatics) — Cheminformatics (also known as chemoinformatics) refers to the use of computer and information science techniques—so called "in silico" techniques— alongside physical chemistry theory in application to a range of…
+- [Computational science](https://en.wikipedia.org/wiki/Computational_science) — Computational science, also known as scientific computing, technical computing or scientific computation (SC), is a division of science, and more specifically the computer sciences, which uses advanced computing…
+- [Chemical engineering](https://en.wikipedia.org/wiki/Chemical_engineering) — Chemical engineering is an engineering field which deals with the study of the operation and design of chemical plants as well as methods of improving production.
+- [Materials science](https://en.wikipedia.org/wiki/Materials_science) — Materials science is an interdisciplinary field concerned with understanding the relationships between the structure of materials and their properties and using this knowledge to design materials for specific…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Molecular_engineering) · CC BY-SA 4.0 — Görsel: Reneegas1 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Environmental_Transmission_Electron_Microscope.jpg)*
 
@@ -66,7 +72,13 @@ Bir protein biyolojik işlevini yerine getirirken tersinir bir yapısal değişi
 
 **Maddenin ana başlıkları:** Protein kovalent yapısı ve stereokimyası · Protein yapısının düzeyleri · Bölgeler, motifler ve katlamalar · Protein katlanması · Protein yapı tespiti · Yapı sınıflandırması · Protein yapısı için berimsel öngörü
 
-**Komşu kavramlar:** [Protein](https://tr.wikipedia.org/wiki/Protein) · [Organizma](https://tr.wikipedia.org/wiki/Organizma) · [Makromolekül](https://tr.wikipedia.org/wiki/Makromolek%C3%BCl) · [Amino asit](https://tr.wikipedia.org/wiki/Amino_asit) · [Polimer](https://tr.wikipedia.org/wiki/Polimer)
+**Komşu kavramlar:**
+
+- [Protein](https://tr.wikipedia.org/wiki/Protein) — Proteinler, bir veya daha fazla uzun amino asit artık zincirini içeren büyük biyomoleküller ve makromolekül'lerdir.
+- [Organizma](https://tr.wikipedia.org/wiki/Organizma) — Canlı ya da organizma, biyoloji ve ekolojide, yaşam fonksiyonlarını sürdürebilen, çevresine mümkün olduğunca uyum sağlayarak varlığını devam ettiren, basit yapı moleküllerinden ya da karmaşık organ sistemlerinden…
+- [Makromolekül](https://tr.wikipedia.org/wiki/Makromolek%C3%BCl) — Makromolekül, küçük yapıtaşlarının yani monomerlerin polimerleşmesiyle (kovalent bağ ile bağlanmasıyla) oluşmuş çok büyük moleküler yapılardır.Örneğin amino asitlerin polimerleşmesiyle proteinler; şeker, fosfat asidi…
+- [Amino asit](https://tr.wikipedia.org/wiki/Amino_asit) — Amino asitler (bazı kaynaklardaki yazılışıyla aminoasitler), proteinleri oluşturan temel yapı taşlarıdır.
+- [Polimer](https://tr.wikipedia.org/wiki/Polimer) — Polimer, bir veya daha çok monomer türünden türetilen birçok tekrarlayan alt birimden oluşan çok büyük moleküllerden veya makromoleküllerden oluşan bir madde veya malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Protein_yap%C4%B1s%C4%B1) · CC BY-SA 4.0 — Görsel: Jmarchn, from Thomas Shafee · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Protein_structure_(full)-en.svg)*
 
@@ -82,7 +94,11 @@ Kimyasal veya mekanik süreçlerin yer değişimlerini yönlendirme yeteneğine 
 
 **Maddenin ana başlıkları:** Tarihi
 
-**Komşu kavramlar:** [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) · [Kimya](https://tr.wikipedia.org/wiki/Kimya) · [Gradyan](https://tr.wikipedia.org/wiki/Gradyan)
+**Komşu kavramlar:**
+
+- [Nanoteknoloji](https://tr.wikipedia.org/wiki/Nanoteknoloji) — Nanoteknoloji, maddenin atomik, moleküler ayrıca supramoleküler seviyede kontrolüdür.
+- [Kimya](https://tr.wikipedia.org/wiki/Kimya) — Kimya, maddelerin yapısını, özelliklerini, birleşimlerini, etkileşimlerini, tepkimelerini araştıran ve uygulayan bilim dalıdır.
+- [Gradyan](https://tr.wikipedia.org/wiki/Gradyan) — Bir skaler alanın yön türevi (gradyan) artımın en çok olduğu yere doğru yönelmiş bir vektör alanını verir ve büyüklüğü değişimin en büyük değerine eşittir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Molek%C3%BCler_makine) · CC BY-SA 4.0 — Görsel: PKS615 · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flagellar_Motor_Assembly.jpg)*
 
@@ -98,7 +114,13 @@ Drug design, often referred to as rational drug design or simply rational design
 
 **Maddenin ana başlıkları:** Definition · Drug targets · Computer-aided drug design · Types · Examples · Drug screening · Case studies · Criticism
 
-**Komşu kavramlar:** [Drug](https://en.wikipedia.org/wiki/Drug) · [Rational design](https://en.wikipedia.org/wiki/Rational_design) · [Medications](https://en.wikipedia.org/wiki/Medications) · [Biological target](https://en.wikipedia.org/wiki/Biological_target) · [Small molecule](https://en.wikipedia.org/wiki/Small_molecule)
+**Komşu kavramlar:**
+
+- [Drug](https://en.wikipedia.org/wiki/Drug) — A drug is any chemical substance other than a nutrient or an essential dietary ingredient, which, when administered to a living organism, produces a biological effect.
+- [Rational design](https://en.wikipedia.org/wiki/Rational_design) — In chemical biology and biomolecular engineering, rational design (RD) is an umbrella term which invites the strategy of creating new molecules with a certain functionality, based upon the ability to predict how the…
+- [Medications](https://en.wikipedia.org/wiki/Medications) — Medication (also called medicament, medicine, pharmaceutical drug, medicinal product, medicinal drug, or simply drug) is a drug used to diagnose, cure, treat, or prevent disease.
+- [Biological target](https://en.wikipedia.org/wiki/Biological_target) — A biological target is anything within a living organism to which some other entity (like an endogenous ligand or a drug) is directed and/or binds, resulting in a change in its behavior or function.
+- [Small molecule](https://en.wikipedia.org/wiki/Small_molecule) — In molecular biology and pharmacology, a small molecule or micromolecule is a low molecular weight (≤ 1000 daltons) organic compound that may regulate a biological process, with a size on the order of 1 nm. Larger…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Drug_design) · CC BY-SA 4.0 — Görsel: Boghog · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drug_discovery_cycle.svg)*
 

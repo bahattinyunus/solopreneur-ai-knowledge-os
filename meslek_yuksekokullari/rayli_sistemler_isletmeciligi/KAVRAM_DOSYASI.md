@@ -42,7 +42,13 @@ Demiryolu taşımacılığı operasyonları, demiryolunun günlük operasyonlar�
 
 Bu iki bileşenin mülkiyeti ve işletimi yere göre değişmektedir. Bazı yerlerde (özellikle Kuzey Amerika'nın büyük bölümünde) özel demiryolu şirketleri hem altyapının hem de demiryolu araçlarının sahibi ve işletmecisidir (örneğin, Union Pacific). Birleşik Krallık'ta altyapı Network Rail'in mülkiyetinde ve bakımındayken, demiryolu araçları büyük ölçüde özel demiryolu şirketlerine aittir ve onlar tarafından işletilmektedir. Çin Demiryolları ve Fransa Demiryolları gibi ulusallaştırılmış demiryolu sistemlerine sahip ülkelerde, hem altyapı hem de demiryolu araçları doğrudan veya dolaylı olarak ulusal hükümete aittir ve onun tarafından işletilmektedir.
 
-**Komşu kavramlar:** [Altyapı](https://tr.wikipedia.org/wiki/Altyap%C4%B1) · [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) · [Network Rail](https://tr.wikipedia.org/wiki/Network_Rail) · [Boji](https://tr.wikipedia.org/wiki/Boji) · [Demiryolu hattı](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1)
+**Komşu kavramlar:**
+
+- [Altyapı](https://tr.wikipedia.org/wiki/Altyap%C4%B1) — Altyapı; bir yapı, kent ve ülke için gerekli olan yol, su, elektrik, gaz, kanalizasyon, peyzaj, çevre ve ulaşım gibi donanımların tümü.
+- [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) — Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya da bir motorla çalışan makinedir.
+- [Network Rail](https://tr.wikipedia.org/wiki/Network_Rail) — Network Rail, Birleşik Krallık merkezli bir demiryolu altyapı şirketidir.
+- [Boji](https://tr.wikipedia.org/wiki/Boji) — Boji, Demiryolu taşıtlarının bir bileşenidir.
+- [Demiryolu hattı](https://tr.wikipedia.org/wiki/Demiryolu_hatt%C4%B1) — Demiryolu hattı, raylar, bağlantı elemanları, traversler ve balast ile alttaki alt kattan oluşan bir yapıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Demiryolu_ta%C5%9F%C4%B1mac%C4%B1l%C4%B1%C4%9F%C4%B1_operasyonlar%C4%B1) · CC BY-SA 4.0 — Görsel: Andrewrabbott · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:37800_of_Rail_Operations_Group_at_Derby_02.jpg)*
 
@@ -70,7 +76,11 @@ Banliyö istasyonu: Şehir içi yolcu taşımasını kolaylaştırmak amacıyla 
 
 **Maddenin ana başlıkları:** Tarihçe · İstasyon türleri · Resimler
 
-**Komşu kavramlar:** [Tren](https://tr.wikipedia.org/wiki/Tren) · [Gar](https://tr.wikipedia.org/wiki/Gar) · [Demiryolu ulaşımı](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [Tren](https://tr.wikipedia.org/wiki/Tren) — Tren, raylar üzerinde bir ya da birkaç lokomotif tarafından çekilen veya itilen vagonlardan oluşan ulaşım aracı.
+- [Gar](https://tr.wikipedia.org/wiki/Gar) — Gar, ana tren istasyonu veya merkezî tren istasyonu, (Almanca: Hauptbahnhof, İngilizce: Central station), on dokuzuncu yüzyılın ikinci yarısında, başlangıçta şehir merkezlerinin kenarına inşa edilen tren…
+- [Demiryolu ulaşımı](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1) — Bir yerden bir yere madeni bir yol üzerinde, mekanik bir güçle hareket ettirilen araçlar içinde, insan ve eşya taşımasını temin eden tesislerin hepsine birden demiryolu denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tren_istasyonu) · CC BY-SA 4.0 — Görsel: Diliff · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gare_Du_Nord_Interior,_Paris,_France_-_Diliff_(cropped).jpg)*
 
@@ -90,7 +100,10 @@ From that beginning, a system of train dispatching evolved. The operating rule b
 
 **Maddenin ana başlıkları:** History · By country
 
-**Komşu kavramlar:** [Rail transport](https://en.wikipedia.org/wiki/Rail_transport) · [Rail transport company](https://en.wikipedia.org/wiki/Rail_transport_company)
+**Komşu kavramlar:**
+
+- [Rail transport](https://en.wikipedia.org/wiki/Rail_transport) — Rail transport (also known as train transport) is a mode of transport using wheeled vehicles running on tracks, which usually consist of two parallel steel rails.
+- [Rail transport company](https://en.wikipedia.org/wiki/Rail_transport_company) — A rail transport company is a company active within the rail industry.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Train_dispatcher) · CC BY-SA 4.0 — Görsel: Petr Štefek · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bohumin_US_20080803.jpg)*
 
@@ -110,7 +123,13 @@ Dünyanın ilk hızlı ulaşım sistemi, Metropolitan Demiryolu'ydu. 1863'te buh
 
 **Maddenin ana başlıkları:** Türkiye'de metro
 
-**Komşu kavramlar:** [Kentsel alan](https://tr.wikipedia.org/wiki/Kentsel_alan) · [Otobüs](https://tr.wikipedia.org/wiki/Otob%C3%BCs) · [Füniküler](https://tr.wikipedia.org/wiki/F%C3%BCnik%C3%BCler) · [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) · [Tünel](https://tr.wikipedia.org/wiki/T%C3%BCnel)
+**Komşu kavramlar:**
+
+- [Kentsel alan](https://tr.wikipedia.org/wiki/Kentsel_alan) — Kentsel alan, kentsel yığışım, kentsel yığılma, kent-bölge, kent aglomerasyonu, toplu yerleşim bölgesi, toplu yerleşim alanı veya metropoliten alan, yüksek nüfus yoğunluğuna ve yapılı bir altyapıya sahip bir yerleşimdir.
+- [Otobüs](https://tr.wikipedia.org/wiki/Otob%C3%BCs) — Otobüs, sürücü dahil 17 kişiden fazla yolcu kapasitesi olan motorlu kara taşıtıdır.
+- [Füniküler](https://tr.wikipedia.org/wiki/F%C3%BCnik%C3%BCler) — Füniküler, bir dağ veya tepe gibi dik eğimli bir araziye döşenen, bir demiryolu hattı boyunca yer alan noktaları birbirine bağlayan bir tür kablolu demiryolu sistemidir.
+- [Tramvay](https://tr.wikipedia.org/wiki/Tramvay) — Tramvay, genel olarak yerleşim yerleri içerisinde insan taşımacılığında kullanılan, kara yolunda tekerlekleri raylar üzerinde hareket eden toplu ulaşım aracıdır.
+- [Tünel](https://tr.wikipedia.org/wiki/T%C3%BCnel) — Tünel, uluslararası literatürde anlaşma sağlanmış bir tanımı olmamakla birlikte; genel anlamıyla yer altından kazı yapılarak oluşturulan geçitlerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Metro) · CC BY-SA 4.0 — Görsel: LERK · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seoul-metro-2009-20180916-103548.jpg)*
 

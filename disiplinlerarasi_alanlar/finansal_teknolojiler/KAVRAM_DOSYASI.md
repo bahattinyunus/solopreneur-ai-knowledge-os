@@ -44,7 +44,13 @@ Terimin belgelenmiş ilk kullanımı 1967 yılına kadar uzanmaktadır ve The Bo
 
 Fintech şirketleri geleneksel finansal hizmetleri bozmayı hedeflediklerinden, bazıları büyümeye, uyumluluktan, güvenlikten ve tüketici korumasından daha fazla öncelik verdikleri için eleştirildi.
 
-**Komşu kavramlar:** [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) · [Finansal hizmetler](https://tr.wikipedia.org/wiki/Finansal_hizmetler) · [Akıllı telefon](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) · [Mobil bankacılık](https://tr.wikipedia.org/wiki/Mobil_bankac%C4%B1l%C4%B1k) · [Yatırım](https://tr.wikipedia.org/wiki/Yat%C4%B1r%C4%B1m)
+**Komşu kavramlar:**
+
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
+- [Finansal hizmetler](https://tr.wikipedia.org/wiki/Finansal_hizmetler) — Finansal hizmetler, finans sektörünün sağladığı ekonomik hizmetlerdir.
+- [Akıllı telefon](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) — Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik özelliklere, bilgisayar dünyasının bir ürünü olan PDA'lerin özelliklerinin de eklenmesiyle tasarlanan gelişmiş mobil iletişim cihazıdır.
+- [Mobil bankacılık](https://tr.wikipedia.org/wiki/Mobil_bankac%C4%B1l%C4%B1k) — Mobil bankacılık, bir banka veya başka bir finans kurumu tarafından sunulan bir hizmettir.
+- [Yatırım](https://tr.wikipedia.org/wiki/Yat%C4%B1r%C4%B1m) — Yatırım, belirli bir kaynağın ya da değerin, gelir sağlamak amacıyla kalıcı bir biçimde kullanılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Finans_teknolojisi) · CC BY-SA 4.0 — Görsel: Daniele Pieroni · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luchtfoto_van_Lower_Manhattan.jpg)*
 
@@ -62,7 +68,13 @@ Mobil Ödemeler, Avrupa Ödemeler Konseyi (EPC) 'ya göre yeni büyüme fırsatl
 
 **Maddenin ana başlıkları:** Modeller · Cep cüzdanları · Kredi kartı · Taşıyıcı fatura
 
-**Komşu kavramlar:** [Mobil bankacılık](https://tr.wikipedia.org/wiki/Mobil_bankac%C4%B1l%C4%B1k) · [Banka](https://tr.wikipedia.org/wiki/Banka) · [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k) · [Ödeme şekilleri](https://tr.wikipedia.org/wiki/%C3%96deme_%C5%9Fekilleri) · [Dijital cüzdan](https://tr.wikipedia.org/wiki/Dijital_c%C3%BCzdan)
+**Komşu kavramlar:**
+
+- [Mobil bankacılık](https://tr.wikipedia.org/wiki/Mobil_bankac%C4%B1l%C4%B1k) — Mobil bankacılık, bir banka veya başka bir finans kurumu tarafından sunulan bir hizmettir.
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Ödeme şekilleri](https://tr.wikipedia.org/wiki/%C3%96deme_%C5%9Fekilleri)
+- [Dijital cüzdan](https://tr.wikipedia.org/wiki/Dijital_c%C3%BCzdan) — Dijital cüzdan bir çevrimiçi cüzdan, çevrimiçi hizmet sağlayıcı veya bilgisayar programıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mobil_%C3%B6deme) · CC BY-SA 4.0 — Görsel: World Bank (2021) – with minor processing by Our World in Data · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mobile_money_account_usage,_World,_2022_(cropped).svg)*
 
@@ -78,7 +90,13 @@ Temassız ödeme kabul eden işyerlerinde POS terminal üzerinde temassız dalga
 
 COVID-19 pandemisi ile birlikte yaygınlaşan temassız ödeme, bireylerin geliri, finansal okuryazarlığı ve eğitim düzeyindeki artışa paralel tercih konusu olmaktadır.
 
-**Komşu kavramlar:** [Kredi](https://tr.wikipedia.org/wiki/Kredi) · [Banka](https://tr.wikipedia.org/wiki/Banka) · [Temassız kart](https://tr.wikipedia.org/wiki/Temass%C4%B1z_kart) · [Akıllı telefon](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) · [Mobil cihaz](https://tr.wikipedia.org/wiki/Mobil_cihaz)
+**Komşu kavramlar:**
+
+- [Kredi](https://tr.wikipedia.org/wiki/Kredi) — Kredi, bir tarafın diğer tarafa para veya kaynak sağlamasına izin veren ve ikinci tarafın birinci tarafa hemen geri ödeme yapmadığı borç ve güvendir.
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Temassız kart](https://tr.wikipedia.org/wiki/Temass%C4%B1z_kart) — Temassız akıllı kart, temassız 13.56 MHz kimlik bilgisi olan standart kredi kartı boyutundaki bir karttır.
+- [Akıllı telefon](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) — Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik özelliklere, bilgisayar dünyasının bir ürünü olan PDA'lerin özelliklerinin de eklenmesiyle tasarlanan gelişmiş mobil iletişim cihazıdır.
+- [Mobil cihaz](https://tr.wikipedia.org/wiki/Mobil_cihaz) — Mobil cihaz, elinde tutabilmek ve kullanabilmek için yeterince küçük olan bir bilgisayardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Temass%C4%B1z_%C3%B6deme) · CC BY-SA 4.0 — Görsel: AmarinderBrar · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Contactless_Payment_Card_opened_to_show_RF_antenna.jpg)*
 
@@ -90,7 +108,13 @@ COVID-19 pandemisi ile birlikte yaygınlaşan temassız ödeme, bireylerin gelir
 
 Dijital bankacılık, telefon bankacılığı ve çevrimiçi bankacılığ'ın daha gelişmiş bir türüdür. Burada bankacılık hizmetleri internet üzerinden verilmektedir. Dijital bankacılık, bankacılık ürünlerini sunmak ve işlem sağlamak için yüksek düzeyde süreç otomasyonu, mobil uygulama, mobil ödeme ve web tabanlı hizmetler içerir. Kullanıcıların finansal verilere masaüstü, mobil ve ATM hizmetleri aracılığıyla erişmesini sağlar.
 
-**Komşu kavramlar:** [Banka](https://tr.wikipedia.org/wiki/Banka) · [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k) · [Telefon bankacılığı](https://tr.wikipedia.org/wiki/Telefon_bankac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Mobil uygulama](https://tr.wikipedia.org/wiki/Mobil_uygulama) · [Mobil ödeme](https://tr.wikipedia.org/wiki/Mobil_%C3%B6deme)
+**Komşu kavramlar:**
+
+- [Banka](https://tr.wikipedia.org/wiki/Banka) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Bankacılık](https://tr.wikipedia.org/wiki/Bankac%C4%B1l%C4%B1k) — Banka, faizle para alınıp verilebilen, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve bunun dışındaki diğer ticari, finansal ve ekonomik etkinliklerde bulunan kuruluşlara…
+- [Telefon bankacılığı](https://tr.wikipedia.org/wiki/Telefon_bankac%C4%B1l%C4%B1%C4%9F%C4%B1) — Telefon bankacılığı, bir banka veya başka bir finans kurumu tarafından, müşterilerin bir banka şubesine veya ATM'ye gitmesine gerek kalmadan bir dizi finansal işlemi telefon üzerinden gerçekleştirmelerini sağlayan bir…
+- [Mobil uygulama](https://tr.wikipedia.org/wiki/Mobil_uygulama) — Mobil uygulama, akıllı telefon, tablet bilgisayar ve akıllı saat gibi mobil cihazlarda çalışması için hazırlanmış uygulama yazılımı.
+- [Mobil ödeme](https://tr.wikipedia.org/wiki/Mobil_%C3%B6deme) — Mobil ödeme (Mobil para, mobil para transferi ve mobil cüzdan olarak da bilinir) mobil bankacılık'da en yaygın ödeme şekilleri'nden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dijital_bankac%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: Frap · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bank_account_(UML_class_diagram).svg)*
 

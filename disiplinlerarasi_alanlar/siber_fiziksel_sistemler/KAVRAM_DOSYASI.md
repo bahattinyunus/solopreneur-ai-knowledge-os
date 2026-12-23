@@ -45,7 +45,13 @@ Siber-fiziksel sistemlerin öncü alanları; havacılık, otomotiv, kimyasal sü
 
 **Maddenin ana başlıkları:** Genel bakış · Mobil Siber-Fiziksel Sistemler · Örnekler · Tasarım · Konunun Önemi · Daha Fazla Bilgi
 
-**Komşu kavramlar:** [Sistem](https://tr.wikipedia.org/wiki/Sistem) · [Mekanizma](https://tr.wikipedia.org/wiki/Mekanizma) · [Robotik](https://tr.wikipedia.org/wiki/Robotik) · [Otomatik pilot](https://tr.wikipedia.org/wiki/Otomatik_pilot) · [Sibernetik](https://tr.wikipedia.org/wiki/Sibernetik)
+**Komşu kavramlar:**
+
+- [Sistem](https://tr.wikipedia.org/wiki/Sistem) — Dizge ya da sistem, birbiriyle etkileşen veya ilişkili olan, bir bütün oluşturan cisim veya varlıkların bileşkesidir.
+- [Mekanizma](https://tr.wikipedia.org/wiki/Mekanizma) — Mühendislikte mekanizma, girdi kuvvetlerini ve hareketi istenen çıktı kuvveti ve hareket grubuna dönüştüren cihazdır.
+- [Robotik](https://tr.wikipedia.org/wiki/Robotik) — Robotik, robotların tasarımı, yapımı, işletimi ve kullanımına ilişkin disiplinler arası bir çalışma ve uygulamadır.
+- [Otomatik pilot](https://tr.wikipedia.org/wiki/Otomatik_pilot) — Otomatik pilot (ya da otopilot; İngilizce autopilot), bir hava aracı, deniz aracı veya uzay aracının yolunu bir insan operatör tarafından sürekli manuel kontrol gerektirmeden kontrol etmek için kullanılan bir sistemdir.
+- [Sibernetik](https://tr.wikipedia.org/wiki/Sibernetik) — Sibernetik (Yunanca kybernétes: "dümenci") veya güdüm bilimi; canlı ve cansız tüm karmaşık sistemlerin denetlenmesi ve yönetilmesini inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Siber_fiziksel_sistem) · CC BY-SA 4.0 — Görsel: The British Library · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:11_of_%27Notes_on_the_Geography_of_North_America,_physical_and_political_..._With_coloured_physical_map%27_(11102170686).jpg)*
 
@@ -65,7 +71,13 @@ Nesnelerin interneti açısından, nesne kavramı oldukça geniş bir anlama sah
 
 **Maddenin ana başlıkları:** Uygulama alanları · Önemli kavramlar ve alt başlıklar · Nesnelerin interneti şirketleri
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) · [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) · [Gömülü sistem](https://tr.wikipedia.org/wiki/G%C3%B6m%C3%BCl%C3%BC_sistem) · [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [İnternet](https://tr.wikipedia.org/wiki/%C4%B0nternet) — İnternet, bilgisayar sistemlerini birbirine bağlayan elektronik iletişim ağıdır.
+- [Sensör](https://tr.wikipedia.org/wiki/Sens%C3%B6r) — Sensör,, fiziksel bir olayı tespit etmek amacıyla bir çıkış sinyali üreten cihazdır.
+- [Gömülü sistem](https://tr.wikipedia.org/wiki/G%C3%B6m%C3%BCl%C3%BC_sistem) — Gömülü sistem, bilgisayarın kendisini kontrol eden cihaz tarafından içerildiği özel amaçlı bir sistemdir.
+- [Yapay zekâ](https://tr.wikipedia.org/wiki/Yapay_zek%C3%A2) — Yapay zekâ (İngilizce: Artificial intelligence, AI); hesaplama sistemlerinin öğrenme, akıl, problem çözme, algılama ve karar verme gibi tipik olarak insan zekâsıyla ilişkilendirilen görevleri yerine getirme yeteneğidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nesnelerin_interneti) · CC BY-SA 4.0 — Görsel: Leenaborbarua · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Internet_of_Things_using_NEST.png)*
 
@@ -87,7 +99,13 @@ It also represents a social, political, and economic shift from the digital age 
 
 **Maddenin ana başlıkları:** History · Characteristics · Trends · Challenges · Country applications · Industry applications · Future
 
-**Komşu kavramlar:** [Neologism](https://en.wikipedia.org/wiki/Neologism) · [Technological advancement](https://en.wikipedia.org/wiki/Technological_advancement) · [Third Industrial Revolution](https://en.wikipedia.org/wiki/Third_Industrial_Revolution) · [Klaus Schwab](https://en.wikipedia.org/wiki/Klaus_Schwab) · [World Economic Forum](https://en.wikipedia.org/wiki/World_Economic_Forum)
+**Komşu kavramlar:**
+
+- [Neologism](https://en.wikipedia.org/wiki/Neologism) — In linguistics, a neologism (,; also known as a coinage) is any newly formed word, term, or phrase that has gained popular or institutional recognition and is becoming accepted into mainstream language.
+- [Technological advancement](https://en.wikipedia.org/wiki/Technological_advancement) — Technological change or technological development is the overall process of invention, innovation and diffusion of technology or processes.
+- [Third Industrial Revolution](https://en.wikipedia.org/wiki/Third_Industrial_Revolution) — The Information Age is a historical period that began in the mid-20th century.
+- [Klaus Schwab](https://en.wikipedia.org/wiki/Klaus_Schwab) — Klaus Martin Schwab (German: [klaʊs ˈmaʁtiːn ʃvaːp]; born 30 March 1938) is a German mechanical engineer, economist, and founder of the World Economic Forum (WEF). He was the WEF's chairman from January 1971 until his…
+- [World Economic Forum](https://en.wikipedia.org/wiki/World_Economic_Forum) — The World Economic Forum (WEF) is an international advocacy non-governmental organization and think tank, based in Cologny, Canton of Geneva, Switzerland.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Fourth_Industrial_Revolution) · CC BY-SA 4.0 — Görsel: ChristophRoser. Please credit "Christoph Roser at AllAboutLean.com". · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Industry_4.0.png)*
 
@@ -115,7 +133,9 @@ Dijital İkiz teknolojisi, Nesnelerin İnterneti (IoT) cihazları, sensörler ve
 
 **Maddenin ana başlıkları:** Tarihçe · Uygulamalar · İlgili Teknolojiler ve Kavramlar · Örnek Dijital İkiz Projeleri
 
-**Komşu kavramlar:** [Nesnelerin interneti](https://tr.wikipedia.org/wiki/Nesnelerin_interneti)
+**Komşu kavramlar:**
+
+- [Nesnelerin interneti](https://tr.wikipedia.org/wiki/Nesnelerin_interneti) — Nesnelerin interneti (İngilizce: internet of things, IoT), fiziksel nesnelerin birbirleriyle veya daha büyük sistemlerle bağlantılı olduğu iletişim ağıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dijital_ikiz) · CC BY-SA 4.0 — Görsel: SumitAwinash · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oil_rig_Jan_23.jpg)*
 

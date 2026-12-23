@@ -48,7 +48,13 @@ During the 20th century, many distinctive approaches were developed or further r
 
 **Maddenin ana başlıkları:** Overview · Instructional methodologies · Standards and assessment · Integration with other subjects · Cross-cultural · Role of women · Americas · Europe
 
-**Komşu kavramlar:** [Music](https://en.wikipedia.org/wiki/Music) · [Music conservatory](https://en.wikipedia.org/wiki/Music_conservatory) · [Teaching](https://en.wikipedia.org/wiki/Teaching) · [Learning](https://en.wikipedia.org/wiki/Learning) · [Undergraduate](https://en.wikipedia.org/wiki/Undergraduate)
+**Komşu kavramlar:**
+
+- [Music](https://en.wikipedia.org/wiki/Music) — Music is the arrangement of sound to create some combination of form, harmony, melody, rhythm, or otherwise expressive content.
+- [Music conservatory](https://en.wikipedia.org/wiki/Music_conservatory) — A music school is an educational institution specialized in the study, training, and research of music.
+- [Teaching](https://en.wikipedia.org/wiki/Teaching) — Teaching is the practice implemented by a teacher aimed at transmitting skills (knowledge, know-how, and interpersonal skills) to a learner, a student, or any other audience of an educational institution.
+- [Learning](https://en.wikipedia.org/wiki/Learning) — Learning is the process of acquiring new understanding, knowledge, behavior, skills, values, attitudes, and preferences.
+- [Undergraduate](https://en.wikipedia.org/wiki/Undergraduate) — Undergraduate education is education conducted after secondary education and before postgraduate education.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Music_education) · CC BY-SA 4.0 — Görsel: Hubert Link · CC BY-SA 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-W0902-0020,_Oppburg,_Blick_in_den_Kindergarten.jpg)*
 
@@ -66,7 +72,13 @@ Kullanılan semboller arasında, taşa oyulmuş, kil tabletlerde yapılmış, pa
 
 Pek çok eski kültür melodileri ve ritimleri temsil etmek için semboller kullansa da hiçbiri özellikle kapsamlı değildi ve bu da günümüzün müzik anlayışını sınırladı. Sonunda modern Batı notasyonu haline gelecek olan şeyin tohumları, Hıristiyan Kilisesi'nin dini tekdüzelik hedefinden başlayarak, Orta Çağ Avrupa'sında ekildi. Kilise, aynı ilahilerin kilisenin her yerinde kullanılabilmesi için sade melodileri not etmeye başladı.
 
-**Komşu kavramlar:** [Nota](https://tr.wikipedia.org/wiki/Nota) · [Enstrüman](https://tr.wikipedia.org/wiki/Enstr%C3%BCman) · [Klasik müzik](https://tr.wikipedia.org/wiki/Klasik_m%C3%BCzik) · [Kil tablet](https://tr.wikipedia.org/wiki/Kil_tablet) · [Papirüs](https://tr.wikipedia.org/wiki/Papir%C3%BCs)
+**Komşu kavramlar:**
+
+- [Nota](https://tr.wikipedia.org/wiki/Nota) — Diplomatik nota: Bir devletin başka bir devlete her türlü politik sorunlar, iş birliği önerisi, anlaşmalar vb. ilgili olarak yolladığı yazı.
+- [Enstrüman](https://tr.wikipedia.org/wiki/Enstr%C3%BCman) — Çalgı, müzik aleti veya enstrüman, müzik yapmak için kullanılan aletlere verilen genel isimdir.
+- [Klasik müzik](https://tr.wikipedia.org/wiki/Klasik_m%C3%BCzik)
+- [Kil tablet](https://tr.wikipedia.org/wiki/Kil_tablet) — Antik Yakın Doğu'da kil tablet (Sümerce: dub, Hititçe: tuppi, Akadca: tuppa veya ṭuppu(m), Akadca: 𒁾) özellikle Tunç Çağı ve Demir Çağı boyunca çivi yazısıyla yazmak için kullanılan bir yazı aracıdır.
+- [Papirüs](https://tr.wikipedia.org/wiki/Papir%C3%BCs) — Papirüs, eski zamanlarda yazı yüzeyi olarak kullanılan kalın kağıda benzer bir malzemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCzik_notasyonu) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bachlut1.png)*
 
@@ -84,7 +96,13 @@ Piyanoda herhangi bir tuşa bastığımızda keçe ile kaplanmış çekiç o tu�
 
 **Maddenin ana başlıkları:** Tarihçe · Türler
 
-**Komşu kavramlar:** [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [Bartolomeo Cristofori](https://tr.wikipedia.org/wiki/Bartolomeo_Cristofori) · [Akustik](https://tr.wikipedia.org/wiki/Akustik) · [Ses](https://tr.wikipedia.org/wiki/Ses) · [Tahta](https://tr.wikipedia.org/wiki/Tahta)
+**Komşu kavramlar:**
+
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [Bartolomeo Cristofori](https://tr.wikipedia.org/wiki/Bartolomeo_Cristofori) — Bartolomeo Cristofori di Francesco (İtalyanca telaffuz: [bartoloˈmɛːo kriˈstɔːfori di franˈtʃesko]; 4 Mayıs 1655 – 27 Ocak 1731), piyanoyu icat ederek Müzik dünyasına büyük katkıda bulunan İtalyan müzik aleti yapımcısı.
+- [Akustik](https://tr.wikipedia.org/wiki/Akustik) — Akustik (ses bilimi), sesi inceleyen bir bilim dalıdır.
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Tahta](https://tr.wikipedia.org/wiki/Tahta) — Tahta, ağaçların gövdelerini ve dallarını meydana getiren sert bir maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Piyano) · CC BY-SA 4.0 — Görsel: Gryffindor · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG)*
 
@@ -100,7 +118,12 @@ Bu yöntem, çocukların doğal ifade biçimlerinin –özellikle müzik, ritim,
 
 **Maddenin ana başlıkları:** Temel ilkeler · Eğitim yaklaşımı · Kullanılan materyaller · Türkiye'deki uygulamalar
 
-**Komşu kavramlar:** [Carl Orff](https://tr.wikipedia.org/wiki/Carl_Orff) · [Almanya](https://tr.wikipedia.org/wiki/Almanya) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Orkestra](https://tr.wikipedia.org/wiki/Orkestra)
+**Komşu kavramlar:**
+
+- [Carl Orff](https://tr.wikipedia.org/wiki/Carl_Orff) — Carl Orff (10 Temmuz 1895, Münih, Almanya - 29 Mart 1982, Münih), Alman bestecidir
+- [Almanya](https://tr.wikipedia.org/wiki/Almanya) — Almanya, resmî adıyla Federal Almanya Cumhuriyeti, Batı ve Orta Avrupa'da bir ülkedir.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Orkestra](https://tr.wikipedia.org/wiki/Orkestra) — Orkestra, dört ana enstrüman grubundan çeşitli elemanların birlikte müzik yaptığı, büyüklüğü esere göre değişebilen çalgılar topluluğudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Orff_Schulwerk) · CC BY-SA 4.0 — Görsel: Heinz Traimer · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Heinz_Traimer_Design_Orff_Schulwerk.JPG)*
 

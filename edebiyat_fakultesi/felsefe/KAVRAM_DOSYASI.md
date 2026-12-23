@@ -48,7 +48,13 @@ Günümüzde akademik felsefesinin ana dalları arasında; varlığın ve gerçe
 
 **Maddenin ana başlıkları:** Etimolojisi · Tarihçe · Dalları · Profesyonel felsefe
 
-**Komşu kavramlar:** [Varlık](https://tr.wikipedia.org/wiki/Varl%C4%B1k) · [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Gerçek](https://tr.wikipedia.org/wiki/Ger%C3%A7ek) · [Zihin](https://tr.wikipedia.org/wiki/Zihin) · [Dil](https://tr.wikipedia.org/wiki/Dil)
+**Komşu kavramlar:**
+
+- [Varlık](https://tr.wikipedia.org/wiki/Varl%C4%B1k) — Varlık, felsefenin temel kavramlarından birisidir.
+- [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) — Bilgi, genellikle geçerliliği veya doğruluğu varsayılacak şekilde mümkün olan en yüksek kesinlik derecesi ile karakterize edilen, kişiler veya gruplar için mevcut olan bir dizi gerçek.
+- [Gerçek](https://tr.wikipedia.org/wiki/Ger%C3%A7ek) — Gerçek veya hakikat, felsefi bir kavram olarak, genel anlamda, düşüncede var olan şeylere karşıt anlamda var olan, düşünülmüşün dışında olan anlamındadır.
+- [Zihin](https://tr.wikipedia.org/wiki/Zihin) — Zihin ya da bilinç; düşüncenin, algılamanın, belleğin, duygunun, isteğin ve düşlemenin belirli bileşimlerinde ortaya çıkan bilinç ve zekânın kolektif görünümlerini kapsar.
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Felsefe) · CC BY-SA 4.0 — Görsel: Kaisching · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG)*
 
@@ -70,7 +76,13 @@ Rönesansın sanatçıları, sanatları, edebi birikimi ve pozitif bilimleri res
 
 **Maddenin ana başlıkları:** Eserin içeriği · Raffaello'nun eseri[2] · Freskte bulunan figürlerin felsefi açıdan yorumlanması · Düşünürlerin Raffaello'nun freskini yorumlaması
 
-**Komşu kavramlar:** [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) · [Raffaello Sanzio](https://tr.wikipedia.org/wiki/Raffaello_Sanzio) · [Fresk](https://tr.wikipedia.org/wiki/Fresk) · [Vatikan](https://tr.wikipedia.org/wiki/Vatikan) · [Platon](https://tr.wikipedia.org/wiki/Platon)
+**Komşu kavramlar:**
+
+- [İtalyanca](https://tr.wikipedia.org/wiki/%C4%B0talyanca) — İtalyanca (italiano ya da lingua italiana), çoğunluğu İtalya ve İsviçre'nin güneyindeki Ticino kantonunda yaşayan 61 milyon kişi tarafından konuşulan Hint-Avrupa dil ailesine mensup bir Latin dilidir.
+- [Raffaello Sanzio](https://tr.wikipedia.org/wiki/Raffaello_Sanzio) — Raffaello Sanzio da Urbino (28 Mart / 6 Nisan 1483 - 6 Nisan 1520), kısaca Rafael olarak bilinen Rönesans döneminin İtalyan ressamı ve mimarıdır.
+- [Fresk](https://tr.wikipedia.org/wiki/Fresk) — Fresk, ıslak kireç sıva üstüne, ezildikten sonra su ya da su ve kireç bileşimi bir bağlayıcı ile karıştırılan pigmentlerle yapılan resim.
+- [Vatikan](https://tr.wikipedia.org/wiki/Vatikan) — Vatikan, resmî adıyla Vatikan Şehir Devleti (İtalyanca: Stato della Città del Vaticano; Latince: Status Civitatis Vaticanae), İtalya'nın Roma kentiyle çevrili, denize kıyısı olmayan bir ülke, şehir devleti, mikrodevlet…
+- [Platon](https://tr.wikipedia.org/wiki/Platon) — Platon veya Eflatun (Yunanca: Πλάτων Plátōn; MÖ 428/427 veya 424/423 – 348/347), Antik Yunan filozofu ve bilgesi.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Atina_Okulu) · CC BY-SA 4.0 — Görsel: Raphael · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg)*
 
@@ -88,7 +100,13 @@ Dünyada üniversite düzeyindeki ilk kurumlardan biri olan (ve bu kurumlara gü
 
 **Maddenin ana başlıkları:** Hayatı · Eserleri · İdealar Teorisi · Ruh · Politika, Etik ve Estetik · Varlık, Metafizik, Bilgi
 
-**Komşu kavramlar:** [Eflatun](https://tr.wikipedia.org/wiki/Eflatun) · [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) · [Akademi](https://tr.wikipedia.org/wiki/Akademi)
+**Komşu kavramlar:**
+
+- [Eflatun](https://tr.wikipedia.org/wiki/Eflatun) — Eflatun, morun açık tonlarının genel adıdır.
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Filozof](https://tr.wikipedia.org/wiki/Filozof) — Filozof, felsefe ile uğraşan kişidir. Filozof kelimesi Antik Yunanca bilgelik aşığı anlamına gelen φιλόσοφος (filosofos) kelimesinden gelir.
+- [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır.
+- [Akademi](https://tr.wikipedia.org/wiki/Akademi) — Akademi (Attika Grekçesi: Ἀκαδήμεια; Koini Grekçesi: Ἀκαδημία), bilimsel bir cemiyeti ifade eder ve ayrıca en geniş anlamıyla kamu kaynaklarıyla ve/veya özel sermayeyle desteklenen araştırma, eğitim ve öğretim…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Platon) · CC BY-SA 4.0 — Görsel: Marie-Lan Nguyen · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png)*
 
@@ -108,7 +126,13 @@ Kant, aklın ahlakın kaynağı olduğuna ve estetiğin tarafsız bir yargılama
 
 **Maddenin ana başlıkları:** Yaşamı · Felsefesi · Estetiği · Başlıca eserleri · Türkçede Kant
 
-**Komşu kavramlar:** [Prusya](https://tr.wikipedia.org/wiki/Prusya) · [Filozof](https://tr.wikipedia.org/wiki/Filozof) · [Alman felsefesi](https://tr.wikipedia.org/wiki/Alman_felsefesi) · [Aydınlanma Çağı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nlanma_%C3%87a%C4%9F%C4%B1) · [Felsefe tarihi](https://tr.wikipedia.org/wiki/Felsefe_tarihi)
+**Komşu kavramlar:**
+
+- [Prusya](https://tr.wikipedia.org/wiki/Prusya) — Prusya (Almanca: Preußen), tarihin farklı dönemlerinde farklı anlamlarda kullanılmış bir isim olmakla birlikte en çok 1713-1867 yılları arasında kendine Prusya Krallığı adını veren ve Orta Avrupa'da hüküm süren Alman…
+- [Filozof](https://tr.wikipedia.org/wiki/Filozof) — Filozof, felsefe ile uğraşan kişidir. Filozof kelimesi Antik Yunanca bilgelik aşığı anlamına gelen φιλόσοφος (filosofos) kelimesinden gelir.
+- [Alman felsefesi](https://tr.wikipedia.org/wiki/Alman_felsefesi) — Alman felsefesi, 18. yüzyıl sonu ve 19. yüzyıl başlarından itibaren belirgin bir ağırlık kazanan, bir bakıma felsefenin yurdu hâline gelen Alman felsefe geleneğini ya da başka bir açıdan farklı felsefi eğilimlere sahip…
+- [Aydınlanma Çağı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nlanma_%C3%87a%C4%9F%C4%B1) — Aydınlanma Çağı olarak adlandırılan tarihsel dönem, aydınlanma felsefesinin 18. yüzyılda doğup benimsenmeye başladığı dönemdir.
+- [Felsefe tarihi](https://tr.wikipedia.org/wiki/Felsefe_tarihi) — Felsefe tarihi, felsefenin mantık, epistemoloji, ontoloji, etik, estetik gibi alt bölümlerinden birisidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Immanuel_Kant) · CC BY-SA 4.0 — Görsel: Johann Gottlieb Becker (1720-1782) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg)*
 

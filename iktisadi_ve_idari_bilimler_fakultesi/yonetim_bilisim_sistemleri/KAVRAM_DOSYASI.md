@@ -38,7 +38,13 @@ KKP sistemleri iki veya daha fazla yazılımı bir araya getirerek bir yazılım
 
 **Maddenin ana başlıkları:** Genel bakış · KKP uygulamaları · Pozitif yönleri · Negatif yönleri · Pazar payları[1]
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Mal](https://tr.wikipedia.org/wiki/Mal) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) · [Makine](https://tr.wikipedia.org/wiki/Makine)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Mal](https://tr.wikipedia.org/wiki/Mal) — Mal veya emtia, ekonomide insan gereksinimlerini ve isteklerini gidermek amacıyla alınıp satılan somut araçlar.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Üretim](https://tr.wikipedia.org/wiki/%C3%9Cretim) — Üretim; insan ihtiyaçlarını karşılamak için mal ve hizmetlerin miktarını ya da faydalarını artırmaya yönelik çabalar olarak tanımlanabilir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kurumsal_kaynak_planlamas%C4%B1) · CC BY-SA 4.0 — Görsel: Shing Hin Yeung · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ERP_modules.svg)*
 
@@ -54,7 +60,13 @@ Veritabanları, yapılandırılmış bilgi veya verilerin depolandığı alanlar
 
 **Maddenin ana başlıkları:** Veritabanı yöneticiliği · İlişkisel veritabanı sistemleri · İlişkisel olmayan veritabanı sistemleri · Veritabanı dilleri · Veri modelleme · Veritabanı yönetim sistem yazılımları
 
-**Komşu kavramlar:** [Veri](https://tr.wikipedia.org/wiki/Veri) · [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) · [Microsoft Access](https://tr.wikipedia.org/wiki/Microsoft_Access) · [MySQL](https://tr.wikipedia.org/wiki/MySQL) · [IBM DB2](https://tr.wikipedia.org/wiki/IBM_DB2)
+**Komşu kavramlar:**
+
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [Bilgi](https://tr.wikipedia.org/wiki/Bilgi) — Bilgi, genellikle geçerliliği veya doğruluğu varsayılacak şekilde mümkün olan en yüksek kesinlik derecesi ile karakterize edilen, kişiler veya gruplar için mevcut olan bir dizi gerçek.
+- [Microsoft Access](https://tr.wikipedia.org/wiki/Microsoft_Access) — Microsoft Access ya da Microsoft Office Access Microsoft'un ilişkisel veritabanı yönetim sistemidir.
+- [MySQL](https://tr.wikipedia.org/wiki/MySQL) — MySQL, altı milyondan fazla sistemde yüklü bulunan çoklu iş parçacıklı (İngilizce: multithreading), çok kullanıcılı (İngilizce: multi-user), hızlı ve sağlam (İngilizce: robustness) bir veri tabanı yönetim sistemidir.
+- [IBM DB2](https://tr.wikipedia.org/wiki/IBM_DB2) — IBM DB2, IBM tarafından geliştirilmiş ilişkisel veritabanı yönetim sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Veritaban%C4%B1) · CC BY-SA 4.0 — Görsel: BernardoSulzbach · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png)*
 

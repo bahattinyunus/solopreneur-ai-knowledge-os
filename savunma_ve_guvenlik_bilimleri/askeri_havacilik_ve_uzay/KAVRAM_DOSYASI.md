@@ -40,7 +40,13 @@ flowchart LR
 
 Askerî havacılık, bir alanda veya cephede konuşlu kuvvetlere lojistik tedarik sağlamak için ulusal hava ikmal (hava kargosu) kapasitesi de dahil olmak üzere hava savaşının yürütülmesi veya etkinleştirilmesi amacıyla askerî uçak ve diğer uçan makinelerin kullanılmasıdır. Kara havacılığı, deniz havacılığı, sivil havacılık türleri var. Hava gücü, ulaşım ve savaş gemilerinin kesişimi de dahil olmak üzere bu tür bir savaşı yürütmenin ulusal yollarını içermektedir. Askerî uçaklar arasında bombardıman uçakları, avcı uçakları, nakliye araçları, eğitim uçakları ve keşif uçakları yer almaktadır.
 
-**Komşu kavramlar:** [Hava savaşı](https://tr.wikipedia.org/wiki/Hava_sava%C5%9F%C4%B1) · [Askerî uçak](https://tr.wikipedia.org/wiki/Asker%C3%AE_u%C3%A7ak) · [Kara havacılığı](https://tr.wikipedia.org/wiki/Kara_havac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Deniz havacılığı](https://tr.wikipedia.org/wiki/Deniz_havac%C4%B1l%C4%B1%C4%9F%C4%B1) · [Sivil havacılık](https://tr.wikipedia.org/wiki/Sivil_havac%C4%B1l%C4%B1k)
+**Komşu kavramlar:**
+
+- [Hava savaşı](https://tr.wikipedia.org/wiki/Hava_sava%C5%9F%C4%B1) — Hava savaşı, askerî saldırıların hava kuvvetleri ve/veya diğer kuvvetlere ait hava silahları kullanılarak gerçekleşen savaş türüdür.
+- [Askerî uçak](https://tr.wikipedia.org/wiki/Asker%C3%AE_u%C3%A7ak) — Askerî uçak ve helikopterler, savaşlarda kara ve su üstündeki hedefleri bombalamak, diğer uçakları tahrip etmek, keşif yapmak, personel ve mühimmat taşımak gibi amaçlarla silahlı kuvvetler tarafından kullanılan hava…
+- [Kara havacılığı](https://tr.wikipedia.org/wiki/Kara_havac%C4%B1l%C4%B1%C4%9F%C4%B1) — Kara havacılığı, bir ordunun kara kuvvetlerinin havacılık birimini oluşturan askeri sınıf.
+- [Deniz havacılığı](https://tr.wikipedia.org/wiki/Deniz_havac%C4%B1l%C4%B1%C4%9F%C4%B1) — Deniz havacılığı, askerî branş türlerinden biridir.
+- [Sivil havacılık](https://tr.wikipedia.org/wiki/Sivil_havac%C4%B1l%C4%B1k) — Sivil havacılık, havacılığın spor ya da ticari bir faaliyet olarak, askeri olmayan amaçlarla yürütülmesinin genel adıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asker%C3%AE_havac%C4%B1l%C4%B1k) · CC BY-SA 4.0 — Görsel: U.S. Air Force photo taken by Master Sgt. Andy Dunaway · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aviation_Military_aircraft_flock_aircraft_012524_.jpg)*
 
@@ -56,7 +62,13 @@ I. Dünya Savaşı sırasında uçakların ve diğer hava araçlarının kullan�
 
 **Maddenin ana başlıkları:** Pervaneli avcılar · Jet motorlu avcı uçakları
 
-**Komşu kavramlar:** [Savaş uçağı](https://tr.wikipedia.org/wiki/Sava%C5%9F_u%C3%A7a%C4%9F%C4%B1) · [Aerobasi](https://tr.wikipedia.org/wiki/Aerobasi) · [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) · [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru)
+**Komşu kavramlar:**
+
+- [Savaş uçağı](https://tr.wikipedia.org/wiki/Sava%C5%9F_u%C3%A7a%C4%9F%C4%B1) — Askerî uçak ve helikopterler, savaşlarda kara ve su üstündeki hedefleri bombalamak, diğer uçakları tahrip etmek, keşif yapmak, personel ve mühimmat taşımak gibi amaçlarla silahlı kuvvetler tarafından kullanılan hava…
+- [Aerobasi](https://tr.wikipedia.org/wiki/Aerobasi) — Aerobasi ya da hava akrobasisi, bir hava taşıtını sıra dışı durumlara sokarak; loop, roll (tono), viril gibi normal uçuşta kullanılmayan manevralarla yapılan hassas uçuş.
+- [I. Dünya Savaşı](https://tr.wikipedia.org/wiki/I._D%C3%BCnya_Sava%C5%9F%C4%B1) — I. Dünya Savaşı, 28 Temmuz 1914 tarihinde başlayıp 11 Kasım 1918 tarihinde sona eren Avrupa merkezli küresel bir savaştır.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
+- [Jet motoru](https://tr.wikipedia.org/wiki/Jet_motoru) — Jet motoru veya diğer adıyla tepkili motor, atmosferden aldığı havayı sıkıştırıp jet yakıtıyla yakarak ısıtan havacılık motorudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Avc%C4%B1_u%C3%A7a%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: U.S. Air Force photo by J.M. Eddins Jr · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Formation_of_a_Legacy,_Heritage_flight_merges_aviation_past_and_present_86-16-51-22.jpg)*
 
@@ -72,7 +84,11 @@ Bu tip uçakların yerleşik bir insan pilotu yoktur. Operatör aracı uzaktaki 
 
 **Maddenin ana başlıkları:** Mevcut Modeller
 
-**Komşu kavramlar:** [Bomba](https://tr.wikipedia.org/wiki/Bomba) · [Füze](https://tr.wikipedia.org/wiki/F%C3%BCze) · [İnsansız hava aracı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1)
+**Komşu kavramlar:**
+
+- [Bomba](https://tr.wikipedia.org/wiki/Bomba) — Bomba, içi patlayıcı ve yanıcı maddeyle dolu, bir ateşleme düzeneğiyle donatılmış, çeşitli şekillerde bulunan yok edici zarara uğratan patlayıcı silah.
+- [Füze](https://tr.wikipedia.org/wiki/F%C3%BCze) — Füze, genellikle bir sevk maddesi, jet motoru veya roket motoruyla desteklenen, kendi kendine hareket edebilen, havada giden menzilli bir silahtır.
+- [İnsansız hava aracı](https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1z_hava_arac%C4%B1) — İnsansız hava aracı (İHA) veya dron (bazen orijinal İngilizce kökenli ismiyle drone, Türkçe telaffuz: [dˑɯron]), fiziksel olarak içinde insan bulunmayan bir tür uçan araçtır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Silahl%C4%B1_insans%C4%B1z_hava_arac%C4%B1) · CC BY-SA 4.0 — Görsel: POA(Phot) Tam McDonald · OGL v1.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reaper_UAV_Takes_to_the_Skies_of_Southern_Afghanistan_MOD_45151418.jpg)*
 
@@ -90,7 +106,10 @@ Kullanılabilir bilgilerin bir kısmı 1972'ye kadar ABD'nin var olan programlar
 
 **Maddenin ana başlıkları:** Kökeni · Türleri · Popüler kurguya yansımaları
 
-**Komşu kavramlar:** [Yer gözlem uydusu](https://tr.wikipedia.org/wiki/Yer_g%C3%B6zlem_uydusu) · [Yapay uydu](https://tr.wikipedia.org/wiki/Yapay_uydu)
+**Komşu kavramlar:**
+
+- [Yer gözlem uydusu](https://tr.wikipedia.org/wiki/Yer_g%C3%B6zlem_uydusu) — Yer gözlem uydusu Dünya yörüngesinden gözlem yapmak için özel olarak tasarlanmış casus uydu benzeri ancak çevresel izleme, meteoroloji, harita hazırlama gibi askeri olmayan kullanımlar için tasarlanmış bir yapay uydu…
+- [Yapay uydu](https://tr.wikipedia.org/wiki/Yapay_uydu) — Yapay uydular, insanoğlunun geliştirip Dünya'nın veya başka gezegenlerin yörüngesine yerleştirdiği uydulardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Casus_uydu) · CC BY-SA 4.0 — Görsel: Giuseppe De Chiara 1968 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U.S._RecSat_Big_Picture.jpg)*
 

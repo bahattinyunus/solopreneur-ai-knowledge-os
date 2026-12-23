@@ -52,7 +52,13 @@ Yetişkinlerde çekime gelmeden önce saçın bir gün önceden temizlenmesi ger
 
 **Maddenin ana başlıkları:** Karşılaştırma Tablosu · Çeşitleri
 
-**Komşu kavramlar:** [Beyin](https://tr.wikipedia.org/wiki/Beyin) · [Hans Berger](https://tr.wikipedia.org/wiki/Hans_Berger) · [Elektrot](https://tr.wikipedia.org/wiki/Elektrot) · [Deri](https://tr.wikipedia.org/wiki/Deri) · [Sara](https://tr.wikipedia.org/wiki/Sara)
+**Komşu kavramlar:**
+
+- [Beyin](https://tr.wikipedia.org/wiki/Beyin) — Beyin (Eski Türkçede meñi, Orta Türkçede mengi ya da meyin), sinir sisteminin merkezi olarak hizmet eden bir organıdır.
+- [Hans Berger](https://tr.wikipedia.org/wiki/Hans_Berger) — Hans Berger (21 Mayıs 1873 - 1 Haziran 1941) bir Alman psikiyatristti.
+- [Elektrot](https://tr.wikipedia.org/wiki/Elektrot) — Elektrot, elektrokimyasal tepkimede oluşan elektronları ortamdan uzaklaştırmak ya da gereken elektronları sağlamak için kullanılan artı ya da eksi yüklü iletken maddedir.
+- [Deri](https://tr.wikipedia.org/wiki/Deri) — Deri, cilt veya ten, bazı hayvanların vücutlarını kaplayan en üst katman olup, altında barındırdığı kas ve organları koruyan doku tabakalarından oluşan bir örtü sistemi organıdır.
+- [Sara](https://tr.wikipedia.org/wiki/Sara) — Epilepsi ya da sara, beyin içinde bulunan sinir hücrelerinin olağan dışı bir elektro-kimyasal boşalma yapması sonucu ortaya çıkan sinirsel bozukluktur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektroensefalografi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spike-waves.png)*
 
@@ -74,7 +80,13 @@ Bel ve boyun fıtıkları, kas hastalıkları, motor nöron hastalığı, nörop
 
 **Maddenin ana başlıkları:** Elektriksel karakteristikler
 
-**Komşu kavramlar:** [Sinir](https://tr.wikipedia.org/wiki/Sinir) · [Çizgili kas](https://tr.wikipedia.org/wiki/%C3%87izgili_kas) · [Elektrik potansiyeli](https://tr.wikipedia.org/wiki/Elektrik_potansiyeli) · [Nöroloji](https://tr.wikipedia.org/wiki/N%C3%B6roloji) · [Biyomekanik](https://tr.wikipedia.org/wiki/Biyomekanik)
+**Komşu kavramlar:**
+
+- [Sinir](https://tr.wikipedia.org/wiki/Sinir) — Sinir, çevresel sinir sistemindeki kapalı, kablo benzeri sinir lifleri (akson denilen) demetidir.
+- [Çizgili kas](https://tr.wikipedia.org/wiki/%C3%87izgili_kas) — Çizgili kas, diğer kas türü olan düz kasın aksine, tekrarlayan işlevsel birimler olan sarkomerler içeren kas dokusu türü.
+- [Elektrik potansiyeli](https://tr.wikipedia.org/wiki/Elektrik_potansiyeli) — Elektrik potansiyeli (veya Elektrostatik potansiyel), bir elektriksel alan içerisindeki herhangi bir noktada birim Elektriksel yük (+1 C) başına düşen Elektriksel potansiyel enerji'dir.
+- [Nöroloji](https://tr.wikipedia.org/wiki/N%C3%B6roloji) — Nöroloji ya da sinir bilimi, genel olarak beyin, beyin sapı, omurilik ve çevresel sinir sistemiyle kasların hastalıklarını inceleyen, cerrahi dışındaki tedavi uygulamalarını içeren tıp bilimi dalıdır.
+- [Biyomekanik](https://tr.wikipedia.org/wiki/Biyomekanik) — Biyomekanik, insan dokularının özellikleri ve mekanik streslere dokuların yanıtı ne olacaktır sorusuyla ilgilenen alandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elektromiyografi) · CC BY-SA 4.0 — Görsel: D. Gordon E. Robertson · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EMG_-_SIMI.jpg)*
 
@@ -90,7 +102,13 @@ Soma bölgesinde çekirdek (nucleus) ve hücrenin yaşamsal işlevlerini sağlay
 
 **Maddenin ana başlıkları:** Nöronun İç Yapısı · İşlevlerine Göre Nöron Çeşitleri
 
-**Komşu kavramlar:** [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) · [Dendrit](https://tr.wikipedia.org/wiki/Dendrit) · [Akson](https://tr.wikipedia.org/wiki/Akson) · [Terminal butonlar](https://tr.wikipedia.org/wiki/Terminal_butonlar) · [Hücre gövdesi](https://tr.wikipedia.org/wiki/H%C3%BCcre_g%C3%B6vdesi)
+**Komşu kavramlar:**
+
+- [Sinir sistemi](https://tr.wikipedia.org/wiki/Sinir_sistemi) — Sinir sistemi veya sinir ağı, canlıların içsel ve dışsal çevresini algılamasına yol açan, bilgi elde eden ve elde edilen bilgiyi işleyen, vücut içerisinde hücreler ağı sayesinde sinyallerin farklı bölgelere iletimini…
+- [Dendrit](https://tr.wikipedia.org/wiki/Dendrit) — Dendrit (Yunanca déndron, "ağaç"), nöronda diğer nörondan alınan elektrokimyasal uyartının somaya (hücre gövdesine) iletilmesini sağlayan, dal benzeri yapılardır.
+- [Akson](https://tr.wikipedia.org/wiki/Akson) — Akson (Yunanca, axis), bir sinir lifi olarak da bilinir, bir sinir hücresinin (nöronun) ince, uzun bir çıkıntısıdır.
+- [Terminal butonlar](https://tr.wikipedia.org/wiki/Terminal_butonlar) — Akson uçları (akson terminali), bir aksonun dallarındaki distal uçlardır.
+- [Hücre gövdesi](https://tr.wikipedia.org/wiki/H%C3%BCcre_g%C3%B6vdesi) — Soma, perikaryon, nörositon ya da hücre gövdesi, sinir hücresinin gövde kısmıdır ve merkezinde çekirdek bulunur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi) · CC BY-SA 4.0 — Görsel: BruceBlaus · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png)*
 
@@ -106,7 +124,11 @@ Hayvan hücrelerinde iki tür birincil aksiyon potansiyeli vardır. Bir tür ger
 
 **Maddenin ana başlıkları:** Önsöz · Nörotransmisyon
 
-**Komşu kavramlar:** [Elektrofizyoloji](https://tr.wikipedia.org/wiki/Elektrofizyoloji) · [Pankreas](https://tr.wikipedia.org/wiki/Pankreas) · [Sinir hücresi](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi)
+**Komşu kavramlar:**
+
+- [Elektrofizyoloji](https://tr.wikipedia.org/wiki/Elektrofizyoloji) — Elektrofizyoloji, vücuttaki merkezi sinir sistemi ve beyindeki sinir hücrelerinin elektrik hareketlerini inceleyen bilim dalı.
+- [Pankreas](https://tr.wikipedia.org/wiki/Pankreas) — Pankreas, midenin arka tarafında yerleşimli, hem sindirim için gerekli enzimleri üreterek kanal vasıtasıyla ince bağırsakların ilk kısmı olan duodenuma aktaran, hem de kan şekerinin düzenlenmesi için gerekli hormonları…
+- [Sinir hücresi](https://tr.wikipedia.org/wiki/Sinir_h%C3%BCcresi) — Sinir hücresi ya da nöron sinir sisteminin temel fonksiyonel birimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Aksiyon_potansiyeli) · CC BY-SA 4.0 — Görsel: Christinelmiller · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Resting_Potential.png)*
 

@@ -49,7 +49,13 @@ Uluslararası ticaret bir iktisât dalıdır ve uluslararası finans ile birlikt
 
 **Maddenin ana başlıkları:** Küresel ticaretin özellikleri · Yurtiçi ticaretten farklar · Toplam uluslararası ticarete göre en büyük ülkeler · Değerine göre en çok ticareti yapılan emtialar (ihracat) · Gözlemler
 
-**Komşu kavramlar:** [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) · [Sermaye](https://tr.wikipedia.org/wiki/Sermaye) · [Mal](https://tr.wikipedia.org/wiki/Mal) · [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) · [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r)
+**Komşu kavramlar:**
+
+- [Ticaret](https://tr.wikipedia.org/wiki/Ticaret) — Ticaret, malların/ürünlerin üretim sürecinden tüketimine kadar geçen zamanda, ekonomik değer taşıyan başka nesneler ile değiştirilmesi, alışı ve satışı anlamında kullanılmaktadır.
+- [Sermaye](https://tr.wikipedia.org/wiki/Sermaye) — Sermaye veya kapital veya anamal; ekonomi biliminde mal üretmek için kullanılan makine, fabrika gibi fiziksel araçlardır.
+- [Mal](https://tr.wikipedia.org/wiki/Mal) — Mal veya emtia, ekonomide insan gereksinimlerini ve isteklerini gidermek amacıyla alınıp satılan somut araçlar.
+- [Hizmet](https://tr.wikipedia.org/wiki/Hizmet) — Hizmet, ekonomide fiziksel özelliğe sahip malın tersine, elle tutulamayan ve saklanması mümkün olmayan, insan ihtiyaçlarının giderilmesine yönelik olarak üretilen veya organize edilen, turizm, haberleşme, danışmanlık…
+- [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r) — Sınır veya hudut, hükümetler, devletler veya bir ülkenin idari olarak birbirinden bağımsız bölümleri gibi politik varlıkların coğrafi bitiş noktalarını ya da yasal yetki alanlarını tanımlayan bir terimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_ticaret) · CC BY-SA 4.0 — Görsel: Roylee · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silkroutes.jpg)*
 
@@ -67,7 +73,9 @@ Kara Yolu Taşıma Senedi; Uluslararası nitelikteki CMR (Convention Marchandise
 
 Üç orijinal nüsha olarak düzenlenir. Birincisi yükletene verilir, ikincisi mallara eşlik eder, üçüncüsü de taşımacıda kalır. Yükleten, mallar yolda iken taşımacıya talimat vererek taşımayı durdurma, teslim yerini değiştirme veya malların belgede ismi yazılı alıcıdan başka bir şahsa teslimini isteme hakkına sahiptir. Bu hak belgenin ikinci orijinalinin belgede adı yazılı alıcıya verilmesi üzerine hükümden düşer. Anılan, hakkını, kullanmak istediğinde yükleten belgenin birinci orijinalini taşımacıya ibraz etmelidir. Bu durumda yeni talimat belgeye kaydedilir. Yükleten aynı zamanda taşımacıya garanti vermelidir.
 
-**Komşu kavramlar:** [Kıymetli evrak](https://tr.wikipedia.org/wiki/K%C4%B1ymetli_evrak)
+**Komşu kavramlar:**
+
+- [Kıymetli evrak](https://tr.wikipedia.org/wiki/K%C4%B1ymetli_evrak) — Kıymetli evrak; Ticaret Kanunu’nda, bunlarda mündemiç olan hak senetten ayrı olarak dermeyan edilemediği gibi, başkalarına da devredilemez senetlerdir” şeklinde tanımlanmıştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kon%C5%9Fimento) · CC BY-SA 4.0 — Görsel: Jibi44 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Connaissement_conteneur.JPG)*
 
@@ -81,7 +89,13 @@ Gümrük, eşya ve malların ülke sınırlarından giriş ve çıkışlarında 
 
 **Maddenin ana başlıkları:** Köken bilimi · Tarihçe
 
-**Komşu kavramlar:** [Eşya](https://tr.wikipedia.org/wiki/E%C5%9Fya) · [Mal](https://tr.wikipedia.org/wiki/Mal) · [Ülke](https://tr.wikipedia.org/wiki/%C3%9Clke) · [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r) · [Vergi](https://tr.wikipedia.org/wiki/Vergi)
+**Komşu kavramlar:**
+
+- [Eşya](https://tr.wikipedia.org/wiki/E%C5%9Fya) — Nesne ile şu maddeler kastedilmiş olabilir:
+- [Mal](https://tr.wikipedia.org/wiki/Mal) — Mal veya emtia, ekonomide insan gereksinimlerini ve isteklerini gidermek amacıyla alınıp satılan somut araçlar.
+- [Ülke](https://tr.wikipedia.org/wiki/%C3%9Clke) — Ülke, devlet, ulus veya diğer siyasi oluşumlar gibi dünyanın farklı bir parçasıdır.
+- [Sınır](https://tr.wikipedia.org/wiki/S%C4%B1n%C4%B1r) — Sınır veya hudut, hükümetler, devletler veya bir ülkenin idari olarak birbirinden bağımsız bölümleri gibi politik varlıkların coğrafi bitiş noktalarını ya da yasal yetki alanlarını tanımlayan bir terimdir.
+- [Vergi](https://tr.wikipedia.org/wiki/Vergi) — Vergi, bir kamu otoritesinin vergiye tâbi olan bir alışveriş gerçekleştiren herkesten tahsil ettiği karşılıksız bir ödemedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%BCmr%C3%BCk) · CC BY-SA 4.0 — Görsel: Amin · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Netherlands_Customs_Douane_Schiphol_Airport.jpg)*
 
@@ -99,7 +113,10 @@ Tipik bir konteynerin bir ucunda kapılar bulunur; dış duvarları ise trapez k
 
 **Maddenin ana başlıkları:** Tarihçe · Tanım · Türleri · Numaralandırma · Taşımacılık · Taşımacılık dışı kullanım
 
-**Komşu kavramlar:** [Foot](https://tr.wikipedia.org/wiki/Foot) · [Metre](https://tr.wikipedia.org/wiki/Metre)
+**Komşu kavramlar:**
+
+- [Foot](https://tr.wikipedia.org/wiki/Foot) — Fit (İngilizce tekili İngilizce: foot (fût), çoğulu İngilizce: feet; kısaltması ft) İngiliz birim sisteminde bir uzunluk ölçüsü birimidir. ′ sembolüyle de gösterilir.
+- [Metre](https://tr.wikipedia.org/wiki/Metre) — Metre (Fransızca birim mètre ve Yunancadaki ölçüm anlamındaki μετρούν isminden gelir), Uluslararası Birimler Sistemi'nce uzunluğun temel birimi olarak belirlenmiştir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Konteyner) · CC BY-SA 4.0 — Görsel: KMJ at German Wikipedia · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg)*
 

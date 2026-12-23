@@ -46,7 +46,10 @@ Metalurji, konusu bakımından, üretim metalürjisi (ekstraktif metalürji ya d
 
 **Maddenin ana başlıkları:** Metalurji dalları
 
-**Komşu kavramlar:** [Metal](https://tr.wikipedia.org/wiki/Metal) · [Malzeme bilimi](https://tr.wikipedia.org/wiki/Malzeme_bilimi)
+**Komşu kavramlar:**
+
+- [Metal](https://tr.wikipedia.org/wiki/Metal) — Metal (Latince: metallum, Yunanca: μέταλλον metallon), yüksek elektrik ve ısı iletkenliğine, kendine özgü parlaklığa ve kolay şekillendirilebilme özelliğine sahip; katyon oluşturma eğilimi yüksek olan ve oksijenle…
+- [Malzeme bilimi](https://tr.wikipedia.org/wiki/Malzeme_bilimi) — Malzeme bilimi, malzemelerin yapı ve özelliklerini inceleyen, yeni malzemelerin üretilmesini veya sentezlenmesini de içine alan disiplinlerarası bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Metalurji) · CC BY-SA 4.0 — Görsel: Allen Drebert · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Processing_gold.jpg)*
 
@@ -66,7 +69,13 @@ Yüksek fırınların 1900 ve 2015 yılları arasında küresel sera gazı emisy
 
 **Maddenin ana başlıkları:** Tarihçe · Türkiye
 
-**Komşu kavramlar:** [Demir cevheri](https://tr.wikipedia.org/wiki/Demir_cevheri) · [Hava](https://tr.wikipedia.org/wiki/Hava) · [Curuf](https://tr.wikipedia.org/wiki/Curuf) · [Kalay](https://tr.wikipedia.org/wiki/Kalay) · [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik)
+**Komşu kavramlar:**
+
+- [Demir cevheri](https://tr.wikipedia.org/wiki/Demir_cevheri) — Demir cevheri ekonomik anlamda demir çıkarılabilen tüm kaya ve taş parçalarına denir.
+- [Hava](https://tr.wikipedia.org/wiki/Hava) — Dünya atmosferi, Dünya'nın kütleçekimi ile gezegenin çevresini sarmalayan gaz tabakası.
+- [Curuf](https://tr.wikipedia.org/wiki/Curuf) — Cüruf, tamamen saf olmayan metallerin veya metal içeren cevherlerin, eritilmesi gibi pirometalurjik işlemler sonucunda oluşan bir yan üründür.
+- [Kalay](https://tr.wikipedia.org/wiki/Kalay) — Kalay, periyodik tabloda atom numarası 50 olan elementtir.
+- [Çelik](https://tr.wikipedia.org/wiki/%C3%87elik) — Çelik, demir elementi ile genellikle %0,02 ila %2,1 oranlarında değişen karbon miktarının bileşiminden meydana gelen bir alaşımdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Y%C3%BCksek_f%C4%B1r%C4%B1n) · CC BY-SA 4.0 — Görsel: Diego Delso · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alto_Horno,_Puerto_de_Sagunto,_Espa%C3%B1a,_2015-01-04,_DD_91.JPG)*
 
@@ -84,7 +93,13 @@ Yüksek karbon içeren alaşımlar, düşük erime noktaları ve dökme kabiliye
 
 **Maddenin ana başlıkları:** Çeliğin maddesel özellikleri · Çelik sınıfları · Paslanmaz çelik
 
-**Komşu kavramlar:** [Demir](https://tr.wikipedia.org/wiki/Demir) · [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Alaşım](https://tr.wikipedia.org/wiki/Ala%C5%9F%C4%B1m) · [Magnezyum](https://tr.wikipedia.org/wiki/Magnezyum) · [Krom](https://tr.wikipedia.org/wiki/Krom)
+**Komşu kavramlar:**
+
+- [Demir](https://tr.wikipedia.org/wiki/Demir) — Demir, simgesi Fe (Latince Ferrum'dan) ve atom numarası 26 olan kimyasal bir elementtir.
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Alaşım](https://tr.wikipedia.org/wiki/Ala%C5%9F%C4%B1m) — Alaşım, bir metal elementin en az bir başka element (metal, ametal) ile birleşmesiyle oluşan homojen karışımıdır.
+- [Magnezyum](https://tr.wikipedia.org/wiki/Magnezyum) — Magnezyum (Mg), gümüş beyazlığında bir metaldir ve genellikle alaşım maddesi olarak, yani başka metallerle karıştırılarak kullanılır.
+- [Krom](https://tr.wikipedia.org/wiki/Krom) — Krom, simgesi Cr, atom numarası 24 ve atom ağırlığı 51.996 olan, gümüşi gri renkte, sert, kırılgan ve yüksek polisaj (parlatılma) özelliğine sahip bir geçiş metalidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87elik) · CC BY-SA 4.0 — Görsel: ArcelorMittal Kryvyi Rih · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82.jpg)*
 
@@ -102,7 +117,13 @@ Katılardaki atom yerleşimi de genellikle (örneğin cam bu sınıflandırmanı
 
 **Maddenin ana başlıkları:** Mikroskobik kristal yapı
 
-**Komşu kavramlar:** [Kristal](https://tr.wikipedia.org/wiki/Kristal) · [Malzeme bilimi](https://tr.wikipedia.org/wiki/Malzeme_bilimi) · [Mineral](https://tr.wikipedia.org/wiki/Mineral) · [Katı](https://tr.wikipedia.org/wiki/Kat%C4%B1) · [Atom](https://tr.wikipedia.org/wiki/Atom)
+**Komşu kavramlar:**
+
+- [Kristal](https://tr.wikipedia.org/wiki/Kristal) — Kristal, billur ya da kesme cam, kimyadaki katı haldeki bir elementin veya bileşiğin, molekül, atom veya iyon yığınlarının (paketinin) kesin geometrik bir yapı göstermesidir.
+- [Malzeme bilimi](https://tr.wikipedia.org/wiki/Malzeme_bilimi) — Malzeme bilimi, malzemelerin yapı ve özelliklerini inceleyen, yeni malzemelerin üretilmesini veya sentezlenmesini de içine alan disiplinlerarası bir bilim dalıdır.
+- [Mineral](https://tr.wikipedia.org/wiki/Mineral) — Mineral, doğal şekilde oluşan, homojen, belirli kimyasal bileşime sahip inorganik kristalleşmiş katı bir maddedir.
+- [Katı](https://tr.wikipedia.org/wiki/Kat%C4%B1) — Katı, maddenin atomları arasındaki boşluğun en az olduğu halidir. "Katı" olarak adlandırılan bu haldeki maddelerin kütlesi, hacmi ve şekli belirlidir.
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kristal_yap%C4%B1) · CC BY-SA 4.0 — Görsel: Benjah-bmm27 (talk · contribs) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodium-chloride-3D-ionic.png)*
 

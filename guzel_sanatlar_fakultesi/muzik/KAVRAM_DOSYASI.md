@@ -49,7 +49,9 @@ Yunan mitolojisinde geçen ve esin perileri anlamına gelen muse sözcüğü, T�
 
 **Maddenin ana başlıkları:** Müziğin Unsurları · Etimoloji · Tanım · Unsurları · Müzik türleri · Müzik tarihi · Müzik ve teknoloji · Terapi
 
-**Komşu kavramlar:** [Ses](https://tr.wikipedia.org/wiki/Ses)
+**Komşu kavramlar:**
+
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/M%C3%BCzik) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg)*
 
@@ -63,7 +65,11 @@ Orkestra, dört ana enstrüman grubundan çeşitli elemanların birlikte müzik 
 
 **Maddenin ana başlıkları:** Orkestra çalgıları · Orkestra Düzeni
 
-**Komşu kavramlar:** [Enstrüman](https://tr.wikipedia.org/wiki/Enstr%C3%BCman) · [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) · [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e)
+**Komşu kavramlar:**
+
+- [Enstrüman](https://tr.wikipedia.org/wiki/Enstr%C3%BCman) — Çalgı, müzik aleti veya enstrüman, müzik yapmak için kullanılan aletlere verilen genel isimdir.
+- [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) — Müzik, insanın doğaya eklediği uyumlu seslerdir.
+- [Grekçe](https://tr.wikipedia.org/wiki/Grek%C3%A7e) — Grekçe veya Antik Yunanca (Ἑλληνική, Hellēnikḗ), MÖ 1500 ila MÖ 300 yılları arasında antik Yunanistan ve antik dünyada konuşulan Yunanca dilinin biçimleri.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Orkestra) · CC BY-SA 4.0 — Görsel: Սէրուժ Ուրիշեան (Serouj Ourishian) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg)*
 
@@ -85,7 +91,13 @@ Keman çalmayı öğrenme süresi kişilerde enstrümanın kendi mekanizması, m
 
 **Maddenin ana başlıkları:** Tarihçe · Çiftlemeler
 
-**Komşu kavramlar:** [Çalgı](https://tr.wikipedia.org/wiki/%C3%87alg%C4%B1) · [Viyola](https://tr.wikipedia.org/wiki/Viyola) · [Viyolonsel](https://tr.wikipedia.org/wiki/Viyolonsel) · [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) · [Almanca](https://tr.wikipedia.org/wiki/Almanca)
+**Komşu kavramlar:**
+
+- [Çalgı](https://tr.wikipedia.org/wiki/%C3%87alg%C4%B1) — Çalgı, müzik aleti veya enstrüman, müzik yapmak için kullanılan aletlere verilen genel isimdir.
+- [Viyola](https://tr.wikipedia.org/wiki/Viyola) — Viyola, yaylı çalgılar ailesinin ikinci üyesidir ve şekli kemana benzemekle beraber kemandan biraz daha büyüktür.
+- [Viyolonsel](https://tr.wikipedia.org/wiki/Viyolonsel) — Viyolonsel, kısaca çello yaylı çalgıların bir türüdür.
+- [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) — Müzik, insanın doğaya eklediği uyumlu seslerdir.
+- [Almanca](https://tr.wikipedia.org/wiki/Almanca) — Almanca (Deutsch; Almanca telaffuz: [dɔʏtʃ]), Hint-Avrupa dil ailesine ait, ağırlıklı olarak Orta ve Batı Avrupa'da konuşulan bir Batı Cermen dilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Keman) · CC BY-SA 4.0 — Görsel: Just plain Bill · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Violin_VL100.png)*
 
@@ -99,7 +111,13 @@ Partisyon; orkestra, oda müziği topluluğu, koro, bando gibi topluluklar için
 
 Partisyonda bulunan bir çalgının tek bir çalgının ya da grup olarak çalınan bir enstrümanın notasına parti denir. Örneğin: Flüt partisi ya da birinci keman partisi. Partiler alt alta sıralanmış olarak belli bir düzen içinde yazılıdır. Böylece, çalmakta olan her grubun aynı anda ne çaldığı görülebilir. Orkestra şefi ya da müziği yöneten kişi bu nota sayesinde müziğin sorunsuz ve düzenli bir biçimde seslendirilmesini sağlar. Aynı zamanda bu tür eserler incelenirken de eserin partisyonuna bakılır. Senfonik ya da koral bir eserde enstrümanlar partisyonda sırası ile aşağıdaki gibi yazılır:
 
-**Komşu kavramlar:** [Orkestra](https://tr.wikipedia.org/wiki/Orkestra) · [Koro](https://tr.wikipedia.org/wiki/Koro) · [Bando](https://tr.wikipedia.org/wiki/Bando) · [Flüt](https://tr.wikipedia.org/wiki/Fl%C3%BCt) · [Keman](https://tr.wikipedia.org/wiki/Keman)
+**Komşu kavramlar:**
+
+- [Orkestra](https://tr.wikipedia.org/wiki/Orkestra) — Orkestra, dört ana enstrüman grubundan çeşitli elemanların birlikte müzik yaptığı, büyüklüğü esere göre değişebilen çalgılar topluluğudur.
+- [Koro](https://tr.wikipedia.org/wiki/Koro) — Koro, teksesli ya da çoksesli bir müzik yapıtını seslendirmek üzere bir araya gelen şarkıcının bulunduğu topluluk.
+- [Bando](https://tr.wikipedia.org/wiki/Bando) — Bando, üflemeli ve vurmalı çalgılardan oluşan bir tür müzik topluluğudur.
+- [Flüt](https://tr.wikipedia.org/wiki/Fl%C3%BCt) — Flüt nefesli grubundaki müzik aletlerindendir. kamışlı nefesli çalgıların aksine flüt sesini bir açıklık boyunca hava akışından çıkaran bir aerofon veya kamışsız nefesli çalgıdır.
+- [Keman](https://tr.wikipedia.org/wiki/Keman) — Keman veya viyolon, yaylı çalgılar ailesinin en küçük ve en yüksek tonda çalan üyesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Partisyon) · CC BY-SA 4.0 — Görsel: Johann Sebastian Bach · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DwtkII-as-dur-fuga.jpg)*
 

@@ -46,7 +46,13 @@ Otellerde konukların odalarını tanıyabilmeleri için oda numaraları kullan�
 
 **Maddenin ana başlıkları:** Etimoloji · Geçmiş · Otel  yönetimi · Türleri
 
-**Komşu kavramlar:** [Konaklama](https://tr.wikipedia.org/wiki/Konaklama) · [Buzdolabı](https://tr.wikipedia.org/wiki/Buzdolab%C4%B1) · [Banyo](https://tr.wikipedia.org/wiki/Banyo) · [Spor salonu](https://tr.wikipedia.org/wiki/Spor_salonu) · [Spa](https://tr.wikipedia.org/wiki/Spa)
+**Komşu kavramlar:**
+
+- [Konaklama](https://tr.wikipedia.org/wiki/Konaklama) — Konaklama, genellikle yaşam alanını kiralayarak veya bazen başka bir düzenleme yoluyla kısa süreli bir konutun kullanımını ifade eder.
+- [Buzdolabı](https://tr.wikipedia.org/wiki/Buzdolab%C4%B1) — Buzdolabı veya dondurucu; yaygın olarak buhar sıkıştırma çevrimine göre çalışan, gıdaların soğuk tutularak uzun zaman muhafaza edilmesini sağlayan beyaz eşya, dondurma ve soğutma makinesidir.
+- [Banyo](https://tr.wikipedia.org/wiki/Banyo) — Banyo, insanların başta beden temizliği olmak üzere ağız ve diş bakımı, tıraş ile boşaltım gibi işlemlerini gerçekleştirdiği oda.
+- [Spor salonu](https://tr.wikipedia.org/wiki/Spor_salonu) — Spor salonu beden eğitimi, jimnastik, atletizm ve jimnastik servisleri yapmak için kapalı bir mekandır.
+- [Spa](https://tr.wikipedia.org/wiki/Spa) — Spa, mineral açısından zengin kaynak suyunun (bazen deniz suyunun) kullanıldığı, tedavi edici banyoların yapıldığı tesislerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Otel) · CC BY-SA 4.0 — Görsel: Terragio67 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg)*
 
@@ -78,7 +84,13 @@ In 2020, the United States Department of Labor Standard Industrial Classificatio
 
 **Maddenin ana başlıkları:** Sectors · Impact of the COVID‑19 Pandemic · Technology · By country
 
-**Komşu kavramlar:** [Service industry](https://en.wikipedia.org/wiki/Service_industry) · [Lodging](https://en.wikipedia.org/wiki/Lodging) · [Event planning](https://en.wikipedia.org/wiki/Event_planning) · [Water parks](https://en.wikipedia.org/wiki/Water_parks) · [Travel agency](https://en.wikipedia.org/wiki/Travel_agency)
+**Komşu kavramlar:**
+
+- [Service industry](https://en.wikipedia.org/wiki/Service_industry) — In economics, the tertiary sector (also known as the service sector) is the economic sector which comprises the provision of services as opposed to the manufacture of finished goods.
+- [Lodging](https://en.wikipedia.org/wiki/Lodging) — Lodging refers to the use of a short-term dwelling, usually by renting the living space or sometimes through some other arrangement.
+- [Event planning](https://en.wikipedia.org/wiki/Event_planning) — Event management is the application of project management to the creation and development of small and/or large-scale personal or corporate events such as festivals, conferences, ceremonies, weddings, formal parties,…
+- [Water parks](https://en.wikipedia.org/wiki/Water_parks) — A water park (also waterpark, water world, or aquapark) is an amusement park that features water play areas such as swimming pools, hot tubs, water slides, splash pads, water playgrounds, and lazy rivers, as well as…
+- [Travel agency](https://en.wikipedia.org/wiki/Travel_agency) — A travel agency is a private retailer or public service that provides travel and tourism-related services to the general public on behalf of accommodation or travel suppliers to offer different kinds of travel packages…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Hospitality_industry) · CC BY-SA 4.0 — Görsel: Palickap · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Praha,_hotel_Panorama,_interi%C3%A9r_03.jpg)*
 
@@ -94,7 +106,13 @@ A hotel manager is a person who leads and administers the operation of a hotel, 
 
 **Maddenin ana başlıkları:** Terminology · Management structure · Qualifications · Working conditions · Salary
 
-**Komşu kavramlar:** [Hotel](https://en.wikipedia.org/wiki/Hotel) · [Motel](https://en.wikipedia.org/wiki/Motel) · [Resort](https://en.wikipedia.org/wiki/Resort) · [Lodging](https://en.wikipedia.org/wiki/Lodging) · [Management](https://en.wikipedia.org/wiki/Management)
+**Komşu kavramlar:**
+
+- [Hotel](https://en.wikipedia.org/wiki/Hotel) — A hotel is an establishment that provides paid lodging on a short-term basis.
+- [Motel](https://en.wikipedia.org/wiki/Motel) — A motel, also known as a motor hotel, motor inn or motor lodge, is a hotel designed for motorists, usually having each room entered directly from the parking area for motor vehicles rather than through a central lobby.
+- [Resort](https://en.wikipedia.org/wiki/Resort) — A resort (in North American English) is a self-contained commercial establishment that aims to provide most of a vacationer's needs on the premises.
+- [Lodging](https://en.wikipedia.org/wiki/Lodging) — Lodging refers to the use of a short-term dwelling, usually by renting the living space or sometimes through some other arrangement.
+- [Management](https://en.wikipedia.org/wiki/Management) — Management (or managing) is the administration of organizations, whether businesses, nonprofit organizations, or government bodies through business administration, nonprofit management, or the political science…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Hotel_manager) · CC BY-SA 4.0 — Görsel: Foto: Bernd Schwabe in Hannover · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercure_Hotel_HANNOVER_CITY,_Ulrich_Heim,_Hoteldirektor,_General_Manager_des_Hotels_mit_dem_denkmalgesch%C3%BCtzten_Salle_Nollet,_Willy-Brandt-Allee_3_in_30169_Hannover.jpg)*
 
@@ -108,7 +126,13 @@ Tatil köyü, genellikle yazın tatil yapmak amacı ile konaklanan çok geniş a
 
 Bir tatil köyü yarım pansiyon, tam pansiyon, delux/her şey dahil ya da ultra delux olabilir. Yarım pansiyonlarda sadece sabah kahvaltısı ve akşam yemeği ücrete dahildir.
 
-**Komşu kavramlar:** [Tatil](https://tr.wikipedia.org/wiki/Tatil) · [Otel](https://tr.wikipedia.org/wiki/Otel) · [Aktivite](https://tr.wikipedia.org/wiki/Aktivite) · [Villa](https://tr.wikipedia.org/wiki/Villa) · [Spa](https://tr.wikipedia.org/wiki/Spa)
+**Komşu kavramlar:**
+
+- [Tatil](https://tr.wikipedia.org/wiki/Tatil) — Tatil ya da dinlence; çalışmaya ara vermek, çalışmayı durdurmak, izine başlamak; kesmek, son vermek anlamlarına gelen bir kavramdır.
+- [Otel](https://tr.wikipedia.org/wiki/Otel) — Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir tesistir.
+- [Aktivite](https://tr.wikipedia.org/wiki/Aktivite)
+- [Villa](https://tr.wikipedia.org/wiki/Villa) — Villa, Antik Roma'dan beri üst sınıf kır evi olan bir ev türü.
+- [Spa](https://tr.wikipedia.org/wiki/Spa) — Spa, mineral açısından zengin kaynak suyunun (bazen deniz suyunun) kullanıldığı, tedavi edici banyoların yapıldığı tesislerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Tatil_k%C3%B6y%C3%BC) · CC BY-SA 4.0 — Görsel: No machine-readable author provided. Chensiyuan assumed (based on… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pyramid_resort_jasper.JPG)*
 

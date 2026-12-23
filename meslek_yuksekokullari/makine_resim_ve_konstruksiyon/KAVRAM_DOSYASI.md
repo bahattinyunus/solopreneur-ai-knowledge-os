@@ -45,7 +45,13 @@ Daha önceleri çeşitli takımların (cıvata, somun ve sembol şablonları, ay
 
 **Maddenin ana başlıkları:** CAD (Bilgisayarlı Tasarım) · CAM (Bilgisayarlı Üretim) · Teknik resimde kullanılan araçlar · Görüntüler
 
-**Komşu kavramlar:** [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) · [Mimar](https://tr.wikipedia.org/wiki/Mimar) · [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) · [Cıvata](https://tr.wikipedia.org/wiki/C%C4%B1vata) · [Aydınger kağıdı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nger_ka%C4%9F%C4%B1d%C4%B1)
+**Komşu kavramlar:**
+
+- [Mühendis](https://tr.wikipedia.org/wiki/M%C3%BChendis) — Mühendisler, mühendisliğin uygulayıcıları olarak, işlevsel hedefleri ve gereksinimleri yerine getirmek için makineler, karmaşık sistemler, yapılar, aletler ve malzemeler icat eden, tasarlayan, analiz eden, inşa eden ve…
+- [Mimar](https://tr.wikipedia.org/wiki/Mimar) — Mimar veya arkitekt, yapıları mimari ilkeler (sağlamlık, işlevsellik, estetik) doğrultusunda dizayn eden, bunu yaparken kullanıcı isteklerini göz önünde bulunduran ve genellikle yapım sürecini de kontrol eden,…
+- [Tasarım](https://tr.wikipedia.org/wiki/Tasar%C4%B1m) — Tasarım, bir nesne, süreç veya sistem için kavram veya öneridir.
+- [Cıvata](https://tr.wikipedia.org/wiki/C%C4%B1vata) — Cıvata, birbirine bağlanmak istenen parçaların üzerine delik açılıp ucuna somun takılarak sıkıştırılan bir bağlantı elemanıdır.
+- [Aydınger kağıdı](https://tr.wikipedia.org/wiki/Ayd%C4%B1nger_ka%C4%9F%C4%B1d%C4%B1) — Aydınger kağıdı; kaygan yüzeyli, yarı saydam, genel olarak çizim yaparken ve yapılan çizimleri kopyalarken kullanılan özel bir kâğıt çeşididir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Teknik_resim) · CC BY-SA 4.0 — Görsel: Wedrey · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AcotacionTecnico.svg)*
 
@@ -63,7 +69,10 @@ The process of producing engineering drawings is often referred to as technical 
 
 **Maddenin ana başlıkları:** History · Standardization and disambiguation · Media · Systems of dimensioning and tolerancing · Common features · Conventional parts (areas) · Abbreviations and symbols · Example
 
-**Komşu kavramlar:** [Technical drawing](https://en.wikipedia.org/wiki/Technical_drawing) · [Assembly drawing](https://en.wikipedia.org/wiki/Assembly_drawing)
+**Komşu kavramlar:**
+
+- [Technical drawing](https://en.wikipedia.org/wiki/Technical_drawing) — Technical drawing, or drafting, is the act and discipline of composing drawings that visually communicate how something functions or is constructed.
+- [Assembly drawing](https://en.wikipedia.org/wiki/Assembly_drawing) — Technical drawing, or drafting, is the act and discipline of composing drawings that visually communicate how something functions or is constructed.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Engineering_drawing) · CC BY-SA 4.0 — Görsel: Sven Gleich · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DIN_69893_hsk_63a_drawing.png)*
 
@@ -97,7 +106,9 @@ Sabitleme mandalı; hareketli çeneyi sabitler
 
 **Maddenin ana başlıkları:** Standart kumpas
 
-**Komşu kavramlar:** [Ölçüm](https://tr.wikipedia.org/wiki/%C3%96l%C3%A7%C3%BCm)
+**Komşu kavramlar:**
+
+- [Ölçüm](https://tr.wikipedia.org/wiki/%C3%96l%C3%A7%C3%BCm) — Ölçme ya da ölçüm, bilinmeyen bir büyüklüğün aynı türden olan, ancak bilinen bir büyüklükle kıyaslanmasına denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kumpas) · CC BY-SA 4.0 — Görsel: Simon A. Eugster · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Caliper_detail_view.jpeg)*
 
@@ -115,7 +126,13 @@ The mechanical advantage of a screw thread depends on its lead, which is the lin
 
 **Maddenin ana başlıkları:** Applications · Design · History · Standardization · Engineering drawing · Manufacturing · Inspection
 
-**Komşu kavramlar:** [Helix](https://en.wikipedia.org/wiki/Helix) · [Threaded fastener](https://en.wikipedia.org/wiki/Threaded_fastener) · [Mechanical advantage](https://en.wikipedia.org/wiki/Mechanical_advantage) · [Friction](https://en.wikipedia.org/wiki/Friction) · [Linear motion](https://en.wikipedia.org/wiki/Linear_motion)
+**Komşu kavramlar:**
+
+- [Helix](https://en.wikipedia.org/wiki/Helix) — A helix (; pl. helices) is a shape like a cylindrical coil spring or the thread of a machine screw.
+- [Threaded fastener](https://en.wikipedia.org/wiki/Threaded_fastener) — A fastener (US English) or fastening (UK English) is a hardware device that mechanically joins or affixes two or more objects together.
+- [Mechanical advantage](https://en.wikipedia.org/wiki/Mechanical_advantage) — Mechanical advantage is a measure of the force amplification achieved by using a tool, mechanical device or machine system.
+- [Friction](https://en.wikipedia.org/wiki/Friction) — Friction is the force resisting the relative motion of solid surfaces, fluid layers, and material elements sliding or grinding against each other.
+- [Linear motion](https://en.wikipedia.org/wiki/Linear_motion) — Linear motion, also called rectilinear motion, is one-dimensional motion along a straight line, and can therefore be described mathematically using only one spatial dimension.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Screw_thread) · CC BY-SA 4.0 — Görsel: Audrius Meskauskas · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubendorf_floodgate.jpg)*
 

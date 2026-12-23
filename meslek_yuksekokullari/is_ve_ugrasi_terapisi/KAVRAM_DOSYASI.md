@@ -41,7 +41,12 @@ Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişileri
 
 Ergoterapistler devlet hastaneleri, özel hastaneler, özel eğitim merkezleri, huzurevleri, dernekler, belediyeler gibi birçok farklı merkezde çalışabilirler.
 
-**Komşu kavramlar:** [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Pediatri](https://tr.wikipedia.org/wiki/Pediatri) · [Psikiyatri](https://tr.wikipedia.org/wiki/Psikiyatri) · [Duyu bütünleme](https://tr.wikipedia.org/wiki/Duyu_b%C3%BCt%C3%BCnleme)
+**Komşu kavramlar:**
+
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Pediatri](https://tr.wikipedia.org/wiki/Pediatri) — Pediatri, yenidoğan, bebek, çocuk ve ergenlerin (yeni doğmuşlardan yaklaşık 18-19 yaşındakilere kadar) sağlığı ve hastalıkları ile ilgilenen tıp dalıdır.
+- [Psikiyatri](https://tr.wikipedia.org/wiki/Psikiyatri) — Psikiyatri ya da ruh hekimliği, ruhsal durumların teşhisi, korunması ve tedavisine adanmış tıbbi uzmanlık alanıdır.
+- [Duyu bütünleme](https://tr.wikipedia.org/wiki/Duyu_b%C3%BCt%C3%BCnleme) — Duyu bütünleme, tüm dünyada yalnızca ergoterapistler tarafından uygulanan bir terapi yöntemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ergoterapi) · CC BY-SA 4.0 — Görsel: derivative work: Grazioso2; photographs by Joseph A. Boomhower and… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Navy_Occupational_therapists_working_with_outpatients.png)*
 
@@ -57,7 +62,13 @@ Baş parmağa sahip olmayan hayvanların elleri genellikle pati veya pençe olar
 
 **Maddenin ana başlıkları:** Anatomi · Tıbbi önem · Ek resimler
 
-**Komşu kavramlar:** [Şempanze](https://tr.wikipedia.org/wiki/%C5%9Eempanze) · [Primat](https://tr.wikipedia.org/wiki/Primat) · [Kol](https://tr.wikipedia.org/wiki/Kol) · [Parmak](https://tr.wikipedia.org/wiki/Parmak) · [Pati](https://tr.wikipedia.org/wiki/Pati)
+**Komşu kavramlar:**
+
+- [Şempanze](https://tr.wikipedia.org/wiki/%C5%9Eempanze) — Şempanze (Pan troglodytes), primatlar (Primates) takımının büyük insansı maymunlar (Hominidae) familyasına dahil ''Pan'' (şempanze) cinsini oluşturan iki türün daha iri yapılı olanıdır. "Şempanze" adı daha çok bu türü…
+- [Primat](https://tr.wikipedia.org/wiki/Primat) — Primatlar veya iri beyinli yüksek memeliler (Latince: Primates), memeliler sınıfının Euarchontoglires üst takımına ait bir takımdır.
+- [Kol](https://tr.wikipedia.org/wiki/Kol) — Kol, çeşitli hareketlerin ve işlerin yapılmasında kullanılan uzuv.
+- [Parmak](https://tr.wikipedia.org/wiki/Parmak) — Parmak, insanlarda ve bazı hayvanlarda ellerin ve ayakların son bölümünü oluşturan, boğumlu, hareket ettirilebilen, uzunca organların her birine verilen addır.
+- [Pati](https://tr.wikipedia.org/wiki/Pati) — Pati, kimi memelilerde mevcut olan; yürüme, yiyecekleri kavrama ve dövüşme gibi eylemlerin yapılmasını sağlayan ve iki çift olarak bulunan dış uzuvdur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/El) · CC BY-SA 4.0 — Görsel: Genusfotografen (Tomas Gunnarsson) / Wikimedia · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hand,_fingers_-_back.jpg)*
 
@@ -73,7 +84,9 @@ A splint is defined as "a rigid or flexible device that maintains in position a 
 
 **Maddenin ana başlıkları:** Uses · Types · History
 
-**Komşu kavramlar:** [Joint](https://en.wikipedia.org/wiki/Joint)
+**Komşu kavramlar:**
+
+- [Joint](https://en.wikipedia.org/wiki/Joint) — A joint or articulation (or articular surface) is the connection made between bones, ossicles, or other hard structures in the body which link an animal's skeletal system into a functional whole.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Splint_%28medicine%29) · CC BY-SA 4.0 — Görsel: Pagemaker787 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ankle_foot_orthosis_splint.JPG)*
 
@@ -93,7 +106,11 @@ Sanat terapisinde, sanatsal metotlar ve araçlar kullanılarak, dışavurumcu bi
 
 **Maddenin ana başlıkları:** Uygulama yöntemi
 
-**Komşu kavramlar:** [Sanat](https://tr.wikipedia.org/wiki/Sanat) · [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) · [Sanat eğitimi](https://tr.wikipedia.org/wiki/Sanat_e%C4%9Fitimi)
+**Komşu kavramlar:**
+
+- [Sanat](https://tr.wikipedia.org/wiki/Sanat) — Sanat, en genel anlamıyla yaratıcılığın ve hayal gücünün ifadesi olarak anlaşılır.
+- [Tedavi](https://tr.wikipedia.org/wiki/Tedavi) — Tedavi (Sağaltım). Sağlığı bozulmuş olan bireyi sağlıklı duruma kavuşturma amacıyla yapılan tıbbi işlemler bütünüdür.
+- [Sanat eğitimi](https://tr.wikipedia.org/wiki/Sanat_e%C4%9Fitimi) — Sanat eğitimi, kişinin duygu, düşünce ve izlenimlerini anlatabilmek, yetenek ve yaratıcılığını estetik bir seviyeye ulaştırmak amacıyla yapılan eğitim faaliyetlerinin tümüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sanat_terapisi) · CC BY-SA 4.0 — Görsel: Tariq Babur - en:User:Tariq babur · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Correctional_Activities_at_Central_Jail_Faisalabad,_Pakistan_in_2010_-_Convict_artists_busy_in_drawing_designs_of_carpets_on_graph_papers.JPG)*
 

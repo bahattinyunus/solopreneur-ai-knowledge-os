@@ -52,7 +52,13 @@ Türkçede kullanılan sözcük, Türkçeye Fransızca géologie sözcüğünden
 
 **Maddenin ana başlıkları:** Tarihçe · Jeolojik zaman · Jeoloji toplulukları
 
-**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Yer benzeri gezegen](https://tr.wikipedia.org/wiki/Yer_benzeri_gezegen) · [Yer bilimleri](https://tr.wikipedia.org/wiki/Yer_bilimleri) · [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) · [Jeofizik](https://tr.wikipedia.org/wiki/Jeofizik)
+**Komşu kavramlar:**
+
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Yer benzeri gezegen](https://tr.wikipedia.org/wiki/Yer_benzeri_gezegen) — Karasal gezegen (dünyasal gezegen, kayasal gezegen ya da yerbenzeri gezegen) terimi, yapısının büyük bölümü silikat kayalardan oluşmuş gezegenleri tanımlar.
+- [Yer bilimleri](https://tr.wikipedia.org/wiki/Yer_bilimleri) — Yer bilimleri, Dünya'nın ve atmosferinin fiziksel ve kimyasal yapısıyla uğraşan bir bilim dalı olup, Dünya gezegenine ait bütün doğa bilimi alanlarını kapsar.
+- [Coğrafya](https://tr.wikipedia.org/wiki/Co%C4%9Frafya) — Coğrafya; beşerî (insanî) sistemleri ve yeryüzünü araştıran, bunlar arasındaki ilişkiyi neden-sonuç ve dağılış ilkesine bağlı olarak inceleyen ve sorgulayan bir bilim dalıdır.
+- [Jeofizik](https://tr.wikipedia.org/wiki/Jeofizik) — Jeofizik, yerfiziği olarak da bilinir, fiziğin temel ilkelerinden yararlanılarak, hidrosferi ve atmosferi de içerecek biçimde Dünya'nın araştırılmasını konu edinen yer bilimleri dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Jeoloji) · CC BY-SA 4.0 — Görsel: Tomascastelazo · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand_canyon_march_2013.jpg)*
 
@@ -84,7 +90,11 @@ Canlılar aynı zaman periyodunda dünya çapında yer aldıklarından, bunları
 
 **Maddenin ana başlıkları:** Tarihsel Gelişimi · Litostratigrafi · Biostratigrafi · Kronostratigrafi · Manyetostratigrafi · İklim Stratigrafisi
 
-**Komşu kavramlar:** [Yerkabuğu](https://tr.wikipedia.org/wiki/Yerkabu%C4%9Fu) · [Kaya](https://tr.wikipedia.org/wiki/Kaya) · [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji)
+**Komşu kavramlar:**
+
+- [Yerkabuğu](https://tr.wikipedia.org/wiki/Yerkabu%C4%9Fu) — Yer kabuğu, taş küre veya litosfer, Yerküre'nin en dış kısmında bulunan yapıdır.
+- [Kaya](https://tr.wikipedia.org/wiki/Kaya) — Kayaç, çeşitli minerallerin veya mineral ve taş parçacıklarının bir araya gelmesinden ya da bir mineralin çok miktarda birikmesinden meydana gelen katı birikintilerdir.
+- [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Stratigrafi) · CC BY-SA 4.0 — Görsel: Matt Affolter (QFL247) (talk) (Transferred by Citypeek/Original… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SEUtahStrat.JPG)*
 
@@ -106,7 +116,13 @@ Gezegenin en sert dış kabuğu olan Dünya'nın litosferi (kabuk ve üst manto)
 
 **Maddenin ana başlıkları:** Temel ilkeler · Kıta Kayması Teorisi · Tetis Okyanusu · Resim galerisi
 
-**Komşu kavramlar:** [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Litosfer](https://tr.wikipedia.org/wiki/Litosfer) · [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) · [Yapısal jeoloji](https://tr.wikipedia.org/wiki/Yap%C4%B1sal_jeoloji)
+**Komşu kavramlar:**
+
+- [Yunanca](https://tr.wikipedia.org/wiki/Yunanca) — Yunanca (ελληνικά elliniká veya ελληνική γλώσσα ellinikí glóssa Yunanca, dünyada çoğunluğu Yunanistan'da olmakla beraber Avustralya, Almanya ve Amerika Birleşik Devletleri'nde yaşayan yaklaşık 13 milyon kişinin…
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Litosfer](https://tr.wikipedia.org/wiki/Litosfer) — Litosfer, eski Yunancada "kayalık" Hintçede "küre" anlamlarına gelir.
+- [Jeoloji](https://tr.wikipedia.org/wiki/Jeoloji) — Jeoloji ya da yer bilimi, geniş anlamda Yerküreyi, dar anlamda yerkabuğunu oluşum, bileşim, yapı, hareket, değişiklikler ve değişiklikleri yaratan nedenler ve tarihsel evrim açısından inceleyen, yeraltı…
+- [Yapısal jeoloji](https://tr.wikipedia.org/wiki/Yap%C4%B1sal_jeoloji) — Yapısal jeoloji, kaya birimlerinin deformasyon geçmişlerine bağlı olarak üç boyutlu dağılımlarını inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Levha_tektoni%C4%9Fi) · CC BY-SA 4.0 — Görsel: M.Bitton · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tectonic_plates_(2022).svg)*
 
@@ -122,7 +138,13 @@ Yanardağ ya da volkanik dağ, magmanın (Dünya'nın iç tabakalarında bulunan
 
 **Maddenin ana başlıkları:** Etimoloji · Yanardağ türleri · Teoride yanardağlar
 
-**Komşu kavramlar:** [Magma](https://tr.wikipedia.org/wiki/Magma) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) · [Sıcaklık](https://tr.wikipedia.org/wiki/S%C4%B1cakl%C4%B1k) · [Güneş Sistemi](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi)
+**Komşu kavramlar:**
+
+- [Magma](https://tr.wikipedia.org/wiki/Magma) — Magma, yeraltında bulunan, erimiş haldeki kayaçlar.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Basınç](https://tr.wikipedia.org/wiki/Bas%C4%B1n%C3%A7) — Basınç, bir yüzey üzerine etkide bulunan dik kuvvetin, birim alana düşen miktarıdır.
+- [Sıcaklık](https://tr.wikipedia.org/wiki/S%C4%B1cakl%C4%B1k) — Sıcaklık ya da suhunet, bir cismin sıcaklığının ya da soğukluğunun bir ölçüsüdür.
+- [Güneş Sistemi](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi) — Güneş Sistemi, Güneş'in kütleçekim kuvvetiyle yörüngede tutulan ve çeşitli gök cisimlerinden oluşmuş bir sistemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yanarda%C4%9F) · CC BY-SA 4.0 — Görsel: Cyrus Read Geophysicist USGS, Alaska Volcano Observatory… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augustine_volcano_Jan_24_2006_-_Cyrus_Read.jpg)*
 

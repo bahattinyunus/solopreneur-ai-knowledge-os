@@ -46,7 +46,13 @@ Astronomi, amatörlerin aktif rol oynadığı ender bilim dallarından biridir. 
 
 **Maddenin ana başlıkları:** Etimoloji · Tarihçe · Gözlemsel astronomi · Ölçeğe göre alt dallar · Disiplinlerarası alt dallar · Amatör astronomi · Çözülmemiş problemler · Listeler
 
-**Komşu kavramlar:** [Evren](https://tr.wikipedia.org/wiki/Evren) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Doğa bilimi](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimi) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Kimya](https://tr.wikipedia.org/wiki/Kimya)
+**Komşu kavramlar:**
+
+- [Evren](https://tr.wikipedia.org/wiki/Evren) — Evren, kâinat veya kozmos, gezegenler, yıldızlar, gökadalar ve diğer tüm madde ile enerji yapıları dahil olmak üzere uzay ve zamanın tamamı ve muhtevasıdır.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Doğa bilimi](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimi) — Doğa bilimleri veya tabii ilimler, gözlem ve deneylerden elde edilen ampirik kanıtlara dayalı olarak doğal olayların tanımlanması, anlaşılması ve tahmin edilmesiyle ilgilenen bilim dallarından biridir.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Kimya](https://tr.wikipedia.org/wiki/Kimya) — Kimya, maddelerin yapısını, özelliklerini, birleşimlerini, etkileşimlerini, tepkimelerini araştıran ve uygulayan bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Astronomi) · CC BY-SA 4.0 — Görsel: Produced By: Cassini Imaging Team, Image Credit:… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Titan_in_front_of_the_ring_and_Saturn.jpg)*
 
@@ -66,7 +72,13 @@ HUT, Dünya atmosferinin dışında konumlanması sayesinde, yeryüzündeki tele
 
 **Maddenin ana başlıkları:** Düşünce, tasarım ve hedefler
 
-**Komşu kavramlar:** [Hubble](https://tr.wikipedia.org/wiki/Hubble) · [Uzay](https://tr.wikipedia.org/wiki/Uzay) · [Edwin Hubble](https://tr.wikipedia.org/wiki/Edwin_Hubble) · [Discovery Uzay Mekiği](https://tr.wikipedia.org/wiki/Discovery_Uzay_Meki%C4%9Fi) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya)
+**Komşu kavramlar:**
+
+- [Hubble](https://tr.wikipedia.org/wiki/Hubble) — Edwin Hubble (1889–1953), Amerikalı astronom.
+- [Uzay](https://tr.wikipedia.org/wiki/Uzay) — Uzay veya dış uzay (Arapçadan geçtiği haliyle feza), Dünya atmosferinin ötesinde ve gök cisimleri arasında var olan genişliktir.
+- [Edwin Hubble](https://tr.wikipedia.org/wiki/Edwin_Hubble) — Edwin Powell Hubble (20 Kasım 1889–28 Eylül 1953), Amerikalı astronomdur.
+- [Discovery Uzay Mekiği](https://tr.wikipedia.org/wiki/Discovery_Uzay_Meki%C4%9Fi) — Discovery Uzay Mekiği (İngilizce: Space Shuttle Discovery, Yörünge aracı belirtmesi: OV-103), hizmet dışı kalmış bir Amerikan uzay mekiği yörünge aracıdır.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hubble_Uzay_Teleskobu) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg)*
 
@@ -84,7 +96,13 @@ Samanyolu'nun 100 ila 400 milyar arasında yıldıza ve en az bu sayıda gezegen
 
 **Maddenin ana başlıkları:** Mitoloji · Etimoloji · Görünüm · Gözlem tarihçesi · Astrografi · Genel özellikler · İçerdiği gök cisimleri ve ortam · Yapı
 
-**Komşu kavramlar:** [Galaksi](https://tr.wikipedia.org/wiki/Galaksi) · [Güneş Sistemi](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi) · [Çıplak göz](https://tr.wikipedia.org/wiki/%C3%87%C4%B1plak_g%C3%B6z) · [Parsek](https://tr.wikipedia.org/wiki/Parsek) · [Çubuklu sarmal galaksi](https://tr.wikipedia.org/wiki/%C3%87ubuklu_sarmal_galaksi)
+**Komşu kavramlar:**
+
+- [Galaksi](https://tr.wikipedia.org/wiki/Galaksi) — Galaksi veya gökada, kütle çekimi kuvvetiyle birbirine bağlı yıldızlar, yıldızlararası gaz, toz ve plazmanın meydana getirdiği yıldızlararası madde ve şimdilik pek anlaşılamamış karanlık maddeden oluşan maddesel bir…
+- [Güneş Sistemi](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9F_Sistemi) — Güneş Sistemi, Güneş'in kütleçekim kuvvetiyle yörüngede tutulan ve çeşitli gök cisimlerinden oluşmuş bir sistemdir.
+- [Çıplak göz](https://tr.wikipedia.org/wiki/%C3%87%C4%B1plak_g%C3%B6z) — Çıplak göz, teleskop veya mikroskop gibi büyütücü ya da ışık toplayıcı bir optik cihaz veya göz koruması yardımı olmaksızın görsel algının kullanılması eylemidir.
+- [Parsek](https://tr.wikipedia.org/wiki/Parsek) — Parsek (Simgesi: pc;İngilizce: Parsec), gökbilimde kullanılan uzaklık ölçü birimidir.
+- [Çubuklu sarmal galaksi](https://tr.wikipedia.org/wiki/%C3%87ubuklu_sarmal_galaksi) — Çubuklu sarmal galaksi ya da çubuklu sarmal gök ada, olağan bir sarmal galaksiden farklı olarak merkezinde çubuk biçiminde bir yıldız topluluğuna sahiptir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Samanyolu) · CC BY-SA 4.0 — Görsel: ESO/Y. Beletsky · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg)*
 
@@ -100,7 +118,13 @@ Rasathaneler uzayı gözlemlemek için yapılırlar. Dolayısıyla en iyi gözle
 
 Osmanlı'da ilk gözlemevi Takiyüddin Mehmet tarafından 1577 yılında İstanbul'da kurulmuş, ancak birkaç yıl sonra yıkılmıştır. Greenwich rasathanesi boylamların başlangıcıdır.
 
-**Komşu kavramlar:** [Uzay](https://tr.wikipedia.org/wiki/Uzay) · [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) · [Antalya](https://tr.wikipedia.org/wiki/Antalya) · [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) · [Takiyüddin](https://tr.wikipedia.org/wiki/Takiy%C3%BCddin)
+**Komşu kavramlar:**
+
+- [Uzay](https://tr.wikipedia.org/wiki/Uzay) — Uzay veya dış uzay (Arapçadan geçtiği haliyle feza), Dünya atmosferinin ötesinde ve gök cisimleri arasında var olan genişliktir.
+- [Türkiye](https://tr.wikipedia.org/wiki/T%C3%BCrkiye) — Türkiye, resmî adıyla Türkiye Cumhuriyeti, topraklarının büyük bölümü Batı Asya'da Anadolu'da, diğer bir bölümü ise Güneydoğu Avrupa'nın uzantısı Doğu Trakya'da olan kıtalararası bir ülkedir.
+- [Antalya](https://tr.wikipedia.org/wiki/Antalya) — Antalya, Türkiye'nin Antalya ilinin merkezi olan şehirdir.
+- [İstanbul](https://tr.wikipedia.org/wiki/%C4%B0stanbul) — İstanbul, Türkiye'nin ekonomik, kültürel ve tarihî merkezini oluşturan en kalabalık şehridir.
+- [Takiyüddin](https://tr.wikipedia.org/wiki/Takiy%C3%BCddin) — Takiyüddin bin Maruf-i (Osmanlıca: تقي الدين محمد بن معروف الشامي السعدي; İngilizce: Taqi al-Din) (14 Haziran 1521 - 18 Şubat 1585), Osmanlı Türkü hezârfen, gökbilimci, mühendis, matematikçi ve mekanik bilimci.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/G%C3%B6zlemevi) · CC BY-SA 4.0 — Görsel: Adusha · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Royal_observatory_Greenwich.JPG)*
 

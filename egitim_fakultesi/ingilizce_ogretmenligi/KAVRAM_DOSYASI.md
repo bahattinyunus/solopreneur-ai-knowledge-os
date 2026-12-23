@@ -43,7 +43,12 @@ Yabancı dil olarak İngilizce eğitimi, anadili İngilizce olmayan kimselere, �
 
 **Maddenin ana başlıkları:** Eğitsel yaklaşım · Türleri · Türkiye'de İngilizce eğitimi · Uluslararası seviye tespit sınavları
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Anadil](https://tr.wikipedia.org/wiki/Anadil) · [Anglosakson](https://tr.wikipedia.org/wiki/Anglosakson) · [Batı dünyası](https://tr.wikipedia.org/wiki/Bat%C4%B1_d%C3%BCnyas%C4%B1)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Anadil](https://tr.wikipedia.org/wiki/Anadil) — Dilbilimde anadil veya proto dil, genellikle varsayımsal veya yeniden yapılandırılmış (rekonstrükte edilmiş) ve genellikle yazılı olarak tespit edilmemiş bir dildir.
+- [Anglosakson](https://tr.wikipedia.org/wiki/Anglosakson) — Anglosaksonlar, Anglus, Sakson ve Jüt karışımı bir Cermen halkı.
+- [Batı dünyası](https://tr.wikipedia.org/wiki/Bat%C4%B1_d%C3%BCnyas%C4%B1) — Batı dünyası, Batı medeniyeti ya da kısaca Batı, dünyanın diğer medeniyetlerine kıyasla Avrupa ve Kuzey Amerika ile Avustralya ve Yeni Zelanda'yı kastetmek için kullanılan siyasal kavram.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yabanc%C4%B1_dil_olarak_%C4%B0ngilizce_e%C4%9Fitimi) · CC BY-SA 4.0 — Görsel: Thomas Taylor Hammond (1920-1993) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_classes_in_Moscow_school,_1964_46.jpg)*
 
@@ -63,7 +68,13 @@ Adlandırmada iki ayrım öne çıkar. Birincisi, halk adı (English/İngiliz) i
 
 **Maddenin ana başlıkları:** Etimoloji ve adlandırma · Sınıflandırma · Tarihçe · Coğrafi dağılım · Fonoloji ve sesbilgisi · Lehçeler, aksanlar ve çeşitleri · Örnek yazı
 
-**Komşu kavramlar:** [Ana dili](https://tr.wikipedia.org/wiki/Ana_dili) · [Britanya Adaları](https://tr.wikipedia.org/wiki/Britanya_Adalar%C4%B1) · [Britanya İmparatorluğu](https://tr.wikipedia.org/wiki/Britanya_%C4%B0mparatorlu%C4%9Fu) · [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Ana dili](https://tr.wikipedia.org/wiki/Ana_dili) — Anadili, ilk dil, birinci dil, arter-dili veya kısaca L1, bir kişinin doğumundan itibaren maruz kaldığı ilk dil.
+- [Britanya Adaları](https://tr.wikipedia.org/wiki/Britanya_Adalar%C4%B1) — Britanya adaları, kıta Avrupasının kuzeybatısında Büyük Britanya, İrlanda ve altı binden fazla küçük adadan oluşan takımadadır.
+- [Britanya İmparatorluğu](https://tr.wikipedia.org/wiki/Britanya_%C4%B0mparatorlu%C4%9Fu) — Britanya İmparatorluğu (İngilizce: British Empire), Birleşik Krallık veya öncül devletleri tarafından yönetilen dominyonlar, sömürgeler, himayeler ve mandalar ile diğer bağımlı bölgelerden oluşmuş olan imparatorluktur.
+- [Amerika Birleşik Devletleri](https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri) — Amerika Birleşik Devletleri (ABD), daha yaygın kullanılan adıyla Amerika veya Birleşik Devletler, Kuzey Amerika kıtasında Kanada ve Meksika arasında bulunan bir ülkedir.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · CC BY-SA 4.0 — Görsel: Source file: Canuckguy This file: Svenskbygderna (talk) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_language_distribution.svg)*
 
@@ -77,7 +88,11 @@ Oxford English Dictionary (OED), İngilizceden İngilizceye açıklamalı sözl�
 
 1998 yılında Oxford University Press tarafından yayımlanmaya başlayan the New Oxford Dictionary of English (sonradan sadece the Oxford Dictionary of English; ODE), OED'yi baz almaz ve aynı serinin devamı değildir. Bununla birlikte OED 350 binden fazla sözcük ile günümüzdeki en kapsamlı İngilizce sözlüktür.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Clarendon Press](https://tr.wikipedia.org/wiki/Clarendon_Press) · [Oxford University Press](https://tr.wikipedia.org/wiki/Oxford_University_Press)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Clarendon Press](https://tr.wikipedia.org/wiki/Clarendon_Press) — Oxford University Press (OUP), üniversite basını dünyasının en büyük ve ikinci en eski yayımcısıdır.
+- [Oxford University Press](https://tr.wikipedia.org/wiki/Oxford_University_Press) — Oxford University Press (OUP), üniversite basını dünyasının en büyük ve ikinci en eski yayımcısıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Oxford_English_Dictionary) · CC BY-SA 4.0 — Görsel: Dan (mrpolyonymous on Flickr) · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg)*
 
@@ -95,7 +110,9 @@ Yabancı dil eğitimi yalnızca dilsel becerilerin kazandırılmasıyla sınırl
 
 **Maddenin ana başlıkları:** Tanımlar ve kavramsal çerçeve · Tarihsel gelişim · Öğretim yöntemleri · Yöntemlerin karşılaştırılması · Ulusal örnekler · İstatistiksel veriler ve endeksler · Tartışmalar ve eleştiriler
 
-**Komşu kavramlar:** [Dil eğitimi](https://tr.wikipedia.org/wiki/Dil_e%C4%9Fitimi)
+**Komşu kavramlar:**
+
+- [Dil eğitimi](https://tr.wikipedia.org/wiki/Dil_e%C4%9Fitimi) — Dil eğitimi, ikinci veya yabancı bir dil edinme sürecini ve uygulamasını ifade eder.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yabanc%C4%B1_diller_e%C4%9Fitimi) · CC BY-SA 4.0 — Görsel: Thomas Taylor Hammond (1920-1993) · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:English_classes_in_Moscow_school,_1964_46.jpg)*
 

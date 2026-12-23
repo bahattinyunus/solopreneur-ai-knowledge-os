@@ -52,7 +52,13 @@ CPB can be used for the induction of total body hypothermia, a state in which th
 
 **Maddenin ana başlıkları:** Uses · Usage scenarios · Contraindications and special considerations · Risks and complications · Components · Technique · History
 
-**Komşu kavramlar:** [Heart](https://en.wikipedia.org/wiki/Heart) · [Lung](https://en.wikipedia.org/wiki/Lung) · [Perfusionist](https://en.wikipedia.org/wiki/Perfusionist) · [Open-heart surgery](https://en.wikipedia.org/wiki/Open-heart_surgery) · [Extracorporeal](https://en.wikipedia.org/wiki/Extracorporeal)
+**Komşu kavramlar:**
+
+- [Heart](https://en.wikipedia.org/wiki/Heart) — The heart is a muscular organ found in humans and other animals.
+- [Lung](https://en.wikipedia.org/wiki/Lung) — The lungs are the primary organs of the respiratory system in many animals, including humans.
+- [Perfusionist](https://en.wikipedia.org/wiki/Perfusionist) — A cardiovascular perfusionist is a healthcare professional, theoretically trained in general, pediatric, cardiac and thoracic surgery who operates the cardiopulmonary bypass during cardiac surgery and other surgeries…
+- [Open-heart surgery](https://en.wikipedia.org/wiki/Open-heart_surgery) — Cardiac surgery, or cardiovascular surgery, is a surgery on the heart or great vessels performed by cardiac surgeons.
+- [Extracorporeal](https://en.wikipedia.org/wiki/Extracorporeal) — An extracorporeal procedure is a medical procedure which is performed outside the body.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Cardiopulmonary_bypass) · CC BY-SA 4.0 — Görsel: Jerry Hecht · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657C-PH.jpg)*
 
@@ -70,7 +76,13 @@ Büyük damarlar üzerinde yapılan cerrahi işlemler (örneğin, aort koarktasy
 
 **Maddenin ana başlıkları:** Tarihi · Kalp Damar Cerrahisi'nde Yenilikçi Ameliyatlar
 
-**Komşu kavramlar:** [Kalp](https://tr.wikipedia.org/wiki/Kalp) · [Cerrah](https://tr.wikipedia.org/wiki/Cerrah) · [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) · [Endokardit](https://tr.wikipedia.org/wiki/Endokardit) · [Akut romatizmal ateş](https://tr.wikipedia.org/wiki/Akut_romatizmal_ate%C5%9F)
+**Komşu kavramlar:**
+
+- [Kalp](https://tr.wikipedia.org/wiki/Kalp) — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır.
+- [Cerrah](https://tr.wikipedia.org/wiki/Cerrah) — Tıpta cerrah, ameliyat yapan bir tıp doktorudur.
+- [Cerrahi](https://tr.wikipedia.org/wiki/Cerrahi) — Cerrahi, ilaçla ya da başka tedavi yöntemleriyle iyileştirilemeyen hastalıkların, yaralanmaların, vücuttaki yapı bozukluklarının ameliyatla onarılmasına ya da hastalıklı organı kesip çıkararak iyileştirilmesine dayanır.
+- [Endokardit](https://tr.wikipedia.org/wiki/Endokardit) — Endokardit (bakteriyel endokardit; infektif endokardit), kalbin iç zarının (endokard) enfeksiyon hastalığıdır.
+- [Akut romatizmal ateş](https://tr.wikipedia.org/wiki/Akut_romatizmal_ate%C5%9F) — Genellikle çocuk yaşta görülen, A Grubu Beta hemolitik streptokokların etken olduğu farenjit tablosundan 7-10 gün sonra ortaya çıkan, eklem ve kalp tutuluşlarıyla seyreden bir hastalıktır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalp_ve_damar_cerrahisi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coronary_artery_bypass_surgery_Image_657B-PH.jpg)*
 
@@ -92,7 +104,13 @@ One component of the heart-lung machine is the oxygenator. The oxygenator compon
 
 **Maddenin ana başlıkları:** Usage · Heparin-coated blood oxygenator
 
-**Komşu kavramlar:** [Oxygen](https://en.wikipedia.org/wiki/Oxygen) · [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) · [Heart](https://en.wikipedia.org/wiki/Heart) · [Lung](https://en.wikipedia.org/wiki/Lung) · [Liver](https://en.wikipedia.org/wiki/Liver)
+**Komşu kavramlar:**
+
+- [Oxygen](https://en.wikipedia.org/wiki/Oxygen) — Oxygen is a chemical element; it has the symbol O and its atomic number is 8. It is a member of the chalcogen group in the periodic table.
+- [Carbon dioxide](https://en.wikipedia.org/wiki/Carbon_dioxide) — Carbon dioxide is a chemical compound with the chemical formula CO2. It is made up of molecules that each have one carbon atom covalently double bonded to two oxygen atoms.
+- [Heart](https://en.wikipedia.org/wiki/Heart) — The heart is a muscular organ found in humans and other animals.
+- [Lung](https://en.wikipedia.org/wiki/Lung) — The lungs are the primary organs of the respiratory system in many animals, including humans.
+- [Liver](https://en.wikipedia.org/wiki/Liver) — The liver is a major metabolic organ exclusively found in vertebrates which performs many essential biological functions, such as detoxification of the organism and the synthesis of various proteins and other…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Oxygenator) · CC BY-SA 4.0 — Görsel: Van Meurs, K, Lally, KP, Peek, G, Zwischenberger, Extracorporeal Life… · CC BY 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schematic_of_silicone_membrane_oxygenator.jpg)*
 
@@ -116,7 +134,11 @@ Kapalı dolaşım sisteminin ana yapıları kalp, kan ve kan damarlarıdır.
 
 **Maddenin ana başlıkları:** Dolaşım sisteminin olmaması · Açık dolaşım sistemi · Kapalı dolaşım sistemi · Omurgasız canlılarda dolaşım sistemi · Omurgalılarda dolaşım sistemi · Tarihçe
 
-**Komşu kavramlar:** [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) · [Organ sistemi](https://tr.wikipedia.org/wiki/Organ_sistemi) · [Kalp](https://tr.wikipedia.org/wiki/Kalp)
+**Komşu kavramlar:**
+
+- [Vücut](https://tr.wikipedia.org/wiki/V%C3%BCcut) — İnsan vücudu bir insanın tüm yapısıdır. Birlikte dokular ve ardından organları ve sonra organ sistemlerini oluşturan birçok farklı hücre türünden oluşur.
+- [Organ sistemi](https://tr.wikipedia.org/wiki/Organ_sistemi) — Bir organ sistemi, bir veya daha fazla işlevi yerine getirmek için birlikte çalışan bir grup organdan oluşan biyolojik bir sistemdir.
+- [Kalp](https://tr.wikipedia.org/wiki/Kalp) — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dola%C5%9F%C4%B1m_sistemi) · CC BY-SA 4.0 — Görsel: LadyofHats, Mariana Ruiz Villarreal · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Circulatory_System_en.svg)*
 

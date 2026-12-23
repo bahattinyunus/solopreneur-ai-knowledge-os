@@ -43,7 +43,13 @@ Demir yolu sistemleri, 16. yüzyılda kurulmuş, ama vagonlar 200 sene kadar hay
 
 **Maddenin ana başlıkları:** Buharlı lokomotifler · Sınıflandırma
 
-**Komşu kavramlar:** [Buhar](https://tr.wikipedia.org/wiki/Buhar) · [Motor](https://tr.wikipedia.org/wiki/Motor) · [Makine](https://tr.wikipedia.org/wiki/Makine) · [16. yüzyıl](https://tr.wikipedia.org/wiki/16._y%C3%BCzy%C4%B1l) · [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere)
+**Komşu kavramlar:**
+
+- [Buhar](https://tr.wikipedia.org/wiki/Buhar) — Buhar, bir maddenin, kritik noktasından düşük bir sıcaklıktaki gaz fazıdır.
+- [Motor](https://tr.wikipedia.org/wiki/Motor) — Motor, herhangi bir enerji formunu (elektrik, kimyasal enerji, ısı vb.) alarak mekanik enerjiye, yani hareket enerjisine dönüştüren düzenektir.
+- [Makine](https://tr.wikipedia.org/wiki/Makine) — Makine, bir iş yapmak için kuvvet uygulamak ve hareketi kontrol etmek için güç kullanan fiziksel bir sistemdir.
+- [16. yüzyıl](https://tr.wikipedia.org/wiki/16._y%C3%BCzy%C4%B1l) — 16. yüzyıl, Jülyen takvimine göre 1501 yılıyla 1600 yılı arasındaki yüzyıldır.
+- [İngiltere](https://tr.wikipedia.org/wiki/%C4%B0ngiltere) — İngiltere (İngilizce: England İngilizce telaffuz: [ˈɪŋɡlənd] ( dinle)), Birleşik Krallık'ı meydana getiren dört ülkeden biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Lokomotif) · CC BY-SA 4.0 — Görsel: Richard Law · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Flying_Scotsman_waits_to_run_the_last_service_of_the_day_-_geograph.org.uk_-_5133732.jpg)*
 
@@ -67,7 +73,9 @@ Dingil yuvası üzerinde yer alan birincil yay tabaka, burma ya da lastik yaydı
 
 **Maddenin ana başlıkları:** Anlamı · Temelleri
 
-**Komşu kavramlar:** [Demiryolu ulaşımı](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [Demiryolu ulaşımı](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1) — Bir yerden bir yere madeni bir yol üzerinde, mekanik bir güçle hareket ettirilen araçlar içinde, insan ve eşya taşımasını temin eden tesislerin hepsine birden demiryolu denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Boji) · CC BY-SA 4.0 — Görsel: Ketamin at German Wikipedia · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seitenkipper-Ua4201-Drehgestell.jpg)*
 
@@ -87,7 +95,10 @@ An early development was the application of a steam brake to locomotives, where 
 
 **Maddenin ana başlıkları:** Early developments · Continuous brakes · Types · Reversibility · Accidents with brakes
 
-**Komşu kavramlar:** [Brake](https://en.wikipedia.org/wiki/Brake) · [Train](https://en.wikipedia.org/wiki/Train)
+**Komşu kavramlar:**
+
+- [Brake](https://en.wikipedia.org/wiki/Brake) — A brake is a mechanical device that inhibits motion by absorbing energy from a moving system.
+- [Train](https://en.wikipedia.org/wiki/Train) — A train (from Old French trahiner, from Latin trahere, "to pull, to draw") is a series of connected vehicles that run along a railway track and transport people or freight.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Railway_brake) · CC BY-SA 4.0 — Görsel: MdE · CC BY-SA 3.0 de · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klotzbremse_MaK_450_C.jpg)*
 
@@ -107,7 +118,11 @@ II. Dünya Savaşı'ndan sonra elde edilen ekonomik iyileşme sonucunda birçok 
 
 **Maddenin ana başlıkları:** Tarihi
 
-**Komşu kavramlar:** [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) · [Dizel motor](https://tr.wikipedia.org/wiki/Dizel_motor) · [Demiryolu ulaşımı](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [Lokomotif](https://tr.wikipedia.org/wiki/Lokomotif) — Lokomotif, raylar üstünde bir vagon dizisini çekmede kullanılan buharla ya da bir motorla çalışan makinedir.
+- [Dizel motor](https://tr.wikipedia.org/wiki/Dizel_motor) — Dizel motor, içten yanmalı bir motor tipidir.
+- [Demiryolu ulaşımı](https://tr.wikipedia.org/wiki/Demiryolu_ula%C5%9F%C4%B1m%C4%B1) — Bir yerden bir yere madeni bir yol üzerinde, mekanik bir güçle hareket ettirilen araçlar içinde, insan ve eşya taşımasını temin eden tesislerin hepsine birden demiryolu denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dizel_lokomotif) · CC BY-SA 4.0 — Görsel: Andrey Kurmelyov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A7%D0%9C%D0%AD3-2908,_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0,_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,_%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%BD_%D0%92%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_-_%D0%94%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA-%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9_(Trainpix_138895).jpg)*
 

@@ -40,7 +40,10 @@ flowchart LR
 
 Rekreasyon; kişinin iş ve ihtiyaçlarından arta kalan zamanda gönüllü olarak yaptığı aktif veya pasif aktiviteler tümüdür. Yapay kurallar olmaksızın yapılan, fiziksel etkinliğe dayalı bir eğlencedir. Kazanç amacı gütmeden, devamlılık zorunluluğu olmadan, kişiyi tazeleyen ve çevresiyle etkileşimini sağlayan bir zaman geçirme yoludur. İş ve kişisel zamandan arta kalan serbest zamanı kapsar. Rekreasyon güncel etkinlikleri ve temelde insanın doğayla daha fazla etkileşim halinde olmasını gerektirir.
 
-**Komşu kavramlar:** [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) · [Serbest zaman](https://tr.wikipedia.org/wiki/Serbest_zaman)
+**Komşu kavramlar:**
+
+- [Eğlence](https://tr.wikipedia.org/wiki/E%C4%9Flence) — Eğlence, insanların boş vakitlerini keyifli şekilde geçirmek için yaptığı çeşitli faaliyetler.
+- [Serbest zaman](https://tr.wikipedia.org/wiki/Serbest_zaman) — Serbest zaman ya da boş zaman, iş ve gerekli kişisel faaliyetler dışında geçirilen zaman dilimidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Rekreasyon) · CC BY-SA 4.0 — Görsel: Marcos AndréCropped by uploader to remove watermark. · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Two_surfers.jpg)*
 
@@ -64,7 +67,11 @@ Türkiye, zengin doğal güzellikleriyle doğa yürüyüşü için birçok rotay
 
 **Maddenin ana başlıkları:** Tarihçesi · Yararları · Ekipman ve hazırlık · Türkiye'de doğa yürüyüşü
 
-**Komşu kavramlar:** [Patika](https://tr.wikipedia.org/wiki/Patika) · [Parkur](https://tr.wikipedia.org/wiki/Parkur) · [Macera yolculuğu](https://tr.wikipedia.org/wiki/Macera_yolculu%C4%9Fu)
+**Komşu kavramlar:**
+
+- [Patika](https://tr.wikipedia.org/wiki/Patika) — Patika, engebeli bir kırsal arazide iki nokta arasındaki en kısa yolun insan ve hayvan geçişleri nedeniyle bitkiden arınarak oluşmasını ifade eder.
+- [Parkur](https://tr.wikipedia.org/wiki/Parkur) — Parkur, çoğunlukla yürüyüş için kullanılan yaya yolu veya yoldur.
+- [Macera yolculuğu](https://tr.wikipedia.org/wiki/Macera_yolculu%C4%9Fu) — Macera yolculuğu belirli bir risk derecesine sahip keşif veya seyahati içeren bir turizm türküdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Do%C4%9Fa_y%C3%BCr%C3%BCy%C3%BC%C5%9F%C3%BC) · CC BY-SA 4.0 — Görsel: Paxson Woelber · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiking_to_the_Ice_Lakes._San_Juan_National_Forest,_Colorado.jpg)*
 
@@ -84,7 +91,13 @@ Kampı, sırt çantasıyla yürüyüş, sırt çantasıyla seyahat, doğa yürü
 
 **Maddenin ana başlıkları:** Tarihçe · Kamp şekilleri · Teçhizat · Ek okuma
 
-**Komşu kavramlar:** [Çadır](https://tr.wikipedia.org/wiki/%C3%87ad%C4%B1r) · [Rekreasyon](https://tr.wikipedia.org/wiki/Rekreasyon) · [Piknik](https://tr.wikipedia.org/wiki/Piknik) · [Millî park](https://tr.wikipedia.org/wiki/Mill%C3%AE_park) · [Sırt çantasıyla yürüyüş](https://tr.wikipedia.org/wiki/S%C4%B1rt_%C3%A7antas%C4%B1yla_y%C3%BCr%C3%BCy%C3%BC%C5%9F)
+**Komşu kavramlar:**
+
+- [Çadır](https://tr.wikipedia.org/wiki/%C3%87ad%C4%B1r) — Çadır. Doğal hayatta sığınak olarak kullanılan kamp malzemesi.
+- [Rekreasyon](https://tr.wikipedia.org/wiki/Rekreasyon) — Rekreasyon; kişinin iş ve ihtiyaçlarından arta kalan zamanda gönüllü olarak yaptığı aktif veya pasif aktiviteler tümüdür.
+- [Piknik](https://tr.wikipedia.org/wiki/Piknik) — Piknik, bir günübirlik gezi sırasında, açık havada uygun bir ortamda - genellikle park, göl kenarı veya ilginç bir manzaraya sahip herhangi bir doğal ortamda gerçekleşen yeme ve eğlence amaçlı açık hava rekreasyonu.
+- [Millî park](https://tr.wikipedia.org/wiki/Mill%C3%AE_park) — Millî park veya ulusal park, doğal alanların ve ekosistemlerin korunmasına yönelik bir korunan alan türüdür.
+- [Sırt çantasıyla yürüyüş](https://tr.wikipedia.org/wiki/S%C4%B1rt_%C3%A7antas%C4%B1yla_y%C3%BCr%C3%BCy%C3%BC%C5%9F) — Sırt çantasıyla yürüyüş, bir günden fazla yürüyüş yaparken, sırtında çanta taşıyan açık hava rekreasyonudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kamp) · CC BY-SA 4.0 — Görsel: Trougnouf (Benoit Brummer) · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg)*
 
@@ -114,7 +127,10 @@ Türkiye'de millî parkların yasal temeli, 1956 tarihli 6831 sayılı Orman Kan
 
 **Maddenin ana başlıkları:** Koruma ve kullanım amaçları · Tarihçe · Türkiye'de millî parklar
 
-**Komşu kavramlar:** [Korunan alan](https://tr.wikipedia.org/wiki/Korunan_alan) · [Uluslararası Doğayı Koruma Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Do%C4%9Fay%C4%B1_Koruma_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Korunan alan](https://tr.wikipedia.org/wiki/Korunan_alan) — Korunan alanlar veya koruma alanları, tanınan doğal, ekolojik veya kültürel değerleri nedeniyle koruma alanı ilan edilen alanlardır.
+- [Uluslararası Doğayı Koruma Birliği](https://tr.wikipedia.org/wiki/Uluslararas%C4%B1_Do%C4%9Fay%C4%B1_Koruma_Birli%C4%9Fi) — Uluslararası Doğayı Koruma Birliği (IUCN), doğal kaynakların korunması amacı ile kurulmuş uluslararası bir organizasyondur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mill%C3%AE_park) · CC BY-SA 4.0 — Görsel: yeowatzup · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bogdkhan_Uul_Strictly_Protected_Area,_Mongolia_(149199747).jpg)*
 

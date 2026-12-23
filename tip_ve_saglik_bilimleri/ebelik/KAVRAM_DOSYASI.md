@@ -50,7 +50,12 @@ Ebelik eğitimi ülkeden ülkeye, basit çıraklık eğitiminden ebelik konusund
 
 **Maddenin ana başlıkları:** Dünyada ebelik · Ebelik eğitimi
 
-**Komşu kavramlar:** [Ebe](https://tr.wikipedia.org/wiki/Ebe) · [Gebelik](https://tr.wikipedia.org/wiki/Gebelik) · [Doğum](https://tr.wikipedia.org/wiki/Do%C4%9Fum) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p)
+**Komşu kavramlar:**
+
+- [Ebe](https://tr.wikipedia.org/wiki/Ebe) — Ebe, gebelik, doğum ve doğum sonrası dönemde bakım, destek ve danışmanlık sunan; yenidoğan'ın bakımında da görev alan bir sağlık mesleği mensubudur.
+- [Gebelik](https://tr.wikipedia.org/wiki/Gebelik) — Hamilelik veya gebelik, erkekten gelen sperm ile kadının yumurtalıklarından atılmış olan yumurtanın döllenmesi ile meydana gelen fetusun kadın organ ve dokularında değişiklikler meydana getirdiği, doğuma kadar geçen…
+- [Doğum](https://tr.wikipedia.org/wiki/Do%C4%9Fum) — Doğum (çiftlik hayvanları ve diğer bazı hayvanlarda buzağılama, etçil memelilerde yavrulama), türe özgü normal gebelik süresi sonunda yavrunun dünyaya geliş sürecidir.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ebelik) · CC BY-SA 4.0 — Görsel: Ricmart 01 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Midwife_check-up.jpg)*
 
@@ -64,7 +69,13 @@ Ebelik eğitimi ülkeden ülkeye, basit çıraklık eğitiminden ebelik konusund
 
 Her yıl hamilelik ve doğumdan kaynaklanan komplikasyonlar yaklaşık 500.000 anne ölümü ve bebek ölümü ile sonuçlanıyor, yedi milyon kadın uzun vadeli ciddi sorunlarla karşılaşıyor ve doğum yapan 50 milyon kadın doğum sonrasında olumsuz sağlık sonuçlarıyla karşı karşıya kalıyor.
 
-**Komşu kavramlar:** [Anne](https://tr.wikipedia.org/wiki/Anne) · [Vajina](https://tr.wikipedia.org/wiki/Vajina) · [Sezaryen](https://tr.wikipedia.org/wiki/Sezaryen) · [Gelişmiş ülke](https://tr.wikipedia.org/wiki/Geli%C5%9Fmi%C5%9F_%C3%BClke) · [Doğumevi](https://tr.wikipedia.org/wiki/Do%C4%9Fumevi)
+**Komşu kavramlar:**
+
+- [Anne](https://tr.wikipedia.org/wiki/Anne) — Anne ya da ana, bir çocuğu doğuran, bakımını üstlenen veya kendi doğurmadığı bir çocuğu evlat edinen ve bakımını üstlenen kadın.
+- [Vajina](https://tr.wikipedia.org/wiki/Vajina) — Vajina, memelilerde dişi genital sisteminin esnek ve kaslı kısmıdır.
+- [Sezaryen](https://tr.wikipedia.org/wiki/Sezaryen) — Sezaryen, doğumun doğal olmadığı durumlarda karın ve rahmin kesilerek bebeğin alındığı cerrahi bir işlemdir.
+- [Gelişmiş ülke](https://tr.wikipedia.org/wiki/Geli%C5%9Fmi%C5%9F_%C3%BClke) — Gelişmiş ülke, bazı kriterlere göre yüksek düzeyde gelişme göstermiş ülkeler için kullanılan bir terimdir.
+- [Doğumevi](https://tr.wikipedia.org/wiki/Do%C4%9Fumevi) — Bir doğum hastanesi veya doğumevi, hamilelik ve doğum sırasında kadınların bakımında uzmanlaşmış hastane türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87ocuk_do%C4%9Furma) · CC BY-SA 4.0 — Görsel: Tom Adriaenssen · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Postpartum_baby2.jpg)*
 
@@ -82,7 +93,13 @@ The International Society of Ultrasound in Obstetrics and Gynecology (ISUOG) rec
 
 **Maddenin ana başlıkları:** Terminology · Types · Medical uses · Safety issues · History · Society and culture · Mandatory ultrasounds laws
 
-**Komşu kavramlar:** [Medical ultrasound](https://en.wikipedia.org/wiki/Medical_ultrasound) · [Pregnancy](https://en.wikipedia.org/wiki/Pregnancy) · [Embryo](https://en.wikipedia.org/wiki/Embryo) · [Fetus](https://en.wikipedia.org/wiki/Fetus) · [Uterus](https://en.wikipedia.org/wiki/Uterus)
+**Komşu kavramlar:**
+
+- [Medical ultrasound](https://en.wikipedia.org/wiki/Medical_ultrasound) — Medical ultrasound includes diagnostic techniques (mainly imaging) using ultrasound, as well as therapeutic applications of ultrasound.
+- [Pregnancy](https://en.wikipedia.org/wiki/Pregnancy) — Pregnancy is the time during which one or more offspring gestates inside a woman's uterus.
+- [Embryo](https://en.wikipedia.org/wiki/Embryo) — An embryo ( EM-bree-oh) is the initial stage of development for a multicellular organism.
+- [Fetus](https://en.wikipedia.org/wiki/Fetus) — A fetus or foetus (; pl.: fetuses or foetuses) is the unborn offspring of a viviparous animal that develops from an embryo.
+- [Uterus](https://en.wikipedia.org/wiki/Uterus) — The uterus (from Latin uterus, pl.: uteri or uteruses) or womb  is the organ in the reproductive system of most female mammals, including humans, that accommodates the embryonic and fetal development of one or more…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Obstetric_ultrasonography) · CC BY-SA 4.0 — Görsel: Doctor · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Obsteric_ultrasonograph.jpg)*
 
@@ -106,7 +123,10 @@ Türkiye'de ebelerin görev, yetki ve sorumlulukları, 3 Aralık 2024 tarihli ve
 
 **Maddenin ana başlıkları:** Görev ve sorumlulukları · Sağlık hizmetlerindeki yeri · Türkiye'de ebelik
 
-**Komşu kavramlar:** [Ebelik](https://tr.wikipedia.org/wiki/Ebelik) · [Doğum](https://tr.wikipedia.org/wiki/Do%C4%9Fum)
+**Komşu kavramlar:**
+
+- [Ebelik](https://tr.wikipedia.org/wiki/Ebelik) — Ebelik, gebelik döneminde gebeliğin teşhisi ve gözetimi ile normal doğum yaptırmakla görevli kişilerin oluşturduğu tıbbi bir meslektir.
+- [Doğum](https://tr.wikipedia.org/wiki/Do%C4%9Fum) — Doğum (çiftlik hayvanları ve diğer bazı hayvanlarda buzağılama, etçil memelilerde yavrulama), türe özgü normal gebelik süresi sonunda yavrunun dünyaya geliş sürecidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ebe) · CC BY-SA 4.0 — Görsel: Ricmart 01 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Midwife_check-up.jpg)*
 

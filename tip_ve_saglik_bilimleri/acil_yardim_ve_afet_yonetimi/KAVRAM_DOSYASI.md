@@ -44,7 +44,13 @@ Afet ve acil durum yönetiminin odaklandığı konu, meydana gelen olayları ön
 
 **Maddenin ana başlıkları:** Acil durum planlama amaçları · Aşamalar · Ulusal kurumlar
 
-**Komşu kavramlar:** [Afet](https://tr.wikipedia.org/wiki/Afet) · [Acil durum](https://tr.wikipedia.org/wiki/Acil_durum) · [Sel](https://tr.wikipedia.org/wiki/Sel) · [Terör](https://tr.wikipedia.org/wiki/Ter%C3%B6r) · [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n)
+**Komşu kavramlar:**
+
+- [Afet](https://tr.wikipedia.org/wiki/Afet) — Afet, insanlar için fiziksel, ekonomik ve sosyal kayıplar ortaya çıkaran, insanın normal yaşantısını ve eylemlerini durduracak veya kesintiye uğratacak, imkânların yetersiz kaldığı olaylara verilen genel bir isimdir.
+- [Acil durum](https://tr.wikipedia.org/wiki/Acil_durum) — Acil durum, hemen müdahale ya da reaksiyon gerektiren, beklenmeyen ve ciddi olay ya da durum.
+- [Sel](https://tr.wikipedia.org/wiki/Sel) — Sel, genellikle kuru olan araziyi sular altında bırakan bir su taşkını olayıdır. "Akma halinde olan su" anlamına gelen kelime, gelgitin içeri akışına da uygulanabilmektedir.
+- [Terör](https://tr.wikipedia.org/wiki/Ter%C3%B6r) — Terörizm, terör ya da yıldırıcılık, siyasal, dinsel ve/veya ekonomik hedeflere ulaşmak amacıyla sivillere, belirlenen hedef gruplara veya resmî, yerel ve genel yönetimlere yönelik baskı, yıldırma ve her türlü şiddet…
+- [Yangın](https://tr.wikipedia.org/wiki/Yang%C4%B1n) — Yangın, maddenin ısı ve oksijenle birleşmesi sonucu oluşan yanma reaksiyonlarının kontrol dışına çıkması durumudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Afet_ve_acil_durum_y%C3%B6netimi) · CC BY-SA 4.0 — Görsel: The National Guard Master Sgt. Nathan Clark/145th Airlift Wing,… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:North_Carolina_National_Guard_(48677621826).jpg)*
 
@@ -68,7 +74,13 @@ Kara Ambulansları: acil yardım Ambulansı, hasta nakil Ambulansı, 4 sedyeli y
 
 **Maddenin ana başlıkları:** Etimoloji · Türkiye'deki ambulanslar · Ambulans türleri
 
-**Komşu kavramlar:** [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Panelvan](https://tr.wikipedia.org/wiki/Panelvan) · [Led](https://tr.wikipedia.org/wiki/Led)
+**Komşu kavramlar:**
+
+- [Acil sağlık hizmetleri](https://tr.wikipedia.org/wiki/Acil_sa%C4%9Fl%C4%B1k_hizmetleri) — Acil sağlık hizmetleri, ciddi hastalık ve yaralanmalar için hastane öncesi acil tedavi ve stabilizasyon ve kesin bakıma nakil sağlayan acil servislerdir.
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Hastane](https://tr.wikipedia.org/wiki/Hastane) — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu.
+- [Panelvan](https://tr.wikipedia.org/wiki/Panelvan) — Panelvan, 3 - 5 metrelik kapalı kasa içi boş aracın içine yük koyularak taşımak için üretilmiş hafif ticari araçlardır.
+- [Led](https://tr.wikipedia.org/wiki/Led) — LED (light-emitting diode, ışık yayan diyot), yarı-iletken, diyot temelli, ışık yayan bir elektronik devre elemanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ambulans) · CC BY-SA 4.0 — Görsel: AleWi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stockholm,_ambulans,_2014,_21.jpg)*
 
@@ -82,7 +94,11 @@ Triyaj, savaşta ve acil servislerde tıbbî müdahale önceliklerini belirleme 
 
 Triyaj kavramı Fransızcada 'önceliklerine göre sıralama' anlamına gelen 'triage' kelimesinden gelir.
 
-**Komşu kavramlar:** [Acil servis](https://tr.wikipedia.org/wiki/Acil_servis) · [Hasta](https://tr.wikipedia.org/wiki/Hasta) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p)
+**Komşu kavramlar:**
+
+- [Acil servis](https://tr.wikipedia.org/wiki/Acil_servis) — Acil servis, hastaneye acil durumlara başvurulması gereken hallerde müdahale etmekle ile görevli özelleşmiş birimdir.
+- [Hasta](https://tr.wikipedia.org/wiki/Hasta) — Hasta veya sayrı (Latince: patiens), herhangi bir sağlık hizmetleri alıcısıdır.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Triyaj) · CC BY-SA 4.0 — Görsel: Vogler · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%B6lndals_sjukhus_provtagningst%C3%A4lt_2020.jpg)*
 
@@ -98,7 +114,13 @@ Arama-kurtarma ekipleri facianın türüne göre daha çabuk ve etkili hizmet su
 
 **Maddenin ana başlıkları:** Türleri · Çalışanların sağlığı ve güvenliği
 
-**Komşu kavramlar:** [Acil durum](https://tr.wikipedia.org/wiki/Acil_durum) · [Afet](https://tr.wikipedia.org/wiki/Afet) · [Sel](https://tr.wikipedia.org/wiki/Sel) · [Deprem](https://tr.wikipedia.org/wiki/Deprem) · [Çatışma](https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fma)
+**Komşu kavramlar:**
+
+- [Acil durum](https://tr.wikipedia.org/wiki/Acil_durum) — Acil durum, hemen müdahale ya da reaksiyon gerektiren, beklenmeyen ve ciddi olay ya da durum.
+- [Afet](https://tr.wikipedia.org/wiki/Afet) — Afet, insanlar için fiziksel, ekonomik ve sosyal kayıplar ortaya çıkaran, insanın normal yaşantısını ve eylemlerini durduracak veya kesintiye uğratacak, imkânların yetersiz kaldığı olaylara verilen genel bir isimdir.
+- [Sel](https://tr.wikipedia.org/wiki/Sel) — Sel, genellikle kuru olan araziyi sular altında bırakan bir su taşkını olayıdır. "Akma halinde olan su" anlamına gelen kelime, gelgitin içeri akışına da uygulanabilmektedir.
+- [Deprem](https://tr.wikipedia.org/wiki/Deprem) — Deprem, yer sarsıntısı, seizma veya zelzele, yer kabuğunda beklenmedik bir anda ortaya çıkan enerji sonucunda meydana gelen sismik dalgalanmalar ve bu dalgaların yeryüzünü sarsması olayıdır.
+- [Çatışma](https://tr.wikipedia.org/wiki/%C3%87at%C4%B1%C5%9Fma) — Savaş veya harp; ülkeler, hükûmetler, bloklar ya da bir ülke içerisindeki toplumlar, isyancılar veya milisler gibi büyük gruplar arasında gerçekleşen silahlı çatışmaya denir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arama-kurtarma) · CC BY-SA 4.0 — Görsel: Bmpower at English Wikipedia · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Canada_Search_and_Rescue.jpg)*
 

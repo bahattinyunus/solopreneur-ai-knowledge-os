@@ -48,7 +48,13 @@ Bilgisayarlı görünün alt alanları nesne algılama, olay algılama, video iz
 
 **Maddenin ana başlıkları:** Tanım · Tarihçe · İlgili alanlar · Uygulama alanları · Özgün görevleri · Sistem yöntemleri · Kullanılan araçlar · Donanım
 
-**Komşu kavramlar:** [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Dijital görüntü](https://tr.wikipedia.org/wiki/Dijital_g%C3%B6r%C3%BCnt%C3%BC) · [Video](https://tr.wikipedia.org/wiki/Video) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Veri](https://tr.wikipedia.org/wiki/Veri)
+**Komşu kavramlar:**
+
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Dijital görüntü](https://tr.wikipedia.org/wiki/Dijital_g%C3%B6r%C3%BCnt%C3%BC) — Dijital görüntü, piksel olarak da bilinen resim öğelerinden oluşan, her biri yoğunluğu için sonlu, ayrık miktarlarda sayısal gösterime veya gri alanı ile sırasıyla x-ekseni ve y-ekseni üzerinde belirtilen uzamsal…
+- [Video](https://tr.wikipedia.org/wiki/Video) — Video sinyal (VF) veya Türkçesiyle Görüntü sinyali herhangi bir görüntünün iletilmek veya saklanmak için elektromanyetik enerjiye çevrilmiş halidir.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bilgisayarl%C4%B1_g%C3%B6r%C3%BC) · CC BY-SA 4.0 — Görsel: NASA on The Commons · No restrictions · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mars_Science_Laboratory,_2011-Present.jpg)*
 
@@ -64,7 +70,13 @@ Bütün mikrofonlar ses dalgalarına tepki gösteren çeşitli şekillerde yapı
 
 **Maddenin ana başlıkları:** Tipler · Karakteristikleri · Etimoloji
 
-**Komşu kavramlar:** [Ses](https://tr.wikipedia.org/wiki/Ses) · [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) · [Hoparlör](https://tr.wikipedia.org/wiki/Hoparl%C3%B6r) · [Elektromanyetik](https://tr.wikipedia.org/wiki/Elektromanyetik) · [Elektrostatik](https://tr.wikipedia.org/wiki/Elektrostatik)
+**Komşu kavramlar:**
+
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Elektrik](https://tr.wikipedia.org/wiki/Elektrik) — Elektrik, elektrik yüküne sahip maddenin varlığı ve hareketiyle ilişkili fiziksel olaylar bütünüdür.
+- [Hoparlör](https://tr.wikipedia.org/wiki/Hoparl%C3%B6r) — Hoparlör, elektrik akımı değişimlerini ses titreşimlerine çeviren alettir.
+- [Elektromanyetik](https://tr.wikipedia.org/wiki/Elektromanyetik) — Elektromanyetizma, elektrikle yüklü parçacıklar arasındaki etkileşime neden olan fiziksel kuvvet'tir.
+- [Elektrostatik](https://tr.wikipedia.org/wiki/Elektrostatik) — Elektrostatik, duran veya çok yavaş hareket eden elektrik yüklerini inceleyen bir bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Mikrofon) · CC BY-SA 4.0 — Görsel: Holger.Ellgaard · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg)*
 
@@ -82,7 +94,13 @@ Spektrogram, bir optik spektrometre, bant geçiş filtreleri bankası, Fourier d
 
 Spektrogram genellikle bir ısı haritası (Heat map), yani, renk veya parlaklığı değiştirerek gösterilen yoğunluğa sahip bir görüntü olarak tasvir edilir.
 
-**Komşu kavramlar:** [Ses](https://tr.wikipedia.org/wiki/Ses) · [Ses sinyali](https://tr.wikipedia.org/wiki/Ses_sinyali) · [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) · [Dilbilim](https://tr.wikipedia.org/wiki/Dilbilim) · [Sonar](https://tr.wikipedia.org/wiki/Sonar)
+**Komşu kavramlar:**
+
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Ses sinyali](https://tr.wikipedia.org/wiki/Ses_sinyali) — Ses sinyali herhangi bir sesin iletilmek veya saklanmak için elektromanyetik enerjiye çevrilmiş halidir.
+- [Müzik](https://tr.wikipedia.org/wiki/M%C3%BCzik) — Müzik, insanın doğaya eklediği uyumlu seslerdir.
+- [Dilbilim](https://tr.wikipedia.org/wiki/Dilbilim) — Dilbilim, dil bilimi, lengüistik ya da lisaniyat; dilleri dilbilgisi, sözdizim (sentaks), ses bilgisi (fonetik), sesbilim (fonoloji), biçimbilim (morfoloji) ve edimbilim (pragmatik) gibi çeşitli yönlerden yapısal,…
+- [Sonar](https://tr.wikipedia.org/wiki/Sonar) — Sonar (Sound Navigation and Ranging), ses dalgalarını kullanarak cismin boyut, uzaklık ve diğer verileri görmemize yarayan alet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Spektrogram) · CC BY-SA 4.0 — Görsel: Aquegg · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spectrogram-19thC.png)*
 
@@ -100,7 +118,11 @@ Dijital Fotoğraf makineleri günümüzde dört kategoriye ayrılır. Ultra Comp
 
 Ultra Compact: Bu amatör makinelerin en önemli özelliği şaşırtıcı derecede ince ve hafif olmalarıdır. Gömlek cebinde bile taşınabilir. Fotoğraf çekim kalitesi ise Compact makinelerle hemen hemen aynıdır. Objektifi değiştirilemez, manuel ayarlama(M, A/S) imkânı çok kısıtlıdır. (Örnek:Sony DSC-T serisi)
 
-**Komşu kavramlar:** [Fotoğraf](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf) · [Ses](https://tr.wikipedia.org/wiki/Ses) · [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC)
+**Komşu kavramlar:**
+
+- [Fotoğraf](https://tr.wikipedia.org/wiki/Foto%C4%9Fraf) — Fotoğraf (Eski Yunanca Yunanca: φῶς (fos), Yunanca: φωτός (fotos)), “ışık (gök cisimlerinin)“, “aydınlık“ ve Yunanca: γράφειν (grafein), “çizmek“, “kazımak“, “resim yapmak“, "yazmak" kelimeleri birleştirilerek…
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) — Görüntü veya imge, bir şeyin görsel temsilidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dijital_foto%C4%9Fraf_makinesi) · CC BY-SA 4.0 — Görsel: Fir0002 (composite version by Matt57) · GFDL 1.2 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Canon_PowerShot_A95_-_front_and_back.jpg)*
 

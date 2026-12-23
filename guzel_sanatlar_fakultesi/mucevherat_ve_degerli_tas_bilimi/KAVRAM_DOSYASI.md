@@ -56,7 +56,12 @@ Süstaşlarının mücevher haline getirilmesi, soymetallerle birlikte işlenebi
 
 **Maddenin ana başlıkları:** Konuları
 
-**Komşu kavramlar:** [Kıymetli taş](https://tr.wikipedia.org/wiki/K%C4%B1ymetli_ta%C5%9F) · [Mücevher](https://tr.wikipedia.org/wiki/M%C3%BCcevher) · [Sentetik](https://tr.wikipedia.org/wiki/Sentetik) · [Mineraloji](https://tr.wikipedia.org/wiki/Mineraloji)
+**Komşu kavramlar:**
+
+- [Kıymetli taş](https://tr.wikipedia.org/wiki/K%C4%B1ymetli_ta%C5%9F) — Değerli taş (mücevher, kıymetli taş, yarı kıymetli taş veya sadece mücevher de denir), kesildiğinde veya parlatıldığında mücevher veya diğer süs eşyaları yapmak için kullanılan mineral kristal parçasıdır.
+- [Mücevher](https://tr.wikipedia.org/wiki/M%C3%BCcevher) — Mücevher; altın, gümüş gibi değerli madenler ve elmas, zümrüt gibi değerli taşlar kullanılarak yapılan; genellikle vücuda veya elbiselere takılan; kolye, küpe, yüzük vb. süs eşyasıdır.
+- [Sentetik](https://tr.wikipedia.org/wiki/Sentetik) — Sentetik, birden fazla parça ile oluşturulmuş, genellikle yapaylık iması taşıyan bir terimdir.
+- [Mineraloji](https://tr.wikipedia.org/wiki/Mineraloji) — Mineroloji, mineralleri inceleyen bir bilim dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Gemoloji) · CC BY-SA 4.0 — Görsel: Sara Abey · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gemmological_microscopic_examination.jpg)*
 
@@ -76,7 +81,11 @@ Elmas madenciliğinin modern çağı, 1860'larda Kimberley, Güney Afrika'daki i
 
 **Maddenin ana başlıkları:** Tarihçe · Özellikleri · Bölümleri · Biçimleri · Bulunuşu · Üretimi · Değer biçimi · Sertifikaları
 
-**Komşu kavramlar:** [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Grafit](https://tr.wikipedia.org/wiki/Grafit) · [Lavoisier](https://tr.wikipedia.org/wiki/Lavoisier)
+**Komşu kavramlar:**
+
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Grafit](https://tr.wikipedia.org/wiki/Grafit) — Grafit ya da karataş yumuşak, yağlı, kâğıt üzerinde iz bırakan, gri-siyah renkli katı bir maddedir.
+- [Lavoisier](https://tr.wikipedia.org/wiki/Lavoisier) — Antoine-Laurent de Lavoisier (/ləˈvwɑːzieɪ/ lə-VWAH-zee-ay; Fransızca telaffuz: [ɑ̃twan lɔʁɑ̃ də lavwazje]; 26 Ağustos 1743, Paris – 8 Mayıs 1794, Paris ayrıca Fransız Devrimi'nden sonra Antoine Lavoisier), hem kimya…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Elmas) · CC BY-SA 4.0 — Görsel: Aurelienreys · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diamant_gisements.jpg)*
 
@@ -94,7 +103,13 @@ Ural zümrütü diye tanınan taş aslında zümrüt değil, grenadır. Brezilya
 
 **Maddenin ana başlıkları:** Değerini belirleyen özellikler · Kültürel ve tarihi önemi · Zümrüt madenleri
 
-**Komşu kavramlar:** [Beril](https://tr.wikipedia.org/wiki/Beril) · [Mineral](https://tr.wikipedia.org/wiki/Mineral) · [Yeşil](https://tr.wikipedia.org/wiki/Ye%C5%9Fil) · [Değerli taş](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F) · [Kolombiya](https://tr.wikipedia.org/wiki/Kolombiya)
+**Komşu kavramlar:**
+
+- [Beril](https://tr.wikipedia.org/wiki/Beril) — Beril, yeşil renkli zümrütgillerden değerli bir taş.
+- [Mineral](https://tr.wikipedia.org/wiki/Mineral) — Mineral, doğal şekilde oluşan, homojen, belirli kimyasal bileşime sahip inorganik kristalleşmiş katı bir maddedir.
+- [Yeşil](https://tr.wikipedia.org/wiki/Ye%C5%9Fil) — Yeşil renk elektromanyetik tayf'ın insan gözüyle görülebilen renklerinden biridir.
+- [Değerli taş](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F) — Değerli taş (mücevher, kıymetli taş, yarı kıymetli taş veya sadece mücevher de denir), kesildiğinde veya parlatıldığında mücevher veya diğer süs eşyaları yapmak için kullanılan mineral kristal parçasıdır.
+- [Kolombiya](https://tr.wikipedia.org/wiki/Kolombiya) — Kolombiya (İspanyolca: ) veya resmî adıyla Kolombiya Cumhuriyeti (İspanyolca: ), Güney Amerika'da yer alan ve Kuzey Amerika'da adaları bulunan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Z%C3%BCmr%C3%BCt) · CC BY-SA 4.0 — Görsel: Géry PARENT · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%C3%A9ryl_var._%C3%A9meraude_sur_gangue_(Muzo_Mine_Boyaca_-_Colombie)_2.jpg)*
 
@@ -116,7 +131,13 @@ Doğada bir kristalin oluşması milyonlarca yıl sürebilmektedir. Bunların k�
 
 **Maddenin ana başlıkları:** Özellikler ve sınıflandırma · Değer · Kesme ve cilalama
 
-**Komşu kavramlar:** [Mücevher](https://tr.wikipedia.org/wiki/M%C3%BCcevher) · [Mineral](https://tr.wikipedia.org/wiki/Mineral) · [Kristal](https://tr.wikipedia.org/wiki/Kristal) · [Sanayi](https://tr.wikipedia.org/wiki/Sanayi) · [Elmas](https://tr.wikipedia.org/wiki/Elmas)
+**Komşu kavramlar:**
+
+- [Mücevher](https://tr.wikipedia.org/wiki/M%C3%BCcevher) — Mücevher; altın, gümüş gibi değerli madenler ve elmas, zümrüt gibi değerli taşlar kullanılarak yapılan; genellikle vücuda veya elbiselere takılan; kolye, küpe, yüzük vb. süs eşyasıdır.
+- [Mineral](https://tr.wikipedia.org/wiki/Mineral) — Mineral, doğal şekilde oluşan, homojen, belirli kimyasal bileşime sahip inorganik kristalleşmiş katı bir maddedir.
+- [Kristal](https://tr.wikipedia.org/wiki/Kristal) — Kristal, billur ya da kesme cam, kimyadaki katı haldeki bir elementin veya bileşiğin, molekül, atom veya iyon yığınlarının (paketinin) kesin geometrik bir yapı göstermesidir.
+- [Sanayi](https://tr.wikipedia.org/wiki/Sanayi) — Sanayi, endüstri veya işleyim; devamlı veya belli zamanlarda, makine ve benzeri araçlar kullanarak bir madde veya gücün niteliğini veya biçimini değiştirerek toplu üretimde bulunan faaliyet dalı ve ekonominin ana…
+- [Elmas](https://tr.wikipedia.org/wiki/Elmas) — Elmas, bilinen en sert maddelerden biridir ve değerli bir taştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F) · CC BY-SA 4.0 — Görsel: Robert M. Lavinsky / Robert M. Lavinsky · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cardinal_gems.png)*
 

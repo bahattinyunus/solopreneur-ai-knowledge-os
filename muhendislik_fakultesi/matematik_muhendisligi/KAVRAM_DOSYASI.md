@@ -42,7 +42,13 @@ Uygulamalı matematik, fizik, mühendislik, tıp, biyoloji, finans, işletme, bi
 
 Geçmişte, uygulamalarda ve günlük hayatta elde edinilen bilgilerden matematiksel teorilerin geliştirilmesine yönelik bir süreç olurdur. Sonrasında, bu teoriler soyut kavramların kendi başlarına incelendiği soyut ya da pür matematikte çalışma konusu haline gelirdi. Uygulamalı matematikteki çalışmalar bu nedenle soyut matematikteki araştırmalarla yakından bağlantılıdır.
 
-**Komşu kavramlar:** [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji)
+**Komşu kavramlar:**
+
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Tıp](https://tr.wikipedia.org/wiki/T%C4%B1p) — Tıp, bir hastaya bakma, teşhis, prognoz, önleme, tedavi, yaralanma veya hastalıklarının palyasyonunu yönetme ve sağlığını geliştirme bilimi ve uygulamasıdır.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uygulamal%C4%B1_matematik) · CC BY-SA 4.0 — Görsel: Paddingtonstationlocationmap.svg: OpenStreetMap contributors (up by… · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vehicle_Routing_Problem_Example.svg)*
 
@@ -64,7 +70,12 @@ ifadesine ulaşılır. Parantez içindeki ifadenin 2πδ(x−x′) olduğu gör�
 
 **Maddenin ana başlıkları:** Giriş · Önemli Fourier dönüşümlerinin tabloları
 
-**Komşu kavramlar:** [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Frekans](https://tr.wikipedia.org/wiki/Frekans)
+**Komşu kavramlar:**
+
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Frekans](https://tr.wikipedia.org/wiki/Frekans) — Frekans, sıklık veya titreşim sayısı bir olayın birim zaman (genel olarak 1 saniye) içinde hangi sıklıkla, kaç defa tekrarlandığının ölçümüdür, matematiksel ifadeyle çarpmaya göre tersi ise "periyot" olarak adlandırılır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fourier_d%C3%B6n%C3%BC%C5%9F%C3%BCm%C3%BC) · CC BY-SA 4.0 — Görsel: Em3rgent0rdr · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CQT-piano-chord.png)*
 
@@ -82,7 +93,13 @@ Bir sistemin sonlu elemanlar yöntemi ile incelenmesi sonlu elemanlar analizi (F
 
 **Maddenin ana başlıkları:** Temel kitaplar
 
-**Komşu kavramlar:** [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Matematiksel model](https://tr.wikipedia.org/wiki/Matematiksel_model) · [Sayısal analiz](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz) · [Yapı statiği](https://tr.wikipedia.org/wiki/Yap%C4%B1_stati%C4%9Fi) · [Akışkanlar mekaniği](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9Fkanlar_mekani%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Matematiksel model](https://tr.wikipedia.org/wiki/Matematiksel_model) — Matematiksel model, günlük hayatta düzen örgüsüne sahip herhangi bir sistemin matematiksel kavramlar, dil ve kurallar kullanılarak ifade edilmesidir.
+- [Sayısal analiz](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz) — Sayısal analiz, diğer adıyla numerik analiz veya sayısal çözümleme, matematiksel analiz problemlerinin yaklaşık çözümlerinde kullanılan algoritmaları inceler.
+- [Yapı statiği](https://tr.wikipedia.org/wiki/Yap%C4%B1_stati%C4%9Fi) — Yapı statiğinin amacı sistemleri belirli bir güvenlikte, yeterli bir rijitlikte ve en ekonomik olarak boyutlandırmaktır.
+- [Akışkanlar mekaniği](https://tr.wikipedia.org/wiki/Ak%C4%B1%C5%9Fkanlar_mekani%C4%9Fi) — Akışkanlar mekaniği, akışkanların (sıvılar, gazlar ve plazmalar) davranışlarını ve onlara etkiyen kuvvetleri inceleyen fizik dalı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sonlu_elemanlar_y%C3%B6ntemi) · CC BY-SA 4.0 — Görsel: Wikimedia Commons · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FAE_visualization.jpg)*
 
@@ -98,7 +115,13 @@ Modern bilgisayarların icadından önce sayısal yöntemler kağıt üstünde u
 
 **Maddenin ana başlıkları:** Temeller · Alt dalları
 
-**Komşu kavramlar:** [Matematiksel analiz](https://tr.wikipedia.org/wiki/Matematiksel_analiz) · [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) · [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) · [Doğa bilimleri](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimleri) · [Matematiksel model](https://tr.wikipedia.org/wiki/Matematiksel_model)
+**Komşu kavramlar:**
+
+- [Matematiksel analiz](https://tr.wikipedia.org/wiki/Matematiksel_analiz) — Analiz matematiğin önemli ana dallarından biridir.
+- [Algoritma](https://tr.wikipedia.org/wiki/Algoritma) — Algoritma, belli bir problemi çözmek veya belirli bir amaca ulaşmak için tasarlanan yol.
+- [Mühendislik](https://tr.wikipedia.org/wiki/M%C3%BChendislik) — Mühendislik, köprüler, tüneller, yollar, araçlar ve binalar dahil olmak üzere makineler, yapılar ve diğer öğeleri tasarlamak ve inşa etmek için bilimsel ilkelerin kullanılmasıdır.
+- [Doğa bilimleri](https://tr.wikipedia.org/wiki/Do%C4%9Fa_bilimleri) — Doğa bilimleri veya tabii ilimler, gözlem ve deneylerden elde edilen ampirik kanıtlara dayalı olarak doğal olayların tanımlanması, anlaşılması ve tahmin edilmesiyle ilgilenen bilim dallarından biridir.
+- [Matematiksel model](https://tr.wikipedia.org/wiki/Matematiksel_model) — Matematiksel model, günlük hayatta düzen örgüsüne sahip herhangi bir sistemin matematiksel kavramlar, dil ve kurallar kullanılarak ifade edilmesidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Say%C4%B1sal_analiz) · CC BY-SA 4.0 — Görsel: Gothmogg · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gauss-shape-parameter.jpg)*
 

@@ -46,7 +46,13 @@ Patlayıcı maddeler, kararsız hâldeki kimyasal madde veya madde karışımlar
 
 Patlayıcı maddeler şoka maruz kaldığında patlayabilir. Depolanması, saklanması ve taşınması risk taşır. Özellikle Cıva(II) Fülminat kendi ağırlığında bile patlayabilir. TNT, ANFO, Dinamit, C-4, Karabarut, Dumansız barut vb. gibi patlayıcılar depolanması en kolay patlayıcılar arasındadır. Amonyum Nitrat, Potasyum klorat gibi oksitleyici bileşikler tek başına patlayıcı değildir ancak bazı maddelerle homojen veya heterojen hâline getirilmesiyle güçlü patlayıcı madde hâline dönüşür. Örneğin bir tür patlayıcı olan ANFO'nun yapımında kullanılan Fuel oil yanıcı, Amonyum nitrat ise yanıcı olmayan maddedir. Bu iki karışım bir araya geldiğinde Amonyum Nitrat, Fuel Oil'de oksitleyici rol oynar. C-4 patlayıcı şoka karşı çok hassas olan Aseton Peroksit ve RDX karışımlarından oluşur. Ancak özel işlemlerden geçen C-4 aleve maruz kaldığında (fünye ile şok uygulanmadığı sürece) sadece yanar.
 
-**Komşu kavramlar:** [Gaz](https://tr.wikipedia.org/wiki/Gaz) · [Katı](https://tr.wikipedia.org/wiki/Kat%C4%B1) · [Sıvı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1) · [ANFO](https://tr.wikipedia.org/wiki/ANFO) · [Dinamit](https://tr.wikipedia.org/wiki/Dinamit)
+**Komşu kavramlar:**
+
+- [Gaz](https://tr.wikipedia.org/wiki/Gaz) — Gaz, maddenin 4 temel hâlinden biridir. Bu haldeyken maddenin yoğunluğu çok az, akışkanlığı son derece fazladır.
+- [Katı](https://tr.wikipedia.org/wiki/Kat%C4%B1) — Katı, maddenin atomları arasındaki boşluğun en az olduğu halidir. "Katı" olarak adlandırılan bu haldeki maddelerin kütlesi, hacmi ve şekli belirlidir.
+- [Sıvı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1) — Sıvı, maddenin ana hâllerinden biridir. Sıvılar, belli bir şekli olmayan maddelerdir; içine konuldukları kabın şeklini alır, akışkandırlar.
+- [ANFO](https://tr.wikipedia.org/wiki/ANFO) — ANFO (Amonyum Nitrat-Fuel Oil), madencilik ile inşaat sektöründe yaygın ve sıklıkla kullanılan, karışım halinde hazırlanan amonyum nitrat tabanlı bir patlayıcı türüdür.
+- [Dinamit](https://tr.wikipedia.org/wiki/Dinamit) — Dinamit, nitrogliserinin diatomite soğurulmasıyla üretilen bir patlayıcı türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1_madde) · CC BY-SA 4.0 — Görsel: Petrovskyz · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:17._%D0%95%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B7%D0%B8%D0%B2%D0%BD%D0%B8_%D1%81%D0%B2%D0%BE%D1%98%D1%81%D1%82%D0%B2%D0%B0_%D0%BD%D0%B0_%D1%82%D1%80%D0%B8_%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%BD%D0%B8_%D1%82%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8_%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B7%D0%B8%D0%B2%D0%B8.webm)*
 
@@ -72,7 +78,13 @@ Dinamit, karabaruttan daha güçlü ve güvenle kullanılabilecek ilk patlayıc�
 
 **Maddenin ana başlıkları:** Kullanım alanları · İçindekiler · Tarihçe
 
-**Komşu kavramlar:** [Nitrogliserin](https://tr.wikipedia.org/wiki/Nitrogliserin) · [Diatomit](https://tr.wikipedia.org/wiki/Diatomit) · [Patlayıcı](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1) · [İsveç](https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7) · [Alfred Nobel](https://tr.wikipedia.org/wiki/Alfred_Nobel)
+**Komşu kavramlar:**
+
+- [Nitrogliserin](https://tr.wikipedia.org/wiki/Nitrogliserin) — Nitrogliserin (NG, trinitrogliserin, TNG, nitro, gliseril trinitrat, 1,2,3-trinitroksipropan) nitrik asit esterinin oluşumuna uygun koşullar altında, en çok beyaz dumanlı nitrik asit ile gliserinin nitrolanmasıyla…
+- [Diatomit](https://tr.wikipedia.org/wiki/Diatomit) — Diatomit, mikroskobik boyutlardaki bir alg türünün fosilleşmesi sonucu meydana gelir.
+- [Patlayıcı](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1) — Patlayıcı madde, hararet veya şok tesiri ile kimyasal değişikliğe uğrayan, yüksek derecede ısı, çok hacimde gaz meydana getiren, katı, sıvı veya gaz hâlindeki kimyasal maddelerdir.
+- [İsveç](https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7) — İsveç (İsveççe: Sverige), resmî adıyla İsveç Krallığı (İsveççe: Konungariket Sverige), Kuzey Avrupa'da İskandinav Yarımadası'nda yer alan bir İskandinav ülkesidir.
+- [Alfred Nobel](https://tr.wikipedia.org/wiki/Alfred_Nobel) — Alfred Bernhard Nobel (21 Ekim 1833; Stokholm, İsveç – 10 Aralık 1896; San Remo, İtalya), İsveçli kimyager ve mühendistir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dinamit) · CC BY-SA 4.0 — Görsel: Alfred T. Palmer · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inserting_dynamite_into_hole.jpg)*
 
@@ -94,7 +106,13 @@ Babası onu kimya mühendisliği eğitimi görmesi için yurtdışına gönderdi
 
 **Maddenin ana başlıkları:** Hayatı
 
-**Komşu kavramlar:** [Stokholm](https://tr.wikipedia.org/wiki/Stokholm) · [İsveç](https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7) · [San Remo](https://tr.wikipedia.org/wiki/San_Remo) · [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [Dinamit](https://tr.wikipedia.org/wiki/Dinamit)
+**Komşu kavramlar:**
+
+- [Stokholm](https://tr.wikipedia.org/wiki/Stokholm) — Stockholm, İsveç'in başkenti ve en kalabalık şehridir ve aynı zamanda İskandinav ülkelerindeki en büyük kentsel alandır.
+- [İsveç](https://tr.wikipedia.org/wiki/%C4%B0sve%C3%A7) — İsveç (İsveççe: Sverige), resmî adıyla İsveç Krallığı (İsveççe: Konungariket Sverige), Kuzey Avrupa'da İskandinav Yarımadası'nda yer alan bir İskandinav ülkesidir.
+- [San Remo](https://tr.wikipedia.org/wiki/San_Remo) — Sanremo veya San Remo (Liguryaca: Sanrœmu), kuzey İtalya'nın Ligurya bölgesinde Imperia iline bağlı Ligurya Denizi sahilinde bir yerleşim merkezi ve bir komündür.
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [Dinamit](https://tr.wikipedia.org/wiki/Dinamit) — Dinamit, nitrogliserinin diatomite soğurulmasıyla üretilen bir patlayıcı türüdür.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Alfred_Nobel) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg)*
 
@@ -112,7 +130,13 @@ Kayaların patlatılması için standart yöntem, bir deliği belli bir derinli�
 
 **Maddenin ana başlıkları:** Tarihçe
 
-**Komşu kavramlar:** [Patlayıcı madde](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1_madde) · [Yeraltı madenciliği](https://tr.wikipedia.org/wiki/Yeralt%C4%B1_madencili%C4%9Fi) · [Baraj](https://tr.wikipedia.org/wiki/Baraj) · [Tünel](https://tr.wikipedia.org/wiki/T%C3%BCnel) · [Açık ocak madenciliği](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_ocak_madencili%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Patlayıcı madde](https://tr.wikipedia.org/wiki/Patlay%C4%B1c%C4%B1_madde) — Patlayıcı madde, hararet veya şok tesiri ile kimyasal değişikliğe uğrayan, yüksek derecede ısı, çok hacimde gaz meydana getiren, katı, sıvı veya gaz hâlindeki kimyasal maddelerdir.
+- [Yeraltı madenciliği](https://tr.wikipedia.org/wiki/Yeralt%C4%B1_madencili%C4%9Fi) — Madencilik, yeraltındaki maden cevherlerinin araştırılması, çıkarılması ve işletilmesiyle ilgili teknik ve yöntemlerin bütünüdür.
+- [Baraj](https://tr.wikipedia.org/wiki/Baraj) — Baraj, eski zamanlardan beri insanlığın su ihtiyacını karşılamak ve tarımsal alanların sulanması amacıyla inşa edilen su yapılarıdır.
+- [Tünel](https://tr.wikipedia.org/wiki/T%C3%BCnel) — Tünel, uluslararası literatürde anlaşma sağlanmış bir tanımı olmamakla birlikte; genel anlamıyla yer altından kazı yapılarak oluşturulan geçitlerdir.
+- [Açık ocak madenciliği](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_ocak_madencili%C4%9Fi) — Açık ocak madenciliği; yer altında bulunduğu saptanmış ya da mostra vermiş madenin ekonomik olarak, yer altına inilmeden üzerindeki örtü tabakasının kaldırılarak kazanılması işlemini anlatan madencilik yöntemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Delme_ve_patlatma) · CC BY-SA 4.0 — Görsel: Halen · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blasting_honkanummi_4-6.jpg)*
 

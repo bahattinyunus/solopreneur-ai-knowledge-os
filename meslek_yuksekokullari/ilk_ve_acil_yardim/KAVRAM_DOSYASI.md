@@ -50,7 +50,13 @@ Paramedikler, doktorlar dışında, her ülkede farklı olmak üzere çeşitli n
 
 **Maddenin ana başlıkları:** Görev, Yetki ve Sorumluluklar
 
-**Komşu kavramlar:** [Ambulans](https://tr.wikipedia.org/wiki/Ambulans) · [Hastane](https://tr.wikipedia.org/wiki/Hastane) · [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) · [ATT](https://tr.wikipedia.org/wiki/ATT) · [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite)
+**Komşu kavramlar:**
+
+- [Ambulans](https://tr.wikipedia.org/wiki/Ambulans) — Ambulans ya da cankurtaran, acil sağlık hizmetleri yapmak, hastaneler arasında ya da hastaneye ulaştırmak amacıyla hasta veya yaralı taşımaya yarayan bir çeşit özel donanımlı motorlu panelvan türü araç.
+- [Hastane](https://tr.wikipedia.org/wiki/Hastane) — Hastane ya da sayrılarevi, hasta ve yaralılara acil sağlık hizmetlerini ayakta veya yatarak veren tıp merkezi ve sağlık kurumu.
+- [Sağlık profesyoneli](https://tr.wikipedia.org/wiki/Sa%C4%9Fl%C4%B1k_profesyoneli) — Bir sağlık profesyoneli, sağlık çalışanı, sağlık uygulayıcısı veya sağlık hizmeti sağlayıcısı insanlara ailelere veya topluluklara sistematik bir şekilde önleyici, iyileştirici, tanıtım veya rahabilite edici sağlık…
+- [ATT](https://tr.wikipedia.org/wiki/ATT) — Acil tıp teknisyenliği veya ambulans teknisyenliği, bazı ülkelerde acil tıp hizmetleri veren sağlık çalışanlarını belirtmek için kullanılan terimlerdir.
+- [Üniversite](https://tr.wikipedia.org/wiki/%C3%9Cniversite) — Üniversite, yükseköğretim kurumu ya da bilimtay en üst seviyede eğitim verilen, araştırma yapılan ve bilgi üretilen kurumlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Paramedik) · CC BY-SA 4.0 — Görsel: Chris Wagner · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ACTAS_Paramedics-photo.jpg)*
 
@@ -72,7 +78,11 @@ Yöntemde, kurtarıcı veya kurtarıcılar, elleriyle hastanın kalbi, ağızlar
 
 **Maddenin ana başlıkları:** Yöntem
 
-**Komşu kavramlar:** [Kalp](https://tr.wikipedia.org/wiki/Kalp) · [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce)
+**Komşu kavramlar:**
+
+- [Kalp](https://tr.wikipedia.org/wiki/Kalp) — Kalp ya da yürek, pek çok hayvanda bulunan kaslı bir organdır.
+- [Akciğer](https://tr.wikipedia.org/wiki/Akci%C4%9Fer) — Hava soluyan omurgalılardaki temel solunum organıdır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kalp_masaj%C4%B1) · CC BY-SA 4.0 — Görsel: Rama · CC BY-SA 2.0 fr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg)*
 
@@ -92,7 +102,13 @@ The portable version of the defibrillator was invented in the mid-1960s by Frank
 
 **Maddenin ana başlıkları:** Indications · Implementation · Usage · History
 
-**Komşu kavramlar:** [Cardiac](https://en.wikipedia.org/wiki/Cardiac) · [Ventricular fibrillation](https://en.wikipedia.org/wiki/Ventricular_fibrillation) · [Pulseless ventricular tachycardia](https://en.wikipedia.org/wiki/Pulseless_ventricular_tachycardia) · [Defibrillation](https://en.wikipedia.org/wiki/Defibrillation) · [First aid](https://en.wikipedia.org/wiki/First_aid)
+**Komşu kavramlar:**
+
+- [Cardiac](https://en.wikipedia.org/wiki/Cardiac) — The heart is a muscular organ found in humans and other animals.
+- [Ventricular fibrillation](https://en.wikipedia.org/wiki/Ventricular_fibrillation) — Ventricular fibrillation (V-fib or VF) is an abnormal heart rhythm in which the ventricles of the heart quiver.
+- [Pulseless ventricular tachycardia](https://en.wikipedia.org/wiki/Pulseless_ventricular_tachycardia) — Ventricular tachycardia (V-tach or VT) is a cardiovascular disorder in which fast heart rate occurs in the ventricles of the heart.
+- [Defibrillation](https://en.wikipedia.org/wiki/Defibrillation) — Defibrillation is a treatment for life-threatening cardiac arrhythmias, specifically ventricular fibrillation (V-Fib) and non-perfusing ventricular tachycardia (V-Tach). Defibrillation delivers a dose of electric…
+- [First aid](https://en.wikipedia.org/wiki/First_aid) — First aid is the first and immediate assistance given to any person with a medical emergency, with care provided to preserve life, prevent the condition from worsening, or to promote recovery until medical services…
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Automated_external_defibrillator) · CC BY-SA 4.0 — Görsel: Chercher1105 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AED_machine_medisource.jpg)*
 

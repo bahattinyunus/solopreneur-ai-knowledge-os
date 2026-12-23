@@ -62,7 +62,12 @@ Ticari hava taşımacılığında tüm uçaklarda kabin belirli sınıflara ayr�
 
 Kabin memurlarının oturma alanları, dinlenme alanları, servis araç ve gereçlerinin tutulduğu galley'ler (mutfak), tuvaletler de kabinin birer parçası sayılır.
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Kokpit](https://tr.wikipedia.org/wiki/Kokpit) · [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) · [Business class](https://tr.wikipedia.org/wiki/Business_class)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Kokpit](https://tr.wikipedia.org/wiki/Kokpit) — Kokpit, genellikle uçaklar için kullanılan herhangi bir aracın kontrol edildiği yerdir.
+- [Oksijen](https://tr.wikipedia.org/wiki/Oksijen) — Oksijen atom numarası 8 olan ve O harfi ile simgelenen kimyasal elementtir.
+- [Business class](https://tr.wikipedia.org/wiki/Business_class) — Business class, havayolu veya demiryolu şirketine göre değişen ve marka isimleriyle bilinen, birçok ticari havayolu ve demiryolu hattında bulunan bir seyahat sınıflarından biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kabin) · CC BY-SA 4.0 — Görsel: FLY! · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lufthansa_737_interior.jpg)*
 
@@ -84,7 +89,11 @@ Kıtalar arası yolcu uçakları 20 yüzyılın başında deniz uçakları ile s
 
 **Maddenin ana başlıkları:** Tarihçe · Modern yolcu uçakları · Aktif üreticiler
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Hafif uçak](https://tr.wikipedia.org/wiki/Hafif_u%C3%A7ak) · [Havayolu](https://tr.wikipedia.org/wiki/Havayolu)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Hafif uçak](https://tr.wikipedia.org/wiki/Hafif_u%C3%A7ak) — Hafif hava aracı, maksimum gross kalkış ağırlığı 12.500 lb (5.670 kg) veya daha düşük olan havadan ağır hava aracı.
+- [Havayolu](https://tr.wikipedia.org/wiki/Havayolu) — Hava yolu, seyrüsefer yardımcıları arasında oluşturulmuş, koridor şeklinde kontrollü hava sahası.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yolcu_u%C3%A7a%C4%9F%C4%B1) · CC BY-SA 4.0 — Görsel: G BNZ · CC BY-SA 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg)*
 
@@ -102,7 +111,12 @@ Escape slides are packed and held within the door structure inside the slide bus
 
 **Maddenin ana başlıkları:** Regulations · History · Types · Main door exits · Over-wing / window exits · Operation · Inadvertent deployment · Inflation systems
 
-**Komşu kavramlar:** [Inflatable](https://en.wikipedia.org/wiki/Inflatable) · [Aircraft](https://en.wikipedia.org/wiki/Aircraft) · [Commercial aircraft](https://en.wikipedia.org/wiki/Commercial_aircraft) · [Federal Aviation Administration](https://en.wikipedia.org/wiki/Federal_Aviation_Administration)
+**Komşu kavramlar:**
+
+- [Inflatable](https://en.wikipedia.org/wiki/Inflatable) — An inflatable is an object that can be inflated with a gas, usually with air, but hydrogen, helium, and nitrogen are also used.
+- [Aircraft](https://en.wikipedia.org/wiki/Aircraft) — An aircraft or aerial vehicle is a vehicle that can fly by gaining support from the air.
+- [Commercial aircraft](https://en.wikipedia.org/wiki/Commercial_aircraft) — An airliner is a type of airplane for transporting passengers and air cargo.
+- [Federal Aviation Administration](https://en.wikipedia.org/wiki/Federal_Aviation_Administration) — The Federal Aviation Administration (FAA) is a U.S. federal government agency within the U.S. Department of Transportation that regulates civil aviation in the United States and surrounding international waters.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Evacuation_slide) · CC BY-SA 4.0 — Görsel: Anton Denisov / Антон Денисов · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RIAN_archive_344644_Emergency_drill_at_Sheremetyevo_airport.jpg)*
 

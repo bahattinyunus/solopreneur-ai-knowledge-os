@@ -46,7 +46,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Hayvan Refahı
 
-**Komşu kavramlar:** [Lif](https://tr.wikipedia.org/wiki/Lif) · [İpekböceği](https://tr.wikipedia.org/wiki/%C4%B0pekb%C3%B6ce%C4%9Fi) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) · [Fransa](https://tr.wikipedia.org/wiki/Fransa)
+**Komşu kavramlar:**
+
+- [Lif](https://tr.wikipedia.org/wiki/Lif) — Lif, bitkilerden, hayvanlardan veya sentetik malzemelerden elde edilebilen, ince, uzun ve esnek yapılı ipliksi maddelerdir.
+- [İpekböceği](https://tr.wikipedia.org/wiki/%C4%B0pekb%C3%B6ce%C4%9Fi) — İpek böceği (Bombyx mori). Kelebek yumurtalarını dut yaprakları üzerine bırakır, yumurtladıktan üç dört gün sonra ölür.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [İtalya](https://tr.wikipedia.org/wiki/%C4%B0talya) — İtalya (İtalyanca: Italia), resmî adıyla İtalyan Cumhuriyeti (İtalyanca: Repubblica Italiana), Güney Avrupa'da, büyük ölçüde İtalya Yarımadası üzerinde yer alan bir ülke.
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0pek) · CC BY-SA 4.0 — Görsel: Kuebi = Armin Kübelbeck · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Silk_raw_01a.jpg)*
 
@@ -62,7 +68,13 @@ Konfüçyüs metninlerine göre, ipek üretiminin keşfi yaklaşık MÖ 2700'e k
 
 **Maddenin ana başlıkları:** Tarihi · Üretim · Sürdürülebilir İpek · Yiyecek olarak pupa
 
-**Komşu kavramlar:** [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Brezilya](https://tr.wikipedia.org/wiki/Brezilya) · [Fransa](https://tr.wikipedia.org/wiki/Fransa) · [Hindistan](https://tr.wikipedia.org/wiki/Hindistan)
+**Komşu kavramlar:**
+
+- [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) — İpek, ipekböceğinin ürettiği yumuşak, parlak bir liftir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Brezilya](https://tr.wikipedia.org/wiki/Brezilya) — Brezilya, resmî adıyla Brezilya Federatif Cumhuriyeti, Güney Amerika'nın en büyük ülkesidir.
+- [Fransa](https://tr.wikipedia.org/wiki/Fransa) — Fransa, resmî adıyla Fransız Cumhuriyeti, Batı Avrupa'da yer alan bir ülkedir.
+- [Hindistan](https://tr.wikipedia.org/wiki/Hindistan) — Hindistan, resmî adıyla Hindistan Cumhuriyeti (Hintçe: भारत गणराज्य Bhārat Gaṇarājya), Güney Asya'da bir ülkedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0pek_b%C3%B6cek%C3%A7ili%C4%9Fi) · CC BY-SA 4.0 — Görsel: Attributed to Liang Kai · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Soaking_the_cocoons_and_reeling_the_silk_(Sericulture_by_Liang_Kai,_1200s).jpg)*
 
@@ -78,7 +90,13 @@ Böceğin neslinin devamı için bir kısmının kozasının gelişimini tamamla
 
 Suni ipek viskos metodu ile elde edilir. Belirtilen ağaçlar önce levha haline getirilir. Sonra kurutulur ve makinelere konularak lif lif parçalanır. Selüloz lifleri sac kaplarda birkaç gün bekletildikten sonra kükürtleme makinalarında 100 kilogramına 33 kilogram karbonsülfür karıştırılarak, belirli sıcaklıkta 2-3 saat bekletilir. Bu arada selüloz renklenmeye başlar istenilen beyaz renk elde edilince kükürtleme kesilir. Elde edilen madde kesilir.
 
-**Komşu kavramlar:** [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) · [Kelebek](https://tr.wikipedia.org/wiki/Kelebek) · [Larva](https://tr.wikipedia.org/wiki/Larva) · [Tırtıl](https://tr.wikipedia.org/wiki/T%C4%B1rt%C4%B1l) · [Kavak](https://tr.wikipedia.org/wiki/Kavak)
+**Komşu kavramlar:**
+
+- [İpek](https://tr.wikipedia.org/wiki/%C4%B0pek) — İpek, ipekböceğinin ürettiği yumuşak, parlak bir liftir.
+- [Kelebek](https://tr.wikipedia.org/wiki/Kelebek) — Kelebekler, pul kanatlılar takımına bağlı Papilionoidea üst familyasından kanatlı böceklerdir.
+- [Larva](https://tr.wikipedia.org/wiki/Larva) — Larva (Latince; çoğul larvae), özellikle aşağı omurgalıların ve böceklerin embriyonik gelişimi sırasında görülen yapı.
+- [Tırtıl](https://tr.wikipedia.org/wiki/T%C4%B1rt%C4%B1l) — Tırtıl, gündüz ve gece kelebeklerinin larvasıdır.
+- [Kavak](https://tr.wikipedia.org/wiki/Kavak) — Kavak, Salicaceae (söğütgiller) familyasına ait, Kuzey Yarımküre'nin büyük bölümüne özgü, 25-30 türden oluşan bir yaprak döken çiçekli bitki cinsidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0pek_b%C3%B6ce%C4%9Fi) · CC BY-SA 4.0 — Görsel: Oakenking at en.wikipedia · CC BY-SA 2.5 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pairedmoths.jpg)*
 
@@ -106,7 +124,13 @@ Vatanı Çin'dir. 15 m'ye kadar boylanır. Gövde silindirik, dik ve kalın; kab
 
 **Maddenin ana başlıkları:** Yetiştirilmesi · Türler
 
-**Komşu kavramlar:** [Moraceae](https://tr.wikipedia.org/wiki/Moraceae) · [Çiçekli bitki](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ekli_bitki) · [Bitki](https://tr.wikipedia.org/wiki/Bitki) · [Cins](https://tr.wikipedia.org/wiki/Cins) · [Yaprak](https://tr.wikipedia.org/wiki/Yaprak)
+**Komşu kavramlar:**
+
+- [Moraceae](https://tr.wikipedia.org/wiki/Moraceae) — Moraceae, Rosales takımına bağlı bir bitki familyasıdır.
+- [Çiçekli bitki](https://tr.wikipedia.org/wiki/%C3%87i%C3%A7ekli_bitki) — Kapalı tohumlular, çiçekli bitkiler, anjiyospermler veya bilimsel ismiyle angiospermae ya da magnoliophyta; 64 takım, 416 familya ve bilinen yaklaşık 13,000 cins ve 300,000 tür ile kara bitkilerinin en çeşitli grubunu…
+- [Bitki](https://tr.wikipedia.org/wiki/Bitki) — Bitkiler, ağırlıklı olarak fotosentetik ökaryot canlılardır.
+- [Cins](https://tr.wikipedia.org/wiki/Cins) — Cins, birbirine benzeyen ve ortak birçok karakterleri olan türler topluluğu.
+- [Yaprak](https://tr.wikipedia.org/wiki/Yaprak) — Yaprak, bitkilerde fotosentez, transpirasyon ve solunumun gerçekleştiği temel organlardır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dut) · CC BY-SA 4.0 — Görsel: malenki · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mulberries_on_tree_1.jpg)*
 

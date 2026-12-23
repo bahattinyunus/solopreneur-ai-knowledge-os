@@ -41,7 +41,13 @@ Peking operası (Çince: 京劇\|, Pinyin: Jīngjù) 18. yüzyılda ortaya çık
 
 Önemli topluluklar ülkenin kuzeyinde Pekin ve Tianjin'de, güneydeyse Şanghay'da bulunmaktadır. Pekin operası Tayvan'da da ilgiyle karşılanmaktadır, ayrıca ABD, Japonya gibi ülkelere de yayılmıştır.
 
-**Komşu kavramlar:** [Pekin](https://tr.wikipedia.org/wiki/Pekin) · [Çin](https://tr.wikipedia.org/wiki/%C3%87in) · [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Çin operası](https://tr.wikipedia.org/wiki/%C3%87in_operas%C4%B1)
+**Komşu kavramlar:**
+
+- [Pekin](https://tr.wikipedia.org/wiki/Pekin) — Pekin veya Beijing (Çince: 北京; pinyin: Běijīng), Çin'in başkentidir.
+- [Çin](https://tr.wikipedia.org/wiki/%C3%87in) — Çin, resmî adıyla Çin Halk Cumhuriyeti, Doğu Asya'da Çin Komünist Partisi tarafından tek parti rejimiyle yönetilen üniter egemen devlet.
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Çin operası](https://tr.wikipedia.org/wiki/%C3%87in_operas%C4%B1) — Çin Operası (Çince: 戏曲/戲曲; Pinyin: xìqǔ) Çin'de popüler bir drama ve müzikal tiyatro formudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Pekin_operas%C4%B1) · CC BY-SA 4.0 — Görsel: 陈文 from 上海 · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:IMGP0739_(19415725842).jpg)*
 
@@ -61,7 +67,13 @@ Genel olarak Çin'de bilinen ilk opera topluluğunun Tang Hanedanı imparatoru X
 
 **Maddenin ana başlıkları:** Tarihi · Farklı kollar
 
-**Komşu kavramlar:** [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Drama](https://tr.wikipedia.org/wiki/Drama) · [Müzikal](https://tr.wikipedia.org/wiki/M%C3%BCzikal) · [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro)
+**Komşu kavramlar:**
+
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Drama](https://tr.wikipedia.org/wiki/Drama) — Drama, lider ve katılımcıların atölye ortamında rol oynama, doğaçlama gibi tiyatro tekniklerini kullanarak bir olayı, anıyı, kavramı, konuyu, düşünceyi canlandırmasıdır.
+- [Müzikal](https://tr.wikipedia.org/wiki/M%C3%BCzikal) — Müzikal kendine özgü, yalın bir olay örgüsü olan, müzik, dans ve diyalogların olaylarla bütünleştiği duygusal ve eğlendirici sahne gösterisi, oyun ya da filmdir.
+- [Tiyatro](https://tr.wikipedia.org/wiki/Tiyatro) — Tiyatro, bir sahnede, seyirciler önünde oyuncuların sergilemesi amacıyla hazırlanmış gösterilerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%87in_operas%C4%B1) · CC BY-SA 4.0 — Görsel: https://www.flickr.com/photos/univers-finder/ · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Limestone_Rhyme_Shao_opera_5.jpg)*
 
@@ -81,7 +93,9 @@ Moğolcada erhi/erhiy (Eski Moğolcada erekey/herekey/hereg) başparmak anlamın
 
 **Maddenin ana başlıkları:** Tarih ve Sözkökü · Önemli Sanatçılar
 
-**Komşu kavramlar:** [Enstrüman](https://tr.wikipedia.org/wiki/Enstr%C3%BCman)
+**Komşu kavramlar:**
+
+- [Enstrüman](https://tr.wikipedia.org/wiki/Enstr%C3%BCman) — Çalgı, müzik aleti veya enstrüman, müzik yapmak için kullanılan aletlere verilen genel isimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Erhu) · CC BY-SA 4.0 — Görsel: Unknown authorUnknown author · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erhu_in_the_Mets.jpg)*
 
@@ -97,7 +111,13 @@ Guzheng, Japon koto, Kore gayageum ve ajaeng, Moğol yatga, Vietnamca đàn tran
 
 Guzheng, uzun tarihi boyunca birçok değişiklik geçirdi. Şimdiye kadar keşfedilen en eski örnek 13 tel içeriyordu ve muhtemelen Savaşan Devletler Çağı'na (MÖ 475–221) kadar uzanmaktaydı. Guzheng, Çin Hanedanı (MÖ 221-206) döneminde öne çıktı. Tang Hanedanı döneminde (MS 618–907) guzheng, Çin'de en çok çalınan enstrümanı olduğu tahmin edilmektedir. Guzheng, Çin'in bölgesine ve zaman dilimine bağlı olarak tüm Çin'de çeşitli farklı tekniklerle oynanır. Güzel bir tınıya, geniş bir yelpazeye, zengin performans becerilerine, güçlü ifade gücüne sahiptir ve tarih boyunca birçok Çinli tarafından derinden sevilmiştir.
 
-**Komşu kavramlar:** [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) · [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) · [Zither](https://tr.wikipedia.org/wiki/Zither) · [Paulownia](https://tr.wikipedia.org/wiki/Paulownia) · [Reçine](https://tr.wikipedia.org/wiki/Re%C3%A7ine)
+**Komşu kavramlar:**
+
+- [Çince](https://tr.wikipedia.org/wiki/%C3%87ince) — Çince (Çince (basitleştirilmiş): 汉语; Çince (geleneksel): 漢語; pinyin: Hànyǔ; diğer adları: 中文, 國文, 华文, 华语), Çin anakarası ve çevresinde yaşayan bir milyardan fazla kişi tarafından konuşulan Eski Çinceden türemiş…
+- [Pinyin](https://tr.wikipedia.org/wiki/Pinyin) — Pinyin ya da Hanyu Pinyin (Çince: 汉语拼音 b / 漢語拼音 g, romanize: Hànyǔ Pīnyīn), Standart Mandarin Çincesinin her biri ayrı bir ideogram olan Çin karakterlerinden Latin harflerine aktarılmasında kullanılan standart…
+- [Zither](https://tr.wikipedia.org/wiki/Zither) — Zither, bir telli çalgı sınıfıdır. Genellikle parmakla veya arşe ile çalınmakta olup dizelerinin sayısı birden elliye kadar değişmektedir.
+- [Paulownia](https://tr.wikipedia.org/wiki/Paulownia) — Pavlonya (Paulownia) bir bitki cinsidir. Çin kavağı olarak da bilinir.
+- [Reçine](https://tr.wikipedia.org/wiki/Re%C3%A7ine) — Reçine, katı ya da yarı akışkan, billurlaştırılması güç, suda çözünmeyen, organik çözücülerde çözünen, ısıtılınca yumuşayan ve eriyen madde.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Guzheng) · CC BY-SA 4.0 — Görsel: Toglenn · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guzheng_2020_by_Glenn_Francis.jpg)*
 

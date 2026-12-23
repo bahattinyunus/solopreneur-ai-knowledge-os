@@ -50,7 +50,13 @@ Mobil cihaz analizi, bir mobil cihazdan dijital delil veya verilerin geri kazan�
 
 **Maddenin ana başlıkları:** Delil incelemesi
 
-**Komşu kavramlar:** [Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim) · [Elektromanyetik](https://tr.wikipedia.org/wiki/Elektromanyetik) · [Ses](https://tr.wikipedia.org/wiki/Ses) · [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) · [Veri](https://tr.wikipedia.org/wiki/Veri)
+**Komşu kavramlar:**
+
+- [Bilişim](https://tr.wikipedia.org/wiki/Bili%C5%9Fim) — Bilişim, bilişim bilimi ya da bilgisayar bilimi, bilgi ve hesaplamanın kuramsal temellerini ve bunların bilgisayar sistemlerinde uygulanabilmeleri sağlayan pratik teknikleri araştıran bir yapısal bilim dalıdır.
+- [Elektromanyetik](https://tr.wikipedia.org/wiki/Elektromanyetik) — Elektromanyetizma, elektrikle yüklü parçacıklar arasındaki etkileşime neden olan fiziksel kuvvet'tir.
+- [Ses](https://tr.wikipedia.org/wiki/Ses) — Ses, canlıların işitme organları tarafından algılanabilen periyodik basınç değişimleridir.
+- [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) — Görüntü veya imge, bir şeyin görsel temsilidir.
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Adli_bili%C5%9Fim) · CC BY-SA 4.0 — Görsel: Privateinvestigatorgreensboro · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deleted_data_recovery.jpg)*
 
@@ -68,7 +74,13 @@ Sabit diskler dünya çapında resmî olarak inç birimiyle ölçülür (1 inç 
 
 **Maddenin ana başlıkları:** Yapı · Tarihçe · Özellikler · Aktarma Süresi ve Aktarma Hızı (seek time) · Dosya Atama Tablosu · Gelişmeler · Sorunlar
 
-**Komşu kavramlar:** [Veri](https://tr.wikipedia.org/wiki/Veri) · [Veri depolanması](https://tr.wikipedia.org/wiki/Veri_depolanmas%C4%B1) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) · [Veri aktarımı](https://tr.wikipedia.org/wiki/Veri_aktar%C4%B1m%C4%B1)
+**Komşu kavramlar:**
+
+- [Veri](https://tr.wikipedia.org/wiki/Veri) — Veri (İng. ve Lat. datum; ç. data), ham (işlenmemiş) gerçek enformasyon parçacığına verilen addır.
+- [Veri depolanması](https://tr.wikipedia.org/wiki/Veri_depolanmas%C4%B1) — Veri kayıt ortamı, verilerin üzerine kaydedilip saklandığı ortamların genel adı.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Yazılım](https://tr.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1m) — Yazılım, değişik ve çeşitli görevler yapma amaçlı tasarlanmış elektronik aygıtların birbirleriyle haberleşebilmesini ve uyumunu sağlayarak görevlerini ya da kullanılabilirliklerini geliştirmeye yarayan makine…
+- [Veri aktarımı](https://tr.wikipedia.org/wiki/Veri_aktar%C4%B1m%C4%B1) — Veri aktarımı ve veri iletimi, verilerin noktadan noktaya veya noktadan çok noktaya haberleşme kanalı üzerinden aktarılmasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sabit_disk_s%C3%BCr%C3%BCc%C3%BCs%C3%BC) · CC BY-SA 4.0 — Görsel: User5515 · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg)*
 
@@ -96,7 +108,13 @@ Any error condition reported by the storage device to the HWB device shall be re
 
 **Maddenin ana başlıkları:** Description · Uses
 
-**Komşu kavramlar:** [Hard disk controller](https://en.wikipedia.org/wiki/Hard_disk_controller) · [Dongle](https://en.wikipedia.org/wiki/Dongle) · [SCSI](https://en.wikipedia.org/wiki/SCSI) · [National Institute of Justice](https://en.wikipedia.org/wiki/National_Institute_of_Justice) · [Forensics](https://en.wikipedia.org/wiki/Forensics)
+**Komşu kavramlar:**
+
+- [Hard disk controller](https://en.wikipedia.org/wiki/Hard_disk_controller) — A disk controller is a controller circuit that enables a CPU to communicate with a hard disk, floppy disk or other kind of disk drive.
+- [Dongle](https://en.wikipedia.org/wiki/Dongle) — A dongle is a small piece of computer hardware that connects to a port on another device to provide it with additional functionality, or enable a pass-through to such a device that adds functionality.
+- [SCSI](https://en.wikipedia.org/wiki/SCSI) — Small Computer System Interface (SCSI, SKUZ-ee) is a set of standards for physically connecting and transferring data between computers and peripheral devices, best known for its use with storage devices such as hard…
+- [National Institute of Justice](https://en.wikipedia.org/wiki/National_Institute_of_Justice) — The National Institute of Justice (NIJ) is an affiliated institute of the Office of Justice Programs at the United States Department of Justice.
+- [Forensics](https://en.wikipedia.org/wiki/Forensics) — Forensic science, often known as criminalistics, is the application of science principles and methods to validate decision-making related to rules or law, generally criminal and civil law.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Forensic_disk_controller) · CC BY-SA 4.0 — Görsel: ErrantX · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portable_forensic_tableau.JPG)*
 
@@ -110,7 +128,12 @@ Bir hex düzenleyici [hex editör] (veya ikili dosya düzenleyici veya bayt düz
 
 **Maddenin ana başlıkları:** Ayrıntılar · Erken tarihçesi · Şablon sistemleri · Betik sistemleri · Eklenti sistemleri
 
-**Komşu kavramlar:** [Bilgisayar dosyası](https://tr.wikipedia.org/wiki/Bilgisayar_dosyas%C4%B1) · [Bilgisayar programı](https://tr.wikipedia.org/wiki/Bilgisayar_program%C4%B1) · [Hexadecimal](https://tr.wikipedia.org/wiki/Hexadecimal) · [Sabit disk](https://tr.wikipedia.org/wiki/Sabit_disk)
+**Komşu kavramlar:**
+
+- [Bilgisayar dosyası](https://tr.wikipedia.org/wiki/Bilgisayar_dosyas%C4%B1) — Bilgisayar dosyası, sanal ortamdaki verilerin disk üzerinde saklanması için oluşturulan belirli büyüklükteki veri yapısıdır.
+- [Bilgisayar programı](https://tr.wikipedia.org/wiki/Bilgisayar_program%C4%B1) — Bilgisayar programı, bilgisayara belirli bir işlemi ya da işlemleri gerçekleştirebilmesi için verilen komut ya da komutlar bütünüdür.
+- [Hexadecimal](https://tr.wikipedia.org/wiki/Hexadecimal) — Heksadesimal (İngilizce kısaltmasıyla hex), matematik ve bilişim alanlarında kullanılan 16 tabanlı sayı sistemidir.
+- [Sabit disk](https://tr.wikipedia.org/wiki/Sabit_disk) — Sabit disk sürücüsü ya da hard disk kısaca HDD veri depolanması amacı ile kullanılan manyetik kayıt ortamı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hex_edit%C3%B6r%C3%BC) · CC BY-SA 4.0 — Görsel: Authors of the Bless Hex Editor Screenshot by Watchduck · GPL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PNG-Gradient_hex.png)*
 

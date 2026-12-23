@@ -41,7 +41,13 @@ NASA tarafından çekilen tüm uydu görüntüleri NASA Earth Observatory taraf�
 
 **Maddenin ana başlıkları:** Tarihçe · Veri özellikleri · Görüntüleme uyduları
 
-**Komşu kavramlar:** [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) · [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Apple Haritalar](https://tr.wikipedia.org/wiki/Apple_Haritalar) · [Google Haritalar](https://tr.wikipedia.org/wiki/Google_Haritalar) · [V-2](https://tr.wikipedia.org/wiki/V-2)
+**Komşu kavramlar:**
+
+- [Görüntü](https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnt%C3%BC) — Görüntü veya imge, bir şeyin görsel temsilidir.
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Apple Haritalar](https://tr.wikipedia.org/wiki/Apple_Haritalar) — Apple Haritalar Apple Inc. tarafından geliştirilen bir web haritalama servisidir.
+- [Google Haritalar](https://tr.wikipedia.org/wiki/Google_Haritalar) — Google Haritalar (İngilizce: Google Maps), Google tarafından hizmete sunulmuş ve ücretsiz çevrimiçi haritalama servisidir.
+- [V-2](https://tr.wikipedia.org/wiki/V-2) — V-2 (Almanca: Vergeltungswaffe 2, anlam: "İntikam silahı", resmî adı: Aggregat 4, kısaca: A4), ilk uzun menzilli balistik füze ve uzaya ulaşan ilk insan yapımı araçlardan biridir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Uydu_g%C3%B6r%C3%BCnt%C3%BCleri) · CC BY-SA 4.0 — Görsel: U.S. Army · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:First_photo_from_space.jpg)*
 
@@ -69,7 +75,13 @@ internet geolocation, geolocating a device connected to the internet;
 
 **Maddenin ana başlıkları:** Geofencing · Background
 
-**Komşu kavramlar:** [Geographic position](https://en.wikipedia.org/wiki/Geographic_position) · [Latitude](https://en.wikipedia.org/wiki/Latitude) · [Longitude](https://en.wikipedia.org/wiki/Longitude) · [Map datum](https://en.wikipedia.org/wiki/Map_datum) · [Linear referencing](https://en.wikipedia.org/wiki/Linear_referencing)
+**Komşu kavramlar:**
+
+- [Geographic position](https://en.wikipedia.org/wiki/Geographic_position) — A geographic coordinate system (GCS) is a curvilinear coordinate system for measuring and communicating positions directly on Earth, as latitude and longitude.
+- [Latitude](https://en.wikipedia.org/wiki/Latitude) — In geodesy and cartography, latitude is a geographic coordinate that specifies the north-south position of a point on the surface of the Earth or another celestial body.
+- [Longitude](https://en.wikipedia.org/wiki/Longitude) — Longitude (, AU and UK also ) is a geographic coordinate that specifies the east-west position of a point on the surface of the Earth, or another celestial body.
+- [Map datum](https://en.wikipedia.org/wiki/Map_datum) — A geodetic datum or geodetic system (also: geodetic reference datum, geodetic reference system, or geodetic reference frame, or terrestrial reference frame) is a global datum reference or reference frame for…
+- [Linear referencing](https://en.wikipedia.org/wiki/Linear_referencing) — Linear referencing, also called linear reference system or linear referencing system (LRS), is a method of spatial referencing over linear or curvilinear elements, such as roads or rivers.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Geopositioning) · CC BY-SA 4.0 — Görsel: Éric Chassaing · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Geolocation.png)*
 
@@ -83,7 +95,9 @@ Web arama motoru veya internet arama motoru, web'de sistematik bir şekilde inte
 
 **Maddenin ana başlıkları:** Tarihi · Arama Motoru olarak Google · Arama Motoru Optimizasyonu (SEO) · İşlevleri ve Çalışması · Arama Motoru Mimarisi · Arama Motorları ve Dizinler · Arama Motorları Kullanımının Ülkelere Göre Dağılımı
 
-**Komşu kavramlar:** [World Wide Web](https://tr.wikipedia.org/wiki/World_Wide_Web)
+**Komşu kavramlar:**
+
+- [World Wide Web](https://tr.wikipedia.org/wiki/World_Wide_Web) — World Wide Web (Dünya Çapında Ağ; kısaca WWW veya Web), internet üzerinde yayınlanan birbirleriyle bağlantılı hiper-metin dokümanlarından oluşan bir bilgi sistemidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Arama_motoru) · CC BY-SA 4.0 — Görsel: Mplungjan · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Google_search_result_for_Magic_Flute_opera.png)*
 

@@ -43,7 +43,13 @@ flowchart LR
 
 **Maddenin ana başlıkları:** Özel eğitim öğrencisi · Eğitim Programı
 
-**Komşu kavramlar:** [Öğrenme güçlüğü](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme_g%C3%BC%C3%A7l%C3%BC%C4%9F%C3%BC) · [Bireyselleştirilmiş eğitim programı](https://tr.wikipedia.org/wiki/Bireyselle%C5%9Ftirilmi%C5%9F_e%C4%9Fitim_program%C4%B1) · [Dil ve konuşma patolojisi](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) · [Engellilik](https://tr.wikipedia.org/wiki/Engellilik) · [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi)
+**Komşu kavramlar:**
+
+- [Öğrenme güçlüğü](https://tr.wikipedia.org/wiki/%C3%96%C4%9Frenme_g%C3%BC%C3%A7l%C3%BC%C4%9F%C3%BC) — Öğrenme güçlüğü, öğrenme bozukluğu veya özel öğrenme güçlüğü, okuma, yazma, dinleme, konuşma, ilişkilendirme veya matematik alanlarından birinde veya daha fazlasında ortaya çıkan öğrenme problemlerine verilen nörolojik…
+- [Bireyselleştirilmiş eğitim programı](https://tr.wikipedia.org/wiki/Bireyselle%C5%9Ftirilmi%C5%9F_e%C4%9Fitim_program%C4%B1) — Bireyselleştirilmiş Eğitim Programı (BEP), Özel eğitime gereksinim duyan bireylerin değerlendirme sonuçları esas alınarak; gelişim özellikleri, eğitim ihtiyaçları ve performansları doğrultusunda hedeflenen amaçlara…
+- [Dil ve konuşma patolojisi](https://tr.wikipedia.org/wiki/Dil_ve_konu%C5%9Fma_patolojisi) — Konuşma dili patolojisi veya logopedi, odyoloji, optometri, ergoterapi, rehabilitasyon psikolojisi, fiziksel tıp ve rehabilitasyon, davranışçılık ve diğerleri ile beraber "profesyonel sağlık mesleği"'dir.
+- [Engellilik](https://tr.wikipedia.org/wiki/Engellilik) — Engelli, yaralanma ya da fiziksel veya zihinsel bir rahatsızlık nedeniyle bazı hareketleri, duyuları veya işlevleri kısıtlanan kişidir.
+- [Ergoterapi](https://tr.wikipedia.org/wiki/Ergoterapi) — Ergoterapi veya Türkiye'de yaygın adıyla iş ve uğraşı terapisi, kişilerin günlük yaşamlarında bağımsız olmalarını sağlamak, yaşamlarını anlamlı kılmak ve yaşam kalitesini yükseltme üzerine geliştirilmiş bir bilimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C3%96zel_e%C4%9Fitim) · CC BY-SA 4.0 — Görsel: Horacio Cambeiro · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Docente_y_alumno_de_la_Escuela_Especial_36_de_Capiov%C3%AD,_Provincia_de_Misiones,_Argentina.jpg)*
 
@@ -65,7 +71,12 @@ Braille sistemi aslında Charles Barbier'nin Napolyon'un talebi doğrultusunda, 
 
 **Maddenin ana başlıkları:** Braille alfabesi · Harfler ve sayılar · Diğer imler · Türk Braille alfabesi · Latin alfabesinde olmayan harfler · Latin alfabesi kullanmayan diller · Braille'den önce · Braille Günü
 
-**Komşu kavramlar:** [L](https://tr.wikipedia.org/wiki/L) · [Louis Braille](https://tr.wikipedia.org/wiki/Louis_Braille) · [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) · [C](https://tr.wikipedia.org/wiki/C)
+**Komşu kavramlar:**
+
+- [L](https://tr.wikipedia.org/wiki/L) — Ll, Türk alfabesinin 15. harfi olup harfin kullanım sıklığı %5,75'tir.
+- [Louis Braille](https://tr.wikipedia.org/wiki/Louis_Braille) — Louis Braille (/breɪl/ brayl; 4 Ocak 1809 – 6 Ocak 1852), Fransız eğitimci ve görme engelli insanlar tarafından kullanılmak üzere kendi adıyla anılan Braille okuma ve yazma sisteminin mucididir.
+- [Dikdörtgen](https://tr.wikipedia.org/wiki/Dikd%C3%B6rtgen) — Dikdörtgen, karşılıklı kenarları birbirine eşit, dik ve paralel olan dörtgene denir.
+- [C](https://tr.wikipedia.org/wiki/C) — C, c, ISO temel Latin alfabesi ve Türk alfabesinin üçüncü harfidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Braille_alfabesi) · CC BY-SA 4.0 — Görsel: Stefan Malmesjö · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg)*
 
@@ -85,7 +96,9 @@ Dünyada kaç tane işaret dili olduğu bilinmemektedir. Genelde her ülkenin ke
 
 **Maddenin ana başlıkları:** Tarihçe · Dilbilim · Toplum · İşaret diline benzeyen iletişim sistemleri
 
-**Komşu kavramlar:** [Dil](https://tr.wikipedia.org/wiki/Dil)
+**Komşu kavramlar:**
+
+- [Dil](https://tr.wikipedia.org/wiki/Dil) — Dil veya lisan, insanlar arasında anlaşmayı ve iletişimi sağlayan doğal bir araç, kendisine özgü kuralları olan ve ancak bu kurallar içerisinde gelişen canlı bir varlık, çok boyutlu kavramlar bütünü; temeli tarihin…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/%C4%B0%C5%9Faret_dili) · CC BY-SA 4.0 — Görsel: Atleett · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%C3%B6gm%C3%A4ssa_teckenspr%C3%A5k,_Sankt_Jakobs_kyrka,_Stockholm_2026_4.jpg)*
 
@@ -103,7 +116,13 @@ Bütünleştirme yöntemi, geçmişte çocukların yeterince bütünleşmeyeceğ
 
 **Maddenin ana başlıkları:** Tam kapsayıcı okullar ve genel veya özel eğitim politikaları · Öğrencilerin sınıflandırılması ve eğitim uygulamaları
 
-**Komşu kavramlar:** [Özel eğitim](https://tr.wikipedia.org/wiki/%C3%96zel_e%C4%9Fitim) · [Bireyselleştirilmiş eğitim programı](https://tr.wikipedia.org/wiki/Bireyselle%C5%9Ftirilmi%C5%9F_e%C4%9Fitim_program%C4%B1) · [Empati](https://tr.wikipedia.org/wiki/Empati) · [Özel gereksinimler](https://tr.wikipedia.org/wiki/%C3%96zel_gereksinimler) · [Birleşmiş Milletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler)
+**Komşu kavramlar:**
+
+- [Özel eğitim](https://tr.wikipedia.org/wiki/%C3%96zel_e%C4%9Fitim) — Özel eğitim, öğrencilerin bireysel farklılıklarına; akademik, sosyal, günlük yaşam ve benzeri yetersizliklerine hitap eden geliştirilmiş ve bireyselleştirilmiş eğitim anlayışıdır.
+- [Bireyselleştirilmiş eğitim programı](https://tr.wikipedia.org/wiki/Bireyselle%C5%9Ftirilmi%C5%9F_e%C4%9Fitim_program%C4%B1) — Bireyselleştirilmiş Eğitim Programı (BEP), Özel eğitime gereksinim duyan bireylerin değerlendirme sonuçları esas alınarak; gelişim özellikleri, eğitim ihtiyaçları ve performansları doğrultusunda hedeflenen amaçlara…
+- [Empati](https://tr.wikipedia.org/wiki/Empati) — Empati, eşduyum ya da duygudaşlık, bir başkasının duygularını, içinde bulunduğu durum ya da davranışlarındaki motivasyonu anlamak ve içselleştirmek demektir.
+- [Özel gereksinimler](https://tr.wikipedia.org/wiki/%C3%96zel_gereksinimler) — Özel gereksinim, Özel gereksinime ihtiyaç duyan bireylerin^ günlük yaşamsal, sosyal, psikolojik eğitsel ve benzeri tüm gereksinimlerini belirtmek için kullanılan bir ifadedir.
+- [Birleşmiş Milletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler) — Birleşmiş Milletler (İngilizce: United Nations), resmî kısaltmasıyla BM (İngilizce: UN), 26 Haziran 1945 tarihinde Birleşmiş Milletler Antlaşması'nın imzalanmasıyla kurulan, uluslararası barış ve güvenliği korumak,…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/B%C3%BCt%C3%BCnle%C5%9Ftirme_%28e%C4%9Fitim%29) · CC BY-SA 4.0 — Görsel: International Citizen Service · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Students_in_Ghana_in_a_parade_for_inclusive_education.jpg)*
 

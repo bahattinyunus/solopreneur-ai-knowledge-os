@@ -46,7 +46,13 @@ Aslında altın, kobalt, demir, manganez, molibden, nikel, osmiyum, paladyum, pl
 
 **Maddenin ana başlıkları:** Amaç · Ekonomik analizler · Asteroit seçimi
 
-**Komşu kavramlar:** [Asteroit](https://tr.wikipedia.org/wiki/Asteroit) · [Hammadde](https://tr.wikipedia.org/wiki/Hammadde) · [Titanyum](https://tr.wikipedia.org/wiki/Titanyum) · [Uzay araştırmaları](https://tr.wikipedia.org/wiki/Uzay_ara%C5%9Ft%C4%B1rmalar%C4%B1) · [433 Eros](https://tr.wikipedia.org/wiki/433_Eros)
+**Komşu kavramlar:**
+
+- [Asteroit](https://tr.wikipedia.org/wiki/Asteroit) — Asteroit, (Grekçe: ἀστεροειδής, romanize: asteroeidḗs:), iç Güneş Sistemi'nde ya da Jüpiter ile aynı yörüngede (Truva asteroitleri) Güneş etrafında dolanan bir küçük Güneş Sistemi cismidir.
+- [Hammadde](https://tr.wikipedia.org/wiki/Hammadde) — Hammadde, endüstride bir ürün ya da yapının elde edilmesinde kullanılan gerekli bileşenlerin işlenip elde edilmesinden önceki durumudur.
+- [Titanyum](https://tr.wikipedia.org/wiki/Titanyum) — Titanyum sembolü Ti olan 22 atom numaralı kimyasal elementtir.
+- [Uzay araştırmaları](https://tr.wikipedia.org/wiki/Uzay_ara%C5%9Ft%C4%B1rmalar%C4%B1) — Uzay araştırmaları, uzay teknolojisi kullanılarak uzayın keşfi ve incelenmesidir.
+- [433 Eros](https://tr.wikipedia.org/wiki/433_Eros) — Eros (küçük gezegen belirtmesi: (433) Eros), geçici belirtmesi 1898 DQ, Amor grubunun silikatlardan oluşmuş bir asteroitidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Asteroit_madencili%C4%9Fi) · CC BY-SA 4.0 — Görsel: Pablo Carlos Budassi · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Inner_solar_system_objects_top_view_for_wiki.png)*
 
@@ -64,7 +70,13 @@ Asteroit, Alman gök bilimci C.G. Witt tarafından 13 Ağustos 1898'de Berlin G�
 
 Asteroitin değişik yapısı, NEAR Shoemaker uzay aracından alınmış ve çift görüntüden üç boyutlu bir görüntü elde etmek için işlemden geçirilmiş birleşik görüntüde iyice vurgulanmıştır. NEAR'ın 3D görüntüleri chiaroscuro tekniği eşliğinde, asteroitin yer şekilleri ve yapısı hakkında önemli ölçümler yapabilmemizi ve güneş sisteminin bir şehir büyüklüğündeki bu parçasının kökeni hakkında ipuçları elde etmemizi sağladı. Near Shoemaker uzay aracı, Eros'un yörüngesinde bir yıl geçirdikten sonra, 12 Şubat 2001 tarihinde asteroitin yüzeyine inmiştir.
 
-**Komşu kavramlar:** [Eros](https://tr.wikipedia.org/wiki/Eros) · [Küçük gezegen](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_gezegen) · [Asteroit](https://tr.wikipedia.org/wiki/Asteroit) · [Dünya'ya yakın cisim](https://tr.wikipedia.org/wiki/D%C3%BCnya%27ya_yak%C4%B1n_cisim) · [Uzay sondası](https://tr.wikipedia.org/wiki/Uzay_sondas%C4%B1)
+**Komşu kavramlar:**
+
+- [Eros](https://tr.wikipedia.org/wiki/Eros) — Eros (Grekçe: Ἔρως, Yunanca: Έρως), Yunan mitolojisinde aşk, seks ve şehvet tanrısıdır.
+- [Küçük gezegen](https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_gezegen) — Uluslararası Astronomi Birliği'ne (IAU) göre küçük gezegen, Güneş'in etrafında doğrudan yörüngede dönen ve ne gezegen ne de kuyruklu yıldız olarak sınıflandırılmayan bir gök cismidir.
+- [Asteroit](https://tr.wikipedia.org/wiki/Asteroit) — Asteroit, (Grekçe: ἀστεροειδής, romanize: asteroeidḗs:), iç Güneş Sistemi'nde ya da Jüpiter ile aynı yörüngede (Truva asteroitleri) Güneş etrafında dolanan bir küçük Güneş Sistemi cismidir.
+- [Dünya'ya yakın cisim](https://tr.wikipedia.org/wiki/D%C3%BCnya%27ya_yak%C4%B1n_cisim) — Dünya'ya Yakın Cisimler (DYC, İng. Near-Earth Objects ya da NEOs), yörüngeleri günberi noktasında Dünya'ya 1,3 Astronomik Birim (AB) mesafeden daha yakın olup Dünya'nın çok yakınına gelen gök cisimleridirler.
+- [Uzay sondası](https://tr.wikipedia.org/wiki/Uzay_sondas%C4%B1) — Mürettebatsız uzay aracı veya robotik uzay aracı, içerisinde insan bulunmayan uzay araçlarıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/433_Eros) · CC BY-SA 4.0 — Görsel: NASA/JPL/JHUAPL (color version published at Planetary Society) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eros_-_PIA02923_(color).jpg)*
 
@@ -82,7 +94,11 @@ Resource mapping and sample-return missions have enhanced the understanding of t
 
 **Maddenin ana başlıkları:** Overview · Resources · Mining
 
-**Komşu kavramlar:** [Moon](https://en.wikipedia.org/wiki/Moon) · [Natural resources](https://en.wikipedia.org/wiki/Natural_resources) · [Mineral](https://en.wikipedia.org/wiki/Mineral)
+**Komşu kavramlar:**
+
+- [Moon](https://en.wikipedia.org/wiki/Moon) — The Moon is the only natural satellite of Earth.
+- [Natural resources](https://en.wikipedia.org/wiki/Natural_resources) — Natural resources are resources that are drawn from nature and used with few modifications.
+- [Mineral](https://en.wikipedia.org/wiki/Mineral) — In geology and mineralogy, a mineral or mineral species is, broadly speaking, a solid substance with a fairly well-defined chemical composition and a specific crystal structure that occurs naturally in pure form.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Lunar_resources) · CC BY-SA 4.0 — Görsel: NASA/JPL · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moon_Crescent_-_False_Color_Mosaic.jpg)*
 
@@ -98,7 +114,13 @@ OSIRIS-REx 8 Eylül 2016'da fırlatıldı, 22 Eylül 2017'de Dünya'nın yanınd
 
 101955 Bennu, Güneş Sisteminin doğumundan itibaren bir "zaman kapsülü" olduğu için çalışmanın hedefi olarak seçildi. Bennu'nun çok koyu bir yüzeyi vardır ve karbonlu C tipi asteroitlerin bir alt türü olan B tipi bir asteroit olarak sınıflandırılır. Bu tür asteroitler, oluşum zamanlarından itibaren çok az jeolojik değişikliğe uğramış oldukları için "ilkel" kabul edilirler.
 
-**Komşu kavramlar:** [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) · [Asteroit](https://tr.wikipedia.org/wiki/Asteroit) · [101955 Bennu](https://tr.wikipedia.org/wiki/101955_Bennu) · [NASA](https://tr.wikipedia.org/wiki/NASA) · [Örnek getirme görevi](https://tr.wikipedia.org/wiki/%C3%96rnek_getirme_g%C3%B6revi)
+**Komşu kavramlar:**
+
+- [Dünya](https://tr.wikipedia.org/wiki/D%C3%BCnya) — Dünya, Güneş Sistemi'nde Güneş'e en yakın üçüncü gezegen olup şu an için üzerinde yaşam ve sıvı su barındırdığı kesin olarak bilinen tek astronomik cisimdir.
+- [Asteroit](https://tr.wikipedia.org/wiki/Asteroit) — Asteroit, (Grekçe: ἀστεροειδής, romanize: asteroeidḗs:), iç Güneş Sistemi'nde ya da Jüpiter ile aynı yörüngede (Truva asteroitleri) Güneş etrafında dolanan bir küçük Güneş Sistemi cismidir.
+- [101955 Bennu](https://tr.wikipedia.org/wiki/101955_Bennu) — 101955 Bennu, (geçici tanımı 1999 RQ36), 11 Eylül 1999'da LINEAR Projesi tarafından keşfedilen Apollo grubundaki karbon içerikli bir asteroittir.
+- [NASA](https://tr.wikipedia.org/wiki/NASA) — NASA (İngilizce: National Aeronautics and Space Administration, Türkçe: Ulusal Havacılık ve Uzay Dairesi), Amerika Birleşik Devletleri'nin uzay programı çalışmalarından sorumlu olan kurumdur.
+- [Örnek getirme görevi](https://tr.wikipedia.org/wiki/%C3%96rnek_getirme_g%C3%B6revi) — Örnek getirme görevi, dünya dışındaki bir yerden örnekler toplayıp analiz için Dünya'ya getiren bir uzay aracı görevidir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/OSIRIS-REx) · CC BY-SA 4.0 — Görsel: National Aeronautics and Space Administration (NASA) / Goddard Space… · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSIRIS-REx_spacecraft_model.png)*
 

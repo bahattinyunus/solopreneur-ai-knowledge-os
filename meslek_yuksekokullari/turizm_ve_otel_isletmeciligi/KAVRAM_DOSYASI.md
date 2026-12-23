@@ -46,7 +46,13 @@ Otellerde konukların odalarını tanıyabilmeleri için oda numaraları kullan�
 
 **Maddenin ana başlıkları:** Etimoloji · Geçmiş · Otel  yönetimi · Türleri
 
-**Komşu kavramlar:** [Konaklama](https://tr.wikipedia.org/wiki/Konaklama) · [Buzdolabı](https://tr.wikipedia.org/wiki/Buzdolab%C4%B1) · [Banyo](https://tr.wikipedia.org/wiki/Banyo) · [Spor salonu](https://tr.wikipedia.org/wiki/Spor_salonu) · [Spa](https://tr.wikipedia.org/wiki/Spa)
+**Komşu kavramlar:**
+
+- [Konaklama](https://tr.wikipedia.org/wiki/Konaklama) — Konaklama, genellikle yaşam alanını kiralayarak veya bazen başka bir düzenleme yoluyla kısa süreli bir konutun kullanımını ifade eder.
+- [Buzdolabı](https://tr.wikipedia.org/wiki/Buzdolab%C4%B1) — Buzdolabı veya dondurucu; yaygın olarak buhar sıkıştırma çevrimine göre çalışan, gıdaların soğuk tutularak uzun zaman muhafaza edilmesini sağlayan beyaz eşya, dondurma ve soğutma makinesidir.
+- [Banyo](https://tr.wikipedia.org/wiki/Banyo) — Banyo, insanların başta beden temizliği olmak üzere ağız ve diş bakımı, tıraş ile boşaltım gibi işlemlerini gerçekleştirdiği oda.
+- [Spor salonu](https://tr.wikipedia.org/wiki/Spor_salonu) — Spor salonu beden eğitimi, jimnastik, atletizm ve jimnastik servisleri yapmak için kapalı bir mekandır.
+- [Spa](https://tr.wikipedia.org/wiki/Spa) — Spa, mineral açısından zengin kaynak suyunun (bazen deniz suyunun) kullanıldığı, tedavi edici banyoların yapıldığı tesislerdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Otel) · CC BY-SA 4.0 — Görsel: Terragio67 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg)*
 
@@ -62,7 +68,13 @@ Otele gelen her müşteriyi güler yüzle karşılayarak kendisine otel hakkınd
 
 Resepsiyon memuru ofis veya idari destek pozisyonu alan bir çalışandır. Çalışmalar genellikle bir kuruluş veya işletmenin lobisi veya ön büro masası gibi bir bekleme alanında gerçekleştirilir. Unvan resepsiyon görevlisi, herhangi bir ziyaretçiyi, hastayı veya müşteriyi almak veya karşılamak ve telefon görüşmelerine cevap vermek için bir kuruluş tarafından istihdam edilen kişiye atfedilir.
 
-**Komşu kavramlar:** [Resepsiyon](https://tr.wikipedia.org/wiki/Resepsiyon) · [Ofis](https://tr.wikipedia.org/wiki/Ofis) · [Konaklama](https://tr.wikipedia.org/wiki/Konaklama) · [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri) · [Ön ofis](https://tr.wikipedia.org/wiki/%C3%96n_ofis)
+**Komşu kavramlar:**
+
+- [Resepsiyon](https://tr.wikipedia.org/wiki/Resepsiyon) — Resepsiyon, isim, sanat, deneyim, bilgi, insanlar, ürünler veya araçlar almanın bir şeklidir.
+- [Ofis](https://tr.wikipedia.org/wiki/Ofis) — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır.
+- [Konaklama](https://tr.wikipedia.org/wiki/Konaklama) — Konaklama, genellikle yaşam alanını kiralayarak veya bazen başka bir düzenleme yoluyla kısa süreli bir konutun kullanımını ifade eder.
+- [Müşteri](https://tr.wikipedia.org/wiki/M%C3%BC%C5%9Fteri) — Müşteri, satış, tecim ve ticaret'de sunulan bir ürün ya da hizmetin tüketicisidir.
+- [Ön ofis](https://tr.wikipedia.org/wiki/%C3%96n_ofis) — Ön ofis, arka ofis ile beraber bir şirketin parçasıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Resepsiyon_memuru) · CC BY-SA 4.0 — Görsel: Evan Bench from paris, france · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Receptionists.jpg)*
 
@@ -82,7 +94,13 @@ Turistlerin barınmaları, eğlenip dinlenmeleri için yapılan oteller, motelle
 
 **Maddenin ana başlıkları:** Turizm türleri
 
-**Komşu kavramlar:** [Ekonomik](https://tr.wikipedia.org/wiki/Ekonomik) · [Toplumsal](https://tr.wikipedia.org/wiki/Toplumsal) · [İngilizler](https://tr.wikipedia.org/wiki/%C4%B0ngilizler) · [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) · [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1)
+**Komşu kavramlar:**
+
+- [Ekonomik](https://tr.wikipedia.org/wiki/Ekonomik) — Ekonomi veya İktisat, üretim, ticaret, dağıtım ve tüketim, ithalat ve ihracattan oluşan insan etkinliğidir.
+- [Toplumsal](https://tr.wikipedia.org/wiki/Toplumsal) — Sosyoloji veya toplum bilimi, toplum ve insanın etkileşimi üzerinde çalışan bir bilim dalıdır.
+- [İngilizler](https://tr.wikipedia.org/wiki/%C4%B0ngilizler) — İngilizler (İngilizce: English people), İngilizce dilini konuşan ve ortak tarih ve kültürü paylaşan bir topluluk olarak İngiltere'de ortaya çıkmış etnik grup ve millettir.
+- [Avrupa](https://tr.wikipedia.org/wiki/Avrupa) — Avrupa, kuzeyde Arktik Okyanusu, batıda Atlantik Okyanusu, güneyde Akdeniz ve doğuda Asya ile çevrili bir kıtadır.
+- [II. Dünya Savaşı](https://tr.wikipedia.org/wiki/II._D%C3%BCnya_Sava%C5%9F%C4%B1) — II. Dünya Savaşı, 1939'dan 1945'e kadar süren küresel savaştır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Turizm) · CC BY-SA 4.0 — Görsel: Terabass · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg)*
 
@@ -96,7 +114,13 @@ Kat hizmetleri bölümü, konaklama işletmelerindeki kat hizmetleri (İngilizce
 
 Temizleme, yemek pişirme, rutin bakım, alışveriş, fatura ödeme, ev, gemi, hastane veya fabrikada da bulunuyor. Bu, yalnızca temizlik yönüne odaklanan bir temizlikçiden daha geniş bir roldür. Terim ayrıca bu tür bir kullanım için tahsis edilen parayı ifade etmek için de kullanılır. Ek olarak, bilgisayar depolama sistemlerinin bakımının yanı sıra ofis veya kuruluşa da atıfta bulunabilir.
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Departman](https://tr.wikipedia.org/wiki/Departman) · [Otel](https://tr.wikipedia.org/wiki/Otel) · [Temizlikçi](https://tr.wikipedia.org/wiki/Temizlik%C3%A7i) · [Ofis](https://tr.wikipedia.org/wiki/Ofis)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Departman](https://tr.wikipedia.org/wiki/Departman) — Departman (Fransızca: département; İspanyolca: departamento), Fransızca ve İspanyolca konuşan bazı ülkelerdeki idari yapıların her biridir.
+- [Otel](https://tr.wikipedia.org/wiki/Otel) — Otel, kısa süreli konaklama için ücret karşılığında hizmet veren bir tesistir.
+- [Temizlikçi](https://tr.wikipedia.org/wiki/Temizlik%C3%A7i) — Temizlikçi, temizlik işleri yapan bir tür kamu veya ev işçisidir.
+- [Ofis](https://tr.wikipedia.org/wiki/Ofis) — Ofis veya büro, bir işletmeyi veya bir hizmeti yönetmek üzere organizasyonel faaliyetlerin yapıldığı iş yeri alanıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kat_hizmetleri) · CC BY-SA 4.0 — Görsel: Lewis, George P. (Photographer) · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg)*
 

@@ -38,7 +38,10 @@ flowchart LR
 
 Kamu güvenliği, vatandaşların, örgütlerin ve kurumların refahını tehditlere karşı korunmasını sağlayan bir hükûmet işlevidir. Kamu güvenliğini sağlayan başlıca kurumlar arasında polis, itfaiye ve acil servis bulunmaktadır.
 
-**Komşu kavramlar:** [Polis](https://tr.wikipedia.org/wiki/Polis) · [Acil servis](https://tr.wikipedia.org/wiki/Acil_servis)
+**Komşu kavramlar:**
+
+- [Polis](https://tr.wikipedia.org/wiki/Polis) — Polis, halkın emniyetini sağlamak, ülkenin ve milletin bölünmez bütünlüğüne, Anayasal düzenine ve genel güvenliğine dair önleyici ve koruyucu tedbirler almak üzere görev yapan kamusal hizmet birimi.
+- [Acil servis](https://tr.wikipedia.org/wiki/Acil_servis) — Acil servis, hastaneye acil durumlara başvurulması gereken hallerde müdahale etmekle ile görevli özelleşmiş birimdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kamu_g%C3%BCvenli%C4%9Fi) · CC BY-SA 4.0 — Görsel: Ex13 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Republican_Guard_%C3%89lys%C3%A9e_Palace_1.JPG)*
 
@@ -68,7 +71,12 @@ Bir CCTV sistemi CCTV kameralar, lensler, dijital kayıt cihazı ve monitörlerd
 
 **Maddenin ana başlıkları:** Tarihçe · Kullanım alanları
 
-**Komşu kavramlar:** [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Kamera](https://tr.wikipedia.org/wiki/Kamera) · [Dijital Kayıt Cihazı](https://tr.wikipedia.org/wiki/Dijital_Kay%C4%B1t_Cihaz%C4%B1)
+**Komşu kavramlar:**
+
+- [Televizyon](https://tr.wikipedia.org/wiki/Televizyon) — Televizyon veya kısaca TV, bir vericiden elektromanyetik dalga hâlinde yayımlanan görüntü ve seslerin, ekranlı ve hoparlörlü elektronik alıcılar sayesinde yeniden görüntü ve sese çevrilmesini sağlayan haberleşme…
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Kamera](https://tr.wikipedia.org/wiki/Kamera) — Kamera video veya film olarak gösterilmek üzere hareketli görüntü yakalayan optik bir araçtır.
+- [Dijital Kayıt Cihazı](https://tr.wikipedia.org/wiki/Dijital_Kay%C4%B1t_Cihaz%C4%B1) — Dijital Kayıt Cihazı, DVR (digital video recorder) olarak da bilinen, analog video sinyallerini önce sayısala dönüştüren ve sabit disk (HDD) içerisinde depolayan bir tür kayıt cihazı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kapal%C4%B1_devre_televizyon) · CC BY-SA 4.0 — Görsel: Hustvedt · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg)*
 
@@ -84,7 +92,13 @@ Crowd control is a public security practice in which large crowds are managed in
 
 **Maddenin ana başlıkları:** Equipment · History
 
-**Komşu kavramlar:** [Crowd](https://en.wikipedia.org/wiki/Crowd) · [Public security](https://en.wikipedia.org/wiki/Public_security) · [Crowd crush](https://en.wikipedia.org/wiki/Crowd_crush) · [Affray](https://en.wikipedia.org/wiki/Affray) · [Street fair](https://en.wikipedia.org/wiki/Street_fair)
+**Komşu kavramlar:**
+
+- [Crowd](https://en.wikipedia.org/wiki/Crowd) — A crowd is a group of people that have gathered for a common purpose or intent.
+- [Public security](https://en.wikipedia.org/wiki/Public_security) — Public security or public safety is the prevention of and protection from events that could endanger the safety and security of the public through significant injury or property damage.
+- [Crowd crush](https://en.wikipedia.org/wiki/Crowd_crush) — Crowd collapses and crowd crushes are catastrophic incidents that occur when a body of people becomes dangerously overcrowded.
+- [Affray](https://en.wikipedia.org/wiki/Affray) — In many legal jurisdictions related to English common law, affray is a public order offence consisting of the fighting of one or more persons in a public place to the terror (in French: à l'effroi) of ordinary people.
+- [Street fair](https://en.wikipedia.org/wiki/Street_fair) — A street fair celebrates the character of a neighborhood.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Crowd_control) · CC BY-SA 4.0 — Görsel: Katie Chan · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:London_Marathon_2014_-_First_aiders_(03).jpg)*
 

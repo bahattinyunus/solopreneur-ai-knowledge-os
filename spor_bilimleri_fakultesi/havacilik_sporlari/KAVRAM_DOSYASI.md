@@ -51,7 +51,13 @@ Yamaç paraşütü genellikle tehlikeli bir spor olarak bilinse de, kurallarına
 
 **Maddenin ana başlıkları:** Ekipman · Resimler
 
-**Komşu kavramlar:** [Paraşüt](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCt) · [Hava](https://tr.wikipedia.org/wiki/Hava) · [Spor](https://tr.wikipedia.org/wiki/Spor) · [Tepe](https://tr.wikipedia.org/wiki/Tepe) · [Bulut](https://tr.wikipedia.org/wiki/Bulut)
+**Komşu kavramlar:**
+
+- [Paraşüt](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCt) — Paraşüt, bir nesnenin atmosfere açık bir ortamda havanın kaldırma kuvvetinden yararlanarak yavaşça inmesini sağlayan gereçtir.
+- [Hava](https://tr.wikipedia.org/wiki/Hava) — Dünya atmosferi, Dünya'nın kütleçekimi ile gezegenin çevresini sarmalayan gaz tabakası.
+- [Spor](https://tr.wikipedia.org/wiki/Spor) — Spor, önceden belirlenmiş kurallara göre bireysel veya takım halinde yapılan, genellikle rekabete dayalı yarışma ve kişisel eğlence veya mükemmelliğe ulaşmak için yapılan fiziksel veya zihinsel aktivite.
+- [Tepe](https://tr.wikipedia.org/wiki/Tepe) — Tepe bir yeryüzü şeklidir. Zirvesi vardır ve tek başına ya da birkaç küçük yükselti ile bir arada bulunabilir.
+- [Bulut](https://tr.wikipedia.org/wiki/Bulut) — Bulut, serbest bir hava kütlesinde toplanmış, gözle görülebilir su damlacıkları, buz kristalleri veya her ikisinin karışımından oluşan yapıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Yama%C3%A7_para%C5%9F%C3%BCt%C3%BC) · CC BY-SA 4.0 — Görsel: Nevit Dilmen (talk) · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paragliding_1350361.jpg)*
 
@@ -73,7 +79,13 @@ Techniques to maximize a glider's speed around the day's task in a competition h
 
 **Maddenin ana başlıkları:** History · Soaring · Launch methods · Cross-country · Aerobatic competitions · Hazards · Training and regulation · Challenges for the gliding movement
 
-**Komşu kavramlar:** [Ridge Lift](https://en.wikipedia.org/wiki/Ridge_Lift) · [Thermal](https://en.wikipedia.org/wiki/Thermal) · [Lee waves](https://en.wikipedia.org/wiki/Lee_waves) · [Gliding competitions](https://en.wikipedia.org/wiki/Gliding_competitions) · [World Gliding Championships](https://en.wikipedia.org/wiki/World_Gliding_Championships)
+**Komşu kavramlar:**
+
+- [Ridge Lift](https://en.wikipedia.org/wiki/Ridge_Lift) — Ridge lift (or slope lift) is created when a wind strikes an obstacle, usually a mountain ridge or cliff, that is large and steep enough to deflect the wind upward.
+- [Thermal](https://en.wikipedia.org/wiki/Thermal) — A thermal column (or thermal) is a rising mass of buoyant air, a convective current in the atmosphere, that transfers heat energy vertically.
+- [Lee waves](https://en.wikipedia.org/wiki/Lee_waves) — In meteorology, lee waves are atmospheric stationary waves.
+- [Gliding competitions](https://en.wikipedia.org/wiki/Gliding_competitions) — Some of the pilots in the sport of gliding take part in gliding competitions.
+- [World Gliding Championships](https://en.wikipedia.org/wiki/World_Gliding_Championships) — The World Gliding Championships (WGC) is a gliding competition held roughly every two years by the FAI Gliding Commission.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Gliding) · CC BY-SA 4.0 — Görsel: Sandy Hawkyard · GFDL · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glider_finishing.jpg)*
 
@@ -91,7 +103,9 @@ Paraşütçüler, serbest düşüş sırasında bir araya gelebilir ve eşli ça
 
 **Maddenin ana başlıkları:** Yapılışı · Çeşitleri · Paraşütle atlama organizasyonları
 
-**Komşu kavramlar:** [Paraşüt](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCt)
+**Komşu kavramlar:**
+
+- [Paraşüt](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCt) — Paraşüt, bir nesnenin atmosfere açık bir ortamda havanın kaldırma kuvvetinden yararlanarak yavaşça inmesini sağlayan gereçtir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Para%C5%9F%C3%BCtle_atlama) · CC BY-SA 4.0 — Görsel: SkydivePhoto · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parachute_Descent.jpg)*
 
@@ -109,7 +123,11 @@ Hot air ballooning has been recognized by Fédération Aéronautique Internation
 
 **Maddenin ana başlıkları:** History · Flight techniques · Events · Ballooning in the world
 
-**Komşu kavramlar:** [Hot air balloon](https://en.wikipedia.org/wiki/Hot_air_balloon) · [Fédération Aéronautique Internationale](https://en.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_A%C3%A9ronautique_Internationale) · [National Transportation Safety Board](https://en.wikipedia.org/wiki/National_Transportation_Safety_Board)
+**Komşu kavramlar:**
+
+- [Hot air balloon](https://en.wikipedia.org/wiki/Hot_air_balloon) — A hot air balloon is a lighter-than-air aircraft consisting of a bag, called an envelope, which contains heated air.
+- [Fédération Aéronautique Internationale](https://en.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_A%C3%A9ronautique_Internationale) — The World Air Sports Federation (French: Fédération aéronautique internationale; FAI) is the world governing body for air sports, and also stewards definitions regarding human spaceflight.
+- [National Transportation Safety Board](https://en.wikipedia.org/wiki/National_Transportation_Safety_Board) — The National Transportation Safety Board (NTSB) is an independent agency of the United States federal government responsible for civil transportation accident investigation.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Hot_air_ballooning) · CC BY-SA 4.0 — Görsel: JonatasAvelino · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Skyline_de_Rio_Claro_(cropped).jpg)*
 

@@ -46,7 +46,13 @@ Havaalanı veya heliport niteliğinde olmayıp hava araçlarının performanslar
 
 **Maddenin ana başlıkları:** Terminoloji
 
-**Komşu kavramlar:** [Liman](https://tr.wikipedia.org/wiki/Liman) · [Yol](https://tr.wikipedia.org/wiki/Yol) · [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Pist](https://tr.wikipedia.org/wiki/Pist) · [Helikopter](https://tr.wikipedia.org/wiki/Helikopter)
+**Komşu kavramlar:**
+
+- [Liman](https://tr.wikipedia.org/wiki/Liman) — Liman; gemi, tekne gibi deniz araçlarının park yeri, gemilerin konteyner ve kargolarını boşaltıp yüklediği ticaret merkezi, vinç barındıran ve genellikle gümrük de bulunduran mekanlardır.
+- [Yol](https://tr.wikipedia.org/wiki/Yol) — Yol; ulaşımda kullanılan, uzun bir şerit şeklindeki sert yüzey.
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Pist](https://tr.wikipedia.org/wiki/Pist) — Pist sözcüğü ile şunlardan biri kastedilmiş olabilir:
+- [Helikopter](https://tr.wikipedia.org/wiki/Helikopter) — Helikopter, dikey kalkış ve iniş yapabilen döner kanatlı bir hava taşıtıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havaalan%C4%B1) · CC BY-SA 4.0 — Görsel: CellarDoor85 (Robert Aehnelt). · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Airport_infrastructure.png)*
 
@@ -64,7 +70,9 @@ Herhangi bir hava trafik hizmet biriminin görevini belirtmeyen (yanıltıcı) b
 
 **Maddenin ana başlıkları:** Görevler · Hava trafik kontrolörleri
 
-**Komşu kavramlar:** [Hava trafik hizmeti](https://tr.wikipedia.org/wiki/Hava_trafik_hizmeti)
+**Komşu kavramlar:**
+
+- [Hava trafik hizmeti](https://tr.wikipedia.org/wiki/Hava_trafik_hizmeti) — Hava trafik hizmeti (ATS), uçuş ve yer emniyetini artırmak ve uçuşların akıcı gerçekleşmesine yardımcı olmak için çeşitli havacılık birimleri tarafından, gerçek zamanlı olarak, havacılara sağlanan hizmet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hava_trafik_kontrol) · CC BY-SA 4.0 — Görsel: Yatrik Sheth · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New-MIAL-ATC-Tower.jpg)*
 
@@ -88,7 +96,11 @@ Günümüzde, network taşıyıcılara örnek olarak Türk Hava Yolları, düş�
 
 **Maddenin ana başlıkları:** Tarihçe · İş Modelleri
 
-**Komşu kavramlar:** [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) · [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) · [Kargo](https://tr.wikipedia.org/wiki/Kargo)
+**Komşu kavramlar:**
+
+- [Uçak](https://tr.wikipedia.org/wiki/U%C3%A7ak) — Uçak veya tayyare; hava akımının başta kanatlar olmak üzere kanat profilli parçaların alt ve üst yüzeyleri arasında basınç farkı oluşturması sayesinde havada tutunarak yükselebilen, uçma özellikli motorlu bir hava…
+- [Şirket](https://tr.wikipedia.org/wiki/%C5%9Eirket) — Şirket veya firma, Türkiye yasalarına göre iki veya daha fazla gerçek veya tüzel kişinin bir araya gelerek emek veya mallarını müşterek (ortak) bir amaçla bir sözleşme ile birleştirmeleri sonucu ortaya çıkan ticari…
+- [Kargo](https://tr.wikipedia.org/wiki/Kargo) — Yük, herhangi bir araç veya yük hayvanı ile, genellikle kazanç elde etmek amacıyla taşınan emtia ve mal.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Havayolu_%C5%9Firketi) · CC BY-SA 4.0 — Görsel: MarcelX42 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_United_Airlines_Boeing_777-224ER_N77006_(DSC02815).jpg)*
 
@@ -106,7 +118,9 @@ Herhangi bir hava trafik hizmet biriminin görevini belirtmeyen (yanıltıcı) b
 
 **Maddenin ana başlıkları:** Görevler · Hava trafik kontrolörleri
 
-**Komşu kavramlar:** [Hava trafik hizmeti](https://tr.wikipedia.org/wiki/Hava_trafik_hizmeti)
+**Komşu kavramlar:**
+
+- [Hava trafik hizmeti](https://tr.wikipedia.org/wiki/Hava_trafik_hizmeti) — Hava trafik hizmeti (ATS), uçuş ve yer emniyetini artırmak ve uçuşların akıcı gerçekleşmesine yardımcı olmak için çeşitli havacılık birimleri tarafından, gerçek zamanlı olarak, havacılara sağlanan hizmet.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Hava_trafik_kontrol) · CC BY-SA 4.0 — Görsel: Yatrik Sheth · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New-MIAL-ATC-Tower.jpg)*
 

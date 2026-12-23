@@ -45,7 +45,13 @@ Nanoteknoloji büyüklükle tanımlandığı için yer bilimi, organik kimya, mo
 
 **Maddenin ana başlıkları:** Tarihi · Temel kavramlar · Güncel araştırma · Araçlar ve teknikler · Uygulamalar · Sonuçlar · Sağlık ve çevre endişeleri · Düzenleme
 
-**Komşu kavramlar:** [Atom](https://tr.wikipedia.org/wiki/Atom) · [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) · [Moleküler nanoteknoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_nanoteknoloji) · [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) · [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi)
+**Komşu kavramlar:**
+
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) — Molekül, birbirine bağlı gruplar halindeki atomların oluşturduğu kimyasal bileşiklerin en küçük temel yapısına verilen addır.
+- [Moleküler nanoteknoloji](https://tr.wikipedia.org/wiki/Molek%C3%BCler_nanoteknoloji) — Moleküler nanoteknoloji (MNT) mekanosentez yoluyla atomik özellikli, kompleks yapılar yapabilen bir teknolojidir.
+- [Kuantum mekaniği](https://tr.wikipedia.org/wiki/Kuantum_mekani%C4%9Fi) — Kuantum mekaniği veya kuantum fiziği, atom altı parçacıkları inceleyen temel bir fizik dalıdır.
+- [Avrupa Birliği](https://tr.wikipedia.org/wiki/Avrupa_Birli%C4%9Fi) — Avrupa Birliği (AB), yirmi yedi üye ülkeden oluşan ve toprakları büyük ölçüde Avrupa kıtasında bulunan siyasi ve ekonomik bir örgütlenmedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Nanoteknoloji) · CC BY-SA 4.0 — Görsel: NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fullerene_Nanogears_-_GPN-2000-001535.jpg)*
 
@@ -69,7 +75,9 @@ For imaging, the reaction of the probe to the forces that the sample imposes on 
 
 **Maddenin ana başlıkları:** Overview · Principles · Topographic image · Force spectroscopy · Identification of individual surface atoms · Probe · Forces as a function of tip geometry · AFM cantilever-deflection measurement
 
-**Komşu kavramlar:** [Scanning probe microscopy](https://en.wikipedia.org/wiki/Scanning_probe_microscopy)
+**Komşu kavramlar:**
+
+- [Scanning probe microscopy](https://en.wikipedia.org/wiki/Scanning_probe_microscopy) — Scanning probe microscopy (SPM) is a branch of microscopy that forms images of surfaces using a physical probe that scans the specimen.
 
 *Metin: [İngilizce Vikipedi katkıcıları](https://en.wikipedia.org/wiki/Atomic_force_microscopy) · CC BY-SA 4.0 — Görsel: Gannu03 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atomic_Force_Microscope_01.jpg)*
 
@@ -87,7 +95,13 @@ Ergodik hipoteze uyan sistemler için, bir moleküler dinamik simülasyonunun ev
 
 **Maddenin ana başlıkları:** Tarih · Uygulama alanları · Uygulama örnekleri · Moleküler dinamik algoritmaları · MD simülasyonları için özel donanım · MD simülasyonları için bir donanım olarak grafik kartı
 
-**Komşu kavramlar:** [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) · [Atom](https://tr.wikipedia.org/wiki/Atom) · [Potansiyel enerji](https://tr.wikipedia.org/wiki/Potansiyel_enerji) · [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) · [Teorik fizik](https://tr.wikipedia.org/wiki/Teorik_fizik)
+**Komşu kavramlar:**
+
+- [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) — Molekül, birbirine bağlı gruplar halindeki atomların oluşturduğu kimyasal bileşiklerin en küçük temel yapısına verilen addır.
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Potansiyel enerji](https://tr.wikipedia.org/wiki/Potansiyel_enerji) — Potansiyel enerji, cisimlerin bir alanda bulundukları fiziksel durumlardan ötürü depoladığı kabul edilen enerjidir.
+- [Kuvvet](https://tr.wikipedia.org/wiki/Kuvvet) — Fizik disiplininde, kuvvet bir cismin hızını değiştirmeye zorlayabilen, yani ivmelenmeye sebebiyet verebilen — hızında veya yönünde bir değişiklik oluşturabilen — bir etki olarak tanımlanır; bu etki diğer kuvvetlerle…
+- [Teorik fizik](https://tr.wikipedia.org/wiki/Teorik_fizik) — Teorik fizik, fiziğin matematiksel modellemeler ve fiziksel nesnelerin soyutlandırılmaları çalışmaları ve doğa olaylarını açıklayan, gerçekselleştiren ve tahmin yürüten fizik dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Molek%C3%BCler_dinamik) · CC BY-SA 4.0 — Görsel: Knordlun · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Molecular_dynamics_algorithm.png)*
 
@@ -113,7 +127,13 @@ Bu ve diğer yayınları Japon dilinde olduğu için, dünya çapında tanınmad
 
 **Maddenin ana başlıkları:** Genel bilgi · Tarihi · Üretimi · Varyasyonlar
 
-**Komşu kavramlar:** [Karbon](https://tr.wikipedia.org/wiki/Karbon) · [Atom](https://tr.wikipedia.org/wiki/Atom) · [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) · [Karbon nanotüp](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp) · [Nanopartikül](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl)
+**Komşu kavramlar:**
+
+- [Karbon](https://tr.wikipedia.org/wiki/Karbon) — Karbon, doğada yaygın bulunan ametal kimyasal elementtir.
+- [Atom](https://tr.wikipedia.org/wiki/Atom) — Atom veya ögecik, bilinen evrendeki tüm maddenin kimyasal ve fiziksel niteliklerini taşıyan en küçük yapı taşıdır.
+- [Molekül](https://tr.wikipedia.org/wiki/Molek%C3%BCl) — Molekül, birbirine bağlı gruplar halindeki atomların oluşturduğu kimyasal bileşiklerin en küçük temel yapısına verilen addır.
+- [Karbon nanotüp](https://tr.wikipedia.org/wiki/Karbon_nanot%C3%BCp) — Karbon Nanotüp, karbon elementinin uzunluk-çap oranı 28x106:1 olan allotropu.
+- [Nanopartikül](https://tr.wikipedia.org/wiki/Nanopartik%C3%BCl) — Nanopartikül veya nanoparçacık, bir maddenin boyutları 100 nanometre ve altında kalan toz parçalarına verilen addır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Fulleren_%28molek%C3%BCl%29) · CC BY-SA 4.0 — Görsel: The original uploader was Mstroeck at English Wikipedia. Later… · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C60a.png)*
 

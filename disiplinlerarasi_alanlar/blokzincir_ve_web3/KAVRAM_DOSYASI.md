@@ -46,7 +46,13 @@ Her blok tipik olarak işlem verilerini, önceki blokun bir kriptografik hash fo
 
 **Maddenin ana başlıkları:** Tarihi · Yapı · Kullanımlar · Blok zincir çeşitleri · Çalışma
 
-**Komşu kavramlar:** [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) · [Kayıt](https://tr.wikipedia.org/wiki/Kay%C4%B1t) · [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) · [Madenci](https://tr.wikipedia.org/wiki/Madenci) · [E-posta](https://tr.wikipedia.org/wiki/E-posta)
+**Komşu kavramlar:**
+
+- [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) — Kriptografi, kriptoloji ya da şifreleme (Eski Yunancadan: κρυπτός, romanlaştırılmış: kryptós "gizli, saklı" ve γράφειν graphein, "yazma" veya -λογία -logia, "çalışma"), okunabilir durumdaki bir verinin içerdiği…
+- [Kayıt](https://tr.wikipedia.org/wiki/Kay%C4%B1t) — Kayıt, verilerin bir biçimden diğerine dönüştürülerek belirli bir veri depolama aygıtında saklanması işlemidir.
+- [Bilgisayar](https://tr.wikipedia.org/wiki/Bilgisayar) — Bilgisayar, aritmetik veya mantıksal işlem dizilerini (berim) otomatik olarak yürütmek üzere programlanabilen dijital bir elektronik makinedir.
+- [Madenci](https://tr.wikipedia.org/wiki/Madenci) — Madenci, maden ocaklarında çalışan işçi.
+- [E-posta](https://tr.wikipedia.org/wiki/E-posta) — e-posta ya da e-mail, İnternet üzerinden gönderilen dijital mektup.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Blok_zinciri) · CC BY-SA 4.0 — Görsel: Alexandr Gromov · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_HashCoins.jpg)*
 
@@ -62,7 +68,13 @@ ABD başkanlık seçim sonuçlarının netleşmesi, Donald Trump'ın yedi kritik
 
 **Maddenin ana başlıkları:** Tarihçe · Teknoloji · Ekonomi · Hukuki durumu, vergi ve yönetmelik · Suç Aktiviteleri · Güvenlik · Blok zincirindeki veri · Medya ve Eğlence
 
-**Komşu kavramlar:** [Satoshi Nakamoto](https://tr.wikipedia.org/wiki/Satoshi_Nakamoto) · [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) · [Açık kaynak kodlu yazılım](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_kaynak_kodlu_yaz%C4%B1l%C4%B1m) · [Merkez bankası](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1) · [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi)
+**Komşu kavramlar:**
+
+- [Satoshi Nakamoto](https://tr.wikipedia.org/wiki/Satoshi_Nakamoto) — Satoshi Nakamoto, Bitcoin'in yaratıcısı olarak bilinen kişiye veya gruba verilen takma isimdir.
+- [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) — Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit. "gizlenmiş, şifreli"), bir değişim aracı olarak çalışmak üzere, işlemleri güvence altına almak için matematiğin bir dalı olan kriptografi…
+- [Açık kaynak kodlu yazılım](https://tr.wikipedia.org/wiki/A%C3%A7%C4%B1k_kaynak_kodlu_yaz%C4%B1l%C4%B1m) — Açık kaynak yazılım ya da açık kaynak kodlu yazılım, telif hakkı sahibinin kullanıcılara yazılımı ve kaynak kodunu herhangi bir amaç için kullanma, inceleme, değiştirme ve dağıtma haklarını verdiği bir lisans…
+- [Merkez bankası](https://tr.wikipedia.org/wiki/Merkez_bankas%C4%B1) — Merkez bankası (rezerv bankası, para otoritesi), bir ülkenin ya da ülkeler grubunun para politikasından sorumlu kurumdur.
+- [Kriptografi](https://tr.wikipedia.org/wiki/Kriptografi) — Kriptografi, kriptoloji ya da şifreleme (Eski Yunancadan: κρυπτός, romanlaştırılmış: kryptós "gizli, saklı" ve γράφειν graphein, "yazma" veya -λογία -logia, "çalışma"), okunabilir durumdaki bir verinin içerdiği…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Bitcoin) · CC BY-SA 4.0 — Görsel: Bitcoin Developers · MIT · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bitcoin-core-v0.10.0.png)*
 
@@ -84,7 +96,13 @@ Ocak 2016 itibarıyla, Ethereum protokolü saniyede 25 işlem yapabilir hale gel
 
 **Maddenin ana başlıkları:** Etimoloji · Tarih · Ether · Akıllı sözleşmeler · Ethereum forkları
 
-**Komşu kavramlar:** [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) · [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) · [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) · [Vitalik Buterin](https://tr.wikipedia.org/wiki/Vitalik_Buterin) · [Ethereum Classic](https://tr.wikipedia.org/wiki/Ethereum_Classic)
+**Komşu kavramlar:**
+
+- [Kripto para](https://tr.wikipedia.org/wiki/Kripto_para) — Kripto para veya kısaca kripto (Antik Yunancadan, κρυπτός, kruptós, lit. "gizlenmiş, şifreli"), bir değişim aracı olarak çalışmak üzere, işlemleri güvence altına almak için matematiğin bir dalı olan kriptografi…
+- [Blok zinciri](https://tr.wikipedia.org/wiki/Blok_zinciri) — Blok zinciri, blokzincir ya da özgün İngilizce tabiriyle blockchain, kriptografi kullanılarak bağlanan ve güvenli hale getirilen, bloklar adı verilen, sürekli büyüyen bir kayıt listesidir.
+- [Bitcoin](https://tr.wikipedia.org/wiki/Bitcoin) — Bitcoin, Satoshi Nakamoto adını kullanmış bilinmeyen bir kişi veya grup tarafından 2008'de icat edilmiş bir kripto paradır.
+- [Vitalik Buterin](https://tr.wikipedia.org/wiki/Vitalik_Buterin) — Vitaly Dmitriyevich "Vitalik" Buterin (Rusça: Виталий Дмитриевич Бутерин) Ethereum'un ve Bitcoin Magazine'in kurucu ortağı olan Rus asıllı Kanadalı bilgisayar programcısı, girişimci ve kripto-hayırsever.
+- [Ethereum Classic](https://tr.wikipedia.org/wiki/Ethereum_Classic) — Ethereum Classic, akıllı sözleşme işlevselliğine sahip açık kaynaklı, blok zinciri tabanlı dağıtılmış bir bilgi işlem platformudur.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ethereum) · CC BY-SA 4.0 — Görsel: Ethereum Foundation · CC BY 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eth-diamond-(color).svg)*
 
@@ -102,7 +120,10 @@ Merkle ağacı kavramı adını 1979 yılında Ralph Merkle'in patentiyle almı�
 
 **Maddenin ana başlıkları:** Kullanım · Genel bakış · Başvurular
 
-**Komşu kavramlar:** [Büyük veri](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_veri) · [Merkle İmza Algoritması](https://tr.wikipedia.org/wiki/Merkle_%C4%B0mza_Algoritmas%C4%B1)
+**Komşu kavramlar:**
+
+- [Büyük veri](https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_veri)
+- [Merkle İmza Algoritması](https://tr.wikipedia.org/wiki/Merkle_%C4%B0mza_Algoritmas%C4%B1) — Merkle imzası, anahtarlama ağaçları ve sayısal imza şemalarını birleştiren bir veri doğrulama yapısıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Merkle_a%C4%9Fac%C4%B1) · CC BY-SA 4.0 — Görsel: Azaghal · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hash_Tree.svg)*
 

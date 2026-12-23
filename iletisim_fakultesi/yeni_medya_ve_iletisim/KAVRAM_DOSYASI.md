@@ -44,7 +44,13 @@ Sosyal medya, geleneksel medyada olduğu gibi tek bir noktadan çok sayıda kiş
 
 **Maddenin ana başlıkları:** Sosyal medyanın bölümleri · Geleneksel medyadan farkları · Sosyal medya okuryazarlığı · Sosyal Medya Haberciliği · Sosyal Medya’nın topluma etkileri · Sosyal medya uzmanı · Sosyal medya platformu · Sosyal medyada propaganda faaliyetleri
 
-**Komşu kavramlar:** [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) · [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Dijital](https://tr.wikipedia.org/wiki/Dijital) · [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) · [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji)
+**Komşu kavramlar:**
+
+- [Sosyal ağ](https://tr.wikipedia.org/wiki/Sosyal_a%C4%9F) — Sosyal ağ kavramını ilk kez 1954 yılında Barnes, kişinin çevredeki diğer insanlarla olan ilişkilerini tanımlamak amacıyla kullanmıştır.
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Dijital](https://tr.wikipedia.org/wiki/Dijital)
+- [Eğitim](https://tr.wikipedia.org/wiki/E%C4%9Fitim) — Eğitim; okullar, kurslar ve üniversiteler vasıtasıyla bireylere hayatta gerekli olan bilgi ve kabiliyetlerin sistematik bir şekilde verilmesi.
+- [Teknoloji](https://tr.wikipedia.org/wiki/Teknoloji) — Teknoloji ya da uygulayım bilimi, (Yunanca: τέχνη, tekno; "zanaat, beceri, el sanatları"; Yunanca: -λογία; -loji) İnsanlığın, içinde bulunduğu koşullarla baş etmedeki yetersizliğini gidermek üzere faydalanabileceği…
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Sosyal_medya) · CC BY-SA 4.0 — Görsel: Gemdation · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Social_media_platter.svg)*
 
@@ -60,7 +66,10 @@ Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik 
 
 **Maddenin ana başlıkları:** Donanım · Yazılım · Akıllı telefonların genel özellikleri · Dünya Pazarında
 
-**Komşu kavramlar:** [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) · [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu)
+**Komşu kavramlar:**
+
+- [İngilizce](https://tr.wikipedia.org/wiki/%C4%B0ngilizce) — İngilizce (Modern İngilizce, ana dili farklı olan insanların konuştuğu ilk "küresel ortak dil" olarak tanımlanmaktadır.
+- [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu) — Cep telefonu, kolayca taşınabilen, geniş kapsama alanlı, kablosuz telefon sistemini kullanan bir iletişim ve multimedya aygıtı.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) · CC BY-SA 4.0 — Görsel: Sage Ross · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg)*
 
@@ -78,7 +87,13 @@ Podcastlar genel olarak hikâyecilik, sohbet ve röportaj gibi konuları içerir
 
 **Maddenin ana başlıkları:** Çalışma ilkesi · Kullanım alanları · Tarihçe · Türevleri · Podcast uygulamaları
 
-**Komşu kavramlar:** [Sayısal ses](https://tr.wikipedia.org/wiki/Say%C4%B1sal_ses) · [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu) · [Akıllı telefon](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) · [Tablet](https://tr.wikipedia.org/wiki/Tablet) · [Yayın](https://tr.wikipedia.org/wiki/Yay%C4%B1n)
+**Komşu kavramlar:**
+
+- [Sayısal ses](https://tr.wikipedia.org/wiki/Say%C4%B1sal_ses) — Dijital ses, analog ses verisinin bilgisayarlarda işlenebilmesi için dönüştürülmüş haline denir.
+- [Cep telefonu](https://tr.wikipedia.org/wiki/Cep_telefonu) — Cep telefonu, kolayca taşınabilen, geniş kapsama alanlı, kablosuz telefon sistemini kullanan bir iletişim ve multimedya aygıtı.
+- [Akıllı telefon](https://tr.wikipedia.org/wiki/Ak%C4%B1ll%C4%B1_telefon) — Akıllı telefon (İngilizce: smartphone), cep telefonunun sağladığı klasik özelliklere, bilgisayar dünyasının bir ürünü olan PDA'lerin özelliklerinin de eklenmesiyle tasarlanan gelişmiş mobil iletişim cihazıdır.
+- [Tablet](https://tr.wikipedia.org/wiki/Tablet) — Tablet, genellikle sıkıştırılarak yapılmış düz ve basık nesnelere verilen bir isimdir.
+- [Yayın](https://tr.wikipedia.org/wiki/Yay%C4%B1n) — Yayın; radyo, televizyon, internet gibi herhangi bir aracı (medya) vasıtasıyla bir veri veya programı bir gruba ulaştırma.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Podcast) · CC BY-SA 4.0 — Görsel: Casey Fiesler from Atlanta · CC BY 2.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Serial_Podcast.jpg)*
 

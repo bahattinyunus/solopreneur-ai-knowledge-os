@@ -46,7 +46,13 @@ Kimya mühendisleri genellikle "kimya mühendisliği" veya "proses mühendisliğ
 
 **Maddenin ana başlıkları:** Kelime kökeni · Tarihçe · Kavramlar · Uygulamalar ve pratik · Kuruluşlar
 
-**Komşu kavramlar:** [Kimya](https://tr.wikipedia.org/wiki/Kimya) · [Matematik](https://tr.wikipedia.org/wiki/Matematik) · [Fizik](https://tr.wikipedia.org/wiki/Fizik) · [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) · [Mikrobiyoloji](https://tr.wikipedia.org/wiki/Mikrobiyoloji)
+**Komşu kavramlar:**
+
+- [Kimya](https://tr.wikipedia.org/wiki/Kimya) — Kimya, maddelerin yapısını, özelliklerini, birleşimlerini, etkileşimlerini, tepkimelerini araştıran ve uygulayan bilim dalıdır.
+- [Matematik](https://tr.wikipedia.org/wiki/Matematik) — Matematik (Yunanca μάθημα máthēma, "bilgi, çalışma, öğrenme"); sayılar, felsefe, uzay ve fizik gibi konularla ilgilenir.
+- [Fizik](https://tr.wikipedia.org/wiki/Fizik) — Fizik; maddeyi, maddenin uzayzaman içinde hareketini, enerji ve kuvvetleri inceleyen doğa bilimi.
+- [Biyoloji](https://tr.wikipedia.org/wiki/Biyoloji) — Biyoloji ya da dirim bilimi, yaşamın bilimsel olarak incelenmesidir.
+- [Mikrobiyoloji](https://tr.wikipedia.org/wiki/Mikrobiyoloji) — Mikrobiyoloji, mikroorganizmaları inceleyen bilim dalıdır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kimya_m%C3%BChendisli%C4%9Fi) · CC BY-SA 4.0 — Görsel: User:Luigi Chiesa · CC BY 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colonne_distillazione.jpg)*
 
@@ -62,7 +68,13 @@ Etilen ve propilen gibi petrokimyasal ham maddeler de, nafta gibi ham petrol tü
 
 **Maddenin ana başlıkları:** Rafinerilerde kullanılan birim işlemler
 
-**Komşu kavramlar:** [Petrol endüstrisi](https://tr.wikipedia.org/wiki/Petrol_end%C3%BCstrisi) · [Nafta](https://tr.wikipedia.org/wiki/Nafta) · [Benzin](https://tr.wikipedia.org/wiki/Benzin) · [Sıvılaştırılmış petrol gazı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1la%C5%9Ft%C4%B1r%C4%B1lm%C4%B1%C5%9F_petrol_gaz%C4%B1) · [Asfalt](https://tr.wikipedia.org/wiki/Asfalt)
+**Komşu kavramlar:**
+
+- [Petrol endüstrisi](https://tr.wikipedia.org/wiki/Petrol_end%C3%BCstrisi) — Petrol endüstrisi, petrol sanayi veya petrol ve doğal gaz endüstrisi, küresel olarak petrol ve petrol ürünlerinin aranması, çıkarılması, rafine edilmesi, taşınması ve pazarlanması süreçlerini kapsayan terimdir.
+- [Nafta](https://tr.wikipedia.org/wiki/Nafta) — Nafta, yanıcı bir sıvı hidrokarbon karışımıdır.
+- [Benzin](https://tr.wikipedia.org/wiki/Benzin) — Benzin, petrolden imal edilen bir tür yakıttır.
+- [Sıvılaştırılmış petrol gazı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1la%C5%9Ft%C4%B1r%C4%B1lm%C4%B1%C5%9F_petrol_gaz%C4%B1) — Sıvılaştırılmış petrol gazı veya kısaca LPG (İngilizce: liquefied petroleum gas), ham petrolün rafinerilerde damıtılması esnasında veya petrol yataklarının üzerinde bulunan doğalgazın ayrıştırılması ile elde edilen ve…
+- [Asfalt](https://tr.wikipedia.org/wiki/Asfalt) — Asfalt, dayanımlı akmaz halden katı hale kadar değişkenlik gösteren siyah, kahverengi ve gri tonlara sahip organik bir maddedir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Petrol_rafinerisi) · CC BY-SA 4.0 — Görsel: Hans Peters for Anefo · CC0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gulf_raffinaderij,_Rozenburg,_Bestanddeelnr_924-8259.jpg)*
 
@@ -82,7 +94,13 @@ Damıtma, özellikle organik bileşiklerin saflaştırılması ve ayrılmasında
 
 **Maddenin ana başlıkları:** Türleri
 
-**Komşu kavramlar:** [Karışım](https://tr.wikipedia.org/wiki/Kar%C4%B1%C5%9F%C4%B1m) · [Buhar](https://tr.wikipedia.org/wiki/Buhar) · [Sıvı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1) · [Kaynama](https://tr.wikipedia.org/wiki/Kaynama) · [Organik bileşik](https://tr.wikipedia.org/wiki/Organik_bile%C5%9Fik)
+**Komşu kavramlar:**
+
+- [Karışım](https://tr.wikipedia.org/wiki/Kar%C4%B1%C5%9F%C4%B1m) — Kimyada karışım; fiziksel yollarla ayrılabilen, iki veya daha fazla maddenin birleşimi ile oluşan malzemedir.
+- [Buhar](https://tr.wikipedia.org/wiki/Buhar) — Buhar, bir maddenin, kritik noktasından düşük bir sıcaklıktaki gaz fazıdır.
+- [Sıvı](https://tr.wikipedia.org/wiki/S%C4%B1v%C4%B1) — Sıvı, maddenin ana hâllerinden biridir. Sıvılar, belli bir şekli olmayan maddelerdir; içine konuldukları kabın şeklini alır, akışkandırlar.
+- [Kaynama](https://tr.wikipedia.org/wiki/Kaynama) — Kaynama, sıvının buhar basıncının dış basınca eşit olduğunda, sıvının her yerinden gaz kabarcıklarının çıkması.
+- [Organik bileşik](https://tr.wikipedia.org/wiki/Organik_bile%C5%9Fik) — Organik bileşikler, molekülleri karbon içeren kalabalık kimyasal bileşikler sınıfındandır.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Dam%C4%B1tma) · CC BY-SA 4.0 — Görsel: Original PNG by User:Quantockgoblin, SVG adaptation by User:Slashme · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg)*
 
@@ -98,7 +116,13 @@ Kimyasal reaktörlerin tasarımı ve reaksiyon kinetiğinin incelenmesi, üretim
 
 **Maddenin ana başlıkları:** Genel bakış · Başlıca reaktör çeşitleri
 
-**Komşu kavramlar:** [Kimyasal reaksiyon](https://tr.wikipedia.org/wiki/Kimyasal_reaksiyon) · [Kimya mühendisliği](https://tr.wikipedia.org/wiki/Kimya_m%C3%BChendisli%C4%9Fi) · [Proses tasarımı](https://tr.wikipedia.org/wiki/Proses_tasar%C4%B1m%C4%B1) · [Ünite prosesi](https://tr.wikipedia.org/wiki/%C3%9Cnite_prosesi) · [Net bugünkü değer](https://tr.wikipedia.org/wiki/Net_bug%C3%BCnk%C3%BC_de%C4%9Fer)
+**Komşu kavramlar:**
+
+- [Kimyasal reaksiyon](https://tr.wikipedia.org/wiki/Kimyasal_reaksiyon) — Kimyasal tepkime ya da kimyasal reaksiyon, iki veya daha fazla maddenin birbiri ile etkileşmesi sonucu kendi özelliklerini kaybederek yeni özellikte maddeler oluşturmasıdır.
+- [Kimya mühendisliği](https://tr.wikipedia.org/wiki/Kimya_m%C3%BChendisli%C4%9Fi) — Kimya mühendisliği, kimya, matematik, fizik, biyoloji, mikrobiyoloji, biyokimya,ve ekonomi bilimlerini, ham maddelerin ya da kimyasalların daha kullanışlı ve değerli biçimlere dönüştürüldüğü proseslere uygulayan…
+- [Proses tasarımı](https://tr.wikipedia.org/wiki/Proses_tasar%C4%B1m%C4%B1) — Kimya mühendisliğinde maddelerin istenilen fiziksel ve kimyasal dönüşümü için ünitelerin seçimi ve sıralanmasına proses tasarımı (veya süreç tasarımı) adı verilir.
+- [Ünite prosesi](https://tr.wikipedia.org/wiki/%C3%9Cnite_prosesi) — Bir ''ünite prosesi'' (veya birim süreci), bir üretim sisteminde tanımlanabilen ve diğerlerinden ayrılabilen bir veya birden fazla gruplandırılmış işleme verilen addır.
+- [Net bugünkü değer](https://tr.wikipedia.org/wiki/Net_bug%C3%BCnk%C3%BC_de%C4%9Fer) — Net bugünkü değer yatırımları karşılaştırırken ya da bir yatırımın değerini anlamaya çalışırken kullanılan bir yöntemdir.
 
 *Metin: [Türkçe Vikipedi katkıcıları](https://tr.wikipedia.org/wiki/Kimyasal_reakt%C3%B6r) · CC BY-SA 4.0 — Görsel: Agriculturalengineer96 · CC BY-SA 4.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jpg250210929-1120373.png)*
 
