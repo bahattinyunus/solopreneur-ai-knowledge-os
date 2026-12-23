@@ -3,6 +3,7 @@ import {
   Outlet,
   Link,
   createRootRouteWithContext,
+  redirect,
   useRouter,
   HeadContent,
   Scripts,
@@ -18,6 +19,8 @@ import { AuthSessionProvider } from "@lovable.dev/lovable-auth-js";
 import { loadSession } from "@/integrations/auth/session";
 import { lovable } from "@/integrations/lovable-client";
 import { IS_STATIC_SITE } from "@/lib/static-site";
+import { LOVABLE_HOST, PAGES_SITE } from "@/lib/assistant";
+import { requestHost } from "@/lib/request-host";
 import { AssistantLauncher } from "@/components/site/assistant-launcher";
 import { SearchProvider } from "@/components/site/search";
 import { SiteHeader } from "@/components/site/site-header";
@@ -84,7 +87,12 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   headers: () => ({ "Cache-Control": "private, no-store" }),
   // The GitHub Pages copy is plain files with no server to ask for a session, so it is always signed out.
-  beforeLoad: async () => ({ session: IS_STATIC_SITE ? null : await loadSession() }),
+  beforeLoad: async ({ location }) => {
+    if (IS_STATIC_SITE) return { session: null };
+    // The site lives on GitHub Pages; this deployment only answers the assistant, so its pages forward there.
+    if (requestHost() === LOVABLE_HOST) throw redirect({ href: `${PAGES_SITE}${location.pathname}`, statusCode: 302 });
+    return { session: await loadSession() };
+  },
   head: () => ({
     meta: [
       { charSet: "utf-8" },

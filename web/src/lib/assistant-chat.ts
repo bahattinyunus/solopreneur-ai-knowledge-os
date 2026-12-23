@@ -8,6 +8,8 @@ import {
   type AssistantRequest,
   type ChatMessage,
 } from "@/lib/assistant";
+import { parseStoredConversation } from "@/lib/assistant-history";
+import { IS_STATIC_SITE } from "@/lib/static-site";
 
 export type ChatStatus = "ready" | "submitted" | "streaming" | "error";
 export type ChatState = {
@@ -25,8 +27,39 @@ let state: ChatState = EMPTY;
 let controller: AbortController | null = null;
 const listeners = new Set<() => void>();
 
+/** Where the GitHub Pages copy, which has no accounts, keeps the conversation in the browser. */
+const BROWSER_KEY = "zehra:yardimci:v1";
+let restored = false;
+
+function keepInBrowser() {
+  if (!IS_STATIC_SITE || !restored || isBusy(state.status)) return;
+  try {
+    const finished = state.messages.filter((m) => m.parts.length > 0).slice(-200);
+    if (finished.length > 0) window.localStorage.setItem(BROWSER_KEY, JSON.stringify(finished));
+    else window.localStorage.removeItem(BROWSER_KEY);
+  } catch {
+    // Blocked or full storage: the conversation still works in this tab.
+  }
+}
+
+/** Brings back the conversation kept in this browser; called after the page has hydrated. */
+export function restoreBrowserConversation() {
+  if (!IS_STATIC_SITE || restored) return;
+  restored = true;
+  if (state.messages.length > 0) return;
+  let raw: string | null = null;
+  try {
+    raw = window.localStorage.getItem(BROWSER_KEY);
+  } catch {
+    return;
+  }
+  const messages = parseStoredConversation(raw);
+  if (messages.length > 0) set({ messages });
+}
+
 function set(next: Partial<ChatState>) {
   state = { ...state, ...next };
+  keepInBrowser();
   for (const listener of listeners) listener();
 }
 

@@ -8,8 +8,10 @@ export const ASSISTANT_LIMITS = { question: 2000, turn: 8000, history: 24, finis
  * Where the browser sends a question. The GitHub Pages copy has no server of its own, so it asks the
  * Lovable deployment, which answers that origin (see src/routes/api/yardimci.ts).
  */
+export const PAGES_SITE = "https://bahattinyunus.github.io/zehra-university";
+export const LOVABLE_HOST = "solo-learning-compass.lovable.app";
 export const ASSISTANT_ENDPOINT = IS_STATIC_SITE
-  ? "https://solo-learning-compass.lovable.app/api/yardimci"
+  ? `https://${LOVABLE_HOST}/api/yardimci`
   : `${import.meta.env.BASE_URL}api/yardimci`;
 
 /** A lesson file of the catalogue: faculty/department/tier/file.md. */

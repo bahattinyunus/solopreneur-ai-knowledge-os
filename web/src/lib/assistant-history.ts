@@ -49,3 +49,18 @@ export function rowToMessage(row: { id: string; role: string; content: string; d
   const parts: ChatPart[] = parsed?.success && parsed.data.length > 0 ? toParts(parsed.data) : [{ type: "text", text: row.content }];
   return { id: row.id, role, parts };
 }
+
+const storedSchema = z
+  .array(z.object({ id: z.string().min(1).max(80), role: z.enum(["user", "assistant"]), parts: partsSchema.min(1) }))
+  .max(200);
+
+/** Reads a conversation kept in the browser; anything unreadable gives an empty conversation. */
+export function parseStoredConversation(raw: string | null): ChatMessage[] {
+  if (!raw) return [];
+  try {
+    const parsed = storedSchema.safeParse(JSON.parse(raw));
+    return parsed.success ? parsed.data.map((m) => ({ id: m.id, role: m.role, parts: toParts(m.parts) })) : [];
+  } catch {
+    return [];
+  }
+}

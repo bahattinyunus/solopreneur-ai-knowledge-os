@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { applyAssistantEvent, messageSources, messageText, parseSiteLink, type ChatMessage } from "@/lib/assistant";
-import { rowToMessage } from "@/lib/assistant-history";
+import { parseStoredConversation, rowToMessage } from "@/lib/assistant-history";
 import { queryTerms, searchCatalog, type CatalogEntry } from "@/lib/assistant-search";
 
 const entries: CatalogEntry[] = [
@@ -79,5 +79,18 @@ describe("saved assistant conversation", () => {
     expect(rowToMessage({ id: "1", role: "assistant", content: "Merhaba", details: parts }).parts).toEqual(parts);
     expect(rowToMessage({ id: "2", role: "assistant", content: "Merhaba", details: { bozuk: true } }).parts).toEqual([{ type: "text", text: "Merhaba" }]);
     expect(rowToMessage({ id: "3", role: "user", content: "Soru", details: [] })).toEqual({ id: "3", role: "user", parts: [{ type: "text", text: "Soru" }] });
+  });
+});
+
+describe("conversation kept in the browser", () => {
+  it("brings back a stored conversation and ignores anything unreadable", () => {
+    const stored: ChatMessage[] = [
+      { id: "q1", role: "user", parts: [{ type: "text", text: "Fizik nereden başlar?" }] },
+      { id: "a1", role: "assistant", parts: [{ type: "text", text: "Temel kademeden." }] },
+    ];
+    expect(parseStoredConversation(JSON.stringify(stored))).toEqual(stored);
+    expect(parseStoredConversation(null)).toEqual([]);
+    expect(parseStoredConversation("{bozuk")).toEqual([]);
+    expect(parseStoredConversation(JSON.stringify([{ id: "x", role: "system", parts: [] }]))).toEqual([]);
   });
 });

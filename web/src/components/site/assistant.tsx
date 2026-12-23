@@ -17,7 +17,7 @@ import {
   type ChatMessage,
   type ChatPart,
 } from "@/lib/assistant";
-import { account, askAssistant, isBusy, resetConversation, setNotice, stopAnswer, useChatState } from "@/lib/assistant-chat";
+import { account, askAssistant, isBusy, resetConversation, restoreBrowserConversation, setNotice, stopAnswer, useChatState } from "@/lib/assistant-chat";
 import { useProgress } from "@/lib/progress";
 import { IS_STATIC_SITE } from "@/lib/static-site";
 import { cn } from "@/lib/utils";
@@ -150,6 +150,8 @@ export function Assistant({ variant, onNavigate }: { variant: "page" | "panel"; 
     if (!busy) composer.current?.querySelector("textarea")?.focus({ preventScroll: true });
   }, [busy]);
 
+  useEffect(() => restoreBrowserConversation(), []);
+
   const ask = async (text: string) => {
     setNotice(null);
     const exchange = await askAssistant(text, { page: path, finished: Object.keys(progress.done).slice(-ASSISTANT_LIMITS.finished) });
@@ -186,13 +188,7 @@ export function Assistant({ variant, onNavigate }: { variant: "page" | "panel"; 
         </div>
         <div className="mt-3">
           {IS_STATIC_SITE ? (
-            <p className="text-xs leading-snug text-muted-foreground">
-              Bu sohbet yalnızca bu sekmede durur. Hesabında saklamak için{" "}
-              <a href="https://solo-learning-compass.lovable.app/yardimci" className="text-primary underline underline-offset-4">
-                ZEHRA’nın ana sitesinde
-              </a>{" "}
-              giriş yap.
-            </p>
+            <p className="text-xs leading-snug text-muted-foreground">Bu sohbet yalnızca bu tarayıcıda saklanır; “Yeni sohbet” onu siler.</p>
           ) : (
             <AssistantAccount />
           )}
