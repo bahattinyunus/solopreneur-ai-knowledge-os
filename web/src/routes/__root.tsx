@@ -14,6 +14,11 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { STATS } from "@/lib/catalog";
 import { migrateStoredProgress } from "@/lib/progress";
+import { AuthSessionProvider } from "@lovable.dev/lovable-auth-js";
+import { loadSession } from "@/integrations/auth/session";
+import { lovable } from "@/integrations/lovable-client";
+import { IS_STATIC_SITE } from "@/lib/static-site";
+import { AssistantLauncher } from "@/components/site/assistant-launcher";
 import { SearchProvider } from "@/components/site/search";
 import { SiteHeader } from "@/components/site/site-header";
 import { SiteFooter } from "@/components/site/site-footer";
@@ -77,6 +82,9 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  headers: () => ({ "Cache-Control": "private, no-store" }),
+  // The GitHub Pages copy is plain files with no server to ask for a session, so it is always signed out.
+  beforeLoad: async () => ({ session: IS_STATIC_SITE ? null : await loadSession() }),
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -128,7 +136,7 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
-  const { queryClient } = Route.useRouteContext();
+  const { queryClient, session } = Route.useRouteContext();
   useEffect(() => {
     void migrateStoredProgress();
   }, []);
@@ -136,6 +144,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+      <AuthSessionProvider client={lovable.auth} session={session}>
       <SearchProvider>
         <div className="flex min-h-screen flex-col">
           <a
@@ -150,7 +159,9 @@ function RootComponent() {
           </main>
           <SiteFooter />
         </div>
+        <AssistantLauncher />
       </SearchProvider>
+      </AuthSessionProvider>
     </QueryClientProvider>
   );
 }

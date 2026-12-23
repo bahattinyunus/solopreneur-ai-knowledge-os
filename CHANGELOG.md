@@ -3,6 +3,13 @@
 Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sırasıyla tutar.
 İçerik eklemelerinin tam dökümü için `git log` kullanın.
 
+## 2026-12-23 — ZEHRA Yardımcısı
+
+- **Yardımcı**: her sayfadaki “Yardımcıya sor” düğmesi ve `/yardimci` sayfası. Soruyu alır, ilgili bölümün ders listesine, ders metinlerine ve araştırma gündemine bakarak yanıtlar; yararlandığı sayfalara bağlantı verir ve sıradaki öğrenme adımını önerir.
+- Yanıtlar Lovable AI Gateway üzerinden üretilir; yardımcı bölüm dizinini, görsel atlası kavramlarını ve araştırma listelerini tarar (`web/src/lib/assistant.server.ts`).
+- Ana sitede giriş yapan ziyaretçinin sohbeti hesabına kaydedilir ve her cihazında açılır. GitHub Pages kopyasında yardımcı girişsiz çalışır ve yanıtı ana siteden alır.
+- Yayın denetimi `yardimci/index.html` sayfasını da doğrular; arama, bağlantı ve kayıt kuralları için 9 yeni test.
+
 ## 2026-12-22 — Yeni README vitrini
 
 - Hareketli ZEHRA afişi, depodan hesaplanan sayı kartları, adın açılımını gösteren şerit ve yedi kademe yolu (`assets/readme/`, üreten: `scripts/readme_visuals.py`).

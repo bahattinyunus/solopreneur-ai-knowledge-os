@@ -85,6 +85,13 @@ export function SiteHeader() {
                     {item.label}
                   </Link>
                 ))}
+                <Link
+                  to="/yardimci"
+                  onClick={() => setMenuOpen(false)}
+                  className="border-b border-border py-4 font-display text-2xl text-primary"
+                >
+                  Yardımcı
+                </Link>
                 <a
                   href={GITHUB_URL}
                   target="_blank"

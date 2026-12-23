@@ -18,8 +18,11 @@ import { Route as MetodolojiRouteImport } from './routes/metodoloji'
 import { Route as MonograflarRouteImport } from './routes/monograflar'
 import { Route as PanteonRouteImport } from './routes/panteon'
 import { Route as RotalarRouteImport } from './routes/rotalar'
+import { Route as YardimciRouteImport } from './routes/yardimci'
+import { Route as ApiYardimciRouteImport } from './routes/api/yardimci'
 import { Route as FakultelerIndexRouteImport } from './routes/fakulteler.index'
 import { Route as OkuSplatRouteImport } from './routes/oku.$'
+import { Route as ApiAuthSplatRouteImport } from './routes/api/auth.$'
 import { Route as FakultelerFakulteIndexRouteImport } from './routes/fakulteler.$fakulte.index'
 import { Route as FakultelerFakulteBolumRouteImport } from './routes/fakulteler.$fakulte.$bolum'
 
@@ -68,6 +71,16 @@ const RotalarRoute = RotalarRouteImport.update({
   path: '/rotalar',
   getParentRoute: () => rootRouteImport,
 } as any)
+const YardimciRoute = YardimciRouteImport.update({
+  id: '/yardimci',
+  path: '/yardimci',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiYardimciRoute = ApiYardimciRouteImport.update({
+  id: '/api/yardimci',
+  path: '/api/yardimci',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FakultelerIndexRoute = FakultelerIndexRouteImport.update({
   id: '/fakulteler/',
   path: '/fakulteler/',
@@ -76,6 +89,11 @@ const FakultelerIndexRoute = FakultelerIndexRouteImport.update({
 const OkuSplatRoute = OkuSplatRouteImport.update({
   id: '/oku/$',
   path: '/oku/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
+  id: '/api/auth/$',
+  path: '/api/auth/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FakultelerFakulteIndexRoute = FakultelerFakulteIndexRouteImport.update({
@@ -99,8 +117,11 @@ export interface FileRoutesByFullPath {
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
   '/rotalar': typeof RotalarRoute
+  '/yardimci': typeof YardimciRoute
+  '/api/yardimci': typeof ApiYardimciRoute
   '/oku/$': typeof OkuSplatRoute
   '/fakulteler/': typeof FakultelerIndexRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
   '/fakulteler/$fakulte/$bolum': typeof FakultelerFakulteBolumRoute
   '/fakulteler/$fakulte/': typeof FakultelerFakulteIndexRoute
 }
@@ -114,8 +135,11 @@ export interface FileRoutesByTo {
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
   '/rotalar': typeof RotalarRoute
+  '/yardimci': typeof YardimciRoute
+  '/api/yardimci': typeof ApiYardimciRoute
   '/oku/$': typeof OkuSplatRoute
   '/fakulteler': typeof FakultelerIndexRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
   '/fakulteler/$fakulte/$bolum': typeof FakultelerFakulteBolumRoute
   '/fakulteler/$fakulte': typeof FakultelerFakulteIndexRoute
 }
@@ -130,8 +154,11 @@ export interface FileRoutesById {
   '/monograflar': typeof MonograflarRoute
   '/panteon': typeof PanteonRoute
   '/rotalar': typeof RotalarRoute
+  '/yardimci': typeof YardimciRoute
+  '/api/yardimci': typeof ApiYardimciRoute
   '/oku/$': typeof OkuSplatRoute
   '/fakulteler/': typeof FakultelerIndexRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
   '/fakulteler/$fakulte/$bolum': typeof FakultelerFakulteBolumRoute
   '/fakulteler/$fakulte/': typeof FakultelerFakulteIndexRoute
 }
@@ -147,8 +174,11 @@ export interface FileRouteTypes {
     | '/monograflar'
     | '/panteon'
     | '/rotalar'
+    | '/yardimci'
+    | '/api/yardimci'
     | '/oku/$'
     | '/fakulteler/'
+    | '/api/auth/$'
     | '/fakulteler/$fakulte/$bolum'
     | '/fakulteler/$fakulte/'
   fileRoutesByTo: FileRoutesByTo
@@ -162,8 +192,11 @@ export interface FileRouteTypes {
     | '/monograflar'
     | '/panteon'
     | '/rotalar'
+    | '/yardimci'
+    | '/api/yardimci'
     | '/oku/$'
     | '/fakulteler'
+    | '/api/auth/$'
     | '/fakulteler/$fakulte/$bolum'
     | '/fakulteler/$fakulte'
   id:
@@ -177,8 +210,11 @@ export interface FileRouteTypes {
     | '/monograflar'
     | '/panteon'
     | '/rotalar'
+    | '/yardimci'
+    | '/api/yardimci'
     | '/oku/$'
     | '/fakulteler/'
+    | '/api/auth/$'
     | '/fakulteler/$fakulte/$bolum'
     | '/fakulteler/$fakulte/'
   fileRoutesById: FileRoutesById
@@ -193,8 +229,11 @@ export interface RootRouteChildren {
   MonograflarRoute: typeof MonograflarRoute
   PanteonRoute: typeof PanteonRoute
   RotalarRoute: typeof RotalarRoute
+  YardimciRoute: typeof YardimciRoute
+  ApiYardimciRoute: typeof ApiYardimciRoute
   OkuSplatRoute: typeof OkuSplatRoute
   FakultelerIndexRoute: typeof FakultelerIndexRoute
+  ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   FakultelerFakulteBolumRoute: typeof FakultelerFakulteBolumRoute
   FakultelerFakulteIndexRoute: typeof FakultelerFakulteIndexRoute
 }
@@ -264,6 +303,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RotalarRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/yardimci': {
+      id: '/yardimci'
+      path: '/yardimci'
+      fullPath: '/yardimci'
+      preLoaderRoute: typeof YardimciRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/yardimci': {
+      id: '/api/yardimci'
+      path: '/api/yardimci'
+      fullPath: '/api/yardimci'
+      preLoaderRoute: typeof ApiYardimciRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fakulteler/': {
       id: '/fakulteler/'
       path: '/fakulteler'
@@ -276,6 +329,13 @@ declare module '@tanstack/react-router' {
       path: '/oku/$'
       fullPath: '/oku/$'
       preLoaderRoute: typeof OkuSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/$': {
+      id: '/api/auth/$'
+      path: '/api/auth/$'
+      fullPath: '/api/auth/$'
+      preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fakulteler/$fakulte/': {
@@ -305,8 +365,11 @@ const rootRouteChildren: RootRouteChildren = {
   MonograflarRoute: MonograflarRoute,
   PanteonRoute: PanteonRoute,
   RotalarRoute: RotalarRoute,
+  YardimciRoute: YardimciRoute,
+  ApiYardimciRoute: ApiYardimciRoute,
   OkuSplatRoute: OkuSplatRoute,
   FakultelerIndexRoute: FakultelerIndexRoute,
+  ApiAuthSplatRoute: ApiAuthSplatRoute,
   FakultelerFakulteBolumRoute: FakultelerFakulteBolumRoute,
   FakultelerFakulteIndexRoute: FakultelerFakulteIndexRoute,
 }

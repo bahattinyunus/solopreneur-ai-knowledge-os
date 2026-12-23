@@ -50,3 +50,9 @@ use the editor.
 
 ## Lesson illustrations
 - Lesson pictures live in the content repo under `assets/lessons/` (fetched by `scripts/fetch_lesson_visuals.py`, woven into lessons by `scripts/weave_lesson_visuals.py`); the site only reads their manifest through `scripts/generate-catalog.py` into `src/data/atlas/` and builds every address with `lessonImageUrl`. Why: the Pages build serves them from `gorsel/` next to the site, every other build from the repo, and pictures never enter this project's bundle.
+
+## Assistant
+- The assistant (`/yardimci` and the side panel) answers through `POST /api/yardimci`, which runs the model with catalogue look-up tools (`src/lib/assistant.server.ts`) and streams newline-delimited JSON events; model calls go through `@lovable.dev/ai-gateway` on the server only. Why: answers must rest on the lessons and research lists, and the key never reaches the browser.
+- The GitHub Pages copy has no server: its assistant calls the Lovable deployment (`ASSISTANT_ENDPOINT`, CORS for the Pages origin only) and has no sign-in. Never call auth hooks or `loadSession` when `IS_STATIC_SITE`. Why: Pages serves files only.
+- Accounts exist only for the assistant: Lovable Auth for sign-in, and the conversation of a signed-in visitor is kept in the Lovable Cloud table `assistant_messages` through `src/lib/assistant-history.functions.ts`; reading progress stays in the browser. Why: the user chose account-saved chat, and the rest of the site must work without an account.
+- The repo's `web/` also needs `.env` (public ids only) and the lockfile whenever dependencies change. Why: the Pages build imports the auth and Cloud clients.
