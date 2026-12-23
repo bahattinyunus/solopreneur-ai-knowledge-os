@@ -39,10 +39,9 @@ function staticPages(): { path: string }[] {
       for (const [tier, filename] of modules) paths.push(`/oku/${faculty}/${dept}/${tier}/${filename}`);
     }
   }
-  // Concept dossiers and the glossary are repo files outside the tier folders.
+  // Concept dossiers are repo files outside the tier folders.
   const dossiers = JSON.parse(readFileSync(new URL("./src/data/dossiers.json", import.meta.url), "utf8")) as string[];
   for (const dept of dossiers) paths.push(`/oku/${dept}/KAVRAM_DOSYASI.md`);
-  if (dossiers.length > 0) paths.push("/oku/KAVRAM_SOZLUGU.md");
   if (paths.length > maxPages) throw new Error(`Static page limit exceeded: ${paths.length} > ${maxPages}`);
   return paths.map((path) => ({ path }));
 }

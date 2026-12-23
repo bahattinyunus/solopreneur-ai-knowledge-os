@@ -17,7 +17,7 @@ Bu dosya, deponun ve canlı sitenin öne çıkan değişikliklerini tarih sıras
 - `tests/test_concept_dossiers.py`: 10 yeni test.
 
 ### Site
-- Bölüm sayfasında “Kavram dosyası” kartı; kavram dosyaları ve sözlük GitHub Pages'te hazır sayfa olarak üretilir.
+- Bölüm sayfasında “Kavram dosyası” kartı; kavram dosyaları GitHub Pages’te hazır sayfa olarak üretilir, sözlük depoda açılır.
 
 ## 2026-12-23 — ZEHRA Yardımcısı
 

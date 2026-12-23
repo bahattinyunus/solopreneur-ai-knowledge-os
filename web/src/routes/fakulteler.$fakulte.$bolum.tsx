@@ -243,13 +243,14 @@ function DeptPage() {
                 >
                   Kavram dosyasını aç <ArrowRight className="h-4 w-4" />
                 </Link>
-                <Link
-                  to="/oku/$"
-                  params={{ _splat: "KAVRAM_SOZLUGU.md" }}
+                <a
+                  href={`${GITHUB_URL}/blob/main/KAVRAM_SOZLUGU.md`}
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex h-12 items-center gap-2 rounded-md border border-border px-5 text-sm transition-colors hover:border-primary/50"
                 >
                   Kavram sözlüğü
-                </Link>
+                </a>
               </div>
             </div>
           </section>
